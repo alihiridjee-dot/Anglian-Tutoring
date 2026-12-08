@@ -3,95 +3,85 @@
   "concept_id": "chem-032",
   "subject": "chemistry",
   "title": "Reacting masses from equations",
-  "key_idea": "(AQA and OCR: Higher tier) The big numbers in a balanced equation show how many moles of each substance react. To find an unknown mass: convert the known mass to moles, use the equation ratio, then convert the moles of the unknown back to a mass.",
+  "key_idea": "The big numbers in a balanced equation give the **mole ratio**. To find an unknown mass, turn the mass you know into moles, use the ratio, then turn the moles back into a mass.",
   "sections": [
     {
-      "heading": "Reading an equation in moles",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Equations count particles" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A balanced equation can be read as a recipe in moles. This section covers what the numbers in front of the formulae mean."
+          "text": "A balanced equation tells you how much of each substance reacts and forms. Factories use it to know how much to buy and how much they will make."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On some courses the mole method in this note is Higher tier only. (Supplement) On one course it is Supplement, and core students there use simple proportion, in the last stop. On the other courses everyone learns both."
+        },
+        {
+          "type": "analogy",
+          "text": "A bike factory joins 1 frame and 2 wheels to make 1 bike. To build 50 bikes you need 100 wheels. You count parts, not weigh them, because a wheel and a frame weigh different amounts.",
+          "map": [
+            { "emoji": "🚲", "lead": "The parts", "text": "are the reactants and products." },
+            { "emoji": "🔢", "lead": "1 frame : 2 wheels", "text": "is the **mole ratio** from the big numbers." },
+            { "emoji": "⚖️", "lead": "Different part weights", "text": "are different **Mᵣ** values, so the masses are not in the same ratio." }
+          ]
         },
         {
           "type": "equation",
-          "label": "Magnesium and hydrochloric acid",
+          "label": "Reading an equation in moles",
           "formula": "Mg + 2HCl → MgCl₂ + H₂",
           "arrows": [
-            {
-              "point": "Mg",
-              "in": "Mg +",
-              "label": "1 mol"
-            },
-            {
-              "point": "2",
-              "in": "2HCl",
-              "label": "2 mol"
-            },
-            {
-              "point": "MgCl₂",
-              "label": "1 mol"
-            },
-            {
-              "point": "H₂",
-              "label": "1 mol"
-            }
+            { "point": "Mg", "in": "Mg +", "label": "1 mol (no number means 1)" },
+            { "point": "2", "in": "2HCl", "label": "2 mol of HCl" },
+            { "point": "₂", "in": "MgCl₂", "label": "Part of the formula, not moles" }
+          ],
+          "where": ["So 1 mol of Mg reacts with 2 mol of HCl to make 1 mol of MgCl₂ and 1 mol of H₂."]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Mole ratio", "meaning": "How many moles of each substance react or form, from the big numbers." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The big numbers are the **mole ratio**. No big number means 1.",
-            "The ratio compares moles. It does not compare masses.",
-            "In the equation 2Mg + O₂ → 2MgO, 2 mol of Mg make 2 mol of MgO, so the ratio Mg : MgO is 1 : 1."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The big numbers in an equation give the mole ratio.",
-            "Compare moles, never masses, using the ratio.",
-            "No number in front of a formula means 1."
-          ]
+          "type": "quick-check",
+          "q": "Propane burns: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. How many moles of O₂ react with 2 mol of propane?",
+          "options": ["10 mol", "5 mol", "2.5 mol"],
+          "answer": 0,
+          "right": "Yes. 1 : 5, so 2 mol of propane needs 2 × 5 = 10 mol of O₂.",
+          "wrong": "Not quite. Each mole of propane needs 5 mol of O₂. You have two moles."
         }
       ]
     },
     {
-      "heading": "Calculating a reacting mass",
+      "heading": "Mass, ratio, mass",
+      "stop": { "emoji": "⚖️", "word": "Three steps" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every reacting-mass question uses the same three steps. The ratio from the equation connects the two substances."
+          "text": "(Higher tier) Every reacting-mass sum uses the same three steps. The mole ratio is the bridge between the two substances."
         },
         {
-          "type": "equation",
-          "label": "Moles from a mass",
-          "formula": "moles = mass ÷ Mr",
-          "arrows": [
-            {
-              "point": "mass",
-              "label": "Mass (g)"
-            },
-            {
-              "point": "Mr",
-              "label": "Relative formula mass"
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Turn the mass you know into moles, use the mole ratio to get the moles you want, then turn those moles into a mass.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Mass you know", "word": "÷ Mᵣ" },
+              { "emoji": "🔀", "label": "Moles you know", "word": "× ratio" },
+              { "emoji": "🎯", "label": "Moles you want", "word": "× Mᵣ" },
+              { "emoji": "✅", "label": "Mass you want", "word": "Answer" }
+            ]
+          }
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Moles of the known substance.",
-              "text": "Starting with 1.35 g of Mg (Ar = 24.0): 1.35 ÷ 24.0 = 0.05625 mol."
-            },
-            {
-              "lead": "Use the equation ratio.",
-              "text": "2Mg + O₂ → 2MgO. The ratio Mg : MgO is 2 : 2, so moles of MgO = 0.05625 mol."
-            },
-            {
-              "lead": "Mass of the unknown.",
-              "text": "Mr of MgO = 24.0 + 16.0 = 40.0. Mass = 0.05625 × 40.0 = 2.25 g."
-            }
+            "4Li + O₂ → 2Li₂O. What mass of lithium oxide forms from 2.8 g of lithium? Aᵣ: Li = 7, O = 16",
+            "Moles of Li = 2.8 ÷ 7 = 0.4 mol",
+            "Ratio Li : Li₂O = 4 : 2, so moles of Li₂O = 0.4 × 2 ÷ 4 = 0.2 mol",
+            "Mᵣ of Li₂O = (2 × 7) + 16 = 30",
+            "Mass of Li₂O = 0.2 × 30 = **6.0 g**"
           ]
         },
         {
@@ -99,45 +89,17 @@
           "diagram": {
             "kind": "figure",
             "title": "Steps for a reacting mass",
-            "alt": "A flow diagram of the method: the mass given ÷ its Mr gives the moles given, × the mole ratio from the equation gives the moles wanted, and × their Mr gives the mass wanted.",
+            "alt": "A flow diagram of the method: the mass given ÷ its Mᵣ gives the moles given, × the mole ratio from the equation gives the moles wanted, and × their Mᵣ gives the mass wanted.",
             "brief": {
               "kind": "flow-diagram",
-              "rows": [
-                ["mass given", "÷ Mr", "moles given"],
-                ["× mole ratio"],
-                ["mass wanted", "× Mr", "moles wanted"]
-              ],
+              "rows": [["mass given", "÷ Mᵣ", "moles given"], ["× mole ratio"], ["mass wanted", "× Mᵣ", "moles wanted"]],
               "arrows": [
-                {
-                  "from": "mass given",
-                  "to": "÷ Mr",
-                  "letter": ""
-                },
-                {
-                  "from": "÷ Mr",
-                  "to": "moles given",
-                  "letter": ""
-                },
-                {
-                  "from": "moles given",
-                  "to": "× mole ratio",
-                  "letter": ""
-                },
-                {
-                  "from": "× mole ratio",
-                  "to": "moles wanted",
-                  "letter": ""
-                },
-                {
-                  "from": "moles wanted",
-                  "to": "× Mr",
-                  "letter": ""
-                },
-                {
-                  "from": "× Mr",
-                  "to": "mass wanted",
-                  "letter": ""
-                }
+                { "from": "mass given", "to": "÷ Mᵣ", "letter": "" },
+                { "from": "÷ Mᵣ", "to": "moles given", "letter": "" },
+                { "from": "moles given", "to": "× mole ratio", "letter": "" },
+                { "from": "× mole ratio", "to": "moles wanted", "letter": "" },
+                { "from": "moles wanted", "to": "× Mᵣ", "letter": "" },
+                { "from": "× Mᵣ", "to": "mass wanted", "letter": "" }
               ]
             }
           }
@@ -146,87 +108,138 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the mass of magnesium oxide made from a mass of magnesium.",
-            "question": "Magnesium burns in oxygen: 2Mg + O₂ → 2MgO. Calculate the maximum mass of magnesium oxide made from **{m} g** of magnesium. (Ar: Mg = 24, O = 16)",
-            "variables": [
-              {
-                "id": "m",
-                "min": 1.2,
-                "max": 6,
-                "step": 1.2
-              }
-            ],
-            "answer": {
-              "formula": "m / 24 * 40",
-              "unit": "g",
-              "decimals": 1
-            },
+            "alt": "Practise finding the mass of sodium chloride made from a mass of sodium.",
+            "question": "Sodium reacts with chlorine: 2Na + Cl₂ → 2NaCl. Calculate the mass of sodium chloride made from **{m} g** of sodium. (Aᵣ: Na = 23, Cl = 35.5)",
+            "variables": [{ "id": "m", "min": 2.3, "max": 11.5, "step": 2.3 }],
+            "answer": { "formula": "m / 23 * 58.5", "unit": "g", "decimals": 2 },
             "working": [
-              "Moles of Mg = {m} ÷ 24",
-              "Mole ratio Mg : MgO = 2 : 2, so moles of MgO are the same",
-              "Mr of MgO = 24 + 16 = 40",
-              "Mass of MgO = {m} ÷ 24 × 40 = **{answer} g**"
+              "Moles of Na = {m} ÷ 23",
+              "Ratio Na : NaCl = 2 : 2, so moles of NaCl are the same",
+              "Mᵣ of NaCl = 23 + 35.5 = 58.5",
+              "Mass of NaCl = {m} ÷ 23 × 58.5 = **{answer} g**"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "When the ratio is not 1 : 1"
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the big numbers as a mass ratio", "right": "The big numbers compare **moles**. Change masses to moles first." },
+            { "wrong": "Multiplying the Mᵣ by the big number, then using the ratio too", "right": "Use the ratio **once**: either in moles, or in the scaled masses." },
+            { "wrong": "Rounding the moles early", "right": "Keep the **unrounded** value in your calculator until the end." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The right answer on its own usually scores full marks. A wrong answer scores nothing without working, but each correct step can still earn a mark. Show every step."
+        },
+        {
+          "type": "quick-check",
+          "q": "In 4Li + O₂ → 2Li₂O, you have 1.0 mol of lithium. How many moles of lithium oxide can form?",
+          "options": ["0.5 mol", "1.0 mol", "2.0 mol"],
+          "answer": 0,
+          "right": "Yes. 4 : 2 is the same as 2 : 1, so halve it.",
+          "wrong": "Not quite. Compare the big numbers in front of Li and Li₂O."
+        }
+      ]
+    },
+    {
+      "heading": "Working backwards",
+      "stop": { "emoji": "🔙", "word": "Find the starting mass" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) The same three steps work in reverse. Start from the product you want and find how much reactant you need."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Ca + 2H₂O → Ca(OH)₂ + H₂. What mass of calcium makes 3.7 g of calcium hydroxide? Mᵣ: Ca(OH)₂ = 74; Aᵣ: Ca = 40",
+            "Moles of Ca(OH)₂ = 3.7 ÷ 74 = 0.05 mol",
+            "Ratio Ca : Ca(OH)₂ = 1 : 1, so moles of Ca = 0.05 mol",
+            "Mass of Ca = 0.05 × 40 = **2.0 g**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏭", "lead": "Kilograms.", "text": "Change kg to g first (× 1000), and back at the end if the question asks." },
+            { "emoji": "🚛", "lead": "Tonnes.", "text": "1 tonne = 1000 kg = 1 000 000 g. Or work in tonnes all the way through, as the next stop shows." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In Ca + 2H₂O → Ca(OH)₂ + H₂, how many moles of water react with 0.05 mol of calcium?",
+          "options": ["0.1 mol", "0.05 mol", "0.025 mol"],
+          "answer": 0,
+          "right": "Right. Two water for every calcium: 0.05 × 2 = 0.1.",
+          "wrong": "Not quite. Look at the big number in front of H₂O."
+        }
+      ]
+    },
+    {
+      "heading": "Scale the masses",
+      "stop": { "emoji": "📏", "word": "Simple proportion" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This method skips moles. Work out the masses in the equation, then scale them to the mass you have. Mark schemes accept it, unless a question tells you to use moles."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Equation.",
-              "text": "3Mg + 2FeCl₃ → 2Fe + 3MgCl₂. Use 0.120 g of Mg to find the mass of Fe (Ar: Mg = 24, Fe = 56)."
-            },
-            {
-              "lead": "Moles of Mg.",
-              "text": "0.120 ÷ 24 = 0.005 mol."
-            },
-            {
-              "lead": "Ratio Mg : Fe = 3 : 2.",
-              "text": "Moles of Fe = 0.005 × 2 ÷ 3 = 0.003333 mol."
-            },
-            {
-              "lead": "Mass of Fe.",
-              "text": "0.003333 × 56 = 0.187 g, which is 187 mg."
-            }
+            { "lead": "Masses in the equation.", "text": "ZnCO₃ → ZnO + CO₂. Mᵣ: ZnCO₃ = 125, ZnO = 81. So 125 t of zinc carbonate makes 81 t of zinc oxide.", "why": "Multiply each Mᵣ by its big number first. Here they are all 1." },
+            { "lead": "Scale.", "text": "You have 25 t of zinc carbonate: 25 ÷ 125 = 0.2 of the equation amount." },
+            { "lead": "Answer.", "text": "Mass of ZnO = 81 × 25 ÷ 125 = **16.2 t**." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Change kg or tonnes into grams first, and change the answer back if the question asks for it.",
-            "A mass-ratio method also works: 48 g of Mg makes 80 g of MgO, so scale up or down."
+            "Any mass unit works, as long as both substances use the same one.",
+            "If a big number is not 1, multiply that Mᵣ by it. In 4Li + O₂ → 2Li₂O, 4 × 7 = 28 g of Li makes 2 × 30 = 60 g of Li₂O."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Mass → moles → ratio → moles → mass.",
-            "Multiply by the ratio, big number wanted ÷ big number known.",
-            "Check the units asked for in the answer."
-          ]
+          "type": "quick-check",
+          "q": "In 4Li + O₂ → 2Li₂O, 28 g of lithium makes 60 g of lithium oxide. What mass of lithium oxide does 7 g of lithium make?",
+          "options": ["15 g", "60 g", "30 g"],
+          "answer": 0,
+          "right": "Yes. 7 g is a quarter of 28 g, and a quarter of 60 g is 15 g.",
+          "wrong": "Not quite. What fraction of 28 g is 7 g?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What does the 2 in 2HCl mean in Mg + 2HCl → MgCl₂ + H₂?",
-      "a": "Two moles of hydrochloric acid react with each mole of magnesium.",
-      "marks": 1
+      "q": "Ethane burns: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. How many moles of oxygen react with 0.40 mol of ethane?",
+      "a": "Ratio C₂H₆ : O₂ = 2 : 7, so 0.40 × 7 ÷ 2 = 1.4 mol.",
+      "marks": 1,
+      "points": ["0.40 × 7 ÷ 2 = **1.4 mol**"]
     },
     {
-      "q": "Calcium carbonate decomposes: CaCO₃ → CaO + CO₂. Calculate the mass of calcium oxide made from 50.0 g of calcium carbonate. (Mr: CaCO₃ = 100, CaO = 56)",
-      "a": "Moles of CaCO₃ = 50.0 ÷ 100 = 0.500. The ratio is 1 : 1, so moles of CaO = 0.500. Mass = 0.500 × 56 = 28.0 g.",
-      "marks": 3
+      "q": "Potassium reacts with bromine: 2K + Br₂ → 2KBr. Calculate the mass of potassium bromide made from 7.8 g of potassium. (Aᵣ: K = 39, Br = 80)",
+      "a": "Moles of K = 7.8 ÷ 39 = 0.2. Ratio 2 : 2, so 0.2 mol of KBr. Mᵣ of KBr = 119. Mass = 0.2 × 119 = 23.8 g.",
+      "marks": 3,
+      "points": ["7.8 ÷ 39 = **0.2 mol** of K", "**0.2 mol** of KBr (ratio 1 : 1)", "0.2 × 119 = **23.8 g**"]
     },
     {
-      "q": "In 3Mg + 2FeCl₃ → 2Fe + 3MgCl₂, why can you not use 3 : 2 as the ratio of the masses of Mg and Fe?",
-      "a": "3 : 2 is a mole ratio. Mg and Fe have different Ar values, so convert the mass to moles first (or multiply each by its Ar: 72 g of Mg makes 112 g of Fe).",
-      "marks": 1
+      "q": "Silver oxide decomposes when heated: 2Ag₂O → 4Ag + O₂. Calculate the mass of silver oxide needed to make 21.6 g of silver. (Aᵣ: Ag = 108, O = 16)",
+      "a": "Moles of Ag = 21.6 ÷ 108 = 0.2. Ratio Ag₂O : Ag = 2 : 4, so 0.1 mol of Ag₂O. Mᵣ of Ag₂O = 232. Mass = 0.1 × 232 = 23.2 g.",
+      "marks": 3,
+      "points": ["21.6 ÷ 108 = **0.2 mol** of Ag", "0.2 × 2 ÷ 4 = **0.1 mol** of Ag₂O", "0.1 × 232 = **23.2 g**"]
+    },
+    {
+      "q": "For 4Li + O₂ → 2Li₂O, a student says \"4 g of lithium makes 2 g of lithium oxide\". Explain the mistake.",
+      "a": "4 : 2 is a mole ratio, not a mass ratio. Lithium and lithium oxide have different Mᵣ values, so the masses must be found from moles. Also oxygen is added, so the product must be heavier than the lithium.",
+      "marks": 2,
+      "points": ["4 : 2 is a **mole ratio**, not a mass ratio.", "The substances have **different Mᵣ** (the oxide gains oxygen, so it is heavier)."]
+    },
+    {
+      "q": "In S + O₂ → SO₂, 32 g of sulfur makes 64 g of sulfur dioxide. What mass of sulfur dioxide does 4.0 g of sulfur make?",
+      "a": "4.0 g is one eighth of 32 g, so 64 ÷ 8 = 8.0 g.",
+      "marks": 1,
+      "points": ["64 × 4.0 ÷ 32 = **8.0 g**"]
     }
   ],
   "boards": {
@@ -235,77 +248,62 @@
       "worked_example": {
         "exemplar_id": "89213bf2-c0d1-42c4-86d6-879718fe5458",
         "source": "AQA jun 2018, Paper 1 (H), Q08.3",
-        "question": "This question is about iron.\n\nMagnesium reacts with iron chloride solution.\n\n3 Mg + 2 FeCl₃ → 2 Fe + 3 MgCl₂\n\n0.120 g of magnesium reacts with excess iron chloride solution.\n\nRelative atomic masses (Ar): Mg = 24, Fe = 56\n\nCalculate the mass of iron produced, in mg.",
+        "question": "Magnesium reacts with iron chloride solution.\n\n3 Mg + 2 FeCl₃ → 2 Fe + 3 MgCl₂\n\n0.120 g of magnesium reacts with excess iron chloride solution.\n\nRelative atomic masses (Aᵣ): Mg = 24, Fe = 56\n\n**Calculate the mass of iron produced, in mg.**",
         "marks": 5,
-        "answer_points": [
-          "Moles of Mg = 0.120 ÷ 24 = 0.005 (1)",
-          "Moles of Fe = 2/3 × 0.005 = 0.00333 (1)",
-          "Mass of Fe = 0.00333 × 56 (1)",
-          "= 0.187 g (1)",
-          "= 187 mg (1)"
+        "think": [
+          "Moles of magnesium = mass ÷ Aᵣ.",
+          "The ratio Mg : Fe is 3 : 2, so multiply by 2 and divide by 3.",
+          "Moles × 56 gives grams. The question wants mg, so × 1000."
         ],
-        "tip": "One mark each for dividing by 24, using the 2/3 ratio, multiplying by 56, and the two answers."
-      },
-      "extra": [
-        {
-          "blocks": [
-            {
-              "text": "(Higher tier) For AQA, this topic is Higher tier only.",
-              "type": "paragraph"
-            }
-          ],
-          "heading": "Which tier"
-        }
-      ]
+        "answer_points": [
+          "Moles of Mg = 0.120 ÷ 24 = 0.005",
+          "Moles of Fe = 2 ÷ 3 × 0.005 (0.00333…)",
+          "Mass of Fe = moles × 56",
+          "= 2 ÷ 3 × 0.005 × 56 = 0.1867 g",
+          "= **187 mg**"
+        ],
+        "tip": "Any answer from 185 to 190 mg scores all five marks. Keep the unrounded moles in your calculator."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 1.48"],
       "worked_example": {
-        "exemplar_id": "364c7b71-1974-44b9-93ad-c785cdd49cc6",
-        "source": "EDEXCEL jun 2019, Paper 2 (H), Q3(b)",
-        "question": "Magnesium burns in excess oxygen to form magnesium oxide.\n\nThe balanced equation for this reaction is\n\n2Mg + O₂ → 2MgO\n\nStarting with 1.35 g of magnesium, calculate the maximum mass of magnesium oxide that could be formed in this reaction.\n\n(relative atomic masses: O = 16.0, Mg = 24.0)\n\nYou must show your working.",
+        "exemplar_id": "7befb8cd-f1ed-4e51-b123-b71541bd3ca1",
+        "source": "EDEXCEL nov 2020, Paper 2 (H), Q10(b)",
+        "question": "The equation for the fermentation of a carbohydrate is\n\nC₆H₁₂O₆ → 2C₂H₅OH + 2CO₂\n\n**Calculate the maximum mass of carbon dioxide that could be produced if 135 g of this carbohydrate is fully fermented.**\n\n(relative formula masses: CO₂ = 44; C₆H₁₂O₆ = 180)",
         "marks": 3,
-        "answer_points": [
-          "Mr of MgO = 24 + 16 = 40 (1)",
-          "1.35 ÷ 24 = 0.05625 mol of Mg, so 0.05625 mol of MgO (1)",
-          "Mass of MgO = 0.05625 × 40 = 2.25 g (1)"
+        "think": [
+          "Moles of carbohydrate = mass ÷ Mᵣ.",
+          "The ratio C₆H₁₂O₆ : CO₂ is 1 : 2.",
+          "Moles of CO₂ × 44 gives the mass."
         ],
-        "tip": "A mass-ratio method also scores: 48 g Mg forms 80 g MgO, so 1.35 g forms 80 ÷ 48 × 1.35 = 2.25 g."
-      },
-      "extra": [
-        {
-          "blocks": [
-            {
-              "text": "For Edexcel, reacting-mass questions are set at Foundation tier as well. A mass-ratio method is accepted.",
-              "type": "paragraph"
-            },
-            {
-              "type": "list",
-              "items": [
-                "From 2Mg + O₂ → 2MgO: 48 g of Mg forms 80 g of MgO.",
-                "1 g of Mg forms 80 ÷ 48 = 1.67 g of MgO.",
-                "1.35 g of Mg forms 1.35 × 80 ÷ 48 = 2.25 g of MgO."
-              ]
-            }
-          ],
-          "heading": "Foundation tier"
-        }
-      ]
+        "answer_points": [
+          "Moles of carbohydrate = 135 ÷ 180 = 0.75 mol",
+          "Moles of CO₂ = 0.75 × 2 = 1.5 mol",
+          "Mass of CO₂ = 1.5 × 44 = **66 g**"
+        ],
+        "tip": "66 g scores all three marks even without working. Forgetting the 2 gives 33 g, which scores two."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C3.1l"],
       "worked_example": {
         "exemplar_id": "b0606aae-8e61-4386-b4c6-6d17fd26fa69",
         "source": "OCR jun 2024, Paper 2, Q19(e)",
-        "question": "In another neutralisation reaction dilute sulfuric acid, H₂SO₄, reacts with potassium hydroxide solution, KOH.\n\nH₂SO₄ + 2KOH → K₂SO₄ + 2H₂O\n\nCalculate the mass of potassium sulfate, K₂SO₄, that could be made from 6.54 g of dilute sulfuric acid, H₂SO₄.\n\nGive your answer to 3 significant figures.\n\nRelative atomic mass (Ar): H = 1.0, K = 39.1, O = 16.0, S = 32.1",
+        "question": "Dilute sulfuric acid, H₂SO₄, reacts with potassium hydroxide solution, KOH.\n\nH₂SO₄ + 2KOH → K₂SO₄ + 2H₂O\n\n**Calculate the mass of potassium sulfate, K₂SO₄, that could be made from 6.54 g of dilute sulfuric acid, H₂SO₄.**\n\nGive your answer to 3 significant figures.\n\nRelative atomic mass (Aᵣ): H = 1.0, K = 39.1, O = 16.0, S = 32.1",
         "marks": 4,
-        "answer_points": [
-          "Mr of H₂SO₄ = 98.1 and Mr of K₂SO₄ = 174.3 (1)",
-          "Mass of K₂SO₄ = 6.54 × 174.3 ÷ 98.1 (1)",
-          "= 11.62 (1)",
-          "To 3 significant figures = 11.6 g (1)"
+        "think": [
+          "Find both Mᵣ values with the Aᵣ given.",
+          "H₂SO₄ : K₂SO₄ is 1 : 1, so scale the mass by Mᵣ of K₂SO₄ ÷ Mᵣ of H₂SO₄.",
+          "Round to 3 significant figures at the very end."
         ],
-        "tip": "The ratio of H₂SO₄ to K₂SO₄ is 1 : 1, so the Mr values can be used directly."
+        "answer_points": [
+          "Mᵣ of H₂SO₄ = 98.1 and Mᵣ of K₂SO₄ = 174.3",
+          "Mass of K₂SO₄ = 6.54 × 174.3 ÷ 98.1",
+          "= 11.62 g",
+          "To 3 significant figures: **11.6 g**"
+        ],
+        "tip": "11.6 g on the answer line scores all four marks. Both Mᵣ values are needed for the first mark."
       }
     },
     "cambridge_igcse": {
@@ -313,48 +311,60 @@
       "worked_example": {
         "exemplar_id": "4ff5924f-6d1f-453a-899a-7e0bd6dbd017",
         "source": "CAMBRIDGE nov 2024, Paper 41, Q4(a)(iii)",
-        "question": "When magnesium nitrate is heated strongly, magnesium oxide is formed. The equation for this reaction is shown.\n\n2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂\n\nCalculate the volume of NO₂ gas, at r.t.p., formed when 7.40 g of Mg(NO₃)₂ is heated.\n\nUse the following steps.\n● Calculate the Mr of Mg(NO₃)₂.\n● Calculate the number of moles of Mg(NO₃)₂ used.\n● Determine the number of moles of NO₂ formed.\n● Calculate the volume of NO₂ gas, in cm³, at r.t.p.",
+        "question": "When magnesium nitrate is heated strongly, magnesium oxide is formed. The equation for this reaction is shown.\n\n2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂\n\n**Calculate the volume of NO₂ gas, at r.t.p., formed when 7.40 g of Mg(NO₃)₂ is heated.**\n\nUse the following steps.\n\n● Calculate the Mᵣ of Mg(NO₃)₂.\n● Calculate the number of moles of Mg(NO₃)₂ used.\n● Determine the number of moles of NO₂ formed.\n● Calculate the volume of NO₂ gas, in cm³, at r.t.p.",
         "marks": 4,
-        "answer_points": [
-          "Mr of Mg(NO₃)₂ = 148",
-          "Moles of Mg(NO₃)₂ = 7.40 ÷ 148 = 0.0500 mol",
-          "Moles of NO₂ = 0.0500 × 4 ÷ 2 = 0.100 mol",
-          "Volume of NO₂ = 0.100 × 24 000 = 2400 cm³"
+        "think": [
+          "The bracket doubles everything inside: Mg + 2N + 6O.",
+          "The ratio Mg(NO₃)₂ : NO₂ is 2 : 4.",
+          "One mole of gas at r.t.p. is 24 000 cm³."
         ],
-        "tip": "One mark for each step."
+        "answer_points": [
+          "Mᵣ of Mg(NO₃)₂ = 148",
+          "Moles of Mg(NO₃)₂ = 7.40 ÷ 148 = 0.05 mol",
+          "Moles of NO₂ = 0.05 × 4 ÷ 2 = 0.1 mol",
+          "Volume of NO₂ = 0.1 × 24 000 = **2400 cm³**"
+        ],
+        "tip": "Each step has its own mark, so a slip early on still lets you score the later ones."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Gas volumes",
+          "stop": { "emoji": "🎈", "word": "24 dm³ per mole" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Core questions ask for a reacting mass by simple proportion, without moles. Use the Mr values and the equation to scale the masses."
+              "text": "(Supplement) At room temperature and pressure (r.t.p.), one mole of **any** gas takes up 24 dm³. That lets you turn moles of a gas into a volume."
             },
             {
-              "type": "steps",
+              "type": "equation",
+              "label": "Volume of a gas at r.t.p.",
+              "formula": "volume = moles × 24",
+              "arrows": [
+                { "point": "volume", "label": "Volume (dm³)" },
+                { "point": "24", "label": "dm³ per mole at r.t.p." }
+              ],
+              "where": ["For cm³, use 24 000 instead (1 dm³ = 1000 cm³)."]
+            },
+            {
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Find the masses in the equation.",
-                  "text": "CaCO₃ → CaO + CO₂. Ar: Ca = 40, C = 12, O = 16. 100 g of CaCO₃ makes 56 g of CaO."
-                },
-                {
-                  "lead": "Scale to the mass you have.",
-                  "text": "For 25 g of CaCO₃, divide by 100 and multiply by 25. This is a quarter of the amounts."
-                },
-                {
-                  "lead": "Find the answer.",
-                  "text": "Mass of CaO = 56 × 25 ÷ 100 = 14 g."
-                }
+                "2KClO₃ → 2KCl + 3O₂. What volume of oxygen forms from 2.45 g of KClO₃? Mᵣ: KClO₃ = 122.5",
+                "Moles of KClO₃ = 2.45 ÷ 122.5 = 0.02 mol",
+                "Ratio KClO₃ : O₂ = 2 : 3, so moles of O₂ = 0.02 × 3 ÷ 2 = 0.03 mol",
+                "Volume = 0.03 × 24 000 = **720 cm³**"
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Multiply each Mr by the big number in front of it before you scale.",
-                "The masses in the equation are in grams, but any one unit works if you use it for both substances.",
-                "(Supplement) For a gas at r.t.p., volume = moles × 24 dm³ (24 000 cm³). One mole of any gas has this volume."
-              ]
+              "type": "paragraph",
+              "text": "Limiting reactants and the concentrations of solutions use the same mole steps. They have notes of their own."
+            },
+            {
+              "type": "quick-check",
+              "q": "What volume does 0.25 mol of carbon dioxide take up at r.t.p.?",
+              "options": ["6 dm³", "24 dm³", "96 dm³"],
+              "answer": 0,
+              "right": "Yes. 0.25 × 24 = 6 dm³.",
+              "wrong": "Not quite. Volume = moles × 24."
             }
           ]
         }
@@ -365,21 +375,26 @@
       "worked_example": {
         "exemplar_id": "13f5f65d-71b6-46f8-a0dc-4bceab8266bc",
         "source": "EDEXCEL jun 2023, Paper 1 (CR), Q7(c)",
-        "question": "Heptane burns completely in oxygen. This is the equation for the complete combustion of heptane.\n\nC₇H₁₆ + 11O₂ → 7CO₂ + 8H₂O\n\nCalculate the minimum mass of oxygen needed for the complete combustion of 30.0 g of heptane.\n\n[for C₇H₁₆, Mr = 100; for O₂, Mr = 32]",
+        "question": "A teacher burns 30.0 g of heptane. This is the equation for the complete combustion of heptane.\n\nC₇H₁₆ + 11O₂ → 7CO₂ + 8H₂O\n\n**Calculate the minimum mass of oxygen needed for the complete combustion of 30.0 g of heptane.**\n\n[for C₇H₁₆, Mᵣ = 100; for O₂, Mᵣ = 32]",
         "marks": 3,
-        "answer_points": [
-          "Moles of heptane = 30 ÷ 100 = 0.30 mol",
-          "Moles of oxygen = 0.30 × 11 = 3.3 mol",
-          "Mass of oxygen = 3.3 × 32 = 106 g"
+        "think": [
+          "Moles of heptane = mass ÷ Mᵣ.",
+          "Each mole of heptane needs 11 mol of oxygen.",
+          "Moles of O₂ × 32 gives the mass."
         ],
-        "tip": "One mark for each step. Use the ratio of 1 : 11 from the equation, not the masses."
+        "answer_points": [
+          "Moles of heptane = 30.0 ÷ 100 = 0.3 mol",
+          "Moles of oxygen = 0.3 × 11 = 3.3 mol",
+          "Mass of oxygen = 3.3 × 32 = 105.6, so **106 g**"
+        ],
+        "tip": "Leaving out the 11 gives 9.6 g, which still scores two marks. 106 g or 105.6 g scores all three."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "18ddd924-bf38-477a-9482-2304e40544b4",
       "5d0298e0-ce75-4871-895e-aba922b1c8ce",
@@ -391,12 +406,12 @@
     ],
     "exemplar_ids": [
       "89213bf2-c0d1-42c4-86d6-879718fe5458",
-      "364c7b71-1974-44b9-93ad-c785cdd49cc6",
+      "7befb8cd-f1ed-4e51-b123-b71541bd3ca1",
       "b0606aae-8e61-4386-b4c6-6d17fd26fa69",
       "4ff5924f-6d1f-453a-899a-7e0bd6dbd017",
       "13f5f65d-71b6-46f8-a0dc-4bceab8266bc"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

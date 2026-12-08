@@ -3,378 +3,500 @@
   "concept_id": "aphys-007",
   "subject": "physics",
   "title": "Scalars, vectors and resolving",
-  "key_idea": "A scalar has size only. A vector has size and direction. Vectors are added tip to tail, and any vector can be split into two perpendicular components, F cos θ and F sin θ, that act independently.",
+  "key_idea": "A scalar has size only. A vector has size and direction. Vectors add tip to tail, and any vector can be split into two components at right angles, F cos θ and F sin θ, that act independently.",
   "sections": [
     {
-      "heading": "Scalars and vectors",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Physical quantities are either scalars or vectors. This section covers the difference and how vectors are written."
+          "text": "Some quantities only need a number and a unit. Others also need a direction, and then you can't just add the numbers. This note shows you how to add vectors, and how to split one into two parts that are easy to work with."
         },
         {
-          "type": "definitions",
-          "items": [
+          "type": "analogy",
+          "text": "You walk 3 blocks east, then 4 blocks north. Your legs have walked 7 blocks. But a bird flying from your start to your finish goes in one straight line, and only 5 blocks.",
+          "map": [
             {
-              "term": "Scalar",
-              "meaning": "A quantity with magnitude (size) only."
+              "emoji": "🚶",
+              "lead": "Each part of your walk",
+              "text": "is a **vector**: a length and a direction."
             },
             {
-              "term": "Vector",
-              "meaning": "A quantity with both magnitude and direction."
+              "emoji": "🐦",
+              "lead": "The bird's straight line",
+              "text": "is the **resultant**: one vector that does the same job as both."
+            },
+            {
+              "emoji": "👣",
+              "lead": "The 7 blocks you walked",
+              "text": "is a **scalar**: it has a size, but no direction."
             }
           ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "table",
-          "columns": ["Scalars", "Vectors"],
-          "rows": [
-            ["distance", "displacement"],
-            ["speed", "velocity"],
-            ["mass", "force and weight"],
-            ["time, energy, temperature", "acceleration"]
+          "type": "definitions",
+          "items": [
+            { "term": "Magnitude", "meaning": "The size of a quantity: the number and its unit." },
+            { "term": "Scalar", "meaning": "A quantity with magnitude only." },
+            { "term": "Vector", "meaning": "A quantity with magnitude and direction." },
+            {
+              "term": "Resultant",
+              "meaning": "The single vector that has the same effect as two or more vectors together."
+            },
+            { "term": "Coplanar", "meaning": "Lying in the same flat plane, like arrows drawn on one sheet of paper." }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "In the walk above, which one is a vector?",
+          "options": ["The 7 blocks walked", "The 5 blocks from start to finish, at 53° north of east"],
+          "answer": 1,
+          "right": "Right. It has a size and a direction. The 7 blocks has no direction.",
+          "wrong": "Not quite. Which one says which way?"
+        }
+      ]
+    },
+    {
+      "heading": "Scalars and vectors",
+      "stop": { "emoji": "🏷️", "word": "Size or direction" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both kinds have a **magnitude**. Only a vector also has a **direction**. Learn the pairs: each scalar on the left has a vector partner."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Distance is a scalar.", "text": "Its vector partner is **displacement**: distance in a stated direction." },
+            { "emoji": "🏃", "lead": "Speed is a scalar.", "text": "Its vector partner is **velocity**: speed in a stated direction." },
+            { "emoji": "⚖️", "lead": "Mass is a scalar.", "text": "**Weight** is a vector: it is a force, and it acts downwards." },
+            { "emoji": "🚀", "lead": "Acceleration and force", "text": "are vectors. So are momentum and electric field strength." },
+            { "emoji": "⏱️", "lead": "Time, energy, charge and temperature", "text": "are scalars." }
+          ]
+        },
+        { "type": "subheading", "text": "Writing and drawing a vector" },
+        {
           "type": "list",
           "items": [
-            "A vector is written in bold (**F**) or with an arrow over the letter.",
-            "Its magnitude is written without the bold or arrow, for example F.",
-            "A vector is drawn as an arrow. Its length shows the magnitude and the arrowhead shows the direction.",
-            "A negative vector has the same magnitude but the opposite direction."
+            "In print a vector is in bold, **F**. By hand, draw an arrow over the letter.",
+            "Its magnitude alone is written plain: F.",
+            "Draw a vector as an arrow. Its **length** shows the magnitude and its **head** shows the direction.",
+            "The **negative** of a vector, −**F**, has the same magnitude and points the opposite way."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Sort each quantity into scalar or vector.",
+            "alt": "Sort each quantity into scalar or vector.",
             "prompt": "Is each quantity a scalar or a vector?",
             "groups": ["Scalar", "Vector"],
             "items": [
-              {
-                "text": "Speed",
-                "group": 0
-              },
-              {
-                "text": "Mass",
-                "group": 0
-              },
-              {
-                "text": "Distance",
-                "group": 0
-              },
-              {
-                "text": "Velocity",
-                "group": 1
-              },
-              {
-                "text": "Displacement",
-                "group": 1
-              },
-              {
-                "text": "Acceleration",
-                "group": 1
-              },
-              {
-                "text": "Weight",
-                "group": 1
-              },
-              {
-                "text": "Force",
-                "group": 1
-              }
+              { "text": "Speed", "group": 0 },
+              { "text": "Mass", "group": 0 },
+              { "text": "Distance", "group": 0 },
+              { "text": "Charge", "group": 0 },
+              { "text": "Energy", "group": 0 },
+              { "text": "Velocity", "group": 1 },
+              { "text": "Displacement", "group": 1 },
+              { "text": "Acceleration", "group": 1 },
+              { "text": "Weight", "group": 1 },
+              { "text": "Momentum", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Scalars have size only. Vectors have size and direction.",
-            "Distance, speed and mass are scalars. Displacement, velocity, acceleration and force are vectors."
-          ]
+          "type": "tip",
+          "text": "When you compare the two, say **both have magnitude** and **only a vector has direction**. Each half earns its own mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a vector?",
+          "options": ["Mass", "Weight", "Time"],
+          "answer": 1,
+          "right": "Yes. Weight is a force, and it always acts downwards.",
+          "wrong": "Not quite. Which one acts in a direction?"
         }
       ]
     },
     {
-      "heading": "Adding and subtracting vectors",
+      "heading": "Adding vectors",
+      "stop": { "emoji": "➕", "word": "Tip to tail" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Vectors cannot be added as plain numbers. This section covers how to find the resultant of two coplanar vectors, which lie in the same plane."
+          "text": "To add vectors, put them **tip to tail**: start each arrow where the last one ended. The resultant runs from the very start to the very end."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Resultant",
-              "meaning": "The single vector that has the same effect as the vectors added together."
-            },
-            {
-              "term": "Coplanar",
-              "meaning": "Lying in the same plane."
-            }
+            { "emoji": "↔️", "lead": "In a straight line:", "text": "pick one direction as positive. Then 5 N right and 3 N left give 5 − 3 = 2 N to the right." },
+            { "emoji": "📐", "lead": "At right angles:", "text": "the two vectors and the resultant make a right-angled triangle. Use Pythagoras." },
+            { "emoji": "✏️", "lead": "At any other angle:", "text": "draw it to scale, or resolve both vectors (see the last stop)." }
           ]
         },
+        { "type": "subheading", "text": "By scale drawing" },
         {
-          "type": "subheading",
-          "text": "By scale drawing (any angle)"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Scale",
-              "text": "Choose a scale, such as 1 cm for 10 N."
-            },
-            {
-              "lead": "First vector",
-              "text": "Draw the first vector as an arrow with the correct length and direction."
-            },
-            {
-              "lead": "Tip to tail",
-              "text": "Draw the second vector starting from the tip of the first."
-            },
-            {
-              "lead": "Resultant",
-              "text": "Join the tail of the first to the tip of the second. This is the resultant."
-            },
-            {
-              "lead": "Measure",
-              "text": "Measure its length and convert with the scale. Measure its angle with a protractor."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "By calculation (vectors at right angles)"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A scale drawing in five stages: choose a scale, draw the first arrow, draw the second from its tip, join start to end, then measure the length and angle.",
+            "stops": [
+              { "emoji": "📏", "label": "Scale", "word": "1 cm = 10 N" },
+              { "emoji": "➡️", "label": "First arrow", "word": "Right length, right angle" },
+              { "emoji": "↪️", "label": "Second arrow", "word": "From the first tip" },
+              { "emoji": "🎯", "label": "Resultant", "word": "Start to end" },
+              { "emoji": "📐", "label": "Measure", "word": "Ruler and protractor" }
+            ]
+          }
         },
         {
           "type": "paragraph",
-          "text": "Two vectors at right angles form a right-angled triangle, with the resultant as the hypotenuse."
+          "text": "Make the drawing big, so a small error in measuring is a small part of the answer. Give the resultant's size and its angle to a stated direction."
         },
+        { "type": "subheading", "text": "By calculation, at right angles" },
         {
           "type": "equation",
-          "label": "Magnitude of the resultant",
+          "label": "Size of the resultant",
           "formula": "R = √(A² + B²)",
           "arrows": [
-            {
-              "point": "R",
-              "label": "Magnitude of the resultant"
-            },
-            {
-              "point": "A",
-              "label": "Magnitude of one vector"
-            },
-            {
-              "point": "B",
-              "label": "Magnitude of the perpendicular vector"
-            }
-          ],
-          "where": ["A and B must be in the same unit."]
+            { "point": "R", "label": "Resultant (same unit as A and B)" },
+            { "point": "A", "label": "First vector" },
+            { "point": "B", "label": "Second vector, at 90° to A" }
+          ]
         },
         {
           "type": "equation",
           "label": "Direction of the resultant",
-          "formula": "tan θ = B / A",
-          "arrows": [
-            {
-              "point": "θ",
-              "label": "Angle from A to the resultant (°)"
-            },
-            {
-              "point": "B",
-              "label": "Vector opposite θ"
-            },
-            {
-              "point": "A",
-              "label": "Vector next to θ"
-            }
-          ]
+          "formula": "tan θ = B ÷ A",
+          "arrows": [{ "point": "θ", "label": "Angle between A and R (°)" }]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "To subtract a vector, add its negative: **A** − **B** = **A** + (−**B**).",
-            "Reverse the arrow of **B**, then add tip to tail as before.",
-            "Vectors in a straight line add by plain addition, using + and − for the two directions."
+            "Forces of **6.0 N** east and **8.0 N** north act on an object.",
+            "R² = 6.0² + 8.0² = 36 + 64 = 100",
+            "R = √100 = **10 N**",
+            "tan θ = 8.0 ÷ 6.0 = 1.33, so θ = **53°** north of east"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation. Find the magnitude of the resultant of two perpendicular forces.",
-            "question": "Two forces of {a} N and {b} N act at right angles to each other on an object. Calculate the magnitude of the resultant force.",
+            "alt": "Find the size of the resultant of two forces at right angles.",
+            "question": "Two forces of {a} N and {b} N act at right angles on an object. Calculate the size of the resultant force.",
             "variables": [
-              {
-                "id": "a",
-                "min": 3,
-                "max": 12,
-                "step": 1
-              },
-              {
-                "id": "b",
-                "min": 4,
-                "max": 15,
-                "step": 1
-              }
+              { "id": "a", "min": 3, "max": 12, "step": 1 },
+              { "id": "b", "min": 4, "max": 15, "step": 1 }
             ],
-            "answer": {
-              "formula": "sqrt(a * a + b * b)",
-              "unit": "N",
-              "decimals": 1
-            },
+            "answer": { "formula": "sqrt(a * a + b * b)", "unit": "N", "decimals": 1 },
             "working": ["R² = A² + B²", "R² = {a}² + {b}²", "R = {answer} N"]
           }
         },
+        { "type": "subheading", "text": "Subtracting a vector" },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "To find **A** − **B**, add the negative of **B**: turn its arrow round, then add tip to tail as before. You need this for a change in velocity, which is final velocity minus initial velocity."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Add vectors tip to tail. The resultant joins the start to the end.",
-            "At right angles use R = √(A² + B²) and tan θ = B / A.",
-            "Subtract a vector by adding its negative."
+            { "wrong": "6 N + 8 N at right angles = 14 N", "right": "Add them as a triangle: the resultant is 10 N" },
+            { "wrong": "Giving only the size of the resultant", "right": "A vector answer needs its direction too" },
+            { "wrong": "Joining tail to tail", "right": "Join tip to tail. The resultant runs start to end" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Forces of 5 N and 12 N act at a point. Which could be the size of their resultant?",
+          "options": ["3 N", "13 N", "20 N"],
+          "answer": 1,
+          "right": "Right. The resultant can be anything from 12 − 5 = 7 N (opposite) to 12 + 5 = 17 N (same way).",
+          "wrong": "Not quite. Find the smallest and largest it can be: point them opposite ways, then the same way."
         }
       ]
     },
     {
-      "heading": "Resolving a vector into components",
+      "heading": "Resolving a vector",
+      "stop": { "emoji": "✂️", "word": "Split into two" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A vector can be split into two perpendicular components. Each component acts independently of the other."
+          "text": "Resolving is adding in reverse. You split one vector into two **components** at right angles. Together they do exactly the same job as the vector."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Component",
-              "meaning": "The effect of a vector in one direction. Two components at right angles can replace the original vector."
-            },
-            {
-              "term": "Resolving",
-              "meaning": "Splitting a vector into two perpendicular components."
-            }
+            { "term": "Component", "meaning": "The part of a vector that acts in one chosen direction." },
+            { "term": "Resolving", "meaning": "Splitting a vector into two components at right angles." }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Draw the vector as the hypotenuse of a right-angled triangle. Then the side **next to** the angle uses cos, and the side **opposite** it uses sin."
+        },
+        {
           "type": "equation",
-          "label": "Component along the direction at angle θ",
+          "label": "Component along the chosen direction",
           "formula": "Fx = F cos θ",
           "arrows": [
-            {
-              "point": "Fx",
-              "label": "Component next to the angle (N)"
-            },
-            {
-              "point": "F",
-              "in": "F cos",
-              "label": "Size of the vector (N)"
-            },
-            {
-              "point": "θ",
-              "label": "Angle from the x direction (°)"
-            }
+            { "point": "Fx", "label": "Component next to θ" },
+            { "point": "F", "in": "F cos", "label": "Size of the vector" },
+            { "point": "θ", "label": "Angle from the chosen direction (°)" }
           ]
         },
         {
           "type": "equation",
-          "label": "Component perpendicular to that direction",
+          "label": "Component at right angles to it",
           "formula": "Fy = F sin θ",
-          "arrows": [
-            {
-              "point": "Fy",
-              "label": "Component opposite the angle (N)"
-            }
+          "arrows": [{ "point": "Fy", "label": "Component opposite θ" }]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **20 N** force acts at **30°** above the horizontal.",
+            "Horizontal: Fx = 20 × cos 30° = **17.3 N**",
+            "Vertical: Fy = 20 × sin 30° = **10.0 N**",
+            "Check: √(17.3² + 10.0²) = 20 N, the force you started with"
           ]
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change the size and angle of a force and watch its two components change.",
+            "inputs": [
+              { "id": "F", "label": "Force F", "unit": "N", "min": 10, "max": 100, "step": 5, "value": 20 },
+              {
+                "id": "c",
+                "label": "Angle θ from the horizontal",
+                "choices": [
+                  { "label": "0°", "value": 1 },
+                  { "label": "30°", "value": 0.866 },
+                  { "label": "45°", "value": 0.7071 },
+                  { "label": "60°", "value": 0.5 },
+                  { "label": "90°", "value": 0 }
+                ]
+              }
+            ],
+            "outputs": [
+              { "label": "Horizontal component, F cos θ", "unit": "N", "formula": "F * c", "decimals": 1 },
+              { "label": "Vertical component, F sin θ", "unit": "N", "formula": "F * sqrt(1 - c * c)", "decimals": 1 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "When the angle is from the other line" },
+        {
+          "type": "paragraph",
+          "text": "Exam questions often give the angle to the **vertical**. Then the vertical side is next to the angle, so the vertical component is F cos θ and the horizontal one is F sin θ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Also, cos θ = sin (90° − θ). So 14.2 cos 53° and 14.2 sin 37° give the same answer, 8.55."
+        },
+        { "type": "subheading", "text": "Why it helps" },
         {
           "type": "list",
           "items": [
-            "Draw the vector as the hypotenuse of a right-angled triangle.",
-            "Cos goes with the side next to the angle. Sin goes with the side opposite it.",
-            "The two components can be used in place of the vector, for example one along a line and one perpendicular to it.",
-            "Always check which angle is given before choosing sin or cos."
+            "Components at right angles **act independently**. A horizontal push doesn't change anything vertically.",
+            "So you can solve each direction on its own. That is how you handle a thrown ball, a rope at an angle or a slope.",
+            "To get the vector back, use R = √(Fx² + Fy²) and tan θ = Fy ÷ Fx."
           ]
         },
         {
-          "type": "subheading",
-          "text": "An inclined plane"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "On a slope at angle θ to the horizontal, the weight W acts vertically downwards.",
-            "The component of weight along the slope is W sin θ.",
-            "The component of weight perpendicular to the slope is W cos θ.",
-            "The component along the slope pulls the object down it. The perpendicular component presses it into the surface."
+            { "wrong": "Always using cos for the horizontal", "right": "Use cos for the side next to the angle you're given" },
+            { "wrong": "Calculator set to radians", "right": "Set it to degrees" },
+            { "wrong": "Using tan to find a component", "right": "Tan only links the two components. Use sin or cos with F" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A rope pulls with 50 N at 60° to the vertical. What is the vertical component?",
+          "options": ["50 sin 60° = 43 N", "50 cos 60° = 25 N"],
+          "answer": 1,
+          "right": "Right. The angle is from the vertical, so the vertical side is next to it: cos.",
+          "wrong": "Not quite. Which side of the triangle sits next to the 60° angle?"
+        }
+      ]
+    },
+    {
+      "heading": "Forces on a slope",
+      "stop": { "emoji": "⛰️", "word": "Along and across" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a slope, resolve the weight along the slope and at right angles to it. Those are the two directions where the other forces act."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬇️", "lead": "Along the slope: W sin θ.", "text": "This part pulls the object **down the slope**. Friction or a pull up the slope must balance it." },
+            { "emoji": "🧱", "lead": "Into the slope: W cos θ.", "text": "This part presses the object **into the surface**. The normal contact force balances it." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here θ is the slope's angle to the horizontal. The angle between the weight and the line at right angles to the slope is also θ, which is why cos goes with the into-slope part."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A box of weight **60 N** rests on a slope at **20°** to the horizontal.",
+            "Along the slope: 60 × sin 20° = **21 N**. Friction up the slope is 21 N too.",
+            "Into the slope: 60 × cos 20° = **56 N**. The normal contact force is 56 N."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "If you're given a mass, find the weight first with W = mg and g = 9.81 N kg⁻¹. Using 10 N kg⁻¹ can cost you a mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "The slope is made steeper. What happens to the component of weight along it?",
+          "options": ["It gets bigger", "It gets smaller", "It stays the same"],
+          "answer": 0,
+          "right": "Yes. sin θ grows as θ grows, so more of the weight pulls down the slope.",
+          "wrong": "Not quite. What does sin θ do as θ goes from 0° to 90°?"
+        }
+      ]
+    },
+    {
+      "heading": "Adding at any angle",
+      "stop": { "emoji": "🔄", "word": "Resolve, add, recombine" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When two vectors aren't at right angles, you can still calculate the resultant. Resolve both, add the parts in each direction, then put them back together."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Question",
-              "text": "A 20 N force acts at 30° above the horizontal. Find its horizontal and vertical components."
-            },
-            {
-              "lead": "Horizontal",
-              "text": "Fx = 20 cos 30° = 17.3 N"
-            },
-            {
-              "lead": "Vertical",
-              "text": "Fy = 20 sin 30° = 10 N"
-            }
+            { "lead": "Resolve", "text": "Split every vector into an x and a y component.", "why": "Parts along the same line add as plain numbers." },
+            { "lead": "Add", "text": "Add all the x parts. Then add all the y parts. Watch the signs." },
+            { "lead": "Recombine", "text": "R = √(x² + y²) gives the size. tan θ = y ÷ x gives the direction." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Fx = F cos θ and Fy = F sin θ for the components next to and opposite the angle.",
-            "On a slope, weight resolves into W sin θ along it and W cos θ perpendicular to it."
+            "Force P is **10 N** along x. Force Q is **10 N** at **60°** to P.",
+            "x parts: 10 + 10 × cos 60° = 10 + 5.0 = 15.0 N",
+            "y parts: 0 + 10 × sin 60° = 8.66 N",
+            "R = √(15.0² + 8.66²) = √300 = **17.3 N**",
+            "tan θ = 8.66 ÷ 15.0 = 0.577, so θ = **30°** to P"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "After resolving, the x parts add to 0 N and the y parts add to 0 N. What is the resultant?",
+          "options": ["Zero", "It can't be found"],
+          "answer": 0,
+          "right": "Right. No part in either direction means no resultant at all.",
+          "wrong": "Not quite. What is √(0² + 0²)?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the difference between a scalar and a vector, and give one example of each.",
-      "a": "A scalar has magnitude only (for example speed or mass). A vector has magnitude and direction (for example velocity or force).",
-      "marks": 3
+      "q": "Compare a scalar with a vector, and give one example of each.",
+      "a": "Both have magnitude. A vector also has direction; a scalar does not. Speed is a scalar; velocity is a vector.",
+      "marks": 3,
+      "points": [
+        "Both have **magnitude**.",
+        "Only a vector has **direction**.",
+        "A correct example of each, such as speed (scalar) and velocity (vector)."
+      ]
     },
     {
-      "q": "Two forces of 6.0 N and 8.0 N act at right angles on an object. Calculate the magnitude of the resultant force.",
-      "a": "R = √(6.0² + 8.0²) = √100 = 10 N.",
-      "marks": 2
+      "q": "A boat heads north at 4.0 m s⁻¹. The current flows east at 3.0 m s⁻¹. Find the size of the boat's resultant velocity.",
+      "a": "√(4.0² + 3.0²) = √25 = 5.0 m s⁻¹",
+      "marks": 2,
+      "points": ["R = √(4.0² + 3.0²)", "R = **5.0 m s⁻¹**"]
     },
     {
-      "q": "A box of weight 50 N rests on a slope at 20° to the horizontal. Calculate the component of the weight along the slope.",
-      "a": "Component = W sin θ = 50 × sin 20° = 17 N.",
-      "marks": 2
+      "q": "A ball is kicked at 15 m s⁻¹ at 40° above the horizontal. Find the horizontal and vertical components of its velocity.",
+      "a": "Horizontal: 15 cos 40° = 11.5 m s⁻¹. Vertical: 15 sin 40° = 9.6 m s⁻¹.",
+      "marks": 2,
+      "points": ["Horizontal = 15 cos 40° = **11.5 m s⁻¹**", "Vertical = 15 sin 40° = **9.6 m s⁻¹**"]
+    },
+    {
+      "q": "A crate of mass 20 kg rests on a ramp at 25° to the horizontal. Find the component of its weight along the ramp.",
+      "a": "W = 20 × 9.81 = 196 N. Along the ramp: 196 sin 25° = 83 N.",
+      "marks": 2,
+      "points": ["W = mg = 20 × 9.81 = 196 N", "Along the ramp = 196 sin 25° = **83 N**"]
+    },
+    {
+      "q": "Explain why the horizontal and vertical motion of a thrown ball can be worked out separately.",
+      "a": "They are components at right angles, so they act independently. Gravity acts only vertically, so it doesn't change the horizontal velocity.",
+      "marks": 2,
+      "points": [
+        "Components at right angles **act independently**.",
+        "Gravity acts only vertically, so the **horizontal velocity doesn't change** (no air resistance)."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.1.1"],
+      "worked_example": {
+        "exemplar_id": "df76f225-3bdc-4637-a611-d7678a939af8",
+        "source": "AQA jun 2019, Paper 1, Q05.2",
+        "question": "Safety barriers on motorways stop vehicles crossing to the other carriageway. In a test, a vehicle with a total mass of 1.5 × 10³ kg travels at 110 km h⁻¹, which is 30.6 m s⁻¹.\n\nThe test vehicle hits a steel safety barrier at an angle of 20° to the barrier.\n\n**Calculate the component of the momentum of the test vehicle in a direction along the line of the safety barrier. Give an appropriate unit for your answer.**",
+        "marks": 3,
+        "think": [
+          "Momentum is a vector: mass × velocity. So resolve the velocity first.",
+          "The 20° is measured from the barrier, so the part along the barrier is next to the angle: **cos 20°**.",
+          "Multiply by the mass, and give the unit of momentum."
+        ],
+        "answer_points": [
+          "Component of velocity along the barrier = 30.6 × cos 20° = 28.8 m s⁻¹, and momentum = mass × velocity.",
+          "Momentum = 1.5 × 10³ × 28.8 = **4.3 × 10⁴**",
+          "Unit: **kg m s⁻¹** (or N s)."
+        ],
+        "tip": "The unit is its own mark. Only kg m s⁻¹ or N s is accepted."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Equilibrium",
+          "stop": { "emoji": "🟰", "word": "Forces that cancel" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Calculations add two vectors at right angles. Scale drawings may use vectors at any angle."
+              "text": "An object is in **equilibrium** when the resultant force on it is zero. It is then at rest, or moving at a **constant velocity**."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Examples of scalars and vectors include velocity and speed, mass, force and weight, acceleration, displacement and distance.",
-                "Problems can be solved either by resolving the forces or by drawing a closed triangle of forces.",
-                "A body is in **equilibrium** when it is at rest or moving at constant velocity. The resultant force is then zero.",
-                "Two forces in equilibrium must be equal and opposite.",
-                "Three coplanar forces acting at a point are in equilibrium when their vectors form a closed triangle, tip to tail."
+                { "emoji": "↔️", "lead": "Two forces:", "text": "they must be equal in size and opposite in direction, along the same line." },
+                { "emoji": "🔺", "lead": "Three forces:", "text": "drawn tip to tail, they make a **closed triangle**. The last arrow ends where the first began." },
+                { "emoji": "✂️", "lead": "Or resolve:", "text": "the components add to zero in each of two directions at right angles." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Either method works in the exam. Use a scale drawing of the closed triangle, or resolve and set each direction's total to zero."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 30 N weight hangs from a rope. A sideways pull of 40 N holds the rope at an angle.",
+                "The rope's tension closes the triangle, so T = √(30² + 40²) = **50 N**.",
+                "tan θ = 40 ÷ 30 = 1.33, so the rope is at **53°** to the vertical."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A car moves along a straight road at a steady 20 m s⁻¹. What is the resultant force on it?",
+              "options": ["Zero", "Forwards", "It depends on its mass"],
+              "answer": 0,
+              "right": "Right. Constant velocity means equilibrium, so the forces cancel.",
+              "wrong": "Not quite. Is its velocity changing?"
             }
           ]
         }
@@ -382,47 +504,67 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2.12", "EDEX 2.13", "EDEX 2.14"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know examples of scalar and vector quantities and recognise vector notation.",
-                "Resolve a vector into two components at right angles by drawing and by calculation.",
-                "Find the resultant of two coplanar vectors at any angle by drawing, and at right angles by calculation."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "8aa66e85-cdf0-4402-a078-61c2fc9d9ba7",
+        "source": "EDEXCEL jun 2017, Paper 1, Q12(c)",
+        "question": "A shot is thrown from a height h above the ground with an initial velocity of 14.2 m s⁻¹ at an angle of 37.0° to the horizontal. It lands on the ground a horizontal distance R away from the thrower. The shot takes 1.98 s to reach the ground.\n\n**Calculate the horizontal distance R for this throw.**",
+        "marks": 3,
+        "think": [
+          "Only the horizontal component of the velocity carries the shot sideways.",
+          "The angle is from the horizontal, so that component is **14.2 cos 37.0°**.",
+          "Nothing acts horizontally, so that component stays the same: distance = velocity × time."
+        ],
+        "answer_points": [
+          "Horizontal component of velocity = 14.2 cos 37.0° = 11.34 m s⁻¹",
+          "R = horizontal component × time = 11.34 × 1.98",
+          "R = **22.5 m**"
+        ],
+        "tip": "The first mark is for the horizontal component, 14.2 cos 37.0°. Multiplying the full 14.2 m s⁻¹ by the time misses it."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 1.4.1", "CAIE 1.4.2", "CAIE 1.4.3"]
+      "spec_codes": ["CAIE 1.4.1", "CAIE 1.4.2", "CAIE 1.4.3"],
+      "worked_example": {
+        "exemplar_id": "304d76a7-2d17-484f-a69b-ed948727c3b6",
+        "source": "CAMBRIDGE nov 2023, Paper 23, Q2(a)(ii)",
+        "question": "A ball on horizontal ground is kicked towards a vertical wall. The ball has an initial velocity u at an angle of 38° to the ground. The horizontal component u_H of the initial velocity of the ball is 9.5 m s⁻¹. Air resistance is negligible.\n\n**Calculate the vertical component u_V of the initial velocity of the ball.**",
+        "marks": 2,
+        "think": [
+          "Draw the triangle: u is the hypotenuse, u_H is next to the 38° angle and u_V is opposite it.",
+          "You know the side next to the angle and want the side opposite it, so use **tan 38°**.",
+          "Or find u first from 9.5 = u cos 38°, then use u_V = u sin 38°."
+        ],
+        "answer_points": ["u_V = 9.5 × tan 38°", "u_V = **7.4 m s⁻¹**"],
+        "tip": "Here tan is right, because both sides you need are components. You'd only use sin or cos with the full velocity u."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 2.3.1a", "OCR 2.3.1b", "OCR 2.3.1c", "OCR 2.3.1d"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use a vector triangle to find the resultant of any two coplanar vectors, by calculation or by scale drawing.",
-                "Resolve a vector into two perpendicular components with Fx = F cos θ and Fy = F sin θ."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "e3e92baf-c9b3-4a9d-9f18-8fc9e43bd1b2",
+        "source": "OCR jun 2019, Paper 3, Q4(a)",
+        "question": "At an airport, a suitcase of mass 8.0 kg rests on a conveyor belt that moves at a constant speed. The belt is inclined at 30° to the horizontal.\n\nThe frictional force F stops the suitcase of weight W from sliding to the bottom of the belt. The normal contact force on the suitcase is R.\n\n**By using a vector triangle, or by resolving forces, calculate the magnitude of forces F and R.**",
+        "marks": 3,
+        "think": [
+          "Find the weight first: W = mg.",
+          "The suitcase isn't accelerating, so friction balances the weight's part **along** the belt: W sin 30°.",
+          "The normal force balances the weight's part **into** the belt: W cos 30°."
+        ],
+        "answer_points": [
+          "W = 8.0 × 9.81 = 78.5 N",
+          "F = W sin 30° = **39 N**",
+          "R = W cos 30° = **68 N**"
+        ],
+        "tip": "Swapping F and R loses a mark. Friction goes with sin, along the slope. The normal force goes with cos, into it."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "fe014784-e739-475a-917b-be3483df26df",
       "40316877-fc26-4274-b9f5-2e510d5cf2cc",
@@ -436,8 +578,11 @@
       "90b57a1f-867d-4e0d-afdc-0710705f4486",
       "e56132b9-4c77-4e3a-8038-d028d98079dd"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "df76f225-3bdc-4637-a611-d7678a939af8",
+      "8aa66e85-cdf0-4402-a078-61c2fc9d9ba7",
+      "304d76a7-2d17-484f-a69b-ed948727c3b6",
+      "e3e92baf-c9b3-4a9d-9f18-8fc9e43bd1b2"
+    ]
   }
 }

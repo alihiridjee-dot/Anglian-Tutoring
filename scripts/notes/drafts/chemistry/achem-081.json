@@ -3,102 +3,376 @@
   "concept_id": "achem-081",
   "subject": "chemistry",
   "title": "Benzene and electrophilic substitution",
-  "key_idea": "Benzene is a planar ring with a delocalised π system, which makes it unusually stable. It therefore keeps its ring and undergoes electrophilic substitution, not addition. Nitration, halogenation and Friedel–Crafts reactions all replace an H atom with an electrophile.",
+  "key_idea": "Benzene is a flat ring of six carbons with a **delocalised** ring of π electrons above and below it. That makes it extra stable. So it reacts by **electrophilic substitution**: an electrophile swaps for one H, and the ring stays whole.",
   "sections": [
     {
-      "heading": "The structure of benzene",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Benzene has the formula C₆H₆. This section covers the Kekulé model and the delocalised model."
+          "text": "Benzene, C₆H₆, is the parent of the **aromatic** compounds: dyes, drugs, explosives and plastics. It looks as if it should react like an alkene, but it doesn't. This note explains why, and what it does instead."
+        },
+        {
+          "type": "analogy",
+          "text": "Six friends sit round a table with three pizzas. They could split into three pairs, one pizza each. Instead they pass every pizza round the whole table. Nobody owns a pizza, and everyone is better off.",
+          "map": [
+            {
+              "emoji": "🧑‍🤝‍🧑",
+              "lead": "The six friends",
+              "text": "are the six **carbon atoms**."
+            },
+            {
+              "emoji": "🍕",
+              "lead": "The pizzas",
+              "text": "are the six **π electrons**, three pairs' worth."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Passing them round",
+              "text": "is **delocalisation**. Shared by all six, the electrons make the ring extra stable."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Kekulé model",
-              "meaning": "A ring of six carbons with alternating single and double bonds: cyclohexa-1,3,5-triene."
+              "term": "σ bond (sigma)",
+              "meaning": "A bond from orbitals overlapping **head on**, between two atoms."
             },
             {
-              "term": "Delocalised model",
-              "meaning": "The p electrons are shared around the whole ring in a π system, above and below the plane of the ring."
+              "term": "π bond (pi)",
+              "meaning": "A bond from **p orbitals overlapping sideways**, above and below the line between two atoms."
+            },
+            {
+              "term": "Delocalised electrons",
+              "meaning": "Electrons shared by more than two atoms."
+            },
+            {
+              "term": "Electrophile",
+              "meaning": "An **electron pair acceptor**, often a positive ion such as NO₂⁺."
+            },
+            {
+              "term": "Arene",
+              "meaning": "A hydrocarbon with a benzene ring."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The ring is **planar**, with bond angles of 120°.",
-            "Each carbon forms three σ bonds, to two carbons and one hydrogen.",
-            "Each carbon has one p orbital left over, pointing up and down from the ring.",
-            "The six p orbitals overlap sideways, forming a ring of delocalised π electrons above and below the plane.",
-            "All the carbon–carbon bonds are the same length, **between** a single and a double bond."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of benzene: a hexagon of six carbons.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "c1ccccc1",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    34.00000000000001
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    51.000000000000014
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    34
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734183,
+                    -7.549516567451066e-15
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -16.999999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    0,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              ]
+            },
+            "title": "Benzene, C₆H₆"
+          }
         },
         {
-          "type": "paragraph",
-          "text": "Benzene can be drawn as a hexagon with alternating double bonds, or as a hexagon with an inner circle for the delocalised electrons."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Benzene is a planar ring of six carbons with delocalised π electrons.",
-            "All the C–C bonds are equal in length.",
-            "The Kekulé structure is a simpler, older model."
-          ]
+          "type": "quick-check",
+          "q": "What is an electrophile?",
+          "options": [
+            "An electron pair donor",
+            "An electron pair acceptor",
+            "A free radical"
+          ],
+          "answer": 1,
+          "right": "Right. It is attracted to electrons and accepts a pair to make a new bond.",
+          "wrong": "Not quite. Electro-phile means electron-loving. Does it give or take a pair?"
         }
       ]
     },
     {
-      "heading": "Evidence for the delocalised model",
+      "heading": "Two models of benzene",
+      "stop": {
+        "emoji": "💍",
+        "word": "Kekulé or delocalised"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Experiments show that benzene does not match the Kekulé structure. Three pieces of evidence support delocalisation."
+          "text": "There are two ways to picture benzene's bonds. The first came early. The second fits the evidence."
+        },
+        {
+          "type": "subheading",
+          "text": "The Kekulé model"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔁",
+              "lead": "Three C=C and three C–C,",
+              "text": "alternating round the ring: cyclohexa-1,3,5-triene."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Each π bond is localised.",
+              "text": "Two p orbitals overlap sideways between one pair of carbons, holding 2 electrons."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "The delocalised model"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. σ bonds",
+              "text": "Each carbon forms three σ bonds: to two carbons and one H. They lie flat, at **120°**."
+            },
+            {
+              "lead": "2. One p orbital left",
+              "text": "Each carbon has one electron in a p orbital, sticking up and down from the ring."
+            },
+            {
+              "lead": "3. Sideways overlap all round",
+              "text": "All six p orbitals **overlap sideways** with both neighbours, not just one."
+            },
+            {
+              "lead": "4. A π ring",
+              "text": "The six electrons form a **delocalised π system**: two rings of electron density, above and below the plane."
+            }
+          ]
         },
         {
           "type": "table",
-          "columns": ["Evidence", "Kekulé prediction", "What is found"],
+          "columns": [
+            "Feature",
+            "Kekulé",
+            "Delocalised"
+          ],
           "rows": [
             [
-              "Bond lengths",
-              "Three long single bonds (0.153 nm) and three short double bonds (0.134 nm)",
-              "All six bonds are equal, about 0.140 nm"
+              "p orbitals overlap",
+              "In pairs, one direction",
+              "All six, both directions"
             ],
             [
-              "Enthalpy of hydrogenation",
-              "3 × (−120) = −360 kJ/mol",
-              "−208 kJ/mol, so 152 kJ/mol less exothermic"
+              "π electrons",
+              "Localised: 2 per π bond",
+              "Delocalised: 6 round the ring"
             ],
             [
-              "Reactions",
-              "Bromine water decolourised, addition reactions",
-              "No reaction with bromine water; substitution occurs"
+              "C–C bonds",
+              "Single and double, different lengths",
+              "All the same"
             ]
           ]
         },
         {
-          "type": "equation",
-          "label": "Delocalisation energy",
-          "formula": "stabilisation energy = 3 × ΔH(cyclohexene) − ΔH(benzene)",
-          "arrows": [
-            {
-              "point": "ΔH(cyclohexene)",
-              "label": "Hydrogenation of cyclohexene (kJ/mol)"
-            },
-            {
-              "point": "ΔH(benzene)",
-              "label": "Hydrogenation of benzene (kJ/mol)"
-            }
+          "type": "paragraph",
+          "text": "In equations and mechanisms you may draw benzene either way: a hexagon with alternating double bonds, or a hexagon with a circle inside for the π ring."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the delocalised model, how many electrons are in the π system?",
+          "options": [
+            "2",
+            "3",
+            "6"
           ],
-          "where": ["Use the sizes of the values, without the negative signs"]
+          "answer": 2,
+          "right": "Right. One from the p orbital of each of the six carbons.",
+          "wrong": "Not quite. Each carbon gives one p electron. How many carbons are there?"
+        }
+      ]
+    },
+    {
+      "heading": "The evidence",
+      "stop": {
+        "emoji": "🔬",
+        "word": "Lengths and enthalpies"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three kinds of evidence show that the Kekulé model is wrong: bond lengths, enthalpy of hydrogenation, and how benzene reacts."
+        },
+        {
+          "type": "subheading",
+          "text": "1. Bond lengths"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Bond",
+            "Length (nm)"
+          ],
+          "rows": [
+            [
+              "C–C single",
+              "0.154"
+            ],
+            [
+              "C=C double",
+              "0.134"
+            ],
+            [
+              "Every C–C bond in benzene",
+              "0.139"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kekulé predicts two lengths. X-ray measurements find only one, **between** a single and a double bond. That fits electrons shared evenly round the ring."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Enthalpy of hydrogenation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hydrogenation adds H₂ across a C=C bond. Cyclohexene has one C=C, and its enthalpy of hydrogenation is **−120 kJ mol⁻¹**."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Kekulé benzene would have three C=C bonds.",
+            "Predicted: 3 × 120 = 360, so **−360 kJ mol⁻¹**.",
+            "Measured for benzene: **−208 kJ mol⁻¹**.",
+            "Difference: 360 − 208 = 152, so benzene is **152 kJ mol⁻¹ more stable** than Kekulé predicts."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hydrogenating benzene releases **less energy than expected**, because benzene starts lower in energy. The extra stability comes from the delocalised π ring."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the extra stability of benzene from enthalpies of hydrogenation.",
-            "question": "The enthalpy of hydrogenation of cyclohexene is **−{e} kJ/mol**. That of benzene is **−{b} kJ/mol**. Calculate how much more stable benzene is than cyclohexa-1,3,5-triene, in kJ/mol.",
+            "alt": "Practise working out how much more stable benzene is than the Kekulé structure, from enthalpies of hydrogenation.",
+            "question": "The enthalpy of hydrogenation of cyclohexene is −{e} kJ mol⁻¹. That of benzene is −{b} kJ mol⁻¹. By how much is benzene more stable than cyclohexa-1,3,5-triene, in kJ mol⁻¹?",
             "variables": [
               {
                 "id": "e",
@@ -115,92 +389,509 @@
             ],
             "answer": {
               "formula": "3 * e - b",
-              "unit": "kJ/mol",
+              "unit": "kJ mol⁻¹",
               "decimals": 0
             },
             "working": [
-              "Cyclohexa-1,3,5-triene has three C=C bonds: 3 × {e}",
-              "Predicted value = **3 × {e}** kJ/mol",
-              "Stabilisation energy = (3 × {e}) − {b} = **{answer}** kJ/mol"
+              "Kekulé has three C=C bonds: predicted 3 × {e} kJ mol⁻¹ released",
+              "Extra stability = 3 × {e} − {b} = **{answer}** kJ mol⁻¹"
             ]
           }
         },
         {
-          "type": "list",
+          "type": "tip",
+          "text": "Say hydrogenation is **less exothermic** (or less negative) than expected. Writing only \"higher\" or \"lower\" scores nothing, and \"hydration\" is a different reaction."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Resistance to reaction"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Benzene is **more stable** than the hypothetical cyclohexa-1,3,5-triene, because its π electrons are delocalised.",
-            "More energy would be needed to break the delocalised system, so benzene is less reactive than the Kekulé structure suggests."
+            {
+              "emoji": "📍",
+              "lead": "An alkene's π bond is localised.",
+              "text": "Its electron density sits between two carbons, so it is **high**. It polarises a Br₂ molecule and adds to it at room temperature."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Benzene's π electrons are delocalised.",
+              "text": "Spread over six carbons, the density between any two is **lower**. It can't polarise Br₂ enough, so it needs a halogen carrier."
+            },
+            {
+              "emoji": "🛡️",
+              "lead": "Addition would break the π ring",
+              "text": "and lose its extra stability. Substitution puts the ring back, so benzene **substitutes** rather than adds."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Equal bond lengths show there are no separate single and double bonds.",
-            "Hydrogenation is about 150 kJ/mol less exothermic than predicted, so benzene is extra stable.",
-            "Benzene does not decolourise bromine water."
-          ]
+          "type": "quick-check",
+          "q": "What do X-ray measurements show for the C–C bonds in benzene?",
+          "options": [
+            "Three at 0.154 nm and three at 0.134 nm",
+            "All six at 0.139 nm",
+            "All six at 0.154 nm"
+          ],
+          "answer": 1,
+          "right": "Right. One length, between a single and a double bond, because the π electrons are shared evenly.",
+          "wrong": "Not quite. X-rays find only one length. Is it a single, a double, or in between?"
         }
       ]
     },
     {
-      "heading": "Why benzene substitutes rather than adds",
+      "heading": "Naming aromatic compounds",
+      "stop": {
+        "emoji": "🏷️",
+        "word": "Number the ring"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Benzene resists bromination, unlike alkenes. This section explains why, in terms of electron density."
+          "text": "Aromatic compounds are named from the ring, with each group as a prefix and a number for its position."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "An alkene has a **localised** π bond between two carbons. The electron density is high.",
-            "This density polarises an approaching Br₂ molecule, so the alkene adds bromine without a catalyst.",
-            "Benzene's π electrons are spread over six carbons. The electron density between any two carbons is **lower**.",
-            "Benzene cannot polarise Br₂ enough to react.",
-            "Addition would destroy the stable delocalised ring. **Substitution** keeps the ring intact."
+            {
+              "lead": "One group",
+              "text": "No number needed: nitrobenzene, bromobenzene, methylbenzene."
+            },
+            {
+              "lead": "Two or more",
+              "text": "Number the ring so the groups get the **lowest set of numbers**. List prefixes in alphabetical order."
+            },
+            {
+              "lead": "A tie",
+              "text": "If two numberings give the same set, the group first in the alphabet gets the lower number."
+            },
+            {
+              "lead": "Groups that name the ring",
+              "text": "In benzoic acid and phenol, the COOH or OH carbon is **carbon 1**: 3-nitrobenzoic acid, 2,4,6-tribromophenol."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Alkene: localised π bond, high electron density, adds bromine.",
-            "Benzene: delocalised, lower density, no reaction without a catalyst.",
-            "Benzene substitutes so that it keeps its delocalised ring."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 3-nitrobenzoic acid: a benzene ring with COOH on carbon 1 and NO₂ on carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "O=C(O)c1cccc([N+](=O)[O-])c1",
+              "atoms": [
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.44486372867089,
+                    -3.774758283725532e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734183,
+                    16.999999999999936
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734185,
+                    50.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670974,
+                    67.99999999999994
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    -29.444863728671002,
+                    101.99999999999994
+                  ],
+                  "h": 0,
+                  "charge": 1
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    -58.889727457341934,
+                    118.99999999999994
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    -1.0946799022804043e-13,
+                    118.99999999999997
+                  ],
+                  "h": 0,
+                  "charge": -1
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400624e-14,
+                    50.999999999999986
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    8,
+                    9
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    8,
+                    10
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    11
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    11
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  11
+                ]
+              ]
+            },
+            "title": "3-nitrobenzoic acid"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 1-chloro-4-methylbenzene: a benzene ring with Cl and CH₃ opposite each other.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "Cc1ccc(Cl)cc1",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734185,
+                    50.999999999999964
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    -88.33459118601279,
+                    67.99999999999996
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  6,
+                  7
+                ]
+              ]
+            },
+            "title": "1-chloro-4-methylbenzene"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "C₆H₅– as a group is called **phenyl**, as in phenylethanone."
+        },
+        {
+          "type": "quick-check",
+          "q": "A ring has Br on one carbon and an ethyl group directly opposite. What is its name?",
+          "options": [
+            "1-ethyl-4-bromobenzene",
+            "1-bromo-4-ethylbenzene",
+            "4-bromo-1-ethylbenzene"
+          ],
+          "answer": 1,
+          "right": "Right. Both numberings give 1 and 4, so bromo, first in the alphabet, takes carbon 1.",
+          "wrong": "Not quite. The set is 1,4 either way. Which prefix comes first in the alphabet?"
         }
       ]
     },
     {
-      "heading": "Naming substituted benzenes",
+      "heading": "Four substitution reactions",
+      "stop": {
+        "emoji": "⚗️",
+        "word": "Make the electrophile"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Aromatic compounds are named with the benzene ring as the base. Number the ring to give the substituents the lowest locants."
-        },
-        {
-          "type": "list",
-          "items": [
-            "One substituent: no number needed, e.g. nitrobenzene, chlorobenzene, methylbenzene.",
-            "Two or more: number the positions, alphabetically if there is a choice, e.g. 1-chloro-2-nitrobenzene.",
-            "Use prefixes di, tri for repeats: 2,4,6-tribromophenol, 2,4-dinitromethylbenzene.",
-            "Where a group gives the ring a special name, that group is at position 1: 3-nitrobenzoic acid, 2-nitrophenol.",
-            "As a substituent, C₆H₅– is called **phenyl**."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Use the lowest numbers for the substituents.",
-            "Acid and phenol groups sit at position 1 in their names."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Electrophilic substitution reactions",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "In each reaction an electrophile replaces a hydrogen atom on the ring. Pick a reaction to see the reagents, the electrophile and the product."
+          "text": "Each reaction swaps one H on the ring for a new group. The reagent can't attack benzene on its own, so first you make a strong **electrophile**."
         },
         {
           "type": "diagram",
@@ -208,40 +899,44 @@
             "kind": "predictor",
             "alt": "A predictor. Pick an electrophilic substitution reaction of benzene to see its reagents, its electrophile and its product.",
             "prompt": "Pick a reaction of benzene.",
-            "result_labels": ["Reagents and conditions", "Electrophile", "Organic product"],
+            "result_labels": [
+              "Reagents and conditions",
+              "Electrophile",
+              "Organic product"
+            ],
             "options": [
               {
                 "label": "Nitration",
                 "results": [
-                  "Concentrated HNO₃ and concentrated H₂SO₄, 25–60 °C",
-                  "NO₂⁺",
+                  "Concentrated HNO₃ and concentrated H₂SO₄, about 50 °C",
+                  "NO₂⁺, the nitronium ion",
                   "Nitrobenzene, C₆H₅NO₂"
                 ],
                 "explanation": "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O"
               },
               {
-                "label": "Chlorination",
-                "results": [
-                  "Cl₂ with AlCl₃ (or Fe) as halogen carrier, room temperature",
-                  "Cl⁺ (from Cl₂ and AlCl₃)",
-                  "Chlorobenzene, C₆H₅Cl"
-                ],
-                "explanation": "C₆H₆ + Cl₂ → C₆H₅Cl + HCl"
-              },
-              {
                 "label": "Bromination",
                 "results": [
-                  "Br₂ with FeBr₃ (or AlBr₃) as halogen carrier, room temperature",
-                  "Br⁺ (from Br₂ and FeBr₃)",
+                  "Br₂ with a halogen carrier: Fe, FeBr₃ or AlBr₃",
+                  "Br⁺",
                   "Bromobenzene, C₆H₅Br"
                 ],
                 "explanation": "C₆H₆ + Br₂ → C₆H₅Br + HBr"
               },
               {
+                "label": "Chlorination",
+                "results": [
+                  "Cl₂ with a halogen carrier: Fe, FeCl₃ or AlCl₃",
+                  "Cl⁺",
+                  "Chlorobenzene, C₆H₅Cl"
+                ],
+                "explanation": "C₆H₆ + Cl₂ → C₆H₅Cl + HCl"
+              },
+              {
                 "label": "Friedel–Crafts alkylation",
                 "results": [
-                  "Haloalkane, e.g. CH₃Cl, with AlCl₃, heat",
-                  "CH₃⁺ (from CH₃Cl and AlCl₃)",
+                  "A halogenoalkane such as CH₃Cl, with AlCl₃, heat",
+                  "CH₃⁺",
                   "Methylbenzene, C₆H₅CH₃"
                 ],
                 "explanation": "C₆H₆ + CH₃Cl → C₆H₅CH₃ + HCl"
@@ -249,8 +944,8 @@
               {
                 "label": "Friedel–Crafts acylation",
                 "results": [
-                  "Acyl chloride, e.g. CH₃COCl, with AlCl₃, heat",
-                  "CH₃CO⁺ (from CH₃COCl and AlCl₃)",
+                  "An acyl chloride such as CH₃COCl, with AlCl₃, heat",
+                  "CH₃CO⁺, an acylium ion",
                   "Phenylethanone, C₆H₅COCH₃"
                 ],
                 "explanation": "C₆H₆ + CH₃COCl → C₆H₅COCH₃ + HCl"
@@ -260,83 +955,738 @@
         },
         {
           "type": "subheading",
-          "text": "Generating the electrophile"
+          "text": "Nitration"
         },
         {
           "type": "equation",
-          "label": "Nitration",
-          "formula": "HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻"
+          "label": "Making the nitronium ion",
+          "formula": "HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻",
+          "arrows": [
+            {
+              "point": "NO₂⁺",
+              "label": "The electrophile"
+            }
+          ]
         },
         {
-          "type": "equation",
-          "label": "Bromination",
-          "formula": "Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻"
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of nitrobenzene: a benzene ring carrying one NO₂ group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "O=[N+]([O-])c1ccccc1",
+              "atoms": [
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.88972745734184,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 1
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.44486372867091,
+                    -34.00000000000001
+                  ],
+                  "h": 0,
+                  "charge": -1
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              ]
+            },
+            "title": "Nitrobenzene"
+          }
         },
         {
-          "type": "equation",
-          "label": "Friedel–Crafts acylation",
-          "formula": "CH₃COCl + AlCl₃ → CH₃CO⁺ + AlCl₄⁻"
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌡️",
+              "lead": "Keep it at about 50 °C.",
+              "text": "Hotter, and a second NO₂ group goes on."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Why it matters:",
+              "text": "nitration is a step in making **explosives** such as TNT, and nitro compounds are reduced to **amines** for dyes and drugs."
+            }
+          ]
         },
         {
           "type": "subheading",
-          "text": "The mechanism"
+          "text": "Halogenation"
+        },
+        {
+          "type": "equation",
+          "label": "The halogen carrier makes Br⁺",
+          "formula": "Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻",
+          "arrows": [
+            {
+              "point": "FeBr₃",
+              "label": "Halogen carrier"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of bromobenzene: a benzene ring carrying one Br.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "Brc1ccccc1",
+              "atoms": [
+                {
+                  "symbol": "Br",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              ]
+            },
+            "title": "Bromobenzene"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Friedel–Crafts reactions"
+        },
+        {
+          "type": "equation",
+          "label": "Acylation: making the acylium ion",
+          "formula": "CH₃COCl + AlCl₃ → CH₃CO⁺ + AlCl₄⁻",
+          "arrows": [
+            {
+              "point": "CH₃CO⁺",
+              "label": "Acylium ion"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Alkylation: making a carbocation",
+          "formula": "CH₃Cl + AlCl₃ → CH₃⁺ + AlCl₄⁻"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of phenylethanone: a benzene ring joined to a C=O carrying a CH₃.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)c1ccccc1",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734184,
+                    17.000000000000004
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.44486372867091,
+                    -34.00000000000001
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              ]
+            },
+            "title": "Phenylethanone"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Friedel–Crafts reactions matter in synthesis because they make a new **C–C bond** to the ring. Iron, iron halides and aluminium halides are all **halogen carriers**."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is not a halogen carrier?",
+          "options": [
+            "FeBr₃",
+            "AlCl₃",
+            "H₂SO₄"
+          ],
+          "answer": 2,
+          "right": "Right. H₂SO₄ is the catalyst in nitration. It helps make NO₂⁺, not a halogen or carbon cation.",
+          "wrong": "Not quite. Iron and aluminium halides are the halogen carriers. Which one is left?"
+        }
+      ]
+    },
+    {
+      "heading": "The mechanism",
+      "stop": {
+        "emoji": "↪️",
+        "word": "Attack, then lose H⁺"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every reaction above has the same two-stage mechanism. Here it is for nitration. Each curly arrow starts at a pair of electrons: the π ring, or a bond."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Electrophilic substitution in three moves: the π ring attacks the electrophile, an intermediate forms, then the C–H bond breaks to restore the ring.",
+            "stops": [
+              {
+                "emoji": "🎯",
+                "label": "Attack",
+                "word": "π ring to E⁺"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Intermediate",
+                "word": "Part ring, + inside"
+              },
+              {
+                "emoji": "♻️",
+                "label": "Lose H⁺",
+                "word": "Ring restored"
+              }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Attack.",
-              "text": "Two electrons from the delocalised π system form a bond to the electrophile, E⁺."
+              "lead": "1. The ring attacks",
+              "text": "A curly arrow goes from **inside the hexagon** (the π ring) to the N of NO₂⁺.",
+              "why": "Two of the delocalised electrons make the new C–N bond."
             },
             {
-              "lead": "Intermediate.",
-              "text": "A positively charged intermediate forms. The ring is no longer fully delocalised, and the carbon attacked has both H and E."
+              "lead": "2. The intermediate",
+              "text": "The carbon attacked now holds both H and NO₂. Draw a **horseshoe**, a part ring over the other five carbons, with a **+** inside it.",
+              "why": "Only four π electrons are left, spread over five carbons, so the delocalisation is broken."
             },
             {
-              "lead": "Loss of H⁺.",
-              "text": "The C–H bond breaks. The electrons return to the ring and delocalisation is restored."
+              "lead": "3. H⁺ leaves",
+              "text": "A curly arrow goes from the **C–H bond** back into the ring. The full π ring re-forms and H⁺ is lost."
             },
             {
-              "lead": "Catalyst reformed.",
-              "text": "H⁺ reacts with the anion: H⁺ + AlCl₄⁻ → HCl + AlCl₃ (or H⁺ + HSO₄⁻ → H₂SO₄)."
+              "lead": "4. The catalyst comes back",
+              "text": "In nitration, H⁺ + HSO₄⁻ → H₂SO₄. With a halogen carrier, H⁺ + AlCl₄⁻ → AlCl₃ + HCl.",
+              "why": "The sulfuric acid or halogen carrier is regenerated, so it is a catalyst."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "For bromination, chlorination or Friedel–Crafts, swap NO₂⁺ for Br⁺, Cl⁺, R⁺ or RCO⁺. The arrows don't change."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "The halogen carrier (AlCl₃, AlBr₃, FeBr₃, or iron) is a **catalyst**. It is regenerated.",
-            "Friedel–Crafts reactions are important in synthesis because they form a new **C–C bond** to the ring.",
-            "Nitration is important in synthesis: nitrobenzene is reduced to phenylamine (used for dyes and drugs), and nitration is used to make explosives.",
-            "Only one substituent is added in each reaction here (monosubstitution)."
+            {
+              "wrong": "The first arrow starts at one carbon atom",
+              "right": "Start inside the hexagon, at the π ring"
+            },
+            {
+              "wrong": "The part ring covers all six carbons",
+              "right": "It covers five: the attacked carbon is left out"
+            },
+            {
+              "wrong": "The last arrow starts at the H",
+              "right": "Start at the C–H bond"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The electrophile is attacked by the π electrons, then H⁺ is lost.",
-            "The catalyst makes the electrophile and is regenerated.",
-            "Friedel–Crafts reactions build a C–C bond onto the ring."
-          ]
+          "type": "quick-check",
+          "q": "In the intermediate, how many carbons does the part ring with the + cover?",
+          "options": [
+            "Four",
+            "Five",
+            "Six"
+          ],
+          "answer": 1,
+          "right": "Right. The carbon holding both H and the new group is outside it.",
+          "wrong": "Not quite. One carbon now has four single bonds. Can it be part of the π system?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "The enthalpy of hydrogenation of cyclohexene is −120 kJ/mol and of benzene is −208 kJ/mol. Explain what these values show about the structure of benzene.",
-      "a": "Three C=C bonds in the Kekulé structure would give 3 × −120 = −360 kJ/mol. The actual value is 152 kJ/mol less exothermic, so benzene is more stable than the Kekulé structure. This is because the π electrons are delocalised.",
-      "marks": 3
+      "q": "Cyclohexa-1,4-diene has two separate C=C bonds. Using −120 kJ mol⁻¹ for cyclohexene, predict its enthalpy of hydrogenation. Would you expect it to have extra stability like benzene's? Explain.",
+      "a": "2 × −120 = −240 kJ mol⁻¹. No extra stability: its two π bonds are localised, kept apart by CH₂ groups, so its p orbitals can't overlap all round the ring as benzene's do.",
+      "marks": 3,
+      "points": [
+        "Predicted: 2 × 120 = 240, so **−240 kJ mol⁻¹**.",
+        "No extra stability: its two π bonds are **localised**.",
+        "The CH₂ groups break the ring of p orbitals, so there is **no delocalised π system** as in benzene."
+      ]
     },
     {
-      "q": "Explain why benzene does not decolourise bromine water but cyclohexene does.",
-      "a": "Cyclohexene has a localised π bond with high electron density, which polarises Br₂ and allows addition. Benzene's π electrons are delocalised, so the electron density between carbons is lower. It cannot polarise Br₂ enough to react.",
-      "marks": 3
+      "q": "Benzene reacts with an acyl chloride and aluminium chloride to give C₆H₅COCH₂CH₂CH₃. Give the formula of the acyl chloride, and the formula and name of the electrophile that attacks the ring.",
+      "a": "CH₃CH₂CH₂COCl (butanoyl chloride). The electrophile is the acylium ion CH₃CH₂CH₂CO⁺.",
+      "marks": 2,
+      "points": [
+        "Acyl chloride: **CH₃CH₂CH₂COCl**, butanoyl chloride.",
+        "Electrophile: the **acylium ion**, CH₃CH₂CH₂CO⁺."
+      ]
     },
     {
-      "q": "Write equations to show how the electrophile forms, and outline the mechanism, for the nitration of benzene.",
-      "a": "HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻. The π electrons of the ring attack NO₂⁺, giving a positively charged intermediate. H⁺ is lost from the carbon with the NO₂, restoring the delocalised ring and forming nitrobenzene. The H⁺ reacts with HSO₄⁻ to reform H₂SO₄.",
-      "marks": 4
+      "q": "A benzene ring carries an NO₂ group. One Cl sits on the carbon next to the NO₂, and another Cl sits directly opposite the NO₂. Name the compound.",
+      "a": "2,4-dichloro-1-nitrobenzene",
+      "marks": 1,
+      "points": [
+        "**2,4-dichloro-1-nitrobenzene**: the lowest set of numbers is 1, 2, 4."
+      ]
+    },
+    {
+      "q": "In the nitration of benzene, where do the first and the last curly arrows start?",
+      "a": "The first starts at the delocalised π ring (inside the hexagon) and goes to the N of NO₂⁺. The last starts at the C–H bond and goes back into the ring.",
+      "marks": 2,
+      "points": [
+        "First: from the **π ring** to the N of NO₂⁺.",
+        "Last: from the **C–H bond** into the ring, restoring delocalisation."
+      ]
+    },
+    {
+      "q": "Explain why aluminium chloride counts as a catalyst in Friedel–Crafts alkylation.",
+      "a": "It reacts with the halogenoalkane to make the carbocation and AlCl₄⁻. At the end H⁺ + AlCl₄⁻ → AlCl₃ + HCl, so it is regenerated.",
+      "marks": 2,
+      "points": [
+        "AlCl₃ takes Cl from the halogenoalkane, forming the **carbocation** and AlCl₄⁻.",
+        "It is **regenerated**: H⁺ + AlCl₄⁻ → AlCl₃ + HCl."
+      ]
+    },
+    {
+      "q": "Why is the temperature kept at about 50 °C when nitrating benzene to make nitrobenzene?",
+      "a": "At higher temperatures more than one nitro group substitutes into the ring.",
+      "marks": 1,
+      "points": [
+        "Hotter mixtures give **further substitution**: more than one NO₂ group goes on."
+      ]
     }
   ],
   "boards": {
@@ -350,73 +1700,177 @@
         "OCR 6.1.1f",
         "OCR 6.1.1g"
       ],
+      "worked_example": {
+        "exemplar_id": "2838bf38-1847-46d2-91cf-dcb5fbe8b67f",
+        "source": "OCR jun 2019, Paper 2, Q19(a)(i)",
+        "question": "Over time, the Kekulé and delocalised models have been used to describe the bonding and structure of a benzene molecule.\n\n**Describe, in terms of orbital overlap, the similarities and differences between the bonding in the Kekulé model and the delocalised model of benzene.**",
+        "marks": 3,
+        "think": [
+          "Similarities first: both models make π bonds the same way, from **p orbitals overlapping sideways**.",
+          "Both put the π electron density **above and below** the plane of the ring.",
+          "Then the difference: Kekulé has three separate π bonds; the delocalised model has one π system round the whole ring."
+        ],
+        "answer_points": [
+          "Both: **sideways overlap of p orbitals**.",
+          "Both: a **π bond or π system above and below** the plane of the ring.",
+          "Difference: Kekulé has **localised** π bonds, alternating, 2 electrons each; the delocalised model has all six p orbitals overlapping, so **6 π electrons spread round the ring**."
+        ],
+        "tip": "Say \"p orbital\" for the first mark, and \"π\" for the second. Anything about σ bonds or s orbitals is ignored."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Unfamiliar substitutions",
+          "stop": {
+            "emoji": "🧩",
+            "word": "Same arrows, new E⁺"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers unfamiliar reactions and the electrophile in halogenation."
+              "text": "You may meet an electrophilic substitution you haven't learned, with extra information given. The pattern never changes, so work through it the same way."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "For halogenation, the electrophile can be assumed to be X⁺.",
-                "Halogen carriers include iron, iron halides and aluminium halides.",
-                "Unfamiliar electrophilic substitutions can appear with extra information. Use the same pattern: find the electrophile, show the attack, then the loss of H⁺.",
-                "The nitration mechanism must include the equations that form NO₂⁺."
+                {
+                  "lead": "Find E⁺",
+                  "text": "Work out which species is the electron pair acceptor. Write the equation that makes it, if one is given."
+                },
+                {
+                  "lead": "Attack",
+                  "text": "Arrow from the π ring to the electrophile's electron-poor atom."
+                },
+                {
+                  "lead": "Intermediate",
+                  "text": "Part ring over five carbons, + inside, H and E on the sixth carbon."
+                },
+                {
+                  "lead": "Restore",
+                  "text": "Arrow from the C–H bond into the ring. H⁺ is lost."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Example: sulfonation",
+              "formula": "SO₃ + H₂SO₄ → HSO₃⁺ + HSO₄⁻",
+              "arrows": [
+                {
+                  "point": "HSO₃⁺",
+                  "label": "The electrophile"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The ring attacks the S of HSO₃⁺, and losing H⁺ gives benzenesulfonic acid, C₆H₅SO₃H. For halogenation you can take the electrophile as X⁺."
+            },
+            {
+              "type": "quick-check",
+              "q": "Benzene reacts with an electrophile R⁺. What else is formed besides C₆H₅R?",
+              "options": [
+                "H⁺",
+                "H⁻",
+                "H₂"
+              ],
+              "answer": 0,
+              "right": "Right. The C–H bond's electrons go back into the ring, so H leaves without them.",
+              "wrong": "Not quite. Where do the electrons of the C–H bond go in the last step?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 18A.1", "EDEX 18A.2", "EDEX 18A.3", "EDEX 18A.4", "EDEX 18A.5"],
+      "spec_codes": [
+        "EDEX 18A.1",
+        "EDEX 18A.2",
+        "EDEX 18A.3",
+        "EDEX 18A.4",
+        "EDEX 18A.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "2f354421-6c3b-4786-b1a0-6f04262f1b75",
+        "source": "EDEXCEL jun 2023, Paper 2, Q4(b)(ii)",
+        "question": "Benzene and ethene react with bromine under different conditions, but both reactions involve an electrophile.\n\n**Explain why benzene is resistant to bromination but ethene reacts readily with bromine at room temperature.**",
+        "marks": 4,
+        "think": [
+          "Two molecules, two points each. Start with benzene's electrons: **delocalised**.",
+          "So benzene is stable: breaking up the ring needs a lot of energy, a **high activation energy**.",
+          "Then ethene: one **localised** π bond, so the electron density is high.",
+          "High electron density makes ethene easier to attack by an **electrophile**."
+        ],
+        "answer_points": [
+          "Benzene has **delocalised** π electrons.",
+          "So benzene is stable, and the reaction has a **high activation energy**.",
+          "Ethene has **localised**, high electron density in its π bond.",
+          "So ethene is **more susceptible to electrophilic attack**."
+        ],
+        "tip": "Saying benzene needs a halogen carrier is also accepted for the second mark. Saying ethene has a C=C double bond is accepted for the third mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Burning benzene",
+          "stop": {
+            "emoji": "🔥",
+            "word": "A smoky flame"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers the reactions of benzene in the specification, including combustion."
+              "text": "Benzene burns in air with a **smoky flame**. It has a high ratio of carbon to hydrogen, so there isn't enough oxygen to burn it all. Unburnt carbon comes off as **soot**."
             },
             {
-              "type": "list",
-              "items": [
-                "Benzene burns in air with a **smoky flame**, because it has a high proportion of carbon, giving soot (carbon) from incomplete combustion.",
-                "Bromination uses bromine with a catalyst, such as FeBr₃ or AlBr₃.",
-                "Friedel–Crafts uses a halogenoalkane or an acyl chloride with aluminium chloride as catalyst.",
-                "Either the Kekulé or the delocalised structure may be used in equations and mechanisms."
+              "type": "equation",
+              "label": "Complete combustion",
+              "formula": "2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O",
+              "arrows": [
+                {
+                  "point": "15O₂",
+                  "label": "A lot of oxygen needed"
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does benzene burn with a smokier flame than hexane?",
+              "options": [
+                "It has a higher proportion of carbon",
+                "It has delocalised electrons",
+                "It has a higher boiling point"
+              ],
+              "answer": 0,
+              "right": "Right. C₆H₆ is 1 : 1 carbon to hydrogen; hexane, C₆H₁₄, has far more H.",
+              "wrong": "Not quite. Compare the formulae C₆H₆ and C₆H₁₄."
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.10.1", "AQA 3.3.10.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This part covers the mechanisms to outline and the uses of the reactions."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Outline the mechanisms for nitration, including the nitronium ion NO₂⁺, and acylation using AlCl₃ as catalyst.",
-                "Substitution is limited to monosubstitution.",
-                "Use enthalpies of hydrogenation as thermochemical evidence for the extra stability.",
-                "Explain why substitution occurs in preference to addition: addition would destroy the delocalised π system.",
-                "Nitration is used to make explosives, and nitro compounds are reduced to amines."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.3.10.1",
+        "AQA 3.3.10.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "6d29f455-b690-466a-a8cc-9b6048466db9",
+        "source": "AQA jun 2025, Paper 2, Q05.2",
+        "question": "TNT, 2-methyl-1,3,5-trinitrobenzene, is an explosive. It is made by reacting methylbenzene with concentrated nitric acid in the presence of concentrated sulfuric acid. One mole of methylbenzene gives one mole of TNT.\n\nThe yield of TNT in this reaction is 42.5%. Methylbenzene has density 0.867 g cm⁻³ and Mᵣ = 92.0.\n\n**Calculate the mass, in g, of TNT (Mᵣ = 227.0) obtained from 1050 cm³ of methylbenzene.**",
+        "marks": 4,
+        "think": [
+          "Methylbenzene is a liquid, so mass = volume × density.",
+          "Then moles = mass ÷ Mᵣ.",
+          "The ratio is 1 : 1, so multiply by the 42.5% yield to get the moles of TNT.",
+          "Mass of TNT = moles × 227.0. Round only at the end."
+        ],
+        "answer_points": [
+          "Mass of methylbenzene: 1050 × 0.867 = **910.35 g**",
+          "Moles of methylbenzene: 910.35 ÷ 92.0 = **9.8951 mol**",
+          "Moles of TNT: 9.8951 × 0.425 = **4.2054 mol**",
+          "Mass of TNT: 4.2054 × 227.0 = 954.6 g, so **955 g** to 3 significant figures"
+        ],
+        "tip": "955 g scores. So does 954.6 g given to 2 or more significant figures. Keep every figure until the last line."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -429,63 +1883,800 @@
         "CAIE 31.1.1",
         "CAIE 31.1.2"
       ],
+      "worked_example": {
+        "exemplar_id": "1e754949-5b58-4fc6-a921-c1a6b0a9e8f8",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q8(a)",
+        "question": "**Describe the difference in reactivity between chloroethane and chlorobenzene with OH⁻(aq). Explain your answer.**",
+        "marks": 2,
+        "think": [
+          "Which one is hard to hydrolyse? The one with Cl on a benzene ring.",
+          "Why? A lone pair on Cl can overlap with the ring's π system.",
+          "That gives the C–Cl bond partial double-bond character, so it is stronger."
+        ],
+        "answer_points": [
+          "Chlorobenzene is **less reactive** than chloroethane.",
+          "A **lone pair (p orbital) on Cl overlaps with the delocalised ring**.",
+          "So the C–Cl bond has **partial double-bond character** and is stronger."
+        ],
+        "tip": "Two of these three points score 1 mark; all three score 2."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Shape, methylbenzene and chlorobenzene",
+          "stop": {
+            "emoji": "🧮",
+            "word": "sp², side chains"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers hybridisation, methylbenzene reactions and side-chain halogenation."
+              "text": "Your course adds the hybridisation of benzene's carbons, more reactions of methylbenzene, and why chlorobenzene resists substitution."
             },
             {
               "type": "subheading",
-              "text": "Shape of benzene"
+              "text": "sp² carbons"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Each carbon is **sp²** hybridised. The three sp² orbitals form σ bonds to two carbons and one hydrogen, in a plane at 120°.",
-                "The unhybridised p orbitals overlap sideways to give the delocalised π system above and below the ring.",
-                "Two mechanism types appear: electrophilic substitution (here) and addition–elimination (acyl chlorides)."
+                {
+                  "emoji": "📐",
+                  "lead": "Each carbon is sp² hybridised,",
+                  "text": "trigonal planar, with C–C–H angles of **120°**. The ring is flat and hexagonal."
+                },
+                {
+                  "emoji": "🤝",
+                  "lead": "C–C bonds are σ and π;",
+                  "text": "C–H bonds are σ only. σ bonds come from head-on overlap; the π system from sideways overlap of the unhybridised p orbitals."
+                }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Reactions of methylbenzene and benzene"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Halogenation: Cl₂ or Br₂ with AlCl₃ or AlBr₃ gives halogenoarenes. Methylbenzene gives a mixture of 2- and 4-halogenomethylbenzene.",
-                "Nitration: concentrated HNO₃ and concentrated H₂SO₄, at 25–60 °C.",
-                "Friedel–Crafts alkylation: CH₃Cl and AlCl₃, heat. Acylation: CH₃COCl and AlCl₃, heat.",
-                "Side-chain oxidation: hot alkaline KMnO₄, then dilute acid, gives benzoic acid.",
-                "Hydrogenation of the ring: H₂ with Pt or Ni, heat, gives a cyclohexane ring."
-              ]
+              "type": "paragraph",
+              "text": "Two mechanism names to know: **electrophilic substitution** (arenes) and **addition–elimination** (acyl chlorides)."
             },
             {
               "type": "subheading",
-              "text": "Ring or side chain?"
+              "text": "Methylbenzene: ring or side chain?"
             },
             {
               "type": "table",
-              "columns": ["Conditions", "Where halogenation occurs", "Type"],
+              "columns": [
+                "Conditions",
+                "Where Cl goes",
+                "Mechanism"
+              ],
               "rows": [
                 [
-                  "Halogen carrier (AlCl₃ or AlBr₃), in the dark, room temperature",
-                  "In the ring",
+                  "Cl₂ with AlCl₃, room temperature, dark",
+                  "Into the ring, at the 2- or 4-position",
                   "Electrophilic substitution"
                 ],
                 [
-                  "UV light or boiling, no halogen carrier",
-                  "In the side chain (CH₃ group)",
-                  "Free radical substitution"
+                  "Cl₂ in UV light, no catalyst",
+                  "Into the CH₃ side chain",
+                  "Free-radical substitution"
                 ]
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Chlorobenzene is far less reactive than chloroethane in substitution reactions. A lone pair on chlorine is delocalised into the ring, so the C–Cl bond is stronger."
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of 1-chloro-2-methylbenzene: a benzene ring with CH₃ and Cl on neighbouring carbons.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "Cc1ccccc1Cl",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.774758283725533e-14,
+                        50.99999999999999
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        29.444863728670853,
+                        68.00000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5,
+                      6
+                    ]
+                  ]
+                },
+                "title": "1-chloro-2-methylbenzene"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of 1-chloro-4-methylbenzene: a benzene ring with CH₃ and Cl opposite each other.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "Cc1ccc(Cl)cc1",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734185,
+                        50.999999999999964
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        -88.33459118601279,
+                        67.99999999999996
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.852566450400625e-14,
+                        50.99999999999999
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      1,
+                      2,
+                      3,
+                      4,
+                      6,
+                      7
+                    ]
+                  ]
+                },
+                "title": "1-chloro-4-methylbenzene"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of (chloromethyl)benzene: a benzene ring with a CH₂Cl group.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "ClCc1ccccc1",
+                  "atoms": [
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        58.88972745734184,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.852566450400625e-14,
+                        50.99999999999999
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      2,
+                      3,
+                      4,
+                      5,
+                      6,
+                      7
+                    ]
+                  ]
+                },
+                "title": "(Chloromethyl)benzene, from the side chain"
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Two more reactions"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🟣",
+                  "lead": "Side-chain oxidation:",
+                  "text": "hot alkaline KMnO₄, then dilute acid, turns the whole side chain into COOH. Methylbenzene gives **benzoic acid**."
+                },
+                {
+                  "emoji": "🎈",
+                  "lead": "Hydrogenation:",
+                  "text": "H₂ with a Pt or Ni catalyst and heat adds to the ring, giving a **cyclohexane** ring. Methylbenzene gives methylcyclohexane."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of benzoic acid: a benzene ring carrying a COOH group.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "OC(=O)c1ccccc1",
+                  "atoms": [
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.88972745734184,
+                        17.000000000000004
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.44486372867091,
+                        -34.00000000000001
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.852566450400625e-14,
+                        50.99999999999999
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        7,
+                        8
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        8
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  ]
+                },
+                "title": "Benzoic acid"
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Chlorobenzene vs chloroethane"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧱",
+                  "lead": "Chlorobenzene is far less reactive",
+                  "text": "towards nucleophiles such as OH⁻(aq)."
+                },
+                {
+                  "emoji": "🔗",
+                  "lead": "A lone pair on Cl",
+                  "text": "overlaps with the ring's delocalised π system."
+                },
+                {
+                  "emoji": "💪",
+                  "lead": "So the C–Cl bond is stronger,",
+                  "text": "with partial double-bond character, and hard to break."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Methylbenzene is boiled with chlorine in UV light, with no catalyst. Where does the chlorine go?",
+              "options": [
+                "Into the ring",
+                "Into the CH₃ side chain"
+              ],
+              "answer": 1,
+              "right": "Right. UV light makes Cl radicals, which substitute the side chain's H atoms.",
+              "wrong": "Not quite. With no halogen carrier there is no Cl⁺ to attack the ring."
             }
           ]
         }
@@ -494,8 +2685,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "3bee6c18-93f1-4d08-8a02-53674a262f7d",
       "7d158c78-01df-4c61-86b0-f06e5f1b75e4",
@@ -520,8 +2713,11 @@
       "a3125c17-65b2-4c8d-a1bf-1f2b59f8e2c3",
       "a4b9ab42-19c3-4ff7-bb14-40aac06c1619"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2838bf38-1847-46d2-91cf-dcb5fbe8b67f",
+      "2f354421-6c3b-4786-b1a0-6f04262f1b75",
+      "6d29f455-b690-466a-a8cc-9b6048466db9",
+      "1e754949-5b58-4fc6-a921-c1a6b0a9e8f8"
+    ]
   }
 }

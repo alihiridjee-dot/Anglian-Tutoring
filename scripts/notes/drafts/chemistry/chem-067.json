@@ -3,272 +3,260 @@
   "concept_id": "chem-067",
   "subject": "chemistry",
   "title": "Measuring and calculating rates of reaction",
-  "key_idea": "The **rate of reaction** is how quickly reactants are used up or products are formed. Mean rate is the quantity divided by the time taken. On a graph against time, a steeper line means a faster reaction, and the gradient of a tangent gives the rate at one moment.",
+  "key_idea": "The **rate of reaction** is how fast reactants are used up or products form. Mean rate = quantity ÷ time. On a graph against time, steeper means faster, and the gradient of a **tangent** gives the rate at one moment.",
   "sections": [
     {
-      "heading": "What rate of reaction means",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "How fast?" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to measure a rate and how to calculate a mean rate from results."
+          "text": "Some reactions are over in a flash, like a firework. Others take years, like rusting. The rate of reaction tells you how fast one goes, and you work it out from measurements."
         },
+        {
+          "type": "analogy",
+          "text": "A car's average speed is the distance it covers divided by the time it takes. A reaction's mean rate works the same way: the amount that changes divided by the time taken.",
+          "map": [
+            { "emoji": "🛣️", "lead": "Distance covered", "text": "is the **quantity** of product made, or of reactant used up." },
+            { "emoji": "⏱️", "lead": "Journey time", "text": "is the **time taken**." },
+            { "emoji": "🚗", "lead": "Average speed", "text": "is the **mean rate** of reaction." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Rate of reaction",
-              "meaning": "How fast reactants are used up or products are formed."
-            },
-            {
-              "term": "Mean rate",
-              "meaning": "The total change in quantity divided by the total time taken."
-            }
+            { "term": "Rate of reaction", "meaning": "How fast reactants are used up or products are formed." },
+            { "term": "Mean rate", "meaning": "The average rate over a stretch of time: total change ÷ total time." },
+            { "term": "Tangent", "meaning": "A straight line that just touches a curve at one point." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Measure the quantity of a reactant used up, or the quantity of a product formed, over time.",
-            "The quantity can be a **mass in grams** or a **volume in cm³**.",
-            "The unit of rate follows from the units used: g/s or cm³/s. If the time is in minutes, the unit is g/min or cm³/min.",
-            "(AQA: Higher tier) The quantity can also be in moles, so the unit of rate is mol/s."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Mean rate of reaction",
-          "formula": "mean rate of reaction = quantity of product formed ÷ time taken",
-          "arrows": [
-            {
-              "point": "mean rate of reaction",
-              "label": "Mean rate (g/s or cm³/s)"
-            },
-            {
-              "point": "quantity of product formed",
-              "label": "Mass (g) or volume (cm³)"
-            },
-            {
-              "point": "time taken",
-              "label": "Time (s)"
-            }
-          ]
-        },
+          "type": "quick-check",
+          "q": "Which of these could you measure to follow the rate of a reaction that makes a gas?",
+          "options": ["The volume of gas made each minute", "The colour of the flask", "The size of the flask"],
+          "answer": 0,
+          "right": "Yes. The gas is a product, so measuring how much forms over time tracks the rate.",
+          "wrong": "Not quite. You need a quantity that changes as the reaction goes."
+        }
+      ]
+    },
+    {
+      "heading": "Mean rate",
+      "stop": { "emoji": "🧮", "word": "Quantity ÷ time" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "For a reactant, use the quantity of reactant used up in place of the quantity of product formed."
+          "text": "This stop works out a mean rate from a quantity and a time. You can follow a product forming or a reactant being used up."
+        },
+        { "type": "fraction", "lhs": "mean rate of reaction =", "top": "quantity of product formed", "bottom": "time taken" },
+        { "type": "fraction", "lhs": "mean rate of reaction =", "top": "quantity of reactant used", "bottom": "time taken" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Mass in grams:", "text": "the rate is in **g/s**." },
+            { "emoji": "🧪", "lead": "Volume in cm³:", "text": "the rate is in **cm³/s**." },
+            { "emoji": "🔤", "lead": "Another way to write it:", "text": "cm³/s is the same as cm³ s⁻¹. If the time is in minutes, the unit is cm³/min (cm³ min⁻¹)." }
+          ]
+        },
+        { "type": "subheading", "text": "Example: gas made" },
+        {
+          "type": "worked",
+          "items": [
+            "A reaction makes 54 cm³ of gas in 2 minutes. Find the mean rate in cm³/s.",
+            "Change the time to seconds: 2 × 60 = 120 s",
+            "Divide the volume by the time: 54 ÷ 120 = 0.45",
+            "Mean rate = **0.45 cm³/s**"
+          ]
+        },
+        { "type": "subheading", "text": "Example: mass lost" },
+        {
+          "type": "worked",
+          "items": [
+            "A flask gives off a gas and loses 0.42 g in 60 s.",
+            "Divide the mass by the time: 0.42 ÷ 60 = 0.007",
+            "Mean rate = **0.007 g/s**"
+          ]
         },
         {
-          "type": "steps",
+          "type": "mistakes",
           "items": [
-            {
-              "lead": "Write the quantity and the time.",
-              "text": "A reaction makes 45 cm³ of gas in 90 s."
-            },
-            {
-              "lead": "Check the units.",
-              "text": "The time is already in seconds. If it was in minutes, convert it first: 2 minutes = 120 s."
-            },
-            {
-              "lead": "Divide.",
-              "text": "45 ÷ 90 = 0.5, so the mean rate is 0.5 cm³/s."
-            }
+            { "wrong": "Dividing by minutes when the unit asks for /s", "right": "Change minutes to seconds first: × 60" },
+            { "wrong": "120 ÷ 54", "right": "Quantity on top, time underneath: 54 ÷ 120" },
+            { "wrong": "Leaving out the unit", "right": "Build it from the quantity and the time: g/s or cm³/s" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate a mean rate of reaction from a volume of gas and a time.",
-            "question": "A reaction produces {v} cm³ of gas in {t} s. Calculate the mean rate of reaction.",
+            "alt": "Work out a mean rate from a volume of gas and a time.",
+            "question": "A reaction makes {v} cm³ of gas in {t} s. Calculate the mean rate of reaction.",
             "variables": [
-              {
-                "id": "v",
-                "min": 20,
-                "max": 80,
-                "step": 10
-              },
-              {
-                "id": "t",
-                "min": 20,
-                "max": 50,
-                "step": 10
-              }
+              { "id": "v", "min": 21, "max": 39, "step": 2 },
+              { "id": "t", "min": 12, "max": 18, "step": 2 }
             ],
-            "answer": {
-              "formula": "v / t",
-              "unit": "cm³/s",
-              "decimals": 2
-            },
+            "answer": { "formula": "v / t", "unit": "cm³/s", "decimals": 2, "tolerance_percent": 1 },
             "working": ["mean rate = volume ÷ time", "mean rate = {v} ÷ {t} = {answer} cm³/s"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Mean rate = quantity of product formed (or reactant used) ÷ time taken.",
-            "Quantity is a mass in g or a volume in cm³. Rate is in g/s or cm³/s.",
-            "Convert the time to seconds before you divide if the unit asks for seconds."
-          ]
+          "type": "quick-check",
+          "q": "A reaction's mass falls by 3.6 g in 90 s. What is the unit of its mean rate?",
+          "options": ["g/s", "cm³/s", "s/g"],
+          "answer": 0,
+          "right": "Right. Grams divided by seconds gives g/s.",
+          "wrong": "Not quite. Put the quantity's unit over the time's unit."
         }
       ]
     },
     {
-      "heading": "Rate from a graph",
+      "heading": "Reading rate graphs",
+      "stop": { "emoji": "📈", "word": "Steep means fast" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A graph of the quantity of product against time shows how the rate changes during the reaction."
+          "text": "This stop reads graphs of a quantity against time. A product's line goes up; a reactant's line goes down. Either way, the steeper the line, the faster the reaction."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "A graph of volume of gas collected against time. The line rises steeply at the start, then flattens and becomes horizontal when the reaction has finished.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 120,
-              "ticks": [0, 20, 40, 60, 80, 100, 120],
-              "unit": "s"
-            },
-            "y": {
-              "label": "Volume of gas collected"
-            },
+            "alt": "Two curves against time. The amount of product rises steeply at first, then levels off. The amount of reactant left falls steeply at first, then levels off. Both go flat at the same time, when the reaction stops.",
+            "x": { "label": "Time", "min": 0, "max": 120, "ticks": [0, 20, 40, 60, 80, 100, 120], "unit": "s" },
+            "y": { "label": "Amount" },
             "series": [
-              {
-                "name": "Product",
-                "points": [
-                  [0, 0],
-                  [10, 0.35],
-                  [20, 0.58],
-                  [40, 0.8],
-                  [60, 0.92],
-                  [80, 0.98],
-                  [100, 1],
-                  [120, 1]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 5,
-                "label": "Steepest: fastest rate"
-              }
+              { "name": "Product formed", "points": [[0, 0], [10, 0.35], [20, 0.58], [40, 0.8], [60, 0.92], [80, 0.98], [100, 1], [120, 1]] },
+              { "name": "Reactant left", "points": [[0, 1], [10, 0.65], [20, 0.42], [40, 0.2], [60, 0.08], [80, 0.02], [100, 0], [120, 0]] }
             ],
             "bands": [
-              {
-                "from": 0,
-                "to": 40,
-                "label": "Fast"
-              },
-              {
-                "from": 100,
-                "to": 120,
-                "label": "Finished"
-              }
+              { "from": 0, "to": 30, "label": "Fast" },
+              { "from": 100, "to": 120, "label": "Finished" }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The line is steepest at the start, when the concentration of reactant is highest. The rate is fastest here.",
-            "The line gets less steep as reactants are used up, so the rate falls.",
-            "The line becomes flat when one reactant is used up. The reaction has stopped.",
-            "On two curves, the steeper line is the faster reaction."
+            { "emoji": "🚀", "lead": "Steepest at the start:", "text": "there is most reactant, so the rate is **fastest**." },
+            { "emoji": "🐢", "lead": "Less steep later:", "text": "reactants are being used up, so the rate **slows down**." },
+            { "emoji": "🛑", "lead": "Flat:", "text": "one reactant has run out. The reaction has **stopped**." },
+            { "emoji": "⚔️", "lead": "Two lines on one graph:", "text": "the steeper one is the faster reaction." }
           ]
         },
+        { "type": "subheading", "text": "Rate from a table" },
         {
-          "type": "subheading",
-          "text": "Rate at one moment: the tangent"
+          "type": "table",
+          "columns": ["Time in s", "0", "20", "40", "60", "80"],
+          "rows": [["Volume of gas in cm³", "0", "34", "51", "60", "64"]]
         },
         {
           "type": "paragraph",
-          "text": "A curve has a different rate at every point. The slope of a **tangent** (a straight line touching the curve at one point) measures the rate at that time."
+          "text": "To find the rate in one interval, divide the gas made in it by its length. From 20 to 40 s: (51 − 34) ÷ 20 = 0.85 cm³/s."
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Draw the tangent.",
-              "text": "Place a ruler so it touches the curve at the chosen time and draw a straight line."
-            },
-            {
-              "lead": "Make a triangle.",
-              "text": "Draw a right-angled triangle under the tangent, as large as you can."
-            },
-            {
-              "lead": "Find the gradient (AQA: Higher tier).",
-              "text": "Divide the change on the vertical axis by the change on the horizontal axis."
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Gradient of a tangent (AQA: Higher tier)",
-          "formula": "rate at that time = change in quantity ÷ change in time",
-          "arrows": [
-            {
-              "point": "change in quantity",
-              "label": "Vertical axis (g or cm³)"
-            },
-            {
-              "point": "change in time",
-              "label": "Horizontal axis (s)"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A steeper line means a faster rate. A flat line means the reaction has finished.",
-            "The slope of a tangent measures the rate at one time.",
-            "(AQA: Higher tier) Calculate the gradient of the tangent to find the rate."
-          ]
+          "type": "quick-check",
+          "q": "Using the table, what is the mean rate from 60 to 80 s?",
+          "options": ["0.2 cm³/s", "0.8 cm³/s", "4 cm³/s"],
+          "answer": 0,
+          "right": "Yes. 64 − 60 = 4 cm³ in 20 s, and 4 ÷ 20 = 0.2 cm³/s. Much slower than at the start.",
+          "wrong": "Not quite. Find the gas made in that interval, then divide by 20 s."
         }
       ]
     },
     {
-      "heading": "Tables, means and anomalous results",
+      "heading": "Rate at one moment",
+      "stop": { "emoji": "📐", "word": "Tangent and gradient" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Results are collected in a table, and repeats are averaged. This section covers how to present and process them."
+          "text": "On a curve the rate keeps changing. To find it at one time, draw a tangent there. The slope of the tangent is the rate at that moment."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "On some courses, calculating the gradient of a tangent is Higher tier only. On others it is for everyone."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Give each column a **heading with a unit**, such as time in s and volume of gas in cm³.",
-            "Put the time values in order, with each volume next to its time.",
-            "An **anomalous result** does not fit the pattern. Leave it out when you calculate a mean.",
-            "Round the answer as the question asks, for example to 2 significant figures."
+            { "lead": "Touch", "text": "Lay a ruler so it just touches the curve at your time, without cutting across it. Draw the line long.", "why": "A long line is easier to read accurately." },
+            { "lead": "Pick two points", "text": "Choose two points far apart on the tangent, where it crosses grid lines." },
+            { "lead": "Rise ÷ run", "text": "Divide the change up the y-axis by the change along the x-axis." },
+            { "lead": "Unit", "text": "Give the unit from the axes, such as cm³/s." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A tangent at 20 s",
+            "alt": "Volume of gas collected against time, from 0 to 80 s. The curve rises steeply, then levels off at 69 cm³. A straight tangent touches it at 20 s and runs from 18 cm³ at 0 s to 74 cm³ at 40 s.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in s", "min": 0, "max": 80, "step": 10 },
+              "y": { "title": "volume of gas in cm³", "min": 0, "max": 80, "step": 10 },
+              "series": [
+                { "name": "gas collected", "points": [[0, 0], [10, 29], [20, 46], [30, 57], [40, 63], [50, 66], [60, 68], [70, 69], [80, 69]] }
+              ],
+              "curve": true,
+              "lines": [{ "from": [0, 18], "to": [40, 74] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Headings need units. Time values go in order.",
-            "Leave out anomalous results before calculating a mean."
+            "Two points on the tangent: (0 s, 18 cm³) and (40 s, 74 cm³)",
+            "Change in volume: 74 − 18 = 56 cm³",
+            "Change in time: 40 − 0 = 40 s",
+            "Gradient: 56 ÷ 40 = 1.4, so the rate at 20 s is **1.4 cm³/s**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare the mean rate over the first 20 s: 46 ÷ 20 = 2.3 cm³/s. That is higher, because the reaction was faster before 20 s than at 20 s."
+        },
+        {
+          "type": "quick-check",
+          "q": "A tangent at 50 s is less steep than a tangent at 10 s on the same curve. What does that tell you?",
+          "options": ["The reaction is slower at 50 s", "The reaction is faster at 50 s", "The reaction has stopped at 50 s"],
+          "answer": 0,
+          "right": "Right. A shallower tangent means a smaller gradient, so a lower rate.",
+          "wrong": "Not quite. Steeper means faster. Which tangent is steeper?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A reaction produces 60 cm³ of gas in 40 seconds. Calculate the mean rate of reaction.",
-      "a": "60 ÷ 40 = 1.5 cm³/s.",
-      "marks": 2
+      "q": "A flask and its contents lose 1.5 g of mass in 75 s. Calculate the mean rate of reaction in g/s.",
+      "a": "1.5 ÷ 75 = 0.02 g/s",
+      "marks": 2,
+      "points": ["1.5 ÷ 75", "= **0.02 g/s**"]
     },
     {
-      "q": "Describe how to find the rate of reaction at 30 seconds from a graph of volume against time.",
-      "a": "Draw a tangent to the curve at 30 s. Calculate the gradient of the tangent.",
-      "marks": 2
+      "q": "A reaction makes gas at a mean rate of 21 cm³/min. Give this rate in cm³/s.",
+      "a": "21 ÷ 60 = 0.35 cm³/s",
+      "marks": 1,
+      "points": ["21 ÷ 60 = **0.35 cm³/s**"]
     },
     {
-      "q": "Why does a graph of volume of gas against time become flat?",
-      "a": "One of the reactants has been used up, so no more gas is made. The reaction has stopped.",
-      "marks": 1
+      "q": "A graph of the mass of a metal against time falls, then goes flat at 1.8 g, not at zero. What does this tell you about the reaction and the metal?",
+      "a": "The reaction has stopped because the other reactant has run out. The metal was in excess: 1.8 g of it is left unreacted.",
+      "marks": 2,
+      "points": ["The reaction has **stopped**: the other reactant has run out", "The metal was **in excess**; 1.8 g is left over"]
+    },
+    {
+      "q": "A tangent drawn at 40 s passes through (10 s, 14 cm³) and (70 s, 59 cm³). Calculate the rate of reaction at 40 s.",
+      "a": "(59 − 14) ÷ (70 − 10) = 45 ÷ 60 = 0.75 cm³/s",
+      "marks": 2,
+      "points": ["(59 − 14) ÷ (70 − 10)", "= **0.75 cm³/s**"]
+    },
+    {
+      "q": "Describe how you would find the rate at 30 s from a curve of volume of gas against time.",
+      "a": "Draw a tangent to the curve at 30 s. Find its gradient: the change in volume divided by the change in time.",
+      "marks": 2,
+      "points": ["Draw a **tangent** to the curve at 30 s", "Work out its **gradient**: change in volume ÷ change in time"]
     }
   ],
   "boards": {
@@ -277,86 +265,108 @@
       "worked_example": {
         "exemplar_id": "c997fc4e-d93e-4fcf-883a-11ae4ede3f2c",
         "source": "AQA jun 2023, Paper 2 (H), Q01.2",
-        "question": "A student investigated the rate of the reaction between zinc and sulfuric acid. Hydrogen gas is produced during this reaction.\n\nThe student calculated the rate of the reaction for each trial. The rates of reaction in cm³/s for trials 1 to 4 were 0.78, 0.81, 0.68 and 0.81.\n\nDetermine the mean time taken to collect 20 cm³ of gas.\n\nDo not include any anomalous results.\n\nUse the equation: mean rate of reaction = volume of gas collected / mean time taken",
+        "question": "A student investigated the rate of the reaction between zinc and sulfuric acid. Hydrogen gas is produced during this reaction.\n\nThe student timed how long it took to collect 20 cm³ of gas, and did this four times.\n\nThe student calculated the rate of the reaction for each trial. The rates of reaction in cm³/s for trials 1 to 4 were 0.78, 0.81, 0.68 and 0.81.\n\n**Determine the mean time taken to collect 20 cm³ of gas.**\n\nDo not include any anomalous results.\n\nUse the equation: mean rate of reaction = volume of gas collected ÷ mean time taken",
         "marks": 5,
-        "answer_points": [
-          "Leave out the anomalous result, 0.68. Mean rate = (0.78 + 0.81 + 0.81) / 3.",
-          "Mean rate = 0.80 cm³/s.",
-          "0.80 = 20 / mean time taken.",
-          "Mean time taken = 20 / 0.80.",
-          "Mean time taken = 25 s."
+        "think": [
+          "0.68 is far from the others, so it is anomalous. Leave it out.",
+          "Find the mean of the other three rates.",
+          "Rearrange the equation: time = volume ÷ rate."
         ],
-        "tip": "One mark for each step. Using all four rates and getting 0.77 cm³/s scores only 1 mark for the mean."
-      }
-    },
-    "edexcel": {
-      "spec_codes": ["EDEX 7.5"],
-      "worked_example": {
-        "exemplar_id": "f7c6e757-f167-417e-944e-672dc6a7cfc7",
-        "source": "EDEXCEL jun 2023, Paper 2 (F), Q8(b)(i)",
-        "question": "A student investigated the reaction between marble chips and dilute hydrochloric acid.\n\nThe student recorded the volume of gas every minute, as shown in the table.\n\ntime in minutes | 0 | 1 | 2 | 3 | 4 | 5 | 6\nvolume of gas in cm³ | 0 | 52 | 78 | 91 | 97 | 100 | 100\n\nRate of reaction can be calculated using\n\nrate of reaction = volume of gas produced in 1 minute / 1 minute\n\nThe second table shows the rates of reaction calculated from the results of this experiment.\n\nThe rate of reaction for the time interval 2 to 3 minutes is missing.\n\ntime interval | 0 to 1 minute | 1 to 2 minutes | 2 to 3 minutes | 3 to 4 minutes | 4 to 5 minutes\nrate of reaction in cm³ min⁻¹ | 52 | 26 | ______ | 6 | 3\n\nCalculate the rate of reaction for the time interval 2 to 3 minutes.",
-        "marks": 1,
         "answer_points": [
-          "Volume of gas produced from 2 to 3 minutes = 91 − 78 = 13 cm³.",
-          "Rate of reaction = 13 ÷ 1 = 13 cm³ min⁻¹."
+          "Mean rate = (0.78 + 0.81 + 0.81) ÷ 3",
+          "= 0.80 cm³/s",
+          "0.80 = 20 ÷ mean time taken",
+          "Mean time taken = 20 ÷ 0.80",
+          "= **25 s**"
         ],
-        "tip": "The answer 13 scores the mark, written on the answer line or in the table. Check it fits the pattern: the rate falls each minute as the reactants are used up."
+        "tip": "A mean of all four rates (0.77 cm³/s) earns only 1 of the first two marks. Later marks can still follow from your mean, so show every step."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "(Higher tier) Rates in mol/s",
+          "stop": { "emoji": "🔢", "word": "Moles per second" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Higher tier) The quantity can also be in moles. Then the rate is in **mol/s**. Change a mass to moles first, using moles = mass ÷ Aᵣ (or Mᵣ)."
+            },
+            {
+              "type": "worked",
               "items": [
-                "A graph of the mass or concentration of a **reactant** against time slopes downwards. It is steepest at the start and flattens when the reaction stops.",
-                "If a gas escapes from a flask, the mass of the flask and contents falls and then levels off in the same way.",
-                "The rate for one time interval is the quantity made in that interval divided by the length of the interval.",
-                "Units may be written as cm³ s⁻¹ or cm³ min⁻¹. These mean the same as cm³/s and cm³/min.",
-                "On this course, every student may be asked to find the rate at one time from the **gradient of a tangent**."
+                "0.21 g of lithium (Aᵣ = 7) reacts in 30 s.",
+                "Moles of lithium: 0.21 ÷ 7 = 0.03 mol",
+                "Mean rate: 0.03 ÷ 30 = 0.001",
+                "Mean rate = **0.001 mol/s**"
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) 0.05 mol of a reactant is used up in 25 s. What is the mean rate?",
+              "options": ["0.002 mol/s", "0.5 mol/s", "1.25 mol/s"],
+              "answer": 0,
+              "right": "Yes. 0.05 ÷ 25 = 0.002 mol/s.",
+              "wrong": "Not quite. Divide the moles by the time."
             }
           ]
         }
       ]
     },
+    "edexcel": {
+      "spec_codes": ["EDEX 7.5"],
+      "worked_example": {
+        "exemplar_id": "639a1a16-ef50-4b3a-b902-ef588a252c94",
+        "source": "EDEXCEL jun 2023, Paper 2 (F), Q8(b)(ii)",
+        "question": "A student investigated the reaction between marble chips and dilute hydrochloric acid. The student recorded the volume of gas every minute.\n\ntime in minutes: 0, 1, 2, 3, 4, 5, 6\nvolume of gas in cm³: 0, 52, 78, 91, 97, 100, 100\n\nThe rates of reaction for each minute were: 0 to 1 minute, 52 cm³ min⁻¹; 1 to 2 minutes, 26 cm³ min⁻¹; 3 to 4 minutes, 6 cm³ min⁻¹; 4 to 5 minutes, 3 cm³ min⁻¹.\n\n**State and explain what happens to the rate of reaction as the acid reacts with the marble chips in this experiment.**",
+        "marks": 3,
+        "think": [
+          "Look at the rates: each one is smaller than the last.",
+          "Why? The acid and marble are being used up.",
+          "Fewer reactant particles means fewer collisions each second."
+        ],
+        "answer_points": [
+          "The rate of reaction **decreases**",
+          "because the reactants (acid and marble chips) are **used up**",
+          "so collisions are **less frequent**"
+        ],
+        "tip": "Describing the volumes of gas gets no mark. Say what happens to the rate, then why."
+      }
+    },
     "ocr": {
       "spec_codes": ["OCR C5.2b"],
       "extra": [
         {
-          "heading": "Using 1/t as a measure of rate",
+          "heading": "Using 1/t as the rate",
+          "stop": { "emoji": "⏳", "word": "Shorter time, faster" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Some experiments time how long a reaction takes, for example until a cross disappears. A short time means a fast reaction."
+              "text": "Some experiments time how long a reaction takes to reach a set point, such as a cross vanishing. A shorter time means a faster reaction, so 1 ÷ time is a measure of rate."
             },
             {
               "type": "equation",
-              "label": "Rate and time",
-              "formula": "rate is proportional to 1 ÷ t",
+              "label": "Rate from a time",
+              "formula": "rate ∝ 1/t",
               "arrows": [
-                {
-                  "point": "t",
-                  "in": "÷ t",
-                  "label": "Time taken (s)"
-                }
+                { "point": "∝", "label": "Is proportional to" },
+                { "point": "t", "in": "1/t", "label": "Time taken (s)" }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "If the time is halved, the rate is doubled.",
-                "On a graph of quantity against time, the gradient of the line is the rate."
+                "Run A takes 40 s and run B takes 20 s.",
+                "1/t for A: 1 ÷ 40 = 0.025 s⁻¹",
+                "1/t for B: 1 ÷ 20 = 0.05 s⁻¹",
+                "Half the time, so B's rate is **double** A's"
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
+            },
             {
-              "type": "paragraph",
-              "text": "On this course, finding the **gradient** of a straight line or of a tangent to a curve is not Higher tier only. Every student may be asked to use it to find a rate."
+              "type": "quick-check",
+              "q": "A run takes 50 s. What is 1/t?",
+              "options": ["0.02 s⁻¹", "0.5 s⁻¹", "50 s⁻¹"],
+              "answer": 0,
+              "right": "Right. 1 ÷ 50 = 0.02 s⁻¹.",
+              "wrong": "Not quite. Divide 1 by the time."
             }
           ]
         }
@@ -368,8 +378,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "68d3360b-69d0-442e-bd0e-fb919f7dcf15",
       "5e7ffb62-ac35-467a-a73a-02f82f1dc7a9",
@@ -377,11 +389,6 @@
       "0c3577a4-e237-4f96-ad1e-b8498d75a620",
       "14628bf9-5b96-4739-bb70-20f1e789185d"
     ],
-    "exemplar_ids": [
-      "c997fc4e-d93e-4fcf-883a-11ae4ede3f2c",
-      "f7c6e757-f167-417e-944e-672dc6a7cfc7"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    "exemplar_ids": ["c997fc4e-d93e-4fcf-883a-11ae4ede3f2c", "639a1a16-ef50-4b3a-b902-ef588a252c94"]
   }
 }

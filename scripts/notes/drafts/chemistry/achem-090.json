@@ -3,276 +3,926 @@
   "concept_id": "achem-090",
   "subject": "chemistry",
   "title": "Mass spectrometry of organic compounds",
-  "key_idea": "A mass spectrometer ionises molecules and sorts the ions by m/z. The highest peak gives the relative molecular mass, the fragments show parts of the structure, and a precise mass gives the molecular formula.",
+  "key_idea": "A mass spectrometer turns molecules into positive ions and sorts them by m/z. The last peak, M⁺, gives the Mᵣ. Fragment peaks show pieces of the structure, and a precise mass to four decimal places picks out the molecular formula.",
   "sections": [
     {
-      "heading": "The molecular ion",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A mass spectrometer ionises molecules and sorts the ions by mass-to-charge ratio, m/z. This section covers how the spectrum gives the relative molecular mass."
+          "text": "A mass spectrometer weighs molecules. It turns them into positive ions and sorts the ions by mass. The spectrum tells you the **relative molecular mass**, and the pieces the molecule breaks into hint at its structure."
+        },
+        {
+          "type": "analogy",
+          "text": "Drop a vase and look at the pieces. The whole vase tells you its total weight. The pieces tell you what it was made of: a handle here, a spout there.",
+          "map": [
+            {
+              "emoji": "🏺",
+              "lead": "The whole vase",
+              "text": "is the **molecular ion**, M⁺: the molecule with one electron removed."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "The pieces",
+              "text": "are **fragment ions**: parts of the molecule that broke off."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "The scales",
+              "text": "read **m/z** for each charged piece."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Molecular ion, M⁺",
-              "meaning": "The molecule with one electron removed. It keeps the whole molecule's mass."
+              "term": "m/z",
+              "meaning": "Mass-to-charge ratio. For an ion with a 1+ charge, m/z is its relative mass."
             },
             {
-              "term": "m/z",
-              "meaning": "Mass-to-charge ratio. For ions with a single positive charge, m/z equals the relative mass of the ion."
+              "term": "Molecular ion, M⁺",
+              "meaning": "The whole molecule minus one electron. Its m/z is the Mᵣ."
             },
             {
               "term": "Fragment ion",
-              "meaning": "A smaller positive ion formed when the molecular ion breaks up."
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Forming the molecular ion",
-          "formula": "M(g) → M⁺•(g) + e⁻",
-          "arrows": [
-            {
-              "point": "M(g)",
-              "label": "The molecule"
+              "meaning": "A positive piece made when the molecular ion breaks apart."
             },
             {
-              "point": "M⁺•",
-              "label": "Molecular ion: a radical cation"
+              "term": "Relative abundance",
+              "meaning": "How tall a peak is: how many ions of that m/z reach the detector."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The peak with the highest m/z is normally the molecular ion.",
-            "Its m/z value is the **relative molecular mass** of the compound.",
-            "There is often a very small peak one unit higher. It is the [M+1]⁺ peak, from molecules containing carbon-13 (about 1.1% of carbon atoms)."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The molecular ion peak is the one with the highest m/z (ignoring the tiny M+1 peak).",
-            "Its m/z value equals the relative molecular mass."
-          ]
+          "type": "quick-check",
+          "q": "What does a peak's m/z tell you, for a 1+ ion?",
+          "options": [
+            "Its mass",
+            "How many there are",
+            "Its charge only"
+          ],
+          "answer": 0,
+          "right": "Right. With a charge of 1, m/z is simply the ion's relative mass.",
+          "wrong": "Not quite. The height tells you how many. What does the position tell you?"
         }
       ]
     },
     {
-      "heading": "Fragmentation",
+      "heading": "The molecular ion",
+      "stop": {
+        "emoji": "🏁",
+        "word": "Last peak, Mᵣ"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The molecular ion is unstable. Some break into a positive fragment and an uncharged radical. This section covers reading the fragments."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Only the **positive** fragment is detected. The radical is not charged, so it never reaches the detector.",
-            "The peak at the highest abundance is the base peak. It is the most stable fragment, not always M⁺.",
-            "The difference between M⁺ and a fragment peak is the mass of the piece lost.",
-            "The bonds that break most easily give stable positive ions, such as those next to a C=O group."
-          ]
+          "text": "The molecule loses one electron and becomes a positive ion with the same mass."
         },
         {
           "type": "equation",
-          "label": "Fragmentation",
-          "formula": "M⁺• → X⁺ + Y•",
+          "label": "Making the molecular ion",
+          "formula": "M(g) → M⁺(g) + e⁻",
           "arrows": [
             {
-              "point": "X⁺",
-              "label": "Fragment ion: seen in the spectrum"
+              "point": "M⁺(g)",
+              "label": "Molecular ion: same mass as M"
             },
             {
-              "point": "Y•",
-              "label": "Uncharged radical: not seen"
+              "point": "e⁻",
+              "label": "One electron removed"
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["m/z", "Likely ion"],
-          "rows": [
-            ["15", "CH₃⁺"],
-            ["29", "C₂H₅⁺ or CHO⁺"],
-            ["31", "CH₂OH⁺"],
-            ["43", "C₃H₇⁺ or CH₃CO⁺"],
-            ["57", "C₄H₉⁺"],
-            ["77", "C₆H₅⁺"]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "👉",
+              "lead": "The peak furthest right",
+              "text": "(highest m/z) is usually M⁺. Its m/z is the **Mᵣ**."
+            },
+            {
+              "emoji": "📏",
+              "lead": "It is not always the tallest.",
+              "text": "Height is abundance. The tallest peak is often a fragment."
+            },
+            {
+              "emoji": "🤏",
+              "lead": "A tiny peak at M+1",
+              "text": "comes from molecules with one **carbon-13** atom. About 1.1% of carbon is ¹³C."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "Pick a peak in a mass spectrum and see which ion is likely and what was lost.",
-            "prompt": "Pick a fragment peak from a molecule with M⁺ at m/z 58",
-            "result_labels": ["Likely ion", "Piece lost from M⁺ at 58"],
-            "options": [
+            "kind": "figure",
+            "alt": "Skeletal formula of pentan-3-one: a five-carbon chain with C=O on the middle carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCC(=O)CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Pentan-3-one, Mᵣ 86"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Pentan-3-one, C₅H₁₀O, has Mᵣ = 5 × 12 + 10 × 1 + 16 = 86. Its spectrum ends with M⁺ at 86 and a very small M+1 peak at 87."
+        },
+        {
+          "type": "quick-check",
+          "q": "A spectrum's tallest peak is at m/z 43, and its last real peak is at m/z 72. What is the Mᵣ?",
+          "options": [
+            "72",
+            "43",
+            "73"
+          ],
+          "answer": 0,
+          "right": "Right. The molecular ion is the last peak, ignoring the tiny M+1 peak.",
+          "wrong": "Not quite. The tallest peak is the most common ion, not the whole molecule."
+        }
+      ]
+    },
+    {
+      "heading": "Fragments",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Read the pieces"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The molecular ion has energy to spare, so some break apart. Each break makes one **positive ion** and one **radical**."
+        },
+        {
+          "type": "equation",
+          "label": "Pentan-3-one breaking next to C=O",
+          "formula": "[CH₃CH₂COCH₂CH₃]⁺ → CH₃CH₂CO⁺ + •CH₂CH₃",
+          "arrows": [
+            {
+              "point": "CH₃CH₂CO⁺",
+              "label": "Detected: m/z 57"
+            },
+            {
+              "point": "•CH₂CH₃",
+              "label": "Radical: no charge, not seen"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✅",
+              "lead": "Only the positive ion is detected.",
+              "text": "The radical has no charge, so the spectrometer can't deflect or detect it."
+            },
+            {
+              "emoji": "➖",
+              "lead": "M⁺ minus a fragment",
+              "text": "gives the mass of the piece lost: 86 − 57 = 29, an ethyl radical."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "The alkyl ladder"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alkyl ions go up in steps of 14, one CH₂ at a time. Learn the ladder and the two oxygen ions that share its numbers."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Alkyl fragment ions in steps of 14: CH₃⁺ at 15, C₂H₅⁺ at 29, C₃H₇⁺ at 43, C₄H₉⁺ at 57.",
+            "stops": [
               {
-                "label": "m/z 43",
-                "results": ["CH₃CO⁺ (or C₃H₇⁺)", "15, a CH₃ radical"]
+                "emoji": "1️⃣",
+                "label": "CH₃⁺",
+                "word": "15"
               },
               {
-                "label": "m/z 29",
-                "results": ["CHO⁺ (or C₂H₅⁺)", "29, a CHO or C₂H₅ radical"]
+                "emoji": "2️⃣",
+                "label": "C₂H₅⁺",
+                "word": "29"
               },
               {
-                "label": "m/z 15",
-                "results": ["CH₃⁺", "43, a C₃H₇ or CH₃CO radical"]
+                "emoji": "3️⃣",
+                "label": "C₃H₇⁺",
+                "word": "43"
               },
               {
-                "label": "m/z 57",
-                "results": [
-                  "C₃H₅O⁺, formed by losing one hydrogen atom",
-                  "1, an H atom. C₄H₉⁺ is not possible for a three-carbon molecule."
-                ]
+                "emoji": "4️⃣",
+                "label": "C₄H₉⁺",
+                "word": "57"
               }
             ]
           }
         },
         {
-          "type": "paragraph",
-          "text": "Matching fragment peaks to known ions lets you assemble a structure. A peak at 43 with an M⁺ of 58 suggests CH₃CO, so propanone is likely."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🅰️",
+              "lead": "m/z 29",
+              "text": "can also be **CHO⁺**: look for an aldehyde."
+            },
+            {
+              "emoji": "🔑",
+              "lead": "m/z 43",
+              "text": "can also be **CH₃CO⁺**: look for a methyl ketone or an ethanoate."
+            },
+            {
+              "emoji": "💧",
+              "lead": "m/z 31",
+              "text": "is **CH₂OH⁺**: an OH on an end carbon."
+            },
+            {
+              "emoji": "💍",
+              "lead": "m/z 77",
+              "text": "is **C₆H₅⁺**: a benzene ring."
+            }
+          ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Telling isomers apart"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of pentan-2-one: a five-carbon chain with C=O on carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC(C)=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Pentan-2-one, also Mᵣ 86"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Isomers share M⁺, so the molecular ion can't tell them apart. Their fragments can."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick one of two isomers of C₅H₁₀O and see the fragment peaks it gives.",
+            "prompt": "Pick an isomer, M⁺ at m/z 86.",
+            "result_labels": [
+              "Acylium ion",
+              "Alkyl ion",
+              "Peak that only this isomer gives"
+            ],
+            "options": [
+              {
+                "label": "Pentan-3-one, CH₃CH₂COCH₂CH₃",
+                "results": [
+                  "C₂H₅CO⁺ at 57",
+                  "C₂H₅⁺ at 29",
+                  "57"
+                ],
+                "explanation": "Both sides of the C=O are ethyl groups, so it splits the same way on either side."
+              },
+              {
+                "label": "Pentan-2-one, CH₃COCH₂CH₂CH₃",
+                "results": [
+                  "CH₃CO⁺ at 43, or C₃H₇CO⁺ at 71",
+                  "C₃H₇⁺ at 43, or CH₃⁺ at 15",
+                  "71 and 43"
+                ],
+                "explanation": "A methyl on one side and a propyl on the other give two different pairs."
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Subtract a fragment from M⁺ to find what was lost.",
-            "Learn the common fragment ions in the table.",
-            "Use the fragments to build up a structure piece by piece."
+            {
+              "wrong": "Writing a fragment with no charge, such as C₂H₅.",
+              "right": "Write the + on the ion you see: **C₂H₅⁺**."
+            },
+            {
+              "wrong": "Calling the tallest peak the molecular ion.",
+              "right": "M⁺ is the **last** peak, before any tiny M+1."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A peak at m/z 43 in a ketone's spectrum is most likely which ion?",
+          "options": [
+            "CH₃CO⁺",
+            "CHO⁺",
+            "C₂H₅⁺"
+          ],
+          "answer": 0,
+          "right": "Right. 12 + 3 + 12 + 16 = 43. It points to a CH₃ next to the C=O.",
+          "wrong": "Not quite. Add up the masses. Which ion makes 43?"
         }
       ]
     },
     {
-      "heading": "Precise masses and molecular formula",
+      "heading": "Precise masses",
+      "stop": {
+        "emoji": "🔬",
+        "word": "Four decimal places"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "High-resolution mass spectrometry measures m/z to four decimal places. This section covers how a precise mass identifies a molecular formula."
+          "text": "Some formulae share the same whole-number Mᵣ. A high-resolution spectrometer measures m/z to **four decimal places**, which tells them apart."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Atoms do not have exact whole-number masses (except carbon-12, which is exactly 12).",
-            "Different formulae with the same whole-number mass have slightly different **precise masses**.",
-            "Add up the precise atomic masses for each candidate formula. The match to the measured value gives the formula."
+            {
+              "emoji": "🎯",
+              "lead": "Only ¹²C is exactly 12.",
+              "text": "Every other atom's mass is a little off a whole number."
+            },
+            {
+              "emoji": "➕",
+              "lead": "So each formula",
+              "text": "has its own precise mass, even when the whole numbers match."
+            }
           ]
         },
         {
           "type": "table",
-          "columns": ["Atom", "Precise mass"],
+          "columns": [
+            "Atom",
+            "Precise mass"
+          ],
           "rows": [
-            ["¹²C", "12.0000"],
-            ["¹H", "1.0078"],
-            ["¹⁴N", "14.0031"],
-            ["¹⁶O", "15.9949"]
+            [
+              "¹H",
+              "1.0078"
+            ],
+            [
+              "¹²C",
+              "12.0000"
+            ],
+            [
+              "¹⁴N",
+              "14.0031"
+            ],
+            [
+              "¹⁶O",
+              "15.9949"
+            ]
           ]
         },
         {
-          "type": "table",
-          "columns": ["Candidate", "Whole mass", "Precise mass"],
-          "rows": [
-            ["C₃H₆O", "58", "58.0417"],
-            ["C₂H₂O₂", "58", "58.0054"],
-            ["C₂H₆N₂", "58", "58.0530"],
-            ["C₄H₁₀", "58", "58.0780"]
-          ]
+          "type": "subheading",
+          "text": "Which formula has M⁺ at 70.0417?"
         },
         {
-          "type": "paragraph",
-          "text": "A measured value of 58.0419 therefore fits C₃H₆O. The other candidates are too far away."
-        },
-        {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Whole-number masses cannot tell apart formulae of the same nominal mass.",
-            "Four decimal places can: sum the precise masses and compare."
+            "C₅H₁₀: 5 × 12.0000 + 10 × 1.0078 = 70.0780",
+            "C₃H₆N₂: 3 × 12.0000 + 6 × 1.0078 + 2 × 14.0031 = 70.0530",
+            "C₄H₆O: 4 × 12.0000 + 6 × 1.0078 + 15.9949 = 70.0417",
+            "Only **C₄H₆O** matches 70.0417."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can a precise mass separate C₃H₈ from CO₂, both Mᵣ 44?",
+          "options": [
+            "H, C and O masses aren't all whole numbers, so their totals differ",
+            "They have different numbers of atoms",
+            "CO₂ has no fragments"
+          ],
+          "answer": 0,
+          "right": "Right. C₃H₈ is 44.0624 and CO₂ is 43.9898.",
+          "wrong": "Not quite. Look at the table: which atoms have masses that aren't exactly whole?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "The mass spectrum of an alcohol has its highest m/z peak at 60 and a large peak at 31. Suggest what the peak at 31 shows.",
-      "a": "M⁺ at 60 shows the relative molecular mass is 60. The peak at 31 is CH₂OH⁺, so the alcohol is a primary alcohol such as propan-1-ol.",
-      "marks": 3
+      "q": "A ketone gives M⁺ at m/z 72 and fragment peaks at 43 and 57. Identify the ketone and the ions at 43 and 57.",
+      "a": "Butanone, CH₃COCH₂CH₃. 43 is CH₃CO⁺ and 57 is C₂H₅CO⁺.",
+      "marks": 3,
+      "points": [
+        "**Butanone**, CH₃COCH₂CH₃",
+        "m/z 43: **CH₃CO⁺**",
+        "m/z 57: **C₂H₅CO⁺**"
+      ]
     },
     {
-      "q": "Explain why only some fragments appear as peaks in a mass spectrum.",
-      "a": "Only positively charged fragments are accelerated and detected. Radicals and neutral molecules have no charge, so they are not detected.",
-      "marks": 2
+      "q": "Heptane, C₇H₁₆, gives a peak at m/z 71. Write an equation for the fragmentation that makes it.",
+      "a": "[C₇H₁₆]⁺ → C₅H₁₁⁺ + •C₂H₅",
+      "marks": 2,
+      "points": [
+        "Fragment ion **C₅H₁₁⁺** (m/z 71)",
+        "With an **ethyl radical**, •C₂H₅, uncharged"
+      ]
     },
     {
-      "q": "A compound has a precise mass of 44.0261. Decide whether it is C₂H₄O (precise masses H 1.0078, C 12.0000, O 15.9949) and show your working.",
-      "a": "C₂H₄O = 24.0000 + 4.0312 + 15.9949 = 44.0261, which matches 44.0261 to four decimal places, so it is C₂H₄O.",
-      "marks": 3
+      "q": "A compound has M⁺ at 88.0524. Use H = 1.0078, C = 12.0000 and O = 15.9949 to decide whether it is C₄H₈O₂ or C₅H₁₂O.",
+      "a": "C₄H₈O₂ = 48.0000 + 8.0624 + 31.9898 = 88.0522. C₅H₁₂O = 60.0000 + 12.0936 + 15.9949 = 88.0885. It is C₄H₈O₂.",
+      "marks": 3,
+      "points": [
+        "C₄H₈O₂ = **88.0522**",
+        "C₅H₁₂O = **88.0885**",
+        "Closest match: **C₄H₈O₂**"
+      ]
+    },
+    {
+      "q": "Explain why the spectrum of an organic compound shows a very small peak one unit above M⁺.",
+      "a": "About 1.1% of carbon atoms are carbon-13, so a few molecular ions are one unit heavier.",
+      "marks": 1,
+      "points": [
+        "Some molecules contain a **carbon-13** atom (about 1.1% of carbon)"
+      ]
+    },
+    {
+      "q": "Explain why only some of the pieces made in fragmentation give peaks.",
+      "a": "Each break gives a positive ion and a radical. Only charged ions are deflected and detected; the uncharged radical is not.",
+      "marks": 2,
+      "points": [
+        "Fragmentation gives an **ion and a radical**",
+        "Only **positive ions** are detected; radicals have no charge"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.4f", "OCR 4.2.4g"]
+      "spec_codes": [
+        "OCR 4.2.4f",
+        "OCR 4.2.4g"
+      ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7A.1", "EDEX 19A.1"]
+      "spec_codes": [
+        "EDEX 7A.1",
+        "EDEX 19A.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "94fc13b5-7fd0-494b-b820-5efd5b113443",
+        "source": "EDEXCEL jun 2017, Paper 3, Q2(e)(i)",
+        "question": "A student prepares a sample of the ketone 3-methylbutan-2-one by oxidising 3-methylbutan-2-ol with acidified potassium dichromate(VI). The mass spectrum of pure 3-methylbutan-2-one is recorded.\n\n**State how you would find the molar mass of 3-methylbutan-2-one from the mass spectrum.**",
+        "marks": 1,
+        "think": [
+          "The molar mass comes from the molecular ion.",
+          "The molecular ion is the whole molecule, so it is the heaviest ion: the last peak."
+        ],
+        "answer_points": [
+          "Find the peak with the **highest m/z value** (the last peak on the right)."
+        ],
+        "tip": "\"The largest peak\" or \"the highest peak\" gets no mark: they describe abundance, not m/z."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.6.2"]
+      "spec_codes": [
+        "AQA 3.3.6.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "4fea0774-5b1a-4537-aeb6-29cf114c2922",
+        "source": "AQA jun 2019, Paper 2, Q10.5",
+        "question": "Some compounds with different molecular formulas have the same relative molecular mass to the nearest whole number. A dicarboxylic acid and two diols with formula C₆H₁₄O₂ all have a relative molecular mass of 118.\n\n**State why the dicarboxylic acid can be distinguished from the two diols by high resolution mass spectrometry using electrospray ionisation.**",
+        "marks": 1,
+        "think": [
+          "The acid and the diols have different molecular formulas.",
+          "High resolution measures m/z to several decimal places, and the precise masses of different formulas differ."
+        ],
+        "answer_points": [
+          "Their **precise relative molecular masses are different**."
+        ],
+        "tip": "Saying only that the molecular formulas differ gets no mark; say the precise masses differ."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 22.2.3", "CAIE 22.2.4", "CAIE 22.2.5", "CAIE 22.2.6"],
+      "spec_codes": [
+        "CAIE 22.2.3",
+        "CAIE 22.2.4",
+        "CAIE 22.2.5",
+        "CAIE 22.2.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "b50ad0b8-df30-4845-915c-60a58ded5546",
+        "source": "CAMBRIDGE nov 2023, Paper 22, Q3(d)(ii)",
+        "question": "Phosphoric(V) acid, H₃PO₄, reacts with alcohols to form organophosphates, which are similar to esters. Compound T is a simple organophosphate.\n\nThe mass spectrum of T shows a molecular ion peak at m/z = 182. This peak has a relative intensity of 12.7. The relative intensity of the M+1 peak is 0.84.\n\n**Deduce the number of carbon atoms in T. Hence suggest the molecular formula of T.** Assume that phosphorus and oxygen exist as single isotopes. Show your working.",
+        "marks": 3,
+        "think": [
+          "Use n = 100 × abundance of [M+1]⁺ ÷ (1.1 × abundance of M⁺).",
+          "Round n to a whole number.",
+          "Like H₃PO₄ with its three H atoms swapped for alkyl groups: add up to 182."
+        ],
+        "answer_points": [
+          "n = 100 × 0.84 ÷ (1.1 × 12.7) = 6.01",
+          "**6 carbon atoms**",
+          "**C₆H₁₅O₄P**"
+        ],
+        "tip": "Show the substituted numbers: the working earns the first mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "M+1 and M+2 peaks",
+          "stop": {
+            "emoji": "🔢",
+            "word": "Count C, spot halogens"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "Your course uses the small peaks next to M⁺ to count carbons and to spot chlorine or bromine."
+            },
+            {
               "type": "subheading",
-              "text": "Counting carbon atoms from the M+1 peak"
+              "text": "Counting carbons from M+1"
             },
             {
               "type": "paragraph",
-              "text": "About 1.1% of carbon atoms are carbon-13, so the [M+1]⁺ peak grows with the number of carbons in the molecule."
+              "text": "The more carbons, the more likely one is ¹³C, so the M+1 peak grows with the number of carbons."
             },
             {
-              "type": "equation",
-              "label": "Number of carbon atoms",
-              "formula": "n = 100 × abundance of [M+1]⁺ ÷ (1.1 × abundance of M⁺)",
-              "arrows": [
+              "type": "fraction",
+              "lhs": "n",
+              "top": "100 × abundance of [M+1]⁺",
+              "bottom": "1.1 × abundance of M⁺"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "M⁺ has abundance 40.0 and [M+1]⁺ has 3.5.",
+                "n = 100 × 3.5 ÷ (1.1 × 40.0) = 7.95",
+                "Round to a whole number: **8 carbon atoms**."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Work out the height of the M+1 peak from the number of carbons and the M⁺ height.",
+                "question": "A compound has {n} carbon atoms. Its M⁺ peak has an abundance of {a}. What abundance do you expect for the [M+1]⁺ peak?",
+                "variables": [
+                  {
+                    "id": "n",
+                    "min": 2,
+                    "max": 9,
+                    "step": 1
+                  },
+                  {
+                    "id": "a",
+                    "min": 20,
+                    "max": 100,
+                    "step": 5
+                  }
+                ],
+                "answer": {
+                  "formula": "1.1 * n * a / 100",
+                  "decimals": 2
+                },
+                "working": [
+                  "Rearrange: abundance of [M+1]⁺ = 1.1 × n × abundance of M⁺ ÷ 100",
+                  "= 1.1 × {n} × {a} ÷ 100 = {answer}"
+                ]
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Spotting Cl and Br from M+2"
+            },
+            {
+              "type": "rows",
+              "items": [
                 {
-                  "point": "n",
-                  "in": "n =",
-                  "label": "Number of carbon atoms"
+                  "emoji": "🟢",
+                  "lead": "One Cl atom:",
+                  "text": "M⁺ and M+2 in a **3 : 1** ratio, from ³⁵Cl and ³⁷Cl."
                 },
                 {
-                  "point": "abundance of [M+1]⁺",
-                  "label": "Height of the M+1 peak"
+                  "emoji": "🟤",
+                  "lead": "One Br atom:",
+                  "text": "M⁺ and M+2 in a **1 : 1** ratio, from ⁷⁹Br and ⁸¹Br."
                 },
                 {
-                  "point": "abundance of M⁺",
-                  "label": "Height of the M⁺ peak"
+                  "emoji": "✌️",
+                  "lead": "Two of the same:",
+                  "text": "two Cl give M : M+2 : M+4 = 9 : 6 : 1; two Br give 1 : 2 : 1."
                 }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "An [M+1]⁺ of 3.3 and an M⁺ of 50 give n = 100 × 3.3 ÷ (1.1 × 50) = 6, so the compound has six carbon atoms."
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of 1-chlorobutane: a four-carbon chain with Cl on the end.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCCl",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "1-chlorobutane: peaks at 92 and 94, 3 : 1"
+              }
             },
             {
-              "type": "subheading",
-              "text": "Finding bromine or chlorine from the M+2 peak"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Chlorine has two isotopes, ³⁵Cl and ³⁷Cl, in the ratio about 3 : 1. A chlorine compound has an [M+2]⁺ peak about one third the height of M⁺.",
-                "Bromine has two isotopes, ⁷⁹Br and ⁸¹Br, in the ratio about 1 : 1. A bromine compound has an [M+2]⁺ peak about the same height as M⁺.",
-                "Without an M+2 peak of this size, the compound has no chlorine or bromine."
-              ]
+              "type": "quick-check",
+              "q": "A compound shows M⁺ at 122 and M+2 at 124, the same height. What does it contain?",
+              "options": [
+                "One bromine atom",
+                "One chlorine atom",
+                "Two chlorine atoms"
+              ],
+              "answer": 0,
+              "right": "Right. ⁷⁹Br and ⁸¹Br are about equally common, so the two peaks match.",
+              "wrong": "Not quite. Which halogen's two isotopes are about 50 : 50?"
             }
           ]
         }
@@ -281,8 +931,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "cdb9dac4-3f9c-41d8-91d9-2edfc8062e36",
       "cf267d0f-9d45-477e-b181-f0c8bbd2e95f",
@@ -294,8 +946,10 @@
       "52b75a15-c364-4fe3-8d1e-ea11848e8dab",
       "978a21bd-f7d3-41d0-9d8b-2943ee287bf1"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "94fc13b5-7fd0-494b-b820-5efd5b113443",
+      "4fea0774-5b1a-4537-aeb6-29cf114c2922",
+      "b50ad0b8-df30-4845-915c-60a58ded5546"
+    ]
   }
 }

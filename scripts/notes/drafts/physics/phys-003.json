@@ -3,253 +3,261 @@
   "concept_id": "phys-003",
   "subject": "physics",
   "title": "Kinetic and gravitational potential energy",
-  "key_idea": "A moving object has **kinetic energy**: half its mass times its speed squared. An object raised above the ground has **gravitational potential energy**: mass times gravitational field strength times height. When an object falls, one store decreases as the other increases.",
+  "key_idea": "A moving object has energy in its **kinetic store**: ½ × m × v². A raised object has energy in its **gravitational potential store**: m × g × h. As an object falls, one store empties into the other, so you can link a height to a speed.",
   "sections": [
     {
-      "heading": "Kinetic energy",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Anything that moves has energy in its kinetic store. The faster it moves and the greater its mass, the more energy it has."
+          "text": "A rollercoaster is hauled up a hill, then races down. Going up, it gains energy in its gravitational potential store. Going down, that energy moves to its kinetic store. This note shows how to calculate both."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Kinetic energy", "meaning": "Energy in the kinetic store of a moving object." },
+            { "term": "Gravitational potential energy", "meaning": "Energy in the gravitational potential store of an object raised above the ground." },
+            { "term": "Gravitational field strength (g)", "meaning": "The pull of gravity on each kilogram, in N/kg. About 9.8 N/kg on Earth." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A bowling ball and a tennis ball roll at the same speed. Which has more kinetic energy?",
+          "options": ["The bowling ball", "The tennis ball", "They have the same"],
+          "answer": 0,
+          "right": "Yes. Same speed, more mass, so more energy in the kinetic store.",
+          "wrong": "Not quite. Kinetic energy depends on speed and on one other thing."
+        }
+      ]
+    },
+    {
+      "heading": "Kinetic energy",
+      "stop": { "emoji": "🏃", "word": "Moving mass" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the kinetic energy equation, which you must learn and use."
         },
         {
           "type": "equation",
-          "label": "Kinetic energy",
-          "formula": "Ek = ½ × m × v²",
+          "label": "kinetic energy = ½ × mass × speed²",
+          "formula": "Eₖ = ½ × m × v²",
           "arrows": [
-            {
-              "point": "Ek",
-              "label": "Kinetic energy (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "v",
-              "label": "Speed (m/s)"
-            }
+            { "point": "Eₖ", "label": "Kinetic energy (J)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "v", "label": "Speed (m/s)" }
+          ],
+          "where": ["Also written KE = ½ × m × v²."]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✌️", "lead": "Double the mass:", "text": "the kinetic energy **doubles**." },
+            { "emoji": "🚀", "lead": "Double the speed:", "text": "the kinetic energy is **four times** bigger, because 2² = 4." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Only the speed is squared, not the mass.",
-            "Doubling the mass doubles the kinetic energy.",
-            "Doubling the speed makes the kinetic energy four times bigger."
+            "A 0.60 kg football moves at 12 m/s. Find its kinetic energy.",
+            "Eₖ = ½ × 0.60 × 12²",
+            "Square first: 12² = 144",
+            "Eₖ = 0.5 × 0.60 × 144 = **43.2 J**"
           ]
         },
         {
-          "type": "steps",
+          "type": "subheading",
+          "text": "Finding the speed"
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Write the equation.",
-              "text": "Ek = ½ × m × v²"
-            },
-            {
-              "lead": "Substitute.",
-              "text": "A cyclist of mass 70 kg at 8 m/s: Ek = ½ × 70 × 8²"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "Ek = ½ × 70 × 64 = 2240 J, or about 2200 J."
-            }
+            "A 4.0 kg cat has 50 J of kinetic energy. Find its speed.",
+            "50 = 0.5 × 4.0 × v², so 50 = 2.0 × v²",
+            "v² = 50 ÷ 2.0 = 25",
+            "Take the square root: v = **5.0 m/s**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the kinetic energy of a moving object.",
-            "question": "A runner of mass {m} kg moves at {v} m/s. Calculate the kinetic energy of the runner.",
+            "alt": "Calculate the kinetic energy of a horse and rider.",
+            "question": "A horse and rider have a total mass of {m} kg and canter at {v} m/s. Calculate their kinetic energy.",
             "variables": [
-              {
-                "id": "m",
-                "min": 40,
-                "max": 100,
-                "step": 2
-              },
-              {
-                "id": "v",
-                "min": 2,
-                "max": 10,
-                "step": 1
-              }
+              { "id": "m", "min": 450, "max": 700, "step": 50 },
+              { "id": "v", "min": 4, "max": 8, "step": 1 }
             ],
-            "answer": {
-              "formula": "0.5 * m * v^2",
-              "unit": "J",
-              "decimals": 0
-            },
-            "working": ["Ek = ½ × m × v²", "Ek = 0.5 × {m} × {v}²", "Ek = {answer} J"]
+            "answer": { "formula": "0.5 * m * v * v", "unit": "J", "decimals": 0 },
+            "working": [
+              "Eₖ = ½ × m × v²",
+              "Eₖ = 0.5 × {m} × {v}²",
+              "Eₖ = {answer} J"
+            ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Finding speed or mass"
-        },
-        {
-          "type": "paragraph",
-          "text": "Rearrange the equation to find speed. Work out v² first, then take the square root at the end."
-        },
-        {
-          "type": "equation",
-          "label": "Speed from kinetic energy",
-          "formula": "v = √(2 × Ek ÷ m)"
-        },
-        {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Ek = ½ × m × v². Square the speed first, then multiply.",
-            "Doubling the speed makes the kinetic energy four times bigger.",
-            "To find v, work out v² first, then take the square root."
+            { "wrong": "Squaring the half or the mass", "right": "Only the speed is squared" },
+            { "wrong": "Using a mass in grams", "right": "Divide by 1000 to get kilograms first" },
+            { "wrong": "Stopping at v² when asked for speed", "right": "Take the square root at the end" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Change grams to kilograms before you substitute. One mark scheme gives a mark for the conversion on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "A skater's speed triples. What happens to her kinetic energy?",
+          "options": ["It becomes 9 times bigger", "It becomes 3 times bigger", "It becomes 6 times bigger"],
+          "answer": 0,
+          "right": "Right. The speed is squared, and 3² = 9.",
+          "wrong": "Not quite. Which part of the equation is squared?"
         }
       ]
     },
     {
       "heading": "Gravitational potential energy",
+      "stop": { "emoji": "⛰️", "word": "Lift it up" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Lifting an object against gravity transfers energy to its gravitational potential store."
+          "text": "This stop covers the energy an object gains when it is lifted. You must learn this equation too."
         },
         {
           "type": "equation",
-          "label": "Change in gravitational potential energy",
-          "formula": "ΔEp = m × g × Δh",
+          "label": "change in GPE = mass × gravitational field strength × change in height",
+          "formula": "ΔEₚ = m × g × Δh",
           "arrows": [
-            {
-              "point": "ΔEp",
-              "label": "Change in potential energy (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "g",
-              "label": "Gravitational field strength (N/kg)"
-            },
-            {
-              "point": "Δh",
-              "label": "Change in height (m)"
-            }
-          ]
+            { "point": "ΔEₚ", "label": "Change in GPE (J)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "g", "label": "Gravitational field strength (N/kg)" },
+            { "point": "Δh", "label": "Change in height (m)" }
+          ],
+          "where": ["Also written GPE = m × g × h, with h the height lifted."]
         },
         {
           "type": "list",
           "items": [
-            "Use the vertical height only, in metres.",
-            "Convert centimetres to metres first.",
-            "Use the value of g given in the question, such as 10 N/kg. If none is given, use 9.8 N/kg."
+            "Use the **vertical** height only, in metres.",
+            "Use the value of g the question gives, usually 9.8 N/kg or 10 N/kg."
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Write the equation.",
-              "text": "ΔEp = m × g × Δh"
-            },
-            {
-              "lead": "Substitute.",
-              "text": "A person of mass 60 kg at a height of 1.5 m, with g = 9.8 N/kg: ΔEp = 60 × 9.8 × 1.5"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "ΔEp = 882 J."
-            }
+            "A 25 kg sack of flour is winched up 3.5 m. g = 9.8 N/kg.",
+            "ΔEₚ = 25 × 9.8 × 3.5 = **857.5 J**"
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A stretched spring also stores energy, in its elastic potential store. That is covered in the forces topics."
-        },
-        {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "ΔEp = m × g × Δh, with height in metres.",
-            "The value of g depends on the planet. Use the one in the question.",
-            "Doubling the height doubles the gravitational potential energy."
+            "A 1.5 kg plant pot gains 30 J when lifted. g = 10 N/kg. Find the height.",
+            "30 = 1.5 × 10 × Δh, so 30 = 15 × Δh",
+            "Δh = 30 ÷ 15 = **2.0 m**"
           ]
-        }
-      ]
-    },
-    {
-      "heading": "Energy changes in a fall",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "When an object falls, its gravitational potential store decreases and its kinetic store increases. Change the mass, height and planet to see the numbers."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "slider",
-            "alt": "Drop an object from a height and see its gravitational potential energy, kinetic energy at the bottom and speed.",
-            "inputs": [
-              {
-                "id": "m",
-                "label": "Mass",
-                "unit": "kg",
-                "min": 1,
-                "max": 100,
-                "step": 1,
-                "value": 10
-              },
-              {
-                "id": "h",
-                "label": "Height dropped",
-                "unit": "m",
-                "min": 1,
-                "max": 50,
-                "step": 1,
-                "value": 10
-              },
-              {
-                "id": "g",
-                "label": "Planet",
-                "choices": [
-                  {
-                    "label": "Moon (1.6 N/kg)",
-                    "value": 1.6
-                  },
-                  {
-                    "label": "Earth (9.8 N/kg)",
-                    "value": 9.8
-                  }
-                ]
-              }
+            "kind": "practice",
+            "alt": "Calculate the gravitational potential energy gained by a bucket of sand hauled up to a scaffold.",
+            "question": "A builder hauls a {m} kg bucket of sand {h} m up to a scaffold. g = 9.8 N/kg. Calculate the gravitational potential energy it gains.",
+            "variables": [
+              { "id": "m", "min": 2, "max": 12, "step": 2 },
+              { "id": "h", "min": 2, "max": 8, "step": 1 }
             ],
-            "outputs": [
-              {
-                "label": "Gravitational potential energy lost",
-                "unit": "J",
-                "formula": "m * g * h",
-                "decimals": 1,
-                "bar": true
-              },
-              {
-                "label": "Kinetic energy gained at the bottom",
-                "unit": "J",
-                "formula": "m * g * h",
-                "decimals": 1
-              },
-              {
-                "label": "Speed at the bottom",
-                "unit": "m/s",
-                "formula": "sqrt(2 * g * h)",
-                "decimals": 1
-              }
+            "answer": { "formula": "m * 9.8 * h", "unit": "J", "decimals": 1 },
+            "working": [
+              "ΔEₚ = m × g × Δh",
+              "ΔEₚ = {m} × 9.8 × {h}",
+              "ΔEₚ = {answer} J"
             ]
           }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which change doubles the GPE a box gains when it is lifted?",
+          "options": ["Lifting it twice as high", "Lifting it twice as fast", "Lifting it half as high"],
+          "answer": 0,
+          "right": "Yes. GPE is proportional to the height. How fast you lift it does not appear in the equation.",
+          "wrong": "Not quite. Which quantities are in m × g × Δh?"
+        }
+      ]
+    },
+    {
+      "heading": "A stretched spring",
+      "stop": { "emoji": "🪀", "word": "Stretch and store" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the energy in a stretched or squashed spring. You select this equation from the equation sheet; you don't need to learn it."
+        },
+        {
+          "type": "equation",
+          "label": "elastic potential energy = 0.5 × spring constant × extension²",
+          "formula": "Eₑ = ½ × k × e²",
+          "arrows": [
+            { "point": "Eₑ", "label": "Elastic potential energy (J)" },
+            { "point": "k", "label": "Spring constant (N/m)" },
+            { "point": "e", "in": "× e²", "label": "Extension (m)" }
+          ],
+          "where": ["It works only if the spring is not stretched past its limit of proportionality."]
+        },
+        {
+          "type": "worked",
           "items": [
-            "With no air resistance, all the gravitational potential energy lost becomes kinetic energy.",
-            "The mass cancels out: a heavier object falling the same height reaches the same speed."
+            "A spring with k = 120 N/m is stretched by 15 cm.",
+            "Change to metres: 15 cm = 0.15 m",
+            "Eₑ = 0.5 × 120 × 0.15² = 0.5 × 120 × 0.0225 = **1.35 J**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the energy stored in a stretched spring.",
+            "question": "A spring with a spring constant of {k} N/m is stretched by {e} m. Calculate the energy stored in it.",
+            "variables": [
+              { "id": "k", "min": 20, "max": 200, "step": 20 },
+              { "id": "e", "min": 0.05, "max": 0.3, "step": 0.05 }
+            ],
+            "answer": { "formula": "0.5 * k * e * e", "unit": "J", "decimals": 3 },
+            "working": [
+              "Eₑ = ½ × k × e²",
+              "Eₑ = 0.5 × {k} × {e}²",
+              "Eₑ = {answer} J"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A spring's extension is doubled, staying below its limit of proportionality. What happens to the energy it stores?",
+          "options": ["Four times as much", "Twice as much", "Half as much"],
+          "answer": 0,
+          "right": "Right. The extension is squared, and 2² = 4.",
+          "wrong": "Not quite. Look for the squared term in the equation."
+        }
+      ]
+    },
+    {
+      "heading": "Falling and rising",
+      "stop": { "emoji": "🎢", "word": "Swap the stores" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop links the equations. Energy is conserved, so the energy one store loses, another gains."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬇️", "lead": "Falling:", "text": "GPE lost = kinetic energy gained, if no energy is wasted." },
+            { "emoji": "⬆️", "lead": "Rising:", "text": "kinetic energy lost = GPE gained. Thrown straight up, it stops for a moment at the top." },
+            { "emoji": "🌬️", "lead": "In real life:", "text": "air resistance and friction waste some energy to the **thermal store** of the surroundings, so the speed is a little lower." }
           ]
         },
         {
@@ -260,179 +268,195 @@
             "alt": "A bar chart of the energy stores of a 2 kg ball dropped from 5 m, with g = 10 N/kg and no air resistance. At the top it has 100 J in its gravitational potential store and none in its kinetic store; halfway down it has 50 J in each; at the bottom it has 100 J in its kinetic store.",
             "brief": {
               "kind": "bar-chart",
-              "x": {
-                "title": "position in the fall",
-                "categories": ["top", "halfway", "bottom"]
-              },
-              "y": {
-                "title": "energy in J",
-                "min": 0,
-                "max": 100,
-                "step": 20
-              },
+              "x": { "title": "position in the fall", "categories": ["top", "halfway", "bottom"] },
+              "y": { "title": "energy in J", "min": 0, "max": 100, "step": 20 },
               "series": [
-                {
-                  "name": "gravitational",
-                  "values": [100, 50, 0]
-                },
-                {
-                  "name": "kinetic",
-                  "values": [0, 50, 100]
-                }
+                { "name": "gravitational", "values": [100, 50, 0] },
+                { "name": "kinetic", "values": [0, 50, 100] }
               ]
             }
           }
         },
         {
-          "type": "paragraph",
-          "text": "Setting m × g × h equal to ½ × m × v² gives the speed at the bottom. The mass cancels."
-        },
-        {
-          "type": "equation",
-          "label": "Speed after a fall (no air resistance)",
-          "formula": "v = √(2 × g × h)",
-          "arrows": [
-            {
-              "point": "v",
-              "label": "Speed at the bottom (m/s)"
-            },
-            {
-              "point": "h",
-              "label": "Height fallen (m)"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "A falling object transfers energy from its gravitational potential store to its kinetic store.",
-            "Energy lost from one store equals energy gained by the other, if no energy is dissipated.",
-            "A higher drop gives more energy and a higher speed."
+            { "lead": "Find the GPE lost.", "text": "ΔEₚ = 2 × 10 × 5 = 100 J" },
+            { "lead": "Set it equal.", "text": "The kinetic energy at the bottom is 100 J.", "why": "No energy is wasted, so the store that empties fills the other." },
+            { "lead": "Solve for v.", "text": "100 = 0.5 × 2 × v², so v² = 100 and v = 10 m/s." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The mass cancels out. With no air resistance, a heavy ball and a light ball dropped from the same height land at the same speed."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Drop an object from a height on Earth or the Moon and see the energy it loses, the kinetic energy it gains and its speed at the bottom, with no air resistance.",
+            "inputs": [
+              { "id": "m", "label": "Mass", "unit": "kg", "min": 1, "max": 100, "step": 1, "value": 5 },
+              { "id": "h", "label": "Height dropped", "unit": "m", "min": 1, "max": 50, "step": 1, "value": 20 },
+              { "id": "g", "label": "Place", "choices": [{ "label": "Moon (1.6 N/kg)", "value": 1.6 }, { "label": "Earth (9.8 N/kg)", "value": 9.8 }], "value": 9.8 }
+            ],
+            "outputs": [
+              { "label": "GPE lost", "unit": "J", "formula": "m * g * h", "decimals": 0 },
+              { "label": "Kinetic energy at the bottom", "unit": "J", "formula": "m * g * h", "decimals": 0 },
+              { "label": "Speed at the bottom", "unit": "m/s", "formula": "sqrt(2 * g * h)", "decimals": 1 }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Start with the line \"GPE lost = kinetic energy gained\". In one mark scheme it earns a method mark on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "A ball is thrown straight up with 18 J of kinetic energy. Ignoring air resistance, how much GPE has it gained at the top?",
+          "options": ["18 J", "9 J", "0 J"],
+          "answer": 0,
+          "right": "Yes. At the top it has stopped, so all 18 J is now in the gravitational potential store.",
+          "wrong": "Not quite. At the top the ball stops. Where has the kinetic energy gone?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Calculate the kinetic energy of a trolley of mass 2.0 kg moving at 3.0 m/s.",
-      "a": "Ek = 0.5 × 2.0 × 3.0² = 9 J.",
-      "marks": 3
+      "q": "Calculate the kinetic energy of a 900 kg car moving at 20 m/s.",
+      "a": "Eₖ = ½ × 900 × 20² = 0.5 × 900 × 400 = 180 000 J",
+      "marks": 3,
+      "points": ["Eₖ = ½ × m × v²", "0.5 × 900 × 20²", "**180 000 J**"]
     },
     {
-      "q": "Calculate the gravitational potential energy gained by a 20 kg block lifted through 16 m. g = 10 N/kg.",
-      "a": "ΔEp = 20 × 10 × 16 = 3200 J.",
-      "marks": 3
+      "q": "A crane lifts a 450 kg steel beam 18 m. g = 9.8 N/kg. Calculate the gravitational potential energy the beam gains.",
+      "a": "ΔEₚ = 450 × 9.8 × 18 = 79 380 J",
+      "marks": 2,
+      "points": ["450 × 9.8 × 18", "**79 380 J** (about 79 000 J)"]
     },
     {
-      "q": "What happens to the kinetic energy of an object when its speed doubles?",
-      "a": "It increases four times, because kinetic energy depends on speed squared.",
-      "marks": 1
+      "q": "A 0.50 kg ball has 25 J of kinetic energy. Calculate its speed.",
+      "a": "25 = 0.5 × 0.50 × v², so v² = 25 ÷ 0.25 = 100, and v = 10 m/s.",
+      "marks": 3,
+      "points": ["25 = 0.5 × 0.50 × v²", "v² = 100", "**10 m/s**"]
+    },
+    {
+      "q": "Explain why doubling the speed of a car has a bigger effect on its kinetic energy than doubling its mass.",
+      "a": "Kinetic energy is proportional to mass but to speed squared. Doubling the mass doubles it; doubling the speed makes it four times bigger.",
+      "marks": 2,
+      "points": ["Kinetic energy depends on **speed squared**.", "So doubling speed gives **4 times** the energy; doubling mass gives 2 times."]
+    },
+    {
+      "q": "A 1.6 kg coconut falls 20 m from a palm. g = 10 N/kg. Ignoring air resistance, calculate its speed just before it lands.",
+      "a": "GPE lost = 1.6 × 10 × 20 = 320 J. 320 = 0.5 × 1.6 × v², so v² = 400 and v = 20 m/s.",
+      "marks": 3,
+      "points": ["GPE lost = 320 J = kinetic energy gained", "v² = 320 ÷ 0.8 = 400", "**20 m/s**"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.1.1.2", "AQA T 6.1.1.2"],
       "worked_example": {
-        "exemplar_id": "2021d0ca-bf24-4f3c-91d6-864ac9180814",
-        "source": "AQA jun 2021, Paper 1 (F), Q07.3",
-        "question": "At the instant a diver hits the water, the kinetic energy of the diver is 5040 J.\nThe speed of the diver is 12 m/s.\n\nCalculate the mass of the diver.",
-        "marks": 3,
-        "answer_points": ["5040 = 0.5 × m × 12²", "m = 5040 / (0.5 × 12²)", "m = 70 (kg)"],
-        "tip": "One mark for the substitution, one for the rearrangement and one for the answer."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This course also asks you to calculate the energy stored in a stretched spring."
-            },
-            {
-              "type": "equation",
-              "label": "Elastic potential energy",
-              "formula": "Eₑ = ½ × k × e²",
-              "where": [
-                "Eₑ is elastic potential energy in joules (J).",
-                "k is the spring constant in newtons per metre (N/m).",
-                "e is the extension in metres (m)."
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "The equation only applies if the **limit of proportionality** has not been exceeded.",
-                "When a spring launches an object, set the elastic potential energy equal to ½ × m × v² to find the greatest possible speed."
-              ]
-            }
-          ]
-        }
-      ]
+        "exemplar_id": "0574e305-7f96-44f0-b4e2-53bba93a42ad",
+        "source": "AQA jun 2021, Paper 1 (H), Q08.2",
+        "question": "A toy car is released from rest at position A on a racing track. It accelerates due to gravity down the track to position B.\n\nmass of toy car = 0.040 kg\n\nvertical height between position A and position B = 90 cm\n\ngravitational field strength = 9.8 N/kg\n\n**Calculate the maximum possible speed of the toy car when it reaches position B.**",
+        "marks": 5,
+        "think": [
+          "Change 90 cm to 0.90 m.",
+          "Maximum speed means no energy is wasted: GPE lost = kinetic energy gained.",
+          "Find the GPE, set it equal to ½mv², then solve for v."
+        ],
+        "answer_points": [
+          "Eₚ = 0.040 × 9.8 × 0.90",
+          "Eₚ = 0.3528 J",
+          "0.3528 = 0.5 × 0.040 × v²",
+          "v² = 0.3528 ÷ (0.5 × 0.040) = 17.64",
+          "v = **4.2 m/s**"
+        ],
+        "tip": "Forgetting to change 90 cm into metres costs only one mark: the later marks follow on from your own value."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 3.1", "EDEX 3.2", "EDEX 8.8", "EDEX 8.9"],
       "worked_example": {
-        "exemplar_id": "5b5e0607-06f2-4530-b052-f735ec83c8f5",
-        "source": "EDEXCEL jun 2018, Paper 1 (H), Q7(c)(i)",
-        "question": "Electricity can be generated using a water turbine.\nWater gains kinetic energy by falling from the top of a dam.\n\nCalculate the minimum height that 7.0 kg of water must fall to gain 1300 J of kinetic energy.\nTake g = 10 N/kg.",
+        "exemplar_id": "31707d30-5208-4d50-a4f3-cfd9a39c3402",
+        "source": "EDEXCEL jun 2022, Paper 1 (F), Q4(b)",
+        "question": "A cyclist of mass 70 kg travels at a constant velocity of 8 m/s.\n\n**Calculate the kinetic energy of the cyclist.**",
         "marks": 3,
-        "answer_points": [
-          "Recall: (ΔPE) = mgh",
-          "Substitution and rearrangement: 1300 = 7 × 10 × h, h = 1300 / (7 × 10)",
-          "Evaluation: 19 (m)"
+        "think": [
+          "No equation is given, so write it from memory: that is a mark.",
+          "Square the speed before you multiply."
         ],
-        "tip": "Answers that round to 19 m are accepted, such as 18.57 m."
+        "answer_points": [
+          "KE = ½ × m × v²",
+          "KE = ½ × 70 × 8²",
+          "KE = **2240 J** (about 2200 J)"
+        ],
+        "tip": "Forgetting to square the speed gives 280 J, which still scores two marks. The full answer scores all three."
       }
     },
     "ocr": {
       "spec_codes": ["OCR P7.1d", "OCR P7.1e", "OCR P2.2n"],
       "worked_example": {
-        "exemplar_id": "17c794f3-d723-4374-b0d3-d3dc48682f9c",
-        "source": "OCR jun 2019, Paper 3, Q21(b)(ii)",
-        "question": "A trolley has a mass of 2.0 kg.\n\nCalculate the kinetic energy of the trolley at a speed of 3.0 m/s.",
-        "marks": 3,
-        "answer_points": [
-          "KE = 0.5 × mass × (speed)² (or KE = ½mv²)",
-          "KE = 0.5 × 2.0 × 3.0²",
-          "KE = 9 (J)"
+        "exemplar_id": "34343219-c774-467e-9d3b-e5d733e23867",
+        "source": "OCR nov 2020, Paper 3, Q22(b)",
+        "question": "A boy of mass 70 kg stands on the end of a diving board. He dives vertically into the swimming pool. The water in the pool is 3.2 m below the diving board.\n\nGravitational field strength on Earth = 10 N/kg.\n\n**Calculate the velocity of the boy when he enters the water.**",
+        "marks": 4,
+        "think": [
+          "He falls, so GPE lost = kinetic energy gained.",
+          "Write m × g × h = ½ × m × v². The mass cancels.",
+          "Solve for v², then square root."
         ],
-        "tip": "A correct final answer of 9 J scores all 3 marks."
+        "answer_points": [
+          "m × g × h = ½ × m × v²",
+          "70 × 10 × 3.2 = ½ × 70 × v², so 10 × 3.2 = ½ × v²",
+          "v² = 64",
+          "v = **8 m/s**"
+        ],
+        "tip": "A correct final answer of 8 m/s scores all four marks. Still write each line: if you slip, the earlier lines earn marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Energy bills and units",
+          "stop": { "emoji": "🏠", "word": "Kilowatt-hours" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course also asks you to calculate the energy in a stretched spring and energy use in the home."
+              "text": "Your course also asks you to calculate energy in the home, and to know that a newton-metre is a joule."
             },
             {
               "type": "equation",
-              "label": "Energy stored in a stretched spring",
-              "formula": "E = ½ × k × x²",
-              "where": [
-                "E is the energy transferred in stretching, in joules (J).",
-                "k is the spring constant in newtons per metre (N/m).",
-                "x is the extension in metres (m)."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Energy in kilowatt-hours",
+              "label": "energy transferred = power × time",
               "formula": "E = P × t",
-              "where": [
-                "E is energy transferred in kilowatt-hours (kW h).",
-                "P is power in kilowatts (kW).",
-                "t is time in hours (h)."
+              "arrows": [
+                { "point": "E", "label": "Energy (J, or kW h)" },
+                { "point": "P", "label": "Power (W, or kW)" },
+                { "point": "t", "label": "Time (s, or h)" }
+              ],
+              "where": ["Use W and s for joules, or kW and h for kilowatt-hours."]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 2.5 kW heater is on for 3 hours.",
+                "E = 2.5 × 3 = **7.5 kW h**",
+                "In joules: 2500 × 3 × 3600 = 27 000 000 J = 2.7 × 10⁷ J"
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Energy use in the home is measured in **kilowatt-hours**. 1 kW h = 1000 W × 3600 s = 3.6 × 10⁶ J.",
-                "When one store empties into another, set the two energies equal. Spring energy = m × g × h gives the greatest height a launched ball can reach."
+                { "emoji": "🔌", "lead": "1 kW h", "text": "= 1000 W × 3600 s = 3.6 × 10⁶ J." },
+                { "emoji": "🔧", "lead": "1 N m", "text": "= 1 J. A force of 1 N moving 1 m does 1 J of work." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A 0.8 kW microwave runs for 0.5 hours. How much energy does it transfer?",
+              "options": ["0.4 kW h", "1.6 kW h", "400 kW h"],
+              "answer": 0,
+              "right": "Yes. 0.8 × 0.5 = 0.4 kW h.",
+              "wrong": "Not quite. Keep power in kW and time in hours, then multiply."
             }
           ]
         }
@@ -441,33 +465,46 @@
     "cambridge_igcse": {
       "spec_codes": ["CAIE 1.7.1.4S", "CAIE 1.7.1.5S", "CAIE 6.1.2.10S"],
       "worked_example": {
-        "exemplar_id": "ef9bdbbc-8798-4a63-8eb3-c388b07e6903",
-        "source": "CAMBRIDGE jun 2023, Paper 42, Q2(a)",
-        "question": "A student catches a cricket ball. The speed of the ball immediately before it is caught is 18 m/s.\nThe mass of the cricket ball is 160 g.\n\nCalculate the kinetic energy stored in the cricket ball immediately before it is caught.",
+        "exemplar_id": "92628cae-d2c5-4dd7-a758-9712e53a8d27",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q3(b)",
+        "question": "A student drops a heavy ball from a vertical height of 1.8 m above the ground. The ball then falls to the ground. It does not bounce after hitting the ground.\n\n**Calculate the maximum speed of the ball. Ignore air resistance. Show your working.**",
         "marks": 3,
-        "answer_points": [
-          "Convert the mass: 160 g = 0.16 kg.",
-          "Ek = ½ × m × v² = ½ × 0.16 × 18²",
-          "Ek = 26 J"
+        "think": [
+          "No mass is given. That is a clue the mass cancels.",
+          "Write mgΔh = ½mv², so v² = 2gΔh.",
+          "Use g = 9.8 N/kg, then square root."
         ],
-        "tip": "One mark for the equation, one for the substitution with the mass in kg, and one for 26 J."
+        "answer_points": [
+          "Eₚ lost = Eₖ gained, so mgΔh = ½mv²",
+          "v² = 2 × 9.8 × 1.8 = 35.28",
+          "v = **5.9 m/s**"
+        ],
+        "tip": "Writing that the energy lost equals the energy gained earns the first mark, even before any numbers."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Energy in an orbit (Supplement)",
+          "stop": { "emoji": "☄️", "word": "Faster near the Sun" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) The equations for kinetic energy and for the change in gravitational potential energy are Supplement content. The same idea explains elliptical orbits."
+              "text": "(Supplement) On your course, both equations in this note are Supplement content. The same swap of stores explains how an object moves in an elliptical orbit."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A planet or comet in an elliptical orbit moves faster when it is closer to the Sun.",
-                "As it moves closer, its gravitational potential store decreases and its kinetic store increases, so its speed rises.",
-                "As it moves away, its kinetic store decreases and its gravitational potential store increases, so it slows down.",
-                "The total of the two stores stays the same."
+                { "emoji": "☀️", "lead": "Moving closer to the Sun:", "text": "the gravitational potential store decreases and the kinetic store increases, so it **speeds up**." },
+                { "emoji": "🌑", "lead": "Moving away:", "text": "the kinetic store decreases and the gravitational potential store increases, so it **slows down**." },
+                { "emoji": "⚖️", "lead": "All the way round:", "text": "the **total** of the two stores stays the same." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) Where in an elliptical orbit is a planet's gravitational potential store largest?",
+              "options": ["At the point furthest from the Sun", "At the point closest to the Sun", "It is the same everywhere"],
+              "answer": 0,
+              "right": "Yes. Furthest out, the gravitational store is biggest and the kinetic store smallest, so it moves slowest.",
+              "wrong": "Not quite. Think of a ball thrown up: where is its gravitational store biggest?"
             }
           ]
         }
@@ -476,34 +513,54 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 4.13", "IGCSE 4.14", "IGCSE 4.15"],
       "worked_example": {
-        "exemplar_id": "534acece-e1f1-4b9f-b7d4-7a3793a21bcd",
-        "source": "EDEXCEL jun 2023, Paper 1 (PR), Q3(a)(ii)",
-        "question": "A model electric motor is used to lift a load through a vertical height.\nThe load has a mass of 400 g and gains 3.2 J of energy in its gravitational store when lifted.\n\nCalculate the height the load is lifted.",
-        "marks": 3,
-        "answer_points": [
-          "Convert the mass: 400 g = 0.40 kg.",
-          "Substitute: 3.2 = 0.40 × 10 × h",
-          "Rearrange: h = 3.2 ÷ (0.40 × 10)",
-          "h = 0.80 m"
+        "exemplar_id": "4362aebf-5402-46d6-ac98-3e34ef5bc06e",
+        "source": "EDEXCEL jan 2020, Paper 2 (PR), Q4(b)(i)",
+        "question": "A metalworker uses a hammer of mass 1.8 kg to deform a piece of metal on an anvil. Just before it strikes the metal, the kinetic energy of the hammer is 21 J.\n\n**Calculate the velocity of the hammer just before it strikes the metal.**",
+        "marks": 4,
+        "think": [
+          "Write KE = ½ × m × v² and put the numbers in.",
+          "Rearrange for v², then take the square root."
         ],
-        "tip": "One mark each for substitution, rearrangement and evaluation. Using g = 9.8 N/kg is also accepted."
+        "answer_points": [
+          "KE = ½ × m × v²",
+          "21 = 0.5 × 1.8 × v²",
+          "v = √(21 ÷ 0.9)",
+          "v = **4.8 m/s**"
+        ],
+        "tip": "Each step is a mark: the equation, the substitution, the rearrangement and the answer."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Energy and work done",
+          "stop": { "emoji": "🏋️", "word": "Work fills a store" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Conservation of energy links gravitational potential energy, kinetic energy and work done."
+              "text": "Your course also asks how conservation of energy links GPE, kinetic energy and **work done**. Work done by a force equals the energy it transfers."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Work done by a force is equal to the energy transferred.",
-                "Lifting a load at a steady speed: work done by the lifting force = gain in gravitational potential energy.",
-                "A force speeding up an object: work done = gain in kinetic energy.",
-                "A falling object with no energy dissipated: gravitational potential energy lost = kinetic energy gained."
+                { "emoji": "📦", "lead": "Lifting at a steady speed:", "text": "work done by the lifting force = GPE gained." },
+                { "emoji": "🛒", "lead": "Pushing to speed something up:", "text": "work done = kinetic energy gained, if nothing is wasted." },
+                { "emoji": "🛝", "lead": "Sliding down with friction:", "text": "GPE lost = kinetic energy gained + work done against friction." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 1.2 kg box is lifted 0.80 m at a steady speed. g = 10 N/kg.",
+                "GPE gained = 1.2 × 10 × 0.80 = 9.6 J",
+                "So the work done by the lifting force is **9.6 J**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A child slides down a slide and loses 600 J of GPE. Her kinetic energy at the bottom is 450 J. How much work was done against friction?",
+              "options": ["150 J", "1050 J", "450 J"],
+              "answer": 0,
+              "right": "Right. 600 − 450 = 150 J went to the thermal store through friction.",
+              "wrong": "Not quite. Energy is conserved. Where did the missing energy go?"
             }
           ]
         }
@@ -512,31 +569,11 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "spec_point_ids": [
-      "3935c4ff-9b82-43c4-b0bf-3f449aad4b54",
-      "ea51afaf-a074-4966-93cd-4c4be6f0a597",
-      "1f6ec2e2-d5dc-407f-a215-25574f3012fc",
-      "5a342841-9fb9-4d06-9d43-aa2e0093278e",
-      "3069050d-0049-4288-9942-1cab60c7907c",
-      "b1101cb7-109a-4c11-bd18-c7819198355e",
-      "c22e8b32-25bd-4134-9e44-95e9bd70178d",
-      "51fa129d-2332-4b81-8904-f50cba35fc11",
-      "d8c439dc-3ec0-4506-9eef-1b6f059dda21",
-      "2ef54813-c79b-49ce-b5bd-d242cd87a6fe",
-      "2a716b32-705a-429f-a970-0e70a2c9001d",
-      "29df38c3-b6fc-4d11-9bd7-26aafbc0d411",
-      "f852eeb0-f264-4e3e-b50e-10e414cf245f"
-    ],
-    "exemplar_ids": [
-      "2021d0ca-bf24-4f3c-91d6-864ac9180814",
-      "5b5e0607-06f2-4530-b052-f735ec83c8f5",
-      "17c794f3-d723-4374-b0d3-d3dc48682f9c",
-      "ef9bdbbc-8798-4a63-8eb3-c388b07e6903",
-      "534acece-e1f1-4b9f-b7d4-7a3793a21bcd"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
+    "spec_point_ids": ["3935c4ff-9b82-43c4-b0bf-3f449aad4b54", "ea51afaf-a074-4966-93cd-4c4be6f0a597", "1f6ec2e2-d5dc-407f-a215-25574f3012fc", "5a342841-9fb9-4d06-9d43-aa2e0093278e", "3069050d-0049-4288-9942-1cab60c7907c", "b1101cb7-109a-4c11-bd18-c7819198355e", "c22e8b32-25bd-4134-9e44-95e9bd70178d", "51fa129d-2332-4b81-8904-f50cba35fc11", "d8c439dc-3ec0-4506-9eef-1b6f059dda21", "2ef54813-c79b-49ce-b5bd-d242cd87a6fe", "2a716b32-705a-429f-a970-0e70a2c9001d", "29df38c3-b6fc-4d11-9bd7-26aafbc0d411", "f852eeb0-f264-4e3e-b50e-10e414cf245f"],
+    "exemplar_ids": ["0574e305-7f96-44f0-b4e2-53bba93a42ad", "31707d30-5208-4d50-a4f3-cfd9a39c3402", "34343219-c774-467e-9d3b-e5d733e23867", "92628cae-d2c5-4dd7-a758-9712e53a8d27", "4362aebf-5402-46d6-ac98-3e34ef5bc06e"]
   }
 }

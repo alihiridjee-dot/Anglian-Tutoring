@@ -3,294 +3,345 @@
   "concept_id": "abio-018",
   "subject": "biology",
   "title": "Gas exchange in mammals",
-  "key_idea": "Air passes down the trachea, bronchi and bronchioles to the alveoli. Gases diffuse across the thin alveolar wall into the blood. Ventilation keeps fresh air flowing so that the gradient stays steep.",
+  "key_idea": "Air passes down the trachea, bronchi and bronchioles to millions of alveoli. Oxygen diffuses across the thin alveolar epithelium and capillary endothelium into the blood. Ventilation and blood flow keep the gradient steep.",
   "sections": [
     {
-      "heading": "Gas exchange surfaces and Fick's law",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers what makes a surface good at gas exchange and how the rate of diffusion is worked out."
+          "text": "Your cells need oxygen for aerobic respiration and must get rid of carbon dioxide. A mammal is far too big for diffusion across its skin. So it has lungs: a huge, thin surface deep inside, with air pumped in and out."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The path of air: down the trachea, into the two bronchi, through the branching bronchioles to the alveoli, where oxygen enters the capillaries.",
+            "stops": [
+              { "emoji": "🌬️", "label": "Trachea", "word": "The windpipe" },
+              { "emoji": "🔱", "label": "Bronchi", "word": "One per lung" },
+              { "emoji": "🌳", "label": "Bronchioles", "word": "Many branches" },
+              { "emoji": "🫧", "label": "Alveoli", "word": "Tiny air sacs" },
+              { "emoji": "🩸", "label": "Capillaries", "word": "Into the blood" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "A large surface area gives more room for gases to cross.",
-            "A thin surface gives a short diffusion distance.",
-            "A large difference in concentration gives a steep gradient, so net diffusion is faster."
+            { "term": "Ventilation", "meaning": "Moving air into and out of the lungs: breathing." },
+            { "term": "Gas exchange", "meaning": "Oxygen diffusing into the blood and carbon dioxide diffusing out, in the alveoli." },
+            { "term": "Alveolus (plural alveoli)", "meaning": "A tiny air sac at the end of a bronchiole, where gas exchange happens." },
+            { "term": "Epithelium", "meaning": "A layer of cells covering a surface or lining a tube." },
+            { "term": "Endothelium", "meaning": "The single layer of flat cells lining a blood vessel, such as a capillary." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Fick's law of diffusion",
-          "formula": "rate of diffusion ∝ (surface area × difference in concentration) ÷ thickness of the exchange surface",
-          "arrows": [
+          "type": "quick-check",
+          "q": "Which comes straight after the bronchi as air goes in?",
+          "options": ["Bronchioles", "Alveoli", "Trachea"],
+          "answer": 0,
+          "right": "Right. The bronchi branch into many bronchioles, which end in alveoli.",
+          "wrong": "Not quite. Follow the trail: trachea, bronchi, then what?"
+        }
+      ]
+    },
+    {
+      "heading": "The airways and their tissues",
+      "stop": { "emoji": "🧱", "word": "Rings, muscle, mucus" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers which tissues sit in each airway, and what each one does."
+        },
+        {
+          "type": "rows",
+          "items": [
             {
-              "point": "surface area",
-              "label": "Square metres (m²)"
+              "emoji": "🌬️",
+              "lead": "Trachea:",
+              "text": "**C-shaped rings of cartilage**, ciliated epithelium with goblet cells, mucous glands, smooth muscle and elastic fibres."
             },
             {
-              "point": "difference in concentration",
-              "label": "Between the two sides"
+              "emoji": "🔱",
+              "lead": "Bronchi:",
+              "text": "the same, but the cartilage is in smaller, irregular **plates**."
             },
             {
-              "point": "thickness of the exchange surface",
-              "label": "Diffusion distance (µm)"
+              "emoji": "🌳",
+              "lead": "Bronchioles:",
+              "text": "**no cartilage**. A wall of smooth muscle and elastic fibres. The larger ones have ciliated epithelium."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "Alveoli:",
+              "text": "a wall of **squamous epithelium** with elastic fibres, wrapped in a network of capillaries."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "slider",
-            "alt": "Change area, gradient and thickness to see the relative rate of diffusion",
-            "inputs": [
+            "kind": "explorer",
+            "alt": "Tap each tissue of the gas exchange system to learn where it is and what it does.",
+            "prompt": "Tap a tissue to see where it is and what it does.",
+            "parts": [
               {
-                "id": "area",
-                "label": "Surface area",
-                "unit": "m²",
-                "min": 10,
-                "max": 100,
-                "step": 10,
-                "value": 50
+                "name": "Cartilage",
+                "detail": "In the trachea and bronchi. It supports the airway and stops it collapsing when the pressure inside falls during breathing in."
               },
               {
-                "id": "gradient",
-                "label": "Difference in concentration",
-                "unit": "arbitrary units",
-                "min": 1,
-                "max": 10,
-                "step": 1,
-                "value": 5
+                "name": "Ciliated epithelium",
+                "detail": "Lines the trachea, bronchi and larger bronchioles. Its cilia beat to sweep mucus up and away from the lungs, to the throat."
               },
               {
-                "id": "thickness",
-                "label": "Thickness of surface",
-                "unit": "µm",
-                "min": 0.5,
-                "max": 5,
-                "step": 0.5,
-                "value": 1
-              }
-            ],
-            "outputs": [
+                "name": "Goblet cells",
+                "detail": "Scattered in the ciliated epithelium. They secrete mucus, which traps dust and pathogens such as bacteria."
+              },
               {
-                "label": "Relative rate of diffusion",
-                "unit": "units",
-                "formula": "area * gradient / thickness",
-                "decimals": 0
+                "name": "Mucous glands",
+                "detail": "Below the epithelium in the trachea and bronchi. They secrete more mucus onto the surface."
+              },
+              {
+                "name": "Smooth muscle",
+                "detail": "In the trachea, bronchi and bronchioles. It contracts to narrow the lumen and relaxes to widen it, controlling the flow of air."
+              },
+              {
+                "name": "Elastic fibres",
+                "detail": "In every airway and round the alveoli. They stretch when you breathe in and recoil when you breathe out, helping push air out."
+              },
+              {
+                "name": "Squamous epithelium",
+                "detail": "The alveolar wall: one layer of very thin, flat cells, so the diffusion pathway is short."
+              },
+              {
+                "name": "Capillaries",
+                "detail": "A dense network round each alveolus. Their wall is a single layer of endothelium."
               }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Doubling the surface area doubles the rate.",
-            "Doubling the concentration difference doubles the rate.",
-            "Doubling the thickness halves the rate."
+            { "wrong": "Cilia trap dust", "right": "Mucus traps it. Cilia move the mucus away" },
+            { "wrong": "Smooth muscle stretches and recoils", "right": "Elastic fibres do that. Smooth muscle contracts and relaxes" },
+            { "wrong": "Smooth muscle contracts to breathe in", "right": "Breathing uses the diaphragm and intercostals. Smooth muscle changes airway width" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Rate rises with surface area and concentration difference.",
-            "Rate falls as the surface gets thicker.",
-            "Ventilation and blood flow keep the concentration difference high."
-          ]
+          "type": "tip",
+          "text": "For smooth muscle, say it contracts and relaxes to change the **diameter** of the airway and control airflow. A mark scheme gives no marks if you call it elastic tissue, and refuses \"stretches\" or \"recoils\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which tissue is found in the trachea but not in the bronchioles?",
+          "options": ["Cartilage", "Smooth muscle", "Elastic fibres"],
+          "answer": 0,
+          "right": "Yes. Bronchioles have no cartilage; their walls are smooth muscle and elastic fibres.",
+          "wrong": "Not quite. Which tissue holds the big airways open, and is missing from the smallest?"
         }
       ]
     },
     {
-      "heading": "Structure of the gas exchange system",
+      "heading": "Under the microscope",
+      "stop": { "emoji": "🔬", "word": "Spot the tissue" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Air travels down the trachea, the bronchi and the bronchioles to the alveoli, which are surrounded by a capillary network."
+          "text": "This stop covers how to tell each part apart on a slide or a micrograph."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Ciliated epithelium",
-              "meaning": "Lining cells with cilia that beat to move mucus upwards, away from the lungs."
+              "emoji": "🌬️",
+              "lead": "Trachea:",
+              "text": "a wide tube with a thick ring of cartilage, open at one side. The lining is tall cells with cilia on top, dotted with pale goblet cells."
             },
             {
-              "term": "Goblet cell",
-              "meaning": "A cell that makes and secretes mucus, which traps dust and microorganisms."
+              "emoji": "🔱",
+              "lead": "Bronchus:",
+              "text": "narrower, with separate plates of cartilage dotted round the wall instead of one ring."
             },
             {
-              "term": "Squamous epithelium",
-              "meaning": "A layer of flat, very thin cells, as in the alveolar wall."
+              "emoji": "🌳",
+              "lead": "Bronchiole:",
+              "text": "small, with no cartilage. A clear ring of smooth muscle sits under a folded lining."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "Alveoli:",
+              "text": "a lacy network of thin-walled air spaces. Red blood cells sit in capillaries in the walls between them."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Region", "What is in the wall", "Job"],
-          "rows": [
-            [
-              "Trachea",
-              "C-shaped rings of cartilage, smooth muscle, elastic fibres, ciliated epithelium and goblet cells",
-              "Cartilage keeps the airway open when pressure is low. Cilia and mucus clear trapped particles."
-            ],
-            [
-              "Bronchi",
-              "Cartilage in smaller pieces, smooth muscle, elastic fibres, ciliated epithelium and goblet cells",
-              "As in the trachea, with branches into each lung."
-            ],
-            [
-              "Bronchioles",
-              "No cartilage, smooth muscle, elastic fibres and a thinner epithelium",
-              "Smooth muscle contracts to narrow the tube and relaxes to widen it. This controls airflow."
-            ],
-            [
-              "Alveoli",
-              "Squamous epithelium and a few elastic fibres, with capillaries around them",
-              "Gas exchange. Elastic fibres stretch to fill and recoil to push air out."
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Cartilage supports the airway and stops it collapsing.",
-            "Smooth muscle changes the width of the airway.",
-            "Elastic fibres stretch when air flows in, and recoil to help push air out.",
-            "Goblet cells and cilia together protect the lungs from infection."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Air passes trachea, bronchi, bronchioles, alveoli.",
-            "Cartilage supports, smooth muscle narrows, and elastic fibres recoil.",
-            "Goblet cells make mucus and cilia move it."
-          ]
+          "type": "quick-check",
+          "q": "A section shows a small airway with a ring of smooth muscle and no cartilage. What is it?",
+          "options": ["A bronchiole", "A bronchus", "The trachea"],
+          "answer": 0,
+          "right": "Right. No cartilage is the giveaway for a bronchiole.",
+          "wrong": "Not quite. Which airway has no cartilage at all?"
         }
       ]
     },
     {
-      "heading": "The alveolus and gas exchange",
+      "heading": "Gas exchange in the alveoli",
+      "stop": { "emoji": "🫧", "word": "Thin, wide, steep" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The alveolus and the capillary next to it are adapted for rapid diffusion."
-        },
-        {
-          "type": "list",
-          "items": [
-            "There are millions of alveoli, which gives a very large total surface area.",
-            "The alveolar wall is a single layer of squamous epithelium, and the capillary wall is also one cell thick. The diffusion distance is very short.",
-            "Capillaries surround each alveolus, and the blood flow carries oxygen away and brings carbon dioxide.",
-            "Breathing replaces the air, so oxygen is high and carbon dioxide is low in the alveolus."
-          ]
+          "text": "This stop covers how oxygen gets from the air into the blood, and what makes it fast."
         },
         {
           "type": "steps",
           "items": [
+            { "lead": "In", "text": "Air reaches the alveoli through the trachea, bronchi and bronchioles, down a **pressure gradient**." },
             {
-              "lead": "Oxygen.",
-              "text": "Oxygen diffuses from the alveolar air, across the alveolar epithelium and capillary wall, into the blood. It is carried by haemoglobin in red blood cells."
+              "lead": "Across",
+              "text": "Oxygen dissolves in the moist lining, then diffuses down its concentration gradient across the **alveolar epithelium**."
+            },
+            { "lead": "Into the blood", "text": "It crosses the **capillary endothelium** into the plasma, then enters a red blood cell." },
+            { "lead": "Carried", "text": "It binds to **haemoglobin**, forming oxyhaemoglobin." },
+            { "lead": "Out", "text": "Carbon dioxide diffuses the other way, from the blood into the alveolar air, and is breathed out." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "On its way from the air in an alveolus to the inside of a red blood cell, an oxygen molecule crosses **five** membranes: two of the alveolar cell, two of the endothelial cell and one of the red blood cell."
+        },
+        { "type": "subheading", "text": "What makes it fast" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔢", "lead": "Many alveoli:", "text": "hundreds of millions give a huge **surface area**, and so does the dense capillary network." },
+            {
+              "emoji": "📄",
+              "lead": "Thin walls:",
+              "text": "alveolar epithelium and capillary endothelium are each one flattened cell thick, a **short diffusion pathway**."
             },
             {
-              "lead": "Carbon dioxide.",
-              "text": "Carbon dioxide diffuses from the blood into the alveolar air, and is breathed out."
+              "emoji": "🩸",
+              "lead": "Blood flow:",
+              "text": "blood arriving is deoxygenated. Oxygen joins haemoglobin, and oxygenated blood is carried away all the time. So oxygen stays low on the blood side."
             },
             {
-              "lead": "Gradient.",
-              "text": "Blood flow and ventilation keep the gradient steep for both gases."
+              "emoji": "🌬️",
+              "lead": "Ventilation:",
+              "text": "breathing keeps replacing the alveolar air, so oxygen stays high and carbon dioxide low in the alveoli."
+            },
+            {
+              "emoji": "🩹",
+              "lead": "When it fails:",
+              "text": "damage that thickens the wall or destroys alveoli lengthens the pathway or cuts the surface area, so less oxygen gets in."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Alveoli are numerous, with a one-cell-thick wall.",
-            "Oxygen diffuses into the blood and carbon dioxide diffuses out.",
-            "Ventilation and blood flow maintain the gradients."
-          ]
+          "type": "tip",
+          "text": "Name both layers: **alveolar epithelium** and **capillary endothelium**. A mark scheme gives no mark for \"capillary wall\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "How does blood flow keep the oxygen gradient steep?",
+          "options": [
+            "Oxygenated blood is carried away and replaced by deoxygenated blood",
+            "It makes the alveolar wall thinner",
+            "It brings fresh air into the alveoli"
+          ],
+          "answer": 0,
+          "right": "Yes. The blood side always has a low oxygen concentration.",
+          "wrong": "Not quite. Bringing in air is ventilation. What does the blood do with the oxygen?"
         }
       ]
     },
     {
-      "heading": "Ventilation",
+      "heading": "Breathing in and out",
+      "stop": { "emoji": "🫁", "word": "Volume, then pressure" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Breathing changes the volume of the thorax. This changes the pressure, so air moves in or out."
+          "text": "This stop covers how muscles change the volume of the thorax, which changes the pressure, which moves air."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "The order of events in inspiration",
-            "prompt": "Put the steps of inspiration in the right order.",
+            "alt": "The order of events in breathing in.",
+            "prompt": "Put the steps of breathing in in the right order.",
             "steps": [
-              "External intercostal muscles contract and the diaphragm contracts",
-              "Ribs move up and out, and the diaphragm flattens",
-              "Volume of the thorax increases",
-              "Pressure in the lungs falls below atmospheric pressure",
+              "The diaphragm and the external intercostal muscles contract",
+              "The diaphragm flattens and the ribs move up and out",
+              "The volume of the thorax increases",
+              "The pressure in the thorax falls below atmospheric pressure",
               "Air flows into the lungs"
             ]
           }
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Inspiration", "Expiration"],
-          "rows": [
-            ["External intercostal muscles", "Contract", "Relax"],
-            ["Diaphragm", "Contracts and flattens", "Relaxes and domes upwards"],
-            ["Rib cage", "Moves up and out", "Moves down and in"],
-            ["Volume of thorax", "Increases", "Decreases"],
-            ["Pressure in lungs", "Falls below atmospheric", "Rises above atmospheric"],
-            ["Air movement", "Into the lungs", "Out of the lungs"]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬇️",
+              "lead": "Breathing in:",
+              "text": "the **diaphragm contracts** and flattens. The **external intercostals contract**, lifting the ribs up and out. Volume up, pressure down, air in."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "Breathing out at rest:",
+              "text": "mostly passive. The diaphragm and external intercostals relax, the ribs fall and the **elastic fibres recoil**. Volume down, pressure up above atmospheric, air out."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Forced breathing out:",
+              "text": "the **internal intercostals contract**, pulling the ribs down and in. Abdominal muscles contract and push the diaphragm up."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Antagonistic:",
+              "text": "the internal and external intercostals pull the ribs opposite ways. When one set contracts, the other relaxes."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Normal expiration is passive. The ribs fall and the elastic lung tissue recoils.",
-            "In forced expiration, the internal intercostal muscles contract to pull the ribs down and in. The abdominal muscles push the diaphragm up.",
-            "The internal and external intercostal muscles are antagonistic, so one set relaxes while the other contracts."
+            { "wrong": "The lungs suck air in", "right": "Muscles enlarge the thorax. Lower pressure lets air flow in" },
+            { "wrong": "The diaphragm relaxes to breathe in", "right": "It contracts and flattens" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Inspiration: muscles contract, thorax volume rises, pressure falls, air flows in.",
-            "Normal expiration is passive, using elastic recoil.",
-            "Internal intercostals are used for forced expiration."
-          ]
+          "type": "tip",
+          "text": "Give both links: the **volume** of the thorax changes, so the **pressure** changes. \"Thorax\" or \"lungs\" is accepted for thoracic cavity."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which muscles contract when you blow out hard?",
+          "options": ["Internal intercostals and abdominal muscles", "External intercostals and diaphragm", "Smooth muscle in the bronchioles"],
+          "answer": 0,
+          "right": "Right. Forced breathing out is active: these pull the ribs down and push the diaphragm up.",
+          "wrong": "Not quite. The external intercostals and diaphragm are for breathing in."
         }
       ]
     },
     {
-      "heading": "Lung volumes and the spirometer",
+      "heading": "Lung volumes",
+      "stop": { "emoji": "📊", "word": "Read the trace" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A spirometer records the volume of air breathed in and out. It can also measure oxygen uptake."
+          "text": "This stop covers how a spirometer measures breathing, and how to read its trace."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Tidal volume",
-              "meaning": "The volume of air breathed in or out in one normal breath."
-            },
-            {
-              "term": "Vital capacity",
-              "meaning": "The greatest volume of air that can be breathed out after the deepest possible breath in."
-            },
-            {
-              "term": "Breathing rate",
-              "meaning": "The number of breaths per minute."
-            },
-            {
-              "term": "Oxygen uptake",
-              "meaning": "The volume of oxygen absorbed into the blood per unit time."
-            }
+            { "term": "Tidal volume", "meaning": "The volume of air breathed in or out in one normal breath, about 0.5 dm³ at rest." },
+            { "term": "Breathing rate", "meaning": "The number of breaths per minute." },
+            { "term": "Vital capacity", "meaning": "The largest volume you can breathe out after the deepest possible breath in." },
+            { "term": "Oxygen uptake", "meaning": "The volume of oxygen absorbed by the body per minute." }
           ]
         },
         {
@@ -298,71 +349,205 @@
           "label": "Ventilation rate",
           "formula": "ventilation rate = tidal volume × breathing rate",
           "arrows": [
-            {
-              "point": "ventilation rate",
-              "label": "Cubic decimetres per minute (dm³/min)"
-            },
-            {
-              "point": "tidal volume",
-              "label": "Cubic decimetres (dm³)"
-            },
-            {
-              "point": "breathing rate",
-              "label": "Breaths per minute"
-            }
+            { "point": "ventilation rate", "label": "Volume per minute (dm³ min⁻¹)" },
+            { "point": "tidal volume", "label": "Volume of one breath (dm³)" },
+            { "point": "breathing rate", "label": "Breaths per minute" }
           ]
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A spirometer trace",
+            "alt": "Lung volume against time from 0 to 50 s. Normal breaths rise from 2.5 to 3.0 dm³ every 5 s. At 30 s the person breathes in as deeply as possible, to 5.5 dm³ at 35 s, then out fully to 1.0 dm³ at 40 s, then breathes normally again.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in s", "min": 0, "max": 50, "step": 10 },
+              "y": { "title": "lung volume in dm³", "min": 0, "max": 6, "step": 1 },
+              "series": [
+                {
+                  "name": "lung volume",
+                  "points": [
+                    [0, 2.5], [2.5, 3.0], [5, 2.5], [7.5, 3.0], [10, 2.5], [12.5, 3.0], [15, 2.5], [17.5, 3.0],
+                    [20, 2.5], [22.5, 3.0], [25, 2.5], [27.5, 3.0], [30, 2.5], [35, 5.5], [40, 1.0], [45, 2.5]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Tidal volume: each normal breath rises from 2.5 to 3.0 dm³, so 3.0 − 2.5 = 0.5 dm³.",
+            "Breathing rate: one breath every 5 s, so 60 ÷ 5 = 12 breaths per minute.",
+            "Ventilation rate = 0.5 × 12 = 6.0 dm³ min⁻¹.",
+            "Vital capacity: from the deepest breath in to the fullest breath out, 5.5 − 1.0 = 4.5 dm³."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a ventilation rate from a tidal volume and a breathing rate.",
+            "question": "A person has a tidal volume of {tv} dm³ and a breathing rate of {br} breaths per minute. Calculate the ventilation rate.",
+            "variables": [
+              { "id": "tv", "min": 0.4, "max": 0.8, "step": 0.05 },
+              { "id": "br", "min": 10, "max": 20, "step": 1 }
+            ],
+            "answer": { "formula": "tv * br", "unit": "dm³ min⁻¹", "decimals": 1, "tolerance_percent": 2 },
+            "working": ["Ventilation rate = tidal volume × breathing rate.", "Ventilation rate = {tv} × {br} = {answer} dm³ min⁻¹."]
+          }
+        },
+        { "type": "subheading", "text": "Oxygen uptake" },
         {
           "type": "list",
           "items": [
-            "In a spirometer trace, the height of each wave is the tidal volume, and the number of waves per minute is the breathing rate.",
-            "A person breathes through a mouthpiece from a chamber of oxygen. Soda lime absorbs the carbon dioxide breathed out.",
-            "The total volume in the chamber falls as oxygen is used. The slope of the trace gives the rate of oxygen uptake.",
-            "Exercise raises the tidal volume and the breathing rate, so oxygen uptake rises."
+            "Soda lime in the spirometer absorbs the carbon dioxide breathed out.",
+            "So the gas in the chamber slowly falls as the person takes oxygen out. The trace drifts down.",
+            "The fall in volume per minute is the **oxygen uptake**. It rises in exercise, along with tidal volume and breathing rate.",
+            "For long tests, fill the chamber with oxygen-enriched air, so blood oxygen doesn't fall too low. Use a nose clip and a disinfected mouthpiece."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Ventilation rate is tidal volume multiplied by breathing rate.",
-            "Vital capacity is the greatest volume breathed out after the deepest breath in.",
-            "Oxygen uptake is found from the slope of the spirometer trace."
+            { "wrong": "Leaving dm³ when cm³ is asked for", "right": "1 dm³ = 1000 cm³, so 0.75 dm³ = 750 cm³" },
+            { "wrong": "Reading tidal volume from zero", "right": "It is the height of one normal breath, trough to peak" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write \"breaths per minute\" in words. A mark scheme refuses \"BPM\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "In exercise, the breathing rate stays the same but the ventilation rate doubles. What changed?",
+          "options": ["The tidal volume doubled", "The vital capacity doubled", "Oxygen uptake halved"],
+          "answer": 0,
+          "right": "Yes. Ventilation rate is tidal volume × breathing rate, so each breath is twice as deep.",
+          "wrong": "Not quite. Which two numbers multiply to give the ventilation rate?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A person has a tidal volume of 0.5 dm³ and takes 14 breaths per minute. Calculate the ventilation rate.",
-      "a": "0.5 × 14 = 7 dm³ per minute."
+      "q": "A cat's ventilation rate is 0.96 dm³ min⁻¹ and its breathing rate is 30 breaths per minute. Calculate its tidal volume in cm³.",
+      "a": "0.96 dm³ = 960 cm³. 960 ÷ 30 = 32 cm³.",
+      "marks": 2,
+      "points": ["Converts 0.96 dm³ to **960 cm³**.", "960 ÷ 30 = **32 cm³**."]
     },
     {
-      "q": "Explain how the structure of the alveolus makes gas exchange rapid.",
-      "a": "The wall is one cell thick, so the diffusion distance is short. There are millions of alveoli, giving a large surface area. Capillaries surround them and blood flow maintains a steep gradient. Ventilation brings fresh air."
+      "q": "Describe how goblet cells and ciliated epithelium protect the lungs.",
+      "a": "Goblet cells secrete mucus, which traps dust and pathogens. Cilia beat to move the mucus up and away from the lungs.",
+      "marks": 2,
+      "points": ["Goblet cells secrete **mucus** that traps particles and pathogens.", "**Cilia** beat to move mucus away from the lungs."]
     },
     {
-      "q": "Describe how air is drawn into the lungs during inspiration.",
-      "a": "The external intercostal muscles and the diaphragm contract. The ribs move up and out and the diaphragm flattens. The volume of the thorax increases and the pressure in the lungs falls below atmospheric pressure, so air flows in."
+      "q": "Explain the role of the elastic fibres in the alveoli.",
+      "a": "They stretch as the alveoli fill when you breathe in, then recoil when you breathe out, helping to push air out.",
+      "marks": 2,
+      "points": ["**Stretch** when breathing in.", "**Recoil** to help push air out."]
+    },
+    {
+      "q": "Describe how air is forced out of the lungs during forced breathing out.",
+      "a": "The internal intercostal muscles contract, pulling the ribs down and in, and the abdominal muscles push the diaphragm up. The volume of the thorax falls, so the pressure rises above atmospheric and air flows out.",
+      "marks": 3,
+      "points": [
+        "**Internal intercostals** contract; ribs move down and in.",
+        "Thorax **volume decreases**.",
+        "**Pressure** rises above atmospheric, so air moves out."
+      ]
+    },
+    {
+      "q": "In emphysema, the walls between alveoli break down, leaving fewer, larger air spaces, and the elastic fibres are destroyed. Explain why less oxygen reaches the blood.",
+      "a": "Fewer, larger air spaces have a smaller surface area, so oxygen diffuses into the blood more slowly. The lungs can't recoil to push stale air out, so the alveolar air is replaced less and the gradient is less steep.",
+      "marks": 3,
+      "points": [
+        "Smaller **surface area** for diffusion.",
+        "Lungs can't **recoil**, so alveolar air is replaced less.",
+        "Less steep **gradient**, so a slower rate of diffusion into the blood."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.3.2c", "AQA 3.3.2d", "AQA 3.3.2e"],
+      "worked_example": {
+        "exemplar_id": "bdf4cdd0-ad93-4aeb-a6c7-f8c608db98fb",
+        "source": "AQA jun 2018, Paper 1, Q10.1",
+        "question": "**Describe the gross structure of the human gas exchange system and how we breathe in and out.**",
+        "marks": 6,
+        "think": [
+          "Name the airways **in order**, from the trachea to the alveoli.",
+          "Breathing in: which muscles contract? Then what happens to **volume** and **pressure**?",
+          "Breathing out: which muscles, then volume and pressure the other way."
+        ],
+        "answer_points": [
+          "The trachea, bronchi, bronchioles and alveoli are named.",
+          "They are given **in the right order**, from trachea to alveoli.",
+          "Breathing in: the **diaphragm contracts** and the **external intercostal muscles contract**.",
+          "So the volume of the thoracic cavity increases and the pressure falls below atmospheric: air moves in.",
+          "Breathing out: the diaphragm relaxes and the **internal intercostal muscles contract**.",
+          "So the volume of the thoracic cavity decreases and the pressure rises above atmospheric: air moves out."
+        ],
+        "tip": "For breathing out, \"the diaphragm and external intercostals relax and the lung tissue recoils\" is accepted too. Naming parts of other body systems loses the naming mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Lung disease and the evidence",
+          "stop": { "emoji": "🚭", "word": "Disease and data" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The gross structure of the gas exchange system, the alveolar epithelium and the mechanism of breathing are examined in this course. Gas exchange in other organisms is in the next note."
+              "text": "Your course also asks you to interpret how lung disease affects breathing and gas exchange, and to judge data on its causes."
             },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧶",
+                  "lead": "Fibrosis:",
+                  "text": "scar tissue thickens the alveolar walls. The diffusion pathway is longer and the lungs stretch less, so tidal volume falls."
+                },
+                {
+                  "emoji": "🎈",
+                  "lead": "Emphysema:",
+                  "text": "elastic fibres are destroyed and alveolar walls break down. Less **surface area**, and the lungs can't recoil to push air out."
+                },
+                {
+                  "emoji": "🌫️",
+                  "lead": "Asthma:",
+                  "text": "the smooth muscle in the bronchioles contracts and the lining swells and makes mucus. The airways narrow, so less air flows."
+                },
+                {
+                  "emoji": "📉",
+                  "lead": "Result:",
+                  "text": "less oxygen diffuses into the blood, so less is available for aerobic respiration. People tire quickly and breathe faster."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Reading the evidence" },
             {
               "type": "list",
               "items": [
-                "Know the gross structure limited to the alveoli, bronchioles, bronchi, trachea and lungs.",
-                "Explain the role of the diaphragm and the antagonistic external and internal intercostal muscles in causing pressure changes in the thoracic cavity."
+                "Smoking and air pollution are **risk factors**: they raise the chance of lung disease. Others include age, genes and some jobs.",
+                "A **correlation** shows two things change together. It doesn't prove one causes the other, unless other variables are ruled out or a mechanism is shown.",
+                "Large studies over many years linked smoking to lung disease. That evidence led to laws, such as banning smoking in enclosed public places."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Areas with more air pollution have more lung disease. What can you conclude?",
+              "options": [
+                "There is a correlation, which doesn't on its own prove cause",
+                "Pollution causes all lung disease",
+                "Pollution has no effect"
+              ],
+              "answer": 0,
+              "right": "Right. Something else, such as more smoking in those areas, could explain it.",
+              "wrong": "Not quite. Does two things changing together prove one causes the other?"
             }
           ]
         }
@@ -370,46 +555,139 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2.1"],
+      "worked_example": {
+        "exemplar_id": "0dc1611f-d427-46dd-a49b-15a566fd2dda",
+        "source": "EDEXCEL jun 2023, Paper 1, Q6(b)(i)",
+        "question": "Shrews are very small mammals that eat insects and maintain a body temperature of 40 °C. They need a good supply of oxygen as they lose heat rapidly.\n\n**Explain how the structure of their lungs enables shrews to get oxygen into the body rapidly.**",
+        "marks": 4,
+        "think": [
+          "Think of Fick's law: **surface area**, **thickness**, **concentration difference**.",
+          "Which part of the lung gives the surface area, and which the thin wall?",
+          "What keeps the concentration difference high?"
+        ],
+        "answer_points": [
+          "Many **alveoli** give a large surface area for gas exchange.",
+          "Alveoli have walls **one cell thick**.",
+          "So the **diffusion pathway is short**.",
+          "A **network of capillaries** round the alveoli maintains the concentration gradient, and adds surface area."
+        ],
+        "tip": "A large SA:V is accepted for the surface area point, and \"epithelium\" for the wall."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Fick's law",
+          "stop": { "emoji": "🧮", "word": "Area, gradient, thickness" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Properties of gas exchange surfaces: a large surface area to volume ratio, a thin surface, and a difference in concentration.",
-                "Calculate the rate of diffusion using Fick's law, from surface area, concentration difference and thickness.",
-                "Explain how the structure of the mammalian lung is adapted for rapid gas exchange."
+              "type": "paragraph",
+              "text": "Your course also asks you to use Fick's law to work out how fast gas exchange can be."
+            },
+            {
+              "type": "equation",
+              "label": "Fick's law",
+              "formula": "rate of diffusion ∝ surface area × difference in concentration ÷ thickness",
+              "arrows": [
+                { "point": "surface area", "label": "Area for exchange" },
+                { "point": "difference in concentration", "label": "Between the two sides" },
+                { "point": "thickness", "label": "Diffusion distance" }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "slider",
+                "alt": "Change the surface area, the concentration difference and the thickness to see the relative rate of diffusion.",
+                "inputs": [
+                  { "id": "area", "label": "Surface area", "unit": "m²", "min": 10, "max": 120, "step": 10, "value": 60 },
+                  { "id": "gradient", "label": "Difference in concentration", "unit": "kPa", "min": 1, "max": 10, "step": 1, "value": 5 },
+                  { "id": "thickness", "label": "Thickness of surface", "unit": "μm", "min": 0.5, "max": 5, "step": 0.5, "value": 1 }
+                ],
+                "outputs": [{ "label": "Relative rate of diffusion", "unit": "a.u.", "formula": "area * gradient / thickness", "decimals": 0 }]
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Healthy lungs: area 100 m², difference 8 kPa, thickness 0.5 μm. Value = 100 × 8 ÷ 0.5 = 1600.",
+                "Diseased lungs: area 40 m², same difference and thickness. Value = 40 × 8 ÷ 0.5 = 640.",
+                "Percentage decrease = (1600 − 640) ÷ 1600 × 100 = 60%."
+              ]
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                { "wrong": "Dividing m² by cm³ for a ratio", "right": "Convert first: 1 m² = 10 000 cm²" },
+                { "wrong": "Doubling thickness doubles the rate", "right": "It halves the rate: thickness is on the bottom" }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The alveolar wall becomes twice as thick. What happens to the rate of diffusion?",
+              "options": ["It halves", "It doubles", "It stays the same"],
+              "answer": 0,
+              "right": "Right. Thickness divides, so twice the thickness gives half the rate.",
+              "wrong": "Not quite. Is thickness on the top or the bottom of Fick's law?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 9.1.1",
-        "CAIE 9.1.2",
-        "CAIE 9.1.3",
-        "CAIE 9.1.4",
-        "CAIE 9.1.5",
-        "CAIE 9.1.6",
-        "CAIE 9.1.7"
-      ],
+      "spec_codes": ["CAIE 9.1.1", "CAIE 9.1.2", "CAIE 9.1.3", "CAIE 9.1.4", "CAIE 9.1.5", "CAIE 9.1.6", "CAIE 9.1.7"],
+      "worked_example": {
+        "exemplar_id": "4c368bfb-8fbd-472c-92d3-4db21770ea4f",
+        "source": "CAMBRIDGE jun 2024, Paper 23, Q3(b)(ii)",
+        "question": "**Suggest and explain how a steep oxygen concentration gradient is maintained in the lungs.**",
+        "marks": 4,
+        "think": [
+          "Look at the **blood side**: what is the blood like when it arrives, and where does the oxygen go?",
+          "Is the blood still, or always moving?",
+          "Now the **air side**: what keeps oxygen high in the alveoli?"
+        ],
+        "answer_points": [
+          "Blood arriving in the alveolar capillaries is **deoxygenated**, with a low partial pressure of oxygen.",
+          "Oxygen is taken up by **haemoglobin**, forming oxyhaemoglobin.",
+          "Oxygenated blood is **continually carried away**, to the pulmonary vein.",
+          "A large **network of capillaries** surrounds the alveoli.",
+          "**Ventilation** keeps replacing the alveolar air, bringing in more oxygen."
+        ],
+        "tip": "\"Ventilation\" alone earns nothing: say what it does, such as replacing the alveolar air."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Plan diagrams of airway walls",
+          "stop": { "emoji": "✏️", "word": "Draw the layers" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks you to draw plan diagrams of the walls of the trachea and a bronchus."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Describe the structure of the system: lungs, trachea, bronchi, bronchioles, alveoli and the capillary network.",
-                "Describe where cartilage, ciliated epithelium, goblet cells, squamous epithelium of alveoli, smooth muscle and capillaries are found, and what each does.",
-                "Ciliated cells, goblet cells and mucous glands maintain health: mucus traps particles and pathogens, and cilia move the mucus away from the lungs.",
-                "Recognise these tissues, and the trachea, bronchi, bronchioles and alveoli, in slides, photomicrographs and electron micrographs.",
-                "Make plan diagrams of transverse sections of the walls of the trachea and a bronchus. A plan diagram shows tissue layers as outlines, with no individual cells.",
-                "Describe gas exchange between alveolar air and capillary blood."
+                { "lead": "Outline", "text": "Draw each tissue layer as an area with clear, continuous outlines. **No individual cells**." },
+                { "lead": "Proportion", "text": "Keep the thickness of each layer in proportion to the slide." },
+                { "lead": "No shading", "text": "Use sharp pencil lines only, with no shading or colour." },
+                {
+                  "lead": "Label",
+                  "text": "Label from the lumen outward: ciliated epithelium, the layer with glands, cartilage and smooth muscle. Ruled label lines must touch the layer."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌬️", "lead": "Trachea:", "text": "one wide C-shaped band of cartilage, with smooth muscle across the open gap." },
+                { "emoji": "🔱", "lead": "Bronchus:", "text": "several separate blocks of cartilage spaced round the wall." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What must a plan diagram not show?",
+              "options": ["Individual cells", "Tissue layers", "Labels"],
+              "answer": 0,
+              "right": "Yes. A plan shows only the outlines of tissue layers.",
+              "wrong": "Not quite. A plan diagram is a map of the layers. What is too small for it?"
             }
           ]
         }
@@ -417,30 +695,31 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 3.1.1c", "OCR 3.1.1d", "OCR 3.1.1e", "OCR 3.1.1h"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know the distribution and functions of cartilage, ciliated epithelium, goblet cells, smooth muscle and elastic fibres in the trachea, bronchi, bronchioles and alveoli.",
-                "Explain ventilation using the rib cage, the internal and external intercostal muscles and the diaphragm.",
-                "Analyse and interpret primary and secondary data on vital capacity, tidal volume, breathing rate and oxygen uptake, such as from a spirometer or data logger.",
-                "Examine microscope slides to show the histology of exchange surfaces."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "a653b139-92b7-4637-8b8a-2e18dc8d435a",
+        "source": "OCR jun 2018, Paper 1, Q21(a)(ii)",
+        "question": "The greater blue-ringed octopus is one of the most venomous of all animals. Its bite contains tetrodotoxin (TTX), a neurotoxin that can cause paralysis and death within minutes.\n\nA common cause of death from TTX poisoning is suffocation (not getting enough oxygen) as a result of paralysis of the diaphragm.\n\n**Explain how paralysis of the diaphragm could lead to suffocation.**",
+        "marks": 2,
+        "think": [
+          "A paralysed diaphragm can't contract. What then happens to the **volume** of the thorax?",
+          "So what happens to the **pressure**?",
+          "And so to the air drawn in?"
+        ],
+        "answer_points": [
+          "Little or no increase in the **volume** of the thorax.",
+          "Little or no decrease in the **pressure** in the thorax.",
+          "So little or no air is drawn into the lungs."
+        ],
+        "tip": "Explain what happens with the diaphragm paralysed. Describing normal breathing instead earns 1 mark at most."
+      }
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "1b3acbd5-3c27-4345-a532-311af827a464",
       "dd7299d7-03ed-47dc-bdf8-16c39a6632ea",
@@ -458,6 +737,11 @@
       "7d753be8-7dc8-4ff5-8027-f5c4bfbd7938",
       "9142b125-0723-440e-b1e3-34a1612c960f"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "bdf4cdd0-ad93-4aeb-a6c7-f8c608db98fb",
+      "0dc1611f-d427-46dd-a49b-15a566fd2dda",
+      "4c368bfb-8fbd-472c-92d3-4db21770ea4f",
+      "a653b139-92b7-4637-8b8a-2e18dc8d435a"
+    ]
   }
 }

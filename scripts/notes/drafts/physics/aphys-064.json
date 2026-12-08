@@ -3,181 +3,448 @@
   "concept_id": "aphys-064",
   "subject": "physics",
   "title": "Gravitational fields and Newton's law of gravitation",
-  "key_idea": "A gravitational field is a region where a mass feels a force because of another mass. Its strength is the force on each kilogram, g = F/m. Newton's law gives the force between point masses, and from it g = GM/r² for a point mass.",
+  "key_idea": "A gravitational field is a region where a mass feels a force. Its strength is the force per kilogram, g = F ÷ m. Newton's law, F = Gm₁m₂ ÷ r², then gives g = GM ÷ r² round a point mass: an inverse-square fall with distance.",
   "sections": [
     {
-      "heading": "Gravitational fields",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section defines a field, shows how to draw one and defines gravitational field strength."
+          "text": "Every mass pulls on every other mass, without touching. A field describes that pull at every point in space."
+        },
+        {
+          "type": "paragraph",
+          "text": "This note defines the field, gives Newton's law for the force between two masses, and combines them to find the field round a planet or star."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Force field",
-              "meaning": "A region in which a body experiences a non-contact force."
+              "meaning": "A region in which a body feels a non-contact force."
             },
             {
               "term": "Gravitational field",
-              "meaning": "A region in which a mass experiences a force because of another mass."
+              "meaning": "A region in which a mass feels a force because of another mass."
             },
             {
               "term": "Gravitational field strength, g",
-              "meaning": "The force acting per unit mass on a small test mass placed at that point."
+              "meaning": "The force per unit mass on a small test mass placed at that point."
+            },
+            {
+              "term": "Point mass",
+              "meaning": "A mass treated as if it were all at one point."
+            },
+            {
+              "term": "Gravitational constant, G",
+              "meaning": "6.67 × 10⁻¹¹ N m² kg⁻², the same everywhere in the Universe."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which objects produce a gravitational field?",
+          "options": [
+            "Any object with mass",
+            "Only planets and stars",
+            "Only objects that are moving"
+          ],
+          "answer": 0,
+          "right": "Right. Mass is the source of a gravitational field, however small.",
+          "wrong": "Not quite. What does a gravitational field act on, and come from?"
+        }
+      ]
+    },
+    {
+      "heading": "Drawing the field",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Lines point inwards"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how field lines map a gravitational field."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The radial field round a planet",
+            "alt": "Field lines round a spherical mass, seen as a point: straight lines from every direction pointing in towards the centre. They are closest together near the mass, where the field is strongest, and spread out further away.",
+            "brief": {
+              "kind": "field-pattern",
+              "field": "point-charge",
+              "charge": "−",
+              "labelled": false,
+              "points": []
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Gravitational fields are due to objects having **mass**.",
-            "The field is a **vector**: it has a size and a direction, the direction a mass would be pulled.",
-            "Gravity is a universal force that acts between all matter, and it is always attractive.",
-            "Field strength is measured in N/kg, which is the same as m/s²."
+            {
+              "emoji": "➡️",
+              "lead": "The arrow",
+              "text": "on a field line shows the direction of the **force on a mass** placed there."
+            },
+            {
+              "emoji": "📏",
+              "lead": "The spacing",
+              "text": "shows the strength: closer lines, stronger field."
+            },
+            {
+              "emoji": "🌍",
+              "lead": "Round a sphere",
+              "text": "the field is **radial**: the lines point to its centre and spread out with distance, so the field weakens."
+            },
+            {
+              "emoji": "🛣️",
+              "lead": "Near a planet's surface",
+              "text": "the lines are almost **parallel and equally spaced**, so the field there is close to **uniform**."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "One field of several:",
+              "text": "electric and magnetic fields also give forces without contact. Gravity is the one that acts on mass, and it always attracts."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give one mark for \"the direction of the force\" and one for \"on a mass\". Name both: the force, and the mass it acts on."
+        },
+        {
+          "type": "quick-check",
+          "q": "On a field-line diagram round a planet, where is the field strongest?",
+          "options": [
+            "Near the surface, where the lines are closest",
+            "Far away, where the lines spread out",
+            "It is the same everywhere"
+          ],
+          "answer": 0,
+          "right": "Right. Closer lines mean a stronger field.",
+          "wrong": "Not quite. What does the spacing of the lines show?"
+        }
+      ]
+    },
+    {
+      "heading": "Field strength",
+      "stop": {
+        "emoji": "🏋️",
+        "word": "Force per kilogram"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the field a number: the force on each kilogram."
         },
         {
           "type": "equation",
           "label": "Gravitational field strength",
-          "formula": "g = F / m",
+          "formula": "g = F ÷ m",
           "arrows": [
             {
               "point": "g",
-              "label": "Gravitational field strength (N/kg)"
+              "label": "Field strength (N kg⁻¹)"
             },
             {
               "point": "F",
-              "label": "Gravitational force on the mass (N)"
+              "label": "Gravitational force (N)"
             },
             {
               "point": "m",
-              "label": "Mass in the field (kg)"
+              "label": "Mass placed in the field (kg)"
             }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Field lines"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Field lines show the direction of the force on a mass placed in the field.",
-            "Arrows point in the direction a mass would move, so they point towards the centre of a planet.",
-            "The closer together the lines, the stronger the field.",
-            "Around a sphere the field is **radial**: lines point straight in towards the centre.",
-            "Near the surface of a planet the lines are almost parallel and equally spaced, so the field is **uniform**."
+            {
+              "emoji": "↗️",
+              "lead": "A vector:",
+              "text": "g points the same way as the force on a mass, towards the mass making the field."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "Units:",
+              "text": "N kg⁻¹ is the same as m s⁻². Near the surface, g is numerically equal to the acceleration of free fall."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Turn it round:",
+              "text": "F = mg gives the force on any mass in a known field."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "A gravitational field is a region where a mass feels a force.",
-            "g = F/m is the force per unit mass, in N/kg.",
-            "Field lines point towards the mass; closer lines mean a stronger field."
+            "A **3.0 kg** rock on Mars feels a gravitational force of **11.1 N**. Find g on Mars.",
+            "g = 11.1 ÷ 3.0 = **3.7 N kg⁻¹**",
+            "A 70 kg astronaut there: F = 70 × 3.7 = 259 N"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 5.0 kg mass feels a gravitational force of 7.5 N. What is g there?",
+          "options": [
+            "1.5 N kg⁻¹",
+            "37.5 N kg⁻¹",
+            "0.67 N kg⁻¹"
+          ],
+          "answer": 0,
+          "right": "Right. g = 7.5 ÷ 5.0 = 1.5 N kg⁻¹.",
+          "wrong": "Not quite. Field strength is force per kilogram: divide F by m."
         }
       ]
     },
     {
       "heading": "Newton's law of gravitation",
+      "stop": {
+        "emoji": "🍎",
+        "word": "Every mass attracts"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every mass attracts every other mass. Newton's law gives the size of that force between two point masses."
+          "text": "This stop gives the size of the force between any two masses."
         },
         {
           "type": "equation",
           "label": "Newton's law of gravitation",
-          "formula": "F = G m₁ m₂ / r²",
+          "formula": "F = Gm₁m₂ ÷ r²",
           "arrows": [
             {
               "point": "F",
-              "label": "Force between the masses (N)"
+              "label": "Force on each mass (N)"
             },
             {
               "point": "G",
-              "label": "Gravitational constant"
+              "label": "6.67 × 10⁻¹¹ N m² kg⁻²"
             },
             {
-              "point": "m₁ m₂",
+              "point": "m₁m₂",
               "label": "The two masses (kg)"
             },
             {
-              "point": "r",
-              "label": "Distance between their centres (m)"
+              "point": "r²",
+              "label": "Distance between centres, squared (m²)"
             }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✖️",
+              "lead": "Product of the masses:",
+              "text": "double one mass and the force doubles."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Inverse square:",
+              "text": "double the distance and the force falls to a quarter."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Equal and opposite:",
+              "text": "each mass pulls the other with the same size of force."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Always attractive,",
+              "text": "and it acts between all matter: gravity is universal."
+            },
+            {
+              "emoji": "⚪",
+              "lead": "A uniform sphere",
+              "text": "acts, at any point outside it, as a point mass at its centre. So r is measured **centre to centre**."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find the force between the Earth (**5.97 × 10²⁴ kg**) and the Moon (**7.35 × 10²² kg**), whose centres are **3.84 × 10⁸ m** apart.",
+            "F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 7.35 × 10²² ÷ (3.84 × 10⁸)²",
+            "F = 2.927 × 10³⁷ ÷ 1.475 × 10¹⁷",
+            "F = **1.98 × 10²⁰ N**, on each body"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the gravitational force between two lead spheres in a laboratory.",
+            "question": "A lead sphere of mass {a} kg and a smaller one of mass {b} kg have their centres {r} m apart. Calculate the gravitational force between them, in units of 10⁻⁹ N. Use G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+            "variables": [
+              {
+                "id": "a",
+                "min": 50,
+                "max": 200,
+                "step": 10
+              },
+              {
+                "id": "b",
+                "min": 1,
+                "max": 10,
+                "step": 0.5
+              },
+              {
+                "id": "r",
+                "min": 0.4,
+                "max": 1.0,
+                "step": 0.05
+              }
+            ],
+            "answer": {
+              "formula": "0.0667 * a * b / (r * r)",
+              "unit": "× 10⁻⁹ N",
+              "decimals": 2,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "F = Gm₁m₂ ÷ r²",
+              "F = 6.67 × 10⁻¹¹ × {a} × {b} ÷ {r}²",
+              "F = {answer} × 10⁻⁹ N"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Measuring r from the surface",
+              "right": "Measure from centre to centre"
+            },
+            {
+              "wrong": "Forgetting to square r",
+              "right": "Square the distance: it is an inverse-square law"
+            },
+            {
+              "wrong": "Leaving distances in km",
+              "right": "Change them to metres first"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To state the law, give both parts: the force is proportional to the product of the masses, and inversely proportional to the square of their separation."
+        },
+        {
+          "type": "quick-check",
+          "q": "The distance between two masses is halved. What happens to the force between them?",
+          "options": [
+            "It halves",
+            "It doubles",
+            "It becomes four times bigger"
           ],
-          "where": ["G = 6.67 × 10⁻¹¹ N m² kg⁻²"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The force is proportional to the **product of the masses**.",
-            "The force is inversely proportional to the **square of the distance**: double r and F falls to a quarter.",
-            "The two masses pull on each other with equal and opposite forces."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "The law is for point masses. A uniform sphere acts as if all its mass were at its centre, for any point outside it, so r is measured from the centre."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "F = Gm₁m₂/r²: an inverse-square law, always attractive.",
-            "r is the distance between the centres of the masses.",
-            "A uniform sphere acts as a point mass at its centre."
-          ]
+          "answer": 2,
+          "right": "Right. F ∝ 1 ÷ r², and (1 ÷ ½)² = 4.",
+          "wrong": "Not quite. The distance is squared in the law."
         }
       ]
     },
     {
-      "heading": "Field strength of a point mass",
+      "heading": "The field of a point mass",
+      "stop": {
+        "emoji": "🪐",
+        "word": "g falls with distance"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Combining the definition of g with Newton's law gives the field strength at distance r from a point mass M."
+          "text": "This stop joins the last two to give the field strength at any distance from a planet or star."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Start",
-              "text": "Place a small test mass m at distance r from the mass M."
+              "lead": "Test mass",
+              "text": "Put a small mass m at distance r from the centre of a mass M."
             },
             {
               "lead": "Force",
-              "text": "Newton's law gives F = GMm/r²."
+              "text": "Newton's law gives F = GMm ÷ r²."
             },
             {
-              "lead": "Per unit mass",
-              "text": "Use g = F/m, so g = (GMm/r²) ÷ m."
+              "lead": "Per kilogram",
+              "text": "g = F ÷ m = (GMm ÷ r²) ÷ m."
             },
             {
               "lead": "Cancel",
-              "text": "The test mass m cancels, leaving g = GM/r²."
+              "text": "m cancels, leaving g = GM ÷ r².",
+              "why": "g does not depend on the test mass: it belongs to the field."
             }
           ]
         },
         {
           "type": "equation",
           "label": "Field strength of a point mass",
-          "formula": "g = G M / r²",
+          "formula": "g = GM ÷ r²",
           "arrows": [
             {
-              "point": "g",
-              "label": "Gravitational field strength (N/kg)"
-            },
-            {
               "point": "M",
-              "label": "Mass producing the field (kg)"
+              "label": "Mass making the field (kg)"
             },
             {
-              "point": "r",
-              "label": "Distance from the centre of M (m)"
+              "point": "r²",
+              "label": "Distance from its centre, squared (m²)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📐",
+              "lead": "Inverse square:",
+              "text": "double r and g falls to a quarter; triple it and g falls to a ninth."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "One body, any two points:",
+              "text": "GM is fixed, so g × r² is the same everywhere outside it."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Mass from g:",
+              "text": "rearrange to M = gr² ÷ G."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Height above a planet:",
+              "text": "r = radius + height."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "How far from the Earth's centre is g = **2.45 N kg⁻¹**? Use M = 5.97 × 10²⁴ kg.",
+            "r² = GM ÷ g = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ 2.45 = 1.625 × 10¹⁴ m²",
+            "r = √(1.625 × 10¹⁴) = **1.27 × 10⁷ m**",
+            "Check: that is twice the Earth's radius, 6.37 × 10⁶ m, and 9.81 ÷ 4 = 2.45 N kg⁻¹."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌍",
+              "lead": "The slider",
+              "text": "uses the data-booklet values G = 6.67 × 10⁻¹¹ N m² kg⁻², Earth's mass 5.97 × 10²⁴ kg and Earth's radius 6.37 × 10⁶ m."
             }
           ]
         },
@@ -185,38 +452,44 @@
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing gravitational field strength from a planet of chosen mass at a chosen distance from its centre.",
+            "alt": "Choose a height above the Earth's surface and see the gravitational field strength there, and the weight of a chosen mass.",
             "inputs": [
               {
-                "id": "M",
-                "label": "Mass of planet",
-                "unit": "× 10²⁴ kg",
-                "min": 1,
-                "max": 10,
-                "step": 0.1,
-                "value": 5.97
+                "id": "h",
+                "label": "Height above the surface",
+                "unit": "km",
+                "min": 0,
+                "max": 40000,
+                "step": 100,
+                "value": 0
               },
               {
-                "id": "r",
-                "label": "Distance from centre",
-                "unit": "× 10⁶ m",
-                "min": 6.4,
-                "max": 40,
-                "step": 0.1,
-                "value": 6.4
+                "id": "m",
+                "label": "Mass",
+                "unit": "kg",
+                "min": 1,
+                "max": 100,
+                "step": 1,
+                "value": 70
               }
             ],
             "outputs": [
               {
+                "label": "Distance from the centre, r",
+                "unit": "km",
+                "formula": "6370 + h",
+                "decimals": 0
+              },
+              {
                 "label": "Field strength g",
-                "unit": "N/kg",
-                "formula": "6.67 * 10 * M / (r*r)",
+                "unit": "N kg⁻¹",
+                "formula": "6.67 * 5.97 * 10 ^ 13 / ((6.37 * 10 ^ 6 + h * 1000) ^ 2)",
                 "decimals": 2
               },
               {
-                "label": "Weight of a 70 kg person",
+                "label": "Weight",
                 "unit": "N",
-                "formula": "70 * 6.67 * 10 * M / (r*r)",
+                "formula": "m * 6.67 * 5.97 * 10 ^ 13 / ((6.37 * 10 ^ 6 + h * 1000) ^ 2)",
                 "decimals": 0
               }
             ]
@@ -226,99 +499,287 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the field strength at the surface of a planet, with new numbers each time.",
-            "question": "A planet has mass {M} × 10²⁴ kg and radius {r} × 10⁶ m. Calculate the gravitational field strength at its surface. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+            "alt": "Calculate the gravitational field strength at a moon's orbit around a planet.",
+            "question": "A moon orbits {r} × 10⁶ m from the centre of a planet of mass {M} × 10²⁴ kg. Calculate the planet's gravitational field strength at the moon's orbit. Use G = 6.67 × 10⁻¹¹ N m² kg⁻².",
             "variables": [
               {
                 "id": "M",
-                "min": 1,
-                "max": 10,
+                "min": 1.0,
+                "max": 6.0,
                 "step": 0.5
               },
               {
                 "id": "r",
-                "min": 3,
-                "max": 10,
-                "step": 0.5
+                "min": 10,
+                "max": 50,
+                "step": 2
               }
             ],
             "answer": {
-              "formula": "6.67 * 10 * M / (r*r)",
-              "unit": "N/kg",
-              "decimals": 1,
-              "tolerance_percent": 3
+              "formula": "66.7 * M / (r * r)",
+              "unit": "N kg⁻¹",
+              "decimals": 4,
+              "tolerance_percent": 2
             },
             "working": [
-              "g = GM/r²",
-              "g = (6.67 × 10⁻¹¹ × {M} × 10²⁴) ÷ ({r} × 10⁶)²",
-              "g = {answer} N/kg"
+              "g = GM ÷ r²",
+              "g = 6.67 × 10⁻¹¹ × {M} × 10²⁴ ÷ ({r} × 10⁶)²",
+              "g = {answer} N kg⁻¹"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Near the Earth's surface"
+          "type": "quick-check",
+          "q": "You move from a planet's surface to twice as far from its centre. What happens to g?",
+          "options": [
+            "It halves",
+            "It falls to a quarter",
+            "It stays the same"
+          ],
+          "answer": 1,
+          "right": "Right. g ∝ 1 ÷ r², and (½)² = ¼.",
+          "wrong": "Not quite. g depends on 1 ÷ r², not 1 ÷ r."
+        }
+      ]
+    },
+    {
+      "heading": "Near the Earth's surface",
+      "stop": {
+        "emoji": "🏔️",
+        "word": "Nearly constant"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains why you can treat g as constant for everyday heights."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The Earth's radius is about 6400 km, so a change in height of a few kilometres changes r by a tiny fraction.",
-            "Then g = GM/r² hardly changes, so g is approximately constant at about 9.8 N/kg.",
-            "This field strength is numerically equal to the acceleration of free fall."
+            {
+              "emoji": "📏",
+              "lead": "Heights are tiny",
+              "text": "compared with the Earth's radius of 6370 km."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "So (R + h)² ≈ R²,",
+              "text": "and g = GM ÷ (R + h)² barely changes."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "Example:",
+              "text": "2.0 km up a mountain, g is (6370 ÷ 6372)² = 0.9994 of its surface value: only 0.06% less."
+            },
+            {
+              "emoji": "🛣️",
+              "lead": "The field lines",
+              "text": "there are almost parallel and equally spaced: a **uniform field** of about 9.81 N kg⁻¹."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "g = GM/r² for a point mass, or for a uniform sphere outside it.",
-            "g falls as 1/r²: double the distance and g falls to a quarter.",
-            "Near the surface g is approximately constant, as small height changes barely change r."
-          ]
+          "type": "quick-check",
+          "q": "Where is g noticeably smaller than at the Earth's surface?",
+          "options": [
+            "At 6370 km above the surface",
+            "At the top of a 500 m tower",
+            "2 km up a mountain"
+          ],
+          "answer": 0,
+          "right": "Right. There r = 2R, so g falls to a quarter.",
+          "wrong": "Not quite. Compare the height with the Earth's radius."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define gravitational field strength.",
-      "a": "The force per unit mass acting on a small test mass at that point (g = F/m).",
-      "marks": 1
+      "q": "Define gravitational field strength at a point, and give its unit.",
+      "a": "The gravitational force per unit mass on a small test mass placed at that point. Unit N kg⁻¹.",
+      "marks": 2,
+      "points": [
+        "**Force per unit mass** on a small test mass at that point",
+        "N kg⁻¹ (or m s⁻²)"
+      ]
     },
     {
-      "q": "Two point masses are a distance r apart. State what happens to the force between them when the distance is tripled and one mass is doubled.",
-      "a": "F is proportional to m₁m₂/r². Doubling a mass doubles F; tripling r divides it by 9. The force becomes 2/9 of its original value.",
-      "marks": 3
+      "q": "Two asteroids of mass 2.0 × 10¹⁵ kg and 5.0 × 10¹⁴ kg have their centres 4.0 × 10⁵ m apart. Calculate the gravitational force between them.",
+      "a": "F = Gm₁m₂ ÷ r² = 6.67 × 10⁻¹¹ × 2.0 × 10¹⁵ × 5.0 × 10¹⁴ ÷ (4.0 × 10⁵)² = 4.2 × 10⁸ N.",
+      "marks": 2,
+      "points": [
+        "F = Gm₁m₂ ÷ r²",
+        "F = **4.2 × 10⁸ N**"
+      ]
     },
     {
-      "q": "Derive g = GM/r² for the field strength at distance r from a point mass M.",
-      "a": "Force on a test mass m is F = GMm/r². Field strength is force per unit mass, g = F/m. Substituting and cancelling m gives g = GM/r².",
-      "marks": 3
+      "q": "Derive the equation g = GM ÷ r² for the field strength at distance r from a point mass M.",
+      "a": "A test mass m at distance r feels F = GMm ÷ r². Field strength is force per unit mass, g = F ÷ m. Dividing by m gives g = GM ÷ r².",
+      "marks": 3,
+      "points": [
+        "F = GMm ÷ r² on a test mass m",
+        "g = F ÷ m",
+        "m cancels: **g = GM ÷ r²**"
+      ]
+    },
+    {
+      "q": "At what distance from the Earth's centre is g one ninth of its value at the surface? The Earth's radius is 6.37 × 10⁶ m.",
+      "a": "g ∝ 1 ÷ r², so g is one ninth when r is 3 times the radius: 3 × 6.37 × 10⁶ = 1.91 × 10⁷ m.",
+      "marks": 2,
+      "points": [
+        "g ∝ 1 ÷ r², so r = 3R",
+        "r = **1.91 × 10⁷ m**"
+      ]
+    },
+    {
+      "q": "Use Newton's law to calculate g at the Earth's surface. The Earth's mass is 5.97 × 10²⁴ kg and its radius is 6.37 × 10⁶ m.",
+      "a": "g = GM ÷ r² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ (6.37 × 10⁶)² = 9.81 N kg⁻¹.",
+      "marks": 2,
+      "points": [
+        "g = GM ÷ r², with r the Earth's radius",
+        "g = **9.81 N kg⁻¹**"
+      ]
+    },
+    {
+      "q": "A 1200 kg satellite is where the Earth's field strength is 0.57 N kg⁻¹. Calculate the gravitational force on it.",
+      "a": "F = mg = 1200 × 0.57 = 684 N, about 680 N.",
+      "marks": 1,
+      "points": [
+        "F = mg = **684 N**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.1", "AQA 3.7.2.1", "AQA 3.7.2.2"],
+      "spec_codes": [
+        "AQA 3.7.1",
+        "AQA 3.7.2.1",
+        "AQA 3.7.2.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "6577cb6f-6f66-4840-8c3e-bfa569f0b1fb",
+        "source": "AQA jun 2017, Paper 2, Q07.3",
+        "question": "A small mass released from rest just above the surface of Pluto has an acceleration of 0.617 m s⁻². Assume Pluto has no atmosphere that could provide any resistance to motion.\n\nradius of Pluto = 1.19 × 10⁶ m\n\n**Calculate the mass of Pluto. Give your answer to an appropriate number of significant figures.**",
+        "marks": 3,
+        "think": [
+          "With no air resistance, the acceleration of a falling mass is g.",
+          "Rearrange g = GM ÷ r² to M = gr² ÷ G.",
+          "The data are to 3 significant figures, so the answer is too."
+        ],
+        "answer_points": [
+          "M = gr² ÷ G = 0.617 × (1.19 × 10⁶)² ÷ 6.67 × 10⁻¹¹",
+          "M = **1.31 × 10²² kg**",
+          "Given to 3 significant figures"
+        ],
+        "tip": "The significant-figures mark stands alone: you can earn it even if your number is wrong, as long as you worked something out."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Gravity and electric fields compared",
+          "stop": {
+            "emoji": "⚡",
+            "word": "Alike and unlike"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Force fields arise from the interaction of mass, of static charge, and between moving charges. The direction of a field vector must be worked out by inspection."
+              "text": "Your course asks where force fields come from, and how gravity compares with the electric force."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Similarity: both gravitational and electrostatic forces have inverse-square laws, with field lines, the potential concept and equipotential surfaces.",
-                "Difference: masses always attract, but charges may attract or repel."
+                {
+                  "emoji": "🧭",
+                  "lead": "Three sources:",
+                  "text": "force fields come from mass, from static charge, and between moving charges."
+                },
+                {
+                  "emoji": "➡️",
+                  "lead": "Vectors:",
+                  "text": "a field has a direction at each point, which you work out by inspection: which way would the force on a mass, or a charge, point?"
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "compare",
+                "alt": "Gravitational and electric forces compared: both follow inverse-square laws, use field lines, potential and equipotential surfaces. Gravity always attracts and acts on mass; the electric force attracts or repels and acts on charge.",
+                "items": [
+                  "Gravitational",
+                  "Electric"
+                ],
+                "rows": [
+                  {
+                    "feature": "Acts on",
+                    "values": [
+                      "Mass",
+                      "Charge"
+                    ]
+                  },
+                  {
+                    "feature": "Force law",
+                    "values": [
+                      "F = Gm₁m₂ ÷ r²",
+                      "F = Q₁Q₂ ÷ 4πε₀r²"
+                    ]
+                  },
+                  {
+                    "feature": "Attract or repel",
+                    "values": [
+                      "Always attracts",
+                      "Attracts or repels"
+                    ]
+                  },
+                  {
+                    "feature": "Shared ideas",
+                    "values": [
+                      "Field lines, potential, equipotentials",
+                      "Field lines, potential, equipotentials"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Which is a difference between gravitational and electric forces?",
+              "options": [
+                "Masses always attract, but charges can repel",
+                "Only gravity follows an inverse-square law",
+                "Only electric fields can be drawn with field lines"
+              ],
+              "answer": 0,
+              "right": "Right. That is the key difference.",
+              "wrong": "Not quite. Both are inverse-square and both use field lines."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 12.174", "EDEX 12.175", "EDEX 12.176", "EDEX 12.177"]
+      "spec_codes": [
+        "EDEX 12.174",
+        "EDEX 12.175",
+        "EDEX 12.176",
+        "EDEX 12.177"
+      ],
+      "worked_example": {
+        "exemplar_id": "37450558-9db7-4078-9f66-f3e09a0ee23d",
+        "source": "EDEXCEL jun 2017, Paper 2, Q12(a)",
+        "question": "Two black holes, A and B, orbit each other. Assume that their centre of mass C is the centre of a circular orbit for each black hole.\n\nBlack hole A is in an orbit of radius 2.9 × 10¹⁰ m and black hole B is in an orbit of radius 3.6 × 10¹⁰ m. Both orbit with the same period, so the total distance between them is 6.5 × 10¹⁰ m.\n\nmass of Sun, M☉ = 1.99 × 10³⁰ kg\nmass of black hole A = 36M☉\nmass of black hole B = 29M☉\n\n**Calculate the force between the black holes.**",
+        "marks": 2,
+        "think": [
+          "Newton's law needs the two masses and the distance between their centres.",
+          "The distance is the separation, 6.5 × 10¹⁰ m, not either orbit radius.",
+          "Each mass is a multiple of the Sun's mass."
+        ],
+        "answer_points": [
+          "F = Gm₁m₂ ÷ r² = 6.67 × 10⁻¹¹ × (29 × 1.99 × 10³⁰) × (36 × 1.99 × 10³⁰) ÷ (6.5 × 10¹⁰)²",
+          "F = **6.5 × 10³¹ N**"
+        ],
+        "tip": "The scheme's working uses the separation, 6.5 × 10¹⁰ m, as r. Using an orbit radius gives the wrong force."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -329,7 +790,23 @@
         "CAIE 13.3.1",
         "CAIE 13.3.2",
         "CAIE 13.3.3"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "3017b466-c4f9-4cee-8630-665898d958db",
+        "source": "CAMBRIDGE jun 2025, Paper 44, Q1(b)(ii)",
+        "question": "The gravitational field strength g at a distance x from the centre of a uniform spherical planet of mass M is given by the expression\n\ng = GM ÷ x²\n\nwhere G is the gravitational constant and distance x is greater than the radius of the planet.\n\n**Explain why, for small changes in vertical height near the surface of the planet, g may be assumed to be constant.**",
+        "marks": 2,
+        "think": [
+          "Near the surface, x is the radius plus the height.",
+          "Compare a small height with the radius.",
+          "What does that do to x², and so to g?"
+        ],
+        "answer_points": [
+          "The changes in height are very much smaller than the radius of the planet",
+          "So (radius + height)² ≈ radius², and g hardly changes (or: the field lines there are almost parallel)"
+        ],
+        "tip": "Compare the height with the radius, then say what that does to x², or that the field lines are nearly parallel."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -342,22 +819,78 @@
         "OCR 5.4.2b",
         "OCR 5.4.2c"
       ],
+      "worked_example": {
+        "exemplar_id": "47081c19-56e5-4e49-9b8f-3ef9bbfe93d7",
+        "source": "OCR nov 2020, Paper 3, Q4(b)(i)",
+        "question": "The International Space Station (ISS) orbits the Earth at a height of 4.1 × 10⁵ m above the Earth's surface.\n\nThe radius of the Earth is 6.37 × 10⁶ m. The gravitational field strength g₀ at the Earth's surface is 9.81 N kg⁻¹.\n\n**Calculate the value of the gravitational field strength g at the height of the ISS above the Earth.**",
+        "marks": 3,
+        "think": [
+          "The distance from the centre is the radius plus the height.",
+          "For one planet, g × r² is constant, so you don't need its mass.",
+          "Scale 9.81 N kg⁻¹ by the ratio of the squared distances."
+        ],
+        "answer_points": [
+          "Orbital radius r = 6.37 × 10⁶ + 4.1 × 10⁵ = 6.78 × 10⁶ m",
+          "g × (6.78 × 10⁶)² = 9.81 × (6.37 × 10⁶)²",
+          "g = **8.66 N kg⁻¹**"
+        ],
+        "tip": "Add the height to the radius before squaring. An answer of 8.7 N kg⁻¹, to 2 significant figures, is also accepted."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The minus sign",
+          "stop": {
+            "emoji": "➖",
+            "word": "Signs show direction"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "OCR writes the law with a minus sign. The sign shows that the force and the field point towards the mass, in the direction of decreasing r."
+              "text": "Your course writes Newton's law and the field of a point mass with a minus sign."
             },
             {
               "type": "equation",
               "label": "Signed forms",
-              "formula": "F = −GMm / r²   and   g = −GM / r²"
+              "formula": "F = −GMm ÷ r²  and  g = −GM ÷ r²",
+              "arrows": [
+                {
+                  "point": "−",
+                  "in": "F = −",
+                  "label": "Towards the mass"
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "Gravitational fields are one of several forms of field that give rise to a force. Electric fields are another, and they are compared later."
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧭",
+                  "lead": "r points outwards,",
+                  "text": "from the centre of M to the point you are looking at."
+                },
+                {
+                  "emoji": "⬅️",
+                  "lead": "The minus sign",
+                  "text": "says the force and the field point the other way: inwards, towards the mass."
+                },
+                {
+                  "emoji": "🔢",
+                  "lead": "For a size,",
+                  "text": "work with the magnitude and leave the sign out. Mark schemes allow a negative answer, but the size is what counts."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What does the minus sign in g = −GM ÷ r² tell you?",
+              "options": [
+                "The field points towards the mass",
+                "g gets bigger further away",
+                "The mass M is negative"
+              ],
+              "answer": 0,
+              "right": "Right. It is a direction, opposite to r.",
+              "wrong": "Not quite. r is measured outwards from M; which way does gravity pull?"
             }
           ]
         }
@@ -366,8 +899,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "eb9996d0-3d1a-4aa8-875e-6f5779f6b605",
       "71f0f586-deba-460e-bc95-2dcc83bc9415",
@@ -392,8 +925,13 @@
       "34f6ef97-25b1-4d72-8ce4-b5aba3547808",
       "ee51c0ca-a218-467d-8457-799107cc72f8"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6577cb6f-6f66-4840-8c3e-bfa569f0b1fb",
+      "37450558-9db7-4078-9f66-f3e09a0ee23d",
+      "3017b466-c4f9-4cee-8630-665898d958db",
+      "47081c19-56e5-4e49-9b8f-3ef9bbfe93d7"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

@@ -3,92 +3,89 @@
   "concept_id": "phys-008",
   "subject": "physics",
   "title": "Efficiency",
-  "key_idea": "**Efficiency** is the fraction of the total input energy that is transferred usefully. Divide the useful output energy by the total input energy. It is never more than 1, or 100%. Reducing wasted energy makes a device more efficient.",
+  "key_idea": "**Efficiency** is the share of the input energy that is transferred usefully. Efficiency = useful output ÷ total input, as a decimal or a percentage. It is always less than 1 (100%), because some energy is always wasted.",
   "sections": [
     {
-      "heading": "What efficiency means",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "No device is perfect. Some of the input energy is always dissipated, so the useful output is less than the input."
+          "text": "Every device wastes some of the energy you give it. Efficiency tells you how much of it does the job you want. This note covers what efficiency means, how to calculate it and how to raise it."
+        },
+        {
+          "type": "analogy",
+          "text": "You fill a leaky watering can with 10 litres and carry it to the plants. Only 8 litres reach them. The rest drips onto the path on the way.",
+          "map": [
+            { "emoji": "🚰", "lead": "The water you put in", "text": "is the **total input energy**." },
+            { "emoji": "🌱", "lead": "The water that reaches the plants", "text": "is the **useful output energy**." },
+            { "emoji": "💧", "lead": "The drips on the path", "text": "are the **wasted energy**. Less leaking means a more efficient can." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Efficiency",
-              "meaning": "The proportion of the total input energy that is transferred usefully."
-            },
-            {
-              "term": "Useful output",
-              "meaning": "The energy transferred to the store or form you want."
-            },
-            {
-              "term": "Wasted energy",
-              "meaning": "Total input energy minus useful output energy."
-            }
+            { "term": "Efficiency", "meaning": "The fraction of the total input energy that is transferred usefully." },
+            { "term": "Useful output", "meaning": "The energy transferred to the store you want." },
+            { "term": "Wasted energy", "meaning": "Total input minus useful output. It is dissipated, usually heating the surroundings." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Efficiency is less than 1 (100%) because some energy is transferred to less useful forms.",
-            "A more efficient device wastes less energy.",
-            "A more efficient device needs a lower energy input for the same energy output."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Efficiency compares useful output with total input.",
-            "Efficiency is always less than 1 (100%).",
-            "Wasted energy is dissipated, not destroyed."
-          ]
+          "type": "quick-check",
+          "q": "Which of these efficiencies is impossible?",
+          "options": ["1.3", "0.45", "80%"],
+          "answer": 0,
+          "right": "Right. 1.3 would mean more useful energy out than went in. Energy can't be created.",
+          "wrong": "Not quite. Can the useful share ever be more than all of the input?"
         }
       ]
     },
     {
       "heading": "Calculating efficiency",
+      "stop": { "emoji": "🧮", "word": "Useful over total" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You can use energy or power. The answer is the same because both have the same time."
+          "text": "This stop covers the efficiency equation. It comes in two forms, one with energy and one with power."
         },
         {
-          "type": "equation",
-          "label": "Efficiency from energy",
-          "formula": "efficiency = useful output energy transfer ÷ total input energy transfer",
-          "where": [
-            "Both energies are in joules (J).",
-            "The answer is a decimal from 0 to 1. Multiply by 100 for a percentage."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Efficiency from power",
-          "formula": "efficiency = useful power output ÷ total power input",
-          "where": ["Both powers are in watts (W)."]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Find the useful output.",
-              "text": "A cooker supplies 130 000 J, but only 96 000 J heats the milk."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "efficiency = 96 000 ÷ 130 000"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "efficiency = 0.74 (to 2 decimal places), or 74%."
-            }
-          ]
+          "type": "fraction",
+          "lhs": "efficiency =",
+          "top": "useful output energy transfer",
+          "bottom": "total input energy transfer"
         },
         {
           "type": "paragraph",
-          "text": "Change the input energy and the useful output to see the efficiency and the wasted energy."
+          "text": "(Higher tier) You can use power in place of energy. If your course has tiers, this power form is Higher tier. If it splits into core and Supplement, both forms are Supplement."
+        },
+        {
+          "type": "fraction",
+          "lhs": "efficiency =",
+          "top": "useful power output",
+          "bottom": "total power input"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Both energies must be in the **same unit**, and both powers too. Efficiency itself has no unit.",
+            "The answer is a decimal less than 1. Multiply by 100 for a **percentage**."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A blender is supplied with **1800 J**. **1170 J** goes to the kinetic store of its blades.",
+            "efficiency = 1170 ÷ 1800 = **0.65**",
+            "As a percentage: 0.65 × 100 = **65%**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "(Higher tier) A TV takes in **120 W**. It gives out **30 W** of useful light and sound.",
+            "efficiency = 30 ÷ 120 = **0.25**, or **25%**",
+            "So 25% of the input is transferred usefully, and the other 75% is wasted."
+          ]
         },
         {
           "type": "diagram",
@@ -96,155 +93,167 @@
             "kind": "slider",
             "alt": "Change the total input energy and the useful output energy to see the efficiency and the wasted energy.",
             "inputs": [
-              {
-                "id": "Ein",
-                "label": "Total input energy",
-                "unit": "J",
-                "min": 100,
-                "max": 500,
-                "step": 10,
-                "value": 250
-              },
-              {
-                "id": "Eout",
-                "label": "Useful output energy",
-                "unit": "J",
-                "min": 10,
-                "max": 90,
-                "step": 5,
-                "value": 60
-              }
+              { "id": "Ein", "label": "Total input energy", "unit": "J", "min": 100, "max": 500, "step": 10, "value": 300 },
+              { "id": "Eout", "label": "Useful output energy", "unit": "J", "min": 10, "max": 90, "step": 5, "value": 60 }
             ],
             "outputs": [
-              {
-                "label": "Efficiency (decimal)",
-                "formula": "Eout / Ein",
-                "decimals": 2
-              },
-              {
-                "label": "Efficiency",
-                "unit": "%",
-                "formula": "Eout / Ein * 100",
-                "decimals": 0
-              },
-              {
-                "label": "Wasted energy",
-                "unit": "J",
-                "formula": "Ein - Eout",
-                "decimals": 0,
-                "bar": true
-              }
+              { "label": "Efficiency (decimal)", "formula": "Eout / Ein", "decimals": 2 },
+              { "label": "Efficiency", "unit": "%", "formula": "Eout / Ein * 100", "decimals": 0 },
+              { "label": "Wasted energy", "unit": "J", "formula": "Ein - Eout", "decimals": 0, "bar": true }
             ]
           }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing input by output", "right": "Useful output goes on top, so the answer is less than 1" },
+            { "wrong": "Writing 25 for 25%", "right": "Write 0.25 or 25%, never 25 on its own" },
+            { "wrong": "An efficiency of 1.2", "right": "Impossible: check you have not swapped top and bottom" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Give a decimal or a percentage with its % sign. Some mark schemes take a mark off a bare number like 25."
+        },
+        {
+          "type": "quick-check",
+          "q": "A heater is supplied with 500 J and 450 J heats the room. What is its efficiency?",
+          "options": ["0.9", "1.1", "50"],
+          "answer": 0,
+          "right": "Yes. 450 ÷ 500 = 0.9, or 90%.",
+          "wrong": "Not quite. Divide the useful output by the total input."
+        }
+      ]
+    },
+    {
+      "heading": "Finding input or waste",
+      "stop": { "emoji": "🔄", "word": "Rearrange it" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers questions that give you the efficiency and ask for an energy."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✖️", "lead": "Useful output", "text": "= efficiency × total input" },
+            { "emoji": "➗", "lead": "Total input", "text": "= useful output ÷ efficiency" },
+            { "emoji": "➖", "lead": "Wasted energy", "text": "= total input − useful output" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A petrol lawnmower engine is **35%** efficient. Its fuel supplies **9000 J**.",
+            "Useful output = 0.35 × 9000 = **3150 J**",
+            "Wasted = 9000 − 3150 = **5850 J**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the lawnmower's energy goes",
+            "alt": "A bar chart of energy in joules for the lawnmower engine: 9000 J input, 3150 J useful and 5850 J wasted. The useful and wasted bars add up to the input bar.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "energy", "categories": ["input", "useful", "wasted"] },
+              "y": { "title": "energy in J", "min": 0, "max": 9000, "step": 1500 },
+              "series": [{ "name": "energy", "values": [9000, 3150, 5850] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A water heater is **0.80** efficient. It gives the water **34 000 J**. Find the total input.",
+            "Total input = 34 000 ÷ 0.80 = **42 500 J**"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate useful output energy from an efficiency percentage and an input energy.",
-            "question": "A device has an efficiency of {e}%. The total input energy is {Ein} J. Calculate the useful energy output.",
+            "alt": "Calculate the useful output energy from an efficiency percentage and a total input energy.",
+            "question": "A device has an efficiency of {e}%. Its total input energy is {Ein} J. Calculate the useful output energy.",
             "variables": [
-              {
-                "id": "e",
-                "min": 10,
-                "max": 90,
-                "step": 10
-              },
-              {
-                "id": "Ein",
-                "min": 100,
-                "max": 1000,
-                "step": 50
-              }
+              { "id": "e", "min": 10, "max": 90, "step": 10 },
+              { "id": "Ein", "min": 200, "max": 2000, "step": 100 }
             ],
-            "answer": {
-              "formula": "e / 100 * Ein",
-              "unit": "J",
-              "decimals": 0
-            },
-            "working": [
-              "efficiency = useful output ÷ total input",
-              "useful output = {e} ÷ 100 × {Ein}",
-              "useful output = {answer} J"
-            ]
+            "answer": { "formula": "e / 100 * Ein", "unit": "J", "decimals": 0 },
+            "working": ["useful output = efficiency × total input", "useful output = {e} ÷ 100 × {Ein}", "useful output = {answer} J"]
           }
         },
         {
-          "type": "subheading",
-          "text": "Finding total input or wasted energy"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Total input = useful output ÷ efficiency. An 80% efficient heater that transfers 40 000 J usefully needs 40 000 ÷ 0.8 = 50 000 J.",
-            "Wasted energy = total input − useful output.",
-            "If energy is given in MJ, the efficiency is the same without converting to joules."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Efficiency = useful output ÷ total input, as a decimal or a percentage.",
-            "Rearrange to find the useful output or total input.",
-            "Wasted energy is the input minus the useful output."
-          ]
+          "type": "quick-check",
+          "q": "A device is 20% efficient and its total input is 800 J. How much energy does it waste?",
+          "options": ["640 J", "160 J", "4000 J"],
+          "answer": 0,
+          "right": "Yes. Useful = 0.20 × 800 = 160 J, so wasted = 800 − 160 = 640 J.",
+          "wrong": "Not quite. Find the useful output first, then take it from the input."
         }
       ]
     },
     {
-      "heading": "Increasing efficiency (Higher tier)",
+      "heading": "Raising efficiency (Higher tier)",
+      "stop": { "emoji": "🔧", "word": "Waste less" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "To raise efficiency, reduce the energy that is wasted."
+          "text": "(Higher tier) This stop covers how to make an energy transfer more efficient. On some courses every student needs it, not only Higher tier. The idea is always the same: cut the wasted energy."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🛢️", "lead": "Lubricate", "text": "moving parts, so less energy is wasted against **friction**." },
+            { "emoji": "🏎️", "lead": "Streamline", "text": "moving things, so less energy is wasted against **air resistance**." },
+            { "emoji": "🧥", "lead": "Insulate", "text": "hot things, so less energy heats the surroundings." },
+            { "emoji": "🔌", "lead": "Use low-resistance wires", "text": "so less energy heats the wires." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Lubricate moving parts to reduce friction.",
-            "Streamline vehicles to reduce drag.",
-            "Use thermal insulation to reduce unwanted heat loss.",
-            "Use thicker, low-resistance wires."
+            "A more efficient device needs **less input energy** for the same useful output.",
+            "So it costs less to run, and less fuel is burned in power stations.",
+            "No real device reaches 1 (100%): some energy is always dissipated."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Why efficiency matters"
-        },
-        {
-          "type": "list",
-          "items": [
-            "More efficient devices waste less energy.",
-            "They cost less to run and use less electricity for the same output.",
-            "Less electricity has to be generated, so there is less environmental impact, such as lower carbon dioxide emissions from fossil fuels."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Reduce friction, drag and unwanted heating to increase efficiency.",
-            "An efficient device needs a lower energy input for the same output.",
-            "Efficient devices cost less to run and reduce demand for electricity."
-          ]
+          "type": "quick-check",
+          "q": "(Higher tier) Which change makes an electric kettle more efficient?",
+          "options": ["Wrapping it in a layer of insulation", "Fitting a more powerful heating element", "Leaving it switched on for longer"],
+          "answer": 0,
+          "right": "Right. Insulation cuts the energy wasted heating the surroundings, so more of the input heats the water.",
+          "wrong": "Not quite. Efficiency rises only when less of the input is wasted."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A motor has an input energy of 1.5 MJ and its useful output is 0.6 MJ. Calculate its efficiency.",
-      "a": "0.6 ÷ 1.5 = 0.4, or 40%.",
-      "marks": 2
+      "q": "An electric scooter's battery supplies 5000 J. The scooter gains 3300 J of kinetic energy. Calculate its efficiency as a percentage.",
+      "a": "efficiency = 3300 ÷ 5000 = 0.66, so 66%",
+      "marks": 2,
+      "points": ["3300 ÷ 5000", "**66%**"]
     },
     {
-      "q": "An LED has a total power input of 0.24 W and an efficiency of 0.75. Calculate the useful power output.",
-      "a": "useful power output = 0.75 × 0.24 = 0.18 W.",
-      "marks": 3
+      "q": "A drone's motor has a useful power output of 48 W and an efficiency of 0.60. Calculate its total power input.",
+      "a": "total power input = 48 ÷ 0.60 = 80 W",
+      "marks": 2,
+      "points": ["48 ÷ 0.60", "**80 W**"]
     },
     {
-      "q": "Explain why the efficiency of an engine is less than 1 (100%).",
-      "a": "The useful output energy is less than the input energy, because some energy is transferred to less useful forms, such as thermal energy.",
-      "marks": 2
+      "q": "Each second, a gas boiler transfers 15 300 J usefully to the water and wastes 2700 J. Calculate its efficiency.",
+      "a": "Total input = 15 300 + 2700 = 18 000 J. Efficiency = 15 300 ÷ 18 000 = 0.85, or 85%.",
+      "marks": 3,
+      "points": ["Total input = 15 300 + 2700 = 18 000 J", "15 300 ÷ 18 000", "**0.85** (85%)"]
+    },
+    {
+      "q": "Explain why the efficiency of any real device is less than 1.",
+      "a": "Some of the input energy is always dissipated, usually by heating the surroundings. So the useful output is always less than the total input.",
+      "marks": 2,
+      "points": ["Some energy is always **wasted** (dissipated).", "So the **useful output** is less than the total input."]
     }
   ],
   "boards": {
@@ -253,40 +262,37 @@
       "worked_example": {
         "exemplar_id": "2ca9164a-7f64-4db4-98ac-84801249e1bc",
         "source": "AQA jun 2020, Paper 1 (H), Q02.6",
-        "question": "The total power input to an LED was 0.24 W.\nThe efficiency of the LED was 0.75.\n\nCalculate the useful power output of the LED.",
+        "question": "This question is about an LED torch.\n\nThe total power input to the LED was 0.24 W.\n\nThe efficiency of the LED was 0.75\n\n**Calculate the useful power output of the LED.**",
         "marks": 3,
-        "answer_points": [
-          "0.75 = useful power output / 0.24",
-          "Useful power output = 0.75 × 0.24",
-          "Useful power output = 0.18 (W)"
+        "think": [
+          "Use the power form: efficiency = useful power output ÷ total power input.",
+          "Put the numbers in, then multiply to get the useful power."
         ],
-        "tip": "One mark for the substitution, one for the rearrangement and one for the answer."
-      },
-      "extra": [
-        {
-          "heading": "Tier note",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) Describing ways to increase the efficiency of an energy transfer is Higher tier content on this specification."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "0.75 = useful power output ÷ 0.24",
+          "useful power output = 0.75 × 0.24",
+          "useful power output = **0.18 W**"
+        ],
+        "tip": "Writing the equation with the numbers in it earns the first mark, even before you rearrange."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 3.11", "EDEX 3.12", "EDEX 8.15"],
       "worked_example": {
         "exemplar_id": "4bfd8596-c429-4780-bc97-936796d9d9b6",
         "source": "EDEXCEL jun 2022, Paper 1 (H), Q9(b)(ii)",
-        "question": "A microwave oven is 55% efficient and transfers 42 000 J of energy to some food when it is heated.\n\nCalculate the total amount of energy that must be supplied to the oven.",
+        "question": "The microwave oven is 55% efficient and transfers 42 000 J of energy to some food when it is heated.\n\n**Calculate the total amount of energy that must be supplied to the oven.**",
         "marks": 3,
-        "answer_points": [
-          "Selection and substitution: (0.)55 = 42 000 / total energy supplied (to device)",
-          "Rearrangement: (total energy supplied to device =) 42 000 / (0.)55",
-          "Evaluation: 76 000 (J)"
+        "think": [
+          "The 42 000 J going to the food is the useful energy.",
+          "Change 55% to 0.55, then total supplied = useful ÷ efficiency."
         ],
-        "tip": "Substitution and rearrangement can be in either order. Any answer that rounds to 76 000 J scores the evaluation mark."
+        "answer_points": [
+          "0.55 = 42 000 ÷ total energy supplied",
+          "total energy supplied = 42 000 ÷ 0.55",
+          "total energy supplied = **76 000 J** (76 364 J)"
+        ],
+        "tip": "Dividing by 55 instead of 0.55 gives 764 J, a power-of-ten slip that loses the last mark."
       }
     },
     "ocr": {
@@ -294,91 +300,106 @@
       "worked_example": {
         "exemplar_id": "25f934f7-0726-4fad-90d8-a2ce740bf63a",
         "source": "OCR jun 2024, Paper 2, Q17(f)",
-        "question": "One LED lamp has an efficiency of 0.4.\nIn one second, the input energy transferred by the lamp is 10 J.\n\nCalculate the energy wasted by the lamp in one second.\nUse the equation: efficiency = useful output energy transfer / input energy transfer",
+        "question": "One LED lamp has an efficiency of 0.4.\n\nIn one second, the input energy transferred by the lamp is 10 J.\n\n**Calculate the energy wasted by the lamp in one second.**\n\nUse the equation: efficiency = useful output energy transfer / input energy transfer",
         "marks": 3,
-        "answer_points": [
-          "(Useful energy =) efficiency × input energy, or 0.4 × 10",
-          "(Useful energy =) 4 (J)",
-          "(Wasted energy = 10 – 4 =) 6 (J)"
+        "think": [
+          "Find the useful energy first: efficiency × input.",
+          "Wasted = input − useful."
         ],
-        "tip": "A correct answer of 6 J scores all 3 marks. Working out only the useful energy, 4 J, scores 2 marks."
+        "answer_points": [
+          "useful energy = 0.4 × 10",
+          "useful energy = 4 J",
+          "wasted energy = 10 − 4 = **6 J**"
+        ],
+        "tip": "Stopping at the useful energy, 4 J, still scores 2 marks, so show it."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 1.7.3.3",
-        "CAIE 1.7.3.7S",
-        "CAIE 1.7.1.6S"
-      ],
+      "spec_codes": ["CAIE 1.7.3.3", "CAIE 1.7.3.7S", "CAIE 1.7.1.6S"],
       "worked_example": {
         "exemplar_id": "3a95a1d7-1f93-43e4-aebf-21f3802e3ed6",
         "source": "CAMBRIDGE nov 2024, Paper 42, Q3(b)(ii)",
-        "question": "A wind turbine is used to generate electricity.\nThe useful output from the turbine in 1.0 s is 6000 J. The kinetic energy of the wind hitting the turbine in 1.0 s is 11 000 J. The velocity of the wind hitting the turbine is 6.3 m/s.\n\nCalculate the efficiency of the turbine. You may assume that all the kinetic energy stored in the wind is transferred to the turbine.",
+        "question": "A wind turbine is used to generate electricity. The useful output from the turbine in 1.0 s is 6000 J. The kinetic energy of the wind hitting the turbine in 1.0 s is 11 000 J. The velocity of the wind hitting the turbine is 6.3 m/s.\n\n**Calculate the efficiency of the turbine.** You may assume that all the kinetic energy stored in the wind is transferred to the turbine.",
         "marks": 2,
-        "answer_points": [
-          "efficiency = useful energy output ÷ total energy input × 100%",
-          "efficiency = 6000 ÷ 11 000 × 100 = 55%"
+        "think": [
+          "The wind's kinetic energy is the total input; 6000 J is the useful output.",
+          "The wind speed is not needed."
         ],
-        "tip": "One mark for the equation or substitution and one mark for 55%. The wind speed is not needed."
+        "answer_points": [
+          "efficiency = useful energy output ÷ total energy input × 100% = 6000 ÷ 11 000 × 100%",
+          "efficiency = **55%**"
+        ],
+        "tip": "The equation or the substitution earns one mark even if the final answer slips."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Efficiency equations (Supplement)",
+          "stop": { "emoji": "📐", "word": "Energy or power" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Efficiency is usually given as a percentage. The equation is the same for energy and for power."
+              "text": "(Supplement) Your course asks you to define efficiency both ways and use it as a percentage. Without the Supplement, you only need the idea in words."
             },
             {
-              "type": "equation",
-              "label": "Percentage efficiency",
-              "formula": "efficiency (%) = useful energy output ÷ total energy input × 100%",
-              "where": [
-                "Both energies are in joules (J).",
-                "For power, use useful power output ÷ total power input × 100%, with both in watts (W)."
-              ]
+              "type": "fraction",
+              "lhs": "% efficiency =",
+              "top": "useful power output",
+              "bottom": "total power input",
+              "rhs": "× 100%"
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) A heater's useful power output is 1.8 kW and its total power input is 2.0 kW. What is its efficiency?",
+              "options": ["90%", "111%", "0.2%"],
+              "answer": 0,
+              "right": "Yes. 1.8 ÷ 2.0 × 100% = 90%. Both powers are in kW, so no conversion is needed.",
+              "wrong": "Not quite. Put the useful output on top."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 4.4",
-        "IGCSE 4.5"
-      ],
+      "spec_codes": ["IGCSE 4.4", "IGCSE 4.5"],
       "worked_example": {
         "exemplar_id": "0d2ffd6f-d2a2-4cfc-b1f7-c8096c7ea00b",
         "source": "EDEXCEL jun 2023, Paper 1 (PR), Q3(c)(i)",
-        "question": "A joulemeter measures the amount of energy transferred electrically to a model electric motor as the motor lifts a load.\nThe joulemeter displays a reading of 11.0 J when the load has gained 3.2 J of energy in its gravitational store.\n\nCalculate the efficiency of the motor.",
+        "question": "A model electric motor is used to lift a load through a vertical height. A joulemeter measures the amount of energy transferred electrically to the motor as the motor lifts the load.\n\nThe joulemeter displays a reading of 11.0 J when the load has gained 3.2 J of energy in its gravitational store.\n\n**Calculate the efficiency of the motor.**",
         "marks": 3,
+        "think": [
+          "The joulemeter reading is the total energy; the load's gain is the useful energy.",
+          "Write the equation, put the numbers in, then work it out."
+        ],
         "answer_points": [
           "efficiency = useful energy output ÷ total energy output",
           "efficiency = 3.2 ÷ 11.0 (× 100%)",
-          "efficiency = 0.29 or 29%"
+          "efficiency = **0.29** or **29%**"
         ],
-        "tip": "One mark each for the equation, the substitution and the evaluation."
+        "tip": "Writing 29 with no % sign loses a mark, so give 0.29 or 29%."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Your course's wording",
+          "stop": { "emoji": "📝", "word": "Total energy output" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course writes efficiency with the total energy output of the device. This is the same as the total energy input."
+              "text": "Your course writes the equation with the **total energy output** of the device. This is all the energy it gives out, useful and wasted, so it equals the total input."
             },
             {
-              "type": "equation",
-              "label": "Percentage efficiency",
-              "formula": "efficiency (%) = useful energy output ÷ total energy output × 100%",
-              "where": [
-                "Both energies are in joules (J).",
-                "Total energy output = useful energy output + wasted energy."
-              ]
+              "type": "fraction",
+              "lhs": "efficiency =",
+              "top": "useful energy output",
+              "bottom": "total energy output",
+              "rhs": "× 100%"
             },
             {
-              "type": "paragraph",
-              "text": "A Sankey diagram shows the useful energy and the wasted energy for a device, with arrow widths drawn to scale."
+              "type": "quick-check",
+              "q": "A device gives out 45 J usefully and wastes 105 J. What is its total energy output?",
+              "options": ["150 J", "60 J", "45 J"],
+              "answer": 0,
+              "right": "Yes. 45 + 105 = 150 J, so its efficiency is 45 ÷ 150 = 0.3, or 30%.",
+              "wrong": "Not quite. Total output is useful plus wasted."
             }
           ]
         }
@@ -387,10 +408,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "9f864548-6e12-42e3-a09b-126d9842d5f1",
       "5fd5ff94-db8c-4a64-a910-b5497e09dfaa",

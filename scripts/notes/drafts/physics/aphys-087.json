@@ -3,449 +3,562 @@
   "concept_id": "aphys-087",
   "subject": "physics",
   "title": "X-ray imaging and CT scanning",
-  "key_idea": "X-rays are made when fast electrons hit a metal target. Tissues absorb them by different amounts, so the transmitted beam forms a shadow image, with intensity falling as I = I₀e^(−μx). A CT scanner combines many X-ray images from different angles into slices and then a 3D image.",
+  "key_idea": "X-rays are made when fast electrons hit a metal target. Tissues absorb them by different amounts, so the beam that gets through casts a shadow image, its intensity falling as I = I₀e^(−μx). CT combines X-rays from many angles into slices, then a 3D image.",
   "sections": [
     {
-      "heading": "Producing X-rays",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "X-rays are produced when electrons that have been accelerated by a high voltage hit a metal target. Most of the electrons' energy becomes heat, and only a small fraction becomes X-rays."
+          "text": "An X-ray image is a shadow. X-rays pass through the body, and dense parts such as bone stop more of them. A detector on the far side records what gets through."
         },
         {
-          "type": "list",
-          "items": [
-            "A **heated cathode** (filament) releases electrons by thermionic emission.",
-            "A high p.d. of tens of kilovolts between the cathode and the **anode** accelerates the electrons across a vacuum.",
-            "The electrons hit a **target** metal embedded in the anode, such as tungsten, which has a high melting point.",
-            "The anode rotates, so the beam hits a fresh part of the target and the heat is spread over a larger area."
+          "type": "analogy",
+          "text": "Shine a torch through your hand in a dark room. Thin skin glows, but the thicker, denser parts look dark. The light that gets through draws a picture of what is inside.",
+          "map": [
+            { "emoji": "🔦", "lead": "The torch", "text": "is the **X-ray tube**." },
+            { "emoji": "✋", "lead": "Your hand", "text": "is the **patient**: some parts absorb more than others." },
+            { "emoji": "🖼️", "lead": "The light that gets through", "text": "is the **transmitted beam** the detector records." }
           ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "X-ray photon", "meaning": "A packet of high-energy electromagnetic radiation. It is ionising." },
+            { "term": "Attenuation", "meaning": "The fall in a beam's intensity as it passes through matter, by absorption and scattering." },
+            { "term": "Contrast", "meaning": "How different two neighbouring parts of the image look." },
+            { "term": "CT", "meaning": "Computed tomography: X-rays from many angles combined by a computer into slices." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An X-ray image is made from which X-rays?",
+          "options": ["Those transmitted through the patient", "Those reflected back from the patient", "Those absorbed by the patient"],
+          "answer": 0,
+          "right": "Right. The detector sits behind the patient and records what gets through.",
+          "wrong": "Not quite. Think of the shadow on the wall behind your hand."
+        }
+      ]
+    },
+    {
+      "heading": "Making X-rays",
+      "stop": { "emoji": "⚡", "word": "Electrons hit metal" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An X-ray tube fires fast electrons at a metal target. As they are stopped, some of their kinetic energy comes out as X-ray photons."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Inside an X-ray tube: a heated cathode releases electrons, a high voltage accelerates them across a vacuum, they hit the metal target, and X-ray photons and a lot of heat come out.",
+            "stops": [
+              { "emoji": "🔥", "label": "Heated cathode", "word": "Releases electrons" },
+              { "emoji": "⚡", "label": "High voltage", "word": "Accelerates them" },
+              { "emoji": "🎯", "label": "Metal target", "word": "Stops them" },
+              { "emoji": "☢️", "label": "X-ray photons", "word": "Plus lots of heat" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔥", "lead": "Heater (cathode):", "text": "a hot filament gives off electrons (thermionic emission)." },
+            { "emoji": "🔋", "lead": "High voltage supply:", "text": "tens of kilovolts between cathode and anode accelerates the electrons." },
+            { "emoji": "🎯", "lead": "Target metal:", "text": "set into the anode. Tungsten is used: it has a high melting point and a large atomic number." },
+            { "emoji": "🫙", "lead": "Vacuum:", "text": "so electrons reach the target without hitting gas atoms." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "About 1% efficient:", "text": "about **99%** of the electrons' energy becomes heat in the target, so it must withstand great heat." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A tube's heater current is raised but its voltage is kept the same. What changes?",
+          "options": ["More X-ray photons each second, with the same top energy", "Each photon has more energy", "The target gets cooler"],
+          "answer": 0,
+          "right": "Right. A hotter filament releases more electrons, but each is still accelerated through the same p.d.",
+          "wrong": "Not quite. Which one sets how many electrons there are, and which sets their energy?"
+        }
+      ]
+    },
+    {
+      "heading": "The X-ray spectrum",
+      "stop": { "emoji": "📊", "word": "Smooth curve, sharp spikes" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The photons from a tube have a spread of energies. The spectrum is a smooth curve with sharp spikes on top."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Spectrum from a tungsten target at 100 kV",
+            "alt": "Relative intensity against photon energy in keV for a tube at 100 kV. A smooth continuous curve rises from zero at 10 keV to a broad maximum of about 0.6 near 40 keV, then falls to zero at 100 keV, the maximum photon energy. Two sharp characteristic spikes stand on the curve, at 59 keV (height 1.4) and 67 keV (height 0.9).",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "photon energy in keV", "min": 0, "max": 100, "step": 20 },
+              "y": { "title": "relative intensity", "min": 0, "max": 1.5, "step": 0.5 },
+              "series": [
+                {
+                  "name": "spectrum",
+                  "points": [[0, 0], [10, 0], [20, 0.3], [30, 0.55], [40, 0.6], [50, 0.55], [57, 0.47], [59, 1.4], [61, 0.45], [65, 0.41], [67, 0.9], [69, 0.38], [80, 0.25], [90, 0.12], [100, 0]]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Continuous spectrum",
-              "text": "Electrons are decelerated as they enter the target. They lose different amounts of energy, so they produce photons of all energies up to a maximum."
-            },
-            {
-              "lead": "Maximum energy",
-              "text": "The most energetic photon comes from an electron that loses all its kinetic energy in one go. Its energy is eV, so it has the minimum wavelength."
-            },
-            {
-              "lead": "Characteristic spectrum",
-              "text": "An electron can knock out an inner electron from an atom of the target. An outer electron drops into the gap and emits a photon of a fixed energy, which makes a sharp line in the spectrum."
-            }
+            { "lead": "Continuous spectrum", "text": "Electrons are **decelerated** in the target by different amounts, so they give out photons of every energy up to a maximum." },
+            { "lead": "Maximum energy", "text": "An electron that loses all its kinetic energy in one go makes the most energetic photon, eV. At 100 kV that is 100 keV." },
+            { "lead": "Characteristic spikes", "text": "An electron **knocks an inner electron** out of a target atom. An outer electron drops into the gap and emits a photon of one fixed energy." },
+            { "lead": "Low energies missing", "text": "The lowest-energy photons are absorbed in the tube wall and filter before they leave." }
           ]
         },
         {
           "type": "equation",
-          "label": "Maximum photon energy and minimum wavelength",
-          "formula": "eV = hf = hc ÷ λ(min)",
+          "label": "Maximum photon energy",
+          "formula": "eV = hc ÷ λₘᵢₙ",
           "arrows": [
-            {
-              "point": "e",
-              "label": "Elementary charge, 1.60 × 10⁻¹⁹ C"
-            },
-            {
-              "point": "V",
-              "label": "Accelerating p.d. (V)"
-            },
-            {
-              "point": "λ(min)",
-              "label": "Shortest wavelength produced (m)"
-            }
+            { "point": "e", "in": "eV", "label": "Electron charge (C)" },
+            { "point": "V", "label": "Tube voltage (V)" },
+            { "point": "λₘᵢₙ", "label": "Shortest wavelength (m)" }
           ],
-          "where": ["h = Planck constant, 6.63 × 10⁻³⁴ J s", "c = speed of light, 3.00 × 10⁸ m s⁻¹"]
+          "where": ["h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C"]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A tube runs at **100 kV**.",
+            "λₘᵢₙ = hc ÷ eV = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.60 × 10⁻¹⁹ × 1.00 × 10⁵)",
+            "λₘᵢₙ = **1.24 × 10⁻¹¹ m**, which is 12 pm"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider. Change the accelerating voltage of an X-ray tube and see the maximum photon energy and minimum wavelength.",
-            "inputs": [
-              {
-                "id": "kV",
-                "label": "Accelerating voltage",
-                "unit": "kV",
-                "min": 20,
-                "max": 150,
-                "step": 5,
-                "value": 80
-              }
-            ],
+            "alt": "Change the tube voltage and watch the maximum photon energy and the minimum wavelength change.",
+            "inputs": [{ "id": "kV", "label": "Tube voltage", "unit": "kV", "min": 20, "max": 150, "step": 5, "value": 80 }],
             "outputs": [
-              {
-                "label": "Maximum photon energy",
-                "unit": "keV",
-                "formula": "kV",
-                "decimals": 0
-              },
-              {
-                "label": "Minimum wavelength",
-                "unit": "pm",
-                "formula": "1240 / kV",
-                "decimals": 1
-              }
+              { "label": "Maximum photon energy", "unit": "keV", "formula": "kV", "decimals": 0 },
+              { "label": "Minimum wavelength", "unit": "pm", "formula": "1243 / kV", "decimals": 1 }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Controlling the beam"
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the minimum wavelength of X-rays from the tube voltage.",
+            "question": "An X-ray tube runs at {kV} kV. Calculate the minimum wavelength of the X-rays, in pm. h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C.",
+            "variables": [{ "id": "kV", "min": 20, "max": 150, "step": 5 }],
+            "answer": { "formula": "6.63e-34 * 3e8 / (1.6e-19 * kV * 1000) * 1e12", "unit": "pm", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["λₘᵢₙ = hc ÷ eV", "λₘᵢₙ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.60 × 10⁻¹⁹ × {kV} × 10³)", "λₘᵢₙ = {answer}"]
+          }
         },
         {
-          "type": "table",
-          "columns": ["To change", "Adjust", "Because"],
-          "rows": [
-            [
-              "Intensity of the beam",
-              "The heater current",
-              "A hotter filament emits more electrons, so more X-ray photons are made each second."
-            ],
-            [
-              "Photon energy (penetration)",
-              "The tube voltage",
-              "A larger p.d. gives the electrons more energy, so the photons have more energy."
-            ],
-            [
-              "Sharpness of the image",
-              "A small area of target and a narrow beam",
-              "A small source casts a sharp shadow with less blurring at the edges."
-            ],
-            [
-              "Patient dose",
-              "A metal filter, a short exposure and a narrow beam",
-              "A filter, such as aluminium, removes low-energy photons that would be absorbed by the patient and not help to form the image."
-            ],
-            [
-              "Contrast",
-              "A lower tube voltage and a lead grid",
-              "Lower-energy photons are absorbed more differently by different tissues. A lead grid absorbs scattered photons, which would blur the image."
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "X-rays come from electrons hitting a metal target. The spectrum has a continuous part and sharp characteristic lines.",
-            "The maximum photon energy is eV, which sets the minimum wavelength.",
-            "Heater current sets the intensity. Tube voltage sets the photon energy."
+            { "wrong": "Leaving the voltage in kV", "right": "Multiply by 10³ to get volts" },
+            { "wrong": "Higher voltage, longer λₘᵢₙ", "right": "Higher voltage, shorter λₘᵢₙ" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The tube voltage rises. What happens to the characteristic spikes?",
+          "options": ["They stay at the same energies", "They move to higher energies", "They disappear"],
+          "answer": 0,
+          "right": "Right. Their energies are set by the target atoms' energy levels, not by the voltage.",
+          "wrong": "Not quite. What decides the energy of a photon from an electron dropping between levels?"
         }
       ]
     },
     {
-      "heading": "Attenuation and contrast",
+      "heading": "Attenuation",
+      "stop": { "emoji": "📉", "word": "Same fraction each centimetre" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "As X-rays pass through the body, some photons are absorbed or scattered. The transmitted beam is weaker, and by different amounts for different tissues."
+          "text": "In matter, X-ray photons are absorbed or scattered out of the beam. Each centimetre removes the **same fraction** of what is left, so the intensity falls exponentially."
         },
         {
           "type": "equation",
           "label": "Attenuation of X-rays",
           "formula": "I = I₀e^(−μx)",
           "arrows": [
-            {
-              "point": "I",
-              "in": "I =",
-              "label": "Transmitted intensity (W m⁻²)"
-            },
-            {
-              "point": "I₀",
-              "label": "Incident intensity (W m⁻²)"
-            },
-            {
-              "point": "μ",
-              "label": "Attenuation (absorption) coefficient (m⁻¹)"
-            },
-            {
-              "point": "x",
-              "label": "Thickness of the material (m)"
-            }
+            { "point": "I", "in": "I =", "label": "Intensity after thickness x" },
+            { "point": "I₀", "label": "Intensity going in" },
+            { "point": "μ", "label": "Attenuation coefficient (m⁻¹ or cm⁻¹)" },
+            { "point": "x", "label": "Thickness of material" }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Intensity left after each thickness",
+            "alt": "Percentage of the intensity left against thickness in cm, for a material with μ = 0.25 cm⁻¹. A smooth falling curve: 100% at 0 cm, 60.7% at 2 cm, 36.8% at 4 cm, 22.3% at 6 cm, 13.5% at 8 cm, 8.2% at 10 cm and 5.0% at 12 cm. Each 2 cm multiplies the intensity by the same factor, 0.607.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "thickness in cm", "min": 0, "max": 12, "step": 2 },
+              "y": { "title": "intensity left in %", "min": 0, "max": 100, "step": 20 },
+              "curve": true,
+              "series": [
+                { "name": "μ = 0.25 cm⁻¹", "points": [[0, 100], [2, 60.7], [4, 36.8], [6, 22.3], [8, 13.5], [10, 8.2], [12, 5.0]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Each equal layer of material removes the same **fraction** of the intensity. This is an exponential decrease.",
-            "μ depends on the material and on the photon energy. Bone has a larger μ than soft tissue, because it is denser and contains atoms with a larger atomic number.",
-            "Different tissues absorb different amounts, so the transmitted beam forms a shadow image of the structures inside the body."
+            "A beam crosses **6.0 cm** of a material with μ = **0.25 cm⁻¹**.",
+            "μx = 0.25 × 6.0 = 1.5",
+            "I ÷ I₀ = e^(−1.5) = **0.22**, so 22% gets through and 78% is removed."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Work out the percentage of an X-ray beam transmitted through a thickness of tissue.",
-            "question": "An X-ray beam passes through {x} cm of tissue with an attenuation coefficient μ = {mu} cm⁻¹. What percentage of the intensity is transmitted?",
+            "alt": "Calculate the percentage of an X-ray beam's intensity transmitted through a thickness of material.",
+            "question": "An X-ray beam passes through {x} cm of material with μ = {mu} cm⁻¹. Calculate the percentage of the intensity transmitted.",
             "variables": [
-              {
-                "id": "mu",
-                "min": 0.1,
-                "max": 0.5,
-                "step": 0.1
-              },
-              {
-                "id": "x",
-                "min": 1,
-                "max": 8,
-                "step": 1
-              }
+              { "id": "mu", "min": 0.36, "max": 0.44, "step": 0.08 },
+              { "id": "x", "min": 1, "max": 8, "step": 1 }
             ],
-            "answer": {
-              "formula": "100 * 2.718281828 ^ (0 - mu * x)",
-              "unit": "%",
-              "decimals": 1,
-              "tolerance_percent": 3
-            },
-            "working": [
-              "I ÷ I₀ = e^(−μx)",
-              "= e^(−{mu} × {x})",
-              "Percentage transmitted = {answer}%"
-            ]
+            "answer": { "formula": "100 * 2.718281828 ^ (0 - mu * x)", "unit": "%", "decimals": 1, "tolerance_percent": 3 },
+            "working": ["I ÷ I₀ = e^(−μx)", "I ÷ I₀ = e^(−{mu} × {x})", "Percentage transmitted = {answer}"]
           }
         },
         {
-          "type": "subheading",
-          "text": "Contrast"
+          "type": "rows",
+          "items": [
+            { "emoji": "🦴", "lead": "Bigger μ for bone:", "text": "it is denser and holds atoms with a larger atomic number (calcium)." },
+            { "emoji": "⚡", "lead": "μ depends on photon energy:", "text": "higher-energy photons are attenuated less, so they penetrate further." }
+          ]
         },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "μ in cm⁻¹ with x in metres", "right": "Match the units so μx has none" },
+            { "wrong": "Giving the fraction left when asked what is absorbed", "right": "Absorbed = 1 − I ÷ I₀" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "1 cm of a material lets 70% of a beam through. How much gets through 2 cm?",
+          "options": ["49%", "40%", "35%"],
+          "answer": 0,
+          "right": "Right. The second centimetre takes the same fraction again: 0.70 × 0.70 = 0.49.",
+          "wrong": "Not quite. Each centimetre multiplies what is left by the same factor."
+        }
+      ]
+    },
+    {
+      "heading": "Contrast and contrast media",
+      "stop": { "emoji": "🦴", "word": "Bone shows, tissue hides" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An image only shows a structure if it absorbs a different amount from what surrounds it. That difference is the **contrast**."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🦴", "lead": "Bone against soft tissue:", "text": "very different μ, so very different transmitted intensities. **Good contrast**." },
+            { "emoji": "🫁", "lead": "Soft tissue against soft tissue:", "text": "similar μ, so they absorb to similar extents. **Poor contrast**." }
+          ]
+        },
+        { "type": "subheading", "text": "Contrast media" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Contrast",
-              "meaning": "The difference in the degree of blackening (or brightness) between two structures in an image."
-            },
-            {
-              "term": "Contrast medium",
-              "meaning": "A substance with a high atomic number that absorbs X-rays strongly and is put into soft tissue so that it shows up."
-            }
+            { "term": "Contrast medium", "meaning": "A substance with a large atomic number put into a soft-tissue organ so it absorbs X-rays strongly and stands out." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Bone shows up clearly against soft tissue, because their attenuation coefficients are very different.",
-            "Soft tissues have similar coefficients, so the contrast between them is poor.",
-            "A contrast medium is swallowed, injected or inserted to improve this. **Barium** sulphate shows up the digestive system (the barium meal), and **iodine** compounds show up blood vessels and organs such as the kidneys.",
-            "These elements have a large atomic number, so they absorb X-rays much more than soft tissue does."
+            { "emoji": "🥛", "lead": "Barium:", "text": "a **barium meal** is swallowed to outline the stomach and gut." },
+            { "emoji": "💉", "lead": "Iodine:", "text": "iodine compounds are injected to show blood vessels or organs such as the kidneys." },
+            { "emoji": "⚛️", "lead": "Why they work:", "text": "a large atomic number means far more absorption than the soft tissue around them." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Intensity falls exponentially with thickness: I = I₀e^(−μx).",
-            "Differences in μ between tissues make the contrast in an image.",
-            "Barium and iodine are contrast media that absorb X-rays strongly."
-          ]
+          "type": "quick-check",
+          "q": "Which pair would be hardest to tell apart on a plain X-ray?",
+          "options": ["The liver and the kidney beside it", "A rib and the muscle round it", "A lung and the chest wall"],
+          "answer": 0,
+          "right": "Right. Two soft tissues have similar μ, so they transmit similar intensities.",
+          "wrong": "Not quite. Look for two tissues that absorb X-rays by similar amounts."
         }
       ]
     },
     {
       "heading": "CT scanning",
+      "stop": { "emoji": "🔄", "word": "Slices from angles" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A computed tomography (CT) scan builds up an image of a slice through the body from many X-ray images. Repeating this along the body gives a 3D image."
+          "text": "A plain X-ray squashes the whole body onto one flat picture. A CT scanner takes X-rays from many angles round one slice, so a computer can work out what is where."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a CT scan is built: a thin fan beam crosses one slice, the tube and detectors rotate to take images from many angles, a computer forms a 2D image of the slice, then the patient moves and the slices are stacked into a 3D image.",
+            "stops": [
+              { "emoji": "🔦", "label": "Thin fan beam", "word": "Through one slice" },
+              { "emoji": "🔄", "label": "Rotate", "word": "Many angles" },
+              { "emoji": "💻", "label": "Computer", "word": "2D slice image" },
+              { "emoji": "➡️", "label": "Move patient", "word": "Next slice" },
+              { "emoji": "🧊", "label": "Stack", "word": "3D image" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            {
-              "lead": "Thin beam",
-              "text": "An X-ray tube produces a thin beam, which passes through one slice of the patient."
-            },
-            {
-              "lead": "Detectors",
-              "text": "Detectors on the opposite side measure the intensity of the transmitted beam."
-            },
-            {
-              "lead": "Rotate",
-              "text": "The tube and detectors rotate around the patient, taking images from many different angles."
-            },
-            {
-              "lead": "Combine",
-              "text": "A computer combines all the images in that slice to calculate a 2D image of the slice."
-            },
-            {
-              "lead": "Move along",
-              "text": "The patient moves along the axis and the process repeats. The computer stacks the slices into a 3D image."
-            }
+            { "emoji": "🔄", "lead": "Rotating X-ray tube:", "text": "gives a thin, fan-shaped beam through one section of the patient." },
+            { "emoji": "⭕", "lead": "Ring of detectors:", "text": "opposite the tube, measuring the intensity that gets through." },
+            { "emoji": "💻", "lead": "Computer software:", "text": "combines the images taken from different angles into a 2D image of that section." },
+            { "emoji": "🧊", "lead": "Along the axis:", "text": "repeat section by section, then combine the 2D images into a **3D image**." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A CT image shows a slice, so structures are not drawn on top of one another as they are in a single X-ray image.",
-            "It shows much smaller differences in tissue density, so soft tissue such as the brain and tumours can be seen.",
-            "The 3D image can be viewed from any angle and sliced in any direction.",
-            "The patient receives a much larger dose of ionising radiation than from a single X-ray image."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "CT compared with a plain X-ray image. CT: separate slices and a 3D image, shows small differences between soft tissues, larger dose, expensive and slower. Plain X-ray: one flat shadow with structures overlapping, poor soft-tissue contrast, small dose, cheap and quick.",
+            "items": ["CT scan", "Plain X-ray"],
+            "rows": [
+              { "feature": "Image", "values": ["Slices and a 3D image, no overlap", "One flat shadow; structures overlap"] },
+              { "feature": "Soft tissue", "values": ["Small differences show up", "Poor contrast"] },
+              { "feature": "Dose", "values": ["Much larger", "Small"] },
+              { "feature": "Cost and time", "values": ["Expensive, slower", "Cheap, quick"] }
+            ]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "CT combines X-ray images from many angles into a slice, and slices into a 3D image.",
-            "Compared with a single X-ray image, a CT scan shows more detail in soft tissue but gives a larger dose."
-          ]
+          "type": "quick-check",
+          "q": "Why can a CT scan pick out a small tumour that a plain X-ray misses?",
+          "options": ["Its slices stop other structures overlapping it", "It uses a higher tube voltage", "Tumours glow in CT"],
+          "answer": 0,
+          "right": "Right. Data from many angles let the computer place each part in its own slice.",
+          "wrong": "Not quite. Think about what a plain X-ray does with everything in the beam's path."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Calculate the minimum wavelength of the X-rays produced by a tube operating at 60 kV.",
-      "a": "λ = hc ÷ eV = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.60 × 10⁻¹⁹ × 6.0 × 10⁴) = 2.1 × 10⁻¹¹ m.",
-      "marks": 3
+      "q": "The shortest wavelength in the spectrum from an X-ray tube is 31 pm. Calculate the tube voltage.",
+      "a": "V = hc ÷ eλₘᵢₙ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.60 × 10⁻¹⁹ × 31 × 10⁻¹²) = 4.0 × 10⁴ V, so 40 kV.",
+      "marks": 2,
+      "points": ["eV = hc ÷ λₘᵢₙ with λ = 31 × 10⁻¹² m", "4.0 × 10⁴ V (40 kV)"]
     },
     {
-      "q": "The intensity of an X-ray beam falls to 40% of its original value after passing through 3.0 cm of tissue. Calculate the attenuation coefficient.",
-      "a": "I ÷ I₀ = e^(−μx), so 0.40 = e^(−3.0μ). −3.0μ = ln 0.40 = −0.916, so μ = 0.31 cm⁻¹.",
-      "marks": 3
+      "q": "A material has an attenuation coefficient of 0.30 cm⁻¹. Calculate the thickness that lets 20% of an X-ray beam's intensity through.",
+      "a": "0.20 = e^(−0.30x), so 0.30x = ln 5 = 1.61 and x = 5.4 cm.",
+      "marks": 3,
+      "points": ["I ÷ I₀ = 0.20 = e^(−0.30x)", "Takes logs: 0.30x = ln 5", "x = 5.4 cm"]
     },
     {
-      "q": "Explain why a barium meal is used before an X-ray image of the stomach and why a CT scan shows more detail than a single X-ray image.",
-      "a": "Soft tissue absorbs X-rays by similar amounts, so the contrast is poor. Barium has a high atomic number and absorbs X-rays strongly, so the stomach shows up. A CT scan combines images from many angles into slices, so structures do not overlap, and it shows small differences in tissue density.",
-      "marks": 4
+      "q": "Explain why a patient swallows a barium meal before an X-ray image of the gut.",
+      "a": "The gut and the tissue round it absorb X-rays by similar amounts, so contrast is poor. Barium has a large atomic number and absorbs X-rays strongly, so the gut's outline stands out.",
+      "marks": 2,
+      "points": ["Soft tissues have similar attenuation, so poor contrast", "Barium has a large atomic number / absorbs strongly, so the gut shows up"]
+    },
+    {
+      "q": "Give one advantage and one disadvantage of a CT scan compared with a plain X-ray image.",
+      "a": "Advantage: it gives separate slices and a 3D image, so structures do not overlap and soft tissue shows up. Disadvantage: a much larger radiation dose, or a higher cost.",
+      "marks": 2,
+      "points": ["Advantage: slices / 3D / no overlap / better soft-tissue detail", "Disadvantage: larger dose / more expensive / slower"]
+    },
+    {
+      "q": "Explain why tungsten is used as the target metal in an X-ray tube.",
+      "a": "About 99% of the electrons' energy becomes heat in the target, so it needs a very high melting point, which tungsten has. Tungsten also has a large atomic number, which makes it a good producer of X-rays.",
+      "marks": 2,
+      "points": ["Most of the energy becomes heat, so a high melting point is needed", "Large atomic number"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.10.5.1", "AQA 3.10.5.2", "AQA 3.10.5.3", "AQA 3.10.5.4"],
+      "worked_example": {
+        "exemplar_id": "ae857ef8-2f3a-4b69-91be-ef683fe2a411",
+        "source": "AQA jun 2018, Paper 3 (BB), Q05.3",
+        "question": "The half-value thickness of lead for 500 keV X-rays is 4.2 × 10⁻³ m.\n\nDensity of lead = 1.1 × 10⁴ kg m⁻³\n\n**Calculate the mass attenuation coefficient of lead for 500 keV X-rays. State an appropriate unit for your answer.**",
+        "marks": 4,
+        "think": [
+          "First get the linear coefficient from the half-value thickness: μ = ln 2 ÷ x½.",
+          "Then divide by the density: μₘ = μ ÷ ρ.",
+          "Check the unit: m⁻¹ ÷ kg m⁻³ gives m² kg⁻¹."
+        ],
+        "answer_points": [
+          "μ = **ln 2 ÷ half-value thickness**",
+          "μ = 0.693 ÷ 4.2 × 10⁻³ = **165 m⁻¹**",
+          "μₘ = μ ÷ ρ = 165 ÷ 1.1 × 10⁴ = **1.5 × 10⁻²**",
+          "Unit: **m² kg⁻¹**"
+        ],
+        "tip": "The unit mark stands on its own, so give m² kg⁻¹ even if the number goes wrong."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Controlling and detecting the beam",
+          "stop": { "emoji": "🎛️", "word": "Tune, measure, detect" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Mass attenuation coefficient and half-value thickness"
+              "type": "paragraph",
+              "text": "Your course also asks how the beam is controlled, two more attenuation quantities, and how the image is detected."
+            },
+            { "type": "subheading", "text": "The rotating anode" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔄", "lead": "Why it spins:", "text": "the electron beam hits a fresh part of the target each moment, so the heat spreads over a large area and the target does not melt." }
+              ]
+            },
+            { "type": "subheading", "text": "Controlling the beam" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔆", "lead": "Intensity:", "text": "raise the **heater (tube) current**: more electrons, more photons each second." },
+                { "emoji": "⚡", "lead": "Photon energy:", "text": "raise the **tube voltage**: faster electrons, more penetrating photons." },
+                { "emoji": "🔍", "lead": "Sharpness:", "text": "a small target spot and a detector close to the patient cast a sharper shadow." },
+                { "emoji": "🌗", "lead": "Contrast:", "text": "a lower tube voltage, and a lead grid in front of the detector to absorb scattered photons." },
+                { "emoji": "🛡️", "lead": "Dose:", "text": "lead plates (a collimator) limit the beam to the area needed; an aluminium filter removes low-energy photons that would only be absorbed by the patient; keep exposures short." }
+              ]
+            },
+            { "type": "subheading", "text": "Half-value thickness and μₘ" },
+            {
+              "type": "equation",
+              "label": "Half-value thickness",
+              "formula": "x½ = ln 2 ÷ μ",
+              "arrows": [
+                { "point": "x½", "label": "Thickness that halves the intensity" },
+                { "point": "μ", "label": "Linear attenuation coefficient" }
+              ]
             },
             {
               "type": "equation",
               "label": "Mass attenuation coefficient",
-              "formula": "μ(m) = μ ÷ ρ",
+              "formula": "μₘ = μ ÷ ρ",
               "arrows": [
-                {
-                  "point": "μ(m)",
-                  "label": "Mass attenuation coefficient (m² kg⁻¹)"
-                },
-                {
-                  "point": "μ",
-                  "in": "μ ÷",
-                  "label": "Linear attenuation coefficient (m⁻¹)"
-                },
-                {
-                  "point": "ρ",
-                  "label": "Density of the material (kg m⁻³)"
-                }
+                { "point": "μₘ", "label": "Mass attenuation coefficient (m² kg⁻¹)" },
+                { "point": "ρ", "label": "Density (kg m⁻³)" }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "The **half-value thickness** is the thickness of material that reduces the intensity to half its initial value.",
-                "Putting I = I₀ ÷ 2 into I = I₀e^(−μx) gives half-value thickness = ln 2 ÷ μ."
+                "Bone with μ = **0.50 cm⁻¹**: x½ = 0.693 ÷ 0.50 = **1.4 cm**",
+                "Water with μ = **20 m⁻¹** and ρ = **1000 kg m⁻³**: μₘ = 20 ÷ 1000 = **0.020 m² kg⁻¹**"
               ]
             },
+            { "type": "subheading", "text": "Detecting the image" },
             {
-              "type": "subheading",
-              "text": "Image detection and enhancement"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Photographic film with an intensifying screen:** the screen is a fluorescent material which gives out many visible photons for each X-ray photon. This darkens the film more, so a shorter exposure and a smaller dose are needed.",
-                "**Fluoroscopic image intensifier:** X-rays hit a fluorescent screen and the light releases electrons from a photocathode. The electrons are accelerated and focused onto a small screen, which gives a brighter live image with less dose.",
-                "**Flat panel detector:** a scintillator turns each X-ray photon into light, and a photodiode pixel under it turns the light into charge. The pixels are read out by electronic scanning to give a digital image.",
-                "The flat panel detector gives an immediate digital image with no chemical processing, can be stored and enhanced by computer, and needs a smaller dose than film."
+                { "emoji": "🎞️", "lead": "Film with an intensifying screen:", "text": "a fluorescent screen gives out many light photons for each X-ray photon, so the film darkens with a **smaller dose**." },
+                { "emoji": "📺", "lead": "Fluoroscopic image intensifier:", "text": "turns X-rays into a bright live image, for watching movement such as a barium meal passing." },
+                { "emoji": "🟦", "lead": "Flat panel (FTP) detector:", "text": "a scintillator turns X-rays into light; photodiode pixels turn the light into charge; electronic scanning reads each pixel out." },
+                { "emoji": "✅", "lead": "FTP beats film:", "text": "an instant digital image that can be stored, shared and enhanced, no developing, and a smaller dose." },
+                { "emoji": "🌈", "lead": "CT uses a monochromatic beam:", "text": "one photon energy, so the attenuation measured depends only on the tissue." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Controlling contrast and dose"
-            },
-            {
-              "type": "paragraph",
-              "text": "Contrast is helped by a lower tube voltage and a grid to cut out scattered X-rays. Dose is reduced by filtering out low-energy photons and by intensifying screens."
-            },
-            {
-              "type": "subheading",
-              "text": "CT scanner"
-            },
-            {
-              "type": "list",
-              "items": [
-                "The beam is narrow and **monochromatic**: filtered to one photon energy, so the attenuation depends on the tissue and not on the spectrum.",
-                "Compared with a single X-ray image, a CT scan gives a clearer image of soft tissue, but the equipment is much more expensive and the dose is larger."
-              ]
+              "type": "quick-check",
+              "q": "A material's half-value thickness is 2.0 cm. What fraction of a beam gets through 6.0 cm?",
+              "options": ["One eighth", "One third", "One sixth"],
+              "answer": 0,
+              "right": "Right. 6.0 cm is three half-value thicknesses, and (½)³ = ⅛.",
+              "wrong": "Not quite. Count the half-value thicknesses, then halve that many times."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 24.2.1", "CAIE 24.2.2", "CAIE 24.2.3", "CAIE 24.2.4"]
+      "spec_codes": ["CAIE 24.2.1", "CAIE 24.2.2", "CAIE 24.2.3", "CAIE 24.2.4"],
+      "worked_example": {
+        "exemplar_id": "2ad0d291-1635-4497-a056-2aa5e3dbb57a",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q10(a)(iii)",
+        "question": "X-rays for use in medical diagnosis are produced in an X-ray tube. In the X-ray tube, charged particles are accelerated towards a metal target by an applied potential difference (p.d.).\n\n**Calculate the minimum wavelength of X-rays produced when the applied p.d. is 5.80 kV.**",
+        "marks": 3,
+        "think": [
+          "The shortest wavelength comes from an electron giving all its energy, eV, to one photon.",
+          "Set eV = hc ÷ λ and rearrange for λ.",
+          "Put the p.d. in volts: 5.80 kV = 5800 V."
+        ],
+        "answer_points": [
+          "**eV = hc ÷ λ**",
+          "λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.60 × 10⁻¹⁹ × 5800)",
+          "λ = **2.14 × 10⁻¹⁰ m**"
+        ],
+        "tip": "Write eV = hc ÷ λ first: the equation alone earns the first mark."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 6.5.1a",
-        "OCR 6.5.1b",
-        "OCR 6.5.1c",
-        "OCR 6.5.1d",
-        "OCR 6.5.1e",
-        "OCR 6.5.1f",
-        "OCR 6.5.1g"
-      ],
+      "spec_codes": ["OCR 6.5.1a", "OCR 6.5.1b", "OCR 6.5.1c", "OCR 6.5.1d", "OCR 6.5.1e", "OCR 6.5.1f", "OCR 6.5.1g"],
+      "worked_example": {
+        "exemplar_id": "f1f04522-766c-40fd-b674-2bb34a85164c",
+        "source": "OCR jun 2018, Paper 2, Q25(b)",
+        "question": "**Describe how the components of a computerised axial tomography (CAT) scanner can produce high-quality images of the internal structures of a patient.**",
+        "marks": 4,
+        "think": [
+          "Start with the X-ray tube and what it does around the patient.",
+          "Say what shape the beam is.",
+          "Say what the scanner images, then what the computer builds from it."
+        ],
+        "answer_points": [
+          "The X-ray tube **moves around the patient**, sending X-rays through from different angles",
+          "A **thin, fan-shaped** X-ray beam is used",
+          "Images of **cross-sections** (slices) through the patient are taken",
+          "A **3D image** is produced, in which soft tissues can be identified"
+        ],
+        "tip": "\"Slices\" is accepted for cross-sections, and \"good contrast image\" is accepted for the last mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: how X-rays are attenuated",
+          "heading": "How X-ray photons are removed",
+          "stop": { "emoji": "🎱", "word": "Four ways out" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Four processes remove photons from an X-ray beam. Which process dominates depends on the photon energy and on the material."
+              "text": "Four processes take photons out of a beam. Which one matters most depends on the photon energy."
             },
             {
-              "type": "table",
-              "columns": ["Process", "What happens"],
-              "rows": [
-                [
-                  "Simple (coherent) scatter",
-                  "A low-energy photon changes direction without losing energy. No ionisation happens."
-                ],
-                [
-                  "Photoelectric effect",
-                  "A photon is completely absorbed by an atom and releases an electron. It is much more likely in materials with a large atomic number, such as bone, and for lower photon energies."
-                ],
-                [
-                  "Compton effect",
-                  "A photon collides with an outer electron, releasing it. The photon loses some energy and is scattered in a new direction."
-                ],
-                [
-                  "Pair production",
-                  "A photon with energy of at least 1.02 MeV passes near a nucleus and becomes an electron and a positron."
-                ]
-              ]
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The photoelectric effect is an important process at diagnostic energies, and it is mainly responsible for the contrast between bone and soft tissue.",
-                "Pair production is not important for diagnostic X-rays, because the photon energies are far below 1.02 MeV."
+                { "emoji": "↗️", "lead": "Simple scatter (1–20 keV):", "text": "the photon bounces off an electron with no energy lost. It just changes direction." },
+                { "emoji": "💥", "lead": "Photoelectric effect (below about 100 keV):", "text": "the photon is absorbed and an electron is removed from the atom." },
+                { "emoji": "🎱", "lead": "Compton effect (0.5–5 MeV):", "text": "the photon knocks out an electron and scatters with **less energy**, so a **longer wavelength**." },
+                { "emoji": "➕", "lead": "Pair production (above 1.02 MeV):", "text": "near a nucleus, the photon becomes an electron and a positron." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "CT scanner components"
+              "type": "tip",
+              "text": "Describe each process for a photon, not an X-ray wave. For Compton, say the scattered photon has a lower energy or longer wavelength than before."
             },
             {
-              "type": "list",
-              "items": [
-                "A rotating X-ray tube gives a thin, fan-shaped beam.",
-                "A ring of detectors surrounds the patient and measures the transmitted intensity.",
-                "Computer software combines the signals into an image, which is shown on a display."
-              ]
+              "type": "quick-check",
+              "q": "Which process can never happen to a 100 keV photon?",
+              "options": ["Pair production", "The photoelectric effect", "Simple scatter"],
+              "answer": 0,
+              "right": "Right. Making an electron and a positron needs at least 1.02 MeV.",
+              "wrong": "Not quite. Which process needs enough energy to create two particles?"
             }
           ]
         }
@@ -454,8 +567,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "144ced81-5365-4d60-9cba-7b9e4c1a62a0",
       "b5b30120-0961-4c04-a5d6-33d4f3fc3b8f",
@@ -473,8 +586,12 @@
       "e5dc2b8d-9ae9-463e-add9-6664f94266e5",
       "e253ae08-5564-4298-a9e6-12e959315454"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "ae857ef8-2f3a-4b69-91be-ef683fe2a411",
+      "2ad0d291-1635-4497-a056-2aa5e3dbb57a",
+      "f1f04522-766c-40fd-b674-2bb34a85164c"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

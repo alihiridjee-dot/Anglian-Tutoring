@@ -3,285 +3,355 @@
   "concept_id": "abio-087",
   "subject": "biology",
   "title": "Laboratory techniques and apparatus",
-  "key_idea": "Biology practicals use measuring apparatus, colorimeters, potometers, serial dilutions, microscopes and graticules. Other techniques separate molecules (chromatography, electrophoresis), grow microbes safely (aseptic technique), study organs (dissection) and sample habitats (quadrats and transects). Each needs the right apparatus and careful use.",
+  "key_idea": "Every practical rests on a few skills: measure with the right apparatus, dilute in steps, read a colorimeter against a calibration curve, measure cells with a calibrated graticule, keep cultures aseptic, dissect safely and sample a habitat at random.",
   "sections": [
     {
-      "heading": "Measuring apparatus and instruments",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
+        { "type": "paragraph", "text": "Exam papers ask how you would do a practical, and why each step matters. This note walks through the techniques you use most, one at a time, with the reason behind every step." },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "paragraph",
-          "text": "A wide range of apparatus is used in biology. Choose the tool whose precision suits the measurement, and use it correctly."
-        },
-        {
-          "type": "table",
-          "columns": ["Quantity", "Apparatus", "How to use it well"],
-          "rows": [
-            [
-              "Mass",
-              "Balance",
-              "Zero it with the container on; read to the precision of the balance."
-            ],
-            [
-              "Time",
-              "Stopwatch or data logger",
-              "Start and stop at a clear end point; use a larger time to reduce percentage error."
-            ],
-            [
-              "Volume",
-              "Measuring cylinder, pipette, burette, syringe",
-              "Read at the bottom of the meniscus at eye level; choose the smallest size that fits."
-            ],
-            [
-              "Temperature",
-              "Thermometer or temperature probe",
-              "Keep the bulb in the liquid; wait for a steady reading."
-            ],
-            ["Length", "Ruler, micrometer or graticule", "Read at eye level; measure from zero."],
-            [
-              "pH",
-              "pH meter, probe or indicator paper",
-              "Calibrate the meter with buffer solutions; rinse the probe between samples."
-            ]
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Colorimeter and potometer"
-        },
-        {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "A **colorimeter** measures how much light a coloured solution absorbs or transmits. It gives a quantitative measure of the colour, and so of the concentration.",
-            "Set the colorimeter to zero with a blank (the solvent only), and choose a filter of a colour complementary to the solution.",
-            "Plot a calibration curve from solutions of known concentration, then read the unknown from it.",
-            "A **potometer** measures the rate of water uptake by a cut shoot. The movement of an air bubble along a capillary tube over time gives the rate.",
-            "Set up a potometer under water to keep air out of the shoot, and cut the shoot at a slant."
+            { "term": "Resolution", "meaning": "The smallest change an instrument can show. A balance reading to 0.1 g has a resolution of 0.1 g." },
+            { "term": "Precise", "meaning": "Repeat readings are close to each other." },
+            { "term": "Accurate", "meaning": "A reading is close to the true value." },
+            { "term": "Calibrate", "meaning": "Check or set an instrument against something of known value." },
+            { "term": "Aseptic", "meaning": "Free of unwanted microorganisms." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Choose apparatus to match the precision needed.",
-            "A calibration curve turns a colorimeter reading into a concentration."
-          ]
+          "type": "quick-check",
+          "q": "A thermometer reads to the nearest 0.5 °C. What is its resolution?",
+          "options": ["0.5 °C", "1 °C", "0.05 °C"],
+          "answer": 0,
+          "right": "Right. It is the smallest step the scale can show.",
+          "wrong": "Not quite. Resolution is the smallest change it can show."
         }
       ]
     },
     {
-      "heading": "Glassware, serial dilutions and qualitative reagents",
+      "heading": "Measuring well",
+      "stop": { "emoji": "📏", "word": "Pick the right tool" },
       "blocks": [
+        { "type": "paragraph", "text": "This stop covers the everyday measurements, and two instruments: the colorimeter and the potometer." },
         {
-          "type": "paragraph",
-          "text": "Many biological techniques rely on measuring liquids accurately and diluting them in a controlled way."
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Serial dilution",
-              "meaning": "A series of dilutions, each made from the one before using the same dilution factor, e.g. ×10."
-            },
-            {
-              "term": "Dilution factor",
-              "meaning": "How many times more dilute the new solution is than the one before."
-            }
+            { "emoji": "⚖️", "lead": "Mass:", "text": "a balance. Zero it with the empty container on it." },
+            { "emoji": "⏱️", "lead": "Time:", "text": "a stopwatch or data logger, started and stopped at a clear end point." },
+            { "emoji": "🧪", "lead": "Volume:", "text": "for small volumes, a **graduated pipette**, syringe or micropipette has a higher resolution than a measuring cylinder. Read at the **bottom of the meniscus**, at eye level." },
+            { "emoji": "🌡️", "lead": "Temperature:", "text": "a thermometer or probe in the liquid. Wait for a steady reading." },
+            { "emoji": "📐", "lead": "Length:", "text": "a ruler, or an eyepiece graticule under a microscope." },
+            { "emoji": "🧫", "lead": "pH:", "text": "a pH meter calibrated with buffer solutions, or indicator paper. A buffer keeps a reaction's pH constant." }
           ]
         },
+        { "type": "subheading", "text": "The colorimeter" },
+        { "type": "paragraph", "text": "A colorimeter shines light through a coloured solution and measures how much is **absorbed** (or transmitted). The more concentrated the colour, the higher the absorbance. It gives a number, so it is quantitative and not a matter of judging by eye." },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Choose the filter", "text": "Use a filter of the colour the solution absorbs, the complementary colour. A red filter suits blue Benedict's; green or yellow suits purple biuret.", "why": "That light changes most as the concentration changes." },
+            { "lead": "Zero with a blank", "text": "Put in a cuvette of everything except the substance you are measuring, and set absorbance to zero.", "why": "Then a reading is due only to the substance, not the water, reagent or cuvette." },
+            { "lead": "Make standards", "text": "Make solutions of known concentration, usually by dilution, and treat each one exactly as you will treat the unknown.", "why": "The same method means the same concentration always gives the same absorbance." },
+            { "lead": "Plot the curve", "text": "Measure each standard's absorbance and plot absorbance against concentration. This is the **calibration curve**.", "why": "It links any reading to a concentration." },
+            { "lead": "Read the unknown", "text": "Measure the unknown the same way, find its absorbance on the curve and read down to its concentration.", "why": "This turns a colour into a number." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A calibration curve",
+            "alt": "A scatter graph of absorbance against protein concentration in mg cm⁻³. The standards are 0 at 0.00, 2 at 0.15, 4 at 0.30, 6 at 0.46, 8 at 0.61 and 10 at 0.76, with a straight line through them.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "protein in mg cm⁻³", "min": 0, "max": 10, "step": 2 },
+              "y": { "title": "absorbance", "min": 0, "max": 0.8, "step": 0.2 },
+              "series": [{ "name": "standards", "points": [[0, 0.0], [2, 0.15], [4, 0.3], [6, 0.46], [8, 0.61], [10, 0.76]] }],
+              "lines": [{ "from": [0, 0], "to": [10, 0.76] }]
+            }
+          }
+        },
+        { "type": "paragraph", "text": "An unknown with an absorbance of 0.38 meets the line at 5.0 mg cm⁻³. Its concentration must lie within the range of the standards: never read beyond the last point." },
+        { "type": "subheading", "text": "The potometer" },
         {
           "type": "list",
           "items": [
-            "Use a pipette or syringe to transfer a fixed volume of solution into a fixed volume of distilled water.",
-            "Mix well and use a clean pipette tip each time.",
-            "Repeat with the new solution to make the next dilution.",
-            "The concentration falls by the dilution factor at each step."
+            "A potometer measures the rate of **water uptake** by a leafy shoot, which is close to the rate of transpiration.",
+            "Cut the shoot under water, at a slant, and fit it to the potometer under water. This keeps air out of the xylem, so the water column is unbroken.",
+            "Seal the joints with petroleum jelly, and dry the leaves before you start.",
+            "Time how far the air bubble moves along the capillary tube. Keep every factor you are not testing, such as light and temperature, constant."
           ]
         },
         {
-          "type": "equation",
-          "label": "Concentration after serial dilution",
-          "formula": "concentration = starting concentration ÷ (dilution factor)ⁿ",
-          "arrows": [
-            {
-              "point": "starting concentration",
-              "label": "Concentration of the first solution"
-            },
-            {
-              "point": "dilution factor",
-              "label": "Times more dilute at each step"
-            },
-            {
-              "point": "ⁿ",
-              "label": "Number of dilution steps"
-            }
+          "type": "quick-check",
+          "q": "Why must every standard be treated exactly as the unknown will be?",
+          "options": ["So the curve gives the right concentration for the unknown's reading", "So the colorimeter warms up", "So the standards all have the same absorbance"],
+          "answer": 0,
+          "right": "Right. Change the method and the same concentration could give a different absorbance.",
+          "wrong": "Not quite. What does the curve link together?"
+        }
+      ]
+    },
+    {
+      "heading": "Serial dilutions",
+      "stop": { "emoji": "🔟", "word": "Ten times weaker" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop covers making a range of concentrations, and using a dilution to count microorganisms." },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Dilution factor", "meaning": "How many times weaker the new solution is than the one it was made from." },
+            { "term": "Serial dilution", "meaning": "A chain of dilutions, each made from the one before by the same factor." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Transfer", "text": "Use a pipette to move 1 cm³ of stock into 9 cm³ of distilled water. That is a 1-in-10 dilution.", "why": "1 cm³ in a total of 10 cm³ is ten times weaker." },
+            { "lead": "Mix", "text": "Mix the new tube thoroughly.", "why": "So every sample you take from it has the same concentration." },
+            { "lead": "Change the tip", "text": "Use a clean pipette tip for the next transfer.", "why": "Liquid left in the old tip would carry extra solute along." },
+            { "lead": "Repeat", "text": "Take 1 cm³ of the new tube into another 9 cm³ of water, and so on.", "why": "Each step divides the concentration by 10 again." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A stock solution is **0.8 mol dm⁻³**. You make three 1-in-10 dilutions.",
+            "First: 0.8 ÷ 10 = 0.08 mol dm⁻³",
+            "Second: 0.08 ÷ 10 = 0.008 mol dm⁻³",
+            "Third: 0.008 ÷ 10 = 0.0008 mol dm⁻³, which is **8 × 10⁻⁴ mol dm⁻³**"
+          ]
+        },
+        { "type": "subheading", "text": "One dilution to a set concentration" },
+        {
+          "type": "worked",
+          "items": [
+            "You need 25 cm³ of 0.4 mol dm⁻³ from a 2.0 mol dm⁻³ stock.",
+            "The fraction that must be stock: 0.4 ÷ 2.0 = 0.2",
+            "Volume of stock: 0.2 × 25 = 5 cm³",
+            "Volume of water: 25 − 5 = 20 cm³"
+          ]
+        },
+        { "type": "subheading", "text": "Counting microorganisms" },
+        { "type": "paragraph", "text": "A culture holds far too many cells to count. Dilute it in steps, spread a small volume on an agar plate and count the colonies. Each colony is taken to grow from one cell, so scale the count back up." },
+        {
+          "type": "worked",
+          "items": [
+            "You spread **0.1 cm³** of a 1-in-1000 dilution and **43** colonies grow.",
+            "Per cm³ of the diluted tube: 43 ÷ 0.1 = 430",
+            "Undo the dilution: 430 × 1000 = 430000 cells per cm³",
+            "The culture was 30 cm³: 430000 × 30 = 12900000, which is **1.29 × 10⁷ cells**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Adding 1 cm³ of stock to 10 cm³ of water for a 1-in-10 dilution", "right": "Make it up to 10 cm³ in total: 1 cm³ plus 9 cm³" },
+            { "wrong": "Dividing by the dilution factor when scaling up a colony count", "right": "Multiply: the original was stronger than the plate" },
+            { "wrong": "Forgetting the volume that was spread on the plate", "right": "Scale the count up to 1 cm³ first" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A serial dilution calculation with new numbers each time.",
-            "question": "A 1.0 mol dm⁻³ solution is diluted by a factor of {factor} at each step, in {n} steps. What is the final concentration in mol dm⁻³?",
-            "variables": [
-              {
-                "id": "factor",
-                "min": 2,
-                "max": 10,
-                "step": 2
-              },
-              {
-                "id": "n",
-                "min": 2,
-                "max": 3,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "1 / factor ^ n",
-              "unit": "mol dm⁻³",
-              "decimals": 5,
-              "tolerance_percent": 2
-            },
+            "alt": "Estimate the number of cells per cm³ in a culture from a colony count on a plate.",
+            "question": "You spread 0.1 cm³ of a 1-in-1000 dilution of a culture on agar. {k} colonies grow. Estimate the number of cells per cm³ in the original culture.",
+            "variables": [{ "id": "k", "min": 31, "max": 49, "step": 2 }],
+            "answer": { "formula": "k * 10 * 1000", "unit": "cells per cm³", "decimals": 0 },
             "working": [
-              "Each step divides the concentration by {factor}.",
-              "After {n} steps the concentration is 1.0 ÷ {factor}^{n}.",
-              "Final concentration = {answer} mol dm⁻³"
+              "Per cm³ of the diluted tube: {k} ÷ 0.1",
+              "Undo the 1-in-1000 dilution: multiply by 1000",
+              "In the original culture: {answer}"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Qualitative reagents for biological molecules"
-        },
-        {
-          "type": "table",
-          "columns": ["Test for", "Reagent", "Method", "Positive result"],
-          "rows": [
-            [
-              "Reducing sugar",
-              "Benedict's solution",
-              "Heat with the sample in a water bath",
-              "Green, yellow, orange or brick-red precipitate"
-            ],
-            ["Starch", "Iodine in potassium iodide solution", "Add to the sample", "Blue-black"],
-            ["Protein", "Biuret reagent", "Add to the sample and mix", "Purple (lilac)"],
-            [
-              "Lipid",
-              "Ethanol, then water",
-              "Shake the sample with ethanol, then add water",
-              "White emulsion"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A serial dilution divides the concentration by the same factor each time.",
-            "Qualitative reagents tell you what is present, not how much."
-          ]
+          "type": "quick-check",
+          "q": "You make a 1-in-10 dilution, then a 1-in-100 dilution of that. How many times weaker is the last tube than the stock?",
+          "options": ["110", "1000", "100"],
+          "answer": 1,
+          "right": "Right. The factors multiply: 10 × 100 = 1000.",
+          "wrong": "Not quite. The second dilution acts on a tube that is already weaker."
         }
       ]
     },
     {
-      "heading": "Microscopy and scientific drawing",
+      "heading": "The microscope and graticule",
+      "stop": { "emoji": "🔬", "word": "Measure a cell" },
       "blocks": [
+        { "type": "paragraph", "text": "This stop covers using a light microscope, measuring with a graticule and making a scientific drawing." },
         {
-          "type": "paragraph",
-          "text": "A light microscope lets you see cells and tissues. Scientific drawings record what you see."
-        },
-        {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Start on low power, focus using the coarse focus, then switch to high power and use the fine focus.",
-            "Use a thin, flat sample under a coverslip, with no air bubbles; lower the coverslip at an angle.",
-            "Stain the specimen if needed, to make structures visible."
+            { "lead": "Prepare the slide", "text": "Use a thin layer of tissue, add a stain such as iodine or methylene blue, and lower the coverslip at an angle.", "why": "Light must pass through; the stain shows up structures; lowering at an angle keeps out air bubbles." },
+            { "lead": "Low power first", "text": "Start with the lowest-power objective and focus with the coarse focus.", "why": "The field of view is widest, so the specimen is easy to find." },
+            { "lead": "Then high power", "text": "Centre the part you want, switch to a higher-power objective and use only the fine focus.", "why": "The coarse focus could drive the lens into the slide." }
           ]
         },
+        { "type": "subheading", "text": "Calibrating the graticule" },
         {
-          "type": "subheading",
-          "text": "Using a graticule"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "An eyepiece graticule is a scale in the eyepiece. Its divisions have no fixed size.",
-            "Calibrate it with a stage micrometer, which has a scale of known length.",
-            "Count how many graticule divisions match a length on the micrometer, to find the size of one division at that magnification.",
-            "Recalibrate every time you change the objective lens."
+            { "emoji": "👁️", "lead": "Eyepiece graticule:", "text": "a scale in the eyepiece. Its divisions have **no fixed size**: what each one covers depends on the objective." },
+            { "emoji": "📏", "lead": "Stage micrometer:", "text": "a slide with a scale of known length, often divisions of 10 μm." },
+            { "emoji": "🔁", "lead": "Line them up:", "text": "see how many eyepiece divisions match a length on the micrometer. Recalibrate each time you **change the objective**." }
           ]
         },
         {
           "type": "equation",
-          "label": "Size of one graticule division",
-          "formula": "size of one division = length on stage micrometer ÷ number of graticule divisions",
+          "label": "One eyepiece division",
+          "formula": "one division = micrometer length ÷ eyepiece divisions",
           "arrows": [
-            {
-              "point": "length on stage micrometer",
-              "label": "The known length (µm)"
-            },
-            {
-              "point": "number of graticule divisions",
-              "label": "How many cover that length"
-            }
+            { "point": "micrometer length", "label": "Known length matched (μm)" },
+            { "point": "eyepiece divisions", "label": "Eyepiece divisions over it" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Scientific drawings"
+          "type": "worked",
+          "items": [
+            "40 eyepiece divisions line up with 25 micrometer divisions of 10 μm each.",
+            "Micrometer length: 25 × 10 = 250 μm",
+            "One eyepiece division: 250 ÷ 40 = 6.25 μm",
+            "A cell spans 7 eyepiece divisions: 7 × 6.25 = 43.75 μm, about **44 μm**"
+          ]
         },
+        {
+          "type": "equation",
+          "label": "Magnification",
+          "formula": "magnification = image size ÷ actual size",
+          "arrows": [
+            { "point": "image size", "label": "Size in the drawing or photo" },
+            { "point": "actual size", "label": "Real size, same units" }
+          ]
+        },
+        { "type": "paragraph", "text": "If your drawing of that cell is 35 mm long, change it to μm first: 35 mm = 35000 μm. Then 35000 ÷ 43.75 = 800, so the drawing is ×800." },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Use a calibrated eyepiece graticule to work out the length of a cell.",
+            "question": "100 eyepiece divisions line up with {s} stage micrometer divisions of 10 μm each. A cell spans {k} eyepiece divisions. Calculate its length in μm.",
+            "variables": [
+              { "id": "s", "min": 10, "max": 40, "step": 2 },
+              { "id": "k", "min": 5, "max": 20, "step": 1 }
+            ],
+            "answer": { "formula": "k * s * 10 / 100", "unit": "μm", "decimals": 1 },
+            "working": [
+              "Micrometer length = {s} × 10 μm",
+              "One eyepiece division = that length ÷ 100",
+              "Cell length = {k} × one division = {answer} μm"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Scientific drawings" },
         {
           "type": "list",
           "items": [
-            "Use a sharp pencil, with clear, single lines and no shading.",
-            "Draw only what you see, not what you expect to see.",
-            "Make the drawing large and in proportion.",
-            "Add a title and the magnification or a scale bar.",
-            "Label the drawing with ruled lines that do not cross, and annotate the labels with the features and functions seen."
+            "A sharp pencil, on plain paper, with **clear continuous lines** and no shading.",
+            "Large, filling much of the space, with parts **in proportion**. Draw what you see, not what a textbook shows.",
+            "A title, and the magnification or a scale bar.",
+            "Labels outside the drawing, joined by **ruled lines that don't cross**. Annotate: add notes on what each feature is or does."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Calibrate a graticule against a stage micrometer.",
-            "Drawings need clear lines, labels, annotations and a scale."
-          ]
+          "type": "quick-check",
+          "q": "You calibrated the graticule with the ×10 objective, then switch to ×40. What now?",
+          "options": ["Recalibrate with the stage micrometer", "Use the same value", "Divide the old value by 10"],
+          "answer": 0,
+          "right": "Right. Each objective changes what one eyepiece division covers, so calibrate again.",
+          "wrong": "Not quite. Does the eyepiece scale grow when the specimen looks bigger?"
         }
       ]
     },
     {
-      "heading": "Separation, aseptic technique, dissection and fieldwork",
+      "heading": "Identifying and separating molecules",
+      "stop": { "emoji": "🧪", "word": "What's in it" },
       "blocks": [
+        { "type": "paragraph", "text": "This stop covers the reagents that show which molecules are present, and two ways to separate them." },
         {
-          "type": "paragraph",
-          "text": "Some techniques separate mixtures, others keep cultures free from contamination. Dissection and fieldwork use their own safe methods."
+          "type": "rows",
+          "items": [
+            { "emoji": "🟠", "lead": "Reducing sugar:", "text": "heat with **Benedict's**. Blue turns green, yellow, orange or brick-red." },
+            { "emoji": "⚫", "lead": "Starch:", "text": "add **iodine** in potassium iodide. Orange-brown turns blue-black." },
+            { "emoji": "🟣", "lead": "Protein:", "text": "add **biuret** reagent. Blue turns purple." },
+            { "emoji": "⚪", "lead": "Lipid:", "text": "shake with **ethanol**, then pour into water. A white emulsion forms." }
+          ]
         },
-        {
-          "type": "subheading",
-          "text": "Chromatography and electrophoresis"
-        },
+        { "type": "paragraph", "text": "These are qualitative: they show what is there. A colorimeter turns a colour into an amount. The food tests note has each test step by step." },
+        { "type": "subheading", "text": "Chromatography" },
         {
           "type": "list",
           "items": [
-            "In thin layer or paper chromatography, a spot of the mixture is placed on a pencil line, and a solvent moves up the plate.",
-            "Compounds move different distances depending on how soluble they are in the solvent and how strongly they stick to the paper.",
-            "Calculate Rf = distance moved by the compound ÷ distance moved by the solvent front.",
-            "In electrophoresis, charged molecules move through a gel in an electric field. Their speed depends on charge and size."
+            "Draw a **pencil** baseline; ink would dissolve and run. Put a small spot of each sample on it.",
+            "Stand the paper or TLC plate in solvent that sits **below the baseline**, and cover it.",
+            "Each molecule moves a different distance, set by its **solubility in the solvent** (the mobile phase) and its attraction to the paper or plate (the stationary phase).",
+            "Mark the solvent front. Show colourless spots with a stain such as ninhydrin for amino acids, or under UV light."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Aseptic technique"
+          "type": "diagram",
+          "diagram": {
+            "kind": "tlc",
+            "mode": "run",
+            "title": "Amino acids on a plate",
+            "alt": "A TLC plate with four lanes: a mixture and standards A, B and C. The solvent climbs 6.0 cm. The mixture splits into two spots at 4.2 cm and 3.3 cm, level with A and C.",
+            "front": 6.0,
+            "lanes": [
+              { "name": "Mixture", "spots": [4.2, 3.3] },
+              { "name": "A", "spots": [4.2] },
+              { "name": "B", "spots": [1.8] },
+              { "name": "C", "spots": [3.3] }
+            ]
+          }
         },
+        {
+          "type": "fraction",
+          "lhs": "Rf =",
+          "top": "distance moved by the spot",
+          "bottom": "distance moved by the solvent front"
+        },
+        { "type": "paragraph", "text": "The lower spot of the mixture: 3.3 ÷ 6.0 = 0.55. Standard C gives the same Rf on the same plate, so the mixture contains C." },
+        { "type": "subheading", "text": "Electrophoresis" },
         {
           "type": "list",
           "items": [
-            "Aseptic technique prevents contamination of the culture, and prevents microbes from escaping.",
-            "Work near a Bunsen flame, which draws air upwards and away.",
-            "Sterilise instruments such as inoculating loops by flaming them.",
-            "Flame the neck of bottles and lift lids only slightly, briefly.",
-            "Use sterile agar plates or broth, tape the lid on without sealing it fully, and incubate upside down at 25 °C or lower.",
-            "Disinfect the bench before and after."
+            "Samples of DNA or protein go in wells in a gel, covered with **buffer**, which carries the current and keeps the pH steady.",
+            "DNA is negative, so it moves towards the anode. **Small fragments travel furthest.**",
+            "A **ladder** of fragments of known size runs alongside, and a **stain** shows the bands. The DNA profiling note covers this in full."
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "Why is the baseline drawn in pencil?",
+          "options": ["Graphite doesn't dissolve in the solvent", "Pencil is easier to see", "Pencil can be rubbed out"],
+          "answer": 0,
+          "right": "Right. Ink would dissolve and make spots of its own.",
+          "wrong": "Not quite. Think what the solvent does as it climbs past the line."
+        }
+      ]
+    },
+    {
+      "heading": "Working with microbes",
+      "stop": { "emoji": "🦠", "word": "Keep it clean" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop covers aseptic technique: it keeps unwanted microbes out of your culture, and keeps your microbes off you." },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧴", "lead": "Disinfect the bench", "text": "before and after, and wash your hands." },
+            { "emoji": "🔥", "lead": "Work near a Bunsen flame:", "text": "it heats the air, which rises and carries airborne microbes up and away." },
+            { "emoji": "➰", "lead": "Flame the loop", "text": "until red hot, and let it cool before it touches the culture, so it doesn't kill it." },
+            { "emoji": "🍾", "lead": "Flame the neck", "text": "of a bottle as you open it and close it. Use sterile (autoclaved) agar, broth and pipettes." },
+            { "emoji": "🫙", "lead": "Lift the lid", "text": "of a plate only a little, and only briefly." },
+            { "emoji": "🩹", "lead": "Tape the lid", "text": "with two strips, not all the way round. Oxygen still gets in, so anaerobic bacteria, which include many pathogens, don't grow." },
+            { "emoji": "🌡️", "lead": "Incubate at 25 °C or lower,", "text": "upside down. Near body temperature, human pathogens grow well. Upside down, condensation drips onto the lid, not the agar." }
+          ]
+        },
+        { "type": "paragraph", "text": "A broth is a liquid culture in a flask. Use a sterile flask and broth, and close it with a cotton wool stopper, which lets air in but keeps microbes out." },
         {
           "type": "diagram",
           "diagram": {
@@ -290,103 +360,127 @@
             "prompt": "Put these steps of inoculating an agar plate in order.",
             "steps": [
               "Disinfect the bench and wash your hands",
-              "Flame the inoculating loop until red hot and let it cool",
-              "Collect the culture and spread it on the agar",
-              "Close the lid and tape it on, without sealing it fully",
-              "Incubate the plate upside down"
+              "Flame the loop until red hot and let it cool",
+              "Flame the bottle neck and take a loopful of culture",
+              "Lift the lid slightly and spread the culture on the agar",
+              "Tape the lid with two strips",
+              "Incubate upside down at 25 °C or lower"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Dissection"
-        },
+          "type": "quick-check",
+          "q": "Why does the loop cool before it touches the culture?",
+          "options": ["A hot loop would kill the microbes you want to transfer", "A hot loop melts the bottle", "Cooling sterilises it"],
+          "answer": 0,
+          "right": "Right. The heat sterilises it; the cooling keeps your sample alive.",
+          "wrong": "Not quite. What would a red-hot wire do to living cells?"
+        }
+      ]
+    },
+    {
+      "heading": "Dissection and fieldwork",
+      "stop": { "emoji": "🌿", "word": "Cut and sample" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop covers dissecting an organ safely and sampling a habitat so the results stand for the whole area." },
+        { "type": "subheading", "text": "Dissection" },
         {
           "type": "list",
           "items": [
-            "Use a sharp scalpel or scissors on a dissecting board, cutting away from your body and fingers.",
-            "Fix the organ in place, and cut carefully to see the structure.",
-            "Wear gloves and a lab coat, and wash hands and clean the equipment afterwards."
+            "Use a **sharp** scalpel or scissors: a blunt blade needs more force and slips.",
+            "Pin the organ to a board and **cut away from your body** and fingers. Only one person works on it at a time.",
+            "Wear gloves and a lab coat. Wash your hands, disinfect the instruments and dispose of the tissue properly afterwards."
           ]
         },
+        { "type": "subheading", "text": "Sampling a habitat" },
         {
-          "type": "subheading",
-          "text": "Sampling in fieldwork"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use a quadrat to sample the abundance of plants in an area.",
-            "Place quadrats at random using random numbers for coordinates, to avoid bias.",
-            "Use a belt transect to sample along an environmental gradient.",
-            "Take enough samples, and measure abiotic factors such as light, temperature and soil moisture."
+            { "emoji": "🎲", "lead": "Random sampling:", "text": "lay two tape measures at right angles as a grid. Use random numbers as coordinates for each quadrat. This **avoids bias**." },
+            { "emoji": "📈", "lead": "Systematic sampling:", "text": "where conditions change across an area, such as from a path into a wood, place quadrats at intervals along a **belt transect**." },
+            { "emoji": "🔢", "lead": "Sample size:", "text": "keep adding quadrats until the running mean stops changing much. Then the sample represents the whole area." },
+            { "emoji": "📝", "lead": "Record:", "text": "count individuals or estimate percentage cover in each quadrat, and measure abiotic factors such as light, soil moisture and pH." }
           ]
         },
+        { "type": "paragraph", "text": "To test whether the results from two areas really differ, use a statistical test: the statistics note shows which." },
         {
-          "type": "key-points",
-          "items": [
-            "Aseptic technique protects both the culture and the user.",
-            "Random sampling avoids bias; a transect samples along a gradient."
-          ]
+          "type": "quick-check",
+          "q": "A student wants to see how plants change from the edge of a pond up a bank. Which method?",
+          "options": ["A belt transect from the water up the bank", "Random quadrats across the bank", "One quadrat at the top"],
+          "answer": 0,
+          "right": "Right. A transect samples along a gradient.",
+          "wrong": "Not quite. The conditions change in one direction. How do you follow that?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A student makes three serial dilutions, each ×10, starting from a 0.5 mol dm⁻³ solution. Calculate the concentration of the third dilution.",
-      "a": "0.5 ÷ 10³ (÷ 1000); = 0.0005 (5.0 × 10⁻⁴) mol dm⁻³.",
-      "marks": 2
+      "q": "Explain why an eyepiece graticule must be calibrated again after changing to a higher-power objective.",
+      "a": "The graticule's divisions stay the same size in the eyepiece, but the specimen is magnified more, so each division now covers a smaller real length.",
+      "marks": 2,
+      "points": ["The graticule is in the eyepiece, so its divisions **don't change** with the objective.", "At higher magnification each division covers a **smaller real length**."]
     },
     {
-      "q": "Eight graticule divisions cover 40 µm on a stage micrometer. Calculate the size of one graticule division and use it to find the length of a cell that spans 15 divisions.",
-      "a": "40 ÷ 8 = 5 µm per division; 15 × 5 = 75 µm.",
-      "marks": 3
+      "q": "A stock solution is 0.6 mol dm⁻³. You make three serial 1-in-5 dilutions. Calculate the concentration of the last one.",
+      "a": "Three 1-in-5 steps divide by 5 × 5 × 5 = 125. 0.6 ÷ 125 = 0.0048 mol dm⁻³ (4.8 × 10⁻³ mol dm⁻³)",
+      "marks": 2,
+      "points": ["Three 1-in-5 steps divide by 125.", "0.6 ÷ 125 = **0.0048 mol dm⁻³** (4.8 × 10⁻³)"]
     },
     {
-      "q": "Describe three precautions in aseptic technique when transferring bacteria onto an agar plate.",
-      "a": "Any three from: flame the loop before and after use; pass the neck of the bottle through the flame; lift the lid only slightly and briefly; work near a Bunsen flame; tape the lid without sealing it fully; incubate upside down at a low temperature; disinfect the bench.",
-      "marks": 3
+      "q": "100 eyepiece divisions line up with 0.15 mm on a stage micrometer. A nucleus spans 9 eyepiece divisions. Calculate its length in μm.",
+      "a": "0.15 mm = 150 μm. 150 ÷ 100 = 1.5 μm per division. 9 × 1.5 = 13.5 μm.",
+      "marks": 2,
+      "points": ["One division: 150 ÷ 100 = 1.5 μm", "Nucleus: 9 × 1.5 = **13.5 μm**"]
+    },
+    {
+      "q": "Explain why the lid of an inoculated agar plate is held with two strips of tape and not sealed all the way round.",
+      "a": "Oxygen can still get in, so anaerobic conditions don't form. That stops anaerobic bacteria, which include many pathogens, from growing.",
+      "marks": 2,
+      "points": ["Oxygen can still **get in**.", "So **anaerobic bacteria**, many of them pathogens, don't grow."]
+    },
+    {
+      "q": "Why is a colorimeter zeroed with a blank before any readings are taken?",
+      "a": "So each reading measures only the coloured substance, not the solvent, reagent or cuvette.",
+      "marks": 1,
+      "points": ["So a reading is due **only to the substance** being measured."]
+    },
+    {
+      "q": "Why are quadrats placed using random coordinates rather than where the student chooses?",
+      "a": "To avoid bias, so the sample represents the whole area.",
+      "marks": 1,
+      "points": ["It **avoids bias**, so the sample is representative."]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 1.1.2a",
-        "OCR 1.2.1j",
-        "OCR 1.2.2a",
-        "OCR 1.2.2b",
-        "OCR 1.2.2c",
-        "OCR 1.2.2d",
-        "OCR 1.2.2e",
-        "OCR 1.2.2f",
-        "OCR 1.2.2g",
-        "OCR 1.2.2i",
-        "OCR 1.2.2j",
-        "OCR 1.2.2k"
-      ]
+      "spec_codes": ["OCR 1.1.2a", "OCR 1.2.1j", "OCR 1.2.2a", "OCR 1.2.2b", "OCR 1.2.2c", "OCR 1.2.2d", "OCR 1.2.2e", "OCR 1.2.2f", "OCR 1.2.2g", "OCR 1.2.2i", "OCR 1.2.2j", "OCR 1.2.2k"],
+      "worked_example": {
+        "exemplar_id": "7eb61168-c79e-4991-a878-cc36f6cbe88c",
+        "source": "OCR jun 2019, Paper 3, Q6(b)(i)",
+        "question": "Serial dilutions can be used to estimate the size of a bacterial population in a culture.\n\nA scientist used 20 cm³ of a bacterial culture that contained 1.0 × 10⁶ bacterial cells.\n\n• 5% of the 20 cm³ culture was transferred to a new test tube and made up to 10 cm³ with water.\n• An additional ten-fold dilution was carried out, which produced a final 10 cm³ solution.\n• 0.1 cm³ of the final 10 cm³ solution was transferred to an agar plate.\n\nEach colony that developed on the agar plate was assumed to represent a single bacterial cell in the bacterial culture.\n\n**Estimate the number of colonies that you would expect to develop on the agar plate.**",
+        "marks": 3,
+        "think": [
+          "Follow the cells, not the volumes. How many cells are in the 5% that is moved?",
+          "Making it up to 10 cm³ spreads those cells out. How many per cm³?",
+          "The ten-fold dilution divides by 10 again. How many are in the 0.1 cm³ that is plated?"
+        ],
+        "answer_points": [
+          "5% of 20 cm³ is 1 cm³, which holds 1000000 ÷ 20 = **50000 cells**.",
+          "Made up to 10 cm³: 50000 ÷ 10 = **5000 cells per cm³**.",
+          "Ten-fold dilution: 5000 ÷ 10 = 500 cells per cm³, so 0.1 cm³ holds 500 × 0.1 = **50 colonies**."
+        ],
+        "tip": "A wrong final answer still earns a mark for each correct step, so write every step down."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "spec_point_ids": [
-      "c28b846d-43e7-4ea5-a1b6-9a104e6c13c7",
-      "e7293f14-84b5-4ef0-a594-40a70cd19782",
-      "003445c9-301c-4e94-9aca-824c89c30b92",
-      "527358dc-8afb-42ad-9c8c-b4f57ebc8481",
-      "0d0062e0-2e54-4a51-a771-401a86f35970",
-      "1a1b04c1-0eb5-4aa5-be79-6d810d132940",
-      "51c6d0bc-6edd-4e24-9943-173f4d0e9a6e",
-      "ebc3e317-1c94-4c52-a6e5-028ef4f725c6",
-      "d779801e-8b7e-4cd2-8a01-d260815f776e",
-      "3ca62e44-9910-449e-b9ce-ccd104a195ad",
-      "8a0cd25f-86f4-4a65-9d20-22923769dfda",
-      "f930d58a-75db-483e-982d-2af1b3d3fa61"
-    ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "spec_point_ids": ["c28b846d-43e7-4ea5-a1b6-9a104e6c13c7", "e7293f14-84b5-4ef0-a594-40a70cd19782", "003445c9-301c-4e94-9aca-824c89c30b92", "527358dc-8afb-42ad-9c8c-b4f57ebc8481", "0d0062e0-2e54-4a51-a771-401a86f35970", "1a1b04c1-0eb5-4aa5-be79-6d810d132940", "51c6d0bc-6edd-4e24-9943-173f4d0e9a6e", "ebc3e317-1c94-4c52-a6e5-028ef4f725c6", "d779801e-8b7e-4cd2-8a01-d260815f776e", "3ca62e44-9910-449e-b9ce-ccd104a195ad", "8a0cd25f-86f4-4a65-9d20-22923769dfda", "f930d58a-75db-483e-982d-2af1b3d3fa61"],
+    "exemplar_ids": ["7eb61168-c79e-4991-a878-cc36f6cbe88c"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

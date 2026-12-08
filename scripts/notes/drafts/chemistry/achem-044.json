@@ -3,63 +3,158 @@
   "concept_id": "achem-044",
   "subject": "chemistry",
   "title": "Oxidation numbers and redox equations",
-  "key_idea": "An oxidation number tracks the electrons an atom has gained or lost, treating its bonds as ionic. Oxidation is electron loss and an increase in oxidation number. Reduction is electron gain and a decrease. Half-equations combine so that the electrons cancel.",
+  "key_idea": "An **oxidation number** tracks the electrons an atom has lost or gained. **Oxidation** is electron loss, so the number goes up; **reduction** is electron gain, so it goes down. Half-equations add up to a full redox equation once their electrons cancel.",
   "sections": [
     {
-      "heading": "Working out oxidation numbers",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An oxidation number is the charge an atom would have if all its bonds were ionic. This section covers the rules and how to use them."
+          "text": "In a redox reaction electrons move from one species to another. You can't see them move, so chemists keep score with oxidation numbers. The score tells you what was oxidised, what was reduced, and how to balance the equation."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Oxidation number",
-              "meaning": "The charge an atom would have if its bonds were 100% ionic. It is written as +2, −1 or 0."
+              "meaning": "The charge an atom would have if its compound or ion were made **entirely of ions**: positive for electrons lost, negative for electrons gained, relative to the uncombined element."
             },
             {
               "term": "Oxidation state",
-              "meaning": "Another name for oxidation number. The two terms mean the same."
+              "meaning": "Another name for oxidation number."
+            },
+            {
+              "term": "Oxidation",
+              "meaning": "**Loss of electrons**: the oxidation number increases."
+            },
+            {
+              "term": "Reduction",
+              "meaning": "**Gain of electrons**: the oxidation number decreases."
+            },
+            {
+              "term": "Redox reaction",
+              "meaning": "A reaction in which oxidation and reduction both happen."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "An atom's oxidation number goes from +2 to +3. What has happened to it?",
+          "options": [
+            "It gained an electron: reduced",
+            "It lost an electron: oxidised",
+            "Nothing: it is not redox"
+          ],
+          "answer": 1,
+          "right": "Right. A rise in oxidation number means an electron was lost.",
+          "wrong": "Not quite. Losing an electron makes the number go up."
+        }
+      ]
+    },
+    {
+      "heading": "Working out oxidation numbers",
+      "stop": {
+        "emoji": "📏",
+        "word": "Follow the rules"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A few fixed rules give you most atoms. The one you don't know is whatever makes the total come out right."
+        },
+        {
+          "type": "rows",
           "items": [
-            "An atom in an uncombined element has oxidation number 0, for example in Fe, O₂ and S₈.",
-            "The oxidation numbers in a neutral compound add up to 0.",
-            "The oxidation numbers in an ion add up to the charge on the ion.",
-            "Group 1 is always +1. Group 2 is always +2. Fluorine is always −1.",
-            "**Hydrogen** is +1, except in metal hydrides such as NaH, where it is −1.",
-            "**Oxygen** is −2, except in peroxides such as H₂O₂, where it is −1, and in OF₂, where it is +2.",
-            "Chlorine, bromine and iodine are −1 in compounds, except when combined with oxygen or fluorine."
+            {
+              "emoji": "0️⃣",
+              "lead": "Uncombined elements are 0:",
+              "text": "Fe, O₂, S₈ and Cl₂ all have oxidation number 0."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "The total matches the charge:",
+              "text": "0 for a neutral compound, the ion's charge for an ion."
+            },
+            {
+              "emoji": "🧂",
+              "lead": "Fixed values:",
+              "text": "in compounds, Group 1 is +1, Group 2 is +2 and F is always −1."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Hydrogen is +1,",
+              "text": "except in **metal hydrides** like NaH and CaH₂, where it is −1."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "Oxygen is −2,",
+              "text": "except in **peroxides** like Na₂O₂, where it is −1, and in OF₂, where it is +2."
+            },
+            {
+              "emoji": "🟢",
+              "lead": "Cl, Br and I are −1,",
+              "text": "unless they are bonded to O, F or a halogen above them: in ICl, I is +1."
+            }
           ]
         },
         {
-          "type": "steps",
-          "items": [
+          "type": "equation",
+          "label": "The thiosulfate ion",
+          "formula": "S₂O₃²⁻",
+          "arrows": [
             {
-              "lead": "Write the formula.",
-              "text": "Take the sulfate ion, SO₄²⁻. The ion has a total charge of −2."
+              "point": "²⁻",
+              "label": "Charge on the whole ion"
             },
             {
-              "lead": "Use the known atoms.",
-              "text": "Oxygen is −2. Four oxygen atoms give 4 × (−2) = −8."
-            },
-            {
-              "lead": "Solve for the rest.",
-              "text": "Let the oxidation number of sulfur be x. Then x + (−8) = −2, so x = +6."
+              "point": "₂",
+              "label": "Two S atoms share the total"
             }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Oxygen is −2, and there are three: 3 × (−2) = −6",
+            "Let each S be x. Then 2x + (−6) = −2",
+            "2x = +4, so each sulfur is **+2**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Writing an oxidation number as 2+",
+              "right": "Sign first: +2. The 2+ form is for an ion's charge"
+            },
+            {
+              "wrong": "Forgetting to multiply by the number of atoms",
+              "right": "Three O atoms give 3 × (−2)"
+            },
+            {
+              "wrong": "Giving the total for two atoms",
+              "right": "Divide by the number of atoms of that element"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write the sign every time, as +4, not 4. One mark scheme takes a mark, once, for a missing + sign."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
             "alt": "Practise finding the oxidation number of chlorine in a chlorine oxoanion.",
-            "question": "A chlorine oxoanion contains one chlorine atom, **{n}** oxygen atoms and an overall charge of 1−. Oxygen is −2. Calculate the oxidation number of chlorine.",
+            "question": "A chlorine oxoanion has one chlorine atom, **{n}** oxygen atoms and an overall charge of 1−. Calculate the oxidation number of chlorine.",
             "variables": [
               {
                 "id": "n",
@@ -74,131 +169,184 @@
             },
             "working": [
               "The oxygen atoms total {n} × (−2) = −2 × {n}",
-              "Let the oxidation number of chlorine be x. Then x + (−2 × {n}) = −1",
-              "x = **{answer}**"
+              "Let chlorine be x. Then x + (−2 × {n}) = −1",
+              "x = **+{answer}**"
             ]
           }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Oxidation numbers in a compound add up to zero. In an ion they add up to its charge.",
-            "Oxygen is −2 and hydrogen is +1 unless the compound is a peroxide or a metal hydride."
-          ]
         }
       ]
     },
     {
-      "heading": "Naming and writing formulae with oxidation numbers",
+      "heading": "Names with Roman numerals",
+      "stop": {
+        "emoji": "🏷️",
+        "word": "Numbers in names"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A Roman numeral gives the oxidation number when an element can have more than one. This section covers how to name species and write formulae from the names."
+          "text": "Many elements have more than one oxidation number. A Roman numeral in the name says which one, so the name points to one formula only."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The Roman numeral goes in brackets after the element name: iron(II) and iron(III), copper(I) and copper(II).",
-            "In an anion, the numeral goes after the stem: chlorate(I) is ClO⁻, chlorate(III) is ClO₂⁻ and chlorate(V) is ClO₃⁻.",
-            "Nitrate and sulfate with no numeral are taken to be NO₃⁻ and SO₄²⁻.",
-            "Use the numerals to write formulae by balancing charges: iron(III) oxide is Fe₂O₃, iron(II) oxide is FeO."
+            {
+              "emoji": "🔩",
+              "lead": "After a metal:",
+              "text": "iron(II) is Fe²⁺ and iron(III) is Fe³⁺; copper(I) oxide is Cu₂O."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "After an anion's stem:",
+              "text": "chlorate(I) is ClO⁻, chlorate(III) is ClO₂⁻, chlorate(V) is ClO₃⁻."
+            },
+            {
+              "emoji": "🔤",
+              "lead": "No numeral given:",
+              "text": "\"sulfate\" means SO₄²⁻, sulfate(VI), and \"nitrate\" means NO₃⁻, nitrate(V)."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Other forms:",
+              "text": "sulfate(IV) is SO₃²⁻ and nitrate(III) is NO₂⁻."
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Name",
-            "Formula",
-            "Oxidation number of the element"
+          "type": "worked",
+          "items": [
+            "Write the formula of lead(IV) oxide",
+            "Pb is +4 and each O is −2",
+            "Two O atoms balance one Pb: +4 + 2 × (−2) = 0",
+            "Formula: **PbO₂**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the formula of iron(III) sulfate?",
+          "options": [
+            "FeSO₄",
+            "Fe₂(SO₄)₃",
+            "Fe₃(SO₄)₂"
           ],
-          "rows": [
-            [
-              "Manganate(VII) ion",
-              "MnO₄⁻",
-              "+7"
-            ],
-            [
-              "Dichromate(VI) ion",
-              "Cr₂O₇²⁻",
-              "+6"
-            ],
-            [
-              "Chlorate(V) ion",
-              "ClO₃⁻",
-              "+5"
-            ],
-            [
-              "Sulfur(IV) oxide",
-              "SO₂",
-              "+4"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A Roman numeral shows the oxidation number. It gives a clear, unambiguous name.",
-            "Balance the total oxidation numbers to zero to write a formula from a name."
-          ]
+          "answer": 1,
+          "right": "Yes. Two Fe³⁺ (+6) balance three SO₄²⁻ (−6).",
+          "wrong": "Not quite. Balance +3 against −2 with the smallest whole numbers."
         }
       ]
     },
     {
-      "heading": "Oxidation, reduction and redox",
+      "heading": "Oxidising and reducing agents",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Who gives, who takes"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Redox reactions involve oxidation and reduction together. This section covers the two definitions and the terms that go with them."
+          "text": "Every redox reaction has a species that hands over electrons and one that takes them. The names describe what each does to the other."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Oxidation",
-              "meaning": "Loss of electrons. The oxidation number increases."
-            },
-            {
-              "term": "Reduction",
-              "meaning": "Gain of electrons. The oxidation number decreases."
-            },
-            {
-              "term": "Redox reaction",
-              "meaning": "A reaction in which oxidation and reduction both happen."
-            },
-            {
               "term": "Oxidising agent",
-              "meaning": "An electron acceptor. It oxidises another species and is itself reduced."
+              "meaning": "An **electron acceptor**. It oxidises something else and is itself reduced."
             },
             {
               "term": "Reducing agent",
-              "meaning": "An electron donor. It reduces another species and is itself oxidised."
+              "meaning": "An **electron donor**. It reduces something else and is itself oxidised."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The reducing agent loses electrons, so its oxidation number rises and it is oxidised. The electrons pass to the oxidising agent, whose oxidation number falls as it is reduced.",
+            "stops": [
+              {
+                "emoji": "🎁",
+                "label": "Reducing agent",
+                "word": "Loses e⁻"
+              },
+              {
+                "emoji": "⬆️",
+                "label": "Its number",
+                "word": "Goes up"
+              },
+              {
+                "emoji": "➡️",
+                "label": "Electrons",
+                "word": "Move across"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Oxidising agent",
+                "word": "Gains e⁻"
+              },
+              {
+                "emoji": "⬇️",
+                "label": "Its number",
+                "word": "Goes down"
+              }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Metals generally form positive ions by losing electrons. Their oxidation number goes up.",
-            "Non-metals generally form negative ions by gaining electrons. Their oxidation number goes down.",
-            "These ideas apply to s-, p- and d-block elements, for example Mg, Al, Cl and Fe.",
-            "A change in oxidation number classifies a reaction. If no oxidation number changes, it is not a redox reaction."
+            "2Al + Fe₂O₃ → Al₂O₃ + 2Fe",
+            "Al goes from 0 to +3: it loses electrons, so it is **oxidised**",
+            "Fe goes from +3 to 0: it gains electrons, so it is **reduced**",
+            "Al is the **reducing agent** and Fe₂O₃ is the **oxidising agent**"
           ]
         },
         {
           "type": "subheading",
-          "text": "Metals with acids"
+          "text": "Is it redox at all?"
         },
         {
           "type": "paragraph",
-          "text": "Metals such as Mg, Al, Fe and Zn react with dilute acids to form a salt and hydrogen."
+          "text": "Work out the oxidation number of every element on both sides. If none changes, it is not a redox reaction."
         },
         {
-          "type": "list",
-          "items": [
-            "Mg + 2HCl → MgCl₂ + H₂. Magnesium goes from 0 to +2 (oxidised). Hydrogen goes from +1 to 0 (reduced).",
-            "Fe + H₂SO₄ → FeSO₄ + H₂. Iron goes from 0 to +2.",
-            "The metal is the reducing agent. The acid, through H⁺, is the oxidising agent."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort reactions into redox reactions and reactions with no change in oxidation number.",
+            "prompt": "Does any oxidation number change?",
+            "groups": [
+              "Redox",
+              "Not redox"
+            ],
+            "items": [
+              {
+                "text": "Zn + CuSO₄ → ZnSO₄ + Cu",
+                "group": 0
+              },
+              {
+                "text": "2Na + Cl₂ → 2NaCl",
+                "group": 0
+              },
+              {
+                "text": "Cl₂ + 2KBr → 2KCl + Br₂",
+                "group": 0
+              },
+              {
+                "text": "NaOH + HCl → NaCl + H₂O",
+                "group": 1
+              },
+              {
+                "text": "AgNO₃ + NaCl → AgCl + NaNO₃",
+                "group": 1
+              },
+              {
+                "text": "CaCO₃ → CaO + CO₂",
+                "group": 1
+              }
+            ]
+          }
         },
         {
           "type": "subheading",
@@ -206,82 +354,101 @@
         },
         {
           "type": "paragraph",
-          "text": "In a disproportionation reaction, one element in a single species is oxidised and reduced at the same time."
+          "text": "In **disproportionation**, one element in a single species is oxidised and reduced at the same time."
         },
         {
-          "type": "list",
-          "items": [
-            "Cl₂ + 2NaOH → NaCl + NaClO + H₂O.",
-            "Chlorine goes from 0 to −1 in NaCl (reduced) and from 0 to +1 in NaClO (oxidised).",
-            "2Cu⁺ → Cu + Cu²⁺. Copper(I) goes to 0 and to +2."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Oxidation is electron loss and an increase in oxidation number. Reduction is the opposite.",
-            "The oxidising agent gains electrons. The reducing agent loses electrons.",
-            "In disproportionation the same element is both oxidised and reduced."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Building redox equations from half-equations",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A half-equation shows either the oxidation or the reduction. Combining two of them gives the full redox equation, with the electrons cancelled."
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Write each half-equation.",
-              "text": "Balance the atoms other than O and H first."
+              "emoji": "🏊",
+              "lead": "Chlorine in cold alkali:",
+              "text": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O. Cl goes from 0 to −1 (reduced) and from 0 to +1 (oxidised)."
             },
             {
-              "lead": "Balance oxygen.",
-              "text": "Add H₂O to the side that needs oxygen."
-            },
-            {
-              "lead": "Balance hydrogen.",
-              "text": "Add H⁺ to the side that needs hydrogen."
-            },
-            {
-              "lead": "Balance charge.",
-              "text": "Add e⁻ so that the total charge is equal on both sides."
-            },
-            {
-              "lead": "Equalise the electrons.",
-              "text": "Multiply each half-equation so both involve the same number of electrons."
-            },
-            {
-              "lead": "Add and cancel.",
-              "text": "Add the two together and cancel the electrons and any H⁺ or H₂O on both sides."
+              "emoji": "🥉",
+              "lead": "Copper(I) in water:",
+              "text": "2Cu⁺ → Cu + Cu²⁺. Cu goes from +1 to 0 (reduced) and from +1 to +2 (oxidised)."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Example: manganate(VII) oxidising iron(II) in acid solution."
+          "text": "Electrode potentials, in another note, predict whether a redox reaction will happen."
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "In Br₂ + 2I⁻ → 2Br⁻ + I₂, what is the reducing agent?",
+          "options": [
+            "Br₂",
+            "I⁻",
+            "Br⁻"
+          ],
+          "answer": 1,
+          "right": "Right. I goes from −1 to 0, so I⁻ gives away electrons to the bromine.",
+          "wrong": "Not quite. Which species loses electrons?"
+        }
+      ]
+    },
+    {
+      "heading": "Half-equations",
+      "stop": {
+        "emoji": "✂️",
+        "word": "Split, balance, add"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A half-equation shows just the oxidation or just the reduction, with the electrons written in. Electrons on the left mean reduction; on the right, oxidation."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Reduction: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O",
-            "Oxidation: Fe²⁺ → Fe³⁺ + e⁻",
-            "Multiply the oxidation by 5, then add: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺"
+            {
+              "lead": "Balance the main atom.",
+              "text": "Everything except O and H."
+            },
+            {
+              "lead": "Balance O with H₂O.",
+              "text": "Add water to the side short of oxygen."
+            },
+            {
+              "lead": "Balance H with H⁺.",
+              "text": "Add H⁺ to the side short of hydrogen."
+            },
+            {
+              "lead": "Balance charge with e⁻.",
+              "text": "Add electrons to the more positive side.",
+              "why": "The charges must match before the electrons cancel."
+            },
+            {
+              "lead": "Match the electrons.",
+              "text": "Multiply each half so both have the same number."
+            },
+            {
+              "lead": "Add and cancel.",
+              "text": "Cancel the electrons, and any H⁺ or H₂O on both sides."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Copper reacts with dilute nitric acid to give Cu²⁺ and NO",
+            "Oxidation: Cu → Cu²⁺ + 2e⁻",
+            "Reduction: NO₃⁻ → NO needs 2H₂O on the right, then 4H⁺ on the left",
+            "Charge: left is −1 + 4 = +3, right is 0, so add 3e⁻ on the left: NO₃⁻ + 4H⁺ + 3e⁻ → NO + 2H₂O",
+            "Match 6e⁻: three Cu halves, two NO₃⁻ halves",
+            "Overall: **3Cu + 2NO₃⁻ + 8H⁺ → 3Cu²⁺ + 2NO + 4H₂O**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing activity. Put the steps for building a redox equation in order.",
+            "alt": "Put the steps for building a redox equation from half-equations in order.",
             "prompt": "Put the steps for building a full redox equation in order.",
             "steps": [
-              "Write each half-equation and balance the atoms other than O and H",
+              "Balance the atoms other than O and H",
               "Balance oxygen by adding H₂O",
               "Balance hydrogen by adding H⁺",
               "Balance charge by adding e⁻",
@@ -291,30 +458,150 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Balance atoms, then oxygen with H₂O, hydrogen with H⁺, then charge with e⁻.",
-            "The electrons in the two half-equations must be equal before you add them."
+            {
+              "emoji": "🧴",
+              "lead": "In alkali:",
+              "text": "balance with H⁺ as usual, then add the same number of OH⁻ to both sides. Each H⁺ + OH⁻ becomes H₂O."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Leaving electrons in the overall equation",
+              "right": "Multiply until they cancel completely"
+            },
+            {
+              "wrong": "Balancing O with O₂",
+              "right": "Use H₂O, then H⁺"
+            },
+            {
+              "wrong": "Checking atoms but not charge",
+              "right": "Total charge must match on both sides"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is the balanced half-equation for SO₃²⁻ turning into SO₄²⁻ in acid?",
+          "options": [
+            "SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + 2e⁻",
+            "SO₃²⁻ + 2e⁻ → SO₄²⁻",
+            "SO₃²⁻ + O → SO₄²⁻"
+          ],
+          "answer": 0,
+          "right": "Yes. Water supplies the O, H⁺ balances H, and 2e⁻ on the right balance charge: S goes from +4 to +6.",
+          "wrong": "Not quite. Balance O with water, then H with H⁺, then charge."
+        }
+      ]
+    },
+    {
+      "heading": "Balancing with oxidation numbers",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Match the changes"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The electrons lost must equal the electrons gained. So the total rise in oxidation number equals the total fall, and that fixes the ratio."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find what changes.",
+              "text": "Work out the oxidation numbers that go up and that go down."
+            },
+            {
+              "lead": "Size each change.",
+              "text": "Per atom, then times the atoms in each formula."
+            },
+            {
+              "lead": "Make the rise equal the fall.",
+              "text": "Choose the smallest coefficients that do it."
+            },
+            {
+              "lead": "Balance the rest.",
+              "text": "O with H₂O, H with H⁺, then check the charge."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Iodate(V) ions react with iodide ions in acid to give iodine",
+            "I in IO₃⁻ falls from +5 to 0: a fall of 5",
+            "I in I⁻ rises from −1 to 0: a rise of 1",
+            "So 5 I⁻ for each IO₃⁻: IO₃⁻ + 5I⁻ → 3I₂",
+            "Three O make 3H₂O, needing 6H⁺: **IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O**",
+            "Charge check: left −1 − 5 + 6 = 0, right 0"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a reaction, Cr falls from +6 to +3 and Fe rises from +2 to +3. How many Fe²⁺ react with each Cr atom?",
+          "options": [
+            "1",
+            "3",
+            "6"
+          ],
+          "answer": 1,
+          "right": "Right. Cr falls by 3, so three Fe²⁺ must each rise by 1.",
+          "wrong": "Not quite. Make the total rise equal the total fall."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the oxidation number of manganese in MnO₄⁻ and of chromium in Cr₂O₇²⁻.",
-      "a": "Mn is +7 (x + 4(−2) = −1). Cr is +6 (2x + 7(−2) = −2).",
-      "marks": 2
+      "q": "Give the oxidation number of nitrogen in N₂H₄ and of hydrogen in LiAlH₄.",
+      "a": "N is −2 (2x + 4 = 0). H is −1, because LiAlH₄ is a metal hydride (+1 + 3 + 4x = 0).",
+      "marks": 2,
+      "points": [
+        "N in N₂H₄: **−2**",
+        "H in LiAlH₄: **−1**"
+      ]
     },
     {
-      "q": "Explain, in terms of oxidation numbers, why the reaction Cl₂ + 2NaOH → NaCl + NaClO + H₂O is a disproportionation.",
-      "a": "Chlorine goes from 0 to −1 in NaCl, so it is reduced. Chlorine goes from 0 to +1 in NaClO, so it is oxidised. The same element in one species is oxidised and reduced at the same time.",
-      "marks": 3
+      "q": "Write the formula of potassium chlorate(III), and name NaBrO₃ using a Roman numeral.",
+      "a": "KClO₂; sodium bromate(V).",
+      "marks": 2,
+      "points": [
+        "**KClO₂**",
+        "**Sodium bromate(V)**"
+      ]
     },
     {
-      "q": "Dichromate(VI) ions oxidise iron(II) ions in acid. Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O and Fe²⁺ → Fe³⁺ + e⁻. Write the overall ionic equation.",
-      "a": "Multiply the iron half-equation by 6 and add: Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 7H₂O + 6Fe³⁺",
-      "marks": 2
+      "q": "Explain, using oxidation numbers, why 2FeCl₂ + Cl₂ → 2FeCl₃ is a redox reaction, and name the oxidising agent.",
+      "a": "Fe rises from +2 to +3, so iron is oxidised. Cl in Cl₂ falls from 0 to −1, so chlorine is reduced. Cl₂ is the oxidising agent.",
+      "marks": 3,
+      "points": [
+        "Fe: **+2 to +3**, oxidised",
+        "Cl: **0 to −1**, reduced",
+        "Oxidising agent: **Cl₂**"
+      ]
+    },
+    {
+      "q": "Zinc reduces nitrate ions to ammonium ions in acid: NO₃⁻ + 10H⁺ + 8e⁻ → NH₄⁺ + 3H₂O. Write the half-equation for zinc and the overall equation.",
+      "a": "Zn → Zn²⁺ + 2e⁻. Multiply by 4: 4Zn + NO₃⁻ + 10H⁺ → 4Zn²⁺ + NH₄⁺ + 3H₂O.",
+      "marks": 2,
+      "points": [
+        "**Zn → Zn²⁺ + 2e⁻**",
+        "**4Zn + NO₃⁻ + 10H⁺ → 4Zn²⁺ + NH₄⁺ + 3H₂O**"
+      ]
+    },
+    {
+      "q": "Explain why 3HNO₂ → HNO₃ + 2NO + H₂O is a disproportionation reaction.",
+      "a": "Nitrogen in HNO₂ (+3) is both oxidised, to +5 in HNO₃, and reduced, to +2 in NO, in the same reaction.",
+      "marks": 2,
+      "points": [
+        "N: **+3 to +5** in HNO₃, oxidised",
+        "N: **+3 to +2** in NO, reduced, so the same element in one species does both"
+      ]
     }
   ],
   "boards": {
@@ -330,17 +617,83 @@
         "OCR 5.2.3b",
         "OCR 5.2.3c"
       ],
+      "worked_example": {
+        "exemplar_id": "309aceac-32b5-4b09-b0d8-ef41dd613136",
+        "source": "OCR nov 2020, Paper 1, Q18(a)",
+        "question": "This question is about reactions of the weak acid ethanoic acid, CH₃COOH.\n\nA student adds magnesium metal to an aqueous solution of ethanoic acid, CH₃COOH. A redox reaction takes place.\n\n**Write the overall equation for this reaction and explain, in terms of oxidation numbers, which element has been oxidised and which element has been reduced.**",
+        "marks": 3,
+        "think": [
+          "A metal and an acid give a salt and hydrogen. Mg²⁺ needs two ethanoate ions.",
+          "Mg starts as an element at 0 and ends as Mg²⁺ at +2.",
+          "The acidic H is +1 and ends in H₂ at 0."
+        ],
+        "answer_points": [
+          "**Mg + 2CH₃COOH → (CH₃COO)₂Mg + H₂**",
+          "Mg is oxidised: **0 to +2**",
+          "H is reduced: **+1 to 0**"
+        ],
+        "tip": "Mg(CH₃COO)₂ is accepted too. The oxidation marks stand apart from the equation, so earn them even if the equation is wrong."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Metals with acids",
+          "stop": {
+            "emoji": "🔩",
+            "word": "Salt and hydrogen"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A metal and a dilute acid give a salt and hydrogen. The metal is oxidised, and H⁺ from the acid is reduced. You need the full equations."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Metals with acids can be s-, p- or d-block: Mg, Al, Fe and Zn. You write full equations, such as 2Al + 6HCl → 2AlCl₃ + 3H₂. Ionic equations are not required here.",
-                "Reactions of metals with nitric acid or concentrated sulfuric acid do not give only a salt and hydrogen. They can be assessed as unfamiliar redox reactions.",
-                "For unfamiliar redox reactions, state which species gains electrons and which loses them, using oxidation numbers."
+                {
+                  "emoji": "🥛",
+                  "lead": "s-block:",
+                  "text": "Ca + 2HCl → CaCl₂ + H₂. Ca goes from 0 to +2."
+                },
+                {
+                  "emoji": "🥫",
+                  "lead": "p-block:",
+                  "text": "2Al + 6HCl → 2AlCl₃ + 3H₂. Al goes from 0 to +3."
+                },
+                {
+                  "emoji": "🔩",
+                  "lead": "d-block:",
+                  "text": "Zn + H₂SO₄ → ZnSO₄ + H₂, and Fe + 2HCl → FeCl₂ + H₂. Iron goes to +2, not +3."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "An unfamiliar reaction"
+            },
+            {
+              "type": "paragraph",
+              "text": "Concentrated nitric acid does not give hydrogen. Use oxidation numbers to see what is going on."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O",
+                "Cu rises from 0 to +2: copper loses electrons and is **oxidised**",
+                "N in two of the HNO₃ falls from +5 to +4 in NO₂: it is **reduced**",
+                "N in the other two stays +5 in the nitrate ions: they are not reduced"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In 2Al + 6HCl → 2AlCl₃ + 3H₂, which element is reduced?",
+              "options": [
+                "Aluminium",
+                "Hydrogen",
+                "Chlorine"
+              ],
+              "answer": 1,
+              "right": "Right. H goes from +1 in HCl to 0 in H₂.",
+              "wrong": "Not quite. Find the element whose oxidation number falls."
             }
           ]
         }
@@ -363,12 +716,87 @@
         "EDEX 3.13",
         "EDEX 14.1",
         "EDEX 14.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "9b70bf28-fd39-4b29-b904-9c8296cc456a",
+        "source": "EDEXCEL jun 2024, Paper 2, Q3(b)",
+        "question": "This question is about hydrogen peroxide, H₂O₂.\n\nHydrogen peroxide decomposes to form water and oxygen.\n\n2H₂O₂(aq) → 2H₂O(l) + O₂(g)\n\n**Explain, using oxidation numbers, why the decomposition of hydrogen peroxide is classified as a disproportionation reaction.**",
+        "marks": 3,
+        "think": [
+          "H₂O₂ is a peroxide, so O is −1.",
+          "Find O in each product: −2 in water, 0 in O₂.",
+          "One element in one species goes both up and down."
+        ],
+        "answer_points": [
+          "Oxygen starts at **−1** in H₂O₂.",
+          "It goes to **−2** in H₂O, so it is reduced.",
+          "It goes to **0** in O₂, so it is oxidised."
+        ],
+        "tip": "You can write the numbers above the equation. Correct numbers for both products still earn one mark if oxidised and reduced are missed out."
+      },
+      "extra": [
+        {
+          "heading": "Metals lose, non-metals gain",
+          "stop": {
+            "emoji": "⚡",
+            "word": "Ions from atoms"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When elements form ions, metals usually lose electrons and non-metals usually gain them."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "➕",
+                  "lead": "Metals form positive ions:",
+                  "text": "Ca → Ca²⁺ + 2e⁻. The oxidation number **rises** from 0 to +2."
+                },
+                {
+                  "emoji": "➖",
+                  "lead": "Non-metals form negative ions:",
+                  "text": "O₂ + 4e⁻ → 2O²⁻. The oxidation number **falls** from 0 to −2."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "When sulfur forms the sulfide ion, S²⁻, what happens to its oxidation number?",
+              "options": [
+                "It rises from 0 to +2",
+                "It falls from 0 to −2",
+                "It stays at 0"
+              ],
+              "answer": 1,
+              "right": "Yes. Sulfur gains two electrons, so it is reduced.",
+              "wrong": "Not quite. Does a non-metal gain or lose electrons?"
+            }
+          ]
+        }
       ]
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.1.7"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "1c74206c-d38f-4d48-a8b0-a24fbf0e0a5c",
+        "source": "AQA jun 2020, Paper 3, Q01.3",
+        "question": "Modern diesel vehicles use diesel exhaust fluids to decrease emissions of oxides of nitrogen. These react with water in the hot exhaust gases to form ammonia. In the presence of a catalyst the ammonia reacts with oxides of nitrogen to form nitrogen and water.\n\n**Give the oxidation state of nitrogen in each of NO₂, NH₃ and N₂. Complete the equation for the reaction between NO₂ and NH₃.**\n\n___ NO₂ + ___ NH₃ → ___ N₂ + ___ H₂O",
+        "marks": 2,
+        "think": [
+          "NO₂: x + 2(−2) = 0, so +4. NH₃: x + 3(+1) = 0, so −3. N₂ is an element, 0.",
+          "N in NO₂ falls by 4; N in NH₃ rises by 3.",
+          "3 NO₂ (fall 12) match 4 NH₃ (rise 12). Then balance N, H and O."
+        ],
+        "answer_points": [
+          "NO₂ **+4**, NH₃ **−3**, N₂ **0**",
+          "**3NO₂ + 4NH₃ → 3.5N₂ + 6H₂O**, or doubled: 6NO₂ + 8NH₃ → 7N₂ + 12H₂O"
+        ],
+        "tip": "Multiples and fractions are both accepted, so 3.5N₂ and the doubled equation each earn the mark."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -379,44 +807,28 @@
         "CAIE 6.1.5",
         "CAIE 24.2.7"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You use changes in oxidation number to balance equations that are hard to balance by inspection."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Find the changes.",
-                  "text": "Work out the oxidation number of each element that changes."
-                },
-                {
-                  "lead": "Balance the changes.",
-                  "text": "Choose coefficients so that the total increase equals the total decrease."
-                },
-                {
-                  "lead": "Balance the rest.",
-                  "text": "Balance the other atoms, then O with H₂O and H with H⁺."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "Example: MnO₄⁻ goes from +7 to +2, a decrease of 5. Fe²⁺ goes from +2 to +3, an increase of 1. So 1 MnO₄⁻ reacts with 5 Fe²⁺."
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "7db939f2-7105-4cd4-b89c-3db86ad5dd4c",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q3(c)(i)",
+        "question": "Hydrated compound J, K₃Fe(C₂O₄)₃·xH₂O, contains the green complex ion [Fe(C₂O₄)₃]³⁻. The value of x can be found by titrating a sample of J with acidified MnO₄⁻ ions. MnO₄⁻ ions oxidise C₂O₄²⁻ ions in acidic conditions.\n\n2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O\n\n**Write half-equations for the oxidation of C₂O₄²⁻ ions and for the reduction of MnO₄⁻ ions.**",
+        "marks": 2,
+        "think": [
+          "C₂O₄²⁻ becomes 2CO₂. The 2− charge has to go somewhere: it leaves as 2e⁻.",
+          "MnO₄⁻ becomes Mn²⁺. Four O make 4H₂O, needing 8H⁺.",
+          "Charge on the left is −1 + 8 = +7 and on the right +2, so add 5e⁻ on the left."
+        ],
+        "answer_points": [
+          "**C₂O₄²⁻ → 2CO₂ + 2e⁻**",
+          "**MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O**"
+        ],
+        "tip": "Check each half-equation adds up to the overall one: 5 lots of 2e⁻ must equal 2 lots of 5e⁻."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "c79e636a-f853-471d-9e7e-a351f09c014f",
       "2db38b88-8199-4236-8603-b314943f4b72",
@@ -450,8 +862,13 @@
       "8b6b8702-7473-4a29-835a-1f22007088ea",
       "a1cda296-77b3-4f33-a77a-3defd3d4d16f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "309aceac-32b5-4b09-b0d8-ef41dd613136",
+      "9b70bf28-fd39-4b29-b904-9c8296cc456a",
+      "1c74206c-d38f-4d48-a8b0-a24fbf0e0a5c",
+      "7db939f2-7105-4cd4-b89c-3db86ad5dd4c"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

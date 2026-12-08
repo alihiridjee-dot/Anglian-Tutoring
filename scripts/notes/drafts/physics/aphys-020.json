@@ -3,381 +3,434 @@
   "concept_id": "aphys-020",
   "subject": "physics",
   "title": "Stress, strain and the Young modulus",
-  "key_idea": "Stress is force per unit cross-sectional area and strain is extension per unit original length. Their ratio, for a material obeying Hooke's law, is the Young modulus. It describes the material itself, not the size of the sample.",
+  "key_idea": "Stress is force per unit cross-sectional area. Strain is extension per unit original length. While stress is proportional to strain, their ratio is the Young modulus: a property of the material, not the size of the sample.",
   "sections": [
     {
-      "heading": "Stress and strain",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Force and extension depend on the size of the sample. Stress and strain remove that, so materials can be compared."
+          "text": "A thick rope stretches less than a thin one, and a short wire less than a long one. So force and extension tell you about one sample, not about the material."
         },
+        {
+          "type": "paragraph",
+          "text": "Stress and strain take the size away. Then you can compare steel with copper or nylon, whatever shape each sample is."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Stress",
-              "meaning": "The force applied per unit cross-sectional area. It can be tensile or compressive."
-            },
-            {
-              "term": "Strain",
-              "meaning": "The change in length per unit original length."
-            }
+            { "term": "Stress", "meaning": "Force per unit cross-sectional area. Tensile when it stretches, compressive when it squashes." },
+            { "term": "Strain", "meaning": "Change in length per unit original length." },
+            { "term": "Young modulus", "meaning": "Stress divided by strain, while the material obeys Hooke's law." },
+            { "term": "Cross-sectional area", "meaning": "The area of the face you would see if you cut straight across the wire." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two wires of the same steel have different thicknesses. Which quantity is the same for both?",
+          "options": ["The extension for a 10 N load", "The Young modulus", "The force needed to break them"],
+          "answer": 1,
+          "right": "Right. The Young modulus belongs to the material, so both wires share it.",
+          "wrong": "Not quite. Which of these depends only on what the wire is made of?"
+        }
+      ]
+    },
+    {
+      "heading": "Stress and strain",
+      "stop": { "emoji": "📐", "word": "Per area, per length" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop works out stress and strain from a real wire, starting from its diameter."
         },
         {
           "type": "equation",
           "label": "Stress",
-          "formula": "σ = F / A",
+          "formula": "σ = F ÷ A",
           "arrows": [
-            {
-              "point": "σ",
-              "label": "Stress (Pa or N/m²)"
-            },
-            {
-              "point": "F",
-              "label": "Force (N)"
-            },
-            {
-              "point": "A",
-              "label": "Cross-sectional area (m²)"
-            }
+            { "point": "σ", "label": "Stress (Pa, or N m⁻²)" },
+            { "point": "F", "label": "Force (N)" },
+            { "point": "A", "label": "Cross-sectional area (m²)" }
           ]
         },
         {
           "type": "equation",
           "label": "Strain",
-          "formula": "ε = ΔL / L",
+          "formula": "ε = ΔL ÷ L",
           "arrows": [
-            {
-              "point": "ε",
-              "label": "Strain (no unit)"
-            },
-            {
-              "point": "ΔL",
-              "label": "Extension or compression (m)"
-            },
-            {
-              "point": "L",
-              "in": "/ L",
-              "label": "Original length (m)"
-            }
+            { "point": "ε", "label": "Strain (no unit)" },
+            { "point": "ΔL", "label": "Extension or compression (m)" },
+            { "point": "L", "in": "÷ L", "label": "Original length (m)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Strain is a ratio of two lengths, so it has no unit. It is often written as a percentage.",
-            "A thicker wire has a larger area, so the same force gives a smaller stress.",
-            "A longer wire gives a larger extension for the same strain."
+            { "emoji": "⭕", "lead": "Area from a diameter:", "text": "A = πr² = πd² ÷ 4. **Halve the diameter** to get the radius." },
+            { "emoji": "🔢", "lead": "mm² to m²:", "text": "1 mm² = 10⁻⁶ m², because 1 mm = 10⁻³ m and you square it." },
+            { "emoji": "➗", "lead": "Strain is a ratio", "text": "of two lengths, so it has no unit. A strain of 0.002 is 0.2%." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Stress = force ÷ cross-sectional area, in Pa.",
-            "Strain = extension ÷ original length, with no unit."
+            "A steel wire **2.5 m** long and **0.50 mm** in diameter holds a **40 N** load. It stretches by **2.5 mm**.",
+            "r = 0.25 mm, so A = π × (0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m²",
+            "σ = F ÷ A = 40 ÷ 1.96 × 10⁻⁷ = **2.04 × 10⁸ Pa**",
+            "ε = ΔL ÷ L = 2.5 × 10⁻³ ÷ 2.5 = **1.0 × 10⁻³**, or 0.10%"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the diameter as the radius", "right": "Halve it first: A = π(d ÷ 2)²" },
+            { "wrong": "Putting mm² straight into σ = F ÷ A", "right": "Multiply by 10⁻⁶ to get m²" },
+            { "wrong": "Dividing the extension by the stretched length", "right": "Divide by the original length" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A wire is swapped for one of the same metal with twice the diameter. The force stays the same. What happens to the stress?",
+          "options": ["It halves", "It is a quarter as big", "It stays the same"],
+          "answer": 1,
+          "right": "Right. Area goes with d², so it is 4 times bigger, and the stress is a quarter.",
+          "wrong": "Not quite. Area = πd² ÷ 4. What does doubling d do to the area?"
         }
       ]
     },
     {
       "heading": "The Young modulus",
+      "stop": { "emoji": "🧱", "word": "Stiffness of the stuff" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "For a material that obeys Hooke's law, stress is directly proportional to strain."
+          "text": "This stop combines stress and strain into one number for the material."
         },
         {
           "type": "equation",
           "label": "Young modulus",
-          "formula": "E = σ / ε = FL / AΔL",
+          "formula": "E = σ ÷ ε = FL ÷ AΔL",
           "arrows": [
-            {
-              "point": "E",
-              "label": "Young modulus (Pa)"
-            }
+            { "point": "E", "label": "Young modulus (Pa)" },
+            { "point": "σ", "label": "Stress (Pa)" },
+            { "point": "ε", "label": "Strain (no unit)" }
+          ],
+          "where": ["Use it only up to the limit of proportionality. It is the same in tension and compression."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Carry on with the steel wire from the last stop.",
+            "E = σ ÷ ε = 2.04 × 10⁸ ÷ 1.0 × 10⁻³ = **2.04 × 10¹¹ Pa**",
+            "That is about 200 GPa, a typical value for steel."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏗️", "lead": "A large E", "text": "means a stiff material: a big stress gives only a small strain." },
+            { "emoji": "✂️", "lead": "Cut a wire in half", "text": "and E does not change. It belongs to the **material**, not the sample." },
+            { "emoji": "📏", "lead": "Extension, ΔL = FL ÷ AE:", "text": "it goes up with force and length, and down with area and Young modulus." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing a wire under tension. For a chosen metal, force and cross-sectional area, it shows the stress, the strain and the extension.",
+            "alt": "Choose a metal and change the force, cross-sectional area and length of a wire. See the stress, the strain and the extension.",
             "inputs": [
               {
                 "id": "E",
                 "label": "Metal",
                 "choices": [
-                  {
-                    "label": "Steel (200 GPa)",
-                    "value": 200
-                  },
-                  {
-                    "label": "Copper (120 GPa)",
-                    "value": 120
-                  },
-                  {
-                    "label": "Aluminium (70 GPa)",
-                    "value": 70
-                  }
+                  { "label": "Steel (200 GPa)", "value": 200 },
+                  { "label": "Copper (120 GPa)", "value": 120 },
+                  { "label": "Aluminium (70 GPa)", "value": 70 }
                 ]
               },
-              {
-                "id": "F",
-                "label": "Force",
-                "unit": "N",
-                "min": 10,
-                "max": 100,
-                "step": 10,
-                "value": 50
-              },
-              {
-                "id": "A",
-                "label": "Cross-sectional area",
-                "unit": "mm²",
-                "min": 1,
-                "max": 4,
-                "step": 0.5,
-                "value": 1
-              },
-              {
-                "id": "L",
-                "label": "Original length",
-                "unit": "m",
-                "min": 0.5,
-                "max": 3,
-                "step": 0.5,
-                "value": 2
-              }
+              { "id": "F", "label": "Force", "unit": "N", "min": 10, "max": 100, "step": 10, "value": 50 },
+              { "id": "A", "label": "Cross-sectional area", "unit": "mm²", "min": 1, "max": 4, "step": 0.5, "value": 1 },
+              { "id": "L", "label": "Original length", "unit": "m", "min": 0.5, "max": 3, "step": 0.5, "value": 2 }
             ],
             "outputs": [
-              {
-                "label": "Stress",
-                "unit": "MPa",
-                "formula": "F / A",
-                "decimals": 1
-              },
-              {
-                "label": "Strain",
-                "unit": "× 10⁻³",
-                "formula": "F / (A * E)",
-                "decimals": 2
-              },
-              {
-                "label": "Extension",
-                "unit": "mm",
-                "formula": "F * L / (A * E)",
-                "decimals": 2
-              }
+              { "label": "Stress", "unit": "MPa", "formula": "F / A", "decimals": 1 },
+              { "label": "Strain", "unit": "× 10⁻³", "formula": "F / (A * E)", "decimals": 2 },
+              { "label": "Extension", "unit": "mm", "formula": "F * L / (A * E)", "decimals": 2 }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "The Young modulus is the stress divided by the strain. It is a property of the **material**.",
-            "A material with a large Young modulus is stiff: a large stress gives only a small strain.",
-            "On a stress–strain graph, the gradient of the straight part is the Young modulus.",
-            "The units of E are the same as stress: pascals. Common metals have values of about 7 × 10¹⁰ to 2 × 10¹¹ Pa.",
-            "The same value applies to tension and compression."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the extension of a wire from the force, its length, its area and the Young modulus.",
+            "question": "A wire {L} m long with a cross-sectional area of {A} mm² carries a force of {F} N. Its Young modulus is {E} GPa. Calculate its extension in mm.",
+            "variables": [
+              { "id": "F", "min": 20, "max": 60, "step": 5 },
+              { "id": "L", "min": 1, "max": 3, "step": 0.5 },
+              { "id": "A", "min": 0.4, "max": 1, "step": 0.1 },
+              { "id": "E", "min": 70, "max": 210, "step": 10 }
+            ],
+            "answer": { "formula": "F * L / (A * E)", "unit": "mm", "decimals": 2 },
+            "working": ["ΔL = FL ÷ AE", "A = {A} × 10⁻⁶ m², E = {E} × 10⁹ Pa", "ΔL = {F} × {L} ÷ ({A} × 10⁻⁶ × {E} × 10⁹) m = {answer} mm"]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Young modulus = stress ÷ strain, in Pa.",
-            "It is the gradient of the straight part of a stress–strain graph."
-          ]
+          "type": "quick-check",
+          "q": "A second wire of the same metal is twice as long. Its area and the force on it are the same. How does its extension compare?",
+          "options": ["It is the same", "It is twice as big", "It is half as big"],
+          "answer": 1,
+          "right": "Right. The strain is the same, so twice the length gives twice the extension.",
+          "wrong": "Not quite. Stress and E are the same, so the strain is too. Strain = ΔL ÷ L."
         }
       ]
     },
     {
       "heading": "Stress–strain graphs",
+      "stop": { "emoji": "📈", "word": "Ductile, brittle, polymer" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A stress–strain graph shows how a material behaves, whatever the size of the sample."
+          "text": "This stop reads stress–strain graphs: the Young modulus from the gradient, then how different materials break."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The start of a steel wire's stress–strain graph",
+            "alt": "Stress against strain for a steel wire. The line is straight from the origin to 300 MPa at a strain of 0.15%, then curves and flattens, reaching 440 MPa at 0.30%.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "strain in %", "min": 0, "max": 0.3, "step": 0.1 },
+              "y": { "title": "stress in MPa", "min": 0, "max": 500, "step": 100 },
+              "series": [
+                { "name": "steel", "curve": true, "points": [[0, 0], [0.05, 100], [0.1, 200], [0.15, 300], [0.2, 380], [0.25, 420], [0.3, 440]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Take a point on the **straight part**: 300 MPa at a strain of 0.15%.",
+            "σ = 300 × 10⁶ Pa, and ε = 0.15 ÷ 100 = 1.5 × 10⁻³",
+            "E = gradient = 3.00 × 10⁸ ÷ 1.5 × 10⁻³ = **2.0 × 10¹¹ Pa**"
+          ]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Ultimate tensile strength (UTS)", "meaning": "The maximum tensile stress a material can withstand before it breaks." },
+            { "term": "Breaking stress", "meaning": "The stress at which the material actually breaks." },
+            { "term": "Ductile", "meaning": "Can be stretched a long way plastically, for example drawn into a wire." },
+            { "term": "Brittle", "meaning": "Breaks with little or no plastic deformation." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
             "alt": "Stress–strain graphs for a ductile metal, a brittle material and a polymer. The metal rises steeply, yields, peaks and breaks. The brittle material is a steep straight line that stops at fracture. The polymer is a gentle curve.",
-            "x": {
-              "label": "Strain (not to scale)",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10]
-            },
-            "y": {
-              "label": "Stress"
-            },
+            "x": { "label": "Strain (not to scale)", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10] },
+            "y": { "label": "Stress" },
             "series": [
-              {
-                "name": "Ductile metal",
-                "points": [
-                  [0, 0],
-                  [1, 0.6],
-                  [1.5, 0.65],
-                  [3, 0.8],
-                  [5, 0.92],
-                  [6, 0.9],
-                  [8, 0.8]
-                ]
-              },
-              {
-                "name": "Brittle material",
-                "points": [
-                  [0, 0],
-                  [1.5, 0.9]
-                ]
-              },
-              {
-                "name": "Polymer",
-                "points": [
-                  [0, 0],
-                  [2, 0.12],
-                  [5, 0.25],
-                  [8, 0.38],
-                  [10, 0.45]
-                ]
-              }
+              { "name": "Ductile metal", "points": [[0, 0], [1, 0.6], [1.5, 0.65], [3, 0.8], [5, 0.92], [6, 0.9], [8, 0.8]] },
+              { "name": "Brittle material", "points": [[0, 0], [1.5, 0.9]] },
+              { "name": "Polymer", "points": [[0, 0], [2, 0.12], [5, 0.25], [8, 0.38], [10, 0.45]] }
             ]
           }
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Ultimate tensile strength (UTS)",
-              "meaning": "The maximum stress a material can withstand before it starts to break."
-            },
-            {
-              "term": "Breaking stress",
-              "meaning": "The stress at which the material fractures."
-            }
+            { "emoji": "🥉", "lead": "Ductile metal (copper):", "text": "straight, then a long plastic region. The stress peaks at the UTS, and the wire **necks** and breaks." },
+            { "emoji": "🍷", "lead": "Brittle (glass, cast iron):", "text": "a straight line that stops suddenly at fracture. UTS and breaking stress are the same." },
+            { "emoji": "🎈", "lead": "Rubber:", "text": "a low Young modulus and a curved line. It stretches a very long way and still returns to its length." },
+            { "emoji": "🛍️", "lead": "Polythene:", "text": "a short elastic part, then it stretches plastically a long way at nearly constant stress." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A **ductile** material, such as copper, shows a lot of plastic deformation before it breaks. It can be drawn into wires.",
-            "A **brittle** material, such as glass, fractures with almost no plastic deformation.",
-            "A **polymeric** material, such as polythene, has a low Young modulus and a curved graph, and it stretches a long way.",
-            "Strain is plotted on the horizontal axis and stress on the vertical axis.",
-            "The area under a stress–strain graph is the energy stored per unit volume."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Ductile: much plastic deformation. Brittle: breaks with almost none.",
-            "UTS is the highest stress reached. Breaking stress is the stress at fracture."
-          ]
+          "type": "quick-check",
+          "q": "A material's graph is a straight line that ends suddenly at a high stress. What kind of material is it?",
+          "options": ["Ductile", "Brittle", "Polymeric"],
+          "answer": 1,
+          "right": "Right. No plastic region before fracture means it is brittle.",
+          "wrong": "Not quite. Which kind breaks without stretching plastically first?"
         }
       ]
     },
     {
-      "heading": "Finding the Young modulus of a metal wire",
+      "heading": "Measuring the Young modulus",
+      "stop": { "emoji": "🔬", "word": "Measure, load, gradient" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A long thin wire gives a large strain for a small force, so the extension is easy to measure."
+          "text": "This stop is the lab method for a metal wire. A **long, thin** wire gives a bigger extension, so its percentage uncertainty is smaller."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Set up",
-              "text": "Clamp a long wire at one end. Pass it over a pulley and hang a weight hanger on the other end. Fix a marker on the wire next to a ruler."
-            },
-            {
-              "lead": "Length",
-              "text": "Measure the original length L from the clamp to the marker with a metre rule."
-            },
+            { "lead": "Set up", "text": "Clamp a long wire at one end. Run it over a pulley to a mass hanger, with a marker on the wire beside a fixed ruler." },
+            { "lead": "Length", "text": "Measure the original length L from the clamp to the marker with a metre rule or tape." },
             {
               "lead": "Diameter",
-              "text": "Measure the diameter with a micrometer at several places and take a mean. Calculate A = πd² / 4."
+              "text": "Measure d with a micrometer at several places and in different directions. Take the mean.",
+              "why": "A depends on d², so d gives the biggest uncertainty in E."
             },
-            {
-              "lead": "Load",
-              "text": "Add masses in equal steps. Record the extension each time, then take the readings again on unloading."
-            },
-            {
-              "lead": "Plot",
-              "text": "Plot stress against strain, or force against extension. Use the gradient to find E."
-            }
+            { "lead": "Load", "text": "Add equal masses and record the extension each time. Repeat the readings while unloading." },
+            { "lead": "Plot", "text": "Plot force against extension. Take the gradient of the straight part." },
+            { "lead": "Calculate", "text": "E = gradient × L ÷ A. Or plot stress against strain: E is the gradient." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The gradient of a force–extension graph is F/ΔL, so E = gradient × L / A.",
-            "The diameter has the biggest effect on the result, because the area depends on d².",
-            "Keep the loads small enough to stay within the limit of proportionality.",
-            "Use a long, thin wire and a reference wire to allow for changes in room temperature and a sagging support."
+            "A wire is **2.00 m** long with diameter **0.40 mm**. The straight part of its graph rises **25 N** for **2.0 mm**.",
+            "Gradient = 25 ÷ 2.0 × 10⁻³ = 1.25 × 10⁴ N m⁻¹",
+            "A = π × (0.20 × 10⁻³)² = 1.257 × 10⁻⁷ m²",
+            "E = 1.25 × 10⁴ × 2.00 ÷ 1.257 × 10⁻⁷ = **1.99 × 10¹¹ Pa**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Measure L, the diameter and the extension for different loads.",
-            "Find E from the gradient of the graph and E = gradient × L / A."
+            { "wrong": "Measuring the diameter once", "right": "Measure at several points and take the mean" },
+            { "wrong": "Loading past the limit of proportionality", "right": "Use the straight part only; check the unloading readings match" },
+            { "wrong": "Standing beside the wire as it is loaded", "right": "Wear eye protection and keep feet clear of the masses: the wire may snap" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes reward three steps: measure the **original length and diameter**, take the **gradient of the straight section**, then E = gradient × L ÷ A."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the method use a long, thin wire?",
+          "options": ["It gives a bigger extension to measure", "It makes the Young modulus bigger", "It stops the wire breaking"],
+          "answer": 0,
+          "right": "Right. A bigger extension has a smaller percentage uncertainty.",
+          "wrong": "Not quite. E doesn't depend on the sample. What does length and thinness do to ΔL?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A wire of cross-sectional area 0.50 mm² carries a tension of 80 N. Calculate the stress in the wire.",
-      "a": "σ = F / A = 80 / (0.50 × 10⁻⁶) = 1.6 × 10⁸ Pa (160 MPa).",
-      "marks": 2
+      "q": "Define the Young modulus.",
+      "a": "The Young modulus is tensile stress divided by tensile strain, for a material within its limit of proportionality.",
+      "marks": 2,
+      "points": ["**Stress ÷ strain**", "Within the **limit of proportionality** (where Hooke's law is obeyed)"]
     },
     {
-      "q": "A 2.0 m wire extends by 1.0 mm. Its Young modulus is 2.0 × 10¹¹ Pa. Calculate the stress in the wire.",
-      "a": "Strain = 1.0 × 10⁻³ / 2.0 = 5.0 × 10⁻⁴. Stress = Eε = 2.0 × 10¹¹ × 5.0 × 10⁻⁴ = 1.0 × 10⁸ Pa.",
-      "marks": 3
+      "q": "A steel wire of diameter 0.30 mm carries a tension of 20 N. Calculate the stress in it.",
+      "a": "A = π × (0.15 × 10⁻³)² = 7.07 × 10⁻⁸ m². σ = 20 ÷ 7.07 × 10⁻⁸ = 2.8 × 10⁸ Pa.",
+      "marks": 2,
+      "points": ["A = π × (0.15 × 10⁻³)² = 7.07 × 10⁻⁸ m²", "σ = F ÷ A = **2.8 × 10⁸ Pa**"]
     },
     {
-      "q": "Describe how the stress–strain graph of a ductile material differs from that of a brittle material.",
-      "a": "A ductile material shows a large amount of plastic deformation, so the graph continues after the elastic region and reaches a maximum stress before it breaks. A brittle material gives a straight line that ends suddenly at fracture, with almost no plastic deformation.",
-      "marks": 3
+      "q": "A copper wire 1.5 m long has a stress of 6.0 × 10⁷ Pa in it. The Young modulus of copper is 1.2 × 10¹¹ Pa. Calculate the extension.",
+      "a": "ε = 6.0 × 10⁷ ÷ 1.2 × 10¹¹ = 5.0 × 10⁻⁴. ΔL = 5.0 × 10⁻⁴ × 1.5 = 7.5 × 10⁻⁴ m.",
+      "marks": 3,
+      "points": ["ε = σ ÷ E", "ε = **5.0 × 10⁻⁴**", "ΔL = εL = **7.5 × 10⁻⁴ m**"]
+    },
+    {
+      "q": "Describe the stress–strain graphs of a ductile metal and a brittle material up to fracture.",
+      "a": "Both start as a straight line through the origin. The ductile metal then has a long curved plastic region, reaching a maximum stress before breaking. The brittle material's line stops suddenly at fracture with no plastic region.",
+      "marks": 3,
+      "points": ["Both are **straight** at first (Hooke's law).", "Ductile: a long **plastic region**, a maximum stress (UTS), then fracture.", "Brittle: **fractures** at the end of the straight line, with no plastic region."]
+    },
+    {
+      "q": "In finding the Young modulus of a wire, explain why the diameter is measured at several places with a micrometer.",
+      "a": "The wire may not be uniform, so a mean is more accurate. The area depends on d², so the diameter has the biggest effect on the uncertainty in E.",
+      "marks": 2,
+      "points": ["The wire may not be uniform, so take a **mean**.", "A ∝ d², so d gives the **largest percentage uncertainty**."]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.2.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Write the Young modulus as E = FL / AΔL, from tensile stress ÷ tensile strain.",
-                "Use stress–strain graphs to find the Young modulus. Take the gradient of the straight part.",
-                "One simple method of measurement is required. The wire method above is a suitable one, and it is the basis of Required practical 4."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "2b6c49d7-aba7-4eee-8db3-3a48e45efad1",
+        "source": "AQA jun 2023, Paper 1, Q05.3",
+        "question": "A uniform rigid lighting beam AB hangs from a fixed horizontal support by two identical vertical steel wires. A lamp is attached to the midpoint of AB, and AB is horizontal. The unloaded length of each wire was 1.20 m before it was attached to AB.\n\nmass of AB = 4.4 kg\nmass of lamp = 16.0 kg\ndistance between wires = 2.00 m\ndiameter of each wire = 0.800 mm\nYoung modulus of steel = 2.10 × 10¹¹ Pa\n\n**Calculate the extension of each wire.**",
+        "marks": 3,
+        "think": [
+          "The load is at the middle, so each wire holds half the total weight.",
+          "Find the area from the diameter: halve it first.",
+          "Rearrange E = FL ÷ AΔL for ΔL."
+        ],
+        "answer_points": [
+          "Load on each wire = (4.4 + 16.0) × 9.81 ÷ 2 = 100 N",
+          "A = π × (0.400 × 10⁻³)² = 5.03 × 10⁻⁷ m², and ΔL = FL ÷ AE",
+          "ΔL = 100 × 1.20 ÷ (5.03 × 10⁻⁷ × 2.10 × 10¹¹) = **1.14 × 10⁻³ m**"
+        ],
+        "tip": "The first mark is for finding the load, either the total or the load on one wire. But the extension needs one wire's load: using the whole 200 N gives twice the answer."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 4.54", "EDEX 4.56"],
+      "worked_example": {
+        "exemplar_id": "ce16679a-6a69-440e-bc17-eae39ddf38f0",
+        "source": "EDEXCEL jun 2025, Paper 2, Q20(a)",
+        "question": "Each tower of a pair of very tall twin buildings is supported by 16 cylindrical concrete columns.\n\nmass of each tower = 3.0 × 10⁸ kg\ndiameter of each column = 2.4 m\n\n**Calculate the stress at the base of each cylindrical concrete column.**",
+        "marks": 5,
+        "think": [
+          "Find the tower's weight, then share it between 16 columns.",
+          "Find one column's cross-sectional area from its diameter.",
+          "Stress = force ÷ area."
+        ],
+        "answer_points": [
+          "W = mg = 3.0 × 10⁸ × 9.81 = 2.94 × 10⁹ N",
+          "Force on each column = 2.94 × 10⁹ ÷ 16 = 1.84 × 10⁸ N",
+          "A = πr² = π × 1.2² = 4.52 m²",
+          "σ = F ÷ A = 1.84 × 10⁸ ÷ 4.52 = **4.1 × 10⁷ Pa**"
+        ],
+        "tip": "There is a separate mark for sharing the load between the 16 columns. Read the question for every number before you start."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Compression and energy per unit volume",
+          "stop": { "emoji": "🧊", "word": "Squash and store" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers compressive stress–strain graphs, and what the area under a stress–strain graph means."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The equations work for **tensile or compressive** stress and strain.",
-                "Be able to draw and interpret tensile or compressive stress–strain graphs.",
-                "Know the term **breaking stress**: the stress at which the material breaks."
+                { "emoji": "🗜️", "lead": "Compressive stress and strain", "text": "use the same equations, with the decrease in length as ΔL. The graph is drawn the same way." },
+                { "emoji": "🟦", "lead": "Area under a stress–strain graph", "text": "= work done per unit volume. While the material is elastic, it is the **energy stored per unit volume**." }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Energy per unit volume (straight part)",
+              "formula": "E ÷ V = ½σε",
+              "arrows": [
+                { "point": "V", "label": "Volume of the sample (m³)" },
+                { "point": "σ", "label": "Stress (Pa)" },
+                { "point": "ε", "label": "Strain (no unit)" }
+              ],
+              "where": ["½σε = ½(F ÷ A)(ΔL ÷ L) = ½FΔL ÷ AL, and AL is the volume."]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The steel wire on the graph above reaches **300 MPa** at a strain of **1.5 × 10⁻³**.",
+                "Energy per unit volume = ½σε = 0.5 × 3.0 × 10⁸ × 1.5 × 10⁻³",
+                "= **2.25 × 10⁵ J m⁻³**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What are the units of the area under a stress–strain graph?",
+              "options": ["J", "J m⁻³", "Pa m"],
+              "answer": 1,
+              "right": "Right. Pa × (no unit) = N m⁻² = N m ÷ m³ = J m⁻³.",
+              "wrong": "Not quite. Strain has no unit, so the area has the unit of stress. Write N m⁻² as N m ÷ m³."
             }
           ]
         }
@@ -385,45 +438,49 @@
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 6.1.5"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You must be able to **define** stress, strain and the Young modulus, and to use them.",
-                "State the definitions in words: stress is force per unit cross-sectional area, strain is extension per unit original length, and the Young modulus is stress divided by strain."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "570f8219-c54d-435f-b11d-8f1374ea8c60",
+        "source": "CAMBRIDGE jun 2024, Paper 21, Q4(b)(i)",
+        "question": "A copper wire of length 4.0 m has a uniform cross-sectional area of 4.5 × 10⁻⁷ m². A tensile force of 18 N is applied to the wire. This causes the wire to extend by 1.4 mm, up to its limit of proportionality.\n\n**Calculate the Young modulus of the wire.**",
+        "marks": 3,
+        "think": [
+          "Young modulus = stress ÷ strain.",
+          "Stress = F ÷ A. Strain = ΔL ÷ L, with ΔL in metres.",
+          "Divide one by the other."
+        ],
+        "answer_points": [
+          "Young modulus = stress ÷ strain",
+          "Stress = 18 ÷ 4.5 × 10⁻⁷ = 4.0 × 10⁷ Pa, strain = 1.4 × 10⁻³ ÷ 4.0 = 3.5 × 10⁻⁴",
+          "E = 4.0 × 10⁷ ÷ 3.5 × 10⁻⁴ = **1.1 × 10¹¹ Pa**"
+        ],
+        "tip": "Write \"Young modulus = stress ÷ strain\" first: it earns the first mark even before the numbers."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 3.4.2c", "OCR 3.4.2d", "OCR 3.4.2e"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know the terms stress, strain and **ultimate tensile strength**.",
-                "Write the Young modulus as E = σ / ε.",
-                "Be able to sketch and compare stress–strain graphs for typical ductile, brittle and polymeric materials.",
-                "Know the techniques and procedures for determining the Young modulus of a metal."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "9c518a2b-dbc5-4bd8-afe5-6087eb008769",
+        "source": "OCR jun 2019, Paper 1, Q16(c)",
+        "question": "A footbridge is supported by a number of metal cables of the same length. Each cable has a uniform cross-section of diameter 4.20 mm. The cable breaks when the force is 2.2 kN.\n\n**Determine the breaking stress σ of the cable.** Assume that the cross-sectional area of the cable remains constant during the test.",
+        "marks": 2,
+        "think": [
+          "Halve the diameter and change it to metres: r = 2.10 × 10⁻³ m.",
+          "Find A = πr², then σ = F ÷ A with F in newtons."
+        ],
+        "answer_points": [
+          "A = π × (2.10 × 10⁻³)² = 1.39 × 10⁻⁵ m²",
+          "σ = 2200 ÷ 1.39 × 10⁻⁵ = **1.6 × 10⁸ Pa**"
+        ],
+        "tip": "Using the diameter as the radius gives 4.0 × 10⁷ Pa, which scores only 1 of the 2 marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "d8d2b2b4-08d6-40c1-91e3-5e39990e3fc4",
       "81518750-1bce-49f0-897c-0741332e04e8",
@@ -433,8 +490,11 @@
       "f6672c19-1a76-4ebc-80f4-75395b382718",
       "1e49e970-4b89-482a-8299-0facbc530bc1"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2b6c49d7-aba7-4eee-8db3-3a48e45efad1",
+      "ce16679a-6a69-440e-bc17-eae39ddf38f0",
+      "570f8219-c54d-435f-b11d-8f1374ea8c60",
+      "9c518a2b-dbc5-4bd8-afe5-6087eb008769"
+    ]
   }
 }

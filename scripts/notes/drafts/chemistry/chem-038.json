@@ -3,180 +3,256 @@
   "concept_id": "chem-038",
   "subject": "chemistry",
   "title": "Percentage yield",
-  "key_idea": "(Separate chemistry) The yield is the mass of product actually made. The percentage yield compares it with the maximum theoretical mass. It is nearly always less than 100%, because reactions are incomplete, product is lost, or side reactions happen.",
+  "key_idea": "The **yield** is the mass of product you actually make. The **percentage yield** compares it with the most you could make. It is nearly always below 100%, because reactions don't finish, product is lost, or side reactions happen.",
   "sections": [
     {
-      "heading": "Why the yield is less than 100%",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Made versus possible" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate chemistry) No atoms are lost in a reaction, but you rarely collect all of the product you calculate. This section covers the reasons."
+          "text": "A balanced equation tells you the most product you could make. In real life you nearly always make less. Percentage yield says how close you got, which matters to a factory paying for every gram."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Chemistry only) At GCSE this topic is for separate chemistry, not combined science. (Supplement) On one international course it is Supplement content. On the other, everyone learns it."
+        },
+        {
+          "type": "analogy",
+          "text": "A recipe says your mix makes 24 cookies. You get 20. Some dough stayed stuck in the bowl, a few were left half-baked, and two burnt into something else.",
+          "map": [
+            { "emoji": "📜", "lead": "24 cookies", "text": "is the **theoretical yield**, worked out from the recipe." },
+            { "emoji": "🍪", "lead": "20 cookies", "text": "is the **actual yield**, what you really got." },
+            { "emoji": "📊", "lead": "20 out of 24", "text": "as a percentage is the **percentage yield**." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Actual yield",
-              "meaning": "The mass of product actually made in the experiment."
-            },
-            {
-              "term": "Theoretical yield",
-              "meaning": "The maximum mass of product that could be made, calculated from the balanced equation."
-            },
-            {
-              "term": "Percentage yield",
-              "meaning": "The actual yield as a percentage of the theoretical yield."
-            }
+            { "term": "Yield (actual yield)", "meaning": "The mass of product actually made in the experiment." },
+            { "term": "Theoretical yield", "meaning": "The most product that could form, worked out from the balanced equation." },
+            { "term": "Percentage yield", "meaning": "The actual yield as a percentage of the theoretical yield." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "There are three main reasons for a percentage yield below 100%."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Incomplete reaction.** The reaction may not go to completion, because it is reversible or has not been left long enough. Some reactant is left over.",
-            "**Losses.** Some product is lost when it is separated from the mixture, such as in filtering, transferring or purifying, or it escapes from the apparatus.",
-            "**Side reactions.** Some of the reactants react in ways different to the expected reaction."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Actual yield is what you make. Theoretical yield is the maximum possible.",
-            "Reasons for a low yield: incomplete reaction, losses, side reactions.",
-            "No atoms are lost. The yield is lower because product is not collected."
-          ]
+          "type": "quick-check",
+          "q": "A student works out that a reaction can make 5.0 g of a salt. She collects 4.1 g. Which is the theoretical yield?",
+          "options": ["5.0 g", "4.1 g", "0.9 g"],
+          "answer": 0,
+          "right": "Yes. The theoretical yield is the most you could make, from the equation.",
+          "wrong": "Not quite. Which mass was worked out, rather than weighed?"
         }
       ]
     },
     {
-      "heading": "Calculating percentage yield",
+      "heading": "Why you make less",
+      "stop": { "emoji": "📉", "word": "Three reasons" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Divide the actual yield by the theoretical yield. Both must be in the same unit."
+          "text": "No atoms are lost in a reaction. You still collect less product than the equation predicts, for three reasons."
         },
         {
-          "type": "equation",
-          "label": "Percentage yield",
-          "formula": "percentage yield = (mass of product actually made ÷ maximum theoretical mass of product) × 100",
-          "arrows": [
-            {
-              "point": "mass of product actually made",
-              "label": "Actual yield"
-            },
-            {
-              "point": "maximum theoretical mass of product",
-              "label": "Theoretical yield"
-            }
+          "type": "rows",
+          "items": [
+            { "emoji": "⏳", "lead": "Incomplete reaction.", "text": "The reaction does not finish, so some **reactant is left over**. It may be reversible, or not left long enough." },
+            { "emoji": "🫗", "lead": "Losses when separating.", "text": "Some product stays on the filter paper or in the beaker, or a gas escapes from the apparatus." },
+            { "emoji": "🔀", "lead": "Side reactions.", "text": "Some reactant reacts in an **unexpected way**, making a different product." }
           ]
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each event into the reason it lowers the yield: incomplete reaction, losses when separating, or a side reaction.",
+            "prompt": "Why does each one lower the yield?",
+            "groups": ["Incomplete reaction", "Lost when separating", "Side reaction"],
+            "items": [
+              { "text": "Unreacted solid is left at the end", "group": 0 },
+              { "text": "The reaction reaches equilibrium", "group": 0 },
+              { "text": "The mixture was not left long enough", "group": 0 },
+              { "text": "Crystals stick to the filter paper", "group": 1 },
+              { "text": "Some liquid stays in the beaker", "group": 1 },
+              { "text": "Gas leaks out of the apparatus", "group": 1 },
+              { "text": "A different product forms as well", "group": 2 },
+              { "text": "The product reacts with air", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Some mark schemes give no mark for \"human error\" or \"spillages\". Name the real cause: reactant left over, product left behind, or a side reaction."
+        },
+        {
+          "type": "quick-check",
+          "q": "Some of the product sticks to the inside of the flask and is never weighed. Which reason is this?",
+          "options": ["Lost when separating", "Incomplete reaction", "Side reaction"],
+          "answer": 0,
+          "right": "Yes. The product formed, but you didn't collect all of it.",
+          "wrong": "Not quite. Did the product form? If it did, where did it go?"
+        }
+      ]
+    },
+    {
+      "heading": "Calculate the percentage yield",
+      "stop": { "emoji": "🧮", "word": "Divide, times 100" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Divide the mass you made by the most you could make, then multiply by 100. Both masses must be in the same unit."
+        },
+        {
+          "type": "fraction",
+          "lhs": "percentage yield",
+          "top": "mass of product actually made",
+          "bottom": "maximum theoretical mass of product",
+          "rhs": "× 100"
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Compare.",
-              "text": "60.0 kg of aluminium oxide gives a maximum of 31.8 kg of aluminium. Only 28.4 kg is made."
-            },
-            {
-              "lead": "Divide.",
-              "text": "28.4 ÷ 31.8 = 0.8931."
-            },
-            {
-              "lead": "Percentage.",
-              "text": "× 100 = 89.3%, to 3 significant figures."
-            }
+            "A reaction could make 18.0 g of product. You make 11.7 g. Find the percentage yield.",
+            "11.7 ÷ 18.0 = 0.65",
+            "0.65 × 100 = **65%**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating a percentage yield from an actual mass and a theoretical mass.",
-            "question": "The maximum theoretical mass of a salt is 12.5 g. A student makes **{a} g** of the salt. Calculate the percentage yield.",
-            "variables": [
-              {
-                "id": "a",
-                "min": 7,
-                "max": 12,
-                "step": 0.5
-              }
-            ],
-            "answer": {
-              "formula": "a / 12.5 * 100",
-              "unit": "%",
-              "decimals": 1
-            },
+            "alt": "Practise working out a percentage yield from the mass made and a theoretical mass of 20.0 g.",
+            "question": "A reaction can make at most 20.0 g of a salt. A student makes **{a} g**. Calculate the percentage yield.",
+            "variables": [{ "id": "a", "min": 10.5, "max": 19.5, "step": 0.5 }],
+            "answer": { "formula": "a / 20 * 100", "unit": "%", "decimals": 1 },
             "working": [
-              "Percentage yield = actual yield ÷ theoretical yield × 100",
-              "= {a} ÷ 12.5 × 100 = **{answer} %**"
+              "Percentage yield = mass made ÷ theoretical mass × 100",
+              "= {a} ÷ 20.0 × 100 = **{answer}%**"
             ]
           }
         },
         {
           "type": "subheading",
-          "text": "Finding the theoretical yield (AQA: Higher tier)"
+          "text": "Working backwards"
         },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "If you know the percentage yield, you can find the mass actually made. Turn the percentage into a decimal and multiply."
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Moles of the reactant.",
-              "text": "Zn + I₂ → ZnI₂. 6.35 g of I₂ (Mr = 254): 6.35 ÷ 254 = 0.025 mol."
-            },
-            {
-              "lead": "Ratio.",
-              "text": "I₂ : ZnI₂ = 1 : 1, so 0.025 mol of ZnI₂."
-            },
-            {
-              "lead": "Theoretical mass.",
-              "text": "ZnI₂ has Mr = 319. 0.025 × 319 = 7.975 g."
-            },
-            {
-              "lead": "Percentage yield.",
-              "text": "The student makes 6.29 g. 6.29 ÷ 7.975 × 100 = 78.9%."
-            }
+            "A plant could make 2.5 t of product. The yield is 72%. What mass does it make?",
+            "Mass made = 72 ÷ 100 × 2.5",
+            "= 0.72 × 2.5 = **1.8 t**"
           ]
         },
         {
-          "type": "subheading",
-          "text": "Rearranging the equation"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Actual yield = percentage yield ÷ 100 × theoretical yield. A factory predicts 60 tonnes at 78% yield: 78 ÷ 100 × 60 = 46.8 tonnes.",
-            "Theoretical yield = actual yield × 100 ÷ percentage yield. For 4.22 g made at 80%: 4.22 × 100 ÷ 80 = 5.275 g."
+            { "wrong": "Dividing the theoretical mass by the mass made", "right": "Mass **made** goes on top. A yield above 100% is a warning sign." },
+            { "wrong": "Mixing kg and g", "right": "Change both masses to the **same unit** before you divide." },
+            { "wrong": "Rounding halfway through", "right": "Round only the **final answer**, to what the question asks." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "A reaction could make 40 g of product. The percentage yield is 50%. What mass was made?",
+          "options": ["20 g", "80 g", "50 g"],
+          "answer": 0,
+          "right": "Yes. 50 ÷ 100 × 40 = 20 g.",
+          "wrong": "Not quite. You can't make more than 40 g. Take half of it."
+        }
+      ]
+    },
+    {
+      "heading": "(Higher tier) Find the theoretical mass",
+      "stop": { "emoji": "⚖️", "word": "Equation first" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) Sometimes you must work out the theoretical mass yourself. On one course this is Higher tier only; on the others everyone learns it. Use the mole steps from reacting masses."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Mass of reactant divided by its Mr gives moles, the equation's ratio gives moles of product, times its Mr gives the theoretical mass, then compare with the mass made.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Mass of reactant", "word": "÷ Mᵣ" },
+              { "emoji": "🔀", "label": "Moles of product", "word": "× ratio" },
+              { "emoji": "🎯", "label": "Theoretical mass", "word": "× Mᵣ" },
+              { "emoji": "📊", "label": "Percentage yield", "word": "÷, × 100" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Percentage yield = actual ÷ theoretical × 100.",
-            "(AQA: Higher tier) Find the theoretical mass from the equation using moles.",
-            "Rearrange to find the actual or theoretical yield."
+            "Heating copper carbonate: CuCO₃ → CuO + CO₂. 4.94 g of CuCO₃ gives 2.70 g of CuO. Find the percentage yield. Aᵣ: Cu = 63.5, C = 12, O = 16",
+            "Mᵣ of CuCO₃ = 63.5 + 12 + (3 × 16) = 123.5",
+            "Moles of CuCO₃ = 4.94 ÷ 123.5 = 0.04 mol",
+            "Ratio 1 : 1, so 0.04 mol of CuO. Mᵣ of CuO = 63.5 + 16 = 79.5",
+            "Theoretical mass of CuO = 0.04 × 79.5 = 3.18 g",
+            "Percentage yield = 2.70 ÷ 3.18 × 100 = 84.905… = **84.9%**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practise finding the theoretical mass of magnesium oxide made from a mass of magnesium.",
+            "question": "Magnesium burns in oxygen: 2Mg + O₂ → 2MgO. Calculate the maximum mass of magnesium oxide that **{m} g** of magnesium can make. (Aᵣ: Mg = 24, O = 16)",
+            "variables": [{ "id": "m", "min": 1.2, "max": 6, "step": 0.6 }],
+            "answer": { "formula": "m / 24 * 40", "unit": "g", "decimals": 1 },
+            "working": [
+              "Moles of Mg = {m} ÷ 24",
+              "Ratio Mg : MgO = 2 : 2, so the moles of MgO are the same",
+              "Mᵣ of MgO = 24 + 16 = 40",
+              "Theoretical mass = {m} ÷ 24 × 40 = **{answer} g**"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "In 2Mg + O₂ → 2MgO, 0.1 mol of magnesium burns. What is the theoretical mass of magnesium oxide? (Mᵣ of MgO = 40)",
+          "options": ["4 g", "8 g", "2 g"],
+          "answer": 0,
+          "right": "Yes. 2 : 2 means 0.1 mol of MgO, and 0.1 × 40 = 4 g.",
+          "wrong": "Not quite. Compare the big numbers in front of Mg and MgO first."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State two reasons why the actual yield of a reaction is less than the theoretical yield.",
-      "a": "Any two from: some reactant is left unreacted (incomplete reaction); some product is lost during separation or purification; side reactions occur.",
-      "marks": 2
+      "q": "Give two reasons why a chemist collects less product than the balanced equation predicts.",
+      "a": "Any two: the reaction does not finish, so some reactant is left over; some product is lost when it is separated; side reactions make other products.",
+      "marks": 2,
+      "points": ["The reaction is **incomplete** (reactant left over)", "Product is **lost** when separating, or a **side reaction** happens"]
     },
     {
-      "q": "A student predicts 7.6 g of iron sulfate but makes 5.4 g. Calculate the percentage yield to 1 decimal place.",
-      "a": "5.4 ÷ 7.6 × 100 = 71.05, which is 71.1%.",
-      "marks": 2
+      "q": "A student could make 3.20 g of a product but makes 2.62 g. Calculate the percentage yield to 1 decimal place.",
+      "a": "2.62 ÷ 3.20 × 100 = 81.875, which is 81.9%.",
+      "marks": 2,
+      "points": ["2.62 ÷ 3.20 × 100", "= **81.9%**"]
     },
     {
-      "q": "The theoretical mass of a salt is 12.5 g and the percentage yield is 92.8%. Calculate the mass actually produced.",
-      "a": "92.8 ÷ 100 × 12.5 = 11.6 g.",
-      "marks": 2
+      "q": "A process could make 45.0 kg of product. Its percentage yield is 64%. Calculate the mass actually made.",
+      "a": "64 ÷ 100 × 45.0 = 28.8 kg.",
+      "marks": 2,
+      "points": ["64 ÷ 100 × 45.0", "= **28.8 kg**"]
+    },
+    {
+      "q": "(Higher tier) Zinc reacts with sulfur: Zn + S → ZnS. 1.30 g of zinc makes 1.55 g of zinc sulfide. Calculate the percentage yield. (Aᵣ: Zn = 65, S = 32)",
+      "a": "Moles of Zn = 1.30 ÷ 65 = 0.02. Ratio 1 : 1, so 0.02 mol of ZnS. Mᵣ of ZnS = 97, so the theoretical mass is 0.02 × 97 = 1.94 g. Percentage yield = 1.55 ÷ 1.94 × 100 = 79.9%.",
+      "marks": 3,
+      "points": ["1.30 ÷ 65 = **0.02 mol** of Zn, so 0.02 mol of ZnS", "Theoretical mass = 0.02 × 97 = **1.94 g**", "1.55 ÷ 1.94 × 100 = **79.9%**"]
+    },
+    {
+      "q": "No atoms are lost in a chemical reaction. Explain why the percentage yield is still usually less than 100%.",
+      "a": "The atoms are all still there, but not all of them end up in the product you collect. Some reactant does not react, some product is left behind when you separate it, or some atoms form a different product in a side reaction.",
+      "marks": 2,
+      "points": ["The atoms are not all in the **product collected**", "Because of an incomplete reaction, losses, or **side reactions**"]
     }
   ],
   "boards": {
@@ -185,16 +261,21 @@
       "worked_example": {
         "exemplar_id": "f7d07c8d-2d3b-409e-9ed3-2617a6459bb3",
         "source": "AQA jun 2025, Paper 1 (H), Q09.2",
-        "question": "A student used 6.35 g of iodine in the reaction. 6.29 g of zinc iodide was produced.\n\nThe equation for the reaction is:\n\nZn + I₂ → ZnI₂\n\nRelative formula masses (Mr): I₂ = 254, ZnI₂ = 319\n\nCalculate the percentage yield of zinc iodide.\n\nGive your answer to 3 significant figures.",
+        "question": "A student used 6.35 g of iodine in the reaction. 6.29 g of zinc iodide was produced.\n\nThe equation for the reaction is:\n\nZn + I₂ → ZnI₂\n\nRelative formula masses (Mᵣ): I₂ = 254, ZnI₂ = 319\n\n**Calculate the percentage yield of zinc iodide.**\n\nGive your answer to 3 significant figures.",
         "marks": 5,
-        "answer_points": [
-          "Moles of I₂ = 6.35 ÷ 254 = 0.025 (1)",
-          "Theoretical mass of ZnI₂ = 0.025 × 319 = 7.975 g (1)",
-          "% yield = 6.29 ÷ 7.975 × 100 (1)",
-          "= 78.871 % (1)",
-          "= 78.9 % (1)"
+        "think": [
+          "Find the moles of iodine from its mass and Mᵣ.",
+          "The ratio is 1 : 1, so the same moles of zinc iodide. Times its Mᵣ gives the theoretical mass.",
+          "Divide the mass made by the theoretical mass, times 100, then round."
         ],
-        "tip": "One mark each for the moles, the theoretical mass, the expression, the value and the rounding."
+        "answer_points": [
+          "Moles of I₂ = 6.35 ÷ 254 = 0.025",
+          "Theoretical mass of ZnI₂ = 0.025 × 319 = 7.975 g",
+          "Percentage yield = 6.29 ÷ 7.975 × 100",
+          "= 78.871%",
+          "= **78.9%** to 3 significant figures"
+        ],
+        "tip": "There is a mark for each step. A slip in the moles still lets you score the later marks if you carry your number through."
       }
     },
     "edexcel": {
@@ -202,25 +283,48 @@
       "worked_example": {
         "exemplar_id": "6939ec65-a157-4153-bad3-23ca218864d6",
         "source": "EDEXCEL jun 2024, Paper 1 (H), Q4(a)(i)",
-        "question": "Titanium can be extracted from titanium oxide, TiO₂, by reaction with magnesium.\n\n100 tonnes of titanium oxide was heated with magnesium.\n\nThe titanium formed in the reaction was separated and purified.\n\nThe mass of titanium was then determined. The results were:\n\nmass of titanium oxide: 100.00 tonnes\nmass of titanium produced: 45.26 tonnes\ntheoretical mass of titanium formed: 60.00 tonnes\n\nCalculate the percentage yield of titanium in this process.\n\npercentage yield = (actual yield ÷ theoretical yield) × 100\n\nGive your answer to 1 decimal place.",
+        "question": "Titanium can be extracted from titanium oxide, TiO₂, by reaction with magnesium.\n\n100 tonnes of titanium oxide was heated with magnesium. The titanium formed in the reaction was separated and purified. The mass of titanium was then determined.\n\nmass of titanium oxide: 100.00 tonnes\nmass of titanium produced: 45.26 tonnes\ntheoretical mass of titanium formed: 60.00 tonnes\n\n**Calculate the percentage yield of titanium in this process.**\n\npercentage yield = (actual yield ÷ theoretical yield) × 100\n\nGive your answer to 1 decimal place.",
         "marks": 3,
-        "answer_points": [
-          "45.26 ÷ 60.00 = 0.7543 (1)",
-          "0.7543 × 100 = 75.43 (1)",
-          "= 75.4 to 1 decimal place (1)"
+        "think": [
+          "The actual yield is the titanium produced. The theoretical yield is the titanium that could form.",
+          "The mass of titanium oxide is not needed.",
+          "Divide, times 100, then round to 1 decimal place."
         ],
-        "tip": "Use the actual yield (45.26) and the theoretical yield (60.00). The mass of titanium oxide is not used."
+        "answer_points": [
+          "45.26 ÷ 60.00 = 0.7543",
+          "0.7543 × 100 = 75.43",
+          "= **75.4%** to 1 decimal place"
+        ],
+        "tip": "75.4 scores all three marks. Leaving it as 75.43 loses the rounding mark."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "A yield above 100%",
+          "stop": { "emoji": "💧", "word": "Too much product" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You can't make more product than the equation allows. So a yield above 100% means the product you weighed was **not pure**."
+            },
             {
               "type": "list",
               "items": [
-                "A percentage yield above 100% means the product is not pure, for example a salt that is still **wet**. The extra mass is water or other substances, not extra product.",
-                "For example, an actual yield of 0.84 g with a theoretical yield of 0.70 g gives 0.84 ÷ 0.70 × 100 = 120%."
+                "A salt that is still **wet** weighs more than the dry salt.",
+                "A theoretical yield of 1.50 g and a weighed mass of 1.65 g give 1.65 ÷ 1.50 × 100 = 110%.",
+                "The fix is to dry the product fully, then weigh it again."
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Some mark schemes give no mark for \"reversible reaction\" on its own as a reason for a low yield. Write that some reactant was left unreacted."
+            },
+            {
+              "type": "quick-check",
+              "q": "A student's percentage yield of a dried salt is 106%. What is the most likely reason?",
+              "options": ["The salt was still damp", "Some salt stuck to the filter paper", "A side reaction happened"],
+              "answer": 0,
+              "right": "Yes. Water still in the salt adds mass that isn't product.",
+              "wrong": "Not quite. That would lower the yield. What could add extra mass?"
             }
           ]
         }
@@ -231,16 +335,21 @@
       "worked_example": {
         "exemplar_id": "c1b25bf0-5985-4853-8797-525696feb6e0",
         "source": "OCR jun 2022, Paper 4, Q19(a)",
-        "question": "A student neutralises dilute sulfuric acid, H₂SO₄, with ammonia, NH₃, to make ammonium sulfate, (NH₄)₂SO₄.\n\nThis is the equation for the reaction.\n\nH₂SO₄ + 2NH₃ → (NH₄)₂SO₄\n\nThe student makes 4.22 g of ammonium sulfate. The percentage yield is 80%.\n\nCalculate the mass of sulfuric acid the student used in the reaction.\n\nGive your answer to 3 significant figures.\n\nRelative atomic mass (Ar): H = 1.0, N = 14.0, O = 16.0, S = 32.1",
+        "question": "A student neutralises dilute sulfuric acid, H₂SO₄, with ammonia, NH₃, to make ammonium sulfate, (NH₄)₂SO₄.\n\nThis is the equation for the reaction.\n\nH₂SO₄ + 2NH₃ → (NH₄)₂SO₄\n\nThe student makes 4.22 g of ammonium sulfate. The percentage yield is 80%.\n\n**Calculate the mass of sulfuric acid the student used in the reaction.**\n\nGive your answer to 3 significant figures.\n\nRelative atomic mass (Aᵣ): H = 1.0, N = 14.0, O = 16.0, S = 32.1",
         "marks": 5,
-        "answer_points": [
-          "Mr of H₂SO₄ = 98.1 and Mr of (NH₄)₂SO₄ = 132.1 (1)",
-          "Theoretical yield of (NH₄)₂SO₄ = 4.22 × 100 ÷ 80 = 5.275 g (1)",
-          "Mass of H₂SO₄ = 5.275 × 98.1 ÷ 132.1 (1)",
-          "= 3.917 g (1)",
-          "To 3 significant figures = 3.92 g (1)"
+        "think": [
+          "Work out both Mᵣ values.",
+          "80% is the yield, so the theoretical mass is bigger than 4.22 g: 4.22 × 100 ÷ 80.",
+          "The ratio H₂SO₄ : (NH₄)₂SO₄ is 1 : 1, so scale the theoretical mass by the two Mᵣ values."
         ],
-        "tip": "The ratio of H₂SO₄ to (NH₄)₂SO₄ is 1 : 1, so the Mr values scale the mass directly."
+        "answer_points": [
+          "Mᵣ of H₂SO₄ = 98.1 and Mᵣ of (NH₄)₂SO₄ = 132.1",
+          "Theoretical yield of (NH₄)₂SO₄ = 4.22 × 100 ÷ 80 = 5.275 g",
+          "Mass of H₂SO₄ = 5.275 × 98.1 ÷ 132.1",
+          "= 3.917 g",
+          "= **3.92 g** to 3 significant figures"
+        ],
+        "tip": "3.92 g on the answer line scores all five marks. Forgetting the yield step still earns marks for the method."
       }
     },
     "cambridge_igcse": {
@@ -248,52 +357,78 @@
       "worked_example": {
         "exemplar_id": "06ed5c5c-4ca4-432c-90d5-1edd8178a3f4",
         "source": "CAMBRIDGE mar 2024, Paper 42, Q1(b)(i)",
-        "question": "Iron(III) oxide, Fe₂O₃, in iron ore is converted to iron when it reacts with carbon monoxide in a blast furnace.\n\nCalculate the percentage by mass of iron in iron(III) oxide, Fe₂O₃.",
+        "question": "Iron(III) oxide, Fe₂O₃, in iron ore is converted to iron when it reacts with carbon monoxide, CO, in the blast furnace.\n\n**Calculate the percentage by mass of iron in iron(III) oxide, Fe₂O₃.**\n\n(Aᵣ: Fe = 56, O = 16)",
         "marks": 2,
-        "answer_points": [
-          "Mr of Fe₂O₃ = 160",
-          "Mass of iron in one formula unit = 2 × 56 = 112",
-          "Percentage of iron = 112 ÷ 160 × 100 = 70.0%"
+        "think": [
+          "Work out the Mᵣ of Fe₂O₃.",
+          "There are two iron atoms, so the mass of iron is 2 × 56.",
+          "Divide the iron by the whole Mᵣ, times 100."
         ],
-        "tip": "(Supplement) One mark for the Mr and one mark for the percentage."
+        "answer_points": [
+          "Mᵣ of Fe₂O₃ = (2 × 56) + (3 × 16) = 160",
+          "Mass of iron = 2 × 56 = 112, so percentage = 112 ÷ 160 × 100 = **70.0%**"
+        ],
+        "tip": "(Supplement) The second mark needs both the 112 and the 70%."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Composition and purity",
+          "stop": { "emoji": "🧪", "word": "Two more percentages" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Percentage purity compares the mass of the pure substance with the mass of the whole sample."
+              "text": "(Supplement) Two more percentages use the same idea: a part divided by the whole, times 100."
             },
             {
-              "type": "equation",
-              "label": "Percentage purity",
-              "formula": "percentage purity = (mass of pure substance ÷ mass of impure sample) × 100",
-              "where": ["Both masses in the same unit, such as g."]
+              "type": "fraction",
+              "lhs": "percentage by mass of an element",
+              "top": "Aᵣ × number of atoms of the element",
+              "bottom": "Mᵣ of the compound",
+              "rhs": "× 100"
             },
             {
-              "type": "steps",
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Find the mass of pure substance.",
-                  "text": "A 2.50 g sample of impure copper(II) sulfate contains 2.00 g of pure copper(II) sulfate."
-                },
-                {
-                  "lead": "Divide by the sample mass.",
-                  "text": "2.00 ÷ 2.50 = 0.80."
-                },
-                {
-                  "lead": "Multiply by 100.",
-                  "text": "Percentage purity = 80%."
-                }
+                "Find the percentage by mass of magnesium in magnesium oxide, MgO. Aᵣ: Mg = 24, O = 16",
+                "Mᵣ of MgO = 24 + 16 = 40",
+                "24 ÷ 40 × 100 = **60%**"
               ]
             },
             {
-              "type": "list",
+              "type": "fraction",
+              "lhs": "percentage purity",
+              "top": "mass of pure substance",
+              "bottom": "mass of the whole sample",
+              "rhs": "× 100"
+            },
+            {
+              "type": "worked",
               "items": [
-                "A purity below 100% means impurities are present.",
-                "Rearrange to find the pure mass: pure mass = purity ÷ 100 × sample mass. A 10.0 g sample that is 80% pure contains 8.0 g of the substance."
+                "A 3.00 g sample of impure copper(II) sulfate holds 2.61 g of the pure salt. Find its purity.",
+                "2.61 ÷ 3.00 × 100 = **87%**"
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Practise working out the percentage purity of a 5.00 g sample.",
+                "question": "A 5.00 g sample of impure salt contains **{p} g** of the pure salt. Calculate its percentage purity.",
+                "variables": [{ "id": "p", "min": 3, "max": 4.95, "step": 0.05 }],
+                "answer": { "formula": "p / 5 * 100", "unit": "%", "decimals": 0 },
+                "working": [
+                  "Percentage purity = mass of pure substance ÷ mass of sample × 100",
+                  "= {p} ÷ 5.00 × 100 = **{answer}%**"
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Water, H₂O, has Mᵣ = 18. What is the percentage by mass of hydrogen? (Aᵣ: H = 1)",
+              "options": ["11.1%", "5.6%", "88.9%"],
+              "answer": 0,
+              "right": "Yes. There are two hydrogen atoms: 2 ÷ 18 × 100 = 11.1%.",
+              "wrong": "Not quite. Count the hydrogen atoms before you divide."
             }
           ]
         }
@@ -302,23 +437,30 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.30"],
       "worked_example": {
-        "exemplar_id": "ef34b2c3-2841-4902-ad0d-a3e6fba3f119",
-        "source": "EDEXCEL jun 2024, Paper 2 (CR), Q4(c)(ii)",
-        "question": "Ethanol is made by the fermentation of glucose.\n\nA mixture containing 500 mol of glucose is fermented. A mass of 5750 g of ethanol is obtained.\n\nCalculate the percentage yield.\n\n[for ethanol, Mr = 46]",
+        "exemplar_id": "81789105-2cae-4ae8-859f-73598b5b9e10",
+        "source": "EDEXCEL jun 2022, Paper 1 (CR), Q11(b)",
+        "question": "In industry, tungsten oxide, WO₃, is reduced on a large scale using hydrogen.\n\nThe percentage yield of tungsten is 73.5%\n\nThis is the equation for the reaction.\n\nWO₃ + 3H₂ → W + 3H₂O\n\n**Calculate the mass, in tonnes, of tungsten that is produced when 2784 tonnes of tungsten oxide are reacted with an excess of hydrogen.**\n\n[1 tonne = 1 × 10⁶ g]\n[for tungsten, Aᵣ = 184; for oxygen, Aᵣ = 16]",
         "marks": 3,
-        "answer_points": [
-          "Fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, so 500 mol of glucose gives 500 × 2 = 1000 mol of ethanol",
-          "Theoretical mass of ethanol = 1000 × 46 = 46 000 g",
-          "Percentage yield = 5750 ÷ 46 000 × 100 = 12.5%"
+        "think": [
+          "Mᵣ of WO₃ = 184 + (3 × 16) = 232. Change tonnes to grams, then find the moles.",
+          "WO₃ : W is 1 : 1, so the same moles of tungsten. Times 184 gives the theoretical mass.",
+          "Only 73.5% of that is made."
         ],
-        "tip": "One mark for each step. The answer can also be found by comparing the moles: 125 ÷ 1000 × 100."
+        "answer_points": [
+          "Moles of WO₃ = 2784 × 10⁶ ÷ 232 = 1.2 × 10⁷ mol",
+          "Theoretical mass of W = 1.2 × 10⁷ × 184 = 2.208 × 10⁹ g, which is 2208 tonnes",
+          "Mass made = 73.5 ÷ 100 × 2208 = **1622.88 tonnes** (about 1620 tonnes)"
+        ],
+        "tip": "The right answer alone scores all three marks. Any number of significant figures from 2 upwards is accepted."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "01670f53-fa96-481a-b63a-aa7ae4be1b6a",
       "9a059639-d749-40a6-88e1-00935f0a63ff",
@@ -333,9 +475,7 @@
       "6939ec65-a157-4153-bad3-23ca218864d6",
       "c1b25bf0-5985-4853-8797-525696feb6e0",
       "06ed5c5c-4ca4-432c-90d5-1edd8178a3f4",
-      "ef34b2c3-2841-4902-ad0d-a3e6fba3f119"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+      "81789105-2cae-4ae8-859f-73598b5b9e10"
+    ]
   }
 }

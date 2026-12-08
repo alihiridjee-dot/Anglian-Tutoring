@@ -3,33 +3,91 @@
   "concept_id": "achem-001",
   "subject": "chemistry",
   "title": "Atomic structure and isotopes",
-  "key_idea": "An atom has a small, dense **nucleus** of protons and neutrons, with electrons in shells around it. The **atomic number** is the number of protons, and it identifies the element. **Isotopes** are atoms of one element with different numbers of neutrons.",
+  "key_idea": "An atom is a tiny, dense **nucleus** of protons and neutrons, with electrons in shells around it. The number of protons, the **atomic number**, decides the element. **Isotopes** are atoms of one element with different numbers of neutrons.",
   "sections": [
     {
-      "heading": "Inside the atom",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An atom is made of three sub-atomic particles. This section covers where they are, their relative masses and charges, and how mass and charge are spread out."
+          "text": "Everything is made of atoms, and every atom is built from just three particles. Once you know where they sit and how many there are, you can explain the rest of chemistry: bonding, reactions and the periodic table."
+        },
+        {
+          "type": "analogy",
+          "text": "Picture an atom blown up to the size of a football stadium. The nucleus would be a pea on the centre spot. The electrons would be somewhere out in the stands. Everything in between is empty.",
+          "map": [
+            {
+              "emoji": "🟢",
+              "lead": "The pea",
+              "text": "is the **nucleus**. Tiny, but it holds almost all the mass."
+            },
+            {
+              "emoji": "🏟️",
+              "lead": "The stands",
+              "text": "are the **shells**, where the electrons are found."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "The air in between",
+              "text": "is **empty space**. Most of an atom is nothing at all."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Proton",
+              "meaning": "A positive particle in the nucleus."
+            },
+            {
+              "term": "Neutron",
+              "meaning": "A particle with no charge, also in the nucleus."
+            },
+            {
+              "term": "Electron",
+              "meaning": "A tiny negative particle in a shell around the nucleus."
+            },
+            {
+              "term": "Nucleus",
+              "meaning": "The very small, dense centre of the atom. It holds the protons and neutrons."
+            },
+            {
+              "term": "Shell",
+              "meaning": "A region of space around the nucleus where electrons are found."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which two particles are found in the nucleus?",
+          "options": ["Protons and electrons", "Protons and neutrons", "Neutrons and electrons"],
+          "answer": 1,
+          "right": "Right. Protons and neutrons sit in the nucleus. Electrons are out in the shells.",
+          "wrong": "Not quite. Which particle is out in the stands?"
+        }
+      ]
+    },
+    {
+      "heading": "Mass and charge",
+      "stop": { "emoji": "⚖️", "word": "Mass and charge" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives each particle's mass and charge, and shows where the mass and charge sit in an atom."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Nucleus",
-              "meaning": "The very small, dense centre of the atom. It contains the protons and neutrons."
-            },
-            {
-              "term": "Shell",
-              "meaning": "A region of space around the nucleus where electrons are found."
-            },
-            {
               "term": "Relative mass",
-              "meaning": "The mass of a particle compared with the mass of a proton, which is taken as 1."
+              "meaning": "A particle's mass compared with a proton's, which is taken as 1."
             },
             {
               "term": "Relative charge",
-              "meaning": "The charge of a particle compared with the charge of a proton, which is taken as +1."
+              "meaning": "A particle's charge compared with a proton's, which is taken as +1."
             }
           ]
         },
@@ -37,308 +95,623 @@
           "type": "table",
           "columns": ["Particle", "Relative mass", "Relative charge", "Where it is"],
           "rows": [
-            ["Proton", "1", "+1", "In the nucleus"],
-            ["Neutron", "1", "0", "In the nucleus"],
-            ["Electron", "1/1836 (almost zero)", "−1", "In shells around the nucleus"]
+            ["Proton", "1", "+1", "Nucleus"],
+            ["Neutron", "1", "0", "Nucleus"],
+            ["Electron", "1/1836 (almost nothing)", "−1", "Shells"]
           ]
         },
+        { "type": "subheading", "text": "Where the mass and charge are" },
         {
-          "type": "subheading",
-          "text": "How mass and charge are distributed"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The atom is **mostly empty space**. The nucleus is tiny compared with the whole atom.",
-            "Almost all the mass is in the nucleus, because protons and neutrons are about 1836 times heavier than an electron.",
-            "All the positive charge is in the nucleus, from the protons. The negative charge is spread through the space around it, from the electrons.",
-            "An atom is neutral overall: it has the same number of protons and electrons."
+            {
+              "emoji": "🎯",
+              "lead": "Almost all the mass is in the nucleus,",
+              "text": "because the protons and neutrons are there, and each is about 1836 times heavier than an electron."
+            },
+            {
+              "emoji": "➕",
+              "lead": "All the positive charge is in the nucleus,",
+              "text": "from the protons. So the nucleus is **positive**."
+            },
+            {
+              "emoji": "➖",
+              "lead": "The negative charge is spread out",
+              "text": "in the space around the nucleus, from the electrons."
+            },
+            {
+              "emoji": "⚪",
+              "lead": "An atom is neutral overall:",
+              "text": "it has the same number of protons and electrons, so the charges cancel."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Protons and neutrons are in the nucleus. Electrons are in shells around it.",
-            "Proton: mass 1, charge +1. Neutron: mass 1, charge 0. Electron: mass 1/1836, charge −1.",
-            "Nearly all of the mass is in the nucleus, and nearly all of the volume is empty space."
-          ]
+          "type": "tip",
+          "text": "Asked where the mass is, give the reason as well: most of the mass is in the nucleus **because the protons and neutrons are there**. The reason is the second mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does an atom have no overall charge?",
+          "options": [
+            "It has equal numbers of protons and neutrons",
+            "It has equal numbers of protons and electrons",
+            "Neutrons cancel out the charge"
+          ],
+          "answer": 1,
+          "right": "Yes. Each proton is +1 and each electron is −1, so equal numbers cancel.",
+          "wrong": "Not quite. Neutrons have no charge. Which two particles carry charge?"
         }
       ]
     },
     {
-      "heading": "How ideas about the atom changed",
+      "heading": "How the model changed",
+      "stop": { "emoji": "🔭", "word": "Models change" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The model of the atom has changed as new evidence appeared. A model is accepted while it explains the evidence, and replaced when it cannot."
+          "text": "Nobody can see inside an atom, so scientists build **models** of it. A model is kept while it explains the evidence. When new evidence doesn't fit, the model is changed or thrown out."
         },
         {
-          "type": "table",
-          "columns": ["Model", "Picture of the atom", "Evidence that changed it"],
-          "rows": [
-            [
-              "Solid sphere",
-              "A tiny, solid ball that cannot be split.",
-              "Electrons were discovered, so atoms have smaller parts."
-            ],
-            [
-              "Plum pudding",
-              "Negative electrons spread through a ball of positive charge.",
-              "Alpha particles fired at gold foil: a few were deflected by large angles, and some bounced back."
-            ],
-            [
-              "Nuclear model",
-              "A tiny positive nucleus, with electrons around it in mostly empty space.",
-              "Atoms give line spectra and ionisation energies, which need electrons at fixed energies."
-            ],
-            [
-              "Bohr model",
-              "Electrons in fixed shells, each with its own energy.",
-              "Quantum theory showed shells are made of sub-shells and orbitals."
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How the model of the atom changed: a solid sphere, then the plum pudding, then the nuclear model, then Bohr's shells, then sub-shells and orbitals.",
+            "stops": [
+              { "emoji": "⚫", "label": "Solid sphere", "word": "Can't be split" },
+              { "emoji": "🍮", "label": "Plum pudding", "word": "Electrons in a positive ball" },
+              { "emoji": "🎯", "label": "Nuclear", "word": "Tiny positive centre" },
+              { "emoji": "🪐", "label": "Bohr", "word": "Fixed shells" },
+              { "emoji": "☁️", "label": "Orbitals", "word": "Shells split up" }
             ]
-          ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Most alpha particles passed straight through the foil, so atoms are mostly empty space.",
-            "A few were deflected strongly, so the positive charge and mass are concentrated in a small nucleus.",
-            "The Bohr model explains periodic properties, such as the repeating pattern in ionisation energies, because shells fill in order."
+            {
+              "emoji": "⚫",
+              "lead": "Solid sphere.",
+              "text": "Atoms were tiny balls that couldn't be split. Rejected when the **electron** was discovered: atoms have smaller parts."
+            },
+            {
+              "emoji": "🍮",
+              "lead": "Plum pudding.",
+              "text": "Negative electrons dotted through a ball of positive charge. Rejected after the gold foil experiment below."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Nuclear model.",
+              "text": "A tiny, dense, positive nucleus with electrons around it. Later the **neutron** was found in the nucleus too."
+            },
+            {
+              "emoji": "🪐",
+              "lead": "Bohr model.",
+              "text": "Electrons sit in **shells** at fixed energies. Atoms give out light only at certain energies, which fits."
+            }
           ]
         },
+        { "type": "subheading", "text": "The gold foil experiment" },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Positive alpha particles were fired at a very thin sheet of gold. If the plum pudding model were right, they should all pass through with barely a nudge."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Models are changed or rejected when new evidence does not fit them.",
-            "Scattering of alpha particles gave evidence for a small, dense, positive nucleus.",
-            "The Bohr model of electron shells explains periodic properties."
+            {
+              "lead": "Most went straight through.",
+              "text": "So the atom is **mostly empty space**."
+            },
+            {
+              "lead": "A few were deflected by large angles.",
+              "text": "So the positive charge is packed into a small region that repels them.",
+              "why": "Spread-out charge would be too weak to turn a fast alpha particle that far."
+            },
+            {
+              "lead": "A very few bounced straight back.",
+              "text": "So that small region also holds most of the mass: a **small, dense, positive nucleus**."
+            }
           ]
+        },
+        { "type": "subheading", "text": "Different models, different jobs" },
+        {
+          "type": "paragraph",
+          "text": "Chemists still use older models when they do the job. The Bohr model explains **periodic properties**: shells fill in order, so patterns such as ionisation energies repeat across each period. Sub-shells and orbitals, in a later note, explain the finer detail."
+        },
+        {
+          "type": "quick-check",
+          "q": "Most alpha particles went straight through the gold foil. What did that show?",
+          "options": [
+            "The nucleus is positive",
+            "The atom is mostly empty space",
+            "Electrons are in shells"
+          ],
+          "answer": 1,
+          "right": "Right. If most of them met nothing, most of the atom is nothing.",
+          "wrong": "Not quite. That's the result for most particles. What does passing straight through tell you?"
         }
       ]
     },
     {
-      "heading": "Counting particles in atoms and ions",
+      "heading": "Counting the particles",
+      "stop": { "emoji": "🔢", "word": "Count them" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two numbers identify an atom. From them, and the charge, you can work out how many of each particle there are."
+          "text": "Two numbers and a charge tell you exactly how many protons, neutrons and electrons a particle has."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Atomic number (proton number), Z",
-              "meaning": "The number of protons in the nucleus of an atom. It decides which element the atom is."
+              "meaning": "The number of protons in the nucleus. It decides which element the atom is."
             },
             {
               "term": "Mass number (nucleon number), A",
-              "meaning": "The total number of protons and neutrons in the nucleus of an atom."
+              "meaning": "The number of protons plus neutrons in the nucleus."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Number of neutrons",
-          "formula": "number of neutrons = mass number − atomic number"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Protons** = atomic number. This never changes for an element.",
-            "**Neutrons** = A − Z.",
-            "**Electrons** in an atom = Z. In an ion, electrons = Z − charge. A positive ion has lost electrons. A negative ion has gained them.",
-            "For a molecule or a molecular ion, add up the particles of each atom, then adjust the electrons for any charge."
+          "label": "Reading the symbol",
+          "formula": "²⁷₁₃Al³⁺",
+          "arrows": [
+            { "point": "²⁷", "label": "Mass number, A" },
+            { "point": "₁₃", "label": "Atomic number, Z" },
+            { "point": "³⁺", "label": "Charge: lost three electrons" }
           ]
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
+            { "emoji": "🔴", "lead": "Protons", "text": "= Z. It never changes for an element." },
+            { "emoji": "⚪", "lead": "Neutrons", "text": "= A − Z." },
             {
-              "lead": "Read the symbol.",
-              "text": "The Al³⁺ ion in ²⁷₁₃Al³⁺ has A = 27 and Z = 13, and a charge of +3."
-            },
-            {
-              "lead": "Protons.",
-              "text": "13, the atomic number."
-            },
-            {
-              "lead": "Neutrons.",
-              "text": "27 − 13 = 14."
-            },
-            {
-              "lead": "Electrons.",
-              "text": "13 − 3 = 10, because the 3+ ion has lost three electrons."
+              "emoji": "🔵",
+              "lead": "Electrons",
+              "text": "= Z in an atom. A **positive** ion has lost electrons, so take the charge away. A **negative** ion has gained them, so add it."
             }
+          ]
+        },
+        { "type": "subheading", "text": "Step by step" },
+        {
+          "type": "worked",
+          "items": [
+            "Read ²⁷₁₃Al³⁺: A = 27, Z = 13, charge 3+",
+            "Protons = Z = **13**",
+            "Neutrons: 27 − 13 = **14**",
+            "Electrons: the 3+ ion has lost three, so 13 − 3 = **10**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "A practice question: find the number of electrons in an ion from its atomic number, mass number and charge.",
-            "question": "A positive ion has mass number {A}, atomic number {Z} and a charge of {q}+. How many electrons does it have?",
-            "variables": [
-              {
-                "id": "A",
-                "min": 23,
-                "max": 56,
-                "step": 1
-              },
-              {
-                "id": "Z",
-                "min": 11,
-                "max": 22,
-                "step": 1
-              },
-              {
-                "id": "q",
-                "min": 1,
-                "max": 3,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "Z - q",
-              "decimals": 0
+            "kind": "figure",
+            "title": "An aluminium ion",
+            "alt": "An Al³⁺ ion in square brackets with a 3+ charge: a nucleus with two electron shells holding 2 and 8 electrons.",
+            "brief": { "kind": "electron-shells", "element": "Al", "charge": 3, "shells": [2, 8], "letter": null }
+          }
+        },
+        { "type": "subheading", "text": "Molecules and molecular ions" },
+        {
+          "type": "paragraph",
+          "text": "Add up the particles of every atom, then adjust the electrons for any charge. In NH₄⁺, nitrogen has 7 protons and each hydrogen has 1."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Protons: 7 + 4 × 1 = **11**",
+            "Electrons in the neutral group would also be 11",
+            "The 1+ charge means one electron lost: 11 − 1 = **10**"
+          ]
+        },
+        { "type": "subheading", "text": "Don't get caught out" },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Adding the charge for a positive ion: 13 + 3 = 16 electrons in Al³⁺",
+              "right": "Positive means electrons lost: 13 − 3 = 10"
             },
+            {
+              "wrong": "Taking the mass number as the number of neutrons",
+              "right": "Neutrons = A − Z"
+            },
+            {
+              "wrong": "Changing the protons when an ion forms",
+              "right": "Only electrons move. Protons stay at Z"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "In a table of particles, mark schemes often give one mark only when **every number in the row** is right. Check each one before you move on."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the number of electrons in a positive ion from its atomic number and charge.",
+            "question": "A positive ion has atomic number {Z} and a charge of {q}+. How many electrons does it have?",
+            "variables": [
+              { "id": "Z", "min": 11, "max": 30, "step": 1 },
+              { "id": "q", "min": 1, "max": 3, "step": 1 }
+            ],
+            "answer": { "formula": "Z - q", "decimals": 0 },
             "working": [
-              "Electrons in the atom = atomic number = {Z}.",
-              "The ion has lost {q} electrons, so electrons = {Z} − {q} = {answer}.",
-              "Neutrons would be A − Z = {A} − {Z}."
+              "Electrons in the atom = atomic number = {Z}",
+              "A {q}+ ion has lost {q} electrons, so electrons = {Z} − {q} = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Protons = Z. Neutrons = A − Z. Electrons = Z − charge.",
-            "The number of protons decides the element. The number of electrons decides the charge."
-          ]
+          "type": "quick-check",
+          "q": "How many electrons are in the oxide ion, ¹⁶₈O²⁻?",
+          "options": ["6", "8", "10"],
+          "answer": 2,
+          "right": "Yes. The atom has 8, and a 2− ion has gained two: 8 + 2 = 10.",
+          "wrong": "Not quite. A negative ion has gained electrons. How many?"
         }
       ]
     },
     {
       "heading": "Isotopes",
+      "stop": { "emoji": "👯", "word": "Same element, new mass" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atoms of one element are not all identical. This section covers what isotopes are, how they are written and how their properties compare."
+          "text": "Atoms of one element always have the same number of protons, but not always the same number of neutrons. This stop covers these isotopes and why they react the same way."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Isotopes",
-              "meaning": "Atoms of the same element with the same number of protons but different numbers of neutrons, so they have different mass numbers."
+              "meaning": "Atoms of the same element with the same number of protons but different numbers of neutrons, so different mass numbers."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "An isotope is written with its mass number at the top left and its atomic number at the bottom left, for example ¹²₆C and ¹⁴₆C. Both have 6 protons."
+          "text": "Write an isotope with the mass number at the top left of the symbol and the atomic number at the bottom left. ³⁵₁₇Cl and ³⁷₁₇Cl are both chlorine, because both have 17 protons."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A comparison of two chlorine isotopes: chlorine-35 and chlorine-37 have the same protons and electrons, but 18 and 20 neutrons.",
+            "alt": "Chlorine-35 and chlorine-37 side by side: both have 17 protons and 17 electrons, but 18 and 20 neutrons.",
             "items": ["³⁵₁₇Cl", "³⁷₁₇Cl"],
             "rows": [
-              {
-                "feature": "Protons",
-                "values": ["17", "17"]
-              },
-              {
-                "feature": "Neutrons",
-                "values": ["18", "20"]
-              },
-              {
-                "feature": "Electrons (atom)",
-                "values": ["17", "17"]
-              },
-              {
-                "feature": "Electron configuration",
-                "values": ["1s²2s²2p⁶3s²3p⁵", "1s²2s²2p⁶3s²3p⁵"]
-              },
-              {
-                "feature": "Relative mass",
-                "values": ["Lower", "Higher"]
-              }
+              { "feature": "Protons", "values": ["17", "17"] },
+              { "feature": "Neutrons", "values": ["35 − 17 = 18", "37 − 17 = 20"] },
+              { "feature": "Electrons", "values": ["17", "17"] },
+              { "feature": "Mass", "values": ["Lighter", "Heavier"] }
             ]
           }
         },
+        { "type": "subheading", "text": "Why isotopes react the same way" },
         {
-          "type": "subheading",
-          "text": "Chemical and physical properties"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Isotopes of an element have the **same chemical properties**. Chemical reactions depend on the electrons, and isotopes have the same number of electrons in the same arrangement.",
-            "Neutrons have no charge, so they do not change how the atom reacts.",
-            "Isotopes have **different physical properties**, such as mass and density, because more neutrons mean a greater mass.",
-            "Properties that depend on mass also differ, such as the rate of diffusion of a gas."
+            {
+              "emoji": "🔵",
+              "lead": "Reactions are about electrons.",
+              "text": "Isotopes have the **same number of electrons in the same arrangement**, so they have the same chemical properties."
+            },
+            {
+              "emoji": "⚪",
+              "lead": "Neutrons have no charge,",
+              "text": "so extra neutrons don't change how strongly the nucleus holds or attracts electrons."
+            },
+            {
+              "emoji": "🏋️",
+              "lead": "The mass is different.",
+              "text": "More neutrons mean a heavier atom."
+            }
           ]
         },
+        { "type": "subheading", "text": "Isotopes in molecules" },
         {
-          "type": "key-points",
-          "items": [
-            "Isotopes: same number of protons, different number of neutrons.",
-            "Same electron arrangement, so the same chemical properties.",
-            "Different mass, so different physical properties such as density."
-          ]
+          "type": "paragraph",
+          "text": "Most water is ¹H₂¹⁶O, with Mr 18. A few molecules contain the heavier hydrogen isotope ²H, called deuterium. D₂O has Mr = 2 × 2 + 16 = 20."
+        },
+        {
+          "type": "tip",
+          "text": "Define isotopes by **protons and neutrons**. Mark schemes give no mark for \"different numbers of electrons\", or for calling isotopes compounds."
+        },
+        {
+          "type": "quick-check",
+          "q": "Atom P has 17 protons and 18 neutrons. Atom Q has 17 protons and 20 neutrons. Atom R has 18 protons and 18 neutrons. Which two are isotopes?",
+          "options": ["P and Q", "P and R", "Q and R"],
+          "answer": 0,
+          "right": "Right. P and Q have the same number of protons, so they are the same element.",
+          "wrong": "Not quite. Isotopes are the same element. Which number decides the element?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the relative mass and relative charge of a proton, a neutron and an electron.",
-      "a": "Proton: mass 1, charge +1. Neutron: mass 1, charge 0. Electron: mass 1/1836 (or negligible), charge −1.",
-      "marks": 3
+      "q": "Give the relative mass and relative charge of a proton, a neutron and an electron.",
+      "a": "Proton: mass 1, charge +1. Neutron: mass 1, charge 0. Electron: mass 1/1836, charge −1.",
+      "marks": 3,
+      "points": [
+        "Proton: mass **1**, charge **+1**.",
+        "Neutron: mass **1**, charge **0**.",
+        "Electron: mass **1/1836** (almost nothing), charge **−1**."
+      ]
     },
     {
-      "q": "A sulfide ion, ³²₁₆S²⁻, is formed. State the number of protons, neutrons and electrons in it.",
-      "a": "16 protons. 32 − 16 = 16 neutrons. 16 + 2 = 18 electrons.",
-      "marks": 3
+      "q": "How many protons, neutrons and electrons are in the sulfide ion ³²₁₆S²⁻?",
+      "a": "16 protons, 32 − 16 = 16 neutrons, 16 + 2 = 18 electrons.",
+      "marks": 3,
+      "points": ["**16** protons.", "32 − 16 = **16** neutrons.", "16 + 2 = **18** electrons."]
     },
     {
-      "q": "Explain why ³⁵Cl and ³⁷Cl have the same chemical properties but different densities.",
-      "a": "They have the same number of electrons, in the same arrangement, so they react in the same way. ³⁷Cl has two more neutrons, so its atoms have a greater mass and a greater density.",
-      "marks": 3
+      "q": "What are isotopes?",
+      "a": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+      "marks": 2,
+      "points": [
+        "Atoms with the **same number of protons** (same atomic number).",
+        "But **different numbers of neutrons** (different mass numbers)."
+      ]
+    },
+    {
+      "q": "Explain why ³⁵Cl and ³⁷Cl have the same chemical properties.",
+      "a": "They have the same number of electrons in the same arrangement, and chemical reactions depend on the electrons.",
+      "marks": 2,
+      "points": [
+        "They have the **same number of electrons**, in the same arrangement.",
+        "Chemical properties depend on the **electrons**, not on the neutrons."
+      ]
+    },
+    {
+      "q": "How many protons and electrons are in the hydroxide ion, OH⁻? Oxygen's atomic number is 8.",
+      "a": "Protons: 8 + 1 = 9. Electrons: 9 + 1 = 10.",
+      "marks": 2,
+      "points": ["Protons: 8 + 1 = **9**.", "Electrons: 9 + 1 = **10**, because the ion has gained one."]
+    },
+    {
+      "q": "In the gold foil experiment, a few alpha particles were deflected through large angles. What did this show?",
+      "a": "The positive charge and most of the mass are concentrated in a small nucleus.",
+      "marks": 2,
+      "points": [
+        "The **positive charge** is concentrated in a small region.",
+        "That region, the **nucleus**, also holds most of the mass."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 2.1.1a", "OCR 2.1.1b"]
+      "spec_codes": ["OCR 2.1.1a", "OCR 2.1.1b"],
+      "worked_example": {
+        "exemplar_id": "1e29462c-e8ca-46ee-b0af-bcc422cc44e3",
+        "source": "OCR jun 2025, Paper 3, Q1(a)(i)",
+        "question": "The mass spectrum of Br₂ has peaks at m/z values of 79, 81, 158, 160 and 162. The peaks at m/z 79 and 81 have almost the same relative abundance.\n\n**Complete the table to show the number of protons, neutrons and electrons in the particles that cause the peaks at m/z 79 and 81.**\n\nm/z | Protons | Neutrons | Electrons\n79 | | |\n81 | | |",
+        "marks": 2,
+        "think": [
+          "The peaks at 79 and 81 are the two bromine isotopes, ⁷⁹Br and ⁸¹Br. Bromine's atomic number is 35.",
+          "Neutrons = A − Z: 79 − 35 = 44 and 81 − 35 = 46.",
+          "A mass spectrometer detects **positive ions**, so each particle is Br⁺. It has one electron fewer than the atom: 35 − 1 = 34."
+        ],
+        "answer_points": [
+          "m/z 79: **35** protons, **44** neutrons. m/z 81: **35** protons, **46** neutrons.",
+          "Both have **34** electrons, because each particle is a 1+ ion."
+        ],
+        "tip": "One mark is for protons and neutrons together, the other for the electrons. Writing 35 electrons forgets that the particle is an ion."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 1.1", "EDEX 1.2", "EDEX 1.3", "EDEX 1.4", "EDEX 1.5"]
+      "spec_codes": ["EDEX 1.1", "EDEX 1.2", "EDEX 1.3", "EDEX 1.4", "EDEX 1.5"],
+      "worked_example": {
+        "exemplar_id": "9f405033-dbd6-4808-9f41-812c158fd366",
+        "source": "EDEXCEL nov 2021, Paper 3, Q1(a)(i)",
+        "question": "Chlorine has two isotopes with mass numbers 35 and 37.\n\n**Complete the table to show the numbers of subatomic particles in a ³⁵Cl atom and a ³⁷Cl⁻ ion.**\n\nParticle | Protons | Neutrons | Electrons\n³⁵Cl atom | | |\n³⁷Cl⁻ ion | | |",
+        "marks": 2,
+        "think": [
+          "Chlorine's atomic number is 17, so both have **17 protons**.",
+          "Neutrons = A − Z: 35 − 17 = 18 and 37 − 17 = 20.",
+          "The atom has 17 electrons. The 1− ion has gained one: 17 + 1 = 18."
+        ],
+        "answer_points": [
+          "³⁵Cl atom: **17** protons, **18** neutrons, **17** electrons.",
+          "³⁷Cl⁻ ion: **17** protons, **20** neutrons, **18** electrons."
+        ],
+        "tip": "Each mark needs all three numbers in that row right. If neither row is fully right, any four correct numbers still earn one mark."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.1.1", "AQA 3.1.1.2"],
+      "worked_example": {
+        "exemplar_id": "211e28c8-87d2-4e4d-b3a4-a88e593d1ce4",
+        "source": "AQA jun 2023, Paper 1, Q09.2",
+        "question": "A sample of strontium is analysed by time of flight (TOF) mass spectrometry. The sample is ionised by electron impact.\n\nThe ions are accelerated to have a kinetic energy of 7.02 × 10⁻²⁰ J. An ion takes 9.47 × 10⁻⁴ s to travel along a 95.0 cm flight tube.\n\nKE = ½mv², where m = mass (kg) and v = speed (m s⁻¹). The Avogadro constant, L = 6.022 × 10²³ mol⁻¹.\n\n**Use the information given to deduce the mass number of this ion.**",
+        "marks": 5,
+        "think": [
+          "Find the speed: distance ÷ time. Change 95.0 cm to **0.950 m** first.",
+          "Rearrange KE = ½mv² to get the mass of one ion: m = 2KE ÷ v².",
+          "That mass is in kg. Times 1000 gives grams, and times L gives the mass of a mole.",
+          "The mass of a mole in grams is the mass number. Give it as a whole number."
+        ],
+        "answer_points": [
+          "v = 0.950 ÷ (9.47 × 10⁻⁴) = **1003 m s⁻¹**",
+          "m = 2KE ÷ v² = (2 × 7.02 × 10⁻²⁰) ÷ 1003²",
+          "m = 1.396 × 10⁻²⁵ kg, which is **1.396 × 10⁻²² g**",
+          "Mass of a mole = 1.396 × 10⁻²² × 6.022 × 10²³ = 84.0 g",
+          "Mass number = **84**"
+        ],
+        "tip": "Each step earns a mark, so show it. The distance must be in metres, and the final answer must be a whole number."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Time of flight mass spectrometry",
+          "stop": { "emoji": "🚀", "word": "Race to the detector" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A mass spectrometer is the instrument that shows isotopes directly. The next note covers it in full; here is the outline."
+              "text": "A time of flight (TOF) mass spectrometer turns atoms or molecules into positive ions and races them down a tube. Lighter ions arrive first, so the arrival time tells you the mass."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "The five stages of a TOF mass spectrometer: ionisation, acceleration, ion drift, detection and data analysis.",
+                "stops": [
+                  { "emoji": "⚡", "label": "Ionisation", "word": "Make 1+ ions" },
+                  { "emoji": "🏁", "label": "Acceleration", "word": "Same kinetic energy" },
+                  { "emoji": "🏃", "label": "Ion drift", "word": "Light ions faster" },
+                  { "emoji": "🎯", "label": "Detection", "word": "Current at detector" },
+                  { "emoji": "📊", "label": "Data analysis", "word": "Spectrum drawn" }
+                ]
+              }
+            },
+            {
+              "type": "steps",
               "items": [
-                "A time of flight instrument has five stages: ionisation, acceleration to give all ions the same kinetic energy, ion drift, ion detection and data analysis.",
-                "It gives accurate relative isotopic masses and the relative abundance of each isotope.",
-                "A spectrum of an element has one peak per isotope, so it can identify the element. A molecule's heaviest peak gives its relative molecular mass."
+                {
+                  "lead": "Ionise: electron impact",
+                  "text": "The vaporised sample is hit by high-energy electrons from an electron gun. Each knocks an electron off: X(g) + e⁻ → X⁺(g) + 2e⁻.",
+                  "why": "Used for elements and small molecules. It can break larger molecules into fragments."
+                },
+                {
+                  "lead": "Ionise: electrospray",
+                  "text": "The sample is dissolved in a volatile solvent and forced through a fine needle held at a high positive voltage. Each molecule gains a proton: X(g) + H⁺ → XH⁺(g).",
+                  "why": "Gentle, so large molecules such as proteins don't break up. The ion's mass is the molecule's plus 1."
+                },
+                {
+                  "lead": "Accelerate",
+                  "text": "An electric field accelerates the positive ions so they **all have the same kinetic energy**.",
+                  "why": "Same energy means speed depends only on mass."
+                },
+                {
+                  "lead": "Drift",
+                  "text": "The ions fly down a flight tube with no field. KE = ½mv², so **lighter ions move faster** and arrive first."
+                },
+                {
+                  "lead": "Detect",
+                  "text": "Each ion hits the detector and gains an electron. That makes a current, and the bigger the current, the more of that ion there is."
+                },
+                {
+                  "lead": "Analyse",
+                  "text": "A computer turns the times and currents into a spectrum of m/z against abundance."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "The time of flight sum" },
+            {
+              "type": "equation",
+              "label": "Kinetic energy",
+              "formula": "KE = ½mv²",
+              "arrows": [
+                { "point": "KE", "label": "Kinetic energy (J)" },
+                { "point": "m", "label": "Mass of one ion (kg)" },
+                { "point": "v", "label": "Speed (m s⁻¹)" }
+              ],
+              "where": ["Speed v = flight tube length (m) ÷ time (s)"]
+            },
+            {
+              "type": "paragraph",
+              "text": "A ⁷⁹Br⁺ ion has a kinetic energy of 1.00 × 10⁻¹³ J in a 1.20 m flight tube. Here is how long it takes to arrive."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Mass of one ion in kg: 79 ÷ 1000 ÷ (6.022 × 10²³) = **1.312 × 10⁻²⁵ kg**",
+                "Rearrange for speed: v = √(2KE ÷ m)",
+                "v = √(2 × 1.00 × 10⁻¹³ ÷ 1.312 × 10⁻²⁵) = **1.235 × 10⁶ m s⁻¹**",
+                "Time = distance ÷ speed: t = 1.20 ÷ (1.235 × 10⁶) = **9.72 × 10⁻⁷ s**"
               ]
             },
             {
-              "type": "key-points",
+              "type": "mistakes",
               "items": [
-                "Mass spectrometry measures isotope masses and abundances.",
-                "It can identify elements and find relative molecular mass."
+                { "wrong": "Using the mass number as the mass in kg", "right": "Divide by 1000, then by L, to get kg per ion" },
+                { "wrong": "Leaving the flight tube in cm", "right": "Change it to metres first" }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the time of flight of an ion from its mass number, with a fixed kinetic energy and flight tube.",
+                "question": "An ion with mass number {A} and a 1+ charge has a kinetic energy of 1.00 × 10⁻¹³ J. It travels along a 1.50 m flight tube. Calculate its time of flight in microseconds (μs). L = 6.022 × 10²³ mol⁻¹.",
+                "variables": [{ "id": "A", "min": 20, "max": 200, "step": 1 }],
+                "answer": {
+                  "formula": "0.13668 * sqrt(A)",
+                  "unit": "μs",
+                  "decimals": 2,
+                  "tolerance_percent": 2
+                },
+                "working": [
+                  "Mass of one ion: m = {A} ÷ 1000 ÷ (6.022 × 10²³) kg",
+                  "Speed: v = √(2KE ÷ m), then time t = 1.50 ÷ v",
+                  "t = {answer}"
+                ]
+              }
+            },
+            { "type": "subheading", "text": "Reading the spectrum of an element" },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📍",
+                  "lead": "Each peak is one isotope.",
+                  "text": "Its m/z gives the **relative isotopic mass**, since the charge is 1+."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Peak height",
+                  "text": "gives that isotope's **relative abundance**."
+                },
+                {
+                  "emoji": "🔎",
+                  "lead": "Identify the element",
+                  "text": "by working out the relative atomic mass and matching it to the periodic table."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "For a molecule,",
+                  "text": "the peak with the highest m/z is usually the molecular ion. It gives the **relative molecular mass**."
+                }
+              ]
+            },
+            {
+              "type": "fraction",
+              "lhs": "Aᵣ =",
+              "top": "sum of (isotopic mass × abundance)",
+              "bottom": "sum of the abundances"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Magnesium: 79% ²⁴Mg, 10% ²⁵Mg, 11% ²⁶Mg",
+                "Multiply each mass by its abundance: 24 × 79 + 25 × 10 + 26 × 11 = 2432",
+                "Divide by the total abundance: 2432 ÷ 100 = **24.32**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Questions also run the sum backwards: you are given Aᵣ and asked for an abundance. Call the unknown abundance x and solve."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Gallium is ⁶⁹Ga and ⁷¹Ga, with Aᵣ = 69.8. Let ⁶⁹Ga be x%, so ⁷¹Ga is (100 − x)%",
+                "69x + 71(100 − x) = 69.8 × 100 = 6980",
+                "7100 − 2x = 6980, so 2x = 120 and x = **60**",
+                "So 60% ⁶⁹Ga and **40%** ⁷¹Ga. Check: (69 × 60 + 71 × 40) ÷ 100 = 69.8"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two ions have the same kinetic energy. Which reaches the detector first?",
+              "options": ["The heavier ion", "The lighter ion", "They arrive together"],
+              "answer": 1,
+              "right": "Right. Same KE with a smaller m means a bigger v, so it gets there first.",
+              "wrong": "Not quite. Look at KE = ½mv². If m is smaller, what happens to v?"
             }
           ]
         }
@@ -357,33 +730,77 @@
         "CAIE 1.2.3",
         "CAIE 1.2.4"
       ],
+      "worked_example": {
+        "exemplar_id": "eb35fb93-dcc6-46fa-ac08-c625d78d4400",
+        "source": "CAMBRIDGE mar 2025, Paper 22, Q2(c)(i)",
+        "question": "Beryllium exists as the single isotope ⁹₄Be.\n\n**Describe the distribution of mass within an atom of ⁹₄Be.**",
+        "marks": 2,
+        "think": [
+          "⁹₄Be has 4 protons and 9 − 4 = 5 neutrons, all in the nucleus.",
+          "Protons and neutrons each have relative mass 1. Electrons have almost none.",
+          "So nearly all the mass is in the nucleus, and you say why."
+        ],
+        "answer_points": [
+          "**Most of the mass is in the nucleus**.",
+          "Because the **protons and neutrons** (nucleons) are in the nucleus."
+        ],
+        "tip": "Two marks: one for where the mass is, one for the reason. Stating where alone gets half."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Beams and physical properties",
+          "stop": { "emoji": "⚡", "word": "Bend and weigh" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Protons, neutrons and electrons moving at the same velocity can be sent through an electric field between two charged plates. Their paths show their charge and mass."
+              "text": "Your course asks two more things: how beams of particles behave in an electric field, and how isotopes differ physically."
             },
+            { "type": "subheading", "text": "Beams in an electric field" },
+            {
+              "type": "paragraph",
+              "text": "Beams of protons, neutrons and electrons, all at the same speed, pass between two charged plates."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔴",
+                  "lead": "Protons",
+                  "text": "are positive, so they bend **towards the negative plate**."
+                },
+                {
+                  "emoji": "🔵",
+                  "lead": "Electrons",
+                  "text": "are negative, so they bend **towards the positive plate**: the opposite way."
+                },
+                {
+                  "emoji": "⚪",
+                  "lead": "Neutrons",
+                  "text": "have no charge, so they go **straight on**."
+                },
+                {
+                  "emoji": "📐",
+                  "lead": "Electrons bend much more.",
+                  "text": "Their charge is the same size as a proton's, but their mass is about 1836 times smaller. Deflection depends on charge ÷ mass."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Physical properties of isotopes" },
             {
               "type": "list",
               "items": [
-                "**Protons** are positive, so they bend towards the negative plate.",
-                "**Electrons** are negative, so they bend towards the positive plate.",
-                "**Neutrons** have no charge, so they go straight on and are not deflected.",
-                "The electron beam bends further than the proton beam. The charges are equal in size, but an electron is about 1836 times lighter, so it is deflected much more."
+                "Isotopes have **different masses**, because they have different numbers of neutrons.",
+                "So they have **different densities**: heavier atoms of the same size pack more mass into the same volume.",
+                "Heavy water, D₂O, is about 11% denser than ordinary water for this reason."
               ]
             },
             {
-              "type": "paragraph",
-              "text": "The notation ˣ_yA gives the mass number x at the top and the atomic number y at the bottom, as in ¹⁴₆C. Isotopes of one element share y but have different x."
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "In an electric field: protons towards negative, electrons towards positive, neutrons undeflected.",
-                "The electron is deflected more because it has far less mass for the same size of charge."
-              ]
+              "type": "quick-check",
+              "q": "A beam of electrons and a beam of protons pass between charged plates at the same speed. Which is deflected more?",
+              "options": ["The protons", "The electrons", "Both the same"],
+              "answer": 1,
+              "right": "Yes. Same size of charge, far less mass, so the electrons are turned much more.",
+              "wrong": "Not quite. The charges are the same size. Which particle is lighter?"
             }
           ]
         }
@@ -392,8 +809,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "4639743c-884b-4907-8825-811a62364421",
       "4b768d7b-4438-4ae5-aa42-e8a85390cde8",
@@ -415,8 +834,11 @@
       "94d068b6-653d-49b0-a20e-4a62ca061e5d",
       "754b3057-b487-4596-8516-f7c14ad9471f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "1e29462c-e8ca-46ee-b0af-bcc422cc44e3",
+      "9f405033-dbd6-4808-9f41-812c158fd366",
+      "211e28c8-87d2-4e4d-b3a4-a88e593d1ce4",
+      "eb35fb93-dcc6-46fa-ac08-c625d78d4400"
+    ]
   }
 }

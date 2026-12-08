@@ -3,214 +3,1210 @@
   "concept_id": "achem-089",
   "subject": "chemistry",
   "title": "Organic synthesis routes",
-  "key_idea": "A synthesis route is a chain of familiar reactions. Name the functional groups, work backwards from the target, and state the reagent and condition for each step.",
+  "key_idea": "A synthesis route is a chain of reactions you already know. Name the functional groups, count the carbons, then work backwards from the target. Give a reagent and a condition for every step: each extra step lowers the overall yield.",
   "sections": [
     {
-      "heading": "Reading a molecule",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A larger molecule often carries several functional groups. Each group reacts in its own way, so naming the groups first tells you how the whole molecule behaves. This section covers spotting groups and predicting what they do."
+          "text": "Chemists rarely make a target molecule in one go. They chain reactions you already know, one after another. Planning that chain is **organic synthesis**, and exam questions ask you to plan up to four steps."
         },
         {
-          "type": "table",
-          "columns": ["Functional group", "What it does"],
-          "rows": [
-            [
-              "Alkene, C=C",
-              "Electrophilic addition. Decolourises bromine water. Reduced by H₂ and nickel."
-            ],
-            [
-              "Haloalkane, C–X",
-              "Nucleophilic substitution (OH⁻, CN⁻, NH₃). Elimination with ethanolic OH⁻."
-            ],
-            [
-              "Alcohol, –OH",
-              "Oxidised if primary or secondary. Dehydrated to an alkene. Forms esters."
-            ],
-            [
-              "Aldehyde, –CHO",
-              "Oxidised to a carboxylic acid. Reduced to a primary alcohol. Gives a silver mirror with Tollens' reagent."
-            ],
-            [
-              "Ketone, C=O",
-              "Not easily oxidised. Reduced to a secondary alcohol. Both aldehydes and ketones react with 2,4-DNP."
-            ],
-            [
-              "Carboxylic acid, –COOH",
-              "Acidic. Releases CO₂ with carbonates. Forms esters with alcohols."
-            ],
-            ["Ester, –COO–", "Hydrolysed by acid or alkali."],
-            ["Amine, –NH₂", "Basic and a nucleophile. Reacts with acids and acyl chlorides."],
-            ["Nitrile, –C≡N", "Hydrolysed to a carboxylic acid. Reduced to an amine."],
-            ["Phenol, –OH on a ring", "Weakly acidic, but does not release CO₂ from carbonates."],
-            [
-              "Arene (benzene ring)",
-              "Electrophilic substitution, for example nitration or halogenation."
-            ]
+          "type": "analogy",
+          "text": "Planning a route is like planning a train journey with changes. You know where you start and where you must end up. You pick lines that join up, and at each change you need the right ticket.",
+          "map": [
+            {
+              "emoji": "🚉",
+              "lead": "The stations",
+              "text": "are the **compounds**: the start, each **intermediate**, and the target."
+            },
+            {
+              "emoji": "🚆",
+              "lead": "The lines",
+              "text": "are the **reactions** that link one functional group to another."
+            },
+            {
+              "emoji": "🎟️",
+              "lead": "The tickets",
+              "text": "are the **reagents and conditions**. Without them you don't get on."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "List every group first, then deal with each one separately.",
-            "Look for groups that would interfere. A reagent meant for one group may also react with another.",
-            "Properties follow from the groups too: a carboxylic acid group makes the molecule acidic, and an amine group makes it basic."
+            {
+              "term": "Functional group",
+              "meaning": "The atom or group that decides how a molecule reacts, such as –OH or C=C."
+            },
+            {
+              "term": "Intermediate",
+              "meaning": "A compound made in one step and used up in the next."
+            },
+            {
+              "term": "Reagent",
+              "meaning": "The substance you add, such as KCN or NaBH₄."
+            },
+            {
+              "term": "Conditions",
+              "meaning": "How you run it: heat, reflux, distil, catalyst, solvent, temperature."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Name each functional group before predicting anything.",
-            "Each group reacts as it would in a simple molecule, unless another group gets in the way."
-          ]
+          "type": "quick-check",
+          "q": "A route goes from a halogenoalkane to a nitrile to a carboxylic acid. What is the nitrile?",
+          "options": [
+            "The target",
+            "An intermediate",
+            "A reagent"
+          ],
+          "answer": 1,
+          "right": "Right. It is made in step 1 and used up in step 2.",
+          "wrong": "Not quite. Is it where you start, where you finish, or a stop along the way?"
         }
       ]
     },
     {
-      "heading": "The reaction toolkit",
+      "heading": "Spot the groups",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Read the molecule"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A synthesis route is a chain of steps, each one a reaction you already know. This section collects the conversions that appear in routes."
+          "text": "Before you plan anything, name every functional group. Each one reacts as it would in a simple molecule, unless another group gets in the way."
         },
         {
-          "type": "table",
-          "columns": ["Change", "Reagent", "Conditions"],
-          "rows": [
-            ["Alkane → haloalkane", "Cl₂ or Br₂", "UV light"],
-            ["Alkene → haloalkane", "HBr (or HCl)", "Room temperature"],
-            ["Alkene → alcohol", "Steam, H₃PO₄ catalyst", "High temperature and pressure"],
-            ["Alkene → alkane", "H₂, nickel", "Heat"],
-            ["Haloalkane → alcohol", "NaOH(aq)", "Heat under reflux"],
-            ["Haloalkane → alkene", "NaOH in ethanol", "Heat under reflux"],
-            ["Haloalkane → nitrile", "KCN in ethanol", "Heat under reflux"],
-            ["Haloalkane → amine", "Excess NH₃ in ethanol", "Heat in a sealed tube"],
-            ["Alcohol → alkene", "Concentrated H₂SO₄ or H₃PO₄", "Heat"],
-            ["Primary alcohol → aldehyde", "K₂Cr₂O₇ / H₂SO₄", "Distil as it forms"],
-            ["Primary alcohol → carboxylic acid", "K₂Cr₂O₇ / H₂SO₄", "Heat under reflux"],
-            ["Secondary alcohol → ketone", "K₂Cr₂O₇ / H₂SO₄", "Heat under reflux"],
-            ["Aldehyde or ketone → alcohol", "NaBH₄", "Aqueous or alcoholic solution"],
-            ["Aldehyde or ketone → hydroxynitrile", "HCN, KCN catalyst", "Gentle warming"],
-            [
-              "Carboxylic acid + alcohol → ester",
-              "Concentrated H₂SO₄ catalyst",
-              "Heat under reflux"
-            ],
-            ["Nitrile → amine", "H₂, nickel", "Heat"],
-            ["Nitrile → carboxylic acid", "Dilute HCl", "Heat under reflux"],
-            ["Benzene → nitrobenzene", "Concentrated HNO₃ and H₂SO₄", "Below 55 °C"],
-            [
-              "Nitrobenzene → phenylamine",
-              "Tin and concentrated HCl, then NaOH",
-              "Heat under reflux"
-            ],
-            [
-              "Ester → carboxylic acid and alcohol",
-              "Dilute acid (or NaOH(aq), then acidify)",
-              "Heat under reflux"
-            ],
-            ["Acyl chloride → amide", "NH₃ or a primary amine", "Room temperature"],
-            [
-              "Benzene → alkylbenzene or phenyl ketone",
-              "Haloalkane or acyl chloride, AlCl₃ catalyst",
-              "Anhydrous conditions"
-            ]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of methyl 5-hydroxypent-3-enoate: a CH₂OH at one end, a C=C in the chain, and a methyl ester at the other end.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "OC/C=C/CC(=O)OC",
+              "atoms": [
+                {
+                  "symbol": "O",
+                  "at": [
+                    206.1140461006964,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Methyl 5-hydroxypent-3-enoate"
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use only reactions on this table or in your own course.",
-            "Some routes give an extra reagent in the question. Apply it in the same way as the ones you know."
+            {
+              "emoji": "🟢",
+              "lead": "C=C, an alkene:",
+              "text": "decolourises bromine water; adds H₂, HBr or steam."
+            },
+            {
+              "emoji": "💧",
+              "lead": "CH₂OH, a primary alcohol:",
+              "text": "oxidised by acidified dichromate, which turns from orange to green."
+            },
+            {
+              "emoji": "🍏",
+              "lead": "COOCH₃, an ester:",
+              "text": "hydrolysed by hot acid or alkali, giving an acid (or its salt) and methanol."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Properties follow from the groups too. A COOH group makes a molecule acidic and fizz with carbonates. An NH₂ group makes it basic."
+        },
+        {
+          "type": "subheading",
+          "text": "Groups that look alike"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Learn each conversion as reagent plus condition, not just reagent.",
-            "Conditions decide the product: distil for an aldehyde, reflux for an acid."
+            {
+              "emoji": "🅰️",
+              "lead": "Aldehyde vs ketone:",
+              "text": "CHO is at the end of a chain; C=O in the middle is a ketone. Only the aldehyde is oxidised."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Acid vs ester:",
+              "text": "COOH has an O–H; COOC has a carbon on the second O."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Amine vs amide:",
+              "text": "an amide's N is on a C=O carbon; an amine's N is not."
+            },
+            {
+              "emoji": "💍",
+              "lead": "Alcohol vs phenol:",
+              "text": "in a phenol the OH sits on a benzene ring."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Methyl 5-hydroxypent-3-enoate is warmed with acidified potassium dichromate and distilled. Which group reacts?",
+          "options": [
+            "The CH₂OH group",
+            "The C=C",
+            "The ester"
+          ],
+          "answer": 0,
+          "right": "Right. The primary alcohol is oxidised to an aldehyde, which distils off.",
+          "wrong": "Not quite. Dichromate is an oxidising agent. Which group here can be oxidised?"
+        }
+      ]
+    },
+    {
+      "heading": "The reaction map",
+      "stop": {
+        "emoji": "🗺️",
+        "word": "Group to group"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop is your map: what each functional group can become, with the **reagent** and **conditions**. Learn them as pairs."
+        },
+        {
+          "type": "subheading",
+          "text": "From alkanes and alkenes"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "☀️",
+              "lead": "Alkane → halogenoalkane:",
+              "text": "Cl₂ or Br₂, **UV light**."
+            },
+            {
+              "emoji": "🟤",
+              "lead": "Alkene → dihalogenoalkane:",
+              "text": "Br₂, room temperature."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Alkene → halogenoalkane:",
+              "text": "HBr (or HCl), room temperature."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Alkene → alcohol:",
+              "text": "**steam**, H₃PO₄ catalyst, high temperature and pressure."
+            },
+            {
+              "emoji": "⚙️",
+              "lead": "Alkene → alkane:",
+              "text": "H₂, nickel catalyst, about 150 °C."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "From halogenoalkanes"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "→ alcohol:",
+              "text": "**NaOH(aq)**, heat under reflux."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "→ alkene:",
+              "text": "**KOH in ethanol**, heat under reflux."
+            },
+            {
+              "emoji": "➕",
+              "lead": "→ nitrile (one more carbon):",
+              "text": "**KCN in ethanol**, heat under reflux."
+            },
+            {
+              "emoji": "🐟",
+              "lead": "→ amine:",
+              "text": "**excess NH₃** in ethanol, heated in a sealed tube."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "From alcohols"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🫗",
+              "lead": "Primary → aldehyde:",
+              "text": "acidified K₂Cr₂O₇, warm and **distil off** as it forms."
+            },
+            {
+              "emoji": "🍋",
+              "lead": "Primary → carboxylic acid:",
+              "text": "acidified K₂Cr₂O₇ in excess, heat under **reflux**."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "Secondary → ketone:",
+              "text": "acidified K₂Cr₂O₇, heat under reflux."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Alcohol → alkene:",
+              "text": "concentrated H₂SO₄ or H₃PO₄, heat."
+            },
+            {
+              "emoji": "🍏",
+              "lead": "Alcohol + acid → ester:",
+              "text": "concentrated H₂SO₄ catalyst, heat."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "From aldehydes, ketones, acids and nitriles"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬇️",
+              "lead": "C=O → alcohol:",
+              "text": "**NaBH₄**, in water or ethanol."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "C=O → hydroxynitrile:",
+              "text": "HCN with a KCN catalyst."
+            },
+            {
+              "emoji": "🍋",
+              "lead": "Nitrile → carboxylic acid:",
+              "text": "dilute HCl, heat under reflux."
+            },
+            {
+              "emoji": "🐟",
+              "lead": "Nitrile → amine:",
+              "text": "H₂ with a nickel catalyst, or LiAlH₄."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Ester → acid + alcohol:",
+              "text": "dilute acid, or NaOH(aq) then acidify, heat under reflux."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Acyl chloride → ester or amide:",
+              "text": "an alcohol, or NH₃ or an amine, at room temperature."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "From benzene"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧨",
+              "lead": "→ nitrobenzene:",
+              "text": "concentrated HNO₃ and H₂SO₄, about 50 °C."
+            },
+            {
+              "emoji": "🐟",
+              "lead": "Nitrobenzene → phenylamine:",
+              "text": "tin and concentrated HCl, reflux, then NaOH(aq)."
+            },
+            {
+              "emoji": "💍",
+              "lead": "→ alkyl- or acylbenzene:",
+              "text": "a haloalkane or acyl chloride with AlCl₃, anhydrous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Your course may add a few reactions of its own. A question can also give you a new reaction: use it just as it is given."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which reagent turns a ketone into a secondary alcohol?",
+          "options": [
+            "NaBH₄",
+            "Acidified K₂Cr₂O₇",
+            "Concentrated H₂SO₄"
+          ],
+          "answer": 0,
+          "right": "Right. NaBH₄ is a reducing agent: it adds H across the C=O.",
+          "wrong": "Not quite. Going from C=O to CH–OH is a reduction. Which reagent reduces?"
         }
       ]
     },
     {
       "heading": "Planning a route",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Work backwards"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A route turns a starting material into a target in two or more steps. This section covers how to plan one, and how to judge it."
+          "text": "This stop is the method. Compare the start and the target, then work back from the target one step at a time."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Compare",
-              "text": "Write down the functional groups in the start and in the target. Note any change in the number of carbons."
+              "text": "Write the functional groups in the start and the target. Count the carbons in each."
+            },
+            {
+              "lead": "Carbons",
+              "text": "If the target has one more carbon, you need a C–C forming step, such as **KCN** or HCN.",
+              "why": "No other step in the map adds a carbon."
             },
             {
               "lead": "Work backwards",
-              "text": "Ask which compound gives the target in one step. Then ask what gives that compound."
+              "text": "Ask what makes the target in one step. Then ask what makes that compound."
             },
             {
-              "lead": "Join the ends",
-              "text": "Check that your chain of steps links to the starting material."
+              "lead": "Join up",
+              "text": "Keep going until you reach the start. Name every intermediate."
             },
             {
-              "lead": "Add reagents",
-              "text": "Write the reagent and condition for every step, and name any intermediate."
+              "lead": "Label each step",
+              "text": "Give a reagent **and** a condition for every step."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A change in carbon number needs a C–C forming step, such as KCN.",
-            "A change of functional group but not carbon number needs a conversion step from the toolkit."
-          ]
+          "type": "subheading",
+          "text": "A three-step route"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make cyclopentanecarboxylic acid from cyclopentene. The target has six carbons and the start has five, so one step must add a carbon. A nitrile becomes an acid, and a nitrile comes from a halogenoalkane."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Cyclopentene to cyclopentanecarboxylic acid in three steps: add HBr, then KCN in ethanol, then reflux with dilute acid.",
+            "stops": [
+              {
+                "emoji": "🟢",
+                "label": "Cyclopentene",
+                "word": "Start"
+              },
+              {
+                "emoji": "🧲",
+                "label": "HBr, room temperature",
+                "word": "Step 1"
+              },
+              {
+                "emoji": "➕",
+                "label": "KCN in ethanol, reflux",
+                "word": "Step 2"
+              },
+              {
+                "emoji": "🍋",
+                "label": "Dilute HCl, reflux",
+                "word": "Step 3"
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of cyclopentene: a five-membered ring with one C=C.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C1=CCCC1",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    34
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    32.33592155403522,
+                    44.50657780874821
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    52.32062013197931,
+                    17.000000000000004
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    32.33592155403523,
+                    -10.50657780874821
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    0,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Cyclopentene"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of bromocyclopentane: a five-membered ring with Br on one carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "BrC1CCCC1",
+              "atoms": [
+                {
+                  "symbol": "Br",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -31.060545559848418,
+                    3.170954135422768
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -53.810986176049624,
+                    28.437878201654154
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -36.810986176049646,
+                    57.88274193032508
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.553967751100246,
+                    50.81374444252129
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Bromocyclopentane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of cyclopentanecarbonitrile: a five-membered ring carrying C≡N.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "N#CC1CCCC1",
+              "atoms": [
+                {
+                  "symbol": "N",
+                  "at": [
+                    -55.013155617496416,
+                    -39.96939715588818
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -27.506577808748208,
+                    -19.98469857794409
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    34
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    32.33592155403522,
+                    44.50657780874821
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    52.32062013197931,
+                    17.000000000000004
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    32.33592155403523,
+                    -10.50657780874821
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 3,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Cyclopentanecarbonitrile"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of cyclopentanecarboxylic acid: a five-membered ring carrying COOH.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "OC(=O)C1CCCC1",
+              "atoms": [
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -31.060545559848418,
+                    3.170954135422768
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -53.810986176049624,
+                    28.437878201654154
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -36.810986176049646,
+                    57.88274193032508
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.553967751100246,
+                    50.81374444252129
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Cyclopentanecarboxylic acid"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Two steps, same carbons"
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a target molecule and see a two-step route with reagents.",
-            "prompt": "Pick a synthesis",
-            "result_labels": ["Step 1", "Step 2", "Why this order"],
+            "alt": "Pick a target made from 1-bromobutane and see a two-step route.",
+            "prompt": "You start with 1-bromobutane, CH₃CH₂CH₂CH₂Br. Pick a target.",
+            "result_labels": [
+              "Step 1",
+              "Step 2"
+            ],
             "options": [
               {
-                "label": "Propene to propanone",
+                "label": "Butanal",
                 "results": [
-                  "Steam with H₃PO₄ catalyst gives propan-2-ol",
-                  "K₂Cr₂O₇ / H₂SO₄, heat under reflux, gives propanone",
-                  "The alcohol must be secondary before it can be oxidised to a ketone."
-                ]
+                  "NaOH(aq), reflux: butan-1-ol",
+                  "Acidified K₂Cr₂O₇, distil as it forms: butanal"
+                ],
+                "explanation": "Distilling removes the aldehyde before it is oxidised further."
               },
               {
-                "label": "Ethene to ethanoic acid",
+                "label": "Butanoic acid",
                 "results": [
-                  "Steam with H₃PO₄ catalyst gives ethanol",
-                  "K₂Cr₂O₇ / H₂SO₄, heat under reflux, gives ethanoic acid",
-                  "Reflux gives full oxidation of the primary alcohol to the acid."
-                ]
+                  "NaOH(aq), reflux: butan-1-ol",
+                  "Excess acidified K₂Cr₂O₇, reflux: butanoic acid"
+                ],
+                "explanation": "Reflux keeps the aldehyde in the flask until it is oxidised to the acid."
               },
               {
-                "label": "Bromoethane to propylamine",
+                "label": "Butyl ethanoate",
                 "results": [
-                  "KCN in ethanol, reflux, gives propanenitrile",
-                  "H₂ with nickel gives propylamine",
-                  "The nitrile step adds the carbon and then becomes the amine."
-                ]
+                  "NaOH(aq), reflux: butan-1-ol",
+                  "Ethanoic acid, concentrated H₂SO₄, heat: butyl ethanoate"
+                ],
+                "explanation": "The alcohol made in step 1 is esterified in step 2."
               },
               {
-                "label": "Benzene to phenylamine",
+                "label": "Butan-2-ol",
                 "results": [
-                  "Concentrated HNO₃ and H₂SO₄ below 55 °C gives nitrobenzene",
-                  "Sn and concentrated HCl under reflux, then NaOH, gives phenylamine",
-                  "Nitration puts a nitrogen group on the ring, and reduction turns it into –NH₂."
-                ]
+                  "KOH in ethanol, reflux: but-1-ene",
+                  "Steam, H₃PO₄ catalyst: butan-2-ol (major)"
+                ],
+                "explanation": "Elimination then addition moves the OH to carbon 2: H adds to the CH₂ end."
               }
             ]
           }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Giving a reagent with no condition.",
+              "right": "Pair them: KCN **in ethanol**, NaOH **aqueous**, dichromate **distil** or **reflux**."
+            },
+            {
+              "wrong": "Using NaOH for both alcohol and alkene.",
+              "right": "Aqueous gives the alcohol; **ethanolic** KOH gives the alkene."
+            },
+            {
+              "wrong": "Forgetting a step adds a carbon.",
+              "right": "Count carbons first; only cyanide adds one here."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You need to turn cyclohexanol into cyclohexanecarboxylic acid. Which step must be in the route?",
+          "options": [
+            "A step with cyanide",
+            "Oxidation with dichromate",
+            "Dehydration with H₂SO₄"
+          ],
+          "answer": 0,
+          "right": "Right. Six carbons become seven, so one step must make a new C–C bond.",
+          "wrong": "Not quite. Count the carbons in the start and the target."
+        }
+      ]
+    },
+    {
+      "heading": "Conditions and yield",
+      "stop": {
+        "emoji": "📉",
+        "word": "Every step loses some"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The conditions you write can decide the product. And every step loses some product, so short routes give more."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔁",
+              "lead": "Reflux:",
+              "text": "heat with a condenser upright, so vapour drips back. Use it to **finish** a slow reaction, such as full oxidation to an acid."
+            },
+            {
+              "emoji": "🫗",
+              "lead": "Distillation:",
+              "text": "the condenser leads away, so a volatile product **leaves as it forms**. Use it to stop an aldehyde being oxidised further."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Purifying the product, by recrystallisation or distillation, and checking it with a melting point are in the practical techniques note."
+        },
+        {
+          "type": "subheading",
+          "text": "Overall yield"
+        },
+        {
+          "type": "paragraph",
+          "text": "Multiply the yields of the steps as decimals. Two steps of 80% and 55% give 0.80 × 0.55 × 100 = 44% overall."
         },
         {
           "type": "diagram",
@@ -237,77 +1233,231 @@
               "unit": "%",
               "decimals": 1
             },
-            "working": ["Overall yield = ({a} / 100) × ({b} / 100) × 100", "= {answer} %"]
+            "working": [
+              "Overall yield = ({a} / 100) × ({b} / 100) × 100",
+              "= {answer} %"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "How much do you start with"
+        },
+        {
+          "type": "paragraph",
+          "text": "Questions give a target mass and an overall yield, and ask for the starting mass. Work out the moles you need, then scale up for the loss."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Plan backwards from the target, then check forwards from the start.",
-            "Overall yield falls with every extra step, which is why short routes are better."
+            "Target: 5.00 g of cyclopentanecarboxylic acid, C₆H₁₀O₂ (Mᵣ 114.0). Overall yield 45.0%. Start: cyclopentene, C₅H₈ (Mᵣ 68.0).",
+            "Moles of target: 5.00 ÷ 114.0 = 0.04386 mol",
+            "Moles of start needed: 0.04386 ÷ 0.450 = 0.09747 mol",
+            "Mass of start: 0.09747 × 68.0 = **6.63 g**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A route has two steps with yields of 70% and 60%. What is the overall yield?",
+          "options": [
+            "42%",
+            "65%",
+            "130%"
+          ],
+          "answer": 0,
+          "right": "Right. 0.70 × 0.60 × 100 = 42%.",
+          "wrong": "Not quite. You multiply the yields, you don't add or average them."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe a two-step synthesis of butanoic acid from 1-bromopropane.",
-      "a": "Step 1: KCN in ethanol, heat under reflux, giving butanenitrile. Step 2: heat under reflux with dilute HCl to give butanoic acid.",
-      "marks": 4
+      "q": "4-oxopentanal, CH₃COCH₂CH₂CHO, is warmed with Tollens' reagent. A second sample is reduced with NaBH₄. Give the organic product of each.",
+      "a": "Tollens' oxidises only the aldehyde: CH₃COCH₂CH₂COOH (as its salt in the alkaline reagent). NaBH₄ reduces both C=O groups: CH₃CH(OH)CH₂CH₂CH₂OH.",
+      "marks": 2,
+      "points": [
+        "Tollens': only CHO is oxidised, giving **CH₃COCH₂CH₂COOH** (or its anion)",
+        "NaBH₄: both C=O reduced, giving **CH₃CH(OH)CH₂CH₂CH₂OH**"
+      ]
     },
     {
-      "q": "A molecule contains both a C=C bond and a –COOH group. State one test for each group.",
-      "a": "C=C: shake with bromine water, which decolourises. –COOH: add sodium carbonate, which fizzes and releases CO₂.",
-      "marks": 2
+      "q": "Plan a two-step route from cyclohexanol to 1-hydroxycyclohexane-1-carbonitrile. Give the reagents and conditions, and name the type of reaction in step 2.",
+      "a": "Step 1: acidified K₂Cr₂O₇, heat under reflux, gives cyclohexanone. Step 2: HCN with a KCN catalyst. Step 2 is nucleophilic addition.",
+      "marks": 3,
+      "points": [
+        "Step 1: **acidified K₂Cr₂O₇**, reflux, giving cyclohexanone",
+        "Step 2: **HCN with KCN**",
+        "Step 2 is **nucleophilic addition**"
+      ]
     },
     {
-      "q": "Step 1 of a route has a yield of 80% and step 2 has a yield of 60%. Calculate the overall yield.",
-      "a": "0.80 × 0.60 × 100 = 48%.",
-      "marks": 2
+      "q": "A three-step route has yields of 85%, 70% and 90%. Calculate the overall percentage yield.",
+      "a": "0.85 × 0.70 × 0.90 × 100 = 53.6%",
+      "marks": 2,
+      "points": [
+        "Multiply the decimals: 0.85 × 0.70 × 0.90",
+        "= **53.6%**"
+      ]
+    },
+    {
+      "q": "Propan-1-ol is warmed with acidified potassium dichromate. Explain why the apparatus decides whether you collect propanal or propanoic acid.",
+      "a": "With distillation, propanal is volatile and leaves as it forms, so it is not oxidised further. Under reflux it stays in the flask and is oxidised to propanoic acid.",
+      "marks": 2,
+      "points": [
+        "**Distil**: propanal leaves as it forms, so it isn't oxidised further",
+        "**Reflux**: it stays in contact with the oxidising agent and becomes **propanoic acid**"
+      ]
+    },
+    {
+      "q": "Give a two-step route from 2-bromo-2-methylpropane to 2-methylpropan-2-ol that goes through an alkene. Then say why the one-step route with NaOH(aq) is better.",
+      "a": "Step 1: KOH in ethanol, reflux, gives 2-methylpropene. Step 2: steam with H₃PO₄ gives 2-methylpropan-2-ol. NaOH(aq) substitutes the Br directly in one step, so it is shorter.",
+      "marks": 3,
+      "points": [
+        "Step 1: **KOH in ethanol**, reflux: 2-methylpropene",
+        "Step 2: **steam, H₃PO₄ catalyst**: 2-methylpropan-2-ol",
+        "NaOH(aq) does it in **one step**, so a higher overall yield"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.3b", "OCR 4.2.3c", "OCR 6.2.5b", "OCR 6.2.5c"]
+      "spec_codes": [
+        "OCR 4.2.3b",
+        "OCR 4.2.3c",
+        "OCR 6.2.5b",
+        "OCR 6.2.5c"
+      ],
+      "worked_example": {
+        "exemplar_id": "a5462cb8-66a6-4bad-8e5b-0cb7dabe5136",
+        "source": "OCR jun 2022, Paper 2, Q20(e)",
+        "question": "1-phenylethanol is a naturally occurring compound found in many vegetables and flowers. It can be synthesised from 2-phenylethanol, C₆H₅CH₂CH₂OH, in two stages, giving 1-phenylethanol, C₆H₅CH(OH)CH₃.\n\n**Suggest reagents, conditions and equations for each stage in the synthesis. Show structures for organic compounds.**",
+        "marks": 4,
+        "think": [
+          "The OH moves from the end carbon to the carbon next to the ring. No carbon is gained or lost.",
+          "Remove the OH as water to make a C=C, then add water back the other way round.",
+          "Steam adds so the OH goes on the carbon next to the ring."
+        ],
+        "answer_points": [
+          "Stage 1: **concentrated H₂SO₄** (or H₃PO₄), heat.",
+          "C₆H₅CH₂CH₂OH → **C₆H₅CH=CH₂** + H₂O",
+          "Stage 2: **steam with an acid catalyst** (H₃PO₄ or H₂SO₄).",
+          "C₆H₅CH=CH₂ + H₂O → **C₆H₅CH(OH)CH₃**"
+        ],
+        "tip": "HCl is not accepted as the acid catalyst for the steam stage. Structural, displayed or skeletal formulae all score."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 18C.19"]
+      "spec_codes": [
+        "EDEX 18C.19"
+      ],
+      "worked_example": {
+        "exemplar_id": "a32cb221-4657-472b-9e2c-39573a00637b",
+        "source": "EDEXCEL jun 2019, Paper 3, Q3(a)",
+        "question": "This question is about esters with the molecular formula C₆H₁₂O₂. Propyl propanoate is CH₃CH₂COOCH₂CH₂CH₃.\n\n**Devise a synthetic pathway to prepare propyl propanoate starting with 1-bromopropane as the only organic compound.**\n\nInclude the reagents for each step in the synthesis, and the names or structures of the intermediate compounds.",
+        "marks": 5,
+        "think": [
+          "The ester needs propan-1-ol **and** propanoic acid, both with three carbons.",
+          "1-bromopropane gives propan-1-ol by substitution.",
+          "Oxidise some of that alcohol to the acid, then join the two."
+        ],
+        "answer_points": [
+          "Aqueous **KOH or NaOH** on 1-bromopropane.",
+          "Intermediate: **propan-1-ol**.",
+          "Oxidise some propan-1-ol with **acidified potassium dichromate(VI)**.",
+          "Intermediate: **propanoic acid**.",
+          "React propan-1-ol with propanoic acid using **concentrated H₂SO₄** as a catalyst."
+        ],
+        "tip": "A route through propanoyl chloride, made from the propanoic acid, also scores."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.14"],
+      "spec_codes": [
+        "AQA 3.3.14"
+      ],
+      "worked_example": {
+        "exemplar_id": "c03968a0-496d-4615-9b01-8cb3fb243d8b",
+        "source": "AQA jun 2021, Paper 2, Q08.4",
+        "question": "This question is about making a diester from cyclohexanol.\n\n**Suggest why chemists usually aim to design production methods**\n\n• with fewer steps\n• with a high percentage atom economy.",
+        "marks": 2,
+        "think": [
+          "One reason for each bullet.",
+          "Fewer steps: less energy used, and less product lost, so a better yield.",
+          "High atom economy: less of what you put in ends up as waste."
+        ],
+        "answer_points": [
+          "Fewer steps: **less energy** used, or a **better yield**.",
+          "High atom economy: **less waste**, or less pollution."
+        ],
+        "tip": "Fewer practical losses, a simpler plant, or making the most of raw materials also score."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Greener routes",
+          "stop": {
+            "emoji": "🌱",
+            "word": "Less waste, less harm"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Chemists design a synthesis to be efficient and to cause as little harm as possible. A route is judged on more than yield."
+              "text": "Your course asks why chemists design routes the way they do. Four aims make a process cheaper and kinder to people and the planet."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**No solvent** where possible. A solvent-free process needs no separation and gives no solvent waste.",
-                "**Non-hazardous starting materials**, so that fewer risks arise for workers and for the environment.",
-                "**Fewer steps**. Each extra step needs energy, uses reagents and lowers the overall yield.",
-                "**High atom economy**. Fewer atoms from the reactants end up as waste."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Percentage atom economy",
-              "formula": "atom economy = (Mᵣ of desired product ÷ sum of Mᵣ of all products) × 100",
-              "arrows": [
                 {
-                  "point": "Mᵣ",
-                  "in": "(Mᵣ of desired",
-                  "label": "Relative formula mass"
+                  "emoji": "🚫",
+                  "lead": "No solvent:",
+                  "text": "nothing to separate, recycle or throw away, and less fire or toxic risk."
+                },
+                {
+                  "emoji": "🧤",
+                  "lead": "Non-hazardous starting materials:",
+                  "text": "safer for workers and for the environment."
+                },
+                {
+                  "emoji": "👣",
+                  "lead": "Fewer steps:",
+                  "text": "less energy, fewer reagents, and less product lost along the way."
+                },
+                {
+                  "emoji": "⚛️",
+                  "lead": "High atom economy:",
+                  "text": "more of the reactant atoms end up in the product, so less waste."
                 }
               ]
             },
             {
+              "type": "fraction",
+              "lhs": "% atom economy",
+              "top": "Mᵣ of the desired product",
+              "bottom": "total Mᵣ of all the products",
+              "rhs": "× 100"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Butan-1-ol from 1-bromobutane: C₄H₉Br + NaOH → C₄H₉OH + NaBr",
+                "Mᵣ: C₄H₉OH = 74.0; NaBr = 102.9",
+                "74.0 ÷ (74.0 + 102.9) × 100 = **41.8%**"
+              ]
+            },
+            {
               "type": "paragraph",
-              "text": "Routes can be up to four steps long. Each step should come from a reaction in the specification."
+              "text": "Addition reactions, such as steam adding to an alkene, have a 100% atom economy: there is only one product."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a route with fewer steps usually give more product?",
+              "options": [
+                "Each step loses some product",
+                "Fewer steps use more reagent",
+                "Shorter routes need a catalyst"
+              ],
+              "answer": 0,
+              "right": "Right. The overall yield is the product of every step's yield, so each extra step lowers it.",
+              "wrong": "Not quite. Think about what happens to the yield at each step."
             }
           ]
         }
@@ -322,22 +1472,105 @@
         "CAIE 36.1.2",
         "CAIE 36.1.3"
       ],
+      "worked_example": {
+        "exemplar_id": "f350f61e-97ca-44ce-bb06-f47de99999a0",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q6(a)(i)",
+        "question": "Compound H has the structural formula CH₂=CHCH(NH₂)COOH.\n\n**Name all the functional groups in H.**",
+        "marks": 2,
+        "think": [
+          "Read the formula left to right.",
+          "CH₂=CH is a C=C. NH₂ on a carbon with no C=O is an amine.",
+          "COOH is a carboxylic acid."
+        ],
+        "answer_points": [
+          "**Alkene**",
+          "**Amine**",
+          "**Carboxylic acid**"
+        ],
+        "tip": "Two correct groups score one mark; all three score both."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Analysing a route",
+          "stop": {
+            "emoji": "🔎",
+            "word": "Name it, spot extras"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A route may be given to you to analyse. Take it one step at a time."
+              "text": "Your course also gives you a finished route to pick apart. For each step, name the type of reaction, the reagent, and any by-product."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Name the **type of reaction** at each step, such as nucleophilic substitution, electrophilic addition, oxidation, reduction, condensation or hydrolysis.",
-                "State the **reagent** and the condition used.",
-                "Suggest a possible **by-product**. For example, elimination can compete with substitution, giving an alkene as well as an alcohol.",
-                "Over-oxidation is another: a primary alcohol may become a carboxylic acid when only an aldehyde was wanted."
+                {
+                  "emoji": "🔁",
+                  "lead": "Substitution:",
+                  "text": "one atom or group swaps for another, as with OH⁻ or CN⁻ on a halogenoalkane."
+                },
+                {
+                  "emoji": "➕",
+                  "lead": "Addition:",
+                  "text": "two molecules join, as with HBr on an alkene or HCN on C=O."
+                },
+                {
+                  "emoji": "➖",
+                  "lead": "Elimination:",
+                  "text": "a small molecule such as H₂O or HBr is removed, leaving C=C."
+                },
+                {
+                  "emoji": "⬆️",
+                  "lead": "Oxidation and reduction:",
+                  "text": "gain of O or loss of H; or gain of H."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Hydrolysis and condensation:",
+                  "text": "water splits a bond; or two molecules join, losing a small molecule."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Where by-products come from"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⚔️",
+                  "lead": "Substitution vs elimination:",
+                  "text": "OH⁻ can do both, so a halogenoalkane gives some alkene too."
+                },
+                {
+                  "emoji": "🔀",
+                  "lead": "Unsymmetrical alkenes:",
+                  "text": "addition gives a **major and a minor** product."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Over-oxidation:",
+                  "text": "some aldehyde goes on to the carboxylic acid."
+                },
+                {
+                  "emoji": "🐟",
+                  "lead": "Amines react again:",
+                  "text": "ammonia gives secondary and tertiary amines too."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "3-bromo-3-methylpentane is warmed with NaOH. Besides the alcohol, which by-product is likely?",
+              "options": [
+                "An alkene, by elimination",
+                "A nitrile, by substitution",
+                "An ester, by condensation"
+              ],
+              "answer": 0,
+              "right": "Right. OH⁻ can act as a base and remove HBr, giving C=C.",
+              "wrong": "Not quite. OH⁻ can be a nucleophile or a base. What does it make as a base?"
             }
           ]
         }
@@ -346,8 +1579,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "0da97880-d19f-4aed-9697-954e667026e3",
       "501dbfd3-6bef-4c40-915e-2bd1ff5316a1",
@@ -362,8 +1597,11 @@
       "49d3820a-9a46-412d-aa5b-7668a986abfb",
       "8be00f85-8683-48b3-a8d3-37f84832c10d"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "a5462cb8-66a6-4bad-8e5b-0cb7dabe5136",
+      "a32cb221-4657-472b-9e2c-39573a00637b",
+      "c03968a0-496d-4615-9b01-8cb3fb243d8b",
+      "f350f61e-97ca-44ce-bb06-f47de99999a0"
+    ]
   }
 }

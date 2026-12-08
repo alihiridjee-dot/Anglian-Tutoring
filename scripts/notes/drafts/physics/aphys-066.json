@@ -3,89 +3,339 @@
   "concept_id": "aphys-066",
   "subject": "physics",
   "title": "Orbits and satellites",
-  "key_idea": "In a circular orbit gravity provides the centripetal force, so GMm/r² = mv²/r. This gives the orbital speed and the period, with T² proportional to r³. A geostationary satellite has a 24-hour period, orbits west to east above the Equator and stays over one point.",
+  "key_idea": "Gravity is the centripetal force on an orbiting body: GMm ÷ r² = mv² ÷ r. So v = √(GM ÷ r) and T² = (4π² ÷ GM)r³. The total energy, −GMm ÷ 2r, is negative. A geostationary satellite circles over the Equator, west to east, in 24 hours.",
   "sections": [
     {
-      "heading": "Circular orbits",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A planet or satellite in a circular orbit is accelerating towards the centre. The only force acting on it is gravity, so gravity is the centripetal force."
+          "text": "A moon or satellite in orbit is falling towards the planet all the time, but moving sideways fast enough never to land. Gravity alone keeps it on its circle."
         },
         {
-          "type": "steps",
+          "type": "analogy",
+          "text": "Imagine firing a cannonball sideways from a very tall mountain. Fire it faster and it lands further away. Fast enough, and the ground curves away as fast as the ball falls.",
+          "map": [
+            {
+              "emoji": "💣",
+              "lead": "The cannonball",
+              "text": "is the satellite."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Falling",
+              "text": "is gravity pulling it towards the planet's centre."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "The sideways speed",
+              "text": "is the **orbital speed**."
+            },
+            {
+              "emoji": "🌍",
+              "lead": "Never landing",
+              "text": "is an orbit: it keeps falling round the curve."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
             {
-              "lead": "Equate forces",
-              "text": "Gravitational force = centripetal force, so GMm/r² = mv²/r."
+              "term": "Orbital radius, r",
+              "meaning": "The distance from the centre of the planet to the satellite. Height above the surface plus the planet's radius."
             },
             {
-              "lead": "Speed",
-              "text": "Cancel m and one r to get v² = GM/r."
+              "term": "Period, T",
+              "meaning": "The time for one complete orbit."
             },
             {
-              "lead": "Period",
-              "text": "The distance round the orbit is 2πr, so T = 2πr/v and v = 2πr/T."
+              "term": "Centripetal force",
+              "meaning": "The resultant force towards the centre that keeps a body moving in a circle: mv² ÷ r, or mrω²."
             },
             {
-              "lead": "Substitute",
-              "text": "(2πr/T)² = GM/r, so 4π²r²/T² = GM/r."
+              "term": "Angular speed, ω",
+              "meaning": "The angle turned per second, in rad s⁻¹. ω = 2π ÷ T and v = rω."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which way does the resultant force on a satellite in a circular orbit point?",
+          "options": [
+            "Along its direction of motion",
+            "Towards the centre of the planet",
+            "Away from the planet"
+          ],
+          "answer": 1,
+          "right": "Right. Gravity pulls towards the centre, and that is the centripetal force.",
+          "wrong": "Not quite. Which way does gravity pull?"
+        }
+      ]
+    },
+    {
+      "heading": "Gravity bends the path",
+      "stop": {
+        "emoji": "🌀",
+        "word": "Gravity pulls inwards"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop finds how fast a satellite must move to stay in a circular orbit of radius r."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📐",
+              "lead": "Gravity acts at right angles",
+              "text": "to the satellite's motion, so it does no work. The speed stays the same; only the direction changes."
             },
             {
-              "lead": "Rearrange",
-              "text": "T² = (4π²/GM) r³."
+              "emoji": "🎯",
+              "lead": "Gravity is the centripetal force.",
+              "text": "Nothing else acts, so GMm ÷ r² = mv² ÷ r."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "Cancel m and one r:",
+              "text": "v² = GM ÷ r."
             }
           ]
         },
         {
           "type": "equation",
           "label": "Orbital speed",
-          "formula": "v = √(G M / r)",
+          "formula": "v = √(GM ÷ r)",
           "arrows": [
             {
               "point": "v",
-              "label": "Orbital speed (m/s)"
+              "label": "Orbital speed (m s⁻¹)"
             },
             {
               "point": "G",
-              "label": "Gravitational constant"
+              "label": "6.67 × 10⁻¹¹ N m² kg⁻²"
             },
             {
               "point": "M",
-              "label": "Mass of the body being orbited (kg)"
+              "label": "Mass being orbited (kg)"
             },
             {
               "point": "r",
               "label": "Orbital radius, from its centre (m)"
             }
-          ],
-          "where": ["G = 6.67 × 10⁻¹¹ N m² kg⁻²"]
+          ]
         },
         {
-          "type": "equation",
-          "label": "Orbital period",
-          "formula": "T² = (4π² / G M) r³",
-          "arrows": [
+          "type": "rows",
+          "items": [
             {
-              "point": "T",
-              "label": "Orbital period (s)"
+              "emoji": "⚖️",
+              "lead": "The satellite's mass cancels.",
+              "text": "A spanner and a space station in the same orbit move at the same speed."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Further out is slower:",
+              "text": "v ∝ 1 ÷ √r."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The speed does not depend on the mass of the orbiting body.",
-            "The larger the radius, the slower the speed and the longer the period.",
-            "**T² ∝ r³** (Kepler's third law) for any bodies orbiting the same central mass, such as the planets round the Sun or the moons of Jupiter.",
-            "T²/r³ is the same for every orbit round that mass, and it is 4π²/GM."
+            "A moon orbits **2.0 × 10⁸ m** from the centre of a planet of mass **2.0 × 10²⁶ kg**. Find its speed.",
+            "GM = 6.67 × 10⁻¹¹ × 2.0 × 10²⁶ = 1.334 × 10¹⁶ N m² kg⁻¹",
+            "v² = 1.334 × 10¹⁶ ÷ (2.0 × 10⁸) = 6.67 × 10⁷ m² s⁻²",
+            "v = **8.17 × 10³ m s⁻¹**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Satellite X has twice the mass of satellite Y. They share the same circular orbit. How do their speeds compare?",
+          "options": [
+            "X is faster",
+            "Y is faster",
+            "They are the same"
+          ],
+          "answer": 2,
+          "right": "Right. The satellite's mass cancels from v = √(GM ÷ r).",
+          "wrong": "Not quite. Look for the satellite's mass in v = √(GM ÷ r)."
+        }
+      ]
+    },
+    {
+      "heading": "Period and radius",
+      "stop": {
+        "emoji": "🔁",
+        "word": "T² goes with r³"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop links the time for one orbit to the orbit's size. It is Kepler's third law, derived from Newton's laws."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Equate the forces",
+              "text": "GMm ÷ r² = mrω²",
+              "why": "Gravity provides the centripetal force. mv² ÷ r works too."
+            },
+            {
+              "lead": "Put in ω = 2π ÷ T",
+              "text": "GM ÷ r² = 4π²r ÷ T²",
+              "why": "Or use v = 2πr ÷ T: one orbit is 2πr long."
+            },
+            {
+              "lead": "Rearrange",
+              "text": "T² = (4π² ÷ GM) r³"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Period of a circular orbit",
+          "formula": "T² = (4π² ÷ GM) r³",
+          "arrows": [
+            {
+              "point": "T²",
+              "label": "Period squared (s²)"
+            },
+            {
+              "point": "M",
+              "label": "Mass being orbited (kg)"
+            },
+            {
+              "point": "r³",
+              "label": "Orbital radius cubed (m³)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "T² ∝ r³",
+              "text": "for every body orbiting the same central mass: planets round the Sun, or moons round one planet."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "T² ÷ r³ = 4π² ÷ GM,",
+              "text": "the same for every orbit round that mass."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Rearranged, M = 4π²r³ ÷ GT².",
+              "text": "One moon's radius and period give the mass of its planet."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "Three moons of one planet",
+            "alt": "T squared against r cubed for three moons of a planet of mass 2.0 × 10²⁶ kg, at orbital radii of 1.0, 2.0 and 3.0 × 10⁸ m. The points lie on a straight line through the origin, rising to 7.99 × 10¹⁰ s² at 27 × 10²⁴ m³. The gradient is 4π² ÷ GM.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "r³ in 10²⁴ m³",
+                "min": 0,
+                "max": 30,
+                "step": 5
+              },
+              "y": {
+                "title": "T² in 10¹⁰ s²",
+                "min": 0,
+                "max": 8,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "T² = (4π² ÷ GM) r³",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0.3
+                    ],
+                    [
+                      8,
+                      2.37
+                    ],
+                    [
+                      27,
+                      7.99
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The moon from the last stop: r = 2.0 × 10⁸ m, v = 8167 m s⁻¹.",
+            "T = 2πr ÷ v = 2 × 3.142 × 2.0 × 10⁸ ÷ 8167 = 1.539 × 10⁵ s",
+            "That is **42.7 hours**",
+            "Or straight from T² = (4π² ÷ GM)r³: T² = 4π² × (2.0 × 10⁸)³ ÷ (1.334 × 10¹⁶) = 2.37 × 10¹⁰ s², so T = 1.54 × 10⁵ s, the same",
+            "A second moon at twice the radius: T ∝ r^(3/2), and 2^(3/2) = 2.828, so its period is 2.828 × 1.539 × 10⁵ = 4.35 × 10⁵ s"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the orbital period of a moon from the mass of its planet and its orbital radius.",
+            "question": "A moon orbits a planet of mass {M} × 10²⁶ kg in a circle of radius {r} × 10⁸ m. Calculate its orbital period, in hours. Use G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+            "variables": [
+              {
+                "id": "M",
+                "min": 1,
+                "max": 6,
+                "step": 0.5
+              },
+              {
+                "id": "r",
+                "min": 1,
+                "max": 5,
+                "step": 0.5
+              }
+            ],
+            "answer": {
+              "formula": "2 * 3.14159265 * sqrt(r ^ 3 * 10 ^ 9 / (6.67 * M)) / 3600",
+              "unit": "hours",
+              "decimals": 1,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "T² = (4π² ÷ GM) r³",
+              "T = 2π√(({r} × 10⁸)³ ÷ (6.67 × 10⁻¹¹ × {M} × 10²⁶)) s",
+              "Divide by 3600 to get hours: T = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "slider",
-            "alt": "A slider showing the orbital speed and period of a satellite orbiting the Earth at a chosen radius.",
+            "alt": "Choose a satellite's orbital radius round the Earth (mass 5.97 × 10²⁴ kg) and see its orbital speed and period.",
             "inputs": [
               {
                 "id": "r",
@@ -114,169 +364,580 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Gravity provides the centripetal force: GMm/r² = mv²/r.",
-            "v = √(GM/r) and T² = (4π²/GM)r³, so T² ∝ r³.",
-            "A bigger orbit means a lower speed and a longer period."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Energy of an orbiting satellite",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A satellite has kinetic energy because it moves and potential energy because it is in the Earth's field. Both depend on the orbital radius."
-        },
-        {
-          "type": "table",
-          "columns": ["Energy", "Expression", "Sign"],
-          "rows": [
-            ["Kinetic", "½mv² = GMm / 2r", "Positive"],
-            ["Potential", "−GMm / r", "Negative"],
-            ["Total", "−GMm / 2r", "Negative"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The kinetic energy comes from v² = GM/r.",
-            "The total energy is negative, so the satellite is bound to the Earth.",
-            "The total energy equals minus the kinetic energy, and it is half the potential energy.",
-            "Moving to a larger orbit raises the total energy (it becomes less negative) but lowers the kinetic energy.",
-            "To escape, a satellite needs a speed of at least √(2GM/r), which is √2 times its orbital speed."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "KE = GMm/2r, PE = −GMm/r, total = −GMm/2r.",
-            "The total energy is negative, so the satellite is bound.",
-            "Escape speed is √2 times the orbital speed at the same radius."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Geostationary and low orbits",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A satellite's orbit is chosen to suit its job. Two common choices are low orbits and the geostationary orbit."
-        },
-        {
-          "type": "definitions",
+          "type": "mistakes",
           "items": [
             {
-              "term": "Geostationary orbit",
-              "meaning": "An orbit in which a satellite stays above the same point on the Earth's surface."
+              "wrong": "Using the height above the surface for r",
+              "right": "Add the planet's radius first"
             },
             {
-              "term": "Synchronous orbit",
-              "meaning": "An orbit whose period matches the rotation of the Earth."
+              "wrong": "Leaving T in hours or days",
+              "right": "Convert to seconds before using G"
+            },
+            {
+              "wrong": "Writing T ∝ r³",
+              "right": "It is T² ∝ r³, so T ∝ r^(3/2)"
             }
           ]
         },
         {
+          "type": "tip",
+          "text": "When you derive T² ∝ r³, start by equating the forces. One mark scheme gives no credit for starting from a remembered form of the equation."
+        },
+        {
+          "type": "quick-check",
+          "q": "A satellite moves to an orbit with 9 times the radius. By what factor does its period change?",
+          "options": [
+            "3",
+            "27",
+            "81"
+          ],
+          "answer": 1,
+          "right": "Right. T ∝ r^(3/2), and 9^(3/2) = 27.",
+          "wrong": "Not quite. Take the square root of 9, then cube it."
+        }
+      ]
+    },
+    {
+      "heading": "Energy in orbit",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Bound, so negative"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An orbiting satellite has kinetic energy because it moves, and potential energy because it is in the field. This stop adds them up."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏃",
+              "lead": "Kinetic energy:",
+              "text": "from v² = GM ÷ r, Eₖ = ½mv² = GMm ÷ 2r."
+            },
+            {
+              "emoji": "🕳️",
+              "lead": "Potential energy:",
+              "text": "Eₚ = −GMm ÷ r, from the potential note."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Total energy:",
+              "text": "Eₖ + Eₚ = −GMm ÷ 2r."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Energy",
+            "Expression",
+            "Sign"
+          ],
+          "rows": [
+            [
+              "Kinetic",
+              "GMm ÷ 2r",
+              "Positive"
+            ],
+            [
+              "Potential",
+              "−GMm ÷ r",
+              "Negative"
+            ],
+            [
+              "Total",
+              "−GMm ÷ 2r",
+              "Negative"
+            ]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✂️",
+              "lead": "Eₖ is half the size of Eₚ,",
+              "text": "and the total is −Eₖ."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "The total is negative,",
+              "text": "so the satellite is **bound**: it needs energy GMm ÷ 2r to reach infinity."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "In a higher orbit",
+              "text": "the total is less negative, so higher; but Eₖ is smaller, so the satellite is slower."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **400 kg** satellite orbits the planet above at r = 2.0 × 10⁸ m, where GM = 1.334 × 10¹⁶ N m² kg⁻¹.",
+            "Eₖ = GMm ÷ 2r = 1.334 × 10¹⁶ × 400 ÷ (4.0 × 10⁸) = 1.334 × 10¹⁰ J",
+            "Eₚ = −GMm ÷ r = −2.668 × 10¹⁰ J",
+            "Total = 1.334 × 10¹⁰ − 2.668 × 10¹⁰ = **−1.33 × 10¹⁰ J**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A satellite's kinetic energy is 5 GJ. What is its total energy?",
+          "options": [
+            "−5 GJ",
+            "+5 GJ",
+            "−10 GJ"
+          ],
+          "answer": 0,
+          "right": "Right. Eₚ = −10 GJ, so the total is 5 − 10 = −5 GJ.",
+          "wrong": "Not quite. Eₚ is minus twice Eₖ. Add them."
+        }
+      ]
+    },
+    {
+      "heading": "Geostationary orbits",
+      "stop": {
+        "emoji": "🛰️",
+        "word": "Fixed in the sky"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A geostationary satellite stays above the same point on the Earth's surface, so a dish on the ground can point at it without moving."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🕛",
+              "lead": "Period of 24 hours,",
+              "text": "the same as one turn of the Earth."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "West to east,",
+              "text": "the same way as the Earth spins."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "Directly above the Equator,",
+              "text": "in the plane of the Equator."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Radius about 4.2 × 10⁷ m,",
+              "text": "about 3.6 × 10⁷ m above the surface. Every geostationary satellite shares this one orbit."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why above the Equator?"
+        },
+        {
           "type": "list",
           "items": [
-            "The period is **24 hours**, the same as the Earth's rotation.",
-            "The orbit is directly above the **Equator**, in the equatorial plane.",
-            "The satellite orbits in the same direction as the Earth rotates, from **west to east**.",
-            "Using T² = (4π²/GM)r³ with T = 24 hours gives a radius of about 4.2 × 10⁷ m, about 3.6 × 10⁷ m above the surface."
+            "Gravity pulls towards the Earth's centre, so every orbit's plane passes through the centre.",
+            "A tilted orbit takes the satellite north, then south, of the Equator each day.",
+            "Only an orbit in the Equator's plane keeps it over one point."
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "compare",
-            "alt": "A comparison of low orbit and geostationary orbit satellites.",
-            "items": ["Low orbit", "Geostationary"],
-            "rows": [
-              {
-                "feature": "Height",
-                "values": ["A few hundred km", "About 36 000 km"]
-              },
-              {
-                "feature": "Period",
-                "values": ["About 90 minutes", "24 hours"]
-              },
-              {
-                "feature": "Position",
-                "values": [
-                  "Moves across the sky; passes over many places",
-                  "Fixed above one point on the Equator"
-                ]
-              },
-              {
-                "feature": "Uses",
-                "values": [
-                  "Imaging and monitoring the Earth, surveillance, science",
-                  "Communications and TV broadcasting"
-                ]
-              }
-            ]
-          }
+          "type": "paragraph",
+          "text": "Move the slider in the period stop to 42.2 × 10⁶ m and the period reaches 24 hours. That is how T² = (4π² ÷ GM)r³ predicts the orbit."
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Geostationary: period 24 h, above the Equator, west to east.",
-            "It stays above one point, so a fixed dish can point at it.",
-            "Low orbits are closer and faster, and sweep across the Earth."
+            {
+              "emoji": "📡",
+              "lead": "Uses:",
+              "text": "communications, satellite TV and weather pictures over one region, because the satellite never moves across the sky."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes use 24 hours, 86 400 s, for a geostationary period."
+        },
+        {
+          "type": "quick-check",
+          "q": "A satellite has a 24-hour period, but its orbit is tilted to the Equator. Does it stay above one point?",
+          "options": [
+            "Yes, because its period is 24 hours",
+            "No, it drifts north and south each day",
+            "No, it moves east to west"
+          ],
+          "answer": 1,
+          "right": "Right. Matching the period isn't enough: the orbit must also lie over the Equator.",
+          "wrong": "Not quite. Where is it at different times of the day?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Show that the orbital speed of a satellite in a circular orbit of radius r about a mass M is √(GM/r).",
-      "a": "Gravity provides the centripetal force: GMm/r² = mv²/r. Cancel m and one r to give v² = GM/r, so v = √(GM/r).",
-      "marks": 3
+      "q": "A moon orbits 6.0 × 10⁸ m from the centre of a planet of mass 5.0 × 10²⁶ kg. Calculate its orbital speed.",
+      "a": "v = √(GM ÷ r) = √(6.67 × 10⁻¹¹ × 5.0 × 10²⁶ ÷ 6.0 × 10⁸) = 7.5 × 10³ m s⁻¹.",
+      "marks": 2,
+      "points": [
+        "v² = GM ÷ r, from GMm ÷ r² = mv² ÷ r",
+        "v = **7.5 × 10³ m s⁻¹**"
+      ]
     },
     {
-      "q": "Explain why a geostationary satellite must orbit above the Equator with a period of 24 hours.",
-      "a": "To stay over one point it must have the same angular speed as the Earth, so its period is 24 hours and it moves west to east. Gravity's pull is towards the Earth's centre, so the orbit's plane passes through the centre; only an orbit in the equatorial plane stays above a fixed point on the surface.",
-      "marks": 3
+      "q": "Satellites A and B orbit the same planet. B's orbital radius is 4 times A's. Compare their orbital speeds.",
+      "a": "v ∝ 1 ÷ √r. B's radius is 4 times bigger, so its speed is 1 ÷ √4 = half of A's.",
+      "marks": 2,
+      "points": [
+        "v = √(GM ÷ r), so v ∝ 1 ÷ √r",
+        "B moves at **half** A's speed"
+      ]
     },
     {
-      "q": "A satellite moves to a higher circular orbit. State and explain what happens to its speed and its total energy.",
-      "a": "The speed decreases because v = √(GM/r). The total energy, −GMm/2r, becomes less negative, so it increases.",
-      "marks": 3
+      "q": "A moon orbits 3.0 × 10⁸ m from the centre of a planet of mass 1.2 × 10²⁶ kg. Calculate its period in days.",
+      "a": "T² = 4π²r³ ÷ GM = 4π² × (3.0 × 10⁸)³ ÷ (6.67 × 10⁻¹¹ × 1.2 × 10²⁶) = 1.33 × 10¹¹ s², so T = 3.65 × 10⁵ s = 4.2 days.",
+      "marks": 3,
+      "points": [
+        "T² = (4π² ÷ GM) r³",
+        "T = 3.65 × 10⁵ s",
+        "T = **4.2 days**"
+      ]
+    },
+    {
+      "q": "A 1500 kg satellite in a circular orbit has kinetic energy 4.0 × 10¹⁰ J. State its potential energy and its total energy.",
+      "a": "Eₚ = −2Eₖ = −8.0 × 10¹⁰ J. Total = Eₖ + Eₚ = −4.0 × 10¹⁰ J.",
+      "marks": 2,
+      "points": [
+        "Eₚ = **−8.0 × 10¹⁰ J**",
+        "Total energy = **−4.0 × 10¹⁰ J**"
+      ]
+    },
+    {
+      "q": "Explain why the total energy of a satellite in a circular orbit is negative.",
+      "a": "Its potential energy is −GMm ÷ r. Its kinetic energy, GMm ÷ 2r, is only half that size, so the total is −GMm ÷ 2r. It is bound, and needs energy to reach infinity.",
+      "marks": 2,
+      "points": [
+        "Eₚ = −GMm ÷ r is twice the size of Eₖ = GMm ÷ 2r",
+        "So the total, −GMm ÷ 2r, is below zero: the satellite is **bound**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.2.4"]
-    },
-    "edexcel_alevel": {
-      "spec_codes": ["EDEX 12.180"]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 13.2.3", "CAIE 13.2.4"]
-    },
-    "ocr_alevel": {
-      "spec_codes": ["OCR 5.4.3a", "OCR 5.4.3b", "OCR 5.4.3c", "OCR 5.4.3d", "OCR 5.4.3e"],
+      "spec_codes": [
+        "AQA 3.7.2.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "0be2dd6a-49ce-4785-b03d-15639add6b4f",
+        "source": "AQA jun 2025, Paper 2, Q04.1",
+        "question": "Mimas and Enceladus are moons of Saturn.\n\nMimas orbits at a height of 1.28 × 10⁸ m above the surface of Saturn. The orbital period of Mimas is 0.94 Earth days.\n\nEnceladus orbits at a height of 1.80 × 10⁸ m above the surface of Saturn.\n\nradius of Saturn = 5.8 × 10⁷ m\n\n**Calculate, in Earth days, the orbital period of Enceladus.**",
+        "marks": 3,
+        "think": [
+          "Orbital radii are from Saturn's centre, so add its radius to each height.",
+          "Both moons orbit the same planet, so T² ∝ r³, and T ∝ r^(3/2).",
+          "Scale Mimas's period by the ratio of radii to the power 3/2."
+        ],
+        "answer_points": [
+          "r(Mimas) = 1.28 × 10⁸ + 5.8 × 10⁷ = 1.86 × 10⁸ m and r(Enceladus) = 1.80 × 10⁸ + 5.8 × 10⁷ = 2.38 × 10⁸ m",
+          "T(Enceladus) = T(Mimas) × (r(Enceladus) ÷ r(Mimas))^(3/2) = 0.94 × (2.38 ÷ 1.86)^(3/2)",
+          "T = **1.36 Earth days**"
+        ],
+        "tip": "The first mark is for adding Saturn's radius to the heights. Forget it and you lose only that mark: 1.57 days still earns the other two."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Other orbits and escaping",
+          "stop": {
+            "emoji": "🌐",
+            "word": "Low, synchronous, escape"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course asks for Kepler's three laws of planetary motion, and for T² = (4π²/GM)r³ to be derived from first principles."
+              "text": "Your course also asks for synchronous and low orbits, and for the speed needed to escape."
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "First law: each planet moves in an **ellipse** with the Sun at one focus.",
-                "Second law: the line joining a planet to the Sun sweeps out equal areas in equal times.",
-                "Third law: the square of the period is proportional to the cube of the mean orbital radius, T² ∝ r³.",
-                "The third law applies to systems other than the solar system, such as moons orbiting a planet.",
-                "You may be asked to predict a geostationary orbit using Newton's laws, and to give uses of geostationary satellites."
+                {
+                  "term": "Synchronous orbit",
+                  "meaning": "An orbit whose period equals the rotation period of the body it circles. A geostationary orbit is the synchronous orbit over the Equator."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🏃",
+                  "lead": "Low orbits",
+                  "text": "are a few hundred kilometres up. At 400 km round the Earth the period is about 92 minutes."
+                },
+                {
+                  "emoji": "🔭",
+                  "lead": "They are close,",
+                  "text": "so they suit imaging, mapping and weather close-ups."
+                },
+                {
+                  "emoji": "🧭",
+                  "lead": "A polar orbit",
+                  "text": "passes over both poles. The Earth turns beneath it, so in time it sees the whole surface."
+                },
+                {
+                  "emoji": "📶",
+                  "lead": "A low satellite crosses the sky",
+                  "text": "quickly, so many are needed for constant coverage, and ground dishes must track them."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Escape velocity"
+            },
+            {
+              "type": "paragraph",
+              "text": "A body escapes if its total energy is at least zero, so it can just reach infinity. That gives ½mv² = GMm ÷ r."
+            },
+            {
+              "type": "equation",
+              "label": "Escape velocity",
+              "formula": "v = √(2GM ÷ r)",
+              "arrows": [
+                {
+                  "point": "v",
+                  "label": "Escape speed (m s⁻¹)"
+                },
+                {
+                  "point": "r",
+                  "label": "Launch distance from the centre (m)"
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "✖️",
+                  "lead": "It is √2 times the orbital speed",
+                  "text": "at the same radius, because the orbital speed is √(GM ÷ r)."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "It doesn't depend on",
+                  "text": "the mass of the escaping body."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The planet above has GM = 1.334 × 10¹⁶ N m² kg⁻¹ and radius 4.0 × 10⁷ m.",
+                "v² = 2 × 1.334 × 10¹⁶ ÷ (4.0 × 10⁷) = 6.67 × 10⁸ m² s⁻²",
+                "v = **2.58 × 10⁴ m s⁻¹** from its surface"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A moon orbits at 8.2 km s⁻¹. What speed would it need, at the same radius, to escape?",
+              "options": [
+                "About 11.6 km s⁻¹",
+                "About 16.4 km s⁻¹",
+                "About 8.2 km s⁻¹"
+              ],
+              "answer": 0,
+              "right": "Right. Escape speed is √2 × 8.2 ≈ 11.6 km s⁻¹.",
+              "wrong": "Not quite. Compare √(2GM ÷ r) with √(GM ÷ r)."
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel_alevel": {
+      "spec_codes": [
+        "EDEX 12.180"
+      ],
+      "worked_example": {
+        "exemplar_id": "c65b2e02-c64f-4956-9cf9-ec5bf4047313",
+        "source": "EDEXCEL jun 2023, Paper 2, Q18(e)",
+        "question": "Ganymede is Jupiter's largest moon. The distance between the centre of Ganymede and the centre of Jupiter is 1.07 × 10⁶ km. Ganymede takes 171 hours to complete an orbit around Jupiter.\n\n**Calculate the mass of Jupiter.**",
+        "marks": 5,
+        "think": [
+          "Convert to SI: r = 1.07 × 10⁹ m and T = 171 × 3600 s.",
+          "Gravity provides the centripetal force: GMm ÷ r² = mv² ÷ r, with v = 2πr ÷ T.",
+          "That rearranges to GM = 4π²r³ ÷ T²."
+        ],
+        "answer_points": [
+          "T = 171 × 60 × 60 = 615 600 s",
+          "GMm ÷ r² = mv² ÷ r, or GMm ÷ r² = mrω²",
+          "v = 2πr ÷ T, or ω = 2π ÷ T",
+          "GM = 4π²r³ ÷ T², so M = 4π² × (1.07 × 10⁹)³ ÷ (6.67 × 10⁻¹¹ × 615 600²)",
+          "M = **1.9 × 10²⁷ kg**"
+        ],
+        "tip": "Converting 171 hours to seconds earns a mark on its own. Change km to m as well before you cube r."
+      },
+      "extra": [
+        {
+          "heading": "Weightless in orbit",
+          "stop": {
+            "emoji": "🧑‍🚀",
+            "word": "Falling together"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course applies Newton's laws to bodies in orbit, including the people inside a spacecraft."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🪂",
+                  "lead": "Everything is in free fall.",
+                  "text": "The astronaut and the spacecraft have the same acceleration, g at that radius."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "So nothing pushes on the astronaut.",
+                  "text": "The floor exerts no contact force, which is what we feel as weight."
+                },
+                {
+                  "emoji": "🎯",
+                  "lead": "Their weight hasn't gone.",
+                  "text": "All of it provides the centripetal force that keeps them in orbit."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A space station orbits where g = 8.7 N kg⁻¹. What is the acceleration of an astronaut floating inside?",
+              "options": [
+                "Zero",
+                "8.7 m s⁻² towards the Earth's centre",
+                "9.8 m s⁻² towards the Earth's centre"
+              ],
+              "answer": 1,
+              "right": "Right. Gravity still acts, so the astronaut accelerates at g there, just like the station.",
+              "wrong": "Not quite. Is gravity still acting on the astronaut?"
+            }
+          ]
+        }
+      ]
+    },
+    "cambridge_alevel": {
+      "spec_codes": [
+        "CAIE 13.2.3",
+        "CAIE 13.2.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "1cbed654-6d0d-4ebe-a43d-ce6129ec87eb",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q1(c)",
+        "question": "A satellite in a circular orbit of radius R and period T around a planet of mass M obeys 4π²R³ = GMT².\n\nThe Earth may be considered to be a uniform sphere of mass 5.98 × 10²⁴ kg and radius 6.37 × 10⁶ m. A geostationary satellite is in orbit around the Earth.\n\n**Use the expression 4π²R³ = GMT² to determine the height of the satellite above the Earth's surface.**",
+        "marks": 3,
+        "think": [
+          "A geostationary satellite has a period of 24 hours: T = 24 × 60 × 60 s.",
+          "Solve 4π²R³ = GMT² for R, the radius from the Earth's centre.",
+          "The height is R minus the Earth's radius."
+        ],
+        "answer_points": [
+          "4π² × R³ = 6.67 × 10⁻¹¹ × 5.98 × 10²⁴ × (24 × 60 × 60)², so R = 4.22 × 10⁷ m",
+          "h = R − 6.37 × 10⁶",
+          "h = 4.22 × 10⁷ − 6.37 × 10⁶ = **3.6 × 10⁷ m**"
+        ],
+        "tip": "The question asks for a height, so subtract the Earth's radius. Stopping at R = 4.22 × 10⁷ m loses the last two marks."
+      }
+    },
+    "ocr_alevel": {
+      "spec_codes": [
+        "OCR 5.4.3a",
+        "OCR 5.4.3b",
+        "OCR 5.4.3c",
+        "OCR 5.4.3d",
+        "OCR 5.4.3e"
+      ],
+      "worked_example": {
+        "exemplar_id": "b05bc5be-d68a-4da7-9131-07985addb472",
+        "source": "OCR jun 2022, Paper 1, Q23(a)",
+        "question": "A planet of mass m is in a circular orbit around a star of mass M.\n\n**Use the equation for Newton's law of gravitation and your knowledge of circular motion to show that the relationship between the orbital period T of the planet and its orbital radius r is T² ∝ r³.**",
+        "marks": 3,
+        "think": [
+          "Gravity provides the centripetal force, so start by equating the two.",
+          "Bring in the period with v = 2πr ÷ T, or ω = 2π ÷ T.",
+          "Rearrange to T² = (4π² ÷ GM) r³ and say why the bracket is constant."
+        ],
+        "answer_points": [
+          "GMm ÷ r² = mv² ÷ r, or GMm ÷ r² = mrω²",
+          "v = 2πr ÷ T, or ω = 2π ÷ T",
+          "Substitute and rearrange: T² = (4π² ÷ GM) r³, and 4π² ÷ GM is **constant**, so T² ∝ r³"
+        ],
+        "tip": "Show every step of the algebra. Any rearranged form earns the last mark, as long as you say 4π² ÷ GM is a constant."
+      },
+      "extra": [
+        {
+          "heading": "Kepler's three laws",
+          "stop": {
+            "emoji": "🪐",
+            "word": "Ellipses and areas"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for all three of Kepler's laws of planetary motion."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "1️⃣",
+                  "lead": "First law:",
+                  "text": "each planet moves in an **ellipse**, with the Sun at one focus."
+                },
+                {
+                  "emoji": "2️⃣",
+                  "lead": "Second law:",
+                  "text": "the line joining a planet to the Sun sweeps out **equal areas in equal times**."
+                },
+                {
+                  "emoji": "3️⃣",
+                  "lead": "Third law:",
+                  "text": "T² ∝ r³, where r is the mean distance from the Sun."
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💨",
+                  "lead": "From the second law,",
+                  "text": "a planet moves fastest when it is closest to the Sun and slowest when it is furthest."
+                },
+                {
+                  "emoji": "🌌",
+                  "lead": "The third law holds",
+                  "text": "for any system with one central mass: moons round a planet, or planets round another star."
+                },
+                {
+                  "emoji": "⭕",
+                  "lead": "A circle",
+                  "text": "is an ellipse with both foci at the centre, which is why the circular-orbit equations work."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A comet follows a long ellipse round the Sun. Where is it moving fastest?",
+              "options": [
+                "Closest to the Sun",
+                "Furthest from the Sun",
+                "Its speed is the same all the way round"
+              ],
+              "answer": 0,
+              "right": "Right. To sweep equal areas in equal times, it must move fastest where the line to the Sun is shortest.",
+              "wrong": "Not quite. Think about the second law: equal areas in equal times."
             }
           ]
         }
@@ -285,8 +946,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "504e50ad-02ef-4ae4-a35c-874525583fe1",
       "b9b12bf2-7ce7-46cf-8aa5-e085f8a9acd8",
@@ -298,8 +961,11 @@
       "c9f9a222-491c-432f-8c77-cb66963e831d",
       "12a20df4-59c5-43f0-9849-b59b92ed7fe9"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0be2dd6a-49ce-4785-b03d-15639add6b4f",
+      "c65b2e02-c64f-4956-9cf9-ec5bf4047313",
+      "1cbed654-6d0d-4ebe-a43d-ce6129ec87eb",
+      "b05bc5be-d68a-4da7-9131-07985addb472"
+    ]
   }
 }

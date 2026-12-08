@@ -3,278 +3,383 @@
   "concept_id": "aphys-082",
   "subject": "physics",
   "title": "Quasars and exoplanets",
-  "key_idea": "Quasars are extremely luminous, very distant objects powered by active supermassive black holes. Exoplanets are planets orbiting other stars. They are too faint to see directly, so we detect them by the small effects they have on their star.",
+  "key_idea": "Quasars are the most distant objects we can measure: tiny, hugely powerful regions round supermassive black holes. Exoplanets orbit other stars and are too faint to see directly, so we find them by their star's periodic Doppler shift or by the dip as they cross it.",
   "sections": [
     {
-      "heading": "Quasars",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Quasars were found as very bright sources of radio waves. Photographs showed a point of light like a star at the position of each one."
+          "text": "This note is about two of the hardest things to see in the sky. Quasars are incredibly bright but unimaginably far away. Exoplanets are close by in comparison, but tiny and faint next to their stars."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Imagine trying to spot a moth fluttering beside a stadium floodlight, from a hundred kilometres away. The floodlight's glare swamps the moth. But if the moth bumps the lamp, you might see the lamp shake, or flicker as the moth passes in front.",
+          "map": [
+            { "emoji": "💡", "lead": "The floodlight", "text": "is the **star**, far brighter than anything near it." },
+            { "emoji": "🦋", "lead": "The moth", "text": "is the **exoplanet**, lost in the glare." },
+            { "emoji": "📳", "lead": "The shake and the flicker", "text": "are the **radial velocity** and **transit** methods." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "Their spectra show very large optical redshifts.",
-            "By Hubble's law a large redshift means a very large distance.",
-            "Quasars are the most distant measurable objects.",
-            "We see them as they were billions of years ago, because their light took that long to reach us."
+            { "term": "Quasar", "meaning": "A very distant, extremely powerful source at the centre of a young galaxy, powered by a supermassive black hole." },
+            { "term": "Supermassive black hole", "meaning": "A black hole of millions to billions of solar masses at the centre of a galaxy." },
+            { "term": "Exoplanet", "meaning": "A planet orbiting a star other than the Sun." },
+            { "term": "Light curve", "meaning": "A graph of a star's brightness against time." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Estimating the power of a quasar"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Redshift",
-              "text": "Find the redshift from the spectral lines and calculate the speed of recession."
-            },
-            {
-              "lead": "Distance",
-              "text": "Use Hubble's law, d = v ÷ H₀, to find the distance."
-            },
-            {
-              "lead": "Intensity",
-              "text": "Measure the intensity I of the radiation received at the Earth."
-            },
-            {
-              "lead": "Power",
-              "text": "Find the power output from L = 4πd²I."
-            }
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Question",
-              "text": "A quasar is at a distance of 1.0 × 10²⁶ m, and the intensity received from it is 1.0 × 10⁻¹⁴ W/m². Estimate its power output."
-            },
-            {
-              "lead": "Substitute",
-              "text": "L = 4πd²I = 4π × (1.0 × 10²⁶)² × 1.0 × 10⁻¹⁴"
-            },
-            {
-              "lead": "Answer",
-              "text": "L = 1.3 × 10³⁹ W, about 3 × 10¹² times the luminosity of the Sun"
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "What powers a quasar"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Quasars form from active supermassive black holes at the centres of galaxies.",
-            "Matter spirals towards the black hole and forms a hot disc around it.",
-            "The disc heats up and radiates enormous power before the matter falls in.",
-            "The power output can exceed that of a whole galaxy of stars, from a region little bigger than the Solar System."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Quasars have very large redshifts, so they are very far away and are the most distant measurable objects.",
-            "To be seen from so far, their power output must be enormous.",
-            "They are powered by active supermassive black holes at the centres of galaxies."
-          ]
+          "type": "quick-check",
+          "q": "Why can't we usually photograph an exoplanet directly?",
+          "options": ["Its star's glare swamps its faint reflected light", "Planets give out no radiation at all", "Planets move too fast to photograph"],
+          "answer": 0,
+          "right": "Right. The planet only reflects light, and its star is vastly brighter.",
+          "wrong": "Not quite. Think of the moth beside the floodlight."
         }
       ]
     },
     {
-      "heading": "Detecting exoplanets",
+      "heading": "What quasars are",
+      "stop": { "emoji": "🌠", "word": "Bright, far, early" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An exoplanet is a planet that orbits a star other than the Sun. Direct detection is very difficult."
+          "text": "This stop follows how quasars were found, how we know they are far away, and what powers them."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How quasars were understood: found as bright radio sources; seen optically as star-like points; their spectra show huge redshifts; Hubble's law makes them very distant; so they must be enormously powerful.",
+            "stops": [
+              { "emoji": "📻", "label": "Radio sources", "word": "Very bright" },
+              { "emoji": "✨", "label": "Star-like points", "word": "Quasi-stellar" },
+              { "emoji": "🔴", "label": "Huge redshifts", "word": "Lines stretched" },
+              { "emoji": "📏", "label": "Hubble's law", "word": "Very far away" },
+              { "emoji": "💥", "label": "So very powerful", "word": "To be seen" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A planet shines only by reflected starlight, so it is extremely faint.",
-            "Its star is many millions of times brighter, and its glare drowns out the planet.",
-            "The planet is very close to its star in angle, so a telescope must resolve a tiny separation.",
-            "The distances to other stars are enormous."
+            { "emoji": "🔭", "lead": "Most distant measurable objects:", "text": "their large optical redshifts put them billions of light-years away." },
+            { "emoji": "⏳", "lead": "A look back in time:", "text": "their light set off billions of years ago, so we see young galaxies." },
+            { "emoji": "⚡", "lead": "Huge power:", "text": "typically **hundreds to thousands of times** a whole galaxy, or we could not see them from so far." },
+            { "emoji": "🪐", "lead": "Tiny source:", "text": "their brightness changes over days, so the region is only about the size of the **Solar System**." }
           ]
         },
+        { "type": "subheading", "text": "What powers a quasar" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Black hole", "text": "An **active supermassive black hole** sits at the centre of a galaxy." },
+            { "lead": "Disc", "text": "Gas and stars spiral in and form a disc round it." },
+            { "lead": "Heating", "text": "Friction heats the disc to very high temperatures, so it radiates enormous power before the matter falls in." },
+            { "lead": "Fuel", "text": "When no more matter falls in, the quasar fades. Merging galaxies can feed it fresh gas." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which observation first showed that quasars are extremely distant?",
+          "options": ["The large redshift of their spectral lines", "Their bright radio emission", "Their star-like appearance"],
+          "answer": 0,
+          "right": "Right. A large redshift means a large recession speed, so by Hubble's law a large distance.",
+          "wrong": "Not quite. Which measurement can Hubble's law turn into a distance?"
+        }
+      ]
+    },
+    {
+      "heading": "Estimating a quasar's power",
+      "stop": { "emoji": "💡", "word": "Distance, then power" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "So astronomers look for the effect of the planet on its star. Two methods are used."
-        },
-        {
-          "type": "subheading",
-          "text": "The radial velocity method"
+          "text": "You can estimate a quasar's power output from its redshift and the intensity of its light at the Earth."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Orbit",
-              "text": "A star and its planet both orbit their common centre of mass, so the star moves in a small circle."
-            },
-            {
-              "lead": "Motion",
-              "text": "Seen from the Earth, the star moves alternately towards us and away from us."
-            },
-            {
-              "lead": "Shift",
-              "text": "Its spectral lines shift to shorter wavelengths, then to longer wavelengths, by the Doppler effect."
-            },
-            {
-              "lead": "Period",
-              "text": "The time for one cycle of the shift is the orbital period of the planet."
-            }
+            { "lead": "Speed", "text": "From the redshift: v = zc." },
+            { "lead": "Distance", "text": "From Hubble's law: d = v ÷ H₀, then convert to metres." },
+            { "lead": "Intensity", "text": "Measure the power per square metre arriving at the Earth, I." },
+            { "lead": "Power", "text": "The power spreads over a sphere of radius d, so P = 4πd²I.", "why": "This assumes it radiates equally in all directions and none is absorbed on the way." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The transit method"
+          "type": "equation",
+          "label": "Power from intensity",
+          "formula": "P = 4πd²I",
+          "arrows": [
+            { "point": "P", "label": "Power output (W)" },
+            { "point": "d", "label": "Distance to the source (m)" },
+            { "point": "I", "label": "Intensity at the Earth (W m⁻²)" }
+          ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Orbit",
-              "text": "The planet's orbit is seen edge-on, so the planet passes in front of its star."
-            },
-            {
-              "lead": "Dip",
-              "text": "The planet blocks a small fraction of the starlight, so the star's brightness drops slightly."
-            },
-            {
-              "lead": "Repeat",
-              "text": "The dip repeats every orbit, and the time between dips is the orbital period."
-            }
+            "A quasar has z = **0.16**. Its intensity at the Earth is **4.0 × 10⁻¹² W m⁻²**. Take H₀ = 65 km s⁻¹ Mpc⁻¹.",
+            "v = 0.16 × 3.00 × 10⁵ = 4.8 × 10⁴ km s⁻¹",
+            "d = 4.8 × 10⁴ ÷ 65 = 738 Mpc",
+            "d = 738 × 10⁶ × 3.09 × 10¹⁶ = 2.28 × 10²⁵ m",
+            "P = 4π × (2.28 × 10²⁵)² × 4.0 × 10⁻¹² = **2.6 × 10⁴⁰ W**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A typical transit light curve. The brightness of the star is steady, drops sharply when a planet passes in front, stays low during the transit, then returns to the steady level. The drop repeats one orbit later. The vertical scale shows shape, not exact values.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 20,
-              "ticks": [
-                0,
-                5,
-                10,
-                15,
-                20
+            "kind": "practice",
+            "alt": "Calculate a quasar's power output from its distance and the intensity received at the Earth.",
+            "question": "A quasar is {d} × 10²⁵ m away. The intensity of its radiation at the Earth is {I} × 10⁻¹² W m⁻². Calculate its power output, in units of 10³⁸ W.",
+            "variables": [
+              { "id": "d", "min": 1, "max": 4, "step": 0.5 },
+              { "id": "I", "min": 1, "max": 5, "step": 0.5 }
+            ],
+            "answer": { "formula": "4 * 3.14159265 * d * d * I", "unit": "× 10³⁸ W", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["P = 4πd²I", "P = 4π × ({d} × 10²⁵)² × {I} × 10⁻¹²", "P = {answer}"]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using 4πd instead of 4πd²", "right": "The power spreads over a sphere, area 4πd²" },
+            { "wrong": "Leaving d in Mpc", "right": "Convert to metres: 1 Mpc = 3.09 × 10²² m" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which assumption does P = 4πd²I make about the quasar?",
+          "options": ["It radiates equally in all directions and nothing absorbs the radiation on the way", "It is a perfect black body", "Its intensity is the same at every distance"],
+          "answer": 0,
+          "right": "Right. Only then does the power spread evenly over a sphere of area 4πd².",
+          "wrong": "Not quite. What must be true for the power to spread evenly over a sphere?"
+        }
+      ]
+    },
+    {
+      "heading": "Why exoplanets are hard to see",
+      "stop": { "emoji": "🔭", "word": "Lost in the glare" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Very few exoplanets have been photographed. This stop shows why, and why we watch the star instead."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌑", "lead": "Faint:", "text": "a planet gives no light of its own. It only **reflects** a little of its star's light." },
+            { "emoji": "☀️", "lead": "Glare:", "text": "the star is millions to billions of times brighter, so its light swamps the planet's." },
+            { "emoji": "📐", "lead": "Tiny angle:", "text": "the planet is so close to its star, and both so far away, that a telescope can barely **resolve** them as two points." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So astronomers look for the planet's effect on its star. Two methods do this: the radial velocity method and the transit method."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these does NOT make direct imaging of an exoplanet harder?",
+          "options": ["The planet orbits in a plane facing us", "The star is far brighter than the planet", "The planet is very close to its star in angle"],
+          "answer": 0,
+          "right": "Right. A face-on orbit keeps the planet at its widest separation, which helps imaging.",
+          "wrong": "Not quite. Two of these are real problems. Which one isn't?"
+        }
+      ]
+    },
+    {
+      "heading": "The radial velocity method",
+      "stop": { "emoji": "〰️", "word": "A wobbling star" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A planet doesn't just orbit its star. The star and planet both orbit their **common centre of mass**, so the star moves in a small circle too."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Orbit", "text": "The star circles the centre of mass once per orbit of the planet." },
+            { "lead": "Towards, away", "text": "Seen from the Earth, the star moves towards us, then away, then towards us again." },
+            { "lead": "Doppler shift", "text": "The **star's** spectral lines are blueshifted, then redshifted, over and over.", "why": "It is the star's light we analyse, not light from the planet." },
+            { "lead": "Read off", "text": "The period of the shift is the planet's orbital period. The size of the shift gives the star's speed." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A star's radial velocity",
+            "alt": "A graph of a star's velocity along the line of sight against time in days. It follows a smooth wave between +40 and −40 m s⁻¹ with a period of 4 days, so a planet orbits the star every 4 days. Positive means moving away.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in days", "min": 0, "max": 8, "step": 1 },
+              "y": { "title": "star's velocity in m s⁻¹", "min": -50, "max": 50, "step": 25 },
+              "curve": true,
+              "series": [
+                {
+                  "name": "star",
+                  "points": [[0, 0], [0.5, 28.3], [1, 40], [1.5, 28.3], [2, 0], [2.5, -28.3], [3, -40], [3.5, -28.3], [4, 0], [4.5, 28.3], [5, 40], [5.5, 28.3], [6, 0], [6.5, -28.3], [7, -40], [7.5, -28.3], [8, 0]]
+                }
               ]
-            },
-            "y": {
-              "label": "Brightness of the star"
-            },
-            "series": [
-              {
-                "name": "Star brightness",
-                "points": [
-                  [
-                    0,
-                    0.9
-                  ],
-                  [
-                    3,
-                    0.9
-                  ],
-                  [
-                    3.4,
-                    0.8
-                  ],
-                  [
-                    5.6,
-                    0.8
-                  ],
-                  [
-                    6,
-                    0.9
-                  ],
-                  [
-                    13,
-                    0.9
-                  ],
-                  [
-                    13.4,
-                    0.8
-                  ],
-                  [
-                    15.6,
-                    0.8
-                  ],
-                  [
-                    16,
-                    0.9
-                  ],
-                  [
-                    20,
-                    0.9
-                  ]
-                ]
-              }
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🪨", "lead": "Bigger planet, bigger wobble:", "text": "a massive planet close to its star moves the star fastest, so it is easiest to find." },
+            { "emoji": "🔬", "lead": "Tiny shifts:", "text": "at 40 m s⁻¹, a 500 nm line moves by only 500 × 40 ÷ (3.00 × 10⁸) = 6.7 × 10⁻⁵ nm." },
+            { "emoji": "🌍", "lead": "Earth-like planets:", "text": "an Earth makes a Sun-like star move at under 0.1 m s⁻¹, which is very hard to measure." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say that the periodic Doppler shift is in the light from the star. Saying the light comes from the planet loses the mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "A star's spectral lines go from their longest wavelength, through their shortest, and back, every 9 days. What does this tell you?",
+          "options": ["A planet orbits the star every 9 days", "The planet is 9 times the mass of the Earth", "The star is moving steadily away"],
+          "answer": 0,
+          "right": "Right. One full cycle of the shift is one orbit.",
+          "wrong": "Not quite. What sets how often the star swings towards us and away?"
+        }
+      ]
+    },
+    {
+      "heading": "The transit method",
+      "stop": { "emoji": "🌑", "word": "A tiny dip" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If we see a planet's orbit edge-on, the planet passes in front of its star once per orbit. It blocks a little starlight, so the star's measured brightness dips."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A transit light curve",
+            "alt": "A light curve: the star's brightness is 100% from 0 to 4 hours, falls to 99.0% by 4.5 hours, stays flat at 99.0% until 7.5 hours, rises back to 100% by 8 hours, then stays at 100%.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in hours", "min": 0, "max": 12, "step": 2 },
+              "y": { "title": "brightness in %", "min": 98.5, "max": 100.5, "step": 0.5 },
+              "series": [{ "name": "star", "points": [[0, 100], [4, 100], [4.5, 99], [7.5, 99], [8, 100], [12, 100]] }]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📉", "lead": "Sloping sides:", "text": "the planet takes time to move fully onto, and off, the star's disc." },
+            { "emoji": "➖", "lead": "Flat bottom:", "text": "the whole planet is in front of the star." },
+            { "emoji": "📏", "lead": "Depth:", "text": "the fraction blocked is (planet radius ÷ star radius)². A 1% dip means the planet's radius is 0.1 of the star's." },
+            { "emoji": "🔁", "lead": "Repeats:", "text": "the time between dips is the orbital period." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The transit method measures how much light is blocked. Don't describe it as seeing a dark dot cross the star: that earns nothing."
+        },
+        { "type": "subheading", "text": "Comparing the methods" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Direct imaging, radial velocity and transit compared for what they measure, what suits them and their main problem with an Earth-like planet round a Sun-like star.",
+            "items": ["Direct imaging", "Radial velocity", "Transit"],
+            "rows": [
+              { "feature": "Measures", "values": ["Reflected light from the planet", "Periodic Doppler shift of the star", "Dip in the star's brightness"] },
+              { "feature": "Works best for", "values": ["Large planets far from their star", "Massive planets close to their star", "Large planets, orbit edge-on"] },
+              { "feature": "Earth-like planet", "values": ["Lost in the glare", "Speed under 0.1 m s⁻¹", "Dip of about 0.01%"] }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A bigger planet blocks more light, so the dip is deeper.",
-            "The planet's orbit must be almost edge-on to us, so many planets pass unnoticed.",
-            "The radial velocity method gives a bigger shift for a massive planet close to its star."
+            { "emoji": "🛰️", "lead": "Best chance for an Earth:", "text": "transit, from a space telescope above the atmosphere watching many stars at once. A tiny dip is easier to measure than a tiny wobble." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Exoplanets are hard to see directly, as they are faint and lost in the glare of their star.",
-            "Radial velocity: the star's spectral lines shift back and forth, by the Doppler effect.",
-            "Transit: the star's brightness dips regularly as the planet crosses its face."
-          ]
+          "type": "quick-check",
+          "q": "A transit dims a star by 4%. What is the planet's radius compared with the star's?",
+          "options": ["0.2 of the star's radius", "0.04 of the star's radius", "0.02 of the star's radius"],
+          "answer": 0,
+          "right": "Right. (r ÷ R)² = 0.04, so r ÷ R = 0.2.",
+          "wrong": "Not quite. The dip depends on the area blocked, which goes as radius squared."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how the spectrum of a quasar shows that it is very distant.",
-      "a": "Its spectral lines have a very large redshift, so it is receding at high speed. By Hubble's law, v = H₀d, speed is proportional to distance, so a large recession speed means a very large distance.",
-      "marks": 3
+      "q": "Explain how a quasar's spectrum shows that it is very distant, and why it must then be extremely powerful.",
+      "a": "Its spectral lines have a very large redshift, so it recedes very fast (v = zc). By Hubble's law, d = v ÷ H₀, so it is very far away. We still receive measurable radiation from it, and P = 4πd²I, so its power output must be enormous.",
+      "marks": 3,
+      "points": ["Large redshift, so large recession speed", "Hubble's law gives a very large distance", "Still detectable at that distance (inverse-square law), so huge power output"]
     },
     {
-      "q": "Explain why it is difficult to detect an exoplanet directly.",
-      "a": "The planet is very faint, as it only reflects light from its star. The star is much brighter and its glare swamps the light from the planet. The planet is also very close to the star in angle, and the star is very far away, so the two are hard to resolve.",
-      "marks": 3
+      "q": "A quasar is 6.0 × 10²⁵ m from the Earth. The intensity of its radiation at the Earth is 2.5 × 10⁻¹³ W m⁻². Estimate its power output.",
+      "a": "P = 4πd²I = 4π × (6.0 × 10²⁵)² × 2.5 × 10⁻¹³ = 1.1 × 10⁴⁰ W.",
+      "marks": 2,
+      "points": ["P = 4πd²I with values substituted", "P = 1.1 × 10⁴⁰ W"]
     },
     {
-      "q": "Describe the transit method of detecting an exoplanet, and say what the light curve looks like.",
-      "a": "The brightness of the star is monitored. If a planet passes in front of the star it blocks some of the light. The light curve is steady, falls briefly during the transit, then returns to the steady level. The dip repeats once per orbit, and the time between dips gives the orbital period.",
-      "marks": 4
+      "q": "Explain why a more massive planet produces a larger Doppler shift in the spectrum of its star.",
+      "a": "The star and planet orbit their common centre of mass. A more massive planet puts the centre of mass further from the star's centre, so the star moves in a larger circle at a greater speed, giving a larger shift.",
+      "marks": 2,
+      "points": ["Star and planet orbit their common centre of mass", "More massive planet: star moves faster, so larger Δλ"]
+    },
+    {
+      "q": "A planet's transit dims its star by 0.25%. The star's radius is 7.0 × 10⁸ m. Calculate the radius of the planet.",
+      "a": "Fraction blocked = (r ÷ R)² = 0.0025, so r ÷ R = 0.05. r = 0.05 × 7.0 × 10⁸ = 3.5 × 10⁷ m.",
+      "marks": 2,
+      "points": ["r ÷ R = √0.0025 = 0.05", "r = 3.5 × 10⁷ m"]
+    },
+    {
+      "q": "Explain why the transit method cannot detect most of the planets orbiting nearby stars.",
+      "a": "The planet must pass between its star and the Earth, so its orbit must be almost edge-on to us. Most orbits are tilted, so those planets never cross the star's disc as seen from the Earth.",
+      "marks": 2,
+      "points": ["Orbit must be (almost) edge-on to the line of sight", "Most orbits are tilted so no transit is seen"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.9.3.3",
-        "AQA 3.9.3.4"
-      ]
+      "spec_codes": ["AQA 3.9.3.3", "AQA 3.9.3.4"],
+      "worked_example": {
+        "exemplar_id": "8aabf0e8-693c-40ce-8fcc-54c36cf2eadf",
+        "source": "AQA jun 2018, Paper 3 (BA), Q03.3",
+        "question": "A typical quasar is believed to be approximately the size of the solar system, with a power output similar to that of a thousand galaxies.\n\n**Estimate, with reference to the inverse-square law, how much further the most distant visible quasar is likely to be compared to the most distant visible galaxy.**",
+        "marks": 3,
+        "think": [
+          "The faintest quasar and the faintest galaxy we can see arrive with about the same intensity.",
+          "Intensity ∝ P ÷ d², so set P ÷ d² equal for the two.",
+          "The power ratio is 1000, so the distance ratio is its square root."
+        ],
+        "answer_points": [
+          "At the limit, the quasar and the galaxy have the **same brightness** (intensity) at the Earth",
+          "**Inverse-square law**: P_quasar ÷ d_quasar² = P_galaxy ÷ d_galaxy², so 1000 ÷ d² = 1 ÷ 1",
+          "d = √1000, so the quasar is **about 30 times** further away"
+        ],
+        "tip": "Quoting the inverse-square law alone doesn't earn its mark. Apply it: set the two intensities equal and use the power ratio."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "167b93e9-2bf5-42c0-8d35-49f0051a6cee",
       "e1bf6bc5-174e-46da-af17-df2bb7667fa6"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["8aabf0e8-693c-40ce-8fcc-54c36cf2eadf"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

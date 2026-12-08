@@ -3,120 +3,156 @@
   "concept_id": "aphys-097",
   "subject": "physics",
   "title": "Operational amplifiers",
-  "key_idea": "An ideal operational amplifier has infinite open-loop gain and infinite input resistance. With negative feedback it becomes an amplifier whose gain is set by two resistors. Used with no feedback, it is a comparator.",
+  "key_idea": "An op-amp multiplies the difference between its two inputs by a huge open-loop gain. With no feedback it slams to a supply rail, so it works as a comparator. With negative feedback, two resistors set its gain.",
   "sections": [
     {
-      "heading": "The ideal operational amplifier",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An operational amplifier (op-amp) is a system building block with two inputs and one output. It needs a power supply as well as the signal connections."
+          "text": "An **operational amplifier** (op-amp) is a chip with two inputs and one output. It is a building block: add a few resistors and it becomes a switch, an amplifier, an adder or a subtractor."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Think of a see-saw judge with a very loud voice. Put a feather more on one side than the other, and they shout as loud as they can for that side. They can't shout louder than their lungs allow.",
+          "map": [
+            { "emoji": "⚖️", "lead": "The two pans", "text": "are the **two inputs**, V₊ and V₋." },
+            { "emoji": "📣", "lead": "The shout", "text": "is the **output**: the difference between the inputs, hugely amplified." },
+            { "emoji": "🫁", "lead": "The lungs", "text": "are the **supply rails**. The output can never go beyond them." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "The **inverting input** is marked V₋ and the **non-inverting input** is marked V₊.",
-            "It has a positive and a negative power supply connection, and the output voltage can never go beyond them.",
-            "The signal connections are the two inputs and the output."
+            { "term": "Open-loop gain, A_OL", "meaning": "The gain of the op-amp on its own, with nothing joining the output back to an input." },
+            { "term": "Supply rails", "meaning": "The positive and negative power supply voltages, such as +12 V and −12 V." },
+            { "term": "Saturation", "meaning": "The output stuck at its largest possible value, close to a supply rail." },
+            { "term": "Negative feedback", "meaning": "Part of the output fed back to the inverting input, which cuts the gain to a set value." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An op-amp runs from +12 V and −12 V supplies. Which output voltage is impossible?",
+          "options": ["+15 V", "−11 V", "+3 V"],
+          "answer": 0,
+          "right": "Right. The output can never go beyond the supply rails.",
+          "wrong": "Not quite. Think of the judge's lungs: what limits the output?"
+        }
+      ]
+    },
+    {
+      "heading": "The ideal op-amp",
+      "stop": { "emoji": "🔌", "word": "Two inputs, one output" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the connections, the ideal properties, and the equation that links output to input."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔋", "lead": "Power supply connections:", "text": "a positive and a negative supply. They power the chip and set the limits of the output." },
+            { "emoji": "➖", "lead": "Inverting input, V₋:", "text": "a voltage here pushes the output the **opposite** way." },
+            { "emoji": "➕", "lead": "Non-inverting input, V₊:", "text": "a voltage here pushes the output the **same** way." },
+            { "emoji": "📤", "lead": "Output:", "text": "measured from 0 V. With the two inputs, these are the signal connections." }
           ]
         },
         {
           "type": "equation",
           "label": "Open-loop transfer function",
-          "formula": "Vₒᵤₜ = A_OL (V₊ − V₋)",
+          "formula": "Vₒᵤₜ = A_OL(V₊ − V₋)",
           "arrows": [
-            {
-              "point": "Vₒᵤₜ",
-              "label": "Output voltage (V)"
-            },
-            {
-              "point": "A_OL",
-              "label": "Open-loop gain (no unit)"
-            },
-            {
-              "point": "V₊",
-              "label": "Non-inverting input voltage (V)"
-            },
-            {
-              "point": "V₋",
-              "label": "Inverting input voltage (V)"
-            }
+            { "point": "Vₒᵤₜ", "label": "Output voltage (V)" },
+            { "point": "A_OL", "label": "Open-loop gain (no unit)" },
+            { "point": "V₊ − V₋", "label": "Difference between inputs (V)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "An ideal op-amp has **infinite open-loop gain**.",
-            "An ideal op-amp has **infinite input resistance**, so no current enters either input.",
-            "A real op-amp has a very large but finite gain, so the output saturates at about the supply voltages."
+            { "emoji": "♾️", "lead": "Infinite open-loop gain:", "text": "the ideal op-amp amplifies any difference without limit. A real one has A_OL of about 10⁵." },
+            { "emoji": "🚫", "lead": "Infinite input resistance:", "text": "**no current** flows into either input." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Use as a comparator"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "With no feedback the gain is huge, so a tiny difference between the inputs drives the output to saturation.",
-            "If V₊ is greater than V₋, the output goes to the positive supply voltage.",
-            "If V₊ is less than V₋, the output goes to the negative supply voltage.",
-            "The circuit compares an input voltage with a reference voltage."
+            "An op-amp has A_OL = **2.0 × 10⁵** and supplies of ±12 V. V₊ − V₋ = 30 μV.",
+            "Vₒᵤₜ = 2.0 × 10⁵ × 30 × 10⁻⁶ = **6.0 V**",
+            "The largest difference it can amplify without saturating is 12 ÷ (2.0 × 10⁵) = 6.0 × 10⁻⁵ V, only 60 μV.",
+            "With V₊ − V₋ = 0.50 mV the sum gives 100 V, which is impossible. The output **saturates** near +12 V."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Vₒᵤₜ = A_OL (V₊ − V₋), and the output cannot exceed the supply voltages.",
-            "An ideal op-amp has infinite gain and infinite input resistance.",
-            "With no feedback it works as a comparator."
-          ]
+          "type": "quick-check",
+          "q": "V₋ is slightly bigger than V₊, and there is no feedback. Where does the output go?",
+          "options": ["Towards the negative rail", "Towards the positive rail", "To 0 V"],
+          "answer": 0,
+          "right": "Right. V₊ − V₋ is negative, and the huge gain drives the output to the negative rail.",
+          "wrong": "Not quite. Work out the sign of V₊ − V₋ first."
         }
       ]
     },
     {
-      "heading": "Inverting and non-inverting amplifiers",
+      "heading": "The comparator",
+      "stop": { "emoji": "⚖️", "word": "Which input wins" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Negative feedback joins the output back to the inverting input through a feedback resistor R_f. The gain then depends only on the resistors."
+          "text": "With no feedback, the gain is so large that the output is almost always saturated. That makes the op-amp a **comparator**: it tells you which input is higher."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "V₊ > V₋:", "text": "the output saturates at the **positive** rail." },
+            { "emoji": "⬇️", "lead": "V₊ < V₋:", "text": "the output saturates at the **negative** rail." },
+            { "emoji": "📏", "lead": "Reference voltage:", "text": "one input is held at a fixed voltage, often by a potential divider. The sensor's voltage goes to the other." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A comparator runs from ±9 V. Two equal resistors across 0 V and +9 V hold V₋ at **4.5 V**.",
+            "A temperature sensor feeds V₊. It rises from 3.0 V to 5.2 V as the room warms.",
+            "While V₊ is below 4.5 V, the output sits near **−9 V**.",
+            "As V₊ passes 4.5 V, the output flips to near **+9 V**. That could switch on a fan."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a comparator, you swap the sensor and the reference between the two inputs. What changes?",
+          "options": ["The output flips the other way at the same voltage", "The switching voltage halves", "Nothing changes"],
+          "answer": 0,
+          "right": "Right. It still switches where the two inputs are equal, but the output is now high when the sensor is low.",
+          "wrong": "Not quite. Which input pushes the output up?"
+        }
+      ]
+    },
+    {
+      "heading": "The inverting amplifier",
+      "stop": { "emoji": "🔄", "word": "Virtual earth" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here the signal goes in through a resistor Rᵢₙ to V₋. A feedback resistor R_f joins the output back to V₋. V₊ is joined to 0 V."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Virtual earth",
-              "meaning": "In the inverting amplifier the non-inverting input is at 0 V, and feedback holds the inverting input at almost 0 V too."
-            }
+            { "term": "Virtual earth", "meaning": "A point held at 0 V by the circuit, even though no wire joins it to 0 V." }
           ]
         },
-        {
-          "type": "subheading",
-          "text": "Inverting amplifier"
-        },
+        { "type": "subheading", "text": "Deriving the gain" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Virtual earth",
-              "text": "V₊ is at 0 V and the gain is huge, so V₋ is also almost 0 V."
-            },
-            {
-              "lead": "No input current",
-              "text": "No current enters the op-amp, so all the current through Rᵢₙ passes through R_f."
-            },
-            {
-              "lead": "Current in",
-              "text": "The current is I = Vᵢₙ ÷ Rᵢₙ, because the voltage across Rᵢₙ is Vᵢₙ − 0."
-            },
-            {
-              "lead": "Voltage out",
-              "text": "The voltage across R_f is 0 − Vₒᵤₜ, so Vₒᵤₜ = −I R_f."
-            },
-            {
-              "lead": "Combine",
-              "text": "Substituting I gives the gain equation."
-            }
+            { "lead": "V₋ is 0 V", "text": "V₊ is at 0 V. The output is not saturated and the gain is huge, so V₊ − V₋ is tiny: V₋ is almost exactly 0 V.", "why": "This is the virtual earth." },
+            { "lead": "Current in", "text": "The voltage across Rᵢₙ is Vᵢₙ − 0, so I = Vᵢₙ ÷ Rᵢₙ." },
+            { "lead": "Same current", "text": "No current enters the op-amp, so the same I flows on through R_f.", "why": "Infinite input resistance." },
+            { "lead": "Voltage out", "text": "The voltage across R_f is 0 − Vₒᵤₜ, so −Vₒᵤₜ = IR_f." },
+            { "lead": "Combine", "text": "−Vₒᵤₜ ÷ R_f = Vᵢₙ ÷ Rᵢₙ, which rearranges to the gain below." }
           ]
         },
         {
@@ -124,206 +160,311 @@
           "label": "Inverting amplifier gain",
           "formula": "Vₒᵤₜ ÷ Vᵢₙ = −R_f ÷ Rᵢₙ",
           "arrows": [
-            {
-              "point": "−",
-              "label": "Output is in antiphase with the input"
-            },
-            {
-              "point": "R_f",
-              "label": "Feedback resistance (Ω)"
-            },
-            {
-              "point": "Rᵢₙ",
-              "label": "Input resistance (Ω)"
-            }
+            { "point": "−", "in": "= −R_f", "label": "Output is inverted" },
+            { "point": "R_f", "label": "Feedback resistance (Ω)" },
+            { "point": "Rᵢₙ", "label": "Input resistance (Ω)" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Non-inverting amplifier"
-        },
-        {
-          "type": "equation",
-          "label": "Non-inverting amplifier gain",
-          "formula": "Vₒᵤₜ ÷ Vᵢₙ = 1 + R_f ÷ R₁",
-          "arrows": [
-            {
-              "point": "R₁",
-              "label": "Resistor, inverting input to 0 V (Ω)"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The input goes to V₊, and the output is in phase with the input.",
-            "The gain is always at least 1.",
-            "Derivation is not required."
+            "Rᵢₙ = **2.2 kΩ** and R_f = **33 kΩ**. Vᵢₙ = 0.40 V.",
+            "Gain = −33 ÷ 2.2 = **−15**",
+            "Vₒᵤₜ = −15 × 0.40 = **−6.0 V**",
+            "Check with the current: in kΩ and mA, I = 0.40 ÷ 2.2 = 0.182 mA flows through both resistors, and 0.182 × 33 = 6.0 V across R_f."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Calculate the output voltage of an inverting amplifier from the two resistances and the input voltage.",
-            "question": "An inverting amplifier has Rᵢₙ = {Rin} kΩ and R_f = {Rf} kΩ. The input voltage is {Vin} V. Calculate the output voltage.",
+            "alt": "Find the output voltage of an inverting amplifier.",
+            "question": "An inverting amplifier has Rᵢₙ = {Rin} kΩ and R_f = {Rf} kΩ. Its supplies are ±15 V. The input is {Vin} V. Calculate the output voltage.",
             "variables": [
-              {
-                "id": "Rin",
-                "min": 2,
-                "max": 10,
-                "step": 1
-              },
-              {
-                "id": "Rf",
-                "min": 10,
-                "max": 50,
-                "step": 10
-              },
-              {
-                "id": "Vin",
-                "min": 0.1,
-                "max": 0.5,
-                "step": 0.1
-              }
+              { "id": "Rin", "min": 2, "max": 5, "step": 1 },
+              { "id": "Rf", "min": 10, "max": 40, "step": 10 },
+              { "id": "Vin", "min": 0.1, "max": 0.4, "step": 0.1 }
             ],
-            "answer": {
-              "formula": "-Rf / Rin * Vin",
-              "unit": "V",
-              "decimals": 2
-            },
-            "working": [
-              "Vₒᵤₜ = −(R_f ÷ Rᵢₙ) × Vᵢₙ",
-              "Vₒᵤₜ = −({Rf} ÷ {Rin}) × {Vin}",
-              "Vₒᵤₜ = {answer} V"
-            ]
+            "answer": { "formula": "-Rf / Rin * Vin", "unit": "V", "decimals": 2, "tolerance_percent": 2 },
+            "working": ["Vₒᵤₜ = −(R_f ÷ Rᵢₙ) × Vᵢₙ", "Vₒᵤₜ = −({Rf} ÷ {Rin}) × {Vin}", "Vₒᵤₜ = {answer} V"]
           }
         },
-        {
-          "type": "key-points",
-          "items": [
-            "Inverting gain = −R_f ÷ Rᵢₙ, found using a virtual earth at the inverting input.",
-            "Non-inverting gain = 1 + R_f ÷ R₁."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Summing and difference amplifiers",
-      "blocks": [
+        { "type": "subheading", "text": "The summing amplifier" },
         {
           "type": "paragraph",
-          "text": "The inverting amplifier can add several inputs. A different arrangement subtracts two inputs. Neither derivation is required."
+          "text": "Give the inverting amplifier several inputs, each through its own resistor, all meeting at V₋. Their currents add at the virtual earth, so the output is an inverted, weighted sum. An audio mixer works like this."
         },
         {
           "type": "equation",
           "label": "Summing amplifier",
-          "formula": "Vₒᵤₜ = −R_f (V₁ ÷ R₁ + V₂ ÷ R₂ + V₃ ÷ R₃ + …)",
+          "formula": "Vₒᵤₜ = −R_f(V₁ ÷ R₁ + V₂ ÷ R₂ + V₃ ÷ R₃ + …)",
           "arrows": [
-            {
-              "point": "V₁",
-              "label": "Each input voltage (V)"
-            },
-            {
-              "point": "R₁",
-              "label": "Its input resistor (Ω)"
-            }
+            { "point": "V₁", "label": "An input voltage (V)" },
+            { "point": "R₁", "label": "Its input resistor (Ω)" }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "R_f = 20 kΩ. V₁ = 0.30 V through 10 kΩ, and V₂ = 0.60 V through 20 kΩ.",
+            "Vₒᵤₜ = −20 × (0.30 ÷ 10 + 0.60 ÷ 20)",
+            "Vₒᵤₜ = −20 × (0.03 + 0.03) = **−1.2 V**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Leaving out the minus sign", "right": "The inverting output is always the opposite sign to the input" },
+            { "wrong": "Using R_f ÷ Rᵢₙ + 1", "right": "The + 1 belongs to the non-inverting amplifier only" },
+            { "wrong": "Giving an output beyond the supply", "right": "Check it: if the sum is bigger than the rail, the output saturates" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An inverting amplifier has Rᵢₙ = 15 kΩ and an input of 0.30 V. What current flows through R_f?",
+          "options": ["20 μA", "0 A", "4.5 mA"],
+          "answer": 0,
+          "right": "Right. V₋ is a virtual earth, so all 0.30 V is across Rᵢₙ: 0.30 ÷ 15 000 = 20 μA. None enters the op-amp, so it all flows on through R_f.",
+          "wrong": "Not quite. What voltage sits at V₋, and where else could the current go?"
+        }
+      ]
+    },
+    {
+      "heading": "Non-inverting and difference amplifiers",
+      "stop": { "emoji": "➕", "word": "In phase, or subtract" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a **non-inverting amplifier** the signal goes straight to V₊. R_f joins the output to V₋, and R₁ joins V₋ to 0 V. The output is in phase with the input."
+        },
+        {
+          "type": "equation",
+          "label": "Non-inverting amplifier gain",
+          "formula": "Vₒᵤₜ ÷ Vᵢₙ = 1 + R_f ÷ R₁",
+          "arrows": [
+            { "point": "R_f", "label": "Feedback resistance (Ω)" },
+            { "point": "R₁", "label": "Resistor from V₋ to 0 V (Ω)" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "Gain is at least 1,", "text": "because of the + 1." },
+            { "emoji": "📝", "lead": "No derivation needed:", "text": "you only use the equation." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "You need a gain of **25** and you have R₁ = 2.2 kΩ. Find R_f.",
+            "25 = 1 + R_f ÷ 2.2, so R_f ÷ 2.2 = 24",
+            "R_f = 24 × 2.2 = **52.8 kΩ**",
+            "An input of 0.20 V then gives 25 × 0.20 = 5.0 V, in phase."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the output voltage of a non-inverting amplifier.",
+            "question": "A non-inverting amplifier has R_f = {Rf} kΩ and R₁ = {R1} kΩ. Its supplies are ±15 V. The input is {Vin} V. Calculate the output voltage.",
+            "variables": [
+              { "id": "Rf", "min": 10, "max": 50, "step": 5 },
+              { "id": "R1", "min": 1, "max": 5, "step": 1 },
+              { "id": "Vin", "min": 0.1, "max": 0.2, "step": 0.05 }
+            ],
+            "answer": { "formula": "(1 + Rf / R1) * Vin", "unit": "V", "decimals": 2, "tolerance_percent": 2 },
+            "working": ["Vₒᵤₜ = (1 + R_f ÷ R₁) × Vᵢₙ", "Vₒᵤₜ = (1 + {Rf} ÷ {R1}) × {Vin}", "Vₒᵤₜ = {answer} V"]
+          }
+        },
+        { "type": "subheading", "text": "The difference amplifier" },
+        {
+          "type": "paragraph",
+          "text": "One input voltage goes through R₁ to V₋, with R_f from the output back to V₋. The other goes through an equal R₁ to V₊, with an equal R_f from V₊ to 0 V. The output amplifies the **difference** between the two."
         },
         {
           "type": "equation",
           "label": "Difference amplifier",
           "formula": "Vₒᵤₜ = (V₊ − V₋)(R_f ÷ R₁)",
           "arrows": [
-            {
-              "point": "R_f ÷ R₁",
-              "label": "Gain set by the resistors"
-            }
+            { "point": "V₊", "label": "Voltage to the + side (V)" },
+            { "point": "V₋", "label": "Voltage to the − side (V)" }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "A summing amplifier gives the inverted, weighted sum of its inputs.",
-            "A difference amplifier amplifies the difference between its two inputs."
+            "R_f = 50 kΩ and R₁ = 10 kΩ. V₊ = 1.25 V and V₋ = 1.10 V.",
+            "Vₒᵤₜ = (1.25 − 1.10) × (50 ÷ 10)",
+            "Vₒᵤₜ = 0.15 × 5 = **0.75 V**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Both inputs of a difference amplifier rise by the same 0.2 V. What happens to the output?",
+          "options": ["It stays the same", "It rises by 0.2 V", "It rises by 0.2 V × R_f ÷ R₁"],
+          "answer": 0,
+          "right": "Right. Only the difference is amplified, and the difference hasn't changed.",
+          "wrong": "Not quite. What happens to V₊ − V₋?"
         }
       ]
     },
     {
-      "heading": "Real operational amplifiers",
+      "heading": "Real op-amps",
+      "stop": { "emoji": "📉", "word": "Limits and bandwidth" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A real op-amp falls short of the ideal in several ways."
+          "text": "A real op-amp falls short of the ideal. These limits decide what it can do."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The open-loop gain is large but finite, and it falls as the signal frequency rises.",
-            "The input resistance is high but finite.",
-            "The output cannot go beyond the supply voltages, so a large output is clipped.",
-            "The **frequency response curve** plots gain against frequency. The gain is flat at low frequency and then falls."
+            { "emoji": "🔢", "lead": "Finite open-loop gain:", "text": "about 10⁵ at low frequency, and it **falls as frequency rises**." },
+            { "emoji": "🧱", "lead": "Saturation inside the rails:", "text": "the output stops a little short of each supply voltage. On a 0 V and +9 V supply, a \"low\" output may sit a volt or so above 0 V, not at 0 V." },
+            { "emoji": "💧", "lead": "Finite input resistance:", "text": "very high, but a tiny current does flow into the inputs." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **frequency response curve** plots gain against frequency, both on log scales. The open-loop gain is flat up to a low break frequency, then falls in proportion to frequency."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Frequency response",
+            "alt": "log₁₀ of voltage gain against log₁₀ of frequency in Hz. The open-loop line is flat at 5.3 up to 1.3, then falls in a straight line to 0 at 6.6. The line for a closed-loop gain of 100 is flat at 2 up to 4.6, then follows the open-loop line down to 0 at 6.6.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "log₁₀(frequency / Hz)", "min": 0, "max": 7, "step": 1 },
+              "y": { "title": "log₁₀(voltage gain)", "min": 0, "max": 6, "step": 1 },
+              "series": [
+                { "name": "open loop", "points": [[0, 5.3], [1.3, 5.3], [6.6, 0]] },
+                { "name": "gain 100", "points": [[0, 2], [4.6, 2], [6.6, 0]] }
+              ]
+            }
+          }
         },
         {
           "type": "equation",
-          "label": "Gain-bandwidth product",
+          "label": "Gain–bandwidth product",
           "formula": "gain × bandwidth = constant",
           "arrows": [
-            {
-              "point": "gain",
-              "label": "Closed-loop voltage gain (no unit)"
-            },
-            {
-              "point": "bandwidth",
-              "label": "Range of frequencies amplified (Hz)"
-            }
+            { "point": "gain", "label": "Voltage gain (no unit)" },
+            { "point": "bandwidth", "label": "Frequency range amplified (Hz)" }
+          ],
+          "where": ["The constant is fixed for a given device."]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔁", "lead": "Trade-off:", "text": "feedback lowers the gain, and the bandwidth grows in proportion. A **higher gain** gives a **smaller bandwidth**." },
+            { "emoji": "🎚️", "lead": "So raising R_f", "text": "raises the gain and shrinks the bandwidth." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The constant is fixed for a given device.",
-            "A higher gain from the feedback resistors therefore means a smaller bandwidth."
+            "The op-amp in the graph has A_OL = 2.0 × 10⁵ up to a break frequency of 20 Hz.",
+            "gain × bandwidth = 2.0 × 10⁵ × 20 = **4.0 × 10⁶ Hz**",
+            "With feedback setting the gain to 100: bandwidth = 4.0 × 10⁶ ÷ 100 = **4.0 × 10⁴ Hz**, or 40 kHz."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Real op-amps have finite gain and input resistance, and gain falls at high frequency.",
-            "Gain × bandwidth is constant for a given device."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the bandwidth of an op-amp amplifier from its gain–bandwidth product.",
+            "question": "An op-amp has a gain–bandwidth product of {G} MHz. Feedback sets its voltage gain to {A}. Calculate its bandwidth in kHz.",
+            "variables": [
+              { "id": "G", "min": 3, "max": 8, "step": 1 },
+              { "id": "A", "min": 25, "max": 250, "step": 25 }
+            ],
+            "answer": { "formula": "G * 1000 / A", "unit": "kHz", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["bandwidth = (gain × bandwidth) ÷ gain", "bandwidth = {G} × 10⁶ ÷ {A} Hz", "bandwidth = {answer} kHz"]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "When a change to a resistor is asked about, mark schemes give one mark for what happens to the gain and one for what then happens to the bandwidth. Say both."
+        },
+        {
+          "type": "quick-check",
+          "q": "An amplifier's gain is cut from 200 to 50 with the same op-amp. What happens to its bandwidth?",
+          "options": ["It becomes 4 times bigger", "It becomes 4 times smaller", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Gain × bandwidth is constant, so a quarter of the gain gives four times the bandwidth.",
+          "wrong": "Not quite. The product of gain and bandwidth stays fixed."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "An op-amp is used as a comparator. State the output when V₊ is greater than V₋.",
-      "a": "The output saturates at the positive supply voltage.",
-      "marks": 1
+      "q": "State two properties of an ideal operational amplifier.",
+      "a": "Infinite open-loop gain. Infinite input resistance, so no current flows into the inputs.",
+      "marks": 2,
+      "points": ["Infinite open-loop gain", "Infinite input resistance (no current into the inputs)"]
     },
     {
-      "q": "An inverting amplifier has Rᵢₙ = 2.0 kΩ and R_f = 20 kΩ. Calculate the output for an input of 0.30 V.",
-      "a": "Gain = −R_f ÷ Rᵢₙ = −10. Vₒᵤₜ = −10 × 0.30 = −3.0 V.",
-      "marks": 3
+      "q": "An op-amp comparator runs from ±15 V supplies. V₊ is at 5.0 V and V₋ is at 6.2 V. State the output and explain it.",
+      "a": "V₊ − V₋ is negative, and the open-loop gain is huge, so the output saturates close to −15 V.",
+      "marks": 2,
+      "points": ["V₊ < V₋ with very large gain, so output saturates", "Output close to (just inside) −15 V"]
     },
     {
-      "q": "A device has a gain-bandwidth product of 1.0 × 10⁶ Hz. Calculate the bandwidth when the closed-loop gain is 50.",
-      "a": "Bandwidth = 1.0 × 10⁶ ÷ 50 = 2.0 × 10⁴ Hz.",
-      "marks": 2
+      "q": "Show that the gain of an inverting amplifier is −R_f ÷ Rᵢₙ.",
+      "a": "V₊ is at 0 V and the gain is very large, so V₋ is a virtual earth at 0 V. The current through Rᵢₙ is Vᵢₙ ÷ Rᵢₙ. No current enters the op-amp, so the same current flows through R_f, giving Vᵢₙ ÷ Rᵢₙ = −Vₒᵤₜ ÷ R_f. So Vₒᵤₜ ÷ Vᵢₙ = −R_f ÷ Rᵢₙ.",
+      "marks": 3,
+      "points": ["V₋ is a virtual earth at 0 V", "No current into the op-amp, so the same current flows through Rᵢₙ and R_f", "Vᵢₙ ÷ Rᵢₙ = −Vₒᵤₜ ÷ R_f, so gain = −R_f ÷ Rᵢₙ"]
+    },
+    {
+      "q": "A summing amplifier has R_f = 30 kΩ. Input 1 is 0.20 V through 10 kΩ. Input 2 is 0.50 V through 15 kΩ. Calculate the output voltage.",
+      "a": "Vₒᵤₜ = −30 × (0.20 ÷ 10 + 0.50 ÷ 15) = −30 × (0.020 + 0.0333) = −1.6 V.",
+      "marks": 2,
+      "points": ["Vₒᵤₜ = −30 × (0.20 ÷ 10 + 0.50 ÷ 15)", "Vₒᵤₜ = −1.6 V"]
+    },
+    {
+      "q": "A non-inverting amplifier has R_f = 47 kΩ and R₁ = 4.7 kΩ. Calculate the output for an input of 0.25 V.",
+      "a": "Gain = 1 + 47 ÷ 4.7 = 11. Vₒᵤₜ = 11 × 0.25 = 2.75 V.",
+      "marks": 2,
+      "points": ["Gain = 1 + 47 ÷ 4.7 = 11", "Vₒᵤₜ = 2.75 V (2.8 V)"]
+    },
+    {
+      "q": "An op-amp has a gain–bandwidth product of 3.0 MHz. An amplifier built from it must pass signals up to 20 kHz. Calculate the largest voltage gain it can have.",
+      "a": "Gain = 3.0 × 10⁶ ÷ (2.0 × 10⁴) = 150.",
+      "marks": 2,
+      "points": ["gain = (gain × bandwidth) ÷ bandwidth", "Gain = 150"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.13.3.2", "AQA 3.13.4.1", "AQA 3.13.4.2", "AQA 3.13.4.3", "AQA 3.13.4.4"]
+      "spec_codes": ["AQA 3.13.3.2", "AQA 3.13.4.1", "AQA 3.13.4.2", "AQA 3.13.4.3", "AQA 3.13.4.4"],
+      "worked_example": {
+        "exemplar_id": "9a6b54e4-fa6e-4a42-8609-1b89624faafb",
+        "source": "AQA jun 2018, Paper 3 (BE), Q02.3",
+        "question": "A sensor's output is amplified by a non-inverting amplifier built from an operational amplifier.\n\n**Determine, using resistors selected from the list below, how a voltage gain of 40 can be achieved by the non-inverting amplifier.**\n\n1 kΩ    3.6 kΩ    10 kΩ    39 kΩ    150 kΩ",
+        "marks": 2,
+        "think": [
+          "Use gain = 1 + R_f ÷ R₁ and solve for the ratio R_f ÷ R₁.",
+          "Look in the list for two resistors with exactly that ratio.",
+          "Say which one is R_f and which is R₁."
+        ],
+        "answer_points": [
+          "40 = 1 + R_f ÷ R₁, so R_f ÷ R₁ = **39**",
+          "R₁ = **1 kΩ** and R_f = **39 kΩ**"
+        ],
+        "tip": "Write the ratio out before you pick the resistors: the calculation earns the first mark on its own."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "4765f909-f526-4c6a-96c6-c205d053d2b8",
       "1530e8c0-8ab8-4caf-959b-c49ab290f451",
@@ -331,8 +472,6 @@
       "9f8c286a-538f-41df-8f3a-d4fd6088253d",
       "9d69a163-00dc-41a0-91a3-0c7d89232bd4"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["9a6b54e4-fa6e-4a42-8609-1b89624faafb"]
   }
 }

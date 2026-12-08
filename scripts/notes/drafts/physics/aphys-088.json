@@ -2,414 +2,429 @@
   "format": 1,
   "concept_id": "aphys-088",
   "subject": "physics",
-  "title": "Nuclear medicine: tracers, gamma cameras and PET",
-  "key_idea": "A radioactive tracer collects in an organ and gives out gamma rays that a gamma camera or PET scanner detects. The tracer must last long enough to scan but not much longer, so the effective half-life matters. PET uses positron annihilation, which makes pairs of gamma photons.",
+  "title": "Nuclear medicine, tracers, gamma cameras and PET",
+  "key_idea": "A radioactive tracer goes to an organ and its gamma rays are detected outside the body. A gamma camera images single gamma photons. In PET, each positron annihilates with an electron, making two 511 keV photons that fly apart in opposite directions.",
   "sections": [
     {
-      "heading": "Radioactive tracers",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A tracer is a substance containing radioactive nuclei that is introduced into the body and absorbed by the tissue being studied. Its radiation is detected from outside the body."
+          "text": "X-rays show what an organ looks like. Nuclear medicine shows what it is **doing**. A tiny amount of a radioactive substance goes into the body, and a camera outside sees where it collects."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "A courier hides a GPS tag in some parcels. The parcels go wherever they are sent, and the tag lets you watch the route on a screen. You never open a parcel.",
+          "map": [
+            { "emoji": "📦", "lead": "The parcel", "text": "is a **compound** the organ takes up, such as glucose." },
+            { "emoji": "📡", "lead": "The GPS tag", "text": "is the **radioactive nucleus** attached to it." },
+            { "emoji": "🗺️", "lead": "The screen", "text": "is the **gamma camera** or **PET scanner**, showing where the tracer is." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "The tracer is chemically attached (labelled) to a compound that the target organ takes up, so the radiation shows where the compound goes.",
-            "It must be a **gamma emitter**, because gamma rays pass out of the body. Alpha and beta radiation would be absorbed inside the patient, giving a dose without helping the image.",
-            "The gamma energy must be high enough to escape the body, but low enough to be detected by the camera. About 100 to 200 keV works well.",
-            "The half-life must be short, so the dose is small and the tracer soon decays, but long enough to prepare the tracer and take the scan.",
-            "It should not be toxic, and the body should get rid of it soon after the scan."
+            { "term": "Tracer", "meaning": "A substance containing radioactive nuclei, put into the body and absorbed by the tissue being studied." },
+            { "term": "Positron", "meaning": "The antiparticle of the electron: same mass, positive charge. Emitted in β⁺ decay." },
+            { "term": "Annihilation", "meaning": "A particle meets its antiparticle and their mass becomes energy, as gamma photons." },
+            { "term": "Collimator", "meaning": "A lead block with narrow parallel holes that only lets through photons travelling one way." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Tracer", "Radiation", "Half-life", "Used for"],
-          "rows": [
-            [
-              "Technetium-99m",
-              "Gamma only, 140 keV",
-              "6 hours",
-              "Many organs, depending on the compound it is attached to"
-            ],
-            [
-              "Fluorine-18",
-              "β⁺ (positrons)",
-              "110 minutes",
-              "PET scans, attached to a glucose-like compound"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A tracer is a radioactive substance that goes to an organ and is detected from outside.",
-            "Good tracers emit gamma rays, have a short half-life and attach to a compound the organ takes up.",
-            "Technetium-99m is the most widely used gamma tracer. Fluorine-18 is used for PET."
-          ]
+          "type": "quick-check",
+          "q": "What does a nuclear medicine scan mainly show?",
+          "options": ["How an organ is working", "The fine shape of a bone", "The density of soft tissue"],
+          "answer": 0,
+          "right": "Right. It shows where the tracer is taken up, which shows the organ's function.",
+          "wrong": "Not quite. Think about what the tracer follows."
         }
       ]
     },
     {
-      "heading": "Physical, biological and effective half-life",
+      "heading": "Choosing a tracer",
+      "stop": { "emoji": "🧪", "word": "Gamma, short-lived, targeted" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A tracer in the body disappears in two ways: its nuclei decay, and the body removes it. Each has a half-life."
+          "text": "A tracer has to escape the body to be seen, do as little harm as possible, and go to the right place."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Physical half-life, T(P)",
-              "meaning": "The time for the number of radioactive nuclei (and so the activity) of a sample to halve through decay."
-            },
-            {
-              "term": "Biological half-life, T(B)",
-              "meaning": "The time for the body to remove half of the substance from a given part of the body."
-            },
-            {
-              "term": "Effective half-life, T(E)",
-              "meaning": "The time for the activity of the radioactive substance in the body to halve, because of decay and removal together."
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Effective half-life",
-          "formula": "1 ÷ T(E) = 1 ÷ T(B) + 1 ÷ T(P)",
-          "arrows": [
-            {
-              "point": "T(E)",
-              "label": "Effective half-life"
-            },
-            {
-              "point": "T(B)",
-              "label": "Biological half-life"
-            },
-            {
-              "point": "T(P)",
-              "label": "Physical half-life"
-            }
-          ],
-          "where": ["All three in the same unit of time"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The two processes work together, so the effective half-life is always shorter than the shorter of the two other half-lives.",
-            "If one half-life is much longer than the other, the effective half-life is close to the shorter one."
+            { "emoji": "☢️", "lead": "Emits gamma rays:", "text": "gamma passes out of the body to the detector. Alpha and beta would be absorbed inside, giving a dose but no image." },
+            { "emoji": "⚡", "lead": "Right gamma energy:", "text": "high enough to leave the body, low enough for the camera to stop and detect." },
+            { "emoji": "⏳", "lead": "Short half-life:", "text": "long enough to prepare and finish the scan, short enough that the patient is not radioactive for long." },
+            { "emoji": "🎯", "lead": "Can be labelled:", "text": "it is attached to a compound the target organ takes up." },
+            { "emoji": "🚫", "lead": "Not toxic:", "text": "and the body gets rid of it soon after." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "A practice question. Work out the effective half-life of a tracer from its physical and biological half-lives.",
-            "question": "A tracer has a physical half-life of {tp} hours and a biological half-life of {tb} hours. Calculate its effective half-life.",
-            "variables": [
-              {
-                "id": "tp",
-                "min": 5,
-                "max": 15,
-                "step": 1
-              },
-              {
-                "id": "tb",
-                "min": 10,
-                "max": 40,
-                "step": 5
-              }
-            ],
-            "answer": {
-              "formula": "1 / (1 / tp + 1 / tb)",
-              "unit": "hours",
-              "decimals": 1,
-              "tolerance_percent": 3
-            },
-            "working": ["1 ÷ T(E) = 1 ÷ {tp} + 1 ÷ {tb}", "T(E) = {answer} hours"]
+            "kind": "compare",
+            "alt": "Technetium-99m and fluorine-18 compared. Technetium-99m: gamma only, 140 keV, half-life 6 hours, labelled to many compounds, imaged with a gamma camera. Fluorine-18: beta-plus emitter, half-life 110 minutes, attached to a glucose-like compound, imaged with a PET scanner.",
+            "items": ["Technetium-99m", "Fluorine-18"],
+            "rows": [
+              { "feature": "Emits", "values": ["Gamma only, 140 keV", "Positrons (β⁺)"] },
+              { "feature": "Half-life", "values": ["6 hours", "110 minutes"] },
+              { "feature": "Attached to", "values": ["Many compounds, for many organs", "A glucose-like compound (FDG)"] },
+              { "feature": "Imaged with", "values": ["Gamma camera", "PET scanner"] }
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Physical half-life is about decay. Biological half-life is about removal by the body.",
-            "1 ÷ T(E) = 1 ÷ T(B) + 1 ÷ T(P), so T(E) is shorter than both."
+            { "emoji": "🔬", "lead": "The m in 99m:", "text": "it means metastable. The nucleus is in an excited state and drops to its ground state by giving out a gamma photon." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A nuclide emits only alpha particles. Why is it useless as an imaging tracer?",
+          "options": ["Alpha is absorbed inside the body, so nothing reaches the camera", "Its half-life is too long", "Alpha particles are too fast to detect"],
+          "answer": 0,
+          "right": "Right. Alpha has a very short range in tissue, so it only adds dose.",
+          "wrong": "Not quite. Think about how far alpha gets through tissue."
         }
       ]
     },
     {
       "heading": "The gamma camera",
+      "stop": { "emoji": "📷", "word": "Photon to picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A gamma camera makes an image of where a tracer has collected. It detects single gamma photons from the patient and works out where each one came from."
+          "text": "A gamma camera sits over the patient and records where gamma photons from the tracer come from. Each photon passes through four parts."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Inside a gamma camera: the collimator picks photons going straight, the scintillator turns each into a flash of light, photomultiplier tubes turn the flash into an electrical pulse, and a computer works out the position and builds the image.",
+            "stops": [
+              { "emoji": "🧱", "label": "Collimator", "word": "Only straight photons" },
+              { "emoji": "✨", "label": "Scintillator", "word": "Gamma to light" },
+              { "emoji": "🔦", "label": "Photomultipliers", "word": "Light to pulse" },
+              { "emoji": "💻", "label": "Computer", "word": "Position, then image" }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Collimator",
-              "text": "A lead block with many long, narrow, parallel holes. Only photons travelling along the holes get through, so the position on the crystal matches the position in the body."
-            },
-            {
-              "lead": "Scintillator",
-              "text": "A sodium iodide crystal absorbs each gamma photon and gives out a flash of light."
-            },
-            {
-              "lead": "Photomultiplier tubes",
-              "text": "An array of tubes turns the light flash into an electrical pulse. The tube nearest the flash gives the largest pulse."
-            },
-            {
-              "lead": "Computer",
-              "text": "It compares the pulses from the tubes to find where the flash was and counts the flashes at each position."
-            },
-            {
-              "lead": "Display",
-              "text": "The image shows how many photons came from each region, so it shows the concentration of the tracer."
-            }
+            { "lead": "Collimator", "text": "Lead with long, narrow, parallel holes. Only photons travelling along the holes get through.", "why": "So each point on the crystal matches the point in the body straight below it. Without it the image would be blurred." },
+            { "lead": "Scintillator", "text": "A sodium iodide crystal absorbs each gamma photon and gives out a flash of **many light photons**." },
+            { "lead": "Photomultiplier tubes", "text": "An array of tubes behind the crystal turns each flash into an electrical pulse. The tube nearest the flash gives the biggest pulse." },
+            { "lead": "Computer and display", "text": "It compares the pulses to find where each flash was, counts flashes at each point, and shows the tracer's spread as an image." }
+          ]
+        },
+        { "type": "subheading", "text": "Inside a photomultiplier tube" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Inside a photomultiplier tube: light from the crystal frees electrons at the photocathode, each dynode multiplies the electrons, and the anode collects a large pulse of current.",
+            "stops": [
+              { "emoji": "💡", "label": "Photocathode", "word": "Light frees electrons" },
+              { "emoji": "🪜", "label": "Dynodes", "word": "Each hit frees more" },
+              { "emoji": "📈", "label": "Anode", "word": "Big current pulse" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💡", "lead": "Photocathode:", "text": "light from the crystal releases electrons by the **photoelectric effect**." },
+            { "emoji": "🪜", "lead": "Dynodes:", "text": "a chain of electrodes, each at a higher p.d. Every electron that hits one knocks out several more." },
+            { "emoji": "📈", "lead": "Result:", "text": "a tiny flash becomes a pulse of current up to about a million times bigger." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing activity. Put the parts of a gamma camera in the order that a gamma photon passes through them.",
-            "prompt": "Put these stages of the gamma camera in order.",
-            "steps": [
-              "Gamma photon from the patient",
-              "Lead collimator",
-              "Scintillator crystal",
-              "Photomultiplier tubes",
-              "Computer",
-              "Display"
-            ]
+            "alt": "Put the stages a gamma photon passes through in a gamma camera in order: photon from the patient, collimator, scintillator, photomultiplier tubes, computer, display.",
+            "prompt": "Put these in the order a gamma photon's signal passes through them.",
+            "steps": ["Gamma photon from the patient", "Lead collimator", "Scintillator crystal", "Photomultiplier tubes", "Computer", "Display"]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "In a **photomultiplier tube**, light hits a photocathode and releases electrons by the photoelectric effect.",
-            "The electrons are accelerated to a chain of electrodes (dynodes). Each electron that hits a dynode releases several more, so the signal is multiplied many times, up to about a million.",
-            "Without the collimator, photons from all directions would reach the crystal and the image would be blurred."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Collimator, scintillator, photomultiplier tubes and computer make the image.",
-            "The collimator only lets through photons travelling straight, which keeps the image sharp.",
-            "The image shows where the tracer has collected."
-          ]
+          "type": "quick-check",
+          "q": "Why does it matter that the photomultiplier nearest a flash gives the biggest pulse?",
+          "options": ["The computer can work out where the flash happened", "It makes the crystal flash brighter", "It stops photons arriving at an angle"],
+          "answer": 0,
+          "right": "Right. Comparing the pulses from the tubes locates each flash, and so the point in the body.",
+          "wrong": "Not quite. Think about what the computer needs to build the image."
         }
       ]
     },
     {
       "heading": "PET scanning",
+      "stop": { "emoji": "✨", "word": "Two photons, opposite ways" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Positron emission tomography (PET) uses a tracer that decays by β⁺ emission. It images the places where the tracer is concentrated by detecting the gamma rays made when positrons annihilate."
+          "text": "Positron emission tomography (PET) uses a tracer that decays by β⁺ emission, such as fluorine-18. It is often attached to a glucose-like compound, so it gathers in busy tissue such as a tumour."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How PET works: the tracer emits a positron; the positron annihilates with an electron; two gamma photons fly apart in opposite directions; detectors in a ring record them; the arrival times locate the annihilation and many events build an image.",
+            "stops": [
+              { "emoji": "➕", "label": "β⁺ decay", "word": "Positron out" },
+              { "emoji": "💥", "label": "Annihilation", "word": "Meets an electron" },
+              { "emoji": "↔️", "label": "Two photons", "word": "Opposite directions" },
+              { "emoji": "⭕", "label": "Detector ring", "word": "Both recorded" },
+              { "emoji": "🖥️", "label": "Computer", "word": "Arrival times, image" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            {
-              "lead": "Tracer",
-              "text": "A β⁺ emitter, such as fluorine-18 attached to a glucose-like compound, is injected. It collects in tissue that uses a lot of glucose, such as a tumour or the active brain."
-            },
-            {
-              "lead": "Annihilation",
-              "text": "A positron travels only a short distance in tissue before it meets an electron. The two annihilate, and their mass is turned into a pair of gamma photons."
-            },
-            {
-              "lead": "Opposite directions",
-              "text": "The two photons leave in opposite directions, so they can be detected by two detectors on opposite sides of the patient."
-            },
-            {
-              "lead": "Ring of detectors",
-              "text": "Detectors around the patient detect the photons, and a computer works out the line along which each annihilation happened."
-            },
-            {
-              "lead": "Image",
-              "text": "Many lines are combined to form an image of the concentration of the tracer in the tissue."
-            }
+            { "emoji": "💥", "lead": "Annihilation:", "text": "the positron travels a millimetre or so, meets an electron, and their mass becomes two gamma photons." },
+            { "emoji": "↔️", "lead": "Opposite directions:", "text": "the photons leave at 180° to each other, each with about **511 keV**, and both escape the body." },
+            { "emoji": "⏱️", "lead": "Arrival times:", "text": "the two detectors that fire together give the line the event lay on. The **difference in arrival times** says where on that line." },
+            { "emoji": "🖼️", "lead": "Image:", "text": "a computer processes millions of events into a picture of the **tracer concentration** in the tissue." }
           ]
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Annihilation",
-              "meaning": "A particle and its antiparticle meet and their mass is converted into energy, usually as gamma photons."
-            }
-          ]
+          "type": "tip",
+          "text": "Mark schemes reward the timing step: say the difference in arrival times of the two photons at the detectors is used to locate the annihilation."
         },
         {
-          "type": "key-points",
-          "items": [
-            "A positron meets an electron and they annihilate to make two gamma photons going in opposite directions.",
-            "A ring of detectors and a computer build an image of the tracer."
-          ]
+          "type": "quick-check",
+          "q": "Both photons from an annihilation arrive at the same instant. Where was the event?",
+          "options": ["Midway between the two detectors", "At the nearer detector", "Anywhere on the line"],
+          "answer": 0,
+          "right": "Right. Equal travel times mean equal distances.",
+          "wrong": "Not quite. Both photons travel at the speed of light. What do equal times say about the distances?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State three properties that make technetium-99m suitable as a medical tracer.",
-      "a": "It emits gamma radiation only, which leaves the body and is not absorbed inside it. Its half-life of 6 hours is short enough for a small dose, but long enough for the scan. It can be attached to a compound that goes to a particular organ.",
-      "marks": 3
+      "q": "State what a medical tracer is, and explain why it is attached to a particular compound.",
+      "a": "A tracer is a substance containing radioactive nuclei that is put into the body and absorbed by the tissue being studied. It is attached to a compound that the target organ takes up, so the radiation shows where that organ is and how it is working.",
+      "marks": 2,
+      "points": ["Substance with radioactive nuclei, introduced into the body and absorbed by tissue", "Attached compound is taken up by the target organ, so the tracer goes there"]
     },
     {
-      "q": "Explain why the effective half-life of a tracer in the body is shorter than both its physical half-life and its biological half-life.",
-      "a": "The activity of the tracer in the body falls both because nuclei decay and because the body removes the tracer. Both processes act together, so the activity falls faster than with either alone, and 1 ÷ T(E) = 1 ÷ T(P) + 1 ÷ T(B) gives a smaller value than either.",
-      "marks": 3
+      "q": "Explain what would happen to a gamma camera image if the collimator were removed.",
+      "a": "Photons from all directions would reach the crystal, so a point on the crystal would no longer match one point in the body. The image would be blurred.",
+      "marks": 2,
+      "points": ["Photons arriving at any angle reach the scintillator", "Position no longer matches the source, so the image is blurred"]
     },
     {
-      "q": "Describe the job of the collimator and the photomultiplier tubes in a gamma camera.",
-      "a": "The collimator has long narrow holes which only let through photons travelling in a straight line, so each position on the crystal matches a position in the body. The photomultiplier tubes convert the flash of light from the crystal into an amplified electrical pulse, and the computer compares the pulses to find the position of the flash.",
-      "marks": 4
+      "q": "Describe how a photomultiplier tube turns a faint flash of light into a measurable pulse.",
+      "a": "Light hits a photocathode and releases electrons by the photoelectric effect. The electrons are accelerated to a series of dynodes, and each electron that hits a dynode releases several more, so the number multiplies at each stage.",
+      "marks": 3,
+      "points": ["Photocathode releases electrons (photoelectric effect)", "Electrons accelerated to a chain of dynodes", "Each hit releases several electrons, so the signal is multiplied"]
+    },
+    {
+      "q": "State two differences between how a gamma camera and a PET scanner detect a tracer.",
+      "a": "A gamma camera detects single gamma photons from a gamma emitter such as technetium-99m, using a collimator to fix their direction. A PET scanner detects pairs of photons from positron annihilation, using a ring of detectors and their arrival times.",
+      "marks": 2,
+      "points": ["Gamma camera: single photons from a gamma emitter; PET: pairs from annihilation of positrons", "Gamma camera uses a collimator; PET uses a detector ring and arrival times"]
+    },
+    {
+      "q": "A dose of technetium-99m has an activity of 600 MBq at 08:00. Its half-life is 6.0 hours. Calculate its activity at 20:00, ignoring any removal by the body.",
+      "a": "12 hours is two half-lives, so the activity is 600 ÷ 4 = 150 MBq.",
+      "marks": 2,
+      "points": ["12 h = 2 half-lives", "150 MBq"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.10.6.1", "AQA 3.10.6.2", "AQA 3.10.6.3", "AQA 3.10.6.6"],
+      "worked_example": {
+        "exemplar_id": "3156f0e2-f588-41e5-9c6d-f98def53e9c8",
+        "source": "AQA sample null, Paper 3 (BB), Q04.2",
+        "question": "The physical half-life of a radionuclide is 20 days. The nuclide was administered to a patient.\n\nInitially the corrected count rate at the patient's body was 2700 counts s⁻¹. Five days later, the corrected count rate at the same place on the patient was 1200 counts s⁻¹.\n\n**Calculate the biological half-life of the nuclide.**",
+        "marks": 4,
+        "think": [
+          "The count rate in the body falls by decay and removal together, so it gives the effective half-life.",
+          "Use A = A₀e^(−λt) to find λ, then T_E = ln 2 ÷ λ.",
+          "Put T_E and T_P into 1 ÷ T_E = 1 ÷ T_B + 1 ÷ T_P and solve for T_B."
+        ],
+        "answer_points": [
+          "1200 = 2700 e^(−5λ), so λ = ln(2700 ÷ 1200) ÷ 5 = **0.1622 day⁻¹**",
+          "T_E = 0.693 ÷ 0.1622 = **4.27 days**",
+          "1 ÷ 4.27 = 1 ÷ 20 + 1 ÷ T_B",
+          "T_B = **5.4 days**"
+        ],
+        "tip": "The measured fall gives the effective half-life, not the physical one. Find T_E first, then use the half-life equation."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Tracers, half-lives and comparisons",
+          "stop": { "emoji": "⏳", "word": "Decay plus removal" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Other tracers"
+              "type": "paragraph",
+              "text": "Your course also asks about two more tracers, where technetium-99m comes from, how fast a tracer leaves the body, and how the imaging methods compare."
             },
+            { "type": "subheading", "text": "Three tracers" },
             {
-              "type": "table",
-              "columns": ["Tracer", "Radiation", "Half-life", "Notes"],
-              "rows": [
-                [
-                  "Technetium-99m",
-                  "Gamma, 140 keV",
-                  "6 hours",
-                  "Can be labelled with many compounds, so it is used for many organs."
-                ],
-                [
-                  "Iodine-131",
-                  "Beta and gamma, 364 keV",
-                  "8 days",
-                  "Taken up by the thyroid gland. It also gives beta radiation, so it gives a larger dose."
-                ],
-                [
-                  "Indium-111",
-                  "Gamma, 171 keV and 245 keV",
-                  "2.8 days",
-                  "Can be attached to antibodies or blood cells, and its longer half-life allows slower processes to be followed."
-                ]
+              "type": "rows",
+              "items": [
+                { "emoji": "🟢", "lead": "Technetium-99m:", "text": "gamma only, 140 keV, half-life 6 hours. Labelled to many compounds, so used for many organs." },
+                { "emoji": "🟠", "lead": "Iodine-131:", "text": "beta and gamma, 364 keV, half-life 8 days. Taken up by the thyroid. The beta adds dose, and its long half-life keeps the patient active for longer." },
+                { "emoji": "🔵", "lead": "Indium-111:", "text": "gamma, 171 and 245 keV, half-life 2.8 days. Attached to antibodies or blood cells; its longer half-life follows slow processes." }
               ]
             },
-            {
-              "type": "subheading",
-              "text": "The molybdenum–technetium generator"
-            },
+            { "type": "subheading", "text": "The molybdenum–technetium generator" },
             {
               "type": "list",
               "items": [
-                "Technetium-99m has a half-life of only 6 hours, so it cannot be delivered from far away or stored for long.",
-                "Hospitals instead receive molybdenum-99, which has a half-life of about 66 hours and decays to technetium-99m.",
-                "Saline solution is passed through the generator to wash out the technetium-99m that has formed, when it is needed.",
-                "This gives hospitals a fresh supply of a short-lived tracer for several days."
+                "Technetium-99m decays too fast to store or send far.",
+                "Hospitals receive **molybdenum-99** (half-life about 66 hours), which decays to technetium-99m.",
+                "Saline is washed through the generator to draw off the technetium-99m when it is needed.",
+                "So a hospital has a fresh supply of a short-lived tracer for about a week."
+              ]
+            },
+            { "type": "subheading", "text": "Three half-lives" },
+            {
+              "type": "definitions",
+              "items": [
+                { "term": "Physical half-life, T_P", "meaning": "Time for half the radioactive nuclei to decay." },
+                { "term": "Biological half-life, T_B", "meaning": "Time for the body to remove half of the substance." },
+                { "term": "Effective half-life, T_E", "meaning": "Time for the activity in the body to halve, by decay and removal together." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Comparing imaging methods"
+              "type": "equation",
+              "label": "Effective half-life",
+              "formula": "1 ÷ T_E = 1 ÷ T_B + 1 ÷ T_P",
+              "arrows": [
+                { "point": "T_E", "label": "Effective half-life" },
+                { "point": "T_B", "label": "Biological half-life" },
+                { "point": "T_P", "label": "Physical half-life" }
+              ],
+              "where": ["All three in the same unit of time"]
             },
             {
-              "type": "table",
-              "columns": ["Method", "Resolution", "Convenience", "Safety"],
-              "rows": [
-                [
-                  "X-ray and CT",
-                  "High resolution, CT also shows soft tissue",
-                  "Quick. CT equipment is expensive.",
-                  "Ionising radiation. CT gives a large dose."
-                ],
-                [
-                  "Ultrasound",
-                  "Limited by the wavelength. Poor for bone and gas.",
-                  "Cheap, portable, real time.",
-                  "No ionising radiation."
-                ],
-                [
-                  "MR scanner",
-                  "High resolution in soft tissue",
-                  "Expensive, noisy and slow. Needs the patient to keep still.",
-                  "No ionising radiation. Metal implants are a hazard."
-                ],
-                [
-                  "Gamma camera",
-                  "Lower resolution, shows function not structure",
-                  "Needs a supply of tracer. Scan takes a long time.",
-                  "Ionising radiation from the tracer."
-                ],
-                [
-                  "PET",
-                  "Lower resolution, shows function",
-                  "Very expensive, and the tracer needs to be made nearby.",
-                  "Ionising radiation from the tracer."
-                ]
+              "type": "worked",
+              "items": [
+                "A tracer has T_P = **6.0 h** and T_B = **24 h**.",
+                "1 ÷ T_E = 1 ÷ 6.0 + 1 ÷ 24 = 0.208 h⁻¹",
+                "T_E = **4.8 h**: shorter than both, because both processes act at once."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Activity left in the body",
+                "alt": "Activity in the body as a percentage of the start, against time in hours from 0 to 24. Decay alone, with a half-life of 6 hours: 100% at 0 h, 63.0% at 4 h, 39.7% at 8 h, 25.0% at 12 h, 15.7% at 16 h, 9.9% at 20 h and 6.3% at 24 h. Decay and removal together, with an effective half-life of 4.8 hours, fall faster: 56.1% at 4 h, 31.5% at 8 h, 17.7% at 12 h, 9.9% at 16 h, 5.6% at 20 h and 3.1% at 24 h.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "time in hours", "min": 0, "max": 24, "step": 4 },
+                  "y": { "title": "activity left in %", "min": 0, "max": 100, "step": 20 },
+                  "curve": true,
+                  "series": [
+                    { "name": "decay only", "points": [[0, 100], [4, 63.0], [8, 39.7], [12, 25.0], [16, 15.7], [20, 9.9], [24, 6.3]] },
+                    { "name": "decay and removal", "points": [[0, 100], [4, 56.1], [8, 31.5], [12, 17.7], [16, 9.9], [20, 5.6], [24, 3.1]] }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the effective half-life of a tracer from its physical and biological half-lives.",
+                "question": "A tracer has a physical half-life of {tp} hours and a biological half-life of {tb} hours. Calculate its effective half-life.",
+                "variables": [
+                  { "id": "tp", "min": 3, "max": 9, "step": 1 },
+                  { "id": "tb", "min": 14, "max": 42, "step": 7 }
+                ],
+                "answer": { "formula": "1 / (1 / tp + 1 / tb)", "unit": "hours", "decimals": 1, "tolerance_percent": 3 },
+                "working": ["1 ÷ T_E = 1 ÷ T_B + 1 ÷ T_P", "1 ÷ T_E = 1 ÷ {tb} + 1 ÷ {tp}", "T_E = {answer}"]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📉", "lead": "Activity in the body:", "text": "A = A₀e^(−λt) with λ = ln 2 ÷ T_E. A measured fall in the body gives T_E, not T_P." }
+              ]
+            },
+            { "type": "subheading", "text": "Comparing imaging methods" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "☢️", "lead": "X-ray and CT:", "text": "high resolution, CT also for soft tissue; quick; ionising, and CT gives a large dose." },
+                { "emoji": "🔊", "lead": "Ultrasound:", "text": "lower resolution, blocked by bone and air; cheap, portable, real time; non-ionising." },
+                { "emoji": "🧲", "lead": "MR:", "text": "high soft-tissue resolution; slow, noisy, expensive; non-ionising, but metal implants are a hazard." },
+                { "emoji": "📷", "lead": "Gamma camera and PET:", "text": "low resolution, but show **function**; need a tracer supply; ionising dose from the tracer." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A tracer's physical half-life is very long compared with its biological half-life. What is its effective half-life close to?",
+              "options": ["The biological half-life", "The physical half-life", "The sum of the two"],
+              "answer": 0,
+              "right": "Right. 1 ÷ T_P is then tiny, so 1 ÷ T_E ≈ 1 ÷ T_B.",
+              "wrong": "Not quite. Which term in 1 ÷ T_E = 1 ÷ T_B + 1 ÷ T_P becomes very small?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 24.3.1",
-        "CAIE 24.3.2",
-        "CAIE 24.3.3",
-        "CAIE 24.3.4",
-        "CAIE 24.3.5",
-        "CAIE 24.3.6"
-      ],
+      "spec_codes": ["CAIE 24.3.1", "CAIE 24.3.2", "CAIE 24.3.3", "CAIE 24.3.4", "CAIE 24.3.5", "CAIE 24.3.6"],
+      "worked_example": {
+        "exemplar_id": "6b708c84-1e39-4257-bb47-0dfd6ab2cfaa",
+        "source": "CAMBRIDGE jun 2025, Paper 43, Q8(d)(v)",
+        "question": "An electron moving at a speed of 4.9 × 10⁷ m s⁻¹ collides with a positron that is travelling at the same speed in the opposite direction. As a result of the collision, two gamma-ray photons are produced.\n\nThe kinetic energy of the electron before the collision is 1.1 × 10⁻¹⁵ J.\n\n**Determine, to three significant figures, the wavelength associated with the gamma radiation emitted in the collision.**",
+        "marks": 3,
+        "think": [
+          "Each photon gets the energy of one particle: its rest energy mc² plus its kinetic energy.",
+          "Add them, then use E = hc ÷ λ.",
+          "Keep every figure until the last line, then round to three."
+        ],
+        "answer_points": [
+          "Rest energy from **E = mc²**: 9.11 × 10⁻³¹ × (3.00 × 10⁸)²",
+          "**E = hc ÷ λ**: (1.1 × 10⁻¹⁵) + (9.11 × 10⁻³¹ × (3.00 × 10⁸)²) = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ λ",
+          "λ = **2.39 × 10⁻¹² m**"
+        ],
+        "tip": "Use the total energy of each particle, rest energy plus kinetic energy, for each photon."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: annihilation and the photon energy",
+          "heading": "Annihilation by the numbers",
+          "stop": { "emoji": "⚖️", "word": "Momentum and energy kept" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "In annihilation, mass–energy and momentum are both conserved."
+              "text": "In annihilation, **mass–energy** and **momentum** are both conserved. That fixes the photons' directions and energies."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The electron and positron are almost at rest, so their total momentum is almost zero.",
-                "To conserve momentum, the two photons must travel in opposite directions and have equal energies.",
-                "The total energy is the rest energy of the two particles, 2mc², so each photon has an energy of mc²."
+                { "emoji": "🛑", "lead": "Almost at rest:", "text": "the electron and positron have almost no momentum to start with." },
+                { "emoji": "↔️", "lead": "So photons go opposite ways:", "text": "equal and opposite momenta add to zero, so the two photons have equal energies." },
+                { "emoji": "⚡", "lead": "Energy of each:", "text": "the rest energy of one particle, mc²." }
               ]
             },
             {
-              "type": "steps",
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Energy",
-                  "text": "E = mc² = 9.11 × 10⁻³¹ × (3.00 × 10⁸)² = 8.2 × 10⁻¹⁴ J."
-                },
-                {
-                  "lead": "Convert to eV",
-                  "text": "8.2 × 10⁻¹⁴ ÷ 1.60 × 10⁻¹⁹ = 5.1 × 10⁵ eV, which is 0.51 MeV for each photon."
-                }
+                "E = mc² = 9.11 × 10⁻³¹ × (3.00 × 10⁸)² = 8.199 × 10⁻¹⁴ J for each photon",
+                "In eV: 8.199 × 10⁻¹⁴ ÷ 1.60 × 10⁻¹⁹ = **5.12 × 10⁵ eV**, about 0.51 MeV"
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "The photons leave the body and are detected in a ring of detectors.",
-                "The computer compares the arrival times at the detectors. A small difference in arrival time places the annihilation along the line between the two detectors.",
-                "Processing many events gives an image of the concentration of the tracer in the tissue."
-              ]
+              "type": "quick-check",
+              "q": "Why can an annihilation at rest not make just one photon?",
+              "options": ["One photon would carry momentum, but the start had none", "One photon would have too little energy", "Photons always come in threes"],
+              "answer": 0,
+              "right": "Right. Two equal photons in opposite directions keep the total momentum zero.",
+              "wrong": "Not quite. Think about the total momentum before and after."
             }
           ]
         }
@@ -417,18 +432,57 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 6.5.2a", "OCR 6.5.2b", "OCR 6.5.2c", "OCR 6.5.2d", "OCR 6.5.2e"],
+      "worked_example": {
+        "exemplar_id": "a26ed3ee-1161-4d46-92d8-a1f9885333ee",
+        "source": "OCR nov 2021, Paper 2, Q22",
+        "question": "The medical tracer fluorine-18 is used in positron emission tomography (PET). Fluorine-18 is a beta-plus emitter with a short half-life.\n\n**Describe how the fluorine-18 nuclei are located in a patient using a PET scanner.**",
+        "marks": 4,
+        "think": [
+          "Start with what a beta-plus particle is and what it meets in the body.",
+          "Say what the annihilation makes and which way it goes.",
+          "Finish with how the detectors turn that into a position."
+        ],
+        "answer_points": [
+          "The positrons **annihilate** electrons in the patient",
+          "**Two gamma photons** are produced",
+          "They travel in **opposite directions**",
+          "The **difference in arrival times** at the detectors locates the point of annihilation"
+        ],
+        "tip": "\"Two gamma rays\" is accepted for the photons, and \"delay time\" for the difference in arrival times."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: diagnosis and cost",
+          "heading": "Reading the scans",
+          "stop": { "emoji": "🩻", "word": "Hot spots, cold spots" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A scan shows where the tracer has gone. The doctor looks for places that take up more or less than healthy tissue."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔥", "lead": "Hot spot:", "text": "unusually high uptake. It can mean a tumour, an infection or an overactive area." },
+                { "emoji": "🧊", "lead": "Cold spot:", "text": "unusually low uptake. It can mean tissue that is not working, such as heart muscle with a poor blood supply." },
+                { "emoji": "🧠", "lead": "PET with FDG:", "text": "busy tissue uses more glucose, so tumours and active brain areas show up brightly." }
+              ]
+            },
+            { "type": "subheading", "text": "Equipping a hospital" },
             {
               "type": "list",
               "items": [
-                "**Gamma camera:** an area that takes up too little tracer (a cold spot) can show an organ that is not working. An area that takes up too much (a hot spot) can show a tumour or an infection.",
-                "**PET:** fluorine-18 attached to glucose shows which tissue is most active. Tumours and active parts of the brain take up more, so they show up brightly.",
-                "A PET scanner is very expensive to buy and run. The fluorine-18 has a half-life of only 110 minutes, so a cyclotron nearby must make it.",
-                "A hospital must weigh the cost, the staff training and the number of patients who would benefit against the benefits of an earlier and more accurate diagnosis."
+                "A PET scanner is very expensive to buy, staff and run.",
+                "Fluorine-18's half-life is short, so it must be made by a nearby or on-site particle accelerator.",
+                "Not every hospital can have one, so some patients must travel or miss out. Doctors must decide who gets a scan."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A gamma camera image shows a cold spot in the thyroid. What does it suggest?",
+              "options": ["That part is taking up less tracer than normal", "That part has a tumour taking up extra tracer", "The tracer has decayed"],
+              "answer": 0,
+              "right": "Right. Low uptake suggests tissue that is not working normally.",
+              "wrong": "Not quite. Cold means less tracer collected there."
             }
           ]
         }
@@ -437,8 +491,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "f493e958-6cf3-4d01-b325-2a31c50319a5",
       "9417042e-7dbf-41f7-8e61-efde7e655f11",
@@ -456,8 +510,12 @@
       "0e2de107-234c-4af5-b419-0cb0dc46d2d2",
       "b64420db-bd4b-455a-a975-c359e270d606"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "3156f0e2-f588-41e5-9c6d-f98def53e9c8",
+      "6b708c84-1e39-4257-bb47-0dfd6ab2cfaa",
+      "a26ed3ee-1161-4d46-92d8-a1f9885333ee"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

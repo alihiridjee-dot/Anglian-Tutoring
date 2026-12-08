@@ -3,180 +3,709 @@
   "concept_id": "achem-070",
   "subject": "chemistry",
   "title": "Free-radical substitution",
-  "key_idea": "In ultraviolet light, an alkane reacts with chlorine or bromine by **free-radical substitution**. A halogen atom replaces a hydrogen atom in a chain reaction of **initiation**, **propagation** and **termination**. The reaction gives a mixture of products, so it is of limited use in synthesis.",
+  "key_idea": "In UV light, chlorine or bromine swaps a halogen atom for a hydrogen in an alkane. Radicals carry the reaction as a chain: **initiation**, **propagation**, **termination**. It gives a mixture of products, so it is a poor way to make one compound.",
   "sections": [
     {
-      "heading": "The reaction and its conditions",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alkanes are unreactive towards polar reagents. They do react with halogens, but only when radicals are made."
+          "text": "Alkanes ignore most reagents, but chlorine and bromine will react with them in ultraviolet light. A halogen atom takes the place of a hydrogen atom. The reaction runs as a chain, carried by **radicals**."
         },
         {
           "type": "equation",
-          "label": "Methane with chlorine",
-          "formula": "CH₄ + Cl₂ → CH₃Cl + HCl"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The reaction needs **ultraviolet radiation**, which supplies the energy to break the Cl–Cl bond.",
-            "It is a **substitution**: one hydrogen atom is replaced by a halogen atom.",
-            "Bromine reacts in the same way as chlorine, as in the reaction of ethane with Br₂ to give bromoethane and HBr.",
-            "The mechanism involves radicals, formed by homolytic fission."
+          "label": "Methane with chlorine, in UV light",
+          "formula": "CH₄ + Cl₂ → CH₃Cl + HCl",
+          "arrows": [
+            {
+              "point": "CH₃Cl",
+              "label": "Cl has replaced one H"
+            },
+            {
+              "point": "HCl",
+              "label": "The H leaves with a Cl"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Alkane + Cl₂ or Br₂, in ultraviolet light, gives a halogenoalkane and a hydrogen halide.",
-            "The reaction is a substitution that goes through radicals."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The mechanism",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The mechanism has three stages. Each radical is shown with a dot, and the steps are written as equations."
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Initiation",
-              "meaning": "The step that makes radicals from a molecule, by homolytic fission with ultraviolet light."
+              "term": "Radical",
+              "meaning": "A species with an **unpaired electron**, shown by a dot: Cl•, •CH₃."
             },
             {
-              "term": "Propagation",
-              "meaning": "A step in which a radical reacts with a molecule and makes a new radical, so the chain continues."
+              "term": "Homolytic fission",
+              "meaning": "A covalent bond breaks and **each atom takes one electron**, making two radicals."
             },
             {
-              "term": "Termination",
-              "meaning": "A step in which two radicals join to form a molecule, so the chain stops."
+              "term": "Substitution",
+              "meaning": "One atom or group is **swapped** for another."
+            },
+            {
+              "term": "Chain reaction",
+              "meaning": "Each step makes the radical that the next step needs, so the reaction keeps itself going."
             }
           ]
         },
         {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "☀️",
+              "lead": "Condition:",
+              "text": "**ultraviolet (UV) light**, at room temperature. In the dark at room temperature, nothing happens."
+            },
+            {
+              "emoji": "🟠",
+              "lead": "What you see with bromine:",
+              "text": "the orange-brown colour fades as Br₂ is used up."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The mechanism has three stages: **initiation** makes radicals, **propagation** passes them on, and **termination** removes them."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The three stages of free-radical substitution: initiation makes radicals in UV light, propagation passes the radical on in a chain, termination joins two radicals.",
+            "stops": [
+              {
+                "emoji": "💡",
+                "label": "Initiation",
+                "word": "Make radicals"
+              },
+              {
+                "emoji": "🔁",
+                "label": "Propagation",
+                "word": "Pass them on"
+              },
+              {
+                "emoji": "🛑",
+                "label": "Termination",
+                "word": "Two meet"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a radical?",
+          "options": [
+            "Cl⁻",
+            "Cl•",
+            "HCl"
+          ],
+          "answer": 1,
+          "right": "Right. The dot is its unpaired electron.",
+          "wrong": "Not quite. Look for the dot."
+        }
+      ]
+    },
+    {
+      "heading": "Initiation",
+      "stop": {
+        "emoji": "💡",
+        "word": "UV splits the halogen"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The first step makes radicals from the halogen."
+        },
+        {
+          "type": "equation",
+          "label": "Initiation",
+          "formula": "Cl₂ → 2Cl•",
+          "arrows": [
+            {
+              "point": "2Cl•",
+              "label": "Two chlorine radicals"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "☀️",
+              "lead": "UV light supplies the energy",
+              "text": "to break the Cl–Cl bond."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "The bond breaks homolytically:",
+              "text": "the two atoms are identical, so each takes one electron of the pair."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Why Cl–Cl and not C–H?",
+              "text": "The Cl–Cl bond is **much weaker** than a C–H bond, so UV breaks it first."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bromine works the same way: Br₂ → 2Br•."
+        },
+        {
+          "type": "tip",
+          "text": "Put a dot on every radical, in every step. Half curly arrows are not needed in this mechanism: write the steps as equations."
+        },
+        {
+          "type": "quick-check",
+          "q": "What breaks in the initiation step?",
+          "options": [
+            "A C–H bond",
+            "The halogen–halogen bond",
+            "A C–C bond"
+          ],
+          "answer": 1,
+          "right": "Right. It is the weakest bond present, and UV splits it into two radicals.",
+          "wrong": "Not quite. Which bond is weakest?"
+        }
+      ]
+    },
+    {
+      "heading": "Propagation",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Pass the radical on"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In propagation, a radical reacts with a molecule and makes a **new radical**. Two steps repeat over and over."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Propagation 1",
+              "text": "Cl• + CH₄ → HCl + •CH₃",
+              "why": "The chlorine radical pulls off a hydrogen atom, leaving a methyl radical."
+            },
+            {
+              "lead": "Propagation 2",
+              "text": "•CH₃ + Cl₂ → CH₃Cl + Cl•",
+              "why": "The methyl radical takes a Cl atom from Cl₂. A new Cl• is made, ready for step 1 again."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Add the two steps and cancel what appears on both sides. You get the overall equation, CH₄ + Cl₂ → CH₃Cl + HCl. The Cl• is used and remade, so one radical can drive thousands of cycles."
+        },
+        {
+          "type": "subheading",
+          "text": "Check each step"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**One radical in, one radical out.**",
+            "Atoms balance on both sides.",
+            "The H always leaves as **HCl** (or HBr). It never leaves as a lone H•."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Cl• + CH₄ → CH₃Cl + H•",
+              "right": "The H leaves with the Cl: Cl• + CH₄ → HCl + •CH₃"
+            },
+            {
+              "wrong": "•CH₃ + Cl₂ → CH₃Cl₂",
+              "right": "Only one Cl joins; the other leaves as Cl•"
+            },
+            {
+              "wrong": "Missing dots",
+              "right": "Dot every radical: Cl•, •CH₃"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In propagation step 2, what is made as well as CH₃Cl?",
+          "options": [
+            "H•",
+            "HCl",
+            "Cl•"
+          ],
+          "answer": 2,
+          "right": "Right. A new Cl• is made, ready to start step 1 again.",
+          "wrong": "Not quite. Each propagation step makes a new radical."
+        }
+      ]
+    },
+    {
+      "heading": "Termination",
+      "stop": {
+        "emoji": "🛑",
+        "word": "Two radicals meet"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When two radicals meet, their unpaired electrons pair up to make a bond. No radical is left, so that chain stops."
+        },
+        {
           "type": "table",
           "columns": [
-            "Stage",
-            "Equation",
-            "What happens"
+            "Termination step",
+            "What it makes"
           ],
           "rows": [
             [
-              "Initiation",
-              "Cl₂ → 2Cl•",
-              "Ultraviolet light breaks the Cl–Cl bond homolytically."
-            ],
-            [
-              "Propagation 1",
-              "Cl• + CH₄ → HCl + •CH₃",
-              "A chlorine radical removes H from methane."
-            ],
-            [
-              "Propagation 2",
-              "•CH₃ + Cl₂ → CH₃Cl + Cl•",
-              "The methyl radical makes the product and a new chlorine radical."
-            ],
-            [
-              "Termination",
               "Cl• + Cl• → Cl₂",
-              "Two radicals join."
+              "Chlorine again"
             ],
             [
-              "Termination",
               "•CH₃ + Cl• → CH₃Cl",
-              "Two radicals join to make the product."
+              "The product"
             ],
             [
-              "Termination",
               "•CH₃ + •CH₃ → C₂H₆",
-              "Two radicals join to make ethane, a by-product."
+              "Ethane, a by-product"
             ]
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The ethane step shows a product with more carbons than the alkane you started with. That is a clue to a termination step."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing task: put the steps of free-radical substitution of methane in order.",
+            "alt": "A sequencing task: put four steps from the chlorination of methane in order.",
             "prompt": "Put these steps of the chlorination of methane in order.",
             "steps": [
               "Cl₂ → 2Cl•",
               "Cl• + CH₄ → HCl + •CH₃",
               "•CH₃ + Cl₂ → CH₃Cl + Cl•",
-              "Cl• + •CH₃ → CH₃Cl"
+              "•CH₃ + •CH₃ → C₂H₆"
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Propagation is a **chain reaction**, because each step makes the radical needed for the next.",
-            "One chlorine radical from initiation can lead to thousands of propagation steps.",
-            "Every propagation step has one radical on each side. Every termination step has none on the product side.",
-            "Dots must go on every radical: Cl•, •CH₃ and •C₂H₅."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Initiation makes radicals, propagation passes them on, termination removes them.",
-            "Propagation keeps the chain going: a radical goes in and a radical comes out."
-          ]
+          "type": "quick-check",
+          "q": "Why does termination stop the chain?",
+          "options": [
+            "It uses up all the alkane",
+            "No radical is made to carry on",
+            "UV light is switched off"
+          ],
+          "answer": 1,
+          "right": "Right. Two radicals become one molecule with no unpaired electron.",
+          "wrong": "Not quite. What does each propagation step need?"
         }
       ]
     },
     {
-      "heading": "Limitations in synthesis",
+      "heading": "Why you get a mixture",
+      "stop": {
+        "emoji": "🎲",
+        "word": "Hard to control"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Radical substitution is hard to control. It gives a mixture of products rather than one."
+          "text": "Radical substitution is a poor way to make one pure compound. It gives a mixture, for three reasons."
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "1. Further substitution"
+        },
+        {
+          "type": "paragraph",
+          "text": "The product still has C–H bonds, so Cl• can attack it too. More and more H atoms are replaced."
+        },
+        {
+          "type": "worked",
           "items": [
-            "**Further substitution**: if there is excess chlorine, CH₃Cl reacts again to give CH₂Cl₂, then CHCl₃ and CCl₄.",
-            "**Substitution at different positions**: in a longer chain, the halogen can replace any hydrogen. Propane gives both 1-chloropropane and 2-chloropropane.",
-            "The products must be separated, so the yield of the wanted compound is low.",
-            "Using a large excess of the alkane makes further substitution less likely."
+            "CH₃Cl + Cl₂ → CH₂Cl₂ + HCl",
+            "CH₂Cl₂ + Cl₂ → CHCl₃ + HCl",
+            "CHCl₃ + Cl₂ → CCl₄ + HCl"
           ]
         },
         {
-          "type": "equation",
-          "label": "Further substitution",
-          "formula": "CH₃Cl + Cl₂ → CH₂Cl₂ + HCl"
+          "type": "subheading",
+          "text": "2. Substitution at different positions"
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Cl• can take any H. In propane, taking an H from an end carbon gives the radical CH₃CH₂CH₂•, and so 1-chloropropane. Taking one from the middle carbon gives CH₃C•HCH₃, and so 2-chloropropane."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of propane: three carbons in a zigzag.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Propane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 1-chloropropane: chlorine on an end carbon of a three-carbon chain.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "ClCCC",
+              "atoms": [
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "1-chloropropane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-chloropropane: chlorine on the middle carbon of a three-carbon chain.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(Cl)C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2-chloropropane"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "3. Different termination products"
+        },
+        {
+          "type": "paragraph",
+          "text": "Any two radicals can join. Two propyl radicals give C₆H₁₄, an alkane nobody wanted."
+        },
+        {
+          "type": "subheading",
+          "text": "Steering it"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Radical substitution gives a mixture, from further substitution and from substitution at different carbons.",
-            "It is therefore a poor way of making one pure halogenoalkane."
+            {
+              "emoji": "🧪",
+              "lead": "Excess alkane:",
+              "text": "Cl• is more likely to hit an alkane molecule than a product molecule, so there is **less further substitution**."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Excess halogen:",
+              "text": "substitution keeps going until **every H** is replaced."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Name **further substitution** and **substitution at different positions** in the chain. Mark schemes give nothing for 'low yield' on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "Methane reacts with a large excess of chlorine in UV light. Which product will there be most of in the end?",
+          "options": [
+            "CH₃Cl",
+            "CH₂Cl₂",
+            "CCl₄"
+          ],
+          "answer": 2,
+          "right": "Right. With plenty of chlorine, every H is replaced in the end.",
+          "wrong": "Not quite. What happens to CH₃Cl if there's lots of Cl₂ left?"
+        }
+      ]
+    },
+    {
+      "heading": "Burning alkanes",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Complete or not"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The other reaction alkanes have is combustion. The products depend on the oxygen supply."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟢",
+              "lead": "Complete combustion,",
+              "text": "in plenty of oxygen: CO₂ and H₂O only."
+            },
+            {
+              "emoji": "🟠",
+              "lead": "Incomplete combustion,",
+              "text": "in limited oxygen: **CO** and **carbon** (soot) as well as H₂O, less CO₂, and some unburned fuel."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Butane, C₄H₁₀, makes 4CO₂ and 5H₂O.",
+            "Oxygen atoms: 4 × 2 + 5 = 13, so 6½O₂.",
+            "Complete: C₄H₁₀ + 6½O₂ → 4CO₂ + 5H₂O",
+            "Making CO: 4 + 5 = 9 oxygen atoms. C₄H₁₀ + 4½O₂ → 4CO + 5H₂O"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Carbon monoxide is toxic: it binds to haemoglobin, so the blood carries less oxygen. Soot causes breathing problems."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many moles of O₂ does one mole of propane, C₃H₈, need to burn completely?",
+          "options": [
+            "3½",
+            "5",
+            "6½"
+          ],
+          "answer": 1,
+          "right": "Right. 3CO₂ and 4H₂O need 6 + 4 = 10 oxygen atoms: 5O₂.",
+          "wrong": "Not quite. Count the O atoms in 3CO₂ and 4H₂O."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Write equations for the initiation and the two propagation steps in the chlorination of methane.",
-      "a": "Initiation: Cl₂ → 2Cl•. Propagation: Cl• + CH₄ → HCl + •CH₃, then •CH₃ + Cl₂ → CH₃Cl + Cl•.",
-      "marks": 3
+      "q": "Explain what happens to the electrons in the Br–Br bond in the initiation step, and write its equation.",
+      "a": "The bond breaks homolytically: each Br atom takes one electron of the shared pair, making two radicals. Br₂ → 2Br•.",
+      "marks": 2,
+      "points": [
+        "Br₂ → **2Br•**",
+        "**Homolytic** fission: each atom takes **one electron**"
+      ]
     },
     {
-      "q": "Write an equation for a termination step that forms ethane, C₂H₆.",
-      "a": "•CH₃ + •CH₃ → C₂H₆.",
-      "marks": 1
+      "q": "Cyclohexane, C₆H₁₂, reacts with chlorine in UV light to make chlorocyclohexane, C₆H₁₁Cl. Write the two propagation steps.",
+      "a": "C₆H₁₂ + Cl• → C₆H₁₁• + HCl, then C₆H₁₁• + Cl₂ → C₆H₁₁Cl + Cl•",
+      "marks": 2,
+      "points": [
+        "C₆H₁₂ + Cl• → **C₆H₁₁• + HCl**",
+        "C₆H₁₁• + Cl₂ → **C₆H₁₁Cl + Cl•**"
+      ]
     },
     {
-      "q": "Explain why the chlorination of propane is not a good way to make 1-chloropropane.",
-      "a": "The chlorine radical can replace a hydrogen on any carbon, so 2-chloropropane is also formed. Further substitution can give dichloropropanes, so there is a mixture of products and a low yield of 1-chloropropane.",
-      "marks": 3
+      "q": "In the bromination of methane, write the termination step that makes bromomethane.",
+      "a": "•CH₃ + Br• → CH₃Br",
+      "marks": 1,
+      "points": [
+        "•CH₃ + Br• → **CH₃Br**"
+      ]
+    },
+    {
+      "q": "Explain why a large excess of methane is used when making chloromethane by this reaction.",
+      "a": "Chlorine radicals are then more likely to collide with methane than with chloromethane, so less further substitution happens and less CH₂Cl₂, CHCl₃ and CCl₄ form.",
+      "marks": 2,
+      "points": [
+        "Cl• is more likely to hit **CH₄ than CH₃Cl**",
+        "So there is **less further substitution**"
+      ]
+    },
+    {
+      "q": "2,2-Dimethylpropane, C(CH₃)₄, reacts with chlorine in UV light. Explain why only one monochlorinated product forms, and name it.",
+      "a": "All 12 H atoms are equivalent: they sit on four identical CH₃ groups bonded to the same central carbon. Whichever H is replaced, the product is 1-chloro-2,2-dimethylpropane.",
+      "marks": 2,
+      "points": [
+        "All the H atoms are **equivalent** (four identical CH₃ groups on one carbon)",
+        "**1-chloro-2,2-dimethylpropane**"
+      ]
     }
   ],
   "boards": {
@@ -185,76 +714,139 @@
         "OCR 4.1.2f",
         "OCR 4.1.2g"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Half curly arrows are not required in this mechanism.",
-                "Equations must use a single dot, •, for the unpaired electron on each radical."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "21e529f3-424e-45ed-aa42-cf88553c858a",
+        "source": "OCR jun 2023, Paper 2, Q16(b)(ii)",
+        "question": "2-methylpentane reacts with bromine by radical substitution. A mixture of organic products is formed, including 3-bromo-2-methylpentane, and compounds A and B.\n\nOrganic compound A is formed by the substitution of all 14 H atoms in 2-methylpentane by Br atoms.\n\n**Write the equation, using molecular formulae, for the formation of compound A from 2-methylpentane.**",
+        "marks": 2,
+        "think": [
+          "2-methylpentane is C₆H₁₄. Swap all 14 H for Br: compound A is **C₆Br₁₄**.",
+          "Each H swapped uses one Br₂ and makes one HBr, so 14 of each."
+        ],
+        "answer_points": [
+          "Compound A is **C₆Br₁₄**.",
+          "C₆H₁₄ + **14Br₂** → C₆Br₁₄ + **14HBr**"
+        ],
+        "tip": "Each substitution swaps one H for one Br and releases one HBr. Count that way and the equation balances itself."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 6B.16",
         "EDEX 6B.17"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know the reactions of alkanes with oxygen (combustion) and with halogens (radical substitution).",
-                "Half curly arrows are not expected in this mechanism."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "85547541-ece6-4a41-a0ea-3c3038268b6f",
+        "source": "EDEXCEL jun 2023, Paper 2, Q1(c)",
+        "question": "A student is asked to devise a laboratory synthesis of 1,2-dichloroethane.\n\nThe student suggests reacting ethane with chlorine in the presence of ultraviolet radiation.\n\n**Give two reasons why this is not a good method to prepare 1,2-dichloroethane.**",
+        "marks": 2,
+        "think": [
+          "Radical substitution can't be controlled: you can't choose how many Cl atoms go on, or which carbon they go on.",
+          "So you get a mixture, and the product you want must be separated from it."
+        ],
+        "answer_points": [
+          "You **can't control** how many Cl atoms substitute, or which carbon they go on, so a **mixture** of products forms (such as chloroethane or 1,1-dichloroethane).",
+          "The 1,2-dichloroethane would have to be **separated** from the other products."
+        ],
+        "tip": "Low yield, waste, the chain reaction and the danger of UV all earn nothing here."
+      }
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.3.2.4"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The example to learn is methane with chlorine.",
-                "Explain the reaction as a free-radical substitution with initiation, propagation and termination steps."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "7916014e-7eec-49ba-8b14-e497122935a1",
+        "source": "AQA jun 2018, Paper 2, Q01.3",
+        "question": "Alkanes can be used in free-radical substitution reactions to produce halogenoalkanes.\n\n**Give equations for the propagation steps in the reaction of butane to form 2-chlorobutane.**",
+        "marks": 2,
+        "think": [
+          "2-chlorobutane has Cl on carbon 2, so Cl• must take an H from **carbon 2**.",
+          "That leaves the radical on carbon 2: CH₃CH₂C•HCH₃.",
+          "That radical then takes a Cl from Cl₂ and remakes Cl•."
+        ],
+        "answer_points": [
+          "Cl• + CH₃CH₂CH₂CH₃ → **CH₃CH₂C•HCH₃ + HCl**",
+          "CH₃CH₂C•HCH₃ + Cl₂ → **CH₃CH₂CHClCH₃ + Cl•**"
+        ],
+        "tip": "The radical must be on carbon 2. A wrong radical loses the first mark, though the second step can still score."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
         "CAIE 14.1.2",
         "CAIE 14.1.3"
       ],
+      "worked_example": {
+        "exemplar_id": "ee0f0769-b188-42f9-8449-b1e0e618269e",
+        "source": "CAMBRIDGE jun 2023, Paper 21, Q3(d)(ii)",
+        "question": "Chlorine reacts with methane in a series of reactions to produce chloroalkanes. One of the products of the reaction is CH₂Cl₂, which reacts further to produce CHCl₃.\n\n**Complete the table to show details of the mechanism that forms CHCl₃ from CH₂Cl₂.**\n\nInitiation: ______\n\nPropagation: CH₂Cl₂ + Cl• → ______\n\nTermination: ______ → CHCl₃",
+        "marks": 3,
+        "think": [
+          "Initiation always splits the halogen: Cl₂ → 2Cl•.",
+          "In propagation, Cl• takes an H from CH₂Cl₂, leaving the radical CHCl₂• and HCl.",
+          "Termination joins two radicals to make CHCl₃: CHCl₂• and Cl•."
+        ],
+        "answer_points": [
+          "Initiation: Cl₂ → **2Cl•**",
+          "Propagation: CH₂Cl₂ + Cl• → **CHCl₂• + HCl**",
+          "Termination: **CHCl₂• + Cl•** → CHCl₃"
+        ],
+        "tip": "One mark per row. Dot every radical."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Ethane, step by step",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Your example"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course uses ethane as its example, with chlorine or bromine in UV light. The steps follow the same pattern as methane."
+            },
+            {
+              "type": "equation",
+              "label": "Overall",
+              "formula": "C₂H₆ + Cl₂ → C₂H₅Cl + HCl"
+            },
+            {
+              "type": "steps",
               "items": [
-                "Describe the complete and incomplete combustion of alkanes.",
-                "Use ethane as the example for the free-radical substitution by Cl₂ or Br₂ in ultraviolet light.",
-                "Ethane reacts as CH₃CH₃ + Br₂ → CH₃CH₂Br + HBr, with the same initiation, propagation and termination steps."
+                {
+                  "lead": "Initiation",
+                  "text": "Cl₂ → 2Cl•"
+                },
+                {
+                  "lead": "Propagation 1",
+                  "text": "C₂H₆ + Cl• → C₂H₅• + HCl"
+                },
+                {
+                  "lead": "Propagation 2",
+                  "text": "C₂H₅• + Cl₂ → C₂H₅Cl + Cl•"
+                },
+                {
+                  "lead": "Termination",
+                  "text": "C₂H₅• + Cl• → C₂H₅Cl, or 2Cl• → Cl₂, or 2C₂H₅• → C₄H₁₀"
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "With bromine, swap every Cl for Br: the product is bromoethane, C₂H₅Br."
+            },
+            {
+              "type": "quick-check",
+              "q": "Ethane reacts with bromine instead. What does propagation step 2 make, besides Br•?",
+              "options": [
+                "C₂H₅Br",
+                "C₂H₄Br₂",
+                "HBr"
+              ],
+              "answer": 0,
+              "right": "Right. C₂H₅• + Br₂ → C₂H₅Br + Br•.",
+              "wrong": "Not quite. The ethyl radical takes one Br atom from Br₂."
             }
           ]
         }
@@ -263,8 +855,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "b2b67c28-44bb-48f5-982b-2cdb36edefd8",
       "af401b07-3040-4ae5-a488-697a0373bdc2",
@@ -274,8 +868,11 @@
       "a5fc8f1b-9d01-4d65-a3b6-2d964629551b",
       "b1a018b9-868d-4fd0-a05d-e6f9d620b75b"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "21e529f3-424e-45ed-aa42-cf88553c858a",
+      "85547541-ece6-4a41-a0ea-3c3038268b6f",
+      "7916014e-7eec-49ba-8b14-e497122935a1",
+      "ee0f0769-b188-42f9-8449-b1e0e618269e"
+    ]
   }
 }

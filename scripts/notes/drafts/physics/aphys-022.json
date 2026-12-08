@@ -3,59 +3,72 @@
   "concept_id": "aphys-022",
   "subject": "physics",
   "title": "Charge, current and drift velocity",
-  "key_idea": "Electric current is the rate of flow of charge, and charge always comes in whole multiples of the elementary charge e. In a conductor the carriers drift slowly, and the current is I = nAvq. The number density n explains why conductors, semiconductors and insulators behave so differently.",
+  "key_idea": "Current is the rate of flow of charge, and charge comes only in whole multiples of e. In a conductor the carriers drift slowly, and I = nAvq. The number of carriers per unit volume, n, is why conductors, semiconductors and insulators differ so much.",
   "sections": [
     {
-      "heading": "Charge and current",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A current is a flow of charge carriers. This section defines current and charge and the units that go with them."
+          "text": "An electric current is charged particles on the move. This note counts how much charge flows, what carries it, and how fast those carriers really go."
         },
+        {
+          "type": "analogy",
+          "text": "Picture a long tube packed end to end with marbles. Push one more marble in, and one drops out of the far end at once. Yet each marble has only moved a tiny distance.",
+          "map": [
+            { "emoji": "🔵", "lead": "The marbles", "text": "are the **free electrons**, already filling the whole wire." },
+            { "emoji": "🧪", "lead": "The tube", "text": "is the **wire**." },
+            { "emoji": "👉", "lead": "Your push", "text": "is the **potential difference**. It moves every electron at the same moment, so the lamp lights straight away." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Charge carrier",
-              "meaning": "A particle that carries charge through a material."
-            },
-            {
-              "term": "Electric current",
-              "meaning": "The rate of flow of charge past a point."
-            },
-            {
-              "term": "Coulomb (C)",
-              "meaning": "The unit of charge. One coulomb passes a point each second when the current is one ampere."
-            },
-            {
-              "term": "Elementary charge, e",
-              "meaning": "The size of the charge on a proton or an electron: e = 1.6 × 10⁻¹⁹ C."
-            }
+            { "term": "Charge carrier", "meaning": "A charged particle that is free to move: an electron in a metal, an ion in a solution." },
+            { "term": "Electric current", "meaning": "The rate of flow of charge past a point." },
+            { "term": "Coulomb (C)", "meaning": "The charge that passes a point in 1 s when the current is 1 A: 1 C = 1 A s." },
+            { "term": "Elementary charge, e", "meaning": "The smallest free charge: e = 1.6 × 10⁻¹⁹ C." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a metal wire, what carries the current?",
+          "options": ["Positive ions", "Free electrons", "Protons"],
+          "answer": 1,
+          "right": "Right. The ions in a metal are fixed in place; the free electrons move.",
+          "wrong": "Not quite. In a solid metal, which particles are free to move?"
+        }
+      ]
+    },
+    {
+      "heading": "Current is charge per second",
+      "stop": { "emoji": "⚡", "word": "Charge per second" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop links current, charge and time, then counts the electrons."
         },
         {
           "type": "equation",
           "label": "Current",
-          "formula": "I = ΔQ / Δt",
+          "formula": "I = ΔQ ÷ Δt",
           "arrows": [
-            {
-              "point": "I",
-              "label": "Current (A)"
-            },
-            {
-              "point": "ΔQ",
-              "label": "Charge that flows (C)"
-            },
-            {
-              "point": "Δt",
-              "label": "Time taken (s)"
-            }
-          ]
+            { "point": "I", "label": "Current (A)" },
+            { "point": "ΔQ", "label": "Charge that flows (C)" },
+            { "point": "Δt", "label": "Time taken (s)" }
+          ],
+          "where": ["For a steady current this is Q = It."]
         },
         {
-          "type": "equation",
-          "label": "Charge flowed in a steady current",
-          "formula": "Q = I t"
+          "type": "worked",
+          "items": [
+            "A current of **0.25 A** flows for **3.0 minutes**. Find the charge, and the number of electrons.",
+            "t = 3.0 × 60 = 180 s",
+            "Q = It = 0.25 × 180 = **45 C**",
+            "Number of electrons = Q ÷ e = 45 ÷ 1.6 × 10⁻¹⁹ = **2.8 × 10²⁰**"
+          ]
         },
         {
           "type": "diagram",
@@ -64,171 +77,127 @@
             "alt": "Calculate the charge that flows for a current in milliamperes over a time in minutes.",
             "question": "A current of {I} mA flows in a wire for {t} minutes. Calculate the charge that flows past a point in the wire.",
             "variables": [
-              {
-                "id": "I",
-                "min": 20,
-                "max": 500,
-                "step": 20
-              },
-              {
-                "id": "t",
-                "min": 1,
-                "max": 10,
-                "step": 1
-              }
+              { "id": "I", "min": 20, "max": 500, "step": 20 },
+              { "id": "t", "min": 1, "max": 10, "step": 1 }
             ],
-            "answer": {
-              "formula": "I / 1000 * t * 60",
-              "unit": "C",
-              "decimals": 1
-            },
-            "working": ["I = {I} mA = {I} ÷ 1000 A", "t = {t} × 60 s", "Q = I t = {answer} C"]
+            "answer": { "formula": "I / 1000 * t * 60", "unit": "C", "decimals": 1 },
+            "working": ["I = {I} mA = {I} ÷ 1000 A", "t = {t} × 60 s", "Q = It = {answer} C"]
           }
         },
         {
-          "type": "subheading",
-          "text": "What carries the current"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In **metals** the carriers are free electrons.",
-            "In **electrolytes** (solutions and molten ionic compounds) the carriers are positive and negative ions.",
-            "Electrons carry charge −e and protons carry charge +e."
+            { "emoji": "🔩", "lead": "In metals,", "text": "the carriers are **free electrons**." },
+            { "emoji": "🧂", "lead": "In electrolytes,", "text": "solutions or molten ionic compounds, the carriers are **ions**. Positive ions move one way and negative ions the other, and both add to the current." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Conventional current and electron flow"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "**Conventional current** is drawn from the positive terminal of a source round to the negative terminal.",
-            "**Electron flow** is the real movement of electrons in a metal. It is the opposite way, from negative to positive.",
-            "In an electrolyte, positive ions move with the conventional current and negative ions move against it."
+            { "wrong": "Putting minutes or hours straight into Q = It", "right": "Change the time to seconds first" },
+            { "wrong": "Using mA as A", "right": "Divide by 1000" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "I = ΔQ / Δt, so one ampere is one coulomb per second.",
-            "Q = It for a steady current.",
-            "Conventional current runs from + to −, opposite to electron flow."
-          ]
+          "type": "quick-check",
+          "q": "A charge of 12 C passes a point in 4.0 s. What is the current?",
+          "options": ["48 A", "3.0 A", "0.33 A"],
+          "answer": 1,
+          "right": "Right. I = ΔQ ÷ Δt = 12 ÷ 4.0 = 3.0 A.",
+          "wrong": "Not quite. Current is charge divided by time."
         }
       ]
     },
     {
-      "heading": "Quantised charge",
+      "heading": "Charge comes in lumps",
+      "stop": { "emoji": "🧩", "word": "Only whole e" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Charge is not continuous. The charge on any particle or object is a whole-number multiple of the elementary charge e."
+          "text": "This stop shows that charge is **quantised**: it comes only in whole-number multiples of e."
         },
         {
           "type": "equation",
           "label": "Quantised charge",
-          "formula": "Q = N e",
+          "formula": "Q = Ne",
           "arrows": [
-            {
-              "point": "Q",
-              "label": "Net charge on the object (C)"
-            },
-            {
-              "point": "N",
-              "label": "A whole number, positive or negative"
-            },
-            {
-              "point": "e",
-              "label": "Elementary charge, 1.6 × 10⁻¹⁹ C"
-            }
+            { "point": "Q", "label": "Net charge on the object (C)" },
+            { "point": "N", "label": "A whole number of electrons" },
+            { "point": "e", "label": "Elementary charge, 1.6 × 10⁻¹⁹ C" }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Particle", "Charge"],
-          "rows": [
-            ["Electron", "−e = −1.6 × 10⁻¹⁹ C"],
-            ["Proton", "+e = +1.6 × 10⁻¹⁹ C"],
-            ["Neutron", "0"]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A charge of 2.4 × 10⁻¹⁹ C is not possible, because it is 1.5 times e.",
-            "An object that has lost three electrons has a net charge of +3e."
+            { "emoji": "➖", "lead": "Electron:", "text": "charge **−e**." },
+            { "emoji": "➕", "lead": "Proton:", "text": "charge **+e**. A neutron has no charge." },
+            { "emoji": "🎈", "lead": "An object that loses electrons", "text": "becomes positive. One that gains electrons becomes negative." }
           ]
         },
         {
-          "type": "key-points",
-          "items": ["Every charge is a whole-number multiple of e.", "Electron: −e. Proton: +e."]
+          "type": "worked",
+          "items": [
+            "Can a drop of oil carry a charge of **4.0 × 10⁻¹⁹ C**?",
+            "4.0 × 10⁻¹⁹ ÷ 1.6 × 10⁻¹⁹ = 2.5",
+            "That is not a whole number of electrons, so **no**: no object can have this charge."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A metal sphere loses 5 electrons. What is its net charge?",
+          "options": ["−8.0 × 10⁻¹⁹ C", "+8.0 × 10⁻¹⁹ C", "+5.0 × 10⁻¹⁹ C"],
+          "answer": 1,
+          "right": "Right. It has lost 5 negative charges, so it is +5e = +8.0 × 10⁻¹⁹ C.",
+          "wrong": "Not quite. Losing negative charge leaves the sphere positive. Multiply by e."
         }
       ]
     },
     {
-      "heading": "Drift velocity and I = nAvq",
+      "heading": "Drift velocity",
+      "stop": { "emoji": "🐌", "word": "Slow drift, fast signal" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Free electrons in a metal move quickly and randomly. When a potential difference is applied, they also drift slowly along the wire."
+          "text": "This stop finds how fast the electrons really move along a wire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Free electrons dart about at high speed in random directions. Apply a potential difference and they also drift slowly along the wire. Their average velocity along the wire is the **mean drift velocity**."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Mean drift velocity, v",
-              "meaning": "The average velocity of the charge carriers along the conductor, caused by the electric field."
-            },
-            {
-              "term": "Number density, n",
-              "meaning": "The number of charge carriers per unit volume (m⁻³)."
-            }
+            { "term": "Mean drift velocity, v", "meaning": "The average velocity of the carriers along the conductor. Random motions cancel out; the drift is left." },
+            { "term": "Number density, n", "meaning": "The number of charge carriers per cubic metre (m⁻³)." }
           ]
         },
         {
           "type": "equation",
           "label": "Current in a conductor",
-          "formula": "I = n A v q",
+          "formula": "I = nAvq",
           "arrows": [
-            {
-              "point": "n",
-              "label": "Number density of carriers (m⁻³)"
-            },
-            {
-              "point": "A",
-              "label": "Cross-sectional area (m²)"
-            },
-            {
-              "point": "v",
-              "label": "Mean drift velocity (m/s)"
-            },
-            {
-              "point": "q",
-              "label": "Charge per carrier: e for electrons"
-            }
+            { "point": "n", "label": "Carriers per unit volume (m⁻³)" },
+            { "point": "A", "label": "Cross-sectional area (m²)" },
+            { "point": "v", "label": "Mean drift velocity (m s⁻¹)" },
+            { "point": "q", "label": "Charge per carrier: e for electrons" }
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Volume",
-              "text": "In a time Δt the carriers move a distance vΔt, so a volume A v Δt of the wire passes a point."
-            },
-            {
-              "lead": "Carriers",
-              "text": "That volume holds n A v Δt carriers."
-            },
-            {
-              "lead": "Charge",
-              "text": "Each carries charge q, so ΔQ = n A v Δt q."
-            },
-            {
-              "lead": "Current",
-              "text": "Divide by Δt: I = ΔQ / Δt = n A v q."
-            }
+            { "lead": "Length", "text": "In time Δt each carrier drifts a distance vΔt." },
+            { "lead": "Volume", "text": "So a volume AvΔt of carriers passes a point." },
+            { "lead": "Charge", "text": "That volume holds nAvΔt carriers, with charge ΔQ = nAvΔtq." },
+            { "lead": "Current", "text": "Divide by Δt: I = ΔQ ÷ Δt = **nAvq**." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A copper wire (**n = 8.5 × 10²⁸ m⁻³**) of area **1.0 mm²** carries **2.0 A**. Find the drift velocity.",
+            "A = 1.0 mm² = 1.0 × 10⁻⁶ m²",
+            "v = I ÷ nAq = 2.0 ÷ (8.5 × 10²⁸ × 1.0 × 10⁻⁶ × 1.6 × 10⁻¹⁹) = **1.5 × 10⁻⁴ m s⁻¹**",
+            "That is about 0.15 mm s⁻¹: slower than a snail."
           ]
         },
         {
@@ -237,143 +206,179 @@
             "kind": "slider",
             "alt": "Change the current, the cross-sectional area and the metal to see the electron drift velocity.",
             "inputs": [
-              {
-                "id": "I",
-                "label": "Current",
-                "unit": "A",
-                "min": 0.5,
-                "max": 10,
-                "step": 0.5,
-                "value": 2
-              },
-              {
-                "id": "A",
-                "label": "Cross-sectional area",
-                "unit": "mm²",
-                "min": 0.5,
-                "max": 5,
-                "step": 0.5,
-                "value": 1
-              },
+              { "id": "I", "label": "Current", "unit": "A", "min": 0.5, "max": 10, "step": 0.5, "value": 2 },
+              { "id": "A", "label": "Cross-sectional area", "unit": "mm²", "min": 0.5, "max": 5, "step": 0.5, "value": 1 },
               {
                 "id": "n",
                 "label": "Metal (n in units of 10²⁸ m⁻³)",
                 "choices": [
-                  {
-                    "label": "Silver: 5.9",
-                    "value": 5.9
-                  },
-                  {
-                    "label": "Copper: 8.5",
-                    "value": 8.5
-                  },
-                  {
-                    "label": "Aluminium: 18.1",
-                    "value": 18.1
-                  }
+                  { "label": "Silver: 5.9", "value": 5.9 },
+                  { "label": "Copper: 8.5", "value": 8.5 },
+                  { "label": "Aluminium: 18.1", "value": 18.1 }
                 ]
               }
             ],
-            "outputs": [
-              {
-                "label": "Mean drift velocity",
-                "unit": "mm/s",
-                "formula": "I / (n * A * 1.6)",
-                "decimals": 3
-              }
-            ]
+            "outputs": [{ "label": "Mean drift velocity", "unit": "mm s⁻¹", "formula": "I / (n * A * 1.6)", "decimals": 3 }]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Drift velocity is tiny, often a fraction of a millimetre per second, yet a lamp lights at once because every electron in the circuit starts to drift together.",
-            "For the same current, a thinner wire (smaller A) needs a larger drift velocity.",
-            "For the same current and area, a material with a smaller n needs a larger drift velocity."
+            { "emoji": "🔦", "lead": "Lamp lights at once:", "text": "the wire is already full of electrons, and they all start to drift together." },
+            { "emoji": "🪡", "lead": "Thinner part, same current:", "text": "n and q are the same, so v must be **bigger** where A is smaller." },
+            { "emoji": "🧮", "lead": "Given a total number of electrons?", "text": "Divide by the wire's volume, A × length, to get n." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "I = nAvq, with q = e for electrons.",
-            "Drift velocity is small; the random speed of the electrons is much greater.",
-            "Fewer carriers or a thinner wire means a larger drift velocity for the same current."
-          ]
+          "type": "tip",
+          "text": "Mark schemes accept the letters in any order, I = nAvq or I = Anev. But n must be the **number per unit volume**, not the total number of electrons."
+        },
+        {
+          "type": "quick-check",
+          "q": "The same current flows through a thick wire and then a thin wire of the same metal. Where is the drift velocity bigger?",
+          "options": ["In the thick wire", "In the thin wire", "It is the same in both"],
+          "answer": 1,
+          "right": "Right. v = I ÷ nAq, so a smaller A gives a bigger v.",
+          "wrong": "Not quite. Rearrange I = nAvq for v. What happens to v when A is smaller?"
         }
       ]
     },
     {
       "heading": "Conductors, semiconductors and insulators",
+      "stop": { "emoji": "🧪", "word": "Count the carriers" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The three kinds of material differ mainly in n, the number density of charge carriers."
+          "text": "This stop sorts materials by n, the number of charge carriers per cubic metre."
         },
         {
-          "type": "table",
-          "columns": ["Material", "Number density n", "Conducts?"],
-          "rows": [
-            ["Conductor (metal)", "Very large, about 10²⁸ m⁻³ or more", "Very well"],
-            [
-              "Semiconductor",
-              "Many orders of magnitude smaller than a metal",
-              "Poorly, but better as it warms"
-            ],
-            ["Insulator", "Almost none", "Practically not at all"]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In a semiconductor, heating frees more carriers, so n rises and the material conducts better.",
-            "In an insulator nearly all the electrons are held in their atoms, so I = nAvq is almost zero even for a large potential difference."
+            { "emoji": "🥇", "lead": "Conductor (metal):", "text": "n is huge, about 10²⁸ to 10²⁹ m⁻³. A tiny drift velocity gives a large current." },
+            { "emoji": "💻", "lead": "Semiconductor (silicon):", "text": "n is many orders of magnitude smaller. For the same current, the carriers must drift much faster." },
+            { "emoji": "🧤", "lead": "Insulator (polythene):", "text": "almost no free carriers, so n is nearly zero and there is almost no current." },
+            { "emoji": "🔥", "lead": "Heat or light a semiconductor", "text": "and more electrons break free. n rises, so the current rises. This is how thermistors and LDRs work." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A conductor has a very large n, a semiconductor a much smaller n, an insulator almost none.",
-            "A semiconductor's n increases with temperature."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each material into conductor, semiconductor or insulator.",
+            "prompt": "Is each material a conductor, a semiconductor or an insulator?",
+            "groups": ["Conductor", "Semiconductor", "Insulator"],
+            "items": [
+              { "text": "Copper", "group": 0 },
+              { "text": "Aluminium", "group": 0 },
+              { "text": "Silicon", "group": 1 },
+              { "text": "Germanium", "group": 1 },
+              { "text": "Polythene", "group": 2 },
+              { "text": "Glass", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A semiconductor is warmed and the p.d. across it is kept the same. Why does the current increase?",
+          "options": ["The electrons get bigger", "n increases", "The area increases"],
+          "answer": 1,
+          "right": "Right. Heating frees more charge carriers, so n and the current both rise.",
+          "wrong": "Not quite. Which quantity in I = nAvq does heating change most?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A current of 0.80 A flows for 2.5 minutes. Calculate the charge that passes and the number of electrons this represents.",
-      "a": "Q = It = 0.80 × 150 = 120 C. Number = 120 ÷ 1.6 × 10⁻¹⁹ = 7.5 × 10²⁰ electrons.",
-      "marks": 3
+      "q": "A current of 0.60 A flows for 4.0 minutes. Calculate the charge that passes, and the number of electrons.",
+      "a": "Q = It = 0.60 × 240 = 144 C. Number = 144 ÷ 1.6 × 10⁻¹⁹ = 9.0 × 10²⁰ electrons.",
+      "marks": 3,
+      "points": ["t = 240 s", "Q = It = **144 C**", "N = Q ÷ e = **9.0 × 10²⁰**"]
     },
     {
-      "q": "Show that the equation I = nAvq follows from the definition of current.",
-      "a": "In time Δt carriers in a length vΔt pass a point. That volume is AvΔt and holds nAvΔt carriers. The charge is nAvΔtq, and I = ΔQ/Δt = nAvq.",
-      "marks": 3
+      "q": "Explain why an object can have a charge of 3.2 × 10⁻¹⁹ C but not 2.0 × 10⁻¹⁹ C.",
+      "a": "Charge is quantised: it is always a whole number times e. 3.2 × 10⁻¹⁹ C is 2e, but 2.0 × 10⁻¹⁹ C is 1.25e.",
+      "marks": 2,
+      "points": ["Charge comes in **whole-number multiples of e**.", "3.2 × 10⁻¹⁹ C = 2e, but 2.0 × 10⁻¹⁹ C = 1.25e, not a whole number."]
     },
     {
-      "q": "A copper wire and a silicon rod of the same area carry the same current. Explain why the drift velocity is much larger in the silicon.",
-      "a": "From I = nAvq, v = I / nAq. Silicon has a far smaller number density of charge carriers n, so v must be far larger for the same current.",
-      "marks": 2
+      "q": "A copper wire of area 0.50 mm² carries 1.2 A. Copper has 8.5 × 10²⁸ free electrons per m³. Calculate the mean drift velocity.",
+      "a": "v = I ÷ nAe = 1.2 ÷ (8.5 × 10²⁸ × 0.50 × 10⁻⁶ × 1.6 × 10⁻¹⁹) = 1.8 × 10⁻⁴ m s⁻¹.",
+      "marks": 2,
+      "points": ["v = I ÷ nAe, with A = 0.50 × 10⁻⁶ m²", "v = **1.8 × 10⁻⁴ m s⁻¹**"]
+    },
+    {
+      "q": "Explain, in terms of charge carriers, why a semiconductor's resistance falls as it warms up.",
+      "a": "Heating frees more electrons, so the number density n increases. From I = nAvq, more current flows for the same p.d., so the resistance is lower.",
+      "marks": 2,
+      "points": ["Heating increases the **number density** of carriers, n.", "I = nAvq, so the current is bigger for the same p.d.: **lower resistance**."]
+    },
+    {
+      "q": "The drift velocity in a wire is less than 1 mm s⁻¹. Explain why a lamp still lights as soon as it is switched on.",
+      "a": "The wire is already full of free electrons. When the p.d. is applied, electrons all round the circuit start drifting at the same time, including those in the lamp.",
+      "marks": 2,
+      "points": ["The wire is **already full** of free electrons.", "They all start to drift **at the same moment**, so charge flows in the lamp at once."]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.5.1.1"],
+      "worked_example": {
+        "exemplar_id": "70ef8ed6-f67f-451e-b15c-642b57c50aec",
+        "source": "AQA jun 2019, Paper 1, Q21",
+        "question": "A rubber belt in an electrostatic machine has a width of 0.1 m and moves with speed 0.4 m s⁻¹. Each square metre of the belt carries a charge Q coulomb. The charge is removed and transferred to a metal sphere.\n\n**What is the charge collected by the sphere each second?**",
+        "marks": 1,
+        "think": [
+          "Charge per second is the current. So find how much charge reaches the sphere in 1 s.",
+          "In 1 s, 0.4 m of belt arrives. It is 0.1 m wide: what area is that?",
+          "Each square metre carries Q coulomb."
+        ],
+        "answer_points": [
+          "Area of belt arriving each second = 0.1 × 0.4 = 0.04 m², so the charge collected each second is **0.04Q coulomb**."
+        ],
+        "tip": "Charge per square metre times area per second gives charge per second. Check the units multiply out to C s⁻¹."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Potential difference and resistance",
+          "stop": { "emoji": "🔋", "word": "Energy per coulomb" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Three basic definitions sit alongside current. The next notes use them in full."
+              "text": "Two more definitions sit beside current. The next notes use them in full."
             },
             {
-              "type": "list",
+              "type": "equation",
+              "label": "Potential difference",
+              "formula": "V = W ÷ Q",
+              "arrows": [
+                { "point": "V", "label": "Potential difference (V)" },
+                { "point": "W", "label": "Work done, energy transferred (J)" },
+                { "point": "Q", "label": "Charge (C)" }
+              ],
+              "where": ["So 1 V = 1 J C⁻¹."]
+            },
+            {
+              "type": "equation",
+              "label": "Resistance",
+              "formula": "R = V ÷ I",
+              "arrows": [{ "point": "R", "label": "Resistance (Ω)" }]
+            },
+            {
+              "type": "worked",
               "items": [
-                "Current is the rate of flow of charge: I = ΔQ / Δt.",
-                "Potential difference is the work done per unit charge: V = W / Q.",
-                "Resistance is defined as R = V / I."
+                "A component transfers **12 J** as **2.0 C** pass through it. The current is **0.40 A**.",
+                "V = W ÷ Q = 12 ÷ 2.0 = 6.0 V",
+                "R = V ÷ I = 6.0 ÷ 0.40 = **15 Ω**"
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A 9.0 V battery drives 3.0 C round a circuit. How much energy does it transfer?",
+              "options": ["3.0 J", "27 J", "12 J"],
+              "answer": 1,
+              "right": "Right. W = VQ = 9.0 × 3.0 = 27 J.",
+              "wrong": "Not quite. Rearrange V = W ÷ Q for W."
             }
           ]
         }
@@ -381,48 +386,127 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 3.31", "EDEX 3.41"],
+      "worked_example": {
+        "exemplar_id": "d64572d4-d0b3-40d9-98fb-3577610bcd00",
+        "source": "EDEXCEL jun 2024, Paper 3, Q9(b)",
+        "question": "A student connected a light dependent resistor (LDR) in series with an ammeter and a power supply. He placed the LDR a known distance from a desk lamp, and noted the ammeter reading as he brought the LDR closer to the lamp.\n\n**Explain why the ammeter reading increased as the LDR was brought closer to the lamp.** Your answer should include reference to the charge carriers in the LDR.",
+        "marks": 3,
+        "think": [
+          "Closer to the lamp, more light falls on the LDR. What does light do to its electrons?",
+          "What happens to the number of free electrons per unit volume?",
+          "Link n to the current with I = nqvA."
+        ],
+        "answer_points": [
+          "Photons of light falling on the LDR **release more conduction electrons**.",
+          "So the **number of free electrons per unit volume**, n, increases.",
+          "I = nqvA, so the **current increases**."
+        ],
+        "tip": "Saying only that the resistance falls scores at most 1 mark. The question asks about charge carriers, so name n and use I = nqvA."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Why resistivities are so different",
+          "stop": { "emoji": "📏", "word": "n sets resistivity" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Use I = nqvA to explain the huge range of resistivities between materials."
+              "text": "Resistivity runs from about 10⁻⁸ Ω m for metals to over 10¹⁰ Ω m for good insulators. I = nqvA explains that huge range."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "In a metal, n is very large, so a small drift velocity gives a large current. The resistivity is low.",
-                "In a semiconductor, n is much smaller, so the same potential difference gives a much smaller current. The resistivity is much higher.",
-                "In an insulator, n is almost zero, so the current is tiny and the resistivity is enormous.",
-                "Resistivities run from about 10⁻⁸ Ω m for metals to more than 10¹⁰ Ω m for good insulators."
+                { "emoji": "🥇", "lead": "Metal:", "text": "n is very large, so a small drift velocity gives a large current. The **resistivity is low**." },
+                { "emoji": "💻", "lead": "Semiconductor:", "text": "n is far smaller, so the same p.d. drives a much smaller current. The resistivity is much higher." },
+                { "emoji": "🧤", "lead": "Insulator:", "text": "n is almost zero, so the current is tiny and the resistivity is enormous." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two rods of the same size have the same p.d. across them. One has 10⁶ times fewer carriers per m³. Roughly how does its current compare, if v is similar?",
+              "options": ["The same", "About 10⁶ times smaller", "About 10⁶ times bigger"],
+              "answer": 1,
+              "right": "Right. I = nqvA, so with similar v the current goes with n.",
+              "wrong": "Not quite. In I = nqvA, what happens to I if n is a million times smaller?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 9.1.1", "CAIE 9.1.2", "CAIE 9.1.3", "CAIE 9.1.4"]
+      "spec_codes": ["CAIE 9.1.1", "CAIE 9.1.2", "CAIE 9.1.3", "CAIE 9.1.4"],
+      "worked_example": {
+        "exemplar_id": "155d50e7-a0bb-4d14-8171-18f39eeaf804",
+        "source": "CAMBRIDGE jun 2025, Paper 24, Q5(b)(ii)",
+        "question": "A battery of negligible internal resistance is connected in parallel with two filament lamps A and B. The current in the battery is 3.3 A and the current in lamp A is 1.5 A.\n\nThe filament wire of lamp B has a cross-sectional area of 1.4 × 10⁻⁹ m². The number of free (conduction) electrons per unit volume in the metal of the filament is 3.4 × 10²⁸ m⁻³.\n\n**Calculate the average drift speed of the free electrons in the filament wire of lamp B.**",
+        "marks": 3,
+        "think": [
+          "The lamps are in parallel, so the battery current splits. What is the current in B?",
+          "Use I = Anvq with q = 1.6 × 10⁻¹⁹ C.",
+          "Rearrange for v."
+        ],
+        "answer_points": [
+          "Current in lamp B = 3.3 − 1.5 = 1.8 A",
+          "I = Anvq, so 1.8 = 1.4 × 10⁻⁹ × 3.4 × 10²⁸ × v × 1.6 × 10⁻¹⁹",
+          "v = **0.24 m s⁻¹**"
+        ],
+        "tip": "The first mark is for the current in lamp B. Using the whole 3.3 A from the battery gives the wrong speed."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 4.1.1a",
-        "OCR 4.1.1b",
-        "OCR 4.1.1c",
-        "OCR 4.1.1d",
-        "OCR 4.1.1e",
-        "OCR 4.1.1f",
-        "OCR 4.1.2a",
-        "OCR 4.1.2b",
-        "OCR 4.1.2c"
+      "spec_codes": ["OCR 4.1.1a", "OCR 4.1.1b", "OCR 4.1.1c", "OCR 4.1.1d", "OCR 4.1.1e", "OCR 4.1.1f", "OCR 4.1.2a", "OCR 4.1.2b", "OCR 4.1.2c"],
+      "worked_example": {
+        "exemplar_id": "cd28832b-bcfb-42fa-a36c-3209359bccf2",
+        "source": "OCR jun 2022, Paper 3, Q5(a)(i)",
+        "question": "Microwaves are produced by an alternating current in a transmitter. In a wire in the transmitter, the magnitude of the maximum alternating current is 20 mA. The wire has cross-sectional area 1.4 × 10⁻⁸ m² and is made of a metal with free electron number density 8.0 × 10²⁸ m⁻³.\n\n**Show that the maximum drift velocity of each free electron in the wire is about 0.1 mm s⁻¹.**",
+        "marks": 3,
+        "think": [
+          "The biggest current gives the biggest drift velocity.",
+          "Write I = nAve, then put in every value, with I in amps.",
+          "Give the answer to 2 significant figures before comparing it with 0.1 mm s⁻¹."
+        ],
+        "answer_points": [
+          "I_max = nAv_max e",
+          "v_max = 20 × 10⁻³ ÷ (8.0 × 10²⁸ × 1.6 × 10⁻¹⁹ × 1.4 × 10⁻⁸)",
+          "v_max = **1.1 × 10⁻⁴ m s⁻¹**, which is 0.11 mm s⁻¹, about 0.1 mm s⁻¹"
+        ],
+        "tip": "In a \"show that\", this scheme wants the substitution written out in full and the answer first to 2 or more significant figures."
+      },
+      "extra": [
+        {
+          "heading": "Which way the current flows",
+          "stop": { "emoji": "🔄", "word": "Plus to minus" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Current was given a direction long before anyone knew about electrons. That old choice is still used."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "➡️", "lead": "Conventional current", "text": "flows from the **positive** terminal of the source, round the circuit, to the **negative** terminal." },
+                { "emoji": "⬅️", "lead": "Electron flow", "text": "is the other way, negative to positive, because electrons are negatively charged and are attracted to the positive terminal." },
+                { "emoji": "🧂", "lead": "In an electrolyte,", "text": "positive ions move with the conventional current; negative ions move against it." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In a circuit diagram the conventional current arrow points clockwise. Which way do the electrons in the wires move?",
+              "options": ["Clockwise", "Anticlockwise", "They don't move"],
+              "answer": 1,
+              "right": "Right. Electrons are negative, so they flow opposite to the conventional current.",
+              "wrong": "Not quite. Conventional current is the direction a positive charge would move."
+            }
+          ]
+        }
       ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "180542c6-005d-4b60-9947-f51aa64000a2",
       "3bbb5190-9b26-4e56-847b-4541d13489f1",
@@ -441,8 +525,11 @@
       "5cd4b6df-59cd-4a43-8661-04087188c4bf",
       "d744e4d3-4a9d-4d11-9234-56e8cab34564"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "70ef8ed6-f67f-451e-b15c-642b57c50aec",
+      "d64572d4-d0b3-40d9-98fb-3577610bcd00",
+      "155d50e7-a0bb-4d14-8171-18f39eeaf804",
+      "cd28832b-bcfb-42fa-a36c-3209359bccf2"
+    ]
   }
 }

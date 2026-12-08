@@ -3,442 +3,631 @@
   "concept_id": "abio-008",
   "subject": "biology",
   "title": "Microscopy",
-  "key_idea": "Microscopes let us see cells. Magnification makes an image bigger; resolution is how much detail it shows. Light microscopes are cheap and can view living cells. Electron microscopes resolve far more detail. Image size, real size and magnification are linked by one formula.",
+  "key_idea": "Magnification is how many times bigger the image is. Resolution is how close two points can be and still look separate, so it sets the detail. Light microscopes view living cells in colour; electron microscopes resolve far more. Magnification = image size ÷ real size.",
   "sections": [
     {
-      "heading": "Magnification and resolution",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two ideas describe what a microscope can do. They are not the same, and the difference is often tested."
+          "text": "Cells are far too small to see with your eyes. Microscopes make them visible, and different microscopes show different things. In this note you learn how each microscope works, how to make and draw a slide, and how to work out real sizes."
         },
+        {
+          "type": "analogy",
+          "text": "Zoom in on a small, low-quality photo on your phone. The picture gets bigger, but it turns into a blur of squares. A high-quality photo zoomed the same amount still shows fine detail, such as single hairs.",
+          "map": [
+            { "emoji": "🔎", "lead": "Zooming in", "text": "is **magnification**. It only makes the image bigger." },
+            { "emoji": "🖼️", "lead": "The quality of the photo", "text": "is **resolution**. It decides how much detail there is to see." },
+            { "emoji": "🌫️", "lead": "The blur of squares", "text": "is what you get when you magnify beyond what the resolution allows." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Magnification",
-              "meaning": "How many times larger the image is than the real object."
-            },
-            {
-              "term": "Resolution",
-              "meaning": "The smallest distance between two points at which they can still be seen as separate."
-            },
-            {
-              "term": "Resolving power",
-              "meaning": "The ability of a microscope to show two close points as two points, not a blur."
-            }
+            { "term": "Magnification", "meaning": "How many times larger the image is than the real object." },
+            { "term": "Resolution", "meaning": "The smallest distance between two points that can still be seen as two separate points." },
+            { "term": "Photomicrograph", "meaning": "A photograph taken through a light microscope." },
+            { "term": "Electron micrograph", "meaning": "An image made by an electron microscope." },
+            { "term": "Specimen", "meaning": "The piece of material you are looking at." }
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "A microscope shows two organelles as two separate dots, not one blur. Which property does that depend on?",
+          "options": ["Magnification", "Resolution"],
+          "answer": 1,
+          "right": "Right. Resolution is the ability to tell two close points apart.",
+          "wrong": "Not quite. Making the blur bigger doesn't split it into two."
+        }
+      ]
+    },
+    {
+      "heading": "Magnification and resolution",
+      "stop": { "emoji": "🔍", "word": "Bigger is not clearer" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why the two terms differ, and what limits the resolution of a microscope."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📐", "lead": "Magnification", "text": "makes the image larger. It adds no new detail by itself." },
+            { "emoji": "✨", "lead": "Resolution", "text": "decides how much **detail** you see. A higher resolution separates points that are closer together." },
+            { "emoji": "🌫️", "lead": "Past the limit", "text": "more magnification just gives a bigger blur." }
+          ]
+        },
+        { "type": "subheading", "text": "Why wavelength matters" },
         {
           "type": "list",
           "items": [
-            "Magnifying an image with poor resolution only makes a bigger blur.",
-            "Resolution sets how much **detail** you can see, however large the image is.",
-            "Light waves are long, so a light microscope cannot separate points closer than about 0.2 µm.",
-            "Electrons have a much shorter wavelength, so electron microscopes have a much higher resolution."
+            "Resolution is limited by the **wavelength** of the radiation used. Two points closer than about half the wavelength merge into one.",
+            "Visible light has wavelengths of about 400 to 700 nm. So a light microscope can't resolve points closer than about **0.2 μm** (200 nm).",
+            "A beam of electrons has a far **shorter wavelength**. So electron microscopes resolve points less than 1 nm apart.",
+            "That is why ribosomes and the inner membranes of mitochondria can only be seen with an electron microscope."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Magnification is how much bigger; resolution is how clearly detail is separated.",
-            "A shorter wavelength gives a better resolution."
+            { "wrong": "A higher magnification always shows more detail", "right": "Only a higher resolution shows more detail" },
+            { "wrong": "Resolution is how big the image is", "right": "Resolution is how close two points can be and still look separate" },
+            { "wrong": "Electron microscopes resolve more because they magnify more", "right": "They resolve more because electrons have a shorter wavelength than light" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can't a light microscope show a ribosome, about 25 nm across?",
+          "options": [
+            "Its resolution is limited to about 200 nm by the wavelength of light",
+            "Its magnification is too low",
+            "Ribosomes are transparent"
+          ],
+          "answer": 0,
+          "right": "Yes. Light's wavelength sets a resolution of about 0.2 μm, far bigger than a ribosome.",
+          "wrong": "Not quite. Even magnified more, it would be a blur. What limits detail?"
         }
       ]
     },
     {
       "heading": "Light and electron microscopes",
+      "stop": { "emoji": "🔬", "word": "Light, TEM, SEM" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Three types of microscope are used to study cells. They make images in different ways, so their images look different."
+          "text": "This stop covers how the three microscopes make an image, and what each one can and can't do."
         },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Light microscope",
-            "Transmission electron microscope (TEM)",
-            "Scanning electron microscope (SEM)"
-          ],
-          "rows": [
-            [
-              "Radiation used",
-              "Light",
-              "A beam of electrons passing through the specimen",
-              "A beam of electrons scanned across the surface"
-            ],
-            ["Typical resolution", "About 0.2 µm", "About 0.1 nm", "About 3 to 10 nm"],
-            ["Useful magnification", "Up to about ×1500", "Over ×500 000", "Up to about ×100 000"],
-            [
-              "Image",
-              "Colour if stained, 2D",
-              "Black and white, 2D slice through the cell",
-              "Black and white, 3D view of the surface"
-            ],
-            [
-              "Specimen",
-              "Can be living, thin or thick",
-              "Dead, in a vacuum, in very thin sections",
-              "Dead, in a vacuum, can be thick"
-            ],
-            [
-              "Cost and preparation",
-              "Cheap, small, quick to prepare",
-              "Expensive, large, long and complex preparation",
-              "Expensive, large, complex preparation"
+          "type": "rows",
+          "items": [
+            { "emoji": "💡", "lead": "Light (optical) microscope:", "text": "light passes through a thin specimen and **glass lenses** focus it." },
+            { "emoji": "🎯", "lead": "Transmission electron microscope (TEM):", "text": "a beam of electrons passes **through** a very thin section, focused by **electromagnets**. Dense parts absorb or scatter electrons and look dark." },
+            { "emoji": "🏔️", "lead": "Scanning electron microscope (SEM):", "text": "a beam of electrons is scanned across the **surface**. Electrons bounce off and are collected to build a 3D image." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Light microscope, TEM and SEM compared by radiation, focusing, resolution, magnification, image, specimen and preparation.",
+            "items": ["Light", "TEM", "SEM"],
+            "rows": [
+              { "feature": "Radiation", "values": ["Light", "Electrons through the specimen", "Electrons off the surface"] },
+              { "feature": "Focused by", "values": ["Glass lenses", "Electromagnets", "Electromagnets"] },
+              { "feature": "Resolution, about", "values": ["0.2 μm", "0.2 nm", "20 nm"] },
+              { "feature": "Useful magnification, about", "values": ["×1500", "×500 000 or more", "×100 000"] },
+              { "feature": "Image", "values": ["Colour, 2D", "Black and white, 2D, inside detail", "Black and white, 3D surface"] },
+              { "feature": "Specimen", "values": ["Living or dead, thin", "Dead, very thin, in a vacuum", "Dead, can be thick, in a vacuum"] },
+              { "feature": "Preparation", "values": ["Quick and cheap", "Complex and expensive", "Complex and expensive"] }
             ]
-          ]
+          }
         },
+        {
+          "type": "paragraph",
+          "text": "You don't need to recall exact figures. Know the order: a TEM resolves most, then an SEM, then a light microscope."
+        },
+        { "type": "subheading", "text": "Limitations" },
         {
           "type": "list",
           "items": [
-            "In a TEM, electromagnets focus the electron beam. Dense parts of the specimen absorb or scatter electrons and look dark.",
-            "In an SEM, electrons bounce off the surface and are collected to build up a 3D picture.",
-            "A TEM has a higher resolution than an SEM, but an SEM shows the shape of surfaces.",
-            "An electron microscope must work in a **vacuum**, because air would scatter the electrons."
+            "Electron microscopes need a **vacuum**, because air would scatter the electrons. So the specimen must be dead.",
+            "Electron images are black and white. Colour is sometimes added by computer afterwards.",
+            "A TEM needs extremely thin sections, so it shows a 2D slice, not the whole cell.",
+            "A light microscope can't resolve small organelles, such as ribosomes.",
+            "Preparing a specimen can make **artefacts**: things in the image that weren't in the living cell, such as bubbles or folds."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Limitations"
+          "type": "tip",
+          "text": "Write that a TEM shows **more detail** or smaller organelles. \"Clearer\" is not credited as detail."
         },
         {
-          "type": "list",
-          "items": [
-            "Light microscope: low resolution, so organelles such as ribosomes cannot be seen.",
-            "Electron microscopes: specimens are dead, so no living processes can be watched.",
-            "Preparation can create **artefacts**: structures seen in the image that are not in the living cell.",
-            "Scientists accepted that a structure was a real organelle only when it appeared with different preparation methods and different microscopes."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Light microscopes can view living cells; electron microscopes cannot.",
-            "TEM shows internal detail in 2D; SEM shows surface detail in 3D.",
-            "Artefacts are produced by preparing the specimen, not by the cell."
-          ]
+          "type": "quick-check",
+          "q": "You want to see the 3D shape of a pollen grain's surface. Which microscope do you use?",
+          "options": ["Light microscope", "TEM", "SEM"],
+          "answer": 2,
+          "right": "Right. An SEM scans the surface and gives a 3D image.",
+          "wrong": "Not quite. Which one bounces electrons off the surface?"
         }
       ]
     },
     {
-      "heading": "Preparing and drawing slides",
+      "heading": "Making a slide and drawing it",
+      "stop": { "emoji": "🧫", "word": "Mount, stain, draw" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A temporary mount lets you view cells under a light microscope quickly. The specimen must be thin enough for light to pass through."
+          "text": "This stop covers making a temporary mount for a light microscope, staining it, and drawing what you see."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Cut",
-              "text": "Take a very thin piece of tissue, for example a layer of onion epidermis, with forceps or a scalpel."
-            },
-            {
-              "lead": "Mount",
-              "text": "Place it on a slide in a drop of water, or a drop of stain."
-            },
-            {
-              "lead": "Cover",
-              "text": "Lower a cover slip onto it at an angle, using a mounted needle, so that no air bubbles are trapped."
-            },
-            {
-              "lead": "Blot",
-              "text": "Remove surplus liquid with filter paper, then view at low power first and focus."
-            }
+            { "lead": "Water", "text": "Put a drop of water on a clean glass slide." },
+            { "lead": "Section", "text": "Place a very **thin** section of tissue in the drop, using forceps.", "why": "A single layer of cells lets light pass through, and cells don't overlap." },
+            { "lead": "Cover slip", "text": "Lower a cover slip at an angle with a **mounted needle**.", "why": "This stops air bubbles being trapped, which could look like structures." },
+            { "lead": "Stain", "text": "Add a drop of stain at **one edge** of the cover slip." },
+            { "lead": "Draw through", "text": "Hold **blotting paper** at the other edge to pull the stain under and remove the excess." },
+            { "lead": "View", "text": "Focus on low power first, then move to a higher-power objective lens." }
           ]
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of making a stained temporary mount in order.",
+            "prompt": "Put the steps for a stained temporary mount in order.",
+            "steps": [
+              "Put a drop of water on a slide",
+              "Place a thin section in the drop",
+              "Lower a cover slip at an angle with a mounted needle",
+              "Add stain at one edge of the cover slip",
+              "Pull it through with blotting paper at the other edge",
+              "View on low power first"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Why stain" },
         {
           "type": "list",
           "items": [
-            "A stain makes transparent parts show up. Different stains bind to different structures.",
-            "Iodine in potassium iodide stains starch blue-black and also colours nuclei.",
-            "Methylene blue and eosin are other common stains for animal cells."
+            "Most cell parts are almost transparent. A **stain** adds contrast, so they show up.",
+            "**Iodine** in potassium iodide solution stains starch grains blue-black.",
+            "**Methylene blue** stains nuclei blue in animal cells. **Eosin** stains cytoplasm pink."
           ]
         },
+        { "type": "subheading", "text": "Drawing what you see" },
         {
-          "type": "subheading",
-          "text": "Biological drawings"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use a sharp pencil and a clear, single, unbroken line. No shading or colouring.",
-            "Draw what you see, in proportion, and large enough to fill most of the space.",
-            "Draw whole cells or the outlines of tissues, not every cell in view.",
-            "Label with ruled lines that touch the structure and do not cross. Give the drawing a title and its magnification."
+            { "emoji": "✏️", "lead": "Lines:", "text": "a sharp pencil, clear single lines, no shading or colouring." },
+            { "emoji": "⚖️", "lead": "Proportions:", "text": "draw structures in their correct **relative sizes**, large enough to fill most of the space." },
+            { "emoji": "👀", "lead": "What you see:", "text": "only what is really there. For a tissue, draw a few whole cells or the outlines of the layers." },
+            { "emoji": "📏", "lead": "Labels:", "text": "ruled lines that touch the structure and never cross. Add a title and the magnification." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A thin specimen, a stain and an air-free cover slip give a good light microscope image.",
-            "A drawing shows clear lines, correct proportions and ruled labels."
+            { "wrong": "Dropping the stain into the middle of the specimen", "right": "Add it at one edge and draw it through with blotting paper" },
+            { "wrong": "Lowering the cover slip flat", "right": "Lower it at an angle with a mounted needle" },
+            { "wrong": "Shading the nucleus to show it is dark", "right": "Draw an outline only" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do you lower the cover slip at an angle?",
+          "options": ["To avoid trapping air bubbles", "To spread the stain", "To make the section thinner"],
+          "answer": 0,
+          "right": "Yes. Air bubbles could hide cells or be mistaken for structures.",
+          "wrong": "Not quite. What could get trapped under a cover slip dropped flat?"
         }
       ]
     },
     {
       "heading": "Calculating magnification and size",
+      "stop": { "emoji": "🧮", "word": "Image over actual" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Magnification links the size of the image to the real size of the object. Both must be in the same unit before you divide."
+          "text": "This stop covers the magnification formula, unit changes, and how to use a scale bar."
         },
         {
           "type": "equation",
           "label": "Magnification",
           "formula": "magnification = size of image ÷ size of real object",
           "arrows": [
-            {
-              "point": "size of image",
-              "label": "Measured on the drawing or micrograph"
-            }
+            { "point": "size of image", "label": "Measured with a ruler" },
+            { "point": "size of real object", "label": "Its actual size" }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Unit", "Symbol", "Conversion"],
-          "rows": [
-            ["Millimetre", "mm", "1 mm = 1000 µm"],
-            ["Micrometre", "µm", "1 µm = 1000 nm"],
-            ["Nanometre", "nm", "1 nm = 0.001 µm"]
-          ]
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "Measure",
-              "text": "Measure the image with a ruler, for example 45 mm across a cell."
-            },
-            {
-              "lead": "Convert",
-              "text": "Change both lengths to the same unit. 45 mm = 45 000 µm."
-            },
-            {
-              "lead": "Divide",
-              "text": "If the real width is 15 µm: 45 000 ÷ 15 = ×3000."
-            }
+            { "emoji": "📏", "lead": "1 mm", "text": "= 1000 μm (micrometres)." },
+            { "emoji": "🔬", "lead": "1 μm", "text": "= 1000 nm (nanometres)." },
+            { "emoji": "🧩", "lead": "Which to use:", "text": "mm for tissues, μm for cells, nm for organelles and viruses." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Rearrange the equation to find the real size: real size = size of image ÷ magnification. Always give the unit and say if the answer is a width or a length."
+          "text": "Put both sizes in the **same unit** before you divide. Magnification has no unit: write it as ×3000."
+        },
+        { "type": "subheading", "text": "Finding the magnification" },
+        {
+          "type": "worked",
+          "items": [
+            "A cell's image is 45 mm wide. Its real width is 15 μm.",
+            "Change the image size to μm: 45 × 1000 = 45 000 μm.",
+            "Magnification = 45 000 ÷ 15 = 3000, so ×3000."
+          ]
+        },
+        { "type": "subheading", "text": "Finding the real size" },
+        {
+          "type": "equation",
+          "label": "Rearranged",
+          "formula": "size of real object = size of image ÷ magnification"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A mitochondrion is 36 mm long in an electron micrograph at ×12 000.",
+            "Change to μm: 36 × 1000 = 36 000 μm.",
+            "Real length = 36 000 ÷ 12 000 = 3 μm."
+          ]
+        },
+        { "type": "subheading", "text": "Scale bars and lenses" },
+        {
+          "type": "list",
+          "items": [
+            "A **scale bar** is a line on the image labelled with the real length it stands for. Treat it as an object of known size.",
+            "Total magnification of a light microscope = eyepiece lens × objective lens. A ×10 eyepiece with a ×40 objective gives 10 × 40 = 400, so ×400.",
+            "Changing the magnification changes the image size only. The **real size** of the specimen never changes."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A scale bar 20 mm long is labelled 10 μm. A cell in the same image is 50 mm wide.",
+            "Magnification = 20 000 μm ÷ 10 μm = 2000, so ×2000.",
+            "Real width of the cell = 50 000 μm ÷ 2000 = 25 μm."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
             "alt": "A magnification calculation with new numbers each time.",
-            "question": "A cell has a real width of {actual} µm. Its image on a micrograph is {image} mm wide. Calculate the magnification.",
+            "question": "A cell has a real width of {actual} μm. Its image on a micrograph is {image} mm wide. Calculate the magnification.",
             "variables": [
-              {
-                "id": "actual",
-                "min": 4,
-                "max": 20,
-                "step": 2
-              },
-              {
-                "id": "image",
-                "min": 20,
-                "max": 80,
-                "step": 10
-              }
+              { "id": "actual", "min": 4, "max": 20, "step": 2 },
+              { "id": "image", "min": 20, "max": 80, "step": 10 }
             ],
-            "answer": {
-              "formula": "image * 1000 / actual",
-              "unit": "×",
-              "decimals": 0,
-              "tolerance_percent": 2
-            },
+            "answer": { "formula": "image * 1000 / actual", "unit": "×", "decimals": 0, "tolerance_percent": 2 },
             "working": [
-              "Convert the image to µm: {image} mm × 1000 = {image} × 1000 µm.",
-              "Magnification = image size ÷ real size = ({image} × 1000) ÷ {actual}.",
+              "Change the image size to μm: multiply {image} mm by 1000.",
+              "Divide the image size in μm by the real width, {actual} μm.",
               "Magnification = ×{answer}"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Put image and object in the same unit before dividing.",
-            "Magnification has no unit; it is written as ×3000.",
-            "Rearrange to find the real size or the image size."
+            { "wrong": "Dividing 45 mm by 15 μm and getting ×3", "right": "Convert to the same unit first: 45 000 μm ÷ 15 μm" },
+            { "wrong": "Adding the eyepiece and objective lens powers", "right": "Multiply them" },
+            { "wrong": "Giving magnification a unit, such as μm", "right": "It has none: write ×3000" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A cell is 5 μm wide. You switch from the ×10 to the ×40 objective lens. How wide is the cell itself now?",
+          "options": ["5 μm", "20 μm", "1.25 μm"],
+          "answer": 0,
+          "right": "Right. Only the image gets bigger. The real width stays 5 μm.",
+          "wrong": "Not quite. Does a lens change the specimen, or only its image?"
         }
       ]
     },
     {
-      "heading": "Eyepiece graticule and stage micrometer",
+      "heading": "Measuring with a graticule",
+      "stop": { "emoji": "📏", "word": "Calibrate, then count" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An eyepiece graticule is a ruler in the eyepiece lens. Its divisions have no real size until they are calibrated."
+          "text": "This stop covers how to measure a cell you are looking at down a light microscope."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Eyepiece graticule",
-              "meaning": "A scale in the eyepiece. Its divisions are arbitrary units."
-            },
-            {
-              "term": "Stage micrometer",
-              "meaning": "A slide with a scale of known length, for example divisions of 10 µm."
-            },
-            {
-              "term": "Calibration",
-              "meaning": "Working out the real length of one graticule division."
-            }
+            { "term": "Eyepiece graticule", "meaning": "A scale inside the eyepiece. Its divisions have no fixed size." },
+            { "term": "Stage micrometer", "meaning": "A slide with a scale of known length, often divisions of 10 μm (0.01 mm)." },
+            { "term": "Calibration", "meaning": "Working out the real length of one graticule division at a given magnification." }
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Line up",
-              "text": "Put the stage micrometer on the stage and line its scale up with the graticule."
-            },
-            {
-              "lead": "Count",
-              "text": "Count how many graticule divisions match a known length on the stage micrometer."
-            },
-            {
-              "lead": "Calibrate",
-              "text": "Divide the known length by the number of graticule divisions. 100 µm over 40 divisions gives 2.5 µm per division."
-            },
-            {
-              "lead": "Measure",
-              "text": "Replace the micrometer with the specimen. Count the divisions across a cell and multiply by 2.5 µm."
-            }
+            { "lead": "Line up", "text": "Put the stage micrometer on the stage. Line its scale up with the graticule." },
+            { "lead": "Count", "text": "Find how many graticule divisions match a known length on the micrometer." },
+            { "lead": "Divide", "text": "Known length ÷ number of graticule divisions = length of one division." },
+            { "lead": "Measure", "text": "Swap in your specimen. Count the divisions across a cell and multiply.", "why": "The graticule stays in the eyepiece, so it lies over the specimen too." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "10 micrometer divisions of 10 μm = 100 μm. They match 40 graticule divisions.",
+            "One graticule division = 100 ÷ 40 = 2.5 μm.",
+            "A cell spans 12 graticule divisions: 12 × 2.5 = 30 μm wide."
           ]
         },
         {
           "type": "list",
           "items": [
-            "Calibrate again every time you change the objective lens, because the scale of the image changes.",
-            "Take several measurements and find a mean, because cells vary in size.",
-            "Use mm for large structures, µm for cells and nm for organelles and viruses."
+            "**Recalibrate** whenever you change the objective lens. At four times the magnification, each division covers a quarter of the length: 2.5 ÷ 4 = 0.625 μm.",
+            "Measure several cells across the same part, such as the widest point, and take a mean.",
+            "The graticule measures specimens. You can't use it to calibrate the stage micrometer: that works the other way round."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Calibrate with the stage micrometer, then use the graticule to measure.",
-            "Calibrate separately for each objective lens."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A graticule calibration and measurement with new numbers each time.",
+            "question": "{n} stage micrometer divisions, each 10 μm, line up with {g} eyepiece graticule divisions. A cell spans {c} graticule divisions. How wide is the cell?",
+            "variables": [
+              { "id": "n", "min": 5, "max": 20, "step": 5 },
+              { "id": "g", "min": 20, "max": 100, "step": 10 },
+              { "id": "c", "min": 5, "max": 30, "step": 1 }
+            ],
+            "answer": { "formula": "n * 10 / g * c", "unit": "μm", "decimals": 1, "tolerance_percent": 2 },
+            "working": [
+              "Known length = {n} × 10 μm.",
+              "One graticule division = known length ÷ {g}.",
+              "Cell width = one division × {c} = {answer} μm."
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "You calibrate with the ×10 objective, then switch to ×40. What must you do?",
+          "options": ["Recalibrate with the stage micrometer", "Multiply by 40", "Nothing: the graticule is the same"],
+          "answer": 0,
+          "right": "Yes. The graticule divisions now cover a smaller real length, so recalibrate.",
+          "wrong": "Not quite. The graticule's divisions stay the same, but the image under them has grown."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain the difference between magnification and resolution.",
-      "a": "Magnification is how many times bigger the image is than the real object. Resolution is the smallest distance at which two points can be seen as separate, so it determines the detail seen.",
-      "marks": 2
+      "q": "A friend says resolution is how much bigger a microscope makes things. Say what resolution really means.",
+      "a": "The ability to distinguish between two points close together, or the smallest distance at which two points can be seen as separate.",
+      "marks": 1,
+      "points": ["The ability to **distinguish between two points** that are close together."]
     },
     {
-      "q": "A cell has an image 60 mm wide on a micrograph with a magnification of ×1200. Calculate its real width in µm.",
-      "a": "Real size = image size ÷ magnification = 60 mm ÷ 1200 = 0.05 mm = 50 µm.",
-      "marks": 3
+      "q": "An image of a cell is 60 mm wide at a magnification of ×1200. Calculate the real width of the cell in μm.",
+      "a": "60 mm = 60 000 μm. 60 000 ÷ 1200 = 50 μm.",
+      "marks": 2,
+      "points": ["Converts to the same unit: 60 mm = **60 000 μm**.", "60 000 ÷ 1200 = **50 μm**."]
     },
     {
-      "q": "Explain why a transmission electron microscope shows more detail than a light microscope, and give one limitation of using it.",
-      "a": "Electrons have a much shorter wavelength than light, so the microscope has a greater resolution and can show separate points that are closer together. Any one limitation: specimens must be dead, in a vacuum, in very thin sections, or can have artefacts.",
-      "marks": 3
+      "q": "Explain why a transmission electron microscope shows more detail than a light microscope, and give one limitation of it.",
+      "a": "Electrons have a much shorter wavelength than light, so the TEM has a higher resolution. Limitation: specimens must be dead, in a vacuum and very thin, or the image is black and white.",
+      "marks": 3,
+      "points": [
+        "Electrons have a **shorter wavelength** than light.",
+        "So the TEM has a **higher resolution** and shows smaller structures.",
+        "Any one limitation: dead specimens, vacuum, very thin sections, no colour, complex preparation."
+      ]
+    },
+    {
+      "q": "Explain why an eyepiece graticule must be calibrated again after changing the objective lens.",
+      "a": "The magnification changes, so each graticule division now covers a different real length.",
+      "marks": 2,
+      "points": ["The **magnification** changes.", "So one graticule division is a **different real length**."]
+    },
+    {
+      "q": "A student sees a fold in an electron micrograph that was not in the living cell. What is it called, and what caused it?",
+      "a": "An artefact, caused by preparing the specimen.",
+      "marks": 2,
+      "points": ["An **artefact**.", "Made by **preparing the specimen**, not by the cell."]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.2.1.3a", "AQA 3.2.1.3b", "AQA 3.2.1.3c", "AQA 3.2.1.3d"],
+      "worked_example": {
+        "exemplar_id": "1bd5ba5e-f6fc-4ca2-92ee-2c3bdd86ad55",
+        "source": "AQA jun 2017, Paper 1, Q10.1",
+        "question": "**Contrast how an optical microscope and a transmission electron microscope work and contrast the limitations of their use when studying cells.**",
+        "marks": 6,
+        "think": [
+          "Contrast means each point is a pair: \"a TEM… whereas an optical microscope…\".",
+          "First how they work: what radiation, and what focuses it.",
+          "Then what follows: resolution and detail.",
+          "Then the limits: living or dead, colour, thickness, preparation."
+        ],
+        "answer_points": [
+          "A TEM uses **electrons**, whereas an optical microscope uses **light**.",
+          "A TEM focuses with **electromagnets**, whereas an optical microscope uses glass lenses.",
+          "A TEM has a **greater resolution**.",
+          "So a TEM shows smaller organelles, or **more detail** inside them.",
+          "A TEM views only **dead** specimens, whereas an optical microscope can view living ones.",
+          "A TEM shows **no colour**, whereas an optical microscope can.",
+          "A TEM needs **thinner** specimens and a more complex, time-consuming preparation."
+        ],
+        "tip": "\"Clearer\" is not accepted for detail. Points about artefacts earn nothing here."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Cell fractionation",
+          "stop": { "emoji": "🌀", "word": "Break, filter, spin" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Cell fractionation separates organelles so that they can be studied. It has two stages: homogenisation, then ultracentrifugation."
+              "text": "Your course also asks how organelles are separated so they can be studied. Cell fractionation does it in two stages: homogenisation, then ultracentrifugation."
             },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Cell fractionation: tissue is homogenised in a cold, isotonic, buffered solution, filtered, then spun at increasing speeds so organelles settle out heaviest first.",
+                "stops": [
+                  { "emoji": "🧊", "label": "Homogenise", "word": "In cold solution" },
+                  { "emoji": "🧹", "label": "Filter", "word": "Remove debris" },
+                  { "emoji": "🌀", "label": "Spin slowly", "word": "Nuclei settle" },
+                  { "emoji": "⏩", "label": "Spin faster", "word": "Lighter organelles settle" }
+                ]
+              }
+            },
+            { "type": "subheading", "text": "The solution" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🧊", "lead": "Cold:", "text": "slows enzymes, so they don't digest the organelles." },
+                { "emoji": "💧", "lead": "Isotonic:", "text": "the same water potential as the tissue, so organelles don't burst or shrink by **osmosis**." },
+                { "emoji": "⚗️", "lead": "Buffered:", "text": "keeps the pH constant, so enzymes and other proteins aren't denatured." }
+              ]
+            },
+            { "type": "subheading", "text": "Ultracentrifugation" },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Homogenise",
-                  "text": "Break the cells open in a blender, in a cold, isotonic, buffered solution."
-                },
-                {
-                  "lead": "Filter",
-                  "text": "Filter out whole cells and large debris."
-                },
-                {
-                  "lead": "Spin slowly",
-                  "text": "Spin the filtrate in a centrifuge. The heaviest organelles, the nuclei, form a pellet at the bottom."
-                },
-                {
-                  "lead": "Spin faster",
-                  "text": "Pour off the liquid above the pellet (the supernatant) and spin it faster. The next heaviest organelles form the next pellet."
-                }
+                { "lead": "Homogenise", "text": "Blend or grind the tissue to break open the cells and release the organelles." },
+                { "lead": "Filter", "text": "Remove whole cells and large debris." },
+                { "lead": "Spin slowly", "text": "The heaviest organelles, the **nuclei**, form a **pellet** at the bottom." },
+                { "lead": "Spin faster", "text": "Pour the liquid above, the **supernatant**, into a new tube and spin it at a higher speed. The next heaviest organelles form the next pellet." }
               ]
             },
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "The pellets come out heaviest first: nuclei, then chloroplasts, then mitochondria, then lysosomes, then endoplasmic reticulum, then ribosomes."
+            },
+            {
+              "type": "tip",
+              "text": "Isotonic stops **organelles** bursting. Mark schemes refuse it if you say it stops cells bursting: the cells have already been broken open."
+            },
+            { "type": "subheading", "text": "Artefacts or organelles" },
+            {
+              "type": "paragraph",
+              "text": "Early electron micrographs showed many structures. For a long time scientists debated which were real organelles and which were artefacts of preparation. A structure was accepted as real once it showed up with different preparation methods and different microscopes."
+            },
+            {
+              "type": "quick-check",
+              "q": "After the first slow spin, which organelle is mostly in the pellet?",
+              "options": ["Nuclei", "Ribosomes", "Mitochondria"],
+              "answer": 0,
+              "right": "Right. Nuclei are the heaviest, so they settle at the lowest speed.",
+              "wrong": "Not quite. The heaviest organelles settle first."
+            }
+          ]
+        }
+      ]
+    },
+    "ocr_alevel": {
+      "spec_codes": ["OCR 2.1.1a", "OCR 2.1.1b", "OCR 2.1.1c", "OCR 2.1.1d", "OCR 2.1.1e", "OCR 2.1.1f"],
+      "worked_example": {
+        "exemplar_id": "6eed32ac-7edf-4033-93c8-58fdd7bd080a",
+        "source": "OCR jun 2019, Paper 3, Q1(a)(iv)",
+        "question": "Sago pondweed is an underwater plant.\n\nA student stained a sago pondweed sample to improve the contrast between cellular components when viewed under a microscope. The student used this procedure:\n\n• Use forceps to place the sample on a glass slide.\n• Use a pipette to place two drops of the stain in the centre of the sample.\n• Carefully lower a cover slip onto the sample, keeping the cover slip parallel with the slide as it is lowered.\n\n**Describe two improvements the student should make to their staining procedure.**",
+        "marks": 2,
+        "think": [
+          "Read each step and ask what could go wrong with it.",
+          "Stain dropped in the centre: where should it go instead?",
+          "A cover slip lowered flat: what does that trap?"
+        ],
+        "answer_points": [
+          "Place the stain at the **edge** of the sample, not the centre.",
+          "Lower the cover slip **at an angle**, or use a mounted needle.",
+          "Use **blotting paper** to draw the stain through or remove the excess.",
+          "Use more than one stain to improve contrast."
+        ],
+        "tip": "Any two of these score. Using forceps or laying the sample flat earns nothing."
+      },
+      "extra": [
+        {
+          "heading": "Differential staining and annotation",
+          "stop": { "emoji": "🎨", "word": "Stains that pick" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks how stains tell different cell parts and cell types apart, and how to annotate a drawing."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "The order of the pellets, from heaviest to lightest, is nuclei, chloroplasts, mitochondria, lysosomes, endoplasmic reticulum and ribosomes.",
-                "**Cold** slows enzymes, so the organelles are not digested.",
-                "**Isotonic** has the same water potential as the cells, so organelles do not burst or shrink by osmosis.",
-                "A **buffer** keeps the pH constant so that enzymes are not denatured."
+                { "term": "Differential staining", "meaning": "Using stains that bind to some structures or cell types and not others, so they look different." }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🧬", "lead": "Acetic orcein", "text": "stains **chromosomes** dark red, so dividing cells are easy to spot." },
+                { "emoji": "🔵", "lead": "Methylene blue", "text": "stains DNA, so nuclei show blue." },
+                { "emoji": "🌸", "lead": "Eosin", "text": "stains cytoplasm pink." }
+              ]
+            },
+            { "type": "subheading", "text": "The Gram stain" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Crystal violet", "text": "Stains all the bacteria purple." },
+                { "lead": "Iodine", "text": "Fixes the crystal violet to the cells." },
+                { "lead": "Alcohol", "text": "Washes the crystal violet out of bacteria with **thin** cell walls.", "why": "Thick walls hold the dye in, so the difference appears here." },
+                { "lead": "Safranin", "text": "Stains the now colourless thin-walled bacteria **pink**. In thick-walled bacteria the purple hides it." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "So **Gram-positive** bacteria, with thick walls, stay purple. **Gram-negative** bacteria, with thin walls, end up pink."
+            },
+            { "type": "subheading", "text": "Annotated diagrams" },
+            {
+              "type": "paragraph",
+              "text": "An annotated diagram is a labelled drawing with short notes added. Each note says what the structure is and what it does, or how it suits its job. You can draw whole cells, or cells as they sit in a section of tissue."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which step makes thin-walled bacteria lose their purple colour?",
+              "options": ["Adding alcohol", "Adding iodine", "Adding safranin"],
+              "answer": 0,
+              "right": "Right. Alcohol removes the crystal violet from thin walls.",
+              "wrong": "Not quite. Iodine fixes the dye, and safranin adds pink afterwards."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 1.1.1", "CAIE 1.1.2", "CAIE 1.1.3", "CAIE 1.1.4", "CAIE 1.1.5"]
-    },
-    "ocr_alevel": {
-      "spec_codes": [
-        "OCR 2.1.1a",
-        "OCR 2.1.1b",
-        "OCR 2.1.1c",
-        "OCR 2.1.1d",
-        "OCR 2.1.1e",
-        "OCR 2.1.1f"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Differential staining uses stains that bind to different parts of a cell, so that components and cell types can be told apart."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Acetic orcein stains chromosomes dark red or purple, so dividing cells are easy to find.",
-                "The Gram stain separates bacteria into two types: Gram-positive cells stay purple and Gram-negative cells appear pink.",
-                "Stained sections of tissue show the shape and arrangement of cells in the tissue.",
-                "The image from a light microscope shows colour, but electron microscope images are black and white and may be coloured by computer afterwards."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "Annotated diagrams add notes to a drawing. The notes say what each structure is and how it is suited to its function."
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 1.1.1", "CAIE 1.1.2", "CAIE 1.1.3", "CAIE 1.1.4", "CAIE 1.1.5"],
+      "worked_example": {
+        "exemplar_id": "7fe8dcf9-eb2a-42ec-82d3-2cbe06319cd6",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q1(b)(ii)",
+        "question": "The smallest object a student can see without the use of a microscope is 0.2 mm in length.\n\n**Explain whether the student would be able to see a cell of length 250 μm without the use of a microscope.**",
+        "marks": 1,
+        "think": [
+          "The two lengths are in different units. Change one so they match.",
+          "0.2 mm × 1000 = 200 μm.",
+          "Compare: 250 μm is bigger than 200 μm."
+        ],
+        "answer_points": [
+          "**Yes**, because 0.2 mm = **200 μm**, and the cell, at 250 μm, is longer than this.",
+          "Or: 250 μm = 0.25 mm, which is more than 0.2 mm."
+        ],
+        "tip": "\"Yes\" alone scores nothing. The mark needs the units matched and the two lengths compared."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "3eda2138-8230-4cae-8a16-b15fdc6ce456",
       "f97ff381-395d-405e-abc5-f7ebd2719316",
@@ -456,8 +645,10 @@
       "19e31fea-2a1f-425f-a35f-1b8ed5997901",
       "271d46b9-9856-45eb-9deb-f44ead019d07"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "1bd5ba5e-f6fc-4ca2-92ee-2c3bdd86ad55",
+      "6eed32ac-7edf-4033-93c8-58fdd7bd080a",
+      "7fe8dcf9-eb2a-42ec-82d3-2cbe06319cd6"
+    ]
   }
 }

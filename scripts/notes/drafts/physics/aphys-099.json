@@ -3,14 +3,159 @@
   "concept_id": "aphys-099",
   "subject": "physics",
   "title": "Communication systems",
-  "key_idea": "A communication system turns information into an electrical signal, modulates it onto a carrier, sends it along a transmission path, then reverses the process. Parallel LC circuits select a wanted frequency. AM and FM are two ways of modulating a carrier.",
+  "key_idea": "A communication system puts information onto a carrier, sends it along wire, fibre or radio, and takes it off again. AM varies the carrier's amplitude, FM its frequency. An LC circuit picks one station, and TDM lets signals take turns on one channel.",
   "sections": [
     {
-      "heading": "LC resonance filters",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A parallel LC circuit, an inductor and a capacitor side by side, responds strongly at one frequency. It is used to select a wanted signal."
+          "text": "A phone call, a radio station and a TV link all do the same job: carry information from one place to another, in real time. Each one is a chain of stages, and each stage has one purpose."
+        },
+        {
+          "type": "analogy",
+          "text": "To post a small note across the country, you put it in a parcel on a delivery van. The van does the travelling. At the other end the parcel is opened and the note taken out.",
+          "map": [
+            {
+              "emoji": "📝",
+              "lead": "The note",
+              "text": "is the **information signal**: speech, music or data."
+            },
+            {
+              "emoji": "🚚",
+              "lead": "The van",
+              "text": "is the **carrier wave**: a high-frequency wave that travels well."
+            },
+            {
+              "emoji": "📦",
+              "lead": "Packing and unpacking",
+              "text": "are **modulation** and **demodulation**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Carrier wave",
+              "meaning": "A wave of fixed frequency, given to one station, that carries the information."
+            },
+            {
+              "term": "Information signal",
+              "meaning": "The lower-frequency signal you want to send."
+            },
+            {
+              "term": "Modulation",
+              "meaning": "Changing the carrier's amplitude or frequency to follow the information signal."
+            },
+            {
+              "term": "Bandwidth",
+              "meaning": "The range of frequencies a signal takes up, or a channel can carry."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "The chain"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every real-time system follows the same chain. At the sending end, the information is turned into a signal, put onto the carrier and sent out."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Sending end: an input transducer such as a microphone turns the information into an electrical signal, the modulator puts it onto the carrier, an amplifier boosts its power, and the transmitter aerial sends it out.",
+            "stops": [
+              {
+                "emoji": "🎤",
+                "label": "Input transducer",
+                "word": "Into a signal"
+              },
+              {
+                "emoji": "〰️",
+                "label": "Modulator",
+                "word": "Onto the carrier"
+              },
+              {
+                "emoji": "📢",
+                "label": "Amplifier",
+                "word": "More power"
+              },
+              {
+                "emoji": "📡",
+                "label": "Transmitter",
+                "word": "Sends it out"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The **transmission path** (wire, fibre or radio waves) carries it. The receiving end then undoes each step in reverse."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Receiving end: the receiver aerial picks up the weak signal, an amplifier boosts it, the demodulator takes the information off the carrier, and an output transducer such as a loudspeaker turns it back into sound.",
+            "stops": [
+              {
+                "emoji": "📡",
+                "label": "Receiver",
+                "word": "Picks it up"
+              },
+              {
+                "emoji": "📢",
+                "label": "Amplifier",
+                "word": "Boosts it"
+              },
+              {
+                "emoji": "📦",
+                "label": "Demodulator",
+                "word": "Off the carrier"
+              },
+              {
+                "emoji": "🔈",
+                "label": "Output transducer",
+                "word": "Back to sound"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which stage takes the information back off the carrier?",
+          "options": [
+            "The demodulator",
+            "The modulator",
+            "The transmitter"
+          ],
+          "answer": 0,
+          "right": "Right. The demodulator undoes what the modulator did.",
+          "wrong": "Not quite. Which stage undoes the packing?"
+        }
+      ]
+    },
+    {
+      "heading": "Tuning in with an LC circuit",
+      "stop": {
+        "emoji": "📻",
+        "word": "Pick one station"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An aerial picks up every station at once. The first stage of a receiver is a parallel LC circuit, an inductor and a capacitor side by side, which picks out one frequency."
         },
         {
           "type": "equation",
@@ -23,65 +168,141 @@
             },
             {
               "point": "L",
+              "in": "(LC)",
               "label": "Inductance (H)"
             },
             {
               "point": "C",
+              "in": "(LC)",
               "label": "Capacitance (F)"
+            }
+          ],
+          "where": [
+            "You use this equation; you don't derive it."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏋️",
+              "lead": "Inductance is like mass:",
+              "text": "it resists changes in current, as a mass resists changes in speed."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "Capacitance is like the spring:",
+              "text": "it stores energy as charge builds up, as a spring stores energy as it stretches."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Energy swaps:",
+              "text": "between the capacitor's electric field and the inductor's magnetic field, as a mass on a spring swaps kinetic and elastic energy."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Only parallel resonance arrangements are required. The derivation is not required.",
-            "The circuit is like a **mass on a spring**. Inductance is the analogue of the mass and capacitance is the analogue of the spring.",
-            "Energy swings back and forth between the inductor's magnetic field and the capacitor's electric field, as a mass-spring system swaps kinetic and elastic energy."
-          ]
+          "type": "paragraph",
+          "text": "At f₀ the circuit resonates: the voltage across it is large for that frequency and small for others. It acts as a **filter**. Change C, and f₀ changes, so a different station is picked."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "A practice question. Calculate the resonant frequency of a parallel LC circuit.",
-            "question": "A parallel LC circuit has L = {L} mH and C = {C} nF. Calculate the resonant frequency in kHz.",
-            "variables": [
-              {
-                "id": "L",
-                "min": 1,
-                "max": 10,
-                "step": 1
+            "kind": "figure",
+            "title": "Energy response curve",
+            "alt": "Relative energy against frequency in kHz. A peak of 1.0 at 600 kHz. The energy falls to 0.5 at 585 kHz and 615 kHz, and to 0.06 at 540 kHz and 660 kHz.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "frequency in kHz",
+                "min": 540,
+                "max": 660,
+                "step": 40
               },
-              {
-                "id": "C",
-                "min": 10,
-                "max": 100,
-                "step": 10
-              }
-            ],
-            "answer": {
-              "formula": "1 / (2 * 3.14159265 * sqrt(L * 0.001 * C * 0.000000001)) / 1000",
-              "unit": "kHz",
-              "decimals": 1
-            },
-            "working": [
-              "f₀ = 1 ÷ (2π√(LC))",
-              "L = {L} × 10⁻³ H and C = {C} × 10⁻⁹ F",
-              "f₀ = {answer} kHz"
-            ]
+              "y": {
+                "title": "relative energy",
+                "min": 0,
+                "max": 1,
+                "step": 0.25
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "response",
+                  "points": [
+                    [
+                      540,
+                      0.06
+                    ],
+                    [
+                      550,
+                      0.08
+                    ],
+                    [
+                      560,
+                      0.12
+                    ],
+                    [
+                      570,
+                      0.2
+                    ],
+                    [
+                      580,
+                      0.36
+                    ],
+                    [
+                      585,
+                      0.5
+                    ],
+                    [
+                      590,
+                      0.69
+                    ],
+                    [
+                      595,
+                      0.9
+                    ],
+                    [
+                      600,
+                      1.0
+                    ],
+                    [
+                      605,
+                      0.9
+                    ],
+                    [
+                      610,
+                      0.69
+                    ],
+                    [
+                      615,
+                      0.5
+                    ],
+                    [
+                      620,
+                      0.36
+                    ],
+                    [
+                      630,
+                      0.2
+                    ],
+                    [
+                      640,
+                      0.12
+                    ],
+                    [
+                      650,
+                      0.08
+                    ],
+                    [
+                      660,
+                      0.06
+                    ]
+                  ]
+                }
+              ]
+            }
           }
-        },
-        {
-          "type": "subheading",
-          "text": "Response curve and Q factor"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The **energy (voltage) response curve** plots the energy or voltage across the circuit against frequency.",
-            "It has a peak at f₀. The current response curve is not required.",
-            "The **bandwidth** f_B is the width of the curve at the 50% energy points."
-          ]
         },
         {
           "type": "equation",
@@ -90,189 +311,331 @@
           "arrows": [
             {
               "point": "Q",
+              "in": "Q =",
               "label": "Quality factor (no unit)"
             },
             {
               "point": "f_B",
-              "label": "Bandwidth at 50% energy points (Hz)"
+              "label": "Bandwidth at 50% energy (Hz)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "In the graph, the 50% energy points are 585 kHz and 615 kHz, so f_B = 30 kHz and Q = 600 ÷ 30 = 20."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A high Q means a narrow, sharp peak, so the circuit selects one frequency well.",
-            "A low Q means a broad peak."
+            {
+              "emoji": "🎯",
+              "lead": "High Q:",
+              "text": "a narrow, tall peak. The circuit is **selective**: it picks one station cleanly."
+            },
+            {
+              "emoji": "🫓",
+              "lead": "Low Q:",
+              "text": "a broad peak. Neighbouring stations overlap, and more noise gets through."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "f₀ = 1 ÷ (2π√(LC)) for a parallel LC circuit.",
-            "Q = f₀ ÷ f_B, using the width at the 50% energy points.",
-            "Inductance acts like mass and capacitance like a spring."
+            "An LC circuit has L = **2.0 mH** and C = **50 pF**. Its bandwidth at the 50% energy points is 25 kHz.",
+            "LC = 2.0 × 10⁻³ × 50 × 10⁻¹² = 1.0 × 10⁻¹³, and √(1.0 × 10⁻¹³) = 3.16 × 10⁻⁷",
+            "f₀ = 1 ÷ (2π × 3.16 × 10⁻⁷) = **5.0 × 10⁵ Hz** (503 kHz)",
+            "Q = 503 ÷ 25 ≈ **20**"
           ]
-        }
-      ]
-    },
-    {
-      "heading": "Principles of a communication system",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A real-time communication system is a chain of stages. Only the purpose of each stage is required."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "Block diagram of a communication system from information input through transducer, modulator, amplifier, transmitter, transmission path, receiver, amplifier, demodulator and output transducer to information output.",
-            "steps": [
-              "Information input",
-              "Input transducer",
-              "Modulator",
-              "Amplifier and transmitter",
-              "Transmission path",
-              "Receiver and amplifier",
-              "Demodulator and output transducer"
+            "kind": "practice",
+            "alt": "Find the resonant frequency of a parallel LC circuit.",
+            "question": "A parallel LC circuit has L = {L} mH and C = {C} pF. Calculate its resonant frequency in kHz.",
+            "variables": [
+              {
+                "id": "L",
+                "min": 1,
+                "max": 5,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "min": 20,
+                "max": 200,
+                "step": 20
+              }
+            ],
+            "answer": {
+              "formula": "1 / (2 * 3.14159265 * sqrt(L * 0.001 * C * 0.000000000001)) / 1000",
+              "unit": "kHz",
+              "decimals": 0,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "f₀ = 1 ÷ (2π√(LC))",
+              "L = {L} × 10⁻³ H and C = {C} × 10⁻¹² F",
+              "f₀ = {answer} kHz"
             ]
           }
         },
         {
-          "type": "table",
-          "columns": ["Stage", "Purpose"],
-          "rows": [
-            [
-              "Input transducer (e.g. microphone)",
-              "Changes the information into an electrical signal"
-            ],
-            ["Modulator", "Puts the information signal onto a carrier wave"],
-            ["Amplifier", "Increases the signal's power"],
-            ["Transmitter (e.g. aerial)", "Sends the signal into the transmission path"],
-            ["Transmission path (e.g. radio waves)", "Carries the signal to the receiver"],
-            ["Receiver (e.g. aerial)", "Picks up the signal and selects the wanted one"],
-            ["Demodulator", "Recovers the information signal from the carrier"],
-            [
-              "Output transducer (e.g. loudspeaker)",
-              "Changes the electrical signal back into the information"
-            ]
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Leaving pF or mH unconverted",
+              "right": "Turn them into F and H before you use the equation"
+            },
+            {
+              "wrong": "Measuring f_B at half the peak height on a voltage curve",
+              "right": "f_B is the width at the 50% energy points"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The system turns information into a signal, sends it, then recovers it.",
-            "The modulator puts the information on a carrier and the demodulator takes it off."
-          ]
+          "type": "quick-check",
+          "q": "You turn the variable capacitor to a larger capacitance. What happens to the frequency the circuit picks?",
+          "options": [
+            "It falls",
+            "It rises",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. f₀ = 1 ÷ (2π√(LC)), so a bigger C gives a lower f₀.",
+          "wrong": "Not quite. C is under the square root on the bottom of the fraction."
         }
       ]
     },
     {
       "heading": "Transmission media",
+      "stop": {
+        "emoji": "🌐",
+        "word": "Wire, glass or air"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The transmission path can be a wire, an optic fibre or an electromagnetic wave."
+          "text": "The transmission path can be metal wire, optic fibre, or electromagnetic waves through the air. Compare them on data rate, cost and security."
         },
         {
           "type": "table",
-          "columns": ["Medium", "Advantages", "Disadvantages"],
+          "columns": [
+            "Medium",
+            "Advantages",
+            "Disadvantages"
+          ],
           "rows": [
             [
-              "Metal wire",
-              "Cheap and simple to install",
-              "Low data rate; signal loss and noise over distance; easy to tap"
+              "Metal wire (twisted pair or coaxial cable)",
+              "Cheap; simple to install and join",
+              "Low bandwidth, so low data rate; signal loss and interference over distance; easy to tap"
             ],
             [
               "Optic fibre",
-              "Very high data rate; low loss; hard to tap",
-              "More costly to install and join"
+              "Huge bandwidth, so very high data rate; low loss; immune to electrical interference; hard to tap",
+              "Costly to lay and to join"
             ],
             [
               "Radio and microwave",
-              "No cable needed; reaches many receivers",
-              "Limited bandwidth; open to interception; affected by weather and obstacles"
+              "No cable to lay; reaches moving and remote receivers; one transmitter reaches many",
+              "Limited bandwidth; easy to intercept; affected by weather and obstacles"
+            ]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📶",
+              "lead": "Bandwidth sets data capacity:",
+              "text": "the wider the band a medium can carry, the more data each second it can send."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "Security:",
+              "text": "fibre must be physically broken into to read it; a radio signal can be picked up by anyone in range."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A link must carry a great deal of data and be hard to eavesdrop on. Which medium suits it best?",
+          "options": [
+            "Optic fibre",
+            "Radio",
+            "Twisted-pair wire"
+          ],
+          "answer": 0,
+          "right": "Right. Fibre has the largest bandwidth and has to be broken into to be read.",
+          "wrong": "Not quite. Think about bandwidth and how easy each is to tap."
+        }
+      ]
+    },
+    {
+      "heading": "Radio paths and satellites",
+      "stop": {
+        "emoji": "🛰️",
+        "word": "Beyond the horizon"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "How a radio wave gets from transmitter to receiver depends on its frequency."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Band",
+            "Typical frequency",
+            "Path",
+            "How it travels"
+          ],
+          "rows": [
+            [
+              "Long wave",
+              "about 30 kHz to 300 kHz",
+              "Ground wave",
+              "Wavelengths of km **diffract** round the Earth's curved surface"
+            ],
+            [
+              "Short wave",
+              "about 3 MHz to 30 MHz",
+              "Sky wave",
+              "**Refracted** in the ionosphere until it reflects back to Earth, then can bounce again"
+            ],
+            [
+              "Microwave",
+              "about 1 GHz to 100 GHz",
+              "Space wave",
+              "Passes straight through the ionosphere: needs **line of sight**, masts or a satellite"
             ]
           ]
         },
         {
           "type": "subheading",
-          "text": "How radio waves travel"
+          "text": "Satellite links"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Ground wave**: follows the surface of the Earth.",
-            "**Sky wave**: refracted and reflected by the ionosphere back to Earth, which allows long range.",
-            "Long-wavelength radiation **diffracts** around the Earth's surface.",
-            "Microwaves pass straight through the ionosphere, so a line of sight or a satellite is needed."
+            {
+              "emoji": "⬆️",
+              "lead": "Up-link and down-link:",
+              "text": "the satellite receives on one frequency and sends on another, for example about 6 GHz up and 4 GHz down."
+            },
+            {
+              "emoji": "🔇",
+              "lead": "Why different:",
+              "text": "the satellite's powerful transmitter would **de-sense** its own sensitive receiver if they shared a frequency."
+            },
+            {
+              "emoji": "🌍",
+              "lead": "Geostationary:",
+              "text": "orbits once a day above the equator, about 36 000 km up, so it stays over one spot and the link is permanent."
+            },
+            {
+              "emoji": "⏳",
+              "lead": "The cost:",
+              "text": "the long path adds a noticeable delay. A low-orbit satellite is closer but passes overhead, so it links two places only for short periods."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Satellite systems"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A satellite receives the signal on an up-link and sends it back on a down-link.",
-            "Up- and down-links use different frequencies, so the satellite's strong output does not de-sense its own receiver.",
-            "Satellite systems typically use microwave frequencies of a few GHz to over 10 GHz, for example about 6 GHz up and 4 GHz down."
+            "A signal goes up to a geostationary satellite 36 000 km above the transmitter, then 36 000 km back down.",
+            "Distance = 2 × 3.6 × 10⁷ = 7.2 × 10⁷ m",
+            "Time = 7.2 × 10⁷ ÷ (3.0 × 10⁸) = **0.24 s**, before any processing time."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Wire, optic fibre and radio differ in data rate, cost and security.",
-            "Sky waves, ground waves and diffraction carry radio beyond the horizon.",
-            "Satellite up- and down-links use different frequencies."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Time-division multiplexing",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Multiplexing lets several signals share one transmission path."
-        },
-        {
-          "type": "list",
-          "items": [
-            "In **time-division multiplexing** the path is divided into short time slots.",
-            "Each signal is sampled and sent in its own slot, one after another, in a repeating pattern.",
-            "The receiver separates the slots again and rebuilds each signal.",
-            "The sampling must be fast enough, and the transmitter and receiver must stay in step."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Several signals share one path by taking turns in short time slots.",
-            "The receiver must separate the slots and stay in step with the transmitter."
-          ]
+          "type": "quick-check",
+          "q": "Which path does a 15 GHz link between two hilltop masts use?",
+          "options": [
+            "Straight through the ionosphere, as a space wave",
+            "Reflected by the ionosphere, as a sky wave",
+            "Along the ground, as a ground wave"
+          ],
+          "answer": 0,
+          "right": "Right. Microwaves pass straight through the ionosphere, so the masts must be in line of sight.",
+          "wrong": "Not quite. What does the ionosphere do to microwaves?"
         }
       ]
     },
     {
       "heading": "AM and FM",
+      "stop": {
+        "emoji": "〰️",
+        "word": "Shape the carrier"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Modulation puts an information signal onto a high-frequency carrier wave. Circuit details and detailed mathematics are not required."
+          "text": "Modulation puts the information onto the carrier. You need to know what each kind looks like and how much bandwidth it needs, not the circuits."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In **amplitude modulation (AM)** the carrier's amplitude varies with the information signal. Its frequency stays the same.",
-            "In **frequency modulation (FM)** the carrier's frequency varies with the information signal. Its amplitude stays the same.",
-            "From a graph of signal voltage against time, the carrier frequency is that of the fast oscillations, and the information frequency is that of the slow variation in amplitude (AM) or frequency (FM)."
+            {
+              "emoji": "📏",
+              "lead": "Amplitude modulation (AM):",
+              "text": "the carrier's **amplitude** follows the information signal. Its frequency stays fixed. On a voltage–time graph the peaks are evenly spaced, but their height rises and falls with the information signal."
+            },
+            {
+              "emoji": "🎵",
+              "lead": "Frequency modulation (FM):",
+              "text": "the carrier's **frequency** follows the information signal. Its amplitude stays fixed. On a voltage–time graph the peaks all have the same height, but bunch together and spread apart with the information signal. The largest shift in frequency is the **deviation**, Δf."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Bandwidth"
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "What an AM signal contains",
+            "alt": "Bar chart of relative amplitude against frequency in kHz for a 10 kHz carrier amplitude-modulated by a 1 kHz signal: the carrier at 10 kHz has amplitude 1.0, and two side frequencies at 9 kHz and 11 kHz each have 0.25.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "frequency in kHz",
+                "categories": [
+                  "9",
+                  "10",
+                  "11"
+                ]
+              },
+              "y": {
+                "title": "relative amplitude",
+                "min": 0,
+                "max": 1,
+                "step": 0.25
+              },
+              "series": [
+                {
+                  "name": "AM signal",
+                  "values": [
+                    0.25,
+                    1,
+                    0.25
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "An AM signal holds the carrier plus side frequencies at the carrier ± the information frequency. So it spreads from f_c − f_M to f_c + f_M: a bandwidth of 2f_M."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "On a voltage–time graph of an AM signal, the slow outline traced by the peaks is the **envelope**.",
+            "Say the envelope repeats every 1.0 ms: the information frequency is 1 ÷ 0.0010 = **1000 Hz**.",
+            "Say 10 fast cycles fit in that 1.0 ms: the carrier frequency is 10 ÷ 0.0010 = **1.0 × 10⁴ Hz**. That is the spectrum in the bar chart."
+          ]
         },
         {
           "type": "equation",
@@ -281,7 +644,7 @@
           "arrows": [
             {
               "point": "f_M",
-              "label": "Highest information signal frequency (Hz)"
+              "label": "Highest information frequency (Hz)"
             }
           ]
         },
@@ -292,54 +655,247 @@
           "arrows": [
             {
               "point": "Δf",
-              "label": "Maximum change in carrier frequency (Hz)"
+              "label": "Frequency deviation (Hz)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "FM needs a wider bandwidth than AM for the same information signal.",
-            "The data capacity of a channel depends on its bandwidth: a wider bandwidth carries more data.",
-            "Bandwidth availability differs between media. Optic fibre has far more than a radio channel."
+            "Speech up to **4.5 kHz** is sent by AM: bandwidth = 2 × 4.5 = **9.0 kHz**.",
+            "Music up to 12 kHz is sent by FM with Δf = 50 kHz: bandwidth = 2 × (50 + 12) = **124 kHz**.",
+            "A 300 kHz stretch of spectrum fits 300 ÷ 9.0 = 33 of the AM channels, but only 2 of the FM ones."
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the bandwidth of an FM signal.",
+            "question": "An FM transmitter has a frequency deviation of {df} kHz. The highest information frequency is {fm} kHz. Calculate the bandwidth.",
+            "variables": [
+              {
+                "id": "df",
+                "min": 30,
+                "max": 100,
+                "step": 10
+              },
+              {
+                "id": "fm",
+                "min": 5,
+                "max": 9,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "2 * (df + fm)",
+              "unit": "kHz",
+              "decimals": 0,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "bandwidth = 2(Δf + f_M)",
+              "bandwidth = 2 × ({df} + {fm})",
+              "bandwidth = {answer} kHz"
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "AM varies the carrier amplitude and FM varies the carrier frequency.",
-            "AM bandwidth = 2f_M and FM bandwidth = 2(Δf + f_M)."
+            {
+              "emoji": "🛡️",
+              "lead": "FM resists noise:",
+              "text": "noise mostly changes amplitude, and FM carries no information in its amplitude."
+            },
+            {
+              "emoji": "📡",
+              "lead": "AM needs less bandwidth:",
+              "text": "more stations fit a band, which is why the long and medium wave bands use AM."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "When you compare bandwidth with the space available, mark schemes want the sum written out, then a conclusion drawn from it."
+        },
+        {
+          "type": "quick-check",
+          "q": "For the same information signal, which needs the wider bandwidth?",
+          "options": [
+            "FM",
+            "AM",
+            "They need the same"
+          ],
+          "answer": 0,
+          "right": "Right. FM adds the deviation: 2(Δf + f_M) is bigger than 2f_M.",
+          "wrong": "Not quite. Compare the two bandwidth equations."
+        }
+      ]
+    },
+    {
+      "heading": "Time-division multiplexing",
+      "stop": {
+        "emoji": "⏳",
+        "word": "Take turns"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Multiplexing** lets several signals share one channel. In time-division multiplexing (TDM) they take turns."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Time-division multiplexing: one sample from signal A, then B, then C share the line in turn; at the far end each sample goes back to its own output; then the pattern repeats.",
+            "stops": [
+              {
+                "emoji": "🅰️",
+                "label": "Slot A",
+                "word": "Sample of A"
+              },
+              {
+                "emoji": "🅱️",
+                "label": "Slot B",
+                "word": "Sample of B"
+              },
+              {
+                "emoji": "©️",
+                "label": "Slot C",
+                "word": "Sample of C"
+              },
+              {
+                "emoji": "🔁",
+                "label": "Next frame",
+                "word": "Repeat"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Sample",
+              "text": "Each signal is sampled and coded as bits."
+            },
+            {
+              "lead": "Interleave",
+              "text": "One sample from each signal is sent in its own short **time slot**, one after another. One set of slots is a **frame**."
+            },
+            {
+              "lead": "Separate",
+              "text": "The receiver, kept in step by a synchronising signal, sends each slot to the right output and rebuilds each signal.",
+              "why": "Out of step, samples would go to the wrong signal."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Four signals share a link. Each is sampled 8000 times a second.",
+            "There are 8000 frames a second, so one frame lasts 125 μs.",
+            "Each signal's slot is 125 ÷ 4 = **31.25 μs**, about 31 μs."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In TDM, what must the receiver do to rebuild each signal?",
+          "options": [
+            "Stay in step and send each slot to its own output",
+            "Filter each signal out by its frequency",
+            "Amplify all the slots together"
+          ],
+          "answer": 0,
+          "right": "Right. The signals are told apart by when they arrive, not by frequency.",
+          "wrong": "Not quite. How are the signals told apart in TDM?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Calculate the resonant frequency of a parallel LC circuit with L = 5.0 mH and C = 20 nF.",
-      "a": "f₀ = 1 ÷ (2π√(5.0 × 10⁻³ × 20 × 10⁻⁹)) = 1 ÷ (2π × 1.0 × 10⁻⁵) ≈ 1.6 × 10⁴ Hz (16 kHz).",
-      "marks": 3
+      "q": "The capacitance in a receiver's tuning circuit is increased. State and explain the effect on the station received.",
+      "a": "f₀ = 1 ÷ (2π√(LC)), so a larger C lowers the resonant frequency. The circuit now selects a station with a lower carrier frequency.",
+      "marks": 2,
+      "points": [
+        "Resonant frequency decreases, as f₀ = 1 ÷ (2π√(LC))",
+        "A lower-frequency station is selected"
+      ]
     },
     {
-      "q": "A filter has f₀ = 1000 kHz and a bandwidth of 20 kHz at the 50% energy points. Calculate Q and state what it shows.",
-      "a": "Q = 1000 ÷ 20 = 50. The high value shows a narrow, sharp response that selects one frequency well.",
-      "marks": 3
+      "q": "A parallel LC circuit has L = 0.40 mH and C = 160 pF. Its bandwidth at the 50% energy points is 18 kHz. Calculate its resonant frequency and Q factor.",
+      "a": "f₀ = 1 ÷ (2π√(0.40 × 10⁻³ × 160 × 10⁻¹²)) = 6.3 × 10⁵ Hz (629 kHz). Q = 629 ÷ 18 ≈ 35.",
+      "marks": 3,
+      "points": [
+        "Correct substitution into f₀ = 1 ÷ (2π√(LC))",
+        "f₀ = 6.3 × 10⁵ Hz",
+        "Q ≈ 35"
+      ]
     },
     {
-      "q": "An information signal has a highest frequency of 5.0 kHz. The carrier frequency changes by up to 15 kHz in FM. Calculate the bandwidth for AM and for FM.",
-      "a": "AM: 2 × 5.0 = 10 kHz. FM: 2 × (15 + 5.0) = 40 kHz.",
-      "marks": 3
+      "q": "An information signal has a highest frequency of 6.0 kHz. Calculate the bandwidth needed to send it by AM, and by FM with a deviation of 40 kHz.",
+      "a": "AM: 2 × 6.0 = 12 kHz. FM: 2 × (40 + 6.0) = 92 kHz.",
+      "marks": 2,
+      "points": [
+        "AM bandwidth = 12 kHz",
+        "FM bandwidth = 92 kHz"
+      ]
+    },
+    {
+      "q": "On a graph of an AM signal, the envelope repeats every 0.50 ms, and 40 carrier cycles fit in that time. State the information frequency and the carrier frequency.",
+      "a": "Information frequency = 1 ÷ 0.00050 = 2000 Hz. Carrier frequency = 40 ÷ 0.00050 = 8.0 × 10⁴ Hz (80 kHz).",
+      "marks": 2,
+      "points": [
+        "Information frequency = 2.0 kHz",
+        "Carrier frequency = 80 kHz"
+      ]
+    },
+    {
+      "q": "Six signals share one link by time-division multiplexing. Each is sampled 10 000 times a second. Calculate the length of each time slot.",
+      "a": "One frame lasts 1 ÷ 10 000 = 1.0 × 10⁻⁴ s = 100 μs. Each slot is 100 ÷ 6 = 16.7 μs.",
+      "marks": 2,
+      "points": [
+        "Frame time = 100 μs",
+        "Slot = 16.7 μs"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.13.3.1", "AQA 3.13.6.1", "AQA 3.13.6.2", "AQA 3.13.6.3", "AQA 3.13.6.4"]
+      "spec_codes": [
+        "AQA 3.13.3.1",
+        "AQA 3.13.6.1",
+        "AQA 3.13.6.2",
+        "AQA 3.13.6.3",
+        "AQA 3.13.6.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "7974bdb0-2f6e-4c11-af19-f2305e5110ae",
+        "source": "AQA jun 2018, Paper 3 (BE), Q03.5",
+        "question": "Approximately 20 radio stations use amplitude modulation (AM) to broadcast to people living in the London area. Another 35 AM stations broadcast to people outside the London area. However, these broadcasts can still be received in London.\n\nThe allocated frequency spectrum for all these broadcasts is in the range 540 kHz to 1600 kHz.\n\n**Suggest whether all these stations can broadcast hi-fi music using the full audio frequency of 20 kHz.**",
+        "marks": 3,
+        "think": [
+          "Count every station a listener in London can pick up.",
+          "Work out the AM bandwidth one station needs for 20 kHz audio.",
+          "Compare the total needed with the width of the band, and say what happens if it doesn't fit."
+        ],
+        "answer_points": [
+          "Each station needs an AM bandwidth of 2 × 20 = **40 kHz**",
+          "20 + 35 = 55 stations, needing 55 × 40 = **2200 kHz**: about twice the 1060 kHz available",
+          "So the stations would overlap, giving **interference** (cross-talk): they can't all broadcast full hi-fi"
+        ],
+        "tip": "Equivalent arguments and calculations are accepted, but the conclusion must follow from a sum you have shown."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "e423b96f-b4f8-4d12-ba48-273f5d49a07a",
       "cec99d6f-f268-4b45-b7a0-63a7c98af33e",
@@ -347,8 +903,8 @@
       "ecf97e02-cd42-47a3-9345-4cc7fe34abed",
       "3c5289b1-94cc-4a8b-b735-fffc0156c0ae"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "7974bdb0-2f6e-4c11-af19-f2305e5110ae"
+    ]
   }
 }

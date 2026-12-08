@@ -3,163 +3,360 @@
   "concept_id": "aphys-002",
   "subject": "physics",
   "title": "Errors, uncertainties, precision and accuracy",
-  "key_idea": "No measurement is exact. Random errors scatter readings, and systematic errors shift them all one way. Every result carries an uncertainty, which can be written as an absolute or percentage value and combined when quantities are added, multiplied or raised to powers.",
+  "key_idea": "No measurement is exact. Random errors scatter readings and systematic errors shift them all one way. Every result has an uncertainty, written as an absolute or percentage value, and you combine them by fixed rules when quantities are added, multiplied or raised to powers.",
   "sections": [
     {
-      "heading": "Random and systematic errors",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Errors are the differences between a reading and the true value. They fall into two types with different effects."
+          "text": "Every measurement you make is a little bit off. Physicists don't hide that: they say how far off it could be. This note covers where errors come from, how to put a number on them, and how to make them smaller."
+        },
+        {
+          "type": "analogy",
+          "text": "Throw five darts at a bullseye. They might land in a tight bunch, or spread all over. And the bunch might sit on the bullseye, or off to one side because your aim is always pulled left.",
+          "map": [
+            {
+              "emoji": "🎯",
+              "lead": "The bullseye",
+              "text": "is the **true value** you are trying to measure."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Darts spread all over",
+              "text": "show **random error**: the readings scatter. A tight bunch is **precise**."
+            },
+            {
+              "emoji": "↖️",
+              "lead": "A bunch pulled to one side",
+              "text": "shows **systematic error**: every reading is off the same way, so it isn't **accurate**."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "True value",
+              "meaning": "The value you would get from a perfect measurement. You never know it exactly."
+            },
+            {
+              "term": "Error",
+              "meaning": "The difference between a measured value and the true value."
+            },
+            {
+              "term": "Uncertainty",
+              "meaning": "The range either side of a result that the true value is likely to lie in, such as ± 0.5 cm."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Five darts land close together, but far from the bullseye. What does that show?",
+          "options": ["Precise and accurate", "Precise but not accurate", "Accurate but not precise"],
+          "answer": 1,
+          "right": "Right. They agree with each other, so they're precise. They miss the true value, so they aren't accurate.",
+          "wrong": "Not quite. Precise means close to each other. Accurate means close to the bullseye."
+        }
+      ]
+    },
+    {
+      "heading": "Two kinds of error",
+      "stop": { "emoji": "🎲", "word": "Random or systematic" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Errors come in two kinds. They do different things to your readings, so you deal with them in different ways."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Random error",
-              "meaning": "An error that makes repeated readings scatter unpredictably above and below the true value."
+              "meaning": "Makes repeated readings scatter unpredictably above and below the true value."
             },
             {
               "term": "Systematic error",
-              "meaning": "An error that shifts every reading by the same amount or the same proportion, in the same direction."
+              "meaning": "Shifts every reading the same way, by the same amount or the same proportion."
             },
             {
               "term": "Zero error",
-              "meaning": "A systematic error where the instrument reads a non-zero value when it should read zero."
+              "meaning": "A systematic error where an instrument doesn't read zero when it should."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Random error", "Systematic error"],
-          "rows": [
-            ["Effect on readings", "scatter about the true value", "all shifted one way"],
-            [
-              "Effect on the mean",
-              "reduced by averaging many readings",
-              "not reduced by averaging"
-            ],
-            [
-              "Examples",
-              "reaction time, reading a scale by eye",
-              "zero error, a clock that runs fast"
-            ],
-            [
-              "Reduced by",
-              "repeating and taking a mean",
-              "calibrating, or correcting for the zero error"
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎲",
+              "lead": "Random error",
+              "text": "comes from things like reaction time or judging a moving pointer. **Repeat and take a mean** to reduce its effect."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Systematic error",
+              "text": "comes from things like a zero error or a clock running fast. Averaging doesn't help: **check the zero, calibrate**, or correct every reading."
+            },
+            {
+              "emoji": "📈",
+              "lead": "On a graph,",
+              "text": "random error scatters points about the line. A zero error shifts the whole line, so the intercept is wrong but the gradient isn't."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Sort sources of error into random and systematic.",
+            "prompt": "Sort each source of error into the right group.",
+            "groups": ["Random error", "Systematic error"],
+            "items": [
+              { "text": "Reaction time starting a stopwatch", "group": 0 },
+              { "text": "Judging the top of a swing by eye", "group": 0 },
+              { "text": "A draught moving a pendulum", "group": 0 },
+              { "text": "An ammeter reading 0.02 A with no current", "group": 1 },
+              { "text": "A metre rule with its end worn away", "group": 1 },
+              { "text": "Always reading a scale from above", "group": 1 },
+              { "text": "A balance not set to zero", "group": 1 }
             ]
-          ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "A zero error shifts every reading by the same amount, so the whole graph line is shifted.",
-            "On a graph of y against x, a systematic error often shows as an intercept that is not where it should be.",
-            "A large scatter of points about the best-fit line shows random error."
-          ]
+          "type": "tip",
+          "text": "Mark schemes give no credit for saying that repeating readings **eliminates systematic error**. Repeating and averaging only reduces the effect of **random** error."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Random errors scatter readings and are reduced by taking a mean.",
-            "Systematic errors (including zero errors) shift every reading and are not removed by averaging."
-          ]
+          "type": "quick-check",
+          "q": "A newton-meter reads 0.3 N with nothing hanging on it. What should you do?",
+          "options": ["Take more readings and average them", "Subtract 0.3 N from every reading", "Use a bigger load"],
+          "answer": 1,
+          "right": "Yes. That's a zero error. Correct every reading, or reset the meter to zero.",
+          "wrong": "Not quite. Every reading is 0.3 N too high. Will averaging fix that?"
         }
       ]
     },
     {
-      "heading": "Precision and accuracy",
+      "heading": "Precision, accuracy and resolution",
+      "stop": { "emoji": "🔬", "word": "Spread versus truth" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Precision and accuracy are different things. A measurement can have one without the other."
+          "text": "These three words sound alike, and exam questions catch students who mix them up. Learn each one exactly."
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Precision",
+              "meaning": "How closely repeated measurements agree with each other. Small spread means precise."
+            },
+            {
               "term": "Accuracy",
               "meaning": "How close a measurement is to the true value."
             },
             {
-              "term": "Precision",
-              "meaning": "How close repeated measurements are to each other."
-            },
-            {
               "term": "Resolution",
-              "meaning": "The smallest change an instrument can detect."
+              "meaning": "The smallest change an instrument can show, such as 0.01 g on a balance."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Readings of 9.8, 9.9 and 9.8 for a true value of 9.81 are both precise and accurate.",
-            "Readings of 8.2, 8.2 and 8.3 for a true value of 9.81 are precise but not accurate. A systematic error is likely.",
-            "Random error reduces precision. Systematic error reduces accuracy.",
-            "An instrument with a smaller resolution allows more precise readings."
+            {
+              "emoji": "✅",
+              "lead": "9.80, 9.82, 9.79 m s⁻² for g:",
+              "text": "close together and close to 9.81, so **precise and accurate**."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "8.21, 8.22, 8.20 m s⁻²:",
+              "text": "close together but far from 9.81, so **precise but not accurate**. Suspect a systematic error."
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Random error spoils precision.",
+              "text": "Systematic error spoils accuracy."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Accuracy is closeness to the true value; precision is closeness of repeats to each other.",
-            "A precise set of readings can still be inaccurate."
-          ]
+          "type": "tip",
+          "text": "A balance that reads to 0.01 g has a **resolution** of 0.01 g. Mark schemes don't accept calling that its precision or its accuracy."
+        },
+        {
+          "type": "quick-check",
+          "q": "A digital thermometer shows 21.4 °C. What is its resolution?",
+          "options": ["0.1 °C", "1 °C", "21.4 °C"],
+          "answer": 0,
+          "right": "Right. The smallest step it can show is in the last digit: 0.1 °C.",
+          "wrong": "Not quite. What's the smallest change the display can show?"
         }
       ]
     },
     {
-      "heading": "Absolute, fractional and percentage uncertainty",
+      "heading": "Uncertainty in a measurement",
+      "stop": { "emoji": "📐", "word": "How sure are you?" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An uncertainty shows the range in which the true value is likely to lie. It can be given in three ways."
+          "text": "An uncertainty says how far the true value could be from your result. You can write it in three ways, and you'll need all three."
         },
         {
-          "type": "equation",
-          "label": "Percentage uncertainty",
-          "formula": "percentage uncertainty = (absolute uncertainty ÷ measured value) × 100%",
-          "arrows": [
+          "type": "rows",
+          "items": [
             {
-              "point": "absolute uncertainty",
-              "label": "Same unit as the measured value"
+              "emoji": "📏",
+              "lead": "Absolute uncertainty:",
+              "text": "in the same unit as the value. In 20.0 ± 0.5 cm, it is **0.5 cm**."
             },
             {
-              "point": "× 100%",
-              "label": "Leave out for fractional uncertainty"
+              "emoji": "➗",
+              "lead": "Fractional uncertainty:",
+              "text": "absolute uncertainty divided by the value: 0.5 ÷ 20.0 = 0.025. No unit."
+            },
+            {
+              "emoji": "💯",
+              "lead": "Percentage uncertainty:",
+              "text": "the fraction times 100: **2.5%**."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Percentage uncertainty",
+          "formula": "percentage uncertainty = absolute uncertainty ÷ value × 100%",
+          "arrows": [
+            { "point": "absolute uncertainty", "label": "Same unit as the value" },
+            { "point": "× 100%", "label": "Leave out for the fraction" }
+          ]
+        },
+        { "type": "subheading", "text": "Where the uncertainty comes from" },
+        {
+          "type": "rows",
           "items": [
-            "Write a result as 20.0 ± 0.5 cm: the absolute uncertainty is 0.5 cm.",
-            "Its fractional uncertainty is 0.5 ÷ 20.0 = 0.025, and its percentage uncertainty is 2.5%.",
-            "For a single reading, take the uncertainty as half the resolution at the least, and often the full resolution.",
-            "For repeated readings, use half the range (largest − smallest) as the uncertainty in the mean."
+            {
+              "emoji": "👀",
+              "lead": "One reading on a scale:",
+              "text": "the uncertainty is **half the resolution**. A ruler marked in mm reads to ± 0.5 mm."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "A length from two readings:",
+              "text": "each end has its own uncertainty, so the total is **double**: ± 1 mm on a mm ruler."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Repeated readings:",
+              "text": "use **half the range** of the readings as the uncertainty in the mean."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Combining uncertainties"
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A length from two readings",
+            "alt": "A ruler from 0 to 5 cm marked in millimetres. An object's left end is at 0.5 cm and its right end is at 4.3 cm, so its length is 3.8 cm.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "ruler",
+              "min": 0,
+              "max": 5,
+              "step": 1,
+              "minor": 10,
+              "readings": [0.5, 4.3],
+              "unit": "cm"
+            }
+          }
         },
         {
-          "type": "table",
-          "columns": ["Calculation", "Uncertainty in the result"],
-          "rows": [
-            ["a + b or a − b", "add the absolute uncertainties"],
-            ["a × b or a ÷ b", "add the percentage uncertainties"],
-            ["aⁿ", "multiply the percentage uncertainty by n"]
+          "type": "paragraph",
+          "text": "Here the length is 4.3 − 0.5 = 3.8 cm. Each end reads to ± 0.05 cm, so the length is 3.8 ± 0.1 cm."
+        },
+        { "type": "subheading", "text": "From repeated readings" },
+        {
+          "type": "worked",
+          "items": [
+            "Five times for one swing, in s: 2.42, 2.38, 2.40, 2.65, 2.44",
+            "2.65 is far from the rest: it is an **anomaly**, so leave it out.",
+            "Mean of the other four: (2.42 + 2.38 + 2.40 + 2.44) ÷ 4 = 2.41 s",
+            "Half the range: (2.44 − 2.38) ÷ 2 = **0.03 s**",
+            "Percentage: 0.03 ÷ 2.41 × 100 = **1.2%**, so T = 2.41 ± 0.03 s"
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "For a length of 10.0 ± 0.1 cm and a width of 5.0 ± 0.1 cm, the area uncertainty is 1% + 2% = 3%.",
-            "For a radius with 2% uncertainty, the area (πr²) has 4% uncertainty.",
-            "Subtracting two close values makes the percentage uncertainty much larger."
+            { "wrong": "Keeping an anomaly in the mean", "right": "Spot it and leave it out first, then average" },
+            { "wrong": "Using the whole range as the uncertainty", "right": "Use half the range" },
+            { "wrong": "± 0.5 mm for a length read at both ends", "right": "Two readings: ± 1 mm" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A length is 40.0 ± 0.2 cm. What is its percentage uncertainty?",
+          "options": ["0.2%", "0.5%", "5%"],
+          "answer": 1,
+          "right": "Yes. 0.2 out of 40.0 is 0.005, which is 0.5%.",
+          "wrong": "Not quite. Divide 0.2 by 40.0, then times by 100."
+        }
+      ]
+    },
+    {
+      "heading": "Combining uncertainties",
+      "stop": { "emoji": "➕", "word": "Add, add, multiply" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most results are calculated from several measurements. Each brings its uncertainty with it. Three rules tell you the uncertainty in the answer."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➕",
+              "lead": "Adding or subtracting:",
+              "text": "**add the absolute** uncertainties. (5.0 ± 0.1) − (2.0 ± 0.1) = 3.0 ± 0.2."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "Multiplying or dividing:",
+              "text": "**add the percentage** uncertainties."
+            },
+            {
+              "emoji": "🔼",
+              "lead": "Raising to a power:",
+              "text": "**multiply the percentage** uncertainty by the power. r² has twice the percentage of r; r³ has three times."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pure numbers such as π, ½ and 4/3 have no uncertainty. Leave them out."
+        },
+        { "type": "subheading", "text": "Step by step" },
+        {
+          "type": "worked",
+          "items": [
+            "A runner covers 50.0 ± 0.5 m in 8.0 ± 0.2 s. Find v and its uncertainty.",
+            "v = 50.0 ÷ 8.0 = 6.25 m s⁻¹",
+            "Percentages: 0.5 ÷ 50.0 × 100 = 1.0%, and 0.2 ÷ 8.0 × 100 = 2.5%",
+            "Dividing, so add them: 1.0% + 2.5% = 3.5%",
+            "Back to absolute: 3.5% of 6.25 is 0.22 m s⁻¹",
+            "Round: v = **6.3 ± 0.2 m s⁻¹**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A ball's radius is 2.00 ± 0.02 cm. Find the percentage uncertainty in its volume, V = 4/3πr³.",
+            "Radius: 0.02 ÷ 2.00 × 100 = 1.0%",
+            "Cubed, so times 3: **3.0%**. The 4/3 and π add nothing."
           ]
         },
         {
@@ -169,139 +366,296 @@
             "alt": "A practice question. Find the percentage uncertainty in the area of a rectangle.",
             "question": "A rectangle has sides of {a} ± {da} cm and {b} ± {db} cm. Calculate the percentage uncertainty in its area.",
             "variables": [
-              {
-                "id": "a",
-                "min": 10,
-                "max": 20,
-                "step": 2
-              },
-              {
-                "id": "da",
-                "min": 0.1,
-                "max": 0.5,
-                "step": 0.1
-              },
-              {
-                "id": "b",
-                "min": 4,
-                "max": 8,
-                "step": 1
-              },
-              {
-                "id": "db",
-                "min": 0.1,
-                "max": 0.3,
-                "step": 0.1
-              }
+              { "id": "a", "min": 10, "max": 20, "step": 2 },
+              { "id": "da", "min": 0.1, "max": 0.5, "step": 0.1 },
+              { "id": "b", "min": 4, "max": 8, "step": 1 },
+              { "id": "db", "min": 0.1, "max": 0.3, "step": 0.1 }
             ],
-            "answer": {
-              "formula": "(da / a + db / b) * 100",
-              "unit": "%",
-              "decimals": 1
-            },
+            "answer": { "formula": "(da / a + db / b) * 100", "unit": "%", "decimals": 1 },
             "working": [
-              "% uncertainty in a = {da} ÷ {a} × 100",
-              "% uncertainty in b = {db} ÷ {b} × 100",
-              "add the two percentages: {answer}%"
+              "% uncertainty in the first side = {da} ÷ {a} × 100",
+              "% uncertainty in the second side = {db} ÷ {b} × 100",
+              "Area is a product, so add the two percentages: {answer}%"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Percentage uncertainty = absolute uncertainty ÷ value × 100.",
-            "Add absolute uncertainties for sums and differences; add percentages for products and quotients."
+            { "wrong": "Adding absolute uncertainties for a product", "right": "For × and ÷, add percentages" },
+            { "wrong": "Forgetting the power on d²", "right": "Double the percentage in d" },
+            { "wrong": "v = 6.25 ± 0.21875 m s⁻¹", "right": "Uncertainty to 1 or 2 s.f., value to the same decimal place" }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Subtracting two close values is risky. 5.0 − 4.6 = 0.4, but the uncertainty is still ± 0.2: that's 50%."
+        },
+        {
+          "type": "quick-check",
+          "q": "The diameter of a wire has a 2% uncertainty. What is the percentage uncertainty in its cross-sectional area?",
+          "options": ["1%", "2%", "4%"],
+          "answer": 2,
+          "right": "Right. Area depends on d², so double the 2%.",
+          "wrong": "Not quite. Area = πd²/4. What does the square do to the percentage?"
         }
       ]
     },
     {
-      "heading": "Uncertainties on graphs",
+      "heading": "Uncertainty on a graph",
+      "stop": { "emoji": "📈", "word": "Best and worst lines" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An error bar shows the uncertainty in a plotted point. The spread of bars tells you how well the line is known."
+          "text": "A graph can show the uncertainty in each point. From it you can find the uncertainty in the gradient and the intercept."
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "Draw an error bar as a line through the point, of length equal to the uncertainty either side.",
-            "Error bars can go on the x values, the y values or both.",
-            "The best-fit line should pass through (or very near) all the error bars.",
-            "The worst line is the steepest or shallowest line that still passes through all the error bars."
+            {
+              "term": "Error bar",
+              "meaning": "A line through a point, reaching its uncertainty either side. It can be on x, on y or both."
+            },
+            {
+              "term": "Line of best fit",
+              "meaning": "The straight line that goes through the error bars with the points evenly spread about it."
+            },
+            {
+              "term": "Worst line",
+              "meaning": "The steepest or shallowest straight line that still passes through every error bar."
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Best and worst lines",
+            "alt": "A graph of extension in mm against load in N with five points. The line of best fit runs from (0, 0) to (10, 50), a gradient of 5.0 mm per N. A shallower worst line runs from (0, 3) to (10, 48), a gradient of 4.5 mm per N.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "load in N", "min": 0, "max": 10, "step": 2 },
+              "y": { "title": "extension in mm", "min": 0, "max": 50, "step": 10 },
+              "series": [
+                {
+                  "name": "results",
+                  "points": [
+                    [2, 11],
+                    [4, 19],
+                    [6, 31],
+                    [8, 39],
+                    [10, 50]
+                  ]
+                }
+              ],
+              "lines": [
+                { "from": [0, 0], "to": [10, 50] },
+                { "from": [0, 3], "to": [10, 48] }
+              ]
+            }
+          }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Draw the lines",
-              "text": "Draw the best-fit line and the worst acceptable line."
+              "lead": "Draw both lines",
+              "text": "Draw the line of best fit and a worst line through all the error bars."
             },
             {
-              "lead": "Find gradients",
-              "text": "Calculate the gradient of each: Δy ÷ Δx using a large triangle."
+              "lead": "Find both gradients",
+              "text": "Use a large triangle on each line: gradient = Δy ÷ Δx.",
+              "why": "A big triangle makes the percentage uncertainty in reading it small."
             },
             {
               "lead": "Take the difference",
-              "text": "The uncertainty in the gradient is the difference between the best and worst gradients. Do the same for the intercept."
+              "text": "Uncertainty in the gradient = best gradient − worst gradient. Do the same with the two intercepts."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Error bars show the uncertainty in each plotted point.",
-            "The difference between the best and worst line gradients gives the uncertainty in the gradient."
+            "Best line: 50 ÷ 10 = 5.0 mm N⁻¹",
+            "Worst line: (48 − 3) ÷ 10 = 4.5 mm N⁻¹",
+            "Uncertainty: 5.0 − 4.5 = **0.5 mm N⁻¹**",
+            "Percentage: 0.5 ÷ 5.0 × 100 = **10%**",
+            "Intercepts: 3 − 0, so the intercept is 0 ± 3 mm"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A best line has gradient 2.4 and the worst line 2.1. What is the absolute uncertainty in the gradient?",
+          "options": ["0.15", "0.3", "2.25"],
+          "answer": 1,
+          "right": "Yes. 2.4 − 2.1 = 0.3.",
+          "wrong": "Not quite. Take the worst gradient away from the best."
+        }
+      ]
+    },
+    {
+      "heading": "Making uncertainty smaller",
+      "stop": { "emoji": "🛠️", "word": "Better measurements" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions ask how to improve an experiment. Each improvement must say what it does and why. These are the ones that score."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⏱️",
+              "lead": "Time many swings, then divide.",
+              "text": "Reaction time adds about 0.2 s to a timing. Over 20 swings, that is 0.2 ÷ 20 = 0.01 s per swing."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Use a fiducial marker",
+              "text": "at the centre of the swing. The bob moves fastest there, so it's easiest to see when it passes."
+            },
+            {
+              "emoji": "👁️",
+              "lead": "Read scales at eye level,",
+              "text": "at right angles to the scale, to avoid **parallax error**."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Measure larger values.",
+              "text": "The same ± 0.5 mm is a smaller percentage of a longer length."
+            },
+            {
+              "emoji": "🔬",
+              "lead": "Use a finer instrument,",
+              "text": "such as a micrometer (0.01 mm) instead of a ruler for a wire's diameter."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Repeat, reject anomalies, average.",
+              "text": "This reduces the effect of random error."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give the explaining mark only after the right procedure. **Timing 20 swings** scores, then **reduces the percentage uncertainty in T** scores next to it."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why time 20 swings of a pendulum instead of one?",
+          "options": [
+            "The pendulum swings more evenly",
+            "The reaction-time uncertainty is shared over 20 swings",
+            "It removes systematic error"
+          ],
+          "answer": 1,
+          "right": "Right. The same uncertainty is a much smaller percentage of a longer time.",
+          "wrong": "Not quite. Think about what happens to the 0.2 s reaction time."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A student measures a current with an ammeter that reads 0.04 A with nothing connected. State the type of error and describe how to deal with it.",
-      "a": "It is a zero error (a systematic error). Subtract 0.04 A from every reading, or reset the meter to zero.",
-      "marks": 2
+      "q": "An ammeter reads 0.04 A with nothing connected. Name this type of error and say how to deal with it.",
+      "a": "A zero error, which is a systematic error. Subtract 0.04 A from every reading, or reset the meter to zero.",
+      "marks": 2,
+      "points": ["A **zero error** (systematic)", "**Subtract 0.04 A** from every reading, or reset the meter to zero"]
     },
     {
-      "q": "A pendulum period is T = 1.50 ± 0.03 s. Calculate the percentage uncertainty in T².",
-      "a": "% uncertainty in T = 0.03 ÷ 1.50 × 100 = 2%. For T², multiply by 2, giving 4%.",
-      "marks": 2
+      "q": "A pendulum's period is 1.50 ± 0.03 s. Find the percentage uncertainty in T².",
+      "a": "0.03 ÷ 1.50 × 100 = 2%. Squared, so 2 × 2% = 4%.",
+      "marks": 2,
+      "points": ["% uncertainty in T = 0.03 ÷ 1.50 × 100 = **2%**", "T² doubles it: **4%**"]
     },
     {
       "q": "Explain the difference between a precise set of readings and an accurate one.",
-      "a": "Precise readings are close together (small scatter); accurate readings are close to the true value. Readings can be precise but all shifted by a systematic error, so not accurate.",
-      "marks": 2
+      "a": "Precise readings agree closely with each other. Accurate readings are close to the true value. Readings can be precise but not accurate if a systematic error shifts them all.",
+      "marks": 2,
+      "points": [
+        "**Precise**: repeated readings agree closely with each other",
+        "**Accurate**: close to the true value"
+      ]
+    },
+    {
+      "q": "A wire's diameter is 0.50 ± 0.01 mm. Find the percentage uncertainty in its cross-sectional area.",
+      "a": "0.01 ÷ 0.50 × 100 = 2%. Area depends on d², so 2 × 2% = 4%.",
+      "marks": 2,
+      "points": ["% uncertainty in d = 0.01 ÷ 0.50 × 100 = **2%**", "Area ∝ d², so **4%**"]
+    },
+    {
+      "q": "A best line has gradient 3.6 and a worst line has gradient 3.3. Find the percentage uncertainty in the gradient.",
+      "a": "Absolute uncertainty 3.6 − 3.3 = 0.3. Percentage = 0.3 ÷ 3.6 × 100 = 8.3%, so about 8%.",
+      "marks": 2,
+      "points": ["Absolute uncertainty = 3.6 − 3.3 = **0.3**", "0.3 ÷ 3.6 × 100 ≈ **8%**"]
+    },
+    {
+      "q": "A student times a single swing of a pendulum. Suggest one improvement and explain it.",
+      "a": "Time 20 swings and divide by 20. The reaction-time uncertainty is then a much smaller percentage of the time measured.",
+      "marks": 2,
+      "points": [
+        "Time **many swings** (such as 20) and divide",
+        "The **percentage uncertainty** in the time is smaller"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.2"],
+      "worked_example": {
+        "exemplar_id": "82dc77d0-9599-4912-9cc6-b42f51d8ed37",
+        "source": "AQA jun 2020, Paper 3 (A), Q01.4",
+        "question": "A pendulum is released from a fixed amplitude. The amplitudes Aₙ of successive oscillations are recorded, where n = 1, 2, 3, 4, 5…\n\nSix readings of the amplitude A₅, in m, are:\n\n0.217, 0.247, 0.225, 0.223, 0.218, 0.224\n\n**Determine the result that should be recorded for A₅. Go on to calculate the percentage uncertainty in this result.**",
+        "marks": 3,
+        "think": [
+          "Look for an anomaly first. 0.247 is far from the rest, so **leave it out**.",
+          "Average the other five: 1.107 ÷ 5 = 0.2214 m.",
+          "Uncertainty is **half the range**: (0.225 − 0.217) ÷ 2 = 0.004 m.",
+          "Percentage: 0.004 ÷ 0.2214 × 100 = 1.8%."
+        ],
+        "answer_points": [
+          "Reject 0.247 as anomalous; A₅ = **0.221 m**.",
+          "Uncertainty from half the range: **0.004 m**.",
+          "Percentage uncertainty = 0.004 ÷ 0.221 × 100 = **1.8%**."
+        ],
+        "tip": "The percentage mark only counts if the uncertainty comes from half the range. 1.8% or 2% are both accepted."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Repeatable and reproducible",
+          "stop": { "emoji": "🔁", "word": "Same again" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Two more words describe how far you can trust a result. They are about who repeats the measurement, and how."
+            },
             {
               "type": "definitions",
               "items": [
                 {
-                  "term": "Repeatability",
-                  "meaning": "How close repeated measurements are when the same person uses the same method and apparatus."
+                  "term": "Repeatable",
+                  "meaning": "The same person, with the same method and equipment, gets the same results again."
                 },
                 {
-                  "term": "Reproducibility",
-                  "meaning": "How close measurements are when a different person or different apparatus is used."
+                  "term": "Reproducible",
+                  "meaning": "A different person, or different equipment or method, gets the same results."
                 }
               ]
             },
             {
               "type": "list",
               "items": [
-                "Use resolution as well as precision and accuracy to describe the quality of a measurement.",
-                "Not every point on a graph needs an error bar. Some points may have none.",
-                "Find the uncertainty in the gradient and in the intercept of a straight-line graph from the best and worst lines."
+                "Describe a measurement's quality with **resolution**, precision, accuracy, repeatability and reproducibility.",
+                "On a graph, not every point needs an error bar. Some may have none."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Another lab repeats your experiment with its own equipment and gets the same result. Your result is…",
+              "options": ["Repeatable", "Reproducible"],
+              "answer": 1,
+              "right": "Right. Different people and equipment agreeing means reproducible.",
+              "wrong": "Not quite. Who did the measuring the second time?"
             }
           ]
         }
@@ -309,16 +663,62 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 1.4"],
+      "worked_example": {
+        "exemplar_id": "21e4a85e-306c-4b5b-82b9-dc8aaf017f8b",
+        "source": "EDEXCEL jun 2023, Paper 3, Q11(c)(i)",
+        "question": "A student carried out an experiment to find the density of the metal some washers are made from. Each washer has an outer diameter d₁ and an inner diameter d₂. She obtained these mean values:\n\nd₁ = 4.52 cm ± 0.02 cm\n\nd₂ = 2.53 cm ± 0.02 cm\n\nShe calculated the area A of a washer using the formula A = π/4 (d₁ + d₂)(d₁ − d₂).\n\n**Show that the percentage uncertainty in her value for the area of a washer is about 3%.**",
+        "marks": 4,
+        "think": [
+          "(d₁ + d₂) and (d₁ − d₂) are a sum and a difference, so each has absolute uncertainty 0.02 + 0.02 = **0.04 cm**.",
+          "Turn each into a percentage: 0.04 out of 7.05 cm, and 0.04 out of 1.99 cm.",
+          "A is their product, so **add the percentages**. π/4 adds nothing."
+        ],
+        "answer_points": [
+          "Absolute uncertainty in (d₁ + d₂) and in (d₁ − d₂) is 0.02 + 0.02 = **0.04 cm**.",
+          "(d₁ + d₂): 0.04 ÷ 7.05 × 100 = 0.57%. (d₁ − d₂): 0.04 ÷ 1.99 × 100 = 2.0%.",
+          "Product, so add: 0.57% + 2.0% = **2.6%**, which is about 3%."
+        ],
+        "tip": "In a show-that, write the unrounded answer, 2.6%. Just writing 3% doesn't show anything."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Does the result agree?",
+          "stop": { "emoji": "🔎", "word": "Inside the range?" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A common question gives you an accepted value, such as a metal's density, and asks if your result supports it. The uncertainty decides."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Apply the limits of measurement to a real experiment: say which instrument limits the precision and how that affects the percentage uncertainty in the result.",
-                "Choose the improvement that reduces the largest percentage uncertainty, such as a larger measured quantity or a more precise instrument."
+                { "lead": "Calculate", "text": "Work out your value and its percentage uncertainty." },
+                {
+                  "lead": "Find the range",
+                  "text": "Turn the percentage into an absolute uncertainty. Add it and take it away to get the largest and smallest values."
+                },
+                {
+                  "lead": "Compare",
+                  "text": "If the accepted value lies inside your range, your data supports it. If not, it doesn't."
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A block's density is 8.6 × 10³ kg m⁻³ ± 3%.",
+                "3% of 8.6 × 10³ is 0.26 × 10³, so the range is 8.34 × 10³ to 8.86 × 10³ kg m⁻³.",
+                "Brass, 8.5 × 10³ kg m⁻³, is inside the range. Copper, 8.96 × 10³ kg m⁻³, is not.",
+                "So the block **could be brass**, but not copper."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Your result is 2.2 ± 0.2 and the accepted value is 2.5. Does your data support it?",
+              "options": ["Yes", "No"],
+              "answer": 1,
+              "right": "Right. Your range is 2.0 to 2.4, and 2.5 is outside it.",
+              "wrong": "Not quite. Work out the largest value your result allows."
             }
           ]
         }
@@ -326,47 +726,85 @@
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 1.3.1", "CAIE 1.3.2", "CAIE 1.3.3"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Explain the effect of each error on the result, for example that a zero error shifts every value by the same amount.",
-                "Assess the uncertainty in a derived quantity by simple addition of absolute uncertainties (for sums and differences) or percentage uncertainties (for products and quotients).",
-                "For a power, add the percentage uncertainty once for each factor: x² has twice the percentage uncertainty of x."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "19f47c26-15fb-48c3-b14f-9b256a3e69ae",
+        "source": "CAMBRIDGE nov 2024, Paper 21, Q1(b)(ii)",
+        "question": "A student measures the mass m of a cuboidal glass block and its side lengths x, y and z:\n\nm = (0.243 ± 0.001) kg\n\nx = (5.41 ± 0.01) cm\n\ny = (11.09 ± 0.01) cm\n\nz = (1.62 ± 0.01) cm\n\n**Calculate the percentage uncertainty in the density.**",
+        "marks": 3,
+        "think": [
+          "Density = m ÷ (xyz): only multiplying and dividing, so **add the fractional uncertainties**.",
+          "Work out each one: 0.001 out of 0.243, 0.01 out of 5.41, and so on.",
+          "Add them and times by 100."
+        ],
+        "answer_points": [
+          "Fractional uncertainties: m 0.0041, x 0.0018, y 0.0009, z 0.0062.",
+          "Δρ/ρ = Δm/m + Δx/x + Δy/y + Δz/z = 0.0130.",
+          "Percentage uncertainty in ρ = **1.3%**."
+        ],
+        "tip": "1% to one significant figure is accepted too. The smallest length, z, gives the biggest share."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 2.2.1a", "OCR 2.2.1b", "OCR 2.2.1c", "OCR 2.2.1d", "OCR 1.1.4d"],
+      "worked_example": {
+        "exemplar_id": "72ec5005-e001-40f5-b1d3-302625674416",
+        "source": "OCR nov 2021, Paper 2, Q19(b)",
+        "question": "A magnet sits on a digital balance. A fixed, horizontal current-carrying wire passes between its poles, at right angles to the magnetic field. These results are collected:\n\n• length of the wire in the uniform field of the magnet = 6.0 ± 0.2 cm\n• balance reading with no current in the wire = 80.0 g\n• balance reading with current in the wire = 82.2 g\n• current in the wire = 5.0 ± 0.1 A\n\n**Calculate the magnetic flux density B, including the absolute uncertainty.** Ignore the absolute uncertainty in the balance readings. Write your value for B to 2 significant figures and the absolute uncertainty to 1 significant figure.",
+        "marks": 4,
+        "think": [
+          "The change in reading, 2.2 g, comes from the force on the wire: F = 2.2 × 10⁻³ × 9.81 N.",
+          "F = BIL, so B = F ÷ (IL). Use L in metres: 0.060 m.",
+          "B is a product and quotient, so **add the percentage uncertainties** of L and I.",
+          "Turn the total back into an absolute uncertainty."
+        ],
+        "answer_points": [
+          "F = 2.2 × 10⁻³ × 9.81 = 0.0216 N.",
+          "B = 0.0216 ÷ (5.0 × 0.060) = 0.072 T.",
+          "% uncertainty = (0.2 ÷ 6.0 + 0.1 ÷ 5.0) × 100 = 5.3%, so ΔB = 0.0038 T.",
+          "B = **0.072 ± 0.004 T**."
+        ],
+        "tip": "Give B to 2 significant figures and the uncertainty to 1, as the question asks. Working out the largest and smallest B also earns the marks."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Percentage difference and margins of error",
+          "stop": { "emoji": "📊", "word": "Compare with accepted" },
           "blocks": [
             {
-              "type": "equation",
-              "label": "Percentage difference",
-              "formula": "percentage difference = (|value 1 − value 2| ÷ mean of the two values) × 100%",
-              "arrows": [
-                {
-                  "point": "|value 1 − value 2|",
-                  "label": "Two results being compared, same unit"
-                }
+              "type": "paragraph",
+              "text": "Percentage difference says how far your result is from an accepted value. Compare it with your percentage uncertainty."
+            },
+            {
+              "type": "fraction",
+              "lhs": "percentage difference =",
+              "top": "experimental value − accepted value",
+              "bottom": "accepted value",
+              "rhs": "× 100%"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "You measure g as 9.60 m s⁻². The accepted value is 9.81 m s⁻².",
+                "Difference: 9.60 − 9.81 = −0.21 m s⁻²",
+                "Percentage difference: 0.21 ÷ 9.81 × 100 = **2.1%** below",
+                "If your percentage uncertainty is 3%, the result agrees with the accepted value."
               ]
             },
             {
               "type": "list",
               "items": [
-                "Combine uncertainties for addition, subtraction, multiplication, division and raising to powers, as in the table above.",
-                "Percentage errors in apparatus: a ruler marked in mm has an uncertainty of about ±0.5 mm, so a short length has a large percentage uncertainty.",
-                "Give margins of error as a range, such as 4.8 ± 0.2 N.",
-                "An elementary knowledge of error bars is enough. A full statistical treatment is not needed."
+                "A **margin of error** is written as a range: 4.8 ± 0.2 N means 4.6 N to 5.0 N.",
+                "Know the uncertainty of common apparatus: a ruler ± 0.5 mm, a micrometer ± 0.005 mm per reading.",
+                "Only simple error bars are expected, not a full statistical treatment."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A result is 4.0% from the accepted value. Its percentage uncertainty is 2.5%. Does it agree?",
+              "options": ["Yes", "No"],
+              "answer": 1,
+              "right": "Right. The difference is bigger than the uncertainty can explain.",
+              "wrong": "Not quite. Can a 2.5% uncertainty cover a 4.0% gap?"
             }
           ]
         }
@@ -375,10 +813,10 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "121c54f6-d3fc-479e-8a95-455c44467153",
       "ecfe2a81-5c65-4cad-b508-db32af8cda4a",
@@ -391,6 +829,11 @@
       "88eb3a75-c553-425a-b348-de440b31079c",
       "804bcd95-80d0-466e-8a79-08502e89450d"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "82dc77d0-9599-4912-9cc6-b42f51d8ed37",
+      "21e4a85e-306c-4b5b-82b9-dc8aaf017f8b",
+      "19f47c26-15fb-48c3-b14f-9b256a3e69ae",
+      "72ec5005-e001-40f5-b1d3-302625674416"
+    ]
   }
 }

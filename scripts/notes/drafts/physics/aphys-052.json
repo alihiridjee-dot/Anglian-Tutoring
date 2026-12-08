@@ -3,79 +3,291 @@
   "concept_id": "aphys-052",
   "subject": "physics",
   "title": "Fission, fusion and nuclear reactors",
-  "key_idea": "Fission splits a heavy nucleus and fusion joins light nuclei. Both release energy because the products have a higher binding energy per nucleon. A reactor controls a fission chain reaction. Fusion needs very high temperature and density.",
+  "key_idea": "Fission splits a heavy nucleus after it absorbs a slow neutron; fusion joins light nuclei. Both raise the binding energy per nucleon and release energy. A reactor keeps a fission chain reaction steady. Fusion needs very high temperature and density.",
   "sections": [
     {
-      "heading": "Induced fission and the chain reaction",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A slow neutron can make a heavy nucleus split. This section covers how that leads to a self-sustaining chain reaction."
+          "text": "Nuclear power stations split heavy nuclei. Stars join light ones. Both release energy, and this note shows how each is started and kept going."
+        },
+        {
+          "type": "analogy",
+          "text": "Picture a long row of dominoes set up so that each one knocks over two more. One push and the whole set falls faster and faster, unless you take some dominoes out.",
+          "map": [
+            {
+              "emoji": "🀄",
+              "lead": "Each domino",
+              "text": "is a uranium-235 nucleus."
+            },
+            {
+              "emoji": "👉",
+              "lead": "The push",
+              "text": "is a neutron that makes a nucleus split."
+            },
+            {
+              "emoji": "✋",
+              "lead": "Taking dominoes out",
+              "text": "is what the **control rods** do: they stop some neutrons."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Nuclear fission",
-              "meaning": "The splitting of a large nucleus into two smaller nuclei, releasing energy and neutrons."
+              "meaning": "A large nucleus splits into two smaller nuclei, releasing energy and neutrons."
+            },
+            {
+              "term": "Nuclear fusion",
+              "meaning": "Two light nuclei join to form one larger nucleus, releasing energy."
             },
             {
               "term": "Thermal neutron",
-              "meaning": "A slow neutron, with about the same kinetic energy as the particles of the surroundings."
+              "meaning": "A slow neutron, about as energetic as particles in the surroundings: around 0.04 eV."
             },
             {
-              "term": "Critical mass",
-              "meaning": "The smallest mass of fissile material in which a chain reaction can sustain itself."
+              "term": "Chain reaction",
+              "meaning": "Neutrons from each fission go on to cause further fissions."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which process powers the Sun?",
+          "options": [
+            "Fission of heavy nuclei",
+            "Fusion of light nuclei",
+            "Alpha decay"
+          ],
+          "answer": 1,
+          "right": "Right. The Sun joins hydrogen nuclei into helium.",
+          "wrong": "Not quite. Stars are made mostly of the lightest element."
+        }
+      ]
+    },
+    {
+      "heading": "Induced fission",
+      "stop": {
+        "emoji": "🪓",
+        "word": "Split by a neutron"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows what happens when a slow neutron meets a uranium-235 nucleus."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Induced fission in four stages: a thermal neutron is absorbed by uranium-235, making uranium-236, which is unstable. It splits into two smaller nuclei and gives out two or three fast neutrons and energy.",
+            "stops": [
+              {
+                "emoji": "🐢",
+                "label": "Slow neutron arrives",
+                "word": "Thermal neutron"
+              },
+              {
+                "emoji": "🧲",
+                "label": "U-235 absorbs it",
+                "word": "U-236 formed"
+              },
+              {
+                "emoji": "💥",
+                "label": "U-236 splits",
+                "word": "Two smaller nuclei"
+              },
+              {
+                "emoji": "🏎️",
+                "label": "2 or 3 fast neutrons",
+                "word": "Plus energy"
+              }
+            ]
+          }
+        },
+        {
+          "type": "equation",
+          "label": "One way uranium-235 splits",
+          "formula": "¹₀n + ²³⁵₉₂U → ¹⁴⁰₅₄Xe + ⁹⁴₃₈Sr + 2¹₀n",
+          "arrows": [
+            {
+              "point": "¹₀n +",
+              "label": "Slow neutron in"
+            },
+            {
+              "point": "2¹₀n",
+              "label": "Fast neutrons out"
+            }
+          ],
+          "where": [
+            "Nucleon numbers: 1 + 235 = 140 + 94 + 2. Proton numbers: 92 = 54 + 38."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚡",
+              "lead": "About 200 MeV",
+              "text": "is released per fission, mostly as kinetic energy of the two fragments."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Slow neutrons work best:",
+              "text": "uranium-235 is far more likely to absorb a thermal neutron than a fast one."
+            },
+            {
+              "emoji": "🪨",
+              "lead": "Uranium-238",
+              "text": "makes up most natural uranium. It absorbs or scatters slow neutrons but does not split."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Enriched fuel",
+              "text": "has had its share of uranium-235 raised, to a few per cent."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The neutron smashes the nucleus apart",
+              "right": "It is absorbed, and the unstable U-236 then splits"
+            },
+            {
+              "wrong": "Uranium-238 splits too",
+              "right": "In a thermal reactor it absorbs or scatters neutrons"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In ¹₀n + ²³⁵₉₂U → ¹⁴⁶₅₇La + X + 3¹₀n, what is X?",
+          "options": [
+            "⁸⁷₃₅Br",
+            "⁹⁰₃₅Br",
+            "⁸⁷₃₆Kr"
+          ],
+          "answer": 0,
+          "right": "Right. A: 236 − 146 − 3 = 87. Z: 92 − 57 = 35, which is bromine.",
+          "wrong": "Not quite. Balance the top and bottom numbers separately, counting all three neutrons."
+        }
+      ]
+    },
+    {
+      "heading": "The chain reaction",
+      "stop": {
+        "emoji": "🔗",
+        "word": "One leads on"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each fission frees two or three neutrons. If they cause more fissions, the reaction keeps itself going."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the stages of a fission chain reaction in order.",
+            "prompt": "Put the stages of the chain reaction in order.",
+            "steps": [
+              "A thermal neutron is absorbed by a uranium-235 nucleus",
+              "The unstable nucleus splits into two smaller nuclei",
+              "Two or three fast neutrons and energy are released",
+              "The fast neutrons are slowed to thermal speeds",
+              "The slow neutrons are absorbed by more uranium-235 nuclei"
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚖️",
+              "lead": "Steady:",
+              "text": "on average **one** neutron from each fission causes another. A reactor runs like this."
+            },
+            {
+              "emoji": "📈",
+              "lead": "Growing:",
+              "text": "more than one goes on, so the rate climbs. Out of control, this is a bomb."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Dying away:",
+              "text": "fewer than one goes on, for example when neutrons escape or are absorbed."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On average, 1.2 neutrons from each fission cause another fission. What happens?",
+          "options": [
+            "The fission rate rises",
+            "The rate stays steady",
+            "The reaction stops"
+          ],
+          "answer": 0,
+          "right": "Right. More than one per fission means each generation is bigger.",
+          "wrong": "Not quite. Compare 1.2 with the one needed for a steady rate."
+        }
+      ]
+    },
+    {
+      "heading": "Inside a reactor",
+      "stop": {
+        "emoji": "🏭",
+        "word": "Moderator and rods"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop names the parts of a thermal fission reactor and what each one does."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔩",
+              "lead": "Fuel rods",
+              "text": "hold the enriched uranium."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "The moderator",
+              "text": "slows fast neutrons to thermal speeds by collisions, so they are more likely to cause fission. Graphite or water are used."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Control rods",
+              "text": "**absorb** neutrons. Lower them in and fewer neutrons are left, so the fission rate and the power fall."
+            },
+            {
+              "emoji": "💧",
+              "lead": "The coolant",
+              "text": "carries thermal energy out of the core to make steam for the turbines."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps of an induced fission chain reaction in order.",
-            "prompt": "Put the stages of the chain reaction in order",
-            "steps": [
-              "A thermal neutron is absorbed by a uranium-235 nucleus",
-              "The nucleus becomes unstable and splits into two smaller nuclei",
-              "Two or three more neutrons and a large amount of energy are released",
-              "Some of these neutrons are slowed down by the moderator",
-              "The slow neutrons are absorbed by further uranium-235 nuclei"
-            ]
-          }
-        },
-        {
-          "type": "list",
-          "items": [
-            "Each fission releases about 200 MeV, mainly as kinetic energy of the fragments.",
-            "On average, more than one neutron per fission is released, so the reaction can grow.",
-            "In a reactor, exactly one neutron per fission must cause another fission, so the rate stays steady.",
-            "If the sample is below the critical mass, too many neutrons escape and the reaction dies away."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Fission is induced when a thermal neutron is absorbed by a heavy nucleus.",
-            "Neutrons released go on to cause further fission: a chain reaction.",
-            "A chain reaction needs at least the critical mass."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Inside a fission reactor",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A reactor core has four main parts. Each has a different job in controlling the reaction and using its energy."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
             "kind": "sort",
-            "alt": "Sort the statements into the correct reactor part: moderator, control rods or coolant.",
-            "prompt": "Sort each statement under the correct part of a reactor",
+            "alt": "Sort each statement under moderator, control rods or coolant.",
+            "prompt": "Which part of the reactor does this?",
             "groups": [
               "Moderator",
               "Control rods",
@@ -83,11 +295,11 @@
             ],
             "items": [
               {
-                "text": "Slows neutrons by elastic collisions",
+                "text": "Slows neutrons by collisions",
                 "group": 0
               },
               {
-                "text": "Graphite is a common example",
+                "text": "Makes fission more likely",
                 "group": 0
               },
               {
@@ -95,126 +307,334 @@
                 "group": 1
               },
               {
-                "text": "Made of boron or cadmium",
+                "text": "Pushed in to cut the power",
                 "group": 1
               },
               {
-                "text": "Lowered in to slow or stop the reaction",
-                "group": 1
-              },
-              {
-                "text": "Carries thermal energy away from the core",
+                "text": "Removes thermal energy from the core",
                 "group": 2
               },
               {
-                "text": "Passes its energy to water to make steam",
-                "group": 2
-              },
-              {
-                "text": "Carbon dioxide gas is one example",
+                "text": "Heats water to make steam",
                 "group": 2
               }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "**Fuel rods** hold the fissile fuel, usually uranium enriched in uranium-235.",
-            "The **moderator** slows fast neutrons to thermal speeds, because slow neutrons are far more likely to cause fission.",
-            "The **control rods** absorb neutrons. Lowering them reduces the rate of fission, and raising them increases it.",
-            "The **coolant** carries thermal energy from the core to a heat exchanger, which makes steam to drive turbines."
+            {
+              "wrong": "Control rods slow the neutrons down",
+              "right": "Control rods absorb neutrons; the moderator slows them"
+            },
+            {
+              "wrong": "The moderator absorbs neutrons",
+              "right": "A good moderator absorbs as few as possible"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no mark for saying control rods slow neutrons down. Say they absorb neutrons, so the fission rate falls."
+        },
+        {
+          "type": "quick-check",
+          "q": "The operators pull the control rods further out. What happens to the power?",
+          "options": [
+            "It rises",
+            "It falls",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. Fewer neutrons are absorbed, so more fissions happen each second.",
+          "wrong": "Not quite. What do control rods do to neutrons?"
+        }
+      ]
+    },
+    {
+      "heading": "Waste and choices",
+      "stop": {
+        "emoji": "☣️",
+        "word": "Risks and benefits"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fission leaves radioactive waste. Deciding to build a power station means weighing that against what nuclear power offers."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "The most dangerous waste",
+              "text": "is spent fuel. Its fission products are very active, and some have long half-lives."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "It is hot,",
+              "text": "because its decays release energy, so it must be cooled."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "What happens to spent fuel: it is removed by remote handling, cooled under water for years, sealed in glass and steel containers, then stored deep underground in stable rock.",
+            "stops": [
+              {
+                "emoji": "🦾",
+                "label": "Removed remotely",
+                "word": "No one nearby"
+              },
+              {
+                "emoji": "🌊",
+                "label": "Cooling ponds",
+                "word": "Years under water"
+              },
+              {
+                "emoji": "🧊",
+                "label": "Sealed in glass",
+                "word": "Then steel casks"
+              },
+              {
+                "emoji": "⛰️",
+                "label": "Stored deep underground",
+                "word": "Stable dry rock"
+              }
+            ]
+          }
         },
         {
           "type": "subheading",
-          "text": "Safety and waste"
+          "text": "Weighing it up"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Thick concrete shielding around the core absorbs neutrons and γ radiation.",
-            "Fuel is moved by remote handling, and used fuel is cooled and stored under water first.",
-            "In an emergency, control rods drop fully in to shut the reactor down.",
-            "High-level waste stays radioactive for a very long time. It is sealed in containers and stored underground in stable rock.",
-            "Waste is judged by its activity and half-life, because the longer the half-life, the longer it must be stored."
+            {
+              "emoji": "🌱",
+              "lead": "Benefit:",
+              "text": "very little carbon dioxide over its life, so less climate change."
+            },
+            {
+              "emoji": "🔋",
+              "lead": "Benefit:",
+              "text": "a small mass of fuel gives a huge amount of energy, all day and night."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "Risk:",
+              "text": "waste must be kept from water and people for thousands of years."
+            },
+            {
+              "emoji": "🚨",
+              "lead": "Risk:",
+              "text": "a serious accident could release radioactive material."
+            },
+            {
+              "emoji": "🗳️",
+              "lead": "The decision",
+              "text": "also weighs cost, safety, local opinion and energy security."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Moderator slows neutrons, control rods absorb them, coolant removes energy.",
-            "Shielding, remote handling and emergency shut-down keep a reactor safe.",
-            "Long-lived waste needs secure storage for a long time."
-          ]
+          "type": "tip",
+          "text": "One mark scheme gives no credit for \"it is renewable\", \"it makes more energy\" or \"it gives no greenhouse gas at all\". Say what the benefit is and why."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is spent fuel kept under water before long-term storage?",
+          "options": [
+            "It is still hot from its decays, and water also shields",
+            "Water makes it stop being radioactive",
+            "It has to be kept wet to keep fissioning"
+          ],
+          "answer": 0,
+          "right": "Right. The water carries the heat away and absorbs radiation.",
+          "wrong": "Not quite. Think about what the decays release."
         }
       ]
     },
     {
       "heading": "Nuclear fusion",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Hot and dense"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Fusion joins two light nuclei into a heavier one. It releases energy only if the nuclei get very close."
+          "text": "Fusion joins light nuclei. The hard part is getting them close enough."
         },
         {
-          "type": "definitions",
+          "type": "equation",
+          "label": "Hydrogen-2 and hydrogen-3 fuse",
+          "formula": "²₁H + ³₁H → ⁴₂He + ¹₀n"
+        },
+        {
+          "type": "steps",
           "items": [
             {
-              "term": "Nuclear fusion",
-              "meaning": "The joining of two light nuclei to form a heavier nucleus, releasing energy."
+              "lead": "They repel",
+              "text": "Both nuclei are positive, so there is a large electrostatic repulsion."
             },
             {
-              "term": "Plasma",
-              "meaning": "A very hot gas of nuclei and free electrons."
+              "lead": "Very high temperature",
+              "text": "Around 10⁷ to 10⁸ K gives the nuclei enough kinetic energy to overcome it.",
+              "why": "Only then do they get close enough, about 10⁻¹⁵ m, for the strong force to pull them together."
+            },
+            {
+              "lead": "Very high density",
+              "text": "Many nuclei packed close make collisions frequent.",
+              "why": "A high collision rate is what keeps fusion going."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Fusion of hydrogen isotopes",
-          "formula": "²₁H + ³₁H → ⁴₂He + ¹₀n",
-          "where": [
-            "Nucleon number is 5 on both sides",
-            "Proton number is 2 on both sides"
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚡",
+              "lead": "A plasma:",
+              "text": "at these temperatures electrons are stripped off, leaving bare nuclei and free electrons."
+            },
+            {
+              "emoji": "⭐",
+              "lead": "In a star,",
+              "text": "gravity squeezes the core to high density and temperature."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "In a reactor,",
+              "text": "strong magnetic fields hold the plasma away from the walls."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Fission compared with fusion: fission splits one heavy nucleus, is started by a slow neutron, can run as a chain reaction and releases about 200 MeV per reaction. Fusion joins two light nuclei, needs very high temperature and density, and releases tens of MeV at most per reaction. Both raise the binding energy per nucleon and lose mass.",
+            "items": [
+              "Fission",
+              "Fusion"
+            ],
+            "rows": [
+              {
+                "feature": "Nuclei",
+                "values": [
+                  "One heavy nucleus splits",
+                  "Two light nuclei join"
+                ]
+              },
+              {
+                "feature": "Started by",
+                "values": [
+                  "A slow neutron",
+                  "Very high temperature"
+                ]
+              },
+              {
+                "feature": "Kept going by",
+                "values": [
+                  "A chain reaction",
+                  "High temperature and density"
+                ]
+              },
+              {
+                "feature": "Energy per reaction",
+                "values": [
+                  "About 200 MeV",
+                  "Tens of MeV at most"
+                ]
+              },
+              {
+                "feature": "In both",
+                "values": [
+                  "Binding energy per nucleon rises, mass falls",
+                  "Binding energy per nucleon rises, mass falls"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Nuclei are positively charged, so they repel each other strongly.",
-            "They must be brought close enough for the strong nuclear force to take over.",
-            "This needs a very high temperature, around 10⁷ to 10⁸ K, so the nuclei have enough kinetic energy.",
-            "A very high density is needed so that collisions happen often enough to keep the reaction going.",
-            "No container can hold a plasma that hot. Magnetic fields confine it in a reactor, and gravity holds it in a star."
+            {
+              "wrong": "High temperature makes the atoms collide",
+              "right": "Say nuclei: they must overcome the repulsion between them"
+            },
+            {
+              "wrong": "Fusion needs high temperature only",
+              "right": "It needs high density too, to keep collisions frequent"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Fusion joins light nuclei and releases energy because binding energy per nucleon rises.",
-            "It needs very high temperature to overcome the electrostatic repulsion.",
-            "It also needs very high density to make collisions frequent."
-          ]
+          "type": "quick-check",
+          "q": "Why does a fusion reactor need very strong magnetic fields?",
+          "options": [
+            "To hold the hot plasma away from the walls",
+            "To speed up the neutrons",
+            "To absorb the energy released"
+          ],
+          "answer": 0,
+          "right": "Right. Any wall the plasma touched would cool it, and be damaged.",
+          "wrong": "Not quite. Think about what could hold something at 10⁸ K."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the function of the moderator in a thermal nuclear reactor.",
-      "a": "It slows the fast neutrons down by collisions, so they are more likely to be absorbed by uranium-235 and cause fission.",
-      "marks": 2
+      "q": "A reactor's core produces thermal power 1500 MW. Each fission releases 3.1 × 10⁻¹¹ J. How many fissions happen each second?",
+      "a": "1.5 × 10⁹ ÷ 3.1 × 10⁻¹¹ = 4.8 × 10¹⁹ fissions per second.",
+      "marks": 2,
+      "points": [
+        "Number = power ÷ energy per fission",
+        "= **4.8 × 10¹⁹ s⁻¹**"
+      ]
     },
     {
-      "q": "Explain how the control rods keep the rate of fission steady.",
-      "a": "They absorb neutrons. Lowering them in absorbs more neutrons and reduces the reaction. Raising them absorbs fewer neutrons and increases it, so on average one neutron per fission causes another fission.",
-      "marks": 3
+      "q": "Explain why a moderator makes a chain reaction in uranium-235 easier to keep going.",
+      "a": "Fission releases fast neutrons. The moderator slows them to thermal speeds by collisions. Uranium-235 is much more likely to absorb a slow neutron, so more go on to cause fission.",
+      "marks": 2,
+      "points": [
+        "Slows **fast neutrons** to thermal speeds",
+        "Slow neutrons are **more likely to be absorbed** by U-235 and cause fission"
+      ]
     },
     {
-      "q": "Explain why fusion needs a very high temperature.",
-      "a": "The nuclei are positively charged and repel each other. They need a high kinetic energy to overcome the repulsion and get close enough to fuse.",
-      "marks": 2
+      "q": "A thermal reactor's moderator is drained away, but the control rods stay where they were. Explain what happens to the fission rate.",
+      "a": "Fission neutrons are no longer slowed, so they stay fast. Uranium-235 is much less likely to absorb a fast neutron, so fewer fissions happen and the rate falls.",
+      "marks": 2,
+      "points": [
+        "Neutrons are **not slowed**: they stay fast",
+        "U-235 is **less likely to absorb** fast neutrons, so the fission rate **falls**"
+      ]
+    },
+    {
+      "q": "Explain why a thermal reactor uses uranium enriched in uranium-235 rather than natural uranium.",
+      "a": "Natural uranium is mostly uranium-238, which absorbs neutrons without splitting. Raising the share of uranium-235 means enough neutrons cause fission to keep the chain reaction going.",
+      "marks": 2,
+      "points": [
+        "Natural uranium is mostly **U-238**, which absorbs neutrons **without fission**",
+        "More U-235 means enough neutrons cause fission to **sustain** the chain reaction"
+      ]
+    },
+    {
+      "q": "Name the particle that starts induced fission in a reactor, and give the rough energy released by one fission.",
+      "a": "A slow (thermal) neutron. About 200 MeV.",
+      "marks": 2,
+      "points": [
+        "A **thermal neutron**",
+        "About **200 MeV**"
+      ]
     }
   ],
   "boards": {
@@ -223,20 +643,47 @@
         "AQA 3.8.1.7",
         "AQA 3.8.1.8"
       ],
+      "worked_example": {
+        "exemplar_id": "e52006d6-ae17-48fa-bb53-cb1ddf5e09a9",
+        "source": "AQA jun 2020, Paper 2, Q06.1",
+        "question": "A thermal nuclear reactor uses enriched uranium as its fuel. This is fuel in which the ratio of U-235 to U-238 has been artificially increased from that found in naturally-occurring ore.\n\n**Describe what happens when neutrons interact with U-235 and U-238 nuclei in a thermal nuclear reactor.**",
+        "marks": 3,
+        "think": [
+          "U-235 absorbs a slow neutron and becomes U-236.",
+          "U-236 splits and gives out more neutrons.",
+          "U-238 does something different: it does not split."
+        ],
+        "answer_points": [
+          "U-235 absorbs a **thermal neutron**, becoming U-236",
+          "It **splits** into two smaller nuclei and releases more neutrons",
+          "U-238 **absorbs or scatters** neutrons without fission"
+        ],
+        "tip": "Name each isotope. Any hint that U-238 undergoes fission loses the third mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Moderation, materials and safety",
+          "stop": {
+            "emoji": "🛡️",
+            "word": "Choose and protect"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Choosing materials"
+              "type": "paragraph",
+              "text": "Your course adds the mechanics of moderation, the choice of materials and how a reactor is kept safe."
             },
             {
-              "type": "list",
+              "type": "subheading",
+              "text": "Critical mass"
+            },
+            {
+              "type": "rows",
               "items": [
-                "Moderator: a material with nuclei of similar mass to a neutron, which absorbs few neutrons, such as graphite or water.",
-                "Control rods: a material that absorbs neutrons strongly, such as boron or cadmium.",
-                "Coolant: a fluid that carries energy well and absorbs few neutrons, such as water or carbon dioxide."
+                {
+                  "emoji": "⚖️",
+                  "lead": "Critical mass",
+                  "text": "is the smallest mass of fuel that can sustain a chain reaction. Below it, too many neutrons escape through the surface."
+                }
               ]
             },
             {
@@ -244,24 +691,137 @@
               "text": "Moderation as collisions"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A simple model treats moderation as elastic collisions between neutrons and moderator nuclei.",
-                "A neutron loses most kinetic energy when it hits a nucleus of similar mass, as one snooker ball does when hitting another.",
-                "A neutron bouncing off a heavy nucleus loses very little."
+                {
+                  "emoji": "🎱",
+                  "lead": "An elastic collision",
+                  "text": "keeps the total kinetic energy, as with snooker balls."
+                },
+                {
+                  "emoji": "🎯",
+                  "lead": "Equal masses:",
+                  "text": "a neutron hitting a nucleus of the same mass head on can hand over all its kinetic energy."
+                },
+                {
+                  "emoji": "🧱",
+                  "lead": "A heavy nucleus:",
+                  "text": "the neutron bounces off and keeps almost all of it. So moderators use light nuclei."
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Energy kept in a head-on elastic collision",
+              "formula": "fraction kept = ((A − 1) ÷ (A + 1))²",
+              "arrows": [
+                {
+                  "point": "A",
+                  "in": "(A − 1)",
+                  "label": "Mass number of the moderator nucleus"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **1.2 MeV** neutron hits a carbon-12 nucleus head on. Find its kinetic energy afterwards.",
+                "Fraction kept = (11 ÷ 13)² = 0.716",
+                "Energy after = 1.2 × 0.716 = **0.859 MeV**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the kinetic energy a neutron keeps after a head-on elastic collision with a moderator nucleus.",
+                "question": "A neutron of kinetic energy {E} MeV collides head on and elastically with a stationary nucleus of mass number {A}. It keeps a fraction ((A − 1) ÷ (A + 1))² of its kinetic energy. Calculate its kinetic energy afterwards, in keV.",
+                "variables": [
+                  {
+                    "id": "E",
+                    "min": 0.5,
+                    "max": 3,
+                    "step": 0.1
+                  },
+                  {
+                    "id": "A",
+                    "min": 2,
+                    "max": 16,
+                    "step": 1
+                  }
+                ],
+                "answer": {
+                  "formula": "1000 * E * ((A - 1) / (A + 1)) * ((A - 1) / (A + 1))",
+                  "unit": "keV",
+                  "decimals": 0,
+                  "tolerance_percent": 1
+                },
+                "working": [
+                  "Fraction kept = (({A} − 1) ÷ ({A} + 1))²",
+                  "Energy after = {E} × 1000 keV × fraction",
+                  "Energy after = {answer} keV"
+                ]
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Choosing materials"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🐢",
+                  "lead": "Moderator:",
+                  "text": "light nuclei that absorb few neutrons, such as graphite or water."
+                },
+                {
+                  "emoji": "🛑",
+                  "lead": "Control rods:",
+                  "text": "absorb neutrons strongly, such as boron or cadmium."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Coolant:",
+                  "text": "a fluid with a high specific heat capacity that absorbs few neutrons, such as water or carbon dioxide gas."
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Safety"
+              "text": "Keeping it safe"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Fuel is handled remotely, the core is shielded, and emergency shut-down is available.",
-                "Waste is produced, handled remotely and stored safely.",
-                "Society must weigh the risks of nuclear power against its benefits."
+                {
+                  "emoji": "🧱",
+                  "lead": "Shielding:",
+                  "text": "thick steel and concrete absorb neutrons and gamma rays."
+                },
+                {
+                  "emoji": "🦾",
+                  "lead": "Remote handling:",
+                  "text": "fuel and waste are moved by machines, so workers are not exposed."
+                },
+                {
+                  "emoji": "🚨",
+                  "lead": "Emergency shut-down:",
+                  "text": "the control rods drop fully into the core and stop the chain reaction."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is lead no use as a moderator?",
+              "options": [
+                "A neutron bouncing off a heavy nucleus keeps most of its energy",
+                "Lead absorbs every neutron",
+                "Lead is radioactive"
+              ],
+              "answer": 0,
+              "right": "Right. Light nuclei take the most energy per collision.",
+              "wrong": "Not quite. Think about a ball bouncing off a wall."
             }
           ]
         }
@@ -270,12 +830,46 @@
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 11.167"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "283b1c80-113f-472b-b4ea-1b10bbc49838",
+        "source": "EDEXCEL jun 2017, Paper 2, Q14(b)",
+        "question": "Nuclear fusion involves small nuclei joining to make larger nuclei.\n\n**Explain the conditions required to bring about and maintain nuclear fusion.**",
+        "marks": 3,
+        "think": [
+          "Name both conditions: temperature and density.",
+          "Temperature: why do the nuclei need energy?",
+          "Density: what keeps the reaction going?"
+        ],
+        "answer_points": [
+          "Very **high temperature** and very **high density** are needed",
+          "High temperature gives the nuclei enough kinetic energy to overcome the **electrostatic repulsion** between them",
+          "High density gives a **high enough collision rate** to maintain the reaction"
+        ],
+        "tip": "Pressure is accepted in place of density. Each condition needs its reason to earn its own mark."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
         "CAIE 23.1.5"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "413f0220-b3ff-40e6-a876-8a0013dd9b2c",
+        "source": "CAMBRIDGE nov 2024, Paper 42, Q10(b)(i)",
+        "question": "**Describe the differences between nuclear fission and nuclear fusion.**",
+        "marks": 3,
+        "think": [
+          "Which size of nucleus does each?",
+          "Does one nucleus split, or do two join?",
+          "What starts each one?"
+        ],
+        "answer_points": [
+          "**Large** nuclei undergo fission, whereas **small** nuclei undergo fusion",
+          "In fission one nucleus **splits** into two smaller nuclei",
+          "In fusion two nuclei **join** to form one larger nucleus"
+        ],
+        "tip": "Any three separate points score, one mark each. What starts each process, neutrons for fission and very high temperature for fusion, also counts."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -284,21 +878,116 @@
         "OCR 6.4.4i",
         "OCR 6.4.4j"
       ],
+      "worked_example": {
+        "exemplar_id": "1fd87e53-0b08-4f9f-bac8-5412a5007640",
+        "source": "OCR jun 2023, Paper 2, Q21(c)",
+        "question": "The energy released from the fusion of 1 kg of hydrogen is more than seven times the energy released by the fission of 1 kg of uranium.\n\n**Compare the practicalities of using nuclear fusion of hydrogen with using nuclear fission of uranium to meet our energy needs.**",
+        "marks": 4,
+        "think": [
+          "Pick four headings: technology, the reaction, fuel, waste or safety.",
+          "Under each, say one thing about fission and one about fusion.",
+          "Keep each point a comparison."
+        ],
+        "answer_points": [
+          "Technology: fission is **established**; fusion is not yet",
+          "Reaction: a fission chain reaction sustains itself; fusion needs very **high temperatures** and the plasma is hard to contain",
+          "Fuel: uranium is finite and must be enriched; hydrogen for fusion is plentiful, from **sea water**",
+          "Waste: fission makes long-lived **radioactive waste**; fusion makes effectively none"
+        ],
+        "tip": "Each mark is for a comparison under one heading. Safety can replace any of these: a fusion reaction stops almost at once if something fails."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Fusion and temperature",
+          "stop": {
+            "emoji": "🌡️",
+            "word": "How hot is enough"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Environmental impact and decisions"
+              "type": "paragraph",
+              "text": "Your course links fusion to temperature through the mean kinetic energy of the nuclei, as in the kinetic theory of gases."
             },
             {
-              "type": "list",
-              "items": [
-                "Nuclear waste has an environmental impact because it stays radioactive for a long time and must be stored without leaking.",
-                "Nuclear power produces no carbon dioxide when running, which is a benefit.",
-                "When deciding whether to build a new power station, weigh up cost, safety, waste, energy supply and public opinion."
+              "type": "equation",
+              "label": "Mean kinetic energy of a particle",
+              "formula": "Eₖ = (3 ÷ 2)kT",
+              "arrows": [
+                {
+                  "point": "Eₖ",
+                  "label": "Mean kinetic energy (J)"
+                },
+                {
+                  "point": "k",
+                  "label": "Boltzmann constant, 1.38 × 10⁻²³ J K⁻¹"
+                },
+                {
+                  "point": "T",
+                  "label": "Temperature (K)"
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Find the mean kinetic energy of a nucleus in a plasma at **1.0 × 10⁸ K**, in keV.",
+                "Eₖ = 1.5 × 1.38 × 10⁻²³ × 1.0 × 10⁸ = 2.07 × 10⁻¹⁵ J",
+                "In keV: 2.07 × 10⁻¹⁵ ÷ 1.60 × 10⁻¹⁶ = **12.9 keV**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧱",
+                  "lead": "The repulsion barrier",
+                  "text": "is a few hundred keV, far more than this mean."
+                },
+                {
+                  "emoji": "🏎️",
+                  "lead": "Only the fastest nuclei",
+                  "text": "in the spread of speeds get close enough. That is why fusion is slow, and a star lasts so long."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the mean kinetic energy of a nucleus in a plasma from its temperature.",
+                "question": "A plasma is at {T} × 10⁷ K. Calculate the mean kinetic energy of one nucleus, in keV. Use k = 1.38 × 10⁻²³ J K⁻¹ and 1 keV = 1.60 × 10⁻¹⁶ J.",
+                "variables": [
+                  {
+                    "id": "T",
+                    "min": 1,
+                    "max": 20,
+                    "step": 0.5
+                  }
+                ],
+                "answer": {
+                  "formula": "1.5 * 1.38e-23 * T * 1e7 / 1.6e-16",
+                  "unit": "keV",
+                  "decimals": 2,
+                  "tolerance_percent": 1
+                },
+                "working": [
+                  "Eₖ = 1.5 × 1.38 × 10⁻²³ × {T} × 10⁷ J",
+                  "Divide by 1.60 × 10⁻¹⁶ J per keV",
+                  "Eₖ = {answer} keV"
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "A plasma's temperature doubles. What happens to the mean kinetic energy of its nuclei?",
+              "options": [
+                "It doubles",
+                "It quadruples",
+                "It rises by √2"
+              ],
+              "answer": 0,
+              "right": "Right. Mean kinetic energy is proportional to T in kelvin.",
+              "wrong": "Not quite. Look at the power of T in (3 ÷ 2)kT."
             }
           ]
         }
@@ -307,8 +996,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "aa8f963a-9b04-4bdd-b0fe-4bb8982ed913",
       "1d4c8b56-9e5a-48d7-bf52-7b7d49b596f3",
@@ -319,8 +1008,13 @@
       "0c955e11-f963-4585-90d3-17fa2e82bec6",
       "88d5decd-d389-4bb8-a32d-111aae01db9f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "e52006d6-ae17-48fa-bb53-cb1ddf5e09a9",
+      "283b1c80-113f-472b-b4ea-1b10bbc49838",
+      "413f0220-b3ff-40e6-a876-8a0013dd9b2c",
+      "1fd87e53-0b08-4f9f-bac8-5412a5007640"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

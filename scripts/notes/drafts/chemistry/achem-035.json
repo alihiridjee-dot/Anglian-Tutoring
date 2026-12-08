@@ -3,59 +3,134 @@
   "concept_id": "achem-035",
   "subject": "chemistry",
   "title": "Partial pressures and Kp",
-  "key_idea": "For gaseous equilibria, Kp is written using partial pressures instead of concentrations. A partial pressure is the mole fraction of a gas multiplied by the total pressure. Kp has units that depend on the equation, and solids are left out.",
+  "key_idea": "For gases you can use pressures instead of concentrations. Each gas's **partial pressure** is its mole fraction × the total pressure. **Kp** is built from those partial pressures, laid out just like Kc.",
   "sections": [
     {
-      "heading": "Mole fraction and partial pressure",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a mixture of gases, each gas contributes part of the total pressure. That part is its partial pressure."
+          "text": "Many important equilibria are all gases. For a gas, pressure is easier to measure than concentration. So instead of Kc you often use **Kp**, an equilibrium constant made from pressures."
+        },
+        {
+          "type": "analogy",
+          "text": "A bill for a meal is shared out by how much each person ate. Whoever ate half the food pays half the bill. The shares add up to the whole bill.",
+          "map": [
+            {
+              "emoji": "🧾",
+              "lead": "The whole bill",
+              "text": "is the **total pressure** of the gas mixture."
+            },
+            {
+              "emoji": "🍕",
+              "lead": "How much each person ate",
+              "text": "is the **mole fraction** of each gas."
+            },
+            {
+              "emoji": "💷",
+              "lead": "Each person's share",
+              "text": "is that gas's **partial pressure**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Mole fraction",
-              "meaning": "The moles of one gas divided by the total moles of gas in the mixture."
+              "meaning": "The moles of one gas divided by the **total moles of gas** in the mixture. It has no units."
             },
             {
               "term": "Partial pressure",
-              "meaning": "The pressure a gas would exert if it alone occupied the container: its mole fraction × the total pressure."
+              "meaning": "The pressure a gas would exert if it **alone occupied the container**. It equals its mole fraction × the total pressure."
+            },
+            {
+              "term": "Kp",
+              "meaning": "The equilibrium constant written with partial pressures. It is fixed for a reaction at one temperature."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Mole fraction",
-          "formula": "mole fraction of X = moles of X ÷ total moles of gas",
-          "arrows": [
-            {
-              "point": "mole fraction of X",
-              "label": "Has no units"
-            }
-          ]
+          "type": "quick-check",
+          "q": "A mixture holds 1 mol of each of four gases. What is the mole fraction of one of them?",
+          "options": [
+            "0.25",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "right": "Right. 1 ÷ 4 = 0.25. A mole fraction is always between 0 and 1.",
+          "wrong": "Not quite. Divide that gas's moles by the total moles."
+        }
+      ]
+    },
+    {
+      "heading": "Mole fraction and partial pressure",
+      "stop": {
+        "emoji": "🥧",
+        "word": "Share the pressure"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two short equations take you from moles to partial pressures."
+        },
+        {
+          "type": "fraction",
+          "lhs": "mole fraction of A =",
+          "top": "moles of A",
+          "bottom": "total moles of gas"
         },
         {
           "type": "equation",
           "label": "Partial pressure",
-          "formula": "p(X) = mole fraction of X × total pressure",
+          "formula": "p(A) = mole fraction of A × P",
           "arrows": [
             {
-              "point": "p(X)",
-              "label": "Partial pressure (Pa, kPa or atm)"
+              "point": "p(A)",
+              "label": "Partial pressure of A"
             },
             {
-              "point": "total pressure",
-              "label": "Same unit as p(X)"
+              "point": "P",
+              "label": "Total pressure, in the same unit"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The mole fractions of all the gases add up to 1.",
-            "The partial pressures add up to the total pressure."
+            {
+              "emoji": "1️⃣",
+              "lead": "The mole fractions",
+              "text": "of all the gases add up to 1."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "The partial pressures",
+              "text": "add up to the total pressure."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Count only gases.",
+              "text": "A solid or liquid in the container is not part of the total moles of gas."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A mixture holds 0.30 mol N₂, 0.50 mol O₂ and 0.20 mol Ar at 150 kPa.",
+            "Total moles = 0.30 + 0.50 + 0.20 = 1.00 mol",
+            "Mole fraction of O₂ = 0.50 ÷ 1.00 = 0.50",
+            "p(O₂) = 0.50 × 150 = **75 kPa**"
           ]
         },
         {
@@ -97,20 +172,29 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Partial pressure = mole fraction × total pressure.",
-            "Mole fractions add to 1 and partial pressures add to the total pressure."
-          ]
+          "type": "quick-check",
+          "q": "Two gases are at a total of 200 kPa. One has a partial pressure of 80 kPa. What is the other's?",
+          "options": [
+            "80 kPa",
+            "120 kPa",
+            "280 kPa"
+          ],
+          "answer": 1,
+          "right": "Yes. Partial pressures add up to the total: 200 − 80 = 120.",
+          "wrong": "Not quite. The partial pressures must add up to the total pressure."
         }
       ]
     },
     {
-      "heading": "Writing and using Kp",
+      "heading": "Writing a Kp expression",
+      "stop": {
+        "emoji": "✍️",
+        "word": "Pressures, not brackets"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Kp is the equilibrium constant calculated from partial pressures for a gas-phase system at constant temperature."
+          "text": "Kp has the same shape as Kc: products over reactants, each to the power of its number in the equation. You just use partial pressures."
         },
         {
           "type": "equation",
@@ -123,169 +207,550 @@
             },
             {
               "point": "ᶜ",
-              "label": "Power = its coefficient in the equation"
+              "label": "Power = its number in the equation"
+            },
+            {
+              "point": "/",
+              "label": "Products on top, reactants below"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The layout is the same as Kc: products over reactants, each to the power of its coefficient.",
-            "In a heterogeneous equilibrium, only gases appear. Solids and liquids are left out.",
-            "Example: CaCO₃(s) ⇌ CaO(s) + CO₂(g) has Kp = p(CO₂).",
-            "Units come from cancelling, for example atm⁻¹ or Pa². Some Kp values have no units."
+            "Equation: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+            "Products on top: p(PCl₃) × p(Cl₂)",
+            "Reactant below: p(PCl₅)",
+            "Kp = **p(PCl₃) p(Cl₂) ÷ p(PCl₅)**"
           ]
         },
         {
           "type": "subheading",
-          "text": "Calculating Kp"
+          "text": "Heterogeneous equilibria"
         },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "Only gases go into Kp. Solids and liquids have no partial pressure that can change, so they are left out."
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "lead": "Moles",
-              "text": "At equilibrium, a 3.0 atm mixture of N₂O₄ ⇌ 2NO₂ contains 0.40 mol N₂O₄ and 0.20 mol NO₂."
+              "emoji": "🪨",
+              "lead": "CaCO₃(s) ⇌ CaO(s) + CO₂(g):",
+              "text": "**Kp = p(CO₂)**"
             },
             {
-              "lead": "Mole fractions",
-              "text": "Total = 0.60 mol. x(N₂O₄) = 0.667 and x(NO₂) = 0.333."
-            },
-            {
-              "lead": "Partial pressures",
-              "text": "p(N₂O₄) = 0.667 × 3.0 = 2.0 atm. p(NO₂) = 0.333 × 3.0 = 1.0 atm."
-            },
-            {
-              "lead": "Kp",
-              "text": "Kp = p(NO₂)² ÷ p(N₂O₄) = 1.0² ÷ 2.0 = 0.50 atm."
+              "emoji": "🧂",
+              "lead": "NH₄Cl(s) ⇌ NH₃(g) + HCl(g):",
+              "text": "**Kp = p(NH₃) p(HCl)**"
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Kp uses partial pressures of gases only.",
-            "Find mole fractions, then partial pressures, then substitute.",
-            "Work out the units by cancelling."
+            "Excess carbon is heated with CO₂: C(s) + CO₂(g) ⇌ 2CO(g)",
+            "At equilibrium p(CO) = 0.60 atm and p(CO₂) = 0.40 atm",
+            "Carbon is left out: Kp = p(CO)² ÷ p(CO₂)",
+            "Kp = 0.60² ÷ 0.40 = **0.90 atm**"
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Units of Kp"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cancel the pressure units just as you cancel mol dm⁻³ for Kc. Use whatever pressure unit the question gives: Pa, kPa or atm."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Kp = p(PCl₃) p(Cl₂) ÷ p(PCl₅)",
+            "Units = kPa × kPa ÷ kPa",
+            "One kPa cancels, so Kp is in **kPa**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "More powers on top:",
+              "text": "units like kPa or atm²."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "More powers below:",
+              "text": "units like kPa⁻¹ or atm⁻²."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "The same on both:",
+              "text": "no units."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Square brackets mean concentration. A Kp expression written with them loses the mark: write p(NH₃) or pNH₃."
+        },
+        {
+          "type": "quick-check",
+          "q": "What are the units of Kp for N₂O(g) + NO₂(g) ⇌ 3NO(g), with pressures in atm?",
+          "options": [
+            "atm",
+            "atm⁻¹",
+            "No units"
+          ],
+          "answer": 0,
+          "right": "Right. Three powers on top and two below, so one atm is left on top.",
+          "wrong": "Not quite. Add up the powers on top and below, then cancel."
         }
       ]
     },
     {
-      "heading": "Effects of changes on Kp",
+      "heading": "Calculating Kp",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Four steps to Kp"
+      },
       "blocks": [
         {
-          "type": "list",
-          "items": [
-            "Temperature changes the value of Kp.",
-            "Total pressure changes the position of equilibrium, but not the value of Kp.",
-            "A catalyst makes equilibrium arrive sooner, but does not change Kp.",
-            "A pressure rise moves the position to the side with fewer moles of gas, until the ratio equals Kp again."
+          "type": "paragraph",
+          "text": "Most Kp questions give you starting moles, one equilibrium amount and the total pressure. The route is always the same."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four stages of a Kp calculation: equilibrium moles, mole fractions, partial pressures, then Kp.",
+            "stops": [
+              {
+                "emoji": "⚖️",
+                "label": "Moles",
+                "word": "At equilibrium"
+              },
+              {
+                "emoji": "🥧",
+                "label": "Mole fractions",
+                "word": "Divide by total"
+              },
+              {
+                "emoji": "🎈",
+                "label": "Partial pressures",
+                "word": "× total pressure"
+              },
+              {
+                "emoji": "🎯",
+                "label": "Kp",
+                "word": "Put them in"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "0.80 mol of PCl₅ is heated in a sealed flask. At equilibrium 0.20 mol of Cl₂ has formed, and the total pressure is 250 kPa."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "PCl₅",
+            "PCl₃",
+            "Cl₂"
+          ],
+          "rows": [
+            [
+              "Start / mol",
+              "0.80",
+              "0",
+              "0"
+            ],
+            [
+              "Equilibrium / mol",
+              "0.60",
+              "0.20",
+              "0.20"
+            ],
+            [
+              "Mole fraction",
+              "0.60",
+              "0.20",
+              "0.20"
+            ],
+            [
+              "Partial pressure / kPa",
+              "150",
+              "50",
+              "50"
+            ]
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Only temperature changes Kp.",
-            "Pressure can shift the position without altering Kp."
+            "0.20 mol Cl₂ formed, so 0.20 mol PCl₅ reacted: 0.80 − 0.20 = 0.60 mol left, and 0.20 mol PCl₃",
+            "Total moles of gas = 0.60 + 0.20 + 0.20 = 1.00 mol",
+            "p(PCl₅) = 0.60 ÷ 1.00 × 250 = 150 kPa, and p(PCl₃) = p(Cl₂) = 0.20 ÷ 1.00 × 250 = 50 kPa",
+            "Kp = (50 × 50) ÷ 150 = **16.7 kPa**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Dividing by the moles at the start",
+              "right": "Divide by the total moles at equilibrium"
+            },
+            {
+              "wrong": "Putting mole fractions into Kp",
+              "right": "Multiply by the total pressure first"
+            },
+            {
+              "wrong": "Counting a solid in the total moles",
+              "right": "Count only the gases"
+            },
+            {
+              "wrong": "Rounding each partial pressure hard",
+              "right": "Keep 3 or more figures until the end"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practise calculating Kp for PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) from partial pressures.",
+            "question": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium p(PCl₅) = **{a} kPa**, and p(PCl₃) = p(Cl₂) = **{b} kPa**. Calculate Kp.",
+            "variables": [
+              {
+                "id": "a",
+                "min": 20,
+                "max": 80,
+                "step": 10
+              },
+              {
+                "id": "b",
+                "min": 10,
+                "max": 60,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "b * b / a",
+              "unit": "kPa",
+              "decimals": 1
+            },
+            "working": [
+              "Kp = p(PCl₃) p(Cl₂) ÷ p(PCl₅)",
+              "Kp = ({b} × {b}) ÷ {a}",
+              "Kp = **{answer}** kPa"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Excess solid carbon and 1.0 mol of a gas are at equilibrium. Which goes into the total moles?",
+          "options": [
+            "The carbon and the gas",
+            "Only the gas",
+            "Only the carbon"
+          ],
+          "answer": 1,
+          "right": "Yes. Mole fractions and partial pressures are for gases only.",
+          "wrong": "Not quite. Can a solid have a partial pressure?"
+        }
+      ]
+    },
+    {
+      "heading": "Using Kp to find a pressure",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Run it backwards"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you know Kp, you can find a missing partial pressure, then the total pressure. Rearrange the expression before you put the numbers in."
+        },
+        {
+          "type": "paragraph",
+          "text": "COCl₂(g) ⇌ CO(g) + Cl₂(g) has Kp = 0.50 atm at one temperature. Pure COCl₂ is heated, and at equilibrium p(COCl₂) = 2.0 atm. Find the total pressure."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "CO and Cl₂ form 1 : 1 from pure COCl₂, so p(CO) = p(Cl₂)",
+            "Kp = p(CO)² ÷ p(COCl₂), so p(CO)² = 0.50 × 2.0 = 1.0",
+            "p(CO) = square root of 1.0 = 1.0 atm, and p(Cl₂) = 1.0 atm",
+            "Total pressure = 2.0 + 1.0 + 1.0 = **4.0 atm**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are given mole fractions instead, write each partial pressure as mole fraction × P. Put them into Kp and solve for P."
+        },
+        {
+          "type": "quick-check",
+          "q": "Kp = p(B)² ÷ p(A). You know Kp and p(A). How do you get p(B)?",
+          "options": [
+            "Kp ÷ p(A), then square it",
+            "Kp × p(A), then square root",
+            "Kp × p(A), then halve it"
+          ],
+          "answer": 1,
+          "right": "Right. Multiply both sides by p(A), then undo the square.",
+          "wrong": "Not quite. Get p(B)² on its own first. How do you undo a square?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A gas mixture contains 2.0 mol N₂ and 6.0 mol H₂ at a total pressure of 400 kPa. Calculate the partial pressure of H₂.",
-      "a": "Mole fraction of H₂ = 6.0 ÷ 8.0 = 0.75. p(H₂) = 0.75 × 400 = 300 kPa.",
-      "marks": 2
+      "q": "Define the partial pressure of a gas in a mixture.",
+      "a": "The pressure that gas would exert if it alone occupied the container: its mole fraction × the total pressure.",
+      "marks": 1,
+      "points": [
+        "The pressure it would exert **if it alone occupied the container** (mole fraction × total pressure)."
+      ]
     },
     {
-      "q": "Write the expression for Kp for N₂(g) + 3H₂(g) ⇌ 2NH₃(g).",
-      "a": "Kp = p(NH₃)² ÷ (p(N₂) × p(H₂)³).",
-      "marks": 1
+      "q": "A mixture of 0.25 mol CO₂, 0.50 mol H₂ and 0.25 mol CH₄ has a total pressure of 240 kPa. Calculate the partial pressure of H₂.",
+      "a": "Total = 1.00 mol. Mole fraction of H₂ = 0.50 ÷ 1.00 = 0.50. p(H₂) = 0.50 × 240 = 120 kPa.",
+      "marks": 2,
+      "points": [
+        "Mole fraction of H₂ = **0.50**",
+        "p(H₂) = 0.50 × 240 = **120 kPa**"
+      ]
     },
     {
-      "q": "Write the expression for Kp for C(s) + CO₂(g) ⇌ 2CO(g) and give its units if pressures are in atm.",
-      "a": "Kp = p(CO)² ÷ p(CO₂), with the solid left out. Units: atm.",
-      "marks": 2
+      "q": "Write the Kp expression for NH₄Cl(s) ⇌ NH₃(g) + HCl(g) and give its units with pressures in kPa.",
+      "a": "Kp = p(NH₃) × p(HCl). The solid is left out. Units: kPa².",
+      "marks": 2,
+      "points": [
+        "Kp = **p(NH₃) p(HCl)**, with no solid term.",
+        "Units: **kPa²**"
+      ]
+    },
+    {
+      "q": "2.00 mol of NOCl is heated in a sealed flask. 2NOCl(g) ⇌ 2NO(g) + Cl₂(g). At equilibrium there is 0.40 mol of Cl₂ and the total pressure is 300 kPa. Calculate Kp.",
+      "a": "At equilibrium: Cl₂ 0.40, NO 0.80, NOCl 1.20 mol; total 2.40 mol. Partial pressures: NOCl 150, NO 100, Cl₂ 50 kPa. Kp = 100² × 50 ÷ 150² = 22.2 kPa.",
+      "marks": 3,
+      "points": [
+        "Equilibrium moles: NO **0.80**, NOCl **1.20**, total **2.40**.",
+        "p(NOCl) = 150, p(NO) = 100, p(Cl₂) = 50 kPa",
+        "Kp = (100² × 50) ÷ 150² = **22.2 kPa**"
+      ]
+    },
+    {
+      "q": "Explain why Kp for H₂(g) + Cl₂(g) ⇌ 2HCl(g) has no units.",
+      "a": "There are two powers of pressure on top and two below, so the units cancel.",
+      "marks": 1,
+      "points": [
+        "The **same number of powers** on top and below, so the pressure units **cancel**."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.1.2a", "OCR 5.1.2d", "OCR 5.1.2e"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Solids and liquids have constant concentrations, so they are left out of heterogeneous Kc and Kp expressions.",
-                "Calculations of Kc and Kp, or related quantities, include working out the units.",
-                "You will not be asked to solve a quadratic equation."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 5.1.2a",
+        "OCR 5.1.2d",
+        "OCR 5.1.2e"
+      ],
+      "worked_example": {
+        "exemplar_id": "718d296a-c3c6-4f1d-ab08-29594fd29e82",
+        "source": "OCR sample null, Paper 1, Q16(c)",
+        "question": "Ammonia is made from nitrogen and hydrogen: N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\n\nA chemist mixes together 0.450 mol N₂ with 0.450 mol H₂ in a sealed container. The mixture is heated and allowed to reach equilibrium. At equilibrium, the mixture contains 0.400 mol N₂ and the total pressure is 500 kPa.\n\n**Calculate Kp. Include units in your answer.**",
+        "marks": 5,
+        "think": [
+          "0.050 mol of N₂ reacted. The ratio 1 : 3 : 2 gives the H₂ used and the NH₃ made.",
+          "Add the equilibrium moles to get the total, then find each partial pressure.",
+          "Two powers on top and four below, so Kp is in kPa⁻²."
+        ],
+        "answer_points": [
+          "At equilibrium: H₂ = **0.300 mol** and NH₃ = **0.100 mol** (total 0.800 mol).",
+          "p(N₂) = **250 kPa**, p(H₂) = **187.5 kPa**, p(NH₃) = **62.5 kPa**",
+          "Kp = p(NH₃)² ÷ (p(N₂) × p(H₂)³) = 62.5² ÷ (250 × 187.5³)",
+          "Kp = **2.37 × 10⁻⁶**",
+          "Units: **kPa⁻²**"
+        ],
+        "tip": "Full marks need the right value and the right units. Give Kp to three or more significant figures."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 11.1", "EDEX 11.2"],
+      "spec_codes": [
+        "EDEX 11.1",
+        "EDEX 11.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "bc420ffa-dc4d-48ee-bf05-64681e29d6b5",
+        "source": "EDEXCEL jun 2017, Paper 1, Q10(a)(iv)",
+        "question": "One process for producing hydrogen involves reacting white-hot carbon with steam.\n\nC(s) + H₂O(g) ⇌ H₂(g) + CO(g)   ΔH = +131 kJ mol⁻¹\n\nKp = p(H₂) p(CO) ÷ p(H₂O)\n\nAt 1000 K and a total pressure of 2.0 atm, 1.00 mol of steam reacted with excess carbon. At equilibrium, 0.81 mol of hydrogen was present.\n\n**Calculate the value of Kp at 1000 K, stating any units.**",
+        "marks": 4,
+        "think": [
+          "Each H₂ made used one H₂O and made one CO. Carbon is a solid, so it is not counted.",
+          "Total moles of gas = 0.19 + 0.81 + 0.81 = 1.81",
+          "One pressure on top is left after cancelling, so the units are atm."
+        ],
+        "answer_points": [
+          "Equilibrium moles: H₂O = **0.19**, H₂ = **0.81**, CO = **0.81**",
+          "p(H₂O) = 0.19 ÷ 1.81 × 2.0 = **0.210 atm**; p(H₂) = p(CO) = 0.81 ÷ 1.81 × 2.0 = **0.895 atm**",
+          "Kp = 0.895² ÷ 0.210 = **3.8**",
+          "Units: **atm**"
+        ],
+        "tip": "The units mark stands alone, so give them even if your value is wrong."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Pressures in atmospheres",
+          "stop": {
+            "emoji": "🎈",
+            "word": "Work in atm"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "On your course, partial pressures are given in **atm**, so Kp comes out in atm to some power. 1 atm is about 101 kPa."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Give partial pressures in atm, so Kp units are written in atm.",
-                "Calculate Kc and Kp from experimental data for both homogeneous and heterogeneous systems, with units where appropriate."
+                {
+                  "emoji": "1️⃣",
+                  "lead": "One more power on top:",
+                  "text": "Kp in atm."
+                },
+                {
+                  "emoji": "⬇️",
+                  "lead": "One more power below:",
+                  "text": "Kp in atm⁻¹."
+                },
+                {
+                  "emoji": "3️⃣",
+                  "lead": "Three more below:",
+                  "text": "Kp in atm⁻³."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Kp = p(Z) ÷ p(Y)⁴. What are its units?",
+              "options": [
+                "atm³",
+                "atm⁻³",
+                "atm⁻⁴"
+              ],
+              "answer": 1,
+              "right": "Right. One atm on top cancels one of the four below, leaving atm⁻³.",
+              "wrong": "Not quite. Cancel one atm from the top against the four below."
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.10"],
+      "spec_codes": [
+        "AQA 3.1.10"
+      ],
+      "worked_example": {
+        "exemplar_id": "0427a861-c328-46ba-8ab3-36742d423fd7",
+        "source": "AQA jun 2021, Paper 1, Q05.2",
+        "question": "This question is about the equilibrium 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)\n\nA 0.460 mol sample of SO₂ is mixed with a 0.250 mol sample of O₂ in a sealed container at a constant temperature. When equilibrium is reached at a pressure of 215 kPa, the mixture contains 0.180 mol of SO₃.\n\n**Calculate the partial pressure, in kPa, of SO₂ in this equilibrium mixture.**",
+        "marks": 4,
+        "think": [
+          "0.180 mol SO₃ formed from 0.180 mol SO₂ and half that of O₂.",
+          "Find all three equilibrium amounts and add them up.",
+          "Partial pressure = moles of SO₂ ÷ total × 215."
+        ],
+        "answer_points": [
+          "SO₂ at equilibrium = 0.460 − 0.180 = **0.28 mol**",
+          "O₂ at equilibrium = 0.250 − 0.090 = **0.16 mol**",
+          "Total = 0.28 + 0.16 + 0.18 = **0.62 mol**",
+          "p(SO₂) = 0.28 ÷ 0.62 × 215 = **97.1 kPa**"
+        ],
+        "tip": "The last mark follows from your own amounts, so a slip early on can still earn it."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What changes Kp",
+          "stop": {
+            "emoji": "🌡️",
+            "word": "Only temperature"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Pressure and temperature can both move the position of equilibrium. Only temperature changes the value of Kp."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Predict the qualitative effect of temperature and pressure on the position of equilibrium.",
-                "Predict the qualitative effect of temperature on the value of Kp: it rises for an endothermic reaction and falls for an exothermic reaction as temperature increases.",
-                "A catalyst can change the rate of reaching equilibrium, but not the value of the equilibrium constant."
+                {
+                  "emoji": "🗜️",
+                  "lead": "Raise the total pressure:",
+                  "text": "the position moves to the side with **fewer moles of gas**. Kp stays the same: the partial pressures change until the expression equals Kp again."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Raise the temperature:",
+                  "text": "the position moves in the **endothermic** direction. Kp goes up if the forward reaction is endothermic, and down if it is exothermic."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "Add a catalyst:",
+                  "text": "equilibrium is reached **sooner**, but neither the position nor Kp changes."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A gas reaction has an endothermic forward reaction. The temperature is raised. What happens to Kp?",
+              "options": [
+                "It goes up",
+                "It goes down",
+                "It stays the same"
+              ],
+              "answer": 0,
+              "right": "Yes. The position moves right, making more products, so Kp gets bigger.",
+              "wrong": "Not quite. Heating favours the endothermic direction. Which way is that here?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.1.5", "CAIE 7.1.6", "CAIE 7.1.7"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You do not need the relationship between Kp and Kc.",
-                "Kc and Kp calculations will not need quadratic equations."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 7.1.5",
+        "CAIE 7.1.6",
+        "CAIE 7.1.7"
+      ],
+      "worked_example": {
+        "exemplar_id": "34295608-8f4d-4258-985a-41ffcd7e30fe",
+        "source": "CAMBRIDGE nov 2023, Paper 22, Q2(c)",
+        "question": "NO and NO₂ react at 25 °C to give N₂O₃. The reaction is reversible and reaches equilibrium in a closed system.\n\nNO(g) + NO₂(g) ⇌ N₂O₃(g)   ΔH = –7.2 kJ mol⁻¹\n\nAn equilibrium mixture at 101 kPa contains 0.605 mol NO, 0.605 mol NO₂ and 0.390 mol N₂O₃.\n\n**Calculate Kp, the equilibrium constant with respect to partial pressures. Deduce the units of Kp.**",
+        "marks": 3,
+        "think": [
+          "Total moles = 0.605 + 0.605 + 0.390 = 1.60",
+          "Mole fraction × 101 kPa gives each partial pressure.",
+          "One power on top and two below, so kPa⁻¹."
+        ],
+        "answer_points": [
+          "Mole fractions: NO and NO₂ = 0.605 ÷ 1.60 = **0.378**, N₂O₃ = 0.390 ÷ 1.60 = **0.244**",
+          "Partial pressures: NO and NO₂ = **38.19 kPa**, N₂O₃ = **24.62 kPa**",
+          "Kp = 24.62 ÷ 38.19² = **0.0169 kPa⁻¹**"
+        ],
+        "tip": "The units are part of the answer: kPa⁻¹ here, because the pressures were given in kPa."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "9a2150ba-a5d0-4bb8-98ca-0a3d3df0664d",
       "a57fe3cc-7526-49d8-8604-78eab1dbfa4a",
@@ -297,8 +762,13 @@
       "30938593-4a10-47ed-ba56-a0a086404f32",
       "f06627cb-96c9-4cc1-af44-80b39b6859e5"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "718d296a-c3c6-4f1d-ab08-29594fd29e82",
+      "bc420ffa-dc4d-48ee-bf05-64681e29d6b5",
+      "0427a861-c328-46ba-8ab3-36742d423fd7",
+      "34295608-8f4d-4258-985a-41ffcd7e30fe"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

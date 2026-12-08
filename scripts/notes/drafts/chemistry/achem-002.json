@@ -3,384 +3,588 @@
   "concept_id": "achem-002",
   "subject": "chemistry",
   "title": "Mass spectrometry and relative atomic mass",
-  "key_idea": "Atomic masses are measured on a scale where carbon-12 is the standard. A **mass spectrometer** separates ions by their mass-to-charge ratio and shows how much of each isotope there is. The **relative atomic mass** is the weighted mean of the isotope masses.",
+  "key_idea": "Atoms are weighed against carbon-12. A **mass spectrum** shows each isotope as a peak: its m/z gives the mass and its height gives the abundance. The **relative atomic mass** is the weighted mean of the isotope masses.",
   "sections": [
     {
-      "heading": "Relative masses",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atoms are far too light to weigh in grams, so masses are compared with a standard. The standard is the carbon-12 atom."
+          "text": "An atom is far too light to weigh in grams. So chemists compare every atom with one standard, the **carbon-12** atom. A mass spectrum then tells you which isotopes an element has, and how much of each."
+        },
+        {
+          "type": "analogy",
+          "text": "A jar holds 1p and 2p coins. A 2p coin weighs twice as much as a 1p. The mean mass of a coin in the jar depends on how many of each there are. Mostly 1p coins, and the mean is close to a 1p's mass.",
+          "map": [
+            {
+              "emoji": "🪙",
+              "lead": "Each kind of coin",
+              "text": "is an **isotope**, with its own mass."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "How many of each",
+              "text": "is the isotope's **abundance**."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "The mean mass of a coin",
+              "text": "is the **relative atomic mass**: a weighted mean."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Isotopes",
+              "meaning": "Atoms of one element with different numbers of neutrons, so different masses."
+            },
+            {
+              "term": "Abundance",
+              "meaning": "How much of each isotope there is, often as a percentage."
+            },
+            {
+              "term": "Weighted mean",
+              "meaning": "A mean where each value counts in proportion to how often it occurs."
+            },
+            {
+              "term": "m/z",
+              "meaning": "Mass ÷ charge of an ion. For a 1+ ion it equals the ion's mass. Also written m/e."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Chlorine is mostly chlorine-35, with some chlorine-37. Is its relative atomic mass nearer 35 or 37?",
+          "options": ["Nearer 35", "Exactly 36", "Nearer 37"],
+          "answer": 0,
+          "right": "Right. There is more chlorine-35, so the mean is pulled towards 35. It is 35.5.",
+          "wrong": "Not quite. Which coin is there more of in the jar?"
+        }
+      ]
+    },
+    {
+      "heading": "Relative masses",
+      "stop": { "emoji": "📏", "word": "Against carbon-12" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every relative mass compares a mass with **one twelfth of the mass of a carbon-12 atom**. On this scale a carbon-12 atom has a mass of exactly 12."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Unified atomic mass unit (u)",
-              "meaning": "One twelfth of the mass of an atom of carbon-12."
-            },
-            {
               "term": "Relative isotopic mass",
-              "meaning": "The mass of an atom of an isotope compared with one twelfth of the mass of an atom of carbon-12."
+              "meaning": "The mass of an atom of an isotope compared with one twelfth of the mass of a carbon-12 atom."
             },
             {
               "term": "Relative atomic mass, Aᵣ",
-              "meaning": "The weighted mean mass of an atom of an element, compared with one twelfth of the mass of an atom of carbon-12."
+              "meaning": "The weighted mean mass of an atom of an element compared with one twelfth of the mass of a carbon-12 atom."
             },
             {
               "term": "Relative molecular mass, Mᵣ",
-              "meaning": "The weighted mean mass of a molecule, compared with one twelfth of the mass of an atom of carbon-12."
-            },
-            {
-              "term": "Relative formula mass, Mᵣ",
-              "meaning": "The same idea for a compound with a giant structure, such as an ionic compound, using its formula unit."
+              "meaning": "The weighted mean mass of a molecule compared with one twelfth of the mass of a carbon-12 atom."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Relative masses are ratios, so they have **no units**.",
-            "Aᵣ is a weighted mean because an element is a mixture of isotopes, each with its own abundance.",
-            "Aᵣ is usually not a whole number, but a relative isotopic mass is very close to the mass number."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Relative molecular or formula mass",
-          "formula": "Mᵣ = sum of the Aᵣ values of all the atoms in the formula",
-          "arrows": [
             {
-              "point": "Aᵣ",
-              "label": "Read from the Periodic Table"
+              "emoji": "🎯",
+              "lead": "One isotope, one atom:",
+              "text": "relative isotopic mass. No mean, because every atom of that isotope has the same mass."
             },
             {
-              "point": "all the atoms",
-              "label": "Aᵣ × number of those atoms"
+              "emoji": "⚖️",
+              "lead": "A whole element:",
+              "text": "relative atomic mass. A **weighted mean**, because the element is a mix of isotopes."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "No units.",
+              "text": "Each is a ratio of two masses, so the units cancel."
             }
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Write the formula.",
-              "text": "Calcium chloride is CaCl₂, with one Ca and two Cl."
-            },
-            {
-              "lead": "Add the Aᵣ values.",
-              "text": "40.1 + (2 × 35.5) = 111.1."
-            },
-            {
-              "lead": "Choose the term.",
-              "text": "CaCl₂ is ionic with a giant structure, so 111.1 is its relative formula mass. For a simple molecule, such as H₂O, it is the relative molecular mass."
-            }
-          ]
+          "type": "tip",
+          "text": "For relative isotopic mass, never write \"average\" or \"weighted mean\": mark schemes give no mark for it. Save \"weighted mean\" for relative atomic mass."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Every relative mass is compared with one twelfth of the mass of a carbon-12 atom.",
-            "Aᵣ is a weighted mean over the isotopes of the element.",
-            "Mᵣ is the sum of the Aᵣ values in the formula. Use relative formula mass for giant structures."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is a weighted mean?",
+          "options": ["Relative isotopic mass", "Relative atomic mass"],
+          "answer": 1,
+          "right": "Yes. Aᵣ averages over all the isotopes, each in proportion to its abundance.",
+          "wrong": "Not quite. Which one is about a single isotope?"
         }
       ]
     },
     {
-      "heading": "The mass spectrometer",
+      "heading": "Molecular and formula masses",
+      "stop": { "emoji": "🧮", "word": "Add them up" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A mass spectrometer measures the mass of ions and how many of each there are. In a time of flight (TOF) instrument, ions are separated by how long they take to travel along a tube."
+          "text": "Once you have Aᵣ values from the periodic table, you can find the mass of any formula. Add up the Aᵣ of every atom in it."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Water, H₂O: two H and one O",
+            "Mᵣ = 2 × 1.0 + 16.0 = **18.0**",
+            "Calcium chloride, CaCl₂: one Ca and two Cl",
+            "40.1 + 2 × 35.5 = **111.1**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "Simple molecules",
+              "text": "such as H₂O: call it the **relative molecular mass**."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "Giant structures",
+              "text": "such as ionic CaCl₂: call it the **relative formula mass**, because there is no molecule, only a formula unit."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Ca(OH)₂: 40.1 + 16.0 + 1.0 × 2 = 58.1",
+              "right": "The 2 multiplies everything in the brackets: 40.1 + 2 × (16.0 + 1.0) = 74.1"
+            },
+            { "wrong": "Mᵣ = 18.0 g", "right": "Relative masses have no units" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the relative formula mass of MgO? (Mg = 24.3, O = 16.0)",
+          "options": ["40.3", "32.3", "56.3"],
+          "answer": 0,
+          "right": "Right. 24.3 + 16.0 = 40.3.",
+          "wrong": "Not quite. Add one Mg and one O."
+        }
+      ]
+    },
+    {
+      "heading": "Reading a mass spectrum",
+      "stop": { "emoji": "📊", "word": "Peaks and heights" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A mass spectrometer turns a sample into positive ions and sorts them by m/z. The spectrum it draws is a set of peaks."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "A flow diagram of a time of flight mass spectrometer: ionisation, acceleration, ion drift, detection and data analysis.",
-            "steps": ["Ionisation", "Acceleration", "Ion drift", "Detection", "Data analysis"]
+            "kind": "figure",
+            "title": "The mass spectrum of magnesium",
+            "alt": "A bar chart of abundance in percent against m/z: 78.6 at 24, 10.1 at 25 and 11.3 at 26.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "m/z", "categories": ["24", "25", "26"] },
+              "y": { "title": "abundance in %", "min": 0, "max": 100, "step": 20 },
+              "series": [{ "name": "Magnesium", "values": [78.6, 10.1, 11.3] }]
+            }
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Ionisation:** the sample is turned into positive ions.",
-            "**Acceleration:** an electric field accelerates the ions so that they all have the same kinetic energy.",
-            "**Ion drift:** the ions pass along a flight tube. Lighter ions move faster, so they arrive first.",
-            "**Detection:** each ion that arrives gains an electron and makes a tiny current. The current shows how many ions arrived.",
-            "**Data analysis:** a computer turns the arrival times into a mass spectrum."
+            {
+              "emoji": "📍",
+              "lead": "Each peak is one isotope.",
+              "text": "Three peaks: magnesium has **three isotopes**."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Where the peak is:",
+              "text": "its m/z gives the **relative isotopic mass**, because the ions have a 1+ charge."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "How tall the peak is:",
+              "text": "gives that isotope's **relative abundance**."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "For a molecule,",
+              "text": "the peak with the largest m/z is usually the **molecular ion, M⁺**. Its m/z gives the relative molecular mass."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "What the spectrum shows"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The horizontal axis is **m/z**, the mass-to-charge ratio, also written m/e. For ions with a 1+ charge, m/z equals the mass of the ion.",
-            "The height of each peak is the relative abundance of that ion.",
-            "The spectrum of an element has one peak for each isotope, so it identifies the element and its isotopes.",
-            "The peak at the largest m/z for a molecule is the molecular ion, M⁺. Its m/z value is the relative molecular mass."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Lighter ions travel faster along the flight tube and reach the detector first.",
-            "The m/z values give the isotope masses and the peak heights give their abundances.",
-            "The molecular ion peak, M⁺, gives the relative molecular mass."
-          ]
+          "type": "quick-check",
+          "q": "A spectrum of an element has two peaks, at m/z 63 and 65. What does that tell you?",
+          "options": [
+            "Its Aᵣ is 128",
+            "It has two isotopes, with masses 63 and 65",
+            "It forms 2+ ions"
+          ],
+          "answer": 1,
+          "right": "Yes. One peak per isotope, and each m/z is that isotope's mass.",
+          "wrong": "Not quite. What does each peak stand for?"
         }
       ]
     },
     {
-      "heading": "Finding relative atomic mass from a spectrum",
+      "heading": "Working out relative atomic mass",
+      "stop": { "emoji": "⚖️", "word": "Weighted mean" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "To find Aᵣ, multiply each isotope's mass by its abundance, add the results, and divide by the total abundance. This section covers the method, and how to work backwards."
+          "text": "Multiply each isotope's mass by its abundance, add them up, and divide by the total abundance. That is the weighted mean."
         },
         {
-          "type": "equation",
-          "label": "Relative atomic mass",
-          "formula": "Aᵣ = Σ(isotopic mass × abundance) ÷ Σ(abundance)",
-          "arrows": [
-            {
-              "point": "Σ",
-              "in": "Σ(isotopic",
-              "label": "Add up for every isotope"
-            },
-            {
-              "point": "isotopic mass",
-              "label": "m/z of each peak"
-            },
-            {
-              "point": "abundance",
-              "in": "× abundance",
-              "label": "Percentage or peak height"
-            }
-          ]
+          "type": "fraction",
+          "lhs": "Aᵣ =",
+          "top": "sum of (isotopic mass × abundance)",
+          "bottom": "sum of the abundances"
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Read the peaks.",
-              "text": "A magnesium spectrum has peaks at m/z 24 (78.6%), 25 (10.1%) and 26 (11.3%)."
-            },
-            {
-              "lead": "Multiply.",
-              "text": "24 × 78.6 = 1886.4; 25 × 10.1 = 252.5; 26 × 11.3 = 293.8."
-            },
-            {
-              "lead": "Add and divide.",
-              "text": "Total = 2432.7. Divide by 100: Aᵣ = 24.3."
-            }
+            "Read the magnesium spectrum: 24 (78.6%), 25 (10.1%), 26 (11.3%)",
+            "Multiply and add: 24 × 78.6 + 25 × 10.1 + 26 × 11.3 = 2432.7",
+            "Divide by the total abundance: 2432.7 ÷ 100 = 24.327",
+            "Round as asked: Aᵣ = **24.3**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the abundances are peak heights that don't add up to 100, divide by whatever they do add up to."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question: find the relative atomic mass of chlorine from the abundance of chlorine-35 and chlorine-37.",
-            "question": "A sample of chlorine contains {p}% of chlorine-35 (mass 35) and the rest chlorine-37 (mass 37). Calculate its relative atomic mass to 1 decimal place.",
-            "variables": [
-              {
-                "id": "p",
-                "min": 70,
-                "max": 80,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "(35 * p + 37 * (100 - p)) / 100",
-              "decimals": 1
-            },
+            "alt": "Calculate the relative atomic mass of chlorine from the percentage of chlorine-35.",
+            "question": "A sample of chlorine is {p}% chlorine-35 (mass 35) and the rest chlorine-37 (mass 37). Calculate its relative atomic mass to 1 decimal place.",
+            "variables": [{ "id": "p", "min": 70, "max": 80, "step": 1 }],
+            "answer": { "formula": "(35 * p + 37 * (100 - p)) / 100", "decimals": 1 },
             "working": [
-              "Chlorine-37 makes up the rest, which is (100 − {p})%.",
-              "Aᵣ = (35 × {p} + 37 × (100 − {p})) ÷ 100.",
-              "Aᵣ = {answer}."
+              "Chlorine-37 is the rest: (100 − {p})%",
+              "Aᵣ = (35 × {p} + 37 × (100 − {p})) ÷ 100",
+              "Aᵣ = {answer}"
             ]
           }
         },
+        { "type": "subheading", "text": "Working backwards: an abundance" },
         {
-          "type": "subheading",
-          "text": "Working backwards"
+          "type": "paragraph",
+          "text": "Gallium has isotopes of mass 69 and 71, and Aᵣ = 69.8. Call the percentage of gallium-69 x. Then gallium-71 is (100 − x)."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Set up the weighted mean: 69x + 71(100 − x) = 69.8 × 100 = 6980",
+            "Expand: 69x + 7100 − 71x = 6980",
+            "So 2x = 120, and x = **60%** gallium-69",
+            "Gallium-71 is 100 − 60 = **40%**"
+          ]
+        },
+        { "type": "subheading", "text": "Working backwards: an isotope's mass" },
+        {
+          "type": "paragraph",
+          "text": "Boron has Aᵣ = 10.81. It is 19.9% boron-10, of mass 10.01, and 80.1% boron-11. Find the mass of boron-11, m."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Set up: 10.01 × 19.9 + m × 80.1 = 10.81 × 100 = 1081",
+            "Take away the known part: 10.01 × 19.9 = 199.199",
+            "So m × 80.1 = 1081 − 199.199 = 881.801",
+            "m = 881.801 ÷ 80.1 = **11.01**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Adding the masses and dividing by the number of isotopes",
+              "right": "Weight each mass by its abundance"
+            },
+            { "wrong": "Aᵣ = 24.3%", "right": "Aᵣ has no units" },
+            {
+              "wrong": "Forgetting a third isotope's abundance",
+              "right": "Abundances add up to 100%: find the missing one first"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Give the number of decimal places the question asks for. Mark schemes give the second mark only for the answer at that precision, and a % sign on Aᵣ loses it."
+        },
+        {
+          "type": "quick-check",
+          "q": "An element is 50% mass 79 and 50% mass 81. What is its Aᵣ?",
+          "options": ["79", "80", "81"],
+          "answer": 1,
+          "right": "Right. Equal amounts, so the mean is exactly halfway: 80.",
+          "wrong": "Not quite. With equal amounts, where does the mean sit?"
+        }
+      ]
+    },
+    {
+      "heading": "Isotopes in molecules",
+      "stop": { "emoji": "🧬", "word": "Peaks for pairs" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A molecule can be built from any mix of isotopes. So one molecule can give several molecular ion peaks."
         },
         {
           "type": "paragraph",
-          "text": "If Aᵣ is known, the abundance can be found. Boron has isotopes of mass 10 and 11 and Aᵣ = 10.8. Let x be the % of mass 10. Then 10x + 11(100 − x) = 1080, so x = 20%."
+          "text": "Chlorine is 75% ³⁵Cl and 25% ³⁷Cl, a ratio of 3 : 1. A Cl₂ molecule has two atoms, and each can be either isotope."
         },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Aᵣ = total of (mass × abundance) ÷ total abundance.",
-            "Use the same abundance units for every peak, then divide by their total.",
-            "An unknown abundance can be found by setting up the same equation and solving it."
+            {
+              "lead": "³⁵Cl³⁵Cl, m/z 70",
+              "text": "Chance: 3/4 × 3/4 = 9/16."
+            },
+            {
+              "lead": "³⁵Cl³⁷Cl, m/z 72",
+              "text": "Chance: 2 × 3/4 × 1/4 = 6/16.",
+              "why": "Times 2, because the ³⁷Cl can be either the first atom or the second."
+            },
+            {
+              "lead": "³⁷Cl³⁷Cl, m/z 74",
+              "text": "Chance: 1/4 × 1/4 = 1/16."
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Molecular ion peaks of Cl₂",
+            "alt": "A bar chart of relative abundance against m/z for Cl₂: 9 at 70, 6 at 72 and 1 at 74.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "m/z", "categories": ["70", "72", "74"] },
+              "y": { "title": "relative abundance", "min": 0, "max": 10, "step": 2 },
+              "series": [{ "name": "Cl₂⁺", "values": [9, 6, 1] }]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📐",
+              "lead": "Cl₂ peaks:",
+              "text": "m/z 70, 72 and 74 in the ratio **9 : 6 : 1**."
+            },
+            {
+              "emoji": "🟤",
+              "lead": "Br₂ peaks:",
+              "text": "bromine is about 50% ⁷⁹Br and 50% ⁸¹Br, so m/z 158, 160 and 162 come in the ratio **1 : 2 : 1**."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Smaller peaks too.",
+              "text": "Some molecules break up, so Cl₂ also gives Cl⁺ peaks at 35 and 37, in the ratio 3 : 1."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Hydrogen has three isotopes, ¹H, ²H and ³H. How many H₂⁺ molecular ion peaks can it give?",
+          "options": ["3", "5", "6"],
+          "answer": 1,
+          "right": "Yes. The pairs give masses 2, 3, 4, 5 and 6. Two pairs both give 4, so there are five peaks.",
+          "wrong": "Not quite. List each pair's total mass, and count the different totals."
         }
       ]
     }
   ],
   "checks": [
     {
+      "q": "Define relative isotopic mass.",
+      "a": "The mass of an atom of an isotope compared with one twelfth of the mass of an atom of carbon-12.",
+      "marks": 2,
+      "points": [
+        "The **mass of an atom** of an isotope.",
+        "Compared with **one twelfth** of the mass of an atom of **carbon-12**."
+      ]
+    },
+    {
       "q": "Define relative atomic mass.",
       "a": "The weighted mean mass of an atom of an element compared with one twelfth of the mass of an atom of carbon-12.",
-      "marks": 2
+      "marks": 2,
+      "points": [
+        "The **weighted mean mass** of an atom of an element.",
+        "Compared with **one twelfth** of the mass of an atom of **carbon-12**."
+      ]
     },
     {
-      "q": "A sample of neon has peaks at m/z 20 (90.5%), 21 (0.3%) and 22 (9.2%). Calculate its relative atomic mass to 1 decimal place.",
-      "a": "(20 × 90.5 + 21 × 0.3 + 22 × 9.2) ÷ 100 = (1810 + 6.3 + 202.4) ÷ 100 = 20.2.",
-      "marks": 3
+      "q": "Neon is 90.5% neon-20, 0.3% neon-21 and 9.2% neon-22. Calculate its relative atomic mass to 1 decimal place.",
+      "a": "(20 × 90.5 + 21 × 0.3 + 22 × 9.2) ÷ 100 = 20.187, so Aᵣ = 20.2.",
+      "marks": 2,
+      "points": ["(20 × 90.5 + 21 × 0.3 + 22 × 9.2) ÷ 100", "Aᵣ = **20.2**"]
     },
     {
-      "q": "State what happens to the ions in the ion drift stage of a time of flight mass spectrometer, and why lighter ions are detected first.",
-      "a": "The ions travel along a flight tube. All the ions have the same kinetic energy, so lighter ions have a greater speed and reach the detector sooner.",
-      "marks": 2
+      "q": "Rubidium has isotopes of mass 85 and 87, and Aᵣ = 85.5. Find the percentage of rubidium-85.",
+      "a": "85x + 87(100 − x) = 8550, so 8700 − 2x = 8550 and x = 75%.",
+      "marks": 2,
+      "points": ["85x + 87(100 − x) = 85.5 × 100 = 8550", "2x = 150, so **75%** rubidium-85"]
+    },
+    {
+      "q": "Hydrogen is only ¹H. Chlorine is ³⁵Cl and ³⁷Cl in the ratio 3 : 1. Give the m/z values of the molecular ion peaks of HCl and their relative heights.",
+      "a": "m/z 36 and 38, in the ratio 3 : 1.",
+      "marks": 2,
+      "points": ["Peaks at m/z **36** (H³⁵Cl⁺) and **38** (H³⁷Cl⁺).", "In the ratio **3 : 1**."]
+    },
+    {
+      "q": "Calculate the relative formula mass of Ca(OH)₂. (Ca = 40.1, O = 16.0, H = 1.0)",
+      "a": "40.1 + 2 × (16.0 + 1.0) = 74.1",
+      "marks": 1,
+      "points": ["40.1 + 2 × (16.0 + 1.0) = **74.1**"]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.1c", "OCR 2.1.1d", "OCR 2.1.1e"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use the term **relative molecular mass** for simple molecules and **relative formula mass** for compounds with giant structures.",
-                "Mass spectrometry questions are limited to ions with a single positive charge, so m/z equals the isotopic mass.",
-                "Learn the definitions of relative isotopic mass and relative atomic mass. The definitions of relative molecular mass and relative formula mass are not required."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "00c36819-81a2-4a41-8c03-a8dc6399240b",
+        "source": "OCR jun 2025, Paper 3, Q1(a)(ii)",
+        "question": "The mass spectrum of Br₂ has peaks at m/z values of 79, 81, 158, 160 and 162. The peaks at m/z 79 and 81 have almost the same relative abundance.\n\n**Explain why there are peaks with m/z values of 158, 160 and 162 and predict their relative abundances.**",
+        "marks": 3,
+        "think": [
+          "The peaks at 79 and 81 are the two isotopes, ⁷⁹Br and ⁸¹Br, in equal amounts.",
+          "A Br₂ molecule has two atoms. List the pairs and add their masses: 79 + 79, 79 + 81 and 81 + 81.",
+          "Each atom is a half chance of either isotope. The mixed pair can happen two ways, so it is twice as likely."
+        ],
+        "answer_points": [
+          "158 is ⁷⁹Br⁷⁹Br, 160 is ⁷⁹Br⁸¹Br, and 162 is ⁸¹Br⁸¹Br.",
+          "Relative abundances **1 : 2 : 1**."
+        ],
+        "tip": "Two marks are for linking each m/z to its pair of isotopes, and you need all three for both. The third mark is the ratio."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 1.6", "EDEX 1.7", "EDEX 1.8", "EDEX 1.9", "EDEX 1.10"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A diatomic molecule gives several molecular ion peaks, because each atom can be either isotope. This section predicts the spectrum of chlorine, Cl₂."
-            },
-            {
-              "type": "paragraph",
-              "text": "Chlorine is about 75% ³⁵Cl and 25% ³⁷Cl, a ratio of 3 : 1. The chance of each pair follows from this ratio."
-            },
-            {
-              "type": "table",
-              "columns": ["Ion", "m/z", "Relative height"],
-              "rows": [
-                ["³⁵Cl³⁵Cl⁺", "70", "9"],
-                ["³⁵Cl³⁷Cl⁺", "72", "6"],
-                ["³⁷Cl³⁷Cl⁺", "74", "1"]
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "The 72 peak is tall because a ³⁵Cl atom and a ³⁷Cl atom can pair up in two ways.",
-                "The peaks at 70, 72 and 74 are in the ratio 9 : 6 : 1.",
-                "Cl₂ also breaks up, giving peaks for Cl⁺ at m/z 35 and 37 in the ratio 3 : 1.",
-                "The molecular ion M⁺ is the ion with the largest m/z in the spectrum. Its m/z gives the relative molecular mass."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Cl₂ has molecular ion peaks at 70, 72 and 74 in the ratio 9 : 6 : 1.",
-                "The m/z value of M⁺ is the relative molecular mass."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "2f7c580d-98a7-41c0-be9a-717a946ef85b",
+        "source": "EDEXCEL nov 2021, Paper 1, Q1(c)",
+        "question": "A sample of bromine contains two isotopes.\n\nIsotope | Relative isotopic mass | Percentage abundance\nbromine-79 | 78.918 | 50.52\nbromine-81 | 80.916 | 49.48\n\n**Calculate the relative atomic mass of bromine in this sample. Give your answer to two decimal places.**",
+        "marks": 2,
+        "think": [
+          "Use the accurate relative isotopic masses, not the mass numbers.",
+          "Multiply each mass by its abundance and add them.",
+          "The abundances add up to 100, so divide by 100. Round to two decimal places."
+        ],
+        "answer_points": [
+          "Aᵣ = (78.918 × 50.52 + 80.916 × 49.48) ÷ 100",
+          "Aᵣ = 79.9066, which is **79.91**"
+        ],
+        "tip": "One mark for the expression and one for the answer to two decimal places. A unit of % loses the second mark."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.2.1", "AQA 3.1.1.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The ionisation stage can be done in two ways. Both give positive ions."
-            },
-            {
-              "type": "list",
-              "items": [
-                "**Electron impact:** the sample is vaporised and bombarded with high-energy electrons. Each atom or molecule loses an electron: X(g) → X⁺(g) + e⁻.",
-                "**Electrospray ionisation:** the sample is dissolved in a volatile solvent and forced through a fine needle at high voltage. It gains a proton: X(g) + H⁺ → XH⁺(g).",
-                "With electrospray, the m/z of the peak is one more than the mass of X, so subtract 1 to find the relative molecular mass.",
-                "At the detector, the ions gain electrons and produce a current that is proportional to the abundance of the ions."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Kinetic energy of an ion",
-              "formula": "KE = ½mv²",
-              "arrows": [
-                {
-                  "point": "m",
-                  "label": "Mass of the ion"
-                },
-                {
-                  "point": "v",
-                  "label": "Speed of the ion"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "All the ions are accelerated to the same kinetic energy, so a smaller m means a larger v."
-            },
-            {
-              "type": "equation",
-              "label": "Time of flight",
-              "formula": "t = d ÷ v",
-              "arrows": [
-                {
-                  "point": "d",
-                  "label": "Length of the flight tube"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "Lighter ions have a shorter time of flight."
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Ionisation is by electron impact or electrospray.",
-                "Equal kinetic energy means lighter ions travel faster and arrive sooner."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "38aba668-5016-4cfa-8f3b-3a376026991c",
+        "source": "AQA jun 2020, Paper 1, Q02.2",
+        "question": "A sample of chromium contains the isotopes ⁵⁰Cr, ⁵²Cr and ⁵³Cr. It has a relative atomic mass of 52.1. The sample contains 86.1% of the ⁵²Cr isotope.\n\n**Calculate the percentage abundance of each of the other two isotopes.**",
+        "marks": 4,
+        "think": [
+          "The other two isotopes share what is left: 100 − 86.1 = 13.9%.",
+          "Use one unknown only. Let ⁵³Cr be x%, so ⁵⁰Cr is (13.9 − x)%.",
+          "Write the weighted mean equal to 52.1 and solve for x."
+        ],
+        "answer_points": [
+          "⁵⁰Cr and ⁵³Cr together make up **13.9%**.",
+          "52.1 = (50(13.9 − x) + 52 × 86.1 + 53x) ÷ 100, which gives 3x = 37.8",
+          "x = **12.6%** ⁵³Cr",
+          "13.9 − 12.6 = **1.3%** ⁵⁰Cr"
+        ],
+        "tip": "Use a single unknown. Using two unknowns, x and y, caps the answer at 2 of the 4 marks."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 2.1.1", "CAIE 2.1.2", "CAIE 22.2.1", "CAIE 22.2.2"],
+      "worked_example": {
+        "exemplar_id": "ebbde040-5b64-4616-8797-56367286772f",
+        "source": "CAMBRIDGE jun 2025, Paper 22, Q2(a)(ii)",
+        "question": "A sample of iron contains three different isotopes and has a relative atomic mass, Aᵣ, of 55.8.\n\nIsotope | Relative isotopic mass | Abundance / %\n⁵⁴Fe | 53.9 | 6.0\n⁵⁶Fe | 55.9 | 91.9\n\n**Calculate the relative isotopic mass of the third isotope of iron in the sample. Show your working.**",
+        "marks": 2,
+        "think": [
+          "First find the third isotope's abundance: the three add up to 100%.",
+          "Then write the weighted mean equal to 55.8, with the unknown mass in it.",
+          "Take away the known parts and divide by the third abundance."
+        ],
+        "answer_points": [
+          "Abundance of the third isotope = 100 − 91.9 − 6.0 = **2.1%**",
+          "55.8 = (53.9 × 6.0 + 55.9 × 91.9 + m × 2.1) ÷ 100, so m = **56.9**"
+        ],
+        "tip": "The first mark is just the missing abundance. Find it first and you have a mark even if the algebra slips."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The unified atomic mass unit",
+          "stop": { "emoji": "🎯", "word": "In atomic mass units" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course gives the carbon-12 standard its own name, and writes every definition with it."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Unified atomic mass unit, u",
+                  "meaning": "One twelfth of the mass of a carbon-12 atom."
+                },
+                {
+                  "term": "Relative isotopic mass",
+                  "meaning": "The mass of an atom of an isotope compared with the unified atomic mass unit."
+                },
+                {
+                  "term": "Relative atomic mass, Aᵣ",
+                  "meaning": "The weighted mean mass of an atom of an element compared with the unified atomic mass unit."
+                },
+                {
+                  "term": "Relative molecular mass, Mᵣ",
+                  "meaning": "The weighted mean mass of a molecule compared with the unified atomic mass unit."
+                },
+                {
+                  "term": "Relative formula mass, Mᵣ",
+                  "meaning": "The weighted mean mass of a formula unit of a giant structure compared with the unified atomic mass unit."
+                }
+              ]
+            },
             {
               "type": "list",
               "items": [
-                "Define the unified atomic mass unit as one twelfth of the mass of a carbon-12 atom, and define each relative mass in terms of it.",
-                "Relative molecular mass and relative formula mass are both written Mᵣ.",
-                "Mass spectra are read in terms of m/e values and isotopic abundances. How the instrument works is not required.",
-                "Aᵣ can be calculated from a table of abundances or directly from a mass spectrum."
+                "Relative molecular mass and relative formula mass are **both written Mᵣ**.",
+                "Your papers label a spectrum's axis **m/e**. It means the same as m/z."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What is the unified atomic mass unit?",
+              "options": [
+                "The mass of a hydrogen atom",
+                "One twelfth of the mass of a carbon-12 atom",
+                "The mass of a carbon-12 atom"
+              ],
+              "answer": 1,
+              "right": "Right. That is the standard every relative mass is compared with.",
+              "wrong": "Not quite. On this scale, carbon-12 has a mass of exactly 12."
             }
           ]
         }
@@ -389,8 +593,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "5a594aa9-4e10-4518-b98a-fee073a734e7",
       "525f9442-a844-41d1-a607-640f789f4d95",
@@ -406,8 +612,11 @@
       "b32f7e24-82b5-40a3-b0fa-3ef4e3247aa7",
       "66c3a69a-51b8-4a72-9541-9b3aaec0b608"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "00c36819-81a2-4a41-8c03-a8dc6399240b",
+      "2f7c580d-98a7-41c0-be9a-717a946ef85b",
+      "38aba668-5016-4cfa-8f3b-3a376026991c",
+      "ebbde040-5b64-4616-8797-56367286772f"
+    ]
   }
 }

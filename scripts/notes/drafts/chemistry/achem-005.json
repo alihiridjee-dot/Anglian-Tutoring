@@ -3,35 +3,69 @@
   "concept_id": "achem-005",
   "subject": "chemistry",
   "title": "Formulae, equations and the mole",
-  "key_idea": "Ionic formulae balance the charges of the ions. Equations must balance atoms and charge, with state symbols. The mole counts particles: one mole is 6.02 × 10²³ of them, and its mass in grams is the molar mass.",
+  "key_idea": "An ionic formula balances the charges of its ions. An equation balances atoms and charge, with state symbols. The **mole** counts particles by weighing them: one mole is 6.02 × 10²³ particles, and its mass in grams is the **molar mass**.",
   "sections": [
     {
-      "heading": "Formulae of ionic compounds",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An ionic formula shows the simplest ratio of ions, with total positive charge equal to total negative charge. This section covers how to predict ion charges and combine them."
+          "text": "Chemistry is about which particles react and how many of each. Formulae say what a substance is made of. Equations say what reacts with what. The mole lets you count particles that are far too small to see."
         },
         {
-          "type": "subheading",
-          "text": "Predicting a charge from the Periodic Table"
+          "type": "analogy",
+          "text": "A shop never counts paper sheet by sheet. It sells it by the ream, and every ream has 500 sheets. Weigh a ream once, and you can count sheets by weighing.",
+          "map": [
+            { "emoji": "📦", "lead": "A ream", "text": "is a **mole**: a fixed number of things." },
+            { "emoji": "🔢", "lead": "500 sheets", "text": "is the **Avogadro constant**: 6.02 × 10²³ particles in every mole." },
+            { "emoji": "⚖️", "lead": "The weight of one ream", "text": "is the **molar mass**: the mass of one mole." }
+          ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "table",
-          "columns": ["Group", "Ion formed", "Example"],
-          "rows": [
-            ["1", "1+", "Na⁺"],
-            ["2", "2+", "Mg²⁺"],
-            ["13", "3+", "Al³⁺"],
-            ["15", "3−", "N³⁻"],
-            ["16", "2−", "O²⁻, S²⁻"],
-            ["17", "1−", "Cl⁻, Br⁻"]
+          "type": "definitions",
+          "items": [
+            { "term": "Ion", "meaning": "An atom or group of atoms with a charge, because it has lost or gained electrons." },
+            { "term": "Compound ion", "meaning": "A group of atoms bonded together that carries one charge as a whole, such as SO₄²⁻." },
+            { "term": "Formula unit", "meaning": "The simplest ratio of ions in an ionic compound: one NaCl is one Na⁺ and one Cl⁻." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Ions to recall"
+          "type": "quick-check",
+          "q": "What is a compound ion?",
+          "options": [
+            "Any ion found in a compound",
+            "A charged group of atoms bonded together",
+            "Two ions stuck together"
+          ],
+          "answer": 1,
+          "right": "Right. Like SO₄²⁻: five atoms bonded together, one 2− charge on the whole group.",
+          "wrong": "Not quite. Think of SO₄²⁻. How many atoms carry its charge?"
+        }
+      ]
+    },
+    {
+      "heading": "Formulae of ionic compounds",
+      "stop": { "emoji": "🧩", "word": "Balance the charges" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An ionic compound has no overall charge. So its formula has just enough of each ion for the positive and negative charges to cancel."
         },
+        { "type": "subheading", "text": "Charges from the Periodic Table" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "Group 1:", "text": "lose one electron, **1+**: Na⁺, K⁺" },
+            { "emoji": "2️⃣", "lead": "Group 2:", "text": "lose two, **2+**: Mg²⁺, Ca²⁺" },
+            { "emoji": "3️⃣", "lead": "Group 13:", "text": "lose three, **3+**: Al³⁺" },
+            { "emoji": "🔵", "lead": "Group 15:", "text": "gain three, **3−**: N³⁻" },
+            { "emoji": "🟢", "lead": "Group 16:", "text": "gain two, **2−**: O²⁻, S²⁻" },
+            { "emoji": "🟣", "lead": "Group 17:", "text": "gain one, **1−**: Cl⁻, Br⁻, I⁻" }
+          ]
+        },
+        { "type": "subheading", "text": "Ions you must know" },
         {
           "type": "table",
           "columns": ["Ion", "Formula"],
@@ -46,154 +80,238 @@
           ]
         },
         {
-          "type": "subheading",
-          "text": "Building the formula"
+          "type": "paragraph",
+          "text": "\"Nitrate\" and \"sulfate\" always mean NO₃⁻ and SO₄²⁻. The charge of any other ion is given to you in the question."
+        },
+        { "type": "subheading", "text": "Building a formula" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Building an ionic formula: write the two ions, balance their charges, then write the ratio with brackets round a compound ion.",
+            "stops": [
+              { "emoji": "✏️", "label": "Ions", "word": "Write both" },
+              { "emoji": "⚖️", "label": "Charges", "word": "Make them cancel" },
+              { "emoji": "🧾", "label": "Formula", "word": "Brackets if needed" }
+            ]
+          }
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Write the ions.",
-              "text": "Aluminium sulfate contains Al³⁺ and SO₄²⁻."
-            },
-            {
-              "lead": "Balance the charge.",
-              "text": "Two Al³⁺ give +6. Three SO₄²⁻ give −6."
-            },
-            {
-              "lead": "Write the ratio.",
-              "text": "Put a compound ion in brackets when you need more than one: Al₂(SO₄)₃."
-            }
+            "Aluminium sulfate contains **Al³⁺** and **SO₄²⁻**",
+            "Two Al³⁺ give 2 × 3 = 6, so +6",
+            "Three SO₄²⁻ give 3 × 2 = 6, so −6, and the charges cancel",
+            "More than one sulfate, so it goes in brackets: **Al₂(SO₄)₃**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The group predicts the charge on a simple ion.",
-            "Total positive charge equals total negative charge.",
-            "Use brackets around a compound ion when there is more than one."
+            { "wrong": "NH₄₂CO₃", "right": "(NH₄)₂CO₃: brackets round each compound ion you need more than one of" },
+            { "wrong": "AlSO₄", "right": "The charges must cancel: Al₂(SO₄)₃" },
+            { "wrong": "Mg(Cl)₂", "right": "MgCl₂: a single-atom ion needs no brackets" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the formula of calcium nitrate?",
+          "options": ["CaNO₃", "Ca(NO₃)₂", "Ca₂NO₃"],
+          "answer": 1,
+          "right": "Yes. Ca²⁺ needs two NO₃⁻ to cancel its charge, and the nitrate goes in brackets.",
+          "wrong": "Not quite. Calcium is 2+ and nitrate is 1−. How many nitrates cancel a 2+?"
         }
       ]
     },
     {
-      "heading": "Balanced equations and ionic equations",
+      "heading": "Balanced equations",
+      "stop": { "emoji": "⚖️", "word": "Same atoms both sides" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An equation must have the same atoms and the same total charge on each side. This section covers full equations, ionic equations and state symbols."
+          "text": "Atoms are never made or destroyed in a reaction. So a balanced equation has the same number of each atom on both sides."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "State symbols",
-              "meaning": "(s) solid, (l) liquid, (g) gas, (aq) dissolved in water."
-            },
-            {
-              "term": "Spectator ion",
-              "meaning": "An ion that is in the mixture but does not change during the reaction."
-            },
-            {
-              "term": "Ionic equation",
-              "meaning": "An equation showing only the particles that react."
-            }
+            { "term": "State symbols", "meaning": "(s) solid, (l) liquid, (g) gas, (aq) dissolved in water." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "A balanced equation",
+          "formula": "2H₂(g) + O₂(g) → 2H₂O(l)",
+          "arrows": [
+            { "point": "2", "in": "2H₂O", "label": "Balancing number: you can change it" },
+            { "point": "₂", "in": "2H₂O", "label": "Part of the formula: never change it" },
+            { "point": "(l)", "label": "State symbol" }
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Full equation.",
-              "text": "Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)"
-            },
-            {
-              "lead": "Split the aqueous ionic compounds into ions.",
-              "text": "Pb²⁺ + 2NO₃⁻ + 2K⁺ + 2I⁻ → PbI₂(s) + 2K⁺ + 2NO₃⁻"
-            },
-            {
-              "lead": "Cancel the spectator ions.",
-              "text": "K⁺ and NO₃⁻ appear unchanged on both sides."
-            },
-            {
-              "lead": "Ionic equation.",
-              "text": "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)"
-            }
+            { "lead": "Formulae", "text": "Write the correct formula of every reactant and product first." },
+            { "lead": "Count", "text": "Count each kind of atom on both sides." },
+            { "lead": "Balance", "text": "Change only the big numbers in front. Leave O and H till last if they turn up in several places.", "why": "Changing a small number makes a different substance." },
+            { "lead": "States", "text": "Add a state symbol to every species." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Octane burns completely: C₈H₁₈ + O₂ → CO₂ + H₂O",
+            "8 carbons, so 8CO₂. 18 hydrogens, so 9H₂O",
+            "Oxygen atoms on the right: 8 × 2 + 9 = 25",
+            "25 ÷ 2 = 12.5, so C₈H₁₈ + 12½O₂ → 8CO₂ + 9H₂O"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A half in front is fine. Doubling everything also scores: 2C₈H₁₈ + 25O₂ → 16CO₂ + 18H₂O."
+        },
+        { "type": "subheading", "text": "Reactions you haven't met" },
+        {
+          "type": "paragraph",
+          "text": "The question gives you what you need. Name each product from the clues, write its formula, then balance. Calcium nitride and water make ammonia and calcium hydroxide: Ca₃N₂ + 6H₂O → 2NH₃ + 3Ca(OH)₂."
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes often give a separate mark for **state symbols**, and refuse an equation built on a wrong formula, however well it balances."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is the balanced equation for magnesium burning in oxygen?",
+          "options": ["Mg + O₂ → MgO₂", "2Mg + O₂ → 2MgO", "Mg + O → MgO"],
+          "answer": 1,
+          "right": "Right. MgO is fixed by the charges, Mg²⁺ and O²⁻, and oxygen is O₂, so you balance with big numbers.",
+          "wrong": "Not quite. Keep the formulae right first: MgO and O₂. Then balance."
+        }
+      ]
+    },
+    {
+      "heading": "Ionic equations",
+      "stop": { "emoji": "✂️", "word": "Cancel the spectators" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many reactions in solution only involve some of the ions. An ionic equation shows just the particles that change."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Spectator ion", "meaning": "An ion that is there but is the same at the end as at the start." },
+            { "term": "Ionic equation", "meaning": "An equation with the spectator ions left out." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Writing an ionic equation: write the full equation, split the dissolved ionic compounds into ions, cross out the spectator ions, and write what is left.",
+            "stops": [
+              { "emoji": "📝", "label": "Full", "word": "Balanced, with states" },
+              { "emoji": "🔪", "label": "Split", "word": "Only (aq) ions" },
+              { "emoji": "❌", "label": "Cancel", "word": "Same both sides" },
+              { "emoji": "✅", "label": "Ionic", "word": "What's left" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Full: Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)",
+            "Split the (aq) salts: Pb²⁺(aq) + 2NO₃⁻(aq) + 2K⁺(aq) + 2I⁻(aq) → PbI₂(s) + 2K⁺(aq) + 2NO₃⁻(aq)",
+            "PbI₂ is a solid, so it stays whole. K⁺ and NO₃⁻ are unchanged: cross them out",
+            "Ionic: **Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort species into those you split into ions when writing an ionic equation and those you keep whole.",
+            "prompt": "Split into ions, or keep whole?",
+            "groups": ["Split into ions", "Keep whole"],
+            "items": [
+              { "text": "NaCl(aq)", "group": 0 },
+              { "text": "HCl(aq)", "group": 0 },
+              { "text": "CuSO₄(aq)", "group": 0 },
+              { "text": "AgCl(s)", "group": 1 },
+              { "text": "H₂O(l)", "group": 1 },
+              { "text": "CO₂(g)", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "Split only dissolved ionic compounds and strong acids. Solids, liquids and gases stay whole.",
+            "Check the finished equation twice: the atoms balance, and the **total charge** is the same on both sides."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "An ionic equation with a spectator ion still in it gets no mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Silver nitrate solution is added to sodium chloride solution. Which is the ionic equation?",
+          "options": [
+            "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+            "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(aq)",
+            "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)"
+          ],
+          "answer": 0,
+          "right": "Yes. Na⁺ and NO₃⁻ stay in solution unchanged, so they are spectators.",
+          "wrong": "Not quite. Which ions actually change? Look for the solid."
+        }
+      ]
+    },
+    {
+      "heading": "The mole",
+      "stop": { "emoji": "🧮", "word": "Count by weighing" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Particles are far too small to count, so chemists count them in moles. This stop links mass, moles and number of particles."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Amount of substance", "meaning": "How much of a substance there is, counted in particles. Symbol n, unit the **mole** (mol)." },
+            { "term": "Mole", "meaning": "The amount of substance that holds exactly the Avogadro constant of particles." },
+            { "term": "Avogadro constant", "meaning": "The number of particles per mole: 6.02 × 10²³ mol⁻¹. Its symbol is L or Nₐ." },
+            { "term": "Molar mass", "meaning": "The mass per mole of a substance, M, in **g mol⁻¹**. It has the same number as Mᵣ." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Only aqueous ionic compounds and strong acids are split into ions. Solids, liquids and gases stay whole.",
-            "Check two things: atoms balance, and total charge is the same on both sides.",
-            "For an unfamiliar reaction, use the reactants and products you are given, then balance.",
-            "Never change a formula to balance an equation. Change only the number in front."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Balance atoms and charge.",
-            "State symbols are part of the answer.",
-            "An ionic equation leaves out the spectator ions."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The mole, the Avogadro constant and molar mass",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Atoms are too small to count one by one, so chemists count them in moles. This section covers the mole and how it links mass and numbers of particles."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Amount of substance",
-              "meaning": "A quantity measured in moles, written n."
-            },
-            {
-              "term": "Mole (mol)",
-              "meaning": "The unit of amount of substance. One mole contains 6.02 × 10²³ particles."
-            },
-            {
-              "term": "Avogadro constant",
-              "meaning": "The number of particles per mole: 6.02 × 10²³ mol⁻¹."
-            },
-            {
-              "term": "Molar mass",
-              "meaning": "The mass of one mole of a substance, in g mol⁻¹. It has the same number as the relative formula mass."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Always say which particle you mean: a mole of O atoms is not a mole of O₂ molecules.",
+            "Always say which particle: one mole of O₂ molecules holds **two** moles of O atoms.",
             "The particles can be atoms, molecules, ions, electrons or formula units.",
-            "Amount is written with the formula: amount of NaCl, amount of O₂.",
-            "Molar mass of H₂O = 2 × 1.0 + 16.0 = 18.0 g mol⁻¹."
+            "Amounts are written with the formula: amount of NaCl, amount of O₂."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "From mass to particles: divide the mass by the molar mass to get moles, then multiply by the Avogadro constant to get the number of particles.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Mass", "word": "In grams" },
+              { "emoji": "🧮", "label": "Moles", "word": "÷ molar mass" },
+              { "emoji": "🔢", "label": "Particles", "word": "× Avogadro" }
+            ]
+          }
         },
         {
           "type": "equation",
           "label": "Amount from mass",
           "formula": "n = m ÷ M",
           "arrows": [
-            {
-              "point": "n",
-              "label": "Amount of substance (mol)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (g)"
-            },
-            {
-              "point": "M",
-              "label": "Molar mass (g mol⁻¹)"
-            }
+            { "point": "n", "label": "Amount of substance (mol)" },
+            { "point": "m", "label": "Mass (g)" },
+            { "point": "M", "label": "Molar mass (g mol⁻¹)" }
           ]
         },
         {
@@ -201,123 +319,155 @@
           "label": "Number of particles",
           "formula": "N = n × L",
           "arrows": [
-            {
-              "point": "N",
-              "label": "Number of particles"
-            },
-            {
-              "point": "L",
-              "label": "Avogadro constant (6.02 × 10²³ mol⁻¹)"
-            }
+            { "point": "N", "label": "Number of particles" },
+            { "point": "L", "label": "Avogadro constant (6.02 × 10²³ mol⁻¹)" }
           ]
         },
         {
-          "type": "equation",
-          "label": "Amount from a solution",
-          "formula": "n = c × V",
-          "arrows": [
-            {
-              "point": "n",
-              "label": "Amount of solute (mol)"
-            },
-            {
-              "point": "c",
-              "label": "Concentration (mol dm⁻³)"
-            },
-            {
-              "point": "V",
-              "label": "Volume (dm³)"
-            }
-          ]
-        },
-        {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Amount.",
-              "text": "9.0 g of water: n = 9.0 ÷ 18.0 = 0.50 mol."
-            },
-            {
-              "lead": "Particles.",
-              "text": "N = 0.50 × 6.02 × 10²³ = 3.01 × 10²³ molecules."
-            },
-            {
-              "lead": "Atoms.",
-              "text": "Each H₂O has 3 atoms, so there are 9.03 × 10²³ atoms."
-            }
+            "How many atoms are in 9.0 g of water? M(H₂O) = 2 × 1.0 + 16.0 = 18.0 g mol⁻¹",
+            "n = 9.0 ÷ 18.0 = 0.50 mol",
+            "Molecules: 0.50 × 6.02 × 10²³ = 3.01 × 10²³",
+            "Each H₂O has 3 atoms: 3 × 3.01 × 10²³ = **9.03 × 10²³ atoms**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the number of water molecules in a given mass of water.",
-            "question": "How many molecules are in {m} g of water (molar mass 18.0 g mol⁻¹)? Give the answer as a multiple of 10²³.",
-            "variables": [
-              {
-                "id": "m",
-                "min": 4.5,
-                "max": 54,
-                "step": 4.5
-              }
-            ],
-            "answer": {
-              "formula": "m / 18 * 6.02",
-              "unit": "× 10²³ molecules",
-              "decimals": 2,
-              "tolerance_percent": 1
-            },
-            "working": [
-              "n = {m} ÷ 18.0 mol",
-              "N = n × 6.02 × 10²³",
-              "N = {answer} × 10²³ molecules"
-            ]
+            "alt": "Work out the amount in moles of a mass of sodium hydroxide.",
+            "question": "Calculate the amount, in mol, of NaOH in {m} g of sodium hydroxide. (M = 40.0 g mol⁻¹)",
+            "variables": [{ "id": "m", "min": 2, "max": 30, "step": 0.5 }],
+            "answer": { "formula": "m / 40", "unit": "mol", "decimals": 3 },
+            "working": ["n = m ÷ M", "n = {m} ÷ 40.0 = {answer} mol"]
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the number of water molecules in a mass of water.",
+            "question": "How many molecules are in {m} g of water? (M = 18.0 g mol⁻¹, L = 6.02 × 10²³ mol⁻¹) Give the number that goes in front of × 10²³.",
+            "variables": [{ "id": "m", "min": 3.6, "max": 27, "step": 0.9 }],
+            "answer": { "formula": "m / 18 * 6.02", "unit": "× 10²³ molecules", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["n = {m} ÷ 18.0", "N = n × 6.02 × 10²³ = {answer} × 10²³ molecules"]
+          }
+        },
+        { "type": "subheading", "text": "Moles in equations" },
+        {
+          "type": "paragraph",
+          "text": "The big numbers in a balanced equation are mole ratios. In 2H₂ + O₂ → 2H₂O, 2 mol of hydrogen react with 1 mol of oxygen to make 2 mol of water."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "One mole is 6.02 × 10²³ particles.",
-            "n = m ÷ M links mass to amount.",
-            "Multiply moles by the Avogadro constant to count particles."
+            { "wrong": "Using a mass in mg or kg as it is", "right": "Change it to grams first: 4.25 mg = 4.25 × 10⁻³ g" },
+            { "wrong": "Stopping at molecules when the question asks for atoms", "right": "Multiply by the atoms of that kind in one molecule" },
+            { "wrong": "M(O₂) = 16.0 g mol⁻¹", "right": "O₂ has two atoms: 32.0 g mol⁻¹" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many moles of oxygen atoms are in 1 mol of CO₂?",
+          "options": ["1 mol", "2 mol", "3 mol"],
+          "answer": 1,
+          "right": "Right. Each CO₂ has two O atoms, so one mole of CO₂ has two moles of O atoms.",
+          "wrong": "Not quite. Count the O atoms in one CO₂."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Write the formula of aluminium nitrate and of ammonium carbonate.",
-      "a": "Aluminium nitrate: Al(NO₃)₃. Ammonium carbonate: (NH₄)₂CO₃.",
-      "marks": 2
+      "q": "Write the formulae of aluminium nitrate and ammonium carbonate.",
+      "a": "Al(NO₃)₃ and (NH₄)₂CO₃.",
+      "marks": 2,
+      "points": ["Aluminium nitrate: **Al(NO₃)₃**", "Ammonium carbonate: **(NH₄)₂CO₃**"]
     },
     {
-      "q": "Write the ionic equation, with state symbols, for silver nitrate solution reacting with sodium chloride solution to form a precipitate of silver chloride.",
-      "a": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s). Na⁺ and NO₃⁻ are spectator ions.",
-      "marks": 2
+      "q": "Write the ionic equation, with state symbols, for the precipitate that forms when barium chloride solution is added to sodium sulfate solution.",
+      "a": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+      "marks": 2,
+      "points": ["Ba²⁺ + SO₄²⁻ → BaSO₄, with no spectator ions.", "Correct state symbols: **(aq)**, **(aq)**, **(s)**."]
     },
     {
-      "q": "Calculate the number of oxygen atoms in 1.60 g of O₂. (Molar mass of O₂ = 32.0 g mol⁻¹; L = 6.02 × 10²³ mol⁻¹.)",
-      "a": "n(O₂) = 1.60 ÷ 32.0 = 0.0500 mol. Molecules = 0.0500 × 6.02 × 10²³ = 3.01 × 10²². Each molecule has 2 atoms, so 6.02 × 10²² atoms.",
-      "marks": 3
+      "q": "Balance this equation: Al + O₂ → Al₂O₃",
+      "a": "4Al + 3O₂ → 2Al₂O₃",
+      "marks": 1,
+      "points": ["**4Al + 3O₂ → 2Al₂O₃**"]
+    },
+    {
+      "q": "State what is meant by one mole of a substance.",
+      "a": "The amount of substance that contains 6.02 × 10²³ particles, the Avogadro constant.",
+      "marks": 1,
+      "points": ["The amount holding the **Avogadro constant**, 6.02 × 10²³, of particles."]
+    },
+    {
+      "q": "Calculate the number of oxygen atoms in 1.60 g of O₂. (M = 32.0 g mol⁻¹, L = 6.02 × 10²³ mol⁻¹)",
+      "a": "n(O₂) = 1.60 ÷ 32.0 = 0.0500 mol. Molecules = 0.0500 × 6.02 × 10²³ = 3.01 × 10²². Atoms = 2 × 3.01 × 10²² = 6.02 × 10²².",
+      "marks": 3,
+      "points": [
+        "n(O₂) = 1.60 ÷ 32.0 = **0.0500 mol**",
+        "Molecules = 0.0500 × 6.02 × 10²³ = 3.01 × 10²²",
+        "Two atoms per molecule: **6.02 × 10²²** O atoms"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.2a", "OCR 2.1.2b", "OCR 2.1.3a"],
+      "worked_example": {
+        "exemplar_id": "2cd70437-8901-4337-98c2-e0ee1c31355b",
+        "source": "OCR jun 2025, Paper 3, Q2(a)(ii)",
+        "question": "The alcohol 2,3-dimethylhexan-1-ol has the molecular formula C₈H₁₈O.\n\n**What is the number of H atoms in 8.45 g of 2,3-dimethylhexan-1-ol?**\n\nGive your answer to 3 significant figures and in standard form.",
+        "marks": 3,
+        "think": [
+          "Mass to moles first: M(C₈H₁₈O) = 8 × 12.0 + 18 × 1.0 + 16.0 = 130.0 g mol⁻¹.",
+          "Each molecule has **18** H atoms, so multiply the moles by 18.",
+          "Then multiply by the Avogadro constant, and give 3 significant figures."
+        ],
+        "answer_points": [
+          "n(C₈H₁₈O) = 8.45 ÷ 130.0 = **0.0650 mol**",
+          "n(H atoms) = 18 × 0.0650 = **1.17 mol**",
+          "H atoms = 1.17 × 6.02 × 10²³ = **7.04 × 10²³**"
+        ],
+        "tip": "Leaving out the × 18, or not giving 3 significant figures in standard form, each costs a mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Molar gas volume",
+          "stop": { "emoji": "🎈", "word": "Gas by volume" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "At the same temperature and pressure, one mole of any gas takes up the same volume. So you can count moles of a gas by measuring its volume."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "Charges on ions other than the group-based ones and the recall list are given to you in the question.",
-                "'Nitrate' and 'sulfate' always mean NO₃⁻ and SO₄²⁻.",
-                "Either the carbon-12 definition or the Avogadro-constant definition of the mole is accepted.",
-                "The Avogadro constant may be written Nₐ, with the same value, 6.02 × 10²³ mol⁻¹.",
-                "Molar gas volume is the gas volume per mole, in dm³ mol⁻¹. Its value at room temperature and pressure is on the data sheet."
+                { "term": "Molar gas volume", "meaning": "The volume per mole of a gas, in **dm³ mol⁻¹**. Its value at room temperature and pressure is on the data sheet." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "At room temperature and pressure, the molar gas volume is 24.0 dm³ mol⁻¹",
+                "A reaction makes 0.600 dm³ of hydrogen",
+                "n = 0.600 ÷ 24.0 = **0.0250 mol**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You may define the mole either way: the Avogadro constant of particles, or as many particles as there are atoms in exactly 12 g of carbon-12. Both are accepted."
+            },
+            {
+              "type": "quick-check",
+              "q": "At room temperature and pressure, what volume does 0.50 mol of carbon dioxide take up? (24.0 dm³ mol⁻¹)",
+              "options": ["12 dm³", "24 dm³", "48 dm³"],
+              "answer": 0,
+              "right": "Yes. 0.50 × 24.0 = 12 dm³, the same as for any other gas.",
+              "wrong": "Not quite. Volume = moles × molar gas volume."
             }
           ]
         }
@@ -325,35 +475,95 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 5.1", "EDEX 5.2", "EDEX 5.3", "EDEX 5.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The Avogadro constant is written L, with the value 6.02 × 10²³ mol⁻¹, and is used in calculations.",
-                "Write balanced full equations and ionic equations for reactions, always with state symbols."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "22fa4be5-e206-4cef-b7e9-4b9718b3096c",
+        "source": "EDEXCEL jun 2024, Paper 2, Q7(d)(ii)",
+        "question": "The molar mass of a polyester is 8400 g mol⁻¹.\n\n**Calculate the number of polymer molecules in 4.25 mg of this polyester.**\n\n[Avogadro constant (L) = 6.02 × 10²³ mol⁻¹]",
+        "marks": 2,
+        "think": [
+          "The mass is in mg. Change it to grams: 4.25 mg = 4.25 × 10⁻³ g.",
+          "Mass to moles: divide by the molar mass.",
+          "Moles to molecules: multiply by L."
+        ],
+        "answer_points": [
+          "n = 4.25 × 10⁻³ ÷ 8400 = **5.06 × 10⁻⁷ mol**",
+          "Molecules = 5.06 × 10⁻⁷ × 6.02 × 10²³ = **3.05 × 10¹⁷**"
+        ],
+        "tip": "Significant figures are not marked here, and a correct answer scores both marks even with no working. Leave the mass in mg and your answer comes out a thousand times too big."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.2.2"],
+      "worked_example": {
+        "exemplar_id": "282bf06e-3b16-441c-8a3d-751a63bd8a22",
+        "source": "AQA jun 2023, Paper 1, Q06.5",
+        "question": "The concentration of dilute hydrochloric acid can be found by titration using a standard solution of barium hydroxide.\n\n0.952 g of solid barium hydroxide is used to make 250 cm³ of standard barium hydroxide solution. 25.0 cm³ of this solution reacts with exactly 24.50 cm³ of hydrochloric acid.\n\n**Calculate the concentration of the hydrochloric acid.**",
+        "marks": 3,
+        "think": [
+          "Write the equation: Ba(OH)₂ + 2HCl → BaCl₂ + 2H₂O. So 1 mol Ba(OH)₂ reacts with **2 mol HCl**.",
+          "Only a tenth of the solution is used, so find the moles in 25.0 cm³: M(Ba(OH)₂) = 171.3 g mol⁻¹.",
+          "Double it for HCl, then divide by the acid's volume in dm³."
+        ],
+        "answer_points": [
+          "n(Ba(OH)₂) in 25.0 cm³ = 0.952 ÷ 171.3 ÷ 10 = **5.56 × 10⁻⁴ mol**",
+          "n(HCl) = 2 × 5.56 × 10⁻⁴ = **1.11 × 10⁻³ mol**",
+          "c(HCl) = 1.11 × 10⁻³ ÷ 0.02450 = **0.045 mol dm⁻³**"
+        ],
+        "tip": "The second mark is for the 1 : 2 ratio from the equation. Forgetting to double is the slip that costs it."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Moles in a solution",
+          "stop": { "emoji": "🧪", "word": "Concentration times volume" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "The concentration of a solution says how many moles of solute are in each dm³. It is measured in **mol dm⁻³**."
+            },
+            {
+              "type": "equation",
+              "label": "Amount in a solution",
+              "formula": "n = c × V",
+              "arrows": [
+                { "point": "n", "label": "Amount of solute (mol)" },
+                { "point": "c", "label": "Concentration (mol dm⁻³)" },
+                { "point": "V", "label": "Volume (dm³)" }
+              ],
+              "where": ["1 dm³ = 1000 cm³, so divide cm³ by 1000"]
+            },
+            {
+              "type": "worked",
               "items": [
-                "The mole applies to electrons, atoms, molecules, ions, formulae and equations.",
-                "Concentration of a solution is measured in mol dm⁻³. Calculate it from concentration, volume and amount: n = c × V.",
-                "Calculate with mass, relative molecular mass (Mᵣ) and amount in moles.",
-                "You do not need to recall the value of the Avogadro constant."
+                "25.0 cm³ of 0.100 mol dm⁻³ NaOH",
+                "V = 25.0 ÷ 1000 = 0.0250 dm³",
+                "n = 0.100 × 0.0250 = **0.00250 mol**"
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Work out the amount of solute in a volume of solution.",
+                "question": "Calculate the amount, in mol, of HCl in {v} cm³ of {c} mol dm⁻³ hydrochloric acid.",
+                "variables": [
+                  { "id": "v", "min": 20, "max": 40, "step": 0.5 },
+                  { "id": "c", "min": 0.1, "max": 0.5, "step": 0.05 }
+                ],
+                "answer": { "formula": "c * v / 1000", "unit": "mol", "decimals": 5, "tolerance_percent": 1 },
+                "working": ["V = {v} ÷ 1000 dm³", "n = {c} × {v} ÷ 1000 = {answer} mol"]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "The value of the Avogadro constant is always given in the question, so you don't need to learn it."
+            },
+            {
+              "type": "quick-check",
+              "q": "What is the volume of 50.0 cm³ in dm³?",
+              "options": ["0.0500 dm³", "0.500 dm³", "50 000 dm³"],
+              "answer": 0,
+              "right": "Right. Divide by 1000: 50.0 ÷ 1000 = 0.0500 dm³.",
+              "wrong": "Not quite. A dm³ is 1000 cm³, so the number gets smaller."
             }
           ]
         }
@@ -361,18 +571,55 @@
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 2.2.1", "CAIE 2.3.1", "CAIE 2.3.2"],
+      "worked_example": {
+        "exemplar_id": "9697f923-74f1-4c99-993c-2cc261007016",
+        "source": "CAMBRIDGE jun 2023, Paper 21, Q2(c)(i)",
+        "question": "A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq):\n\n2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)\n\n**Complete the equation for the reaction that occurs when a solution of Ba(OH)₂ is added to aqueous sulfuric acid. Include state symbols.**\n\n___ H₂SO₄(aq) + ___ Ba(OH)₂(aq) → ___",
+        "marks": 2,
+        "think": [
+          "An acid and a hydroxide make a salt and water. Here the salt is **barium sulfate**, BaSO₄.",
+          "Barium sulfate does not dissolve, so it is a solid: **(s)**.",
+          "Balance: one Ba(OH)₂ gives two OH⁻, which make **2H₂O**."
+        ],
+        "answer_points": [
+          "H₂SO₄(aq) + Ba(OH)₂(aq) → BaSO₄(s) + 2H₂O(l)",
+          "State symbols **(s)** for BaSO₄ and **(l)** for water, and correctly balanced."
+        ],
+        "tip": "One mark is for the state symbols of both products: BaSO₄(aq) loses it."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Roman numerals and two more ions",
+          "stop": { "emoji": "🏛️", "word": "Charges from names" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A Roman numeral in a name gives the oxidation number of the metal. For a simple ion, that is its charge."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Oxidation numbers shown by a Roman numeral give the charge: iron(III) oxide contains Fe³⁺, so its formula is Fe₂O₃.",
-                "Also recall hydrogencarbonate, HCO₃⁻, and phosphate, PO₄³⁻.",
-                "An ionic equation must not include spectator ions.",
-                "Use state symbols appropriately in every equation."
+                { "emoji": "🟤", "lead": "Iron(III) oxide:", "text": "Fe³⁺ and O²⁻, so **Fe₂O₃**" },
+                { "emoji": "🔵", "lead": "Copper(II) nitrate:", "text": "Cu²⁺ and NO₃⁻, so **Cu(NO₃)₂**" },
+                { "emoji": "⚪", "lead": "Iron(II) sulfate:", "text": "Fe²⁺ and SO₄²⁻, so **FeSO₄**" }
               ]
+            },
+            { "type": "subheading", "text": "Two more ions to learn" },
+            {
+              "type": "table",
+              "columns": ["Ion", "Formula", "Example"],
+              "rows": [
+                ["Hydrogencarbonate", "HCO₃⁻", "NaHCO₃"],
+                ["Phosphate", "PO₄³⁻", "Ca₃(PO₄)₂"]
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What is the formula of chromium(III) sulfate?",
+              "options": ["CrSO₄", "Cr₂(SO₄)₃", "Cr₃(SO₄)₂"],
+              "answer": 1,
+              "right": "Yes. Two Cr³⁺ give +6 and three SO₄²⁻ give −6.",
+              "wrong": "Not quite. The (III) means Cr³⁺. Balance it against SO₄²⁻."
             }
           ]
         }
@@ -381,10 +628,10 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "68c02683-cccb-4271-bcfd-dafa2776561c",
       "319d8428-6540-4302-bada-7778c7318cda",
@@ -398,6 +645,11 @@
       "39efa8ed-ab18-4485-96f9-deef5fa76479",
       "af6b6ed2-be9a-4ad5-8e17-b81e9beb26ea"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "2cd70437-8901-4337-98c2-e0ee1c31355b",
+      "22fa4be5-e206-4cef-b7e9-4b9718b3096c",
+      "282bf06e-3b16-441c-8a3d-751a63bd8a22",
+      "9697f923-74f1-4c99-993c-2cc261007016"
+    ]
   }
 }

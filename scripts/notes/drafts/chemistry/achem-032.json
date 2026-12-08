@@ -3,36 +3,268 @@
   "concept_id": "achem-032",
   "subject": "chemistry",
   "title": "The Arrhenius equation",
-  "key_idea": "The rate constant k rises sharply with temperature, because more collisions have energy of at least Eₐ. The Arrhenius equation, k = Ae^(−Eₐ/RT), describes this. A graph of ln k against 1/T is a straight line, and its gradient gives the activation energy.",
+  "key_idea": "A rise in temperature makes k, and so the rate, larger, because more collisions have at least the activation energy. The Arrhenius equation, k = Ae^(−Eₐ/RT), shows how. A graph of ln k against 1/T is a straight line of gradient −Eₐ/R.",
   "sections": [
     {
-      "heading": "Temperature and the rate constant",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Rate = k[A]ᵐ[B]ⁿ changes with temperature only through k. This section covers why k increases with temperature."
+          "text": "Warm a reaction up and it goes faster. In a rate equation, rate = k[A]ᵐ[B]ⁿ, temperature works only through k. The Arrhenius equation tells you how much k grows, and lets you measure the activation energy."
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "As temperature rises, the proportion of molecules with energy of at least Eₐ increases (see the Maxwell–Boltzmann distribution).",
-            "More collisions are effective, so k is larger and the rate is greater.",
-            "The relationship is exponential, not linear. A small rise in temperature can make k much larger.",
-            "The orders of reaction do not change with temperature."
+            {
+              "term": "Rate constant, k",
+              "meaning": "The constant in the rate equation. It is fixed at one temperature and **grows** as temperature rises."
+            },
+            {
+              "term": "Activation energy, Eₐ",
+              "meaning": "The **minimum energy** colliding particles need to react."
+            },
+            {
+              "term": "Pre-exponential factor, A",
+              "meaning": "The constant in front of the exponential term, also called the Arrhenius constant. It has the same units as k."
+            },
+            {
+              "term": "Gas constant, R",
+              "meaning": "8.31 J K⁻¹ mol⁻¹. You are given it when you need it."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": ["k increases with temperature.", "The effect is exponential."]
+          "type": "quick-check",
+          "q": "A reaction is heated. The concentrations are unchanged, but the rate rises. Which part of rate = k[A][B] has changed?",
+          "options": [
+            "The order of A",
+            "k",
+            "[A] and [B]"
+          ],
+          "answer": 1,
+          "right": "Right. Temperature changes k. The orders stay the same.",
+          "wrong": "Not quite. The concentrations and orders are the same as before."
+        }
+      ]
+    },
+    {
+      "heading": "Why k rises with temperature",
+      "stop": {
+        "emoji": "🌡️",
+        "word": "More beat Eₐ"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains, in words, why a higher temperature means a bigger k and a faster rate."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Maxwell–Boltzmann distributions of molecular energies at a lower and a higher temperature. The higher-temperature curve is lower and flatter, with its peak further right. Far more of its area lies beyond the activation energy marked on the energy axis.",
+            "x": {
+              "label": "Energy",
+              "min": 0,
+              "max": 10,
+              "ticks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10
+              ]
+            },
+            "y": {
+              "label": "Number of molecules"
+            },
+            "series": [
+              {
+                "name": "Lower temperature",
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0.6
+                  ],
+                  [
+                    2,
+                    0.9
+                  ],
+                  [
+                    3,
+                    0.75
+                  ],
+                  [
+                    4,
+                    0.5
+                  ],
+                  [
+                    5,
+                    0.3
+                  ],
+                  [
+                    6,
+                    0.17
+                  ],
+                  [
+                    7,
+                    0.09
+                  ],
+                  [
+                    8,
+                    0.05
+                  ],
+                  [
+                    9,
+                    0.025
+                  ],
+                  [
+                    10,
+                    0.01
+                  ]
+                ]
+              },
+              {
+                "name": "Higher temperature",
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0.35
+                  ],
+                  [
+                    2,
+                    0.6
+                  ],
+                  [
+                    3,
+                    0.65
+                  ],
+                  [
+                    4,
+                    0.56
+                  ],
+                  [
+                    5,
+                    0.42
+                  ],
+                  [
+                    6,
+                    0.3
+                  ],
+                  [
+                    7,
+                    0.2
+                  ],
+                  [
+                    8,
+                    0.13
+                  ],
+                  [
+                    9,
+                    0.08
+                  ],
+                  [
+                    10,
+                    0.05
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 7,
+                "label": "Eₐ"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Main reason:",
+              "text": "a **greater proportion** of molecules have energy of at least Eₐ. More collisions succeed."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Smaller reason:",
+              "text": "molecules move faster, so they collide **more often**."
+            },
+            {
+              "emoji": "📈",
+              "lead": "So",
+              "text": "k increases, and with the same concentrations the **rate increases** too."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "What stays the same:",
+              "text": "Eₐ and the orders. Only a catalyst lowers Eₐ."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Heating lowers the activation energy",
+              "right": "Eₐ stays the same; more molecules reach it"
+            },
+            {
+              "wrong": "Only saying collisions are more frequent",
+              "right": "Lead with more molecules having at least Eₐ"
+            },
+            {
+              "wrong": "Saying the rate rises but k stays the same",
+              "right": "k itself increases with temperature"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked about the effect on k and on the rate, give both: **k increases and the rate increases**."
+        },
+        {
+          "type": "quick-check",
+          "q": "Look at the graph. What does the area under each curve to the right of Eₐ stand for?",
+          "options": [
+            "The molecules with enough energy to react",
+            "The total number of molecules",
+            "The activation energy"
+          ],
+          "answer": 0,
+          "right": "Right. At the higher temperature that area is much bigger.",
+          "wrong": "Not quite. Eₐ is a minimum energy. Which molecules are beyond it?"
         }
       ]
     },
     {
       "heading": "The Arrhenius equation",
+      "stop": {
+        "emoji": "📐",
+        "word": "Put in numbers"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The Arrhenius equation links k, temperature and activation energy. This section covers its two forms."
+          "text": "This stop puts numbers on the idea. The equation is given in the exam; you need to use it."
         },
         {
           "type": "equation",
@@ -41,253 +273,513 @@
           "arrows": [
             {
               "point": "A",
-              "label": "Pre-exponential factor (Arrhenius constant)"
+              "label": "Pre-exponential factor (units of k)"
             },
             {
               "point": "Eₐ",
-              "label": "Activation energy (J/mol)"
+              "label": "Activation energy (J mol⁻¹)"
             },
             {
               "point": "R",
-              "label": "Gas constant (8.31 J/K/mol)"
+              "label": "Gas constant (8.31 J K⁻¹ mol⁻¹)"
             },
             {
               "point": "T",
               "label": "Temperature (K)"
             }
-          ],
-          "where": ["k, the rate constant"]
-        },
-        {
-          "type": "equation",
-          "label": "Logarithmic form",
-          "formula": "ln k = −Eₐ/RT + ln A",
-          "where": [
-            "ln k plotted on the y axis",
-            "1/T plotted on the x axis",
-            "gradient = −Eₐ/R",
-            "intercept = ln A"
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The temperature must be in kelvin.",
-            "Eₐ is in J/mol in the equation. Convert from kJ/mol by multiplying by 1000.",
-            "The equation and the value of R are given when they are needed."
+            {
+              "emoji": "🔢",
+              "lead": "Eₐ in J mol⁻¹:",
+              "text": "multiply kJ mol⁻¹ by 1000, so the units cancel with R."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "T in kelvin:",
+              "text": "add 273 to a temperature in °C."
+            },
+            {
+              "emoji": "📈",
+              "lead": "Exponential:",
+              "text": "e^(−Eₐ/RT) is the fraction of collisions with enough energy. A small rise in T makes it, and k, **much** bigger."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "ln undoes e:",
+              "text": "ln is the natural log, so ln(eˣ) = x. Taking ln of both sides brings the power down where you can use it."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "k = Ae^(−Eₐ/RT) shows k rising with T.",
-            "ln k = −Eₐ/RT + ln A is a straight line of the form y = mx + c."
+            "A = 4.0 × 10¹⁰ s⁻¹, Eₐ = 75 kJ mol⁻¹, T = 310 K. Find k.",
+            "RT = 8.31 × 310 = 2576.1 J mol⁻¹",
+            "Eₐ ÷ RT = 75000 ÷ 2576.1 = 29.114",
+            "e^(−29.114) = 2.270 × 10⁻¹³",
+            "k = 4.0 × 10¹⁰ × 2.270 × 10⁻¹³ = **9.08 × 10⁻³ s⁻¹**"
           ]
-        }
-      ]
-    },
-    {
-      "heading": "Finding activation energy from a graph",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Measure k at several temperatures, then plot ln k against 1/T. This section covers the graph and the calculation."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A straight line sloping downwards: ln k against 1 over T. The line has a negative gradient equal to minus the activation energy divided by R.",
-            "x": {
-              "label": "1/T",
-              "min": 0.0028,
-              "max": 0.0036,
-              "ticks": [0.0028, 0.003, 0.0032, 0.0034, 0.0036],
-              "unit": "K⁻¹"
-            },
-            "y": {
-              "label": "ln k"
-            },
-            "series": [
+            "kind": "slider",
+            "alt": "Change the temperature and the activation energy, and see how many times larger k is than at 300 K, from the Arrhenius equation.",
+            "inputs": [
               {
-                "name": "ln k against 1/T",
-                "points": [
-                  [0.0028, 0.9],
-                  [0.0036, 0.1]
-                ]
+                "id": "T",
+                "label": "Temperature",
+                "unit": "K",
+                "min": 280,
+                "max": 360,
+                "step": 5,
+                "value": 310
+              },
+              {
+                "id": "Ea",
+                "label": "Activation energy",
+                "unit": "kJ mol⁻¹",
+                "min": 40,
+                "max": 100,
+                "step": 5,
+                "value": 50
+              }
+            ],
+            "outputs": [
+              {
+                "label": "k compared with k at 300 K",
+                "unit": "times",
+                "formula": "2.71828 ^ (Ea * 1000 / 8.31 * (1 / 300 - 1 / T))",
+                "decimals": 2
               }
             ]
           }
         },
         {
+          "type": "paragraph",
+          "text": "With Eₐ = 50 kJ mol⁻¹, warming from 300 K to 310 K almost doubles k. A bigger Eₐ makes k even more sensitive to temperature."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must T be in kelvin in the Arrhenius equation?",
+          "options": [
+            "Because R is in J K⁻¹ mol⁻¹",
+            "Because kelvin values are bigger",
+            "Because k is measured in kelvin"
+          ],
+          "answer": 0,
+          "right": "Right. R uses kelvin, so T must too for the units to cancel.",
+          "wrong": "Not quite. Look at the units of R."
+        }
+      ]
+    },
+    {
+      "heading": "Activation energy from a graph",
+      "stop": {
+        "emoji": "📉",
+        "word": "Plot ln k"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Taking natural logs of both sides turns the equation into a straight line. Measure k at several temperatures, plot it, and the gradient gives Eₐ."
+        },
+        {
+          "type": "equation",
+          "label": "Logarithmic form",
+          "formula": "ln k = −Eₐ/R × 1/T + ln A",
+          "arrows": [
+            {
+              "point": "ln k",
+              "label": "y: plotted up the side"
+            },
+            {
+              "point": "−Eₐ/R",
+              "label": "Gradient: always negative"
+            },
+            {
+              "point": "1/T",
+              "label": "x: in K⁻¹"
+            },
+            {
+              "point": "ln A",
+              "label": "Intercept, where 1/T = 0"
+            }
+          ]
+        },
+        {
           "type": "steps",
           "items": [
             {
-              "lead": "Convert.",
-              "text": "Convert each temperature to kelvin and work out 1/T. Work out ln k for each k."
+              "lead": "Work out the axes",
+              "text": "Change each temperature to kelvin and find 1/T. Find ln k for each k."
             },
             {
-              "lead": "Plot.",
-              "text": "Plot ln k (y axis) against 1/T (x axis). The points lie on a straight line with a negative gradient."
+              "lead": "Plot and draw",
+              "text": "Plot ln k (y) against 1/T (x), and draw a straight line of best fit."
             },
             {
-              "lead": "Gradient.",
-              "text": "Calculate the gradient of the line (change in y ÷ change in x)."
+              "lead": "Find the gradient",
+              "text": "Use two points on the line that are far apart.",
+              "why": "A big triangle gives a more accurate gradient."
             },
             {
-              "lead": "Eₐ.",
-              "text": "Eₐ = −gradient × R. Convert to kJ/mol by dividing by 1000."
+              "lead": "Find Eₐ",
+              "text": "Eₐ = −gradient × R. Divide by 1000 for kJ mol⁻¹."
             }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "An Arrhenius plot",
+            "alt": "ln k against 1/T. Five points fall in a straight line: ln k is −4.65 at 2.95, −5.35 at 3.05, −6.05 at 3.15, −6.75 at 3.25 and −7.45 at 3.35, with 1/T in units of 10⁻³ K⁻¹. The line of best fit runs from −4.3 at 2.90 to −7.8 at 3.40.",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "1/T in 10⁻³ K⁻¹",
+                "min": 2.9,
+                "max": 3.4,
+                "step": 0.1
+              },
+              "y": {
+                "title": "ln k",
+                "min": -8,
+                "max": -4,
+                "step": 0.5
+              },
+              "series": [
+                {
+                  "name": "ln k",
+                  "points": [
+                    [
+                      2.95,
+                      -4.65
+                    ],
+                    [
+                      3.05,
+                      -5.35
+                    ],
+                    [
+                      3.15,
+                      -6.05
+                    ],
+                    [
+                      3.25,
+                      -6.75
+                    ],
+                    [
+                      3.35,
+                      -7.45
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    2.9,
+                    -4.3
+                  ],
+                  "to": [
+                    3.4,
+                    -7.8
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Two points on the line: (2.90 × 10⁻³, −4.3) and (3.40 × 10⁻³, −7.8).",
+            "Change in ln k = −7.8 − (−4.3) = −3.5",
+            "Change in 1/T = 0.00340 − 0.00290 = 0.00050 K⁻¹",
+            "Gradient = −3.5 ÷ 0.00050 = −7000 K",
+            "Eₐ = 7000 × 8.31 = 58170 J mol⁻¹ = **58.2 kJ mol⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of activation energy from the gradient of an Arrhenius plot, with new numbers each time.",
-            "question": "The gradient of a graph of ln k against 1/T is −{g} K. Use R = 8.31 J/K/mol to calculate the activation energy in kJ/mol.",
+            "alt": "Work out the activation energy from the fall in ln k across part of an Arrhenius plot, with new numbers each time.",
+            "question": "On a graph of ln k against 1/T, ln k falls by {d} while 1/T rises by 0.40 × 10⁻³ K⁻¹. Using R = 8.31 J K⁻¹ mol⁻¹, calculate Eₐ in kJ mol⁻¹.",
             "variables": [
               {
-                "id": "g",
-                "min": 4000,
-                "max": 15000,
-                "step": 500
+                "id": "d",
+                "min": 2.0,
+                "max": 5.0,
+                "step": 0.2
               }
             ],
             "answer": {
-              "formula": "g * 8.31 / 1000",
-              "unit": "kJ/mol",
+              "formula": "d / 0.0004 * 8.31 / 1000",
+              "unit": "kJ mol⁻¹",
               "decimals": 1
             },
             "working": [
-              "gradient = −Eₐ/R, so Eₐ = −gradient × R",
-              "Eₐ = {g} × 8.31 ÷ 1000 = {answer} kJ/mol"
+              "Gradient = −{d} ÷ 0.00040",
+              "Eₐ = −gradient × R = {d} ÷ 0.00040 × 8.31 ÷ 1000 = **{answer}** kJ mol⁻¹"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": ["Plot ln k against 1/T.", "Eₐ = −gradient × R."]
+          "type": "subheading",
+          "text": "Without a graph: two temperatures"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two points are enough for a gradient. With k₁ at T₁ and k₂ at T₂, the gradient is the change in ln k divided by the change in 1/T. Keep every figure until the last line."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "k₁ = 2.0 × 10⁻³ s⁻¹ at 300 K and k₂ = 1.2 × 10⁻² s⁻¹ at 320 K.",
+            "ln k₂ − ln k₁ = ln(k₂ ÷ k₁) = ln 6 = 1.7918",
+            "1/T₂ − 1/T₁ = 0.0031250 − 0.0033333 = −0.00020833 K⁻¹",
+            "Gradient = 1.7918 ÷ (−0.00020833) = −8600.4 K",
+            "Eₐ = 8600.4 × 8.31 = 71470 J mol⁻¹ = **71.5 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Plotting T instead of 1/T",
+              "right": "Only ln k against 1/T is a straight line"
+            },
+            {
+              "wrong": "Using log₁₀ k instead of ln k",
+              "right": "The equation uses natural logs, ln"
+            },
+            {
+              "wrong": "A negative Eₐ",
+              "right": "Eₐ = −gradient × R is always positive"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Keep full figures until the last line. One mark scheme accepts Eₐ only in a range less than 1 kJ mol⁻¹ wide."
+        },
+        {
+          "type": "quick-check",
+          "q": "An Arrhenius plot for reaction P is steeper than the plot for reaction Q. Which has the larger activation energy?",
+          "options": [
+            "P",
+            "Q",
+            "You can't tell from the gradient"
+          ],
+          "answer": 0,
+          "right": "Right. Gradient = −Eₐ/R, so a steeper line means a bigger Eₐ.",
+          "wrong": "Not quite. What does the gradient equal?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the rate constant increases when the temperature increases.",
-      "a": "A greater proportion of molecules has energy of at least the activation energy. More collisions are effective, so k increases.",
-      "marks": 2
+      "q": "Explain why an increase in temperature increases the rate constant of a reaction.",
+      "a": "Molecules have more energy, so a greater proportion of them have energy of at least the activation energy. More collisions are successful per second, so k increases.",
+      "marks": 2,
+      "points": [
+        "A greater proportion of molecules have energy **≥ Eₐ**.",
+        "More **successful collisions** per second, so k increases."
+      ]
     },
     {
-      "q": "State the gradient and the intercept of a graph of ln k against 1/T.",
-      "a": "Gradient = −Eₐ/R. Intercept = ln A.",
-      "marks": 2
+      "q": "Two points on a line of ln k against 1/T are (3.0 × 10⁻³ K⁻¹, 3.2) and (3.6 × 10⁻³ K⁻¹, −1.6). Calculate Eₐ in kJ mol⁻¹. R = 8.31 J K⁻¹ mol⁻¹.",
+      "a": "Gradient = (−1.6 − 3.2) ÷ (0.0036 − 0.0030) = −4.8 ÷ 0.0006 = −8000 K. Eₐ = 8000 × 8.31 = 66480 J mol⁻¹ = 66.5 kJ mol⁻¹.",
+      "marks": 2,
+      "points": [
+        "Gradient = −4.8 ÷ 0.0006 = **−8000 K**.",
+        "Eₐ = 8000 × 8.31 = **66.5 kJ mol⁻¹**."
+      ]
     },
     {
-      "q": "The gradient of a graph of ln k against 1/T is −6000 K. Calculate Eₐ in kJ/mol. R = 8.31 J/K/mol.",
-      "a": "Eₐ = 6000 × 8.31 = 49 860 J/mol = 49.9 kJ/mol.",
-      "marks": 2
+      "q": "A reaction has A = 6.0 × 10¹² s⁻¹ and Eₐ = 90 kJ mol⁻¹. Calculate k at 350 K. R = 8.31 J K⁻¹ mol⁻¹.",
+      "a": "Eₐ ÷ RT = 90000 ÷ (8.31 × 350) = 30.944. k = 6.0 × 10¹² × e^(−30.944) = 0.218 s⁻¹.",
+      "marks": 2,
+      "points": [
+        "Eₐ ÷ RT = 90000 ÷ 2908.5 = **30.944**.",
+        "k = 6.0 × 10¹² × e^(−30.944) = **0.218 s⁻¹**."
+      ]
+    },
+    {
+      "q": "State what is plotted on each axis of an Arrhenius plot, and what the gradient and the intercept on the y-axis are equal to.",
+      "a": "ln k on the y-axis against 1/T on the x-axis. Gradient = −Eₐ/R. Intercept = ln A.",
+      "marks": 2,
+      "points": [
+        "**ln k** (y) against **1/T** (x).",
+        "Gradient = **−Eₐ/R**; intercept = **ln A**."
+      ]
+    },
+    {
+      "q": "The rate constant of a reaction doubles when the temperature rises from 298 K to 308 K. Calculate Eₐ in kJ mol⁻¹. R = 8.31 J K⁻¹ mol⁻¹.",
+      "a": "ln(k₂ ÷ k₁) = ln 2 = 0.6931. 1/298 − 1/308 = 1.0895 × 10⁻⁴ K⁻¹. Eₐ = 8.31 × 0.6931 ÷ 0.00010895 = 52870 J mol⁻¹ = 52.9 kJ mol⁻¹.",
+      "marks": 3,
+      "points": [
+        "Change in ln k = ln 2 = **0.6931**.",
+        "Change in 1/T = **1.0895 × 10⁻⁴ K⁻¹**.",
+        "Eₐ = **52.9 kJ mol⁻¹**."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.1.1j", "OCR 5.1.1k"],
+      "spec_codes": [
+        "OCR 5.1.1j",
+        "OCR 5.1.1k"
+      ],
+      "worked_example": {
+        "exemplar_id": "787d3c55-18c9-4055-acc0-d985d09c5203",
+        "source": "OCR jun 2017, Paper 3, Q3(a)(ii)",
+        "question": "Hydrogen peroxide, iodide ions and acid react:\n\nH₂O₂(aq) + 2I⁻(aq) + 2H⁺(aq) → I₂(aq) + 2H₂O(l)\n\nA student uses the initial rates method to find the rate constant, k, for this reaction. The rate constant is then found at several different temperatures, T.\n\n**Explain how the student could determine the activation energy, Eₐ, for the reaction graphically using values of k and T.**",
+        "marks": 3,
+        "think": [
+          "Which straight-line graph links k and T? The log form of the Arrhenius equation.",
+          "What does its gradient equal?",
+          "Rearrange that for Eₐ."
+        ],
+        "answer_points": [
+          "Plot a graph of **ln k against 1/T**.",
+          "Measure the **gradient** of the line.",
+          "**Eₐ = −R × gradient** (R = 8.314 J K⁻¹ mol⁻¹)."
+        ],
+        "tip": "The Eₐ mark is separate: it still scores even if the axes are named wrongly. Plotting 1/T against ln k also scores, with Eₐ = −R ÷ gradient."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Finding A from the graph",
+          "stop": {
+            "emoji": "🅰️",
+            "word": "Use the intercept"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know that the pre-exponential factor A is the symbol in the equation. An explanation of A is not required."
+              "text": "The intercept of an Arrhenius plot is ln A. The y-axis usually starts well away from 1/T = 0, so work it out from a point on the line instead."
             },
             {
-              "type": "list",
+              "type": "equation",
+              "label": "ln A from one point on the line",
+              "formula": "ln A = ln k + Eₐ/RT"
+            },
+            {
+              "type": "worked",
               "items": [
-                "Determine Eₐ and A graphically from ln k against 1/T.",
-                "R is provided on the data sheet, as are the equations."
+                "On the Arrhenius plot, the gradient is −7000 K, so Eₐ/R = 7000 K.",
+                "Take the point (2.95 × 10⁻³ K⁻¹, −4.65).",
+                "ln A = −4.65 + 7000 × 0.00295 = −4.65 + 20.65 = 16.00",
+                "A = e¹⁶ = **8.89 × 10⁶ s⁻¹** for a first-order reaction"
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "On an Arrhenius plot that reaches 1/T = 0, the line meets the y-axis at 25.0. What is A?",
+              "options": [
+                "25.0",
+                "e²⁵",
+                "ln 25.0"
+              ],
+              "answer": 1,
+              "right": "Right. The intercept is ln A, so A = e²⁵ = 7.2 × 10¹⁰.",
+              "wrong": "Not quite. The intercept is ln A, not A."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 16.12"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Use graphical methods to find the activation energy from experimental data."
-            },
-            {
-              "type": "list",
-              "items": [
-                "The Arrhenius equation is given if needed.",
-                "Plot the graph, draw a line of best fit and find its gradient from a large triangle."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 26.1.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Describe qualitatively the effect of temperature change on the rate constant, and so the rate."
-            },
-            {
-              "type": "list",
-              "items": [
-                "State that k increases as temperature increases.",
-                "Link this to the greater frequency of effective collisions and a larger proportion of molecules above Eₐ."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "EDEX 16.12"
+      ],
+      "worked_example": {
+        "exemplar_id": "f616c580-9637-4f2e-aa29-158de32ee579",
+        "source": "EDEXCEL nov 2021, Paper 2, Q6(c)(ii)",
+        "question": "Ethanal decomposes in the gas phase:\n\nCH₃CHO(g) → CH₄(g) + CO(g)\n\nThe reaction was carried out at two temperatures, with all other variables kept constant.\n\nAt 700 K: rate = 0.0108 mol dm⁻³ s⁻¹, 1/T = 1.43 × 10⁻³ K⁻¹, ln rate = −4.53\n\nAt 850 K: rate = 4.90 mol dm⁻³ s⁻¹, 1/T = 1.18 × 10⁻³ K⁻¹, ln rate = 1.59\n\nThe Arrhenius equation may be written as ln rate = −Eₐ/R × 1/T + constant, where R = 8.31 J mol⁻¹ K⁻¹.\n\n**Calculate the activation energy, Eₐ, for the reaction without plotting a graph. Include a sign and units in your answer.**",
+        "marks": 3,
+        "think": [
+          "Everything else is constant, so ln rate behaves like ln k.",
+          "Two points give the gradient, which equals −Eₐ/R.",
+          "Multiply by −R and give a sign and units."
+        ],
+        "answer_points": [
+          "(Difference in ln rate) ÷ (difference in 1/T) = **−Eₐ/R**.",
+          "−Eₐ/R = 6.12 ÷ (−2.5 × 10⁻⁴) = **−24480 K**.",
+          "Eₐ = 24480 × 8.31 = **+203 kJ mol⁻¹**."
+        ],
+        "tip": "Any final answer from 200 to 204 kJ mol⁻¹ scores, so the rounding of 1/T doesn't cost you here."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.9.1"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Be able to perform calculations using k = Ae^(−Eₐ/RT) as well as the graph."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Substitute values of A, Eₐ and T into the equation to find k.",
-                "Rearrange to find Eₐ or A from values of k at known temperatures. With k₁ at T₁ and k₂ at T₂, subtracting the two logarithmic forms gives ln(k₂ ÷ k₁) = (Eₐ ÷ R) × (1/T₁ − 1/T₂).",
-                "The equations and R are given when they are required."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.1.9.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "70c8286d-6677-4b9a-989b-bd6f8ff5f84f",
+        "source": "AQA jun 2022, Paper 2, Q01.7",
+        "question": "The table shows the rate constant of a reaction at two temperatures.\n\nExperiment 1: T₁ = 303 K, k₁ = 1.55 × 10⁻⁵ s⁻¹\n\nExperiment 2: T₂ = 333 K, k₂ = 1.70 × 10⁻⁴ s⁻¹\n\nThis equation can be used to calculate the activation energy:\n\nln(k₁/k₂) = Eₐ/R × (1/T₂ − 1/T₁)\n\nThe gas constant R = 8.31 J K⁻¹ mol⁻¹.\n\n**Calculate the value, in kJ mol⁻¹, of the activation energy, Eₐ.**",
+        "marks": 5,
+        "think": [
+          "Put the numbers in, keeping k₁ and T₁ together.",
+          "Work out each side: both come out negative.",
+          "Rearrange for Eₐ, then divide by 1000."
+        ],
+        "answer_points": [
+          "ln(1.55 × 10⁻⁵ ÷ 1.70 × 10⁻⁴) = Eₐ/R × (1/333 − 1/303).",
+          "**−2.39** = Eₐ/R × (**−2.97 × 10⁻⁴**).",
+          "Eₐ = 2.39 × 8.31 ÷ 2.97 × 10⁻⁴.",
+          "Eₐ = **66937 J mol⁻¹**.",
+          "Eₐ = **66.9 kJ mol⁻¹**."
+        ],
+        "tip": "Swapping only k₁ and k₂ gives a negative Eₐ and loses two marks. Answers from 66.3 to 67.1 are accepted."
+      }
+    },
+    "cambridge_alevel": {
+      "spec_codes": [
+        "CAIE 26.1.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "2e4e2ad2-c86a-439e-a14d-cec5e391066b",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q4(a)(v)",
+        "question": "In aqueous solution, iron(III) ions react with iodide ions:\n\n2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂\n\n**Describe qualitatively the effect of an increase in temperature on the rate constant and on the rate of this reaction.**",
+        "marks": 1,
+        "think": [
+          "Temperature changes k: a bigger proportion of collisions have at least Eₐ.",
+          "The concentrations are the same, so a bigger k means a faster rate."
+        ],
+        "answer_points": [
+          "The rate constant **and** the rate **both increase**."
+        ],
+        "tip": "The single mark needs both: say what happens to k and to the rate."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "9109319e-b43b-4b14-8af2-6efb07337993",
       "9eedebd1-b4bb-4781-836a-243ccda5c789",
       "f3ea2185-3ab2-4e5a-bb87-343647d6b991",
       "cfa6b8e9-a555-49c5-9fb0-83c99a65de29"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "787d3c55-18c9-4055-acc0-d985d09c5203",
+      "f616c580-9637-4f2e-aa29-158de32ee579",
+      "70c8286d-6677-4b9a-989b-bd6f8ff5f84f",
+      "2e4e2ad2-c86a-439e-a14d-cec5e391066b"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

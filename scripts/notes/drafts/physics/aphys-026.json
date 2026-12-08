@@ -3,132 +3,286 @@
   "concept_id": "aphys-026",
   "subject": "physics",
   "title": "Kirchhoff's laws and series and parallel circuits",
-  "key_idea": "Kirchhoff's first law says the currents into a junction equal the currents out, because charge is conserved. His second law says the e.m.f.s round a loop equal the p.d.s, because energy is conserved. Together they give the rules for resistors in series and in parallel.",
+  "key_idea": "Kirchhoff's first law: the current into a junction equals the current out, because charge is conserved. His second law: round any loop, the sum of the e.m.f.s equals the sum of the p.d.s, because energy is conserved. Together they give the rules for resistors in series and in parallel.",
   "sections": [
     {
-      "heading": "Circuit symbols and diagrams",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You must draw and read circuit diagrams using standard symbols."
+          "text": "Real circuits split and join. Two laws let you work out the current in every branch and the p.d. across every part. Both are just conservation: charge isn't lost, and neither is energy."
         },
         {
-          "type": "table",
-          "columns": ["Component", "What the symbol shows"],
-          "rows": [
-            [
-              "Cell and battery",
-              "A long line (positive) and a short line (negative); a battery is two or more cells"
-            ],
-            ["Resistor", "A rectangle; a variable resistor has an arrow through it"],
-            ["Ammeter and voltmeter", "A circle containing A or V"],
-            ["Filament lamp", "A circle with a cross"],
-            ["Switch and fuse", "A gap with a hinged line; a rectangle with a line through it"],
-            [
-              "Diode and LED",
-              "A triangle pointing in the direction of conventional current, with a bar; an LED has two outward arrows"
-            ],
-            [
-              "Thermistor and LDR",
-              "A resistor rectangle with a diagonal line; an LDR has two inward arrows"
-            ]
+          "type": "analogy",
+          "text": "Picture water flowing through pipes that split and join, pushed round by a pump. Water can't vanish at a split, and the height the pump lifts it is the height it falls back down.",
+          "map": [
+            {
+              "emoji": "💧",
+              "lead": "The water",
+              "text": "is the **charge**. What flows into a junction flows out."
+            },
+            {
+              "emoji": "⛽",
+              "lead": "The pump",
+              "text": "is the **cell**. Its lift is the e.m.f."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "The falls on the way round",
+              "text": "are the **p.d.s**. They add up to the pump's lift."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "Connect an ammeter in **series** with the component, so the same current passes through both.",
-            "Connect a voltmeter in **parallel** across the component."
+            {
+              "term": "Junction",
+              "meaning": "A point where three or more wires meet."
+            },
+            {
+              "term": "Loop",
+              "meaning": "Any closed path round a circuit."
+            },
+            {
+              "term": "Series",
+              "meaning": "One after another, on a single path: the same current goes through each."
+            },
+            {
+              "term": "Parallel",
+              "meaning": "Side by side, across the same two points: each has the same p.d."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Ammeters go in series, voltmeters in parallel.",
-            "Learn the standard symbols for every component in the syllabus."
-          ]
+          "type": "quick-check",
+          "q": "Two lamps are on separate branches between the same two junctions. How are they connected?",
+          "options": [
+            "In series",
+            "In parallel"
+          ],
+          "answer": 1,
+          "right": "Right. Side by side across the same two points is parallel.",
+          "wrong": "Not quite. Does the current go through one and then the other?"
         }
       ]
     },
     {
-      "heading": "Kirchhoff's laws",
+      "heading": "Circuit symbols",
+      "stop": {
+        "emoji": "🔣",
+        "word": "Read the diagram"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The two laws are statements of conservation applied to a circuit."
+          "text": "You need to draw and read circuit diagrams with the standard symbols. Tap each one to check you know it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "The standard circuit symbols and what each one looks like.",
+            "prompt": "Tap a component to see its symbol, then test yourself.",
+            "parts": [
+              {
+                "name": "Cell",
+                "detail": "A long line and a short line. The long line is the positive terminal."
+              },
+              {
+                "name": "Battery",
+                "detail": "Two or more cells joined in series."
+              },
+              {
+                "name": "Resistor",
+                "detail": "A small empty rectangle."
+              },
+              {
+                "name": "Variable resistor",
+                "detail": "A resistor rectangle with a diagonal arrow through it."
+              },
+              {
+                "name": "Thermistor",
+                "detail": "A resistor rectangle with a diagonal line through it that has a short flat end."
+              },
+              {
+                "name": "LDR",
+                "detail": "A resistor rectangle, often in a circle, with two arrows pointing in towards it."
+              },
+              {
+                "name": "Diode",
+                "detail": "A triangle pointing towards a bar. Conventional current flows in the direction the triangle points."
+              },
+              {
+                "name": "LED",
+                "detail": "A diode symbol, often in a circle, with two arrows pointing out."
+              },
+              {
+                "name": "Filament lamp",
+                "detail": "A circle with a cross in it."
+              },
+              {
+                "name": "Ammeter and voltmeter",
+                "detail": "A circle with A in it, or with V in it."
+              },
+              {
+                "name": "Fuse",
+                "detail": "A rectangle with a line running through it from end to end."
+              },
+              {
+                "name": "Switch",
+                "detail": "A break in the wire with a line hinged at one side."
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "Ammeter in series:",
+              "text": "the current you want to measure must flow **through** it."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Voltmeter in parallel:",
+              "text": "connect it **across** the component, one lead each side."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You want the current through a lamp. Where does the ammeter go?",
+          "options": [
+            "In series with the lamp",
+            "Across the lamp"
+          ],
+          "answer": 0,
+          "right": "Right. The lamp's current has to pass through the ammeter.",
+          "wrong": "Not quite. An ammeter measures what flows through it."
+        }
+      ]
+    },
+    {
+      "heading": "Kirchhoff's two laws",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Charge and energy"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each law is a conservation law, applied to a circuit."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Kirchhoff's first law",
-              "meaning": "The sum of the currents entering a junction equals the sum of the currents leaving it."
+              "meaning": "The sum of the currents into a junction equals the sum of the currents out of it."
             },
             {
               "term": "Kirchhoff's second law",
-              "meaning": "Round any closed loop, the sum of the e.m.f.s equals the sum of the potential differences."
+              "meaning": "Round any closed loop, the sum of the e.m.f.s equals the sum of the p.d.s."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The first law follows from conservation of **charge**. Charge cannot build up at a junction, so what flows in must flow out.",
-            "The second law follows from conservation of **energy**. Energy given to each coulomb by the sources equals the energy it transfers in the components.",
-            "In dc circuits this means the current is shared out at junctions, and the p.d. is shared out around a loop."
+            {
+              "emoji": "🔵",
+              "lead": "First law, conservation of charge:",
+              "text": "charge can't build up at a junction or vanish, so what flows in each second must flow out."
+            },
+            {
+              "emoji": "🔋",
+              "lead": "Second law, conservation of energy:",
+              "text": "the energy each coulomb gains from the sources round a loop equals the energy it transfers in the components."
+            }
           ]
         },
         {
-          "type": "equation",
-          "label": "First law",
-          "formula": "ΣI(in) = ΣI(out)"
+          "type": "subheading",
+          "text": "Using the first law"
         },
         {
-          "type": "equation",
-          "label": "Second law",
-          "formula": "ΣE = ΣIR (round a loop)"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Cells in **series** add their e.m.f.s if they point the same way.",
-            "**Identical cells in parallel** give the e.m.f. of one cell, with the current shared between them."
+            "2.5 A flows into a junction. Two wires carry 1.0 A and 0.6 A out of it. Find the current in the third wire.",
+            "Current out = current in, so 1.0 + 0.6 + I = 2.5",
+            "I = 2.5 − 1.6 = **0.9 A** out of the junction"
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Using the second law"
+        },
+        {
+          "type": "worked",
           "items": [
-            "First law: charge is conserved, so current in = current out.",
-            "Second law: energy is conserved, so e.m.f. = sum of p.d.s round a loop."
+            "A 9.0 V battery with no internal resistance drives current round one loop through a lamp and a resistor. The lamp has 3.5 V across it.",
+            "Sum of e.m.f.s = sum of p.d.s: 9.0 = 3.5 + V",
+            "V = 9.0 − 3.5 = **5.5 V** across the resistor"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "State the second law with the word **sum** (or total). ΣE = ΣV, or \"sum of IR\", gets no credit unless you say what each symbol stands for."
+        },
+        {
+          "type": "quick-check",
+          "q": "3.0 A flows into a junction along one wire. 1.2 A flows out along a second wire. What flows out along the third?",
+          "options": [
+            "1.8 A",
+            "4.2 A",
+            "3.0 A"
+          ],
+          "answer": 0,
+          "right": "Right. By the first law, 3.0 = 1.2 + I, so I = 1.8 A. No charge is lost at the junction.",
+          "wrong": "Not quite. The current out must add up to the current in."
         }
       ]
     },
     {
-      "heading": "Resistors in series and in parallel",
+      "heading": "Series and parallel",
+      "stop": {
+        "emoji": "🔗",
+        "word": "Add, or add reciprocals"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each rule comes from one of Kirchhoff's laws and from V = IR."
+          "text": "Each rule comes from one of Kirchhoff's laws and V = IR."
         },
         {
           "type": "subheading",
-          "text": "Series"
+          "text": "In series"
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Same current",
-              "text": "There are no junctions, so the same current I passes through each resistor."
+              "text": "There are no junctions on the path, so the same current I flows through each resistor."
             },
             {
               "lead": "Second law",
-              "text": "The supply p.d. is shared: V = V₁ + V₂ + V₃."
+              "text": "The p.d.s add up to the total: V = V₁ + V₂ + V₃.",
+              "why": "Energy is conserved round the loop."
             },
             {
               "lead": "Substitute",
-              "text": "IR = IR₁ + IR₂ + IR₃. Divide by I."
+              "text": "IR = IR₁ + IR₂ + IR₃. Divide every term by I."
             }
           ]
         },
@@ -145,23 +299,33 @@
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "Resistors of 2.0 Ω, 4.0 Ω and 6.0 Ω are in series with a 6.0 V supply.",
+            "R = 2.0 + 4.0 + 6.0 = 12 Ω, so I = 6.0 ÷ 12 = 0.50 A",
+            "P.d.s: 0.50 × 2.0 = 1.0 V, 0.50 × 4.0 = 2.0 V and 0.50 × 6.0 = 3.0 V",
+            "Check: 1.0 + 2.0 + 3.0 = **6.0 V**, the supply p.d."
+          ]
+        },
+        {
           "type": "subheading",
-          "text": "Parallel"
+          "text": "In parallel"
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Same p.d.",
-              "text": "Each resistor is connected across the same two points, so each has the same p.d. V."
+              "text": "Each resistor is across the same two points, so each has the same p.d. V."
             },
             {
               "lead": "First law",
-              "text": "The supply current splits: I = I₁ + I₂ + I₃."
+              "text": "The currents add up to the total: I = I₁ + I₂ + I₃.",
+              "why": "Charge is conserved at the junction."
             },
             {
               "lead": "Substitute",
-              "text": "V/R = V/R₁ + V/R₂ + V/R₃. Divide by V."
+              "text": "V ÷ R = V ÷ R₁ + V ÷ R₂ + V ÷ R₃. Divide every term by V."
             }
           ]
         },
@@ -171,12 +335,97 @@
           "formula": "1/R = 1/R₁ + 1/R₂ + 1/R₃ + …"
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "In series, the total is larger than the largest resistor.",
-            "In parallel, the total is smaller than the smallest resistor.",
-            "For two resistors in parallel, R = R₁R₂ / (R₁ + R₂)."
+            "A 3.0 Ω and a 6.0 Ω resistor are in parallel across 6.0 V.",
+            "1/R = 1/3.0 + 1/6.0 = 0.5, so R = **2.0 Ω**",
+            "Currents: 6.0 ÷ 3.0 = 2.0 A and 6.0 ÷ 6.0 = 1.0 A",
+            "Check: 2.0 + 1.0 = 3.0 A, and 6.0 ÷ 2.0 = **3.0 A**"
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Series total:",
+              "text": "always bigger than the biggest resistor."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Parallel total:",
+              "text": "always smaller than the smallest resistor."
+            },
+            {
+              "emoji": "✌️",
+              "lead": "Two in parallel:",
+              "text": "R = R₁R₂ ÷ (R₁ + R₂), product over sum."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Set two resistors and the supply, then switch between series and parallel to see the total resistance and the supply current.",
+            "inputs": [
+              {
+                "id": "a",
+                "label": "Resistor 1",
+                "unit": "Ω",
+                "min": 10,
+                "max": 100,
+                "step": 10,
+                "value": 30
+              },
+              {
+                "id": "b",
+                "label": "Resistor 2",
+                "unit": "Ω",
+                "min": 10,
+                "max": 100,
+                "step": 10,
+                "value": 60
+              },
+              {
+                "id": "v",
+                "label": "Supply p.d.",
+                "unit": "V",
+                "min": 1.5,
+                "max": 12,
+                "step": 1.5,
+                "value": 6
+              },
+              {
+                "id": "s",
+                "label": "Connected",
+                "choices": [
+                  {
+                    "label": "In series",
+                    "value": 1
+                  },
+                  {
+                    "label": "In parallel",
+                    "value": 0
+                  }
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Total resistance",
+                "unit": "Ω",
+                "formula": "s * (a + b) + (1 - s) * (a * b / (a + b))",
+                "decimals": 1
+              },
+              {
+                "label": "Supply current",
+                "unit": "A",
+                "formula": "v / (s * (a + b) + (1 - s) * (a * b / (a + b)))",
+                "decimals": 3
+              }
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -203,16 +452,108 @@
               "unit": "Ω",
               "decimals": 2
             },
-            "working": ["1/R = 1/{A} + 1/{B}", "R = {answer} Ω"]
+            "working": [
+              "1/R = 1/{A} + 1/{B}",
+              "R = {answer} Ω"
+            ]
           }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "1/R = 1/3.0 + 1/6.0 = 0.5, so R = 0.5 Ω",
+              "right": "Flip it at the end: R = 1 ÷ 0.5 = 2.0 Ω"
+            },
+            {
+              "wrong": "Parallel total bigger than one of the resistors",
+              "right": "It must be smaller than the smallest"
+            },
+            {
+              "wrong": "Using the supply p.d. for one resistor in series",
+              "right": "In series the p.d. is shared"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two 20 Ω resistors are connected in parallel. What is the total resistance?",
+          "options": [
+            "40 Ω",
+            "20 Ω",
+            "10 Ω"
+          ],
+          "answer": 2,
+          "right": "Right. 1/R = 1/20 + 1/20 = 1/10, so R = 10 Ω. Two equal resistors in parallel give half of one.",
+          "wrong": "Not quite. In parallel the total is smaller than the smallest resistor."
+        }
+      ]
+    },
+    {
+      "heading": "Solving a circuit",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Reduce, then rebuild"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a circuit with series and parallel parts, shrink it to one resistor, find the current, then work back out."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four stages to solve a circuit: combine each parallel group, add the series parts, find the supply current, then work back to each branch.",
+            "stops": [
+              {
+                "emoji": "🔀",
+                "label": "Combine",
+                "word": "Each parallel group"
+              },
+              {
+                "emoji": "➕",
+                "label": "Add",
+                "word": "The series parts"
+              },
+              {
+                "emoji": "🔋",
+                "label": "Total current",
+                "word": "I = E ÷ R"
+              },
+              {
+                "emoji": "🔙",
+                "label": "Work back",
+                "word": "V = IR, branch by branch"
+              }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 9.0 V supply with no internal resistance is connected to a 3.0 Ω resistor in series with a parallel pair of 4.0 Ω and 12 Ω.",
+            "Parallel pair: 1/R = 1/4.0 + 1/12 = 4/12, so R = 3.0 Ω",
+            "Total: R = 3.0 + 3.0 = 6.0 Ω, so I = 9.0 ÷ 6.0 = 1.5 A",
+            "P.d. across the 3.0 Ω resistor = 1.5 × 3.0 = 4.5 V. By the second law, the pair has 9.0 − 4.5 = 4.5 V",
+            "Branch currents: 4.5 ÷ 4.0 = 1.125 A and 4.5 ÷ 12 = 0.375 A",
+            "Check with the first law: 1.125 + 0.375 = **1.5 A**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Once you know each current and p.d., the power in any part is P = IV = I²R = V² ÷ R. The energy it transfers in a time t is E = IVt."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort statements into those true of series and those true of parallel circuits.",
+            "alt": "Sort statements into those true of resistors in series and those true of resistors in parallel.",
             "prompt": "Is each statement true of resistors in series or in parallel?",
-            "groups": ["Series", "Parallel"],
+            "groups": [
+              "Series",
+              "Parallel"
+            ],
             "items": [
               {
                 "text": "The same current passes through each resistor",
@@ -231,118 +572,171 @@
                 "group": 1
               },
               {
-                "text": "The total resistance is larger than any single resistor",
+                "text": "The total is bigger than any one resistor",
                 "group": 0
               },
               {
-                "text": "The total resistance is smaller than any single resistor",
+                "text": "The total is smaller than any one resistor",
                 "group": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Series: current the same, p.d.s add, resistances add.",
-            "Parallel: p.d. the same, currents add, reciprocals of resistance add."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Analysing circuits",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "For a circuit with series and parallel parts, reduce it step by step, then work back out."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Combine",
-              "text": "Replace each parallel group with a single equivalent resistance, then add series resistances."
-            },
-            {
-              "lead": "Total current",
-              "text": "Use I = E / R for the whole circuit (or the internal resistance too, if given)."
-            },
-            {
-              "lead": "Work back",
-              "text": "Find each p.d. from V = IR, then the current in each branch from I = V / R."
-            },
-            {
-              "lead": "Check",
-              "text": "The currents at each junction and the p.d.s round each loop must obey the two laws."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Once the currents and p.d.s are known, the power in any part is P = IV = I²R = V²/R.",
-            "The energy transferred in a time t is E = IVt."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "More than one source of e.m.f."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Choose directions",
-              "text": "Label a current in each branch with an arrow. A wrong guess just gives a negative answer."
-            },
-            {
-              "lead": "First law",
-              "text": "Write a current equation at a junction."
-            },
-            {
-              "lead": "Second law",
-              "text": "Go round each loop in a chosen direction. An e.m.f. counts positive if you go through the cell from − to +. A p.d. IR counts as a fall, so it is negative if you go with the current and positive if you go against it. The terms must sum to zero round the loop."
-            },
-            {
-              "lead": "Solve",
-              "text": "Solve the simultaneous equations for the unknown currents."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Reduce, find the total current, then work back out.",
-            "With several sources, write one junction equation and one loop equation per unknown."
-          ]
+          "type": "quick-check",
+          "q": "A third resistor is added in parallel with the others in a circuit. What happens to the supply current?",
+          "options": [
+            "It goes up",
+            "It goes down",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. Another parallel path lowers the total resistance, so more current flows.",
+          "wrong": "Not quite. Does an extra parallel path make the total resistance bigger or smaller?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State Kirchhoff's first law and the conservation law it comes from.",
-      "a": "The sum of the currents entering a junction equals the sum leaving it. It follows from conservation of charge.",
-      "marks": 2
+      "q": "Write Kirchhoff's first law for a junction, and explain why it must be true.",
+      "a": "The sum of the currents into a junction equals the sum of the currents out. It is true because charge is conserved: it can't build up at the junction or vanish.",
+      "marks": 2,
+      "points": [
+        "Sum of currents **into a junction** = sum of currents **out**.",
+        "**Charge** is conserved."
+      ]
     },
     {
-      "q": "Derive the formula for the combined resistance of two resistors in parallel.",
-      "a": "The p.d. V is the same across each. By the first law I = I₁ + I₂. Since I = V/R, V/R = V/R₁ + V/R₂. Dividing by V gives 1/R = 1/R₁ + 1/R₂.",
-      "marks": 3
+      "q": "Use Kirchhoff's laws to derive the total resistance of two resistors in series.",
+      "a": "The same current I flows through both. By the second law V = V₁ + V₂, so IR = IR₁ + IR₂. Dividing by I gives R = R₁ + R₂.",
+      "marks": 2,
+      "points": [
+        "Same current; second law gives **V = V₁ + V₂**.",
+        "IR = IR₁ + IR₂, so **R = R₁ + R₂**."
+      ]
     },
     {
-      "q": "A 12 V supply of negligible internal resistance is connected to a 4.0 Ω resistor in series with a parallel pair of 6.0 Ω and 12 Ω resistors. Calculate the current from the supply.",
-      "a": "Parallel pair: 1/R = 1/6.0 + 1/12 = 1/4.0, so R = 4.0 Ω. Total = 4.0 + 4.0 = 8.0 Ω. I = 12 ÷ 8.0 = 1.5 A.",
-      "marks": 3
+      "q": "A 12 V supply of negligible internal resistance is connected to a 4.0 Ω resistor in series with a parallel pair of 6.0 Ω and 12 Ω. Calculate the current from the supply.",
+      "a": "Pair: 1/R = 1/6.0 + 1/12, so R = 4.0 Ω. Total = 4.0 + 4.0 = 8.0 Ω. I = 12 ÷ 8.0 = 1.5 A.",
+      "marks": 3,
+      "points": [
+        "Parallel pair = **4.0 Ω**",
+        "Total = 4.0 + 4.0 = 8.0 Ω",
+        "I = 12 ÷ 8.0 = **1.5 A**"
+      ]
+    },
+    {
+      "q": "Three 15 Ω resistors are connected in parallel. What is their total resistance?",
+      "a": "1/R = 3 × 1/15 = 1/5, so R = 5.0 Ω.",
+      "marks": 1,
+      "points": [
+        "R = **5.0 Ω**"
+      ]
+    },
+    {
+      "q": "Explain why the p.d.s round a loop add up to the e.m.f.",
+      "a": "Energy is conserved. The energy each coulomb gains from the source equals the energy it transfers in the components round the loop.",
+      "marks": 2,
+      "points": [
+        "**Conservation of energy**.",
+        "Energy gained per coulomb from the e.m.f. = energy transferred per coulomb in the components."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1.4"]
+      "spec_codes": [
+        "AQA 3.5.1.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "c610bbeb-ab5c-4332-be45-cc5dcc6a0432",
+        "source": "AQA jun 2017, Paper 1, Q04.3",
+        "question": "An engineer wants to use solar cells to provide energy for a filament lamp in a road sign. To operate effectively, the lamp needs a minimum current of 75 mA. At this current the resistance of the filament lamp is 6.0 Ω.\n\nSolar cells convert solar energy to useful electrical energy in the road sign with an efficiency of 4.0%. The solar-cell supply has a total surface area of 32 cm².\n\n**Calculate the minimum intensity, in W m⁻², of the sunlight needed to provide the minimum current of 75 mA to the road sign when it has a resistance of 6.0 Ω.**",
+        "marks": 3,
+        "think": [
+          "The useful power is what the lamp uses: P = I²R.",
+          "Only 4.0% of the sunlight's power becomes useful, so divide by 0.040.",
+          "Intensity is power per unit area. Change 32 cm² to m²."
+        ],
+        "answer_points": [
+          "Useful power = (75 × 10⁻³)² × 6.0 = 0.03375 W",
+          "Input power = 0.03375 ÷ 0.040 = 0.84375 W",
+          "Intensity = 0.84375 ÷ (32 × 10⁻⁴) = **260 W m⁻²** (264)"
+        ],
+        "tip": "The three marks are for the useful power, then dividing by the efficiency, then dividing by the area in m². Answers of 260, 263.7 or 264 W m⁻² all score."
+      },
+      "extra": [
+        {
+          "heading": "Cells in series and in parallel",
+          "stop": {
+            "emoji": "🔋",
+            "word": "Combining cells"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The second law also tells you what happens when you join cells together."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "➕",
+                  "lead": "Cells in series, same way round:",
+                  "text": "the e.m.f.s **add**. Three 1.5 V cells give 4.5 V."
+                },
+                {
+                  "emoji": "➖",
+                  "lead": "One cell turned round:",
+                  "text": "its e.m.f. **subtracts**. 1.5 + 1.5 − 1.5 = 1.5 V."
+                },
+                {
+                  "emoji": "🟰",
+                  "lead": "Identical cells in parallel:",
+                  "text": "the e.m.f. is that of **one cell**. The current is shared between them, so they last longer."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Four identical 2.0 V cells are connected in parallel. What is the e.m.f. of the combination?",
+              "options": [
+                "2.0 V",
+                "8.0 V",
+                "0.5 V"
+              ],
+              "answer": 0,
+              "right": "Right. Identical cells in parallel give the e.m.f. of one cell.",
+              "wrong": "Not quite. In parallel, each charge passes through only one cell."
+            }
+          ]
+        }
+      ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.34", "EDEX 3.35", "EDEX 3.36"]
+      "spec_codes": [
+        "EDEX 3.34",
+        "EDEX 3.35",
+        "EDEX 3.36"
+      ],
+      "worked_example": {
+        "exemplar_id": "6aadb167-342d-4a67-ba57-48c8bc2f9bde",
+        "source": "EDEXCEL jun 2025, Paper 1, Q11(b)",
+        "question": "A package containing a light emitting diode (LED) is marked \"20 mA 3.2 V to operate normally\".\n\nA student uses a 5 V power supply of negligible internal resistance to operate the LED.\n\n**Calculate the resistance of a protective resistor required to operate the LED normally from this power supply.**",
+        "marks": 3,
+        "think": [
+          "The resistor and the LED are in series, so the supply's p.d. is shared: E = V₁ + V₂.",
+          "The resistor takes 5 − 3.2 = 1.8 V.",
+          "The same 20 mA flows through both, so R = V ÷ I."
+        ],
+        "answer_points": [
+          "P.d. across the resistor: 5 − 3.2 = 1.8 V (E = V₁ + V₂)",
+          "1.8 = 20 × 10⁻³ × R (V = IR)",
+          "R = **90 Ω**"
+        ],
+        "tip": "Change 20 mA to 0.020 A before you divide. Each step earns a mark, so write both equations."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -355,7 +749,23 @@
         "CAIE 10.2.5",
         "CAIE 10.2.6",
         "CAIE 10.2.7"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "30e9f0ea-dbf7-4178-9613-64362ee25d52",
+        "source": "CAMBRIDGE jun 2024, Paper 23, Q5(b)(i)",
+        "question": "A circuit contains a cell and two resistors of resistances R₁ and R₂ connected in parallel. The potential difference (p.d.) across the two resistors is V. The current in the cell is I.\n\n**Use Kirchhoff's laws to show that the total resistance R_T of the external circuit is given by 1/R_T = 1/R₁ + 1/R₂.**",
+        "marks": 2,
+        "think": [
+          "The current from the cell splits between the two resistors. That's the first law.",
+          "Both resistors have the same p.d. V, so each current is V ÷ R.",
+          "Write I = I₁ + I₂ with V ÷ R in each term, then divide by V."
+        ],
+        "answer_points": [
+          "By Kirchhoff's first law, **I = I₁ + I₂**.",
+          "V ÷ R_T = V ÷ R₁ + V ÷ R₂, so **1/R_T = 1/R₁ + 1/R₂**."
+        ],
+        "tip": "Name the law you use in the first line. The mark is for I = I₁ + I₂ from Kirchhoff's first law."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -368,13 +778,93 @@
         "OCR 4.3.1d",
         "OCR 4.3.1e",
         "OCR 4.3.1f"
+      ],
+      "worked_example": {
+        "exemplar_id": "db7f827c-2b10-4ffd-b53e-ebed964e2747",
+        "source": "OCR jun 2019, Paper 2, Q18(a)",
+        "question": "**State Kirchhoff's second law and the physical quantity that is conserved according to this law.**",
+        "marks": 2,
+        "think": [
+          "The second law is about a loop, not a junction.",
+          "Compare what the sources give with what the components take: e.m.f.s and p.d.s.",
+          "Energy per coulomb in equals energy per coulomb out, so energy is conserved."
+        ],
+        "answer_points": [
+          "The **sum of the e.m.f.s** equals the **sum of the p.d.s** round a loop of a circuit.",
+          "**Energy** is conserved."
+        ],
+        "tip": "Use the word sum (total or Σ is allowed) at least once. \"Sum of IR\" or ΣE = ΣV gets no mark unless every symbol is defined."
+      },
+      "extra": [
+        {
+          "heading": "More than one source",
+          "stop": {
+            "emoji": "🔋",
+            "word": "Two batteries"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "With two sources of e.m.f. in different branches, write one equation for each unknown current and solve them together."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Label",
+                  "text": "Draw a current arrow in each branch. If you guess a direction wrongly, that current just comes out negative."
+                },
+                {
+                  "lead": "Junction",
+                  "text": "Write the first law at one junction."
+                },
+                {
+                  "lead": "Loops",
+                  "text": "Go round each loop. An e.m.f. counts as positive if it drives current your way round. Each IR counts as positive if your arrow points your way round.",
+                  "why": "The second law: sum of e.m.f.s = sum of p.d.s round the loop."
+                },
+                {
+                  "lead": "Solve",
+                  "text": "Solve the equations together."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 12 V battery in series with 4.0 Ω, and a 6.0 V battery in series with 2.0 Ω, are in two parallel branches. Both drive current the same way into a third branch of 2.0 Ω. The batteries have no internal resistance.",
+                "First law: I₃ = I₁ + I₂",
+                "Loop with the 12 V battery: 12 = 4.0I₁ + 2.0(I₁ + I₂), so 12 = 6.0I₁ + 2.0I₂",
+                "Loop with the 6.0 V battery: 6.0 = 2.0I₂ + 2.0(I₁ + I₂), so 6.0 = 2.0I₁ + 4.0I₂",
+                "From the second equation, I₁ = 3.0 − 2.0I₂. Then 12 = 18 − 10I₂, so I₂ = 0.60 A",
+                "I₁ = 3.0 − 1.2 = **1.8 A**, I₂ = **0.60 A** and I₃ = 1.8 + 0.60 = **2.4 A**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Check one loop: 4.0 × 1.8 + 2.0 × 2.4 = 7.2 + 4.8 = 12 V, the e.m.f. of that battery."
+            },
+            {
+              "type": "quick-check",
+              "q": "A 9.0 V and a 3.0 V battery are in series in one loop, facing opposite ways, with a 2.0 Ω resistor. What is the current?",
+              "options": [
+                "3.0 A",
+                "6.0 A",
+                "1.5 A"
+              ],
+              "answer": 0,
+              "right": "Right. The e.m.f.s oppose, so the net e.m.f. is 9.0 − 3.0 = 6.0 V, and 6.0 ÷ 2.0 = 3.0 A.",
+              "wrong": "Not quite. Facing opposite ways, do the e.m.f.s add or subtract?"
+            }
+          ]
+        }
       ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "963e282b-f23c-4fa0-928b-4b6f2288596e",
       "952f7ce4-0711-4097-b254-d50b18f01434",
@@ -399,8 +889,13 @@
       "5292ed7d-f446-461b-9adf-9cf855fbaf26",
       "72827ce6-4d97-4328-adf3-b9da5ec407ec"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c610bbeb-ab5c-4332-be45-cc5dcc6a0432",
+      "6aadb167-342d-4a67-ba57-48c8bc2f9bde",
+      "30e9f0ea-dbf7-4178-9613-64362ee25d52",
+      "db7f827c-2b10-4ffd-b53e-ebed964e2747"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

@@ -3,270 +3,1373 @@
   "concept_id": "aphys-062",
   "subject": "physics",
   "title": "Damping, forced oscillations and resonance",
-  "key_idea": "Damping takes energy from an oscillator, so its amplitude falls. A system driven at its natural frequency absorbs energy most efficiently, and its amplitude becomes very large. This is resonance.",
+  "key_idea": "Resistive forces damp an oscillator: they take energy, so its amplitude falls. Driven by a periodic force, it oscillates at the driving frequency. When that equals the natural frequency, energy goes in most efficiently and the amplitude peaks: resonance.",
   "sections": [
     {
-      "heading": "Free and forced oscillations",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section separates an oscillator left alone from one that is pushed by an outside source."
+          "text": "Leave an oscillator alone and it swings at its own frequency and slowly dies away. Push it in time with that frequency and it can swing enormously. This note explains both."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of pushing a child on a swing. Push at just the moment the swing starts to move away from you, every time, and it goes higher and higher. Push at random moments and it barely moves.",
+          "map": [
+            {
+              "emoji": "🎠",
+              "lead": "The swing's own rhythm",
+              "text": "is its **natural frequency**."
+            },
+            {
+              "emoji": "🤲",
+              "lead": "Your pushes",
+              "text": "are the **driving force**, at the driving frequency."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "Pushing in time",
+              "text": "is **resonance**: the biggest amplitude."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "Air and squeaky chains",
+              "text": "are **damping**: they slow it down if you stop."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
-            { "term": "Free oscillation", "meaning": "An oscillation at the natural frequency, with no repeating external force acting after the start." },
-            { "term": "Natural frequency", "meaning": "The frequency at which a system oscillates freely after being disturbed." },
-            { "term": "Forced oscillation", "meaning": "An oscillation caused by a periodic external force, called the driving force." },
-            { "term": "Driving frequency", "meaning": "The frequency of the external force acting on the system." }
+            {
+              "term": "Free oscillation",
+              "meaning": "Oscillation after a single disturbance, with no periodic force acting."
+            },
+            {
+              "term": "Natural frequency, f₀",
+              "meaning": "The frequency at which a system oscillates freely."
+            },
+            {
+              "term": "Forced oscillation",
+              "meaning": "Oscillation caused by a periodic external force, the driving force."
+            },
+            {
+              "term": "Driving frequency",
+              "meaning": "The frequency of that driving force."
+            },
+            {
+              "term": "Damping",
+              "meaning": "Loss of energy from an oscillator because of resistive forces."
+            },
+            {
+              "term": "Resonance",
+              "meaning": "Maximum amplitude, when the driving frequency equals the natural frequency."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "You pull a swing back once and let go. At what frequency does it swing?",
+          "options": [
+            "Its natural frequency",
+            "The frequency of your pull",
+            "It has no frequency"
+          ],
+          "answer": 0,
+          "right": "Right. A single disturbance gives a free oscillation, at the natural frequency.",
+          "wrong": "Not quite. Nothing keeps pushing, so what sets the rhythm?"
+        }
+      ]
+    },
+    {
+      "heading": "Free and forced oscillations",
+      "stop": {
+        "emoji": "🎛️",
+        "word": "Who sets the rhythm"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop separates an oscillator left alone from one that is pushed again and again."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A free oscillator, once set going, oscillates at its natural frequency. Its energy stays constant if there is no damping.",
-            "A forced oscillator is made to oscillate at the **driving frequency**, not at its natural frequency.",
-            "At first the motion is irregular. After a short time it settles at the driving frequency.",
-            "The amplitude of a forced oscillation depends on how close the driving frequency is to the natural frequency."
+            {
+              "emoji": "🔔",
+              "lead": "Free:",
+              "text": "the system is disturbed once, then left. It oscillates at its **natural frequency**."
+            },
+            {
+              "emoji": "⚙️",
+              "lead": "The system sets f₀:",
+              "text": "for a mass on a spring, a bigger mass or a weaker spring gives a lower f₀."
+            },
+            {
+              "emoji": "🔊",
+              "lead": "Forced:",
+              "text": "a **periodic driving force** keeps acting. After a short, messy start, the system oscillates at the **driving frequency**."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "The amplitude",
+              "text": "of a forced oscillation depends on how close the driving frequency is to f₀."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "A driver can be anything periodic:",
+              "text": "waves reaching a boat, footsteps on a bridge, an engine's vibration, a loudspeaker."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Free: oscillates at its natural frequency.",
-            "Forced: oscillates at the driving frequency.",
-            "The amplitude depends on how close the two frequencies are."
+            {
+              "wrong": "A forced oscillator vibrates at its natural frequency",
+              "right": "Once settled, it vibrates at the driving frequency"
+            },
+            {
+              "wrong": "A free oscillation has no damping",
+              "right": "Free means no driving force; it can still be damped"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What sets the natural frequency of a mass on a spring?",
+          "options": [
+            "Its mass and the spring's stiffness",
+            "How far it was pulled down",
+            "The frequency of whatever is near it"
+          ],
+          "answer": 0,
+          "right": "Right. f₀ depends on m and k, not on the amplitude.",
+          "wrong": "Not quite. Natural frequency belongs to the system itself."
         }
       ]
     },
     {
       "heading": "Damping",
+      "stop": {
+        "emoji": "🫗",
+        "word": "Energy leaks away"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Damping happens when a resistive force acts on an oscillating system."
+          "text": "This stop says why oscillations die away, and the three amounts of damping."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Air resistance, friction and viscous drag do work against the motion.",
-            "Energy is transferred from the oscillator to the surroundings, mostly as thermal energy.",
-            "The amplitude falls with each cycle. The period is almost unchanged for light damping.",
-            "The more damping, the faster the amplitude decays."
+            {
+              "emoji": "🌬️",
+              "lead": "Resistive forces",
+              "text": "such as air resistance, friction and drag in a liquid act on the oscillator."
+            },
+            {
+              "emoji": "↩️",
+              "lead": "The damping force",
+              "text": "always acts **opposite to the velocity**. Air resistance and drag grow with speed, so they are largest at the centre."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Work is done",
+              "text": "against it, so energy is transferred to the surroundings, mostly as thermal energy."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Less energy means a smaller amplitude.",
+              "text": "Light damping barely changes the period."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Degrees of damping"
+          "text": "Three amounts of damping"
         },
         {
-          "type": "table",
-          "columns": ["Damping", "What happens after a displacement and release"],
-          "rows": [
-            ["Light", "Oscillates with the amplitude decreasing gradually."],
-            ["Critical", "Returns to equilibrium in the shortest time, without oscillating."],
-            ["Heavy", "Returns to equilibrium very slowly, without oscillating."]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Displacement against time after release from the same starting displacement. Light damping: the mass keeps oscillating, with peaks that shrink gradually. Critical damping: the displacement falls to zero in about one period and does not cross zero. Heavy damping: the displacement falls towards zero without crossing it, but much more slowly than critical damping.",
+            "x": {
+              "label": "Time, in periods of the undamped oscillation",
+              "min": 0,
+              "max": 4,
+              "ticks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "y": {
+              "label": "Displacement",
+              "zero": 0.5
+            },
+            "series": [
+              {
+                "name": "Light",
+                "points": [
+                  [
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    0.125,
+                    0.841
+                  ],
+                  [
+                    0.25,
+                    0.5
+                  ],
+                  [
+                    0.375,
+                    0.184
+                  ],
+                  [
+                    0.5,
+                    0.07
+                  ],
+                  [
+                    0.625,
+                    0.207
+                  ],
+                  [
+                    0.75,
+                    0.5
+                  ],
+                  [
+                    0.875,
+                    0.772
+                  ],
+                  [
+                    1.0,
+                    0.87
+                  ],
+                  [
+                    1.125,
+                    0.752
+                  ],
+                  [
+                    1.25,
+                    0.5
+                  ],
+                  [
+                    1.375,
+                    0.266
+                  ],
+                  [
+                    1.5,
+                    0.181
+                  ],
+                  [
+                    1.625,
+                    0.283
+                  ],
+                  [
+                    1.75,
+                    0.5
+                  ],
+                  [
+                    1.875,
+                    0.701
+                  ],
+                  [
+                    2.0,
+                    0.774
+                  ],
+                  [
+                    2.125,
+                    0.687
+                  ],
+                  [
+                    2.25,
+                    0.5
+                  ],
+                  [
+                    2.375,
+                    0.327
+                  ],
+                  [
+                    2.5,
+                    0.264
+                  ],
+                  [
+                    2.625,
+                    0.339
+                  ],
+                  [
+                    2.75,
+                    0.5
+                  ],
+                  [
+                    2.875,
+                    0.649
+                  ],
+                  [
+                    3.0,
+                    0.703
+                  ],
+                  [
+                    3.125,
+                    0.638
+                  ],
+                  [
+                    3.25,
+                    0.5
+                  ],
+                  [
+                    3.375,
+                    0.372
+                  ],
+                  [
+                    3.5,
+                    0.325
+                  ],
+                  [
+                    3.625,
+                    0.381
+                  ],
+                  [
+                    3.75,
+                    0.5
+                  ],
+                  [
+                    3.875,
+                    0.611
+                  ],
+                  [
+                    4.0,
+                    0.651
+                  ]
+                ]
+              },
+              {
+                "name": "Critical",
+                "points": [
+                  [
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    0.125,
+                    0.907
+                  ],
+                  [
+                    0.25,
+                    0.767
+                  ],
+                  [
+                    0.375,
+                    0.659
+                  ],
+                  [
+                    0.5,
+                    0.589
+                  ],
+                  [
+                    0.625,
+                    0.549
+                  ],
+                  [
+                    0.75,
+                    0.526
+                  ],
+                  [
+                    0.875,
+                    0.513
+                  ],
+                  [
+                    1.0,
+                    0.507
+                  ],
+                  [
+                    1.125,
+                    0.503
+                  ],
+                  [
+                    1.25,
+                    0.502
+                  ],
+                  [
+                    1.375,
+                    0.501
+                  ],
+                  [
+                    1.5,
+                    0.5
+                  ],
+                  [
+                    1.625,
+                    0.5
+                  ],
+                  [
+                    1.75,
+                    0.5
+                  ],
+                  [
+                    1.875,
+                    0.5
+                  ],
+                  [
+                    2.0,
+                    0.5
+                  ],
+                  [
+                    2.125,
+                    0.5
+                  ],
+                  [
+                    2.25,
+                    0.5
+                  ],
+                  [
+                    2.375,
+                    0.5
+                  ],
+                  [
+                    2.5,
+                    0.5
+                  ],
+                  [
+                    2.625,
+                    0.5
+                  ],
+                  [
+                    2.75,
+                    0.5
+                  ],
+                  [
+                    2.875,
+                    0.5
+                  ],
+                  [
+                    3.0,
+                    0.5
+                  ],
+                  [
+                    3.125,
+                    0.5
+                  ],
+                  [
+                    3.25,
+                    0.5
+                  ],
+                  [
+                    3.375,
+                    0.5
+                  ],
+                  [
+                    3.5,
+                    0.5
+                  ],
+                  [
+                    3.625,
+                    0.5
+                  ],
+                  [
+                    3.75,
+                    0.5
+                  ],
+                  [
+                    3.875,
+                    0.5
+                  ],
+                  [
+                    4.0,
+                    0.5
+                  ]
+                ]
+              },
+              {
+                "name": "Heavy",
+                "points": [
+                  [
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    0.125,
+                    0.934
+                  ],
+                  [
+                    0.25,
+                    0.854
+                  ],
+                  [
+                    0.375,
+                    0.787
+                  ],
+                  [
+                    0.5,
+                    0.732
+                  ],
+                  [
+                    0.625,
+                    0.688
+                  ],
+                  [
+                    0.75,
+                    0.652
+                  ],
+                  [
+                    0.875,
+                    0.623
+                  ],
+                  [
+                    1.0,
+                    0.6
+                  ],
+                  [
+                    1.125,
+                    0.581
+                  ],
+                  [
+                    1.25,
+                    0.566
+                  ],
+                  [
+                    1.375,
+                    0.553
+                  ],
+                  [
+                    1.5,
+                    0.543
+                  ],
+                  [
+                    1.625,
+                    0.535
+                  ],
+                  [
+                    1.75,
+                    0.528
+                  ],
+                  [
+                    1.875,
+                    0.523
+                  ],
+                  [
+                    2.0,
+                    0.519
+                  ],
+                  [
+                    2.125,
+                    0.515
+                  ],
+                  [
+                    2.25,
+                    0.512
+                  ],
+                  [
+                    2.375,
+                    0.51
+                  ],
+                  [
+                    2.5,
+                    0.508
+                  ],
+                  [
+                    2.625,
+                    0.506
+                  ],
+                  [
+                    2.75,
+                    0.505
+                  ],
+                  [
+                    2.875,
+                    0.504
+                  ],
+                  [
+                    3.0,
+                    0.503
+                  ],
+                  [
+                    3.125,
+                    0.503
+                  ],
+                  [
+                    3.25,
+                    0.502
+                  ],
+                  [
+                    3.375,
+                    0.502
+                  ],
+                  [
+                    3.5,
+                    0.501
+                  ],
+                  [
+                    3.625,
+                    0.501
+                  ],
+                  [
+                    3.75,
+                    0.501
+                  ],
+                  [
+                    3.875,
+                    0.501
+                  ],
+                  [
+                    4.0,
+                    0.501
+                  ]
+                ]
+              }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Car suspensions and door closers are designed with close to critical damping.",
-            "Plastic deformation of a ductile material takes energy out of an oscillation. The material permanently changes shape, and the work done does not return as elastic energy."
+            {
+              "emoji": "🪶",
+              "lead": "Light damping:",
+              "text": "it keeps oscillating, and the amplitude falls gradually."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Critical damping:",
+              "text": "it returns to equilibrium in the **shortest time** without oscillating."
+            },
+            {
+              "emoji": "🐌",
+              "lead": "Heavy damping:",
+              "text": "it returns without oscillating, but more slowly than critical."
+            },
+            {
+              "emoji": "🚗",
+              "lead": "In use:",
+              "text": "car suspensions are damped close to critical, so the car settles quickly after a bump without bouncing."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A resistive force removes energy and the amplitude falls.",
-            "Light damping oscillates, critical damping returns fastest, heavy damping returns slowly."
-          ]
+          "type": "tip",
+          "text": "When asked what damping is, give both halves: energy is lost from the oscillations, and resistive forces cause it."
+        },
+        {
+          "type": "quick-check",
+          "q": "A door closer swings a door shut as fast as possible without it bouncing open again. What damping does it use?",
+          "options": [
+            "Light",
+            "Critical",
+            "Heavy"
+          ],
+          "answer": 1,
+          "right": "Right. Critical damping returns to equilibrium fastest without overshooting.",
+          "wrong": "Not quite. Which kind is quickest without any oscillation?"
         }
       ]
     },
     {
       "heading": "Resonance",
+      "stop": {
+        "emoji": "📣",
+        "word": "Push in time"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Resonance is the large-amplitude oscillation produced when the driving frequency matches the natural frequency."
+          "text": "This stop explains why the amplitude peaks when the driving frequency matches f₀, and how damping changes that peak."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "At resonance the driving force is in step with the motion (a quarter of a cycle ahead of the displacement).",
-            "The driver then does positive work on the system in every cycle, so energy transfers to it as efficiently as possible.",
-            "The amplitude rises until the energy lost to damping per cycle equals the energy supplied.",
-            "With no damping at all, the amplitude at resonance would grow without limit."
+            {
+              "emoji": "🎯",
+              "lead": "At resonance",
+              "text": "the driving frequency equals the **natural frequency**."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Energy goes in most efficiently:",
+              "text": "the driving force pushes the same way the system is moving all cycle, so it does positive work every time."
+            },
+            {
+              "emoji": "📈",
+              "lead": "The amplitude grows",
+              "text": "until the energy damping removes each cycle equals the energy the driver puts in."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Identical systems",
+              "text": "can drive each other: one oscillator forces a matching one at its natural frequency, so energy passes across."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "Amplitude against driving frequency for a lightly damped and a heavily damped system. The light damping curve has a tall, sharp peak at the natural frequency. The heavy damping curve has a low, broad peak, slightly below the natural frequency.",
-            "x": { "label": "Driving frequency as a multiple of the natural frequency", "min": 0, "max": 2, "ticks": [0, 0.5, 1, 1.5, 2] },
-            "y": { "label": "Amplitude (shape only)" },
+            "alt": "Amplitude against driving frequency for a lightly damped and a more heavily damped oscillator. Both start at the same small amplitude at low frequency. The lightly damped curve rises to a tall, narrow peak at the natural frequency. The more damped curve has a low, broad peak just below the natural frequency. Both fall to small amplitudes at high frequency.",
+            "x": {
+              "label": "Driving frequency, as a multiple of the natural frequency f₀",
+              "min": 0,
+              "max": 2,
+              "ticks": [
+                0,
+                0.5,
+                1,
+                1.5,
+                2
+              ]
+            },
+            "y": {
+              "label": "Amplitude"
+            },
             "series": [
-              { "name": "Light damping", "points": [[0, 0.1], [0.5, 0.15], [0.8, 0.3], [0.9, 0.55], [1, 1], [1.1, 0.5], [1.2, 0.25], [1.5, 0.08], [2, 0.04]] },
-              { "name": "Heavy damping", "points": [[0, 0.1], [0.5, 0.15], [0.8, 0.25], [0.9, 0.3], [0.95, 0.32], [1.1, 0.28], [1.2, 0.2], [1.5, 0.08], [2, 0.04]] }
+              {
+                "name": "Light damping",
+                "points": [
+                  [
+                    0,
+                    0.1
+                  ],
+                  [
+                    0.25,
+                    0.107
+                  ],
+                  [
+                    0.5,
+                    0.133
+                  ],
+                  [
+                    0.7,
+                    0.194
+                  ],
+                  [
+                    0.8,
+                    0.271
+                  ],
+                  [
+                    0.85,
+                    0.345
+                  ],
+                  [
+                    0.9,
+                    0.476
+                  ],
+                  [
+                    0.95,
+                    0.735
+                  ],
+                  [
+                    0.975,
+                    0.915
+                  ],
+                  [
+                    1,
+                    1.0
+                  ],
+                  [
+                    1.025,
+                    0.875
+                  ],
+                  [
+                    1.05,
+                    0.681
+                  ],
+                  [
+                    1.1,
+                    0.422
+                  ],
+                  [
+                    1.15,
+                    0.292
+                  ],
+                  [
+                    1.2,
+                    0.219
+                  ],
+                  [
+                    1.3,
+                    0.142
+                  ],
+                  [
+                    1.5,
+                    0.079
+                  ],
+                  [
+                    1.75,
+                    0.048
+                  ],
+                  [
+                    2,
+                    0.033
+                  ]
+                ]
+              },
+              {
+                "name": "Heavier damping",
+                "points": [
+                  [
+                    0,
+                    0.1
+                  ],
+                  [
+                    0.25,
+                    0.106
+                  ],
+                  [
+                    0.5,
+                    0.129
+                  ],
+                  [
+                    0.7,
+                    0.172
+                  ],
+                  [
+                    0.8,
+                    0.208
+                  ],
+                  [
+                    0.85,
+                    0.228
+                  ],
+                  [
+                    0.9,
+                    0.246
+                  ],
+                  [
+                    0.95,
+                    0.255
+                  ],
+                  [
+                    0.975,
+                    0.254
+                  ],
+                  [
+                    1,
+                    0.25
+                  ],
+                  [
+                    1.025,
+                    0.242
+                  ],
+                  [
+                    1.05,
+                    0.231
+                  ],
+                  [
+                    1.1,
+                    0.205
+                  ],
+                  [
+                    1.15,
+                    0.178
+                  ],
+                  [
+                    1.2,
+                    0.154
+                  ],
+                  [
+                    1.3,
+                    0.116
+                  ],
+                  [
+                    1.5,
+                    0.072
+                  ],
+                  [
+                    1.75,
+                    0.046
+                  ],
+                  [
+                    2,
+                    0.032
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 1,
+                "label": "f₀"
+              }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "At low driving frequency the amplitude is small, and the system moves with the driver.",
-            "The peak is at, or just below, the natural frequency.",
-            "More damping lowers the peak and makes it **less sharp**, so the curve is wider.",
-            "Well above the natural frequency the amplitude is small again."
+            {
+              "emoji": "🐢",
+              "lead": "Far below f₀,",
+              "text": "the system just follows the driver, with a small amplitude."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "At f₀,",
+              "text": "the amplitude is a maximum."
+            },
+            {
+              "emoji": "🏃",
+              "lead": "Far above f₀,",
+              "text": "it can't keep up, and the amplitude is small."
+            },
+            {
+              "emoji": "🧽",
+              "lead": "More damping",
+              "text": "makes the peak **lower and broader**, and moves it slightly below f₀."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Resonance: maximum amplitude when the driving frequency equals the natural frequency.",
-            "Damping reduces the peak amplitude and makes the peak less sharp."
-          ]
+          "type": "tip",
+          "text": "To say what resonance is, mark schemes give one mark for maximum amplitude and one for driving frequency equal to natural frequency. Give both."
+        },
+        {
+          "type": "quick-check",
+          "q": "The damping on a driven oscillator is increased. What happens to its resonance peak?",
+          "options": [
+            "It gets lower and broader",
+            "It gets taller and sharper",
+            "It moves to a much higher frequency"
+          ],
+          "answer": 0,
+          "right": "Right. More energy is lost each cycle, so the balance comes at a smaller amplitude.",
+          "wrong": "Not quite. Damping takes energy out every cycle."
         }
       ]
     },
     {
-      "heading": "Examples of resonance",
+      "heading": "Resonance in the real world",
+      "stop": {
+        "emoji": "🌉",
+        "word": "Useful or harmful"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Resonance can be useful or harmful, depending on the situation."
+          "text": "This stop shows where resonance helps, where it harms, and what to say about each."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎸",
+              "lead": "Stationary waves:",
+              "text": "a string or an air column has several natural frequencies. Driven at one of them, it resonates and a stationary wave forms."
+            },
+            {
+              "emoji": "📻",
+              "lead": "Useful:",
+              "text": "musical instruments, tuning a radio, and MRI scanners all rely on it."
+            },
+            {
+              "emoji": "🌉",
+              "lead": "Harmful:",
+              "text": "footsteps or wind can drive a footbridge near its f₀. The large amplitude can damage it."
+            },
+            {
+              "emoji": "🏢",
+              "lead": "Fixes:",
+              "text": "add damping, such as shock absorbers or a tuned mass damper, or change f₀ by changing the mass or stiffness."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Examples of resonance are sorted into those that are useful and those that are a problem.",
-            "prompt": "Sort each example by whether resonance is useful or a problem.",
-            "groups": ["Resonance is useful", "Resonance is a problem"],
+            "alt": "Sort examples of resonance into useful and harmful.",
+            "prompt": "Is resonance useful or a problem here?",
+            "groups": [
+              "Useful",
+              "A problem"
+            ],
             "items": [
-              { "text": "Tuning a radio to a station", "group": 0 },
-                            { "text": "A musical instrument's air column or strings producing a loud note", "group": 0 },
-              { "text": "A magnetic resonance imaging (MRI) scanner", "group": 0 },
-              { "text": "A bridge shaken by wind or marching feet", "group": 1 },
-              { "text": "A building shaken by an earthquake", "group": 1 },
-              { "text": "A loose panel rattling on a car at a certain engine speed", "group": 1 },
-              { "text": "A glass shattering when a singer holds its note", "group": 1 }
+              {
+                "text": "Tuning a radio to a station",
+                "group": 0
+              },
+              {
+                "text": "A guitar string giving a loud note",
+                "group": 0
+              },
+              {
+                "text": "An MRI scanner",
+                "group": 0
+              },
+              {
+                "text": "A footbridge swaying under walkers",
+                "group": 1
+              },
+              {
+                "text": "A building shaken by an earthquake",
+                "group": 1
+              },
+              {
+                "text": "A car panel rattling at one engine speed",
+                "group": 1
+              },
+              {
+                "text": "A glass shattering at a sung note",
+                "group": 1
+              }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "In a stationary wave, an air column or a string resonates when the driving frequency matches one of its natural frequencies.",
-            "Damping is added to reduce harmful resonance: shock absorbers, tuned mass dampers in tall buildings, and flexible foundations."
+            {
+              "lead": "Name the driver",
+              "text": "What pushes periodically, and how often?"
+            },
+            {
+              "lead": "Name the system",
+              "text": "What oscillates, and what is its natural frequency?"
+            },
+            {
+              "lead": "Compare",
+              "text": "Close frequencies mean resonance and a large amplitude."
+            },
+            {
+              "lead": "Say the effect",
+              "text": "What the large amplitude does: a loud note, or damage.",
+              "why": "Schemes credit the consequence of the large amplitude, not just the word resonance."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Resonance helps in tuning, instruments and scanners.",
-            "It harms bridges, buildings and machines unless damping is added."
-          ]
+          "type": "quick-check",
+          "q": "A wine glass rings at 880 Hz when tapped. A loudspeaker at which frequency will make it vibrate most strongly?",
+          "options": [
+            "600 Hz",
+            "880 Hz",
+            "1000 Hz"
+          ],
+          "answer": 1,
+          "right": "Right. Driving at the natural frequency gives resonance.",
+          "wrong": "Not quite. Match the driving frequency to the glass's own note."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what is meant by resonance.",
-      "a": "The amplitude of a forced oscillation is a maximum when the driving frequency is equal to the natural frequency of the system.",
-      "marks": 2
+      "q": "Define natural frequency, and say how it differs from the driving frequency.",
+      "a": "The natural frequency is the frequency at which a system oscillates freely after being disturbed. The driving frequency is the frequency of an external periodic force acting on it.",
+      "marks": 2,
+      "points": [
+        "Natural frequency: the frequency of **free** oscillation",
+        "Driving frequency: the frequency of the **periodic external force**"
+      ]
     },
     {
-      "q": "Explain the effect of increasing the damping on the resonance curve of a system.",
-      "a": "The peak amplitude is lower, the peak is broader (less sharp), and the peak frequency moves slightly below the natural frequency.",
-      "marks": 3
+      "q": "A system has a natural period of 0.25 s. It is driven in turn at 2.0 Hz, 4.0 Hz and 8.0 Hz. At which frequency is its amplitude largest? Explain.",
+      "a": "f₀ = 1 ÷ 0.25 = 4.0 Hz. Driving at 4.0 Hz equals the natural frequency, so resonance gives the largest amplitude.",
+      "marks": 2,
+      "points": [
+        "f₀ = 1 ÷ 0.25 = 4.0 Hz",
+        "**4.0 Hz**: driving frequency equals natural frequency, so resonance"
+      ]
     },
     {
-      "q": "Describe, in terms of energy, why the amplitude of a freely oscillating pendulum falls with time.",
-      "a": "Air resistance (a resistive force) does work against the motion. Energy is transferred from the pendulum to the surroundings, so its total energy and amplitude decrease.",
-      "marks": 3
+      "q": "Explain, in terms of energy, why the amplitude of a driven oscillator at resonance stops growing.",
+      "a": "The driver supplies energy each cycle. Damping removes energy each cycle, and removes more at larger amplitude. The amplitude grows until the energy lost per cycle equals the energy supplied.",
+      "marks": 3,
+      "points": [
+        "The driver supplies energy each cycle",
+        "Damping removes more energy per cycle as the amplitude grows",
+        "Steady when **energy lost per cycle = energy supplied**"
+      ]
+    },
+    {
+      "q": "Describe what a critically damped system does after it is displaced and released, and give one use of critical damping.",
+      "a": "It returns to equilibrium in the shortest possible time without oscillating. Used in car suspensions or door closers.",
+      "marks": 2,
+      "points": [
+        "Returns to equilibrium in the **shortest time** without oscillating",
+        "A use, e.g. car suspension"
+      ]
+    },
+    {
+      "q": "Describe how the amplitude of a lightly damped forced oscillator changes as the driving frequency rises from well below to well above its natural frequency. Say how heavier damping changes this.",
+      "a": "The amplitude is small at low frequency, rises to a sharp maximum at the natural frequency, then falls to a small value. Heavier damping gives a lower, broader peak, slightly below the natural frequency.",
+      "marks": 3,
+      "points": [
+        "Small, then a **maximum at f₀**, then small again",
+        "Heavier damping: **lower** peak",
+        "and a **broader** peak"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.6.1.4"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The treatment is qualitative: describe free and forced vibrations, and no calculations are needed.",
-                "Explain resonance and the effects of damping on the sharpness of resonance.",
-                "Use examples in mechanical systems and in stationary waves, such as a string or an air column."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.6.1.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "e7b2ee15-4dce-48fd-bbd7-df3c69d58f3f",
+        "source": "AQA jun 2023, Paper 1, Q06.4",
+        "question": "A ship floating in the sea can oscillate vertically. These oscillations are called heave oscillations. Wave motion causes forced oscillations of the ship. Under certain conditions, heave resonance may then occur.\n\nA ship moves through continuous waves of wavelength 118 m and velocity 14.2 m s⁻¹. The ship is moving steadily at 8.0 m s⁻¹ relative to the seabed in the same direction as the waves. The natural frequency of heave oscillations of the ship is 0.13 Hz.\n\nA crew member needs an emergency operation. The ship's doctor is confident that she can do the operation if the ship remains fairly steady. There are two options:\n\n• stop the ship's motors and loosely anchor the ship to the seabed\n• continue to sail the ship at 8.0 m s⁻¹ in the same direction.\n\n**Deduce which is the better option. Support your answer with a calculation.**",
+        "marks": 3,
+        "think": [
+          "The driving frequency is how often wave crests reach the ship: speed of the waves relative to the ship ÷ wavelength.",
+          "Work it out for the stopped ship, then think about the moving ship.",
+          "The option whose driving frequency is further from 0.13 Hz avoids resonance."
+        ],
+        "answer_points": [
+          "Stopped: driving frequency = v ÷ λ = 14.2 ÷ 118 = 0.12 Hz",
+          "Moving: the waves pass the ship at 14.2 − 8.0 = 6.2 m s⁻¹, so the driving frequency is 6.2 ÷ 118 = 0.053 Hz, further from 0.13 Hz",
+          "Keep sailing: stopped, the driving frequency is very close to the natural frequency, so resonance would give large oscillations"
+        ],
+        "tip": "Show the division with its numbers. A bare 0.12 Hz, with no working, gets no credit."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 13.186", "EDEX 13.189", "EDEX 13.190", "EDEX 13.191"],
+      "spec_codes": [
+        "EDEX 13.186",
+        "EDEX 13.189",
+        "EDEX 13.190",
+        "EDEX 13.191"
+      ],
+      "worked_example": {
+        "exemplar_id": "225d8a5e-6079-4c67-9048-2f7e03557ae0",
+        "source": "EDEXCEL jun 2024, Paper 3, Q10(b)",
+        "question": "A 'jumperoo' is a harness, suspended by a vertical spring, into which a baby can be placed. The jumperoo is adjusted so that the baby's feet are a few centimetres above the floor. If the baby is then displaced downwards and released, he oscillates vertically.\n\nThe amplitude of the oscillations quickly decreases, so the baby has to push down on the floor to maintain the oscillations. When the baby pushes at a particular frequency, the amplitude of oscillation increases to a maximum.\n\nA baby of greater mass is placed in the jumperoo. This baby pushes on the floor at a frequency that produces a maximum amplitude of oscillation.\n\n**Explain how this frequency compares with the frequency of pushing of the original baby.** A calculation is not necessary.",
+        "marks": 3,
+        "think": [
+          "Maximum amplitude means resonance: the pushing is the driver.",
+          "So the pushing frequency equals the natural frequency of baby plus spring.",
+          "How does a bigger mass change the natural frequency of a mass on a spring?"
+        ],
+        "answer_points": [
+          "The pushing frequency must match the natural frequency",
+          "The period of oscillation increases, as T = 2π√(m ÷ k)",
+          "So the frequency of pushing must **decrease**"
+        ],
+        "tip": "The last mark depends on the second: show the period grows with mass, using T = 2π√(m ÷ k), before saying the frequency falls."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Damping by plastic deformation",
+          "stop": {
+            "emoji": "🔩",
+            "word": "Bend and keep"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks how a ductile material can take energy out of an oscillation."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Describe how the amplitude of a forced oscillation changes at and around the natural frequency: it increases as the driving frequency approaches it, peaks at resonance, then falls.",
-                "Say qualitatively how damping affects resonance: lower and broader peak.",
-                "Explain how plastic deformation of ductile materials reduces amplitude: as the material is stretched past its elastic limit, work is done permanently deforming it, so energy is dissipated each cycle.",
-                "Ductile materials, such as copper or mild steel, are used in structures to absorb energy from vibrations."
+                {
+                  "emoji": "🧷",
+                  "lead": "Ductile materials,",
+                  "text": "such as copper or mild steel, can be stretched well past their elastic limit without breaking."
+                },
+                {
+                  "emoji": "🔨",
+                  "lead": "Past the elastic limit",
+                  "text": "they deform **plastically**: the change in shape is permanent."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "The work done",
+                  "text": "deforming them is not stored as elastic energy, so it is not given back. It is dissipated as thermal energy."
+                },
+                {
+                  "emoji": "📉",
+                  "lead": "So each cycle",
+                  "text": "the oscillation loses energy, and its amplitude falls. Ductile parts in a structure can damp an earthquake this way."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a plastically deforming part damp an oscillation, while a perfectly elastic spring does not?",
+              "options": [
+                "The work done on it is not returned as elastic energy",
+                "It makes the period much longer",
+                "It increases the natural frequency"
+              ],
+              "answer": 0,
+              "right": "Right. An elastic spring gives its stored energy back; a plastic change keeps it.",
+              "wrong": "Not quite. Think about what happens to the work done when the change is permanent."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 17.3.1", "CAIE 17.3.2", "CAIE 17.3.3"],
+      "spec_codes": [
+        "CAIE 17.3.1",
+        "CAIE 17.3.2",
+        "CAIE 17.3.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "2f569017-6e26-4ced-b444-29debd28a073",
+        "source": "CAMBRIDGE jun 2024, Paper 41, Q4(b)(ii)",
+        "question": "A small ball is held in place using a stretched string. One end of the string is fixed to a wall and the other end is attached to a vibration generator. Initially, the vibration generator is switched off.\n\nA student displaces the ball vertically and then releases it. The amplitude of the oscillations of the ball decreases with time.\n\n**Explain the decrease with time of the amplitude of the oscillations of the ball.**",
+        "marks": 2,
+        "think": [
+          "The generator is off, so this is a free, damped oscillation.",
+          "A smaller amplitude means less energy.",
+          "Say what takes the energy away."
+        ],
+        "answer_points": [
+          "The oscillations of the ball lose energy",
+          "because of resistive forces acting on the ball"
+        ],
+        "tip": "Each half earns a mark: the energy loss, and the resistive forces causing it."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Sketching damping graphs",
+          "stop": {
+            "emoji": "✏️",
+            "word": "Sketch three curves"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You must be able to sketch displacement–time graphs for the three types of damping."
+              "text": "Your course asks you to sketch displacement against time for light, critical and heavy damping, like the graph in the damping stop."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Light:** a sine-like wave inside a decaying envelope. The peaks fall exponentially and the period stays almost constant.",
-                "**Critical:** the displacement falls to zero in the shortest time and does not pass through zero. There is no oscillation.",
-                "**Heavy:** the displacement falls to zero more slowly than for critical damping, with no oscillation.",
-                "Start each sketch from the same positive displacement at t = 0."
+                {
+                  "emoji": "📍",
+                  "lead": "Same start:",
+                  "text": "draw all three from the same displacement at t = 0, starting flat."
+                },
+                {
+                  "emoji": "〰️",
+                  "lead": "Light:",
+                  "text": "keep the period the same, and shrink each peak by the same fraction, so the peaks fall exponentially."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "Critical:",
+                  "text": "drop to zero within about one period and stay there. Never cross the axis."
+                },
+                {
+                  "emoji": "🐌",
+                  "lead": "Heavy:",
+                  "text": "stay above the critical curve all the way, creeping towards zero without crossing."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In light damping, each peak is 10% smaller than the one before. After two more peaks, what fraction of the first amplitude is left?",
+              "options": [
+                "80%",
+                "81%",
+                "90%"
+              ],
+              "answer": 1,
+              "right": "Right. 0.90 × 0.90 = 0.81, so 81%.",
+              "wrong": "Not quite. Each peak loses 10% of the one before, not of the first."
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.3.3a", "OCR 5.3.3b", "OCR 5.3.3c", "OCR 5.3.3d", "OCR 5.3.3e"],
+      "spec_codes": [
+        "OCR 5.3.3a",
+        "OCR 5.3.3b",
+        "OCR 5.3.3c",
+        "OCR 5.3.3d",
+        "OCR 5.3.3e"
+      ],
+      "worked_example": {
+        "exemplar_id": "ee7fc6f8-8c5e-44d7-ac2a-f51c035cd63c",
+        "source": "OCR jun 2024, Paper 3, Q4(c)(ii)",
+        "question": "In an oscillating arrangement, a block is replaced by a strong magnet L of slightly greater mass. The oscillation frequency of this new arrangement is 2.5 Hz.\n\nThe magnet L is placed inside a coil X of insulated copper wire. The coil X is connected with long wires to a second, identical coil Y. A second strong magnet M is placed inside Y and attached to a vibration generator.\n\nThe frequency of the vibration generator is now varied between 0.5 Hz and 5.0 Hz.\n\n**Suggest how the amplitude and frequency of the oscillations of L will change as the frequency of the generator is varied.** You may draw a diagram to support your answer.",
+        "marks": 3,
+        "think": [
+          "Magnet M, through the coils, drives magnet L: L is a forced oscillator.",
+          "A forced oscillator moves at the driving frequency.",
+          "Its natural frequency is 2.5 Hz, so where is the amplitude biggest?"
+        ],
+        "answer_points": [
+          "The frequency of L always equals the driving frequency of the vibration generator",
+          "Resonance occurs at, or close to, 2.5 Hz",
+          "The amplitude of L is a maximum at resonance, and smaller either side"
+        ],
+        "tip": "A labelled sketch of amplitude against driving frequency, peaking at 2.5 Hz, can earn the resonance marks."
+      },
       "extra": [
         {
-          "heading": "Observing forced and damped oscillations",
+          "heading": "Watching forced and damped oscillations",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Drive and measure"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks you to observe forced and damped oscillations for a range of systems."
+            },
+            {
+              "type": "steps",
               "items": [
-                "A common setup is a mass on a spring driven by a vibration generator, or a Barton's pendulum.",
-                "Vary the driving frequency in steps, and measure the amplitude at each. Plot amplitude against driving frequency.",
-                "Wait until the amplitude settles at each frequency before measuring.",
-                "Add card to the mass to increase damping, and repeat. The peak is lower and broader.",
-                "Other systems to observe: a pendulum, a flexible ruler clamped at one end, and a metal sheet or glass with a loudspeaker."
+                {
+                  "lead": "Set up",
+                  "text": "Hang a mass on a spring from a vibration generator, driven by a signal generator."
+                },
+                {
+                  "lead": "Step the frequency",
+                  "text": "Raise the driving frequency in small steps, taking smaller steps near f₀."
+                },
+                {
+                  "lead": "Wait, then measure",
+                  "text": "At each frequency let the motion settle, then measure the amplitude against a vertical ruler.",
+                  "why": "The first few cycles are messy; only the settled amplitude belongs on the graph."
+                },
+                {
+                  "lead": "Plot",
+                  "text": "Plot amplitude against driving frequency. The peak marks f₀."
+                },
+                {
+                  "lead": "Add damping",
+                  "text": "Fix a card to the mass and repeat. The peak comes out lower and broader."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🪀",
+                  "lead": "Other systems:",
+                  "text": "a pendulum, a ruler clamped to a bench, or Barton's pendulums, where one heavy driver swings several light pendulums of different lengths."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In Barton's pendulums, which light pendulum swings with the largest amplitude?",
+              "options": [
+                "The one with the same length as the driver",
+                "The shortest one",
+                "The longest one"
+              ],
+              "answer": 0,
+              "right": "Right. Same length means same natural frequency as the driver, so it resonates.",
+              "wrong": "Not quite. What sets a pendulum's natural frequency?"
             }
           ]
         }
@@ -275,10 +1378,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "ab75d49a-94d5-48cf-a665-34d73fdeeedb",
       "169ebdea-dc39-4875-adce-0d0ae49d84e2",
@@ -294,6 +1397,11 @@
       "47fa0474-d8f2-4b3b-9938-b973b3c6a445",
       "ca758db3-c54e-41fb-9a54-b1fa3af34e11"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "e7b2ee15-4dce-48fd-bbd7-df3c69d58f3f",
+      "225d8a5e-6079-4c67-9048-2f7e03557ae0",
+      "2f569017-6e26-4ced-b444-29debd28a073",
+      "ee7fc6f8-8c5e-44d7-ac2a-f51c035cd63c"
+    ]
   }
 }

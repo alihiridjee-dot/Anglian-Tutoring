@@ -3,165 +3,295 @@
   "concept_id": "abio-012",
   "subject": "biology",
   "title": "Meiosis, gametes and fertilisation",
-  "key_idea": "Meiosis is a reduction division. Two nuclear divisions turn one diploid cell into four genetically different haploid cells. Crossing over and independent assortment create the differences. Random fertilisation then combines two gametes, restoring the diploid number and adding more variation.",
+  "key_idea": "Meiosis is a reduction division. Two divisions turn one diploid cell into four haploid cells that are genetically different. Crossing over and independent assortment make the differences. Random fertilisation adds more, and restores the diploid number.",
   "sections": [
     {
-      "heading": "Haploid and diploid cells",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Chromosomes come in pairs in most body cells. Meiosis halves the number so that fertilisation can restore it."
+          "text": "Your body cells carry two sets of chromosomes, one from each parent. Sperm and eggs carry only one set. Meiosis is the cell division that makes them, and it makes every one slightly different."
         },
+        {
+          "type": "analogy",
+          "text": "Picture two packs of cards, one from each parent. You make a hand by taking exactly one of each card, picking from either pack at random. Every hand has a full set, but no two hands are quite alike.",
+          "map": [
+            {
+              "emoji": "🃏",
+              "lead": "Each matching pair of cards",
+              "text": "is a **homologous pair** of chromosomes."
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Picking from either pack",
+              "text": "is **independent assortment**."
+            },
+            {
+              "emoji": "✋",
+              "lead": "Your finished hand",
+              "text": "is a **haploid gamete**: one of each chromosome."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Diploid (2n)",
-              "meaning": "A cell with two complete sets of chromosomes, one from each parent."
+              "term": "Gene and locus",
+              "meaning": "A gene is a length of DNA that codes for a polypeptide. Its locus is its position on a chromosome."
             },
             {
-              "term": "Haploid (n)",
-              "meaning": "A cell with one complete set of chromosomes, for example a gamete."
+              "term": "Allele",
+              "meaning": "A different version of the same gene."
+            },
+            {
+              "term": "Chromatid",
+              "meaning": "One of the two identical copies of a chromosome made when DNA replicates."
+            },
+            {
+              "term": "Centromere",
+              "meaning": "Where the two sister chromatids are held together, and where the spindle attaches."
             },
             {
               "term": "Homologous pair",
-              "meaning": "Two chromosomes with the same genes at the same loci, one from each parent. They may carry different alleles."
+              "meaning": "Two chromosomes, one from each parent, with the same length, centromere position and genes at the same loci. Their alleles may differ."
+            },
+            {
+              "term": "Diploid (2n)",
+              "meaning": "A cell with two sets of chromosomes, in homologous pairs."
+            },
+            {
+              "term": "Haploid (n)",
+              "meaning": "A cell with one set of chromosomes: one of each pair."
             }
           ]
         },
         {
+          "type": "tip",
+          "text": "Homologous chromosomes carry the same **genes**, not the same alleles. A mark scheme rejects \"same alleles\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "A human body cell has 46 chromosomes. How many does a human gamete have?",
+          "options": ["23", "46", "92"],
+          "answer": 0,
+          "right": "Right. A gamete is haploid: one chromosome from each of the 23 pairs.",
+          "wrong": "Not quite. A gamete gets one chromosome from each pair."
+        }
+      ]
+    },
+    {
+      "heading": "Why the number is halved",
+      "stop": { "emoji": "🔢", "word": "Halve, then restore" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why gametes must be haploid, and how to find meiosis in any life cycle."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A life cycle: a diploid adult makes haploid gametes by meiosis, two gametes fuse at fertilisation, and the diploid zygote grows by mitosis.",
+            "stops": [
+              { "emoji": "🧍", "label": "Adult", "word": "Diploid, 2n" },
+              { "emoji": "✂️", "label": "Meiosis", "word": "Halves the number" },
+              { "emoji": "🥚", "label": "Gametes", "word": "Haploid, n" },
+              { "emoji": "💞", "label": "Fertilisation", "word": "n + n" },
+              { "emoji": "🌱", "label": "Zygote", "word": "Diploid, grows by mitosis" }
+            ]
+          }
+        },
+        {
           "type": "list",
           "items": [
-            "Homologous chromosomes have the same length and the same centromere position.",
-            "A human body cell has 46 chromosomes (2n = 46), in 23 homologous pairs. A human gamete has 23 (n = 23).",
-            "Without a reduction division, the chromosome number would double at every fertilisation.",
-            "Meiosis produces gametes with half the chromosome number. Fertilisation restores the diploid number."
+            "Meiosis is a **reduction division**: it halves the chromosome number, from diploid to haploid.",
+            "At fertilisation two haploid gametes fuse, so the zygote is **diploid** again, with maternal and paternal chromosomes.",
+            "Without the halving, the chromosome number would **double** every generation. Meiosis keeps it **constant**.",
+            "Meiosis also makes the gametes **genetically different**, which gives variation in the offspring."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Diploid cells have pairs of homologous chromosomes; haploid cells have one of each pair.",
-            "The halving in meiosis keeps the chromosome number constant between generations."
-          ]
+          "type": "subheading",
+          "text": "Finding meiosis in a life cycle"
+        },
+        {
+          "type": "paragraph",
+          "text": "In an unfamiliar life cycle, look for the step where a **diploid** cell gives **haploid** cells. That is meiosis. A step where haploid cells divide to give haploid cells is mitosis, and fusing two haploid cells is fertilisation."
+        },
+        {
+          "type": "quick-check",
+          "q": "In a fungus, a diploid cell divides to make four haploid spores. Which division is this?",
+          "options": ["Meiosis", "Mitosis"],
+          "answer": 0,
+          "right": "Yes. Diploid to haploid is always meiosis.",
+          "wrong": "Not quite. What happens to the chromosome number?"
         }
       ]
     },
     {
       "heading": "The stages of meiosis",
+      "stop": { "emoji": "🪜", "word": "Two divisions" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Meiosis has two divisions after one round of DNA replication. In meiosis I, homologous chromosomes separate. In meiosis II, sister chromatids separate."
+          "text": "This stop covers what happens at each stage. DNA is copied once, then the nucleus divides twice. Meiosis I separates the **homologous pairs**. Meiosis II separates the **sister chromatids**."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Interphase",
+              "text": "DNA replicates. Each chromosome is now two sister chromatids joined at the centromere."
+            },
+            {
+              "lead": "Prophase I",
+              "text": "Chromosomes condense. Homologous chromosomes pair up as a **bivalent**, and crossing over happens. The nucleolus disappears, the nuclear envelope breaks down and the spindle forms."
+            },
+            {
+              "lead": "Metaphase I",
+              "text": "Bivalents line up on the equator, attached to the spindle. Each pair faces the poles at random."
+            },
+            {
+              "lead": "Anaphase I",
+              "text": "Spindle fibres shorten and pull one chromosome of each pair to opposite poles. The centromeres don't divide."
+            },
+            {
+              "lead": "Telophase I",
+              "text": "Chromosomes reach the poles. Nuclear envelopes form, and the cell surface membrane pinches in to make two haploid cells.",
+              "why": "The number is halved here: each cell has one chromosome from each pair, still as two chromatids."
+            },
+            {
+              "lead": "Prophase II",
+              "text": "There is no DNA replication. The nuclear envelope breaks down again and a new spindle forms in each cell."
+            },
+            {
+              "lead": "Metaphase II",
+              "text": "Chromosomes line up singly on the equator."
+            },
+            {
+              "lead": "Anaphase II",
+              "text": "Centromeres divide. Sister chromatids are pulled to opposite poles."
+            },
+            {
+              "lead": "Telophase II",
+              "text": "Nuclear envelopes re-form and chromosomes uncoil. The cytoplasm divides, giving **four haploid cells**."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🐾",
+              "lead": "Animal cells",
+              "text": "make the spindle from centrioles, and the cell surface membrane pinches in to divide the cell."
+            },
+            {
+              "emoji": "🌿",
+              "lead": "Plant cells",
+              "text": "have no centrioles but still make a spindle. A new cell wall forms between the two cells."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "The stages of meiosis in order.",
+            "alt": "Put the eight stages of meiosis in order.",
             "prompt": "Put the stages of meiosis in order.",
             "steps": [
-              "Prophase I: homologous pairs form and cross over",
-              "Metaphase I: pairs line up at the equator",
+              "Prophase I: homologous chromosomes pair up and cross over",
+              "Metaphase I: pairs line up on the equator",
               "Anaphase I: homologous chromosomes pulled apart",
               "Telophase I: two haploid cells form",
-              "Prophase II and metaphase II: chromosomes line up singly",
-              "Anaphase II: chromatids pulled apart",
+              "Prophase II: a new spindle forms in each cell",
+              "Metaphase II: chromosomes line up singly",
+              "Anaphase II: sister chromatids pulled apart",
               "Telophase II: four haploid cells form"
             ]
           }
         },
         {
-          "type": "table",
-          "columns": ["Stage", "What happens"],
-          "rows": [
-            [
-              "Before meiosis",
-              "DNA replicates in interphase, so each chromosome has two sister chromatids"
-            ],
-            [
-              "Prophase I",
-              "Chromosomes condense. Homologous chromosomes pair up. Non-sister chromatids cross over and swap sections. The nuclear envelope breaks down and the spindle forms"
-            ],
-            [
-              "Metaphase I",
-              "Homologous pairs line up at the equator. Each pair faces the poles at random"
-            ],
-            [
-              "Anaphase I",
-              "Spindle fibres pull each homologous chromosome of a pair to opposite poles. The centromeres do not divide"
-            ],
-            [
-              "Telophase I",
-              "Two cells form, each haploid, with chromosomes made of two chromatids"
-            ],
-            [
-              "Prophase II and metaphase II",
-              "Spindle forms in each cell. Chromosomes line up singly on the equator"
-            ],
-            ["Anaphase II", "Centromeres divide. Sister chromatids are pulled to opposite poles"],
-            [
-              "Telophase II",
-              "Nuclear envelopes re-form. The cytoplasm divides, producing four haploid cells"
-            ]
-          ]
+          "type": "tip",
+          "text": "Say the **chromosomes** condense in prophase. One mark scheme ignores \"DNA condenses\"."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Meiosis I separates homologous chromosomes, which halves the chromosome number.",
-            "Meiosis II separates sister chromatids, giving four cells."
-          ]
+          "type": "quick-check",
+          "q": "In which stage do the centromeres divide?",
+          "options": ["Anaphase I", "Anaphase II", "Metaphase I"],
+          "answer": 1,
+          "right": "Right. In anaphase I whole chromosomes move. In anaphase II the centromeres split and chromatids move.",
+          "wrong": "Not quite. Which division separates sister chromatids?"
         }
       ]
     },
     {
-      "heading": "How meiosis produces variation",
+      "heading": "How meiosis makes variation",
+      "stop": { "emoji": "🔀", "word": "Swap and shuffle" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The four cells from meiosis are genetically different from each other and from the parent cell. Three events make the variation."
+          "text": "This stop covers the three things that make every offspring genetically different: two in meiosis, and one at fertilisation."
+        },
+        { "type": "subheading", "text": "Crossing over" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Crossing over: homologous chromosomes pair up, non-sister chromatids touch at chiasmata, they swap sections, and the chromatids end with new combinations of alleles.",
+            "stops": [
+              { "emoji": "🤝", "label": "Pair up", "word": "Bivalent forms" },
+              { "emoji": "✖️", "label": "Chiasmata", "word": "Chromatids cross" },
+              { "emoji": "🔁", "label": "Swap", "word": "Sections exchanged" },
+              { "emoji": "🆕", "label": "Result", "word": "New allele combinations" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "**Crossing over**: in prophase I, non-sister chromatids of a homologous pair swap sections of DNA. This makes new combinations of alleles on a chromosome.",
-            "**Independent assortment**: homologous pairs line up at random in metaphase I, so each gamete gets a random mixture of maternal and paternal chromosomes.",
-            "**Random fertilisation**: any male gamete can fuse with any female gamete, producing genetically different individuals."
+            "In prophase I, **non-sister chromatids** of a homologous pair cross at points called **chiasmata**.",
+            "They break and swap equal sections of DNA, so they swap alleles.",
+            "Each chromatid now carries a **new combination of alleles**, so the two sister chromatids are no longer identical."
+          ]
+        },
+        { "type": "subheading", "text": "Independent assortment" },
+        {
+          "type": "list",
+          "items": [
+            "In metaphase I, each homologous pair lines up with its maternal or paternal chromosome facing either pole, **at random**.",
+            "Each pair does this independently of every other pair.",
+            "So each gamete gets a new mix of **maternal and paternal chromosomes**."
           ]
         },
         {
           "type": "equation",
           "label": "Combinations from independent assortment",
           "formula": "number of combinations = 2ⁿ",
-          "arrows": [
-            {
-              "point": "ⁿ",
-              "label": "Haploid number of chromosomes"
-            }
-          ],
-          "where": ["This assumes no crossing over."]
+          "arrows": [{ "point": "ⁿ", "label": "Haploid number" }],
+          "where": ["This ignores crossing over."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A cell has 8 chromosomes, so 2n = 8 and n = 4.",
+            "Number of combinations = 2⁴.",
+            "2 × 2 × 2 × 2 = 16 combinations."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
             "alt": "Calculate the number of chromosome combinations in gametes.",
-            "question": "An organism has a haploid number of {n}. How many different combinations of chromosomes can its gametes have, ignoring crossing over?",
-            "variables": [
-              {
-                "id": "n",
-                "min": 2,
-                "max": 12,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "2 ^ n",
-              "decimals": 0
-            },
+            "question": "An organism has a haploid number of {n}. How many different combinations of chromosomes can its gametes have from independent assortment alone?",
+            "variables": [{ "id": "n", "min": 2, "max": 12, "step": 1 }],
+            "answer": { "formula": "2 ^ n", "decimals": 0 },
             "working": [
-              "Each homologous pair can line up in 2 ways.",
+              "Each homologous pair can line up two ways.",
               "Number of combinations = 2ⁿ, where n = {n}.",
               "Number of combinations = {answer}"
             ]
@@ -169,81 +299,179 @@
         },
         {
           "type": "paragraph",
-          "text": "A human has n = 23, so independent assortment alone gives 2²³, which is over 8 million combinations."
+          "text": "For a human, n = 23. Independent assortment alone gives 2²³, about 8.4 million combinations. Crossing over makes many more."
+        },
+        { "type": "subheading", "text": "Random fertilisation" },
+        {
+          "type": "paragraph",
+          "text": "Any sperm can fuse with any egg. So **random fertilisation** of two different gametes gives a genetically different individual, even from the same parents."
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Crossing over mixes alleles within chromosomes; independent assortment mixes whole chromosomes.",
-            "Random fertilisation adds more variation."
+            {
+              "wrong": "Crossing over happens between sister chromatids",
+              "right": "It happens between non-sister chromatids of a homologous pair"
+            },
+            {
+              "wrong": "Using 2n in 2ⁿ",
+              "right": "Use the haploid number, the chromosomes in one gamete"
+            },
+            {
+              "wrong": "Independent assortment happens in metaphase II only",
+              "right": "Homologous pairs assort in metaphase I"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Say **random fertilisation**, or random fusion of gametes: every mark scheme credits that. \"Random mating\" is accepted by some schemes but ignored by others."
+        },
+        {
+          "type": "quick-check",
+          "q": "What does crossing over produce?",
+          "options": [
+            "New combinations of alleles on a chromosome",
+            "Extra chromosomes in a gamete",
+            "Identical sister chromatids"
+          ],
+          "answer": 0,
+          "right": "Yes. Swapped sections carry different alleles, so each chromatid has a new mix.",
+          "wrong": "Not quite. What is swapped between the chromatids?"
         }
       ]
     },
     {
       "heading": "Mitosis and meiosis compared",
+      "stop": { "emoji": "⚖️", "word": "Same start, different end" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both divide the nucleus, but the outcome is different. Meiosis is used only to make gametes (or spores)."
+          "text": "This stop covers how the two divisions differ in what they make, and where they are alike."
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Mitosis", "Meiosis"],
-          "rows": [
-            ["Number of divisions", "One", "Two"],
-            ["Daughter cells", "Two", "Four"],
-            ["Chromosome number", "Stays the same (diploid)", "Halved (haploid)"],
-            [
-              "Genetically",
-              "Identical to parent and to each other",
-              "Different from parent and from each other"
-            ],
-            [
-              "Homologous pairs",
-              "Do not pair up",
-              "Pair up in prophase I and crossing over occurs"
-            ],
-            ["Used for", "Growth, repair, asexual reproduction", "Making gametes"]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Mitosis and meiosis compared by divisions, cells made, chromosome number, genetic make-up and use.",
+            "items": ["Mitosis", "Meiosis"],
+            "rows": [
+              { "feature": "Divisions", "values": ["One", "Two"] },
+              { "feature": "Cells made", "values": ["Two", "Four"] },
+              { "feature": "Chromosome number", "values": ["Kept: diploid stays diploid", "Halved: haploid"] },
+              { "feature": "Genetically", "values": ["Identical to each other and the parent", "Different from each other and the parent"] },
+              { "feature": "Homologous pairs", "values": ["Don't pair up", "Pair up and cross over"] },
+              { "feature": "Used for", "values": ["Growth, repair, asexual reproduction", "Making gametes"] }
+            ]
+          }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Mitosis gives two identical diploid cells; meiosis gives four different haploid cells.",
-            "To find meiosis in a life cycle, look for where haploid cells are made from diploid ones."
+            {
+              "emoji": "🟰",
+              "lead": "Alike in prophase:",
+              "text": "in mitosis and prophase I, chromosomes condense, the nucleolus disappears, the nuclear envelope breaks down and spindle fibres form."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Different in prophase II:",
+              "text": "only one chromosome of each pair is present, and its chromatids aren't identical because of crossing over."
+            },
+            {
+              "emoji": "🌱",
+              "lead": "Asexual reproduction",
+              "text": "uses mitosis: the offspring are genetically identical and keep the diploid number."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A spider plant grows baby plants on its runners. Why does each baby plant have the same alleles and chromosome number as the parent?",
+          "options": [
+            "Its cells are made by mitosis: identical and diploid",
+            "Its cells are made by meiosis: four per division",
+            "It grows from a fertilised egg"
+          ],
+          "answer": 0,
+          "right": "Right. Asexual offspring are clones with the parent's chromosome number.",
+          "wrong": "Not quite. Think about what the offspring's genes and chromosome number should be."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why meiosis is needed in sexual reproduction.",
-      "a": "It halves the chromosome number to make haploid gametes. When two gametes fuse at fertilisation, the diploid number is restored, so the number does not double in each generation.",
-      "marks": 3
+      "q": "A diploid cell holds its chromosomes in homologous pairs. What do the two chromosomes of a pair have in common, and where does each come from?",
+      "a": "Two chromosomes, one from each parent, with the same genes at the same loci.",
+      "marks": 1,
+      "points": ["Two chromosomes that carry the **same genes** at the same loci, one from each parent."]
     },
     {
-      "q": "Explain how meiosis produces genetically different cells.",
-      "a": "Crossing over between non-sister chromatids of homologous chromosomes in prophase I swaps alleles. Independent assortment of homologous pairs at metaphase I puts a random mixture of maternal and paternal chromosomes in each cell.",
-      "marks": 4
+      "q": "Suppose gametes were made by mitosis instead of meiosis. Explain what would happen to the chromosome number over generations, and why meiosis prevents it.",
+      "a": "Gametes must be haploid so that when two fuse at fertilisation the zygote is diploid. This keeps the chromosome number constant between generations instead of doubling.",
+      "marks": 3,
+      "points": [
+        "Gametes are **haploid**, with half the chromosome number.",
+        "Two gametes fuse at fertilisation, so the zygote is **diploid**.",
+        "The chromosome number stays **constant** between generations and doesn't double."
+      ]
     },
     {
-      "q": "Describe what happens to the chromosomes in anaphase I and anaphase II.",
-      "a": "In anaphase I the homologous chromosomes of each pair are pulled to opposite poles, with the centromeres intact. In anaphase II the centromeres divide and the sister chromatids are pulled to opposite poles.",
-      "marks": 3
+      "q": "An organism has 12 chromosomes in each body cell. How many chromosome combinations can its gametes have from independent assortment alone?",
+      "a": "n = 6, so 2⁶ = 64.",
+      "marks": 2,
+      "points": ["n = 6, and combinations = **2ⁿ**.", "2⁶ = **64**."]
+    },
+    {
+      "q": "At the end of prophase I, the two sister chromatids of a chromosome are no longer identical. Explain how this happens and what it means for the gametes.",
+      "a": "In prophase I, non-sister chromatids of a homologous pair swap sections of DNA at chiasmata. This gives new combinations of alleles.",
+      "marks": 3,
+      "points": [
+        "Sections of DNA, or alleles, are **swapped**.",
+        "Between **non-sister chromatids** of a homologous pair.",
+        "This gives **new combinations of alleles**."
+      ]
+    },
+    {
+      "q": "Describe what separates in anaphase I and in anaphase II.",
+      "a": "In anaphase I the homologous chromosomes of each pair separate. In anaphase II the centromeres divide and sister chromatids separate.",
+      "marks": 2,
+      "points": [
+        "Anaphase I: **homologous chromosomes** move to opposite poles.",
+        "Anaphase II: centromeres divide and **sister chromatids** move to opposite poles."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.3b", "AQA 3.4.3c", "AQA 3.4.3d"],
+      "worked_example": {
+        "exemplar_id": "6cbaefcd-1c08-487f-bfb4-f9775210ba6a",
+        "source": "AQA jun 2023, Paper 1, Q10.3",
+        "question": "Mutation can result in an increase in genetic variation within a species.\n\n**Describe and explain the other processes that result in increases in genetic variation within a species.**",
+        "marks": 4,
+        "think": [
+          "Mutation is ruled out, so name the three other processes: two in meiosis, one at fertilisation.",
+          "Say what each one acts on: homologous chromosomes, or gametes.",
+          "Finish with the result: new combinations of alleles."
+        ],
+        "answer_points": [
+          "**Independent segregation** of homologous chromosomes.",
+          "**Crossing over** between homologous chromosomes.",
+          "**Random fertilisation** of gametes.",
+          "These produce **new combinations of alleles**."
+        ],
+        "tip": "\"Random mating\" is ignored here: say random fertilisation, or random fusion of gametes."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Chromosome counts and non-disjunction",
+          "stop": { "emoji": "🧮", "word": "Count, then check" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Chromosome content after each division"
+              "type": "paragraph",
+              "text": "Your course asks you to track the chromosomes through each division, and to explain how meiosis can go wrong."
             },
             {
               "type": "steps",
@@ -254,27 +482,35 @@
                 },
                 {
                   "lead": "After meiosis I",
-                  "text": "Two haploid cells, each with 2 chromosomes. Each still has 2 chromatids."
+                  "text": "Two haploid cells, each with 2 chromosomes, one from each pair. Each chromosome still has 2 chromatids."
                 },
                 {
                   "lead": "After meiosis II",
-                  "text": "Four haploid cells, each with 2 chromosomes. Each has a single chromatid."
+                  "text": "Four haploid cells, each with 2 chromosomes of a single chromatid."
                 }
               ]
             },
-            {
-              "type": "subheading",
-              "text": "Mutation"
-            },
+            { "type": "subheading", "text": "Non-disjunction" },
             {
               "type": "list",
               "items": [
-                "Gene mutations are changes in the base sequence of DNA. They can arise spontaneously during DNA replication.",
-                "Types of mutation include base **deletion** and base **substitution**.",
-                "The genetic code is degenerate: several triplets code for the same amino acid, so some substitutions do not change the protein.",
-                "Mutagenic agents, such as ionising radiation, increase the rate of gene mutation.",
-                "**Non-disjunction** is when chromosomes fail to separate in meiosis. A gamete then has an extra chromosome or one fewer, which changes the chromosome number of the offspring."
+                "**Non-disjunction** is a chromosome mutation that can happen by chance during meiosis.",
+                "In anaphase I a homologous pair fails to separate, or in anaphase II two sister chromatids fail to separate.",
+                "Both move to the **same pole**, so one gamete has an extra chromosome and another has one fewer.",
+                "A zygote from the gamete with an extra chromosome has three copies of it: **trisomy**, as in Down's syndrome."
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Call it **non-disjunction**. A mark scheme accepts trisomy or aneuploidy but rejects polyploidy, which means whole extra sets."
+            },
+            {
+              "type": "quick-check",
+              "q": "A cell with 2n = 6 divides by meiosis. How many chromosomes are in each cell after meiosis I?",
+              "options": ["3", "6", "12"],
+              "answer": 0,
+              "right": "Right. Meiosis I halves the number, though each chromosome still has two chromatids.",
+              "wrong": "Not quite. Which division separates the homologous pairs?"
             }
           ]
         }
@@ -282,46 +518,96 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 3.6", "EDEX 3.7", "EDEX 3.9"],
+      "worked_example": {
+        "exemplar_id": "4676c600-3857-48e1-aabc-57afe91d2497",
+        "source": "EDEXCEL jun 2017, Paper 1, Q1(b)",
+        "question": "At the start of fertilisation, many sperm cells will surround the ovum.\n\n**Describe the events of fertilisation that occur after the acrosome reaction.**",
+        "marks": 3,
+        "think": [
+          "Start where the acrosome reaction ends: the sperm has reached the egg cell membrane.",
+          "Then the egg's response: the cortical reaction, which stops more sperm entering.",
+          "End with the nuclei."
+        ],
+        "answer_points": [
+          "The sperm cell membrane **fuses** with the egg cell membrane.",
+          "**Cortical granules** release their contents into the zona pellucida.",
+          "The contents make the zona pellucida **harden** or thicken.",
+          "The haploid sperm and egg **nuclei fuse**."
+        ],
+        "tip": "Sperm binding to the egg cell membrane is also accepted for the first point."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Gametes and fertilisation",
+          "stop": { "emoji": "🥚", "word": "Sperm meets egg" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Specialisation of gametes"
+              "type": "paragraph",
+              "text": "Your course asks how sperm and egg are specialised, and what happens at fertilisation."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧪",
+                  "lead": "Acrosome",
+                  "text": "in the sperm head: a vesicle of **digestive enzymes** that digest a path through the zona pellucida."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "Many mitochondria",
+                  "text": "in the midpiece: they respire aerobically to supply ATP for swimming."
+                },
+                {
+                  "emoji": "〰️",
+                  "lead": "Flagellum",
+                  "text": "the tail, which moves the sperm towards the egg."
+                },
+                {
+                  "emoji": "🧬",
+                  "lead": "Haploid nucleus",
+                  "text": "in both gametes, so the zygote is **diploid**."
+                },
+                {
+                  "emoji": "🥚",
+                  "lead": "The egg",
+                  "text": "is large, with food stores in its cytoplasm. It is wrapped in a jelly-like **zona pellucida**, with **cortical granules** just under its membrane."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Fertilisation: the acrosome reaction digests the zona pellucida, the sperm and egg membranes fuse, the cortical reaction hardens the zona, and the two nuclei fuse.",
+                "stops": [
+                  { "emoji": "🧪", "label": "Acrosome reaction", "word": "Enzymes digest zona" },
+                  { "emoji": "🫧", "label": "Membranes fuse", "word": "Nucleus enters" },
+                  { "emoji": "🛡️", "label": "Cortical reaction", "word": "Zona hardens" },
+                  { "emoji": "💞", "label": "Nuclei fuse", "word": "Diploid zygote" }
+                ]
+              }
             },
             {
               "type": "list",
               "items": [
-                "A **sperm** is small and has a tail for swimming. Its midpiece has many mitochondria for ATP. Its head has a haploid nucleus and an **acrosome**, a lysosome-like vesicle of digestive enzymes.",
-                "An **egg** is large with a food store in its cytoplasm. It has a haploid nucleus.",
-                "Around the egg is a jelly-like layer, the **zona pellucida**. Inside it, below the membrane, are **cortical granules**."
+                "The sperm head binds to the zona pellucida, and the acrosome releases its enzymes by exocytosis.",
+                "The sperm membrane fuses with the egg membrane, and the sperm nucleus enters the egg.",
+                "Cortical granules fuse with the egg membrane and release their contents. These make the zona pellucida **harden**, so no other sperm can enter.",
+                "The haploid sperm and egg nuclei fuse, making a diploid **zygote**."
               ]
             },
             {
-              "type": "subheading",
-              "text": "Fertilisation"
+              "type": "tip",
+              "text": "Say the cortical granules **release their contents**. One mark scheme ignores just \"release of cortical granules\"."
             },
             {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Acrosome reaction",
-                  "text": "The sperm head binds to the zona pellucida. The acrosome releases enzymes that digest a path through it."
-                },
-                {
-                  "lead": "Fusion",
-                  "text": "The sperm membrane fuses with the egg membrane and the sperm nucleus enters the egg."
-                },
-                {
-                  "lead": "Cortical reaction",
-                  "text": "Cortical granules release their contents, which makes the zona pellucida hard. No other sperm can enter."
-                },
-                {
-                  "lead": "Nuclei fuse",
-                  "text": "The haploid sperm nucleus fuses with the haploid egg nucleus, making a diploid zygote."
-                }
-              ]
+              "type": "quick-check",
+              "q": "What stops a second sperm entering the egg?",
+              "options": ["The cortical reaction", "The acrosome reaction", "The flagellum"],
+              "answer": 0,
+              "right": "Yes. The granules' contents harden the zona pellucida.",
+              "wrong": "Not quite. Which reaction happens in the egg, not the sperm?"
             }
           ]
         }
@@ -337,33 +623,68 @@
         "CAIE 16.1.6",
         "CAIE 16.1.7"
       ],
+      "worked_example": {
+        "exemplar_id": "53850eec-12aa-4122-956a-d5de1ec5be04",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q2(b)",
+        "question": "**Describe the behaviour of chromosomes during the main stages of meiosis I in animal cells.**",
+        "marks": 4,
+        "think": [
+          "Meiosis I has four stages: prophase I, metaphase I, anaphase I and telophase I.",
+          "Give one clear point about the chromosomes for each stage.",
+          "Use the words homologous and bivalent: meiosis I is about the pairs."
+        ],
+        "answer_points": [
+          "**Prophase I**: chromosomes condense, homologous chromosomes pair up as bivalents, and crossing over happens.",
+          "**Metaphase I**: bivalents line up on the equator, with random orientation.",
+          "**Anaphase I**: one chromosome of each pair moves to each pole.",
+          "**Telophase I**: chromosomes reach the poles and decondense."
+        ],
+        "tip": "The scheme gives one mark for each stage, so name all four stages and say what the chromosomes do in each."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Chromatids and spotting stages",
+          "stop": { "emoji": "🔬", "word": "Read the picture" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Random orientation of chromatids"
+              "type": "paragraph",
+              "text": "Your course also asks about sister chromatids in metaphase II, and how to name a stage from a photo or diagram."
             },
             {
               "type": "list",
               "items": [
-                "In metaphase II the chromosomes in each cell also line up at random, so each chromatid goes to either pole independently.",
-                "Crossing over means the two chromatids of a chromosome are no longer identical, so this random orientation gives yet more different gametes."
+                "In metaphase II, each chromosome lines up with its two chromatids facing either pole **at random**.",
+                "After crossing over, the two chromatids aren't identical. So this random orientation makes the gametes differ even more."
               ]
             },
+            { "type": "subheading", "text": "Naming a stage" },
             {
-              "type": "subheading",
-              "text": "Recognising stages in images"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Homologous pairs lined up together on the equator: metaphase I.",
-                "Single chromosomes (not paired) lined up on the equator: metaphase II.",
-                "Whole chromosomes moving apart, each with two chromatids: anaphase I. Separate chromatids moving apart: anaphase II.",
-                "Two cells present with a short or no interphase between them: after telophase I. Four cells: after telophase II."
+                {
+                  "emoji": "👯",
+                  "lead": "Pairs on the equator:",
+                  "text": "metaphase I. Single chromosomes on the equator: metaphase II."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "Whole chromosomes moving apart:",
+                  "text": "anaphase I, each still two chromatids. Single chromatids moving apart: anaphase II."
+                },
+                {
+                  "emoji": "🧩",
+                  "lead": "Two groups of chromosomes:",
+                  "text": "telophase I. Four groups, or two cells each dividing again: telophase II."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A photo shows single chromosomes, not pairs, lined up on the equator of a cell. Which stage is it?",
+              "options": ["Metaphase I", "Metaphase II"],
+              "answer": 1,
+              "right": "Right. In metaphase I they would be in homologous pairs.",
+              "wrong": "Not quite. In which stage do homologous pairs line up together?"
             }
           ]
         }
@@ -371,28 +692,27 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.6f", "OCR 2.1.6g"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Meiosis is significant in life cycles because it makes haploid cells, so the diploid number is restored at fertilisation.",
-                "It also makes genetic variation by independent assortment and crossing over.",
-                "Learn the term **homologous chromosomes**: pairs of chromosomes carrying the same genes, one from each parent.",
-                "You do not need the names of the stages within prophase I."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "c19556da-40f6-4342-bf83-ccf31b3ad62c",
+        "source": "OCR jun 2023, Paper 2, Q16(d)",
+        "question": "During meiosis, the independent assortment of chromosomes leads to the formation of genetically different gametes.\n\nGametes of the western clawed frog contain 10 chromosomes.\n\n**Calculate the number of genetically different gametes resulting from the independent assortment of chromosomes that would be produced by an individual frog.**",
+        "marks": 2,
+        "think": [
+          "A gamete is haploid, so n = 10.",
+          "Number of combinations = 2ⁿ.",
+          "2¹⁰ = 1024."
+        ],
+        "answer_points": ["Number of combinations = **2ⁿ**.", "2¹⁰ = **1024**."],
+        "tip": "1024 on the answer line earns both marks. 512 or 2048 earns only one."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "23931300-4874-44a4-aaa6-a7d959a8765d",
       "29622d8a-c7bc-4fd7-a3bd-df347e2172d6",
@@ -410,8 +730,11 @@
       "88420f22-5d23-447d-a0c1-587e899dc8c6",
       "29a606e9-177a-48cf-ba30-ef97320ff2d2"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6cbaefcd-1c08-487f-bfb4-f9775210ba6a",
+      "4676c600-3857-48e1-aabc-57afe91d2497",
+      "53850eec-12aa-4122-956a-d5de1ec5be04",
+      "c19556da-40f6-4342-bf83-ccf31b3ad62c"
+    ]
   }
 }

@@ -3,65 +3,82 @@
   "concept_id": "bio-020",
   "subject": "biology",
   "title": "Enzymes and the lock-and-key model",
-  "key_idea": "Enzymes are biological catalysts. They speed up reactions in living things without being used up. Each enzyme has an active site with a shape that fits only its own substrate, which is explained by the lock-and-key model.",
+  "key_idea": "Enzymes are proteins that act as **biological catalysts**: they speed up reactions in cells and are not used up. Each has an **active site** whose shape is complementary to one substrate only. The lock-and-key model explains this.",
   "sections": [
     {
-      "heading": "Enzymes as biological catalysts",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Reactions in living cells would be far too slow without enzymes. This section covers what enzymes are and what they do."
+          "text": "Your cells run thousands of reactions every second. At body temperature, almost all of them would be far too slow to keep you alive. Enzymes speed them up."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a lock and its key.",
+          "map": [
+            { "emoji": "🔒", "lead": "The lock:", "text": "the enzyme's active site." },
+            { "emoji": "🔑", "lead": "The key:", "text": "the substrate. Only a key of the right shape fits." },
+            { "emoji": "🚪", "lead": "Opening the door:", "text": "the reaction that turns substrate into products." },
+            { "emoji": "♻️", "lead": "Used again:", "text": "the lock still works afterwards, just as the enzyme is not used up." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Catalyst",
-              "meaning": "A substance that speeds up a reaction and is not used up."
-            },
-            {
-              "term": "Enzyme",
-              "meaning": "A protein that acts as a biological catalyst, speeding up reactions in living organisms."
-            },
-            {
-              "term": "Substrate",
-              "meaning": "The molecule that an enzyme acts on."
-            },
-            {
-              "term": "Product",
-              "meaning": "The molecule or molecules made in the reaction."
-            },
-            {
-              "term": "Active site",
-              "meaning": "The part of the enzyme where the substrate binds."
-            }
+            { "term": "Catalyst", "meaning": "A substance that speeds up a reaction and is not changed or used up by it." },
+            { "term": "Enzyme", "meaning": "A **protein** that acts as a biological catalyst." },
+            { "term": "Metabolism", "meaning": "All the chemical reactions in a cell or the body. Enzymes control them." },
+            { "term": "Substrate", "meaning": "The molecule an enzyme acts on." },
+            { "term": "Product", "meaning": "A molecule made by the reaction." },
+            { "term": "Active site", "meaning": "The part of the enzyme the substrate binds to." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Enzymes are made of protein, which is made of amino acids.",
-            "Each enzyme catalyses one specific reaction, because of the shape of its active site.",
-            "Enzymes break large molecules down, as in digestion. They also build large molecules up from small ones.",
-            "Carbohydrases, proteases and lipases are enzymes that break down carbohydrates, proteins and lipids."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "An enzyme is a biological catalyst. It speeds up a reaction and is not used up.",
-            "Enzymes are proteins.",
-            "Each enzyme catalyses a specific reaction."
-          ]
+          "type": "quick-check",
+          "q": "Why do living things need enzymes?",
+          "options": ["Without them, reactions in cells would be too slow to sustain life", "They provide energy for every reaction", "They are used up as food by cells"],
+          "answer": 0,
+          "right": "Yes. Enzymes speed reactions up enough at body temperature to keep you alive.",
+          "wrong": "Not quite. Catalysts don't supply energy or get used up. What do they do to a reaction?"
         }
       ]
     },
     {
       "heading": "The lock-and-key model",
+      "stop": { "emoji": "🔑", "word": "Bind, react, release" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The lock-and-key model explains how an enzyme works. The substrate is the key and the active site is the lock."
+          "text": "This stop covers what happens at the active site, step by step."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) The enzyme-substrate complex, and explaining why enzymes are specific, are Supplement if your course splits into Core and Supplement. If your course has no Supplement, they are **core** for you: learn them."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Complementary", "meaning": "Shapes that fit together, like a hand in a glove. They are not the same shape." },
+            { "term": "Enzyme-substrate complex", "meaning": "The enzyme and substrate joined, with the substrate bound in the active site." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The lock-and-key model in four stages: the substrate binds to the complementary active site, forming an enzyme-substrate complex; the reaction happens; the products are released; the enzyme is unchanged and ready again.",
+            "stops": [
+              { "emoji": "🔑", "label": "Bind", "word": "Shapes complementary" },
+              { "emoji": "🤝", "label": "Complex", "word": "Enzyme-substrate" },
+              { "emoji": "✂️", "label": "React", "word": "Products made" },
+              { "emoji": "♻️", "label": "Release", "word": "Enzyme reused" }
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -70,276 +87,289 @@
             "alt": "Put the stages of the lock-and-key model in order.",
             "prompt": "Put the lock-and-key stages in order",
             "steps": [
-              "The substrate meets the enzyme",
-              "The substrate binds to the active site because their shapes are complementary",
-              "The reaction happens and the substrate is broken down into products",
-              "The products are released",
-              "The enzyme is unchanged and can be used again"
+              "The substrate collides with the enzyme",
+              "The substrate binds to the complementary active site",
+              "An enzyme-substrate complex forms",
+              "The substrate is turned into products",
+              "The products leave the active site",
+              "The unchanged enzyme binds another substrate"
             ]
           }
         },
         {
-          "type": "paragraph",
-          "text": "Complementary means the shapes fit together exactly. They are not the same shape."
-        },
-        {
-          "type": "subheading",
-          "text": "Why enzymes are specific"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Each enzyme has an active site with one particular shape.",
-            "Only a substrate with a complementary shape fits into the active site.",
-            "A substrate with the wrong shape cannot bind, so no reaction takes place.",
-            "For example, amylase breaks down starch. It cannot break down protein, because protein does not fit its active site."
+            { "wrong": "The active site is the same shape as the substrate", "right": "It is complementary: the two shapes fit together" },
+            { "wrong": "The enzyme is used up in the reaction", "right": "It is unchanged and can be used again and again" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The substrate fits the active site because their shapes are complementary.",
-            "The substrate is broken down and the products are released. The enzyme is not used up.",
-            "A different substrate does not fit, so the enzyme is specific."
-          ]
+          "type": "tip",
+          "text": "Say the substrate **binds** to the active site. One mark scheme ignores \"fits\" on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "What happens to the enzyme once the products have left its active site?",
+          "options": ["It can bind another substrate molecule", "It is broken down too", "It becomes one of the products"],
+          "answer": 0,
+          "right": "Right. A catalyst is not used up, so one enzyme molecule works over and over.",
+          "wrong": "Not quite. Think about the key and lock: does the lock break when it opens?"
         }
       ]
     },
     {
-      "heading": "Enzymes in the exam",
+      "heading": "One enzyme, one job",
+      "stop": { "emoji": "🎯", "word": "Specific shapes" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions use the model to explain why an enzyme will or will not work. Always name the active site and the substrate."
+          "text": "Each enzyme has an active site of one particular shape. So it can only catalyse one reaction. Enzymes are **specific**."
         },
         {
-          "type": "table",
-          "columns": [
-            "Question",
-            "What to say"
-          ],
-          "rows": [
-            [
-              "How does amylase break down starch?",
-              "Starch binds to the active site. The shapes are complementary. Bonds are broken to give smaller molecules."
-            ],
-            [
-              "Why will urease not break down starch?",
-              "Enzymes are specific. Starch does not fit the active site, so no reaction takes place."
-            ],
-            [
-              "What happens when an enzyme gets too hot?",
-              "It is denatured. The shape of the active site changes (covered in the next note)."
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Say the substrate binds to the active site. Saying it only \"fits\" is ignored in some answers.",
-            "Use the words complementary, specific and active site."
+            { "emoji": "✂️", "lead": "Breaking down:", "text": "carbohydrases turn carbohydrates into sugars. Proteases turn proteins into amino acids. Lipases turn lipids into fatty acids and glycerol." },
+            { "emoji": "🧱", "lead": "Building up:", "text": "other enzymes join small molecules into big ones, such as glucose into starch or glycogen, and amino acids into proteins." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: sort each substrate or job to the enzyme that acts on it.",
+            "prompt": "Which enzyme does each job?",
+            "groups": ["Carbohydrase", "Protease", "Lipase"],
+            "items": [
+              { "text": "Breaks starch into sugars", "group": 0 },
+              { "text": "Acts on the carbohydrate in pasta", "group": 0 },
+              { "text": "Makes amino acids", "group": 1 },
+              { "text": "Digests the protein in egg white", "group": 1 },
+              { "text": "Makes fatty acids and glycerol", "group": 2 },
+              { "text": "Digests the fat in cheese", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "An enzyme only acts on one substrate. Which word describes this?",
+          "options": ["Specific", "Denatured", "Soluble"],
+          "answer": 0,
+          "right": "Yes. Its active site is complementary to one substrate only.",
+          "wrong": "Not quite. Denatured means the shape is lost. Which word means 'one job only'?"
+        }
+      ]
+    },
+    {
+      "heading": "Heat and shape",
+      "stop": { "emoji": "🌡️", "word": "Faster, then broken" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what speeds an enzyme up and what stops it. The next note goes into more detail."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔥", "lead": "Warmer:", "text": "molecules have more **kinetic energy**. They collide more often, so enzyme-substrate complexes form faster." },
+            { "emoji": "🎯", "lead": "Optimum:", "text": "the temperature or pH at which the enzyme works fastest." },
+            { "emoji": "💥", "lead": "Too hot, or the wrong pH:", "text": "the bonds holding the enzyme's shape break. The active site changes shape and the substrate no longer fits. The enzyme is **denatured**." },
+            { "emoji": "➕", "lead": "More substrate or enzyme:", "text": "more collisions, so a faster rate, until something else runs short." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Rate of an enzyme reaction against temperature",
+            "alt": "A line graph of rate against temperature from 0 to 60 °C. The rate rises from 2 at 0 °C to a peak of 40 at 37 °C, then falls steeply to 0 at 60 °C.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "temperature in °C", "min": 0, "max": 60, "step": 10 },
+              "y": { "title": "rate (arbitrary units)", "min": 0, "max": 50, "step": 10 },
+              "series": [
+                { "name": "enzyme", "points": [[0, 2], [10, 8], [20, 18], [30, 32], [37, 40], [45, 22], [50, 10], [60, 0]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Never say an enzyme is killed or has died. Enzymes are not alive, and mark schemes refuse it. Say **denatured**."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the graph, what is the optimum temperature for this enzyme?",
+          "options": ["37 °C", "60 °C", "0 °C"],
+          "answer": 0,
+          "right": "Right. The rate peaks at 37 °C, then falls as the enzyme is denatured.",
+          "wrong": "Not quite. The optimum is where the line is highest."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is an enzyme?",
-      "a": "A biological catalyst, which speeds up reactions in living organisms. It is a protein.",
-      "marks": 2
+      "q": "Name the part of an enzyme the substrate binds to, and the structure formed when it binds.",
+      "a": "The active site. An enzyme-substrate complex forms.",
+      "marks": 2,
+      "points": ["The **active site**.", "An **enzyme-substrate complex**."]
     },
     {
-      "q": "Why does each type of lipase act on only one type of lipid molecule?",
-      "a": "Each active site has a specific shape, so only one type of lipid molecule fits.",
-      "marks": 1
+      "q": "Maltase breaks maltose down into glucose. Name the substrate and the product.",
+      "a": "Substrate: maltose. Product: glucose.",
+      "marks": 2,
+      "points": ["Substrate: **maltose**.", "Product: **glucose**."]
     },
     {
-      "q": "Explain how amylase breaks down starch, in terms of the lock-and-key model.",
-      "a": "Starch binds to the active site, because the shape of the active site and the starch are complementary. A reaction occurs, breaking the bonds between the starch molecules to produce smaller molecules.",
-      "marks": 3
+      "q": "A cell holds only a small amount of each enzyme. Explain why this is enough.",
+      "a": "Enzymes are not used up. Once the products leave, the active site is free to bind another substrate, so each enzyme molecule is used many times.",
+      "marks": 2,
+      "points": ["Enzymes are **not used up** in the reaction.", "Each enzyme molecule is **used again** for many substrate molecules."]
+    },
+    {
+      "q": "Explain why living things need enzymes.",
+      "a": "Reactions in cells are far too slow at body temperature without them. Enzymes speed them up enough to sustain life.",
+      "marks": 2,
+      "points": ["Without enzymes, reactions are **too slow** at body temperature.", "Enzymes speed them up enough to **sustain life**."]
+    },
+    {
+      "q": "Enzymes build large molecules as well as break them down. Give one example of building up.",
+      "a": "Glucose molecules joined to make starch or glycogen.",
+      "marks": 1,
+      "points": ["Any one: **glucose** into starch or glycogen; **amino acids** into protein; fatty acids and glycerol into lipid."]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 2.3"
-      ],
+      "spec_codes": ["AQA 2.3"],
       "worked_example": {
         "exemplar_id": "e030fbf1-237a-41d5-8961-46b1e09f2b28",
         "source": "AQA jun 2021, Paper 1 (H), Q05.3",
-        "question": "Amylase is an enzyme that breaks down starch.\n\nExplain how amylase breaks down starch.\n\nAnswer in terms of the 'lock and key theory'.",
+        "question": "Amylase is an enzyme that breaks down starch.\n\n**Explain how amylase breaks down starch.**\n\nAnswer in terms of the 'lock and key theory'.",
         "marks": 3,
-        "answer_points": [
-          "Starch (the substrate) binds to the active site.",
-          "Because the shape of the active site and the shape of the substrate are complementary.",
-          "A chemical reaction occurs to produce smaller molecules, or the bonds between the starch molecules are broken to produce smaller molecules (allow maltose or sugars)."
+        "think": [
+          "Where on the amylase does the starch go?",
+          "Why can starch go there?",
+          "What happens to the starch once it is there?"
         ],
-        "tip": "Three separate marks. Saying that the starch fits the active site does not score the first mark. Say that it binds."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Metabolism",
-                  "meaning": "The sum of all the reactions in a cell or the body."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "Enzymes catalyse the reactions of metabolism, such as respiration and the building of large molecules from small ones."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Starch (the substrate) **binds** to the active site.",
+          "Because the shapes of the active site and the substrate are **complementary**.",
+          "A reaction breaks bonds in the starch to produce **smaller molecules**, such as sugars."
+        ],
+        "tip": "\"Starch fits the active site\" is ignored for the first mark. Say it binds."
+      }
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 1.7",
-        "EDEX 1.12"
-      ],
+      "spec_codes": ["EDEX 1.7", "EDEX 1.12"],
       "worked_example": {
         "exemplar_id": "515f7ba1-3d19-424f-b35e-90f43c21d920",
         "source": "EDEXCEL nov 2021, Paper 2 (H), Q4(e)",
-        "question": "Urease is an enzyme that breaks down urea into smaller molecules.\n\nExplain why urease will not break down starch into smaller molecules.",
+        "question": "Urease is an enzyme that breaks down urea into smaller molecules.\n\n**Explain why urease will not break down starch into smaller molecules.**",
         "marks": 3,
+        "think": [
+          "What word describes an enzyme that works on one substrate only?",
+          "Which substrate is urease's active site complementary to?",
+          "So what happens when starch meets urease?"
+        ],
         "answer_points": [
-          "Enzymes are specific.",
-          "Their shape is complementary to their substrate.",
-          "So starch will not fit into the active site (of urease).",
+          "Enzymes are **specific**.",
+          "Their shape is **complementary** to their substrate.",
+          "So starch will not fit into the **active site** of urease.",
           "So no reaction can take place."
         ],
-        "tip": "Any three of the four points score one mark each. Write them as a linked chain."
+        "tip": "Any three of the four points score. Link them in a chain with \"so\"."
       }
     },
     "ocr": {
-      "spec_codes": [
-        "OCR 1.2g"
-      ],
+      "spec_codes": ["OCR 1.2g"],
       "worked_example": {
-        "exemplar_id": "f69ab95c-9bf1-4dce-91e2-e43d5a83094d",
-        "source": "OCR jun 2025, Paper 1, Q18(b)",
-        "question": "Explain why the enzyme amylase cannot break down the substrate protein.\n\nInclude ideas about the active site.",
-        "marks": 3,
-        "answer_points": [
-          "Enzymes are specific.",
-          "The active site has a particular shape, which is complementary to the substrate.",
-          "Only starch will fit or bind into the active site of amylase.",
-          "Protein will not fit or bind into the active site.",
-          "Enzyme-substrate complexes cannot form."
+        "exemplar_id": "04e9e6a0-7df3-4ec8-8517-ac6b60d816cb",
+        "source": "OCR jun 2023, Paper 3, Q20(a)",
+        "question": "A student makes pineapple jelly using two different methods. Both methods use a protein called gelatin, which causes the jelly to set. Tinned pineapple is fresh pineapple which has been treated with heat.\n\nMethod 1: Fresh pineapple is added to the gelatin. It is left for 2 hours. The jelly does not set.\n\nMethod 2: Tinned pineapple is added to the gelatin. It is left for 2 hours. The jelly sets.\n\nPineapple contains an enzyme called bromelain. Bromelain digests proteins.\n\n**Explain why the jelly made with fresh pineapple does not set but the jelly made with tinned pineapple does set.** Use your knowledge of enzymes.",
+        "marks": 4,
+        "think": [
+          "What does active bromelain do to gelatin?",
+          "What has heating done to the bromelain in the tinned fruit?",
+          "What has happened to its active site, so what happens to the gelatin?"
         ],
-        "tip": "Any three points score one mark each. Mentioning lock and key is allowed. Saying the enzyme is denatured loses the active site shape, fit and complex points."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Metabolism",
-                  "meaning": "All the chemical reactions in a cell or the body."
-                },
-                {
-                  "term": "Enzyme-substrate complex",
-                  "meaning": "The enzyme and substrate joined together, with the substrate bound to the active site."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Enzymes control metabolic processes, such as respiration.",
-                "A drug or other chemical can stop an enzyme working. It blocks the active site, or changes the shape of the active site, so the substrate no longer fits."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Fresh pineapple: the bromelain **breaks down** the gelatin, so the jelly cannot set.",
+          "Tinned pineapple: the bromelain has been **denatured** by the heat.",
+          "Its **active site** has changed shape, so the gelatin no longer fits.",
+          "The gelatin is not broken down, so the jelly sets."
+        ],
+        "tip": "One mark is for the fresh fruit; the other three need the heated enzyme explained."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 5.1.1",
-        "CAIE 5.1.2",
-        "CAIE 5.1.3",
-        "CAIE 5.1.4",
-        "CAIE 5.1.6S",
-        "CAIE 5.1.7S",
-        "CAIE 21.2.3",
-        "CAIE 21.2.5S"
-      ],
+      "spec_codes": ["CAIE 5.1.1", "CAIE 5.1.2", "CAIE 5.1.3", "CAIE 5.1.4", "CAIE 5.1.6S", "CAIE 5.1.7S", "CAIE 21.2.3", "CAIE 21.2.5S"],
       "worked_example": {
         "exemplar_id": "bb8f9b85-5cb6-41d4-8979-eb4b719972f2",
         "source": "CAMBRIDGE jun 2023, Paper 41, Q1(d)",
-        "question": "Explain why lipase cannot be used to catalyse the breakdown of proteins.",
+        "question": "**Explain why lipase cannot be used to catalyse the breakdown of proteins.**",
         "marks": 3,
-        "answer_points": [
-          "Enzymes are specific.",
-          "The only substrate for lipase is fat (lipid) molecules.",
-          "The shape of the active site is complementary to fat, not to protein.",
-          "Protein cannot fit into or bind to the active site of lipase.",
-          "Enzyme-substrate complexes cannot form."
+        "think": [
+          "What word sums up an enzyme working on one substrate?",
+          "Which substrate is lipase's active site complementary to?",
+          "So can a protein bind, and can a complex form?"
         ],
-        "tip": "Any three of these points score the marks."
+        "answer_points": [
+          "Enzymes are **specific**.",
+          "The only substrate for lipase is fat.",
+          "The active site is **complementary** to fat, not to protein.",
+          "Protein cannot bind to the active site of lipase.",
+          "No **enzyme-substrate complexes** can form."
+        ],
+        "tip": "(Supplement) This question tests Supplement content. Any three of these points score the marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Enzymes in industry",
+          "stop": { "emoji": "🍎", "word": "Juice and milk" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Metabolic reactions are the chemical reactions that keep an organism alive. Enzymes are involved in all of them."
+              "text": "Your course asks how two enzymes are used to make food."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Without enzymes these reactions would be too slow to sustain life at body temperature.",
-                "The substrate binds to the active site to form an **enzyme-substrate complex**.",
-                "The substrate is changed into products, which leave the active site. The enzyme is unchanged."
+                { "emoji": "🍎", "lead": "Pectinase:", "text": "breaks down pectin in fruit cell walls. More juice comes out, and it is clearer." },
+                { "emoji": "🥛", "lead": "Lactase:", "text": "(Supplement) breaks lactose into glucose and galactose. This makes **lactose-free milk** for people who can't digest lactose." }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "(Supplement) Specificity depends on the complementary shape and fit of the active site with the substrate."
-            },
-            {
-              "type": "subheading",
-              "text": "Enzymes in industry"
-            },
-            {
-              "type": "list",
-              "items": [
-                "**Pectinase** breaks down pectin in fruit cell walls. This gives more juice and a clearer juice.",
-                "(Supplement) **Lactase** changes lactose into glucose and galactose. This makes lactose-free milk."
-              ]
+              "type": "quick-check",
+              "q": "Why does adding pectinase to crushed fruit give more juice?",
+              "options": ["It breaks down the cell walls, so juice is released", "It turns sugar into juice", "It makes the fruit cells take in water"],
+              "answer": 0,
+              "right": "Yes. With pectin broken down, the walls give way and the juice runs out.",
+              "wrong": "Not quite. Pectin is part of the cell wall. What happens when it is broken down?"
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 2.10",
-        "IGCSE 2.11",
-        "IGCSE 2.13"
-      ],
+      "spec_codes": ["IGCSE 2.10", "IGCSE 2.11", "IGCSE 2.13"],
       "worked_example": {
         "exemplar_id": "75269c6c-c1ee-4f43-af68-ec510c8123cd",
         "source": "EDEXCEL jan 2021, Paper 1 (BR), Q7(a)(ii)",
-        "question": "In some countries, snails are farmed as a source of protein. A scientist investigates the effect of temperature on the growth of snails.\nThe scientist measures the mean shell height of groups of snails kept at three different temperatures for 24 weeks.\n\nTime in weeks | Mean shell height in mm at 8 °C | at 15 °C | at 23 °C\n0 | 15.0 | 15.0 | 15.0\n8 | 15.2 | 15.8 | 17.0\n16 | 15.5 | 16.8 | 20.4\n24 | 16.4 | 18.2 | 21.8\n\nExplain the effect of temperature on the growth of snails in this investigation.",
+        "question": "In some countries, snails are farmed as a source of protein. A scientist investigates the effect of temperature on the growth of snails.\n\nThe scientist measures the mean shell height of groups of snails kept at three different temperatures for 24 weeks.\n\nTime in weeks | Mean shell height in mm at 8 °C | at 15 °C | at 23 °C\n0 | 15.0 | 15.0 | 15.0\n8 | 15.2 | 15.8 | 17.0\n16 | 15.5 | 16.8 | 20.4\n24 | 16.4 | 18.2 | 21.8\n\n**Explain the effect of temperature on the growth of snails in this investigation.**",
         "marks": 3,
+        "think": [
+          "Which temperature gives the most growth?",
+          "What controls the reactions that let a snail grow?",
+          "What does extra heat do to the molecules in those reactions?"
+        ],
         "answer_points": [
-          "Higher temperatures produce more growth.",
-          "Enzymes are involved.",
-          "More kinetic energy.",
-          "More frequent collisions, so enzyme-substrate complexes form faster.",
-          "Faster respiration."
+          "Higher temperatures give **more growth**.",
+          "Growth depends on **enzymes**.",
+          "Molecules have more **kinetic energy**.",
+          "They collide more often, so enzyme-substrate complexes form faster.",
+          "Respiration is faster."
         ],
         "tip": "Any three of these points score the marks."
       }
@@ -347,8 +377,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "120da19d-3949-41c9-a63b-e1ffb407cfc6",
       "7d51f483-b22a-473b-969a-818aaff2f264",
@@ -364,11 +396,9 @@
     "exemplar_ids": [
       "e030fbf1-237a-41d5-8961-46b1e09f2b28",
       "515f7ba1-3d19-424f-b35e-90f43c21d920",
-      "f69ab95c-9bf1-4dce-91e2-e43d5a83094d",
+      "04e9e6a0-7df3-4ec8-8517-ac6b60d816cb",
       "bb8f9b85-5cb6-41d4-8979-eb4b719972f2",
       "75269c6c-c1ee-4f43-af68-ec510c8123cd"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

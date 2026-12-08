@@ -3,236 +3,248 @@
   "concept_id": "chem-043",
   "subject": "chemistry",
   "title": "Extraction of metals by reduction with carbon",
-  "key_idea": "Unreactive metals such as gold are found as the metal itself. Most metals are found as compounds in ores and must be extracted. Metals less reactive than carbon are extracted from their oxides by reduction with carbon.",
+  "key_idea": "Unreactive metals such as gold are found as the metal itself. Most metals are locked in compounds in **ores**. A metal below carbon in the reactivity series is extracted by heating its oxide with carbon, which takes the oxygen: the oxide is **reduced**.",
   "sections": [
     {
-      "heading": "Metals in the Earth",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Rock to metal" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how metals are found in the Earth's crust and why most need a chemical reaction to extract them."
+          "text": "Almost every metal you use was once part of a rock. Getting it out takes a chemical reaction, and which reaction depends on how reactive the metal is."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Ore",
-              "meaning": "A rock in the Earth's crust that contains a metal compound, from which the metal can be extracted."
-            },
-            {
-              "term": "Extraction",
-              "meaning": "A chemical reaction that separates a metal from its compound."
-            }
+            { "term": "Ore", "meaning": "A rock with enough of a metal compound in it to be worth extracting." },
+            { "term": "Uncombined (native)", "meaning": "Found in the ground as the metal itself, not joined to anything." },
+            { "term": "Extraction", "meaning": "Getting a metal out of its compound by a chemical reaction." },
+            { "term": "Reduction", "meaning": "Loss of oxygen." }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Mine the ore, separate the metal compound from waste rock, reduce the compound, and collect the metal.",
+            "stops": [
+              { "emoji": "⛏️", "label": "Mine", "word": "Dig up ore" },
+              { "emoji": "🪨", "label": "Concentrate", "word": "Lose waste rock" },
+              { "emoji": "🔥", "label": "Reduce", "word": "Remove oxygen" },
+              { "emoji": "🔩", "label": "Metal", "word": "Ready to use" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "What is an ore?",
+          "options": ["A rock with enough metal compound to be worth extracting", "Any pure metal dug from the ground", "The waste rock left after extraction"],
+          "answer": 0,
+          "right": "Yes. An ore holds a metal compound, and it must be worth the cost of getting it out.",
+          "wrong": "Not quite. An ore contains the metal joined to other elements."
+        }
+      ]
+    },
+    {
+      "heading": "Where metals are found",
+      "stop": { "emoji": "⛏️", "word": "Native or ore" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Whether a metal is found on its own depends on its reactivity. Reactive metals have long since combined with oxygen and other elements."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Unreactive metals such as **gold** are found in the Earth as the metal itself, the uncombined element.",
-            "Silver, platinum and copper can also be found as the metal itself.",
-            "Most metals are found as **compounds**, for example oxides, in ores.",
-            "Reactive metals are too reactive to exist as uncombined elements.",
-            "Extracting a metal from its compound needs a chemical reaction."
+            { "emoji": "🥇", "lead": "Very unreactive metals", "text": "such as **gold** are found uncombined, as the metal itself. They only need digging out and separating from rock." },
+            { "emoji": "🥈", "lead": "A few low metals", "text": "such as silver and copper are sometimes found uncombined, but mostly as compounds." },
+            { "emoji": "🪨", "lead": "Most metals", "text": "are found as **compounds** in ores, often oxides. A chemical reaction is needed to get the metal out." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Unreactive metals such as gold are found uncombined.",
-            "Most metals are found as compounds and must be extracted by a chemical reaction."
-          ]
+          "type": "quick-check",
+          "q": "Why is sodium never found in the ground as the metal itself?",
+          "options": ["It is very reactive, so it has combined with other elements", "It is too soft to last in rock", "It has all been dug up already"],
+          "answer": 0,
+          "right": "Yes. A reactive metal combines with other elements, so it is only ever found in compounds.",
+          "wrong": "Not quite. Think about where sodium sits in the reactivity series."
         }
       ]
     },
     {
       "heading": "Reduction with carbon",
+      "stop": { "emoji": "🔥", "word": "Carbon takes oxygen" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how a metal oxide is reduced by heating it with carbon."
+          "text": "Carbon is more reactive than the metals below it in the series. Heat one of their oxides with carbon, and the carbon takes the oxygen. The metal is left behind."
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Reduction",
-              "meaning": "The loss of oxygen from a compound."
-            },
-            {
-              "term": "Oxidation",
-              "meaning": "The gain of oxygen by a substance."
-            }
+          "type": "equation",
+          "label": "Extracting iron",
+          "formula": "2Fe₂O₃ + 3C → 4Fe + 3CO₂",
+          "arrows": [
+            { "point": "2Fe₂O₃", "label": "Iron(III) oxide: loses oxygen, reduced" },
+            { "point": "3C", "in": "+ 3C →", "label": "Carbon: gains oxygen, oxidised" },
+            { "point": "4Fe", "label": "The metal you want" }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Extraction of a metal from its ore involves **reduction**: the oxide loses oxygen.",
-            "Carbon is more reactive than the metal, so carbon removes oxygen from the oxide.",
-            "Carbon displaces the metal. The carbon is oxidised, because it gains oxygen.",
-            "This works only for metals **less reactive than carbon**."
+            "The metal oxide is **reduced**, because it loses oxygen.",
+            "Carbon is **oxidised**, because it gains oxygen.",
+            "So extracting a metal from its oxide is always a reduction.",
+            "Carbon is cheap, as coke or charcoal, which makes this the cheapest way to extract a metal."
           ]
         },
         {
-          "type": "equation",
-          "label": "Word equation for iron",
-          "formula": "iron oxide + carbon → iron + carbon dioxide",
-          "arrows": [
-            {
-              "point": "iron oxide",
-              "label": "Reduced: loses oxygen"
-            },
-            {
-              "point": "carbon",
-              "in": "+ carbon →",
-              "label": "Oxidised: gains oxygen"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Symbol equation for copper",
-          "formula": "2CuO + C → 2Cu + CO₂",
-          "arrows": [
-            {
-              "point": "CuO",
-              "label": "Copper oxide: reduced"
-            },
-            {
-              "point": "C",
-              "in": "+ C →",
-              "label": "Carbon: oxidised"
-            },
-            {
-              "point": "CO₂",
-              "label": "Carbon dioxide"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "In SnO₂ + C → Sn + CO₂, tin oxide is reduced. Tin is less reactive than carbon, so carbon can be used.",
-            "Heating with carbon is cheaper than electrolysis."
+            { "wrong": "\"The iron loses oxygen\"", "right": "Name the compound: **iron oxide** loses oxygen." },
+            { "wrong": "\"Carbon is reduced\"", "right": "Carbon gains oxygen, so it is **oxidised**." },
+            { "wrong": "\"Carbon is reactive, so it works\"", "right": "Compare: carbon is **more reactive than the metal**." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Heating a metal oxide with carbon removes the oxygen, so the oxide is reduced.",
-            "Carbon can only be used for metals below carbon in the reactivity series."
-          ]
+          "type": "quick-check",
+          "q": "A metal oxide is heated with carbon and the metal forms. What happens to the carbon?",
+          "options": ["It is oxidised", "It is reduced", "It is unchanged"],
+          "answer": 0,
+          "right": "Yes. Carbon takes the oxygen, and gaining oxygen is oxidation.",
+          "wrong": "Not quite. Does carbon end up with more oxygen or less?"
         }
       ]
     },
     {
-      "heading": "Choosing the method of extraction",
+      "heading": "Choosing a method",
+      "stop": { "emoji": "⚖️", "word": "Above or below carbon" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The method depends on where the metal sits compared with carbon in the reactivity series."
+          "text": "Where a metal sits compared with carbon decides how it is extracted."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚡", "lead": "Above carbon", "text": "carbon is less reactive, so it can't take the oxygen. Use **electrolysis** of the molten compound." },
+            { "emoji": "🔥", "lead": "Below carbon", "text": "heat the oxide with carbon. Iron is made this way." },
+            { "emoji": "🥇", "lead": "At the very bottom", "text": "the metal is found uncombined, so no reduction is needed." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Choose a metal to see how it is found and how it is extracted.",
+            "alt": "Pick a metal to see how it is found and how it is extracted.",
             "prompt": "Pick a metal",
-            "result_labels": [
-              "Found in the Earth as",
-              "Compared with carbon",
-              "Method of extraction"
-            ],
+            "result_labels": ["Found as", "Compared with carbon", "How it is obtained"],
             "options": [
-              {
-                "label": "Gold",
-                "results": ["The metal itself", "Very unreactive", "No extraction needed"]
-              },
-              {
-                "label": "Copper",
-                "results": [
-                  "Usually an ore containing a copper compound; sometimes the metal itself",
-                  "Less reactive than carbon",
-                  "Heat the oxide with **carbon**"
-                ]
-              },
-              {
-                "label": "Iron",
-                "results": [
-                  "An ore containing iron oxide",
-                  "Less reactive than carbon",
-                  "Heat the oxide with **carbon**"
-                ]
-              },
-              {
-                "label": "Zinc",
-                "results": [
-                  "A compound in an ore",
-                  "Less reactive than carbon",
-                  "Heat the oxide with **carbon**"
-                ]
-              },
-              {
-                "label": "Tin",
-                "results": [
-                  "An ore containing tin oxide",
-                  "Less reactive than carbon",
-                  "Heat the oxide with **carbon**"
-                ]
-              },
-              {
-                "label": "Aluminium",
-                "results": [
-                  "An ore containing aluminium oxide",
-                  "More reactive than carbon",
-                  "**Electrolysis**, because carbon cannot displace aluminium"
-                ]
-              },
-              {
-                "label": "Calcium",
-                "results": [
-                  "A compound in an ore",
-                  "More reactive than carbon",
-                  "**Electrolysis**, because carbon cannot displace calcium"
-                ]
-              }
+              { "label": "Potassium", "results": ["Compounds only", "More reactive", "Electrolysis"] },
+              { "label": "Magnesium", "results": ["Compounds only", "More reactive", "Electrolysis"] },
+              { "label": "Aluminium", "results": ["Aluminium oxide in its ore", "More reactive", "Electrolysis of the molten oxide"] },
+              { "label": "Zinc", "results": ["Compounds in its ore", "Less reactive", "Heat the oxide with carbon"] },
+              { "label": "Iron", "results": ["Iron oxide in its ore", "Less reactive", "Heat the oxide with carbon"] },
+              { "label": "Copper", "results": ["Mostly compounds, sometimes the metal", "Less reactive", "Heat the oxide with carbon"] },
+              { "label": "Gold", "results": ["The metal itself", "Far less reactive", "Dig it out: no reduction needed"] }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Why electrolysis costs more" },
+        {
+          "type": "list",
+          "items": [
+            "The compound must be **melted**, which takes a lot of heat.",
+            "A large electric current runs for a long time, so it uses a lot of **energy**.",
+            "So metals above carbon, such as aluminium, cost more to produce."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say more reactive **than carbon**. Some mark schemes give nothing for \"aluminium is more reactive\" on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "Where must a metal sit in the series for carbon to extract it from its oxide?",
+          "options": ["Below carbon", "Above carbon", "Below hydrogen"],
+          "answer": 0,
+          "right": "Yes. Carbon can only take oxygen from a metal less reactive than itself.",
+          "wrong": "Not quite. Carbon has to be the more reactive one to take the oxygen."
+        }
+      ]
+    },
+    {
+      "heading": "Weighing up a process",
+      "stop": { "emoji": "🧾", "word": "Judge the method" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exams may give you facts about a new extraction and ask you to judge it. Work through the same few questions each time."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Reduction with carbon compared with electrolysis on cost, energy, which metals and products.",
+            "items": ["Heating with carbon", "Electrolysis"],
+            "rows": [
+              { "feature": "Which metals", "values": ["Below carbon", "Above carbon"] },
+              { "feature": "Energy used", "values": ["Heat only", "Heat to melt, plus a large current"] },
+              { "feature": "Cost", "values": ["Cheaper", "More expensive"] },
+              { "feature": "Gas given off", "values": ["Carbon dioxide", "Depends on the compound"] }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Metals above carbon cannot be reduced by carbon. Carbon cannot remove their oxygen.",
-            "They are extracted by electrolysis of the molten compound.",
-            "Electrolysis uses a lot of energy, so it is more expensive than heating with carbon.",
-            "Aluminium is extracted by electrolysis. Iron is extracted by heating iron oxide with carbon, which is cheaper."
+            { "lead": "Cost of reactants.", "text": "A cheap reducing agent, such as carbon, keeps costs down." },
+            { "lead": "Energy.", "text": "Less heating and no electricity means a cheaper process." },
+            { "lead": "Products.", "text": "A gas simply escapes. A second solid product has to be separated from the metal, which costs time and money." },
+            { "lead": "Waste.", "text": "Look for harmful gases or waste that must be dealt with.", "why": "Marks go to points that are linked to the information given, not to general statements." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Below carbon: heat the oxide with carbon.",
-            "Above carbon: electrolysis, which needs more energy and costs more."
-          ]
+          "type": "quick-check",
+          "q": "Two methods give the same metal from the same reactants. One runs at 500 °C, the other at 1500 °C. Which is likely to be cheaper?",
+          "options": ["The one at 500 °C: it needs less energy for heating", "The one at 1500 °C: hotter is always faster", "They cost the same"],
+          "answer": 0,
+          "right": "Yes. Heating to a lower temperature uses less fuel, so it costs less.",
+          "wrong": "Not quite. Which one needs more energy to keep it hot?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why gold is found in the Earth as the metal itself.",
-      "a": "Gold is very unreactive, so it does not combine with other elements.",
-      "marks": 1
+      "q": "Explain why most metals have to be extracted by a chemical reaction, rather than simply dug out of the ground.",
+      "a": "Most metals are reactive enough to have combined with other elements, so they are found as compounds in ores. A reaction is needed to separate the metal from the other elements.",
+      "marks": 2,
+      "points": ["Most metals are found as **compounds** (in ores)", "A **chemical reaction** is needed to separate the metal"]
     },
     {
-      "q": "Zinc oxide is heated with carbon. Which substance is reduced? Give a reason.",
-      "a": "Zinc oxide, because it loses oxygen.",
-      "marks": 2
+      "q": "Metal Z lies between iron and copper in the reactivity series. Powdered Z is heated with iron(III) oxide. Predict whether iron forms, and explain.",
+      "a": "No iron forms. Z is less reactive than iron, so it can't take the oxygen from iron(III) oxide.",
+      "marks": 2,
+      "points": ["**No reaction**: no iron forms", "Z is **less reactive than iron**, so it can't remove the oxygen"]
     },
     {
-      "q": "Why can carbon be used to extract tin from tin oxide?",
-      "a": "Carbon is more reactive than tin, so it removes the oxygen from tin oxide.",
-      "marks": 2
+      "q": "In CdO + C → Cd + CO, which substance is oxidised? Give a reason.",
+      "a": "Carbon, because it gains oxygen to become carbon monoxide.",
+      "marks": 2,
+      "points": ["**Carbon**", "It **gains oxygen**"]
+    },
+    {
+      "q": "Which two of these metals must be extracted by electrolysis: sodium, zinc, magnesium, iron? Give a reason.",
+      "a": "Sodium and magnesium. Both are above carbon in the reactivity series.",
+      "marks": 2,
+      "points": ["**Sodium** and **magnesium**", "Both are **above carbon** in the series"]
+    },
+    {
+      "q": "Give two reasons why extracting a metal by electrolysis costs more than reducing it with carbon.",
+      "a": "The compound has to be melted, which needs a lot of heat. A large electric current is needed, which uses a lot of energy.",
+      "marks": 2,
+      "points": ["The compound must be **melted** (lots of heat)", "A large **electric current** uses a lot of energy"]
     }
   ],
   "boards": {
@@ -241,13 +253,17 @@
       "worked_example": {
         "exemplar_id": "62acbf4d-16f8-4741-ada7-4d4cd8a98b0e",
         "source": "AQA jun 2018, Paper 1 (F), Q09.4",
-        "question": "Nickel is extracted from nickel oxide by reduction with carbon.\n\nExplain why carbon can be used to extract nickel from nickel oxide.",
+        "question": "Nickel is extracted from nickel oxide by reduction with carbon.\n\n**Explain why carbon can be used to extract nickel from nickel oxide.**",
         "marks": 2,
-        "answer_points": [
-          "Carbon is more reactive than nickel.",
-          "So carbon will displace (replace) nickel from nickel oxide, or carbon will remove oxygen from nickel oxide."
+        "think": [
+          "Compare carbon and nickel in the reactivity series.",
+          "Say what that lets carbon do to nickel oxide."
         ],
-        "tip": "The converse is allowed: nickel is less reactive than carbon. The second mark follows from the first."
+        "answer_points": [
+          "Carbon is **more reactive than nickel**",
+          "so carbon displaces nickel from nickel oxide, or removes the oxygen from it"
+        ],
+        "tip": "Saying nickel is less reactive than carbon earns the first mark too."
       }
     },
     "edexcel": {
@@ -255,13 +271,17 @@
       "worked_example": {
         "exemplar_id": "9d49c437-807a-4b13-87cd-d5c4598ff372",
         "source": "EDEXCEL jun 2018, Paper 1 (H), Q3(b)",
-        "question": "Most metals are extracted from ores found in the Earth's crust. The method used to extract a metal from its ore is linked to the reactivity of the metal.\n\nPart of the reactivity series is: calcium (most reactive), aluminium, zinc, iron, copper, gold (least reactive).\n\nAluminium cannot be extracted by heating its oxide with carbon. Aluminium has to be extracted from its oxide by electrolysis.\n\nExplain why.",
+        "question": "Most metals are extracted from ores found in the Earth's crust. The method used to extract a metal from its ore is linked to the reactivity of the metal.\n\nPart of the reactivity series, most reactive first: calcium, aluminium, zinc, iron, copper, gold.\n\nAluminium cannot be extracted by heating its oxide with carbon. Aluminium has to be extracted from its oxide by electrolysis.\n\n**Explain why.**",
         "marks": 2,
-        "answer_points": [
-          "Aluminium is high in reactivity, or aluminium oxide is very stable.",
-          "Aluminium (oxide) cannot be reduced by carbon."
+        "think": [
+          "Where is aluminium compared with carbon?",
+          "So can carbon take the oxygen from aluminium oxide?"
         ],
-        "tip": "Carbon is less reactive than aluminium is allowed. Saying only that aluminium is more reactive is ignored."
+        "answer_points": [
+          "Aluminium is very high in reactivity, or aluminium oxide is very stable",
+          "so aluminium oxide **cannot be reduced by carbon**"
+        ],
+        "tip": "\"Carbon is less reactive than aluminium\" earns the first mark, but \"aluminium is more reactive\" on its own does not."
       }
     },
     "ocr": {
@@ -269,13 +289,17 @@
       "worked_example": {
         "exemplar_id": "5e706c7c-fdef-4126-8ed0-ce702dc5b978",
         "source": "OCR jun 2023, Paper 2, Q17(d)",
-        "question": "Iron is a transition metal.\n\nThe reactivity series of some metals, with carbon included, is: sodium (most reactive), calcium, magnesium, carbon, zinc, iron, copper (least reactive).\n\nIron can be extracted from the compound iron oxide.\n\nHow is iron extracted from iron oxide? Explain your answer.\n\nUse the information in the list.",
+        "question": "Iron is a transition metal.\n\nThe list shows the reactivity series of some metals, with carbon included, most reactive first: sodium, calcium, magnesium, carbon, zinc, iron, copper.\n\nIron can be extracted from the compound iron oxide.\n\n**How is iron extracted from iron oxide? Explain your answer.**\n\nUse the information in the list.",
         "marks": 2,
-        "answer_points": [
-          "By reacting (heating) the iron oxide with carbon.",
-          "Because carbon is more reactive than iron, so it displaces iron."
+        "think": [
+          "Find iron and carbon in the list.",
+          "Carbon is above iron, so carbon can take its oxygen."
         ],
-        "tip": "Use only the elements in the list."
+        "answer_points": [
+          "By heating it with **carbon**",
+          "because carbon is **more reactive than iron**, so it displaces iron"
+        ],
+        "tip": "Only elements from the list are accepted, so name carbon."
       }
     },
     "cambridge_igcse": {
@@ -283,42 +307,110 @@
       "worked_example": {
         "exemplar_id": "a0360b7b-e395-4b3c-881f-37d2e40bd556",
         "source": "CAMBRIDGE jun 2024, Paper 62, Q4",
-        "question": "Bismuth is a metal that has a reactivity similar to that of copper. The ore bismite contains the compound bismuth(III) oxide, Bi₂O₃. Bismuth(III) oxide is insoluble in water and reacts with dilute acids to form an aqueous solution of a salt. The ore contains no other compounds that are insoluble in water and no other compounds that react with acids to form aqueous solutions. Describe how you could obtain a sample of bismuth metal starting with a large lump of the ore. You have access to common laboratory apparatus and chemicals.",
+        "question": "Bismuth is a metal that has a reactivity similar to that of copper. The ore bismite contains the compound bismuth(III) oxide, Bi₂O₃.\n\nBismuth(III) oxide is insoluble in water and reacts with dilute acids to form an aqueous solution of a salt. The ore contains no other compounds that are insoluble in water and no other compounds that react with acids to form aqueous solutions.\n\n**Describe how you could obtain a sample of bismuth metal starting with a large lump of the ore bismite.**\n\nYou have access to common laboratory apparatus and chemicals.",
         "marks": 6,
-        "answer_points": [
-          "Crush the lump of ore into a powder, for example with a pestle and mortar",
-          "Add water, stir and filter",
-          "Either: add a more reactive element or a suitable reducing agent, such as carbon, to the residue",
-          "Heat the ore or the bismuth(III) oxide",
-          "Bismuth is formed by displacement or reduction",
-          "Or: add a named strong acid to the residue, electrolyse the solution using inert electrodes, and bismuth forms at the cathode",
-          "Or: add a named strong acid to the residue, then add a more reactive metal such as zinc or iron to the solution so that bismuth is displaced"
+        "think": [
+          "Break the lump up, then wash out anything soluble and filter.",
+          "Bismuth is low, like copper, so it is below carbon.",
+          "Pick one route and give its steps in order: heat with carbon is the simplest."
         ],
-        "tip": "Any six points score. Choose one route and give its steps in order."
-      }
+        "answer_points": [
+          "Crush the ore to a powder",
+          "using a pestle and mortar",
+          "Add water, stir and filter, keeping the solid",
+          "Mix the solid with a reducing agent such as **carbon**",
+          "**Heat** the mixture",
+          "Bismuth(III) oxide is reduced and bismuth forms",
+          "(Another route: dissolve the solid in a strong acid, then electrolyse with inert electrodes or add a more reactive metal such as zinc)"
+        ],
+        "tip": "Any six points score, so give every step of one route in order rather than mixing routes."
+      },
+      "extra": [
+        {
+          "heading": "The blast furnace",
+          "stop": { "emoji": "🏭", "word": "Iron from hematite" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Iron is extracted from **hematite**, an ore of iron(III) oxide, in a blast furnace. Coke (carbon), limestone and hot air go in too."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Coke burns to give heat and carbon dioxide, carbon dioxide is reduced to carbon monoxide, carbon monoxide reduces iron(III) oxide, limestone decomposes, and calcium oxide removes impurities as slag.",
+                "stops": [
+                  { "emoji": "🔥", "label": "Coke burns", "word": "Heat and CO₂" },
+                  { "emoji": "♻️", "label": "CO₂ meets coke", "word": "Carbon monoxide" },
+                  { "emoji": "🔩", "label": "CO reduces ore", "word": "Molten iron" },
+                  { "emoji": "🪨", "label": "Limestone splits", "word": "Calcium oxide" },
+                  { "emoji": "🫗", "label": "Impurities removed", "word": "Slag" }
+                ]
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "carbon + oxygen → carbon dioxide. This gives out the **heat** the furnace needs.",
+                "carbon dioxide + carbon → carbon monoxide. Carbon dioxide is reduced.",
+                "iron(III) oxide + carbon monoxide → iron + carbon dioxide. **Carbon monoxide** reduces the ore.",
+                "calcium carbonate → calcium oxide + carbon dioxide. Limestone splits up by **thermal decomposition**.",
+                "calcium oxide + silicon(IV) oxide → calcium silicate. Silicon(IV) oxide (sand) is the main impurity in the ore. The calcium silicate is **slag**, which floats on the molten iron."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) Learn the same five reactions as symbol equations."
+            },
+            {
+              "type": "list",
+              "items": [
+                "C + O₂ → CO₂",
+                "CO₂ + C → 2CO",
+                "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+                "CaCO₃ → CaO + CO₂",
+                "CaO + SiO₂ → CaSiO₃"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What reduces the iron(III) oxide in the blast furnace?",
+              "options": ["Carbon monoxide", "Calcium oxide", "Hot air"],
+              "answer": 0,
+              "right": "Yes. Carbon monoxide takes the oxygen and becomes carbon dioxide.",
+              "wrong": "Not quite. Which substance is made from coke and then takes oxygen from the ore?"
+            }
+          ]
+        }
+      ]
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 2.22C", "IGCSE 2.23C", "IGCSE 2.24C"],
       "worked_example": {
         "exemplar_id": "6f938d6e-e1bc-42a0-82bf-753a8f288296",
         "source": "EDEXCEL nov 2020, Paper 2 (C), Q3(b)",
-        "question": "This is the order of reactivity of four metals: most reactive aluminium, then iron, then lead, least reactive copper. The method used to obtain a metal from its oxide depends on the reactivity of the metal. Two possible methods are Method 1, heating the metal oxide with carbon, and Method 2, electrolysis. Explain which method should be used to obtain lead from lead(II) oxide, PbO. Include an equation for the formation of lead in your answer.",
+        "question": "This is the order of reactivity of four metals, most reactive first: aluminium, iron, lead, copper.\n\nThe method used to obtain a metal from its oxide depends on the reactivity of the metal. Two possible methods are:\n\nMethod 1: heating the metal oxide with carbon\nMethod 2: electrolysis\n\n**Explain which method should be used to obtain lead from lead(II) oxide, PbO.**\n\nInclude an equation for the formation of lead in your answer.",
         "marks": 3,
-        "answer_points": [
-          "Method 1: heating the lead(II) oxide with carbon",
-          "Lead is less reactive than iron, and iron is obtained from iron oxide by carbon extraction",
-          "2PbO + C → 2Pb + CO₂"
+        "think": [
+          "Lead is below iron, and iron is extracted with carbon.",
+          "So lead must be below carbon too.",
+          "Carbon takes the oxygen: write PbO and C on the left."
         ],
-        "tip": "One mark for the method, one for the reason using the reactivity order and one for the equation."
+        "answer_points": [
+          "Method 1: heat lead(II) oxide **with carbon**",
+          "because lead is less reactive than iron, which is itself extracted with carbon",
+          "**2PbO + C → 2Pb + CO₂**"
+        ],
+        "tip": "PbO + C → Pb + CO is accepted for the equation mark too."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "3306eee4-45ff-4bd2-93c2-d27a551a87b2",
       "617ba2a3-198f-4e0b-aa06-66c9fcf751a1",

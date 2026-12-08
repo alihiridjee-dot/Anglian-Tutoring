@@ -3,174 +3,181 @@
   "concept_id": "phys-044",
   "subject": "physics",
   "title": "Contact and non-contact forces",
-  "key_idea": "A force is a push or pull that acts on an object because of another object. Contact forces act when objects touch. Non-contact forces act across a gap. When two objects interact, each feels a force.",
+  "key_idea": "A force is a push or pull on an object caused by another object. **Contact forces** act when objects touch; **non-contact forces** act across a gap. Forces are vectors, and they come in **pairs**: each object feels a force from the other.",
   "sections": [
     {
-      "heading": "Contact and non-contact forces",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Push or pull" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Forces come from interactions between objects. Every force is either a contact force or a non-contact force."
+          "text": "A force is a push or a pull. It always comes from two objects interacting. Some forces need the objects to touch; others reach across a gap."
         },
+        {
+          "type": "analogy",
+          "text": "Shake hands with someone. You can't grip their hand without their hand gripping yours back. A force works the same way: it always involves two objects, and both feel it.",
+          "map": [
+            { "emoji": "🤝", "lead": "The two hands", "text": "are the two **objects** that interact." },
+            { "emoji": "✊", "lead": "Your grip on them", "text": "is the **force on the other object**." },
+            { "emoji": "🔁", "lead": "Their grip on you", "text": "is the **force back on you**: the other half of the pair." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Force",
-              "meaning": "A push or pull on an object caused by its interaction with another object."
-            },
-            {
-              "term": "Contact force",
-              "meaning": "A force between objects that are physically touching."
-            },
-            {
-              "term": "Non-contact force",
-              "meaning": "A force between objects that are physically separated."
-            }
+            { "term": "Force", "meaning": "A push or pull on an object, caused by its **interaction** with another object." },
+            { "term": "Contact force", "meaning": "A force between objects that are **physically touching**." },
+            { "term": "Non-contact force", "meaning": "A force between objects that are **physically separated**." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Contact forces"
+          "type": "quick-check",
+          "q": "A magnet pulls a steel paperclip towards it from 1 cm away. What kind of force is this?",
+          "options": ["A non-contact force", "A contact force", "Not a force at all"],
+          "answer": 0,
+          "right": "Right. The magnet and the paperclip aren't touching, so it acts across a gap.",
+          "wrong": "Not quite. Are the two objects touching?"
+        }
+      ]
+    },
+    {
+      "heading": "Contact forces",
+      "stop": { "emoji": "🤝", "word": "Touching" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Contact forces only act while the two objects touch. Take them apart and the force is gone."
         },
         {
-          "type": "list",
-          "items": ["Friction", "Air resistance", "Tension", "Normal contact force"]
-        },
-        {
-          "type": "subheading",
-          "text": "Non-contact forces"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Gravitational force, which gives an object its weight",
-            "Electrostatic force",
-            "Magnetic force",
-            "Each acts through a field: gravitational, electrostatic or magnetic."
+            { "emoji": "🛑", "lead": "Friction:", "text": "between two surfaces that slide or try to slide. It **opposes motion**." },
+            { "emoji": "💨", "lead": "Air resistance:", "text": "friction from the air on a moving object. Water resistance is the same in water. Both are also called **drag**." },
+            { "emoji": "🪢", "lead": "Tension:", "text": "the pull in a stretched rope, string, chain or cable." },
+            { "emoji": "⬆️", "lead": "Normal contact force:", "text": "a surface pushing back on an object pressing on it, **at right angles** to the surface." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "The normal contact force is the push of a surface on an object resting on it. Force is a vector quantity, so it has size and direction."
+          "text": "Upthrust from a liquid or gas, and the thrust of an engine, are contact forces too."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A box pulled along the floor",
+            "alt": "A box with four force arrows: tension of 20 N to the right from a rope, friction of 12 N to the left, weight of 50 N down and the normal contact force of 50 N up.",
+            "brief": {
+              "kind": "forces",
+              "object": "box",
+              "forces": [
+                { "direction": "right", "name": "tension", "size": 20 },
+                { "direction": "left", "name": "friction", "size": 12 },
+                { "direction": "down", "name": "weight", "size": 50 },
+                { "direction": "up", "name": "normal contact force", "size": 50 }
+              ],
+              "toScale": false
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Three of the box's forces are contact forces. Weight is the odd one out: it is a non-contact force, coming next."
+        },
+        {
+          "type": "quick-check",
+          "q": "A child pulls a sledge with a rope. Which contact force acts along the rope?",
+          "options": ["Tension", "The normal contact force", "Air resistance"],
+          "answer": 0,
+          "right": "Yes. A stretched rope pulls with tension.",
+          "wrong": "Not quite. Which force is the pull in a stretched rope or string?"
+        }
+      ]
+    },
+    {
+      "heading": "Non-contact forces",
+      "stop": { "emoji": "🧲", "word": "Across a gap" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Non-contact forces act between objects that are apart. There are three to know."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌍", "lead": "Gravitational force:", "text": "every mass pulls on every other mass. The Earth's pull on you is your **weight**." },
+            { "emoji": "🎈", "lead": "Electrostatic force:", "text": "between charged objects. A balloon rubbed on a jumper sticks to a wall." },
+            { "emoji": "🧲", "lead": "Magnetic force:", "text": "between magnets, or a magnet and a magnetic material such as iron or steel." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort seven forces into contact and non-contact forces.",
-            "prompt": "Sort each force into contact or non-contact.",
-            "groups": ["Contact force", "Non-contact force"],
+            "alt": "Sort eight forces into contact forces and non-contact forces.",
+            "prompt": "Contact or non-contact?",
+            "groups": ["Contact", "Non-contact"],
             "items": [
-              {
-                "text": "Friction",
-                "group": 0
-              },
-              {
-                "text": "Air resistance",
-                "group": 0
-              },
-              {
-                "text": "Tension",
-                "group": 0
-              },
-              {
-                "text": "Normal contact force",
-                "group": 0
-              },
-              {
-                "text": "Gravitational force",
-                "group": 1
-              },
-              {
-                "text": "Electrostatic force",
-                "group": 1
-              },
-              {
-                "text": "Magnetic force",
-                "group": 1
-              }
+              { "text": "Friction", "group": 0 },
+              { "text": "Air resistance", "group": 0 },
+              { "text": "Tension", "group": 0 },
+              { "text": "Normal contact force", "group": 0 },
+              { "text": "Upthrust", "group": 0 },
+              { "text": "Weight", "group": 1 },
+              { "text": "Electrostatic force", "group": 1 },
+              { "text": "Magnetic force", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Contact forces need the objects to touch.",
-            "Non-contact forces act across a gap.",
-            "Weight is a non-contact force."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Examples of forces at work",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Each force is linked to a situation you can recall in an exam."
-        },
-        {
-          "type": "table",
-          "columns": ["Force", "Example", "Type"],
-          "rows": [
-            ["Gravitational", "Keeps the Earth in orbit around the Sun", "Non-contact"],
-            ["Electrostatic", "Moves small pieces of paper towards a plastic comb", "Non-contact"],
-            ["Magnetic", "A magnet pulls on a magnetic material across a gap", "Non-contact"],
-            [
-              "Friction",
-              "Opposes the motion between two surfaces, such as a wheel and an axle",
-              "Contact"
-            ],
-            [
-              "Air resistance",
-              "Acts on a falling ball; a smaller area means less air resistance",
-              "Contact"
-            ],
-            ["Normal contact force", "The table pushes up on a mug resting on it", "Contact"]
+            { "wrong": "Weight is a contact force because you stand on the ground", "right": "Weight is **gravity**: it acts even on a falling object, so it is non-contact" },
+            { "wrong": "Air resistance is non-contact because air is invisible", "right": "Air particles **hit** the object, so it is a contact force" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Friction opposes motion between surfaces in contact.",
-            "More friction makes it harder to push or turn something.",
-            "Air resistance depends on the area of the object."
-          ]
+          "type": "quick-check",
+          "q": "A skydiver is falling. Which force on her is a non-contact force?",
+          "options": ["Her weight", "Air resistance", "Tension in the parachute cords"],
+          "answer": 0,
+          "right": "Right. Gravity pulls on her across a gap. The other two need touching.",
+          "wrong": "Not quite. Which one would still act if nothing touched her?"
         }
       ]
     },
     {
       "heading": "Forces come in pairs",
+      "stop": { "emoji": "🔁", "word": "Two objects, two forces" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A force always involves two objects. Each object feels a force from the other, so forces arise in pairs."
+          "text": "A force has a size and a direction, so it is a **vector**. You draw it as an arrow."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "When two objects interact, each one exerts a force on the other. These two forces are an **interaction pair**."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A mug on a table: the mug pushes down on the table, and the table pushes up on the mug.",
-            "A person on bathroom scales: the downward force on the scales is the same size as the upward force on the person.",
-            "Each force in a pair can be drawn as a vector, an arrow with a size and a direction."
+            { "emoji": "🟰", "lead": "Same size:", "text": "the two forces are always equal." },
+            { "emoji": "↕️", "lead": "Opposite directions:", "text": "if one points up, the other points down." },
+            { "emoji": "🎯", "lead": "On different objects:", "text": "one acts on each of the two objects." },
+            { "emoji": "🏷️", "lead": "Same kind of force:", "text": "both gravitational, both contact, and so on." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Table pushes up on the mug",
-            "alt": "The mug on its own with one force arrow: the table pushes up on the mug with a force of 3 N.",
+            "title": "The Earth pulls the apple down",
+            "alt": "An apple with one force arrow: the Earth pulls down on the apple with a force of 1 N.",
             "brief": {
               "kind": "forces",
-              "object": "mug",
-              "forces": [
-                {
-                  "direction": "up",
-                  "name": "push of table",
-                  "size": 3
-                }
-              ],
+              "object": "apple",
+              "forces": [{ "direction": "down", "name": "pull of Earth", "size": 1 }],
               "toScale": false
             }
           }
@@ -179,52 +186,72 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Mug pushes down on the table",
-            "alt": "The table on its own with one force arrow: the mug pushes down on the table with a force of 3 N. With the force on the mug, this is an interaction pair: the same size, opposite in direction, and acting on different objects.",
+            "title": "The apple pulls the Earth up",
+            "alt": "The Earth with one force arrow: the apple pulls up on the Earth with a force of 1 N. With the pull on the apple, this is an interaction pair: the same size, opposite in direction, and on different objects.",
             "brief": {
               "kind": "forces",
-              "object": "table",
-              "forces": [
-                {
-                  "direction": "down",
-                  "name": "push of mug",
-                  "size": 3
-                }
-              ],
+              "object": "Earth",
+              "forces": [{ "direction": "up", "name": "pull of apple", "size": 1 }],
               "toScale": false
             }
           }
         },
         {
           "type": "paragraph",
-          "text": "A stationary rocket on the ground has two forces on it: an upward normal contact force and a downward weight. These act on the same object, so they are not an interaction pair."
+          "text": "That pair is non-contact. A contact pair works the same way: a skater pushes on a wall, and the wall pushes back on the skater with the same size force, so she glides away."
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Forces arise when two objects interact.",
-            "The two forces in a pair act on different objects.",
-            "The two forces in a pair are the same size."
+            { "wrong": "A hanging lamp's weight and the tension holding it up are a pair", "right": "Both act on the **lamp**. A pair acts on **two different** objects" },
+            { "wrong": "The bigger object exerts the bigger force", "right": "The two forces in a pair are **always the same size**" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Describe each force in a pair as \"the force of A on B\" and \"the force of B on A\". That wording always scores."
+        },
+        {
+          "type": "quick-check",
+          "q": "A swimmer pushes the water backwards. What is the other force in the pair?",
+          "options": ["The water pushes the swimmer forwards", "The water pushes the swimmer backwards", "The swimmer's weight"],
+          "answer": 0,
+          "right": "Yes. Same size, opposite direction, on the other object.",
+          "wrong": "Not quite. The pair acts on the other object, in the opposite direction."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what is meant by a contact force and a non-contact force. Give one example of each.",
-      "a": "A contact force acts between objects that are touching, for example friction. A non-contact force acts between objects that are separated, for example gravitational, electrostatic or magnetic force.",
-      "marks": 2
+      "q": "A hot-air balloon floats in still air. Name one contact force and one non-contact force acting on it.",
+      "a": "Contact: upthrust from the air (or tension in the ropes). Non-contact: its weight, the gravitational force.",
+      "marks": 2,
+      "points": ["Contact: **upthrust** (or tension)", "Non-contact: **weight** / gravitational force"]
     },
     {
-      "q": "A mug is placed on a table. Describe the two forces in the interaction pair.",
-      "a": "The force of the mug on the table. The force of the table on the mug.",
-      "marks": 2
+      "q": "A charged plastic ruler pulls a thin stream of tap water sideways without touching it. Name this force, and describe the other force in its interaction pair.",
+      "a": "It is an electrostatic force, a non-contact force. The water pulls the ruler towards it with an electrostatic force of the same size, in the opposite direction.",
+      "marks": 3,
+      "points": ["An **electrostatic** (non-contact) force", "The **water pulls the ruler**", "With the **same size** of force, in the **opposite direction**"]
     },
     {
-      "q": "Name the upward force and the downward force on a rocket that is stationary on the ground.",
-      "a": "The upward force is the normal contact force. The downward force is weight.",
-      "marks": 2
+      "q": "A boat is tied to a post. The rope pulls on the post with a force of 400 N. What force does the post exert on the rope?",
+      "a": "400 N, in the opposite direction, towards the post.",
+      "marks": 2,
+      "points": ["**400 N**", "In the **opposite direction**"]
+    },
+    {
+      "q": "A cyclist stops pedalling on a flat road and slowly comes to rest. Name two forces that slow her down, and say whether each is a contact or a non-contact force.",
+      "a": "Air resistance and friction. Both are contact forces.",
+      "marks": 2,
+      "points": ["**Air resistance** and **friction**", "Both are **contact** forces"]
+    },
+    {
+      "q": "A crate is pulled along with 30 N to the right, and friction acts on it with 30 N to the left. Explain why these two forces are not an interaction pair.",
+      "a": "Both forces act on the same object, the crate. The two forces in an interaction pair act on different objects.",
+      "marks": 2,
+      "points": ["Both act on the **same object**", "A pair acts on **two different objects**"]
     }
   ],
   "boards": {
@@ -233,13 +260,18 @@
       "worked_example": {
         "exemplar_id": "f0ae7788-fbd0-4801-a13e-74488e7643bd",
         "source": "AQA jun 2019, Paper 2 (F), Q03.4",
-        "question": "Two table tennis balls are different sizes but have the same mass. Both balls were dropped onto the table from the same height. After they were dropped, the resultant force on the smaller ball was greater than the resultant force on the larger ball. Explain why.",
+        "question": "Two table tennis balls are different sizes but have the same mass. Both balls were dropped onto the table from the same height.\n\nAfter they were dropped, the resultant force on the smaller ball was greater than the resultant force on the larger ball.\n\n**Explain why.**",
         "marks": 2,
+        "think": [
+          "Same mass, so the same weight on each ball.",
+          "So the difference must be in the force that opposes their fall. Which one?",
+          "What makes that force smaller on the smaller ball?"
+        ],
         "answer_points": [
           "The smaller ball has a smaller area.",
-          "So the air resistance is less on the smaller ball."
+          "So there is less air resistance on the smaller ball."
         ],
-        "tip": "One mark for the smaller area, one for less air resistance on the smaller ball."
+        "tip": "Name the force, air resistance, and link it to the area."
       }
     },
     "edexcel": {
@@ -247,42 +279,104 @@
       "worked_example": {
         "exemplar_id": "4a245630-2e3b-4621-af00-20848d19c719",
         "source": "EDEXCEL nov 2020, Paper 2 (F), Q3(b)(iii)",
-        "question": "A worker uses a wheelbarrow to move some sand. Some sand falls down and sticks between the wheel and the axle. State why it might be harder to push the wheelbarrow along when there is some sand between the wheel and the axle.",
+        "question": "A worker uses a wheelbarrow to move some sand.\n\nSome sand falls down and sticks between the wheel and the axle.\n\n**State why it might be harder to push the wheelbarrow along when there is some sand between the wheel and the axle.**",
         "marks": 1,
-        "answer_points": ["There will be more friction between the axle and the wheel."],
-        "tip": "Name the force: friction. Say where it acts, between the axle and the wheel."
-      }
+        "think": [
+          "The sand sits between two surfaces that rub as the wheel turns.",
+          "Which contact force acts between rubbing surfaces?"
+        ],
+        "answer_points": ["There will be more friction between the axle and the wheel."]
+      },
+      "extra": [
+        {
+          "heading": "Non-contact forces and fields",
+          "stop": { "emoji": "🌐", "word": "Fields reach out" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course links each non-contact force to a **field**: a region where an object feels a force without being touched."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌍", "lead": "Gravitational force:", "text": "acts through a **gravitational field**, round any object with mass." },
+                { "emoji": "🎈", "lead": "Electrostatic force:", "text": "acts through an **electric field**, round any charged object." },
+                { "emoji": "🧲", "lead": "Magnetic force:", "text": "acts through a **magnetic field**, round a magnet or a wire carrying a current." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two bar magnets push each other apart across a gap. Which field is involved?",
+              "options": ["A magnetic field", "An electric field", "A gravitational field"],
+              "answer": 0,
+              "right": "Right. Magnets push and pull through a magnetic field.",
+              "wrong": "Not quite. Which field surrounds a magnet?"
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
       "spec_codes": ["OCR P2.2a", "OCR P2.2b"],
       "worked_example": {
         "exemplar_id": "d89201ae-365f-4db5-8eaf-52a300599c27",
         "source": "OCR nov 2021, Paper 3, Q21(b)(i)",
-        "question": "A builder places a mug on a table. Describe the two forces in the interaction pair when the mug is placed on the table.",
+        "question": "The builder places a mug on a table.\n\n**Describe the two forces in the interaction pair when the mug is placed on the table.**",
         "marks": 2,
-        "answer_points": [
-          "The force of the mug on the table (gravity or the force due to gravity is allowed).",
-          "The force of the table on the mug (normal contact force is allowed)."
+        "think": [
+          "Which two objects are interacting?",
+          "Write one force as the force of the first on the second.",
+          "Write the other as the force of the second on the first."
         ],
-        "tip": "Name both objects in each force and say which acts on which."
+        "answer_points": [
+          "The force of the mug on the table.",
+          "The force of the table on the mug."
+        ],
+        "tip": "The force of the mug on the table can also be described as gravity, and the table's push as the normal contact force."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 1.5.1.6"],
+      "worked_example": {
+        "exemplar_id": "1ab0bc0c-d866-4669-8eaa-111224d198e9",
+        "source": "CAMBRIDGE nov 2023, Paper 42, Q1(d)",
+        "question": "A car decelerates from 13.0 m/s to 0 m/s at a constant deceleration. The mass of the car is 1350 kg. The car travels 13 m in 2.0 s as it decelerates.\n\nOn another day, the car travels a longer distance while it decelerates from 13.0 m/s to 0 m/s. The deceleration is constant.\n\n**Suggest and explain what causes the stopping distance to increase.**",
+        "marks": 2,
+        "think": [
+          "What force between the tyres and the road slows the car?",
+          "What could make that force smaller on another day?",
+          "Smaller force, smaller deceleration: what happens to the distance?"
+        ],
+        "answer_points": [
+          "A sensible cause, for example a wet or icy road, or worn tyres or brakes.",
+          "An explanation that matches it, for example less friction between the tyres and the road, so a smaller deceleration and a longer distance."
+        ],
+        "tip": "The second mark needs an explanation that matches your suggestion."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Friction and heating",
+          "stop": { "emoji": "🔥", "word": "Rub and warm" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This section covers what friction does between two solid surfaces."
+              "text": "Solid friction is the force between two surfaces. It may **impede motion**, and it **produces heating**."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Solid friction is the force between two surfaces that may impede motion.",
-                "Friction between rubbing surfaces also produces heating."
+                { "emoji": "🙌", "lead": "Rub your hands together:", "text": "friction slows them and they get warm." },
+                { "emoji": "🚲", "lead": "Brakes:", "text": "the brake pads rub on the wheel. Friction slows the bike and the pads get hot." },
+                { "emoji": "🔄", "lead": "Why:", "text": "the work done against friction transfers kinetic energy into **thermal energy** of the surfaces." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "After a long downhill ride, a cyclist's brake pads feel hot. Why?",
+              "options": ["Friction between the pads and the wheel heats them", "The Sun heats them", "Air resistance cools the rest of the bike"],
+              "answer": 0,
+              "right": "Right. Friction slowed the bike, and that energy went into heating the pads.",
+              "wrong": "Not quite. What happens to two surfaces that rub?"
             }
           ]
         }
@@ -293,29 +387,42 @@
       "worked_example": {
         "exemplar_id": "14c197f0-3eae-4ea2-bc1f-6aee6e21c0ed",
         "source": "EDEXCEL jun 2025, Paper 1 (P), Q1(b)(ii)",
-        "question": "A puck travels across some rough ice. The rough ice exerts a frictional force on the puck. Explain how the force of friction changes the velocity of the puck.",
+        "question": "A puck is travelling across some rough ice. The rough ice exerts a frictional force on the puck.\n\n**Explain how the force of friction changes the velocity of the puck.**",
         "marks": 2,
+        "think": [
+          "Which way does friction act compared with the motion?",
+          "So what happens to the puck's velocity?"
+        ],
         "answer_points": [
           "The velocity (speed) of the puck decreases.",
-          "The force of friction acts in the opposite direction to the velocity."
+          "Because the force acts in the opposite direction to the velocity."
         ],
-        "tip": "Say that the force is opposite to the motion. Slows down or decelerates is accepted."
+        "tip": "Saying the puck slows down or decelerates is accepted; kinetic energy decreasing on its own is ignored."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What a force can do",
+          "stop": { "emoji": "🎯", "word": "Speed, shape, direction" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A force can change the speed, shape or direction of an object."
+              "text": "A force between two bodies can change three things about an object."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Speed: a driving force makes a car speed up, and friction from the brakes slows it down.",
-                "Shape: squeezing a sponge or stretching a spring changes its shape.",
-                "Direction: a kick from the side changes the direction of a rolling ball."
+                { "emoji": "⏩", "lead": "Speed:", "text": "a push from behind speeds a trolley up; a push from the front slows it down." },
+                { "emoji": "🫧", "lead": "Shape:", "text": "squeezing a sponge or stretching a spring changes its shape." },
+                { "emoji": "↪️", "lead": "Direction:", "text": "a sideways kick turns a rolling ball onto a new path." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A tennis racket hits a ball back the way it came. Which effects does the racket's force have?",
+              "options": ["It changes the ball's direction, and squashes it briefly", "It changes only the ball's shape", "It has no effect on the ball's speed or direction"],
+              "answer": 0,
+              "right": "Right. One force can change more than one thing at once.",
+              "wrong": "Not quite. Think about where the ball goes, and what it looks like at the moment of the hit."
             }
           ]
         }
@@ -324,8 +431,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "74f94e17-85ec-4b33-b977-e07ede7293a6",
       "68ff07ff-59a3-4acf-bd16-9354458d13b3",
@@ -340,9 +449,8 @@
       "f0ae7788-fbd0-4801-a13e-74488e7643bd",
       "4a245630-2e3b-4621-af00-20848d19c719",
       "d89201ae-365f-4db5-8eaf-52a300599c27",
+      "1ab0bc0c-d866-4669-8eaa-111224d198e9",
       "14c197f0-3eae-4ea2-bc1f-6aee6e21c0ed"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

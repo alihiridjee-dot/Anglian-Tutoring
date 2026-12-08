@@ -3,72 +3,133 @@
   "concept_id": "achem-068",
   "subject": "chemistry",
   "title": "Structural and E/Z isomerism",
-  "key_idea": "**Isomers** have the same molecular formula but different structures. **Structural isomers** differ in how the atoms are joined. **Stereoisomers** have the same structural formula but a different arrangement in space, as in E/Z isomerism around a C=C bond.",
+  "key_idea": "**Isomers** have the same molecular formula. **Structural isomers** join the atoms in a different order. **Stereoisomers** keep the same order but arrange atoms differently in space: E/Z isomers form because a C=C can't rotate.",
   "sections": [
     {
-      "heading": "Structural isomerism",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Structural isomers share a molecular formula but have different structural formulae. There are three kinds."
+          "text": "Two compounds can have exactly the same atoms and still be different substances. They are **isomers**. This note shows the two ways that happens, and how to draw and name every isomer an exam asks for."
+        },
+        {
+          "type": "analogy",
+          "text": "Give two people the same box of building bricks. One builds a long train, the other a short tower with a turret. Or both build the same car, but one puts the spoiler on the left and the other on the right.",
+          "map": [
+            {
+              "emoji": "🧱",
+              "lead": "The box of bricks",
+              "text": "is the **molecular formula**: which atoms, and how many."
+            },
+            {
+              "emoji": "🚂",
+              "lead": "A train or a tower",
+              "text": "is a **structural isomer**: the atoms are joined in a different order."
+            },
+            {
+              "emoji": "🚗",
+              "lead": "Same car, spoiler moved",
+              "text": "is a **stereoisomer**: same joins, different arrangement in space."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Molecular formula",
+              "meaning": "The number of atoms of each element in a molecule, such as C₄H₈."
+            },
+            {
+              "term": "Structural formula",
+              "meaning": "The order the atoms are joined in, such as CH₃CH=CHCH₃."
+            },
+            {
+              "term": "Isomers",
+              "meaning": "Compounds with the same molecular formula but different structures."
+            },
+            {
               "term": "Structural isomers",
-              "meaning": "Compounds with the same molecular formula but different structural formulae."
+              "meaning": "Same molecular formula, **different structural formula**."
             },
             {
-              "term": "Chain isomers",
-              "meaning": "Different arrangements of the carbon skeleton, such as straight and branched chains."
-            },
-            {
-              "term": "Position isomers",
-              "meaning": "The same carbon skeleton and functional group, with the group on different carbons."
-            },
-            {
-              "term": "Functional group isomers",
-              "meaning": "The same atoms arranged as different functional groups."
+              "term": "Stereoisomers",
+              "meaning": "Same molecular formula and **same structural formula**, but a **different arrangement of the atoms in space**."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Kind",
-            "Example pair",
-            "Molecular formula"
+          "type": "quick-check",
+          "q": "Two compounds have the same structural formula but their atoms point in different directions in space. What are they?",
+          "options": [
+            "Structural isomers",
+            "Stereoisomers",
+            "The same compound"
           ],
-          "rows": [
-            [
-              "Chain",
-              "Butane and 2-methylpropane",
-              "C₄H₁₀"
-            ],
-            [
-              "Position",
-              "Propan-1-ol and propan-2-ol",
-              "C₃H₈O"
-            ],
-            [
-              "Functional group",
-              "Ethanol and methoxymethane",
-              "C₂H₆O"
-            ],
-            [
-              "Functional group",
-              "Propanal and propanone",
-              "C₃H₆O"
-            ]
+          "answer": 1,
+          "right": "Right. Same joins, different arrangement in space: stereoisomers.",
+          "wrong": "Not quite. Are the atoms joined in a different order, or just arranged differently?"
+        }
+      ]
+    },
+    {
+      "heading": "Three kinds of structural isomer",
+      "stop": {
+        "emoji": "🧱",
+        "word": "Same atoms, new order"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Structural isomers join the same atoms in a different order. There are three ways to do it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⛓️",
+              "lead": "Chain isomers:",
+              "text": "the **carbon skeleton** is different, such as a straight chain and a branched one. Hexane and 2-methylpentane are both C₆H₁₄."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Position isomers:",
+              "text": "the same skeleton and the same functional group, but the group sits on a **different carbon**. Hexan-2-ol and hexan-3-ol are both C₆H₁₄O."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Functional group isomers:",
+              "text": "the atoms make a **different functional group**. Propanal (an aldehyde) and propanone (a ketone) are both C₃H₆O."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some functional group pairs come up again and again. Learn to spot them from a molecular formula."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Alcohol and ether**: ethanol, CH₃CH₂OH, and methoxymethane, CH₃OCH₃, are both C₂H₆O.",
+            "**Aldehyde and ketone**: both CₙH₂ₙO, with one C=O.",
+            "**Carboxylic acid and ester**: propanoic acid, CH₃CH₂COOH, and methyl ethanoate, CH₃COOCH₃, are both C₃H₆O₂.",
+            "**Alkene and cycloalkane**: both CₙH₂ₙ. Propene and cyclopropane are both C₃H₆."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting task: decide which kind of structural isomerism links each pair.",
-            "prompt": "Sort each pair of isomers into the kind of structural isomerism.",
+            "alt": "A sorting task: decide which kind of structural isomerism links each pair of compounds.",
+            "prompt": "Sort each pair into the kind of structural isomerism that links them.",
             "groups": [
               "Chain",
               "Position",
@@ -76,19 +137,19 @@
             ],
             "items": [
               {
-                "text": "Pentane and 2-methylbutane",
+                "text": "Heptane and 2,3-dimethylpentane",
                 "group": 0
               },
               {
-                "text": "Butane and 2-methylpropane",
+                "text": "Butanoic acid and 2-methylpropanoic acid",
                 "group": 0
               },
               {
-                "text": "1-chloropropane and 2-chloropropane",
+                "text": "1-chlorobutane and 2-chlorobutane",
                 "group": 1
               },
               {
-                "text": "But-1-ene and but-2-ene",
+                "text": "Hex-1-ene and hex-3-ene",
                 "group": 1
               },
               {
@@ -96,139 +157,1543 @@
                 "group": 2
               },
               {
-                "text": "Propanal and propanone",
+                "text": "Cyclohexane and hex-1-ene",
                 "group": 2
               }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Finding all the isomers of a formula"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Start with the longest straight chain.",
-              "text": "For C₅H₁₂ this is pentane."
-            },
-            {
-              "lead": "Shorten the chain by one carbon",
-              "text": "and place that carbon as a methyl branch on each different position. This gives 2-methylbutane."
-            },
-            {
-              "lead": "Shorten again.",
-              "text": "Two methyl branches on a three-carbon chain gives 2,2-dimethylpropane."
-            },
-            {
-              "lead": "Check for repeats.",
-              "text": "A methyl group on an end carbon only makes a longer chain, so it is not a new isomer."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Structural isomers have the same molecular formula but different structural formulae.",
-            "The three kinds are chain, position and functional group.",
-            "Work through the isomers in order and watch for repeats."
-          ]
+          "type": "quick-check",
+          "q": "Hexan-2-one and hexan-3-one are isomers. Which kind?",
+          "options": [
+            "Chain",
+            "Position",
+            "Functional group"
+          ],
+          "answer": 1,
+          "right": "Right. Same skeleton, same C=O group, just on a different carbon.",
+          "wrong": "Not quite. Is the skeleton different, or the group, or only where the group sits?"
         }
       ]
     },
     {
-      "heading": "E/Z isomerism",
+      "heading": "Finding every isomer of a formula",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Hunt them all"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Stereoisomers have the same structural formula but a different arrangement of atoms in space. E/Z isomerism is one kind, found in alkenes."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Stereoisomers",
-              "meaning": "Compounds with the same structural formula but a different arrangement of atoms in space."
-            },
-            {
-              "term": "E/Z isomerism",
-              "meaning": "A type of stereoisomerism caused by restricted rotation about a C=C bond."
-            },
-            {
-              "term": "Cis–trans isomerism",
-              "meaning": "A special case of E/Z isomerism where two of the groups, one on each carbon of the C=C, are the same."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The C=C bond contains a **π bond**, so the two carbons cannot rotate about the bond.",
-            "The atoms attached to the C=C are fixed in one plane, so groups stay on the same side or on opposite sides.",
-            "E/Z isomerism needs **two different groups on each carbon** of the C=C.",
-            "But-2-ene has two forms. cis-but-2-ene has both CH₃ groups on the same side, and trans-but-2-ene has them on opposite sides."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Using CIP priority rules"
+          "text": "Exams give you a molecular formula and ask for the possible structures. Work in order, so you neither miss one nor draw the same one twice. Here is C₆H₁₄."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Look at one carbon of the C=C.",
-              "text": "Give the two atoms attached to it a priority. The atom with the higher atomic number has the higher priority."
+              "lead": "Longest chain first.",
+              "text": "All six carbons in a row: **hexane**."
             },
             {
-              "lead": "If the first atoms are the same,",
-              "text": "look at the atoms they are attached to, and compare them in the same way."
+              "lead": "Take one carbon off as a branch.",
+              "text": "A five-carbon chain with a methyl group on carbon 2 or carbon 3: **2-methylpentane** and **3-methylpentane**.",
+              "why": "On carbon 1 the 'branch' just makes the chain longer again, so it isn't new."
             },
             {
-              "lead": "Repeat for the other carbon.",
-              "text": "This gives a higher-priority group on each carbon."
+              "lead": "Take two carbons off.",
+              "text": "A four-carbon chain with two methyl groups: **2,2-dimethylbutane** and **2,3-dimethylbutane**.",
+              "why": "An ethyl branch on a four-carbon chain makes a five-carbon chain, which you already have."
             },
             {
-              "lead": "Compare the two sides.",
-              "text": "Higher-priority groups on the same side give the **Z** isomer. Higher-priority groups on opposite sides give the **E** isomer."
+              "lead": "Check for repeats.",
+              "text": "Name every structure. Two drawings with the same name are the same compound. C₆H₁₄ has **five** structural isomers."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexane: a zigzag of six carbons.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-methylpentane: a five-carbon zigzag with a methyl branch on carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(C)CCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601273,
+                    -34.00000000000001
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2-methylpentane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 3-methylpentane: a five-carbon zigzag with a methyl branch on the middle carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCC(C)CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "3-methylpentane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2,2-dimethylbutane: a four-carbon chain with two methyl branches on carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(C)(C)CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    75.88972745734183,
+                    -12.444863728670924
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    33.99999999999999
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    41.88972745734184,
+                    46.44486372867092
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2,2-dimethylbutane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2,3-dimethylbutane: a four-carbon chain with one methyl branch on carbon 2 and one on carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(C)C(C)C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2,3-dimethylbutane"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "You may be asked for structural, displayed or skeletal formulae. A **displayed formula** shows every atom and every bond as a line, including each C–H. A skeletal formula leaves out the carbons and the hydrogens on them."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Z comes from the German zusammen, meaning together. E comes from entgegen, meaning opposite.",
-            "E can be treated as trans and Z as cis only when each carbon of the C=C has a hydrogen atom.",
-            "In 1-bromo-2-chloroethene, bromine beats hydrogen on carbon 1 and chlorine beats hydrogen on carbon 2, so those are the priority groups."
+            {
+              "wrong": "Drawing a bent chain as a new isomer",
+              "right": "Bending a chain doesn't change it. Count the longest chain"
+            },
+            {
+              "wrong": "2-ethylbutane",
+              "right": "The longest chain is five carbons: it is 3-methylpentane"
+            },
+            {
+              "wrong": "1-methylpentane",
+              "right": "That is hexane drawn with a kink"
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Which name is a C₆H₁₄ isomer you have already met, under a wrong name?",
+          "options": [
+            "2-methylpentane",
+            "2-ethylbutane",
+            "2,3-dimethylbutane"
+          ],
+          "answer": 1,
+          "right": "Right. Its longest chain has five carbons, so it is 3-methylpentane.",
+          "wrong": "Not quite. Find the longest chain in each one."
+        }
+      ]
+    },
+    {
+      "heading": "Why a C=C makes stereoisomers",
+      "stop": {
+        "emoji": "🔒",
+        "word": "No turning"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "E/Z isomerism is the kind of stereoisomerism found in alkenes. It happens because a C=C bond can't twist."
+        },
+        {
+          "type": "rows",
           "items": [
-            "E/Z isomerism comes from restricted rotation about a C=C bond.",
-            "Each carbon of the C=C must have two different groups.",
-            "Z: higher-priority groups on the same side. E: on opposite sides."
+            {
+              "emoji": "🔗",
+              "lead": "A C=C is two bonds:",
+              "text": "a σ bond along the line between the carbons, and a **π bond** made by p orbitals overlapping sideways, above and below that line."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Twisting would break the π bond,",
+              "text": "so there is **restricted rotation** about a C=C. The groups on each carbon are locked in place."
+            },
+            {
+              "emoji": "📐",
+              "lead": "The C=C is planar.",
+              "text": "The two carbons and the four atoms joined to them all lie flat, about 120° apart."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because nothing can turn, a group can be stuck on the same side as another or on the opposite side. That gives two different compounds, as long as one more condition is met."
+        },
+        {
+          "type": "subheading",
+          "text": "The two conditions"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Restricted rotation** about the C=C bond.",
+            "**Two different groups on each carbon** of the C=C."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "But-2-ene meets both. Each carbon of its C=C holds an H and a CH₃. So there are two but-2-enes with different properties."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of Z-but-2-ene: both methyl groups on the same side of the C=C.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C/C=C\\C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734185,
+                    50.99999999999999
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734184,
+                    17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Z-but-2-ene (cis)"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of E-but-2-ene: the two methyl groups on opposite sides of the C=C.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C/C=C/C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "E-but-2-ene (trans)"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Propene, CH₃CH=CH₂, has no E/Z isomers. One carbon of its C=C holds two H atoms, which are the same. Swap them and you have the same molecule."
+        },
+        {
+          "type": "tip",
+          "text": "Say **each carbon of the C=C** has two different **groups** or **atoms**. Some mark schemes give no mark if you call them molecules or compounds."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting task: decide whether each alkene has E/Z isomers.",
+            "prompt": "Does each alkene have E/Z isomers?",
+            "groups": [
+              "Has E/Z isomers",
+              "No E/Z isomers"
+            ],
+            "items": [
+              {
+                "text": "Hex-2-ene, CH₃CH=CHCH₂CH₂CH₃",
+                "group": 0
+              },
+              {
+                "text": "1-bromo-2-chloroethene, BrCH=CHCl",
+                "group": 0
+              },
+              {
+                "text": "But-2-enoic acid, CH₃CH=CHCOOH",
+                "group": 0
+              },
+              {
+                "text": "Propene, CH₃CH=CH₂",
+                "group": 1
+              },
+              {
+                "text": "2-methylbut-2-ene, (CH₃)₂C=CHCH₃",
+                "group": 1
+              },
+              {
+                "text": "1,1-dichloroethene, CCl₂=CH₂",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does 2-methylbut-2-ene, (CH₃)₂C=CHCH₃, have no E/Z isomers?",
+          "options": [
+            "The C=C can rotate",
+            "One carbon of the C=C has two identical groups",
+            "It has no hydrogen on the C=C"
+          ],
+          "answer": 1,
+          "right": "Right. Carbon 2 holds two CH₃ groups, so swapping them changes nothing.",
+          "wrong": "Not quite. Check the two groups on each carbon of the C=C."
+        }
+      ]
+    },
+    {
+      "heading": "Naming E and Z with CIP rules",
+      "stop": {
+        "emoji": "🏷️",
+        "word": "Rank, then compare"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To say which isomer is which, rank the two groups on each carbon of the C=C. The ranking rules are the **Cahn–Ingold–Prelog (CIP) priority rules**."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Take one carbon of the C=C.",
+              "text": "Look at the two atoms joined directly to it. The one with the **higher atomic number** has higher priority.",
+              "why": "It is atomic number, not the mass or size of the whole group."
+            },
+            {
+              "lead": "If those atoms tie,",
+              "text": "list the atoms joined to each of them, highest first, and compare the lists at the first difference."
+            },
+            {
+              "lead": "Do the same on the other carbon.",
+              "text": "Now you have one higher-priority group on each carbon."
+            },
+            {
+              "lead": "Compare the sides.",
+              "text": "Higher-priority groups on the **same side**: **Z**. On **opposite sides**: **E**."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🤝",
+              "lead": "Z is from zusammen,",
+              "text": "German for together."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "E is from entgegen,",
+              "text": "German for opposite."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Example: when cis isn't Z"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of E-2-bromobut-2-ene: the two methyl groups are on the same side of the C=C, and the bromine is opposite the methyl on the other carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C/C(Br)=C\\C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Br",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670896,
+                    -33.99999999999999
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "E-2-bromobut-2-ene"
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Carbon 2 holds Br and CH₃. Br (atomic number 35) beats C (6): **Br** has priority.",
+            "Carbon 3 holds CH₃ and H. C (6) beats H (1): **CH₃** has priority.",
+            "Br and that CH₃ are on opposite sides, so this is **E**-2-bromobut-2-ene.",
+            "Yet the two CH₃ groups are on the same side, so by cis/trans it would be called cis."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So E means trans and Z means cis only when **each carbon of the C=C has an H**. Cis–trans is a special case of E/Z, for when two of the groups, one on each carbon, are the same."
+        },
+        {
+          "type": "subheading",
+          "text": "Example: a tie at the first atom"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of Z-3-methylhex-3-ene: the two ethyl groups are on the same side of the C=C.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC/C(C)=C\\CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601273,
+                    -34.00000000000001
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734183,
+                    50.999999999999986
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670896,
+                    67.99999999999999
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Z-3-methylhex-3-ene"
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Carbon 3 holds CH₃ and CH₂CH₃. Both join through C, so it's a tie.",
+            "Look one step further. CH₃ carbon holds (H, H, H). CH₂CH₃ carbon holds (C, H, H). C beats H, so **ethyl** has priority.",
+            "Carbon 4 holds H and CH₂CH₃: **ethyl** has priority.",
+            "Both ethyl groups are on the same side, so this is **Z**-3-methylhex-3-ene."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Ranking groups by their Mᵣ",
+              "right": "Rank by the atomic number of the first atom, then the next atoms out"
+            },
+            {
+              "wrong": "Assuming cis always means Z",
+              "right": "Only true when each C=C carbon has an H"
+            },
+            {
+              "wrong": "Comparing groups on the same carbon across the bond",
+              "right": "Pick one winner on each carbon, then compare sides"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Name the **priority** group on each carbon and say whether they're on the **same side** or **opposite sides**. If you never say priority (or an equivalent, such as highest atomic number), a mark scheme may give only one of the two marks."
+        },
+        {
+          "type": "quick-check",
+          "q": "In one isomer of CH₃CH=CHCl, the CH₃ and the Cl are on the same side. Is it E or Z?",
+          "options": [
+            "E",
+            "Z"
+          ],
+          "answer": 1,
+          "right": "Right. Cl beats H on one carbon, CH₃ beats H on the other, and they're together: Z.",
+          "wrong": "Not quite. Find the higher-priority group on each carbon first."
+        }
+      ]
+    },
+    {
+      "heading": "From a structural formula to E and Z",
+      "stop": {
+        "emoji": "✏️",
+        "word": "Draw both forms"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Given a structural formula, you may be asked whether it has E/Z isomers and to draw them. Use the same four moves every time."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four moves: find the C=C, check each carbon has two different groups, draw both arrangements, then label them with CIP.",
+            "stops": [
+              {
+                "emoji": "🔎",
+                "label": "Find",
+                "word": "The C=C"
+              },
+              {
+                "emoji": "✌️",
+                "label": "Check",
+                "word": "Two different, each end"
+              },
+              {
+                "emoji": "✏️",
+                "label": "Draw",
+                "word": "Both arrangements"
+              },
+              {
+                "emoji": "🏷️",
+                "label": "Label",
+                "word": "E or Z"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Try CH₃CH₂CH=CHCl, 1-chlorobut-1-ene. Carbon 1 holds Cl and H. Carbon 2 holds CH₂CH₃ and H. Both are different pairs, so it has E and Z isomers."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of Z-1-chlorobut-1-ene: the chlorine and the ethyl group are on the same side of the C=C.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC/C=C\\Cl",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    29.444863728670896,
+                    -33.99999999999999
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Z-1-chlorobut-1-ene"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of E-1-chlorobut-1-ene: the chlorine and the ethyl group are on opposite sides of the C=C.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC/C=C/Cl",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "E-1-chlorobut-1-ene"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Cl and the ethyl group are the priority groups. Together is Z; opposite is E. Draw the C=C with the 120° angles shown, so the sides are clear."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many E/Z isomers does hex-1-ene, CH₂=CHCH₂CH₂CH₂CH₃, have?",
+          "options": [
+            "None",
+            "Two",
+            "Four"
+          ],
+          "answer": 0,
+          "right": "Right. Carbon 1 holds two H atoms, so there is only one arrangement.",
+          "wrong": "Not quite. Check carbon 1 of the C=C."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Draw and name two chain isomers with the molecular formula C₄H₁₀.",
-      "a": "Butane, CH₃CH₂CH₂CH₃, and 2-methylpropane, CH₃CH(CH₃)CH₃.",
-      "marks": 2
+      "q": "Define the term structural isomers.",
+      "a": "Compounds with the same molecular formula but different structural formulae.",
+      "marks": 1,
+      "points": [
+        "**Same molecular formula**, **different structural formula**."
+      ]
     },
     {
-      "q": "Explain why but-2-ene shows E/Z isomerism but but-1-ene does not.",
-      "a": "The π bond in C=C stops rotation, and each carbon of the C=C in but-2-ene has two different groups (H and CH₃). In but-1-ene, one carbon of the C=C has two hydrogens, which are the same.",
-      "marks": 3
+      "q": "Name the two structural isomers of C₄H₁₀.",
+      "a": "Butane and 2-methylpropane.",
+      "marks": 2,
+      "points": [
+        "**Butane**, CH₃CH₂CH₂CH₃",
+        "**2-methylpropane**, CH₃CH(CH₃)CH₃"
+      ]
     },
     {
-      "q": "State what makes the Z isomer different from the E isomer.",
-      "a": "In the Z isomer the two higher-priority groups (by CIP rules) are on the same side of the C=C. In the E isomer they are on opposite sides.",
-      "marks": 2
+      "q": "Name one functional group isomer of butanoic acid, CH₃CH₂CH₂COOH.",
+      "a": "An ester with the formula C₄H₈O₂, such as methyl propanoate or ethyl ethanoate.",
+      "marks": 1,
+      "points": [
+        "An ester of C₄H₈O₂, such as **methyl propanoate** or **ethyl ethanoate**."
+      ]
+    },
+    {
+      "q": "Explain why hex-2-ene has E/Z isomers but 2-methylpent-2-ene, (CH₃)₂C=CHCH₂CH₃, does not.",
+      "a": "The π bond restricts rotation about the C=C. In hex-2-ene each C=C carbon has two different groups. In 2-methylpent-2-ene carbon 2 has two identical CH₃ groups.",
+      "marks": 3,
+      "points": [
+        "**Restricted rotation** about the C=C (the π bond)",
+        "Hex-2-ene: **each carbon of the C=C has two different groups**",
+        "2-methylpent-2-ene: carbon 2 has **two identical CH₃ groups**"
+      ]
+    },
+    {
+      "q": "In one isomer of 1-chloro-2-methylbut-1-ene, ClCH=C(CH₃)CH₂CH₃, the Cl and the ethyl group are on the same side of the C=C. Is it E or Z? Explain.",
+      "a": "Z. On carbon 1, Cl has priority over H. On carbon 2, ethyl has priority over methyl, because its first carbon holds a C rather than only H. The priority groups are on the same side.",
+      "marks": 2,
+      "points": [
+        "**Cl** and **ethyl** are the priority groups",
+        "They are on the **same side**, so it is **Z**"
+      ]
     }
   ],
   "boards": {
@@ -238,62 +1703,65 @@
         "OCR 4.1.3c",
         "OCR 4.1.3d"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Given a molecular formula, work out possible structural formulae.",
-                "Given a structural formula, work out the possible E/Z or cis–trans stereoisomers.",
-                "Assigning CIP priorities to double or triple bonds within the R groups is not required."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "f18b9778-3d6c-49c3-82bf-c69dfbca3403",
+        "source": "OCR jun 2018, Paper 2, Q20(a)",
+        "question": "Cinnamaldehyde and methylcinnamaldehyde are naturally occurring organic compounds. Methylcinnamaldehyde has the structure C₆H₅CH=C(CH₃)CHO.\n\nMethylcinnamaldehyde is an E stereoisomer.\n\n**Explain this statement in terms of the Cahn–Ingold–Prelog (CIP) rules.**",
+        "marks": 2,
+        "think": [
+          "One carbon of the C=C holds C₆H₅ and H. C beats H, so **C₆H₅** has priority.",
+          "The other holds CH₃ and CHO. Both join through C, so look further: CHO's carbon holds (O, O, H), CH₃'s holds (H, H, H). **CHO** wins.",
+          "E means the priority groups are on opposite sides."
+        ],
+        "answer_points": [
+          "The priority groups are on **opposite sides** of the C=C.",
+          "The highest-priority groups are **C₆H₅** and **CHO** (or: the lowest are H and CH₃)."
+        ],
+        "tip": "Use the word priority, or an equivalent such as highest atomic number. Without one, only one mark is given, for saying which groups are on opposite sides. The mass of a group gets no credit."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 6A.6",
         "EDEX 6A.7"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Given a molecular formula, work out the possible structural, displayed and skeletal formulae.",
-                "Understand stereoisomerism using E/Z isomerism as the example, including cis–trans where two of the groups are the same."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "f1a1ac33-d242-47c3-8800-5a05a7a1a8f9",
+        "source": "EDEXCEL jun 2018, Paper 3, Q6(f)(ii)",
+        "question": "The structure HOOCCH=CHCOOH has two stereoisomers.\n\n**State why HOOCCH=CHCOOH has E/Z isomers.**",
+        "marks": 2,
+        "think": [
+          "E/Z isomers need two things. First, the C=C **can't rotate**.",
+          "Second, look at each carbon of the C=C: each holds an **H** and a **COOH**, so two different groups."
+        ],
+        "answer_points": [
+          "There is **restricted rotation** about the C=C double bond.",
+          "**Each carbon** of the C=C is attached to **two different groups**: an H and a COOH."
+        ],
+        "tip": "\"No rotation\" is accepted. Saying the carbons are attached to two different molecules gets no mark."
+      }
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.3.1.3"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Define the terms structural isomer and stereoisomer.",
-                "Draw the structures of chain, position and functional group isomers.",
-                "Draw structural formulae for the E and Z isomers.",
-                "Apply the CIP priority rules to decide which isomer is E and which is Z."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "bc1bcb87-3c40-4df4-aab7-28b70cd951df",
+        "source": "AQA jun 2022, Paper 3, Q03.5",
+        "question": "Under suitable conditions, 2-bromobutane reacts with sodium hydroxide to produce a mixture of five products, A, B, C, D and E.\n\nProducts A, B and C are alkenes. A is a structural isomer of B and C. A does not exhibit stereoisomerism. B and C are a pair of stereoisomers.\n\nProducts D and E are alcohols. D and E are a pair of enantiomers.\n\n**Deduce the name of isomer B and the name of isomer C. Explain the origin of the stereoisomerism in B and C.**",
+        "marks": 2,
+        "think": [
+          "Losing HBr from 2-bromobutane puts the C=C either at the end (but-1-ene) or in the middle (but-2-ene).",
+          "But-1-ene has two H atoms on carbon 1, so it has no stereoisomers. That's A.",
+          "But-2-ene has an H and a CH₃ on each C=C carbon, so B and C are its Z and E forms.",
+          "The origin is the C=C: it can't rotate."
+        ],
+        "answer_points": [
+          "**Z-but-2-ene** and **E-but-2-ene** (either way round; cis and trans are accepted).",
+          "There is **restricted rotation** about the C=C double bond."
+        ],
+        "tip": "\"Butene\" alone isn't a name: give the position of the C=C and E or Z."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -303,24 +1771,501 @@
         "CAIE 13.4.5",
         "CAIE 13.4.6"
       ],
+      "worked_example": {
+        "exemplar_id": "c79c4706-2f48-4828-9f6c-5e44652759ef",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q4(e)(ii)",
+        "question": "**Describe the essential feature of an unbranched hydrocarbon that causes its molecules to show stereoisomerism. Explain how this feature leads to stereoisomerism.**",
+        "marks": 3,
+        "think": [
+          "An unbranched hydrocarbon has no chiral centre, so the stereoisomerism must be cis/trans. The feature is a C=C, which contains a **π bond**.",
+          "The π bond stops the carbons turning: **restricted rotation**.",
+          "Then say what else is needed: **two different groups on each** C=C carbon."
+        ],
+        "answer_points": [
+          "The molecule has a **π bond** (a C=C double bond).",
+          "There is **limited rotation** about the C=C bond.",
+          "**Each carbon** of the C=C has **two different groups or atoms**, such as an H and an alkyl group."
+        ],
+        "tip": "Three marks means three points: the π bond, the restricted rotation and two different groups on each carbon."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Optical isomers and rings",
+          "stop": {
+            "emoji": "🪞",
+            "word": "Mirror images"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Stereoisomerism has two divisions: geometrical (cis/trans) and optical isomerism. E/Z naming may be used but is not required."
+              "text": "On your course, stereoisomerism splits into two kinds: **geometrical (cis/trans)** isomerism, which you've met, and **optical** isomerism. You may use E/Z names, but cis/trans is enough."
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "Explain the origin of cis/trans isomerism through restricted rotation due to the π bond.",
-                "Identify cis/trans isomerism in a molecule of given structural formula, including cyclic compounds.",
-                "Identify chiral centres in a molecule. A chiral centre is a carbon atom attached to four different groups.",
-                "Deduce the possible isomers of an organic molecule from its molecular formula.",
-                "Optical isomers are non-superimposable mirror images of each other, and they arise from a chiral centre.",
-                "In a ring, cis/trans isomerism arises because the ring stops rotation. Two carbons each carry two different groups, which sit on the same face or opposite faces of the ring."
+                {
+                  "term": "Chiral centre",
+                  "meaning": "A carbon atom joined to **four different groups**."
+                },
+                {
+                  "term": "Optical isomers",
+                  "meaning": "Two molecules that are **non-superimposable mirror images**. They come from a chiral centre."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "2-chlorobutane, CH₃CHClCH₂CH₃, has a chiral centre: carbon 2 holds H, Cl, CH₃ and C₂H₅. The wedge points towards you and the hashed bond away."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of one optical isomer of 2-chlorobutane, with the chlorine on a hashed bond at carbon 2.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C[C@H](Cl)CC",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        58.889727457341834,
+                        51
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": "down"
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "2-chlorobutane, one form"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of the other optical isomer of 2-chlorobutane, its mirror image, with the chlorine on a wedge at carbon 2.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C[C@@H](Cl)CC",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        58.889727457341834,
+                        51
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": "up"
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "2-chlorobutane, the mirror image"
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Cis/trans in a ring"
+            },
+            {
+              "type": "paragraph",
+              "text": "A ring can't rotate either. When two ring carbons each hold two different groups, those groups can be on the **same face** of the ring (cis) or **opposite faces** (trans)."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of cis-1,2-dimethylcyclobutane: both methyl groups drawn the same way, on the same face of the ring.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C[C@H]1CC[C@H]1C",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -32.841478093828314,
+                        8.200152466514268
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -41.641325627314046,
+                        41.04163056034258
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -8.799847533485739,
+                        49.84147809382832
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        8.200152466514231,
+                        79.28634182249925
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        1,
+                        0
+                      ],
+                      "order": 1,
+                      "wedge": "down"
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": "down"
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "cis-1,2-dimethylcyclobutane"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of trans-1,2-dimethylcyclobutane: one methyl on a wedge and one on a hashed bond, on opposite faces of the ring.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C[C@H]1CC[C@@H]1C",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -32.841478093828314,
+                        8.200152466514268
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -41.641325627314046,
+                        41.04163056034258
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -8.799847533485739,
+                        49.84147809382832
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        8.200152466514231,
+                        79.28634182249925
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        1,
+                        0
+                      ],
+                      "order": 1,
+                      "wedge": "down"
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": "up"
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "trans-1,2-dimethylcyclobutane"
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "When you count the isomers of a formula, count structural isomers first. Then check each one for a C=C or ring with cis/trans forms, and for chiral centres."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which carbon in hexan-3-ol, CH₃CH₂CH(OH)CH₂CH₂CH₃, is a chiral centre?",
+              "options": [
+                "Carbon 2",
+                "Carbon 3",
+                "Carbon 4"
+              ],
+              "answer": 1,
+              "right": "Right. Carbon 3 holds H, OH, C₂H₅ and C₃H₇: four different groups.",
+              "wrong": "Not quite. Look for the carbon with four different groups."
             }
           ]
         }
@@ -329,8 +2274,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "c723748e-1e16-4ecd-9a2a-c10466f75afb",
       "d3e0dbb0-a053-435c-a0f2-bd9123ec51a2",
@@ -344,8 +2291,11 @@
       "4ef1bcbb-98d1-4eb3-bd18-5858eded0b51",
       "c1d2ce37-112d-4259-9552-c21cb53ea971"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "f18b9778-3d6c-49c3-82bf-c69dfbca3403",
+      "f1a1ac33-d242-47c3-8800-5a05a7a1a8f9",
+      "bc1bcb87-3c40-4df4-aab7-28b70cd951df",
+      "c79c4706-2f48-4828-9f6c-5e44652759ef"
+    ]
   }
 }
