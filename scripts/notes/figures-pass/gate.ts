@@ -30,8 +30,9 @@ const only = valueOf("--ids") ? new Set(valueOf("--ids")!.split(",")) : null;
 const SIGNED = args.includes("--signed");
 /** Most figures the pass adds to one note. */
 const MAX_ADDED = 2;
+/** A board, a paper or a sitting. A bare 2000 is a value (2000 J) far more often than a year. */
 const NAMES =
-  /\b(AQA|Edexcel|EDEXCEL|OCR|Cambridge|CAIE|Pearson|Paper \d|Trilogy|Gateway|Combined Science|(19|20)\d\d)\b/;
+  /\b(AQA|Edexcel|EDEXCEL|OCR|Cambridge|CAIE|Pearson|Paper \d|Trilogy|Gateway|Combined Science|(January|May|June|November|Summer|Autumn|Winter|Specimen) (19|20)\d\d)\b/;
 
 const git = (...a: string[]) =>
   execFileSync("git", ["-C", ROOT, ...a], { encoding: "utf8", maxBuffer: 1 << 28 });
