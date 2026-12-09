@@ -70,7 +70,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Finding an empirical formula: write each mass, divide by its atomic mass to get moles, divide by the smallest, then make whole numbers.",
+            "alt": "Finding an empirical formula: write each mass, divide by its relative atomic mass to get moles, divide by the smallest, then make whole numbers.",
             "stops": [
               { "emoji": "⚖️", "label": "Mass", "word": "Of each element" },
               { "emoji": "🧮", "label": "Moles", "word": "÷ Aᵣ" },
@@ -83,7 +83,7 @@
           "type": "steps",
           "items": [
             { "lead": "Masses", "text": "Write the mass of each element. A percentage is the mass in 100 g." },
-            { "lead": "Moles", "text": "Divide each mass by that element's **Aᵣ**." },
+            { "lead": "Moles", "text": "Divide each mass by that element's relative atomic mass, **Aᵣ**." },
             { "lead": "Ratio", "text": "Divide every amount by the **smallest** one." },
             { "lead": "Whole numbers", "text": "If a number isn't close to a whole one, multiply them all until it is.", "why": "Rounding 1.5 to 2 gives the wrong formula and loses the mark." }
           ]
@@ -120,7 +120,7 @@
             "prompt": "Put the steps for finding an empirical formula in order.",
             "steps": [
               "Write the mass (or percentage) of each element",
-              "Divide each mass by its atomic mass to get moles",
+              "Divide each mass by the element's Aᵣ to get moles",
               "Divide every amount by the smallest amount",
               "Multiply to get whole numbers if needed",
               "Write the empirical formula"
@@ -173,7 +173,7 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes give a mark for each element's moles. Forgetting the **× 2** for hydrogen is the slip that loses one."
+          "text": "Mark schemes often give a mark for each element's moles. Forgetting the **× 2** for hydrogen is the slip that loses one."
         },
         {
           "type": "quick-check",
@@ -244,9 +244,9 @@
         {
           "type": "definitions",
           "items": [
+            { "term": "Water of crystallisation", "meaning": "Water molecules held in the crystal, written after a dot: CuSO₄•5H₂O." },
             { "term": "Hydrated", "meaning": "A crystalline salt that contains water of crystallisation." },
-            { "term": "Anhydrous", "meaning": "Containing no water of crystallisation." },
-            { "term": "Water of crystallisation", "meaning": "Water molecules held in the crystal, written after a dot: CuSO₄•5H₂O." }
+            { "term": "Anhydrous", "meaning": "Containing no water of crystallisation." }
           ]
         },
         {
@@ -288,7 +288,7 @@
         },
         {
           "type": "quick-check",
-          "q": "Not all the water is driven off. Will your value of x be too high or too low?",
+          "q": "You heat CuSO₄•xH₂O to find x, but not all the water is driven off. Will your value of x be too high or too low?",
           "options": ["Too high", "Too low"],
           "answer": 1,
           "right": "Right. The mass lost looks smaller, so you find fewer moles of water.",
@@ -308,13 +308,13 @@
       ]
     },
     {
-      "q": "A hydrocarbon is 85.7% carbon by mass and has Mᵣ = 56.0. Find its empirical and molecular formulae.",
-      "a": "H = 14.3%. C: 85.7 ÷ 12.0 = 7.14. H: 14.3 ÷ 1.0 = 14.3. Ratio 1 : 2, so CH₂, mass 14.0. 56.0 ÷ 14.0 = 4, so C₄H₈.",
+      "q": "A hydrocarbon is 80.0% carbon by mass and has Mᵣ = 30.0. Find its empirical and molecular formulae.",
+      "a": "H = 20.0%. C: 80.0 ÷ 12.0 = 6.67. H: 20.0 ÷ 1.0 = 20.0. Ratio 1 : 3, so CH₃, mass 15.0. 30.0 ÷ 15.0 = 2, so C₂H₆.",
       "marks": 3,
       "points": [
-        "C: 85.7 ÷ 12.0 = 7.14; H: 14.3 ÷ 1.0 = 14.3",
-        "Ratio 1 : 2, empirical formula **CH₂**",
-        "56.0 ÷ 14.0 = 4, molecular formula **C₄H₈**"
+        "C: 80.0 ÷ 12.0 = 6.67; H: 20.0 ÷ 1.0 = 20.0",
+        "Ratio 1 : 3, empirical formula **CH₃**",
+        "30.0 ÷ 15.0 = 2, molecular formula **C₂H₆**"
       ]
     },
     {
@@ -394,7 +394,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "For a gas or a liquid that boils easily, you can find Mᵣ from the volume of a weighed sample. The ideal gas equation gives the moles."
+              "text": "For a gas or a **volatile** liquid (one that turns to vapour easily), you can find Mᵣ from the volume of a weighed sample. The ideal gas equation gives the moles."
             },
             {
               "type": "equation",
@@ -498,7 +498,7 @@
             },
             {
               "type": "quick-check",
-              "q": "A skeletal formula is a zigzag of four lines with an OH on the last end. What is its molecular formula?",
+              "q": "A skeletal formula is a zigzag of four lines, with one more line from the last carbon to an OH. What is its molecular formula?",
               "options": ["C₄H₁₀O", "C₅H₁₂O", "C₅H₁₁O"],
               "answer": 1,
               "right": "Yes. Four lines join five carbons. That's pentan-1-ol, C₅H₁₁OH, which is C₅H₁₂O.",
@@ -514,7 +514,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-08",
     "spec_point_ids": [
       "c6539f51-70f4-4bce-a9e3-369a303d6d78",
       "017f68bd-cb3e-4f17-beff-fb598ed48601",
