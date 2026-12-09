@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Heat a gas or pass a current through it, and it glows with only a few sharp colours. Each element has its own set. The lines show that electrons in atoms have only certain energies, and they tell astronomers what stars are made of."
+          "text": "Heat a gas or pass a current through it, and it glows with only a few sharp colours. Each element has its own set. These colours show that electrons in atoms have only certain energies, and they tell astronomers what stars are made of."
         },
         {
           "type": "analogy",
@@ -67,7 +67,7 @@
         { "type": "subheading", "text": "Reading a level diagram" },
         {
           "type": "paragraph",
-          "text": "An energy level diagram draws each level as a horizontal line, with the highest at the top. Here are the levels of a made-up atom X, which the rest of this note uses."
+          "text": "An energy level diagram draws each level as a horizontal line, with the highest at the top. Here are the levels of a made-up atom X, in electronvolts (eV). The rest of this note uses them."
         },
         {
           "type": "rows",
@@ -154,17 +154,17 @@
         },
         {
           "type": "paragraph",
-          "text": "An electron accelerated from rest through a p.d. of V volts gains V electronvolts of kinetic energy, because the work done on it is eV."
+          "text": "An electron accelerated from rest through a p.d. of V volts gains V electronvolts of kinetic energy, because the work done on it is e × V."
         },
         {
           "type": "worked",
           "items": [
             "An electron is accelerated from rest through **10.0 V** and hits an atom X in its ground state. What can it do?",
             "Its kinetic energy is 10.0 eV = 10.0 × 1.60 × 10⁻¹⁹ = 1.60 × 10⁻¹⁸ J",
-            "Its speed: v² = (2 × 1.60 × 10⁻¹⁸) ÷ (9.11 × 10⁻³¹) = 3.513 × 10¹², so v = 1.87 × 10⁶ m s⁻¹",
+            "Its speed, from kinetic energy = ½mv²: v² = (2 × 1.60 × 10⁻¹⁸) ÷ (9.11 × 10⁻³¹) = 3.513 × 10¹², so v = 1.87 × 10⁶ m s⁻¹",
             "To n = 2 needs −4.8 − (−12.0) = 7.2 eV, and to n = 3 needs −2.4 − (−12.0) = 9.6 eV. Both are possible.",
             "To n = 4 needs 10.8 eV and ionising needs 12.0 eV. Neither is possible.",
-            "If it excites n = 3, it leaves with 10.0 − 9.6 = **0.4 eV**"
+            "If it excites the atom to n = 3, it leaves with 10.0 − 9.6 = **0.4 eV**"
           ]
         },
         {
@@ -202,6 +202,7 @@
           "label": "Photon from a transition",
           "formula": "hf = E₁ − E₂",
           "arrows": [
+            { "point": "h", "label": "Planck constant (J s)" },
             { "point": "f", "label": "Photon frequency (Hz)" },
             { "point": "E₁", "label": "Higher level (J)" },
             { "point": "E₂", "label": "Lower level (J)" }
@@ -210,7 +211,12 @@
         {
           "type": "equation",
           "label": "In terms of wavelength",
-          "formula": "hc ÷ λ = ΔE"
+          "formula": "hc ÷ λ = ΔE",
+          "arrows": [
+            { "point": "c", "label": "Speed of light (m s⁻¹)" },
+            { "point": "λ", "label": "Photon wavelength (m)" },
+            { "point": "ΔE", "label": "Gap between the levels (J)" }
+          ]
         },
         {
           "type": "rows",
@@ -343,7 +349,7 @@
         },
         {
           "type": "tip",
-          "text": "When you explain dark lines, say the absorbed energy is re-emitted in all directions. Mark schemes credit that point."
+          "text": "When you explain dark lines, say the electrons de-excite and emit photons in all directions. Mark schemes credit that point."
         },
         {
           "type": "quick-check",
@@ -365,9 +371,9 @@
     },
     {
       "q": "An atom has levels at −6.0 eV and −2.2 eV. Calculate the wavelength of the photon emitted when an electron drops between them, and name the region of the spectrum.",
-      "a": "ΔE = 3.8 eV = 3.8 × 1.60 × 10⁻¹⁹ = 6.08 × 10⁻¹⁹ J. λ = hc ÷ ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (6.08 × 10⁻¹⁹) = 3.27 × 10⁻⁷ m, which is ultraviolet.",
+      "a": "ΔE = 3.8 eV = 3.8 × 1.60 × 10⁻¹⁹ = 6.08 × 10⁻¹⁹ J. λ = hc ÷ ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (6.08 × 10⁻¹⁹) = 3.3 × 10⁻⁷ m, which is ultraviolet.",
       "marks": 3,
-      "points": ["ΔE = 3.8 eV = 6.08 × 10⁻¹⁹ J", "λ = hc ÷ ΔE = **3.27 × 10⁻⁷ m**", "**Ultraviolet**"]
+      "points": ["ΔE = 3.8 eV = 6.08 × 10⁻¹⁹ J", "λ = hc ÷ ΔE = **3.3 × 10⁻⁷ m**", "**Ultraviolet**"]
     },
     {
       "q": "An electron in atom X (levels −12.0, −4.8, −2.4 and −1.2 eV) is excited to n = 4. It returns to the ground state, in one drop or in several. List every photon energy it could emit.",
@@ -464,7 +470,7 @@
           "f = c ÷ λ = (3.00 × 10⁸) ÷ (656.46 × 10⁻⁹) = 4.57 × 10¹⁴ Hz",
           "ΔE = hf = 6.63 × 10⁻³⁴ × 4.57 × 10¹⁴ = 3.03 × 10⁻¹⁹ J",
           "ΔE = (3.03 × 10⁻¹⁹) ÷ (1.60 × 10⁻¹⁹) = 1.89 eV",
-          "−3.40 + 1.89 = −1.51 eV, so the transition is between **n = 2 and n = 3**"
+          "−3.40 + 1.89 = −1.51 eV, so the transition is from **n = 2 up to n = 3**"
         ],
         "tip": "The last mark needs both the 1.89 eV and the named levels. Show the sum that lands on −1.51 eV."
       }
@@ -505,7 +511,7 @@
         "answer_points": [
           "Photons in a **continuous spectrum** pass through the star's cooler outer gas",
           "A photon is **absorbed by an electron**, which moves to a higher energy level",
-          "This happens only if the photon's energy **matches the gap** between two levels; the energy is re-emitted in all directions"
+          "This happens only if the photon's energy **matches the gap** between two levels; photons are then re-emitted in all directions"
         ],
         "tip": "Any three of the scheme's points earn the marks, so name photons and electrons in separate, clear steps."
       }
@@ -516,7 +522,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-09",
     "spec_point_ids": [
       "b0c09844-ea3c-4543-833b-91cdc9b18c83",
       "96b94854-ea58-4297-8b47-81efd0e38265",
