@@ -114,8 +114,9 @@ Read the note five times, once for each. They find different things.
 - Items of a list are built the same way. Bold marks only the words to
   remember.
 - UK spelling. No typing, grammar or punctuation slips.
-- A `rows` item reads as one sentence: the bold `lead`, then `text` carrying on
-  from it.
+- A `rows` item reads on from its bold `lead`: either `text` carries the
+  sentence on, or the lead ends in a full stop and `text` is a sentence of its
+  own. Not a mix of the two in one block.
 - A `steps` item is different: the page prints the `lead` as a small heading
   with `text` on the line below. So `text` is a full sentence that starts with a
   capital letter and does not lean on the lead to make sense.
@@ -129,8 +130,11 @@ You read JSON; a student reads a page 390 pixels wide. From the JSON, check:
 - The right block for the content: a formula in an `equation` box, never in a
   sentence; a calculation in `worked`; a method in `steps`; key words in
   `definitions`; facts and contrasts in `rows` or a `list`, not in a paragraph.
-- A `table` is small enough to read on a phone: three or four short columns,
-  no sentences in its cells. A wider or wordier one reads better as `rows`.
+- A `table` reads well on a phone. The page turns each row into a block there
+  (its first cell as a heading, then each cell after its column's name), so
+  width is not the test: the first column must work as a heading, every column
+  needs a short name, and the cells hold short entries, not sentences. A
+  wordier one reads better as `rows`.
 - A picture comes straight after the words that introduce it, and a quick
   check after what it tests, never before.
 - Nothing empty or doubled: no heading with nothing under it, no subheading
