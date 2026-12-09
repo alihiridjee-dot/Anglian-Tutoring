@@ -6429,6 +6429,9 @@ html[data-tour="dock"] [data-guide="page-content"] {
   position: relative;
   --rd: 3.75rem;
   margin-top: 2.25rem;
+  /* A long condensed formula in a quoted question has no space to break at,
+     and would push the page wider than a phone. */
+  overflow-wrap: break-word;
 }
 .nr-road::before {
   content: "";
@@ -6856,6 +6859,10 @@ html[data-tour="dock"] [data-guide="page-content"] {
   align-items: flex-start;
   gap: 0.7rem;
   padding: 1.15rem 1.25rem 1.25rem;
+}
+/* The question is as wide as its card at most, so a long formula in it wraps. */
+.nr-exam-q > * {
+  max-width: 100%;
 }
 .nr-cards {
   display: grid;
