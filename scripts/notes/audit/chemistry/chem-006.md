@@ -24,3 +24,5 @@ All 13 changes confirmed.
 - cambridge_igcse.e0.b4, worked through from its question to its answer: every line holds (25% mass 37, 75% mass 35, and the forward sum gives 35.5 again). This course's full pack asks for an abundance from a given Aᵣ three times, each at Supplement level, and the block's method gives the credited answer to all three. It copies none of them, so it belongs in this layer with its "(Supplement)" mark.
 - s2.b8, fourth slip: held against every scheme in the full pack. Two courses set the sum with no rounding asked for; none of their schemes credits a bare whole number, and an answer with one decimal place is credited by all of them.
 - the `cambridge_igcse` worked example, question: the sentence taken out is in the pack, but the calculation does not need it and the question, its table and its numbers still match.
+
+Signed 2026-12-10 (977b069377).
