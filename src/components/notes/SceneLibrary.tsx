@@ -1,6 +1,7 @@
 import { useId } from "react";
 import { useReducedMotion } from "motion/react";
 import { ElectrolysisCell } from "@/components/notes/NoteScenes";
+import { wrapLabel } from "@/lib/notes/graphLayout";
 import type {
   EnergyProfileScene,
   PredictorScene,
@@ -54,9 +55,12 @@ export function TubesView({ s }: { s: TubesScene }) {
     gap = 26;
   const W = Math.max(260, s.tubes.length * (w + gap) + gap);
   const x0 = (W - (s.tubes.length * (w + gap) - gap)) / 2;
+  // A long name takes two lines under its tube, so it never runs into the next one.
+  const names = s.tubes.map((t) => wrapLabel(t.label, 12, w + gap - 8));
+  const H = names.some((n) => n.length > 1) ? 240 : 225;
   return (
     <svg
-      viewBox={`0 0 ${W} 225`}
+      viewBox={`0 0 ${W} ${H}`}
       className="mx-auto w-full max-w-[560px]"
       role="img"
       aria-label={s.tubes
@@ -139,7 +143,11 @@ export function TubesView({ s }: { s: TubesScene }) {
               fontWeight="800"
               fill="var(--foreground)"
             >
-              {t.label}
+              {names[i].map((line, k) => (
+                <tspan key={k} x={x + w / 2} dy={k ? 15 : 0}>
+                  {line}
+                </tspan>
+              ))}
             </text>
           </g>
         );
