@@ -16,15 +16,15 @@ must not move.
 
 <!-- table -->
 
-As of 2026-12-10 15:20 UTC:
+As of 2026-12-10 15:33 UTC:
 
 | Family | Notes | Checked | Changed | Awaiting check | Not started |
 | --- | --: | --: | --: | --: | --: |
-| abio | 90 | 7 | 7 | 1 | 82 |
-| bio | 128 | 11 | 11 | 1 | 116 |
-| achem | 100 | 8 | 8 | 1 | 91 |
+| abio | 90 | 8 | 8 | 2 | 80 |
+| bio | 128 | 12 | 12 | 0 | 116 |
+| achem | 100 | 9 | 9 | 3 | 88 |
 | chem | 105 | 11 | 11 | 0 | 94 |
-| aphys | 99 | 7 | 7 | 1 | 91 |
+| aphys | 99 | 8 | 8 | 3 | 88 |
 | iphys | 16 | 1 | 1 | 0 | 15 |
 | phys | 88 | 7 | 7 | 0 | 81 |
-| **All** | 626 | 52 | 52 | | |
+| **All** | 626 | 56 | 56 | | |

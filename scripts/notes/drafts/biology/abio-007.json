@@ -161,7 +161,7 @@
           "items": [
             {
               "wrong": "Cold denatures enzymes",
-              "right": "Cold slows them. Only heat above the optimum denatures them"
+              "right": "Cold only slows them. Heat above the optimum denatures them"
             },
             {
               "wrong": "High temperature kills the enzyme",
@@ -573,8 +573,7 @@
             "answer": {
               "formula": "v / t",
               "unit": "cm³/s",
-              "decimals": 2,
-              "tolerance_percent": 3
+              "decimals": 2
             },
             "working": [
               "Rate = volume of oxygen ÷ time.",
@@ -603,7 +602,7 @@
   ],
   "checks": [
     {
-      "q": "Explain why raising the temperature from 20 °C to 30 °C increases the rate of an enzyme reaction.",
+      "q": "Explain why raising the temperature from 15 °C to 25 °C increases the rate of an enzyme reaction.",
       "a": "Molecules have more kinetic energy, so enzyme and substrate collide more often and more enzyme-substrate complexes form.",
       "marks": 3,
       "points": [
@@ -704,7 +703,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also asks how the effect of temperature on enzymes shows up in whole organisms."
+              "text": "Your course also asks how the effect of temperature on enzymes shows up in whole organisms, and for the temperature coefficient, Q₁₀."
             },
             {
               "type": "rows",
@@ -742,6 +741,29 @@
               "answer": 0,
               "right": "Right. Metabolism is enzyme reactions, and they slow in the cold.",
               "wrong": "Not quite. Does cold denature an enzyme?"
+            },
+            {
+              "type": "subheading",
+              "text": "The temperature coefficient"
+            },
+            {
+              "type": "paragraph",
+              "text": "The **temperature coefficient**, Q₁₀, is the ratio of the rates of a reaction at two temperatures 10 °C apart."
+            },
+            {
+              "type": "fraction",
+              "lhs": "Q₁₀",
+              "top": "rate at the higher temperature",
+              "bottom": "rate at the temperature 10 °C lower"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The rate is 0.20 cm³/s at 15 °C and 0.46 cm³/s at 25 °C.",
+                "Q₁₀ = 0.46 ÷ 0.20 = 2.3.",
+                "So the rate more than doubles for a 10 °C rise. Below the optimum, Q₁₀ is usually about 2.",
+                "Above the optimum the rate falls as the enzyme denatures, so Q₁₀ is less than 1."
+              ]
             }
           ]
         }
@@ -898,7 +920,7 @@
                 "Without the inhibitor, the curve levels towards Vmax = 10 a.u.",
                 "Half of Vmax: 10 ÷ 2 = 5.0 a.u.",
                 "Read across at 5.0 a.u. and down: Km = 1.0 mmol/dm³.",
-                "With the competitive inhibitor, the rate reaches 5.0 a.u. only at 3.0 mmol/dm³, so Km rises to 3.0 mmol/dm³."
+                "With the competitive inhibitor, Vmax is still 10 a.u., but the rate reaches 5.0 a.u. only at 3.0 mmol/dm³. So Km rises to 3.0 mmol/dm³."
               ]
             },
             {
@@ -1020,8 +1042,7 @@
                 ],
                 "answer": {
                   "formula": "r2 / r1",
-                  "decimals": 1,
-                  "tolerance_percent": 3
+                  "decimals": 1
                 },
                 "working": [
                   "Q₁₀ = rate at the higher temperature ÷ rate at the lower.",
@@ -1067,8 +1088,8 @@
                 },
                 {
                   "emoji": "🔁",
-                  "lead": "End-product inhibition:",
-                  "text": "the last product of a pathway inhibits an enzyme early in it. As product builds up, less is made, so the amount stays steady."
+                  "lead": "End-product inhibition",
+                  "text": "happens when the last product of a pathway inhibits an enzyme early in it. As product builds up, less is made, so the amount stays steady."
                 }
               ]
             },
