@@ -16,3 +16,9 @@ Addresses are the note's as it now stands (one paragraph was added in s1, so its
 - [left] s1.b1 table and s1.b6 tip: the electron's relative mass is taught as "very small, about 0.0005", which every scheme in the pack accepts. Some courses usually print it as a fraction (0.0005 is 1/2000). No `cambridge_igcse` or `edexcel_igcse` pack question tests it, so not changed.
 - [left] s3.b3 trail: "nanoparticle" is first met here with only its size. Its meaning belongs to a later note.
 - [left] ocr.e0.b2: foil 3.0 mm thick is far thicker than real foil. The sum is right, so left.
+
+## Check
+
+All 11 changes confirmed. The small molecule's size now reads the same in the row, the trail and its alt text (1 × 10⁻¹⁰ m to 1 × 10⁻⁹ m), sits between the atom and the smallest nanoparticle in the trail, and is the order of magnitude the `ocr` and `edexcel` spec points give for atoms, bonds and small molecules.
+
+Signed 2026-12-10 (c518e8167e).

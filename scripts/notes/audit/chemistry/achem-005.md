@@ -17,3 +17,7 @@ Addresses are the note's as it now stands: one block was added in s2 and one in 
 - [left] s2.b5: the doubled octane equation stays in its sentence. It only repeats the worked answer above it with every number doubled.
 - [left] the `aqa_alevel` worked example, last answer point: 0.045 mol dm⁻³ is two significant figures from data given to three or four (the sum gives 0.0453). It is the value its scheme prints, so it stays.
 - [left] s2.b9 tip: "often" was held against every equation scheme in the full pack. Some give state symbols a mark of their own and some fold them into the equation mark; one carries a wrong formula forward. "Often" covers both, so it stands.
+
+## Check
+
+All 10 changes confirmed.
