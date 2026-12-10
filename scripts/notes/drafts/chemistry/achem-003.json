@@ -3,7 +3,7 @@
   "concept_id": "achem-003",
   "subject": "chemistry",
   "title": "Electron configuration and orbitals",
-  "key_idea": "Shells split into **sub-shells** (s, p, d), and sub-shells are made of **orbitals**. Each orbital holds two electrons with opposite spins. Electrons fill the lowest energy orbitals first, and fill orbitals of equal energy singly before pairing.",
+  "key_idea": "Shells split into **sub-shells** (s, p, d), and sub-shells are made of **orbitals**. Each orbital holds up to two electrons, with opposite spins. Electrons fill the lowest energy orbitals first, and fill orbitals of equal energy singly before pairing.",
   "sections": [
     {
       "heading": "Start here",
@@ -72,7 +72,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how many orbitals each sub-shell has, how many electrons fit, and what s and p orbitals look like."
+          "text": "This stop covers how many orbitals each sub-shell has, how many electrons fit, and what s and p orbitals look like. The fourth shell also has an f sub-shell, with 7 orbitals that hold 14 electrons."
         },
         {
           "type": "diagram",
@@ -223,7 +223,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A configuration lists each sub-shell with its electrons as a small number above it: oxygen is 1s²2s²2p⁴."
+          "text": "A configuration lists each sub-shell with its electrons as a small number above it: oxygen is 1s²2s²2p⁴. Sub-shells are usually written in shell order, so 3d comes before 4s even though 4s fills first."
         },
         {
           "type": "worked",
@@ -249,11 +249,11 @@
             {
               "emoji": "✂️",
               "lead": "Shorthand:",
-              "text": "write the noble gas before the element in brackets, then the rest. Iron is [Ar] 3d⁶4s²."
+              "text": "write the noble gas before the element in brackets, then the rest. Iron is [Ar] 3d⁶4s². Asked for the **full** configuration, start from 1s instead."
             },
             {
               "emoji": "⭐",
-              "lead": "Chromium and copper are different.",
+              "lead": "Chromium and copper are different:",
               "text": "Cr is [Ar] 3d⁵4s¹ and Cu is [Ar] 3d¹⁰4s¹. One 4s electron moves to give a half-full or full 3d, which is more stable."
             }
           ]
@@ -270,14 +270,6 @@
             "Five 3d boxes take one electron each: that uses 5",
             "The last 7 − 5 = 2 electrons pair up in two boxes",
             "Boxes with one electron: 5 − 2 = **3 unpaired**"
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Fe²⁺ as [Ar] 3d⁴4s²", "right": "4s electrons are lost first: [Ar] 3d⁶" },
-            { "wrong": "Chromium as [Ar] 3d⁴4s²", "right": "Chromium is [Ar] 3d⁵4s¹" },
-            { "wrong": "Pairing electrons before every box has one", "right": "Fill each box singly first" }
           ]
         },
         {
@@ -313,8 +305,8 @@
             },
             {
               "emoji": "⚠️",
-              "lead": "4s goes first.",
-              "text": "In a d-block ion the **4s electrons are lost before the 3d**. Fe²⁺ is [Ar] 3d⁶ and Fe³⁺ is [Ar] 3d⁵."
+              "lead": "4s goes first:",
+              "text": "from scandium to zinc, the **4s electrons are lost before the 3d**, because 4s is in the outer shell. Fe²⁺ is [Ar] 3d⁶ and Fe³⁺ is [Ar] 3d⁵."
             },
             {
               "emoji": "👯",
@@ -348,6 +340,14 @@
           }
         },
         {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Fe²⁺ as [Ar] 3d⁴4s²", "right": "4s electrons are lost first: [Ar] 3d⁶" },
+            { "wrong": "Chromium as [Ar] 3d⁴4s²", "right": "Chromium is [Ar] 3d⁵4s¹" },
+            { "wrong": "Pairing electrons before every box has one", "right": "Fill each box singly first" }
+          ]
+        },
+        {
           "type": "quick-check",
           "q": "Which orbital loses an electron first when a calcium atom, [Ar] 4s², forms Ca⁺?",
           "options": ["3p", "3d", "4s"],
@@ -371,6 +371,10 @@
             {
               "term": "First ionisation energy",
               "meaning": "The energy needed to remove one electron from each atom in one mole of gaseous atoms, forming one mole of gaseous 1+ ions."
+            },
+            {
+              "term": "Successive ionisation energies",
+              "meaning": "The energies needed to remove an atom's electrons one after another: the first, the second, the third and so on."
             }
           ]
         },
@@ -386,7 +390,7 @@
             {
               "emoji": "🧗",
               "lead": "A big jump",
-              "text": "means the next electron comes from a **new shell**, closer to the nucleus and less shielded."
+              "text": "means the next electron comes from a **new shell**, closer to the nucleus and less shielded from it by inner electrons."
             },
             {
               "emoji": "🔢",
@@ -432,7 +436,7 @@
         {
           "type": "quick-check",
           "q": "An element's successive ionisation energies jump after the third one. Which group is it in?",
-          "options": ["Group 2", "Group 3", "Group 4"],
+          "options": ["Group 2", "Group 3 (13)", "Group 4 (14)"],
           "answer": 1,
           "right": "Yes. Three electrons come off easily, so there are three in the outer shell.",
           "wrong": "Not quite. Count how many come off before the jump."
@@ -553,7 +557,7 @@
             },
             {
               "type": "quick-check",
-              "q": "Successive ionisation energies of X are 403, 2632, 3900 and 5080 kJ mol⁻¹. Which group is X in?",
+              "q": "Successive ionisation energies of X are 520, 7298 and 11 815 kJ mol⁻¹. Which group is X in?",
               "options": ["Group 1", "Group 2", "Group 3"],
               "answer": 0,
               "right": "Right. The big jump comes straight after the first, so X has one outer electron.",
@@ -597,8 +601,10 @@
               ]
             },
             {
-              "type": "paragraph",
-              "text": "The second starts from the 1+ ion: Mg⁺(g) → Mg²⁺(g) + e⁻. Each removes one electron."
+              "type": "equation",
+              "label": "Second ionisation energy",
+              "formula": "Mg⁺(g) → Mg²⁺(g) + e⁻",
+              "where": ["It starts from the 1+ ion. Each ionisation removes one electron."]
             },
             { "type": "subheading", "text": "Down Group 2" },
             {
@@ -606,8 +612,8 @@
               "items": [
                 {
                   "emoji": "⬇️",
-                  "lead": "First ionisation energy falls.",
-                  "text": "Each element has one more shell, so the outer electron is **further from the nucleus** and **more shielded**."
+                  "lead": "First ionisation energy falls:",
+                  "text": "each element has one more shell, so the outer electron is **further from the nucleus** and **more shielded**."
                 },
                 {
                   "emoji": "🧲",
@@ -642,7 +648,7 @@
               "q": "Why is the first ionisation energy of aluminium lower than that of magnesium?",
               "options": [
                 "Aluminium has fewer protons",
-                "Aluminium's outer electron is in a higher energy 3p sub-shell",
+                "Aluminium's outer electron is in 3p",
                 "Aluminium's outer electron is paired"
               ],
               "answer": 1,

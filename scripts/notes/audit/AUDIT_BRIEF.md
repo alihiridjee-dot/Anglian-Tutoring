@@ -159,6 +159,9 @@ leave the line alone: it was signed, and it stands.
   with one block, not a new stop.
 - A worked example's question is quoted from a past paper. Change it only to
   match the pack (a wrong number, a missing piece of context), never for style.
+- A check or quick check restages a past question only when it borrows that
+  question's scenario, data, numbers or wording. Asking a plain fact from the
+  spec that a past paper also asks is not restaging: leave it, with no line.
 - The pass adds no picture and no interactive, and removes none. Put a wrong
   one right in place. A figure is changed with the figure tool
   (`figure-block.ts guide <kind>`, `draw '<brief>'`, then `replace`), which
