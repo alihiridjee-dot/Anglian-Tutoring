@@ -17,3 +17,9 @@
 - [left] s1.b8 first row: a steady d.c. voltage also gives a flat line, moved up or down from the centre. Neither course's spec point asks for d.c. traces here, so left.
 - [left] ocr_alevel.e4.b7 and e2.b7: tan θ = x ÷ D and "change in speed ÷ time" are written inside list items, not in equation boxes. Both are one-line reminders of equations taught in other notes, so left.
 - [left] ocr_alevel.e2.b8 options: the right option is the longest, by about half. Not enough to give it away, so left.
+
+## Check
+
+All 17 changes confirmed.
+
+Signed 2026-12-10 (e50e3c06a9).
