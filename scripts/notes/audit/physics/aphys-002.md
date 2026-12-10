@@ -25,3 +25,5 @@ All 9 changes confirmed (15 values), each worked through.
 - s5.b3: the line of best fit is within 1 mm of every point; the worst line is 1, 2, 1, 0 and 2 mm away; 4.5 mm N⁻¹ is the least gradient that ± 2 mm bars allow, set by the points at 4 N and 10 N. The figure tool draws two bare lines and no bars, so the paragraph was needed, and it agrees with the worked block under it (5.0, 4.5, 0.5, 10%, 0 ± 3 mm).
 - s2.b3 tip: three schemes in the edexcel_alevel full pack give their mark for the word resolution and call the other word incorrect, and one in the ocr_alevel pack lets the looser word stand, as the audit says. The new line says what earns the mark and no longer claims a refusal. s6.b1: 0.2 ÷ 20 = 0.01 s, and the quick check under it still fits. s4.b8: 0.2 out of 0.4 is 50%. s3.b8: 2.41 s, 0.03 s, 1.2%.
 - The three [left] lines stand for Ali; there was no [query].
+
+Signed 2026-12-10 (8a6f98273c).

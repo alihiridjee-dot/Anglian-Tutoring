@@ -16,3 +16,9 @@
 - [left] aqa.e0.b1: "nm" is not spelt out; the same length in metres is beside it.
 - [left] aqa.e0.b3 takes the atom as exactly 10 000 times wider, where the row above says the nucleus is "less than" 1/10 000 of it. It follows from the two radii given, so it stands.
 - [left] Why isotopes react alike is now in two extras (the `cambridge_igcse` stop and the `edexcel_igcse` tip). It is not on the three GCSE specs, so it was not moved into the shared stops.
+
+## Check
+
+All 12 changes confirmed.
+
+Signed 2026-12-10 (f9404240e3).
