@@ -17,7 +17,7 @@
           "type": "definitions",
           "items": [
             { "term": "Kinetic energy", "meaning": "Energy in the kinetic store of a moving object." },
-            { "term": "Gravitational potential energy", "meaning": "Energy in the gravitational potential store of an object raised above the ground." },
+            { "term": "Gravitational potential energy (GPE)", "meaning": "Energy in the gravitational potential store of an object raised above the ground." },
             { "term": "Gravitational field strength (g)", "meaning": "The pull of gravity on each kilogram, in N/kg. About 9.8 N/kg on Earth." }
           ]
         },
@@ -206,7 +206,7 @@
             { "point": "k", "label": "Spring constant (N/m)" },
             { "point": "e", "in": "× e²", "label": "Extension (m)" }
           ],
-          "where": ["It works only if the spring is not stretched past its limit of proportionality."]
+          "where": ["It works only if the spring is not stretched past its limit of proportionality. Past that point, doubling the force no longer doubles the extension."]
         },
         {
           "type": "worked",
@@ -261,6 +261,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "A 2 kg ball is dropped from 5 m, with g = 10 N/kg and no air resistance. The chart shows its two stores at three points in the fall."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
@@ -287,7 +291,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The mass cancels out. With no air resistance, a heavy ball and a light ball dropped from the same height land at the same speed."
+          "text": "Mass is in both equations, so it cancels out. With no air resistance, a heavy ball and a light ball dropped from the same height land at the same speed."
         },
         {
           "type": "diagram",
@@ -300,8 +304,8 @@
               { "id": "g", "label": "Place", "choices": [{ "label": "Moon (1.6 N/kg)", "value": 1.6 }, { "label": "Earth (9.8 N/kg)", "value": 9.8 }], "value": 9.8 }
             ],
             "outputs": [
-              { "label": "GPE lost", "unit": "J", "formula": "m * g * h", "decimals": 0 },
-              { "label": "Kinetic energy at the bottom", "unit": "J", "formula": "m * g * h", "decimals": 0 },
+              { "label": "GPE lost", "unit": "J", "formula": "m * g * h", "decimals": 1 },
+              { "label": "Kinetic energy at the bottom", "unit": "J", "formula": "m * g * h", "decimals": 1 },
               { "label": "Speed at the bottom", "unit": "m/s", "formula": "sqrt(2 * g * h)", "decimals": 1 }
             ]
           }
@@ -488,7 +492,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) On your course, both equations in this note are Supplement content. The same swap of stores explains how an object moves in an elliptical orbit."
+              "text": "(Supplement) On your course, the kinetic energy and GPE equations are Supplement content. The same swap of stores explains how an object moves in an elliptical orbit."
             },
             {
               "type": "rows",

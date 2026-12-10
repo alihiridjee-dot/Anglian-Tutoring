@@ -98,7 +98,7 @@
             {
               "emoji": "📐",
               "lead": "Systematic error",
-              "text": "comes from things like a zero error or a clock running fast. Averaging doesn't help: **check the zero, calibrate**, or correct every reading."
+              "text": "comes from things like a zero error or a clock running fast. Averaging doesn't help: **check the zero, calibrate** the instrument against a known value, or correct every reading."
             },
             {
               "emoji": "📈",
@@ -179,14 +179,14 @@
             },
             {
               "emoji": "🎲",
-              "lead": "Random error spoils precision.",
-              "text": "Systematic error spoils accuracy."
+              "lead": "Random error spoils precision,",
+              "text": "and systematic error spoils accuracy."
             }
           ]
         },
         {
           "type": "tip",
-          "text": "A balance that reads to 0.01 g has a **resolution** of 0.01 g. Mark schemes don't accept calling that its precision or its accuracy."
+          "text": "A balance that reads to 0.01 g has a **resolution** of 0.01 g. Mark schemes give a mark for calling that its resolution, not its precision or its accuracy."
         },
         {
           "type": "quick-check",
@@ -282,7 +282,7 @@
         {
           "type": "worked",
           "items": [
-            "Five times for one swing, in s: 2.42, 2.38, 2.40, 2.65, 2.44",
+            "Five timings of one swing, in s: 2.42, 2.38, 2.40, 2.65, 2.44",
             "2.65 is far from the rest: it is an **anomaly**, so leave it out.",
             "Mean of the other four: (2.42 + 2.38 + 2.40 + 2.44) ÷ 4 = 2.41 s",
             "Half the range: (2.44 − 2.38) ÷ 2 = **0.03 s**",
@@ -371,7 +371,7 @@
               { "id": "b", "min": 4, "max": 8, "step": 1 },
               { "id": "db", "min": 0.1, "max": 0.3, "step": 0.1 }
             ],
-            "answer": { "formula": "(da / a + db / b) * 100", "unit": "%", "decimals": 1 },
+            "answer": { "formula": "(da / a + db / b) * 100", "unit": "%", "decimals": 1, "tolerance_percent": 3 },
             "working": [
               "% uncertainty in the first side = {da} ÷ {a} × 100",
               "% uncertainty in the second side = {db} ÷ {b} × 100",
@@ -389,7 +389,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Subtracting two close values is risky. 5.0 − 4.6 = 0.4, but the uncertainty is still ± 0.2: that's 50%."
+          "text": "Subtracting two close values is risky. (5.0 ± 0.1) − (4.6 ± 0.1) = 0.4 ± 0.2: that's 50%."
         },
         {
           "type": "quick-check",
@@ -456,6 +456,10 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "The steeper line is the line of best fit, and the shallower one is a worst line. The error bars are not drawn: each extension is ± 2 mm, and the worst line stays within 2 mm of every point."
+        },
+        {
           "type": "steps",
           "items": [
             {
@@ -507,17 +511,17 @@
             {
               "emoji": "⏱️",
               "lead": "Time many swings, then divide.",
-              "text": "Reaction time adds about 0.2 s to a timing. Over 20 swings, that is 0.2 ÷ 20 = 0.01 s per swing."
+              "text": "Reaction time gives an uncertainty of about 0.2 s in a timing. Over 20 swings, that is 0.2 ÷ 20 = 0.01 s per swing."
             },
             {
               "emoji": "📍",
-              "lead": "Use a fiducial marker",
-              "text": "at the centre of the swing. The bob moves fastest there, so it's easiest to see when it passes."
+              "lead": "Use a fiducial marker.",
+              "text": "This is a fixed pointer at the centre of the swing. The bob moves fastest there, so it's easiest to see when it passes."
             },
             {
               "emoji": "👁️",
-              "lead": "Read scales at eye level,",
-              "text": "at right angles to the scale, to avoid **parallax error**."
+              "lead": "Read scales at eye level.",
+              "text": "Look at right angles to the scale, to avoid **parallax error**."
             },
             {
               "emoji": "📏",
@@ -526,8 +530,8 @@
             },
             {
               "emoji": "🔬",
-              "lead": "Use a finer instrument,",
-              "text": "such as a micrometer (0.01 mm) instead of a ruler for a wire's diameter."
+              "lead": "Use a finer instrument.",
+              "text": "Use a micrometer (0.01 mm) instead of a ruler for a wire's diameter."
             },
             {
               "emoji": "🔁",

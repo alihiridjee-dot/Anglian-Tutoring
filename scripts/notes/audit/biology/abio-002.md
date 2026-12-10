@@ -15,3 +15,11 @@
 - [left] s0.b3 "Macromolecule": the examples are all polymers, and one course asks why a triglyceride is a macromolecule but not a polymer. The two definitions as they stand answer that, so nothing added.
 - [left] s5.b4 sequence, last step: the colour is "orange-red" here, "brick-red" in the rows above and "red" in the fifth check. All three are credited for a positive result, so they stand.
 - [left] edexcel_alevel.e0.b2: the flying-insect example comes from the setting of a past-paper question. It is an illustration in a teaching paragraph, not a check, and quotes nothing, so it stays.
+
+## Check
+
+All 8 changes confirmed. Each was held against the spec wording and the schemes in the road pack and the full pack. Condensation makes the polymers and hydrolysis breaks them, so "make and break" is right where "make" was not. The H that leaves is the one on carbon 4's OH. A scheme in the pack rejects an ester bond for a polymer's bond, so the reworded slip is a real one. The moved paragraph is unchanged and now names amylose and amylopectin before the table that has them as columns. Cellulose layers running in different directions is what one course's question asks for, and it agrees with the trail above it. The `ocr_alevel` think line no longer argues against its own credited answer point on hydrogen bonds between chains. Trehalose needing one hydrolysis agrees with the row above it and with the scheme for the question the example comes from, which gives its mark for the glucose that breaking the disaccharide down supplies.
+
+- My own reading of the rest found nothing to change: C₆H₁₂O₆ + C₆H₁₂O₆ → C₁₂H₂₂O₁₁ + H₂O balances (12 C, 24 H, 12 O each side); the ring numbered clockwise from the carbon right of the oxygen, with OH down, up, down on carbons 2, 3 and 4; both compare tables (every cell); both trails in order; the sort (seven items, each in one group only); the five steps of the sequence, which have one right order; C₅H₁₀O₅ and the five-atom ring of ribose, C₆H₁₀O₅ for a starch unit; every quick check; the five checks; the four worked examples against their questions and schemes, and each tip against every scheme in the full pack.
+
+Signed 2026-12-10 (b07283649c).
