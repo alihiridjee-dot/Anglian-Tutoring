@@ -14,3 +14,9 @@
 - [left] s3.b2, last step: "so the protein doesn't work" has no "may". The steps are the chain for a faulty protein, which is what the questions ask for, so it stands.
 - [left] s5.b9: the right option is about twice the length of the two wrong ones. It reads naturally, so it stands.
 - [left] checks, question 3: one course's full pack has a table row with a similar description (one polypeptide, compact). It is the plain way to describe a protein that stops at tertiary structure and borrows no name or scenario, so it stands.
+
+## Check
+
+All 8 changes confirmed.
+
+Signed 2026-12-10 (dd5108eafe).

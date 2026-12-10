@@ -308,12 +308,17 @@
             {
               "emoji": "🕰️",
               "lead": "A pendulum, T = 2π√(L/g):",
-              "text": "square it to get T² = (4π²/g)L. Plot **T² against L**: a straight line through the origin, gradient 4π²/g."
+              "text": "T is its period, L its length and g the acceleration of free fall. Square both sides to get T² = (4π²/g)L. Plot **T² against L**: a straight line through the origin, gradient 4π²/g."
             },
             {
               "emoji": "🌡️",
               "lead": "A heated wire, R = R₀(1 + kθ):",
-              "text": "expand it to R = R₀kθ + R₀. Plot **R against θ**: the intercept is R₀ and the gradient is R₀k."
+              "text": "R is its resistance at temperature θ, R₀ its resistance at 0 °C and k a constant. Expand the bracket to get R = R₀kθ + R₀. Plot **R against θ**: the intercept is R₀ and the gradient is R₀k."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Radioactive decay, N = N₀e^(−λt):",
+              "text": "N is the number of nuclei left at time t, and N₀ and λ are constants. For any exponential, take natural logs: ln N = −λt + ln N₀. Plot **ln N against t**: the gradient is −λ and the intercept is ln N₀."
             }
           ]
         },
@@ -354,15 +359,15 @@
         },
         {
           "type": "paragraph",
-          "text": "That is how you judge a method against what you expect. Ask whether it gives enough values, over a wide enough range, to show the line clearly."
+          "text": "A method is appropriate if it can show the result you expect. Ask whether it gives enough values, over a wide enough range, to show the line clearly."
         },
         {
           "type": "quick-check",
-          "q": "To test R = R₀(1 + kθ), you plot R against θ. What does the intercept give you?",
-          "options": ["k", "R₀", "R₀k"],
+          "q": "A trolley has constant acceleration, so its velocity after time t is v = u + at. You plot v against t. What does the intercept give you?",
+          "options": ["The acceleration, a", "The starting velocity, u", "The distance travelled, s"],
           "answer": 1,
-          "right": "Right. At θ = 0 the line is at R₀. Then k = gradient ÷ R₀.",
-          "wrong": "Not quite. What is R when θ is zero?"
+          "right": "Right. At t = 0 the line is at u. The gradient gives a.",
+          "wrong": "Not quite. What is v when t is zero?"
         }
       ]
     },
@@ -529,7 +534,7 @@
         "question": "It is suggested that the resistance R of a length of nichrome wire varies with temperature θ in °C according to the equation\n\nR = R₀(1 + kθ)\n\nwhere R₀ is the resistance of the wire at 0 °C and k is a constant for the wire. The wire is coiled and placed in a water bath.\n\n**Describe how you would carry out the experiment, analyse the data to verify the relationship between R and θ and determine a value for k.** In your description, state any precautions that you would take to improve the accuracy and precision of the measurements.",
         "marks": 6,
         "think": [
-          "You change θ and measure R. R isn't read directly, so measure **V and I** and use R = V/I.",
+          "You change θ and find R each time: measure **V and I** and use R = V/I.",
           "Think about what could spoil the readings: the current heating the wire, water conducting, the bath not being at a steady temperature.",
           "Rearrange to y = mx + c: R = R₀kθ + R₀. So plot **R against θ**.",
           "The intercept is R₀ and the gradient is R₀k, so **k = gradient ÷ R₀**."
