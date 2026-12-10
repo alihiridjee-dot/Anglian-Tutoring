@@ -12,3 +12,13 @@
 - [readability] s4.b5, worked line 3: ended with a second "2 × 2 = 4" that said nothing about which side it counted. Rebuilt like the oxygen line above it: the count on each side, then the fix and the new count on the left.
 - [left] s0.b3 "Molecule": defined by "chemical bonds", not "covalent bonds". No scheme in the pack asks for the meaning, and covalent bonding is not taught in this note, so it stands.
 - [left] s3.b2 "Roman numerals": both examples are (II). An iron(III) example would show the numeral changing, and one pack question asks for iron(III) oxide.
+
+## Check
+
+All 8 changes confirmed.
+
+- s2.b1 table: all 20 rows read against the periodic table, name and symbol, hydrogen to calcium in order of atomic number; two cells to a row, nothing doubled or dropped. The phone page does stack a row under its first cell, so the old four columns did file sodium under hydrogen.
+- s4.b5: the balancing worked through from the first line; 4 hydrogen and 2 oxygen on each side at the end.
+- s1.b1 air and s2.b10 "an exception": both rest on questions that are in the full pack, and both are true.
+
+Signed 2026-12-10 (bfd72009fe).
