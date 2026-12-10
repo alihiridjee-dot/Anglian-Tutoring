@@ -218,8 +218,8 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
               </text>
             </g>
           ) : null}
-          {markers.map((m) => (
-            <g key={m.label}>
+          {markers.map((m, i) => (
+            <g key={i}>
               <line
                 x1={sx(m.x)}
                 y1={TOP - 6}
@@ -648,7 +648,7 @@ function Slider({ d }: { d: SliderDiagram }) {
       >
         {d.outputs.map((o, n) => (
           <div
-            key={o.label}
+            key={n}
             className={`${o.bar ? SERIES_TINTS[barIdx.indexOf(n)] : ""} rounded-xl bg-[color-mix(in_oklab,var(--tint)_9%,var(--card))] p-3`}
           >
             <dt className="font-bold">

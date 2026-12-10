@@ -906,8 +906,8 @@ export function TrailFigure({ d }: { d: TrailDiagram }) {
       <svg className="point-trail-path" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden>
         <path d={wave} vectorEffect="non-scaling-stroke" />
       </svg>
-      {d.stops.map((s) => (
-        <div key={s.label} className="point-stop">
+      {d.stops.map((s, i) => (
+        <div key={i} className="point-stop">
           <span className="point-stop-dot" aria-hidden>
             {s.emoji}
           </span>
