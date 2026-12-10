@@ -226,7 +226,8 @@ right. For each note in your list:
 
 1. Read its audit file, then `bun scripts/notes/audit/audit-note.ts changes <id>`,
    which prints every value that changed, as it was and as it is now.
-2. Read the whole note as it now stands, and its pack.
+2. Read the whole note as it now stands (a change has to fit the rest of it),
+   and the parts of its pack the changes rest on.
 3. Judge every change:
    - **True?** The new line is correct, and agrees with the pack.
    - **Needed?** The old line really was wrong, loose, hard or against a rule.
@@ -238,9 +239,13 @@ right. For each note in your list:
    stands.
 5. Settle every `[query]` with the pack. Clearly wrong: fix it. Otherwise leave
    the note's line and retag the audit line `[left]`, so Ali sees it.
-6. Then give the note as it now stands your own accuracy reading (reading 1):
-   every number, every quick check, every interactive, every figure. A wrong
-   fact that gets past both of you is live.
+6. Then work through, yourself, everything a change touches: every number in a
+   changed line and in any line that depends on it; a changed quick check with
+   every option; a changed interactive or figure; a changed worked example from
+   its question to its answer. A wrong fact that gets past both of you is live.
+   You do not repeat the whole audit: the auditor read the lines it left alone,
+   and in the pilot a second reading of all of them found nothing more. A plain
+   error you do notice in an unchanged line is fixed and recorded all the same.
 7. Add a `## Check` part to the audit file: one line for each change you put
    back, altered or made, with the reason; or `All <n> changes confirmed.`
 8. Validate and gate the note, then
