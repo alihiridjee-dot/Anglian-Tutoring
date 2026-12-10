@@ -26,3 +26,5 @@ All 10 changes confirmed (20 changed values, each under one of the ten lines abo
 - s3.b5 worked from scratch: lithium has 3 protons and sodium 11, so option 0 is false; sodium's outer electron is a single 3s electron, so option 2 is false; lithium's 2s electron is one shell closer in and shielded by 2 electrons where sodium's is shielded by 10, so option 1 is the only right one and `answer` points at it. Lithium has two shells and sodium three, so "one fewer shell" is true, and the hint is true and leads to shells and shielding.
 - The full pack bears the audit out: one table there holds both old sets of numbers and asks for the group from them, and its scheme numbers those groups 3 and 4. Boron's and silicon's values are in no pack question, and none compares lithium with sodium.
 - The other lines: "successive" starts at the first ionisation in the note's own chart and in the pack; the nth equation is right for n = 1, 2 and 3; 738, 578, 1012 and 1000 kJ mol⁻¹ are the accepted values; 0.74, 1.45 and 7.73 MJ mol⁻¹ are 738, 1451 and 7733 kJ mol⁻¹, and 1451 ÷ 738 = 1.97 and 7733 ÷ 1451 = 5.33 still stand.
+
+Signed 2026-12-10 (f7deb0a89d).
