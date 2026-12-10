@@ -1,0 +1,19 @@
+# achem-001 Atomic structure and isotopes
+
+## Audit
+
+- [accuracy] s0.b0: said "every atom is built from just three particles". Nearly every atom has more than three, and ¹H, which the note uses later, has no neutron. Now "atoms are built from just three kinds of particle".
+- [accuracy] the `aqa_alevel` worked example, answer point 4: 1.396 × 10⁻²² × 6.022 × 10²³ was given as 84.0 g; the numbers on the line give 84.07, which is 84.1. Fixed. The mass number, 84, stands.
+- [precision] aqa_alevel.e0.b6, worked line 3: the divisor 1.312 × 10⁻²⁵ had no brackets, so the line read as ÷ 1.312, then × 10⁻²⁵. Brackets added, as the lines above and below have them.
+- [precision] aqa_alevel.e0.b12: the relative atomic mass was left as 24.32 from percentages given to two figures. The line now rounds it to 24.3, to 1 decimal place, as these questions ask.
+- [precision] s3.b0: "how many protons, neutrons and electrons a particle has" used "particle" for an atom or ion, when the note uses it for protons, neutrons and electrons. Now "an atom or ion".
+- [precision] s4.b7: "Mr" was typed plain and never named, and D₂O came with no word that D is deuterium. Now "a relative molecular mass, Mᵣ," and "deuterium (D)".
+- [coverage] s3.b1 "Mass number (nucleon number)": one course's questions ask for the number of nucleons, and the word was only met in a worked answer. The meaning now says protons plus neutrons are the nucleons.
+- [readability] s2.b7: gave "ionisation energies" as the example of a periodic property, a term this first note never explains. Now "the same patterns in properties repeat across each period".
+- [readability] aqa_alevel.e0.b2, "Analyse": m/z was used here and in the rows below without ever being explained. The step now says it is each ion's mass divided by its charge.
+- [readability] aqa_alevel.e0.b6: the sum began at 79 ÷ 1000 ÷ (6.022 × 10²³) with no reason, and the mistakes below it say "by L" with L never named. One line added first: a mole of the ions has a mass of 79 g and holds 6.022 × 10²³ ions, the Avogadro constant, L.
+- [readability] aqa_alevel.e0.b8 practice, working: the question asks for microseconds but the working stopped at t = 1.50 ÷ v, which is in seconds. The last line now says to multiply by 10⁶.
+- [readability] aqa_alevel.e0.b10: the symbol Aᵣ appeared in the fraction below with nothing tying it to "relative atomic mass". The row now says "relative atomic mass, Aᵣ,".
+- [readability] s4.b5, aqa_alevel.e0.b10 and cambridge_alevel.e0.b3 rows: each block mixed leads that are whole sentences with leads the text carries on from. One lead in each changed so the block is built one way.
+- [left] s3.b13 practice: it can ask for ions that do not form (atomic number 11 with a 3+ charge). The arithmetic is right at both ends (11 and 1 give 10, 30 and 3 give 27) and no choice of ranges avoids it.
+- [left] The `ocr_alevel` and `aqa_alevel` worked examples reword a few words of their questions; every number and all the context match the pack, so they stand.
