@@ -52,7 +52,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "R is in J K⁻¹ mol⁻¹, which is built from SI units. So p, V and T must be in SI units too, or the answer is out by a power of ten."
+          "text": "R is in J K⁻¹ mol⁻¹, which is built from SI units. So p, V and T must be in SI units too, or the answer is wrong, often by a power of ten."
         },
         {
           "type": "rows",
@@ -204,16 +204,17 @@
           "type": "mistakes",
           "items": [
             { "wrong": "Putting the reactant's moles straight into pV = nRT", "right": "Use the ratio first to get the moles of gas" },
+            { "wrong": "Counting only one gas when the reaction makes two", "right": "Add them: n is the total moles of gas" },
             { "wrong": "Giving the answer in m³ when cm³ is asked for", "right": "Multiply m³ by 10⁶ for cm³" }
           ]
         },
         {
           "type": "quick-check",
-          "q": "2H₂O₂ → 2H₂O + O₂. You collect 0.0050 mol of O₂. How many moles of H₂O₂ decomposed?",
+          "q": "2KNO₃ → 2KNO₂ + O₂. You collect 0.0050 mol of O₂. How many moles of KNO₃ decomposed?",
           "options": ["0.0025 mol", "0.0050 mol", "0.010 mol"],
           "answer": 2,
-          "right": "Right. 2 H₂O₂ give 1 O₂, so you need twice as much H₂O₂.",
-          "wrong": "Not quite. Look at the ratio of H₂O₂ to O₂ in the equation."
+          "right": "Right. 2 KNO₃ give 1 O₂, so you need twice as much KNO₃.",
+          "wrong": "Not quite. Look at the ratio of KNO₃ to O₂ in the equation."
         }
       ]
     },
@@ -267,7 +268,7 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Weigh", "text": "Weigh a syringe of a volatile liquid. Inject a little into a gas syringe held in a hot oven or water bath. Reweigh the first syringe." },
+            { "lead": "Weigh", "text": "Weigh a syringe of a volatile liquid (one that evaporates easily). Inject a little into a gas syringe held in a hot oven or water bath. Reweigh the first syringe. The mass it has lost is m." },
             {
               "lead": "Vaporise",
               "text": "The bath must be hotter than the liquid's **boiling point**.",
@@ -361,7 +362,7 @@
           "n(O₂) = **7.47 × 10⁻³ mol**",
           "n(H₂O₂) is twice that: **0.0149 mol**"
         ],
-        "tip": "With the equation wrongly rearranged, you can still earn the equation, unit and ratio marks. Show each one."
+        "tip": "With pV = nRT wrongly rearranged, you can still earn the equation, unit and ratio marks. Show each one."
       }
     },
     "cambridge_alevel": {
@@ -397,7 +398,7 @@
               "items": [
                 { "emoji": "🏃", "lead": "Moving:", "text": "gas particles move fast and randomly." },
                 { "emoji": "💥", "lead": "Colliding:", "text": "they hit the walls of the container, and each hit pushes on the wall." },
-                { "emoji": "📏", "lead": "Pressure:", "text": "is the total force of these collisions per unit area of wall." }
+                { "emoji": "📏", "lead": "Pressure:", "text": "the total force of these collisions per unit area of wall." }
               ]
             },
             {
@@ -417,7 +418,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Box B has twice as many particles in the same space. Its walls are hit twice as often, so its pressure is twice as big."
+              "text": "Box B has twice as many particles in the same space, at the same temperature. Its walls are hit twice as often, so its pressure is twice as big."
             },
             { "type": "subheading", "text": "What makes a gas ideal" },
             {

@@ -17,3 +17,17 @@
 - [left] s2.b5 practice: right at both ends of its ranges (8 ÷ 9 = 0.89 m s⁻¹ and 28 ÷ 4 = 7.00 m s⁻¹). It wants 2 decimal places from whole-number coordinates, more figures than the rule in s1.b6 gives. Putting that right means new ranges, so left.
 - [left] s2.b4 and s4.b5 call k the "stiffness"; the ocr_alevel spec's name is "force constant". Springs are taught in another note and the symbol k is given, so left.
 - [left] s2.b1 Axes: the first line under the heading has no verb ("Independent variable along x, dependent up y."). It is clear and does not lean on its heading, so left.
+
+## Check
+
+All 11 changes confirmed.
+
+- s2.b2 figure, read from its brief and its "It draws" sentence: L / cm from 3 to 9 in steps of 1 against F / N from 0 to 8 in steps of 1. Only the three y-axis values changed; the eight points, the line from (0, 4) to (8, 8), the title and the alt text are as they were. The points run from 4.48 to 8.02 cm, 59% of the new axis (35% of the old one) and 88% of the x axis, so the graph now keeps the rule in s2.b1. Every point and both ends of the line are inside the axes. The line gives 4.5, 5.0 … 8.0 cm at 1 to 8 N: seven points within 0.03 cm of it, four above and three below, and 7.2 cm at 5 N is 0.7 cm above, as the alt text says. The x axis still starts at 0, so s2.b4's intercept of 4.0 cm is read where the line meets it, and (8.0 − 4.0) ÷ 8.0 = 0.50 cm N⁻¹ stands. The page itself is to be looked at separately.
+- s2.b4: 2.0 N cm⁻¹ × 100 = 2.0 × 10² N m⁻¹, two figures, by the rule in s1.b6.
+- s3.b8 quick check: v² = 2gh, so v² against h is the only straight line of the three (v against h and v against h² both curve), gradient 2g; `answer` is 1 and both replies fit. The old one carried a pack question's equation and letters; 2gh is nowhere in the full pack.
+- s3.b6: 10 to the power −1.3 is 0.0501, so 0.050. Both new steps are indicative points in the pack's schemes (10 to the power of the intercept; e for natural logs). The caret form is the one twenty other live notes use for a power that is not a whole number, and the validator raises no notation line.
+- s3.b3 to s3.b5: the formula and the two sentences are word for word what the paragraph held.
+- s4.b6: the sister note teaches a fiducial marker as a fixed mark for timing a swing, so it was the wrong cure here; a pointer close to the scale does cut parallax.
+- s1.b1 (both rows), s1.b2, s4.b5, s5.b2: true, nothing dropped. The list is unchanged and now sits under the table rules. The shortened option is still the only right one and matches the others in length.
+
+Signed 2026-12-10 (f509171de2).

@@ -24,3 +24,19 @@
 - [left] ocr_alevel: pack questions bring in a glucose test strip, and credit a biosensor as another way to find a concentration. The spec wording in the pack names neither, and the note already teaches another answer that is credited (matching to colour standards, s3), so nothing was added. Worth a look if the full specification lists them.
 - [left] key idea, last sentence: about chromatography, which only the `ocr_alevel` stop teaches. It matches the title, so it stands.
 - [left] s1.b1, first row: "about 80 °C" for the water bath; pack questions use a hotter bath or say "boil". Either heats it enough, so it stands.
+
+## Check
+
+All 17 changes confirmed.
+
+- ocr_alevel.e0.b13 practice: run through the page's own rounding and marking for all 252 pairs. With the 2% tolerance the answer the working prints was refused for 17 of them (10 ÷ 120 shows 0.08 and 0.08 was marked wrong). With it gone the printed answer is accepted for every pair, and a value 0.01 either side of it is refused for every pair. No pair lands on an exact half. Ends: 10 ÷ 120 = 0.08, 10 ÷ 90 = 0.11, 80 ÷ 120 = 0.67, 80 ÷ 90 = 0.89.
+- s3.b6 quick check: 1.0 ÷ 5.0 × 10 = 2 cm³ of stock and 8 cm³ of water. The other two options also total 10 cm³ and give 2.5% and 4.0%, so one option is right and `answer` points at it. Both replies are true. The old answer was printed in the worked block two blocks up, and its stock and volume were a pack question's; the new numbers are in neither.
+- checks, question 4: 4 ÷ 10 × 50 = 20 cm³ of stock, 50 − 20 = 30 cm³ of water; two points for two marks.
+- s2.b2 last step and s2.b3 tip: a pack scheme credits a non-reducing sugar in a sample that changes a little at first and goes red after hydrolysis, and the `cambridge_alevel` worked example has a mainly-sucrose sap that still changes colour. Both new lines agree with those, and with step 1 and the predictor.
+- s1.b4: now reads like the same result for starch, egg white and oil; the option's explanation still says sucrose is a non-reducing sugar.
+- cambridge_alevel.e0: heating time is what the timing method measures, and the colour-standards row still says to heat every tube for the same time, so nothing was lost. The two reworded lines and the new sentence on "semi-quantitative" are true.
+- ocr_alevel.e0.b2: a scheme in the full pack credits "quantitative" or "not subjective" for the colorimeter and ignores "accurate"; the new sentence uses those words. The paragraph is 42 words.
+- ocr_alevel.e0.b3, b6, b7, b11, b12: each is true and fills the gap the audit names. The baseline is where the Rf arrows and the practice measure from; 5.6 ÷ 8.0 = 0.70 matches the plate drawn above it; an Rf of exactly 1 is possible.
+- s2.b2 first step and s3.b3: true, and nothing dropped.
+
+Signed 2026-12-10 (880682df9e).

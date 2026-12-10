@@ -21,3 +21,19 @@ Addresses are the note's as it now stands: the tip in s5 moved up from b10 to b6
 - [left] the `aqa_alevel` worked example gives the density before the yield, the other way round from its source. Every number matches, so it stays.
 - [left] the `cambridge_alevel` tip, second sentence: its scheme credits a burette and does not mention a measuring cylinder. The chemistry is right and nothing in the pack accepts one, so it stays.
 - [left] s1.b10 quick check: 0.500 × 58.5 is 29.25, shown as 29.3. A fair rounding to three figures, so it stays.
+
+## Check
+
+All 12 changes confirmed.
+
+- s2.b2: 2.00 ÷ 100.1 is 0.01998, so 0.0200 mol, and 0.480 dm³ from the rounded amount and from the full one (0.47952). The practice under it gives 480 cm³ for 2 g. The old 2.50 g did give 0.599 with the full number kept, against the 0.600 printed.
+- s2.b5 and s4.b3: 2.40 ÷ 24.0 = 0.100 mol and 0.100 × 100.1 = 10.0 g; 0.00500 × 24.0 = 0.120 dm³. The conditions added are the ones s0 and s1 give for 24.0.
+- s1.b8: read with the page's code. The tolerance is 1% of the exact answer and the answers run from 0.001 to 0.05 in steps of 0.00025, so 5 places shows every one exactly. At 4 places 0.00225 was shown as 0.0023, which is 2.2% out and was marked wrong. The page's "give your answer to 5 decimal places" is now advice that always works.
+- The `edexcel_alevel` worked example: 0.355 ÷ 100.1 = 0.0035465, doubled 0.007093, ÷ 0.100 = 0.07093 dm³. These are its scheme's own figures to the places shown, and they agree with the tip's 70.93 and the final 70.9.
+- The `aqa_alevel` worked example: 6.01 ÷ 138.0 = 0.04355, and 0.04355 × 0.841 × 180.0 = 6.5926, so 6.59. The old line's 0.0436 gives 6.60. Its scheme allows two figures or more for the amount.
+- aqa_alevel.e0.b2: 108.9 + 40.0 = 148.9 and 46.0 ÷ 148.9 × 100 = 30.9. The added sentence is true, and without it the box gives a wrong answer for any equation with a balancing number.
+- s0.b4, s4.b2, s5.b0, s5.b1, s5.b5: each new wording is true, the old one had the fault the audit names, and nothing was dropped. "Balancing number" is the name s0.b5 uses.
+- s5.b6: the tip is word for word as it was, now under the steps it is about. Its claim holds against the pack: the scheme for making up 100 cm³ refuses 100 cm³ or more of water.
+- No stray edit: every value `changes` shows is one of the twelve above.
+
+Signed 2026-12-10 (92cc0c67c3).
