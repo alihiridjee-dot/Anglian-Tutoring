@@ -31,7 +31,7 @@
           "type": "definitions",
           "items": [
             { "term": "Amount of substance, n", "meaning": "How many particles, counted in moles (mol)." },
-            { "term": "Molar mass, M", "meaning": "The mass of one mole, in g mol⁻¹. It equals Mᵣ in grams." },
+            { "term": "Molar mass, M", "meaning": "The mass of one mole, in g mol⁻¹. It has the same number as the relative formula mass, Mᵣ." },
             { "term": "Molar gas volume", "meaning": "The volume of one mole of any gas: 24.0 dm³ at room temperature and pressure." },
             { "term": "Concentration, c", "meaning": "The amount dissolved in each dm³ of solution, in mol dm⁻³." },
             { "term": "Stoichiometry", "meaning": "The mole ratio in which substances react, read from the balanced equation." }
@@ -114,7 +114,7 @@
               { "id": "v", "min": 10, "max": 50, "step": 5 },
               { "id": "c", "min": 0.1, "max": 1, "step": 0.05 }
             ],
-            "answer": { "formula": "c * v / 1000", "unit": "mol", "decimals": 4, "tolerance_percent": 1 },
+            "answer": { "formula": "c * v / 1000", "unit": "mol", "decimals": 5, "tolerance_percent": 1 },
             "working": ["Change cm³ to dm³: {v} ÷ 1000", "n = c × V = {c} × {v} ÷ 1000", "n = {answer} mol"]
           }
         },
@@ -161,11 +161,11 @@
         {
           "type": "worked",
           "items": [
-            "What volume of CO₂ forms when **2.50 g** of CaCO₃ reacts with excess acid?",
+            "What volume of CO₂ forms at room temperature and pressure when **2.00 g** of CaCO₃ reacts with excess acid?",
             "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
-            "n(CaCO₃) = 2.50 ÷ 100.1 = 0.0250 mol",
-            "The ratio CaCO₃ : CO₂ is 1 : 1, so n(CO₂) = 0.0250 mol",
-            "V = 0.0250 × 24.0 = **0.600 dm³** (600 cm³)"
+            "n(CaCO₃) = 2.00 ÷ 100.1 = 0.0200 mol",
+            "The ratio CaCO₃ : CO₂ is 1 : 1, so n(CO₂) = 0.0200 mol",
+            "V = 0.0200 × 24.0 = **0.480 dm³** (480 cm³)"
           ]
         },
         { "type": "subheading", "text": "Working backwards" },
@@ -176,7 +176,7 @@
         {
           "type": "worked",
           "items": [
-            "What mass of CaCO₃ gives **2.40 dm³** of CO₂?",
+            "What mass of CaCO₃ gives **2.40 dm³** of CO₂ at room temperature and pressure?",
             "n(CO₂) = 2.40 ÷ 24.0 = 0.100 mol, so n(CaCO₃) = 0.100 mol",
             "m = 0.100 × 100.1 = **10.0 g**"
           ]
@@ -286,7 +286,7 @@
           "items": [
             { "lead": "Moles of each", "text": "Work out the moles of both reactants." },
             {
-              "lead": "Divide by the coefficient",
+              "lead": "Divide by the balancing number",
               "text": "Divide each by its number in the equation.",
               "why": "This puts both on the same footing: how many 'lots' of the reaction each could supply."
             },
@@ -300,7 +300,7 @@
             "n(Mg) = 0.243 ÷ 24.3 = 0.0100 mol",
             "n(HCl) = 0.200 × 0.0500 = 0.0100 mol",
             "Mg: 0.0100 ÷ 1 = 0.0100. HCl: 0.0100 ÷ 2 = 0.00500. HCl is **limiting**.",
-            "n(H₂) = 0.0100 ÷ 2 = 0.00500 mol, so V = 0.00500 × 24.0 = **0.120 dm³**"
+            "n(H₂) = 0.0100 ÷ 2 = 0.00500 mol, so V = 0.00500 × 24.0 = **0.120 dm³** at room temperature and pressure"
           ]
         },
         { "type": "subheading", "text": "Percentage yield" },
@@ -344,12 +344,12 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every calculation starts from a measured mass or volume. This stop covers the apparatus, and how to make a solution of exact concentration."
+          "text": "Every calculation starts from a measured mass or volume. This stop covers the apparatus, and how to make a **standard solution**: one whose concentration is known exactly."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "⚖️", "lead": "Weigh by difference:", "text": "weigh the boat with the solid, tip it out, then reweigh the empty boat. The difference is what went in." },
+            { "emoji": "⚖️", "lead": "Weigh by difference:", "text": "weigh the weighing boat with the solid, tip it out, then reweigh the empty boat. The difference is what went in." },
             { "emoji": "💧", "lead": "Pipette:", "text": "delivers one fixed volume accurately, such as 25.0 cm³." },
             { "emoji": "📐", "lead": "Burette:", "text": "delivers any volume. Read the bottom of the meniscus at eye level." },
             { "emoji": "🧴", "lead": "Volumetric flask:", "text": "holds one exact volume, such as 250.0 cm³, when filled to the mark." },
@@ -393,12 +393,16 @@
             },
             {
               "lead": "Transfer and rinse",
-              "text": "Pour it into a 250 cm³ volumetric flask. Rinse the beaker and rod into the flask.",
+              "text": "Pour it into a 250 cm³ volumetric flask. Rinse the beaker and stirring rod into the flask.",
               "why": "Rinsing carries every bit of the solid into the flask."
             },
             { "lead": "Make up", "text": "Add distilled water until the bottom of the meniscus sits on the mark." },
             { "lead": "Mix", "text": "Stopper the flask and invert it several times.", "why": "Otherwise the solution isn't the same concentration throughout." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no mark for dissolving the solid in the full volume of water, such as 250 cm³. Use less, then make up to the mark."
         },
         {
           "type": "diagram",
@@ -428,10 +432,6 @@
             "n = 0.500 × 0.0250 = 0.0125 mol",
             "New c = 0.0125 ÷ 0.2500 = **0.0500 mol dm⁻³**"
           ]
-        },
-        {
-          "type": "tip",
-          "text": "Mark schemes give no mark for dissolving the solid in the full volume of water, such as 250 cm³. Use less, then make up to the mark."
         },
         {
           "type": "quick-check",
@@ -518,9 +518,9 @@
           "Then V = n ÷ c gives dm³. Multiply by 1000 for cm³."
         ],
         "answer_points": [
-          "n(CaCO₃) = 0.355 ÷ 100.1 = 0.003546 mol",
-          "n(HCl) = 0.003546 × 2 = 0.007092 mol",
-          "V = 0.007092 ÷ 0.100 = 0.07092 dm³",
+          "n(CaCO₃) = 0.355 ÷ 100.1 = 0.0035465 mol",
+          "n(HCl) = 0.0035465 × 2 = 0.007093 mol",
+          "V = 0.007093 ÷ 0.100 = 0.07093 dm³",
           "V = **70.9 cm³** (or 71 cm³)"
         ],
         "tip": "The last mark needs cm³ and 2 or 3 significant figures: 71 or 70.9. 71.0 is refused, because 70.93 rounds to 70.9, not 71.0."
@@ -539,11 +539,11 @@
           "Theoretical aspirin comes from the limiting reagent. Multiply by 0.841 for the yield."
         ],
         "answer_points": [
-          "n(salicylic acid) = 6.01 ÷ 138.0 = 0.0436 mol",
+          "n(salicylic acid) = 6.01 ÷ 138.0 = 0.04355 mol",
           "Mass of anhydride = 10.5 × 1.08 = 11.34 g",
           "n(anhydride) = 11.34 ÷ 102.0 = 0.111 mol",
           "So **ethanoic anhydride is in excess**.",
-          "Mass of aspirin = 0.0436 × 0.841 × 180.0 = **6.59 g**"
+          "Mass of aspirin = 0.04355 × 0.841 × 180.0 = **6.59 g**"
         ],
         "tip": "You must both show the moles and say which reagent is in excess. A wrong amount earlier still earns the later marks if you carry it through."
       },
@@ -567,7 +567,7 @@
               "type": "worked",
               "items": [
                 "C₂H₅Br + NaOH → C₂H₅OH + NaBr. You want the ethanol.",
-                "Reactants: 108.9 + 40.0 = 148.9",
+                "Reactants: 108.9 + 40.0 = 148.9. With a 2 in front of a formula, count its Mᵣ twice.",
                 "Atom economy = 46.0 ÷ 148.9 × 100 = **30.9%**",
                 "C₂H₄ + H₂O → C₂H₅OH has one product, so its atom economy is **100%**."
               ]

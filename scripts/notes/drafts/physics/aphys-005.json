@@ -98,7 +98,7 @@
             {
               "emoji": "🏷️",
               "lead": "Headings:",
-              "text": "write **quantity / unit**, such as speed / m s⁻¹ or I / mA. The numbers below are then bare."
+              "text": "write **quantity / unit**, such as speed / m s⁻¹ or I / mA. The numbers below then need no unit."
             },
             {
               "emoji": "⬅️",
@@ -118,8 +118,15 @@
             {
               "emoji": "📐",
               "lead": "Logs:",
-              "text": "a log has no unit, so write it as ln (I / mA) or lg (R / Ω)."
+              "text": "a log has no unit, so write it as ln (I / mA) or lg (R / Ω). Here lg is log to base 10 and ln is log to base e."
             }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Record readings as you take them, in a dated **lab book**, and note any change to the method.",
+            "Software such as a spreadsheet can process the data and plot the graph, but you still choose what to plot."
           ]
         },
         {
@@ -170,13 +177,6 @@
             "V = 2.37 V (3 s.f.) and I = 0.85 A (2 s.f.).",
             "R = V ÷ I = 2.37 ÷ 0.85 = 2.788 Ω",
             "The least precise data, I, has 2 s.f., so R = **2.8 Ω**"
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Record readings as you take them, in a dated **lab book**, and note any change to the method.",
-            "Software such as a spreadsheet can process the data and plot the graph, but you still choose what to plot."
           ]
         },
         {
@@ -242,9 +242,9 @@
               },
               "y": {
                 "title": "L / cm",
-                "min": 0,
-                "max": 10,
-                "step": 2
+                "min": 3,
+                "max": 9,
+                "step": 1
               },
               "series": [
                 {
@@ -289,11 +289,11 @@
                 {
                   "from": [
                     0,
-                    4.0
+                    4
                   ],
                   "to": [
                     8,
-                    8.0
+                    8
                   ]
                 }
               ]
@@ -321,7 +321,7 @@
             "Pick two points far apart **on the line**: (0, 4.0) and (8.0, 8.0).",
             "Gradient = (8.0 − 4.0) ÷ (8.0 − 0) = **0.50 cm N⁻¹**: the unit of y over the unit of x.",
             "The intercept, where the line meets x = 0, is **4.0 cm**: the spring's length with no load.",
-            "Stiffness k = 1 ÷ gradient = 1 ÷ 0.50 = 2.0 N cm⁻¹, which is **200 N m⁻¹**."
+            "Stiffness k = 1 ÷ gradient = 1 ÷ 0.50 = 2.0 N cm⁻¹, which is **2.0 × 10² N m⁻¹**."
           ]
         },
         {
@@ -474,7 +474,16 @@
         },
         {
           "type": "paragraph",
-          "text": "For a power law, take logs of both sides: lg y = n lg x + lg k. It now matches y = mx + c, so the gradient is the power."
+          "text": "For a power law, take logs of both sides."
+        },
+        {
+          "type": "equation",
+          "label": "Power law in logs",
+          "formula": "lg y = n lg x + lg k"
+        },
+        {
+          "type": "paragraph",
+          "text": "It now matches y = mx + c, so the gradient is the power."
         },
         {
           "type": "worked",
@@ -482,7 +491,8 @@
             "Test P = kRⁿ. Plot lg P against lg R.",
             "The points lie on a straight line, so the relationship holds.",
             "Gradient = 2.0, so **n = 2.0**",
-            "Intercept = −1.3, so lg k = −1.3 and **k = 0.050**"
+            "Intercept = −1.3, so lg k = −1.3 and k = 10^(−1.3) = **0.050**",
+            "With ln in place of lg, use e in place of 10: k = e^(intercept)."
           ]
         },
         {
@@ -491,14 +501,14 @@
         },
         {
           "type": "quick-check",
-          "q": "You expect v = √(gd). Which graph gives a straight line through the origin?",
+          "q": "You expect v = √(2gh). Which graph gives a straight line through the origin?",
           "options": [
-            "v against d",
-            "v² against d",
-            "v against d²"
+            "v against h",
+            "v² against h",
+            "v against h²"
           ],
           "answer": 1,
-          "right": "Right. Square both sides: v² = gd, so the gradient is g.",
+          "right": "Right. Square both sides: v² = 2gh, so the gradient is 2g.",
           "wrong": "Not quite. Square both sides first. What then looks like y = mx?"
         }
       ]
@@ -555,7 +565,7 @@
             "A rule's end is worn, so every spring length reads **2 mm too long**.",
             "Every point moves up by the same 2 mm.",
             "The gradient doesn't change, so the stiffness is still right.",
-            "The intercept is 2 mm too big, so the natural length comes out **too large**."
+            "The intercept is 2 mm too big, so the length with no load comes out **too large**."
           ]
         },
         {
@@ -583,7 +593,7 @@
             ],
             [
               "Parallax when reading a scale",
-              "Read at eye level, or use a fiducial marker"
+              "Read at eye level, or use a pointer close to the scale"
             ]
           ]
         },
@@ -645,7 +655,7 @@
           "type": "quick-check",
           "q": "Why do scientists publish their full method?",
           "options": [
-            "So others can repeat it and check the results",
+            "So others can repeat it",
             "So the paper is longer",
             "To protect the idea"
           ],
