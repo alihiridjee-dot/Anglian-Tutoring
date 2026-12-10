@@ -27,3 +27,18 @@
 - [left] the `edexcel_alevel` worked example, tip: true of its own scheme. One scheme in the ocr_alevel full pack does accept vernier calipers for a wire's diameter; the tip sits in the edexcel_alevel layer only, so left.
 - [left] checks, question 1 asks for the variables in the same spring experiment as the quick check s1.b4. Neither comes from a past paper, so left.
 - [left] several questions in the edexcel_alevel full pack are about recording results in a table (raw readings, decimal places). That belongs to the note on recording data, so nothing added here.
+
+## Check
+
+All 18 changes confirmed (30 values), each worked through. Nothing put back or altered.
+
+- s4.b6, worked from scratch. Set v = u + at beside y = mx + c with v up the side and t along the bottom: the gradient is a and the intercept is u, the value of v at t = 0. "The acceleration, a" is the gradient. "The distance travelled, s" is the area under the line and is not in the equation at all. Only "The starting velocity, u" is right, `answer` 1 points at it, the right line is true and the wrong line nudges without telling. The three options are alike in length and form. The old one did take its equation, its letters and its graph from the question the ocr_alevel worked example quotes. No question in either full pack uses v = u + at or a velocity against time graph.
+- s2.b1 "Vernier calipers": one scheme in the edexcel_alevel full pack gives these two resolutions, 0.1 mm for vernier calipers and 0.01 mm for digital calipers, as two instruments, and the scheme behind that layer's worked example credits the digital ones and refuses the vernier ones. So the old "if digital" was against the layer's own tip, and the new line agrees with it. The quick check after it still has one answer: 0.1 mm is a third of a 0.3 mm wire.
+- s2.b1 "Light gate and data logger": the three questions are in the edexcel_alevel full pack. Two are credited for a short time or many readings a second, one for a long period, which is what the new sentence says.
+- s2.b3: 0.5 ÷ 2.0 × 100 = 25 and 0.005 ÷ 2.0 × 100 = 0.25. Half the resolution is what the edexcel_alevel schemes use.
+- s4.b2: T² = 4π²L/g; R₀(1 + kθ) = R₀kθ + R₀; ln(N₀e^(−λt)) = ln N₀ − λt, so the gradient is −λ and the intercept ln N₀. One question in each course's full pack needs a natural-log graph, so the new row belongs in the shared stop and not in an extra. The graph after the rows is still named by its title.
+- s3.b2 and s3.b8: two edexcel_alevel schemes tie "fastest" to the smallest timing uncertainty or the least effect of reaction time, and three accept the equilibrium position, as the audit says. A pendulum is at rest for an instant at each end, so "slows to a stop" is the true one. The period is the same wherever you time from, so the third option stays wrong.
+- s3.b0, s3.b7 and the `ocr_alevel` think line: the spring and the wire's area are marked on procedure alone; the timing schemes make the reason depend on the procedure; the scheme's points are V, I and R = V/I, and it does not say R cannot be read.
+- [left] s2.b1: in "Test yourself" the page shows a detail and asks which instrument it is. The two changed details now say "calipers" and "data logger", so those two questions of the seven are easy. Left as it is: these are the names the schemes credit, and a wording without them would bring back the fault the audit fixed.
+
+Signed 2026-12-10 (5cbf8bb0af).
