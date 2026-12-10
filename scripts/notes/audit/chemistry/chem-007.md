@@ -16,3 +16,10 @@
 - [left] The `cambridge_igcse` worked example's tip is the writer's own (that scheme has no guidance). "The bottom number for the electrons" is where the count starts for the ion, not its total; the think line above it does the sum, so it stands.
 - [left] `cambridge_igcse` writes the groups in Roman numerals. Only the Group 0 and Group VIII pair is not obvious, and that is now in s2.b5; the numerals themselves are taught in chem-009.
 - [left] All six quick checks store the right answer first. The page mixes the options, so nothing is given away.
+
+## Check
+
+- All 14 changed values confirmed (they are the 9 changes listed above). The steps in s1.b2 were worked through for potassium (2,8,8,1), calcium (2,8,8,2), Na⁺ (2,8), Cl⁻ (2,8,8), helium (2), neon (2,8) and argon (2,8,8). Each comes out right, the last step holds for atoms and for ions, and the fourth shell only ever takes the 1 or 2 electrons of elements 19 and 20, which the stop's opening line and its mistakes block already limit the rule to. The steps in edexcel_igcse.e0.b1 give the same structures from period and group, Group 0 included.
+- [accuracy] s1.b2 steps, "Fill from the inside.": "Put 2 in the first shell" cannot be done for hydrogen, and the stop says the rule runs from hydrogen to calcium. Now "Put up to 2", as the trail above it says. The auditor's added sentence is unchanged.
+
+Signed 2026-12-10 (7a889ea08b).
