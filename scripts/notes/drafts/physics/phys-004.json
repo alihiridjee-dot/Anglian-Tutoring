@@ -17,8 +17,8 @@
           "type": "definitions",
           "items": [
             { "term": "Work done", "meaning": "The energy transferred when a force moves an object through a distance." },
-            { "term": "Joule (J)", "meaning": "The unit of work and energy. 1 J is done when a 1 N force moves an object 1 m." },
-            { "term": "Newton-metre (N m)", "meaning": "The same as a joule: 1 J = 1 N m." }
+            { "term": "Joule (J)", "meaning": "The unit of work and energy. 1 J of work is done when a 1 N force moves an object 1 m." },
+            { "term": "Newton-metre (N m)", "meaning": "The same as a joule: 1 J = 1 N m, so 20 N m is 20 J." }
           ]
         },
         {
@@ -55,7 +55,7 @@
             { "point": "F", "label": "Force (N)" },
             { "point": "s", "label": "Distance moved (m)" }
           ],
-          "where": ["Also written W = F × d = ΔE, or E = F × d."]
+          "where": ["Also written W = F × d = ΔE (ΔE is the energy transferred), or E = F × d."]
         },
         {
           "type": "worked",
@@ -75,7 +75,7 @@
         {
           "type": "worked",
           "items": [
-            "A 1.5 kN force pulls a drawer 40 cm.",
+            "A 1.5 kN force lifts an engine 40 cm.",
             "Convert: 1.5 kN = 1500 N and 40 cm = 0.40 m",
             "W = 1500 × 0.40 = **600 J**"
           ]
@@ -168,6 +168,10 @@
           "text": "Friction heats things up"
         },
         {
+          "type": "paragraph",
+          "text": "When a bike brakes, the brake blocks rub on the wheel rim and friction does work. In the end the energy spreads out into the air: it is **dissipated**."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
@@ -236,7 +240,7 @@
   ],
   "checks": [
     {
-      "q": "State the unit of work done, and say what one of these units means.",
+      "q": "State the unit of work done, and say how much work one unit is.",
       "a": "The joule (J). One joule is the work done when a force of 1 N moves an object 1 m along its line.",
       "marks": 2,
       "points": ["**joule (J)**, or newton-metre", "1 N moving an object **1 m**"]
@@ -314,12 +318,23 @@
               "text": "(Physics only) Your course also asks you to show, with work done, why braking distance depends on speed squared."
             },
             {
-              "type": "list",
-              "items": [
-                "To stop a vehicle, the brakes must do work equal to its **kinetic energy**.",
-                "So braking force × braking distance = ½ × m × v².",
-                "For the same braking force, the braking distance is proportional to **v²**."
+              "type": "paragraph",
+              "text": "To stop a vehicle, the brakes must do work equal to its **kinetic energy**."
+            },
+            {
+              "type": "equation",
+              "label": "braking force × braking distance = kinetic energy",
+              "formula": "F × d = ½ × m × v²",
+              "arrows": [
+                { "point": "F", "label": "Braking force (N)" },
+                { "point": "d", "label": "Braking distance (m)" },
+                { "point": "m", "label": "Mass (kg)" },
+                { "point": "v", "label": "Speed before braking (m/s)" }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "So for the same braking force, the braking distance is proportional to **v²**."
             },
             {
               "type": "worked",
@@ -335,7 +350,7 @@
               "q": "(Physics only) A van's speed is tripled. The braking force is the same. What happens to its braking distance?",
               "options": ["It is 9 times longer", "It is 3 times longer", "It is 6 times longer"],
               "answer": 0,
-              "right": "Yes. The kinetic energy goes up by 3² = 9, so the brakes must work over 9 times the distance.",
+              "right": "Yes. The kinetic energy is 3² = 9 times bigger, so the brakes must work over 9 times the distance.",
               "wrong": "Not quite. The work needed equals the kinetic energy. How does that depend on speed?"
             }
           ]
