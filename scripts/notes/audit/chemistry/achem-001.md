@@ -16,4 +16,5 @@
 - [readability] aqa_alevel.e0.b10: the symbol Aᵣ appeared in the fraction below with nothing tying it to "relative atomic mass". The row now says "relative atomic mass, Aᵣ,".
 - [readability] s4.b5, aqa_alevel.e0.b10 and cambridge_alevel.e0.b3 rows: each block mixed leads that are whole sentences with leads the text carries on from. One lead in each changed so the block is built one way.
 - [left] s3.b13 practice: it can ask for ions that do not form (atomic number 11 with a 3+ charge). The arithmetic is right at both ends (11 and 1 give 10, 30 and 3 give 27) and no choice of ranges avoids it.
+- [left] aqa_alevel.e0.b2: the two ionisation equations sit inside the text of their steps, not in equation boxes. Each belongs to its step, and lifting them out would break the method up, so they stay.
 - [left] The `ocr_alevel` and `aqa_alevel` worked examples reword a few words of their questions; every number and all the context match the pack, so they stand.
