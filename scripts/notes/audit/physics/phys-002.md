@@ -12,3 +12,15 @@
 - [left] checks, question 3: toast is browned mostly by infrared from the wires. "By heating" fits the note's own meaning (hotter object to cooler one) and schemes in the pack take "by radiation / by heating" for the same kind of step, so the answer stands.
 
 Worked through and found right: the eight stores and four pathways against the two spec points that list them; the sort's nine items; the trail's order; all five rows of the situations table (after the change above); 3600 − 2900 = 700 J; 2000 − 1800 = 200 J and its check; the Sankey figure's "It draws" sentence against the worked example (2000 J in, 1800 J on, 200 J down); the multi-stage example (60 + 15 + 25 = 100 J); 1000 − 600 − 50 = 350 J; all six quick checks; all five checks; and the five worked examples against their questions and mark schemes, each tip included.
+
+## Check
+
+All 4 changes confirmed (5 values: the lead and the text of the s4.b6 row are one change).
+
+- s3.b2 row 3: right to drop "or elastic". A stretched or squashed thing pushes with a force that falls as it goes back, so it does not fit a row about a constant force. No question in the full pack sets a constant force beside an elastic store, and the pack's questions on someone speeding up under their own push take the chemical store. The other four rows read again and stand.
+- s4.b1 "Dissipated": the new wording keeps the energy in a store and agrees with the quick check and the checks that use the word.
+- s4.b6 row 1: the old row was false of the flow straight above it, where three boxes are transfers. The new row is true of each box in order and matches the flow's alt text. The general rule it replaced is not something any scheme in the full pack asks for.
+- `cambridge_igcse` worked example, answer point 3: now words the third marking point as its scheme does; the question, the other two points, the think lines and the tip match the pack.
+- No `[query]` lines to settle. The s3.b4 tip's `[left]` was looked up: one scheme in the full pack does ask for both the store and what happens to it, so the tip is true as worded.
+
+Signed 2026-12-10 (9d37b2297d).
