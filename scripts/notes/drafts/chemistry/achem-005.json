@@ -59,10 +59,10 @@
           "items": [
             { "emoji": "1️⃣", "lead": "Group 1:", "text": "lose one electron, **1+**: Na⁺, K⁺" },
             { "emoji": "2️⃣", "lead": "Group 2:", "text": "lose two, **2+**: Mg²⁺, Ca²⁺" },
-            { "emoji": "3️⃣", "lead": "Group 13:", "text": "lose three, **3+**: Al³⁺" },
-            { "emoji": "🔵", "lead": "Group 15:", "text": "gain three, **3−**: N³⁻" },
-            { "emoji": "🟢", "lead": "Group 16:", "text": "gain two, **2−**: O²⁻, S²⁻" },
-            { "emoji": "🟣", "lead": "Group 17:", "text": "gain one, **1−**: Cl⁻, Br⁻, I⁻" }
+            { "emoji": "3️⃣", "lead": "Group 13 (3):", "text": "lose three, **3+**: Al³⁺" },
+            { "emoji": "🔵", "lead": "Group 15 (5):", "text": "gain three, **3−**: N³⁻" },
+            { "emoji": "🟢", "lead": "Group 16 (6):", "text": "gain two, **2−**: O²⁻, S²⁻" },
+            { "emoji": "🟣", "lead": "Group 17 (7):", "text": "gain one, **1−**: Cl⁻, Br⁻, I⁻" }
           ]
         },
         { "type": "subheading", "text": "Ions you must know" },
@@ -134,7 +134,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "State symbols", "meaning": "(s) solid, (l) liquid, (g) gas, (aq) dissolved in water." }
+            { "term": "State symbols", "meaning": "(s) solid, (l) liquid, (g) gas, (aq) aqueous, which means dissolved in water." }
           ]
         },
         {
@@ -153,7 +153,7 @@
             { "lead": "Formulae", "text": "Write the correct formula of every reactant and product first." },
             { "lead": "Count", "text": "Count each kind of atom on both sides." },
             { "lead": "Balance", "text": "Change only the big numbers in front. Leave O and H till last if they turn up in several places.", "why": "Changing a small number makes a different substance." },
-            { "lead": "States", "text": "Add a state symbol to every species." }
+            { "lead": "States", "text": "Add a state symbol after every formula." }
           ]
         },
         {
@@ -172,7 +172,12 @@
         { "type": "subheading", "text": "Reactions you haven't met" },
         {
           "type": "paragraph",
-          "text": "The question gives you what you need. Name each product from the clues, write its formula, then balance. Calcium nitride and water make ammonia and calcium hydroxide: Ca₃N₂ + 6H₂O → 2NH₃ + 3Ca(OH)₂."
+          "text": "The question gives you what you need. Name each product from the clues, write its formula, then balance. For example, calcium nitride and water make ammonia and calcium hydroxide."
+        },
+        {
+          "type": "equation",
+          "label": "Calcium nitride and water",
+          "formula": "Ca₃N₂ + 6H₂O → 2NH₃ + 3Ca(OH)₂"
         },
         {
           "type": "tip",
@@ -226,6 +231,13 @@
           ]
         },
         {
+          "type": "list",
+          "items": [
+            "Split only dissolved ionic compounds and strong acids. Solids, liquids and gases stay whole.",
+            "Check the finished equation twice: the atoms balance, and the **total charge** is the same on both sides."
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
@@ -243,15 +255,8 @@
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Split only dissolved ionic compounds and strong acids. Solids, liquids and gases stay whole.",
-            "Check the finished equation twice: the atoms balance, and the **total charge** is the same on both sides."
-          ]
-        },
-        {
           "type": "tip",
-          "text": "An ionic equation with a spectator ion still in it gets no mark."
+          "text": "When a question asks for an ionic equation, mark schemes do not accept the full equation. Leave every spectator ion out."
         },
         {
           "type": "quick-check",
@@ -281,7 +286,7 @@
             { "term": "Amount of substance", "meaning": "How much of a substance there is, counted in particles. Symbol n, unit the **mole** (mol)." },
             { "term": "Mole", "meaning": "The amount of substance that holds exactly the Avogadro constant of particles." },
             { "term": "Avogadro constant", "meaning": "The number of particles per mole: 6.02 × 10²³ mol⁻¹. Its symbol is L or Nₐ." },
-            { "term": "Molar mass", "meaning": "The mass per mole of a substance, M, in **g mol⁻¹**. It has the same number as Mᵣ." }
+            { "term": "Molar mass", "meaning": "The mass per mole of a substance, M, in **g mol⁻¹**. It has the same number as the relative formula mass, Mᵣ." }
           ]
         },
         {
@@ -326,9 +331,9 @@
         {
           "type": "worked",
           "items": [
-            "How many atoms are in 9.0 g of water? M(H₂O) = 2 × 1.0 + 16.0 = 18.0 g mol⁻¹",
-            "n = 9.0 ÷ 18.0 = 0.50 mol",
-            "Molecules: 0.50 × 6.02 × 10²³ = 3.01 × 10²³",
+            "How many atoms are in 9.00 g of water? M(H₂O) = 2 × 1.0 + 16.0 = 18.0 g mol⁻¹",
+            "n = 9.00 ÷ 18.0 = 0.500 mol",
+            "Molecules: 0.500 × 6.02 × 10²³ = 3.01 × 10²³",
             "Each H₂O has 3 atoms: 3 × 3.01 × 10²³ = **9.03 × 10²³ atoms**"
           ]
         },
@@ -353,6 +358,14 @@
             "answer": { "formula": "m / 18 * 6.02", "unit": "× 10²³ molecules", "decimals": 2, "tolerance_percent": 1 },
             "working": ["n = {m} ÷ 18.0", "N = n × 6.02 × 10²³ = {answer} × 10²³ molecules"]
           }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What is the mass of one water molecule? One mole of water has a mass of 18.0 g and holds 6.02 × 10²³ molecules",
+            "Mass of one molecule = M ÷ L = 18.0 ÷ (6.02 × 10²³) = **2.99 × 10⁻²³ g**",
+            "The other way round, the mass of one particle × L gives the molar mass: 2.99 × 10⁻²³ × 6.02 × 10²³ = 18.0 g mol⁻¹"
+          ]
         },
         { "type": "subheading", "text": "Moles in equations" },
         {
@@ -594,7 +607,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A Roman numeral in a name gives the oxidation number of the metal. For a simple ion, that is its charge."
+              "text": "A Roman numeral in a name gives the oxidation number of the element just before it. For a simple ion, that is its charge."
             },
             {
               "type": "rows",

@@ -45,6 +45,10 @@
           "type": "definitions",
           "items": [
             {
+              "term": "Isotopes",
+              "meaning": "Atoms of the same element with different numbers of neutrons, so different masses."
+            },
+            {
               "term": "Relative atomic mass (Aᵣ)",
               "meaning": "The average mass of the atoms of an element, taking account of the abundance of each isotope."
             },
@@ -85,7 +89,7 @@
             {
               "emoji": "🎯",
               "lead": "The standard:",
-              "text": "an atom of **carbon-12** is given a mass of exactly 12."
+              "text": "an atom of **carbon-12** is given a mass of exactly 12, so 1/12 of that is exactly 1."
             },
             {
               "emoji": "⚖️",
@@ -142,7 +146,7 @@
             {
               "emoji": "🧲",
               "lead": "Closer to the common one:",
-              "text": "with two isotopes, Aᵣ sits nearer the mass of the **more abundant** one."
+              "text": "with two isotopes, Aᵣ sits nearer the mass of the **more abundant** one. Antimony's Aᵣ is nearer 121 than 123."
             },
             {
               "emoji": "↔️",
@@ -187,7 +191,7 @@
             },
             {
               "point": "% abundance",
-              "label": "Percentage of atoms that isotope"
+              "label": "Percentage of atoms of that isotope"
             }
           ]
         },
@@ -288,6 +292,10 @@
             {
               "wrong": "Forgetting to divide by 100",
               "right": "Check your answer lies **between** the smallest and largest mass."
+            },
+            {
+              "wrong": "Rounding the answer to a whole number",
+              "right": "If no rounding is asked for, keep **at least one decimal place**."
             }
           ]
         },
@@ -370,7 +378,7 @@
       "marks": 2,
       "points": [
         "The element has **isotopes** with different masses.",
-        "Aᵣ is an **average** weighted by their abundance."
+        "Aᵣ is an **average** that takes account of their abundance."
       ]
     },
     {
@@ -446,7 +454,7 @@
         "question": "Lithium has two naturally occurring isotopes, lithium-6 and lithium-7.\n\nA sample of lithium contains 7.59% of lithium-6 and 92.41% of lithium-7.\n\n**Calculate the relative atomic mass of lithium in this sample.**\n\nGive your answer to two decimal places. You must show your working.",
         "marks": 4,
         "think": [
-          "Multiply each mass by its percentage.",
+          "(Higher tier) Multiply each mass by its percentage.",
           "Add the two results, then divide by 100.",
           "Round to two decimal places only at the end."
         ],
@@ -478,7 +486,7 @@
           "Hydrogen: 10 × 1.0 = 10.0.",
           "48.0 + 10.0 + 16.0 = **74.0**."
         ],
-        "tip": "Units are ignored, so don't worry about leaving them off."
+        "tip": "A relative formula mass has no unit. Any unit you write is ignored."
       },
       "extra": [
         {
@@ -507,8 +515,8 @@
             {
               "type": "worked",
               "items": [
-                "Aᵣ: H = 1, O = 16.",
-                "Left side: 2 × (2 × 1) = 4, and O₂ = 2 × 16 = 32. 4 + 32 = 36.",
+                "Find the total relative formula mass on each side of the equation. Aᵣ: H = 1, O = 16.",
+                "Left side: 2H₂ = 2 × (2 × 1) = 4, and O₂ = 2 × 16 = 32. 4 + 32 = 36.",
                 "Right side: H₂O = (2 × 1) + 16 = 18. 2 × 18 = 36.",
                 "Both sides total 36, so mass is conserved."
               ]
@@ -538,7 +546,7 @@
       "worked_example": {
         "exemplar_id": "17ecd6ea-d41e-4d76-940e-daed14f0ab0a",
         "source": "CAMBRIDGE jun 2025, Paper 41, Q2(b)(ii)",
-        "question": "Atoms of the same element are known as isotopes.\n\nThe table shows the relative masses and the percentage abundances of the two isotopes in a sample of potassium.\n\nRelative mass 39: percentage abundance 90\n\nRelative mass 41: percentage abundance 10\n\n**Calculate the relative atomic mass of this sample of potassium to one decimal place.**",
+        "question": "The table shows the relative masses and the percentage abundances of the two isotopes in a sample of potassium.\n\nRelative mass 39: percentage abundance 90\n\nRelative mass 41: percentage abundance 10\n\n**Calculate the relative atomic mass of this sample of potassium to one decimal place.**",
         "marks": 2,
         "think": [
           "(Supplement) Multiply each relative mass by its percentage and add.",
@@ -583,6 +591,21 @@
               "answer": 0,
               "right": "Right. (50 × 1) + (53 × 2) = 156, and 156 ÷ 3 = 52.0.",
               "wrong": "Not quite. Divide by the ratio total, 1 + 2."
+            },
+            {
+              "type": "subheading",
+              "text": "Working backwards"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "(Supplement) Chlorine has isotopes of mass 35 and 37, and its Aᵣ is 35.5. Find the percentage of each isotope.",
+                "The gap between the two masses: 37 − 35 = 2.",
+                "How far Aᵣ is above 35: 35.5 − 35 = 0.5.",
+                "0.5 ÷ 2 = 0.25, so Aᵣ is a quarter of the way from 35 to 37. A quarter of the atoms, 25%, have mass 37.",
+                "100 − 25 = 75, so 75% of the atoms have mass 35.",
+                "Check: (35 × 75) + (37 × 25) = 3550, and 3550 ÷ 100 = 35.5."
+              ]
             }
           ]
         }
