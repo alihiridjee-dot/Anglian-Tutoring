@@ -13,3 +13,11 @@
 - [left] s3: the spring equation is asked for by two of the five courses. The stop tells every reader to pick it from an equation sheet, which the pack cannot confirm for the other three.
 
 Worked through and found right: 43.2 J; v = 5.0 m/s; the kinetic energy practice at both ends (3600 J and 22 400 J); 857.5 J; Δh = 2.0 m; the GPE practice at both ends (39.2 J and 940.8 J); 1.35 J; the spring practice at both ends (0.025 J and 9 J) and its 3 decimal places for every pair; the bar chart's "It draws" sentence (100, 50, 0 and 0, 50, 100) against 2 × 10 × 5 = 100 J and v = 10 m/s; the slider at its corners (1.6 J and 1.8 m/s; 49 000 J and 31.3 m/s) and at its starting values (980 J, 19.8 m/s); 7.5 kW h and 2.7 × 10⁷ J; 3.6 × 10⁶ J; 9.6 J; all eight quick checks; all five checks; both shared tips against the schemes they rest on; and the five worked examples line by line against their questions and mark schemes (4.2 m/s, 2240 J, 8 m/s, 5.9 m/s, 4.8 m/s).
+
+## Check
+
+All 7 changes confirmed.
+
+Checked for each: the new paragraph's 2 kg, 5 m and 10 N/kg against the chart's bars (100, 50, 0 and 0, 50, 100) and the three steps (100 J, v = 10 m/s), and in the page's code that a figure's alt text is never printed; the slider at 1 decimal place at its corners and its start (1.6 J, 980.0 J, 49,000.0 J, each exact, beside 1.8, 19.8 and 31.3 m/s); the two Supplement codes in the pack against the two equations now named; and "GPE", the limit of proportionality and the cancelling mass against every later line that uses them.
+
+Signed 2026-12-10 (4080960d20).
