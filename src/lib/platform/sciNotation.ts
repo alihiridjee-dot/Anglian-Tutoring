@@ -468,6 +468,18 @@ const UNDER_LABEL = /_(?:\{([^{}\s]{1,4})\}|([A-Z]|\d+|[a-z]+))/y;
 const OVER_LABEL = /\^(?:\{([^{}\s]{1,4})\}|([A-Za-z]|\d+))(?=_)/y;
 
 /**
+ * A label set low after an ordinary symbol: K_c, M_r, pK_a, ΔH_latt, ∆_rH,
+ * E_cell, I_DSS, S_N1, t_½. Papers print it small and low, and there is no
+ * small c, r or a to store, so the ingest and the question writer keep the
+ * underscore. The symbol is a capital (or Δ) at the end of at most three
+ * letters (pK, ΔH, TeF), or one small letter on its own (r_s, c_rms). So a
+ * word (file_name, my_file), a blank to fill in (______, H2O(___)) and an
+ * address (j_smith@, a_b.txt) are left as typed.
+ */
+const LOW_LABEL =
+  /(?<=(?<![\p{L}∆_])(?:[\p{L}∆]{0,2}[\p{Lu}∆]|\p{Ll}))_(?:\{([^{}\s]{1,6})\}|([A-Z][a-z]+(?![a-z])|[A-Z]+(?![A-Za-z])|[a-z]+(?![a-z])|\d+(?!\d)|[½∞]))(?![@_]|\.[A-Za-z0-9])/uy;
+
+/**
  * Text split into ordinary, subscript and superscript runs, each with
  * ordinary characters, so the page can draw the small ones in the site's own
  * font (the web fonts carry no subscript figures).
@@ -497,6 +509,13 @@ export function sciRuns(text: string, context = ""): SciRun[] {
       i = UNDER_LABEL.lastIndex;
       // A nuclide sits against its symbol: ²⁰⁶_X Pb is ²⁰⁶ₓPb.
       if (/^([A-Z]|\d+)$/.test(label) && s[i] === " " && /[A-Z]/.test(s[i + 1] ?? "")) i++;
+      continue;
+    }
+    LOW_LABEL.lastIndex = i;
+    const low = runs[runs.length - 1]?.kind === "text" ? LOW_LABEL.exec(s) : null;
+    if (low) {
+      push(low[1] ?? low[2], "sub");
+      i = LOW_LABEL.lastIndex;
       continue;
     }
     const ch = String.fromCodePoint(s.codePointAt(i)!);

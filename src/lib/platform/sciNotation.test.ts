@@ -308,10 +308,40 @@ describe("sciRuns", () => {
       { text: "Z", kind: "sub" },
       { text: "Y", kind: "text" },
     ]);
-    // An underscore anywhere else is left as typed.
+    // A word's underscore, and a lone ^ letter, are left as typed.
     expect(sciRuns("E_k and file_name and x^A")).toEqual([
-      { text: "E_k and file_name and x^A", kind: "text" },
+      { text: "E", kind: "text" },
+      { text: "k", kind: "sub" },
+      { text: " and file_name and x^A", kind: "text" },
     ]);
+  });
+
+  test("a label written with _ after a symbol is drawn low: K_c, M_r, pK_a, ∆_rH", () => {
+    const low = (text: string) =>
+      sciRuns(text)
+        .map((r) => (r.kind === "sub" ? `{${r.text}}` : r.text))
+        .join("");
+    expect(low("The equilibrium constant is K_c = [C] / [A].")).toBe(
+      "The equilibrium constant is K{c} = [C] / [A].",
+    );
+    expect(low("(M_r): 58.5, (A_r): 12, pK_a, K_sp, R_f, K_{c}")).toBe(
+      "(M{r}): 58.5, (A{r}): 12, pK{a}, K{sp}, R{f}, K{c}",
+    );
+    expect(low("∆_rH, Σ∆_fH(reactants), ΔH_lattᶿ, ΔS_system, ∆_vapH")).toBe(
+      "∆{r}H, Σ∆{f}H(reactants), ΔH{latt}ᶿ, ΔS{system}, ∆{vap}H",
+    );
+    expect(low("E_cell, E_k(max), L_Sun, E_Cu, I_DSS, S_N1, TeF_x, t_½, V_∞")).toBe(
+      "E{cell}, E{k}(max), L{Sun}, E{Cu}, I{DSS}, S{N}1, TeF{x}, t{½}, V{∞}",
+    );
+    expect(low("r_s and c_rms (θ_R)")).toBe("r{s} and c{rms} (θ{R})");
+    // Blanks, words and addresses keep every underscore.
+    for (const kept of [
+      "H2O(___) and ______ and C9H___",
+      "my_file, file_name, snake_case, README_FILE",
+      "j_smith@school.org and a_b.txt",
+    ])
+      expect(low(kept).replace(/[^_]/g, "")).toBe(kept.replace(/[^_]/g, ""));
+    expect(low("my_file, README_FILE")).toBe("my_file, README_FILE");
   });
 
   test("plain text is one run", () => {
