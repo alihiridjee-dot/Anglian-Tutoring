@@ -466,6 +466,13 @@ export type SciRun = { text: string; kind: "text" | "sub" | "sup" };
 const UNDER_LABEL = /_(?:\{([^{}\s]{1,4})\}|([A-Z]|\d+|[a-z]+))/y;
 /** The top half typed with ^ in front of one of those: ^A_Z X. */
 const OVER_LABEL = /\^(?:\{([^{}\s]{1,4})\}|([A-Za-z]|\d+))(?=_)/y;
+/**
+ * The constants chemistry writes with a letter below, typed with _ for the
+ * same reason (there is no small c, w or A to store): K_p, K_c, pK_a, K_sp,
+ * M_r, A_r, N_A. Only these, so any other underscore stays as typed.
+ */
+const CONSTANT_LABEL = /(?<![A-Za-z0-9_])(p?K|[AM]|N)_(sp|[abcpw]|r|A)(?![A-Za-z0-9_])/y;
+const CONSTANT_PAIRS = /^(p?K_(sp|[abcpw])|[AM]_r|N_A)$/;
 
 /**
  * Text split into ordinary, subscript and superscript runs, each with
@@ -497,6 +504,14 @@ export function sciRuns(text: string, context = ""): SciRun[] {
       i = UNDER_LABEL.lastIndex;
       // A nuclide sits against its symbol: ²⁰⁶_X Pb is ²⁰⁶ₓPb.
       if (/^([A-Z]|\d+)$/.test(label) && s[i] === " " && /[A-Z]/.test(s[i + 1] ?? "")) i++;
+      continue;
+    }
+    CONSTANT_LABEL.lastIndex = i;
+    const constant = CONSTANT_LABEL.exec(s);
+    if (constant && CONSTANT_PAIRS.test(constant[0])) {
+      push(constant[1], "text");
+      push(constant[2], "sub");
+      i = CONSTANT_LABEL.lastIndex;
       continue;
     }
     const ch = String.fromCodePoint(s.codePointAt(i)!);

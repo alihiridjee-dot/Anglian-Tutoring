@@ -314,6 +314,37 @@ describe("sciRuns", () => {
     ]);
   });
 
+  test("the constants written with _ (K_p, K_c, M_r, A_r, N_A) are drawn with their letter low", () => {
+    expect(sciRuns("K_p / atm⁻²")).toEqual([
+      { text: "K", kind: "text" },
+      { text: "p", kind: "sub" },
+      { text: " / atm", kind: "text" },
+      { text: "−2", kind: "sup" },
+    ]);
+    expect(sciRuns("(K_c), pK_a, K_sp, M_r and A_r, N_A.")).toEqual([
+      { text: "(K", kind: "text" },
+      { text: "c", kind: "sub" },
+      { text: "), pK", kind: "text" },
+      { text: "a", kind: "sub" },
+      { text: ", K", kind: "text" },
+      { text: "sp", kind: "sub" },
+      { text: ", M", kind: "text" },
+      { text: "r", kind: "sub" },
+      { text: " and A", kind: "text" },
+      { text: "r", kind: "sub" },
+      { text: ", N", kind: "text" },
+      { text: "A", kind: "sub" },
+      { text: ".", kind: "text" },
+    ]);
+    // Only those: a K_c-style answer, but not M_p, K_x, BK_p or K_pa.
+    expect(sciRuns("a K_c-style answer")[1]).toEqual({ text: "c", kind: "sub" });
+    expect(sciRuns("M_p K_x BK_p K_pa")).toEqual([{ text: "M_p K_x BK_p K_pa", kind: "text" }]);
+    // The stored text keeps its underscore, for the marker and emails.
+    expect(toSciNotation("K_p = p(NH₃)² / (p(N₂) × p(H₂)³)")).toBe(
+      "K_p = p(NH₃)² / (p(N₂) × p(H₂)³)",
+    );
+  });
+
   test("plain text is one run", () => {
     expect(sciRuns("Left blank")).toEqual([{ text: "Left blank", kind: "text" }]);
     expect(sciRuns("")).toEqual([]);
