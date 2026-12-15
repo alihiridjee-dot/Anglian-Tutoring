@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import {
+  concentrationFractions,
   insertSymbol,
   sciRuns,
   scriptTyped,
@@ -357,6 +358,55 @@ describe("sciRuns", () => {
     ]);
     // Only drawn small where it is stored small: an ordinary r is left alone.
     expect(sciRuns("Ar = 12")).toEqual([{ text: "Ar = 12", kind: "text" }]);
+  });
+});
+
+describe("concentrationFractions", () => {
+  /** Each fraction as {top|bottom}, so a case reads as one line. */
+  const stacked = (text: string) =>
+    concentrationFractions(toSciNotation(text))
+      .map((p) => (p.kind === "text" ? p.text : `{${p.top}|${p.bottom}}`))
+      .join("");
+
+  test("a K expression is stacked, as exam papers print it", () => {
+    expect(stacked("is K_c = [[Fe(SCN)]²⁺] / ([Fe³⁺][SCN⁻]).")).toBe(
+      "is K_c = {[[Fe(SCN)]²⁺]|[Fe³⁺][SCN⁻]}.",
+    );
+    expect(stacked("Kc = [NH₃]² ÷ ([N₂][H₂]³). The units")).toBe(
+      "Kc = {[NH₃]²|[N₂][H₂]³}. The units",
+    );
+    expect(stacked("K_c = [FeSCN²⁺(aq)] / ([Fe³⁺(aq)] × [SCN⁻(aq)])")).toBe(
+      "K_c = {[FeSCN²⁺(aq)]|[Fe³⁺(aq)] × [SCN⁻(aq)]}",
+    );
+    expect(stacked("K_a = [CH₃COO⁻ ][H⁺ ] / [CH₃COOH]")).toBe("K_a = {[CH₃COO⁻ ][H⁺ ]|[CH₃COOH]}");
+    expect(stacked("Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)")).toBe("Kc = {[C]ᶜ[D]ᵈ|[A]ᵃ[B]ᵇ}");
+    // Typed powers are tidied first.
+    expect(stacked("Kc = [NH3]^2/([N2][H2]^3)")).toBe("Kc = {[NH₃]²|[N₂][H₂]³}");
+    // The sum after it is left as written.
+    expect(stacked("The ratio = [HI]² / ([H₂][I₂]) = 0.64 / 0.010 = 64.")).toBe(
+      "The ratio = {[HI]²|[H₂][I₂]} = 0.64 / 0.010 = 64.",
+    );
+  });
+
+  test("keeps what was written between and after the halves", () => {
+    expect(concentrationFractions("[A] / ([B][C]) and [D]÷[E]")).toEqual([
+      { kind: "fraction", top: "[A]", bottom: "[B][C]", over: " / (", close: ")" },
+      { kind: "text", text: " and " },
+      { kind: "fraction", top: "[D]", bottom: "[E]", over: "÷", close: "" },
+    ]);
+  });
+
+  test("anything that is not concentrations over concentrations is left as written", () => {
+    for (const kept of [
+      "0.64 / 0.010 = 64",
+      "Award [1] / [2] marks",
+      "pH = −log[H⁺] / 2",
+      "([A][B])² / [C]",
+      "[A] / ([B][C])²",
+      "rate = k[A] and mol / dm³",
+      "x[A] / [B]",
+    ])
+      expect(concentrationFractions(kept)).toEqual([{ kind: "text", text: kept }]);
   });
 });
 

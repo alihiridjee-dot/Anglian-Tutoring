@@ -526,6 +526,50 @@ export function sciRuns(text: string, context = ""): SciRun[] {
   return runs;
 }
 
+/** A power on a concentration: [NH₃]², [C]ᶜ. */
+const POWER = "[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵃᵇᶜᵈᵉᶠᵍʰʲᵏˡᵐᵒᵖʳˢᵗᵘᵛʷˣʸᶻ]*";
+/**
+ * One concentration: a species in square brackets, with one bracket inside
+ * it at most ([[Fe(SCN)]²⁺]). It starts with a letter, so a mark, [1], is not one.
+ */
+const TERM = `\\[(?= *[A-Za-z[])(?:[^[\\]\\n]|\\[[^[\\]\\n]*\\]){1,40}\\]${POWER}`;
+/** Concentrations multiplied: [Fe³⁺][SCN⁻], [Fe³⁺(aq)] × [SCN⁻(aq)]. */
+const PRODUCT = `${TERM}(?: ?(?:[×·] ?)?${TERM})*`;
+const FRACTION = new RegExp(
+  `(?<![A-Za-z0-9\\])])(${PRODUCT})( *[/÷] *)(?:(\\( *)(${PRODUCT})( *\\))(?![⁰¹²³⁴-⁹])|(${PRODUCT}))`,
+  "g",
+);
+
+export type SciPiece =
+  | { kind: "text"; text: string }
+  /** `over` and `close` are what was written between and after (" / (", ")"). */
+  | { kind: "fraction"; top: string; bottom: string; over: string; close: string };
+
+/**
+ * Text with each concentration fraction taken out, so the page can stack it
+ * as exam papers print it: K_c = [C]² / ([A][B]) is [C]² over [A][B]. Both
+ * halves must be concentrations in square brackets and nothing else, so a
+ * sum (0.64 / 0.010) or a rate (mol / dm³) is left as written. Brackets
+ * round the bottom are dropped, since the bar does their work.
+ */
+export function concentrationFractions(text: string): SciPiece[] {
+  const pieces: SciPiece[] = [];
+  let from = 0;
+  for (const m of text.matchAll(FRACTION)) {
+    if (m.index > from) pieces.push({ kind: "text", text: text.slice(from, m.index) });
+    pieces.push({
+      kind: "fraction",
+      top: m[1],
+      bottom: m[4] ?? m[6],
+      over: m[2] + (m[3] ?? ""),
+      close: m[5] ?? "",
+    });
+    from = m.index + m[0].length;
+  }
+  if (from < text.length) pieces.push({ kind: "text", text: text.slice(from) });
+  return pieces;
+}
+
 /**
  * x₂ or x² pressed with text selected: the selection made small, or made
  * ordinary again if it already was. Characters with no small form (most

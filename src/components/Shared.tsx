@@ -28,7 +28,12 @@ import { motion, useReducedMotion } from "motion/react";
 
 import { cn } from "@/lib/utils";
 import { describeError } from "@/lib/platform/errors";
-import { sciRuns } from "@/lib/platform/sciNotation";
+import {
+  concentrationFractions,
+  sciRuns,
+  toSciNotation,
+  type SciRun,
+} from "@/lib/platform/sciNotation";
 import {
   isGap,
   isUnknown,
@@ -676,7 +681,42 @@ export function SciText({
   // Matched from the first space of a run only: tried from every one, a long
   // run of spaces froze the page.
   const shown = oneLine ? (text ?? "").replace(/(?<!\s)\s*\r?\n\s*/g, " ") : (text ?? "");
-  const runs = useMemo(() => sciRuns(shown, context), [shown, context]);
+  const pieces = useMemo(() => {
+    const maybe = !oneLine && shown.includes("[") && /[/÷]/.test(shown);
+    const tidy = maybe ? toSciNotation(shown, context) : "";
+    const split = tidy ? concentrationFractions(tidy) : [];
+    if (!split.some((p) => p.kind === "fraction")) return [sciRuns(shown, context)];
+    // Each piece read with the whole text, so it is written as it would be in place.
+    const near = context ? `${tidy}\n${context}` : tidy;
+    return split.map((p) =>
+      p.kind === "text"
+        ? sciRuns(p.text, near)
+        : { ...p, top: sciRuns(p.top, near), bottom: sciRuns(p.bottom, near) },
+    );
+  }, [shown, context, oneLine]);
+  return (
+    <>
+      {pieces.map((p, i) =>
+        Array.isArray(p) ? (
+          <Fragment key={i}>{drawRuns(p)}</Fragment>
+        ) : (
+          // A concentration fraction stacked, as exam papers print it. What
+          // was written between and after the halves (" / (", ")") is still
+          // there for a screen reader and a copy.
+          <span key={i} className="sci-frac">
+            <span>{drawRuns(p.top)}</span>
+            <span className="sr-only">{p.over}</span>
+            <span>{drawRuns(p.bottom)}</span>
+            <span className="sr-only">{p.close}</span>
+          </span>
+        ),
+      )}
+    </>
+  );
+}
+
+/** Science text's runs drawn: small figures in the surrounding face, line breaks kept. */
+function drawRuns(runs: SciRun[]): ReactNode[] {
   const out: ReactNode[] = [];
   for (let i = 0; i < runs.length; i++) {
     const r = runs[i];
@@ -705,7 +745,7 @@ export function SciText({
       );
     else out.push(<Fragment key={i}>{withBreaks(r.text)}</Fragment>);
   }
-  return <>{out}</>;
+  return out;
 }
 
 /** Text with each line break drawn as one. */
