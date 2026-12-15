@@ -3,126 +3,182 @@
   "concept_id": "bio-038",
   "subject": "biology",
   "title": "Factors affecting transpiration and the potometer",
-  "key_idea": "Transpiration is faster when it is warmer, brighter, windier or less humid. A potometer estimates the rate of transpiration from how far an air bubble moves as a shoot takes up water.",
+  "key_idea": "Transpiration is faster when it is **brighter, warmer, windier or less humid**. A **potometer** measures how fast a shoot takes up water, from how far an air bubble moves. Water uptake is a good estimate of transpiration.",
   "sections": [
     {
-      "heading": "What affects the rate of transpiration",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Four dials" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Four environmental factors change how fast water is lost from the leaves: light intensity, temperature, air movement and humidity."
+          "text": "Leaves lose water vapour all day, but not always at the same speed. Four conditions in the air speed it up or slow it down."
         },
         {
-          "type": "table",
-          "columns": ["Factor", "Effect on transpiration", "Why"],
-          "rows": [
-            [
-              "Higher light intensity",
-              "Faster",
-              "Photosynthesis happens and the stomata are open."
-            ],
-            ["Higher temperature", "Faster", "Evaporation is faster."],
-            [
-              "More air movement",
-              "Faster",
-              "Moving air blows the water vapour away from the leaf."
-            ],
-            [
-              "Lower humidity",
-              "Faster",
-              "A greater water vapour gradient between the leaf and the air."
-            ]
+          "type": "paragraph",
+          "text": "You need to explain each one, and to measure the effect with a potometer."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of washing drying on a line. It dries fastest on a warm, breezy, dry day, and slowest on a cold, still, damp one.",
+          "map": [
+            { "emoji": "🌡️", "lead": "A warm day:", "text": "higher temperature, so water evaporates faster." },
+            { "emoji": "🌬️", "lead": "A breeze:", "text": "air movement, which carries the damp air away." },
+            { "emoji": "🌫️", "lead": "Damp, misty air:", "text": "high humidity, which slows drying down." },
+            { "emoji": "☀️", "lead": "The one washing can't copy:", "text": "light opens the stomata, the leaf's pores." }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Rate of transpiration", "meaning": "How much water vapour a plant loses in a set time." },
+            { "term": "Humidity", "meaning": "How much water vapour the air already holds." },
+            { "term": "Concentration gradient", "meaning": "The difference in concentration between two places. The bigger it is, the faster diffusion is." },
+            { "term": "Potometer", "meaning": "Apparatus that measures how fast a cut shoot takes up water." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the washing-line picture, what does damp, misty air stand for?",
+          "options": ["High humidity", "Low temperature", "Bright light"],
+          "answer": 0,
+          "right": "Yes. Humid air already holds a lot of water vapour, so drying slows.",
+          "wrong": "Not quite. Which factor is about water already in the air?"
+        }
+      ]
+    },
+    {
+      "heading": "Light and temperature",
+      "stop": { "emoji": "☀️", "word": "Brighter, warmer, faster" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two factors that warm and light the leaf."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☀️", "lead": "Brighter light:", "text": "more stomata open, and wider, to let carbon dioxide in for photosynthesis. More water vapour diffuses out, so transpiration speeds up." },
+            { "emoji": "🌙", "lead": "Darkness:", "text": "no photosynthesis, so the stomata close. Very little water is lost." },
+            { "emoji": "🔥", "lead": "Warmer:", "text": "water molecules have more **kinetic energy**. They evaporate from the leaf cells and diffuse out faster." },
+            { "emoji": "❄️", "lead": "Cooler:", "text": "evaporation and diffusion slow down, so transpiration slows." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does water vapour leave a leaf faster at 30 °C than at 15 °C?",
+          "options": ["The water molecules have more kinetic energy", "Heat makes the xylem wider", "Warmth makes the leaf grow more stomata"],
+          "answer": 0,
+          "right": "Right. Faster-moving molecules evaporate and diffuse more quickly.",
+          "wrong": "Not quite. Think about how fast the water molecules move."
+        }
+      ]
+    },
+    {
+      "heading": "Wind and humidity",
+      "stop": { "emoji": "🌬️", "word": "Steep gradient" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two factors that change the air just outside the leaf. Both work through the concentration gradient of water vapour."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌬️", "lead": "More wind:", "text": "moving air carries away the water vapour around the stomata. The air there stays dry, so the gradient stays steep and transpiration speeds up." },
+            { "emoji": "🍃", "lead": "Still air:", "text": "water vapour builds up around the leaf, so the gradient is shallow and transpiration slows." },
+            { "emoji": "🌫️", "lead": "Higher humidity:", "text": "the air already holds a lot of water vapour, so there is less difference between inside and outside the leaf. Transpiration slows." },
+            { "emoji": "🏜️", "lead": "Dry air:", "text": "a big difference, a steep gradient, so water vapour diffuses out fast." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) Humidity, and explaining every factor by evaporation and the gradient, are Supplement if your course splits into Core and Supplement. If your course has no Supplement, they are core for you."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a change in conditions to see what happens to the rate of transpiration.",
+            "alt": "Pick a change in conditions to see what happens to the rate of transpiration, and why.",
             "prompt": "Pick a change in conditions",
             "result_labels": ["Rate of transpiration", "Why"],
             "options": [
-              {
-                "label": "Brighter light",
-                "results": ["Increases", "Stomata are open and photosynthesis happens."]
-              },
-              {
-                "label": "Darkness",
-                "results": [
-                  "Decreases to almost nothing",
-                  "No photosynthesis, so the stomata are closed. Very little water is lost."
-                ]
-              },
-              {
-                "label": "Warmer",
-                "results": ["Increases", "Evaporation is faster."]
-              },
-              {
-                "label": "Cooler",
-                "results": [
-                  "Decreases",
-                  "Evaporation is slower, and the stomata are almost closed."
-                ]
-              },
-              {
-                "label": "Windier",
-                "results": ["Increases", "Moving air blows water vapour away from the leaf."]
-              },
-              {
-                "label": "More humid",
-                "results": [
-                  "Decreases",
-                  "A smaller water vapour gradient between the leaf and the air."
-                ]
-              }
+              { "label": "Brighter light", "results": ["Increases", "More stomata open for photosynthesis, so more water vapour diffuses out."] },
+              { "label": "Darkness", "results": ["Falls to almost nothing", "No photosynthesis, so the stomata close."] },
+              { "label": "Warmer", "results": ["Increases", "Water molecules have more kinetic energy, so they evaporate and diffuse faster."] },
+              { "label": "Cooler", "results": ["Decreases", "Water molecules have less kinetic energy, so evaporation and diffusion are slower."] },
+              { "label": "Windier", "results": ["Increases", "Water vapour is blown away from the leaf, keeping the gradient steep."] },
+              { "label": "More humid", "results": ["Decreases", "The air holds more water vapour, so the gradient is shallower."] }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Stomata are almost closed at night, so less water is lost.",
-            "The upper surface of a leaf is warmer, drier, more exposed to wind and has more light, so it has fewer stomata.",
-            "Answers should be comparative: say faster or slower, more or less."
+            { "wrong": "Cold makes the stomata close", "right": "Cold slows evaporation and diffusion. Darkness or a shortage of water closes stomata" },
+            { "wrong": "Wind blows the water out of the leaf", "right": "Wind removes the water vapour outside the leaf, which keeps the gradient steep" },
+            { "wrong": "Humid air makes the plant take in water through its leaves", "right": "Humid air just means less water vapour is lost" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "More light, higher temperature, more wind and lower humidity all increase the rate of transpiration.",
-            "In the dark the stomata close, so there is very little transpiration.",
-            "Always give a comparative answer and a reason."
-          ]
+          "type": "tip",
+          "text": "One mark scheme asks for a comparison. Write \"more water evaporates\" or \"faster\", not just \"water evaporates\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "A clear plastic bag is sealed over a potted plant. Over the next hour, what happens to its rate of transpiration?",
+          "options": ["It falls, as humid air builds up in the bag", "It rises, as the bag traps light", "It stays the same"],
+          "answer": 0,
+          "right": "Yes. The vapour cannot escape, so the gradient becomes shallow.",
+          "wrong": "Not quite. Where does the water vapour go inside a sealed bag?"
         }
       ]
     },
     {
-      "heading": "Measuring water uptake with a potometer",
+      "heading": "The potometer",
+      "stop": { "emoji": "🧪", "word": "Bubble on the move" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A potometer measures how much water a shoot takes up. Water uptake is used to estimate the rate of transpiration. It is not exactly the same, because a little of the water is used in photosynthesis or kept in the cells."
+          "text": "This stop shows how a potometer works. As the shoot loses water from its leaves, it draws water in at the cut end, and an air bubble in a narrow tube moves along."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The parts of a potometer in the order the water travels: a reservoir of water, a narrow capillary tube with an air bubble and a scale, then the cut shoot sealed into the top, which loses water vapour from its leaves.",
+            "stops": [
+              { "emoji": "🫙", "label": "Reservoir", "word": "Resets the bubble" },
+              { "emoji": "📏", "label": "Capillary tube", "word": "Bubble and scale" },
+              { "emoji": "🌿", "label": "Cut shoot", "word": "Draws water in" },
+              { "emoji": "💨", "label": "Leaves", "word": "Lose water vapour" }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Set up",
-              "text": "Fit a cut shoot into the potometer. Fill the apparatus with water and put an air bubble in the capillary tube."
-            },
-            {
-              "lead": "Start",
-              "text": "Position the bubble at 0 mm. Record the position of the bubble every minute."
-            },
-            {
-              "lead": "Change one factor",
-              "text": "Repeat in different conditions, such as moist air or dry air, or with a fan on or off."
-            },
-            {
-              "lead": "Compare",
-              "text": "The further the bubble moves in a given time, the faster the water uptake."
-            }
+            { "lead": "Cut under water", "text": "Cut the shoot under water and fit it into the potometer under water.", "why": "This stops air getting into the xylem and blocking the flow." },
+            { "lead": "Seal", "text": "Seal the joints with petroleum jelly and dry the leaves.", "why": "The apparatus must be airtight and watertight." },
+            { "lead": "Set the bubble", "text": "Let one air bubble into the capillary tube and move it to zero with the reservoir tap." },
+            { "lead": "Measure", "text": "Record how far the bubble moves in a set time, such as 5 minutes." },
+            { "lead": "Change one factor", "text": "Change one condition, such as a fan's speed. Keep the others the same.", "why": "Then any change in the rate is caused by that one factor." },
+            { "lead": "Repeat", "text": "Take at least three readings in each condition and find the mean." }
           ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "To change light intensity, move a lamp. Put a **heat sink**, a clear tank of water, between the lamp and the shoot. It absorbs heat, so the temperature stays the same.",
+            "Narrow tubing makes the bubble move a long way for a small volume of water, so changes are easier to measure."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A potometer measures **water uptake**, not water loss. A little of the water taken up is used in photosynthesis or kept in the cells. So uptake is a close estimate of transpiration, not an exact measure."
         },
         {
           "type": "diagram",
@@ -132,52 +188,45 @@
             "alt": "A line graph of the distance the air bubble moved against time over 5 minutes. With the fan on the bubble moves 10 mm each minute and with the fan off it moves 5 mm each minute, so water uptake is faster with the fan on.",
             "brief": {
               "kind": "line-graph",
-              "x": {
-                "title": "time in minutes",
-                "min": 0,
-                "max": 5,
-                "step": 1
-              },
-              "y": {
-                "title": "distance bubble moved in mm",
-                "min": 0,
-                "max": 50,
-                "step": 10
-              },
+              "x": { "title": "time in minutes", "min": 0, "max": 5, "step": 1 },
+              "y": { "title": "distance bubble moved in mm", "min": 0, "max": 50, "step": 10 },
               "series": [
-                {
-                  "name": "fan on",
-                  "points": [
-                    [0, 0],
-                    [1, 10],
-                    [2, 20],
-                    [3, 30],
-                    [4, 40],
-                    [5, 50]
-                  ]
-                },
-                {
-                  "name": "fan off",
-                  "points": [
-                    [0, 0],
-                    [1, 5],
-                    [2, 10],
-                    [3, 15],
-                    [4, 20],
-                    [5, 25]
-                  ]
-                }
+                { "name": "fan on", "points": [[0, 0], [1, 10], [2, 20], [3, 30], [4, 40], [5, 50]] },
+                { "name": "fan off", "points": [[0, 0], [1, 5], [2, 10], [3, 15], [4, 20], [5, 25]] }
               ]
             }
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Capillary tubing is narrow, so the bubble moves further and a small change in volume is easier to see.",
-            "Control the other variables: temperature, light intensity and wind.",
-            "A heat sink between the lamp and the plant absorbs heat, so the temperature stays constant.",
-            "Repeat readings and find a mean. An anomalous reading does not fit the pattern."
+          "type": "quick-check",
+          "q": "What does a potometer actually measure?",
+          "options": ["How fast the shoot takes up water", "Exactly how much water vapour the leaves lose", "How fast sugar moves down the stem"],
+          "answer": 0,
+          "right": "Right. It measures uptake, which is a close estimate of water loss.",
+          "wrong": "Not quite. The bubble moves as water enters the cut end of the shoot."
+        }
+      ]
+    },
+    {
+      "heading": "Working out the rate",
+      "stop": { "emoji": "🧮", "word": "Divide by time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop turns potometer and mass readings into rates. A rate is always an amount divided by the time it took."
+        },
+        {
+          "type": "subheading",
+          "text": "From the bubble"
+        },
+        {
+          "type": "equation",
+          "label": "Rate of water uptake from distance",
+          "formula": "rate = distance moved by bubble ÷ time",
+          "arrows": [
+            { "point": "rate", "label": "Rate (mm per minute)" },
+            { "point": "distance moved by bubble", "label": "Distance (mm)" },
+            { "point": "time", "label": "Time (minutes)" }
           ]
         },
         {
@@ -185,94 +234,116 @@
           "label": "Volume of water taken up",
           "formula": "volume = π × r² × l",
           "arrows": [
-            {
-              "point": "volume",
-              "label": "Cubic millimetres (mm³)"
-            },
-            {
-              "point": "r",
-              "label": "Tube radius: half the diameter (mm)"
-            },
-            {
-              "point": "l",
-              "in": "× l",
-              "label": "Distance the bubble moves (mm)"
-            }
+            { "point": "volume", "label": "Volume (mm³)" },
+            { "point": "r", "label": "Radius of tube: half the diameter (mm)" },
+            { "point": "l", "in": "× l", "label": "Distance the bubble moves (mm)" }
           ]
         },
         {
-          "type": "equation",
-          "label": "Rate of water uptake",
-          "formula": "rate = volume of water taken up ÷ time",
-          "arrows": [
-            {
-              "point": "rate",
-              "label": "Cubic millimetres per minute (mm³/min)"
-            },
-            {
-              "point": "time",
-              "label": "Minutes"
-            }
+          "type": "paragraph",
+          "text": "A capillary tube is 0.8 mm across. The bubble moves 45 mm in 3 minutes. Find the rate of water uptake."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "By distance: 45 ÷ 3 = 15 mm per minute",
+            "Radius = 0.8 ÷ 2 = 0.4 mm, so r² = 0.4 × 0.4 = 0.16 mm²",
+            "Volume = 3.14 × 0.16 × 45 = 22.608 mm³",
+            "By volume: 22.608 ÷ 3 = 7.536 mm³ per minute",
+            "Round only at the end: 7.5 mm³ per minute"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the volume of water taken up from the distance the bubble moved.",
-            "question": "A potometer has a capillary tube of diameter **{D} mm**. The air bubble moves **{L} mm**. Calculate the volume of water taken up by the plant. Use π = 3.14.",
+            "alt": "Practise finding the rate of water uptake in mm³ per minute from the tube's diameter, the distance the bubble moved and the time.",
+            "question": "A potometer's capillary tube is **{D} mm** across. The bubble moves **{L} mm** in **{t} minutes**. Calculate the rate of water uptake in mm³ per minute. Use π = 3.14 and give your answer to 2 decimal places.",
             "variables": [
-              {
-                "id": "D",
-                "min": 1,
-                "max": 2,
-                "step": 0.5
-              },
-              {
-                "id": "L",
-                "min": 30,
-                "max": 90,
-                "step": 2
-              }
+              { "id": "D", "min": 0.6, "max": 1.2, "step": 0.2 },
+              { "id": "L", "min": 25, "max": 95, "step": 5 },
+              { "id": "t", "min": 2, "max": 5, "step": 1 }
             ],
-            "answer": {
-              "formula": "3.14 * (D / 2) ^ 2 * L",
-              "unit": "mm³",
-              "decimals": 2
-            },
+            "answer": { "formula": "3.14 * (D / 2) ^ 2 * L / t", "unit": "mm³ per minute", "decimals": 2 },
             "working": [
-              "Radius = diameter ÷ 2 = {D} ÷ 2",
-              "Volume = π × r² × l",
-              "Volume = 3.14 × ({D} ÷ 2)² × {L} = **{answer}**"
+              "Radius = {D} ÷ 2",
+              "Volume = 3.14 × ({D} ÷ 2)² × {L} mm³",
+              "Rate = volume ÷ {t} = **{answer}**"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A potometer measures water uptake from how far the bubble moves.",
-            "Change one factor at a time and control the others.",
-            "Volume = π × r² × l, with the radius half the diameter."
+          "type": "subheading",
+          "text": "From the mass"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also weigh a shoot or a potted plant. Seal a bag over the pot first, so water lost from the soil is not counted. Any mass lost is water lost from the leaves."
+        },
+        {
+          "type": "equation",
+          "label": "Percentage change in mass",
+          "formula": "percentage change = (change in mass ÷ starting mass) × 100",
+          "arrows": [
+            { "point": "change in mass", "label": "Final mass − starting mass (g)" },
+            { "point": "starting mass", "label": "Mass at the start (g)" }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A leafy shoot weighs 20.0 g. Four hours later it weighs 18.5 g."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Change in mass = 18.5 − 20.0 = −1.5 g",
+            "Percentage change = −1.5 ÷ 20.0 × 100 = −7.5%",
+            "Rate of water loss = 1.5 ÷ 4 = 0.375 g per hour"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the diameter as r", "right": "Halve the diameter to get the radius first" },
+            { "wrong": "Rounding the volume, then dividing by the time", "right": "Keep every figure until the last line, then round" },
+            { "wrong": "Dividing the change by the final mass", "right": "Divide by the starting mass" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A potometer bubble moves 24 mm in 3 minutes. What is the rate of water uptake?",
+          "options": ["8 mm per minute", "72 mm per minute", "27 mm per minute"],
+          "answer": 0,
+          "right": "Yes. 24 ÷ 3 = 8 mm per minute.",
+          "wrong": "Not quite. Rate is the distance divided by the time."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give two factors that affect the rate of water loss from leaves, other than temperature.",
-      "a": "Any two from: humidity, air movement (wind), light intensity.",
-      "marks": 2
+      "q": "Two identical leafy shoots are left for an hour. One is in a steamy bathroom just after a hot shower. The other is in a dry room with an open window. Explain which shoot takes up more water.",
+      "a": "The shoot in the dry room. The air there holds less water vapour, so the concentration gradient between the inside of the leaf and the air is steeper. Water vapour diffuses out faster, so more water is drawn up.",
+      "marks": 3,
+      "points": ["The shoot in the **dry** room takes up more.", "Lower humidity gives a steeper **concentration gradient** of water vapour.", "So water vapour diffuses out faster and more water is drawn up."]
     },
     {
-      "q": "The air bubble in a potometer would not move in the dark. Explain why.",
-      "a": "There is no photosynthesis, so the stomata are closed. So there is no (or very little) transpiration.",
-      "marks": 3
+      "q": "Explain why the shoot is cut and fitted into a potometer under water.",
+      "a": "Cutting in air lets air into the xylem. An air bubble in the xylem blocks the flow of water up the shoot.",
+      "marks": 2,
+      "points": ["Stops **air** entering the xylem.", "Air in the xylem would block the flow of water."]
     },
     {
-      "q": "Explain why narrow tubing is used in a potometer.",
-      "a": "The air bubble moves further in a given time, so a small change in volume is easier to see.",
-      "marks": 2
+      "q": "A potometer tube has a radius of 0.25 mm. The bubble moves 40 mm in 5 minutes. Calculate the rate of water uptake in mm³ per minute. Use π = 3.14.",
+      "a": "Volume = 3.14 × 0.0625 × 40 = 7.85 mm³. Rate = 7.85 ÷ 5 = 1.57 mm³ per minute.",
+      "marks": 3,
+      "points": ["r² = 0.25 × 0.25 = 0.0625", "Volume = 3.14 × 0.0625 × 40 = 7.85 mm³", "Rate = 7.85 ÷ 5 = **1.57 mm³ per minute**"]
+    },
+    {
+      "q": "A cut leafy shoot has a mass of 12.5 g. After 5 hours in a warm room its mass is 11.5 g. Calculate the percentage change in its mass.",
+      "a": "Change = 11.5 − 12.5 = −1.0 g. Percentage change = −1.0 ÷ 12.5 × 100 = −8%.",
+      "marks": 2,
+      "points": ["Change in mass = 11.5 − 12.5 = −1.0 g", "−1.0 ÷ 12.5 × 100 = **−8%** (a loss of 8%)"]
     }
   ],
   "boards": {
@@ -281,79 +352,37 @@
       "worked_example": {
         "exemplar_id": "2f80492c-d690-4be6-9fdd-ba5fb627a29e",
         "source": "AQA jun 2019, Paper 1 (H), Q03.6",
-        "question": "A student used a potometer to investigate the rate of water uptake in a plant shoot. As the shoot takes in water the air bubble moves. The investigations were carried out in daylight. The air bubble would not move if the investigations were done in the dark. Explain why.",
+        "question": "A student used a potometer to investigate the rate of water uptake in a plant shoot.\n\nAs the shoot takes in water the air bubble moves.\n\nThe investigations were carried out in daylight.\n\nThe air bubble would not move if the investigations were done in the dark.\n\n**Explain why.**",
         "marks": 3,
-        "answer_points": [
-          "There is no photosynthesis, because plants need light for photosynthesis.",
-          "So the stomata are closed, because no carbon dioxide is needed.",
-          "So there is no transpiration (or very little water is lost)."
+        "think": [
+          "What does a plant need light for?",
+          "So what happens to the stomata in the dark?",
+          "So what happens to water loss, and to uptake?"
         ],
-        "tip": "Link the three steps in order: no light, stomata closed, no transpiration."
-      },
-      "extra": [
-        {
-          "heading": "Practical: water loss measured by mass",
-          "blocks": [
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Set up",
-                  "text": "Seal a plastic bag around the pot of a potted plant. Then any water lost comes from the plant, not the soil."
-                },
-                {
-                  "lead": "Weigh",
-                  "text": "Place the plant on a balance and record its mass."
-                },
-                {
-                  "lead": "Record",
-                  "text": "Record the mass again at regular times, such as every hour."
-                },
-                {
-                  "lead": "Calculate",
-                  "text": "Mass of water lost = starting mass − later mass."
-                },
-                {
-                  "lead": "Compare",
-                  "text": "Repeat with similar plants in different conditions, such as different temperatures."
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Rate of water loss",
-              "formula": "rate of water loss = mass of water lost ÷ time",
-              "arrows": [
-                {
-                  "point": "rate of water loss",
-                  "label": "Grams per hour"
-                },
-                {
-                  "point": "mass of water lost",
-                  "label": "Grams (g)"
-                },
-                {
-                  "point": "time",
-                  "label": "Hours"
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "There is no **photosynthesis**, because plants need light for it.",
+          "So the **stomata** are closed, as no carbon dioxide is needed.",
+          "So there is no transpiration, or very little water is lost."
+        ],
+        "tip": "Three linked steps, one mark each: no light, stomata closed, no transpiration."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 6.12", "EDEX 6.13"],
       "worked_example": {
         "exemplar_id": "14d865a2-767a-45bc-b963-0cbafc6dffe5",
         "source": "EDEXCEL jun 2022, Paper 2 (F), Q8(c)(ii)",
-        "question": "A scientist investigated how the flow of air affected the rate of transpiration in a plant. A fan was used to change the flow of air. The volume of water taken up by the plant was measured. Give one reason why the volume of water taken up by the plant was also measured when the fan was not switched on.",
+        "question": "A scientist investigated how the flow of air affected the rate of transpiration in a plant.\n\nA fan was used to change the flow of air.\n\nThe volume of water taken up by the plant was measured.\n\n**Give one reason why the volume of water taken up by the plant was also measured when the fan was not switched on.**",
         "marks": 1,
-        "answer_points": [
-          "To compare the effect (of the fan with no fan).",
-          "As a control, or to get a baseline measurement."
+        "think": [
+          "What would you compare the fan readings with?",
+          "That reading is the control."
         ],
-        "tip": "Either answer scores the mark. Say the reading with no fan is what the other readings are compared with."
+        "answer_points": [
+          "To compare the effect of the fan with no fan,",
+          "or as a control, or to get a baseline measurement."
+        ],
+        "tip": "Any one of these scores the mark."
       }
     },
     "ocr": {
@@ -361,67 +390,58 @@
       "worked_example": {
         "exemplar_id": "bac65d6a-90e8-475e-a409-0bf44e2c2cf9",
         "source": "OCR nov 2020, Paper 3, Q19(b)(i)",
-        "question": "A simple potometer is used to investigate the effect of light intensity on transpiration rates. The mean distance the gas bubble moved along the tube at 10 cm from the light was 72 mm. The diameter of the narrow tube was 1 mm. Calculate the volume of water taken up by the plant. Use the equation: volume = πr²l, where r is the radius of the tube and l is the distance the bubble moves. π = 3.14. Give your answer to 2 significant figures.",
+        "question": "A simple potometer can be used to investigate the effect of light intensity on transpiration rates.\n\nThe mean distance the gas bubble moved along the tube at 10 cm from the light was 72 mm.\n\nThe diameter of the narrow tube was 1 mm.\n\n**Calculate the volume of water taken up by the plant.**\n\nUse the equation: volume = πr²l, where r is the radius of the tube and l is the distance the bubble moves. π = 3.14.\n\nGive your answer to 2 significant figures.",
         "marks": 3,
-        "answer_points": [
-          "Radius = 0.5 mm.",
-          "Volume = 3.14 × 0.5² × 72 = 56.52 mm³.",
-          "Volume = 57 mm³ (2 significant figures)."
+        "think": [
+          "The question gives the diameter. Halve it for r.",
+          "Put r and l into πr²l.",
+          "Round to 2 significant figures only at the end."
         ],
-        "tip": "Using 1.0 as the radius gives 226.08, or 230 when rounded. These score only 1 and 2 marks. Rounding correctly to 2 significant figures earns a mark."
+        "answer_points": [
+          "r = 1 ÷ 2 = 0.5 mm",
+          "Volume = 3.14 × 0.5² × 72 = 56.52 mm³",
+          "Volume = **57 mm³** to 2 significant figures"
+        ],
+        "tip": "Using 1.0 as the radius gives 226.08, which earns 1 mark, or 230, which earns 2. Halve the diameter first."
       },
       "extra": [
         {
-          "heading": "Percentage change in mass",
+          "heading": "Counting stomata per mm²",
+          "stop": { "emoji": "🔬", "word": "Density of pores" },
           "blocks": [
             {
-              "type": "equation",
-              "label": "Percentage change in mass",
-              "formula": "percentage change in mass = (change in mass ÷ starting mass) × 100",
-              "arrows": [
-                {
-                  "point": "change in mass",
-                  "in": "(change in mass",
-                  "label": "Final mass − starting mass (g)"
-                },
-                {
-                  "point": "starting mass",
-                  "label": "Grams (g)"
-                }
-              ]
+              "type": "paragraph",
+              "text": "Your course may ask you to find **stomatal density**, the number of stomata per mm² of leaf surface."
             },
-            {
-              "type": "list",
-              "items": [
-                "A positive answer is a percentage gain in mass. A negative answer is a percentage loss.",
-                "A plant shoot that loses water by transpiration loses mass."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Practical: stomatal density",
-          "blocks": [
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Make an impression",
-                  "text": "Paint clear nail varnish on the leaf surface and leave it to dry. Peel it off and view it with a light microscope."
-                },
-                {
-                  "lead": "Area",
-                  "text": "Find the area of the field of view using area = π × r², where r is half the diameter."
-                },
-                {
-                  "lead": "Count",
-                  "text": "Count the stomata in several different zones of the leaf. Find the mean number in one field of view."
-                },
-                {
-                  "lead": "Calculate",
-                  "text": "Stomatal density = mean number of stomata ÷ area of the field of view. It is measured in stomata per mm²."
-                }
+                { "lead": "Peel", "text": "Paint clear nail varnish on the leaf, let it dry, peel it off and look at it under a light microscope." },
+                { "lead": "Area", "text": "Work out the area of the field of view with area = π × r², where r is half the diameter of the field of view." },
+                { "lead": "Count", "text": "Count the stomata in several zones of the leaf and find the mean." },
+                { "lead": "Divide", "text": "Stomatal density = mean number of stomata ÷ area of the field of view." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A field of view is 0.40 mm across. Three zones hold 18, 22 and 20 stomata."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "r = 0.40 ÷ 2 = 0.20 mm",
+                "Area = 3.14 × 0.20 × 0.20 = 0.1256 mm²",
+                "Mean = (18 + 22 + 20) ÷ 3 = 20 stomata",
+                "Density = 20 ÷ 0.1256 = 159.2 stomata per mm², or 159 to 3 significant figures"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why count stomata in several zones of the leaf, not just one?",
+              "options": ["The number varies across a leaf, so a mean is more reliable", "One zone is too small to see", "Stomata move between zones"],
+              "answer": 0,
+              "right": "Yes. A mean of several zones evens out the variation.",
+              "wrong": "Not quite. Would every part of a leaf have exactly the same number?"
             }
           ]
         }
@@ -432,63 +452,54 @@
       "worked_example": {
         "exemplar_id": "9f3c87d2-3640-449f-af85-dee08d6f4ff2",
         "source": "CAMBRIDGE nov 2024, Paper 61, Q2",
-        "question": "Water moves up the stem in xylem vessels as a column of water molecules as a result of transpiration. A celery stalk with its leaves attached can be used to investigate the movement of water in a plant, using a coloured dye. Plan an investigation to determine the effect of temperature on the rate of movement of a coloured dye through celery stalks.",
+        "question": "In plants, water moves up the stem in xylem vessels as a column of water molecules as a result of transpiration.\n\nA celery stalk that still has its leaves attached can be used to investigate the movement of water in a plant. A coloured dye in the water shows up in the xylem vessels.\n\n**Plan an investigation to determine the effect of temperature on the rate of movement of a coloured dye through celery stalks.**",
         "marks": 6,
-        "answer_points": [
-          "Use at least two different temperatures (independent variable).",
-          "Measure the time for the dye to reach the leaves or a set distance, or the distance moved by the dye in a set time (dependent variable).",
-          "Describe a method of keeping the air at each temperature.",
-          "Slice the end off the celery before putting it in the dye, or cut sections with a knife to see how far the dye has moved.",
-          "Keep constant: wind speed, humidity, light intensity, size of celery stalk, number of leaves, type of celery, and the colour, concentration and volume of the dye.",
-          "Do at least two replicates at each temperature.",
-          "Give a suitable safety precaution, such as cutting on a flat surface or wearing goggles."
+        "think": [
+          "What will you change, and what will you measure?",
+          "How will you hold each temperature, and how will you see the dye?",
+          "What must stay the same, and how will you make it reliable and safe?"
         ],
-        "tip": "Marks are given for the variable changed, the variable measured, method detail, variables kept constant, repeats and safety. Any six points score."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) Explain each effect by what happens to the water vapour in and around the leaf."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Higher temperature: water molecules have more kinetic energy, so they evaporate and diffuse out faster.",
-                "More wind: moving air carries away the humid air at the stomata, which keeps a steep concentration gradient for diffusion.",
-                "Higher humidity: the air already holds a lot of water vapour, so the gradient is shallower and transpiration is slower."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Use at least two different temperatures.",
+          "Measure the time for the dye to reach the leaves or a set distance, or the distance the dye moves in a set time, or the number of cut sections with dye.",
+          "Say how each air temperature is kept, for example in a water bath or incubator.",
+          "Slice the end off each stalk before putting it in the dye, or cut sections with a knife or scalpel.",
+          "Keep constant: wind speed, humidity, light intensity, size of stalk, number of leaves, type and age of celery, and the colour, concentration and volume of dye.",
+          "Do two or more replicates at each temperature.",
+          "Give a safety step, such as cutting on a flat surface, away from your body."
+        ],
+        "tip": "Up to three marks come from variables kept constant. The rest need the variable you change, what you measure, method detail, repeats and safety."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 2.57B", "IGCSE 2.58B"],
       "worked_example": {
         "exemplar_id": "999a5351-e215-4db9-8c3f-248e76feca58",
         "source": "EDEXCEL nov 2020, Paper 2 (B), Q6(b)",
-        "question": "Describe how you could determine the rate of water loss from a leafy shoot.",
+        "question": "**Describe how you could determine the rate of water loss from a leafy shoot.**",
         "marks": 4,
+        "think": [
+          "Name the apparatus.",
+          "Say how you set it up so it works.",
+          "Say what you measure, over what time, and how you make it reliable."
+        ],
         "answer_points": [
-          "Use a potometer (bubble or weight potometer).",
-          "Cut the shoot under water, dry the leaves, and put mineral oil on the surface of the water.",
-          "Measure the distance moved by the bubble, the mass lost, or the change in volume of water.",
-          "Measure it over a set time.",
+          "Use a **potometer**, either a bubble potometer or a weight potometer.",
+          "Cut the shoot under water, dry the leaves, or put mineral oil on the water surface.",
+          "Measure the distance the bubble moves, the mass lost, or the change in volume of water,",
+          "in a set **time**.",
           "Repeat and calculate a mean rate."
         ],
-        "tip": "Any four points score."
+        "tip": "Any four score. Giving a rate unit, such as mm per minute or g per hour, also earns the time mark."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "39deadc2-70b2-4466-bcb8-b34c34abf5c1",
       "83f00c44-b5ed-475c-95d7-f78e57b411bb",

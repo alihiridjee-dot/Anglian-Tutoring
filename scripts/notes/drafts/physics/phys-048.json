@@ -3,319 +3,255 @@
   "concept_id": "phys-048",
   "subject": "physics",
   "title": "Required practical: force and extension of a spring",
-  "key_idea": "Hang weights on a spring, measure how far it stretches, and plot force against extension. The line is straight up to the limit of proportionality, and its gradient gives the spring constant. The work done is stored as elastic potential energy.",
+  "key_idea": "Hang weights on a spring one at a time and measure the **extension** each time. Plot force against extension: the straight part shows force and extension are proportional, and its **gradient** gives the spring constant.",
   "sections": [
     {
-      "heading": "The method",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "What you're finding" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The investigation measures the extension of a spring for different forces. This section covers the apparatus and the steps."
+          "text": "In this practical you stretch a spring with bigger and bigger forces and see how far it stretches. From your results you find its **spring constant**, k."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The practical in five stages: set up the spring and ruler, read the starting position, add a weight, read the new position, then plot the results.",
+            "stops": [
+              { "emoji": "🏗️", "label": "Set up", "word": "Spring and ruler" },
+              { "emoji": "📏", "label": "Start", "word": "Read the pointer" },
+              { "emoji": "⚖️", "label": "Load", "word": "Add a weight" },
+              { "emoji": "👁️", "label": "Read", "word": "New position" },
+              { "emoji": "📈", "label": "Plot", "word": "Force vs extension" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Independent variable",
-              "meaning": "The force on the spring, from the weights added."
-            },
-            {
-              "term": "Dependent variable",
-              "meaning": "The extension of the spring."
-            },
-            {
-              "term": "Extension",
-              "meaning": "Extended length minus original length."
-            }
+            { "term": "Independent variable", "meaning": "What you change: the **force**, by adding weights." },
+            { "term": "Dependent variable", "meaning": "What you measure: the **extension**." },
+            { "term": "Control variable", "meaning": "What you keep the same: the **same spring** all the way through." },
+            { "term": "Parallax error", "meaning": "A misread scale caused by looking at it from an angle, not straight on." }
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Set up",
-              "text": "Clamp a stand to the bench. Hang the spring from a clamp."
-            },
-            {
-              "lead": "Fix the ruler",
-              "text": "Use a second clamp and boss to hold a metre ruler vertically alongside the spring."
-            },
-            {
-              "lead": "Record the original length",
-              "text": "Read the ruler level with the bottom of the spring, with no weight on it."
-            },
-            {
-              "lead": "Add a weight",
-              "text": "Hang a 2 N weight from the bottom of the spring and record the new position of the bottom of the spring."
-            },
-            {
-              "lead": "Calculate the extension",
-              "text": "Extension = new length − original length."
-            },
-            {
-              "lead": "Repeat",
-              "text": "Add more weights so that the force increases by 2 N each time, up to 10 N. Record the length each time."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Change the force by adding weights. Measure the length each time.",
-            "Extension = new length − original length.",
-            "Fix the ruler vertically so the readings are accurate."
-          ]
+          "type": "quick-check",
+          "q": "In this practical, what is the dependent variable?",
+          "options": ["The force on the spring", "The extension of the spring", "The spring constant"],
+          "answer": 1,
+          "right": "Right. You change the force and measure how much the spring stretches.",
+          "wrong": "Not quite. Which one do you measure after each change?"
         }
       ]
     },
     {
-      "heading": "Results and calculations",
+      "heading": "Doing the practical",
+      "stop": { "emoji": "🔧", "word": "Hang, read, repeat" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plot force on the vertical axis and extension on the horizontal axis. The shape of the graph tells you if the spring obeys Hooke's law."
+          "text": "This stop is the method, step by step, with the reason for each step. The reasons earn marks."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "A straight line through the origin shows force is directly proportional to extension.",
-            "If the line curves at higher forces, the spring has passed its limit of proportionality.",
-            "In the straight part, the spring constant is force divided by extension.",
-            "The work done in stretching, up to the limit of proportionality, is the energy stored in the spring."
+            { "lead": "Clamp the stand.", "text": "Clamp a stand to the bench and hang the spring from a clamp at the top.", "why": "A clamped stand can't tip over when weights are added." },
+            { "lead": "Fix the ruler.", "text": "Clamp a metre rule **vertically**, close beside the spring. Check it is vertical with a set square.", "why": "A ruler held by hand, or leaning, gives wrong readings." },
+            { "lead": "Add a pointer.", "text": "Fix a pointer to the bottom of the spring so it points at the ruler's scale.", "why": "A sharp pointer is easier to read than the curved end of a spring." },
+            { "lead": "Read the start.", "text": "Read where the pointer is with **no weight** on the spring. Read it with your eye **level** with the pointer.", "why": "Looking from above or below gives a parallax error." },
+            { "lead": "Add one weight.", "text": "Hang a weight hanger and a 1 N weight on the spring. Wait for it to stop moving, then read the pointer again." },
+            { "lead": "Work out the extension.", "text": "Extension = new reading − starting reading.", "why": "Force is proportional to the extension, not to the spring's whole length." },
+            { "lead": "Repeat.", "text": "Add weights one at a time, reading the pointer each time, until you have at least five readings." },
+            { "lead": "Unload and check.", "text": "Take the weights off one at a time, reading as you go. The pointer should return to its start.", "why": "If it doesn't, the spring has been stretched past its elastic limit and is permanently longer." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Spring constant",
-          "formula": "k = F ÷ e",
-          "arrows": [
-            {
-              "point": "k",
-              "label": "Spring constant (N/m)"
-            },
-            {
-              "point": "F",
-              "label": "Force (N)"
-            },
-            {
-              "point": "e",
-              "label": "Extension (m)"
-            }
+          "type": "tip",
+          "text": "Say what you measure and how: the length before and after, with the ruler, and subtract. \"See how much it stretches\" gets no mark."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of the spring practical in order.",
+            "prompt": "Put the method in order.",
+            "steps": [
+              "Clamp the stand and hang the spring",
+              "Clamp a ruler vertically beside it",
+              "Read the pointer with no weight",
+              "Hang one weight and wait for it to settle",
+              "Read the pointer at eye level",
+              "Subtract to find the extension",
+              "Add the next weight and repeat"
+            ],
+            "free": [[0, 1]]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Recording the spring's new length as the extension", "right": "Subtract the starting reading" },
+            { "wrong": "Reading the ruler from above", "right": "Put your eye level with the pointer" },
+            { "wrong": "Reading while the spring is still bouncing", "right": "Wait for it to stop" }
+          ]
+        },
+        { "type": "subheading", "text": "Staying safe" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🥽", "lead": "Wear eye protection.", "text": "An overloaded spring can snap or fly off." },
+            { "emoji": "🦶", "lead": "Keep your feet clear.", "text": "Falling weights can hurt. Don't load the spring more than it needs." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why should your eye be level with the pointer when you read the ruler?",
+          "options": [
+            "To avoid parallax error",
+            "To make the spring stretch evenly",
+            "To keep the ruler vertical"
+          ],
+          "answer": 0,
+          "right": "Yes. Looking at an angle makes the pointer seem to sit at the wrong mark.",
+          "wrong": "Not quite. What goes wrong if you look at a scale from above?"
+        }
+      ]
+    },
+    {
+      "heading": "From results to k",
+      "stop": { "emoji": "📈", "word": "Plot, then gradient" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop turns your readings into a graph, and the graph into a spring constant."
+        },
+        {
+          "type": "table",
+          "columns": ["Force in N", "Pointer reading in cm", "Extension in cm"],
+          "rows": [
+            ["0", "30.0", "0.0"],
+            ["1.0", "32.8", "2.8"],
+            ["2.0", "35.8", "5.8"],
+            ["3.0", "38.6", "8.6"],
+            ["4.0", "41.5", "11.5"],
+            ["5.0", "44.2", "14.2"],
+            ["6.0", "47.1", "17.1"],
+            ["7.0", "52.6", "22.6"]
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Spring results with best-fit line",
-            "alt": "A spring's results plotted as force against extension: 2 N at 3.5 cm, 4 N at 8.0 cm, 6 N at 12.5 cm, 8 N at 16.0 cm and 10 N at 20.0 cm. The line of best fit is straight and passes through the origin. Its gradient is 10 N ÷ 0.20 m = 50 N/m, the spring constant.",
+            "title": "Force against extension",
+            "alt": "The results plotted as force against extension. Points from 0 to 6 N lie close to a straight best-fit line through the origin that reaches 8.4 N at 24 cm. The point at 7 N and 22.6 cm lies below the line.",
             "brief": {
               "kind": "scatter",
-              "x": {
-                "title": "extension in cm",
-                "min": 0,
-                "max": 20,
-                "step": 2
-              },
-              "y": {
-                "title": "force in N",
-                "min": 0,
-                "max": 10,
-                "step": 2
-              },
+              "x": { "title": "extension in cm", "min": 0, "max": 24, "step": 4 },
+              "y": { "title": "force in N", "min": 0, "max": 9, "step": 1 },
               "series": [
                 {
                   "name": "spring",
-                  "points": [
-                    [0, 0],
-                    [3.5, 2],
-                    [8, 4],
-                    [12.5, 6],
-                    [16, 8],
-                    [20, 10]
-                  ]
+                  "points": [[0, 0], [2.8, 1], [5.8, 2], [8.6, 3], [11.5, 4], [14.2, 5], [17.1, 6], [22.6, 7]]
                 }
               ],
-              "lines": [
-                {
-                  "from": [0, 0],
-                  "to": [20, 10]
-                }
-              ]
+              "lines": [{ "from": [0, 0], "to": [24, 8.4] }]
             }
           }
         },
         {
-          "type": "equation",
-          "label": "Work done in stretching",
-          "formula": "E = ½ × k × e²",
-          "arrows": [
-            {
-              "point": "E",
-              "label": "Work done, or energy stored (J)"
-            }
+          "type": "steps",
+          "items": [
+            { "lead": "Plot.", "text": "Force on the y-axis, extension on the x-axis. Mark each point with a small cross." },
+            { "lead": "Draw the best-fit line.", "text": "A straight line through the origin, with the points scattered evenly either side.", "why": "One line through all the points evens out small reading errors." },
+            { "lead": "Leave out points past the limit.", "text": "The 7.0 N point falls below the line: the spring has passed its limit of proportionality there." },
+            { "lead": "Find the gradient.", "text": "Pick a point far up the line: 8.4 N at 24 cm. Change to metres: 0.24 m." },
+            { "lead": "Work out k.", "text": "k = 8.4 ÷ 0.24 = 35, so k = **35 N/m**." }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "Force on the y-axis:", "text": "the gradient **is k**." },
+            { "emoji": "➡️", "lead": "Extension on the y-axis:", "text": "the gradient is 1 ÷ k, so **k = 1 ÷ gradient**. Check the axes first." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also work out k from one pair of readings with k = F ÷ e. The graph is better, because it uses every reading at once."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the spring constant from a force and the length of the spring. New numbers each time.",
-            "question": "A spring has an original length of 10.0 cm. A force of {F} N makes its length {L} cm. Calculate the spring constant.",
+            "alt": "Find the spring constant from the spring's length before and after a weight is added.",
+            "question": "A spring is 6.5 cm long. A weight of {F} N makes it {L} cm long. Calculate the spring constant.",
             "variables": [
-              {
-                "id": "F",
-                "min": 3,
-                "max": 12,
-                "step": 3
-              },
-              {
-                "id": "L",
-                "min": 20,
-                "max": 30,
-                "step": 5
-              }
+              { "id": "F", "min": 2.2, "max": 6.7, "step": 1.5 },
+              { "id": "L", "min": 11.5, "max": 23.5, "step": 3 }
             ],
-            "answer": {
-              "formula": "F / ((L - 10) / 100)",
-              "unit": "N/m",
-              "decimals": 0
-            },
+            "answer": { "formula": "F / ((L - 6.5) / 100)", "unit": "N/m", "decimals": 1, "tolerance_percent": 1 },
             "working": [
-              "Extension = {L} − 10 cm, then ÷ 100 to give metres",
+              "Extension = {L} − 6.5 cm, then divide by 100 for metres",
               "k = F ÷ e",
-              "k = {F} ÷ (({L} − 10) ÷ 100)",
               "k = {answer} N/m"
             ]
           }
         },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "slider",
-            "alt": "Choose a spring and a mass to hang from it, and see the force, extension and energy stored.",
-            "inputs": [
-              {
-                "id": "m",
-                "label": "Mass hung on the spring",
-                "unit": "kg",
-                "min": 0.05,
-                "max": 0.5,
-                "step": 0.05,
-                "value": 0.2
-              },
-              {
-                "id": "k",
-                "label": "Spring",
-                "choices": [
-                  {
-                    "label": "Soft spring (25 N/m)",
-                    "value": 25
-                  },
-                  {
-                    "label": "Medium spring (50 N/m)",
-                    "value": 50
-                  },
-                  {
-                    "label": "Stiff spring (100 N/m)",
-                    "value": 100
-                  }
-                ]
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Force (weight, g = 9.8 N/kg)",
-                "unit": "N",
-                "formula": "m * 9.8",
-                "decimals": 2
-              },
-              {
-                "label": "Extension",
-                "unit": "cm",
-                "formula": "m * 9.8 / k * 100",
-                "decimals": 2
-              },
-              {
-                "label": "Energy stored",
-                "unit": "J",
-                "formula": "0.5 * k * (m * 9.8 / k)^2",
-                "decimals": 3
-              }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Plot force against extension. The gradient of the straight part is k.",
-            "Convert extension to metres before using k = F ÷ e.",
-            "The line curves beyond the limit of proportionality."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Accuracy, improvements and safety",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Marks are given for noticing what makes the data inaccurate and how to fix it, and for managing risks."
-        },
-        {
-          "type": "subheading",
-          "text": "Causes of inaccuracy and improvements"
-        },
+        { "type": "subheading", "text": "Better results" },
         {
           "type": "list",
           "items": [
-            "Holding the ruler by hand, or not clamping it vertical, gives errors.",
-            "Misjudging the position of the bottom of the spring, or parallax error, gives errors.",
-            "Fix the ruler close to the spring and make sure it is vertical.",
-            "Attach a pointer to the bottom of the spring.",
-            "Use a ruler with a better resolution, such as millimetre divisions.",
-            "Use a greater range of forces, and use more weights in smaller steps.",
-            "Find the limit of proportionality.",
-            "Repeat the readings, discard anomalous results and calculate a mean."
+            "Use a ruler with **millimetre** divisions.",
+            "Take **more readings**, in smaller steps of force, over a wider range.",
+            "**Repeat** the whole run and take a mean extension for each force.",
+            "Measure between the **same two points** on the spring every time."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Risks and precautions"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The stand could tip over, or masses could fall off, and hurt the student. Clamp the base of the stand to the desk, or do the investigation on the floor.",
-            "The spring could snap and hurt the student. Wear goggles and limit the mass hung on the spring."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Use a clamped vertical ruler, a pointer and a fine scale to improve accuracy.",
-            "Use a greater range of forces and repeat to calculate a mean.",
-            "Clamp the stand, keep masses low and wear goggles."
-          ]
+          "type": "quick-check",
+          "q": "A student's graph has extension on the y-axis. Its gradient is 0.0125 m/N. What is the spring constant?",
+          "options": ["0.0125 N/m", "80 N/m", "1.25 N/m"],
+          "answer": 1,
+          "right": "Right. With extension on the y-axis, k = 1 ÷ gradient = 1 ÷ 0.0125 = 80 N/m.",
+          "wrong": "Not quite. Which quantity is on the y-axis? That decides whether the gradient is k or 1 ÷ k."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how to find the extension of a spring when a weight is added.",
-      "a": "Measure the original length and the extended length of the spring with a ruler. Extension = extended length − original length.",
-      "marks": 2
+      "q": "Why is a pointer fixed to the bottom of the spring?",
+      "a": "It gives a sharp, fixed point to read against the ruler, so each reading is more accurate.",
+      "marks": 1,
+      "points": ["A fixed, sharp point to read against the scale, for **more accurate readings**"]
     },
     {
-      "q": "A force of 4.0 N gives a spring an extension of 0.064 m. Calculate the spring constant.",
-      "a": "k = F ÷ e = 4.0 ÷ 0.064 = 62.5 N/m.",
-      "marks": 3
+      "q": "A spring is 7.5 cm long. When a 2.6 N weight is hung on it, it is 12.5 cm long. Calculate the spring constant.",
+      "a": "Extension = 12.5 − 7.5 = 5.0 cm = 0.050 m. k = F ÷ e = 2.6 ÷ 0.050 = 52 N/m.",
+      "marks": 3,
+      "points": ["Extension = **5.0 cm** = 0.050 m", "k = 2.6 ÷ 0.050", "k = **52 N/m**"]
     },
     {
-      "q": "Give one risk of harm in this investigation and a precaution to reduce it.",
-      "a": "The stand could tip over or masses could fall and hurt the student, so clamp the base of the stand to the desk. Or the spring could snap, so wear goggles.",
-      "marks": 2
+      "q": "The last two points on a student's force–extension graph lie off the straight line. Explain what this shows and how the student should find k.",
+      "a": "The spring has gone past its limit of proportionality. The student should use only the straight part of the line to find the gradient.",
+      "marks": 2,
+      "points": ["Past the **limit of proportionality**", "Use only the **straight part** for the gradient"]
+    },
+    {
+      "q": "At the end, the student takes all the weights off. The spring is now longer than at the start. What does this tell you?",
+      "a": "The spring has been stretched past its elastic limit, so it has been inelastically deformed and won't return to its original length.",
+      "marks": 2,
+      "points": ["Stretched past its **elastic limit**", "It is **permanently** (inelastically) deformed"]
+    },
+    {
+      "q": "Give one hazard in this practical and how to reduce the risk.",
+      "a": "The stand could tip or weights could fall on your feet: clamp the stand to the bench and keep your feet clear. Or the spring could snap: wear eye protection and don't overload it.",
+      "marks": 2,
+      "points": ["A hazard: stand tipping, falling weights or a snapping spring", "A matching precaution: clamp the stand, keep feet clear, or wear eye protection"]
     }
   ],
   "boards": {
@@ -324,18 +260,22 @@
       "worked_example": {
         "exemplar_id": "1797b6c5-0c6a-4917-9269-f462bee4266d",
         "source": "AQA jun 2018, Paper 2 (H), Q02.1",
-        "question": "A student carried out an investigation to determine the spring constant of a spring. The data obtained: force 0, 2, 4, 6, 8, 10 N with extension 0.0, 3.5, 8.0, 12.5, 16.0, 20.0 cm. Describe a method the student could have used to obtain the data. Your answer should include any cause of inaccuracy in the data. Your answer may include a labelled diagram.",
+        "question": "A student carried out an investigation to determine the spring constant of a spring. The table gives the data obtained by the student.\n\nForce in N: 0, 2, 4, 6, 8, 10\nExtension in cm: 0.0, 3.5, 8.0, 12.5, 16.0, 20.0\n\n**Describe a method the student could have used to obtain the data given in the table.**\n\nYour answer should include any cause of inaccuracy in the data.",
         "marks": 6,
-        "answer_points": [
-          "Set up a clamp stand with a clamp and hang the spring from the clamp.",
-          "Use a second clamp and boss to fix a (half) metre ruler alongside the spring.",
-          "Record the ruler reading level with the bottom of the spring.",
-          "Hang a 2 N weight from the spring and record the new position of the bottom of the spring.",
-          "Calculate the extension of the spring.",
-          "Add further weights so that the force increases 2 N at a time up to 10 N, recording the position and calculating the extension each time.",
-          "Cause of inaccuracy: the ruler not fixed in position or not vertical, misjudging the position of the bottom of the spring, or parallax error."
+        "think": [
+          "Start with the apparatus: clamp stand, spring, a ruler fixed beside it.",
+          "Then the readings, in order: no weight first, then 2 N at a time up to 10 N.",
+          "Finish with what could make the data inaccurate."
         ],
-        "tip": "Level-marked. Give the steps in a logical order and include a cause of inaccuracy to reach the top level."
+        "answer_points": [
+          "Hang the spring from a clamp on a clamp stand",
+          "Fix a metre ruler beside the spring with a second clamp and boss",
+          "Record the ruler reading level with the bottom of the spring",
+          "Hang a 2 N weight on the spring and record the new position of the bottom of the spring",
+          "Work out the extension, then add weights 2 N at a time up to 10 N, finding the extension each time",
+          "Inaccuracy: a ruler held by hand or not vertical, misjudging the bottom of the spring, or parallax error"
+        ],
+        "tip": "This is level-marked. The top level needs every key step in a sensible order, as well as a cause of inaccuracy."
       }
     },
     "edexcel": {
@@ -343,57 +283,117 @@
       "worked_example": {
         "exemplar_id": "a67fb030-0655-40fd-b507-12400c0e21a1",
         "source": "EDEXCEL nov 2020, Paper 2 (H), Q6(a)(iii)",
-        "question": "A spring stands on a table. Weights are added to the spring and its length is measured with a ruler. State two ways that the experimental procedure could be improved.",
+        "question": "A spring stands on a table. Weights are added to the top of the spring, and its length is measured with a ruler each time.\n\n**State two ways that the experimental procedure could be improved.**",
         "marks": 2,
-        "answer_points": [
-          "Any two of the following points score one mark each.",
-          "Use a ruler with millimetre divisions.",
-          "Use interim values of weight.",
-          "Add more weights to increase the range.",
-          "Move the ruler closer to the spring.",
-          "Use a pointer.",
-          "Repeat and average."
+        "think": [
+          "How could each reading be made more precise?",
+          "How could you get more, or better, data?"
         ],
-        "tip": "Any two improvements score one mark each. The answer must be specific."
-      }
+        "answer_points": [
+          "Any two of: a ruler with millimetre divisions; weights in smaller steps; more weights to widen the range",
+          "Or: move the ruler closer to the spring; use a pointer; repeat and take a mean"
+        ],
+        "tip": "Just saying \"more accurate\" or \"read at eye level\" scores nothing here. Name a real change to the method."
+      },
+      "extra": [
+        {
+          "heading": "Work done from the graph",
+          "stop": { "emoji": "🔺", "word": "Area under line" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course's practical also finds the **work done** on the spring. It is the **area under** the straight part of the force–extension graph."
+            },
+            {
+              "type": "paragraph",
+              "text": "The area is a triangle, so work done = ½ × force × extension. On the graph above, the line passes 5.6 N at 16 cm: ½ × 5.6 × 0.16 = 0.448 J."
+            },
+            {
+              "type": "paragraph",
+              "text": "That matches ½ × k × e²: 0.5 × 35 × 0.16² = 0.448 J. The work done is stored in the spring as elastic potential energy."
+            },
+            {
+              "type": "paragraph",
+              "text": "The same method works for **squashing** a spring. Stand it on the bench, add weights on top, and measure how much shorter it gets: original length − new length."
+            },
+            {
+              "type": "quick-check",
+              "q": "On a force–extension graph, what does the area under the straight line tell you?",
+              "options": ["The spring constant", "The work done stretching the spring", "The limit of proportionality"],
+              "answer": 1,
+              "right": "Right. Force × distance is work, and the area adds that up.",
+              "wrong": "Not quite. The gradient gives k. What does the area give?"
+            }
+          ]
+        }
+      ]
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 1.5.1.2", "CAIE 1.5.1.9S"]
+      "spec_codes": ["CAIE 1.5.1.2", "CAIE 1.5.1.9S"],
+      "worked_example": {
+        "exemplar_id": "ca94bc6f-2a7f-4918-a458-7399bd29995e",
+        "source": "CAMBRIDGE mar 2025, Paper 62, Q1(a)",
+        "question": "A student investigates the behaviour of a spring. The student suspends a mass m = 100 g from the spring. She measures and records the stretched length l of the spring.\n\n**Describe two techniques for measuring the length of the spring, to ensure an accurate reading.**",
+        "marks": 2,
+        "think": [
+          "Where should your eye be when you read the scale?",
+          "How can you make sure the ruler and the reading line up with the spring?"
+        ],
+        "answer_points": [
+          "Any two of: view the reading perpendicular to the scale (eye level); hold the ruler close to the spring",
+          "Or: use a set square to line up the end of the spring with the ruler, or to check the ruler is vertical; use a horizontal marker"
+        ],
+        "tip": "Each technique must be something you do. A set square can earn the mark for lining up the reading or for checking the ruler is vertical."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.22"],
       "worked_example": {
         "exemplar_id": "044e0104-7480-4aa3-a0a9-caeb54eef68a",
         "source": "EDEXCEL jan 2022, Paper 1 (P), Q9(a)",
-        "question": "A student investigates how the extension of a spring varies when the mass attached to the spring is changed. Describe a method the student could use for the investigation. Your description should include the measurements taken and how the student could obtain accurate results.",
+        "question": "A student investigates how the extension of a spring varies when the mass attached to the spring is changed.\n\n**Describe a method the student could use for the investigation.**\n\nYour description should include the measurements taken and how the student could obtain accurate results.",
         "marks": 5,
-        "answer_points": [
-          "Measure the original length of the spring.",
-          "Measure the new length, or the extension, for a range of masses.",
-          "Extension = new length − original length.",
-          "Use a ruler, clamped vertically, and a set square.",
-          "Avoid parallax by reading at eye level, or use a pointer.",
-          "Measure between the same two points on the spring each time.",
-          "Repeat and take an average.",
-          "Also measure the extension as the mass is taken off."
+        "think": [
+          "Which two lengths do you measure, and how do you get the extension from them?",
+          "What do you change, and over what range?",
+          "What makes each reading accurate?"
         ],
-        "tip": "Any five of these points earn the marks."
+        "answer_points": [
+          "Measure the original length of the spring with a ruler",
+          "Measure the new length for a range of masses",
+          "Extension = new length − original length",
+          "Avoid parallax: read at eye level or use a pointer; clamp the ruler vertically (set square)",
+          "Measure between the same two points each time; repeat and average, or measure as the masses are taken off too"
+        ],
+        "tip": "Any five points score, so cover the measurements and the accuracy, not only one of them."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Wires and rubber bands",
+          "stop": { "emoji": "🪢", "word": "Same method, new shapes" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The same investigation can be done with other materials."
+              "text": "Your course also asks you to test **metal wires** and **rubber bands**. The method is the same: add a force, measure the new length, subtract."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Metal wires and rubber bands can be tested in the same way as a helical spring.",
-                "A rubber band gives a curved, non-linear graph, so it does not obey Hooke's law.",
-                "A rubber band does not return along the same line when the load is taken off."
+                { "emoji": "🧵", "lead": "A metal wire", "text": "stretches very little, so use a **long** wire and a marker on it, read against a fixed scale. Its graph is straight at first, then curves." },
+                { "emoji": "➰", "lead": "A rubber band", "text": "gives a **curved** graph almost from the start: it doesn't obey Hooke's law. Unloading it gives a different curve from loading it." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why use a long wire when testing a metal wire?",
+              "options": [
+                "A long wire stretches more, so the extension is big enough to measure",
+                "A long wire is safer",
+                "A long wire obeys Hooke's law for longer"
+              ],
+              "answer": 0,
+              "right": "Right. A short wire's extension would be too tiny to read on a ruler.",
+              "wrong": "Not quite. Metal wires stretch very little. How could you make the extension bigger?"
             }
           ]
         }
@@ -402,8 +402,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "5a2d9f2b-8688-41c7-9f93-0f49b19f2f29",
       "f56ae785-7198-48ce-9f11-b7373d1b7d8f"
@@ -411,9 +411,10 @@
     "exemplar_ids": [
       "1797b6c5-0c6a-4917-9269-f462bee4266d",
       "a67fb030-0655-40fd-b507-12400c0e21a1",
+      "ca94bc6f-2a7f-4918-a458-7399bd29995e",
       "044e0104-7480-4aa3-a0a9-caeb54eef68a"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

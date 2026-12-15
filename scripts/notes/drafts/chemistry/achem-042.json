@@ -3,200 +3,438 @@
   "concept_id": "achem-042",
   "subject": "chemistry",
   "title": "Solubility product",
-  "key_idea": "The solubility product, Ksp, is the product of the ion concentrations, each raised to the power of its coefficient, in a saturated solution of a sparingly soluble salt. Adding a common ion lowers the solubility of the salt.",
+  "key_idea": "In a saturated solution of a sparingly soluble salt, the solid is in equilibrium with its ions. The **solubility product**, Ksp, is the product of the ion concentrations, each to the power of its number in the equation. A **common ion** makes the salt less soluble.",
   "sections": [
     {
-      "heading": "Writing Ksp expressions",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A sparingly soluble salt in water sets up an equilibrium between the solid and its ions. Ksp is the equilibrium constant for this."
+          "text": "Some ionic solids, like silver chloride, barely dissolve in water. A tiny amount does dissolve, and then it stops. Ksp is a number that tells you exactly how much, and lets you predict when a solid will form."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Solid silver chloride is added to water. A little dissolves into ions. Soon ions rejoin the solid as fast as they leave it, so the solution is saturated and at equilibrium.",
+            "stops": [
+              { "emoji": "🧂", "label": "Add solid", "word": "To water" },
+              { "emoji": "💧", "label": "Some dissolves", "word": "Ions leave" },
+              { "emoji": "🔁", "label": "Saturated", "word": "Leave = rejoin" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Once the solution is saturated, ions still leave the solid and still rejoin it, at the same rate. That is a **dynamic equilibrium** between the undissolved solid and its ions."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Solubility product, Ksp",
-              "meaning": "The product of the concentrations of the ions of a sparingly soluble salt in a saturated solution, each to the power of its coefficient in the equation."
-            },
+            { "term": "Sparingly soluble", "meaning": "Dissolves only very slightly in water." },
             {
               "term": "Saturated solution",
-              "meaning": "A solution in which the dissolved ions are in equilibrium with the undissolved solid."
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Silver chloride",
-          "formula": "AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)",
-          "where": ["Ksp = [Ag⁺][Cl⁻]", "Units: mol²/dm⁶"]
-        },
-        {
-          "type": "equation",
-          "label": "Silver chromate(VI)",
-          "formula": "Ag₂CrO₄(s) ⇌ 2Ag⁺(aq) + CrO₄²⁻(aq)",
-          "arrows": [
+              "meaning": "A solution in **equilibrium** with undissolved solid: no more will dissolve at that temperature."
+            },
             {
-              "point": "2",
-              "in": "2Ag⁺",
-              "label": "Becomes the power of [Ag⁺]"
+              "term": "Solubility, s",
+              "meaning": "How much of the salt dissolves to make a saturated solution, in mol dm⁻³ or g dm⁻³."
+            },
+            {
+              "term": "Solubility product, Ksp",
+              "meaning": "The **equilibrium constant** for a sparingly soluble ionic compound dissolving, written with the ion concentrations in a saturated solution."
             }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a saturated solution of silver chloride, what is true?",
+          "options": [
+            "Ions have stopped leaving the solid",
+            "Ions leave and rejoin the solid at the same rate",
+            "All the solid has dissolved"
           ],
-          "where": ["Ksp = [Ag⁺]²[CrO₄²⁻]", "Units: mol³/dm⁹"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The solid is left out, because its concentration is constant.",
-            "Work out the units by putting units into the expression.",
-            "Ksp is constant at a given temperature."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Ksp has ion concentrations only, each to the power of its coefficient.",
-            "Write the equation first, then the expression and its units."
-          ]
+          "answer": 1,
+          "right": "Right. It is a dynamic equilibrium: both still happen, at equal rates.",
+          "wrong": "Not quite. Is the equilibrium static or dynamic?"
         }
       ]
     },
     {
-      "heading": "Calculations with Ksp",
+      "heading": "Writing a Ksp expression",
+      "stop": { "emoji": "✍️", "word": "Ions only, with powers" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Link the solubility, s in mol/dm³, to the ion concentrations. Then use the expression in either direction."
+          "text": "This stop turns the dissolving equation into a Ksp expression. Always write the equation first, with state symbols."
         },
         {
-          "type": "table",
-          "columns": ["Salt", "Ion concentrations", "Ksp in terms of s"],
-          "rows": [
-            ["AgCl", "[Ag⁺] = s, [Cl⁻] = s", "s²"],
-            ["Mg(OH)₂", "[Mg²⁺] = s, [OH⁻] = 2s", "4s³"],
-            ["Ag₂CrO₄", "[Ag⁺] = 2s, [CrO₄²⁻] = s", "4s³"]
-          ]
+          "type": "equation",
+          "label": "For AₘBₙ(s) ⇌ mAⁿ⁺(aq) + nBᵐ⁻(aq)",
+          "formula": "Ksp = [Aⁿ⁺]ᵐ[Bᵐ⁻]ⁿ",
+          "arrows": [
+            { "point": "[Aⁿ⁺]", "label": "Ion concentration (mol dm⁻³)" },
+            { "point": "ᵐ", "in": "]ᵐ", "label": "Power = its number in the equation" }
+          ],
+          "where": ["The solid is left out: its concentration does not change."]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "From solubility to Ksp",
-              "text": "Find each ion concentration from s, then substitute into the Ksp expression."
-            },
-            {
-              "lead": "From Ksp to solubility",
-              "text": "Put each ion in terms of s, then solve for s."
-            }
+            "Silver chromate(VI) gives two Ag⁺ for every CrO₄²⁻",
+            "Equation: Ag₂CrO₄(s) ⇌ 2Ag⁺(aq) + CrO₄²⁻(aq)",
+            "The 2 in front of Ag⁺ becomes a power",
+            "Ksp = **[Ag⁺]²[CrO₄²⁻]**"
           ]
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚫", "lead": "No solid:", "text": "the undissolved salt never appears in Ksp." },
+            { "emoji": "➕", "lead": "Multiply, don't divide:", "text": "there is no bottom line, because the only reactant is the solid." },
+            { "emoji": "🌡️", "lead": "One temperature:", "text": "Ksp is constant only at a **given temperature**. Change the temperature and Ksp changes." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the Ksp expression for barium fluoride, BaF₂?",
+          "options": ["[Ba²⁺][F⁻]", "[Ba²⁺][F⁻]²", "[Ba²⁺][F⁻]² ÷ [BaF₂]"],
+          "answer": 1,
+          "right": "Yes. Two F⁻ ions form, so [F⁻] is squared, and the solid is left out.",
+          "wrong": "Not quite. Write the equation. How many F⁻ form, and does the solid appear?"
+        }
+      ]
+    },
+    {
+      "heading": "Units of Ksp",
+      "stop": { "emoji": "📐", "word": "Count the ions" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "If the solubility of silver chromate(VI) is 6.5 × 10⁻⁵ mol/dm³, Ksp = 4 × (6.5 × 10⁻⁵)³ = 1.1 × 10⁻¹² mol³/dm⁹."
+          "text": "Every term in Ksp is a concentration in mol dm⁻³, and they all multiply. So the units depend only on how many ions one formula unit gives."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Ksp = [Ag⁺]²[CrO₄²⁻]",
+            "Units = (mol dm⁻³)² × mol dm⁻³",
+            "Three lots of mol dm⁻³ multiplied together",
+            "Units = **mol³ dm⁻⁹**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "2️⃣", "lead": "Two ions, like AgCl:", "text": "mol² dm⁻⁶" },
+            { "emoji": "3️⃣", "lead": "Three ions, like CaF₂:", "text": "mol³ dm⁻⁹" },
+            { "emoji": "4️⃣", "lead": "Four ions, like Al(OH)₃:", "text": "mol⁴ dm⁻¹²" },
+            { "emoji": "5️⃣", "lead": "Five ions, like Sr₃(PO₄)₂:", "text": "mol⁵ dm⁻¹⁵" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What are the units of Ksp for silver phosphate, Ag₃PO₄?",
+          "options": ["mol³ dm⁻⁹", "mol⁴ dm⁻¹²", "mol dm⁻³"],
+          "answer": 1,
+          "right": "Right. Three Ag⁺ and one PO₄³⁻ make four concentration terms.",
+          "wrong": "Not quite. Count the ions one Ag₃PO₄ gives."
+        }
+      ]
+    },
+    {
+      "heading": "From solubility to Ksp",
+      "stop": { "emoji": "🧮", "word": "Solubility in, Ksp out" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If s mol dissolves in each dm³, the equation tells you each ion's concentration. Then put them into Ksp."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧂", "lead": "AgCl:", "text": "[Ag⁺] = s, [Cl⁻] = s, so Ksp = **s²**" },
+            { "emoji": "🧪", "lead": "CaF₂ or Ag₂CrO₄:", "text": "one ion is s, the other is 2s, so Ksp = s × (2s)² = **4s³**" },
+            { "emoji": "🪨", "lead": "Al(OH)₃:", "text": "[Al³⁺] = s, [OH⁻] = 3s, so Ksp = s × (3s)³ = **27s⁴**" },
+            { "emoji": "🦴", "lead": "Sr₃(PO₄)₂:", "text": "[Sr²⁺] = 3s, [PO₄³⁻] = 2s, so Ksp = (3s)³ × (2s)² = **108s⁵**" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Silver chromate(VI) has s = 6.5 × 10⁻⁵ mol dm⁻³",
+            "[CrO₄²⁻] = s = 6.5 × 10⁻⁵ mol dm⁻³ and [Ag⁺] = 2s = 1.3 × 10⁻⁴ mol dm⁻³",
+            "Ksp = [Ag⁺]²[CrO₄²⁻] = (1.3 × 10⁻⁴)² × 6.5 × 10⁻⁵",
+            "Ksp = **1.10 × 10⁻¹² mol³ dm⁻⁹**"
+          ]
+        },
+        { "type": "subheading", "text": "Given grams, or a pH" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Solubility in g dm⁻³:", "text": "divide by Mᵣ first to get mol dm⁻³." },
+            { "emoji": "🧫", "lead": "pH of a saturated hydroxide:", "text": "find [H⁺] = 10⁻ᵖᴴ, then [OH⁻] = Kw ÷ [H⁺]. The metal ion follows from the equation." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Saturated Mn(OH)₂ has pH 9.90 at 298 K",
+            "[H⁺] = 10⁻⁹·⁹⁰ = 1.259 × 10⁻¹⁰ mol dm⁻³",
+            "[OH⁻] = 1.00 × 10⁻¹⁴ ÷ 1.259 × 10⁻¹⁰ = 7.943 × 10⁻⁵ mol dm⁻³",
+            "Mn(OH)₂ gives one Mn²⁺ for two OH⁻, so [Mn²⁺] = 3.972 × 10⁻⁵ mol dm⁻³",
+            "Ksp = [Mn²⁺][OH⁻]² = 3.972 × 10⁻⁵ × (7.943 × 10⁻⁵)²",
+            "Ksp = **2.51 × 10⁻¹³ mol³ dm⁻⁹**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using s for every ion", "right": "Multiply s by each ion's number in the equation" },
+            { "wrong": "Doubling [OH⁻] but forgetting to square it", "right": "Double first, then raise to the power" },
+            { "wrong": "Rounding [OH⁻] before the last line", "right": "Keep every figure until the final answer" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Silver chloride (Mᵣ = 143.4) has a solubility of 1.9 × 10⁻³ g dm⁻³. What is its solubility in mol dm⁻³?",
+          "options": ["1.3 × 10⁻⁵ mol dm⁻³", "0.27 mol dm⁻³", "1.8 × 10⁻¹⁰ mol dm⁻³"],
+          "answer": 0,
+          "right": "Right. 1.9 × 10⁻³ ÷ 143.4 = 1.3 × 10⁻⁵ mol dm⁻³.",
+          "wrong": "Not quite. Grams to moles: multiply or divide by Mᵣ?"
+        },
+        {
+          "type": "tip",
+          "text": "The **units earn a mark of their own**, separate from the number. Always write them, worked out from your own expression."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question finding Ksp for silver chromate from its solubility.",
-            "question": "The solubility of Ag₂CrO₄ is {x} × 10⁻⁴ mol/dm³. Calculate Ksp in units of 10⁻¹² mol³/dm⁹.",
-            "variables": [
-              {
-                "id": "x",
-                "min": 1,
-                "max": 5,
-                "step": 0.5
-              }
-            ],
-            "answer": {
-              "formula": "4*x*x*x",
-              "unit": "× 10⁻¹² mol³/dm⁹",
-              "decimals": 1,
-              "tolerance_percent": 2
-            },
+            "alt": "Calculate Ksp for silver chromate(VI) from its solubility.",
+            "question": "A saturated solution of Ag₂CrO₄ has a solubility of {x} × 10⁻⁵ mol dm⁻³. Calculate Ksp, in units of 10⁻¹² mol³ dm⁻⁹.",
+            "variables": [{ "id": "x", "min": 5, "max": 9, "step": 0.5 }],
+            "answer": { "formula": "4 * x * x * x / 1000", "unit": "× 10⁻¹² mol³ dm⁻⁹", "decimals": 2, "tolerance_percent": 2 },
             "working": [
-              "[Ag⁺] = 2s and [CrO₄²⁻] = s, so Ksp = (2s)² × s = 4s³.",
-              "Ksp = 4 × ({x} × 10⁻⁴)³ = {answer} × 10⁻¹² mol³/dm⁹."
+              "[Ag⁺] = 2s and [CrO₄²⁻] = s, so Ksp = (2s)² × s = 4s³",
+              "Ksp = 4 × ({x} × 10⁻⁵)³",
+              "Ksp = **{answer} × 10⁻¹² mol³ dm⁻⁹**"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "From Ksp to solubility",
+      "stop": { "emoji": "🔙", "word": "Run it backwards" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Given Ksp, write each ion in terms of s, set the expression equal to Ksp, and solve for s."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Write the equation.", "text": "It gives the ratio of the ions." },
+            { "lead": "Put each ion in terms of s.", "text": "For CaF₂, [Ca²⁺] = s and [F⁻] = 2s, so Ksp = 4s³." },
+            { "lead": "Solve for s.", "text": "Divide Ksp by the number in front, then take the root that matches the power.", "why": "A cube root for s³, a fourth root for s⁴." },
+            { "lead": "Convert if asked.", "text": "Multiply by Mᵣ to give g dm⁻³." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "CaF₂ has Ksp = 3.9 × 10⁻¹¹ mol³ dm⁻⁹",
+            "4s³ = 3.9 × 10⁻¹¹, so s³ = 9.75 × 10⁻¹²",
+            "s = cube root of 9.75 × 10⁻¹² = 2.136 × 10⁻⁴ mol dm⁻³",
+            "Mᵣ of CaF₂ = 40.1 + 2 × 19.0 = 78.1",
+            "Solubility = 2.136 × 10⁻⁴ × 78.1 = **1.67 × 10⁻² g dm⁻³**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the solubility of lead(II) iodide from its Ksp.",
+            "question": "Lead(II) iodide, PbI₂, has Ksp = {k} × 10⁻⁹ mol³ dm⁻⁹. Calculate its solubility, in units of 10⁻³ mol dm⁻³.",
+            "variables": [{ "id": "k", "min": 2, "max": 9, "step": 0.5 }],
+            "answer": { "formula": "(k / 4)^(1/3)", "unit": "× 10⁻³ mol dm⁻³", "decimals": 2, "tolerance_percent": 2 },
+            "working": [
+              "[Pb²⁺] = s and [I⁻] = 2s, so Ksp = 4s³",
+              "s³ = {k} × 10⁻⁹ ÷ 4",
+              "s = cube root = **{answer} × 10⁻³ mol dm⁻³**"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": ["Write the ions in terms of s.", "Ksp = 4s³ for salts of the type AB₂ or A₂B."]
+          "type": "quick-check",
+          "q": "A salt MX has Ksp = 4.0 × 10⁻¹⁰ mol² dm⁻⁶. What is its solubility?",
+          "options": ["2.0 × 10⁻⁵ mol dm⁻³", "4.0 × 10⁻¹⁰ mol dm⁻³", "1.0 × 10⁻¹⁰ mol dm⁻³"],
+          "answer": 0,
+          "right": "Right. Ksp = s², so s is the square root of 4.0 × 10⁻¹⁰.",
+          "wrong": "Not quite. For MX, Ksp = s². Which root do you take?"
         }
       ]
     },
     {
       "heading": "The common ion effect",
+      "stop": { "emoji": "🤝", "word": "A shared ion" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A common ion is an ion that is already in the solution and is also in the salt. This section covers what it does to solubility."
+          "text": "A **common ion** is one the salt shares with something already in the solution. Silver chloride and sodium chloride share Cl⁻."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Adding a common ion raises its concentration in the solution.",
-            "The Ksp expression must stay constant, so the equilibrium shifts towards the solid. Some of the salt precipitates.",
-            "The salt is therefore less soluble in a solution containing a common ion than in pure water.",
-            "A precipitate forms when the product of the ion concentrations, calculated for the mixture, is greater than Ksp."
+            { "lead": "Add the common ion.", "text": "Adding NaCl raises [Cl⁻]." },
+            { "lead": "The product is now too big.", "text": "[Ag⁺][Cl⁻] is greater than Ksp." },
+            {
+              "lead": "The equilibrium shifts left.",
+              "text": "Ag⁺ and Cl⁻ join to form solid AgCl until [Ag⁺][Cl⁻] equals Ksp again.",
+              "why": "You see a white precipitate, and less AgCl can dissolve."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "In 0.100 mol/dm³ NaCl, [Cl⁻] = 0.100 mol/dm³. For AgCl with Ksp = 1.7 × 10⁻¹⁰, [Ag⁺] = 1.7 × 10⁻¹⁰ ÷ 0.100 = 1.7 × 10⁻⁹ mol/dm³."
+          "text": "So a salt is **less soluble** in a solution of a common ion than in pure water. Ksp itself does not change, because the temperature has not changed."
+        },
+        { "type": "subheading", "text": "Calculating with a common ion" },
+        {
+          "type": "paragraph",
+          "text": "The added ion swamps the tiny amount the salt gives. So use the added ion's concentration alone for that ion."
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Ignore the chloride ions that come from AgCl. They are negligible next to the chloride ions from NaCl.",
-            "The solubility of AgCl in this solution is equal to [Ag⁺], 1.7 × 10⁻⁹ mol/dm³."
+            "AgCl has Ksp = 1.8 × 10⁻¹⁰ mol² dm⁻⁶. Find its solubility in 0.0500 mol dm⁻³ NaCl",
+            "[Cl⁻] = 0.0500 mol dm⁻³, from the NaCl",
+            "[Ag⁺] = Ksp ÷ [Cl⁻] = 1.8 × 10⁻¹⁰ ÷ 0.0500 = 3.6 × 10⁻⁹ mol dm⁻³",
+            "Each Ag⁺ came from one AgCl, so solubility = **3.6 × 10⁻⁹ mol dm⁻³**",
+            "In pure water s = square root of 1.8 × 10⁻¹⁰ = 1.34 × 10⁻⁵ mol dm⁻³, about 3700 times more"
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change the chloride ion concentration from added sodium chloride and watch the solubility of silver chloride fall.",
+            "inputs": [
+              { "id": "c", "label": "[Cl⁻] from NaCl", "unit": "mol dm⁻³", "min": 0.01, "max": 0.5, "step": 0.01, "value": 0.05 }
+            ],
+            "outputs": [
+              { "label": "Solubility of AgCl", "unit": "× 10⁻⁹ mol dm⁻³", "formula": "0.18 / c", "decimals": 2 },
+              { "label": "Times less soluble than in water", "formula": "c * 100000 / sqrt(1.8)", "decimals": 0 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Hydroxides and pH" },
+        {
+          "type": "rows",
           "items": [
-            "A common ion reduces solubility.",
-            "Use the common ion concentration in the Ksp expression to find the other ion."
+            {
+              "emoji": "🧪",
+              "lead": "Add the metal ion to a saturated hydroxide:",
+              "text": "the hydroxide precipitates, so OH⁻ is removed from the solution."
+            },
+            {
+              "emoji": "📉",
+              "lead": "So the pH falls,",
+              "text": "but stays above 7: some OH⁻ is still there."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Solid potassium bromide is dissolved in a saturated solution of silver bromide. What happens?",
+          "options": [
+            "More silver bromide dissolves",
+            "Silver bromide precipitates and Ksp falls",
+            "Silver bromide precipitates and Ksp stays the same"
+          ],
+          "answer": 2,
+          "right": "Yes. Br⁻ is a common ion, so AgBr comes out of solution. Only temperature changes Ksp.",
+          "wrong": "Not quite. What changes Ksp, and which way does the equilibrium shift?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Write the Ksp expression for calcium fluoride, CaF₂, and state its units.",
-      "a": "Ksp = [Ca²⁺][F⁻]²; units mol³/dm⁹.",
-      "marks": 2
+      "q": "Write the equation for aluminium hydroxide dissolving, the Ksp expression, and its units.",
+      "a": "Al(OH)₃(s) ⇌ Al³⁺(aq) + 3OH⁻(aq); Ksp = [Al³⁺][OH⁻]³; mol⁴ dm⁻¹².",
+      "marks": 2,
+      "points": ["Ksp = **[Al³⁺][OH⁻]³**", "Units: **mol⁴ dm⁻¹²**"]
     },
     {
-      "q": "The solubility of lead(II) iodide, PbI₂, is 1.2 × 10⁻³ mol/dm³. Calculate Ksp.",
-      "a": "[Pb²⁺] = 1.2 × 10⁻³ and [I⁻] = 2.4 × 10⁻³ mol/dm³; Ksp = (1.2 × 10⁻³)(2.4 × 10⁻³)² = 6.9 × 10⁻⁹ mol³/dm⁹.",
-      "marks": 3
+      "q": "Explain why no term for the solid appears in a Ksp expression.",
+      "a": "The concentration of a solid is constant, so it is included in the value of Ksp.",
+      "marks": 1,
+      "points": ["The solid's **concentration is constant**."]
     },
     {
-      "q": "Explain why silver chloride is less soluble in sodium chloride solution than in water.",
-      "a": "NaCl adds Cl⁻ ions, which are common to AgCl. [Ag⁺][Cl⁻] must stay equal to Ksp, so the equilibrium shifts to the solid and less AgCl dissolves.",
-      "marks": 3
+      "q": "Barium sulfate has Ksp = 1.1 × 10⁻¹⁰ mol² dm⁻⁶. Calculate its solubility in g dm⁻³. (Mᵣ of BaSO₄ = 233.4)",
+      "a": "s² = 1.1 × 10⁻¹⁰, so s = 1.049 × 10⁻⁵ mol dm⁻³. Solubility = 1.049 × 10⁻⁵ × 233.4 = 2.45 × 10⁻³ g dm⁻³.",
+      "marks": 3,
+      "points": [
+        "Ksp = [Ba²⁺][SO₄²⁻] = s²",
+        "s = **1.05 × 10⁻⁵ mol dm⁻³**",
+        "× 233.4 = **2.45 × 10⁻³ g dm⁻³**"
+      ]
+    },
+    {
+      "q": "Calculate the solubility of barium sulfate (Ksp = 1.1 × 10⁻¹⁰ mol² dm⁻⁶) in 0.020 mol dm⁻³ sodium sulfate.",
+      "a": "[SO₄²⁻] = 0.020 mol dm⁻³, so [Ba²⁺] = 1.1 × 10⁻¹⁰ ÷ 0.020 = 5.5 × 10⁻⁹ mol dm⁻³, which is the solubility.",
+      "marks": 2,
+      "points": ["Use [SO₄²⁻] = **0.020 mol dm⁻³**", "Solubility = **5.5 × 10⁻⁹ mol dm⁻³**"]
+    },
+    {
+      "q": "Explain why silver bromide is less soluble in potassium bromide solution than in pure water.",
+      "a": "Br⁻ is a common ion. It raises [Br⁻], so the equilibrium AgBr(s) ⇌ Ag⁺(aq) + Br⁻(aq) shifts left. [Ag⁺][Br⁻] must stay equal to Ksp, so less AgBr can dissolve.",
+      "marks": 3,
+      "points": [
+        "Br⁻ is a **common ion**, so [Br⁻] is higher.",
+        "The equilibrium **shifts to the left**, towards the solid.",
+        "[Ag⁺][Br⁻] must equal Ksp, so **[Ag⁺] is lower**: less dissolves."
+      ]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 25.1.7", "CAIE 25.1.8", "CAIE 25.1.9", "CAIE 25.1.10"]
+      "spec_codes": ["CAIE 25.1.7", "CAIE 25.1.8", "CAIE 25.1.9", "CAIE 25.1.10"],
+      "worked_example": {
+        "exemplar_id": "359a2c02-5b2e-415b-bb65-c26f257966d5",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q1(c)",
+        "question": "A saturated solution of magnesium hydroxide in water has a concentration of 1.40 × 10⁻⁴ mol dm⁻³ at 298 K.\n\n**Calculate the solubility product, Ksp, of magnesium hydroxide. Include units.**",
+        "marks": 3,
+        "think": [
+          "Write the equation: Mg(OH)₂(s) ⇌ Mg²⁺(aq) + 2OH⁻(aq).",
+          "[Mg²⁺] is the solubility, and [OH⁻] is twice it.",
+          "Put both into Ksp = [Mg²⁺][OH⁻]², then count the ions for the units."
+        ],
+        "answer_points": [
+          "Ksp = [Mg²⁺][OH⁻]² = 1.40 × 10⁻⁴ × (2.80 × 10⁻⁴)²",
+          "Ksp = **1.10 × 10⁻¹¹**",
+          "Units: **mol³ dm⁻⁹**"
+        ],
+        "tip": "Give the answer to at least 2 significant figures. The units mark follows from your expression, so it can be earned even if the number is wrong."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "902db364-0312-4a4a-ac25-9525cd55a87a",
       "74edd670-564d-4e27-8f49-b649dbb083fe",
       "10729459-04ee-48e8-8d44-6a8307dd6f11",
       "45949ecf-5cde-4435-b92a-3a783498042a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["359a2c02-5b2e-415b-bb65-c26f257966d5"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

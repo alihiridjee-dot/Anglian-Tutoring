@@ -3,191 +3,457 @@
   "concept_id": "bio-041",
   "subject": "biology",
   "title": "Viral diseases",
-  "key_idea": "Viruses live and reproduce inside cells and damage them. Measles spreads in droplets and is prevented by vaccination. HIV attacks immune cells and can lead to AIDS. Tobacco mosaic virus damages plant leaves, so the plant cannot photosynthesise well.",
+  "key_idea": "Viruses live and reproduce inside cells, which damages them. HIV destroys white blood cells and can lead to AIDS. Tobacco mosaic virus discolours leaves, so the plant photosynthesises less and grows slowly. Antibiotics do not kill viruses.",
   "sections": [
     {
-      "heading": "Measles",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Tiny cell invaders"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Measles is a viral disease of people. This section covers its symptoms, how it spreads and how it is controlled."
+          "text": "Viruses are the smallest pathogens. This topic covers how viruses make you ill, and two viral diseases in detail: HIV in people and tobacco mosaic virus in plants."
         },
         {
-          "type": "list",
-          "items": [
-            "Symptoms: a fever and a red skin rash.",
-            "It is a serious illness and can be fatal if complications arise.",
-            "It spreads by inhalation of droplets from sneezes and coughs.",
-            "Most young children are vaccinated against measles for this reason."
+          "type": "analogy",
+          "text": "Think of a virus as a hijacker who takes over a factory.",
+          "map": [
+            {
+              "emoji": "🏭",
+              "lead": "The factory:",
+              "text": "a cell in the host."
+            },
+            {
+              "emoji": "🦹",
+              "lead": "The hijacker:",
+              "text": "the virus. It can't make anything on its own."
+            },
+            {
+              "emoji": "📦",
+              "lead": "The stolen output:",
+              "text": "the cell is forced to make new copies of the virus."
+            },
+            {
+              "emoji": "💥",
+              "lead": "The wrecked factory:",
+              "text": "the cell is damaged, and the new viruses leave to take over more cells."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Controlling the spread"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Isolate people who have measles.",
-            "Cover your nose and mouth when you cough or sneeze.",
-            "Wash hands often and clean surfaces.",
-            "Vaccinate a large proportion of the population. Most people are immune, so there is less chance of non-immune people being exposed to the virus."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Measles causes a fever and a red skin rash, and can be fatal.",
-            "It spreads in droplets from coughs and sneezes, which are inhaled.",
-            "Vaccinating most of the population reduces the spread."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "HIV and AIDS",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "HIV is a virus that attacks the body's immune cells. This section covers how it spreads and how it leads to AIDS."
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "HIV",
-              "meaning": "The virus. It attacks the body's immune cells."
+              "term": "Virus",
+              "meaning": "A very small pathogen that can only reproduce inside the cells of another organism."
             },
             {
-              "term": "AIDS",
-              "meaning": "The late stage of HIV infection, when the immune system is so badly damaged it can no longer deal with other infections or cancers."
+              "term": "Host",
+              "meaning": "The organism a pathogen lives in."
+            },
+            {
+              "term": "White blood cells",
+              "meaning": "Cells of the immune system that destroy pathogens."
             },
             {
               "term": "Antiretroviral drugs",
-              "meaning": "Drugs that control HIV and stop it damaging the immune system."
+              "meaning": "Medicines that control HIV. They do not cure it."
             }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "HIV first causes a flu-like illness.",
-            "Unless it is controlled with antiretroviral drugs, the virus destroys white blood cells.",
-            "A person with AIDS has a weakened immune system, so they are more susceptible to other pathogens. White blood cells cannot kill bacteria as effectively.",
-            "HIV is spread by sexual contact, or by exchange of body fluids such as blood. Drug users who share needles can spread it this way."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Preventing the spread of HIV"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Avoid sexual intercourse, or use a condom.",
-            "Do not share needles.",
-            "Screen blood used for transfusions.",
-            "Treat infected people with antiretroviral drugs."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "HIV destroys white blood cells. AIDS is the late stage, when the immune system cannot cope.",
-            "HIV spreads by sexual contact and by exchange of body fluids such as blood.",
-            "Condoms, not sharing needles and antiretroviral drugs reduce the spread."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Tobacco mosaic virus",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Tobacco mosaic virus (TMV) is a widespread plant pathogen. It affects many species, including tomatoes."
-        },
-        {
-          "type": "list",
-          "items": [
-            "TMV gives a distinctive mosaic pattern of discolouration on the leaves.",
-            "The discoloured parts have less chlorophyll, so there is less photosynthesis.",
-            "Less glucose is made, so less is available for respiration and for making amino acids, proteins and cellulose.",
-            "The plant has less energy and fewer materials for growth, so it grows slowly."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sort",
-            "alt": "Sort each statement into the viral disease it describes: measles, HIV or tobacco mosaic virus.",
-            "prompt": "Which viral disease does each statement describe?",
-            "groups": [
-              "Measles",
-              "HIV",
-              "Tobacco mosaic virus"
-            ],
-            "items": [
+            "kind": "trail",
+            "alt": "How a virus causes harm: it gets into a host cell, the cell makes many copies of the virus, the cell is damaged or bursts, and the new viruses infect more cells.",
+            "stops": [
               {
-                "text": "Fever and a red skin rash",
-                "group": 0
+                "emoji": "🚪",
+                "label": "Gets in",
+                "word": "Enters a cell"
               },
               {
-                "text": "Spread by inhaling droplets from coughs and sneezes",
-                "group": 0
+                "emoji": "🖨️",
+                "label": "Copies made",
+                "word": "Many new viruses"
               },
               {
-                "text": "Prevented in most children by vaccination",
-                "group": 0
+                "emoji": "💥",
+                "label": "Cell damaged",
+                "word": "Often bursts"
               },
               {
-                "text": "Attacks the body's immune cells",
-                "group": 1
-              },
-              {
-                "text": "Controlled with antiretroviral drugs",
-                "group": 1
-              },
-              {
-                "text": "Spread by sharing needles",
-                "group": 1
-              },
-              {
-                "text": "Mosaic pattern of discolouration on leaves",
-                "group": 2
-              },
-              {
-                "text": "Reduced photosynthesis slows growth",
-                "group": 2
+                "emoji": "🔁",
+                "label": "Spreads",
+                "word": "More cells infected"
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "TMV is a plant virus that discolours leaves.",
-            "Less chlorophyll means less photosynthesis, less glucose and slower growth."
+            {
+              "emoji": "💊",
+              "lead": "Antibiotics don't work:",
+              "text": "antibiotics kill bacteria, not viruses. A viral disease can't be cured with them."
+            },
+            {
+              "emoji": "💉",
+              "lead": "Vaccines help:",
+              "text": "a vaccine can stop some viral diseases before they start."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where does a virus make copies of itself?",
+          "options": [
+            "Inside the cells of its host",
+            "In the air, between hosts",
+            "On the surface of the skin"
+          ],
+          "answer": 0,
+          "right": "Right. A virus can only reproduce inside a living cell, and this damages the cell.",
+          "wrong": "Not quite. Think of the hijacker: what does it need to take over?"
+        }
+      ]
+    },
+    {
+      "heading": "HIV and AIDS",
+      "stop": {
+        "emoji": "🛡️",
+        "word": "Attacks the defenders"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how HIV, the human immunodeficiency virus, damages the immune system and can lead to AIDS."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How HIV leads to AIDS: a flu-like illness first, then the virus attacks white blood cells, the immune system is badly damaged, and the person has AIDS and cannot deal with other infections or cancers.",
+            "stops": [
+              {
+                "emoji": "🤒",
+                "label": "First",
+                "word": "Flu-like illness"
+              },
+              {
+                "emoji": "🦠",
+                "label": "HIV attacks",
+                "word": "White blood cells"
+              },
+              {
+                "emoji": "📉",
+                "label": "Immune system",
+                "word": "Badly damaged"
+              },
+              {
+                "emoji": "⚠️",
+                "label": "AIDS",
+                "word": "Other infections win"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🤒",
+              "lead": "At first:",
+              "text": "HIV causes a flu-like illness."
+            },
+            {
+              "emoji": "🩸",
+              "lead": "Then:",
+              "text": "unless it is controlled, the virus attacks the body's **immune cells**, the white blood cells."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "AIDS:",
+              "text": "the late stage of HIV infection. The immune system is so damaged it can no longer deal with other infections or cancers."
+            },
+            {
+              "emoji": "💊",
+              "lead": "Treatment:",
+              "text": "**antiretroviral drugs** control the virus, so it stops destroying white blood cells. Many people taking them never develop AIDS."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "AIDS is a different virus from HIV.",
+              "right": "AIDS is the late stage of an HIV infection, not a separate virus."
+            },
+            {
+              "wrong": "People with AIDS die from the virus itself.",
+              "right": "They die from other infections or cancers their weak immune system can't deal with."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which stage of an HIV infection is called AIDS?",
+          "options": [
+            "The late stage, when the immune system is badly damaged",
+            "The first few weeks, with a flu-like illness",
+            "The moment the virus first enters the body"
+          ],
+          "answer": 0,
+          "right": "Right. AIDS is late-stage HIV infection, when the body can no longer deal with other infections or cancers.",
+          "wrong": "Not quite. Look at the last stop on the trail."
+        }
+      ]
+    },
+    {
+      "heading": "How HIV spreads",
+      "stop": {
+        "emoji": "🚫",
+        "word": "Block the routes"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "HIV is carried in body fluids such as blood and semen. This stop covers how it passes between people, and how each route can be blocked."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "❤️",
+              "lead": "Sexual contact:",
+              "text": "HIV is a sexually transmitted infection (STI)."
+            },
+            {
+              "emoji": "💉",
+              "lead": "Shared needles:",
+              "text": "drug users who share needles pass on infected blood."
+            },
+            {
+              "emoji": "🩸",
+              "lead": "Blood transfusions:",
+              "text": "receiving blood from an infected person."
+            },
+            {
+              "emoji": "🤱",
+              "lead": "Mother to baby:",
+              "text": "across the placenta to the fetus, at birth, or in breast milk."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Stopping the spread"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use a **condom** during sex, or avoid sexual intercourse.",
+            "Never share needles.",
+            "Screen donated blood for HIV before it is used.",
+            "Treat infected people with antiretroviral drugs, so less virus is passed on."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write \"use a condom\". One mark scheme gives no mark for \"use protection\" or \"use contraception\" on their own."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does using a condom reduce the spread of HIV?",
+          "options": [
+            "It stops body fluids passing between partners",
+            "It kills the virus",
+            "It makes the body produce antibodies"
+          ],
+          "answer": 0,
+          "right": "Right. HIV is carried in body fluids, so a barrier stops it passing on.",
+          "wrong": "Not quite. What carries HIV from one person to another?"
+        }
+      ]
+    },
+    {
+      "heading": "Tobacco mosaic virus",
+      "stop": {
+        "emoji": "🍅",
+        "word": "Mottled leaves"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tobacco mosaic virus (TMV) is a widespread plant pathogen. It infects many species, including tomatoes. This stop covers how it slows a plant's growth."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🍃",
+              "lead": "The sign:",
+              "text": "a **mosaic** pattern of pale and dark patches, a discolouration of the leaves."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Spread:",
+              "text": "by contact, for example on hands and tools, or when leaves of nearby plants rub together."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Control:",
+              "text": "there is no cure. Remove and **destroy** infected plants, and wash hands and tools after touching plants."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Why TMV slows growth: discoloured leaves have less chlorophyll, so less photosynthesis happens, so less glucose is made, so the plant grows slowly.",
+            "stops": [
+              {
+                "emoji": "🍂",
+                "label": "Leaves",
+                "word": "Less chlorophyll"
+              },
+              {
+                "emoji": "☀️",
+                "label": "Photosynthesis",
+                "word": "Reduced"
+              },
+              {
+                "emoji": "🍬",
+                "label": "Glucose",
+                "word": "Less made"
+              },
+              {
+                "emoji": "🌱",
+                "label": "Growth",
+                "word": "Slows down"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A plant uses glucose for respiration, which releases energy for growth. It also uses glucose to make amino acids, proteins and cellulose. Less glucose means less of all of these."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: sort each fact into HIV or tobacco mosaic virus.",
+            "prompt": "HIV or tobacco mosaic virus?",
+            "groups": [
+              "HIV",
+              "Tobacco mosaic virus"
+            ],
+            "items": [
+              {
+                "text": "Infects tomato plants",
+                "group": 1
+              },
+              {
+                "text": "Leaves look patchy",
+                "group": 1
+              },
+              {
+                "text": "Passed on as leaves rub together",
+                "group": 1
+              },
+              {
+                "text": "Cuts the glucose a plant makes",
+                "group": 1
+              },
+              {
+                "text": "Begins with a flu-like illness",
+                "group": 0
+              },
+              {
+                "text": "Controlled with antiretroviral drugs",
+                "group": 0
+              },
+              {
+                "text": "Can pass to a baby in breast milk",
+                "group": 0
+              },
+              {
+                "text": "Late stage is called AIDS",
+                "group": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "One tomato plant in a row has TMV. How is the virus most likely to reach the next plant?",
+          "options": [
+            "On a gardener's hands or tools, or by touching leaves",
+            "In droplets that the plant breathes in",
+            "Carried by its own roots through the soil"
+          ],
+          "answer": 0,
+          "right": "Yes. TMV spreads by contact, so hands, tools and touching leaves carry it.",
+          "wrong": "Not quite. Look at how the spread row says TMV moves."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how the measles virus is transferred from person to person.",
-      "a": "Coughs and sneezes spread the virus in droplets. The droplets are inhaled.",
-      "marks": 2
+      "q": "Explain how a virus damages the body of its host.",
+      "a": "The virus gets inside the host's cells and reproduces there. This damages or bursts the cells.",
+      "marks": 2,
+      "points": [
+        "The virus lives and **reproduces inside cells**.",
+        "This **damages** (or bursts) the cells."
+      ]
     },
     {
-      "q": "Explain how HIV can lead to the onset of AIDS.",
-      "a": "HIV destroys white blood cells, which weakens the immune system. The person is then more susceptible to other pathogens and infections.",
-      "marks": 2
+      "q": "A greenhouse holds 250 tomato plants. 40 of them have a mosaic pattern on their leaves. What percentage of the plants show signs of TMV?",
+      "a": "40 ÷ 250 × 100 = 16%",
+      "marks": 2,
+      "points": [
+        "40 ÷ 250 × 100",
+        "= **16%**"
+      ]
     },
     {
-      "q": "Explain why plants infected with tobacco mosaic virus grow slowly.",
-      "a": "Leaves are discoloured, with less chlorophyll, so there is reduced photosynthesis. Less glucose is made for respiration and for making amino acids and cellulose, so less energy is available for growth.",
-      "marks": 3
+      "q": "A woman finds out she has HIV and starts taking antiretroviral drugs. Explain why she may never develop AIDS.",
+      "a": "The drugs control the virus, so it does not destroy her white blood cells. Her immune system can still deal with other infections and cancers.",
+      "marks": 2,
+      "points": [
+        "The drugs **control the virus**, so fewer white blood cells are destroyed.",
+        "Her immune system can still deal with **other infections** or cancers."
+      ]
+    },
+    {
+      "q": "Explain why screening donated blood reduces the spread of HIV.",
+      "a": "HIV is carried in blood. Infected blood is found and not used, so the virus is not passed to the patient who receives it.",
+      "marks": 2,
+      "points": [
+        "HIV is carried in **blood**.",
+        "Infected blood is not used, so it is not passed to the **patient** who receives it."
+      ]
+    },
+    {
+      "q": "TMV is found on one plant in a greenhouse of tomatoes. Suggest two ways the grower could stop it spreading.",
+      "a": "Remove and destroy the infected plant. Wash hands and tools after touching plants, and keep plants spaced so leaves don't touch.",
+      "marks": 2,
+      "points": [
+        "Remove and **destroy** infected plants.",
+        "Wash hands and tools, or space plants so their leaves don't touch."
+      ]
     }
   ],
   "boards": {
@@ -199,15 +465,84 @@
       "worked_example": {
         "exemplar_id": "44a83d9a-f73e-46bd-9dfa-2756a568327e",
         "source": "AQA jun 2021, Paper 1 (H), Q04.5",
-        "question": "Explain why plants infected with tobacco mosaic virus grow slowly.",
+        "question": "**Explain why plants infected with tobacco mosaic virus grow slowly.**",
         "marks": 3,
-        "answer_points": [
-          "Discolouration in leaves, or less chlorophyll in leaves.",
-          "So reduced photosynthesis (allow less light absorbed).",
-          "So less glucose produced, so less amino acids / proteins / cellulose made, or less glucose for respiration so less energy transferred for growth."
+        "think": [
+          "What does TMV do to the leaves? Name the substance that is lost.",
+          "Which process needs that substance?",
+          "What does that process make, and what does the plant use it for?"
         ],
-        "tip": "Build a chain of three linked steps: leaf damage, less photosynthesis, then less glucose for growth."
-      }
+        "answer_points": [
+          "The leaves are discoloured, or have less **chlorophyll**.",
+          "So there is less **photosynthesis** (less light is absorbed).",
+          "So less glucose is made: less for respiration, so less energy for growth, or fewer amino acids, proteins and cellulose made."
+        ],
+        "tip": "Three linked steps, one mark each. \"A mosaic pattern on the leaves\" on its own earns nothing: say the leaves are discoloured or have less chlorophyll."
+      },
+      "extra": [
+        {
+          "heading": "Measles",
+          "stop": {
+            "emoji": "🤒",
+            "word": "Fever and rash"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for measles, a viral disease of people."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌡️",
+                  "lead": "Symptoms:",
+                  "text": "a fever and a red skin rash."
+                },
+                {
+                  "emoji": "⚠️",
+                  "lead": "Serious:",
+                  "text": "it can be fatal if complications arise. So most young children are **vaccinated** against it."
+                },
+                {
+                  "emoji": "🤧",
+                  "lead": "Spread:",
+                  "text": "droplets from coughs and sneezes carry the virus. Other people **inhale** the droplets."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Controlling measles"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Vaccinate most of the population, so few people can catch it or pass it on.",
+                "Isolate people who have measles.",
+                "Cover your nose and mouth when you cough or sneeze.",
+                "Wash hands often."
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Say the droplets are breathed in. One mark scheme gives nothing for \"contact with an infected person\" on its own."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why are most young children vaccinated against measles?",
+              "options": [
+                "It is a serious illness that can kill",
+                "It only affects plants",
+                "Antibiotics cure it easily"
+              ],
+              "answer": 0,
+              "right": "Right. Measles can be fatal if complications arise, so children are protected early.",
+              "wrong": "Not quite. Think about how dangerous measles can be."
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "spec_codes": [
@@ -216,42 +551,61 @@
       "worked_example": {
         "exemplar_id": "365ec292-8046-488c-a345-4eb7d84fc170",
         "source": "EDEXCEL jun 2022, Paper 1 (H), Q3(b)",
-        "question": "HIV is another sexually transmitted infection. Explain how HIV can lead to the onset of AIDS.",
+        "question": "HIV is another sexually transmitted infection.\n\n**Explain how HIV can lead to the onset of AIDS.**",
         "marks": 2,
-        "answer_points": [
-          "HIV destroys white blood cells, or reduces the number of white blood cells (named white blood cells are accepted).",
-          "Which compromises or weakens the immune system, making the person more susceptible to other pathogens, infections or diseases."
+        "think": [
+          "Which cells does HIV destroy?",
+          "What does losing them do to the immune system, and what does that mean for other pathogens?"
         ],
-        "tip": "Link the two ideas: fewer white blood cells, so the immune system cannot defend the body."
+        "answer_points": [
+          "HIV destroys **white blood cells** (reduces their number).",
+          "So the immune system is weakened, and the person is more susceptible to other pathogens, infections or diseases."
+        ],
+        "tip": "Link the two ideas. This scheme gives nothing for \"more susceptible to AIDS\": say other infections."
       },
       "extra": [
         {
           "heading": "Ebola",
+          "stop": {
+            "emoji": "🩸",
+            "word": "Fever with bleeding"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Ebola is a viral disease that can be fatal."
+              "text": "Your course also asks for Ebola, a viral disease of people that is often fatal."
             },
             {
-              "type": "list",
-              "items": [
-                "It spreads by exchange of body fluids, or contact with the body fluids of an infected person.",
-                "Antibiotics do not work on viruses, so they cannot treat it."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "definitions",
+              "type": "rows",
               "items": [
                 {
-                  "term": "Haemorrhagic fever",
-                  "meaning": "The illness the Ebola virus causes: a fever with bleeding."
+                  "emoji": "🌡️",
+                  "lead": "The illness:",
+                  "text": "Ebola causes **haemorrhagic fever**, a fever with bleeding inside the body."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Spread:",
+                  "text": "by contact with the body fluids of an infected person, such as blood, vomit or sweat."
+                },
+                {
+                  "emoji": "🧤",
+                  "lead": "Control:",
+                  "text": "isolate patients, and carers wear protective clothing. Antibiotics don't work, because it is a virus."
                 }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What kind of illness does the Ebola virus cause?",
+              "options": [
+                "Haemorrhagic fever",
+                "Stomach ulcers",
+                "Lung damage"
+              ],
+              "answer": 0,
+              "right": "Yes. Ebola causes a fever with bleeding.",
+              "wrong": "Not quite. Look for the word that means bleeding."
             }
           ]
         }
@@ -262,54 +616,56 @@
         "OCR 6.3f"
       ],
       "worked_example": {
-        "exemplar_id": "c61da3fc-84ca-42d6-acc0-8051a040bb6b",
-        "source": "OCR jun 2019, Paper 2, Q21(a)",
-        "question": "Animals and plants can get different types of diseases. Write each of these four diseases in the correct column of a table with the columns: communicable disease caused by a bacterium, communicable disease caused by a fungus, communicable disease caused by a virus, and non-communicable disease. The diseases are: AIDS, type 2 diabetes, crown gall disease, barley powdery mildew.",
+        "exemplar_id": "41043961-a2e5-48f9-9fb4-a4e3555e52b3",
+        "source": "OCR nov 2021, Paper 4, Q18(a)",
+        "question": "This question is about plant diseases.\n\nPlant diseases can be caused by bacteria, fungi or viruses.\n\n**Complete the table by choosing words from this list to identify the cause of each of the diseases.** You can use each word once, more than once, or not at all.\n\nbacterium, fungus, virus\n\nThe diseases in the table are: barley mildew, crown gall disease, tobacco mosaic disease.",
         "marks": 3,
-        "answer_points": [
-          "Caused by a bacterium: crown gall disease.",
-          "Caused by a fungus: barley powdery mildew.",
-          "Caused by a virus: AIDS.",
-          "Non-communicable disease: type 2 diabetes."
+        "think": [
+          "Which of the three is the leaf disease with a mosaic pattern?",
+          "Match the other two to the plant diseases your course names for a fungus and a bacterium."
         ],
-        "tip": "Four correct placements score 3 marks, two or three correct score 2 marks, and one correct scores 1 mark."
+        "answer_points": [
+          "Barley mildew: **fungus**.",
+          "Crown gall disease: **bacterium**.",
+          "Tobacco mosaic disease: **virus**."
+        ],
+        "tip": "One mark for each disease matched to the right cause."
       },
       "extra": [
         {
-          "heading": "Sorting diseases by cause",
+          "heading": "One plant disease of each kind",
+          "stop": {
+            "emoji": "🌾",
+            "word": "Three plant pathogens"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Learn which type of pathogen causes each disease, and which diseases are not communicable."
+              "text": "Your course names a plant disease for each of three kinds of pathogen. TMV is the virus. The other two are taught in the bacterial and fungal disease notes."
             },
             {
-              "type": "table",
-              "columns": [
-                "Disease",
-                "Type"
-              ],
-              "rows": [
-                [
-                  "AIDS (caused by HIV)",
-                  "Communicable, caused by a virus"
-                ],
-                [
-                  "Tobacco mosaic disease",
-                  "Communicable, caused by a virus"
-                ],
-                [
-                  "Crown gall disease",
-                  "Communicable, caused by a bacterium"
-                ],
-                [
-                  "Barley powdery mildew",
-                  "Communicable, caused by a fungus"
-                ],
-                [
-                  "Type 2 diabetes",
-                  "Non-communicable"
-                ]
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🍅",
+                  "lead": "Virus:",
+                  "text": "tobacco mosaic virus (TMV) discolours leaves."
+                },
+                {
+                  "emoji": "🌳",
+                  "lead": "Bacterium:",
+                  "text": "Agrobacterium tumefaciens causes **crown gall disease**, a swelling on the plant."
+                },
+                {
+                  "emoji": "🌾",
+                  "lead": "Fungus:",
+                  "text": "Erysiphe graminis causes **barley powdery mildew**."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for HIV/AIDS as a sexually transmitted infection, which the shared stops cover."
             }
           ]
         }
@@ -322,37 +678,58 @@
         "CAIE 16.6.2",
         "CAIE 16.6.4"
       ],
+      "worked_example": {
+        "exemplar_id": "c5de001e-e9c6-4bd4-b71a-10e2b08d4532",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q4(b)(i)",
+        "question": "Syphilis is a sexually transmitted infection (STI) that can be passed from a mother to her fetus.\n\n**State the name of one other STI that can be passed from mother to fetus.**",
+        "marks": 1,
+        "think": [
+          "Syphilis is caused by a bacterium. Which STI in this note is caused by a virus?",
+          "Can that one pass from a mother to her fetus? Yes: across the placenta, at birth or in breast milk."
+        ],
+        "answer_points": [
+          "**HIV** (human immunodeficiency virus)."
+        ],
+        "tip": "Name the STI itself. HIV is the one your course teaches."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Inside a virus (Supplement)",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Coat and genes"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) The features of a virus are limited to a **protein coat** and **genetic material**."
+              "text": "(Supplement) A virus is not a cell. Its features are just a **protein coat** around some **genetic material**."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The protein coat surrounds the genetic material.",
-                "The genetic material is the virus's DNA or RNA."
+                {
+                  "emoji": "🧥",
+                  "lead": "Protein coat:",
+                  "text": "the outer layer that surrounds and protects the genetic material."
+                },
+                {
+                  "emoji": "🧬",
+                  "lead": "Genetic material:",
+                  "text": "the virus's genes, which make the host cell build new viruses."
+                }
               ]
-            }
-          ]
-        },
-        {
-          "heading": "HIV as an infection",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "HIV is a pathogen that causes a sexually transmitted infection (STI). Infection may lead to AIDS."
             },
             {
-              "type": "list",
-              "items": [
-                "Sexual contact with an infected person.",
-                "Infected blood, including shared needles.",
-                "From an infected mother to her fetus, or in her breast milk."
-              ]
+              "type": "quick-check",
+              "q": "A virus has no cytoplasm, ribosomes or cell membrane. How does it make copies of itself?",
+              "options": [
+                "It uses a host cell to build them",
+                "It divides in two like a bacterium",
+                "It releases spores"
+              ],
+              "answer": 0,
+              "right": "Right. Its genetic material makes the host cell build new viruses.",
+              "wrong": "Not quite. A virus has none of the parts needed to copy itself alone."
             }
           ]
         }
@@ -361,8 +738,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "d3f3d97c-c0c8-4d9c-b488-2adce13af8a2",
       "67c7ee95-6f13-4c17-9599-5a7b65318841",
@@ -371,9 +750,8 @@
     "exemplar_ids": [
       "44a83d9a-f73e-46bd-9dfa-2756a568327e",
       "365ec292-8046-488c-a345-4eb7d84fc170",
-      "c61da3fc-84ca-42d6-acc0-8051a040bb6b"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+      "41043961-a2e5-48f9-9fb4-a4e3555e52b3",
+      "c5de001e-e9c6-4bd4-b71a-10e2b08d4532"
+    ]
   }
 }

@@ -3,58 +3,185 @@
   "concept_id": "abio-061",
   "subject": "biology",
   "title": "Respiratory substrates, RQ and respiration rate",
-  "key_idea": "Lipids release more energy per gram than carbohydrates or proteins, because they hold more hydrogen. The respiratory quotient, RQ, is carbon dioxide produced divided by oxygen taken in, and it shows which substrate is being respired. Respirometers and redox indicators measure the rate of respiration.",
+  "key_idea": "Lipids release about twice as much energy per gram as carbohydrates, because they hold more hydrogen. The **respiratory quotient** (CO₂ produced ÷ O₂ consumed) shows what is being respired. A respirometer measures the gas exchanged, and so the rate of respiration.",
   "sections": [
     {
-      "heading": "Energy values of respiratory substrates",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Carbohydrates are the usual respiratory substrate. Lipids and proteins can be respired when carbohydrate runs short."
+          "text": "Glucose isn't a cell's only fuel. Fats and proteins can be respired too, and they release different amounts of energy. This note covers how much each gives, how to tell which one is in use, and how to measure the rate."
         },
         {
-          "type": "table",
-          "columns": ["Substrate", "Approximate energy per gram", "Why"],
-          "rows": [
-            [
-              "Carbohydrate",
-              "About 16 kJ/g",
-              "Already partly oxidised, with fewer hydrogen atoms per gram"
-            ],
-            [
-              "Protein",
-              "About 17 kJ/g",
-              "Must be deaminated first. The amino group is lost, so some energy is lost as urea."
-            ],
-            ["Lipid", "About 39 kJ/g", "Many C–H bonds, so more hydrogen per gram"]
-          ]
+          "type": "subheading",
+          "text": "Key words"
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "Hydrogen atoms are the source of the electrons that drive oxidative phosphorylation.",
-            "A molecule with more hydrogen atoms per gram gives more reduced NAD and reduced FAD, so more ATP.",
-            "Lipids have long hydrocarbon chains, so they have the most hydrogen and the highest energy value.",
-            "Fatty acids are broken into 2C units that enter as acetyl CoA, and glycerol enters at glycolysis.",
-            "Amino acids are deaminated, and the carbon skeletons enter the Krebs cycle."
+            {
+              "term": "Respiratory substrate",
+              "meaning": "Any molecule respired to release energy: carbohydrate, lipid or protein."
+            },
+            {
+              "term": "Energy value",
+              "meaning": "The energy released when 1 g of a substrate is fully respired, in kJ g⁻¹."
+            },
+            {
+              "term": "Deamination",
+              "meaning": "Removing the amine group from an amino acid, before the rest of it is respired."
+            },
+            {
+              "term": "Respiratory quotient (RQ)",
+              "meaning": "The number of CO₂ molecules given out divided by the number of O₂ molecules taken in, as a result of respiration."
+            },
+            {
+              "term": "Respirometer",
+              "meaning": "Apparatus that measures the gas used or given out by living things, to find their rate of respiration."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Before an amino acid can be respired, which part is removed?",
+          "options": [
+            "The amine group",
+            "The carboxyl group",
+            "The R group"
+          ],
+          "answer": 0,
+          "right": "Right. That is deamination. The nitrogen goes, and the rest can enter the Krebs cycle.",
+          "wrong": "Not quite. Look at the word deamination. Which group holds the nitrogen?"
+        }
+      ]
+    },
+    {
+      "heading": "Energy values",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Energy per gram"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why some substrates release more energy than others. The answer is **hydrogen**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Energy released per gram",
+            "alt": "A bar chart of typical energy values: glucose (a carbohydrate) about 16, protein about 17 and lipid about 39 kilojoules per gram.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "respiratory substrate",
+                "categories": [
+                  "glucose",
+                  "protein",
+                  "lipid"
+                ]
+              },
+              "y": {
+                "title": "energy value / kJ g⁻¹",
+                "min": 0,
+                "max": 45,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "energy value",
+                  "values": [
+                    16,
+                    17,
+                    39
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The values vary a little with the molecule: carbohydrates are 15 to 17 kJ g⁻¹ and lipids 37 to 40 kJ g⁻¹."
+        },
+        {
+          "type": "subheading",
+          "text": "Why hydrogen matters"
+        },
+        {
+          "type": "steps",
           "items": [
-            "Lipid > protein ≈ carbohydrate for energy per gram.",
-            "More hydrogen per gram means more reduced coenzymes and more ATP.",
-            "Protein is the last substrate used, and only after deamination."
+            {
+              "lead": "More hydrogen",
+              "text": "Lipids have long hydrocarbon chains, so they have more **hydrogen atoms** (more C–H bonds) per gram than carbohydrates."
+            },
+            {
+              "lead": "More reduced coenzymes",
+              "text": "More hydrogen is removed in the Krebs cycle, so more **reduced NAD and reduced FAD** are made."
+            },
+            {
+              "lead": "More protons",
+              "text": "More electrons pass down the electron transport chain, so more protons are pumped into the intermembrane space."
+            },
+            {
+              "lead": "More ATP",
+              "text": "More protons diffuse through **ATP synthase**, so more ATP is made per gram."
+            }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🍞",
+              "lead": "Carbohydrate:",
+              "text": "the usual substrate. It already holds a lot of oxygen, so it has fewer hydrogen atoms per gram."
+            },
+            {
+              "emoji": "🥩",
+              "lead": "Protein:",
+              "text": "a little more hydrogen per gram than carbohydrate. Amino acids are **deaminated** first, and the rest enters the Krebs cycle. It is used mainly in starvation, because proteins are needed as enzymes and for structure."
+            },
+            {
+              "emoji": "🧈",
+              "lead": "Lipid:",
+              "text": "the most hydrogen per gram. Fatty acids become acetyl CoA; glycerol joins glycolysis."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say lipids have more **hydrogen atoms** (or C–H bonds) per gram. Mark schemes then want the link: more reduced NAD and FAD, so more ATP."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does 1 g of protein release slightly more energy than 1 g of carbohydrate?",
+          "options": [
+            "It has more hydrogen atoms per gram",
+            "It contains nitrogen, which is respired",
+            "It needs no deamination"
+          ],
+          "answer": 0,
+          "right": "Right. More hydrogen means more reduced coenzymes, and so more ATP.",
+          "wrong": "Not quite. The nitrogen is removed and lost, not respired. What decides the energy value?"
         }
       ]
     },
     {
       "heading": "The respiratory quotient",
+      "stop": {
+        "emoji": "📐",
+        "word": "Gas out, gas in"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The **respiratory quotient (RQ)** compares the carbon dioxide produced with the oxygen taken in. It shows what is being respired."
+          "text": "This stop covers how comparing two gases tells you which substrate is being respired."
         },
         {
           "type": "equation",
@@ -63,149 +190,356 @@
           "arrows": [
             {
               "point": "CO₂ produced",
-              "label": "Molecules or volume of CO₂"
+              "label": "Molecules, or volume, given out"
             },
             {
               "point": "O₂ consumed",
-              "label": "Same unit and time as the CO₂"
+              "label": "Taken in over the same time"
             }
+          ],
+          "where": [
+            "Equal volumes of gas hold equal numbers of molecules, so volumes give the same ratio."
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Glucose.",
-              "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. RQ = 6 ÷ 6 = 1.0."
-            },
-            {
-              "lead": "A fatty acid (oleic acid).",
-              "text": "2C₁₈H₃₄O₂ + 51O₂ → 36CO₂ + 34H₂O. RQ = 36 ÷ 51 = 0.71."
-            },
-            {
-              "lead": "Protein.",
-              "text": "About 0.9, because the amino acids contain less hydrogen than lipid and more than carbohydrate."
-            }
+            "Glucose: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
+            "6 CO₂ given out for 6 O₂ taken in.",
+            "RQ = 6 ÷ 6 = **1.0**."
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "RQ about 1.0 shows carbohydrate is the substrate.",
-            "RQ about 0.7 shows lipid is the substrate. Lipids have little oxygen, so more oxygen is needed to oxidise them.",
-            "RQ about 0.9 shows protein, or a mixture of substrates.",
-            "RQ above 1.0 shows some anaerobic respiration, because carbon dioxide is produced without oxygen being used."
+            {
+              "emoji": "🍞",
+              "lead": "About 1.0:",
+              "text": "carbohydrate."
+            },
+            {
+              "emoji": "🥩",
+              "lead": "About 0.9:",
+              "text": "protein (sometimes given as 0.8), or a mix of carbohydrate and lipid."
+            },
+            {
+              "emoji": "🧈",
+              "lead": "About 0.7:",
+              "text": "lipid. Lipids hold little oxygen, so more O₂ is needed to oxidise all their hydrogen to water."
+            },
+            {
+              "emoji": "🍺",
+              "lead": "Above 1.0:",
+              "text": "some **anaerobic respiration**: ethanol fermentation gives out CO₂ without taking in O₂."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question: calculate the respiratory quotient from the volumes of carbon dioxide produced and oxygen consumed.",
-            "question": "A culture produced {co2} cm³ of carbon dioxide and used {o2} cm³ of oxygen in the same time. Calculate the RQ.",
+            "alt": "Calculate a respiratory quotient from the volumes of carbon dioxide given out and oxygen taken in.",
+            "question": "In 30 minutes, some germinating seeds give out {c} mm³ of carbon dioxide and take in {o} mm³ of oxygen. Calculate the RQ.",
             "variables": [
               {
-                "id": "co2",
+                "id": "c",
                 "min": 60,
-                "max": 100,
-                "step": 5
+                "max": 90,
+                "step": 1
               },
               {
-                "id": "o2",
+                "id": "o",
                 "min": 80,
-                "max": 100,
-                "step": 5
+                "max": 90,
+                "step": 1
               }
             ],
             "answer": {
-              "formula": "co2 / o2",
-              "decimals": 2,
-              "tolerance_percent": 2
+              "formula": "c / o",
+              "decimals": 2
             },
-            "working": ["RQ = CO₂ produced ÷ O₂ consumed", "RQ = {co2} ÷ {o2}", "RQ = {answer}"]
+            "working": [
+              "RQ = CO₂ produced ÷ O₂ consumed",
+              "RQ = {c} ÷ {o} = {answer}"
+            ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "RQ = CO₂ produced ÷ O₂ consumed.",
-            "Carbohydrate 1.0, protein about 0.9, lipid about 0.7.",
-            "RQ above 1.0 suggests anaerobic respiration."
-          ]
+          "type": "quick-check",
+          "q": "An animal's RQ falls from 1.0 to about 0.75 after several days without food. What has changed?",
+          "options": [
+            "It is now respiring mostly fat",
+            "It is now respiring anaerobically",
+            "It is now respiring mostly glucose"
+          ],
+          "answer": 0,
+          "right": "Right. Its carbohydrate stores have run low, so it has switched to its fat stores, which give an RQ near 0.7.",
+          "wrong": "Not quite. Anaerobic respiration pushes the RQ up, not down. Which substrate gives a low RQ?"
         }
       ]
     },
     {
-      "heading": "Measuring the rate of respiration",
+      "heading": "Using a respirometer",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Measure the gas"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Respiration rate can be found from the oxygen used, the carbon dioxide made, or the speed at which a redox indicator changes colour."
+          "text": "This stop covers how a simple respirometer measures oxygen uptake, and how two of them give the RQ."
         },
         {
-          "type": "subheading",
-          "text": "Simple respirometers"
-        },
-        {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Put germinating seeds or small invertebrates, such as blowfly larvae, in a sealed tube connected to a capillary tube containing coloured liquid.",
-            "Soda lime (or potassium hydroxide) absorbs the carbon dioxide made, so the volume change is the oxygen used. The liquid moves towards the organisms.",
-            "Measure the distance moved in a set time. Volume = πr² × distance, using the radius of the capillary tube.",
-            "Use a control tube with glass beads of the same volume instead of organisms, and a water bath to keep the temperature constant.",
-            "To find the RQ, also run a tube without soda lime. The volume change is then the difference between the O₂ used and the CO₂ produced, so CO₂ produced can be calculated."
+            {
+              "lead": "Set up",
+              "text": "Put germinating seeds or small invertebrates, such as blowfly larvae, in a sealed tube with **soda lime** (or potassium hydroxide). A capillary tube with coloured liquid is joined to it.",
+              "why": "Soda lime absorbs CO₂, so any change in volume is due to oxygen being taken in."
+            },
+            {
+              "lead": "Control",
+              "text": "Set up a second tube the same, with glass beads of the same volume instead of organisms.",
+              "why": "Any movement in it is caused by temperature or pressure changes, not respiration."
+            },
+            {
+              "lead": "Settle",
+              "text": "Stand both in a water bath and leave them a few minutes before you start.",
+              "why": "The air inside expands or shrinks until it reaches the bath's temperature."
+            },
+            {
+              "lead": "Measure",
+              "text": "As oxygen is used, the pressure falls and the liquid moves **towards the organisms**. Measure how far it moves in a set time."
+            },
+            {
+              "lead": "Reset",
+              "text": "Use the syringe to push the liquid back to the start before the next reading."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Effect of temperature and of substrate"
+          "text": "From distance to rate"
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Volume of gas in the capillary",
+          "formula": "V = πr²l",
+          "arrows": [
+            {
+              "point": "r",
+              "label": "Radius of the capillary bore (mm)"
+            },
+            {
+              "point": "l",
+              "label": "Distance the liquid moved (mm)"
+            }
+          ]
+        },
+        {
+          "type": "worked",
           "items": [
-            "Place the respirometer in water baths at different temperatures. The rate rises with temperature until enzymes denature.",
-            "Compare different substrates, for example glucose, a lipid or an amino acid, with a culture of yeast or other cells."
+            "The bore is **0.5 mm** in radius, and the liquid moves **24 mm** in **10 min**.",
+            "0.5² = 0.25, and 0.25 × 24 = 6.",
+            "V = π × 6 = 18.849… mm³. Keep every digit for now.",
+            "Rate = 18.849… ÷ 10 = 1.8849…, so **1.88 mm³ min⁻¹**."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the rate of oxygen uptake from the capillary radius, the distance the liquid moved and the time.",
+            "question": "A respirometer's capillary bore has a radius of {r} mm. The liquid moves {l} mm in {t} minutes. Calculate the rate of oxygen uptake in mm³ min⁻¹.",
+            "variables": [
+              {
+                "id": "r",
+                "min": 0.3,
+                "max": 1.0,
+                "step": 0.1
+              },
+              {
+                "id": "l",
+                "min": 10,
+                "max": 50,
+                "step": 2
+              },
+              {
+                "id": "t",
+                "min": 5,
+                "max": 20,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "3.14159265 * r ^ 2 * l / t",
+              "unit": "mm³ min⁻¹",
+              "decimals": 2
+            },
+            "working": [
+              "Volume = π × {r}² × {l}, keeping every digit",
+              "Rate = volume ÷ {t} = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using the diameter as r.",
+              "right": "Halve the diameter first: r is the **radius**."
+            },
+            {
+              "wrong": "Rounding the volume, then dividing.",
+              "right": "Keep every digit until the last line, then round once."
+            },
+            {
+              "wrong": "Giving a volume as the rate.",
+              "right": "A rate is per unit time: divide by the time, and give units such as mm³ min⁻¹."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Redox indicators and yeast"
+          "text": "Finding the RQ with two tubes"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🅰️",
+              "lead": "With soda lime:",
+              "text": "the liquid moves by the **O₂ taken in**."
+            },
+            {
+              "emoji": "🅱️",
+              "lead": "Without soda lime:",
+              "text": "CO₂ stays in the air, so the liquid moves by **O₂ taken in − CO₂ given out**."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Same tubes, same seeds, same time. With soda lime the liquid moves **30 mm**; without, **9 mm** towards the seeds.",
+            "O₂ taken in matches 30 mm.",
+            "CO₂ given out matches 30 − 9 = 21 mm.",
+            "RQ = 21 ÷ 30 = **0.7**, so the seeds are respiring lipid."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Without soda lime, the liquid in a respirometer doesn't move at all. What is the RQ?",
+          "options": [
+            "1.0",
+            "0",
+            "0.7"
+          ],
+          "answer": 0,
+          "right": "Right. The CO₂ given out exactly replaces the O₂ taken in, so the volume doesn't change.",
+          "wrong": "Not quite. No movement means the two gas volumes cancel out. What ratio is that?"
+        }
+      ]
+    },
+    {
+      "heading": "Temperature and rate",
+      "stop": {
+        "emoji": "🌡️",
+        "word": "Warmer, then too hot"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how temperature changes the rate of respiration, and how you investigate it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Warmer:",
+              "text": "enzymes and substrates have more **kinetic energy**, so they collide more often and more **enzyme–substrate complexes** form each second. The rate rises."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "Optimum:",
+              "text": "the temperature at which the rate is fastest."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Too hot:",
+              "text": "bonds holding the enzymes' shape break, the **active site** changes shape and the enzymes **denature**. The rate falls."
+            }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Mix yeast, a substrate (such as glucose) and a redox indicator such as DCPIP or methylene blue.",
-            "As yeast respires, hydrogen from reduced coenzymes reduces the indicator and it loses its colour.",
-            "A shorter time to decolourise means a faster rate of respiration.",
-            "Vary temperature or substrate concentration, and control everything else."
+            "Run the same respirometer in water baths at five or more temperatures, letting it settle at each one.",
+            "Keep the same mass of organisms, the same mass of soda lime and the same capillary tube.",
+            "Repeat at each temperature, and work out a mean rate."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Soda lime absorbs CO₂, so the movement of liquid shows the oxygen used.",
-            "A control of glass beads corrects for changes in temperature and pressure.",
-            "A redox indicator loses its colour faster when respiration is faster."
-          ]
+          "type": "quick-check",
+          "q": "In this investigation, which is the dependent variable?",
+          "options": [
+            "The distance the liquid moves in a set time",
+            "The temperature of the water bath",
+            "The mass of soda lime"
+          ],
+          "answer": 0,
+          "right": "Right. You change the temperature and measure how far the liquid moves; the soda lime is kept the same.",
+          "wrong": "Not quite. The dependent variable is what you measure. Which one do you read off at the end?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why lipids release more energy per gram than carbohydrates.",
-      "a": "Lipids contain more hydrogen atoms per gram. More hydrogen produces more reduced NAD and reduced FAD, which pass more electrons to the electron transport chain. More ATP is made by oxidative phosphorylation.",
-      "marks": 3
+      "q": "Explain why protein is rarely used as a respiratory substrate.",
+      "a": "Proteins are needed as enzymes and for structure, so they are respired mainly when carbohydrate and fat run out. They must be deaminated first.",
+      "marks": 2,
+      "points": [
+        "Proteins are needed for **enzymes and structure**, so are used mainly in starvation.",
+        "Amino acids must be **deaminated** before they can be respired."
+      ]
     },
     {
-      "q": "Seeds in a respirometer produced 24 cm³ of carbon dioxide and used 34 cm³ of oxygen. Calculate the RQ and suggest which substrate is being respired.",
-      "a": "RQ = 24 ÷ 34 = 0.71. The substrate is mainly lipid.",
-      "marks": 2
+      "q": "A yeast culture gives out 5.4 cm³ of carbon dioxide and takes in 3.6 cm³ of oxygen in the same time. Calculate the RQ and explain what it shows.",
+      "a": "RQ = 5.4 ÷ 3.6 = 1.5. This is above 1.0, so more CO₂ is given out than O₂ taken in: some of the yeast's respiration is anaerobic.",
+      "marks": 2,
+      "points": [
+        "RQ = 5.4 ÷ 3.6 = **1.5**.",
+        "Above 1, so some **anaerobic respiration** (ethanol fermentation) is happening."
+      ]
     },
     {
-      "q": "Describe how a simple respirometer shows the rate of oxygen uptake by blowfly larvae, and why a control is needed.",
-      "a": "Soda lime absorbs the carbon dioxide produced, so the pressure falls as oxygen is used. Coloured liquid in the capillary tube moves towards the larvae, and the distance moved in a set time gives the volume of oxygen used. A control tube with glass beads of the same volume shows changes in temperature or pressure that are not due to the larvae.",
-      "marks": 4
+      "q": "Some larvae take in oxygen at 2.0 mm³ min⁻¹. The respirometer's capillary bore has a radius of 0.5 mm. Calculate how far the liquid moves in 5 minutes.",
+      "a": "Volume = 2.0 × 5 = 10 mm³. Cross-section = π × 0.5² = 0.7854 mm². Distance = 10 ÷ 0.7854 = 12.7 mm.",
+      "marks": 3,
+      "points": [
+        "Volume taken in = 2.0 × 5 = 10 mm³.",
+        "Area of the bore = π × 0.5² = 0.7854 mm².",
+        "Distance = 10 ÷ 0.7854 = **12.7 mm**."
+      ]
+    },
+    {
+      "q": "Explain why the coloured liquid in a respirometer containing soda lime moves towards the organisms.",
+      "a": "The organisms take in oxygen, and the carbon dioxide they give out is absorbed by the soda lime. So the volume of gas, and the pressure, in the tube falls, pulling the liquid towards them.",
+      "marks": 2,
+      "points": [
+        "O₂ is taken in and the CO₂ given out is **absorbed by soda lime**.",
+        "So gas volume and **pressure fall** in the tube, drawing the liquid in."
+      ]
+    },
+    {
+      "q": "Give the purpose of a control tube containing glass beads in a respirometer experiment.",
+      "a": "It shows any movement of the liquid caused by changes in temperature or atmospheric pressure, not by respiration, so the results can be corrected.",
+      "marks": 1,
+      "points": [
+        "Shows movement due to **temperature or pressure changes**, not respiration."
+      ]
     }
   ],
   "boards": {
@@ -218,36 +552,208 @@
         "CAIE 12.2.13",
         "CAIE 12.2.14"
       ],
+      "worked_example": {
+        "exemplar_id": "5827d4ce-37fc-42e3-9e5c-57dca0124851",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q3(b)(ii)",
+        "question": "During aerobic respiration, cells respire substrates such as glucose to produce ATP.\n\n**State the difference in the relative energy values of carbohydrates and lipids as respiratory substrates, and explain the reasons for the difference.**",
+        "marks": 3,
+        "think": [
+          "Which has the higher energy value? Give the figures if you know them.",
+          "What do lipids have more of per gram?",
+          "Follow that through: coenzymes, protons, ATP."
+        ],
+        "answer_points": [
+          "**Lipid** has the higher energy value (carbohydrate 15–17 kJ g⁻¹, lipid 37–40 kJ g⁻¹).",
+          "Lipid has more **hydrogen atoms** (C–H bonds).",
+          "So more **reduced NAD and reduced FAD** are made.",
+          "So a steeper **proton gradient**: more protons pass through ATP synthase."
+        ],
+        "tip": "Three marks from four points: state which is higher first, then follow the hydrogen to the proton gradient."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "RQ from an equation, and redox indicators",
+          "stop": {
+            "emoji": "🧫",
+            "word": "Equations and dyes"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers two things your course adds: working out an RQ from a balanced equation, and timing a dye to measure how fast yeast respires."
+            },
+            {
+              "type": "subheading",
+              "text": "RQ from an equation"
+            },
+            {
+              "type": "worked",
               "items": [
-                "State that RQ is the ratio of the number of molecules of carbon dioxide produced to the number of molecules of oxygen taken in.",
-                "Calculate RQ values for different substrates from balanced respiration equations.",
-                "Investigate RQ with simple respirometers, using germinating seeds or small invertebrates such as blowfly larvae.",
-                "Investigate the effects of temperature and substrate concentration on the rate of respiration of yeast, using redox indicators such as DCPIP and methylene blue.",
-                "Investigate the effect of temperature on respiration using simple respirometers."
+                "Palmitic acid, a fatty acid: C₁₆H₃₂O₂ + 23O₂ → 16CO₂ + 16H₂O.",
+                "16 CO₂ molecules given out for 23 O₂ taken in.",
+                "RQ = 16 ÷ 23 = 0.696, so **about 0.7**, as for any lipid."
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Redox indicators"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔵",
+                  "lead": "DCPIP and methylene blue",
+                  "text": "are blue when oxidised and turn **colourless** when reduced."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "In respiring yeast,",
+                  "text": "dehydrogenase enzymes pass hydrogen to the dye instead of to NAD, so the dye is reduced."
+                },
+                {
+                  "emoji": "⏱️",
+                  "lead": "The faster the respiration,",
+                  "text": "the sooner the colour goes. Rate = 1 ÷ time taken."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Mix",
+                  "text": "Put the same volume of yeast suspension and glucose solution in each tube."
+                },
+                {
+                  "lead": "Warm",
+                  "text": "Stand each tube in a water bath at its temperature for a few minutes."
+                },
+                {
+                  "lead": "Add the dye",
+                  "text": "Add the same volume of dye, mix, and start the clock."
+                },
+                {
+                  "lead": "Time",
+                  "text": "Stop the clock when the blue has gone; compare against a colour standard. To test substrate concentration, keep the temperature fixed and change the glucose concentration instead."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The dye loses its colour in **40 s**.",
+                "Rate = 1 ÷ 40 = **0.025 s⁻¹**."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Tube X goes colourless in 25 s and tube Y in 100 s. Which yeast is respiring faster?",
+              "options": [
+                "X",
+                "Y",
+                "They are the same"
+              ],
+              "answer": 0,
+              "right": "Right. A shorter time means a faster rate: 1 ÷ 25 is bigger than 1 ÷ 100.",
+              "wrong": "Not quite. Rate is 1 ÷ time. Which time gives the bigger number?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.2.2j", "OCR 5.2.2k", "OCR 5.2.2l"],
+      "spec_codes": [
+        "OCR 5.2.2j",
+        "OCR 5.2.2k",
+        "OCR 5.2.2l"
+      ],
+      "worked_example": {
+        "exemplar_id": "9648f193-f882-4e4b-a22b-cee94653ae09",
+        "source": "OCR jun 2018, Paper 1, Q22(a)(i)",
+        "question": "A scientist placed ten maize seedlings in a respirometer and kept it in the dark for three hours. The respirometer contained soda-lime to remove any CO₂ produced by the seedlings.\n\nIn the dark, the fluid in the respirometer moved 3.7 mm.\n\nThe diameter of the capillary tubing was 0.1 mm. The volume of a cylinder can be calculated using the formula: volume of cylinder = πr²l\n\n**Calculate the rate of oxygen uptake by the seedlings in the dark. Give your answer to two significant figures. Show your working.**",
+        "marks": 3,
+        "think": [
+          "The formula needs the radius: half of 0.1 mm.",
+          "Work out the volume, keeping every digit.",
+          "Divide by the time, then round to two significant figures once."
+        ],
+        "answer_points": [
+          "r = 0.1 ÷ 2 = **0.05 mm**.",
+          "Volume = π × 0.05² × 3.7 = 0.02906… mm³.",
+          "Rate = 0.02906… ÷ 3 = **0.0097** (9.7 × 10⁻³) mm³ per hour."
+        ],
+        "tip": "Correct working earns two marks even if the final answer slips, and the sign of the distance is ignored. Use the radius, not the diameter."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Comparing respiratory substrates",
+          "stop": {
+            "emoji": "🍬",
+            "word": "Which sugar wins"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers planning an investigation into different respiratory substrates, or different substrate concentrations, using yeast."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Interpret RQ values, including calculating RQ with RQ = CO₂ produced ÷ O₂ consumed.",
-                "Plan practical investigations into the effect of temperature, substrate concentration and different respiratory substrates on the rate of respiration, including the use of respirometers."
+                {
+                  "lead": "Choose",
+                  "text": "Make solutions of each sugar (such as glucose, sucrose and lactose) at the same mass per volume."
+                },
+                {
+                  "lead": "Fix the rest",
+                  "text": "Use the same volume and concentration of yeast suspension, the same pH buffer and the same temperature in a water bath."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Collect the carbon dioxide in a gas syringe, or use a respirometer, and read the volume at regular times."
+                },
+                {
+                  "lead": "Repeat",
+                  "text": "Repeat each sugar several times, find the mean rate, and look at the spread."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🥇",
+                  "lead": "Glucose",
+                  "text": "is respired fastest: it enters glycolysis directly."
+                },
+                {
+                  "emoji": "🥈",
+                  "lead": "Sucrose",
+                  "text": "must first be hydrolysed by the yeast's enzymes, so it can be a little slower."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Lactose",
+                  "text": "is barely respired: most yeast has no enzyme to break it down."
+                },
+                {
+                  "emoji": "📈",
+                  "lead": "More concentrated substrate",
+                  "text": "raises the rate, until something else, such as the yeast's enzymes, limits it."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why might a yeast culture give out almost no carbon dioxide when lactose is its only sugar?",
+              "options": [
+                "It has no enzyme to hydrolyse lactose",
+                "Lactose is toxic to yeast",
+                "Lactose contains no hydrogen"
+              ],
+              "answer": 0,
+              "right": "Right. A sugar the cells can't break down can't enter glycolysis.",
+              "wrong": "Not quite. Lactose is a disaccharide. What must happen before it can be respired?"
             }
           ]
         }
@@ -256,8 +762,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "39174455-fb98-46b7-8d0d-a6c3811ebae3",
       "dfdf6faa-e64d-46ea-8ab9-5caa241ee3a5",
@@ -269,8 +777,9 @@
       "46a12f29-bec6-43a6-aaec-29f52a3b7332",
       "332a37b6-6ef6-45b1-adfc-f966219d5cbe"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "5827d4ce-37fc-42e3-9e5c-57dca0124851",
+      "9648f193-f882-4e4b-a22b-cee94653ae09"
+    ]
   }
 }

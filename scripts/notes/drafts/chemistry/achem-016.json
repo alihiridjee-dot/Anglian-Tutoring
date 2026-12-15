@@ -3,40 +3,191 @@
   "concept_id": "achem-016",
   "subject": "chemistry",
   "title": "Intermolecular forces",
-  "key_idea": "Intermolecular forces act between molecules and are much weaker than covalent bonds. There are three types: London forces, permanent dipole–dipole forces and hydrogen bonds. The stronger the forces between molecules, the higher the melting and boiling points.",
+  "key_idea": "Intermolecular forces are weak attractions between molecules: **London forces**, **permanent dipole–dipole forces** and **hydrogen bonds**. Melting or boiling a molecular substance overcomes them, not the covalent bonds, so stronger forces mean higher melting and boiling points.",
   "sections": [
     {
-      "heading": "The three types of force",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Intermolecular forces are weak attractions between molecules. This section covers how each of the three types arises."
+          "text": "Inside a molecule, atoms are held by strong covalent bonds. Between molecules there are much weaker attractions: **intermolecular forces**. They decide whether a substance is a gas, a liquid or a solid at room temperature."
         },
         {
-          "type": "table",
-          "columns": ["Force", "Where it acts", "How it arises"],
-          "rows": [
-            ["London (dispersion) forces", "Between all molecules and atoms", "Electrons move, giving a temporary dipole. This induces a dipole in a neighbouring molecule, and the two attract."],
-            ["Permanent dipole–dipole forces", "Between polar molecules", "The δ+ end of one molecule attracts the δ− end of another."],
-            ["Hydrogen bonds", "Between molecules with H bonded to N, O or F", "A strong dipole–dipole attraction between the δ+ H atom and a lone pair on N, O or F in a neighbouring molecule."]
+          "type": "analogy",
+          "text": "Think of a drawer of bead necklaces. Each necklace is held together by a strong string. The necklaces also tangle loosely with each other. Pulling them apart is easy, and it never breaks a string.",
+          "map": [
+            { "emoji": "📿", "lead": "A necklace", "text": "is one **molecule**." },
+            { "emoji": "🧵", "lead": "The string", "text": "is the **covalent bonds** inside it: strong." },
+            { "emoji": "🪢", "lead": "The tangling", "text": "is the **intermolecular forces** between molecules: weak." },
+            { "emoji": "👐", "lead": "Pulling them apart", "text": "is **melting or boiling**: only the tangles give way." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Intermolecular force", "meaning": "An attraction between molecules, not a bond inside one." },
+            { "term": "Dipole", "meaning": "A molecule, or part of one, with a δ+ end and a δ− end." },
+            { "term": "Lone pair", "meaning": "A pair of outer electrons on an atom that is not used in a bond." },
+            { "term": "Van der Waals' forces", "meaning": "A name for intermolecular forces in general. It covers both induced and permanent dipole forces." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ionic, covalent and metallic bonds are, in general, much **stronger** than any intermolecular force."
+        },
+        {
+          "type": "quick-check",
+          "q": "When water boils, what is overcome?",
+          "options": ["The O–H covalent bonds", "The forces between water molecules", "The bonds inside the oxygen atom"],
+          "answer": 1,
+          "right": "Right. The molecules separate but stay whole: H₂O is still H₂O as steam.",
+          "wrong": "Not quite. Is steam still made of H₂O molecules?"
+        }
+      ]
+    },
+    {
+      "heading": "London forces",
+      "stop": { "emoji": "🌀", "word": "Wobbling electrons" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "London forces act between **all** molecules, polar or not, and between atoms of noble gases. They come from electrons that never sit still."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How London forces arise: electrons move at random, giving an instantaneous dipole, which induces a dipole in a neighbouring molecule, and the two dipoles attract.",
+            "stops": [
+              { "emoji": "🎲", "label": "Move", "word": "Electrons at random" },
+              { "emoji": "⚡", "label": "Dipole", "word": "Instantaneous" },
+              { "emoji": "👉", "label": "Induce", "word": "In a neighbour" },
+              { "emoji": "🤝", "label": "Attract", "word": "δ+ to δ−" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Electrons move", "text": "At any moment, the electrons are **unevenly spread** because they move at random." },
+            { "lead": "A dipole appears", "text": "That gives a **temporary (instantaneous) dipole** in the molecule." },
+            { "lead": "It spreads", "text": "It **induces a dipole** in a neighbouring molecule, repelling or attracting its electrons." },
+            { "lead": "They attract", "text": "The δ+ end of one attracts the δ− end of the other. Then the electrons move on and new dipoles form." }
+          ]
+        },
+        { "type": "subheading", "text": "What makes them stronger" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔢", "lead": "More electrons.", "text": "A bigger electron cloud gives bigger dipoles: Cl₂ has 34 electrons and I₂ has 106." },
+            { "emoji": "📏", "lead": "More points of contact.", "text": "Long, straight molecules touch along more of their length than compact, branched ones." }
+          ]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Other names", "meaning": "Induced dipole–dipole forces, dispersion forces, instantaneous dipole–induced dipole (id-id) forces." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Describe the dipole as **instantaneous** or **temporary**. Mark schemes give no credit for a \"permanent dipole\" here, and penalise bringing in electronegativity."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which has the strongest London forces between its molecules?",
+          "options": ["F₂", "Cl₂", "Br₂"],
+          "answer": 2,
+          "right": "Yes. Br₂ has the most electrons, so the biggest instantaneous dipoles.",
+          "wrong": "Not quite. Which molecule has the most electrons?"
+        }
+      ]
+    },
+    {
+      "heading": "Permanent dipole–dipole forces",
+      "stop": { "emoji": "🧲", "word": "Fixed δ+ and δ−" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **polar molecule** has a dipole all the time. The δ+ end of one molecule attracts the δ− end of the next. These are permanent dipole–dipole forces (pd-pd)."
+        },
+        {
+          "type": "equation",
+          "label": "Between two HCl molecules",
+          "formula": "δ+H–Clδ− ··· δ+H–Clδ−",
+          "arrows": [
+            { "point": "···", "label": "Permanent dipole–dipole force" },
+            { "point": "–", "in": "δ+H–Clδ− ···", "label": "Covalent bond: much stronger" }
           ]
         },
         {
           "type": "list",
           "items": [
-            "London forces are also called induced dipole–dipole, instantaneous dipole–induced dipole or id-id forces.",
-            "London forces increase with the number of electrons, because a bigger electron cloud is more easily distorted.",
-            "Hydrogen bonds need an H atom attached to N, O or F, and a lone pair on an N, O or F atom of the other molecule.",
-            "The H–N, H–O or H–F bond is highly polar, because N, O and F are small and very electronegative.",
-            "In general, ionic, covalent and metallic bonds are much stronger than intermolecular forces."
+            "They act **as well as** London forces, never instead of them.",
+            "A molecule only has them if its bond dipoles don't cancel. BCl₃ is symmetrical and has none. PCl₃ is pyramidal, so it does.",
+            "Propanone, CH₃COCH₃, and aldehydes such as propanal have pd-pd forces from their polar C=O bond."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which forces act between ethanal molecules, CH₃CHO?",
+          "options": ["London forces only", "London and permanent dipole–dipole forces", "Hydrogen bonds"],
+          "answer": 1,
+          "right": "Right. The C=O bond makes it polar, and London forces act between all molecules.",
+          "wrong": "Not quite. Is there a polar bond? Is there an H on O, N or F?"
+        }
+      ]
+    },
+    {
+      "heading": "Hydrogen bonding",
+      "stop": { "emoji": "💧", "word": "The strongest pull" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A hydrogen bond is the strongest intermolecular force. It is a special, strong kind of permanent dipole–dipole force. It needs two things."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "H on N, O or F.", "text": "One molecule has an H bonded to **N, O or F**. These atoms are small and very electronegative, so the H is strongly **δ+**." },
+            { "emoji": "2️⃣", "lead": "A lone pair.", "text": "The other molecule has a **lone pair** on an N, O or F atom for that H to be attracted to." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "A hydrogen bond between water molecules",
+          "formula": "O–H ··· :O",
+          "arrows": [
+            { "point": "–", "label": "Covalent bond" },
+            { "point": "H", "label": "δ+ hydrogen" },
+            { "point": "···", "label": "Hydrogen bond" },
+            { "point": ":", "label": "Lone pair on O" }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Draw it as a dotted line from the H to the lone pair, with **δ+** and **δ−** shown.",
+            "O–H···O lies in a straight line: the angle at the H is about **180°**.",
+            "Water, liquid ammonia and liquid HF all hydrogen bond. So do alcohols, carboxylic acids and amines with an N–H."
+          ]
+        },
+        { "type": "subheading", "text": "How many per molecule" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💧", "lead": "H₂O:", "text": "two H atoms and two lone pairs. Each molecule takes part in up to four, which is **two per molecule** when each bond is counted once." },
+            { "emoji": "🧪", "lead": "HF and NH₃:", "text": "HF has only one H. NH₃ has only one lone pair. So each averages about **one** per molecule." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Sort the substances by the strongest type of intermolecular force between their molecules.",
-            "prompt": "What is the strongest type of intermolecular force?",
+            "alt": "Sort substances by the strongest type of intermolecular force between their molecules.",
+            "prompt": "What is the strongest force between the molecules?",
             "groups": ["London forces only", "Permanent dipole–dipole", "Hydrogen bonding"],
             "items": [
               { "text": "Bromine, Br₂", "group": 0 },
@@ -44,148 +195,348 @@
               { "text": "Carbon dioxide, CO₂", "group": 0 },
               { "text": "Hydrogen chloride, HCl", "group": 1 },
               { "text": "Propanone, CH₃COCH₃", "group": 1 },
+              { "text": "Methoxymethane, CH₃OCH₃", "group": 1 },
               { "text": "Ammonia, NH₃", "group": 2 },
               { "text": "Ethanol, C₂H₅OH", "group": 2 },
-              { "text": "Hydrogen fluoride, HF", "group": 2 }
+              { "text": "Hydrogen fluoride, HF", "group": 2 },
+              { "text": "Propylamine, CH₃CH₂CH₂NH₂", "group": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "London forces act between all molecules and grow with the number of electrons.",
-            "Permanent dipole–dipole forces act between polar molecules.",
-            "Hydrogen bonds need H bonded to N, O or F."
+            { "wrong": "Methoxymethane hydrogen bonds because it has an O", "right": "Its H atoms are all on C. No H on O, so no hydrogen bonds" },
+            { "wrong": "Drawing the hydrogen bond to another H", "right": "It goes from δ+ H to a **lone pair** on N, O or F" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can't methoxyethane molecules, CH₃OCH₂CH₃, hydrogen bond with each other?",
+          "options": ["O has no lone pair", "There is no H bonded to the O", "O is not electronegative enough"],
+          "answer": 1,
+          "right": "Yes. All its H atoms are on carbon, so none is δ+ enough.",
+          "wrong": "Not quite. Check the two conditions: H on N, O or F, and a lone pair."
         }
       ]
     },
     {
-      "heading": "Boiling points and intermolecular forces",
+      "heading": "Boiling points",
+      "stop": { "emoji": "🌡️", "word": "Stronger forces, hotter" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Melting and boiling a molecular substance only overcomes the forces between molecules. This section covers the trends you need to explain."
+          "text": "The stronger the forces between molecules, the more energy is needed to separate them, so the higher the boiling point. Here are the trends you'll be asked to explain."
+        },
+        { "type": "subheading", "text": "Alkanes: longer chains" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Boiling points of the first six alkanes",
+            "alt": "A bar chart of alkane boiling point in kelvin against carbon atoms: methane 112, ethane 185, propane 231, butane 273, pentane 309 and hexane 342. The bars rise steadily.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "carbon atoms in the alkane", "categories": ["1", "2", "3", "4", "5", "6"] },
+              "y": { "title": "boiling point in K", "min": 0, "max": 400, "step": 100 },
+              "series": [{ "name": "alkanes", "values": [112, 185, 231, 273, 309, 342] }]
+            }
+          }
         },
         {
           "type": "list",
           "items": [
-            "Alkane boiling points rise with chain length, because longer molecules have more electrons and a larger surface in contact, so the London forces are stronger.",
-            "A branched alkane boils at a lower temperature than its straight-chain isomer. The molecules are more compact, have less surface contact and pack less closely, so the London forces are weaker.",
-            "An alcohol boils at a higher temperature than an alkane with a similar number of electrons, because it has hydrogen bonds as well as London forces.",
-            "HCl, HBr and HI rise in boiling point as the number of electrons increases and the London forces strengthen.",
-            "HF has the highest boiling point of the hydrogen halides, because it forms hydrogen bonds."
+            "Each extra CH₂ adds electrons and **points of contact**, so the London forces get stronger.",
+            "A branched isomer boils lower. Butane boils at 273 K but methylpropane at 261 K. Both have 34 electrons, but the branched molecule is compact and has **fewer points of contact**."
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "For isomers, never say one has more electrons: they have the same. Say \"more points of contact\". One scheme ignores \"surface area\"."
+        },
+        { "type": "subheading", "text": "Alcohols against alkanes" },
+        {
+          "type": "paragraph",
+          "text": "Ethanol and propane both have 26 electrons, so similar London forces. Ethanol boils at 351 K and propane at 231 K, because only ethanol has **hydrogen bonds** as well."
+        },
+        { "type": "subheading", "text": "The hydrogen halides" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Boiling points of the hydrogen halides",
+            "alt": "A bar chart of boiling point in kelvin: HF 293, HCl 188, HBr 206 and HI 238. HF is far higher than the rest, which rise from HCl to HI.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "hydrogen halide", "categories": ["HF", "HCl", "HBr", "HI"] },
+              "y": { "title": "boiling point in K", "min": 0, "max": 400, "step": 100 },
+              "series": [{ "name": "hydrogen halides", "values": [293, 188, 206, 238] }]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Stronger intermolecular forces mean a higher boiling point.",
-            "More electrons strengthens London forces. Branching weakens them.",
-            "Hydrogen bonding raises the boiling point sharply."
+            { "emoji": "🔺", "lead": "HF is highest.", "text": "It has **hydrogen bonds**, which are stronger than the forces in the others." },
+            { "emoji": "📈", "lead": "HCl to HI rises.", "text": "HCl has the biggest permanent dipole, but HI has 54 electrons to HCl's 18. Its bigger **London forces outweigh** HCl's dipole–dipole forces." }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Covalent bonds break when it boils", "right": "Only the **intermolecular forces** are overcome" },
+            { "wrong": "Permanent dipoles always beat London forces", "right": "With many more electrons, London forces can win" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Any hint that covalent bonds break when a molecular substance melts or boils costs marks. Some schemes give zero for the whole answer."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does pentane boil higher than 2,2-dimethylpropane, its isomer?",
+          "options": [
+            "Pentane has more electrons",
+            "Pentane has more points of contact, so stronger London forces",
+            "Pentane has hydrogen bonds"
+          ],
+          "answer": 1,
+          "right": "Right. Same electrons, but the straight chain touches its neighbours along more of its length.",
+          "wrong": "Not quite. They are isomers. What is different about their shape?"
         }
       ]
     },
     {
-      "heading": "Hydrogen bonding in water, ammonia and hydrogen fluoride",
+      "heading": "Water's odd properties",
+      "stop": { "emoji": "🧊", "word": "Ice floats" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hydrogen bonding explains the unusual properties of water. This section covers how it forms and what it does."
+          "text": "Hydrogen bonding makes water behave differently from similar molecules. These are its anomalous properties."
         },
+        { "type": "subheading", "text": "High melting and boiling points" },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In H₂O, each O atom has two lone pairs and two H atoms, so each molecule can make up to four hydrogen bonds.",
-            "In liquid NH₃ and liquid HF, hydrogen bonds form between the δ+ H atom and the lone pair on N or F of a neighbour.",
-            "A hydrogen bond is drawn as a dotted line from the H atom to the lone pair, in a straight line with the covalent bond. The angle at H is 180°.",
-            "Analogous molecules that have H bonded to N, O or F, such as alcohols, amines and carboxylic acids, also hydrogen bond."
+            { "emoji": "💧", "lead": "H₂O:", "text": "373 K, with only 10 electrons." },
+            { "emoji": "🥚", "lead": "H₂S:", "text": "213 K, with 18 electrons. Then H₂Se 232 K and H₂Te 271 K, rising with London forces." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Anomalous properties of water"
+          "type": "paragraph",
+          "text": "Going by electrons alone, water should boil lowest. It boils highest because it has **hydrogen bonds**, which need much more energy to break than London forces. Water's two per molecule also put it above HF."
         },
+        { "type": "subheading", "text": "Ice is less dense than water" },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Water has high melting and boiling points for its small size, because extra energy is needed to break the hydrogen bonds.",
-            "Ice is less dense than liquid water. In ice each molecule is held in an open lattice by four hydrogen bonds, so the molecules are further apart.",
-            "When ice melts the lattice collapses and the molecules move closer together.",
-            "Water also has a high surface tension, because the hydrogen bonds pull surface molecules inwards."
+            { "lead": "Ice", "text": "Each molecule is held by four hydrogen bonds in a regular **open lattice**." },
+            { "lead": "Far apart", "text": "The straight hydrogen bonds hold the molecules **further apart** than in the liquid." },
+            { "lead": "Melting", "text": "Some hydrogen bonds break, the lattice collapses and the molecules move **closer together**. So liquid water is denser, and ice floats." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Hydrogen bonding gives water high melting and boiling points.",
-            "Ice floats because hydrogen bonds hold the molecules in an open lattice."
-          ]
+          "type": "quick-check",
+          "q": "Why is ice less dense than liquid water?",
+          "options": [
+            "Ice molecules are bigger",
+            "Hydrogen bonds hold the molecules further apart in an open lattice",
+            "Ice has no hydrogen bonds"
+          ],
+          "answer": 1,
+          "right": "Yes. The open lattice has more space in it than the liquid.",
+          "wrong": "Not quite. Think about how the hydrogen bonds arrange the molecules in ice."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how London forces arise between non-polar molecules.",
-      "a": "The electrons in a molecule move, giving a temporary dipole. This induces a dipole in a neighbouring molecule, and the opposite charges attract.",
-      "marks": 3
+      "q": "Argon atoms have no permanent dipole, yet argon turns liquid when cooled enough. Explain what attracts the atoms to each other.",
+      "a": "Electrons move at random, so at an instant they are unevenly spread in an atom. This gives an instantaneous dipole, which induces a dipole in a neighbouring atom. The two dipoles attract: these are London forces.",
+      "marks": 3,
+      "points": [
+        "Random movement gives an **uneven distribution** of electrons.",
+        "This makes an **instantaneous (temporary) dipole**.",
+        "It **induces a dipole** in a neighbouring atom, and they attract (London forces)."
+      ]
     },
     {
-      "q": "Explain why ethanol has a higher boiling point than propane, which has a similar number of electrons.",
-      "a": "Ethanol molecules form hydrogen bonds between the δ+ H of the O–H group and the lone pair on O of another molecule. Propane has only London forces. More energy is needed to overcome hydrogen bonds.",
-      "marks": 3
+      "q": "Butane and methylpropane are isomers. Explain why butane has the higher boiling point.",
+      "a": "Butane is a straight chain, so it has more points of contact between molecules. Its London forces are stronger, so more energy is needed to overcome them.",
+      "marks": 2,
+      "points": [
+        "Butane has **more points of contact** (straight chain, not branched).",
+        "So **stronger London forces**, needing more energy to overcome."
+      ]
     },
     {
-      "q": "Explain why ice is less dense than liquid water.",
-      "a": "In ice each molecule forms hydrogen bonds with four others in an open lattice. The molecules are further apart than in liquid water.",
-      "marks": 2
+      "q": "Describe a hydrogen bond between two ammonia molecules.",
+      "a": "The δ+ H of an N–H bond in one molecule is attracted to the lone pair on the δ− N of another. It is drawn as a dotted line, with N–H···N in a straight line.",
+      "marks": 2,
+      "points": [
+        "**δ+ H** on one molecule, **δ− N** on the other.",
+        "The H is attracted to the **lone pair** on N; N–H···N about 180°."
+      ]
+    },
+    {
+      "q": "HCl is more polar than HI, but HI has the higher boiling point. Explain why.",
+      "a": "HI has many more electrons, so its London forces are much stronger. These outweigh the stronger permanent dipole–dipole forces in HCl.",
+      "marks": 2,
+      "points": ["HI has **more electrons**, so stronger London forces.", "These **outweigh** HCl's permanent dipole–dipole forces."]
+    },
+    {
+      "q": "Name every type of intermolecular force between propanone molecules.",
+      "a": "London forces and permanent dipole–dipole forces.",
+      "marks": 1,
+      "points": ["**London** forces **and** **permanent dipole–dipole** forces (no hydrogen bonds)."]
+    },
+    {
+      "q": "Explain why ice floats on water.",
+      "a": "In ice, hydrogen bonds hold the molecules in an open lattice, further apart than in liquid water. So ice is less dense than water.",
+      "marks": 2,
+      "points": ["Hydrogen bonds hold the molecules in an **open lattice**.", "Molecules are **further apart** than in the liquid, so ice is **less dense**."]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 2.2.2k", "OCR 2.2.2l", "OCR 2.2.2m"]
+      "spec_codes": ["OCR 2.2.2k", "OCR 2.2.2l", "OCR 2.2.2m"],
+      "worked_example": {
+        "exemplar_id": "d08c588a-4a05-4e38-980f-4aad898bc47b",
+        "source": "OCR nov 2020, Paper 3, Q1(b)(i)",
+        "question": "This part is about amines.\n\nThree amines are structural isomers of C₃H₉N. Their boiling points are: CH₃CH₂CH₂NH₂, 48–49 °C; (CH₃)₂CHNH₂, 33–34 °C; (CH₃)₃N, 3–4 °C.\n\n**Explain the difference in the boiling points of the three amines.**",
+        "marks": 4,
+        "think": [
+          "They are isomers, so they have the **same number of electrons**. Look at shape instead.",
+          "The straight chain has more points of contact, so stronger London forces than the branched one.",
+          "Two of them have an N–H, so they hydrogen bond. (CH₃)₃N has no H on N, so it can't.",
+          "Hydrogen bonds are stronger than London forces, so they need more energy to break."
+        ],
+        "answer_points": [
+          "CH₃CH₂CH₂NH₂ has a **straight chain**, so more points of contact between molecules.",
+          "So it has **stronger London forces** than the branched isomer.",
+          "CH₃CH₂CH₂NH₂ and (CH₃)₂CHNH₂ have **hydrogen bonds**; (CH₃)₃N has none.",
+          "Hydrogen bonds are **stronger** than London forces.",
+          "So **more energy** is needed to overcome the forces in the higher-boiling amines."
+        ],
+        "tip": "Compare shapes, not electrons: the isomers have the same number of electrons. Name the force as London forces, since several schemes ignore \"van der Waals' forces\", which covers both kinds."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2A.16", "EDEX 2A.17", "EDEX 2A.18", "EDEX 2A.19", "EDEX 2A.20", "EDEX 2A.21"],
+      "worked_example": {
+        "exemplar_id": "515a67c2-b68d-4efb-a2ba-da896a453099",
+        "source": "EDEXCEL jun 2024, Paper 3, Q2(a)",
+        "question": "This question is about the intermolecular forces in organic compounds.\n\n**Explain how London forces arise.**",
+        "marks": 3,
+        "think": [
+          "Start with the electrons: they move at random, so they are unevenly spread at any instant.",
+          "That uneven spread is an **instantaneous dipole**.",
+          "It **induces** a dipole in a neighbouring molecule."
+        ],
+        "answer_points": [
+          "Random movement of electrons gives an **uneven distribution** of electrons.",
+          "This produces an **instantaneous (temporary) dipole** in one molecule.",
+          "This **induces a dipole** in a neighbouring molecule."
+        ],
+        "tip": "Never call it a permanent dipole, and leave electronegativity out: the scheme refuses the first and penalises the second."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Choosing a solvent",
+          "stop": { "emoji": "🥤", "word": "Like dissolves like" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Intermolecular forces help you choose a solvent. A solute dissolves best when the new forces it forms with the solvent are about as strong as those it loses."
+              "text": "A substance dissolves well when the forces it can form with the solvent are about as strong as the ones it has to break."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Water dissolves some ionic compounds, because its polar molecules hydrate the ions. The δ− O atoms surround cations and the δ+ H atoms surround anions.",
-                "Water dissolves simple alcohols, because the alcohol forms hydrogen bonds with water.",
-                "Water is a poor solvent for compounds such as halogenoalkanes, even though they have polar bonds. They cannot form hydrogen bonds with water.",
-                "Non-aqueous solvents dissolve compounds that have similar intermolecular forces to the solvent."
+                { "emoji": "🧂", "lead": "Ionic compounds in water.", "text": "Water's δ− O atoms surround cations and its δ+ H atoms surround anions. This **hydration** of the ions releases energy." },
+                { "emoji": "🍷", "lead": "Simple alcohols in water.", "text": "The O–H group forms **hydrogen bonds** with water molecules." },
+                { "emoji": "🚫", "lead": "Halogenoalkanes in water.", "text": "They are polar but **can't hydrogen bond** with water, so they can't replace the hydrogen bonds they would break. They dissolve poorly." },
+                { "emoji": "🛢️", "lead": "Non-aqueous solvents.", "text": "A non-polar solute dissolves in a solvent with **similar intermolecular forces**, such as hexane." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why doesn't hexane mix with water?",
+              "options": [
+                "Hexane forms hydrogen bonds with water",
+                "Hexane can only form London forces with water, too weak to replace water's hydrogen bonds",
+                "Hexane reacts with water"
+              ],
+              "answer": 1,
+              "right": "Right. Breaking water's hydrogen bonds costs more than the weak new forces give back.",
+              "wrong": "Not quite. What forces can a non-polar hexane molecule form?"
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.3.7"]
+      "spec_codes": ["AQA 3.1.3.7"],
+      "worked_example": {
+        "exemplar_id": "65b186d1-7f3b-46c6-b8d9-4253df0775c4",
+        "source": "AQA jun 2019, Paper 1, Q08.2",
+        "question": "This question is about structure and bonding.\n\nMethoxymethane (CH₃OCH₃) is an isomer of ethanol. Ethanol boils at 78 °C and methoxymethane at –24 °C.\n\n**In terms of the intermolecular forces involved, explain the difference in boiling points.**",
+        "marks": 3,
+        "think": [
+          "Ethanol has an O–H group, so its molecules **hydrogen bond**.",
+          "Methoxymethane's H atoms are all on carbon. It is polar, so it has **permanent dipole–dipole** forces.",
+          "Hydrogen bonds are the strongest intermolecular force, so ethanol needs more energy to boil."
+        ],
+        "answer_points": [
+          "**Hydrogen bonds** between ethanol molecules.",
+          "**Permanent dipole–dipole** forces (or van der Waals' forces) between methoxymethane molecules.",
+          "Hydrogen bonds are **stronger**, so more energy is needed to overcome them."
+        ],
+        "tip": "Name the force in each compound, then say hydrogen bonds are the stronger. Each of those is a separate mark."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 3.6.1", "CAIE 3.6.3", "CAIE 3.6.4"],
+      "worked_example": {
+        "exemplar_id": "999703d1-cc8d-4a7c-be95-1af95f2875b7",
+        "source": "CAMBRIDGE nov 2024, Paper 22, Q2(c)(i)",
+        "question": "Oxygen is a Group 16 element.\n\n**Explain the trend in the boiling points of the Group 16 hydrides H₂S to H₂Te.**",
+        "marks": 2,
+        "think": [
+          "The trend: boiling points rise from H₂S to H₂Te.",
+          "Down the group the molecules have **more electrons**.",
+          "More electrons give **stronger id-id forces**, which need more energy to overcome."
+        ],
+        "answer_points": [
+          "From H₂S to H₂Te the molecules have a **greater number of electrons**.",
+          "So there are **stronger instantaneous dipole–induced dipole** (London) forces, needing more energy to overcome."
+        ],
+        "tip": "Give the cause and the force: more electrons, so stronger id-id forces. Each earns its own mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "More about water and naming",
+          "stop": { "emoji": "🪣", "word": "Surface tension" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Water also has a relatively **high surface tension**. Hydrogen bonds pull the molecules at the surface inwards and sideways, so the surface acts like a stretched skin."
+            },
             {
               "type": "list",
               "items": [
-                "Van der Waals' forces is the generic term for all intermolecular forces, which are the forces between molecules other than those from bond formation.",
-                "The types are instantaneous dipole–induced dipole (id-id) and permanent dipole–permanent dipole (pd-pd) forces. Hydrogen bonding is a special case of pd-pd.",
-                "Hydrogen bonding is limited to molecules containing N–H and O–H groups, with NH₃ and H₂O as the examples."
+                "Van der Waals' forces are all the forces between molecules other than those from bond formation.",
+                "There are two types: **id-id** (London dispersion) forces and **pd-pd** forces.",
+                "Hydrogen bonding is a **special case of pd-pd**, where H is bonded to a highly electronegative atom."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which type of van der Waals' force is a hydrogen bond?",
+              "options": ["id-id", "pd-pd", "Neither: it is a covalent bond"],
+              "answer": 1,
+              "right": "Yes. It is an especially strong permanent dipole–permanent dipole force.",
+              "wrong": "Not quite. Is the dipole on an O–H bond temporary or permanent?"
             }
           ]
         }
@@ -194,10 +545,10 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
-    "written_by": "Claude Sonnet 5.5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "9858944b-0f87-4867-93eb-04a4d08666e8",
       "dbf302f9-1bfd-4ea9-9954-bf2e58402709",
@@ -213,6 +564,11 @@
       "1c246e24-de1e-4f97-800b-fb50153b79f7",
       "6b73c7c9-6ad6-4462-ad9c-ffae6dab5502"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "d08c588a-4a05-4e38-980f-4aad898bc47b",
+      "515a67c2-b68d-4efb-a2ba-da896a453099",
+      "65b186d1-7f3b-46c6-b8d9-4253df0775c4",
+      "999703d1-cc8d-4a7c-be95-1af95f2875b7"
+    ]
   }
 }

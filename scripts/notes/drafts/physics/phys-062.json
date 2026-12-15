@@ -3,208 +3,175 @@
   "concept_id": "phys-062",
   "subject": "physics",
   "title": "Braking forces and large decelerations",
-  "key_idea": "Brakes stop a vehicle by doing work against its motion, which removes kinetic energy and heats the brakes. A greater speed needs a greater braking force to stop in the same distance. Large decelerations are dangerous because of overheating, loss of control and large forces on people.",
+  "key_idea": "Brakes stop a vehicle by doing work: friction removes its **kinetic energy** and heats the brakes. A faster vehicle needs a bigger braking force to stop in the same distance. Large decelerations are dangerous: brakes overheat, drivers lose control, and big forces injure people.",
   "sections": [
     {
-      "heading": "How brakes stop a vehicle",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Where the energy goes" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section explains where the energy goes when a vehicle brakes."
+          "text": "A moving car has a lot of kinetic energy. To stop it, the brakes have to remove all of that energy. This note shows how they do it, and why stopping too hard is dangerous."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Rub your hands together fast. They push against each other, and they get warm. Brakes do the same thing: a pad rubs hard on a spinning disc on the wheel.",
+          "map": [
+            { "emoji": "🙌", "lead": "Your hands rubbing", "text": "are the **brake pads** pressing on the wheel's disc." },
+            { "emoji": "🤚", "lead": "The push between your hands", "text": "is the **friction force** that slows the wheel." },
+            { "emoji": "🔥", "lead": "The warmth", "text": "is the energy that ends up in the **thermal store** of the brakes." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "The brakes apply a friction force between the brake and the wheel.",
-            "This friction force does work, which reduces the kinetic energy of the vehicle.",
-            "The energy is transferred to the thermal store of the brakes, so their temperature increases.",
-            "The greater the speed, the greater the braking force needed to stop in a certain distance.",
-            "The greater the braking force, the greater the deceleration."
+            { "term": "Kinetic energy", "meaning": "The energy a moving object has. More mass or more speed means more of it." },
+            { "term": "Work done", "meaning": "Energy transferred when a force moves through a distance." },
+            { "term": "Braking force", "meaning": "The friction force from the brakes that slows the vehicle." },
+            { "term": "Deceleration", "meaning": "Slowing down: how much the speed drops each second, in m/s²." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Kinetic energy",
-          "formula": "kinetic energy = ½ × mass × speed²",
-          "arrows": [
-            {
-              "point": "kinetic energy",
-              "label": "Joules (J)"
-            },
-            {
-              "point": "mass",
-              "label": "Kilograms (kg)"
-            },
-            {
-              "point": "speed",
-              "label": "Metres per second (m/s)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Work done",
-          "formula": "work done = force × distance",
-          "arrows": [
-            {
-              "point": "work done",
-              "label": "Joules (J)"
-            },
-            {
-              "point": "force",
-              "label": "Newtons (N)"
-            },
-            {
-              "point": "distance",
-              "label": "Metres (m)"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "To stop a vehicle, the work done by the brakes must equal its initial kinetic energy."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Brakes do work, which removes kinetic energy and heats the brakes.",
-            "A greater braking force gives a greater deceleration.",
-            "A greater speed needs a greater braking force to stop in the same distance."
-          ]
+          "type": "quick-check",
+          "q": "A car slows from 20 m/s to 5 m/s in 3 s. What is its deceleration?",
+          "options": ["5 m/s²", "15 m/s²", "8.3 m/s²"],
+          "answer": 0,
+          "right": "Right. The speed drops by 15 m/s in 3 s: 15 ÷ 3 = 5 m/s².",
+          "wrong": "Not quite. Find how much the speed drops, then share it over the time."
         }
       ]
     },
     {
-      "heading": "Braking distance and speed (Separate science)",
+      "heading": "How brakes stop a vehicle",
+      "stop": { "emoji": "🔥", "word": "Brakes get hot" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) The work done by the brakes equals the initial kinetic energy. This shows how braking distance depends on speed."
+          "text": "This stop follows the energy from the moving car into the brakes."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Braking as an energy chain: the moving car has kinetic energy, friction in the brakes does work, the kinetic energy falls, and the brakes get hotter.",
+            "stops": [
+              { "emoji": "🚗", "label": "Moving", "word": "Kinetic energy" },
+              { "emoji": "🛑", "label": "Brake", "word": "Friction does work" },
+              { "emoji": "📉", "label": "Slow", "word": "Kinetic energy falls" },
+              { "emoji": "🔥", "label": "Heat", "word": "Brakes get hotter" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Work done = braking force × braking distance.",
-            "Kinetic energy = ½ × mass × speed². It depends on the speed squared.",
-            "So for the same braking force, braking distance depends on speed squared.",
-            "Doubling the speed makes the kinetic energy four times greater, so the braking distance is four times greater."
+            { "emoji": "🛑", "lead": "The brakes push on the wheel.", "text": "The **friction force** between the brakes and the wheel does work." },
+            { "emoji": "📉", "lead": "That work reduces", "text": "the **kinetic energy** of the vehicle." },
+            { "emoji": "🌡️", "lead": "The energy goes to", "text": "the **thermal store** of the brakes, so their temperature rises." },
+            { "emoji": "💪", "lead": "A bigger braking force", "text": "gives a bigger **deceleration**, so the vehicle stops more quickly." },
+            { "emoji": "🏎️", "lead": "A faster vehicle", "text": "has more kinetic energy. To stop it in the same distance, it needs a **bigger braking force**." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The brakes use up the kinetic energy", "right": "The energy is **transferred** to the thermal store of the brakes" },
+            { "wrong": "A bigger braking force makes the braking distance longer", "right": "A bigger braking force gives a bigger **deceleration**, so a **shorter** braking distance" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A driver presses the brake pedal harder. What happens to the car's deceleration?",
+          "options": ["It gets bigger", "It gets smaller", "It stays the same"],
+          "answer": 0,
+          "right": "Yes. A bigger braking force gives a bigger deceleration.",
+          "wrong": "Not quite. Pressing harder makes the braking force bigger. What does a bigger force do?"
+        }
+      ]
+    },
+    {
+      "heading": "Braking distance and speed squared",
+      "stop": { "emoji": "📐", "word": "Double speed, four times" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop uses work done to show why braking distance grows so fast with speed."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Physics only) On some courses that split physics from combined science, these work-done sums are physics only. That a faster car needs further to stop, for the same braking force, is for everyone."
+        },
+        {
+          "type": "equation",
+          "label": "Work done by the brakes = kinetic energy lost",
+          "formula": "F × d = ½ × m × v²",
+          "arrows": [
+            { "point": "F", "label": "Braking force (N)" },
+            { "point": "d", "label": "Braking distance (m)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "v", "label": "Speed before braking (m/s)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 1250 kg car travels at 14 m/s. The brakes give a steady force of 5000 N. Find the braking distance.",
+            "Kinetic energy = ½ × 1250 × 14² = 0.5 × 1250 × 196 = 122500 J",
+            "Work done = kinetic energy, so 5000 × d = 122500",
+            "d = 122500 ÷ 5000 = **24.5 m**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The same car now travels at 28 m/s, double the speed. Find the braking distance with the same force.",
+            "Kinetic energy = 0.5 × 1250 × 28² = 0.5 × 1250 × 784 = 490000 J",
+            "d = 490000 ÷ 5000 = **98 m**",
+            "98 ÷ 24.5 = 4: double the speed, four times the braking distance."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✖️", "lead": "Kinetic energy depends on speed²,", "text": "so double the speed means four times the energy to remove." },
+            { "emoji": "📏", "lead": "Same braking force,", "text": "so four times the work needs **four times the braking distance**." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Braking distance and speed",
-            "alt": "Braking distance against speed for a car decelerating at 5 m/s²: a curve that gets steeper. At 10 m/s the braking distance is 10 m; at 20 m/s it is 40 m. Doubling the speed makes the braking distance four times greater.",
+            "title": "Braking distance against speed",
+            "alt": "Braking distance against speed for a car decelerating at 4 m/s². The curve gets steeper. At 12 m/s the braking distance is 18 m; at 24 m/s it is 72 m, four times as far.",
             "brief": {
               "kind": "line-graph",
-              "x": {
-                "title": "speed in m/s",
-                "min": 0,
-                "max": 30,
-                "step": 5
-              },
-              "y": {
-                "title": "braking distance in m",
-                "min": 0,
-                "max": 90,
-                "step": 10
-              },
+              "x": { "title": "speed in m/s", "min": 0, "max": 30, "step": 6 },
+              "y": { "title": "braking distance in m", "min": 0, "max": 120, "step": 20 },
               "curve": true,
               "series": [
-                {
-                  "name": "car",
-                  "points": [
-                    [0, 0.0],
-                    [5, 2.5],
-                    [10, 10.0],
-                    [15, 22.5],
-                    [20, 40.0],
-                    [25, 62.5],
-                    [30, 90.0]
-                  ]
-                }
+                { "name": "car", "points": [[0, 0], [6, 4.5], [12, 18], [18, 40.5], [24, 72], [30, 112.5]] }
               ],
               "lines": [
-                {
-                  "from": [0, 10],
-                  "to": [10, 10]
-                },
-                {
-                  "from": [0, 40],
-                  "to": [20, 40]
-                }
+                { "from": [0, 18], "to": [12, 18] },
+                { "from": [0, 72], "to": [24, 72] }
               ]
             }
           }
         },
         {
-          "type": "equation",
-          "label": "Braking distance",
-          "formula": "braking distance = speed² ÷ (2 × deceleration)",
-          "arrows": [
-            {
-              "point": "braking distance",
-              "label": "Metres (m)"
-            },
-            {
-              "point": "speed",
-              "label": "Initial speed (m/s)"
-            },
-            {
-              "point": "deceleration",
-              "label": "Metres per second squared (m/s²)"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Use the slider to see how speed and braking force change the deceleration, the energy to remove and the braking distance of a car of mass 1200 kg."
-        },
-        {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the speed and the braking force of a 1200 kg car to see its deceleration, kinetic energy and braking distance.",
+            "alt": "Change the speed and the braking force of a 1250 kg car to see its deceleration, the kinetic energy the brakes must remove, and its braking distance.",
             "inputs": [
-              {
-                "id": "v",
-                "label": "Speed",
-                "unit": "m/s",
-                "min": 5,
-                "max": 30,
-                "step": 1,
-                "value": 15
-              },
-              {
-                "id": "F",
-                "label": "Braking force",
-                "unit": "N",
-                "min": 3000,
-                "max": 9000,
-                "step": 1500,
-                "value": 6000
-              }
+              { "id": "v", "label": "Speed", "unit": "m/s", "min": 5, "max": 30, "step": 1, "value": 17 },
+              { "id": "F", "label": "Braking force", "unit": "N", "min": 3500, "max": 8000, "step": 1500, "value": 6500 }
             ],
             "outputs": [
-              {
-                "label": "Deceleration",
-                "unit": "m/s²",
-                "formula": "F / 1200",
-                "decimals": 2
-              },
-              {
-                "label": "Kinetic energy to remove",
-                "unit": "kJ",
-                "formula": "0.5 * 1200 * v^2 / 1000",
-                "decimals": 0
-              },
-              {
-                "label": "Braking distance",
-                "unit": "m",
-                "formula": "0.5 * 1200 * v^2 / F",
-                "decimals": 1
-              }
+              { "label": "Deceleration", "unit": "m/s²", "formula": "F / 1250", "decimals": 1 },
+              { "label": "Kinetic energy to remove", "unit": "kJ", "formula": "0.5 * 1250 * v * v / 1000", "decimals": 0 },
+              { "label": "Braking distance", "unit": "m", "formula": "0.5 * 1250 * v * v / F", "decimals": 1 }
             ]
           }
         },
@@ -212,195 +179,173 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate a braking distance from a speed and a deceleration.",
-            "question": "A car is travelling at {v} m/s. The driver applies the brakes and the car decelerates at a constant {a} m/s². Calculate the braking distance.",
+            "alt": "Use work done = kinetic energy to find a braking distance, with new numbers each time.",
+            "question": "A {m} kg car travels at {v} m/s. Its brakes give a steady force of {F} N. Use work done = kinetic energy to calculate the braking distance.",
             "variables": [
-              {
-                "id": "v",
-                "min": 10,
-                "max": 30,
-                "step": 5
-              },
-              {
-                "id": "a",
-                "min": 3,
-                "max": 7,
-                "step": 2
-              }
+              { "id": "m", "min": 1000, "max": 1600, "step": 150 },
+              { "id": "v", "min": 13, "max": 28, "step": 5 },
+              { "id": "F", "min": 4900, "max": 7900, "step": 1000 }
             ],
-            "answer": {
-              "formula": "v^2 / (2 * a)",
-              "unit": "m",
-              "decimals": 1
-            },
+            "answer": { "formula": "0.5 * m * v * v / F", "unit": "m", "decimals": 1 },
             "working": [
-              "braking distance = speed² ÷ (2 × deceleration)",
-              "braking distance = {v}² ÷ (2 × {a})",
-              "braking distance = {answer} m"
+              "Kinetic energy = ½ × {m} × {v}²",
+              "Work done = kinetic energy, so {F} × d = ½ × {m} × {v}²",
+              "d = ½ × {m} × {v}² ÷ {F} = {answer} m"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Braking distance depends on speed squared for a given braking force.",
-            "Doubling the speed makes the braking distance four times greater.",
-            "The work done by the brakes equals the initial kinetic energy."
-          ]
+          "type": "quick-check",
+          "q": "A car halves its speed. The braking force is the same. What happens to its braking distance?",
+          "options": ["It is a quarter as long", "It is half as long", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Half the speed means a quarter of the kinetic energy, so a quarter of the distance.",
+          "wrong": "Not quite. Kinetic energy depends on speed squared. What is ½ squared?"
         }
       ]
     },
     {
-      "heading": "Dangers of large decelerations",
+      "heading": "Why large decelerations are dangerous",
+      "stop": { "emoji": "⚠️", "word": "Stopping too hard" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A large deceleration needs a large braking force, in a short time or distance. This causes three dangers."
+          "text": "A large deceleration means the speed drops a lot in a short time. That needs a large force, and it brings three dangers."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The brakes can overheat, because more work is done and more energy is transferred to them.",
-            "The driver can lose control of the vehicle.",
-            "A large force acts on the people in the vehicle, which can cause injury."
+            { "emoji": "🔥", "lead": "The brakes overheat.", "text": "A lot of work is done on them quickly. Very hot brakes don't work properly." },
+            { "emoji": "🌀", "lead": "The driver loses control.", "text": "The wheels can **lock** and the tyres lose their grip, so the car **skids** and can't be steered." },
+            { "emoji": "🤕", "lead": "People are hurt.", "text": "A large deceleration needs a large **force** on the people inside (F = m × a), which can injure them." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In a crash, a car stops in a tiny fraction of a second. The deceleration, and so the force on the people inside, is huge."
+        },
+        {
+          "type": "tip",
+          "text": "Some mark schemes ignore effects on passengers when they ask about the dangers of braking hard. Start with brakes overheating and losing control, then add the force on people."
+        },
+        {
+          "type": "quick-check",
+          "q": "A car stops from the same speed in 2 s instead of 4 s. How does its deceleration change?",
+          "options": ["It doubles", "It halves", "It stays the same"],
+          "answer": 0,
+          "right": "Right. The same drop in speed in half the time means twice the deceleration.",
+          "wrong": "Not quite. Deceleration is the drop in speed ÷ time. What happens when the time halves?"
+        }
+      ]
+    },
+    {
+      "heading": "Estimating the forces",
+      "stop": { "emoji": "🧮", "word": "Sensible numbers" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to estimate the speed, deceleration and force in a real road situation. (Higher tier) On most courses, estimating the force is Higher tier. Some courses ask every student to estimate all three."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚗", "lead": "A family car:", "text": "about 1000 kg to 1500 kg." },
+            { "emoji": "🧍", "lead": "An adult:", "text": "about 70 kg." },
+            { "emoji": "🏙️", "lead": "Speeds:", "text": "about 13 m/s in town and 30 m/s on a motorway." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Deceleration from a stop",
+          "formula": "a = (u − v) ÷ t",
+          "arrows": [
+            { "point": "a", "label": "Deceleration (m/s²)" },
+            { "point": "u", "label": "Starting speed (m/s)" },
+            { "point": "v", "label": "Final speed (m/s)" },
+            { "point": "t", "label": "Time taken (s)" }
           ]
         },
         {
           "type": "equation",
           "label": "Force",
-          "formula": "force = mass × acceleration",
+          "formula": "F = m × a",
           "arrows": [
-            {
-              "point": "force",
-              "label": "Newtons (N)"
-            },
-            {
-              "point": "mass",
-              "label": "Kilograms (kg)"
-            },
-            {
-              "point": "acceleration",
-              "label": "Metres per second squared (m/s²)"
-            }
+            { "point": "F", "label": "Force (N)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "a", "label": "Deceleration (m/s²)" }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A deceleration is a negative acceleration. A bigger deceleration means a bigger force on the car and on the people inside it."
-        },
-        {
-          "type": "subheading",
-          "text": "Estimating the force on a car (Higher tier)"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Typical car speeds are about 13 m/s in a town and about 30 m/s on a motorway.",
-            "Typical emergency decelerations are a few m/s², up to about 6 m/s²."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Estimate the mass.",
-              "text": "A typical car has a mass of about 1500 kg."
-            },
-            {
-              "lead": "Use the deceleration.",
-              "text": "In an emergency stop a car might decelerate at about 6 m/s²."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "force = 1500 × 6 = 9000 N."
-            }
+            "Estimate the braking force on a car that stops from 25 m/s in 5 s. Then compare a crash that stops it in 0.1 s.",
+            "Estimate the mass: about 1000 kg",
+            "Braking: a = 25 ÷ 5 = 5 m/s², so F = 1000 × 5 = **5000 N**",
+            "Crash: a = 25 ÷ 0.1 = 250 m/s², so F = 1000 × 250 = **250000 N**",
+            "50 times less time means 50 times the force."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the force needed to decelerate a car.",
-            "question": "A car of mass {m} kg decelerates at {a} m/s² when the driver brakes. Calculate the force acting on the car.",
+            "alt": "Estimate the braking force on a van from its mass, its speed and the time it takes to stop, with new numbers each time.",
+            "question": "A loaded van of mass {m} kg brakes from {v} m/s to rest in {t} s. Calculate the braking force.",
             "variables": [
-              {
-                "id": "m",
-                "min": 800,
-                "max": 2000,
-                "step": 200
-              },
-              {
-                "id": "a",
-                "min": 4,
-                "max": 8,
-                "step": 1
-              }
+              { "id": "m", "min": 1750, "max": 2950, "step": 300 },
+              { "id": "v", "min": 15, "max": 27, "step": 4 },
+              { "id": "t", "min": 3.5, "max": 5.5, "step": 1 }
             ],
-            "answer": {
-              "formula": "m * a",
-              "unit": "N",
-              "decimals": 0
-            },
-            "working": ["force = mass × acceleration", "force = {m} × {a}", "force = {answer} N"]
+            "answer": { "formula": "m * v / t", "unit": "N", "decimals": 0 },
+            "working": ["a = {v} ÷ {t} m/s²", "F = m × a = {m} × {v} ÷ {t}", "F = {answer} N"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Large decelerations can overheat the brakes and cause a loss of control.",
-            "A large deceleration means a large force on the people in the vehicle.",
-            "(Higher tier) Estimate a force with F = ma, using a sensible mass for the vehicle."
-          ]
+          "type": "quick-check",
+          "q": "A crash stops a car in 0.2 s. Braking from the same speed takes 6 s. How many times bigger is the force in the crash?",
+          "options": ["30 times", "3 times", "1.2 times"],
+          "answer": 0,
+          "right": "Right. 6 ÷ 0.2 = 30, so 30 times the deceleration and 30 times the force.",
+          "wrong": "Not quite. Compare the two times: how many times shorter is the crash?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe what happens to the kinetic energy of a car when the brakes are applied.",
-      "a": "The friction force between the brakes and the wheel does work. This reduces the kinetic energy and the temperature of the brakes increases.",
-      "marks": 2
+      "q": "A lorry carries a heavy load. Explain why its brakes must do more work to stop it than when it is empty, at the same speed.",
+      "a": "With the load, the lorry has more mass, so more kinetic energy at the same speed. The brakes must remove all of it, so they do more work.",
+      "marks": 2,
+      "points": ["More mass, so more **kinetic energy** at the same speed", "All of it must be removed, so **more work** is done by the brakes"]
     },
     {
-      "q": "A car is travelling at 12 m/s and decelerates at a constant 3.0 m/s². Calculate the braking distance.",
-      "a": "braking distance = 12² ÷ (2 × 3.0) = 24 m.",
-      "marks": 2
+      "q": "A 1600 kg car travels at 15 m/s. Its brakes give a steady force of 6000 N. Calculate its braking distance.",
+      "a": "Kinetic energy = 0.5 × 1600 × 15² = 180000 J. Work done = kinetic energy, so d = 180000 ÷ 6000 = 30 m.",
+      "marks": 3,
+      "points": ["Kinetic energy = 0.5 × 1600 × 15² = 180000 J", "6000 × d = 180000", "d = **30 m**"]
     },
     {
-      "q": "Give two dangers of a large deceleration.",
-      "a": "Any two from: the brakes overheat; the driver loses control; a large force acts on the people in the vehicle, which could cause injury.",
-      "marks": 2
+      "q": "A car's braking distance at 10 m/s is 7 m. Estimate its braking distance at 30 m/s with the same braking force.",
+      "a": "Three times the speed means nine times the kinetic energy, so nine times the braking distance: 7 × 9 = 63 m.",
+      "marks": 2,
+      "points": ["Speed × 3, so kinetic energy and distance × 9", "7 × 9 = **63 m**"]
+    },
+    {
+      "q": "A driver brakes so hard that the wheels lock. Explain why this is dangerous.",
+      "a": "The tyres lose their grip on the road and the car skids. The driver can't steer, so loses control of the car.",
+      "marks": 2,
+      "points": ["Tyres lose **grip**, so the car **skids**", "The driver **loses control** (can't steer)"]
+    },
+    {
+      "q": "In a crash, a 60 kg passenger stops from 12 m/s in 0.06 s. Calculate the force on the passenger.",
+      "a": "a = 12 ÷ 0.06 = 200 m/s². F = 60 × 200 = 12000 N.",
+      "marks": 3,
+      "points": ["a = 12 ÷ 0.06", "= 200 m/s²", "F = 60 × 200 = **12000 N**"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.5.6.3", "AQA T 6.5.4.3"],
-      "worked_example": {
-        "exemplar_id": "0dbaa8f0-e157-4fbf-a48c-bad27a87f259",
-        "source": "AQA jun 2025, Paper 2 (F), Q07.3",
-        "question": "Two identical cars were driven along a straight, level road. One car had a greater speed than the other car. The driver of each car applied the brakes until the cars stopped. Both cars travelled the same distance while braking.\n\nExplain how braking from a greater speed affected the risk of the brakes overheating.",
-        "marks": 3,
-        "answer_points": [
-          "The faster car has more kinetic energy (or the frictional / braking force is greater).",
-          "So more work is done by the brakes to stop the faster car (more energy is transferred).",
-          "So the risk of the brakes overheating is greater for the faster car."
-        ],
-        "tip": "The third mark depends on one of the first two. More heating on its own is ignored."
-      },
-      "extra": [
-        {
-          "heading": "Estimating forces (Higher tier)",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "(Higher tier) Estimate the force on a road vehicle with F = ma.",
-                "Use a sensible mass for the vehicle and a deceleration typical of an emergency stop."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["AQA 4.5.6.3", "AQA T 6.5.4.3"]
     },
     "edexcel": {
       "spec_codes": ["EDEX 2.31", "EDEX 2.33P"]
@@ -410,54 +355,22 @@
       "worked_example": {
         "exemplar_id": "4ed13838-9ee5-4d8d-b482-179b3b42b1c0",
         "source": "OCR jun 2024, Paper 4, Q20(b)(ii)",
-        "question": "Car B brakes and comes to a stop.\n\nEstimate the force acting on car B when it decelerates at 6 m / s².\nUse the equation: force = mass × acceleration\nFor the mass in the equation, use an estimate of the mass of car B.",
+        "question": "Car B brakes and comes to a stop.\n\n**Estimate the force acting on car B when it decelerates at 6 m/s².**\n\nUse the equation: force = mass × acceleration\n\nFor the mass in the equation, use an estimate of the mass of car B.",
         "marks": 3,
-        "answer_points": ["Estimate the mass of the car as 1500 kg.", "F = 1500 × 6", "F = 9000 N"],
-        "tip": "Any answer from 2400 N to 21 000 N scores 3 marks. A mass estimate from 400 kg to 3500 kg is allowed."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "equation",
-              "label": "Acceleration",
-              "formula": "a = (v − u) ÷ t",
-              "arrows": [
-                {
-                  "point": "a",
-                  "label": "Acceleration (m/s²), negative if slowing"
-                },
-                {
-                  "point": "v",
-                  "label": "Final velocity (m/s)"
-                },
-                {
-                  "point": "u",
-                  "label": "Initial velocity (m/s)"
-                },
-                {
-                  "point": "t",
-                  "label": "Time taken (s)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "To estimate a deceleration, use a typical speed and the **time taken to stop**. The shorter the time, the larger the deceleration.",
-                "Stopping in a tenth of the time gives ten times the deceleration. By force = mass × acceleration, the force on the people inside is also ten times greater, which can cause injury."
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "You aren't given the mass, so estimate it: a family car is about 1000 kg to 1500 kg.",
+          "Put your mass and the deceleration into force = mass × acceleration.",
+          "Give the force in newtons."
+        ],
+        "answer_points": ["Estimate the mass of the car, e.g. 1500 kg", "F = 1500 × 6", "F = 9000 N"],
+        "tip": "Any force from 2400 N to 21 000 N scores all 3 marks, so a sensible mass is what counts."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "546e3039-b117-414a-94f0-5840ea154fe4",
       "f6967825-2875-4355-a6ed-cd593e372ef6",
@@ -465,17 +378,8 @@
       "4dedfab0-012d-4ab2-94af-5805a9952b40",
       "ead44384-f3cb-4fca-bd83-639a9b31b077"
     ],
-    "exemplar_ids": [
-      "0dbaa8f0-e157-4fbf-a48c-bad27a87f259",
-      "2340b55c-fdb6-4b49-b6c4-5b9a69b2e0d0",
-      "2e251c3a-c2f3-4007-a70e-892adb18c7c9",
-      "4ed13838-9ee5-4d8d-b482-179b3b42b1c0",
-      "6af8d4c3-e337-428a-82c2-6c1c75309417",
-      "bef0305e-0e0b-480a-98a8-696802f64ce6",
-      "c3cfbf60-f2ec-47ef-8409-f21d1a970b1d",
-      "c4eb2704-2047-4904-a75f-6c154d296c8a"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "exemplar_ids": ["4ed13838-9ee5-4d8d-b482-179b3b42b1c0"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

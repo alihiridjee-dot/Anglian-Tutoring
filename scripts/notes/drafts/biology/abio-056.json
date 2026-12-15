@@ -3,164 +3,600 @@
   "concept_id": "abio-056",
   "subject": "biology",
   "title": "The Calvin cycle",
-  "key_idea": "The Calvin cycle in the stroma fixes carbon dioxide into organic molecules. Rubisco joins CO₂ to RuBP to make GP. ATP and reduced NADP reduce GP to triose phosphate, and most triose phosphate is used to regenerate RuBP.",
+  "key_idea": "In the stroma, **rubisco** joins carbon dioxide to RuBP, making two GP. ATP and reduced NADP reduce GP to triose phosphate (TP). Most TP is used to remake RuBP, so the cycle keeps turning; the rest builds sugars, lipids and amino acids.",
   "sections": [
     {
-      "heading": "The three stages of the cycle",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The light-independent stage takes place in the stroma. It uses ATP and reduced NADP from the light-dependent stage, so it stops soon after the light is switched off."
+          "text": "This is the second stage of photosynthesis, the light-independent stage. It happens in the **stroma**. It takes carbon dioxide from the air and builds it into sugar, using the ATP and reduced NADP made in the thylakoids."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a baker who keeps a sourdough starter. Each day she mixes flour into the starter, bakes, and saves most of the dough as tomorrow's starter. Only a little leaves the shop as bread. The oven needs fuel every time.",
+          "map": [
+            {
+              "emoji": "🫙",
+              "lead": "The starter",
+              "text": "is **RuBP**, kept and remade every turn."
+            },
+            {
+              "emoji": "🌾",
+              "lead": "The flour",
+              "text": "is **carbon dioxide**, added each turn."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "The oven's fuel",
+              "text": "is **ATP and reduced NADP** from the light-dependent stage."
+            },
+            {
+              "emoji": "🍞",
+              "lead": "The bread sold",
+              "text": "is the **triose phosphate** that leaves the cycle to build other molecules."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Carbon fixation",
+              "meaning": "Taking carbon from carbon dioxide gas into an organic molecule."
+            },
+            {
+              "term": "Reduction",
+              "meaning": "Adding hydrogen (or electrons) to a molecule. It needs energy, and it raises the energy the molecule holds."
+            },
+            {
+              "term": "Calvin cycle",
+              "meaning": "The cycle of reactions in the stroma that fixes carbon dioxide and makes triose phosphate."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where in the chloroplast does the Calvin cycle happen?",
+          "options": [
+            "The stroma",
+            "The thylakoid membranes",
+            "The thylakoid space"
+          ],
+          "answer": 0,
+          "right": "Right. Its enzymes are dissolved in the fluid around the thylakoids.",
+          "wrong": "Not quite. The membranes are for the light-dependent stage."
+        }
+      ]
+    },
+    {
+      "heading": "Fixing carbon dioxide",
+      "stop": {
+        "emoji": "🪝",
+        "word": "Catch the carbon"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the first step: carbon dioxide is caught and joined onto a five-carbon sugar."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "RuBP",
-              "meaning": "Ribulose bisphosphate, a 5-carbon compound that accepts carbon dioxide."
+              "meaning": "Ribulose bisphosphate: a 5-carbon (5C) sugar with two phosphate groups. It accepts the carbon dioxide."
             },
             {
               "term": "Rubisco",
-              "meaning": "Ribulose bisphosphate carboxylase, the enzyme that catalyses carbon fixation."
+              "meaning": "Ribulose bisphosphate carboxylase: the enzyme that joins carbon dioxide to RuBP."
             },
             {
               "term": "GP",
-              "meaning": "Glycerate 3-phosphate, a 3-carbon compound made when carbon dioxide is fixed."
-            },
-            {
-              "term": "TP",
-              "meaning": "Triose phosphate, a 3-carbon sugar phosphate, also called GALP (glyceraldehyde 3-phosphate)."
+              "meaning": "Glycerate 3-phosphate: a 3-carbon (3C) compound, the first stable product."
             }
           ]
         },
         {
-          "type": "steps",
+          "type": "equation",
+          "label": "Carbon fixation",
+          "formula": "CO₂ + RuBP → 2 GP",
+          "arrows": [
+            {
+              "point": "CO₂",
+              "label": "1 carbon, from the air"
+            },
+            {
+              "point": "RuBP",
+              "label": "5 carbons"
+            },
+            {
+              "point": "2 GP",
+              "label": "Two molecules, 3 carbons each"
+            }
+          ],
+          "where": [
+            "Catalysed by **rubisco**. An unstable 6C compound forms first and splits at once into the two GP."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The carbons balance: 1 + 5 = 6 going in, and 2 × 3 = 6 coming out."
+        },
+        {
+          "type": "tip",
+          "text": "Give GP its full name, **glycerate 3-phosphate**, or just write GP. One mark scheme refuses a wrong full name such as \"glucose 3-phosphate\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many carbon atoms does the short-lived compound made by rubisco have?",
+          "options": [
+            "6",
+            "5",
+            "3"
+          ],
+          "answer": 0,
+          "right": "Right. 1 from carbon dioxide plus 5 from RuBP. It splits straight into two 3C molecules.",
+          "wrong": "Not quite. Add the carbons from both things rubisco joins."
+        }
+      ]
+    },
+    {
+      "heading": "Reducing GP",
+      "stop": {
+        "emoji": "⬇️",
+        "word": "Energy and hydrogen"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how GP becomes a sugar phosphate. This is where the products of the light-dependent stage are spent."
+        },
+        {
+          "type": "definitions",
           "items": [
             {
-              "lead": "Fixation.",
-              "text": "Rubisco catalyses the combination of CO₂ with RuBP (5C). This makes an unstable 6-carbon compound that splits at once into two molecules of GP (3C)."
-            },
-            {
-              "lead": "Reduction.",
-              "text": "ATP supplies energy and reduced NADP supplies hydrogen to reduce each GP to triose phosphate (3C). NADP and ADP are made and return to the light-dependent stage."
-            },
-            {
-              "lead": "Regeneration.",
-              "text": "Most of the triose phosphate is used, with more ATP, to regenerate RuBP so the cycle can continue."
+              "term": "TP",
+              "meaning": "Triose phosphate: a 3-carbon sugar phosphate, also called **GALP** (glyceraldehyde 3-phosphate)."
             }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔋",
+              "lead": "ATP",
+              "text": "is hydrolysed to supply the **energy** for the reaction."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Reduced NADP",
+              "text": "gives up its **hydrogen**, so GP is **reduced** to TP."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "ADP, Pi and NADP",
+              "text": "go back to the thylakoids to be loaded up again."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each GP needs one ATP and one reduced NADP. TP holds more chemical energy than GP, and that energy came from light."
+        },
+        {
+          "type": "tip",
+          "text": "Write **reduced NADP** (or NADPH). More than one mark scheme rejects \"reduced NAD\", which belongs to respiration."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which holds more chemical energy, a molecule of GP or a molecule of TP?",
+          "options": [
+            "TP",
+            "GP",
+            "They hold the same"
+          ],
+          "answer": 0,
+          "right": "Right. Reducing GP stores energy from ATP and reduced NADP in it.",
+          "wrong": "Not quite. Reduction needs energy. Where does that energy end up?"
+        }
+      ]
+    },
+    {
+      "heading": "Remaking RuBP",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Back to the start"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why it is a cycle. Most of the TP is rebuilt into RuBP, so there is always RuBP to catch the next carbon dioxide."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "flow",
-            "alt": "The Calvin cycle as a loop: CO₂ combines with RuBP to make GP, GP is reduced to triose phosphate, and triose phosphate regenerates RuBP.",
+            "alt": "The Calvin cycle as a loop: carbon dioxide joins RuBP, catalysed by rubisco, making two GP. GP is reduced to triose phosphate using ATP and reduced NADP. Most triose phosphate regenerates RuBP using ATP.",
             "steps": [
-              "RuBP (5C) + CO₂, catalysed by rubisco",
-              "Two GP (3C)",
-              "Reduction using ATP and reduced NADP",
+              "RuBP (5C) + CO₂, by rubisco",
+              "2 GP (3C)",
+              "Reduced, using ATP and reduced NADP",
               "Triose phosphate (3C)",
-              "Regeneration of RuBP using ATP"
+              "RuBP regenerated, using ATP"
             ],
             "loop": true
           }
         },
         {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Carbon dioxide is fixed when rubisco joins it to RuBP, making two GP.",
-            "GP is reduced to triose phosphate using ATP and reduced NADP.",
-            "Five out of every six triose phosphate molecules are used to regenerate RuBP."
+            "Remaking RuBP from TP uses more **ATP**, but no reduced NADP.",
+            "Out of every **6** TP made, **5** are used to remake RuBP and **1** leaves the cycle."
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Counting three turns"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "3 CO₂ join 3 RuBP: 3 + 3 × 5 = 18 carbons, making 6 GP.",
+            "6 GP are reduced to 6 TP, using 6 ATP and 6 reduced NADP.",
+            "5 TP (5 × 3 = 15 carbons) remake 3 RuBP (3 × 5 = 15 carbons), using 3 more ATP.",
+            "1 TP is left over: three turns fix 3 carbons, using 6 + 3 = **9 ATP** and **6 reduced NADP**."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Two TP make one hexose, such as glucose. So one glucose needs six turns of the cycle."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out how many ATP the Calvin cycle uses to make a given number of glucose molecules.",
+            "question": "The Calvin cycle uses 3 ATP for each carbon dioxide fixed. How many ATP are used to make {n} molecules of glucose?",
+            "variables": [
+              {
+                "id": "n",
+                "min": 2,
+                "max": 20,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "n * 6 * 3",
+              "decimals": 0
+            },
+            "working": [
+              "Each glucose has 6 carbons, so CO₂ fixed = {n} × 6",
+              "ATP = {n} × 6 × 3 = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "When conditions change"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a change to a photosynthesising leaf and see what happens to the amounts of GP, RuBP and triose phosphate.",
+            "prompt": "Pick a change",
+            "result_labels": [
+              "GP",
+              "RuBP",
+              "Triose phosphate"
+            ],
+            "options": [
+              {
+                "label": "The light is switched off",
+                "results": [
+                  "Rises",
+                  "Falls",
+                  "Falls"
+                ],
+                "explanation": "No new ATP or reduced NADP, so GP can't be reduced and RuBP can't be remade. Rubisco keeps turning RuBP into GP until the RuBP runs out."
+              },
+              {
+                "label": "Carbon dioxide is cut off",
+                "results": [
+                  "Falls",
+                  "Rises",
+                  "Falls"
+                ],
+                "explanation": "Rubisco has no carbon dioxide, so no new GP is made. The GP already there is still reduced, and RuBP is still remade but not used up."
+              },
+              {
+                "label": "Nothing changes",
+                "results": [
+                  "Steady",
+                  "Steady",
+                  "Steady"
+                ],
+                "explanation": "Each compound is made as fast as it is used, so the amounts stay level."
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must most of the TP be used to remake RuBP?",
+          "options": [
+            "Without RuBP, rubisco has nothing to join carbon dioxide to",
+            "TP is poisonous if it builds up",
+            "RuBP is the plant's main store of energy"
+          ],
+          "answer": 0,
+          "right": "Right. Use up the RuBP and carbon fixation stops.",
+          "wrong": "Not quite. What does rubisco need besides carbon dioxide?"
         }
       ]
     },
     {
-      "heading": "Counting carbons",
+      "heading": "What TP becomes",
+      "stop": {
+        "emoji": "🏗️",
+        "word": "Building blocks"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "For three CO₂ molecules to enter the cycle, three RuBP are needed. The numbers of carbons show why the cycle works."
+          "text": "This stop covers what the plant makes from the carbon it fixes. GP and TP are the starting points for almost every organic molecule in the plant."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "3 CO₂ (3C) + 3 RuBP (15C) make 6 GP (18C).",
-            "6 GP are reduced to 6 triose phosphate (18C).",
-            "5 triose phosphate (15C) regenerate 3 RuBP (15C).",
-            "1 triose phosphate (3C) is the net gain, and leaves the cycle.",
-            "Two triose phosphate are needed to make one hexose sugar, so the cycle must turn six times for one glucose."
+            {
+              "emoji": "🍬",
+              "lead": "Carbohydrates, from TP:",
+              "text": "two TP make a hexose such as glucose. Hexoses go on to make **sucrose** for transport, **starch** for storage and **cellulose** for cell walls."
+            },
+            {
+              "emoji": "🧈",
+              "lead": "Lipids:",
+              "text": "**glycerol** is made from TP, and **fatty acids** from GP. They join to make fats and oils."
+            },
+            {
+              "emoji": "🥩",
+              "lead": "Amino acids, from GP and TP:",
+              "text": "the plant adds **nitrogen**, taken in as nitrate, to the carbon skeleton. Amino acids then build proteins."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Respiration:",
+              "text": "some sugar is respired by the plant itself to release energy."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Three turns fix three CO₂ and give one net triose phosphate.",
-            "Six turns are needed to make one 6C glucose molecule.",
-            "ATP is used twice: in reduction and in regeneration of RuBP."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "What the products are used for",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The triose phosphate that leaves the cycle is the starting point for many of the plant's molecules. Some GP is also used directly."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Carbohydrates: triose phosphate is converted to glucose, then to sucrose for transport, starch for storage and cellulose for cell walls.",
-            "Lipids: glycerol can be made from triose phosphate, and fatty acids from GP, to make fats and oils.",
-            "Amino acids: GP and triose phosphate are the carbon skeletons for some amino acids, which are used to make proteins, with nitrogen from nitrate.",
-            "Sugars are also respired by the plant, animals and other organisms to release energy."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Triose phosphate makes carbohydrates, lipids and amino acids.",
-            "GP can be used to make some amino acids.",
-            "Most triose phosphate is recycled to RuBP."
-          ]
+          "type": "quick-check",
+          "q": "A plant has made a carbon skeleton from GP. What must it add to make an amino acid?",
+          "options": [
+            "Nitrogen",
+            "Phosphate",
+            "More carbon dioxide"
+          ],
+          "answer": 0,
+          "right": "Right. Every amino acid has an amine group, and its nitrogen comes from nitrate in the soil.",
+          "wrong": "Not quite. Think about the amine group in an amino acid."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the enzyme that catalyses carbon fixation and state the two compounds it joins.",
-      "a": "Rubisco (ribulose bisphosphate carboxylase). It joins carbon dioxide to ribulose bisphosphate (RuBP) to make two molecules of glycerate 3-phosphate (GP).",
-      "marks": 3
+      "q": "How many molecules of reduced NADP does the Calvin cycle use to fix 12 molecules of carbon dioxide?",
+      "a": "2 reduced NADP for each CO₂: 12 × 2 = 24.",
+      "marks": 1,
+      "points": [
+        "12 × 2 = **24** reduced NADP."
+      ]
     },
     {
-      "q": "Explain why the Calvin cycle stops when the light is switched off, even though it does not use light directly.",
-      "a": "The light-dependent stage stops, so no ATP or reduced NADP is made. Without them GP cannot be reduced to triose phosphate and RuBP cannot be regenerated, so RuBP falls and GP builds up.",
-      "marks": 3
+      "q": "Explain why the Calvin cycle must turn three times before one TP can leave it.",
+      "a": "Each turn fixes one carbon atom from one CO₂. A TP has three carbons, so three turns are needed to gain one; the other five TP made are needed to remake the three RuBP.",
+      "marks": 2,
+      "points": [
+        "Each turn fixes **one carbon**, and a TP has **three**.",
+        "The other **five TP** are needed to remake the RuBP."
+      ]
     },
     {
-      "q": "State two uses of triose phosphate in a plant cell.",
-      "a": "Any two from: making glucose, starch, sucrose or cellulose; making lipids (glycerol); making amino acids; regenerating RuBP.",
-      "marks": 2
+      "q": "Explain why the Calvin cycle uses more ATP than reduced NADP.",
+      "a": "ATP is used both to reduce GP to TP and to remake RuBP from TP. Reduced NADP is used only in reducing GP.",
+      "marks": 2,
+      "points": [
+        "ATP is used in **reducing GP** and in **remaking RuBP**.",
+        "Reduced NADP is used **only in reducing GP**."
+      ]
+    },
+    {
+      "q": "The carbon dioxide supply to a leaf in bright light is suddenly cut off. Describe and explain what happens to the amounts of RuBP and GP.",
+      "a": "RuBP rises, because it is still remade from TP but no longer used by rubisco. GP falls, because none is made, while the GP present is still reduced to TP.",
+      "marks": 3,
+      "points": [
+        "**RuBP rises**: still remade from TP, but not used.",
+        "**GP falls**: no carbon dioxide, so no new GP is made.",
+        "The GP already there is still reduced to TP."
+      ]
+    },
+    {
+      "q": "A leaf cell makes 4 molecules of glucose. How many turns of the Calvin cycle does this take?",
+      "a": "One glucose needs 6 turns, so 4 × 6 = 24 turns.",
+      "marks": 1,
+      "points": [
+        "4 × 6 = **24** turns."
+      ]
     }
   ],
   "boards": {
+    "aqa_alevel": {
+      "spec_codes": [
+        "AQA 3.5.1b",
+        "AQA 3.5.1c"
+      ],
+      "worked_example": {
+        "exemplar_id": "987acab0-0d8b-46e8-a569-85d24f677f6e",
+        "source": "AQA jun 2022, Paper 2, Q01.2",
+        "question": "**Describe the light-independent reaction of photosynthesis.**",
+        "marks": 6,
+        "think": [
+          "Start with carbon dioxide: what does it join, what is made, and which enzyme does it?",
+          "What happens to GP, and what two things from the light-dependent reaction are used?",
+          "Finish with what the triose phosphate becomes."
+        ],
+        "answer_points": [
+          "Carbon dioxide combines with **ribulose bisphosphate (RuBP)**.",
+          "This makes **two glycerate 3-phosphate (GP)**, catalysed by **rubisco**.",
+          "GP is **reduced** to **triose phosphate**.",
+          "Using **reduced NADP**.",
+          "Using **energy from ATP**.",
+          "Triose phosphate is converted to RuBP, or to glucose or another named organic substance."
+        ],
+        "tip": "The reduced NADP and ATP marks only count when they are tied to GP becoming triose phosphate. A labelled diagram of the cycle is accepted."
+      },
+      "extra": [
+        {
+          "heading": "Limiting factors and farming",
+          "stop": {
+            "emoji": "🌡️",
+            "word": "What holds it back"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers what slows photosynthesis down, and how growers push the rate up. A **limiting factor** is the one in shortest supply: raising it raises the rate."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💡",
+                  "lead": "Light intensity:",
+                  "text": "too little light means too little ATP and reduced NADP, so GP can't be reduced fast enough."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "Carbon dioxide concentration:",
+                  "text": "too little carbon dioxide means rubisco fixes less, so less GP is made."
+                },
+                {
+                  "emoji": "🌡️",
+                  "lead": "Temperature:",
+                  "text": "the cycle is run by enzymes such as rubisco. Too cold and they work slowly; too hot and they begin to denature."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "In a glasshouse"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Lamps** add light, including at night or in winter.",
+                "**Heaters** keep the temperature near the best for the crop's enzymes.",
+                "**Carbon dioxide** is added, for example by burning paraffin or from cylinders."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "When you evaluate data on these, ask two things. Did the change raise the yield, or was another factor still limiting? And was the extra yield worth more than the cost of the lamps, fuel or gas?"
+            },
+            {
+              "type": "quick-check",
+              "q": "In winter, a grower adds bright lamps to a cold glasshouse, but the rate of photosynthesis barely rises. What is most likely limiting it?",
+              "options": [
+                "Temperature",
+                "Light intensity",
+                "Chlorophyll"
+              ],
+              "answer": 0,
+              "right": "Right. The light has been raised, so the cold is now slowing the enzymes.",
+              "wrong": "Not quite. The light was raised and made no difference. What else is low in winter?"
+            }
+          ]
+        }
+      ]
+    },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 5.8"
       ],
+      "worked_example": {
+        "exemplar_id": "d7f9b000-3155-43e4-be35-3dd479df2fb8",
+        "source": "EDEXCEL jun 2025, Paper 1, Q9(a)",
+        "question": "An increasing concentration of carbon dioxide in the atmosphere has been linked to climate change.\n\nCells in the leaves of trees contain chloroplasts that absorb carbon dioxide.\n\n**Describe what happens to carbon dioxide when it enters a chloroplast.**",
+        "marks": 4,
+        "think": [
+          "Which stage of photosynthesis uses carbon dioxide?",
+          "What does it combine with, and which enzyme catalyses that?",
+          "What is made from it?"
+        ],
+        "answer_points": [
+          "It is used in the **light-independent reactions** (Calvin cycle).",
+          "It **combines with RuBP** (carbon fixation).",
+          "Catalysed by the enzyme **RUBISCO**.",
+          "Forming **GP**, then GALP and other organic molecules such as glucose."
+        ],
+        "tip": "Four marks, four separate facts: the stage, what carbon dioxide joins, the enzyme, and a product."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Sugar for every living thing",
+          "stop": {
+            "emoji": "🌍",
+            "word": "Feeding the world"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers where the simple sugars made in photosynthesis end up. They feed far more than the plant."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Use the names GP, GALP (the same compound as triose phosphate), RuBP and rubisco.",
-                "The products are simple sugars. Plants, animals and other organisms use them in respiration and to make new molecules: polysaccharides, amino acids, lipids and nucleic acids."
+                {
+                  "emoji": "🐄",
+                  "lead": "Plants, animals and other organisms",
+                  "text": "all use these sugars, directly or by eating something that did. Animals and decomposers get them by feeding."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "In respiration,",
+                  "text": "the sugars are broken down to release energy as ATP."
+                },
+                {
+                  "emoji": "🧱",
+                  "lead": "To build new molecules:",
+                  "text": "**polysaccharides**, **amino acids**, **lipids** and **nucleic acids**. Two GALP make a glucose, and glucose joins by **condensation** into starch. Nucleic acids need the sugar ribose or deoxyribose, plus nitrogen and phosphate."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A rabbit eats grass. Where did the carbon in the rabbit's proteins first enter a living thing?",
+              "options": [
+                "In the Calvin cycle in the grass",
+                "In the rabbit's own lungs",
+                "In the soil, as nitrate"
+              ],
+              "answer": 0,
+              "right": "Right. Rubisco fixed it from the air into GP, and it passed along the food chain.",
+              "wrong": "Not quite. Which process takes carbon out of the air?"
             }
           ]
         }
@@ -171,68 +607,52 @@
         "CAIE 13.1.11",
         "CAIE 13.1.12"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Outline three main stages: fixation of CO₂ by rubisco and RuBP (5C) to make two GP (3C); reduction of GP to TP using reduced NADP and ATP; regeneration of RuBP from TP using ATP.",
-                "State that intermediates make other molecules: GP is used to make some amino acids, and TP is used to make carbohydrates, lipids and amino acids."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "dfcea120-a9a5-4eef-a3de-7d80fce9e166",
+        "source": "CAMBRIDGE nov 2023, Paper 42, Q8(b)",
+        "question": "Some Calvin cycle intermediates are used to produce other molecules that are not part of the Calvin cycle.\n\n**Name two of these intermediates. For each intermediate, state one example of the type of molecule that is produced.**",
+        "marks": 2,
+        "think": [
+          "Which compounds are made inside the cycle? GP and TP.",
+          "Pair each with something it builds."
+        ],
+        "answer_points": [
+          "**GP** is used to make amino acids, or fatty acids and lipids.",
+          "**TP** is used to make hexoses, starch, cellulose, amino acids, glycerol or lipids."
+        ],
+        "tip": "Each mark needs the intermediate and a molecule made from it, correctly paired."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
         "OCR 5.2.1e",
         "OCR 5.2.1f"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Explain how the products of the light-dependent stage are used in the cycle to make TP, with reference to RuBP, rubisco and GP. No other biochemical detail is required.",
-                "Describe TP as the starting material for carbohydrates, lipids and amino acids, and as recycled to regenerate the supply of RuBP."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.5.1b",
-        "AQA 3.5.1c"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The light-independent reaction uses reduced NADP from the light-dependent reaction to form a simple sugar.",
-                "The hydrolysis of ATP, also from the light-dependent reaction, provides the additional energy.",
-                "Carbon dioxide reacts with RuBP to form two molecules of GP, catalysed by rubisco. ATP and reduced NADP reduce GP to triose phosphate.",
-                "Some triose phosphate regenerates RuBP in the Calvin cycle. Some is converted to useful organic substances."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "f2947839-c7f8-4291-b76e-678a8ebc9875",
+        "source": "OCR jun 2022, Paper 1, Q22(b)",
+        "question": "**Complete the sentences using the most appropriate terms.**\n\nCarbon fixation occurs in the Calvin cycle when CO₂ combines with the five-carbon molecule ______ . This forms an unstable six-carbon molecule that immediately breaks down into two molecules of ______ .\n\nThese are reduced to triose phosphate using ______ and ______ that are formed in the light-dependent stage of photosynthesis. Triose phosphate is used to form hexose phosphates which can be converted to ______ for transport elsewhere in the plant.",
+        "marks": 5,
+        "think": [
+          "The five-carbon acceptor, and the 3C compound it makes.",
+          "The two products of the light-dependent stage.",
+          "Which sugar does a plant transport?"
+        ],
+        "answer_points": [
+          "**RuBP** (ribulose bisphosphate)",
+          "**GP** (glycerate 3-phosphate)",
+          "**ATP**",
+          "**Reduced NADP** (NADPH)",
+          "**Sucrose**"
+        ],
+        "tip": "ATP and reduced NADP can go in either order. NADPH is accepted for reduced NADP, and glycerate 3-phosphate for GP."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "248dbceb-2bb3-4ec4-bde9-eae468c49df0",
       "5961bf0a-23da-40ff-b51d-f1c0b70bb48a",
@@ -242,8 +662,13 @@
       "5f1b7d08-0457-4480-9ab5-cb851d9b2c5b",
       "3c3bd2cf-4de7-4b3a-a448-d249adee100e"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "987acab0-0d8b-46e8-a569-85d24f677f6e",
+      "d7f9b000-3155-43e4-be35-3dd479df2fb8",
+      "dfcea120-a9a5-4eef-a3de-7d80fce9e166",
+      "f2947839-c7f8-4291-b76e-678a8ebc9875"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

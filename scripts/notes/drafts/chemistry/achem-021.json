@@ -3,54 +3,175 @@
   "concept_id": "achem-021",
   "subject": "chemistry",
   "title": "Bond enthalpies",
-  "key_idea": "Breaking bonds takes in energy and making bonds gives out energy. **Mean bond enthalpies** let you estimate ΔH for a reaction of gases as the energy to break the bonds in the reactants minus the energy released making the bonds in the products. The answer is approximate.",
+  "key_idea": "Breaking bonds **takes in** energy and making bonds **gives out** energy. For a reaction of gases, ΔH ≈ energy of bonds broken − energy of bonds made. Mean bond enthalpies are averages, so the answer is only an **estimate**.",
   "sections": [
     {
-      "heading": "Bond breaking and bond making",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "All chemical reactions break some bonds and make others. The balance between the two decides whether the reaction is exothermic or endothermic."
+          "text": "Every reaction breaks some bonds and makes new ones. Each bond has an energy price. Add up the prices and you can estimate ΔH for a reaction without doing it."
+        },
+        {
+          "type": "analogy",
+          "text": "Two strong magnets stuck together take effort to pull apart. Let them snap back and they give that energy out again, as a clack and a little warmth.",
+          "map": [
+            {
+              "emoji": "🧲",
+              "lead": "Pulling the magnets apart",
+              "text": "is **breaking a bond**: energy in."
+            },
+            {
+              "emoji": "💥",
+              "lead": "The snap back together",
+              "text": "is **making a bond**: energy out."
+            },
+            {
+              "emoji": "💪",
+              "lead": "A stronger magnet",
+              "text": "is a bond with a **bigger bond enthalpy**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Bond enthalpy",
-              "meaning": "The enthalpy change when 1 mol of a particular bond is broken in gaseous molecules. It is always positive."
+              "meaning": "The enthalpy change to break 1 mol of a bond in gaseous molecules."
             },
             {
               "term": "Mean bond enthalpy",
-              "meaning": "The average enthalpy change to break 1 mol of a bond, taken over a range of different molecules containing that bond."
+              "meaning": "The enthalpy to break 1 mol of a bond in gaseous molecules, **averaged over a range of compounds**."
+            },
+            {
+              "term": "Endothermic",
+              "meaning": "Takes in energy from the surroundings: ΔH is positive."
+            },
+            {
+              "term": "Exothermic",
+              "meaning": "Gives out energy to the surroundings: ΔH is negative."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Breaking bonds is endothermic. Energy is taken in to pull the atoms apart.",
-            "Making bonds is exothermic. The same amount of energy is given out when the bond forms.",
-            "Exothermic reaction: more energy is released making the new bonds than is needed to break the old ones.",
-            "Endothermic reaction: more energy is needed to break the old bonds than is released making the new ones.",
-            "Bond enthalpies are for gases, because the molecules must be separate for the bond to be broken without other forces."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Bond breaking is endothermic. Bond making is exothermic.",
-            "Bond enthalpy values are positive and refer to gaseous molecules.",
-            "The overall sign of ΔH depends on which is bigger."
-          ]
+          "type": "quick-check",
+          "q": "A data table lists every bond enthalpy as a positive number. What does that tell you?",
+          "options": [
+            "Each value is for breaking a bond, and breaking takes energy in",
+            "Bonds are made in every reaction",
+            "The values were measured at room temperature"
+          ],
+          "answer": 0,
+          "right": "Right. A bond enthalpy is for breaking, and breaking always takes energy in.",
+          "wrong": "Not quite. Think about pulling the magnets apart."
         }
       ]
     },
     {
-      "heading": "Calculating ΔH from mean bond enthalpies",
+      "heading": "Breaking and making",
+      "stop": {
+        "emoji": "⚡",
+        "word": "In, then out"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Add up the bonds broken and the bonds made, using the balanced equation. Multiply each bond enthalpy by how many of that bond there are."
+          "text": "This stop is about why a reaction ends up exothermic or endothermic. It comes down to which is bigger: the energy in or the energy out."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔨",
+              "lead": "Breaking bonds",
+              "text": "is **endothermic**. Energy goes in to pull the atoms apart."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Making bonds",
+              "text": "is **exothermic**. The same bond gives out the same energy when it forms."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Exothermic reaction:",
+              "text": "more energy is **released making** bonds than is **needed breaking** them."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "Endothermic reaction:",
+              "text": "more energy is needed breaking bonds than is released making them."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "H₂ + Cl₂ → 2HCl",
+            "alt": "A bar chart. Breaking one H–H and one Cl–Cl bond takes in 679 kJ. Making two H–Cl bonds gives out 864 kJ. More comes out than goes in, so the reaction is exothermic.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "energy change",
+                "categories": [
+                  "bonds broken",
+                  "bonds made"
+                ]
+              },
+              "y": {
+                "title": "energy in kJ",
+                "min": 0,
+                "max": 1000,
+                "step": 200
+              },
+              "series": [
+                {
+                  "name": "energy",
+                  "values": [
+                    679,
+                    864
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Compare the energy, not the number of bonds. \"More bonds are made than broken\" earns nothing; \"more energy is released making bonds than is needed to break them\" does."
+        },
+        {
+          "type": "quick-check",
+          "q": "A reaction needs 1500 kJ to break its bonds and releases 1200 kJ making new ones. Which is it?",
+          "options": [
+            "Exothermic",
+            "Endothermic"
+          ],
+          "answer": 1,
+          "right": "Yes. More energy goes in than comes out, so ΔH = +300 kJ mol⁻¹.",
+          "wrong": "Not quite. Is more energy going in or coming out?"
+        }
+      ]
+    },
+    {
+      "heading": "Working out ΔH",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Broken minus made"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Count every bond broken and every bond made, using the balanced equation. Then take one total from the other."
         },
         {
           "type": "equation",
@@ -58,117 +179,306 @@
           "formula": "ΔH = Σ(bonds broken) − Σ(bonds made)",
           "arrows": [
             {
-              "point": "ΔH",
-              "label": "Enthalpy change (kJ mol⁻¹)"
+              "point": "Σ",
+              "in": "Σ(bonds broken)",
+              "label": "Sum of: number × bond enthalpy"
             },
             {
-              "point": "Σ(bonds broken)",
-              "label": "Total bond enthalpy of the reactants"
+              "point": "(bonds broken)",
+              "label": "In the reactants"
             },
             {
-              "point": "Σ(bonds made)",
-              "label": "Total bond enthalpy of the products"
-            }
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Draw every bond.",
-              "text": "Show the full structure of each molecule, so that no bond is missed."
-            },
-            {
-              "lead": "Add up the bonds broken.",
-              "text": "H₂ + Cl₂ breaks one H–H (436) and one Cl–Cl (243): 679 kJ mol⁻¹."
-            },
-            {
-              "lead": "Add up the bonds made.",
-              "text": "2HCl makes two H–Cl bonds (432 each): 864 kJ mol⁻¹."
-            },
-            {
-              "lead": "Subtract.",
-              "text": "ΔH = 679 − 864 = −185 kJ mol⁻¹. It is exothermic."
+              "point": "(bonds made)",
+              "label": "In the products"
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "trail",
+            "alt": "The method: draw every bond, add up the bonds broken, add up the bonds made, then subtract made from broken.",
+            "stops": [
+              {
+                "emoji": "✏️",
+                "label": "Draw",
+                "word": "Every bond"
+              },
+              {
+                "emoji": "🔨",
+                "label": "Broken",
+                "word": "Reactants' total"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Made",
+                "word": "Products' total"
+              },
+              {
+                "emoji": "➖",
+                "label": "Subtract",
+                "word": "Broken − made"
+              }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "H₂(g) + Cl₂(g) → 2HCl(g). H–H 436, Cl–Cl 243, H–Cl 432 kJ mol⁻¹.",
+            "Broken: 436 + 243 = 679",
+            "Made: 2 × 432 = 864",
+            "ΔH = 679 − 864 = **−185 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A shortcut: only what changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "A bond that is in both the reactants and the products is broken and made again, so it cancels. You can leave it out of both sums."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "CH₃CH=CH₂(g) + HBr(g) → CH₃CHBrCH₃(g). C=C 612, H–Br 366, C–C 347, C–H 413, C–Br 290.",
+            "Broken: one C=C and one H–Br: 612 + 366 = 978",
+            "Made: the new C–C, C–H and C–Br: 347 + 413 + 290 = 1050",
+            "ΔH = 978 − 1050 = **−72 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating ΔH for the reaction of hydrogen with chlorine from bond enthalpies.",
-            "question": "H₂(g) + Cl₂(g) → 2HCl(g). Bond enthalpies: H–H 436, Cl–Cl **{c}**, H–Cl **{h}** kJ mol⁻¹. Calculate ΔH.",
+            "alt": "Practise finding ΔH for adding hydrogen to ethene from mean bond enthalpies.",
+            "question": "C₂H₄(g) + H₂(g) → C₂H₆(g). Count only the bonds that change. C=C **{d}**, H–H 436, C–C **{s}**, C–H **{h}** kJ mol⁻¹. Calculate ΔH.",
             "variables": [
               {
-                "id": "c",
-                "min": 240,
-                "max": 244,
+                "id": "d",
+                "min": 605,
+                "max": 615,
+                "step": 1
+              },
+              {
+                "id": "s",
+                "min": 346,
+                "max": 349,
                 "step": 1
               },
               {
                 "id": "h",
-                "min": 425,
-                "max": 435,
+                "min": 411,
+                "max": 415,
                 "step": 1
               }
             ],
             "answer": {
-              "formula": "436 + c - 2 * h",
+              "formula": "d + 436 - s - 2 * h",
               "unit": "kJ mol⁻¹",
               "decimals": 0
             },
             "working": [
-              "Bonds broken = 436 + {c}",
-              "Bonds made = 2 × {h}",
+              "Broken: one C=C and one H–H = {d} + 436",
+              "Made: one C–C and two new C–H = {s} + 2 × {h}",
               "ΔH = broken − made = **{answer}** kJ mol⁻¹"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Working backwards"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "If ΔH is given and one bond enthalpy is missing, write the equation ΔH = broken − made with the unknown in it, then solve.",
-            "Check the sign of your answer against what you expect: a reaction that releases heat must give a negative ΔH."
+            {
+              "wrong": "Doing made − broken",
+              "right": "ΔH = broken − made"
+            },
+            {
+              "wrong": "Counting one O=O when the equation has 2O₂",
+              "right": "Multiply by the number of molecules too"
+            },
+            {
+              "wrong": "Missing a bond in a big molecule",
+              "right": "Draw the displayed formula and tick each bond"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "ΔH = bonds broken − bonds made.",
-            "Count every bond, using the number shown in the balanced equation.",
-            "A negative answer means exothermic; a positive answer means endothermic."
-          ]
+          "type": "quick-check",
+          "q": "How many C–H bonds are broken when one C₂H₆ molecule burns completely?",
+          "options": [
+            "2",
+            "3",
+            "6"
+          ],
+          "answer": 2,
+          "right": "Right. All six go: none of the C–H bonds survive into CO₂ or H₂O.",
+          "wrong": "Not quite. Draw ethane. Which of its bonds are still there at the end?"
         }
       ]
     },
     {
-      "heading": "Why bond enthalpy values are only approximate",
+      "heading": "Finding a missing bond",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Work backwards"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Values from mean bond enthalpies differ from values found using Hess's law, which uses the real substances."
+          "text": "If you know ΔH, you can find one bond enthalpy you don't know. Write the same equation with the unknown in it, then solve."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "A mean value is an average over many molecules. The actual bond enthalpy in a particular molecule may be different.",
-            "For example, the C–H bond has a different enthalpy in methane than in ethane, so the mean is not exact for either.",
-            "The calculation assumes every substance is a gas. In liquid or solid substances, there are also attractions between molecules, which are ignored.",
-            "Some bond energies are exact. The bond in a diatomic molecule such as H₂ or Cl₂ occurs in only one molecule, so it has one definite value.",
-            "Hess's law uses measured values for the actual compounds, so it gives more reliable results."
+            {
+              "lead": "Write the sum",
+              "text": "ΔH = broken − made, with x for the unknown bond."
+            },
+            {
+              "lead": "Put in ΔH with its sign",
+              "text": "A negative ΔH stays negative inside the sum."
+            },
+            {
+              "lead": "Solve for x",
+              "text": "Then divide by how many of that bond there are."
+            },
+            {
+              "lead": "Check it",
+              "text": "A bond enthalpy is always positive.",
+              "why": "A negative bond enthalpy loses the final mark."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Mean values are averages, so the answer is only an estimate.",
-            "Exact values exist for bonds in diatomic molecules.",
-            "Hess's law with formation or combustion data is more accurate."
+            "N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −92 kJ mol⁻¹. N≡N 945, H–H 436. Find N–H.",
+            "Broken: 945 + 3 × 436 = 2253",
+            "Made: 2NH₃ has 6 N–H bonds, so 6x",
+            "−92 = 2253 − 6x, so 6x = 2253 + 92 = 2345",
+            "x = 2345 ÷ 6 = 390.83, so N–H = **+391 kJ mol⁻¹**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "−50 = 800 − 2x. What is x?",
+          "options": [
+            "375",
+            "425",
+            "−425"
+          ],
+          "answer": 1,
+          "right": "Yes. 2x = 800 + 50 = 850, so x = 425.",
+          "wrong": "Not quite. Move 2x to one side and the −50 to the other, keeping the signs."
+        }
+      ]
+    },
+    {
+      "heading": "Why it's only an estimate",
+      "stop": {
+        "emoji": "📏",
+        "word": "Averages and gases"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A ΔH from mean bond enthalpies is close to the real value, but not equal to it. There are two reasons."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📊",
+              "lead": "Mean values are averages.",
+              "text": "A C–H bond in methane is not quite the same as one in ethanol. The mean is taken **over a range of compounds**, so it is not the **actual** value in your molecule."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Bond enthalpies are for gases.",
+              "text": "Real reactants or products may be liquids. The energy to boil or condense them is left out."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A bond in a diatomic element, such as H–H or Cl–Cl, is found in only one molecule. So its bond energy is **exact**, not an average."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort the bonds by whether their bond energy is exact or a mean value.",
+            "prompt": "Is the bond energy exact, or a mean over many compounds?",
+            "groups": [
+              "Exact",
+              "Mean"
+            ],
+            "items": [
+              {
+                "text": "H–H in H₂",
+                "group": 0
+              },
+              {
+                "text": "Cl–Cl in Cl₂",
+                "group": 0
+              },
+              {
+                "text": "Br–Br in Br₂",
+                "group": 0
+              },
+              {
+                "text": "C–H",
+                "group": 1
+              },
+              {
+                "text": "O–H",
+                "group": 1
+              },
+              {
+                "text": "C–C",
+                "group": 1
+              },
+              {
+                "text": "C–O",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Turning a gas answer into a standard one"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bond enthalpies give water as a gas. Standard values have water as a liquid. Condensing gives out heat, so take away the enthalpy of vaporisation once for each mole of water."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(g). C=C 612, C–H 413, O=O 498, C=O 805, O–H 464.",
+            "Broken: 612 + 4 × 413 + 3 × 498 = 612 + 1652 + 1494 = 3758",
+            "Made: 4 × 805 + 4 × 464 = 3220 + 1856 = 5076",
+            "ΔH = 3758 − 5076 = −1318 kJ mol⁻¹ with water as steam",
+            "Condense 2 mol of water, ΔvapH = +44.0 each: −1318 − 2 × 44.0 = **−1406 kJ mol⁻¹** with liquid water"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "For the difference from a data value, give both reasons: mean bond enthalpies are averages, and they are for gases while some substances are liquids. Mentioning standard conditions earns nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the H–H bond energy exact?",
+          "options": [
+            "Hydrogen is the lightest element",
+            "H–H is found only in H₂, so there is nothing to average",
+            "It is measured as a gas"
+          ],
+          "answer": 1,
+          "right": "Right. One molecule, one value.",
+          "wrong": "Not quite. In how many different molecules can an H–H bond be found?"
         }
       ]
     }
@@ -176,94 +486,147 @@
   "checks": [
     {
       "q": "Define mean bond enthalpy.",
-      "a": "The average enthalpy change when 1 mol of a bond is broken in gaseous molecules, averaged over a range of different compounds.",
-      "marks": 2
+      "a": "The enthalpy needed to break 1 mol of a bond in gaseous molecules, averaged over a range of compounds.",
+      "marks": 2,
+      "points": [
+        "Breaking **1 mol of bonds** in **gaseous** molecules.",
+        "**Averaged** over a range of compounds."
+      ]
     },
     {
-      "q": "Use bond enthalpies (C–H 413, O=O 498, C=O 805, O–H 464 kJ mol⁻¹) to calculate ΔH for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g).",
-      "a": "Bonds broken: 4 × 413 + 2 × 498 = 1652 + 996 = 2648. Bonds made: 2 × 805 + 4 × 464 = 1610 + 1856 = 3466. ΔH = 2648 − 3466 = −818 kJ mol⁻¹.",
-      "marks": 3
+      "q": "Calculate ΔH for N₂H₄(g) + O₂(g) → N₂(g) + 2H₂O(g). Bond enthalpies: N–N 158, N–H 391, O=O 498, N≡N 945, O–H 464 kJ mol⁻¹.",
+      "a": "Broken: 158 + 4 × 391 + 498 = 2220. Made: 945 + 4 × 464 = 2801. ΔH = 2220 − 2801 = −581 kJ mol⁻¹.",
+      "marks": 3,
+      "points": [
+        "Broken: 158 + 4 × 391 + 498 = **2220**.",
+        "Made: 945 + 4 × 464 = **2801**.",
+        "ΔH = 2220 − 2801 = **−581 kJ mol⁻¹**."
+      ]
     },
     {
-      "q": "Explain why a value of ΔH calculated from mean bond enthalpies differs from one found using enthalpies of formation.",
-      "a": "Mean bond enthalpies are averages for a bond in many different molecules, not the actual value in these molecules. They also assume gaseous substances. Formation data are measured for the actual compounds.",
-      "marks": 2
+      "q": "H₂(g) + Br₂(g) → 2HBr(g) has ΔH = −103 kJ mol⁻¹. H–H is 436 and Br–Br is 193 kJ mol⁻¹. Calculate the H–Br bond enthalpy.",
+      "a": "−103 = (436 + 193) − 2x, so 2x = 629 + 103 = 732 and x = 366 kJ mol⁻¹.",
+      "marks": 2,
+      "points": [
+        "−103 = 629 − 2x, so **2x = 732**.",
+        "H–Br = **+366 kJ mol⁻¹**."
+      ]
+    },
+    {
+      "q": "Explain, in terms of bonds, why the combustion of a fuel is exothermic.",
+      "a": "More energy is released making the bonds in CO₂ and H₂O than is needed to break the bonds in the fuel and oxygen.",
+      "marks": 1,
+      "points": [
+        "More **energy released** making bonds than **needed** breaking bonds."
+      ]
+    },
+    {
+      "q": "Give two reasons why ΔcH of liquid methanol worked out from mean bond enthalpies differs from the data book value.",
+      "a": "Mean bond enthalpies are averages over many compounds, not the actual values in these molecules. They are for gases, but methanol and the water formed are liquids.",
+      "marks": 2,
+      "points": [
+        "**Mean** values, averaged over many compounds.",
+        "Bond enthalpies are for **gases**; methanol and water are liquids."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 3.2.1f"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Average bond enthalpy is the breaking of 1 mol of bonds in gaseous molecules. A formal definition is not required.",
-                "Understand that an actual bond enthalpy may differ from the average value."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 3.2.1f"
+      ],
+      "worked_example": {
+        "exemplar_id": "0eb6c503-9a81-40af-ba3c-f0921a013f6a",
+        "source": "OCR jun 2018, Paper 1, Q16(b)(ii)",
+        "question": "Fluorine reacts with steam:\n\n2F₂(g) + 2H₂O(g) → O₂(g) + 4HF(g)   ΔH = −598 kJ mol⁻¹\n\nAverage bond enthalpies, in kJ mol⁻¹: O–H +464, O=O +498, H–F +568.\n\n**Calculate the bond enthalpy of the F–F bond.**",
+        "marks": 3,
+        "think": [
+          "Broken: 2 F–F and 4 O–H (two water molecules).",
+          "Made: 1 O=O and 4 H–F.",
+          "−598 = (2x + 1856) − 2770. Solve, and remember there are two F–F bonds."
+        ],
+        "answer_points": [
+          "O–H broken: 4 × 464 = **1856**.",
+          "Made: 498 + 4 × 568 = **2770**.",
+          "2(F–F) = 2770 − 1856 − 598 = 316, so F–F = **+158 kJ mol⁻¹**."
+        ],
+        "tip": "Divide by 2 at the end: there are two F–F bonds. Using 2 × 464 for the O–H bonds, or +598, loses a mark."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 8.9", "EDEX 8.10", "EDEX 8.11"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Be able to calculate a mean bond enthalpy from an enthalpy change of reaction. Rearrange ΔH = broken − made and solve for the unknown bond.",
-                "Explain the limitations of the method: mean values, and the need for gaseous substances."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "EDEX 8.9",
+        "EDEX 8.10",
+        "EDEX 8.11"
+      ],
+      "worked_example": {
+        "exemplar_id": "4746f13b-4684-4ac0-9a7d-bf01fecb0c33",
+        "source": "EDEXCEL jun 2017, Paper 1, Q5(b)",
+        "question": "Propan-1-ol is dehydrated to form propene:\n\nCH₃CH₂CH₂OH(g) → CH₃CH=CH₂(g) + H₂O(g)   ΔrH = +42 kJ mol⁻¹\n\nMean bond enthalpies, in kJ mol⁻¹: C–C 347, C=C 612, C–H 413, O–H 464.\n\n**Calculate the C–O mean bond enthalpy, using these mean bond enthalpies and the enthalpy change of reaction.**",
+        "marks": 3,
+        "think": [
+          "Only some bonds change. Broken: one C–C (it becomes C=C), one C–H and the C–O.",
+          "Made: one C=C, and one new O–H in water. The alcohol's O–H stays.",
+          "Set broken − made = +42 and solve for C–O."
+        ],
+        "answer_points": [
+          "Broken: 347 + 413 + (C–O) = **(C–O) + 760**.",
+          "Made: 612 + 464 = **1076**.",
+          "(C–O) + 760 − 1076 = 42, so C–O = **+358 kJ mol⁻¹**."
+        ],
+        "tip": "Counting every bond in both molecules works too, and gives the same answer."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.4.4"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use mean bond enthalpies to calculate an approximate ΔH for reactions in the gaseous phase.",
-                "Explain why this value differs from the one found using Hess's law: mean values are averages, and Hess's law uses the actual substances in their real states."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.1.4.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "b45cabac-4e0c-4758-9bf8-a9154caed452",
+        "source": "AQA jun 2025, Paper 1, Q04.3",
+        "question": "Nitrogen dioxide can be produced in a reaction between ammonia and oxygen:\n\n4NH₃(g) + 7O₂(g) ⇌ 4NO₂(g) + 6H₂O(g)   ΔH = −1132 kJ mol⁻¹\n\nMean bond enthalpies, in kJ mol⁻¹: N–H 388, O=O 496, O–H 463.\n\nAssume that the bonds between N and O in NO₂ are the same.\n\n**Calculate the mean bond enthalpy, in kJ mol⁻¹, for a bond between N and O in NO₂.**",
+        "marks": 3,
+        "think": [
+          "Broken: 12 N–H (4 × 3) and 7 O=O.",
+          "Made: 8 N–O (4 × 2) and 12 O–H (6 × 2).",
+          "Put −1132 in, solve for 8 N–O, then divide by 8."
+        ],
+        "answer_points": [
+          "−1132 = (12 × 388) + (7 × 496) − 8(N–O) − (12 × 463).",
+          "8(N–O) = **3704 kJ mol⁻¹**.",
+          "N–O = 3704 ÷ 8 = **463 kJ mol⁻¹**."
+        ],
+        "tip": "The final mark is for dividing by 8 to give a positive value."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 5.1.4", "CAIE 5.1.5", "CAIE 5.1.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Bond energies are written as positive values for bond breaking. Use them to calculate ΔHr.",
-                "Some bond energies are exact, and some are averages. Be ready to say which is which."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 5.1.4",
+        "CAIE 5.1.5",
+        "CAIE 5.1.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "16089ac2-7822-43e3-8c33-f4b3149e6820",
+        "source": "CAMBRIDGE jun 2023, Paper 22, Q4(a)",
+        "question": "In industry, ethanol is made by reacting ethene with steam:\n\nC₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)\n\nBond energies, in kJ mol⁻¹: C–C 350, C=C 610, C≡C 840, C–H 410, C–O 360, C=O 740, O–H 460.\n\n**Use these bond energy values to calculate the enthalpy change, ΔHr, for this reaction.**",
+        "marks": 2,
+        "think": [
+          "Only some bonds change. Broken: the C=C and both O–H of water.",
+          "Made: one C–C, one new C–H, one C–O and one O–H in ethanol.",
+          "Broken − made."
+        ],
+        "answer_points": [
+          "Broken: 2 × 460 + 610 = **1530**. Made: 460 + 410 + 350 + 360 = **1580**.",
+          "ΔHr = 1530 − 1580 = **−50 kJ mol⁻¹**."
+        ],
+        "tip": "Breaking every bond and making every bond works too: 3170 − 3220 gives the same −50."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "2219ffa6-9f90-486a-bbaa-7c780f1bf4f4",
       "0a53ba07-ed63-49e8-a98d-4c3357a40270",
@@ -274,8 +637,13 @@
       "84837b95-3650-42a8-b541-30e54d90c8a0",
       "4c6e57d0-9760-40ad-97c9-239f730b257a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0eb6c503-9a81-40af-ba3c-f0921a013f6a",
+      "4746f13b-4684-4ac0-9a7d-bf01fecb0c33",
+      "b45cabac-4e0c-4758-9bf8-a9154caed452",
+      "16089ac2-7822-43e3-8c33-f4b3149e6820"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

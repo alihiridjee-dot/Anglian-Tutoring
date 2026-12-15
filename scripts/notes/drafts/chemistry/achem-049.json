@@ -3,282 +3,486 @@
   "concept_id": "achem-049",
   "subject": "chemistry",
   "title": "Electrolysis and the Faraday constant",
-  "key_idea": "In electrolysis, the products depend on the state of the electrolyte, the electrode potentials and the concentration. The charge passed is Q = It. Dividing by the Faraday constant gives the moles of electrons, and the half-equation links them to the amount of product.",
+  "key_idea": "In electrolysis a current forces a redox reaction to happen. What forms depends on whether the electrolyte is molten or aqueous, on Eᶿ values and on concentration. Charge Q = It, and Q ÷ F gives the moles of electrons.",
   "sections": [
     {
-      "heading": "Predicting the products",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electrolysis uses an electric current to drive a non-spontaneous reaction. This section covers how to predict what forms at each electrode."
+          "text": "A cell uses a reaction to push electrons round a circuit. Electrolysis is the reverse: a power supply pushes electrons in, and forces a reaction that would not happen on its own. It is how aluminium, chlorine and pure copper are made."
         },
         {
-          "type": "list",
-          "items": [
-            "Positive ions (cations) move to the cathode, where they gain electrons. Reduction happens there.",
-            "Negative ions (anions) move to the anode, where they lose electrons. Oxidation happens there.",
-            "In a **molten** compound, only its two ions are present. The metal forms at the cathode and the non-metal at the anode.",
-            "In an **aqueous** solution, water also supplies H⁺ and OH⁻, so there is a choice at each electrode."
+          "type": "analogy",
+          "text": "Water flows downhill on its own. To get it uphill you need a pump. Electrolysis is the pump: it makes a reaction go the way it doesn't want to.",
+          "map": [
+            {
+              "emoji": "⛲",
+              "lead": "The pump",
+              "text": "is the **power supply**, pushing electrons in."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "Water going uphill",
+              "text": "is a reaction that is **not feasible** on its own, now forced to happen."
+            }
           ]
         },
-        {
-          "type": "subheading",
-          "text": "Aqueous solutions with inert electrodes"
-        },
-        {
-          "type": "list",
-          "items": [
-            "At the cathode, the species with the more positive Eᶿ is reduced. Ions of metals below hydrogen, such as Cu²⁺ and Ag⁺, form the metal.",
-            "If the metal ion has a very negative Eᶿ, such as Na⁺ or Mg²⁺, then H₂ forms: 2H⁺ + 2e⁻ → H₂.",
-            "At the anode, the species with the less positive Eᶿ is oxidised. In a dilute solution, oxygen forms: 2H₂O → O₂ + 4H⁺ + 4e⁻.",
-            "In a **concentrated** halide solution, the halogen forms instead, for example 2Cl⁻ → Cl₂ + 2e⁻, because its high concentration makes it easier to discharge."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Electrolyte", "Cathode", "Anode"],
-          "rows": [
-            ["Molten PbBr₂", "Pb", "Br₂"],
-            ["CuSO₄(aq)", "Cu", "O₂"],
-            ["Dilute NaCl(aq)", "H₂", "O₂"],
-            ["Concentrated NaCl(aq)", "H₂", "Cl₂"],
-            ["Dilute H₂SO₄(aq)", "H₂", "O₂"]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Reduction at the cathode, oxidation at the anode.",
-            "In aqueous solution, compare Eᶿ values and the concentration to decide the product.",
-            "Molten compounds give the metal at the cathode and the non-metal at the anode."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The Faraday constant and charge",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The charge on one mole of electrons is the Faraday constant, F. This section covers how to find it and the charge passed."
-        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Faraday constant, F",
-              "meaning": "The charge carried by one mole of electrons. F = 96 500 C/mol."
+              "term": "Electrolyte",
+              "meaning": "A molten or dissolved ionic compound. Its ions move, so it conducts."
             },
             {
-              "term": "Avogadro constant, L",
-              "meaning": "The number of particles in one mole, 6.02 × 10²³ per mole."
+              "term": "Cathode",
+              "meaning": "The negative electrode. Positive ions go there and are **reduced**."
+            },
+            {
+              "term": "Anode",
+              "meaning": "The positive electrode. Negative ions go there and are **oxidised**."
+            },
+            {
+              "term": "Inert electrode",
+              "meaning": "An electrode that doesn't react, such as platinum or graphite."
+            },
+            {
+              "term": "Discharged",
+              "meaning": "An ion that gains or loses electrons at an electrode and turns into an element."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Faraday constant",
-          "formula": "F = L × e",
-          "arrows": [
-            {
-              "point": "F",
-              "label": "Faraday constant (C/mol)"
-            },
-            {
-              "point": "L",
-              "label": "Avogadro constant (6.02 × 10²³ mol⁻¹)"
-            },
-            {
-              "point": "e",
-              "label": "Electron charge (1.60 × 10⁻¹⁹ C)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Charge passed",
-          "formula": "Q = I × t",
-          "arrows": [
-            {
-              "point": "Q",
-              "label": "Charge (C)"
-            },
-            {
-              "point": "I",
-              "label": "Current (A)"
-            },
-            {
-              "point": "t",
-              "label": "Time (s)"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Check: 6.02 × 10²³ × 1.60 × 10⁻¹⁹ ≈ 96 000 to 96 500 C/mol."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "F = Le, which is about 96 500 C/mol.",
-            "Q = It. Convert minutes to seconds first."
-          ]
+          "type": "quick-check",
+          "q": "At which electrode does reduction happen in electrolysis?",
+          "options": ["The cathode", "The anode"],
+          "answer": 0,
+          "right": "Right. The cathode is negative, so it hands electrons to positive ions.",
+          "wrong": "Not quite. Which electrode gives electrons away?"
         }
       ]
     },
     {
-      "heading": "Calculating mass and volume",
+      "heading": "Predicting the products",
+      "stop": { "emoji": "🔮", "word": "What forms where" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every electrolysis calculation follows the same route from current and time to mass or volume."
+          "text": "Three things decide the products: whether the electrolyte is molten or aqueous, the Eᶿ values, and the concentration."
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Find the charge.",
-              "text": "Q = I × t, with t in seconds."
+              "emoji": "🔥",
+              "lead": "Molten:",
+              "text": "only the compound's own two ions are there. The **metal** forms at the cathode and the **non-metal** at the anode."
             },
             {
-              "lead": "Find moles of electrons.",
-              "text": "Moles of e⁻ = Q ÷ F."
-            },
-            {
-              "lead": "Use the half-equation.",
-              "text": "Cu²⁺ + 2e⁻ → Cu means 2 mol of e⁻ gives 1 mol of Cu. For 4OH⁻ → O₂ + 2H₂O + 4e⁻, 4 mol of e⁻ gives 1 mol of O₂."
-            },
-            {
-              "lead": "Convert.",
-              "text": "Mass = moles × Ar or Mr. Gas volume = moles × 24 dm³/mol at room temperature and pressure."
+              "emoji": "💧",
+              "lead": "Aqueous:",
+              "text": "water also gives H⁺ and OH⁻, so each electrode has a choice of two species."
             }
+          ]
+        },
+        { "type": "subheading", "text": "Aqueous solutions, inert electrodes" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➖",
+              "lead": "At the cathode:",
+              "text": "the species with the **more positive Eᶿ** is reduced. Cu²⁺ (+0.34 V) and Ag⁺ (+0.80 V) give the metal. Ions with very negative Eᶿ, like Na⁺ or K⁺, stay put and **hydrogen** forms."
+            },
+            {
+              "emoji": "➕",
+              "lead": "At the anode:",
+              "text": "the species that is most easily oxidised loses electrons. Iodide and bromide give the **halogen**. Sulfate and nitrate are never oxidised, so water gives **oxygen**. Chloride gives **chlorine** only when concentrated."
+            },
+            {
+              "emoji": "📈",
+              "lead": "Why concentration matters:",
+              "text": "more of an ion shifts its equilibrium and changes its E. Cl₂/Cl⁻ (+1.36 V) and O₂/H₂O (+1.23 V) are close, so Cl⁻ is discharged from concentrated NaCl, but oxygen forms from dilute NaCl."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hydrogen at the cathode: **2H⁺(aq) + 2e⁻ → H₂(g)**, or 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) in a neutral solution.",
+            "Oxygen at the anode: **2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻** in acidic or neutral solution, where water is the source.",
+            "In an alkaline solution OH⁻ ions are plentiful, so write **4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻**. Both give 1 mol of O₂ per 4 mol of electrons.",
+            "A **copper anode** is not inert. It dissolves, Cu → Cu²⁺ + 2e⁻, so it loses mass and no gas forms."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick an electrolyte, electrolysed with inert electrodes, and see the product at each electrode and why.",
+            "prompt": "Pick an electrolyte",
+            "result_labels": ["Cathode (−)", "Anode (+)", "Why"],
+            "options": [
+              {
+                "label": "Molten lead(II) bromide",
+                "results": ["Lead", "Bromine", "Molten: only Pb²⁺ and Br⁻ are there."],
+                "scene": {
+                  "kind": "electrolysis",
+                  "ions": ["Pb²⁺", "Br⁻"],
+                  "negative": { "product": "Pb", "form": "metal", "metal": "grey" },
+                  "positive": { "product": "Br₂", "form": "gas" },
+                  "molten": true
+                }
+              },
+              {
+                "label": "Silver nitrate solution",
+                "results": ["Silver", "Oxygen", "Ag⁺ is more positive than H⁺. Nitrate is not discharged, so water is."],
+                "scene": {
+                  "kind": "electrolysis",
+                  "ions": ["Ag⁺", "NO₃⁻"],
+                  "negative": { "product": "Ag", "form": "metal", "metal": "silver" },
+                  "positive": { "product": "O₂", "form": "gas" }
+                }
+              },
+              {
+                "label": "Dilute potassium chloride solution",
+                "results": ["Hydrogen", "Oxygen", "K⁺ has a very negative Eᶿ. Cl⁻ is too dilute to be discharged."],
+                "scene": {
+                  "kind": "electrolysis",
+                  "ions": ["K⁺", "Cl⁻"],
+                  "negative": { "product": "H₂", "form": "gas" },
+                  "positive": { "product": "O₂", "form": "gas" }
+                }
+              },
+              {
+                "label": "Concentrated potassium chloride solution",
+                "results": ["Hydrogen", "Chlorine", "Now Cl⁻ is concentrated enough to be discharged."],
+                "scene": {
+                  "kind": "electrolysis",
+                  "ions": ["K⁺", "Cl⁻"],
+                  "negative": { "product": "H₂", "form": "gas" },
+                  "positive": { "product": "Cl₂", "form": "gas" }
+                }
+              },
+              {
+                "label": "Copper(II) chloride solution, concentrated",
+                "results": ["Copper", "Chlorine", "Cu²⁺ is more positive than H⁺, and Cl⁻ is concentrated."],
+                "scene": {
+                  "kind": "electrolysis",
+                  "ions": ["Cu²⁺", "Cl⁻"],
+                  "negative": { "product": "Cu", "form": "metal", "metal": "copper" },
+                  "positive": { "product": "Cl₂", "form": "gas" }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Dilute sodium sulfate solution is electrolysed with inert electrodes. What forms at the cathode?",
+          "options": ["Hydrogen", "Sodium", "Oxygen"],
+          "answer": 0,
+          "right": "Right. Na⁺ has a very negative Eᶿ, so water is reduced instead.",
+          "wrong": "Not quite. Which is more easily reduced, Na⁺ or H⁺ from water?"
+        }
+      ]
+    },
+    {
+      "heading": "Charge and the Faraday constant",
+      "stop": { "emoji": "⚡", "word": "Count the electrons" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To work out how much product you get, you count electrons. Charge tells you how many have flowed."
+        },
+        {
+          "type": "equation",
+          "label": "Charge passed",
+          "formula": "Q = It",
+          "arrows": [
+            { "point": "Q", "label": "Charge (C)" },
+            { "point": "I", "label": "Current (A)" },
+            { "point": "t", "label": "Time (s): never minutes" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The Faraday constant",
+          "formula": "F = Le",
+          "arrows": [
+            { "point": "F", "label": "Faraday constant (C mol⁻¹)" },
+            { "point": "L", "label": "Avogadro constant, 6.02 × 10²³ mol⁻¹" },
+            { "point": "e", "in": "Le", "label": "Electron charge, 1.60 × 10⁻¹⁹ C" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Multiply them out: 6.02 × 10²³ × 1.60 × 10⁻¹⁹ = 9.63 × 10⁴ C mol⁻¹. Data books give F = 96500 C mol⁻¹."
+        },
+        {
+          "type": "equation",
+          "label": "Moles of electrons",
+          "formula": "n(e⁻) = Q ÷ F",
+          "arrows": [
+            { "point": "n(e⁻)", "label": "Moles of electrons (mol)" },
+            { "point": "F", "label": "96500 C mol⁻¹" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A current of 0.50 A flows for 2.0 minutes. What charge has passed?",
+          "options": ["60 C", "1.0 C", "3600 C"],
+          "answer": 0,
+          "right": "Right. 2.0 minutes is 120 s, and 0.50 × 120 = 60 C.",
+          "wrong": "Not quite. Turn the minutes into seconds first."
+        }
+      ]
+    },
+    {
+      "heading": "Mass and volume liberated",
+      "stop": { "emoji": "⚖️", "word": "Four steps" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every electrolysis calculation follows the same four steps, from current and time to mass or volume."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The route of an electrolysis calculation: charge from current and time, moles of electrons from charge, moles of product from the half-equation, then mass or volume.",
+            "stops": [
+              { "emoji": "⏱️", "label": "Charge", "word": "Q = It" },
+              { "emoji": "➗", "label": "Electrons", "word": "Q ÷ F" },
+              { "emoji": "⚗️", "label": "Product", "word": "Use the half-equation" },
+              { "emoji": "⚖️", "label": "Mass or volume", "word": "× Ar or × 24.0" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Step by step: copper at the cathode" },
+        {
+          "type": "paragraph",
+          "text": "A current of 0.800 A flows through copper(II) sulfate solution for 25.0 minutes. Find the mass of copper deposited. Ar(Cu) = 63.5."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Time in seconds: 25.0 × 60 = 1500 s",
+            "Q = 0.800 × 1500 = 1200 C",
+            "Moles of electrons = 1200 ÷ 96500 = 0.0124352 mol",
+            "Cu²⁺ + 2e⁻ → Cu, so moles of Cu = 0.0124352 ÷ 2 = 0.0062176 mol",
+            "Mass = 0.0062176 × 63.5 = 0.39482 g, so **0.395 g**"
+          ]
+        },
+        { "type": "subheading", "text": "Step by step: hydrogen gas" },
+        {
+          "type": "paragraph",
+          "text": "Dilute sulfuric acid is electrolysed at 2.50 A for 10.0 minutes. Find the volume of hydrogen at room conditions, where 1 mol of gas is 24.0 dm³."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Time in seconds: 10.0 × 60 = 600 s",
+            "Q = 2.50 × 600 = 1500 C",
+            "Moles of electrons = 1500 ÷ 96500 = 0.015544 mol",
+            "2H⁺ + 2e⁻ → H₂, so moles of H₂ = 0.015544 ÷ 2 = 0.0077720 mol",
+            "Volume = 0.0077720 × 24.0 = 0.18653 dm³, so **187 cm³**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Working backwards is the same route in reverse. From a mass, find moles of product, then moles of electrons, then Q = n(e⁻) × F, then I = Q ÷ t or t = Q ÷ I."
+        },
+        { "type": "subheading", "text": "Step by step: working backwards to a time" },
+        {
+          "type": "paragraph",
+          "text": "How long must 0.500 A flow through copper(II) sulfate solution to deposit 1.00 g of copper? Ar(Cu) = 63.5."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Moles of Cu = 1.00 ÷ 63.5 = 0.015748 mol",
+            "Cu²⁺ + 2e⁻ → Cu, so moles of electrons = 0.015748 × 2 = 0.031496 mol",
+            "Q = 0.031496 × 96500 = 3039.4 C",
+            "t = Q ÷ I = 3039.4 ÷ 0.500 = 6078.8 s, so **6080 s** (about 101 minutes)"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using t in minutes", "right": "Q = It needs seconds: × 60" },
+            { "wrong": "Moles of Cu = moles of electrons", "right": "Divide by 2: each Cu²⁺ takes 2e⁻" },
+            { "wrong": "Moles of O₂ = moles of electrons ÷ 2", "right": "Divide by 4: each O₂ releases 4e⁻" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise finding the mass of copper deposited in electrolysis.",
-            "question": "A current of **{i}** A passes through copper(II) sulfate solution for **{t}** seconds. Calculate the mass of copper deposited at the cathode in g. (F = 96 500 C/mol, Ar of Cu = 63.5)",
+            "alt": "Calculate the mass of copper deposited from the current and the time.",
+            "question": "A current of {i} A passes through copper(II) sulfate solution for {t} s. Calculate the mass of copper deposited at the cathode. F = 96500 C mol⁻¹, Ar(Cu) = 63.5.",
             "variables": [
-              {
-                "id": "i",
-                "min": 0.5,
-                "max": 3,
-                "step": 0.5
-              },
-              {
-                "id": "t",
-                "min": 600,
-                "max": 3600,
-                "step": 300
-              }
+              { "id": "i", "min": 0.5, "max": 3, "step": 0.5 },
+              { "id": "t", "min": 600, "max": 3600, "step": 300 }
             ],
-            "answer": {
-              "formula": "i * t / (2 * 96500) * 63.5",
-              "unit": "g",
-              "decimals": 3
-            },
+            "answer": { "formula": "i * t / (2 * 96500) * 63.5", "unit": "g", "decimals": 3, "tolerance_percent": 1 },
             "working": [
-              "Q = I × t = {i} × {t} C",
-              "Moles of electrons = Q ÷ 96 500",
+              "Q = {i} × {t} C",
+              "Moles of electrons = Q ÷ 96500",
               "Cu²⁺ + 2e⁻ → Cu, so moles of Cu = moles of electrons ÷ 2",
-              "Mass of Cu = moles × 63.5 = **{answer}** g"
+              "Mass of Cu = moles of Cu × 63.5 = {answer} g"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Q = It, then moles of e⁻ = Q ÷ F, then use the half-equation.",
-            "Check the charge on the ion to find the electrons per atom."
-          ]
+          "type": "quick-check",
+          "q": "The same charge deposits silver from Ag⁺ and copper from Cu²⁺. How do the moles of metal compare?",
+          "options": ["Twice as many moles of silver", "The same moles of each", "Twice as many moles of copper"],
+          "answer": 0,
+          "right": "Right. Ag⁺ needs one electron per atom, Cu²⁺ needs two.",
+          "wrong": "Not quite. Count the electrons each ion needs."
         }
       ]
     },
     {
-      "heading": "Determining the Avogadro constant",
+      "heading": "Finding the Avogadro constant",
+      "stop": { "emoji": "🔬", "word": "Weigh the cathode" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The Avogadro constant can be found from an electrolysis experiment."
+          "text": "Electrolysis can measure the Avogadro constant. You count electrons by charge, and atoms by mass."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Set up.",
-              "text": "Use two clean, dried copper electrodes in copper(II) sulfate solution. Weigh the cathode."
+              "lead": "Weigh",
+              "text": "a clean, dry copper cathode. Set it up with a copper anode in copper(II) sulfate solution.",
+              "why": "Any dirt or water on the cathode would add to its mass."
             },
             {
-              "lead": "Run.",
-              "text": "Pass a constant current, measured with an ammeter, for a measured time."
+              "lead": "Run",
+              "text": "a constant current, read on an ammeter, for a measured time. Adjust a variable resistor to keep the current steady."
             },
             {
-              "lead": "Weigh again.",
-              "text": "Rinse, dry and reweigh the cathode. The increase in mass is the copper deposited."
+              "lead": "Reweigh",
+              "text": "the cathode after rinsing it with water, then propanone, and drying it. The gain is the copper deposited."
             },
             {
-              "lead": "Calculate.",
-              "text": "Moles of Cu = mass ÷ 63.5. Moles of e⁻ = 2 × moles of Cu. F = Q ÷ moles of e⁻."
-            },
-            {
-              "lead": "Find L.",
-              "text": "L = F ÷ e, with e = 1.60 × 10⁻¹⁹ C."
+              "lead": "Calculate",
+              "text": "electrons = Q ÷ e, atoms of Cu = electrons ÷ 2, and L = atoms ÷ moles of Cu."
             }
           ]
         },
+        { "type": "subheading", "text": "Step by step: 0.500 A for 30.0 minutes, cathode gains 0.296 g" },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Keep the current constant, for example by adjusting a rheostat.",
-            "The anode loses mass. Its loss should match the gain at the cathode."
+            "Time in seconds: 30.0 × 60 = 1800 s",
+            "Q = 0.500 × 1800 = 900 C",
+            "Number of electrons = 900 ÷ (1.60 × 10⁻¹⁹) = 5.625 × 10²¹",
+            "Each Cu²⁺ takes 2 electrons, so atoms of Cu = 2.8125 × 10²¹",
+            "Moles of Cu = 0.296 ÷ 63.5 = 0.004661 mol",
+            "L = 2.8125 × 10²¹ ÷ 0.004661 = 6.03 × 10²³ mol⁻¹"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Measure the cathode's mass gain, the current and the time.",
-            "F = Q ÷ moles of e⁻, then L = F ÷ e."
-          ]
+          "type": "paragraph",
+          "text": "The copper anode loses about the same mass as the cathode gains, so it gives a second result to check against."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must the current stay constant during the experiment?",
+          "options": [
+            "So that Q = It gives the true charge",
+            "So the anode doesn't dissolve",
+            "So no hydrogen forms at the anode"
+          ],
+          "answer": 0,
+          "right": "Right. Q = It only works if I has one steady value the whole time.",
+          "wrong": "Not quite. Think about how you work out the charge."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the products at the cathode and anode when concentrated sodium chloride solution is electrolysed with inert electrodes.",
-      "a": "Cathode: hydrogen. Anode: chlorine.",
-      "marks": 2
+      "q": "Name the product at each electrode when concentrated copper(II) chloride solution is electrolysed with inert electrodes.",
+      "a": "Cathode: copper. Anode: chlorine.",
+      "marks": 2,
+      "points": ["Cathode: **copper**.", "Anode: **chlorine**."]
     },
     {
-      "q": "Calculate the mass of silver deposited when a current of 2.00 A flows for 965 s through silver nitrate solution. (F = 96 500 C/mol, Ar of Ag = 108)",
-      "a": "Q = 2.00 × 965 = 1930 C. Moles of e⁻ = 0.0200. Ag⁺ + e⁻ → Ag, so moles of Ag = 0.0200. Mass = 0.0200 × 108 = 2.16 g.",
-      "marks": 3
+      "q": "Calculate the mass of silver deposited when 2.00 A flows for 965 s through silver nitrate solution. F = 96500 C mol⁻¹, Ar(Ag) = 107.9.",
+      "a": "Q = 2.00 × 965 = 1930 C. Moles of e⁻ = 1930 ÷ 96500 = 0.0200. Ag⁺ + e⁻ → Ag, so moles of Ag = 0.0200. Mass = 0.0200 × 107.9 = 2.16 g.",
+      "marks": 3,
+      "points": [
+        "Q = 2.00 × 965 = 1930 C",
+        "Moles of e⁻ = 1930 ÷ 96500 = 0.0200 = moles of Ag",
+        "Mass = 0.0200 × 107.9 = **2.16 g**"
+      ]
     },
     {
-      "q": "Calculate the Faraday constant from the Avogadro constant 6.02 × 10²³ mol⁻¹ and the electron charge 1.60 × 10⁻¹⁹ C.",
-      "a": "F = Le = 6.02 × 10²³ × 1.60 × 10⁻¹⁹ = 9.63 × 10⁴ C/mol (about 96 300 C/mol).",
-      "marks": 1
+      "q": "0.540 g of silver is deposited in 20.0 minutes. Calculate the current. F = 96500 C mol⁻¹, Ar(Ag) = 107.9.",
+      "a": "Moles of Ag = 0.540 ÷ 107.9 = 0.0050046. Q = 0.0050046 × 96500 = 482.94 C. Time = 20.0 × 60 = 1200 s. I = 482.94 ÷ 1200 = 0.402 A.",
+      "marks": 3,
+      "points": [
+        "Moles of Ag = 0.540 ÷ 107.9 = 0.0050046 mol = moles of e⁻",
+        "Q = 0.0050046 × 96500 = 482.94 C",
+        "I = 482.94 ÷ 1200 = **0.402 A**"
+      ]
+    },
+    {
+      "q": "State the relationship between F, L and e, and use it with L = 6.02 × 10²³ mol⁻¹ and e = 1.60 × 10⁻¹⁹ C.",
+      "a": "F = Le = 6.02 × 10²³ × 1.60 × 10⁻¹⁹ = 9.63 × 10⁴ C mol⁻¹.",
+      "marks": 2,
+      "points": ["**F = Le**", "F = **9.63 × 10⁴ C mol⁻¹**"]
+    },
+    {
+      "q": "Explain why oxygen, not chlorine, forms at the anode when dilute sodium chloride solution is electrolysed.",
+      "a": "The chloride ions are too dilute to be discharged. Water is oxidised instead, giving oxygen.",
+      "marks": 2,
+      "points": ["Cl⁻ is at **low concentration**, so it is not discharged.", "**Water** is oxidised to oxygen instead."]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 24.1.1", "CAIE 24.1.2", "CAIE 24.1.3", "CAIE 24.1.4"]
+      "spec_codes": ["CAIE 24.1.1", "CAIE 24.1.2", "CAIE 24.1.3", "CAIE 24.1.4"],
+      "worked_example": {
+        "exemplar_id": "6b8295ff-d31a-4320-80c9-21650f167ce9",
+        "source": "CAMBRIDGE jun 2025, Paper 44, Q1(d)(ii)",
+        "question": "When a solution of Al₂O₃ in molten cryolite is electrolysed, aluminium metal is formed at the cathode.\n\nAl³⁺ + 3e⁻ → Al\n\n**Calculate the maximum mass of aluminium produced when a current of 1.5 A is passed through this solution for 30 minutes.**\n\nGive your answer to two significant figures.",
+        "marks": 4,
+        "think": [
+          "Charge first: Q = It, with the time in seconds.",
+          "Moles of electrons = Q ÷ F.",
+          "Each Al³⁺ takes 3 electrons, so divide by 3. Then multiply by Ar(Al) = 27.0."
+        ],
+        "answer_points": [
+          "Q = 1.5 × 30 × 60 = **2700 C**",
+          "Moles of electrons = 2700 ÷ 96500 = **0.0280 mol**",
+          "Moles of Al = 0.0280 ÷ 3 = **0.00933 mol**",
+          "Mass = 27.0 × 0.00933 = **0.25 g**"
+        ],
+        "tip": "Each step earns its own mark, so set out the charge, the moles of electrons and the moles of aluminium even if your final answer slips."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "2f892c97-5e4e-4411-bcc5-800ada3a1d61",
       "a935287d-e086-4b3c-82b9-50730e93ea0f",
       "ad2928f8-05cf-4bd3-b6c4-1e4d3aac4d30",
       "a1455c9e-96cb-47c7-b760-abb2070875db"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["6b8295ff-d31a-4320-80c9-21650f167ce9"]
   }
 }

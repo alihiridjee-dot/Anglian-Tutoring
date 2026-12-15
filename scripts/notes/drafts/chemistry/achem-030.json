@@ -3,56 +3,264 @@
   "concept_id": "achem-030",
   "subject": "chemistry",
   "title": "Rate graphs and half-life",
-  "key_idea": "The order of a reaction can be read from the shape of a concentration–time graph or a rate–concentration graph. A first-order reaction has a constant half-life. Rates come from the gradients of graphs, and the data come from initial-rate or continuous-monitoring experiments.",
+  "key_idea": "Rate data come from initial-rate runs or from following one run all the way. The rate at any moment is the gradient of a tangent. The shape of a graph gives the order, and a **constant half-life** means first order, with k = ln 2 ÷ t½.",
   "sections": [
     {
-      "heading": "Collecting rate data",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Rate data come from two kinds of experiment. This section covers each, and the techniques used."
+          "text": "To write a rate equation, you need real rate data. This note shows how chemists collect it, and how to read the graphs it makes. The shape of a graph tells you the order, without any algebra."
         },
         {
-          "type": "table",
-          "columns": ["Method", "What is done", "Data produced"],
-          "rows": [
-            [
-              "Initial rates",
-              "Run separate experiments with different starting concentrations of one reagent. Measure the rate at the start of each.",
-              "Initial rate against concentration"
-            ],
-            [
-              "Continuous monitoring",
-              "Follow one reaction as it proceeds, measuring a quantity at regular times.",
-              "Concentration–time or volume–time graph"
-            ]
-          ]
+          "type": "subheading",
+          "text": "Key words"
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "A **clock reaction** is an acceptable approximation to the initial-rate method. The time for a fixed small change is measured, so the reaction has not gone far. Rate is proportional to 1 ÷ time.",
-            "**Titration**: take samples at intervals and stop (quench) the reaction, then titrate.",
-            "**Colorimetry**: use a coloured reactant or product. The absorbance is proportional to its concentration.",
-            "**Mass change** or **volume of gas** evolved: for reactions that release a gas.",
-            "Choose a technique that suits the reaction, and justify it."
+            {
+              "term": "Rate of reaction",
+              "meaning": "The change in concentration per unit time, in mol dm⁻³ s⁻¹."
+            },
+            {
+              "term": "Initial rate",
+              "meaning": "The rate at the very start, at time zero, before concentrations have changed."
+            },
+            {
+              "term": "Continuous monitoring",
+              "meaning": "Following one reaction mixture, measuring something at regular times as it reacts."
+            },
+            {
+              "term": "Tangent",
+              "meaning": "A straight line that touches a curve at one point and has the same slope there."
+            },
+            {
+              "term": "Half-life, t½",
+              "meaning": "The time taken for the concentration of a reactant to fall to **half** its value."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Initial rates use separate experiments. Continuous monitoring uses one.",
-            "A clock reaction approximates an initial rate."
+            {
+              "emoji": "🧪",
+              "lead": "Initial-rate method:",
+              "text": "many **separate runs**, each with a different starting concentration of one reactant. You measure only the start of each."
+            },
+            {
+              "emoji": "📹",
+              "lead": "Continuous monitoring:",
+              "text": "**one run**, followed from start to finish. It gives a concentration–time or volume–time graph."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You follow one reaction mixture for ten minutes, reading its colour every 30 s. Which method is this?",
+          "options": [
+            "Initial-rate method",
+            "Continuous monitoring"
+          ],
+          "answer": 1,
+          "right": "Right. One mixture, measured again and again as it reacts.",
+          "wrong": "Not quite. How many reaction mixtures are there?"
+        }
+      ]
+    },
+    {
+      "heading": "Ways to follow a reaction",
+      "stop": {
+        "emoji": "🔬",
+        "word": "Pick a method"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop is about choosing what to measure. Pick something that changes as the reaction goes, and that you can measure without disturbing it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎨",
+              "lead": "Colorimetry",
+              "text": "suits a **coloured** reactant or product, such as iodine or manganate(VII). Absorbance is proportional to concentration, so readings can be taken without stopping the reaction."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Volume of gas",
+              "text": "suits a reaction that gives off a gas. Collect it in a gas syringe, or in an upturned measuring cylinder of water."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Mass change",
+              "text": "suits a reaction that gives off a **heavy** gas such as CO₂. Stand the open flask on a balance and record the loss in mass."
+            },
+            {
+              "emoji": "🧴",
+              "lead": "Titration",
+              "text": "suits a reaction that uses up or makes an acid, an alkali or iodine. Take samples at set times and titrate each one."
+            },
+            {
+              "emoji": "🔌",
+              "lead": "Other ways:",
+              "text": "a pH meter if [H⁺] changes, or a conductivity meter if the number of ions changes."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Collecting a gas in a gas syringe",
+            "alt": "Apparatus for collecting a gas: a gas syringe, the delivery tube going into its nozzle. The gas going in is labelled H₂.",
+            "brief": {
+              "kind": "apparatus-step",
+              "mode": "gas-collection",
+              "gas": "H₂",
+              "method": "gas-syringe",
+              "flawed": false,
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Stopping a sample: quenching"
+        },
+        {
+          "type": "paragraph",
+          "text": "A sample taken for titration keeps reacting. So you **quench** it: stop the reaction, by cooling it in ice or by removing the catalyst. Its concentration then stays as it was at that time while you titrate."
+        },
+        {
+          "type": "subheading",
+          "text": "Making one reactant stand still"
+        },
+        {
+          "type": "paragraph",
+          "text": "Say rate = k[A][B]. Use B in a **large excess**: 1.50 mol dm⁻³ of B with 0.0050 mol dm⁻³ of A. Even when all of A has gone, [B] has hardly changed."
+        },
+        {
+          "type": "paragraph",
+          "text": "So [B] is effectively **constant**, and the rate depends only on [A]. One run then gives the order with respect to A on its own."
+        },
+        {
+          "type": "tip",
+          "text": "Explain an excess by saying the concentration of that reactant stays effectively constant. \"So it doesn't run out\" earns nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "Magnesium reacts with dilute acid and gives off hydrogen. Why is measuring the loss in mass a poor choice here?",
+          "options": [
+            "Hydrogen is so light that the mass change is too small to measure accurately",
+            "Hydrogen does not escape from the flask",
+            "The balance would react with the acid"
+          ],
+          "answer": 0,
+          "right": "Right. Collecting the gas and measuring its volume works far better.",
+          "wrong": "Not quite. Think about how much 1 mol of H₂ weighs compared with 1 mol of CO₂."
+        }
+      ]
+    },
+    {
+      "heading": "Initial rates and clock reactions",
+      "stop": {
+        "emoji": "⏱️",
+        "word": "Just the start"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop is about measuring how fast a reaction goes at the very start. Do it for several starting concentrations, and you can compare the runs."
+        },
+        {
+          "type": "subheading",
+          "text": "From the first few seconds"
+        },
+        {
+          "type": "paragraph",
+          "text": "Over the first few seconds the concentration changes very little, so the graph is almost straight. Divide that small change by the time it took."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "[B] falls from 0.0500 to 0.0470 mol dm⁻³ in the first 8.0 s.",
+            "Change in [B] = 0.0500 − 0.0470 = 0.0030 mol dm⁻³",
+            "Initial rate = 0.0030 ÷ 8.0 = **0.000375 mol dm⁻³ s⁻¹** (3.75 × 10⁻⁴)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Clock reactions"
+        },
+        {
+          "type": "paragraph",
+          "text": "A **clock reaction** times how long a fixed, small amount of product takes to form. The reaction has not gone far, so this is a good stand-in for the initial rate."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Add a little thiosulfate and some starch",
+              "text": "The reaction makes iodine. Thiosulfate turns it straight back into iodide."
+            },
+            {
+              "lead": "Wait for the colour",
+              "text": "Once the thiosulfate is used up, iodine builds up and turns the starch **blue-black**."
+            },
+            {
+              "lead": "Record the time, t",
+              "text": "Every run makes the same amount of iodine before the colour appears.",
+              "why": "So a shorter time means a faster rate: rate ∝ 1 ÷ t."
+            },
+            {
+              "lead": "Keep everything else the same",
+              "text": "Temperature, total volume, the amount of starch, and how you judge the colour."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Run 1 turns blue-black after 48 s. Run 2 has double the [X] and takes 24 s.",
+            "Rate ∝ 1 ÷ t, so rate 2 ÷ rate 1 = 48 ÷ 24 = 2",
+            "Doubling [X] doubles the rate, so the reaction is **first order** in X"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Starch shows when **iodine** has formed. A mark scheme gives no credit for saying starch reacts with iodide."
+        },
+        {
+          "type": "quick-check",
+          "q": "A clock reaction takes 25 s. After a change to one concentration it takes 50 s. What happened to the rate?",
+          "options": [
+            "It doubled",
+            "It halved",
+            "It stayed the same"
+          ],
+          "answer": 1,
+          "right": "Right. Twice the time means half the rate, because rate ∝ 1 ÷ t.",
+          "wrong": "Not quite. A longer time to make the same amount means a slower reaction."
         }
       ]
     },
     {
       "heading": "Concentration–time graphs",
+      "stop": {
+        "emoji": "📉",
+        "word": "Read the curve"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A concentration–time graph shows how a reactant is used up. This section covers its shape for each order and how to use it."
+          "text": "Continuous monitoring gives a graph of a reactant's concentration against time. Its shape tells you whether the reaction is zero or first order in that reactant."
         },
         {
           "type": "diagram",
@@ -63,7 +271,14 @@
               "label": "Time",
               "min": 0,
               "max": 50,
-              "ticks": [0, 10, 20, 30, 40, 50],
+              "ticks": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50
+              ],
               "unit": "s"
             },
             "y": {
@@ -73,69 +288,249 @@
               {
                 "name": "Zero order",
                 "points": [
-                  [0, 1],
-                  [10, 0.8],
-                  [20, 0.6],
-                  [30, 0.4],
-                  [40, 0.2],
-                  [50, 0]
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    10,
+                    0.8
+                  ],
+                  [
+                    20,
+                    0.6
+                  ],
+                  [
+                    30,
+                    0.4
+                  ],
+                  [
+                    40,
+                    0.2
+                  ],
+                  [
+                    50,
+                    0
+                  ]
                 ]
               },
               {
                 "name": "First order",
                 "points": [
-                  [0, 1],
-                  [10, 0.5],
-                  [20, 0.25],
-                  [30, 0.125],
-                  [40, 0.0625],
-                  [50, 0.03]
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    10,
+                    0.5
+                  ],
+                  [
+                    20,
+                    0.25
+                  ],
+                  [
+                    30,
+                    0.125
+                  ],
+                  [
+                    40,
+                    0.0625
+                  ],
+                  [
+                    50,
+                    0.03
+                  ]
                 ]
               }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "**Zero order**: a straight line with a constant negative gradient. The rate is constant.",
-            "**First order**: a curve with a falling gradient. The rate falls as the concentration falls.",
-            "The rate at any time is minus the gradient of the tangent at that time. Rate is positive, so ignore the sign.",
-            "The initial rate is the gradient of the tangent at time zero."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A straight line means zero order. A curve with a constant half-life means first order.",
-            "Rate at a time is the gradient of the tangent at that time."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Half-life of a first-order reaction",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The half-life is a fixed time for a first-order reaction. This section covers how to measure it and use it."
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Half-life, t½",
-              "meaning": "The time taken for the concentration of a reactant to fall to half of its value."
+              "emoji": "📏",
+              "lead": "Zero order:",
+              "text": "a **straight line** sloping down. The gradient never changes, so the rate is constant."
+            },
+            {
+              "emoji": "🛝",
+              "lead": "First order:",
+              "text": "a **curve** that gets less steep. Less reactant means a slower rate."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "The rate at one moment"
+        },
+        {
+          "type": "paragraph",
+          "text": "On a curve the rate keeps changing. To find it at one time, draw a **tangent** there and work out its gradient. Rate is positive, so give the size of the gradient."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A tangent at 40 s",
+            "alt": "Concentration of A against time. The curve starts at 0.80 mol dm⁻³ and halves every 40 s, to 0.40 at 40 s, 0.20 at 80 s, 0.10 at 120 s and 0.05 at 160 s. A straight tangent touches it at 40 s, running from 0.68 at 0 s to 0.01 at 96 s.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 160,
+                "step": 40
+              },
+              "y": {
+                "title": "[A] in mol dm⁻³",
+                "min": 0,
+                "max": 0.8,
+                "step": 0.2
+              },
+              "series": [
+                {
+                  "name": "[A]",
+                  "points": [
+                    [
+                      0,
+                      0.8
+                    ],
+                    [
+                      40,
+                      0.4
+                    ],
+                    [
+                      80,
+                      0.2
+                    ],
+                    [
+                      120,
+                      0.1
+                    ],
+                    [
+                      160,
+                      0.05
+                    ]
+                  ]
+                }
+              ],
+              "curve": true,
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    0.68
+                  ],
+                  "to": [
+                    96,
+                    0.01
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "For a **first-order** reaction, t½ is constant. It does not depend on the starting concentration.",
-            "Measure t½ from the graph: the time for [A] to fall from any value to half of that value.",
-            "Check by measuring two or more half-lives. If they are equal, the reaction is first order.",
-            "For a zero-order reaction, each half-life is shorter than the last, because the same amount is used up each second. The half-life is not constant."
+            "Pick two points far apart on the tangent: (0 s, 0.68) and (96 s, 0.01).",
+            "Change in [A] = 0.68 − 0.01 = 0.67 mol dm⁻³",
+            "Gradient = 0.67 ÷ 96 = 0.00698, and it slopes down",
+            "Rate at 40 s = **6.98 × 10⁻³ mol dm⁻³ s⁻¹**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **initial rate** is the gradient of the tangent at time zero."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Joining two points on the curve",
+              "right": "Draw a tangent that touches the curve at your one time"
+            },
+            {
+              "wrong": "Reading two points close together on the tangent",
+              "right": "Use points far apart for a more accurate gradient"
+            },
+            {
+              "wrong": "Giving the rate as a negative number",
+              "right": "Give the size of the gradient, with units"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say \"plot concentration against time\". One mark scheme won't accept \"a time–concentration graph\" unless you make clear time goes on the x-axis."
+        },
+        {
+          "type": "quick-check",
+          "q": "A reactant's concentration–time graph is a straight line sloping down. What is the order with respect to it?",
+          "options": [
+            "Zero",
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "right": "Right. A constant gradient means a constant rate, whatever the concentration.",
+          "wrong": "Not quite. Does the rate change as the concentration falls?"
+        }
+      ]
+    },
+    {
+      "heading": "Half-life",
+      "stop": {
+        "emoji": "⏳",
+        "word": "Halve, then halve"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop is about the one shape that marks out a first-order reaction: it always takes the same time to halve."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "First order:",
+              "text": "t½ is **constant**. It does not depend on the starting concentration."
+            },
+            {
+              "emoji": "0️⃣",
+              "lead": "Zero order:",
+              "text": "the same amount goes each second, so each half-life is **shorter** than the one before."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Read off one half-life",
+              "text": "Pick a concentration, find where it has halved, and read the time between."
+            },
+            {
+              "lead": "Read off the next",
+              "text": "Start where the last one ended and find where it halves again."
+            },
+            {
+              "lead": "Compare",
+              "text": "Equal half-lives, within experimental error, show the reaction is first order.",
+              "why": "The mark is for first order together with the reason: the half-lives are constant."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "On the tangent graph, [A] falls from 0.80 to 0.40 mol dm⁻³ in 40 s.",
+            "It falls from 0.40 to 0.20 in the next 40 s: the half-life is constant, so first order",
+            "k = 0.693 ÷ 40 = **0.0173 s⁻¹**",
+            "Cross-check: rate at 40 s = k[A] = 0.017325 × 0.40 = 0.00693 mol dm⁻³ s⁻¹, close to the tangent's value"
           ]
         },
         {
@@ -158,14 +553,14 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the rate constant of a first-order reaction from its half-life, with new numbers each time.",
+            "alt": "Work out the rate constant of a first-order reaction from its half-life, with new numbers each time.",
             "question": "A first-order reaction has a half-life of {t} s. Calculate the rate constant k.",
             "variables": [
               {
                 "id": "t",
-                "min": 10,
-                "max": 200,
-                "step": 10
+                "min": 130,
+                "max": 590,
+                "step": 20
               }
             ],
             "answer": {
@@ -173,189 +568,525 @@
               "unit": "s⁻¹",
               "decimals": 5
             },
-            "working": ["k = 0.693 ÷ t½", "k = 0.693 ÷ {t} = {answer} s⁻¹"]
+            "working": [
+              "k = 0.693 ÷ t½",
+              "k = 0.693 ÷ {t} = **{answer}** s⁻¹"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Using half-lives in sums"
+        },
+        {
+          "type": "paragraph",
+          "text": "After n half-lives, the fraction left is (½)ⁿ. An average rate over a stretch of time is the change in concentration divided by that time."
+        },
+        {
+          "type": "worked",
           "items": [
-            "A constant half-life shows a first-order reaction.",
-            "For first order, k = ln 2 ÷ t½."
+            "A first-order reaction starts at 0.240 mol dm⁻³ and has t½ = 150 s. How long until 12.5% of A is left?",
+            "12.5% is one eighth, which is (½)³: three half-lives",
+            "0.240 → 0.120 → 0.060 → 0.030 mol dm⁻³",
+            "Time = 3 × 150 = **450 s**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Taking the time to reach a quarter as the second half-life",
+              "right": "The second half-life runs from a half to a quarter"
+            },
+            {
+              "wrong": "Using k = 0.693 ÷ t½ for a zero-order reaction",
+              "right": "It holds only for first order"
+            },
+            {
+              "wrong": "Leaving k without units",
+              "right": "First-order k is in s⁻¹"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A first-order reaction starts at 0.64 mol dm⁻³ and has a half-life of 30 s. What is the concentration after 90 s?",
+          "options": [
+            "0.21 mol dm⁻³",
+            "0.16 mol dm⁻³",
+            "0.08 mol dm⁻³"
+          ],
+          "answer": 2,
+          "right": "Right. 90 s is three half-lives: 0.64 → 0.32 → 0.16 → 0.08.",
+          "wrong": "Not quite. Count the half-lives in 90 s, then halve that many times."
         }
       ]
     },
     {
       "heading": "Rate–concentration graphs",
+      "stop": {
+        "emoji": "📈",
+        "word": "Rate against concentration"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A rate–concentration graph plots the initial rate against the starting concentration. This section covers how its shape gives the order."
+          "text": "Plot the initial rate of each run against its starting concentration. The shape gives the order 0, 1 or 2."
         },
         {
-          "type": "table",
-          "columns": ["Order", "Shape of rate–concentration graph", "Rate depends on"],
-          "rows": [
-            ["0", "Horizontal line", "Nothing: rate is constant"],
-            ["1", "Straight line through the origin", "[A]"],
-            ["2", "Curve that rises more and more steeply", "[A]²"]
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Initial rate against concentration of A for three orders. Zero order is a flat horizontal line. First order is a straight line rising from the origin. Second order is a curve from the origin that gets steeper and steeper.",
+            "x": {
+              "label": "[A]",
+              "min": 0,
+              "max": 0.1,
+              "ticks": [
+                0,
+                0.02,
+                0.04,
+                0.06,
+                0.08,
+                0.1
+              ],
+              "unit": "mol dm⁻³"
+            },
+            "y": {
+              "label": "Initial rate"
+            },
+            "series": [
+              {
+                "name": "Zero order",
+                "points": [
+                  [
+                    0,
+                    0.4
+                  ],
+                  [
+                    0.1,
+                    0.4
+                  ]
+                ]
+              },
+              {
+                "name": "First order",
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.1,
+                    0.8
+                  ]
+                ]
+              },
+              {
+                "name": "Second order",
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.02,
+                    0.032
+                  ],
+                  [
+                    0.04,
+                    0.128
+                  ],
+                  [
+                    0.06,
+                    0.288
+                  ],
+                  [
+                    0.08,
+                    0.512
+                  ],
+                  [
+                    0.1,
+                    0.8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➖",
+              "lead": "Zero order:",
+              "text": "a **horizontal line**. The rate does not change with [A]."
+            },
+            {
+              "emoji": "↗️",
+              "lead": "First order:",
+              "text": "a **straight line through the origin**. Rate is directly proportional to [A]."
+            },
+            {
+              "emoji": "⤴️",
+              "lead": "Second order:",
+              "text": "a **curve** that gets steeper. Rate is proportional to [A]²."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For first order, rate = k[A], so the **gradient** of the line is k."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The straight line through the origin passes through [A] = 0.040 mol dm⁻³, rate = 0.00012 mol dm⁻³ s⁻¹.",
+            "k = rate ÷ [A] = 0.00012 ÷ 0.040 = **0.0030 s⁻¹**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To confirm first order, say the line is straight **through the origin**, or that rate is directly proportional to concentration."
+        },
+        {
+          "type": "subheading",
+          "text": "What the orders tell you"
         },
         {
           "type": "list",
           "items": [
-            "For a first-order reaction the gradient of the straight line is the rate constant k, since rate = k[A].",
-            "The data come from separate initial-rate experiments with different starting concentrations."
+            "Put each order into the rate equation: first order in A and second order in B gives rate = k[A][B]².",
+            "A reactant in the rate equation takes part in, or before, the **rate-determining step**: the slowest step.",
+            "A zero-order reactant only reacts after that step, so it is not in the rate equation.",
+            "The orders give clues to the mechanism. The next note covers this."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Horizontal: order 0. Straight line through the origin: order 1. Upward curve: order 2.",
-            "For first order, the gradient is k."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "What the orders say about the rate-determining step",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The rate equation is an experimental result. This section covers what the orders can tell you about the mechanism."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A reactant that appears in the rate equation is involved in or before the rate-determining step.",
-            "A reactant with order 0 is not involved in the rate-determining step.",
-            "The orders give information about the mechanism, but the mechanism cannot be worked out from the orders alone.",
-            "The next note covers this in detail."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Orders give clues about the slow step.",
-            "A reactant of order 0 is not in the slow step."
-          ]
+          "type": "quick-check",
+          "q": "A graph of initial rate against [C] is a straight line through the origin. What does its gradient give you?",
+          "options": [
+            "The order with respect to C",
+            "The rate constant k",
+            "The half-life"
+          ],
+          "answer": 1,
+          "right": "Right. Rate = k[C], so rate ÷ [C] is k.",
+          "wrong": "Not quite. Write the rate equation for a first-order reactant, then divide."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "How can you tell from a concentration–time graph that a reaction is first order?",
-      "a": "The half-life is constant: the time for the concentration to halve is the same wherever it is measured.",
-      "marks": 1
+      "q": "State what is meant by the half-life of a reaction, and how a concentration–time graph shows that a reaction is first order.",
+      "a": "The time taken for the concentration of a reactant to fall to half its value. The half-life is constant: successive half-lives are equal.",
+      "marks": 2,
+      "points": [
+        "Time for the concentration to fall to **half** its value.",
+        "Successive half-lives are **constant** for first order."
+      ]
     },
     {
-      "q": "The initial rate is measured at several different starting concentrations of A. The graph of initial rate against [A] is a straight line through the origin. State the order with respect to A and how to find k.",
-      "a": "First order with respect to A. k is the gradient of the line.",
-      "marks": 2
+      "q": "A first-order reaction has k = 2.31 × 10⁻³ s⁻¹. The starting concentration is 0.120 mol dm⁻³. Calculate the concentration after 600 s.",
+      "a": "t½ = 0.693 ÷ 0.00231 = 300 s. 600 s is two half-lives, so 0.120 → 0.060 → 0.030 mol dm⁻³.",
+      "marks": 3,
+      "points": [
+        "t½ = 0.693 ÷ 0.00231 = **300 s**.",
+        "600 s = **two half-lives**.",
+        "Concentration = **0.030 mol dm⁻³**."
+      ]
     },
     {
-      "q": "A first-order reaction has a half-life of 50 s. Calculate k.",
-      "a": "k = 0.693 ÷ 50 = 0.0139 s⁻¹ (1.39 × 10⁻² s⁻¹).",
-      "marks": 2
+      "q": "A tangent drawn at 30 s on a concentration–time graph passes through (0 s, 0.150 mol dm⁻³) and (75 s, 0 mol dm⁻³). Calculate the rate at 30 s.",
+      "a": "Gradient = 0.150 ÷ 75 = 0.0020, so the rate is 2.0 × 10⁻³ mol dm⁻³ s⁻¹.",
+      "marks": 2,
+      "points": [
+        "Gradient = 0.150 ÷ 75.",
+        "Rate = **2.0 × 10⁻³ mol dm⁻³ s⁻¹**."
+      ]
+    },
+    {
+      "q": "In a clock reaction, the colour appears after 36 s. When the concentration of E is halved, it appears after 144 s. Everything else is the same. Deduce the order with respect to E.",
+      "a": "Rate ∝ 1 ÷ t, so the rate falls by 144 ÷ 36 = 4 times when [E] halves. (½)² = ¼, so the reaction is second order in E.",
+      "marks": 2,
+      "points": [
+        "Rate is **a quarter** as fast (rate ∝ 1 ÷ t).",
+        "Halving [E] quarters the rate: **second order**."
+      ]
+    },
+    {
+      "q": "A reaction gives off carbon dioxide. Suggest two ways to follow its rate by continuous monitoring, and say what you would measure in each.",
+      "a": "Measure the volume of gas given off at regular times with a gas syringe. Or stand the flask on a balance and record the loss in mass at regular times.",
+      "marks": 2,
+      "points": [
+        "**Volume of CO₂** collected (gas syringe) at regular times.",
+        "**Loss in mass** on a balance at regular times."
+      ]
+    },
+    {
+      "q": "Describe the shape of a rate–concentration graph for a reactant that is zero order, and for one that is second order.",
+      "a": "Zero order: a horizontal straight line. Second order: a curve through the origin that gets steeper as concentration rises.",
+      "marks": 2,
+      "points": [
+        "Zero order: **horizontal** line.",
+        "Second order: upward **curve** getting steeper."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.1.1d", "OCR 5.1.1e", "OCR 5.1.1f", "OCR 5.1.1g", "OCR 5.1.1h"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Know that continuous monitoring gives concentration–time graphs and that colorimetry is used."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Deduce order 0 or 1 from the shape of a concentration–time graph.",
-                "Deduce order 0, 1 or 2 from a rate–concentration graph.",
-                "Integrated forms of rate equations, such as [A] = [A₀]e⁻ᵏᵗ, are not required."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 5.1.1d",
+        "OCR 5.1.1e",
+        "OCR 5.1.1f",
+        "OCR 5.1.1g",
+        "OCR 5.1.1h"
+      ],
+      "worked_example": {
+        "exemplar_id": "eba5bf13-a559-4ab5-85c5-723ce3a21973",
+        "source": "OCR nov 2021, Paper 3, Q4(c)(ii)",
+        "question": "Pent-1-ene and iodine react:\n\nCH₃CH₂CH₂CH=CH₂ + I₂ → CH₃CH₂CH₂CHICH₂I\n\nA student investigates the rate of this reaction by monitoring the concentration of iodine over time. The initial concentrations are I₂ 0.0200 mol dm⁻³ and pent-1-ene 2.0000 mol dm⁻³.\n\nIn this investigation, the order with respect to pent-1-ene can be assumed to be zero. Further experiments show that the reaction is first order with respect to both pent-1-ene and I₂.\n\n**Suggest how the investigation could be modified to show that the reaction is first order with respect to pent-1-ene.**",
+        "marks": 2,
+        "think": [
+          "Pent-1-ene looks zero order only because it is in a huge excess: its concentration hardly changes.",
+          "Swap the roles. Put iodine in excess, or keep [I₂] the same.",
+          "Then follow [pent-1-ene], or see how changing it affects the rate."
+        ],
+        "answer_points": [
+          "Use a **large excess of I₂**, or keep [I₂] the same in each run.",
+          "**Monitor [pent-1-ene] over time**, or measure how changing [pent-1-ene] affects the rate."
+        ],
+        "tip": "An initial-rates answer scores too: several runs at different [pent-1-ene], showing that doubling it doubles the rate."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 16.3", "EDEX 16.4", "EDEX 16.5", "EDEX 16.6", "EDEX 16.8"],
+      "spec_codes": [
+        "EDEX 16.3",
+        "EDEX 16.4",
+        "EDEX 16.5",
+        "EDEX 16.6",
+        "EDEX 16.8"
+      ],
+      "worked_example": {
+        "exemplar_id": "9984cf53-7fa5-45fd-be8e-381a00c64d51",
+        "source": "EDEXCEL jun 2025, Paper 3, Q4(d)",
+        "question": "Iodine reacts with propanone under acidic conditions:\n\nCH₃COCH₃ + I₂ → CH₃COCH₂I + HI   (H⁺ catalyst)\n\nAn experiment is carried out to find the order with respect to iodine.\n\nStep 1: 50.0 cm³ of 0.0200 mol dm⁻³ iodine solution is added to a conical flask.\n\nStep 2: 25.0 cm³ of 2.00 mol dm⁻³ sulfuric acid is added.\n\nStep 3: 25.0 cm³ of 2.00 mol dm⁻³ propanone solution is added, the flask is swirled and a timer started.\n\nSteps 4 to 6: every 2 minutes a 10.0 cm³ sample is removed, quenched and titrated with 0.0100 mol dm⁻³ sodium thiosulfate solution, until six titres are found.\n\n**Show, by calculating the initial quantities of the reactants involved, that this experiment provides evidence for the order with respect to iodine only.**",
+        "marks": 4,
+        "think": [
+          "Moles = concentration × volume in dm³, for iodine and for propanone.",
+          "Compare them: propanone is about fifty times more.",
+          "So [propanone] barely changes, and only [I₂] can change the rate."
+        ],
+        "answer_points": [
+          "Moles of I₂ = 0.0500 × 0.0200 = **1.00 × 10⁻³ mol**.",
+          "Moles of propanone = 0.0250 × 2.00 = **0.0500 mol**.",
+          "Propanone is in **great excess**, so its concentration changes very little.",
+          "Any change in rate is due only to the changing **[I₂]**."
+        ],
+        "tip": "\"Propanone is in excess\" on its own scores nothing: add that its concentration barely changes. The sulfuric acid is not needed."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Other graphs, and iodinating propanone",
+          "stop": {
+            "emoji": "💅",
+            "word": "Gas, order, propanone"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know the acid-catalysed iodination of propanone, used to find orders by an initial-rate method."
+              "text": "This stop covers half-lives from a gas volume, spotting second order on a concentration–time graph, and the classic propanone experiment."
             },
             {
-              "type": "list",
+              "type": "subheading",
+              "text": "Half-life from a gas volume"
+            },
+            {
+              "type": "paragraph",
+              "text": "The gas still to come is proportional to the reactant left. So one half-life is the time to collect half the final volume. The next is the time from half to three-quarters."
+            },
+            {
+              "type": "worked",
               "items": [
-                "Order 2 can also come from a concentration–time graph. For a second-order reaction the half-life is not constant: each successive half-life is double the one before. Check by drawing tangents at several concentrations and plotting rate against concentration.",
-                "The overall equation is CH₃COCH₃ + I₂ → CH₃COCH₂I + HI. It is catalysed by H⁺.",
-                "Rate data are collected by timing the loss of the brown colour of iodine (colorimetry), or by titrating samples with sodium thiosulfate after stopping the reaction.",
-                "The results show the reaction is first order in propanone and first order in H⁺, and zero order in iodine.",
-                "The rate equation is rate = k[CH₃COCH₃][H⁺]. Propanone and H⁺ are involved in or before the slow step. Iodine reacts after it, in a fast step.",
-                "A possible mechanism: H⁺ and propanone react in the slow step to form an intermediate, which then reacts quickly with iodine."
+                "The final volume is 84 cm³. 84 ÷ 2 = 42 cm³ is collected by 35 s.",
+                "84 × 0.75 = 63 cm³ is collected by 70 s.",
+                "Second half-life = 70 − 35 = 35 s, the same as the first, so **first order**"
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Second order on a concentration–time graph"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "0️⃣",
+                  "lead": "Zero order:",
+                  "text": "each half-life is shorter than the last."
+                },
+                {
+                  "emoji": "1️⃣",
+                  "lead": "First order:",
+                  "text": "each half-life is the same."
+                },
+                {
+                  "emoji": "2️⃣",
+                  "lead": "Second order:",
+                  "text": "each half-life is **double** the one before."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You can also draw tangents at several concentrations and plot rate against concentration. A second-order reactant gives an upward curve."
+            },
+            {
+              "type": "quick-check",
+              "q": "Successive half-lives on a concentration–time graph are 20 s, 40 s and 80 s. What is the order?",
+              "options": [
+                "Zero",
+                "First",
+                "Second"
+              ],
+              "answer": 2,
+              "right": "Right. Each half-life doubles, which marks second order.",
+              "wrong": "Not quite. Are the half-lives shrinking, staying the same, or doubling?"
+            },
+            {
+              "type": "subheading",
+              "text": "Iodinating propanone"
+            },
+            {
+              "type": "equation",
+              "label": "Acid-catalysed iodination of propanone",
+              "formula": "CH₃COCH₃ + I₂ → CH₃COCH₂I + HI",
+              "arrows": [
+                {
+                  "point": "I₂",
+                  "in": "+ I₂",
+                  "label": "Brown: its colour fades"
+                },
+                {
+                  "point": "HI",
+                  "label": "Acid is made as well"
+                }
+              ],
+              "where": [
+                "H⁺ ions catalyse the reaction."
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Order in iodine",
+                  "text": "Use propanone and acid in large excess. Follow the fading brown of iodine with a colorimeter, or titrate samples.",
+                  "why": "A straight concentration–time line shows zero order in iodine."
+                },
+                {
+                  "lead": "Quench each sample",
+                  "text": "Add it to sodium hydrogencarbonate solution, which removes the acid catalyst. Then titrate the iodine left with sodium thiosulfate, using starch."
+                },
+                {
+                  "lead": "Orders in propanone and H⁺",
+                  "text": "Change one starting concentration at a time in separate runs and compare initial rates. Each turns out first order."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "So rate = k[CH₃COCH₃][H⁺]. The rate-determining step involves one propanone and one H⁺. Iodine is zero order, so it joins only in a fast step after the slow one."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "A possible mechanism: one propanone and one H⁺ are involved in the slow, rate-determining step, which makes an intermediate. Iodine joins only in a fast step after it.",
+                "stops": [
+                  {
+                    "emoji": "🐢",
+                    "label": "Propanone and H⁺",
+                    "word": "Rate-determining step"
+                  },
+                  {
+                    "emoji": "🔄",
+                    "label": "An intermediate forms",
+                    "word": "Ready for iodine"
+                  },
+                  {
+                    "emoji": "⚡",
+                    "label": "Iodine joins",
+                    "word": "Fast step"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does changing [I₂] have no effect on the rate of this reaction?",
+              "options": [
+                "Iodine is a catalyst",
+                "Iodine only reacts after the slow step",
+                "Iodine is in excess"
+              ],
+              "answer": 1,
+              "right": "Right. The slow step sets the rate, and iodine is not in it.",
+              "wrong": "Not quite. Look at where iodine comes in on the mechanism."
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.9.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Know the two required methods: an initial rate method and a continuous monitoring method."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Use concentration–time graphs to deduce the rate.",
-                "Use initial concentration–time data to deduce the initial rate.",
-                "Derive the rate equation from the orders, and use the orders for information about the rate-determining step."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.1.9.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "0bc2c8d9-4a9b-49f8-a0a5-b63d8249167d",
+        "source": "AQA jun 2020, Paper 3, Q04.4",
+        "question": "Cisplatin, [Pt(NH₃)₂Cl₂], is an anti-cancer drug. After it enters a cell, one of the chloride ligands is replaced by a water molecule.\n\nThe rate of this reaction is investigated. During the experiment the concentration of cisplatin is measured at one-minute intervals.\n\n**Explain how graphical methods can be used to process the measured results, to confirm that the reaction is first order.**",
+        "marks": 3,
+        "think": [
+          "Start with the graph the data give you: concentration against time.",
+          "Tangents turn that curve into rates at different concentrations.",
+          "A first-order reactant gives a rate directly proportional to its concentration."
+        ],
+        "answer_points": [
+          "Plot **concentration (y) against time (x)** and draw tangents to find the gradients, which are the rates.",
+          "Plot **rate against concentration**.",
+          "A **straight line through the origin** confirms first order."
+        ],
+        "tip": "Another route scores too: measure at least two half-lives on the concentration–time graph; a constant half-life confirms first order."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 26.1.3"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Show that the half-life of a first-order reaction is independent of concentration, and use it in calculations."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Measure successive half-lives from a graph and show they are equal.",
-                "Use t½ in calculations, such as k = 0.693 ÷ t½."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 26.1.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "84d2d3fd-308c-4472-bd5b-a557e33692bf",
+        "source": "CAMBRIDGE nov 2024, Paper 42, Q1(a)(i)",
+        "question": "A reaction is shown:\n\nX → 2Y\n\nThe reaction is first order with respect to the concentration of X. Its half-life is 900 s at 20 °C.\n\nA solution of X with a concentration of 0.180 mol dm⁻³ is prepared at 20 °C.\n\n**Calculate the average rate of the reaction over the first 1800 s.**",
+        "marks": 2,
+        "think": [
+          "1800 s is two half-lives.",
+          "Halve twice to find what is left, then find how much has gone.",
+          "Average rate = change in concentration ÷ time."
+        ],
+        "answer_points": [
+          "0.180 → 0.090 → 0.045, so the change in concentration = **0.135 mol dm⁻³**.",
+          "Average rate = 0.135 ÷ 1800 = **7.5 × 10⁻⁵ mol dm⁻³ s⁻¹**."
+        ],
+        "tip": "The first mark is for the change in concentration, 0.135, not the amount left, 0.045."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "8e745a3d-fcec-4e68-b0d5-e2e97d9d79b2",
       "15833b9d-dd01-420d-8267-d2be1d2cfe0a",
@@ -370,8 +1101,13 @@
       "fde97aa0-c62d-4756-bc6d-6067d4dbc8c9",
       "137035c8-749d-4f85-817f-388b5659ef2f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "eba5bf13-a559-4ab5-85c5-723ce3a21973",
+      "9984cf53-7fa5-45fd-be8e-381a00c64d51",
+      "0bc2c8d9-4a9b-49f8-a0a5-b63d8249167d",
+      "84d2d3fd-308c-4472-bd5b-a557e33692bf"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08"
   }
 }

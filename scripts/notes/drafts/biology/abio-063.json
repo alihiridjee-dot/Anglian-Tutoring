@@ -3,44 +3,51 @@
   "concept_id": "abio-063",
   "subject": "biology",
   "title": "Sampling and estimating populations",
-  "key_idea": "Ecologists cannot count every organism, so they sample. Random sampling with quadrats and transects estimates the distribution and abundance of plants and slow-moving animals. Mark-release-recapture estimates the size of a population of motile animals using the Lincoln index.",
+  "key_idea": "You can't count every organism, so you take an unbiased **sample**. Random quadrats estimate plants and slow animals; transects show how they change across a habitat. For animals that move, **mark-release-recapture** and the **Lincoln index** estimate the population size.",
   "sections": [
     {
-      "heading": "Why we sample",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sampling measures the biodiversity of a habitat without counting every organism. A sample must be large enough and unbiased to represent the whole area."
+          "text": "Ecologists want to know how many of a species live in a habitat, and where. Counting every one would take far too long and trample the habitat. So you count a small part carefully and use it to estimate the whole."
         },
         {
-          "type": "list",
-          "items": [
-            "**Random sampling** gives every part of the area an equal chance of being chosen. It avoids bias.",
-            "To sample randomly, divide the area into a grid and use random numbers as coordinates.",
-            "**Non-random sampling** is used when the area is not uniform. It includes opportunistic, stratified and systematic methods.",
-            "Sample the full range of organisms in a habitat, not only the most obvious ones.",
-            "A larger sample, and more samples, make the estimate more reliable."
+          "type": "analogy",
+          "text": "You taste a big pot of soup with one spoonful. If you only ever sip from the top, you miss the vegetables sunk at the bottom. Stir first, and one spoonful tells you about the whole pot.",
+          "map": [
+            {
+              "emoji": "🍲",
+              "lead": "The pot",
+              "text": "is the **habitat** you want to know about."
+            },
+            {
+              "emoji": "🥄",
+              "lead": "The spoonful",
+              "text": "is your **sample**: the part you actually count."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "Stirring",
+              "text": "is **random sampling**. It stops your choice of spot from giving the wrong picture."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Sampling estimates biodiversity and population size without counting everything.",
-            "Random sampling avoids bias, and a larger sample is more reliable."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Quadrats and transects",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Quadrats and transects measure the distribution and abundance of plants and slow-moving or non-motile animals."
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
+            {
+              "term": "Population",
+              "meaning": "All the organisms of one species living in one area at the same time."
+            },
             {
               "term": "Abundance",
               "meaning": "How many individuals of a species there are in an area."
@@ -50,252 +57,914 @@
               "meaning": "Where in the habitat a species is found."
             },
             {
-              "term": "Quadrat",
-              "meaning": "A square frame of known area placed on the ground to count or estimate the organisms inside."
+              "term": "Sample",
+              "meaning": "A small part of the habitat that you study to estimate the whole."
             },
             {
-              "term": "Transect",
-              "meaning": "A line or belt laid across a habitat along which samples are taken."
+              "term": "Motile",
+              "meaning": "Able to move about, so it won't stay put in a quadrat."
+            },
+            {
+              "term": "Non-motile",
+              "meaning": "Fixed in one place, like a plant or a barnacle."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do ecologists study a sample instead of counting every organism?",
+          "options": [
+            "Counting everything would take too long and damage the habitat",
+            "A sample is always more accurate than a full count",
+            "Only a sample can show where a species lives"
+          ],
+          "answer": 0,
+          "right": "Right. A full count is rarely possible, so a fair sample stands in for the whole area.",
+          "wrong": "Not quite. A full count would be perfect if you could do it. Why can't you?"
+        }
+      ]
+    },
+    {
+      "heading": "Random sampling",
+      "stop": {
+        "emoji": "🎲",
+        "word": "No favourite spots"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why samples are taken at random and how you choose random spots in a field."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🙈",
+              "lead": "Bias:",
+              "text": "if you choose where to sample, you tend to pick the spots that look interesting. Your sample then doesn't match the habitat."
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Random sampling",
+              "text": "gives every point in the area an **equal chance** of being picked. That removes your bias."
+            },
+            {
+              "emoji": "🪞",
+              "lead": "Representative:",
+              "text": "an unbiased sample is more likely to match the whole area, so the estimate is more **valid**."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "Many samples:",
+              "text": "one quadrat could land on a lucky or unlucky patch. Take a **large number** and use the mean."
             }
           ]
         },
         {
           "type": "subheading",
-          "text": "Frame quadrats"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Place quadrats at random positions using random coordinates.",
-            "Count the number of individuals, or estimate percentage cover for species that are hard to count.",
-            "Repeat many times, then calculate the mean per quadrat.",
-            "Estimate the population as the mean number per quadrat multiplied by the total area divided by the area of one quadrat."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Line and belt transects"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Use a transect when conditions change gradually, for example up a shore or away from a path.",
-            "A **line transect** records the organisms touching a tape measure laid across the habitat.",
-            "A **belt transect** is a strip of a set width, normally sampled with a quadrat moved along the line.",
-            "Sample at regular intervals (systematic sampling) to show how distribution changes with an abiotic factor."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Random quadrats estimate abundance; transects show how distribution changes across a gradient.",
-            "Belt transects use quadrats along a line, so they give more detail than a line alone."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Mark-release-recapture",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Motile animals move away, so quadrats do not work. Mark-release-recapture estimates their population size."
+          "text": "Choosing random spots"
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Capture",
-              "text": "Catch a sample of animals and count them (n₁)."
+              "lead": "Make a grid",
+              "text": "Lay two long **tape measures at right angles** along two edges of the area. They are the axes of a grid."
             },
             {
-              "lead": "Mark",
-              "text": "Mark each one in a harmless way, for example with a dot of paint."
+              "lead": "Get coordinates",
+              "text": "Use a **random number generator** (or a random number table) to pick an x and a y distance.",
+              "why": "Throwing a quadrat over your shoulder isn't random: you still choose where to stand."
             },
             {
-              "lead": "Release",
-              "text": "Release them and allow time for them to mix back into the population."
+              "lead": "Place the quadrat",
+              "text": "Put the same corner of the quadrat on the point where the two coordinates meet, every time."
             },
             {
-              "lead": "Recapture",
-              "text": "Catch a second sample (n₂) and count how many are marked (m)."
+              "lead": "Repeat",
+              "text": "Generate new coordinates for each quadrat until you have a large sample."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Sampling the full range"
+        },
+        {
+          "type": "list",
+          "items": [
+            "One technique catches only some kinds of organism, so use **several**: a sweep net for insects on plants, a pitfall trap for those on the ground.",
+            "Some animals are active only at night or at certain times of year: sample at **different times** of day and of year.",
+            "Sample at different heights: on the ground, in the vegetation and in the trees."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A student puts every quadrat where a plant looks most common. How will this affect the estimate of its population?",
+          "options": [
+            "It will probably be too high",
+            "It will probably be too low",
+            "It will be unchanged"
+          ],
+          "answer": 0,
+          "right": "Right. Only the thickest patches were counted, so the mean per quadrat is bigger than for the whole area.",
+          "wrong": "Not quite. Think about which patches were left out of the sample."
+        }
+      ]
+    },
+    {
+      "heading": "Frame quadrats",
+      "stop": {
+        "emoji": "🟩",
+        "word": "Count, then scale"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers using a **frame quadrat**, a square frame of known area, for plants and for animals that are non-motile or slow-moving, such as barnacles and limpets."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔢",
+              "lead": "Density:",
+              "text": "count the individuals of the species inside each quadrat."
+            },
+            {
+              "emoji": "🟢",
+              "lead": "Percentage cover:",
+              "text": "for plants like grass or moss that are hard to count, estimate the percentage of the quadrat they cover. A quadrat split into **100 small squares** makes each square 1%."
+            },
+            {
+              "emoji": "🌼",
+              "lead": "Species richness:",
+              "text": "count how many different species are present, using an identification key."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Same quadrat:",
+              "text": "use the same size of quadrat every time, so the counts can be compared."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Lincoln index (estimated population size)",
-          "formula": "N = (n₁ × n₂) ÷ m",
+          "label": "Estimated population from quadrats",
+          "formula": "population = mean per quadrat × (total area ÷ quadrat area)",
           "arrows": [
             {
-              "point": "N",
-              "label": "Estimated total population"
+              "point": "mean per quadrat",
+              "label": "Total counted ÷ number of quadrats"
             },
             {
-              "point": "n₁",
-              "label": "Caught and marked in the first sample"
-            },
-            {
-              "point": "n₂",
-              "label": "Total caught in the second sample"
-            },
-            {
-              "point": "m",
-              "label": "Marked animals in the second sample"
+              "point": "total area ÷ quadrat area",
+              "label": "How many quadrats would fit"
             }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Limpets on a rock platform 50 m × 16 m: area = **800 m²**.",
+            "Quadrat 0.5 m × 0.5 m: area = **0.25 m²**.",
+            "15 random quadrats hold 48 limpets in all: mean = 48 ÷ 15 = **3.2** per quadrat.",
+            "Quadrats that fit: 800 ÷ 0.25 = **3200**.",
+            "Population = 3.2 × 3200 = **10 240** limpets."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate a population size using the Lincoln index.",
-            "question": "In a first sample, {n1} animals are caught and marked. In a second sample, {n2} animals are caught and {m} of them are marked. Estimate the population size.",
+            "alt": "Estimate a population from the mean number per 0.25 square metre quadrat and the total area.",
+            "question": "Random quadrats of area 0.25 m² hold a mean of {c} plants each. The habitat has an area of {a} m². Estimate the number of plants in the habitat.",
             "variables": [
               {
-                "id": "n1",
-                "min": 20,
-                "max": 60,
-                "step": 10
+                "id": "c",
+                "min": 1.2,
+                "max": 6,
+                "step": 0.2
               },
               {
-                "id": "n2",
-                "min": 20,
-                "max": 60,
-                "step": 10
-              },
-              {
-                "id": "m",
-                "min": 5,
-                "max": 10,
-                "step": 5
+                "id": "a",
+                "min": 200,
+                "max": 2000,
+                "step": 100
               }
             ],
             "answer": {
-              "formula": "n1 * n2 / m",
-              "decimals": 0
+              "formula": "c * a / 0.25",
+              "unit": "plants",
+              "decimals": 0,
+              "tolerance_percent": 1
             },
-            "working": ["N = (n₁ × n₂) ÷ m", "N = ({n1} × {n2}) ÷ {m}", "N = {answer}"]
+            "working": [
+              "Quadrats that fit = {a} ÷ 0.25",
+              "Population = {c} × ({a} ÷ 0.25) = {answer}"
+            ]
           }
         },
         {
-          "type": "paragraph",
-          "text": "The method only works if these assumptions are true."
+          "type": "subheading",
+          "text": "Mean percentage cover"
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The marked animals have mixed evenly back into the population.",
-            "The marking does not harm the animals or make them easier for predators to see.",
-            "The mark does not rub off or fade during the investigation.",
-            "There is no significant migration, births or deaths between the two samples.",
-            "Marked and unmarked animals are equally likely to be recaptured."
+            "Five quadrats give a moss cover of 20%, 35%, 10%, 45% and 30%.",
+            "Total = 20 + 35 + 10 + 45 + 30 = **140%**.",
+            "Mean = 140 ÷ 5 = **28%** cover."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Estimated population = (first sample × second sample) ÷ marked animals recaptured.",
-            "The estimate is reliable only if the assumptions hold."
-          ]
+          "type": "tip",
+          "text": "Mark schemes give no mark for \"scale up\" on its own. Say how: multiply the mean per quadrat by the number of quadrats that fit in the area."
+        },
+        {
+          "type": "quick-check",
+          "q": "A quadrat has an area of 0.5 m². How many would fit in a 100 m² lawn?",
+          "options": [
+            "200",
+            "50",
+            "400"
+          ],
+          "answer": 0,
+          "right": "Right. 100 ÷ 0.5 = 200.",
+          "wrong": "Not quite. Divide the total area by the area of one quadrat."
         }
       ]
     },
     {
-      "heading": "Sampling methods for animals",
+      "heading": "Transects",
+      "stop": {
+        "emoji": "📏",
+        "word": "Along a line"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Different animals need different tools. Match the method to the organism and the habitat."
+          "text": "This stop covers transects. Use one when conditions change gradually across a habitat, such as from a pond's edge into a field, or up a rocky shore. Random quadrats could miss that pattern."
         },
         {
-          "type": "table",
-          "columns": ["Method", "Used to sample"],
-          "rows": [
-            ["Sweep net", "Insects and other small animals in long grass or foliage"],
-            ["Pitfall trap", "Small animals that walk on the ground, such as beetles"],
-            ["Pooter", "Small insects, sucked gently into a tube from a surface"],
-            ["Quadrat", "Plants and slow-moving or non-motile animals"]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Pick a technique that suits the organism: nets, traps and pooters for small animals, quadrats for plants.",
-            "Whatever the method, sample randomly and repeat to make the results reliable."
+            {
+              "emoji": "〰️",
+              "lead": "Line transect:",
+              "text": "lay a tape across the habitat and record every organism **touching the line**, or those at set points along it."
+            },
+            {
+              "emoji": "🟫",
+              "lead": "Belt transect:",
+              "text": "place a quadrat beside the tape, so you sample a strip. It gives abundance as well as presence."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "Continuous:",
+              "text": "quadrats placed one after another along the whole line. Most detail, but slow."
+            },
+            {
+              "emoji": "🪜",
+              "lead": "Interrupted:",
+              "text": "quadrats at **regular intervals**, say every 2 m. Quicker, and still shows the pattern."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sampling at regular intervals is **systematic sampling**. To keep bias out, choose where each transect starts at random, and lay several transects, not just one."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A belt transect runs from a pond edge, through marsh and wet grass, into dry grassland, with a quadrat sampled at each stage.",
+            "stops": [
+              {
+                "emoji": "💧",
+                "label": "Pond edge",
+                "word": "0 m"
+              },
+              {
+                "emoji": "🌾",
+                "label": "Marsh",
+                "word": "4 m"
+              },
+              {
+                "emoji": "🌿",
+                "label": "Wet grass",
+                "word": "8 m"
+              },
+              {
+                "emoji": "🌱",
+                "label": "Dry grass",
+                "word": "12 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "You want to show how the plants change from the foot of a hedge out into a field. Which method fits best?",
+          "options": [
+            "A belt transect from the hedge into the field",
+            "Random quadrats across the whole field",
+            "Mark-release-recapture"
+          ],
+          "answer": 0,
+          "right": "Right. The conditions change with distance from the hedge, and a transect follows that change.",
+          "wrong": "Not quite. You want to see a change along a direction. Which method samples along a line?"
+        }
+      ]
+    },
+    {
+      "heading": "Mark-release-recapture",
+      "stop": {
+        "emoji": "🏷️",
+        "word": "Catch, mark, recatch"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers estimating the size of a population of **motile** animals, which would walk, fly or swim out of a quadrat."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Mark-release-recapture: catch and count a first sample, mark them, release them and wait, then catch a second sample and count the marked ones.",
+            "stops": [
+              {
+                "emoji": "🪤",
+                "label": "Catch",
+                "word": "Count n₁"
+              },
+              {
+                "emoji": "🎨",
+                "label": "Mark",
+                "word": "Harmless mark"
+              },
+              {
+                "emoji": "🕊️",
+                "label": "Release",
+                "word": "Wait to mix"
+              },
+              {
+                "emoji": "🔁",
+                "label": "Recatch",
+                "word": "Count n₂ and m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Catch",
+              "text": "Catch a sample with a suitable trap or net, and count them (n₁)."
+            },
+            {
+              "lead": "Mark",
+              "text": "Mark each one, such as with a dab of non-toxic paint or a small tag. The mark must be **not harmful**, must not rub off, and must not make it easier for predators to see."
+            },
+            {
+              "lead": "Release",
+              "text": "Release them where they were caught. Leave time, such as a day or two, for them to **mix** back into the population."
+            },
+            {
+              "lead": "Recatch",
+              "text": "Catch a second sample the same way. Count the total (n₂) and how many are marked (m). Repeat the whole method to check the estimate is reliable."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Lincoln index",
+          "formula": "N = (n₁ × n₂) ÷ m",
+          "arrows": [
+            {
+              "point": "N",
+              "label": "Estimated population size"
+            },
+            {
+              "point": "n₁",
+              "label": "Caught and marked first"
+            },
+            {
+              "point": "n₂",
+              "label": "Total in the second sample"
+            },
+            {
+              "point": "m",
+              "label": "Marked ones in the second sample"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why it works: the marked fraction of the second sample should equal the marked fraction of the whole population. So m ÷ n₂ = n₁ ÷ N, which rearranges to the formula."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "64 shore crabs are caught and marked: n₁ = 64.",
+            "Later, 50 are caught, and 8 of them are marked: n₂ = 50, m = 8.",
+            "N = (64 × 50) ÷ 8 = 3200 ÷ 8 = **400** crabs."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Estimate a population size with the Lincoln index from the first sample, the second sample and the number recaptured.",
+            "question": "{n1} animals are caught, marked and released. Later, {n2} are caught, and {m} of them are marked. Estimate the population size.",
+            "variables": [
+              {
+                "id": "n1",
+                "min": 20,
+                "max": 80,
+                "step": 5
+              },
+              {
+                "id": "n2",
+                "min": 20,
+                "max": 80,
+                "step": 5
+              },
+              {
+                "id": "m",
+                "min": 4,
+                "max": 16,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "n1 * n2 / m",
+              "unit": "animals",
+              "decimals": 0,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "N = (n₁ × n₂) ÷ m",
+              "N = ({n1} × {n2}) ÷ {m} = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "What must be true"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌀",
+              "lead": "Mixing:",
+              "text": "the marked animals have spread evenly through the population before the second catch."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Fair catch:",
+              "text": "marked and unmarked animals are equally likely to be caught."
+            },
+            {
+              "emoji": "🖍️",
+              "lead": "The mark lasts",
+              "text": "and doesn't harm the animal or change its behaviour or survival."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "A closed population:",
+              "text": "no births, deaths, immigration or emigration between the two catches."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Dividing by n₂ instead of m.",
+              "right": "Divide by the **marked ones recaptured**: they are the smallest number."
+            },
+            {
+              "wrong": "Using quadrats for beetles or voles.",
+              "right": "Animals that move leave the quadrat: use **mark-release-recapture**."
+            },
+            {
+              "wrong": "Recatching straight after release.",
+              "right": "Wait for the marked animals to **mix**, or you'll catch too many of them."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort eight organisms into those sampled with quadrats and those sampled by mark-release-recapture.",
+            "prompt": "Which method would you use for each?",
+            "groups": [
+              "Quadrats",
+              "Mark-release-recapture"
+            ],
+            "items": [
+              {
+                "text": "Buttercups in a meadow",
+                "group": 0
+              },
+              {
+                "text": "Barnacles on a rock",
+                "group": 0
+              },
+              {
+                "text": "Limpets on a shore",
+                "group": 0
+              },
+              {
+                "text": "Lichen on a wall",
+                "group": 0
+              },
+              {
+                "text": "Field voles",
+                "group": 1
+              },
+              {
+                "text": "Ground beetles",
+                "group": 1
+              },
+              {
+                "text": "Grasshoppers",
+                "group": 1
+              },
+              {
+                "text": "Shore crabs",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Some of the marks wash off before the second catch. What happens to the estimate?",
+          "options": [
+            "It is too high",
+            "It is too low",
+            "It is unchanged"
+          ],
+          "answer": 0,
+          "right": "Right. Fewer animals are counted as marked, so m is too small, and dividing by a smaller number gives a bigger N.",
+          "wrong": "Not quite. Which number in the formula gets smaller, and is it on the top or the bottom?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why quadrats are placed at random when estimating the abundance of a plant species.",
-      "a": "To avoid bias, so that every part of the area has an equal chance of being sampled and the sample is representative of the whole area.",
-      "marks": 2
+      "q": "36 field voles are caught, marked and released. A week later 45 voles are caught, and 9 of them are marked. Estimate the size of the vole population.",
+      "a": "N = (36 × 45) ÷ 9 = 1620 ÷ 9 = 180 voles.",
+      "marks": 2,
+      "points": [
+        "(36 × 45) ÷ 9 shown.",
+        "**180** voles."
+      ]
     },
     {
-      "q": "A student marks 40 beetles. A second sample contains 30 beetles, of which 6 are marked. Calculate the estimated population.",
-      "a": "(40 × 30) ÷ 6 = 200 beetles.",
-      "marks": 2
+      "q": "Between the first and second catches, many young animals are born into the population. Explain how this affects a mark-release-recapture estimate of the population at the time of marking.",
+      "a": "The young are all unmarked, so the second sample holds a smaller fraction of marked animals. m is smaller relative to n₂, so the estimate is too high.",
+      "marks": 2,
+      "points": [
+        "The newborns are **unmarked**, so a smaller fraction of the second sample is marked.",
+        "m is relatively smaller, so N is an **overestimate**."
+      ]
     },
     {
-      "q": "State three assumptions made when using mark-release-recapture.",
-      "a": "Any three from: marked individuals mix evenly with the rest; marking does not harm or affect survival; the mark does not fade or rub off; no births, deaths or migration between samples; marked and unmarked equally likely to be caught.",
-      "marks": 3
+      "q": "Explain why a belt transect, rather than random quadrats, is used to study how seaweeds change from the low-tide mark up a rocky shore.",
+      "a": "Conditions such as the time spent out of water change gradually up the shore. A transect samples along that gradient, so it shows how distribution changes; random quadrats might miss the pattern.",
+      "marks": 2,
+      "points": [
+        "Conditions change **gradually** up the shore.",
+        "A transect samples **along the gradient**, showing how distribution changes."
+      ]
+    },
+    {
+      "q": "Give two reasons why an estimate based on 5 quadrats is less trustworthy than one based on 30.",
+      "a": "A few quadrats may all land on unusually thick or thin patches, and one odd count has a big effect on the mean. More quadrats are more representative of the whole area.",
+      "marks": 2,
+      "points": [
+        "With few quadrats, one **unusual** count has a big effect on the mean.",
+        "More quadrats are more **representative** of the whole area."
+      ]
+    },
+    {
+      "q": "Quadrats of 0.25 m² placed at random in a 400 m² meadow hold a mean of 5.5 cowslips each. Estimate the number of cowslips in the meadow.",
+      "a": "400 ÷ 0.25 = 1600 quadrats would fit. 5.5 × 1600 = 8800 cowslips.",
+      "marks": 2,
+      "points": [
+        "400 ÷ 0.25 = **1600** quadrats.",
+        "5.5 × 1600 = **8800** cowslips."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.4d", "AQA 3.7.4 RP12"],
+      "spec_codes": [
+        "AQA 3.7.4d",
+        "AQA 3.7.4 RP12"
+      ],
+      "worked_example": {
+        "exemplar_id": "ea9f71b7-706e-447d-9943-78c6bd50c29d",
+        "source": "AQA jun 2024, Paper 2, Q05.1",
+        "question": "A weed is a plant growing where it is not wanted. Fat hen is a weed which grows in some crop fields.\n\n**Describe how you could estimate the number of fat hen plants in a field.**",
+        "marks": 5,
+        "think": [
+          "How do you make sure the quadrats go at random?",
+          "What do you record in each quadrat, and how many quadrats do you need?",
+          "How do you turn the mean per quadrat into a number for the whole field?"
+        ],
+        "answer_points": [
+          "Divide the field into a **grid**, for example with two tape measures at right angles.",
+          "Use a **random number generator** to pick coordinates for each quadrat.",
+          "**Count** the fat hen plants in each quadrat.",
+          "Take a **large sample** (at least 10 quadrats) and work out the **mean** per quadrat.",
+          "Multiply the mean per quadrat by the **number of quadrats that fit** in the field (field area ÷ quadrat area)."
+        ],
+        "tip": "\"Scale up\" on its own earns nothing: say how. If you give a number of quadrats, it must be 10 or more."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "An environmental factor and distribution",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Factor meets species"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers the required practical: investigating how one named environmental factor affects where a species is found."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Use randomly placed quadrats, or quadrats along a belt transect, for slow-moving or non-motile organisms.",
-                "Use mark-release-recapture for motile organisms, and know the assumptions made.",
-                "Calculate a population size from given mark-release-recapture data."
+                {
+                  "lead": "Choose",
+                  "text": "Pick a species and one **abiotic factor** that changes across the habitat, such as light intensity, soil water, soil pH or temperature."
+                },
+                {
+                  "lead": "Lay a transect",
+                  "text": "Run a belt transect along the gradient, with its start chosen at random."
+                },
+                {
+                  "lead": "Sample",
+                  "text": "At regular intervals, count the species or estimate its percentage cover in a quadrat."
+                },
+                {
+                  "lead": "Measure the factor",
+                  "text": "At each quadrat, measure the factor: a **light meter** for light, a soil probe or drying and weighing for water, a pH probe for pH.",
+                  "why": "You need a pair of readings at each point to look for a link."
+                },
+                {
+                  "lead": "Repeat",
+                  "text": "Lay several transects and take all readings on the same day, so weather is the same for each."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Rushes and soil water",
+                "alt": "A scatter graph of the number of rushes per quadrat against soil water content. The number of rushes rises from 0 at 12% water to 10 at 61% water.",
+                "brief": {
+                  "kind": "scatter",
+                  "x": {
+                    "title": "soil water content / %",
+                    "min": 0,
+                    "max": 70,
+                    "step": 10
+                  },
+                  "y": {
+                    "title": "rushes per quadrat",
+                    "min": 0,
+                    "max": 12,
+                    "step": 2
+                  },
+                  "series": [
+                    {
+                      "name": "quadrats",
+                      "points": [
+                        [
+                          12,
+                          0
+                        ],
+                        [
+                          18,
+                          1
+                        ],
+                        [
+                          22,
+                          1
+                        ],
+                        [
+                          28,
+                          3
+                        ],
+                        [
+                          33,
+                          2
+                        ],
+                        [
+                          38,
+                          5
+                        ],
+                        [
+                          44,
+                          6
+                        ],
+                        [
+                          50,
+                          8
+                        ],
+                        [
+                          55,
+                          7
+                        ],
+                        [
+                          61,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📈",
+                  "lead": "Plot",
+                  "text": "the factor on the x axis and the species on the y axis as a scatter graph."
+                },
+                {
+                  "emoji": "🧮",
+                  "lead": "Test",
+                  "text": "the link with a correlation test, such as **Spearman's rank**, to see if it is significant."
+                },
+                {
+                  "emoji": "⚠️",
+                  "lead": "Correlation is not cause:",
+                  "text": "another factor that changes along the same line, like soil pH, could be the real reason."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the graph, rushes increase as soil water increases. What can you conclude?",
+              "options": [
+                "There is a positive correlation, but it doesn't prove water causes it",
+                "Soil water causes the rushes to grow",
+                "There is no link"
+              ],
+              "answer": 0,
+              "right": "Right. The two rise together, but another factor could change along the transect too.",
+              "wrong": "Not quite. A graph like this shows a link. Does it show the reason for it?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 18.2.3", "CAIE 18.2.4"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Explain why random sampling matters in measuring the biodiversity of an area.",
-                "Use frame quadrats, line transects, belt transects and mark-release-recapture with the Lincoln index.",
-                "The Lincoln index formula is given in the exam, so concentrate on using it."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 18.2.3",
+        "CAIE 18.2.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "a39f7175-984f-40b0-8af5-bb186b1b7425",
+        "source": "CAMBRIDGE mar 2025, Paper 52, Q1(a)",
+        "question": "The grey dune ecosystem is a habitat for the grey bush cricket, Platycleis albopunctata. A biologist wanted to estimate the population size of the grey bush cricket in the grey dune ecosystem.\n\nThe biologist used a sweep net to catch grey bush crickets. The biologist moved the sweep net through the plants growing in the grey dune ecosystem. Any grey bush crickets on the plants were caught in the net.\n\n**Describe the mark-release-recapture method that the biologist could use to estimate the population size of the grey bush cricket.**",
+        "marks": 3,
+        "think": [
+          "What do you do with the first catch?",
+          "What detail makes the marking or the waiting fair?",
+          "What do you count in the second catch, and what do you do with the numbers?"
+        ],
+        "answer_points": [
+          "Catch a sample of crickets with the sweep net, **count** them, **mark** them and **release** them.",
+          "A detail: a mark that is **not harmful**, not too obvious and won't rub off, or **leave a few days** for the crickets to mix.",
+          "Catch a **second sample**; count the total and the number **marked**.",
+          "Use the **Lincoln index** to estimate the population."
+        ],
+        "tip": "Three marks from four points: one detail, such as how long you wait before the second catch, earns its own mark."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.1b", "OCR 6.3.1e"],
+      "spec_codes": [
+        "OCR 4.2.1b",
+        "OCR 6.3.1e"
+      ],
+      "worked_example": {
+        "exemplar_id": "e6dd8dc6-4d4e-498b-b293-f5785d6345f6",
+        "source": "OCR jun 2018, Paper 3, Q5(c)(ii)",
+        "question": "Habitat B was situated beside a lake and showed evidence of ecological succession. The scientist planned to investigate how the biodiversity changed from the edge of the lake to the other side of habitat B.\n\n**Suggest how the scientist could achieve the following during their investigation:**\n\n• sample all stages of succession in the habitat\n• minimise sampling bias\n• sample insect biodiversity.",
+        "marks": 3,
+        "think": [
+          "The stages lie in a line away from the lake: which method follows a line?",
+          "How can the choice of transect or quadrat position be taken out of your hands?",
+          "Which tools catch insects?"
+        ],
+        "answer_points": [
+          "A **belt or line transect** from the lake edge across the habitat, or **stratified sampling** of each stage.",
+          "Choose transect start points **at random**, or place quadrats at **set intervals** along the transect.",
+          "Use a **pooter**, **sweep net**, **pitfall trap** or light trap for insects."
+        ],
+        "tip": "Mark-release-recapture earns nothing here: it estimates one population's size, not biodiversity."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Choosing how to sample",
+          "stop": {
+            "emoji": "🧰",
+            "word": "Methods and tools"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers the kinds of non-random sampling and the tools for catching small animals."
+            },
+            {
+              "type": "subheading",
+              "text": "Non-random sampling"
+            },
+            {
+              "type": "rows",
               "items": [
-                "Know random and non-random sampling: opportunistic, stratified and systematic.",
-                "**Opportunistic** sampling uses whatever is convenient. **Stratified** sampling samples each distinct area in proportion to its size. **Systematic** sampling takes samples at regular intervals.",
-                "Techniques to know: quadrats, sweep nets, pitfall traps and pooters.",
-                "Use sampling and recording methods to determine the distribution and abundance of organisms in a variety of ecosystems."
+                {
+                  "emoji": "🎒",
+                  "lead": "Opportunistic:",
+                  "text": "sample wherever is convenient or where you already know the species is. Quick, but **biased**."
+                },
+                {
+                  "emoji": "🍰",
+                  "lead": "Stratified:",
+                  "text": "split a habitat with distinct zones into strata, and sample each in **proportion to its area**. Within each zone, sample at random."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Systematic:",
+                  "text": "sample at **regular intervals**, such as along a transect. Best where conditions change across the habitat."
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A site is 75% grassland and 25% scrub. You have 24 quadrats.",
+                "Grassland: 24 × 0.75 = **18** quadrats.",
+                "Scrub: 24 × 0.25 = **6** quadrats."
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Tools for small animals"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🥅",
+                  "lead": "Sweep net:",
+                  "text": "swept through long grass to catch insects on the plants."
+                },
+                {
+                  "emoji": "🫙",
+                  "lead": "Pitfall trap:",
+                  "text": "a jar sunk level with the ground, with a cover against rain, to catch animals walking on the ground, such as beetles."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "Pooter:",
+                  "text": "you suck through one tube, and a small insect is drawn up another into a pot, with gauze keeping it out of your mouth."
+                },
+                {
+                  "emoji": "🟩",
+                  "lead": "Quadrat:",
+                  "text": "a frame for plants and non-motile animals; a **point quadrat** records what touches pins at set points."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A wood is 60% oak and 40% beech. A student samples 30 quadrats by stratified sampling. How many go in the beech?",
+              "options": [
+                "12",
+                "18",
+                "15"
+              ],
+              "answer": 0,
+              "right": "Right. 30 × 0.4 = 12.",
+              "wrong": "Not quite. Stratified sampling shares the quadrats in proportion to each zone's area."
             }
           ]
         }
@@ -304,8 +973,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "10db45a1-b4d8-4ce5-aa3f-c86be42c845f",
       "d1a3671b-358a-4ec6-aef4-9a3d712897f8",
@@ -314,8 +985,10 @@
       "df750488-bf75-4cbe-918e-8b6396150b61",
       "72350d32-e429-41fb-a876-388f530ddf06"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "ea9f71b7-706e-447d-9943-78c6bd50c29d",
+      "a39f7175-984f-40b0-8af5-bb186b1b7425",
+      "e6dd8dc6-4d4e-498b-b293-f5785d6345f6"
+    ]
   }
 }

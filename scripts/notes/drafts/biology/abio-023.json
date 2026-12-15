@@ -3,33 +3,123 @@
   "concept_id": "abio-023",
   "subject": "biology",
   "title": "Control of the heartbeat and ECGs",
-  "key_idea": "Cardiac muscle is **myogenic**: it starts its own contractions. The **sinoatrial node** sets the rhythm. A wave of electrical activity spreads through the atria, is delayed at the **atrioventricular node**, then passes down the Purkyne tissue to the ventricles. The brain adjusts the rate.",
+  "key_idea": "Cardiac muscle is myogenic: the heart starts its own beat. The sinoatrial node sends a wave of excitation over the atria; the atrioventricular node delays it, then Purkyne tissue carries it to the ventricles. The medulla speeds or slows the sinoatrial node through autonomic nerves.",
   "sections": [
     {
-      "heading": "How the heart beats on its own",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The heartbeat does not need a nerve signal to start. This section covers how the electrical wave is started and spread through the heart."
+          "text": "A heart taken out of the body keeps beating for a while. No nerve tells it to: the beat starts in the heart muscle itself. Nerves and hormones only speed it up or slow it down."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a band. The drummer sets the beat. The singers come in first, then the band waits a moment before the rest join in. A conductor can wave to make the drummer go faster or slower, but the drummer keeps time alone.",
+          "map": [
+            {
+              "emoji": "🥁",
+              "lead": "The drummer",
+              "text": "is the **sinoatrial node**, the pacemaker."
+            },
+            {
+              "emoji": "⏸️",
+              "lead": "The short wait",
+              "text": "is the delay at the **atrioventricular node**."
+            },
+            {
+              "emoji": "🎼",
+              "lead": "The conductor",
+              "text": "is the **medulla oblongata**, which changes the rate through nerves."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Myogenic",
-              "meaning": "Able to contract and relax without a nerve impulse. Cardiac muscle is myogenic."
+              "meaning": "Contracting without needing a nerve impulse. Cardiac muscle is myogenic."
             },
             {
               "term": "Sinoatrial node (SAN)",
-              "meaning": "A small patch of muscle cells in the wall of the right atrium that starts each heartbeat. It is the pacemaker."
+              "meaning": "A patch of specialised muscle in the wall of the right atrium that starts each beat."
             },
             {
               "term": "Atrioventricular node (AVN)",
-              "meaning": "A patch of cells between the atria and ventricles that passes the wave on after a short delay."
+              "meaning": "A patch of cells between the atria and ventricles that passes the wave on after a delay."
             },
             {
-              "term": "Bundle of His and Purkyne tissue",
-              "meaning": "Fibres that carry the wave down the septum and up through the walls of the ventricles."
+              "term": "Purkyne tissue",
+              "meaning": "Specialised muscle fibres that carry the wave through the ventricle walls. The bundle of His is the part running down the septum."
+            },
+            {
+              "term": "Depolarisation",
+              "meaning": "The electrical change across a cell's membrane that makes cardiac muscle contract."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where is the sinoatrial node?",
+          "options": [
+            "In the wall of the right atrium",
+            "In the septum between the ventricles",
+            "In the medulla"
+          ],
+          "answer": 0,
+          "right": "Right. That's why the right atrium beats on its own if the heart is cut apart.",
+          "wrong": "Not quite. It's in the heart, in an upper chamber."
+        }
+      ]
+    },
+    {
+      "heading": "How each beat spreads",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Spark, pause, spread"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how the wave of electrical activity travels through the heart, so the atria contract first and the ventricles after."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "SAN fires",
+              "text": "The SAN sends out a **wave of electrical activity** across both atria.",
+              "why": "So both atria contract at the same time."
+            },
+            {
+              "lead": "Atria contract",
+              "text": "Atrial systole pushes blood into the ventricles."
+            },
+            {
+              "lead": "Blocked",
+              "text": "A layer of **non-conducting tissue** between atria and ventricles stops the wave going straight through. It can cross only at the AVN."
+            },
+            {
+              "lead": "AVN delays",
+              "text": "The AVN passes the wave on after a short **delay**, about 0.1 s.",
+              "why": "The atria finish emptying and the ventricles fill before they contract."
+            },
+            {
+              "lead": "Down and up",
+              "text": "The wave runs down the septum in the **bundle of His** to the apex, then up the ventricle walls in the **Purkyne fibres**."
+            },
+            {
+              "lead": "Ventricles contract",
+              "text": "Both ventricles contract together, **from the apex upwards**.",
+              "why": "This squeezes blood up and out into the arteries, like squeezing toothpaste from the end."
             }
           ]
         },
@@ -37,220 +127,708 @@
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "An activity: put the steps of the heart's electrical conduction in order.",
-            "prompt": "Put these steps of the conduction of the wave of excitation into order.",
+            "alt": "Put the steps of the heart's electrical conduction in order.",
+            "prompt": "Put these steps in order, starting at the SAN.",
             "steps": [
-              "The SAN sends out a wave of electrical activity across the atria",
-              "The atria contract (atrial systole)",
-              "A layer of non-conducting tissue stops the wave passing directly to the ventricles",
-              "The AVN picks up the wave and passes it on after a short delay",
-              "The wave passes down the bundle of His and the Purkyne tissue to the base of the ventricles",
-              "The ventricles contract from the base upwards (ventricular systole)"
+              "The SAN sends a wave of excitation across both atria",
+              "The atria contract together",
+              "The wave reaches the AVN, the only way through the non-conducting tissue",
+              "After a short delay, the AVN passes the wave into the bundle of His",
+              "The wave runs to the apex and up the Purkyne fibres",
+              "The ventricles contract from the apex upwards"
+            ],
+            "free": [
+              [
+                1,
+                2
+              ]
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "A band of tissue between the atria and ventricles does not conduct. The wave can only cross through the AVN.",
-            "The **delay** at the AVN lets the atria finish contracting and the ventricles fill before they contract.",
-            "The Purkyne tissue carries the wave to the base of the heart, so the ventricles contract from the bottom up and push blood out through the arteries."
+            {
+              "wrong": "The brain starts each heartbeat",
+              "right": "The SAN starts it. Cardiac muscle is myogenic"
+            },
+            {
+              "wrong": "The AVN starts the beat",
+              "right": "The SAN starts it. The AVN delays and passes it on"
+            },
+            {
+              "wrong": "The ventricles contract from the top down",
+              "right": "They contract from the apex upwards, pushing blood into the arteries"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The SAN starts the wave of electrical activity, so the heart sets its own rhythm.",
-            "The AVN delays the wave so the atria empty before the ventricles contract.",
-            "The Purkyne tissue spreads the wave quickly through the ventricles."
-          ]
+          "type": "tip",
+          "text": "Call it a wave of **electrical activity**, excitation or depolarisation, or impulses. \"Signals\" and \"messages\" earn nothing, and one scheme refuses \"nerve impulses\": the SAN is muscle, not nerve."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is there a layer of non-conducting tissue between the atria and the ventricles?",
+          "options": [
+            "So the wave can cross only at the AVN, after a delay",
+            "To stop blood leaking between the chambers",
+            "To keep nerves away from the ventricles"
+          ],
+          "answer": 0,
+          "right": "Right. Forcing the wave through the AVN gives the delay, so the atria empty before the ventricles contract.",
+          "wrong": "Not quite. It's about the electrical wave, not the blood."
         }
       ]
     },
     {
-      "heading": "Electrocardiograms",
+      "heading": "Reading an ECG",
+      "stop": {
+        "emoji": "📈",
+        "word": "P, QRS, T"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An **electrocardiogram (ECG)** is a recording of the heart's electrical activity, made with electrodes on the skin. Doctors use it to spot heart problems."
+          "text": "This stop covers the **electrocardiogram (ECG)**: a trace of the heart's electrical activity, recorded by electrodes on the skin. Doctors use it to spot heart disease and faulty rhythms."
         },
         {
-          "type": "table",
-          "columns": ["Part of the trace", "What it shows"],
-          "rows": [
-            ["P wave", "Wave of excitation spreading over the atria, just before they contract."],
-            [
-              "QRS complex",
-              "Wave of excitation spreading through the ventricles, just before they contract. It is the tall spike."
-            ],
-            ["T wave", "The ventricles recovering and relaxing (repolarising)."],
-            ["Gap between P and the start of QRS", "The delay at the AVN."]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A normal ECG",
+            "alt": "An ECG trace over 1.6 s showing two heartbeats. Each has a small P wave, a tall sharp QRS spike reaching 1.0 mV and a rounded T wave. The R peaks are at 0.30 s and 1.05 s.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 1.6,
+                "step": 0.2
+              },
+              "y": {
+                "title": "voltage in mV",
+                "min": -0.5,
+                "max": 1.5,
+                "step": 0.5
+              },
+              "series": [
+                {
+                  "name": "ECG",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.07,
+                      0
+                    ],
+                    [
+                      0.15,
+                      0.15
+                    ],
+                    [
+                      0.21,
+                      0
+                    ],
+                    [
+                      0.27,
+                      -0.1
+                    ],
+                    [
+                      0.3,
+                      1
+                    ],
+                    [
+                      0.33,
+                      -0.25
+                    ],
+                    [
+                      0.37,
+                      0
+                    ],
+                    [
+                      0.49,
+                      0.3
+                    ],
+                    [
+                      0.59,
+                      0
+                    ],
+                    [
+                      0.82,
+                      0
+                    ],
+                    [
+                      0.9,
+                      0.15
+                    ],
+                    [
+                      0.96,
+                      0
+                    ],
+                    [
+                      1.02,
+                      -0.1
+                    ],
+                    [
+                      1.05,
+                      1
+                    ],
+                    [
+                      1.08,
+                      -0.25
+                    ],
+                    [
+                      1.12,
+                      0
+                    ],
+                    [
+                      1.24,
+                      0.3
+                    ],
+                    [
+                      1.34,
+                      0
+                    ],
+                    [
+                      1.6,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔼",
+              "lead": "P wave:",
+              "text": "the atria depolarising, just before they contract."
+            },
+            {
+              "emoji": "⏸️",
+              "lead": "P to QRS gap:",
+              "text": "the **delay at the AVN**."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "QRS complex:",
+              "text": "the ventricles depolarising, just before they contract. It is tall because the ventricles have the most muscle."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "T wave:",
+              "text": "the ventricles **repolarising** as they recover."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Abnormal traces"
-        },
-        {
-          "type": "table",
-          "columns": ["Condition", "What the trace looks like", "What is happening"],
-          "rows": [
-            [
-              "Tachycardia",
-              "Normal pattern but the peaks are close together. Above 100 beats per minute at rest.",
-              "The heart beats too fast."
-            ],
-            [
-              "Bradycardia",
-              "Normal pattern but the peaks are far apart. Below 60 beats per minute at rest.",
-              "The heart beats too slowly."
-            ],
-            [
-              "Fibrillation",
-              "Rapid, irregular, jagged line with no clear P waves or QRS complexes.",
-              "The muscle contracts in an uncoordinated way and the chamber cannot pump blood effectively."
-            ],
-            [
-              "Ectopic heartbeat",
-              "An extra early beat followed by a longer pause, so the rhythm is normal apart from one beat.",
-              "A beat starts somewhere other than the SAN."
-            ]
-          ]
+          "text": "Heart rate from an ECG"
         },
         {
           "type": "equation",
-          "label": "Heart rate from an ECG",
-          "formula": "heart rate = 60 ÷ time for one cardiac cycle",
+          "label": "Heart rate",
+          "formula": "heart rate = 60 ÷ time between R peaks",
           "arrows": [
             {
               "point": "heart rate",
               "label": "Beats per minute"
             },
             {
-              "point": "time for one cardiac cycle",
-              "label": "Seconds between two matching peaks"
+              "point": "time between R peaks",
+              "label": "One cardiac cycle (s)"
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "P wave: atria. QRS: ventricles contract. T wave: ventricles recover.",
-            "Tachycardia is too fast, bradycardia is too slow, fibrillation is uncoordinated, and an ectopic beat comes early.",
-            "ECGs help to diagnose heart conditions and cardiovascular disease."
+            "On the trace above, the R peaks are at 0.30 s and 1.05 s.",
+            "Time for one cycle = 1.05 − 0.30 = 0.75 s.",
+            "Heart rate = 60 ÷ 0.75 = 80 beats per minute."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out heart rate from the gap between R peaks, with new numbers each time.",
+            "question": "On an ECG, the R peaks are {t} s apart. Calculate the heart rate in beats per minute.",
+            "variables": [
+              {
+                "id": "t",
+                "min": 0.4,
+                "max": 1.2,
+                "step": 0.05
+              }
+            ],
+            "answer": {
+              "formula": "60 / t",
+              "unit": "beats per minute",
+              "decimals": 0
+            },
+            "working": [
+              "Heart rate = 60 ÷ time for one cycle",
+              "= 60 ÷ {t} = {answer} beats per minute"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Abnormal traces"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🐇",
+              "lead": "Tachycardia:",
+              "text": "a normal shape, but beats close together. Over 100 beats per minute at rest."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Bradycardia:",
+              "text": "a normal shape, but beats far apart. Under 60 beats per minute at rest."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "Fibrillation:",
+              "text": "a fast, irregular, jagged line. In the atria there are no clear P waves; in the ventricles no clear QRS complexes either. The muscle contracts out of step, so it can't pump blood well."
+            },
+            {
+              "emoji": "⏭️",
+              "lead": "Ectopic beat:",
+              "text": "one extra, early beat, then a longer pause. It starts somewhere other than the SAN."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An ECG has R peaks 0.4 s apart at rest. What does it show?",
+          "options": [
+            "Tachycardia",
+            "Bradycardia",
+            "A normal rate"
+          ],
+          "answer": 0,
+          "right": "Right. 60 ÷ 0.4 gives 150 beats per minute, well over 100.",
+          "wrong": "Not quite. Work out 60 ÷ 0.4 first."
         }
       ]
     },
     {
       "heading": "Changing the heart rate",
+      "stop": {
+        "emoji": "🧠",
+        "word": "Faster or slower"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The SAN sets a resting rate, but the body changes it to match demand. Nerves and hormones change how fast the SAN fires."
+          "text": "This stop covers how the body changes the rate the SAN fires, so blood supply matches demand. The **SAN is the effector**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Nervous control of heart rate: receptors detect a change, the cardiac centre in the medulla responds, impulses travel along an autonomic nerve, and the SAN fires faster or slower.",
+            "stops": [
+              {
+                "emoji": "🔬",
+                "label": "Receptors",
+                "word": "Detect a change"
+              },
+              {
+                "emoji": "🧠",
+                "label": "Medulla",
+                "word": "Cardiac centre"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Nerve",
+                "word": "Sympathetic or vagus"
+              },
+              {
+                "emoji": "🫀",
+                "label": "SAN",
+                "word": "Faster or slower"
+              }
+            ]
+          }
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Chemoreceptors",
-              "meaning": "Receptors in the carotid arteries and aorta that detect changes in blood pH, which falls as carbon dioxide rises."
+              "meaning": "In the aorta, carotid arteries and medulla. They detect blood CO₂ and pH: more CO₂ means lower pH."
             },
             {
-              "term": "Pressure receptors (baroreceptors)",
-              "meaning": "Receptors in the carotid arteries and aorta wall that detect changes in blood pressure."
+              "term": "Pressure receptors",
+              "meaning": "Also called baroreceptors. In the walls of the aorta and carotid arteries. They detect blood pressure."
             },
             {
-              "term": "Medulla oblongata",
-              "meaning": "The part of the brain that controls heart rate, using centres that speed up or slow down the heart."
+              "term": "Cardiac centre",
+              "meaning": "The part of the medulla oblongata that controls heart rate, also called the cardiovascular control centre."
+            },
+            {
+              "term": "Autonomic nervous system",
+              "meaning": "Nerves that control involuntary actions, such as heart rate, without conscious thought."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Change detected", "Nerve and effect"],
-          "rows": [
-            [
-              "Blood carbon dioxide rises or pH falls (during exercise)",
-              "Chemoreceptors send impulses to the medulla. The medulla sends more impulses along sympathetic nerves to the SAN. The heart rate increases."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏃",
+              "lead": "CO₂ rises, pH falls (exercise):",
+              "text": "chemoreceptors send more impulses to the medulla. More impulses go along the **sympathetic** nerve to the SAN. Rate rises."
+            },
+            {
+              "emoji": "😴",
+              "lead": "CO₂ falls (rest, or slower metabolism):",
+              "text": "fewer impulses from chemoreceptors. More impulses go along the **vagus** (parasympathetic) nerve. Rate falls."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "Blood pressure too high:",
+              "text": "pressure receptors send more impulses to the medulla. More impulses go along the vagus nerve to the SAN. Rate falls."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Blood pressure too low:",
+              "text": "more impulses go along the sympathetic nerve to the SAN. Rate rises."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Transmitters and hormones"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🚀",
+              "lead": "Sympathetic nerve",
+              "text": "releases **noradrenaline** at the SAN, which makes it fire more often."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Vagus nerve",
+              "text": "releases **acetylcholine** at the SAN, which makes it fire less often. A drug that blocks its receptors speeds the heart up."
+            },
+            {
+              "emoji": "💉",
+              "lead": "Adrenaline",
+              "text": "is a hormone from the adrenal glands, carried in the blood. It binds to receptors on the SAN and raises the rate and force of contraction."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change into whether it speeds the heart up or slows it down.",
+            "prompt": "Does each change speed the heart up or slow it down?",
+            "groups": [
+              "Speeds it up",
+              "Slows it down"
             ],
-            [
-              "Blood pressure too high",
-              "Pressure receptors send impulses to the medulla. The medulla sends impulses along the parasympathetic (vagus) nerve to the SAN. The heart rate slows."
-            ],
-            [
-              "Blood pressure too low",
-              "Fewer impulses from the pressure receptors. More impulses along sympathetic nerves speed the heart up."
+            "items": [
+              {
+                "text": "More impulses along the sympathetic nerve",
+                "group": 0
+              },
+              {
+                "text": "More impulses along the vagus nerve",
+                "group": 1
+              },
+              {
+                "text": "Blood CO₂ rises",
+                "group": 0
+              },
+              {
+                "text": "Adrenaline reaches the SAN",
+                "group": 0
+              },
+              {
+                "text": "Blood pressure rises",
+                "group": 1
+              },
+              {
+                "text": "Acetylcholine released at the SAN",
+                "group": 1
+              },
+              {
+                "text": "Blood pH falls",
+                "group": 0
+              },
+              {
+                "text": "Blood CO₂ falls",
+                "group": 1
+              }
             ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Nerves start each heartbeat",
+              "right": "Nerves only change the rate the SAN already beats at"
+            },
+            {
+              "wrong": "The vagus nerve speeds the heart up",
+              "right": "The vagus slows it. The sympathetic nerve speeds it up"
+            },
+            {
+              "wrong": "Pressure receptors detect CO₂",
+              "right": "Chemoreceptors detect CO₂ and pH. Pressure receptors detect pressure"
+            }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The nerves are part of the **autonomic nervous system**. You do not control them consciously.",
-            "The SAN, which is the effector, changes the rate at which it fires.",
-            "Hormones such as adrenaline are released in excitement or stress. Adrenaline binds to receptors on the SAN and increases the heart rate."
-          ]
+          "type": "tip",
+          "text": "Write more or fewer **impulses**, plural, along a named nerve to the SAN. \"An impulse\", \"signals\" and \"messages\" are refused."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Chemoreceptors detect carbon dioxide and pH. Pressure receptors detect blood pressure.",
-            "The medulla uses sympathetic nerves to speed the heart up and parasympathetic nerves to slow it down.",
-            "Adrenaline speeds the heart up by acting on the SAN."
-          ]
+          "type": "quick-check",
+          "q": "During exercise, which receptors first detect the change that speeds the heart?",
+          "options": [
+            "Chemoreceptors",
+            "Pressure receptors",
+            "Stretch receptors in the lungs"
+          ],
+          "answer": 0,
+          "right": "Right. They detect the rise in CO₂ and fall in pH.",
+          "wrong": "Not quite. Exercising muscles make more of which gas?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain the importance of the delay at the atrioventricular node.",
-      "a": "The delay allows the atria to finish contracting and empty their blood into the ventricles. The ventricles then contract only once they are full, so the cycle is coordinated.",
-      "marks": 2
+      "q": "Explain what is meant by cardiac muscle being myogenic.",
+      "a": "It contracts without needing nerve impulses. The beat starts in the heart itself, at the SAN.",
+      "marks": 1,
+      "points": [
+        "Contracts **without nerve impulses**: the beat starts in the heart."
+      ]
     },
     {
-      "q": "A patient has an ECG with a jagged, irregular trace and no clear QRS complexes. Name this condition and explain what is happening.",
-      "a": "Fibrillation. The heart muscle is contracting in a rapid, uncoordinated way, so the chambers cannot pump blood effectively.",
-      "marks": 2
+      "q": "Explain why the ventricles contract from the apex upwards.",
+      "a": "The Purkyne fibres carry the wave to the apex first, then up the ventricle walls. Contracting from the bottom pushes blood up and out into the arteries.",
+      "marks": 2,
+      "points": [
+        "Purkyne fibres carry the wave to the **apex first**.",
+        "Pushes blood **up into the arteries**, emptying the ventricles."
+      ]
     },
     {
-      "q": "Describe how the heart rate is increased during exercise.",
-      "a": "Muscles produce more carbon dioxide, so blood pH falls. Chemoreceptors detect this and send impulses to the medulla. The medulla sends more impulses along the sympathetic nerves to the SAN, which fires more often, so heart rate increases.",
-      "marks": 4
+      "q": "On a resting ECG, the R peaks are 0.5 s apart. Calculate the heart rate and name the rhythm.",
+      "a": "60 ÷ 0.5 = 120 beats per minute. Over 100 at rest, so tachycardia.",
+      "marks": 2,
+      "points": [
+        "Heart rate = **120 beats per minute**.",
+        "**Tachycardia**."
+      ]
+    },
+    {
+      "q": "Describe how a rise in blood pressure leads to a lower heart rate.",
+      "a": "Pressure receptors in the aorta and carotid arteries detect the rise. They send more impulses to the cardiac centre in the medulla. More impulses go along the vagus nerve to the SAN, which fires less often.",
+      "marks": 3,
+      "points": [
+        "**Pressure receptors** in the aorta or carotid arteries detect it.",
+        "More impulses to the **medulla** (cardiac centre).",
+        "More impulses along the **vagus** nerve to the **SAN**."
+      ]
+    },
+    {
+      "q": "State what the gap between the P wave and the QRS complex on an ECG shows.",
+      "a": "The delay at the AVN, while the atria finish contracting.",
+      "marks": 1,
+      "points": [
+        "The **delay at the AVN**."
+      ]
+    },
+    {
+      "q": "Name the neurotransmitter the vagus nerve releases at the SAN, and state its effect on heart rate.",
+      "a": "Acetylcholine. It makes the SAN fire less often, so heart rate falls.",
+      "marks": 2,
+      "points": [
+        "**Acetylcholine**.",
+        "The SAN fires **less often**, so heart rate falls."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.6.1.3a", "AQA 3.6.1.3b"]
+      "spec_codes": [
+        "AQA 3.6.1.3a",
+        "AQA 3.6.1.3b"
+      ],
+      "worked_example": {
+        "exemplar_id": "0a3a27c4-dab8-4609-a3fa-2772cf562faf",
+        "source": "AQA jun 2024, Paper 2, Q06.1",
+        "question": "**Describe the myogenic stimulation of the heart and how the regular contraction of the atria and ventricles is coordinated.**\n\nDo not include the autonomic nervous system in your answer.",
+        "marks": 5,
+        "think": [
+          "Myogenic means the heart starts its own beat, so begin at the SAN.",
+          "Follow the wave in order: atria, AVN, bundle of His and Purkyne tissue, ventricles.",
+          "After each structure, say what contracts."
+        ],
+        "answer_points": [
+          "The **SAN** releases a wave of **electrical activity**.",
+          "So the **atria contract** at the same time.",
+          "The **AVN** passes the electrical activity on after a **short delay**.",
+          "Through the **bundle of His** and **Purkyne tissue**.",
+          "So the **ventricles contract** together, from the bottom upwards."
+        ],
+        "tip": "Keep the order right: a wrong sequence loses a mark. \"Signal\" or \"message\" is refused for electrical activity."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 3.1.2g", "OCR 3.1.2h", "OCR 5.1.5k"],
+      "spec_codes": [
+        "OCR 3.1.2g",
+        "OCR 3.1.2h",
+        "OCR 5.1.5k"
+      ],
+      "worked_example": {
+        "exemplar_id": "a81fb864-f2a8-40eb-97eb-a7f5486f1dfe",
+        "source": "OCR jun 2018, Paper 1, Q21(a)(iii)",
+        "question": "The greater blue-ringed octopus, Hapalochlaena lunulata, is one of the most venomous of all animals. Its bite contains tetrodotoxin (TTX), a neurotoxin that can cause paralysis and death within minutes.\n\nTTX is also known to reduce the speed of conduction in the Purkyne fibres of the heart.\n\n**Suggest and explain what effect this would have on the heart rate.**",
+        "marks": 3,
+        "think": [
+          "Purkyne fibres carry the wave from the AVN through the ventricles.",
+          "If that is slower, when do the ventricles contract?",
+          "A longer cycle means fewer beats each minute."
+        ],
+        "answer_points": [
+          "Heart rate **slows**.",
+          "The impulse passes **more slowly from the AVN to the ventricles**.",
+          "A **longer delay** before ventricular systole begins.",
+          "**Ventricular contraction** is slower, and more time is spent in diastole."
+        ],
+        "tip": "One mark is for the effect, two for the explanation. Say \"ventricular\" at least once."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Measuring heart rate",
+          "stop": {
+            "emoji": "⏱️",
+            "word": "Before, during, after"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks you to monitor heart rate, with a pulse or a sensor, before, during and after exercise."
+            },
+            {
+              "type": "steps",
               "items": [
-                "You need only these abnormal rhythms: tachycardia, bradycardia, fibrillation and ectopic heartbeat.",
-                "You can monitor pulse rate before, during and after exercise, or use a sensor to record the heart's electrical activity.",
-                "Pulse rate rises during exercise and then falls back. Fitter people recover to their resting rate faster."
+                {
+                  "lead": "Rest",
+                  "text": "Sit still for a few minutes. Count the pulse at the wrist or neck for 30 s and double it. Repeat three times and find the mean.",
+                  "why": "Repeats give a reliable resting rate."
+                },
+                {
+                  "lead": "Exercise",
+                  "text": "Exercise at a fixed intensity for a fixed time, such as 3 minutes of step-ups.",
+                  "why": "So different people or trials can be compared fairly."
+                },
+                {
+                  "lead": "Recover",
+                  "text": "Measure the rate every minute after stopping, until it is back to the resting rate."
+                },
+                {
+                  "lead": "Sensors",
+                  "text": "A heart rate monitor or ECG sensor with a data logger records continuously, without counting errors."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The rate rises during exercise, then falls back. A fitter person usually has a lower resting rate and a shorter **recovery time**."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why count the pulse three times at rest?",
+              "options": [
+                "To find a reliable mean",
+                "To warm up the heart",
+                "To raise the heart rate"
+              ],
+              "answer": 0,
+              "right": "Right. One count could be unusually high or low.",
+              "wrong": "Not quite. What do repeats do for any measurement?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.8", "EDEX 7.9"],
+      "spec_codes": [
+        "EDEX 7.8",
+        "EDEX 7.9"
+      ],
+      "worked_example": {
+        "exemplar_id": "9fa48c01-56a8-4e39-96d4-4e15c6b403d2",
+        "source": "EDEXCEL nov 2021, Paper 3, Q3(c)",
+        "question": "Doctors sometimes prescribe beta-blockers for their patients. Beta-blockers are a type of drug with antihypertensive properties.\n\nBeta-blockers work by blocking the effects of a hormone called adrenaline. Adrenaline is produced by the adrenal glands located on top of each kidney. Adrenaline acts on the heart to cause changes in heart rate.\n\n**Deduce how adrenaline can cause a change in heart rate.**",
+        "marks": 4,
+        "think": [
+          "Adrenaline is a hormone made far from the heart. How does it get there?",
+          "Which part of the heart sets the rate?",
+          "What does adrenaline change about that part, and so about the heart?"
+        ],
+        "answer_points": [
+          "Adrenaline is **carried in the blood**.",
+          "It acts on the **sinoatrial node**.",
+          "It increases the **frequency of impulses** from the SAN.",
+          "So the heart **contracts more often**: heart rate rises."
+        ],
+        "tip": "All four points are needed for four marks, so include the blood carrying adrenaline to the heart."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Breathing and cardiac output",
+          "stop": {
+            "emoji": "🫁",
+            "word": "Breathe faster, pump more"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Cardiac output and ventilation"
+              "type": "paragraph",
+              "text": "Your course also asks how breathing and cardiac output rise together in exercise, so oxygen reaches tissues fast and carbon dioxide is removed."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Detect",
+                  "text": "Exercise raises blood CO₂ and lowers its pH. **Chemoreceptors** detect this."
+                },
+                {
+                  "lead": "Ventilation centre",
+                  "text": "They send impulses to the **ventilation centre** in the medulla oblongata."
+                },
+                {
+                  "lead": "Motor neurones",
+                  "text": "More impulses go along motor neurones to the **diaphragm** and **intercostal muscles**."
+                },
+                {
+                  "lead": "Breathe",
+                  "text": "These contract faster and harder, so breathing rate and **tidal volume** rise.",
+                  "why": "More oxygen enters the blood and more CO₂ leaves it."
+                }
+              ]
             },
             {
               "type": "equation",
@@ -259,7 +837,7 @@
               "arrows": [
                 {
                   "point": "cardiac output",
-                  "label": "Cubic centimetres per minute (cm³/min)"
+                  "label": "cm³ per minute"
                 },
                 {
                   "point": "heart rate",
@@ -267,34 +845,96 @@
                 },
                 {
                   "point": "stroke volume",
-                  "label": "Cubic centimetres (cm³)"
+                  "label": "cm³ pumped per beat"
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "During exercise, cardiac output and ventilation rate both rise. Oxygen is delivered to the muscles faster and carbon dioxide is removed faster.",
-                "The cardiovascular control centre in the medulla controls the heart rate, using the nerves in the table above.",
-                "The ventilation centre in the medulla controls breathing. It also receives impulses from chemoreceptors that detect a fall in pH.",
-                "The ventilation centre sends impulses to the intercostal muscles and diaphragm, so breathing becomes faster and deeper.",
-                "ECGs help to diagnose cardiovascular disease, because the shape of the trace changes when the heart is damaged or its conduction is faulty."
+                "During a run, heart rate is 120 beats per minute and stroke volume is 110 cm³.",
+                "Cardiac output = 120 × 110 = 13 200 cm³ per minute."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "A cardiac output calculation with new numbers each time.",
+                "question": "A heart beats {hr} times a minute with a stroke volume of {sv} cm³. Calculate the cardiac output in cm³ per minute.",
+                "variables": [
+                  {
+                    "id": "hr",
+                    "min": 55,
+                    "max": 180,
+                    "step": 5
+                  },
+                  {
+                    "id": "sv",
+                    "min": 60,
+                    "max": 130,
+                    "step": 5
+                  }
+                ],
+                "answer": {
+                  "formula": "hr * sv",
+                  "unit": "cm³ per minute",
+                  "decimals": 0
+                },
+                "working": [
+                  "Cardiac output = heart rate × stroke volume",
+                  "= {hr} × {sv} = {answer} cm³ per minute"
+                ]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "A higher cardiac output delivers more oxygenated blood to the muscles for **aerobic respiration**, and carries CO₂ away faster."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which part of the brain controls breathing rate?",
+              "options": [
+                "The ventilation centre in the medulla",
+                "The SAN",
+                "The cerebrum"
+              ],
+              "answer": 0,
+              "right": "Right. It sits beside the cardiovascular control centre.",
+              "wrong": "Not quite. Both breathing and heart rate are controlled in the same part of the brain."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 8.3.4"]
+      "spec_codes": [
+        "CAIE 8.3.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "ef565a6b-fae0-4dd1-b2a9-7bd706232694",
+        "source": "CAMBRIDGE mar 2025, Paper 22, Q3(c)",
+        "question": "The rate and rhythm of the heartbeat are controlled by an area of specialised muscle tissue in the wall of the right atrium, called the sinoatrial node.\n\n**Describe the sequence of events that control contraction of the ventricles during the cardiac cycle.**",
+        "marks": 3,
+        "think": [
+          "The question gives you the SAN, so start where the wave leaves the atria.",
+          "Say what the AVN does and why that matters.",
+          "Follow the wave to the ventricles and say how they contract."
+        ],
+        "answer_points": [
+          "Impulses reach the **AVN**, which passes them on after a **short delay**.",
+          "The delay lets the **atria finish contracting** and the ventricles fill.",
+          "The AVN sends impulses down the **bundle of His** and **Purkyne fibres** to the apex.",
+          "The ventricles contract **together**, from the apex upwards."
+        ],
+        "tip": "Any three score. Don't spend your answer on the SAN: the question has already given it."
+      }
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "3ec08567-ce91-4f2f-85c5-46e538e31635",
       "633e5408-ae53-433f-9f1a-1912d2c9df19",
@@ -305,6 +945,13 @@
       "c06e8911-3254-4139-84cb-23ba78a489fe",
       "96ba891e-e456-4f2c-a9fb-0e52d24b9d82"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "0a3a27c4-dab8-4609-a3fa-2772cf562faf",
+      "a81fb864-f2a8-40eb-97eb-a7f5486f1dfe",
+      "9fa48c01-56a8-4e39-96d4-4e15c6b403d2",
+      "ef565a6b-fae0-4dd1-b2a9-7bd706232694"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

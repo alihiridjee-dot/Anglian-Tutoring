@@ -6,22 +6,51 @@
   "key_idea": "Simple harmonic motion happens when the acceleration is proportional to the displacement from a fixed point and always points back towards it. Displacement, velocity and acceleration then all vary as sine or cosine waves.",
   "sections": [
     {
-      "heading": "Describing an oscillation",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section gives the words and equations used for any repeating back-and-forth motion."
+          "text": "A mass on a spring, a pendulum and a floating object pushed down all move back and forth about a centre. When the pull back to the centre grows in step with the distance away, the motion is simple harmonic. It has its own equations."
+        },
+        {
+          "type": "analogy",
+          "text": "Shine a light from the side at a peg on a turning wheel. The peg goes round a circle, but its shadow on the wall just moves up and down. That shadow moves in simple harmonic motion.",
+          "map": [
+            {
+              "emoji": "🎡",
+              "lead": "The wheel's angular speed",
+              "text": "is the **angular frequency** ω."
+            },
+            {
+              "emoji": "📏",
+              "lead": "The wheel's radius",
+              "text": "is the **amplitude**: the shadow never goes further than that."
+            },
+            {
+              "emoji": "🌑",
+              "lead": "The shadow's height",
+              "text": "is the **displacement** x. It is fastest as it crosses the middle."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Displacement, x",
-              "meaning": "The distance and direction of the object from its equilibrium position."
+              "meaning": "The distance and direction from the equilibrium position."
             },
             {
               "term": "Amplitude, A",
-              "meaning": "The maximum displacement from the equilibrium position."
+              "meaning": "The maximum displacement: half the distance between the two extreme positions."
             },
             {
               "term": "Period, T",
@@ -33,18 +62,39 @@
             },
             {
               "term": "Angular frequency, ω",
-              "meaning": "2π times the frequency; the rate of change of phase angle, in rad/s."
-            },
-            {
-              "term": "Phase difference",
-              "meaning": "How far one oscillation is ahead of or behind another, as a fraction of a cycle or an angle in radians."
+              "meaning": "2π times the frequency, in rad s⁻¹."
             }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "An object swings between two points 12 cm apart. What is its amplitude?",
+          "options": [
+            "6 cm",
+            "12 cm",
+            "24 cm"
+          ],
+          "answer": 0,
+          "right": "Right. The amplitude is measured from the centre to one end.",
+          "wrong": "Not quite. Where is the equilibrium position?"
+        }
+      ]
+    },
+    {
+      "heading": "Period, frequency and phase",
+      "stop": {
+        "emoji": "🕰️",
+        "word": "Period and phase"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop links the three ways of saying how fast something oscillates, and how to compare two oscillations."
+        },
+        {
           "type": "equation",
           "label": "Period, frequency and angular frequency",
-          "formula": "T = 1 / f = 2π / ω",
+          "formula": "T = 1 ÷ f = 2π ÷ ω",
           "arrows": [
             {
               "point": "T",
@@ -56,34 +106,71 @@
             },
             {
               "point": "ω",
-              "label": "Angular frequency (rad/s)"
+              "label": "Angular frequency (rad s⁻¹)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Two oscillations in step have a phase difference of 0.",
-            "Two oscillations exactly opposite have a phase difference of π rad (180°), called antiphase.",
-            "A phase difference of 2π rad is one whole cycle, which looks the same as 0."
+            "A pendulum oscillates at **0.40 Hz**. Find T and ω.",
+            "T = 1 ÷ 0.40 = 2.5 s",
+            "ω = 2πf = 2π × 0.40 = 2.51 rad s⁻¹"
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Phase difference"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Amplitude is the maximum displacement from equilibrium.",
-            "T = 1 / f and ω = 2πf.",
-            "Phase difference is measured in radians, with 2π equal to one cycle."
+            {
+              "emoji": "👯",
+              "lead": "Phase difference",
+              "text": "says how far one oscillation is ahead of another, as an angle. One whole cycle is **2π rad**."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "In phase:",
+              "text": "a difference of 0 (or 2π). They move together."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "In antiphase:",
+              "text": "a difference of **π rad**. One is at the top as the other is at the bottom."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "From a time lag:",
+              "text": "phase difference = 2π × (time lag ÷ T)."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "One oscillator is a quarter of a period behind another. What is the phase difference?",
+          "options": [
+            "π ÷ 2 rad",
+            "π rad",
+            "2π rad"
+          ],
+          "answer": 0,
+          "right": "Right. A quarter of 2π is π ÷ 2.",
+          "wrong": "Not quite. A whole period is 2π rad."
         }
       ]
     },
     {
       "heading": "The condition for SHM",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Pulled back to centre"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An oscillator is in simple harmonic motion (SHM) only when one condition is met."
+          "text": "Simple harmonic motion (SHM) has one defining condition. This stop gives it and shows how to test a motion against it."
         },
         {
           "type": "equation",
@@ -92,54 +179,106 @@
           "arrows": [
             {
               "point": "a",
-              "label": "Acceleration (m/s²)"
+              "label": "Acceleration (m s⁻²)"
             },
             {
               "point": "−",
-              "label": "a is opposite to x, towards equilibrium"
+              "label": "a is opposite to x"
             },
             {
-              "point": "ω",
-              "label": "Angular frequency (rad/s)"
+              "point": "ω²",
+              "label": "A constant: ω squared"
             },
             {
               "point": "x",
-              "label": "Displacement from equilibrium (m)"
+              "label": "Displacement (m)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The acceleration is **proportional to the displacement**.",
-            "The acceleration is zero at the centre and largest at the ends.",
-            "ω² is the constant of proportionality, so ω fixes the period: T = 2π / ω."
+            {
+              "emoji": "📐",
+              "lead": "Proportional:",
+              "text": "the acceleration is **proportional to the displacement**."
+            },
+            {
+              "emoji": "↩️",
+              "lead": "Opposite:",
+              "text": "it is always directed **towards the equilibrium position**, opposite to x."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "So a = 0 at the centre",
+              "text": "and is largest at the ends."
+            },
+            {
+              "emoji": "⏳",
+              "lead": "Isochronous:",
+              "text": "ω is fixed by the system, so the period does not depend on the amplitude."
+            }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Because the period depends only on ω, it does not depend on the amplitude. An oscillator with this property is called isochronous."
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find the force",
+              "text": "Write the resultant force on the object at displacement x."
+            },
+            {
+              "lead": "Divide by mass",
+              "text": "Use a = F ÷ m."
+            },
+            {
+              "lead": "Compare",
+              "text": "If you get a = −(a constant) × x, it is SHM, and that constant is ω².",
+              "why": "The minus sign must be explained: the force points back towards equilibrium."
+            }
+          ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "SHM: a ∝ −x, written a = −ω²x.",
-            "The acceleration always points to the equilibrium position.",
-            "The period does not depend on the amplitude."
+            "An oscillator has acceleration **2.0 m s⁻²** at a displacement of 0.050 m. Find its frequency.",
+            "ω² = a ÷ x = 2.0 ÷ 0.050 = 40 s⁻²",
+            "ω = √40 = 6.32 rad s⁻¹",
+            "f = ω ÷ 2π = **1.01 Hz**"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes want both parts: acceleration **proportional to displacement**, and **in the opposite direction** to it (or towards a fixed point). One alone earns one mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "An oscillator obeys a = −50x. What is its angular frequency?",
+          "options": [
+            "7.1 rad s⁻¹",
+            "50 rad s⁻¹",
+            "2500 rad s⁻¹"
+          ],
+          "answer": 0,
+          "right": "Right. ω² = 50, so ω = √50.",
+          "wrong": "Not quite. The number in front of x is ω², not ω."
         }
       ]
     },
     {
       "heading": "Displacement, velocity and acceleration",
+      "stop": {
+        "emoji": "🏃",
+        "word": "Where and how fast"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The equation a = −ω²x has sine and cosine solutions. Which one you use depends on where the object is at t = 0."
+          "text": "The equation a = −ω²x has sine and cosine solutions. Which you use depends on where the object is when you start the clock."
         },
         {
           "type": "equation",
-          "label": "Displacement, starting from maximum displacement",
+          "label": "Starting at maximum displacement",
           "formula": "x = A cos ωt",
           "arrows": [
             {
@@ -157,32 +296,33 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "If the timing starts at the equilibrium position, the solution is x = A sin ωt instead. Differentiating x = A cos ωt gives the other two."
-        },
-        {
-          "type": "equation",
-          "label": "Velocity and acceleration against time",
-          "formula": "v = −Aω sin ωt     a = −Aω² cos ωt",
-          "arrows": [
+          "type": "rows",
+          "items": [
             {
-              "point": "v",
-              "label": "Velocity (m/s)"
+              "emoji": "⬆️",
+              "lead": "From an end:",
+              "text": "x = A cos ωt, v = −Aω sin ωt, a = −Aω² cos ωt."
             },
             {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
+              "emoji": "🎯",
+              "lead": "From the centre:",
+              "text": "x = A sin ωt and v = Aω cos ωt."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "Calculator",
+              "text": "in **radians**: ωt is an angle in rad."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Velocity at a given displacement",
+          "label": "Velocity at a displacement",
           "formula": "v = ±ω√(A² − x²)",
           "arrows": [
             {
               "point": "v",
-              "label": "Speed at displacement x (m/s)"
+              "label": "Velocity (m s⁻¹)"
             },
             {
               "point": "±",
@@ -191,20 +331,92 @@
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "At the centre (x = 0) the speed is greatest: **maximum speed = ωA**.",
-            "At the ends (x = ±A) the speed is zero.",
-            "At the ends the acceleration is greatest: **maximum acceleration = ω²A**.",
-            "At the centre the acceleration is zero."
+            {
+              "emoji": "💨",
+              "lead": "Maximum speed = ωA,",
+              "text": "at the centre, where x = 0."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Speed is zero",
+              "text": "at the ends, where x = ±A."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "Maximum acceleration = ω²A,",
+              "text": "at the ends."
+            },
+            {
+              "emoji": "🔎",
+              "lead": "Reading an equation:",
+              "text": "if v = ±p√(q − x²), then ω = p and the amplitude is √q."
+            },
+            {
+              "emoji": "⏲️",
+              "lead": "End to centre",
+              "text": "takes a quarter of a period, T ÷ 4."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An oscillator has A = 0.040 m and **ω = 5.0 rad s⁻¹**. Find the maximum speed, the speed at x = 0.024 m and the maximum acceleration.",
+            "Maximum speed = ωA = 5.0 × 0.040 = 0.20 m s⁻¹",
+            "A² − x² = 0.0016 − 0.000576 = 0.001024 m², whose root is 0.032 m",
+            "v = 5.0 × 0.032 = 0.16 m s⁻¹",
+            "Maximum acceleration = ω²A = 25 × 0.040 = 1.0 m s⁻²"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "slider",
+            "alt": "Set the amplitude and frequency and see the maximum speed and maximum acceleration.",
+            "inputs": [
+              {
+                "id": "A",
+                "label": "Amplitude",
+                "unit": "cm",
+                "min": 1,
+                "max": 10,
+                "step": 0.5,
+                "value": 4
+              },
+              {
+                "id": "f",
+                "label": "Frequency",
+                "unit": "Hz",
+                "min": 0.2,
+                "max": 5,
+                "step": 0.1,
+                "value": 1.2
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Maximum speed",
+                "unit": "m s⁻¹",
+                "formula": "2 * 3.14159265 * f * A / 100",
+                "decimals": 3
+              },
+              {
+                "label": "Maximum acceleration",
+                "unit": "m s⁻²",
+                "formula": "(2 * 3.14159265 * f) ^ 2 * A / 100",
+                "decimals": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Find the speed of an oscillator at a given displacement using v = ω√(A² − x²).",
-            "question": "An oscillator has amplitude {A} m and angular frequency {w} rad/s. Calculate its speed when its displacement is {x} m.",
+            "alt": "Find the speed of an oscillator at a given displacement using v = ω√(A² − x²).",
+            "question": "An oscillator has amplitude {A} m and angular frequency {w} rad s⁻¹. Calculate its speed when its displacement is {x} m.",
             "variables": [
               {
                 "id": "A",
@@ -227,154 +439,482 @@
             ],
             "answer": {
               "formula": "w * sqrt(A * A - x * x)",
-              "unit": "m/s",
-              "decimals": 3
+              "unit": "m s⁻¹",
+              "decimals": 3,
+              "tolerance_percent": 1
             },
-            "working": ["v = ω√(A² − x²)", "v = {w} × √({A}² − {x}²)", "v = {answer} m/s"]
+            "working": [
+              "v = ω√(A² − x²)",
+              "v = {w} × √({A}² − {x}²)",
+              "v = {answer} m s⁻¹"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "x = A cos ωt from maximum displacement; x = A sin ωt from equilibrium.",
-            "v = ±ω√(A² − x²), with maximum speed ωA at the centre.",
-            "Maximum acceleration is ω²A, at the ends."
+            {
+              "wrong": "Calculator in degrees for cos ωt",
+              "right": "Switch to radians"
+            },
+            {
+              "wrong": "Using the end-to-end distance as A",
+              "right": "Halve it"
+            },
+            {
+              "wrong": "Using ω for maximum acceleration",
+              "right": "It is ω²A"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where is an oscillator's speed greatest?",
+          "options": [
+            "At the equilibrium position",
+            "At maximum displacement",
+            "Halfway to an end"
+          ],
+          "answer": 0,
+          "right": "Right. At x = 0, v = ωA.",
+          "wrong": "Not quite. Put x = 0 into v = ±ω√(A² − x²)."
         }
       ]
     },
     {
       "heading": "Graphs of SHM",
+      "stop": {
+        "emoji": "〰️",
+        "word": "Read the curves"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The three graphs against time are linked by gradients. Each is a sine or cosine curve with the same period."
+          "text": "Exam questions give SHM as graphs against time. The three graphs are linked by their gradients."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Displacement against time",
+            "alt": "A displacement–time graph for an oscillator with amplitude 3.0 cm and period 2.0 s, starting at +3.0 cm. It crosses zero at 0.5 s and 1.5 s and reaches −3.0 cm at 1.0 s.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 2,
+                "step": 0.5
+              },
+              "y": {
+                "title": "displacement in cm",
+                "min": -3,
+                "max": 3,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "x",
+                  "points": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      0.25,
+                      2.12
+                    ],
+                    [
+                      0.5,
+                      0
+                    ],
+                    [
+                      0.75,
+                      -2.12
+                    ],
+                    [
+                      1,
+                      -3
+                    ],
+                    [
+                      1.25,
+                      -2.12
+                    ],
+                    [
+                      1.5,
+                      0
+                    ],
+                    [
+                      1.75,
+                      2.12
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "From the graph: A = **3.0 cm** and T = 2.0 s.",
+            "ω = 2π ÷ T = 3.14 rad s⁻¹",
+            "Maximum speed = ωA = 3.14 × 0.030 = 0.0942 m s⁻¹, where the graph crosses zero"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "Displacement, velocity and acceleration of an oscillator against time over one period, starting from maximum displacement. Velocity is a quarter of a cycle ahead of displacement, and acceleration is opposite to displacement.",
+            "alt": "Displacement, velocity and acceleration against time over one period, starting from maximum displacement. Velocity is a quarter of a cycle ahead of displacement, and acceleration is in antiphase with displacement.",
             "x": {
               "label": "Time",
               "unit": "s",
               "min": 0,
-              "max": 4,
-              "ticks": [0, 1, 2, 3, 4]
+              "max": 2,
+              "ticks": [
+                0,
+                0.5,
+                1,
+                1.5,
+                2
+              ]
             },
             "y": {
-              "label": "Value (shape only)",
+              "label": "Value",
               "zero": 0.5
             },
             "series": [
               {
                 "name": "Displacement",
                 "points": [
-                  [0, 1],
-                  [0.5, 0.85],
-                  [1, 0.5],
-                  [1.5, 0.15],
-                  [2, 0],
-                  [2.5, 0.15],
-                  [3, 0.5],
-                  [3.5, 0.85],
-                  [4, 1]
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0.25,
+                    0.85
+                  ],
+                  [
+                    0.5,
+                    0.5
+                  ],
+                  [
+                    0.75,
+                    0.15
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1.25,
+                    0.15
+                  ],
+                  [
+                    1.5,
+                    0.5
+                  ],
+                  [
+                    1.75,
+                    0.85
+                  ],
+                  [
+                    2,
+                    1
+                  ]
                 ]
               },
               {
                 "name": "Velocity",
                 "points": [
-                  [0, 0.5],
-                  [0.5, 0.15],
-                  [1, 0],
-                  [1.5, 0.15],
-                  [2, 0.5],
-                  [2.5, 0.85],
-                  [3, 1],
-                  [3.5, 0.85],
-                  [4, 0.5]
+                  [
+                    0,
+                    0.5
+                  ],
+                  [
+                    0.25,
+                    0.15
+                  ],
+                  [
+                    0.5,
+                    0
+                  ],
+                  [
+                    0.75,
+                    0.15
+                  ],
+                  [
+                    1,
+                    0.5
+                  ],
+                  [
+                    1.25,
+                    0.85
+                  ],
+                  [
+                    1.5,
+                    1
+                  ],
+                  [
+                    1.75,
+                    0.85
+                  ],
+                  [
+                    2,
+                    0.5
+                  ]
                 ]
               },
               {
                 "name": "Acceleration",
                 "points": [
-                  [0, 0],
-                  [0.5, 0.15],
-                  [1, 0.5],
-                  [1.5, 0.85],
-                  [2, 1],
-                  [2.5, 0.85],
-                  [3, 0.5],
-                  [3.5, 0.15],
-                  [4, 0]
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.25,
+                    0.15
+                  ],
+                  [
+                    0.5,
+                    0.5
+                  ],
+                  [
+                    0.75,
+                    0.85
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1.25,
+                    0.85
+                  ],
+                  [
+                    1.5,
+                    0.5
+                  ],
+                  [
+                    1.75,
+                    0.15
+                  ],
+                  [
+                    2,
+                    0
+                  ]
                 ]
               }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The gradient of the displacement–time graph is the velocity.",
-            "The gradient of the velocity–time graph is the acceleration.",
-            "Velocity is greatest where displacement is zero, and zero where displacement is at a maximum.",
-            "Acceleration is always opposite to displacement: when one is at a peak the other is at a trough.",
-            "Velocity leads displacement by a quarter of a cycle (π/2 rad). Acceleration is in antiphase with displacement."
+            {
+              "emoji": "📈",
+              "lead": "Gradient of x–t",
+              "text": "is the velocity. Gradient of v–t is the acceleration."
+            },
+            {
+              "emoji": "🔝",
+              "lead": "At a peak of x,",
+              "text": "the gradient is zero, so v = 0, and a is at its most negative."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Velocity leads displacement",
+              "text": "by a quarter of a cycle, π ÷ 2 rad."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Acceleration is in antiphase",
+              "text": "with displacement: one peaks as the other troughs."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "On a displacement–time graph of SHM, where is the velocity zero?",
+          "options": [
+            "At the peaks and troughs",
+            "Where the curve crosses zero",
+            "Nowhere"
+          ],
+          "answer": 0,
+          "right": "Right. The gradient is zero there.",
+          "wrong": "Not quite. Velocity is the gradient. Where is the curve flat?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring the period",
+      "stop": {
+        "emoji": "⏱️",
+        "word": "Time many swings"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Practical work finds the period of an oscillator, such as a mass on a spring or a pendulum. This stop shows how to time it well."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Gradient of x–t is v; gradient of v–t is a.",
-            "Velocity peaks where x = 0.",
-            "Acceleration is in antiphase with displacement."
+            {
+              "lead": "Start",
+              "text": "Displace the mass a small distance, release it, and let the motion settle before timing."
+            },
+            {
+              "lead": "Mark the centre",
+              "text": "Put a fiducial marker at the equilibrium position and time from there.",
+              "why": "The mass moves fastest at the centre, so the moment it passes is sharpest and reaction time matters least."
+            },
+            {
+              "lead": "Time many",
+              "text": "Time 10 or more complete oscillations and divide by the number.",
+              "why": "The reaction-time error becomes a small fraction of a long time."
+            },
+            {
+              "lead": "Repeat",
+              "text": "Repeat and take a mean."
+            },
+            {
+              "lead": "Check",
+              "text": "Repeat with a different amplitude: for SHM the period should not change."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The same oscillator is released from twice the amplitude. What happens to its period?",
+          "options": [
+            "It stays the same",
+            "It doubles",
+            "It halves"
+          ],
+          "answer": 0,
+          "right": "Right. SHM is isochronous: the period does not depend on the amplitude.",
+          "wrong": "Not quite. Which quantities fix ω in a = −ω²x?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the two conditions that must be met for an object to be in simple harmonic motion.",
-      "a": "The acceleration is proportional to the displacement from a fixed point, and is directed towards that point (opposite in direction to the displacement).",
-      "marks": 2
+      "q": "State what the minus sign in a = −ω²x tells you about the motion.",
+      "a": "The acceleration is always in the opposite direction to the displacement, so it points towards the equilibrium position.",
+      "marks": 1,
+      "points": [
+        "Acceleration is **opposite to displacement**, towards equilibrium"
+      ]
     },
     {
-      "q": "An oscillator has a frequency of 2.5 Hz and an amplitude of 0.060 m. Calculate its maximum speed and its maximum acceleration.",
-      "a": "ω = 2π × 2.5 = 15.7 rad/s. Maximum speed = ωA = 15.7 × 0.060 = 0.94 m/s. Maximum acceleration = ω²A = 15.7² × 0.060 = 15 m/s².",
-      "marks": 4
+      "q": "An oscillator has a frequency of 1.6 Hz and an amplitude of 0.025 m. Calculate its maximum speed and its maximum acceleration.",
+      "a": "ω = 2π × 1.6 = 10.05 rad s⁻¹. Maximum speed = ωA = 0.25 m s⁻¹. Maximum acceleration = ω²A = 2.5 m s⁻².",
+      "marks": 3,
+      "points": [
+        "ω = 2πf = 10.05 rad s⁻¹",
+        "Maximum speed = ωA = **0.25 m s⁻¹**",
+        "Maximum acceleration = ω²A = **2.5 m s⁻²**"
+      ]
     },
     {
-      "q": "Describe how the velocity of an oscillator is found from its displacement–time graph, and state where the velocity is zero.",
-      "a": "The velocity is the gradient of the graph at that time. It is zero at the peaks and troughs, where the displacement is at its maximum (the gradient is zero).",
-      "marks": 2
+      "q": "An oscillator in SHM has a period of 0.80 s. Calculate the size of its acceleration when its displacement is 1.5 cm.",
+      "a": "ω = 2π ÷ 0.80 = 7.85 rad s⁻¹. a = ω²x = 61.7 × 0.015 = 0.93 m s⁻².",
+      "marks": 2,
+      "points": [
+        "ω = 2π ÷ T = 7.85 rad s⁻¹",
+        "a = ω²x = **0.93 m s⁻²**"
+      ]
+    },
+    {
+      "q": "Explain why an oscillator in SHM moves fastest as it passes through its equilibrium position.",
+      "a": "The acceleration always points towards equilibrium, so the object speeds up all the way in. At equilibrium the acceleration is zero, so it stops speeding up: its speed is greatest there.",
+      "marks": 2,
+      "points": [
+        "Acceleration is towards equilibrium, so it **speeds up** on the way in",
+        "At x = 0 the **acceleration is zero**, so the speed is at its maximum"
+      ]
+    },
+    {
+      "q": "On a velocity–time graph of SHM, how do you find the acceleration, and where is it zero?",
+      "a": "The acceleration is the gradient of the velocity–time graph. It is zero where the velocity is at a maximum or minimum, where the graph is flat.",
+      "marks": 2,
+      "points": [
+        "Acceleration = **gradient** of v–t",
+        "Zero where v is at a **peak or trough**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.6.1.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "State the condition as a ∝ −x, and the defining equation a = −ω²x.",
-                "Use x = A cos ωt and v = ±ω√(A² − x²).",
-                "Know that the v–t graph comes from the gradient of the x–t graph, and the a–t graph from the gradient of the v–t graph."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.6.1.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "ea6a495d-6cd5-423c-bd11-808a3962bfd6",
+        "source": "AQA jun 2023, Paper 1, Q06.2",
+        "question": "A pencil is weighted with a thin coil of wire and floats upright in equilibrium in water. The length of the pencil that is submerged is l.\n\nThe pencil is pushed down and released. It then oscillates vertically with simple harmonic motion about the equilibrium position. The time period T of the vertical oscillations is given by\n\nT = 2π√(l ÷ g)\n\nThe measured value of l is 85 mm. The pencil is pushed down 5.0 mm and released.\n\n**Calculate the maximum acceleration of the pencil.**",
+        "marks": 2,
+        "think": [
+          "Compare T = 2π√(l ÷ g) with T = 2π ÷ ω to find ω.",
+          "The 5.0 mm push is the amplitude.",
+          "Maximum acceleration = ω²A."
+        ],
+        "answer_points": [
+          "T = 2π ÷ ω, so ω = √(g ÷ l) = 10.74 rad s⁻¹",
+          "Maximum acceleration = ω²A = (9.81 ÷ 0.085) × 0.0050 = **0.58 m s⁻²**"
+        ],
+        "tip": "ω² is simply g ÷ l here, so there is no need to find T first. Put l and the amplitude in metres."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 13.181", "EDEX 13.182", "EDEX 13.183", "EDEX 13.184", "EDEX 13.185"],
+      "spec_codes": [
+        "EDEX 13.181",
+        "EDEX 13.182",
+        "EDEX 13.183",
+        "EDEX 13.184",
+        "EDEX 13.185"
+      ],
+      "worked_example": {
+        "exemplar_id": "2d809a25-a807-4d29-b277-95319a44026f",
+        "source": "EDEXCEL jun 2024, Paper 2, Q16(b)(i)",
+        "question": "On the International Space Station, astronauts measure their mass using a Body Mass Measurement Device. It is a large spring attached to the floor, with a platform and handles attached to the spring. The astronaut holds on to the platform, the spring is released, and the astronaut and platform oscillate with simple harmonic motion.\n\nThe frequency of oscillation was 0.34 Hz. The distance between the upper and lower points of the first oscillation is 0.29 m.\n\n**Calculate the magnitude of the maximum acceleration of the astronaut.**",
+        "marks": 4,
+        "think": [
+          "The amplitude is half the distance between the extreme points.",
+          "Find ω = 2πf.",
+          "Maximum acceleration = ω²A."
+        ],
+        "answer_points": [
+          "Amplitude = 0.29 ÷ 2 = 0.145 m",
+          "ω = 2πf = 2π × 0.34 = 2.14 rad s⁻¹",
+          "Maximum acceleration = ω²A",
+          "= **0.66 m s⁻²**"
+        ],
+        "tip": "One mark is just for the amplitude: 0.145 m, not 0.29 m."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Springs and pendulums",
+          "stop": {
+            "emoji": "🌀",
+            "word": "Force gives the period"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course states the SHM condition as a force, and uses the periods of two standard oscillators."
+            },
             {
               "type": "equation",
               "label": "Force condition for SHM",
@@ -386,7 +926,7 @@
                 },
                 {
                   "point": "k",
-                  "label": "Constant (N/m)"
+                  "label": "Constant, e.g. spring constant (N m⁻¹)"
                 },
                 {
                   "point": "x",
@@ -395,31 +935,173 @@
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A restoring force proportional to displacement and directed towards equilibrium gives SHM. With F = ma, this gives a = −(k/m)x, so ω² = k/m.",
-                "To identify SHM in a situation, check that the resultant force is proportional to displacement and acts towards the equilibrium position.",
-                "Use T = 2π√(m/k) for a mass on a spring and T = 2π√(l/g) for a simple pendulum."
+                {
+                  "emoji": "🔍",
+                  "lead": "To spot SHM,",
+                  "text": "check the resultant force is proportional to displacement and acts towards equilibrium."
+                },
+                {
+                  "emoji": "➗",
+                  "lead": "With F = ma,",
+                  "text": "a = −(k ÷ m)x, so ω² = k ÷ m."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Mass on a spring",
+              "formula": "T = 2π√(m ÷ k)",
+              "arrows": [
+                {
+                  "point": "m",
+                  "label": "Oscillating mass (kg)"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Simple pendulum (small swings)",
+              "formula": "T = 2π√(l ÷ g)",
+              "arrows": [
+                {
+                  "point": "l",
+                  "label": "Pendulum length (m)"
+                },
+                {
+                  "point": "g",
+                  "label": "Free-fall acceleration (m s⁻²)"
+                }
+              ],
+              "where": [
+                "g = 9.81 m s⁻² near the Earth."
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **0.25 kg** mass hangs on a spring with k = 40 N m⁻¹. Find T.",
+                "T = 2π√(0.25 ÷ 40) = 2π × 0.0791 = 0.497 s",
+                "A pendulum of length 0.60 m: T = 2π√(0.60 ÷ 9.81) = **1.55 s**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the period of a mass oscillating on a spring.",
+                "question": "A mass of {m} kg oscillates on a spring of spring constant {k} N m⁻¹. Calculate the period.",
+                "variables": [
+                  {
+                    "id": "m",
+                    "min": 0.1,
+                    "max": 1.0,
+                    "step": 0.05
+                  },
+                  {
+                    "id": "k",
+                    "min": 10,
+                    "max": 100,
+                    "step": 5
+                  }
+                ],
+                "answer": {
+                  "formula": "2 * 3.14159265 * sqrt(m / k)",
+                  "unit": "s",
+                  "decimals": 2,
+                  "tolerance_percent": 2
+                },
+                "working": [
+                  "T = 2π√(m ÷ k)",
+                  "T = 2π√({m} ÷ {k})",
+                  "T = {answer} s"
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "The mass on a spring is made four times bigger. What happens to the period?",
+              "options": [
+                "It doubles",
+                "It is four times bigger",
+                "It halves"
+              ],
+              "answer": 0,
+              "right": "Right. T depends on √m, and √4 = 2.",
+              "wrong": "Not quite. Look at the square root in T = 2π√(m ÷ k)."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 17.1.1", "CAIE 17.1.2", "CAIE 17.1.3", "CAIE 17.1.4", "CAIE 17.1.5"],
+      "spec_codes": [
+        "CAIE 17.1.1",
+        "CAIE 17.1.2",
+        "CAIE 17.1.3",
+        "CAIE 17.1.4",
+        "CAIE 17.1.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "bf1496c2-8918-4d8e-b93b-c399bc76052e",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q4(a)(iii)",
+        "question": "A small steel sphere is oscillating vertically on the end of a spring. The velocity v of the sphere varies with displacement x from its equilibrium position according to\n\nv = ± 9.7 √(11.6 − x²)\n\nwhere v is in cm s⁻¹ and x is in cm.\n\n**Calculate the maximum acceleration a₀ of the sphere.**",
+        "marks": 2,
+        "think": [
+          "Compare with v = ±ω√(x₀² − x²): ω = 9.7 rad s⁻¹.",
+          "x₀² = 11.6 cm², so x₀ = 3.4 cm.",
+          "a₀ = ω²x₀, with x₀ in metres."
+        ],
+        "answer_points": [
+          "a₀ = ω²x₀",
+          "= 9.7² × 3.4 × 10⁻² = **3.2 m s⁻²**"
+        ],
+        "tip": "11.6 is x₀², not x₀: take its square root, then change cm to m."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Your course's symbols",
+          "stop": {
+            "emoji": "🔣",
+            "word": "x nought, v nought"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course writes the amplitude as x₀ and the maximum speed as v₀, and starts the clock at the centre."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The amplitude is written x₀, so the solution is x = x₀ sin ωt.",
-                "The velocity is v = v₀ cos ωt, where v₀ = ωx₀ is the maximum speed.",
-                "Also use v = ±ω√(x₀² − x²).",
-                "Phase difference is part of the vocabulary: use it to compare two oscillators, or an oscillator and a driver."
+                {
+                  "emoji": "📍",
+                  "lead": "Displacement:",
+                  "text": "x = x₀ sin ωt."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "Velocity:",
+                  "text": "v = v₀ cos ωt, where v₀ = ωx₀."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "At a displacement:",
+                  "text": "v = ±ω√(x₀² − x²)."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "At t = 0, what are x and v for x = x₀ sin ωt?",
+              "options": [
+                "x = 0 and v = v₀",
+                "x = x₀ and v = 0",
+                "x = 0 and v = 0"
+              ],
+              "answer": 0,
+              "right": "Right. The clock starts as it crosses the centre at top speed.",
+              "wrong": "Not quite. Put t = 0 into sin and cos."
             }
           ]
         }
@@ -435,53 +1117,30 @@
         "OCR 5.3.1f",
         "OCR 5.3.1g"
       ],
-      "extra": [
-        {
-          "heading": "Finding the period of an oscillator",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You must know how to measure the period or frequency of a simple harmonic oscillator, such as a mass on a spring or a pendulum."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Set up",
-                  "text": "Displace the mass a small distance and release it. Place a fiducial marker at the centre of the oscillation."
-                },
-                {
-                  "lead": "Time",
-                  "text": "Time 10 or more complete oscillations, starting and stopping as the mass passes the marker."
-                },
-                {
-                  "lead": "Divide",
-                  "text": "Divide by the number of oscillations to get T. Repeat and find a mean."
-                },
-                {
-                  "lead": "Check",
-                  "text": "Repeat with a different amplitude. The period should not change."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Timing from the centre is more precise because the mass moves fastest there.",
-                "Timing many oscillations reduces the percentage uncertainty from reaction time."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "9b0a2aec-0dec-43c9-bd74-7999deef9c51",
+        "source": "OCR nov 2021, Paper 1, Q21(a)",
+        "question": "One end of a spring is fixed to a support. A toy car, which is on a smooth horizontal track, is pushed against the free end of the spring. The spring compresses. The car is then released. The car accelerates to the right until the spring returns back to its original length.\n\nThe car moves with simple harmonic motion as the spring returns to its original length. The acceleration of the car is given by the expression a = −(k ÷ m)x, where m is the mass of the car, k is the force constant of the spring and x is the compression of the spring.\n\nUse the data below to calculate the time t it takes for the spring to return to its original length after the car is released.\n\n• mass of car m = 80 g\n• force constant k of the spring = 60 N m⁻¹\n\n**Calculate the time t.**",
+        "marks": 4,
+        "think": [
+          "Compare a = −(k ÷ m)x with a = −ω²x.",
+          "Find T = 2π ÷ ω.",
+          "From full compression to natural length is a quarter of a cycle."
+        ],
+        "answer_points": [
+          "ω² = k ÷ m = 60 ÷ 0.080 = 750",
+          "T = 2π ÷ 27.39 = 0.2295 s",
+          "t = ¼ × 0.2295",
+          "t = **0.057 s**"
+        ],
+        "tip": "The later marks follow through from a wrong ω or T, so show each step even if unsure of the first."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "4d05954d-7f35-497d-9468-b62ff8c225dd",
       "605796e4-6a6c-4dbb-b4e8-e7f6a682a4de",
@@ -502,6 +1161,13 @@
       "dca2bebf-7fba-476e-85b4-d96fc2cb636a",
       "a7be54a3-6d6f-46cc-9c78-7d01b279b37f"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "ea6a495d-6cd5-423c-bd11-808a3962bfd6",
+      "2d809a25-a807-4d29-b277-95319a44026f",
+      "bf1496c2-8918-4d8e-b93b-c399bc76052e",
+      "9b0a2aec-0dec-43c9-bd74-7999deef9c51"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

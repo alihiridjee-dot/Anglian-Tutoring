@@ -3,42 +3,127 @@
   "concept_id": "bio-064",
   "subject": "biology",
   "title": "Metabolism",
-  "key_idea": "Metabolism is the sum of all the reactions in a cell or the body. The energy from respiration drives enzyme-controlled reactions that build large molecules from small ones. Other reactions break large molecules down into their small units.",
+  "key_idea": "Metabolism is the sum of all the reactions in a cell or the body. Enzymes build large molecules from small units, using energy from respiration, and break large molecules back down. Sugars, amino acids, fatty acids and glycerol are the small units.",
   "sections": [
     {
-      "heading": "What metabolism is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Every reaction counts" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every reaction in your cells is part of your metabolism. Respiration supplies the energy for the reactions that build new molecules."
+          "text": "Your cells are busy all the time. They build the big molecules they need, and break others down. All these reactions together are your **metabolism**."
         },
+        {
+          "type": "analogy",
+          "text": "Think of building with toy bricks.",
+          "map": [
+            { "emoji": "🧱", "lead": "The bricks:", "text": "small units, such as glucose or amino acids." },
+            { "emoji": "🏰", "lead": "The models:", "text": "large molecules, such as starch or proteins." },
+            { "emoji": "💪", "lead": "Your effort:", "text": "the energy from respiration that building needs." },
+            { "emoji": "🔧", "lead": "Taking a model apart:", "text": "breaking a large molecule back into its units." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Metabolism",
-              "meaning": "The sum of all the reactions in a cell or the body."
-            },
-            {
-              "term": "Synthesis",
-              "meaning": "Building a larger molecule from smaller ones."
-            },
-            {
-              "term": "Monomer",
-              "meaning": "A small unit that joins with others to make a larger molecule."
-            },
-            {
-              "term": "Polymer",
-              "meaning": "A large molecule made of many monomers joined together."
-            }
+            { "term": "Metabolism", "meaning": "The sum of all the reactions in a cell or the body." },
+            { "term": "Monomer", "meaning": "A small unit that can join with others like it." },
+            { "term": "Polymer", "meaning": "A large molecule made of many monomers joined in a chain." },
+            { "term": "Enzyme", "meaning": "A protein that is a **biological catalyst**: it speeds up a reaction without being used up." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "The energy transferred by respiration is used for continual, enzyme-controlled reactions that synthesise new molecules.",
-            "Respiration is itself part of metabolism.",
-            "Breaking down excess proteins to make urea for excretion is also part of metabolism."
+            "Enzymes control every metabolic reaction. Without them, the reactions would be far too slow at body temperature.",
+            "The energy transferred by respiration is used for these reactions all the time.",
+            "Respiration is itself part of metabolism."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Respiration in a muscle cell, and a cell making a protein: which is part of metabolism?",
+          "options": ["Both", "Only respiration", "Only making the protein"],
+          "answer": 0,
+          "right": "Right. Metabolism is every reaction in the body, building up and breaking down.",
+          "wrong": "Not quite. Metabolism is the sum of all the reactions."
+        }
+      ]
+    },
+    {
+      "heading": "Building big molecules",
+      "stop": { "emoji": "🏗️", "word": "Small to large" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cells join small units together to make the large molecules they need. Each joining is speeded up by enzymes."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🥔", "lead": "Glucose → starch:", "text": "the energy store in plant cells." },
+            { "emoji": "🍖", "lead": "Glucose → glycogen:", "text": "the energy store in animal cells, such as liver and muscle." },
+            { "emoji": "🌿", "lead": "Glucose → cellulose:", "text": "it strengthens plant cell walls." },
+            { "emoji": "🥚", "lead": "Amino acids → proteins:", "text": "such as enzymes, and proteins for growth and repair." },
+            { "emoji": "🧈", "lead": "Glycerol + fatty acids → lipid:", "text": "one glycerol joins to **three** fatty acids. Lipids are fats and oils." }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Starch, glycogen and cellulose are polymers of glucose (a sugar). Proteins are polymers of amino acids.",
+            "A lipid is not a polymer: it is always one glycerol and three fatty acids, never a long chain."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a large molecule to see the small units it is made from, the elements in it, and the enzyme that breaks it down.",
+            "prompt": "Pick a large molecule",
+            "result_labels": ["Made from", "Elements", "Broken down by", "Job"],
+            "options": [
+              { "label": "Starch", "results": ["Glucose", "C, H, O", "Amylase (a carbohydrase)", "Energy store in plants"] },
+              { "label": "Glycogen", "results": ["Glucose", "C, H, O", "Enzymes in liver and muscle cells", "Energy store in animals"] },
+              { "label": "Cellulose", "results": ["Glucose", "C, H, O", "Humans can't digest it", "Strengthens plant cell walls"] },
+              { "label": "Protein", "results": ["Amino acids", "C, H, O, N", "Protease", "Enzymes, growth and repair"] },
+              { "label": "Lipid", "results": ["1 glycerol + 3 fatty acids", "C, H, O", "Lipase", "Energy store, insulation"] }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A plant cell joins glucose molecules into starch. Where does the energy for this come from?",
+          "options": ["Respiration in the cell", "The starch it makes", "Digestion"],
+          "answer": 0,
+          "right": "Right. Building large molecules needs energy, and respiration transfers it.",
+          "wrong": "Not quite. Which process in every cell releases energy from glucose?"
+        }
+      ]
+    },
+    {
+      "heading": "Breaking them down",
+      "stop": { "emoji": "✂️", "word": "Large to small" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enzymes also break large molecules back into their small units. In digestion, only the small units can be absorbed into the blood."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🍞", "lead": "Carbohydrase (such as amylase):", "text": "starch → sugars (glucose)." },
+            { "emoji": "🥩", "lead": "Protease:", "text": "proteins → amino acids." },
+            { "emoji": "🧈", "lead": "Lipase:", "text": "lipids → fatty acids and glycerol." }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "The large molecule fits the enzyme's **active site**, and the bonds between its units are broken.",
+            "Each enzyme's active site fits only one kind of molecule. So amylase acts on starch, but not on proteins or lipids.",
+            "Cells then use the small units: glucose for respiration, or to build new large molecules such as proteins for growth."
           ]
         },
         {
@@ -46,198 +131,102 @@
           "diagram": {
             "kind": "sort",
             "alt": "Sort each reaction into building up molecules or breaking them down.",
-            "prompt": "Sort the reactions of metabolism",
-            "groups": ["Building up (synthesis)", "Breaking down"],
+            "prompt": "Building up or breaking down?",
+            "groups": ["Building up", "Breaking down"],
             "items": [
-              {
-                "text": "Glucose to starch",
-                "group": 0
-              },
-              {
-                "text": "Glucose to glycogen",
-                "group": 0
-              },
-              {
-                "text": "Glycerol and fatty acids to a lipid",
-                "group": 0
-              },
-              {
-                "text": "Amino acids to a protein",
-                "group": 0
-              },
-              {
-                "text": "Starch to glucose",
-                "group": 1
-              },
-              {
-                "text": "Lipid to glycerol and fatty acids",
-                "group": 1
-              },
-              {
-                "text": "Protein to amino acids",
-                "group": 1
-              },
-              {
-                "text": "Excess amino acids to urea",
-                "group": 1
-              }
+              { "text": "Glucose to starch", "group": 0 },
+              { "text": "Glucose to cellulose", "group": 0 },
+              { "text": "Glycerol and fatty acids to a lipid", "group": 0 },
+              { "text": "Amino acids to a protein", "group": 0 },
+              { "text": "Glycogen to glucose", "group": 1 },
+              { "text": "Lipid to glycerol and fatty acids", "group": 1 },
+              { "text": "Protein to amino acids", "group": 1 },
+              { "text": "Starch to sugars", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Metabolism is all the reactions in a cell or the body.",
-            "Its reactions are controlled by enzymes and use energy from respiration.",
-            "Some reactions build molecules up and others break them down."
+            { "wrong": "Lipase breaks lipids into amino acids.", "right": "Lipase gives fatty acids and glycerol. Protease gives amino acids." },
+            { "wrong": "Enzymes are used up in the reaction.", "right": "Enzymes are catalysts: they are not used up, so they work again and again." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A protease is added to egg white, which is mostly protein. What is made?",
+          "options": ["Amino acids", "Glucose", "Fatty acids and glycerol"],
+          "answer": 0,
+          "right": "Right. Proteases break proteins into their monomers, amino acids.",
+          "wrong": "Not quite. What are proteins built from?"
         }
       ]
     },
     {
-      "heading": "Building molecules",
+      "heading": "What they're made of",
+      "stop": { "emoji": "🔤", "word": "Elements inside" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cells join small molecules together to make the large molecules they need."
+          "text": "The three main food molecules are made of just a few chemical elements."
         },
         {
           "type": "table",
-          "columns": ["Product", "Made from", "Notes"],
+          "columns": ["Molecule", "Elements"],
           "rows": [
-            [
-              "Starch, glycogen and cellulose",
-              "Glucose (sugar) monomers",
-              "Starch is stored in plant cells and glycogen in animal cells. Cellulose strengthens plant cell walls."
-            ],
-            [
-              "Lipid (fat or oil)",
-              "1 glycerol and 3 fatty acids",
-              "One glycerol molecule joins to three fatty acid molecules."
-            ],
-            ["Protein", "Amino acids", "Plants make amino acids from glucose and nitrate ions."]
+            ["Carbohydrates", "Carbon, hydrogen, oxygen"],
+            ["Lipids (fats and oils)", "Carbon, hydrogen, oxygen"],
+            ["Proteins", "Carbon, hydrogen, oxygen and **nitrogen** (some also sulfur)"]
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Glucose is joined to make starch, glycogen and cellulose.",
-            "A lipid is made from 1 glycerol and 3 fatty acids.",
-            "Glucose and nitrate ions make amino acids, which are used to synthesise proteins."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Breaking molecules down",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Enzymes also break large molecules into their small units. The small units can then be absorbed into cells."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Starch is broken down to glucose by amylase, a carbohydrase. The starch fits the active site and the bonds between glucose molecules are broken.",
-            "Proteins are broken down to amino acids by protease enzymes.",
-            "Lipids are broken down by lipase to fatty acids and glycerol. The fatty acids are acidic, so the pH falls.",
-            "Glucose, amino acids, fatty acids and glycerol move into cells from the blood.",
-            "Excess amino acids are broken down to form urea, which is excreted."
+            { "emoji": "🔎", "lead": "The odd one out:", "text": "nitrogen is in proteins but not in carbohydrates or lipids." },
+            { "emoji": "🔗", "lead": "Units keep their elements:", "text": "amino acids contain nitrogen too, while glucose, glycerol and fatty acids don't." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Polymers are broken down into monomers by enzymes.",
-            "Lipase breaks lipids into fatty acids and glycerol, and the fatty acids lower the pH.",
-            "Urea is made from the breakdown of excess proteins."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Metabolic rate",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Metabolic rate is how fast the reactions of metabolism go. It is higher when the body is more active, because more respiration releases more energy."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A swimming fish has a higher metabolic rate than a resting fish, because movement needs more energy and so more respiration.",
-            "The mean metabolic rate of humans falls with age, for example from 53 to 36 kJ/m²/hour in males between 5 and 45 years old."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Percentage decrease",
-          "formula": "percentage decrease = (decrease ÷ original value) × 100",
-          "arrows": [
-            {
-              "point": "decrease",
-              "in": "(decrease",
-              "label": "Original value − new value"
-            }
-          ],
-          "where": ["original and new values in the same unit, for example kJ/m²/hour"]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "practice",
-            "alt": "Practise calculating a percentage decrease in mean metabolic rate.",
-            "question": "The mean metabolic rate of a group fell from **{a} kJ/m²/hour** to **{b} kJ/m²/hour**. Calculate the percentage decrease. Give your answer to 1 decimal place.",
-            "variables": [
-              {
-                "id": "a",
-                "min": 40,
-                "max": 50,
-                "step": 10
-              },
-              {
-                "id": "b",
-                "min": 30,
-                "max": 38,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "(a - b) / a * 100",
-              "unit": "%",
-              "decimals": 1
-            },
-            "working": [
-              "Decrease = {a} − {b}",
-              "Percentage decrease = decrease ÷ {a} × 100 = **{answer}** %"
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "More activity means more respiration, so a higher metabolic rate.",
-            "Always divide the decrease by the original value."
-          ]
+          "type": "quick-check",
+          "q": "Which two kinds of food molecule are made of exactly the same elements?",
+          "options": ["Carbohydrates and lipids", "Proteins and lipids", "Proteins and carbohydrates"],
+          "answer": 0,
+          "right": "Right. Both are just carbon, hydrogen and oxygen. Proteins add nitrogen.",
+          "wrong": "Not quite. Look down the table for the two rows that match."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is metabolism?",
-      "a": "The sum of all the reactions in a cell or the body.",
-      "marks": 1
+      "q": "Amylase is added to a protein. Explain why no amino acids are made.",
+      "a": "The protein does not fit amylase's active site, because each enzyme's active site fits only one kind of molecule. Proteins are broken down by a protease.",
+      "marks": 2,
+      "points": ["The protein does not fit amylase's **active site** (amylase breaks down starch).", "A **protease** is needed to break proteins into amino acids."]
     },
     {
-      "q": "Describe how nitrate ions are used in a plant to help it grow.",
-      "a": "Nitrate ions are used with glucose to form amino acids. The amino acids are used to synthesise proteins needed for growth.",
-      "marks": 3
+      "q": "Explain why a growing child needs amino acids in their diet.",
+      "a": "Amino acids are the monomers that are joined to make proteins. Proteins are needed for growth and repair, and to make enzymes.",
+      "marks": 2,
+      "points": ["Amino acids are joined to make **proteins**.", "Proteins are needed for **growth** (repair, enzymes)."]
     },
     {
-      "q": "Which molecules are joined to make a lipid?",
-      "a": "One molecule of glycerol and three molecules of fatty acids.",
-      "marks": 2
+      "q": "Starch is a polymer, but a lipid is not. Explain why.",
+      "a": "Starch is a long chain of many glucose monomers joined together. A lipid is always one glycerol joined to three fatty acids, not a chain of repeating units.",
+      "marks": 2,
+      "points": ["Starch: many **glucose** monomers joined in a chain.", "Lipid: one **glycerol** and three **fatty acids**, not a repeating chain."]
+    },
+    {
+      "q": "How many fatty acid molecules are needed to make 40 lipid molecules?",
+      "a": "Each lipid has 3 fatty acids. 40 × 3 = 120",
+      "marks": 1,
+      "points": ["40 × 3 = **120**"]
+    },
+    {
+      "q": "What is metabolism? Give one example of a metabolic reaction that builds a large molecule.",
+      "a": "The sum of all the reactions in a cell or the body. For example, glucose joined into starch, glycogen or cellulose; amino acids into proteins; or glycerol and fatty acids into a lipid.",
+      "marks": 2,
+      "points": ["The **sum of all the reactions** in a cell or the body.", "A correct building reaction, such as glucose → **starch**."]
     }
   ],
   "boards": {
@@ -246,145 +235,143 @@
       "worked_example": {
         "exemplar_id": "ac329d10-9ebf-4d7e-a7ba-eab99f76a15a",
         "source": "AQA jun 2019, Paper 1 (H), Q05.5",
-        "question": "Nitrate ions are essential for plants to grow.\n\nDescribe how nitrate ions are used in a plant to help the plant grow.",
+        "question": "Nitrate ions are essential for plants to grow.\n\n**Describe how nitrate ions are used in a plant to help the plant grow.**",
         "marks": 3,
-        "answer_points": [
-          "Nitrate ions are used with glucose.",
-          "To form amino acids.",
-          "The amino acids are used to synthesise proteins (needed for growth)."
+        "think": [
+          "What does a plant join nitrate ions with?",
+          "What does that make?",
+          "What are those used to build, and why does that help growth?"
         ],
-        "tip": "One mark for each step in the chain: nitrate ions and glucose, then amino acids, then proteins."
-      }
+        "answer_points": [
+          "Nitrate ions are used with **glucose**,",
+          "to form **amino acids**,",
+          "which are used to make **proteins** (needed for growth)."
+        ],
+        "tip": "One mark for each link in the chain."
+      },
+      "extra": [
+        {
+          "heading": "Nitrate, amino acids and urea",
+          "stop": { "emoji": "🌱", "word": "Nitrogen in and out" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course adds two more metabolic reactions, both about the nitrogen in amino acids."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "In a plant, glucose and nitrate ions from the soil make amino acids, which are joined into proteins.",
+                "stops": [
+                  { "emoji": "🍬", "label": "Glucose", "word": "From photosynthesis" },
+                  { "emoji": "🪨", "label": "Nitrate ions", "word": "From the soil" },
+                  { "emoji": "🔗", "label": "Amino acids", "word": "Made in the plant" },
+                  { "emoji": "🧬", "label": "Proteins", "word": "Joined up" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌱", "lead": "In plants:", "text": "nitrate ions supply the nitrogen that glucose lacks, so together they form amino acids." },
+                { "emoji": "🚽", "lead": "In animals:", "text": "excess proteins (amino acids) can't be stored. They are broken down to form **urea**, which is excreted." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A person eats more protein than they need. What happens to the extra?",
+              "options": ["It is broken down to urea and excreted", "It is stored as glycogen", "It is stored as protein in the liver"],
+              "answer": 0,
+              "right": "Right. Excess protein can't be stored, so it becomes urea.",
+              "wrong": "Not quite. Can the body store extra protein?"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "spec_codes": ["EDEX 1.12"],
       "worked_example": {
         "exemplar_id": "51b24e35-7391-463a-9a0e-d05ff1375329",
         "source": "EDEXCEL jun 2022, Paper 1 (H), Q6(b)(i)",
-        "question": "5 cm³ of milk B and 1 cm³ of lipase were added to a test tube. The pH of this mixture was pH 7.\n\nThis test tube was placed in a water bath for 10 minutes. The pH of the mixture changed from pH 7 to pH 5.\n\nExplain what caused this change in pH.",
+        "question": "5 cm³ of milk B and 1 cm³ of lipase were added to a test tube. The pH of this mixture was pH 7.\n\nThis test tube was placed in a water bath for 10 minutes. The pH of the mixture changed from pH 7 to pH 5.\n\n**Explain what caused this change in pH.**",
         "marks": 3,
-        "answer_points": [
-          "Lipase digests (breaks down) fat or lipid.",
-          "Forming fatty acids (and glycerol).",
-          "Which are acidic, lowering the pH of the mixture (allow: removing fat makes the milk more acidic)."
+        "think": [
+          "What does lipase act on in milk?",
+          "What are the products?",
+          "Look at the name of one product: how would it change the pH?"
         ],
-        "tip": "One mark for each link: lipase digests fat, fatty acids are formed, and the fatty acids are acidic."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Enzymes are **biological catalysts**: they speed up the reactions of metabolism, which would otherwise be too slow.",
-                "Enzymes speed up the synthesis of carbohydrates, proteins and lipids from sugars, amino acids, fatty acids and glycerol.",
-                "Enzymes also speed up the breakdown of carbohydrates, proteins and lipids into sugars, amino acids, fatty acids and glycerol."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Lipase digests (breaks down) the **fat** (lipid) in the milk,",
+          "forming **fatty acids** (and glycerol),",
+          "which are **acidic**, so the pH falls."
+        ],
+        "tip": "One mark for each link: lipase breaks down fat, fatty acids form, and they are acids."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR 1.3d", "OCR 1.3e", "OCR 1.3f"],
       "worked_example": {
         "exemplar_id": "efba3ddd-6c4c-486f-a736-dbf37a2b6846",
         "source": "OCR nov 2021, Paper 1, Q16(b)(v)",
-        "question": "The cell wall in the plant cell is made from a carbohydrate called cellulose. Cellulose is a polymer.\n\nExplain why sugars are needed to make the cell wall.",
+        "question": "The cell wall in the plant cell is made from a carbohydrate called cellulose. Cellulose is a polymer.\n\n**Explain why sugars are needed to make the cell wall.**",
         "marks": 2,
-        "answer_points": [
-          "Sugars are the monomers.",
-          "Sugars are joined together to make the polymer (cellulose).",
-          "Allow: cellulose is made up of sugar or glucose monomers, for 2 marks."
+        "think": [
+          "What is a polymer made of?",
+          "What are cellulose's units?"
         ],
-        "tip": "Use the words monomer and polymer. Glucose is accepted as the sugar."
+        "answer_points": [
+          "Sugars (glucose) are the **monomers**,",
+          "which are joined together to make the **polymer**, cellulose."
+        ],
+        "tip": "Use the words monomer and polymer. Glucose is accepted for sugar."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 4.1.1", "CAIE 4.1.2", "CAIE 5.1.2"],
       "worked_example": {
-        "exemplar_id": "9f1e886c-c187-4b46-828c-84ef2093570c",
-        "source": "CAMBRIDGE mar 2024, Paper 42, Q1(a)(ii)",
-        "question": "Enzymes are proteins.\n\nState the names of the chemical elements found in all proteins.",
+        "exemplar_id": "667e2374-5415-43c8-891e-0dc47d717d08",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q1(d)",
+        "question": "A particle, R, moves from the inside (lumen) of the small intestine into one of the epithelial cells lining it.\n\n**Suggest why particle R cannot be starch.**",
         "marks": 2,
-        "answer_points": ["carbon, hydrogen and oxygen (1 mark).", "nitrogen (1 mark)."],
-        "tip": "Carbohydrates and fats have carbon, hydrogen and oxygen. Only proteins also have nitrogen."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This section lists the chemical elements in the three main food molecules."
-            },
-            {
-              "type": "table",
-              "columns": ["Molecule", "Elements"],
-              "rows": [
-                ["Carbohydrates", "Carbon, hydrogen and oxygen"],
-                ["Fats (lipids)", "Carbon, hydrogen and oxygen"],
-                ["Proteins", "Carbon, hydrogen, oxygen and nitrogen. Some also contain sulfur."]
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Nitrogen is the element found in proteins but not in carbohydrates or fats.",
-                "Enzymes are proteins. They are biological catalysts that speed up all the reactions of metabolism."
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "What must a molecule be like to pass into a cell?",
+          "What is starch like, and what happens to it in the gut?"
+        ],
+        "answer_points": [
+          "Starch is **insoluble**.",
+          "Starch is too **large** a molecule.",
+          "Starch has already been **broken down** (to sugars) by then."
+        ],
+        "tip": "Any two of the three points score."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 2.7", "IGCSE 2.8"],
       "worked_example": {
-        "exemplar_id": "d3e7c489-fdcc-4701-a96c-fc3c49c540aa",
-        "source": "EDEXCEL jan 2021, Paper 1 (BR), Q4(c)",
-        "question": "Plants convert the glucose they produce into starch.\n\nExplain why plants store carbohydrate as starch rather than as glucose.",
+        "exemplar_id": "b053562e-d543-407a-90a7-bcc45359b519",
+        "source": "EDEXCEL jun 2023, Paper 2 (BR), Q3(a)",
+        "question": "A table shows nutritional information for two biscuits, per 100 g.\n\nBiscuit A: energy 1860 kJ; lipid 13.6 g; carbohydrates: starch 66.5 g, sugars 1.5 g, total 68.0 g; protein 10.0 g; salt 1.2 g.\n\nBiscuit B: energy 1653 kJ; lipid 3.7 g; carbohydrates: starch 75.8 g, sugars 1.2 g, total 77.0 g; protein 10.5 g; salt 0.9 g.\n\n**Calculate the percentage of the total carbohydrate in biscuit A that is starch.**",
         "marks": 2,
-        "answer_points": [
-          "Starch is insoluble.",
-          "So it does not have an osmotic effect on the plant cell, and does not diffuse out of the cells."
+        "think": [
+          "Pick out biscuit A's starch and its total carbohydrate.",
+          "Part ÷ whole × 100."
         ],
-        "tip": "Glucose is soluble, so it would draw water into the cell and could diffuse out."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This section lists the chemical elements in the three main food molecules."
-            },
-            {
-              "type": "table",
-              "columns": ["Molecule", "Elements"],
-              "rows": [
-                ["Carbohydrates", "Carbon, hydrogen and oxygen"],
-                ["Lipids (fats and oils)", "Carbon, hydrogen and oxygen"],
-                ["Proteins", "Carbon, hydrogen, oxygen and nitrogen. Some also contain sulfur."]
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Starch and glycogen are made from simple sugars.",
-                "Starch is **insoluble**, so it is a good store: it does not affect the water balance of the cell."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "66.5 ÷ 68.0 × 100",
+          "= **97.8%** (98% also scores)"
+        ],
+        "tip": "Divide by the total carbohydrate, 68.0, not by 100 g of biscuit."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "7073e13a-b626-4532-9ec0-5fd65aa494d1",
       "6052ddc4-1d05-4482-9b42-ef95e2e27014",
@@ -400,10 +387,8 @@
       "ac329d10-9ebf-4d7e-a7ba-eab99f76a15a",
       "51b24e35-7391-463a-9a0e-d05ff1375329",
       "efba3ddd-6c4c-486f-a736-dbf37a2b6846",
-      "9f1e886c-c187-4b46-828c-84ef2093570c",
-      "d3e7c489-fdcc-4701-a96c-fc3c49c540aa"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+      "667e2374-5415-43c8-891e-0dc47d717d08",
+      "b053562e-d543-407a-90a7-bcc45359b519"
+    ]
   }
 }

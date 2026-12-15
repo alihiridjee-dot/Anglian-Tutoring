@@ -3,179 +3,439 @@
   "concept_id": "abio-036",
   "subject": "biology",
   "title": "DNA replication",
-  "key_idea": "DNA replication is semi-conservative: each new DNA molecule has one original strand and one new strand. DNA helicase unwinds the helix and breaks hydrogen bonds. DNA polymerase joins new nucleotides to the template by condensation reactions.",
+  "key_idea": "DNA replication is **semi-conservative**: each new molecule keeps one original strand and gains one new one. **DNA helicase** unwinds the helix and breaks the hydrogen bonds. Free nucleotides pair with the exposed bases, and **DNA polymerase** joins them by condensation, so the copy is accurate.",
   "sections": [
     {
-      "heading": "Semi-conservative replication",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "DNA is copied before a cell divides. This section covers what is copied and why it matters."
+          "text": "Before a cell divides, it must copy all of its DNA, so each new cell gets a full set of genes. The copy has to be almost perfect. The trick is that each strand of DNA carries everything needed to rebuild the other."
         },
         {
-          "type": "list",
-          "items": [
-            "Replication happens in the S phase of the cell cycle, before mitosis or meiosis.",
-            "The two original strands each act as a **template** for a new strand.",
-            "Each new DNA molecule has one old strand and one new strand. This is **semi-conservative replication**.",
-            "Complementary base pairing means the new strand has exactly the base sequence needed.",
-            "This keeps genetic information accurate and so ensures **genetic continuity** between generations of cells."
+          "type": "analogy",
+          "text": "Think of opening a zip, then fitting a brand-new half onto each side. You end up with two whole zips, each with one old half and one new half.",
+          "map": [
+            {
+              "emoji": "🦷",
+              "lead": "The teeth",
+              "text": "are the **bases**, which only fit their own partners."
+            },
+            {
+              "emoji": "🤏",
+              "lead": "Opening the zip",
+              "text": "is **DNA helicase** breaking the hydrogen bonds."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Each new half",
+              "text": "is a **new strand**, built against the old one."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Two half-old zips",
+              "text": "are the two **semi-conservative** DNA molecules."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Each daughter DNA molecule keeps one original strand.",
-            "Base pairing makes the copy accurate, so cells inherit the same genes."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The steps of replication",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Two enzymes do the main work of replication: helicase and polymerase. Ligase joins fragments on one strand."
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Template strand",
+              "meaning": "An original strand whose exposed bases set the order of nucleotides in the new strand."
+            },
+            {
+              "term": "Semi-conservative replication",
+              "meaning": "Copying in which each new DNA molecule has one original strand and one new strand."
+            },
+            {
               "term": "DNA helicase",
-              "meaning": "An enzyme that unwinds the double helix and breaks the hydrogen bonds between complementary bases."
+              "meaning": "The enzyme that unwinds the double helix and breaks the hydrogen bonds between the bases."
             },
             {
               "term": "DNA polymerase",
-              "meaning": "An enzyme that catalyses the condensation reaction joining adjacent nucleotides on the new strand."
-            },
-            {
-              "term": "DNA ligase",
-              "meaning": "An enzyme that joins fragments of a new strand by forming phosphodiester bonds."
+              "meaning": "The enzyme that joins adjacent nucleotides in the new strand by condensation, forming phosphodiester bonds."
             }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does each strand of the original DNA do during replication?",
+          "options": [
+            "Acts as a template for a new strand",
+            "Is broken down into nucleotides",
+            "Leaves the nucleus"
+          ],
+          "answer": 0,
+          "right": "Right. Its exposed bases set the order of the new strand.",
+          "wrong": "Not quite. Think about what the new nucleotides pair with."
+        }
+      ]
+    },
+    {
+      "heading": "Step by step",
+      "stop": {
+        "emoji": "🔧",
+        "word": "Unzip, pair, join"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the process in order. It happens in the **S phase** of interphase, before mitosis or meiosis."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Unwinding.",
-              "text": "DNA helicase unwinds the double helix and breaks the hydrogen bonds between the base pairs. This exposes the bases on each strand."
+              "lead": "Unwind",
+              "text": "**DNA helicase** unwinds the double helix and breaks the **hydrogen bonds** between complementary bases, so the two strands separate."
             },
             {
-              "lead": "Template strands.",
-              "text": "Each separated strand acts as a template."
+              "lead": "Templates",
+              "text": "Both strands now have exposed bases. Each acts as a **template**."
             },
             {
-              "lead": "Base pairing.",
-              "text": "Free DNA nucleotides are attracted to the exposed bases and pair by complementary base pairing: A with T, C with G."
+              "lead": "Free nucleotides pair",
+              "text": "Free DNA nucleotides are attracted to the exposed bases. Each pairs with its complementary base by hydrogen bonds: A with T, C with G.",
+              "why": "Free nucleotides are activated: they carry two extra phosphates, which supply the energy to make the new bond."
             },
             {
-              "lead": "Joining.",
-              "text": "DNA polymerase joins the adjacent nucleotides in a condensation reaction, forming phosphodiester bonds in the new strand."
+              "lead": "Join",
+              "text": "**DNA polymerase** joins adjacent nucleotides by **condensation**, forming **phosphodiester bonds** and a new sugar–phosphate backbone."
             },
             {
-              "lead": "Two molecules.",
-              "text": "Hydrogen bonds form between the bases on each template and its new strand. Two identical molecules result, each with one old and one new strand."
+              "lead": "Two molecules",
+              "text": "Each new strand stays paired with its template. Two DNA molecules result, each with one old and one new strand."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps of DNA replication in order.",
-            "prompt": "Put the steps of semi-conservative DNA replication in order.",
-            "steps": [
-              "DNA helicase unwinds the helix and breaks hydrogen bonds",
-              "Each strand acts as a template",
-              "Free nucleotides pair with exposed complementary bases",
-              "DNA polymerase joins the nucleotides by condensation reactions",
-              "Two DNA molecules form, each with one original strand"
+            "kind": "trail",
+            "alt": "DNA replication: helicase unwinds the helix, the exposed bases act as templates, free nucleotides pair with them, DNA polymerase joins them, and two semi-conservative molecules form.",
+            "stops": [
+              {
+                "emoji": "🌀",
+                "label": "Helicase",
+                "word": "Unwind, break H bonds"
+              },
+              {
+                "emoji": "📖",
+                "label": "Templates",
+                "word": "Bases exposed"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Pairing",
+                "word": "Free nucleotides pair"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Polymerase",
+                "word": "Phosphodiester bonds"
+              },
+              {
+                "emoji": "👯",
+                "label": "Result",
+                "word": "Two half-old molecules"
+              }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Helicase unwinds and breaks hydrogen bonds; polymerase joins nucleotides.",
-            "New nucleotides pair with the template by complementary base pairing.",
-            "The result is two molecules, each half old and half new."
+            {
+              "wrong": "Helicase hydrolyses the hydrogen bonds",
+              "right": "Helicase breaks the hydrogen bonds. Hydrolysis breaks covalent bonds with water"
+            },
+            {
+              "wrong": "DNA polymerase pairs the bases",
+              "right": "Bases pair by themselves. Polymerase joins neighbouring nucleotides along the new strand"
+            },
+            {
+              "wrong": "DNA polymerase forms hydrogen bonds",
+              "right": "It forms phosphodiester bonds, in condensation reactions"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Some mark schemes refuse \"helicase hydrolyses hydrogen bonds\", and refuse DNA polymerase forming hydrogen bonds or joining complementary bases. Say polymerase joins **adjacent nucleotides** by **phosphodiester bonds**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of DNA replication in order.",
+            "prompt": "Put the steps of semi-conservative replication in order.",
+            "steps": [
+              "DNA helicase unwinds the helix and breaks the hydrogen bonds",
+              "Both strands act as templates",
+              "Free nucleotides pair with the exposed complementary bases",
+              "DNA polymerase joins adjacent nucleotides by condensation",
+              "Two molecules form, each with one original strand"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A drug stops DNA helicase working. Why does replication stop?",
+          "options": [
+            "The strands don't separate, so no bases are exposed",
+            "No phosphodiester bonds can form between the strands",
+            "Free nucleotides can't be made"
+          ],
+          "answer": 0,
+          "right": "Right. With no exposed bases there is no template for nucleotides to pair with.",
+          "wrong": "Not quite. What is helicase's job?"
         }
       ]
     },
     {
-      "heading": "Evidence: Meselson and Stahl",
+      "heading": "Why the copy is accurate",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Same genes every time"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Scientists once proposed other models of replication. Meselson and Stahl's experiment supported the semi-conservative model."
+          "text": "This stop covers why replication keeps genetic information the same from one generation of cells to the next: **genetic continuity**."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Bacteria were grown for many generations in a medium containing heavy nitrogen (¹⁵N), so all their DNA was heavy.",
-            "They were moved to a medium containing normal light nitrogen (¹⁴N) and allowed to divide.",
-            "DNA samples from each generation were spun in a centrifuge. Heavy DNA settles lower in the tube than light DNA.",
-            "After one generation all the DNA formed a single band between heavy and light, so it was a hybrid.",
-            "After two generations there were two bands: one hybrid and one light."
+            {
+              "emoji": "🧩",
+              "lead": "Complementary pairing:",
+              "text": "each base pairs with only one partner, so the template fixes the new strand's sequence."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Proofreading:",
+              "text": "DNA polymerase checks each new pair and removes most wrongly paired nucleotides."
+            },
+            {
+              "emoji": "📜",
+              "lead": "An old strand kept:",
+              "text": "each new molecule keeps one original strand, so every copy holds the same sequence as the parent."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Energy:",
+              "text": "replication needs **ATP** from respiration, for example to unwind the helix."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The new strand runs the opposite way to its template, because the strands of DNA are antiparallel. Against a template reading 3′-TAC-5′, the new strand reads 5′-ATG-3′."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are the two DNA molecules made in replication identical?",
+          "options": [
+            "Each new strand is complementary to a template from the same original molecule",
+            "DNA polymerase copies one strand twice",
+            "Both strands are made from the same free nucleotides"
+          ],
+          "answer": 0,
+          "right": "Right. The two templates were complementary, so their new partners rebuild the same molecule.",
+          "wrong": "Not quite. Think about what sets the order of bases in each new strand."
+        }
+      ]
+    },
+    {
+      "heading": "How we know: Meselson and Stahl",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Heavy, then light"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the experiment that showed replication is semi-conservative. Watson and Crick proposed it from DNA's structure, but two rival models also fitted. Meselson and Stahl tested what each model predicted."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚖️",
+              "lead": "Heavy DNA:",
+              "text": "bacteria were grown for many generations on **¹⁵N**, a heavy isotope of nitrogen. Nitrogen is in every base, so all their DNA was heavy."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Switch:",
+              "text": "they were moved to **¹⁴N**, light nitrogen, so every new strand was light. Samples were taken after each generation."
+            },
+            {
+              "emoji": "🌪️",
+              "lead": "Spin:",
+              "text": "the DNA was centrifuged in a density gradient. Heavy DNA settles low, light DNA high, hybrid in between."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a model of replication to see the bands it predicts after one and two generations in light nitrogen, and whether it fits the results.",
+            "prompt": "Pick a model of replication",
+            "result_labels": [
+              "After one generation",
+              "After two generations",
+              "Fits the results?"
+            ],
+            "options": [
+              {
+                "label": "Conservative",
+                "results": [
+                  "A heavy band and a light band",
+                  "A heavy band and a light band",
+                  "No"
+                ],
+                "explanation": "The original molecule stays whole and a wholly new one forms. One generation gave a single hybrid band, so this model was refuted."
+              },
+              {
+                "label": "Semi-conservative",
+                "results": [
+                  "One hybrid band",
+                  "A hybrid band and a light band, equal in size",
+                  "Yes"
+                ],
+                "explanation": "Each molecule keeps one heavy strand and gains one light one. Both generations matched."
+              },
+              {
+                "label": "Dispersive",
+                "results": [
+                  "One hybrid band",
+                  "One band, between hybrid and light",
+                  "No"
+                ],
+                "explanation": "Old and new DNA are mixed along every strand. It fits generation one, but two generations gave two bands, not one, so it was refuted."
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The new data matched only one model, so the experiment supported the Watson–Crick idea and refuted both rivals. A good test makes rival models predict different results."
         },
         {
           "type": "subheading",
-          "text": "Why this supports the semi-conservative model"
+          "text": "Later generations"
         },
         {
-          "type": "table",
-          "columns": [
-            "Model",
-            "Prediction after one generation",
-            "Fits the result?"
-          ],
-          "rows": [
-            [
-              "Conservative: the original molecule stays whole and a new all-new one forms",
-              "One heavy band and one light band",
-              "No: only one band was seen"
-            ],
-            [
-              "Dispersive: old and new DNA are mixed along each strand",
-              "One hybrid band",
-              "Yes after one generation. After two generations it predicts a single lighter band, but two separate bands were seen"
-            ],
-            [
-              "Semi-conservative: each molecule has one old and one new strand",
-              "One hybrid band; after two generations hybrid and light bands",
-              "Yes: fits both generations"
-            ]
-          ]
+          "type": "paragraph",
+          "text": "Each original molecule has two heavy strands. However many times the DNA is copied, those two strands end up in just two hybrid molecules. Every other molecule is light."
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Heavy-to-light nitrogen labelling showed which DNA each generation contained.",
-            "One hybrid band, then hybrid and light bands, fits only semi-conservative replication."
+            "Heavy-DNA bacteria divide 4 times in ¹⁴N. What percentage of DNA molecules are hybrid?",
+            "Molecules from one original = 2⁴ = 16.",
+            "Hybrid molecules = 2.",
+            "Percentage hybrid = 2 ÷ 16 × 100 = 12.5%."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the percentage of hybrid DNA molecules after a number of generations in light nitrogen, with new numbers each time.",
+            "question": "Bacteria with only ¹⁵N DNA divide {n} times in a ¹⁴N medium. What percentage of their DNA molecules are hybrid?",
+            "variables": [
+              {
+                "id": "n",
+                "min": 1,
+                "max": 4,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "2 / 2^n * 100",
+              "unit": "%",
+              "decimals": 1
+            },
+            "working": [
+              "Molecules from one original = 2 to the power {n}",
+              "Only 2 are hybrid, so percentage = 2 ÷ that × 100 = {answer}%"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why did the result after two generations refute the dispersive model?",
+          "options": [
+            "Two separate bands appeared, not one",
+            "No hybrid band appeared",
+            "All the DNA was still heavy"
+          ],
+          "answer": 0,
+          "right": "Right. Dispersive DNA would all be the same mix, so it would form one band.",
+          "wrong": "Not quite. How many bands does each model predict after two generations?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the roles of DNA helicase and DNA polymerase in DNA replication.",
-      "a": "DNA helicase unwinds the double helix and breaks the hydrogen bonds between complementary bases. DNA polymerase joins adjacent nucleotides on the new strand by condensation reactions, forming phosphodiester bonds.",
-      "marks": 4
+      "q": "Explain how semi-conservative replication makes a new DNA molecule with the same base sequence as the original.",
+      "a": "Each original strand acts as a template. Free nucleotides pair with its exposed bases by complementary base pairing, A with T and C with G, so each new strand matches the strand it replaces.",
+      "marks": 2,
+      "points": [
+        "Each original strand acts as a **template**.",
+        "**Complementary base pairing** (A–T, C–G) sets the new strand's sequence."
+      ]
     },
     {
-      "q": "Explain why replication is described as semi-conservative.",
-      "a": "Each new DNA molecule is made of one original (template) strand and one newly synthesised strand, so half of the original molecule is conserved in each.",
-      "marks": 2
+      "q": "A template strand reads 3′-GCATTA-5′. Give the base sequence of the new strand built against it, with its ends labelled.",
+      "a": "5′-CGTAAT-3′.",
+      "marks": 2,
+      "points": [
+        "Bases **CGTAAT**.",
+        "Ends labelled **5′ to 3′**."
+      ]
     },
     {
-      "q": "In the Meselson and Stahl experiment, all the DNA formed a single hybrid band after one generation in light nitrogen. Explain why this shows that conservative replication did not take place.",
-      "a": "Conservative replication would give one heavy molecule (the original) and one light molecule (all new), so two bands. A single band of intermediate density means every molecule contained both heavy (old) and light (new) DNA.",
-      "marks": 3
+      "q": "Bacteria with DNA containing only ¹⁴N are moved to a medium containing only ¹⁵N and divide twice. Describe the bands seen after centrifuging their DNA, and explain why this rules out dispersive replication.",
+      "a": "Two bands: one hybrid and one heavy, equal in size. Dispersive replication would give a single band, between hybrid and heavy, because every strand would be a mix of old and new DNA.",
+      "marks": 3,
+      "points": [
+        "A **hybrid** band and a **heavy** band.",
+        "Dispersive predicts **one** band.",
+        "Because every strand would be a **mix** of light and heavy DNA."
+      ]
+    },
+    {
+      "q": "Bacteria with DNA containing only ¹⁴N divide 5 times in a ¹⁵N medium. Calculate the percentage of DNA molecules that contain only heavy nitrogen.",
+      "a": "2⁵ = 32 molecules. 2 are hybrid, so 30 are heavy. 30 ÷ 32 × 100 = 93.75%.",
+      "marks": 2,
+      "points": [
+        "32 molecules, 30 of them heavy.",
+        "**93.75%** (accept 93.8%)."
+      ]
+    },
+    {
+      "q": "Explain why DNA replication is said to ensure genetic continuity between generations of cells.",
+      "a": "Complementary base pairing and proofreading make each copy almost exactly the same as the original, so both daughter cells get the same genetic information as the parent.",
+      "marks": 2,
+      "points": [
+        "Copies are **accurate**: complementary pairing and proofreading.",
+        "Daughter cells get the **same genetic information** as the parent cell."
+      ]
     }
   ],
   "boards": {
@@ -184,58 +444,149 @@
         "AQA 3.1.5.2a",
         "AQA 3.1.5.2b"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Be able to evaluate the work of scientists in validating the Watson–Crick model of replication, as in the Meselson and Stahl evidence above.",
-                "Use the wording: unwinding of the double helix, breaking of hydrogen bonds between complementary bases, attraction of new nucleotides to exposed bases, and the condensation reaction catalysed by DNA polymerase."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "0f5d35ab-34c4-4274-b519-819e2604022d",
+        "source": "AQA jun 2018, Paper 1, Q09.1",
+        "question": "**Describe the role of two named enzymes in the process of semi-conservative replication of DNA.**",
+        "marks": 3,
+        "think": [
+          "Which enzyme separates the strands, and which bonds does it break?",
+          "Which enzyme builds the new strand?",
+          "Which bonds does it form, and between what?"
+        ],
+        "answer_points": [
+          "**DNA helicase** breaks the **hydrogen bonds** between the DNA strands.",
+          "**DNA polymerase** joins the DNA nucleotides.",
+          "Forming **phosphodiester bonds**."
+        ],
+        "tip": "\"Helicase hydrolyses hydrogen bonds\" is refused, and so is polymerase joining complementary nucleotides, forming hydrogen bonds or making RNA."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 2.11"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Understand how the new data from Meselson and Stahl supported the accepted theory and refuted the competing conservative and dispersive theories.",
-                "Be ready to interpret centrifuge tube diagrams for any generation, including the proportions of hybrid and light DNA."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "672fb936-3d93-4029-8705-89d77139494a",
+        "source": "EDEXCEL jun 2023, Paper 1, Q3(b)(ii)",
+        "question": "The genetic information for a cell is stored in the DNA. Molecules of DNA are copied by semi-conservative replication.\n\n**Describe how DNA is replicated.**",
+        "marks": 4,
+        "think": [
+          "How do the two strands come apart, and which enzyme does it?",
+          "What lines up along each strand, and by what rule?",
+          "Which enzyme joins the new strand together?"
+        ],
+        "answer_points": [
+          "**Hydrogen bonds** between the bases are broken and the double helix **unwinds**.",
+          "This is done by **DNA helicase**.",
+          "**DNA nucleotides** line up along each strand.",
+          "By **complementary base pairing**: A with T, C with G.",
+          "Adjacent nucleotides are joined by **DNA polymerase**."
+        ],
+        "tip": "Any four score. Unzips is accepted for unwinds."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
         "CAIE 6.1.4"
       ],
+      "worked_example": {
+        "exemplar_id": "461075a1-b665-44a1-9b65-40f1e1c20c75",
+        "source": "CAMBRIDGE jun 2023, Paper 21, Q4(b)(i)",
+        "question": "Two enzymes, DNA polymerase and DNA ligase, are involved in the replication of DNA.\n\n**Describe the roles of DNA polymerase and DNA ligase in the replication of DNA.**",
+        "marks": 5,
+        "think": [
+          "What does DNA polymerase add, and to what?",
+          "Which bond does it make, and what does it check?",
+          "Which strand needs ligase, and what does ligase join?"
+        ],
+        "answer_points": [
+          "DNA polymerase adds **activated** (phosphorylated) nucleotides.",
+          "They are **complementary** to the template strand.",
+          "It forms **phosphodiester bonds** between adjacent nucleotides, lengthening the new strand.",
+          "It **proofreads** the new strand.",
+          "DNA ligase joins **Okazaki fragments** on the **lagging strand**.",
+          "Ligase forms **phosphodiester bonds** between the fragments, completing the sugar–phosphate backbone."
+        ],
+        "tip": "Any five, but you must cover both enzymes to reach full marks."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Leading and lagging strands",
+          "stop": {
+            "emoji": "🔀",
+            "word": "Only 5′ to 3′"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks why the two new strands are built differently, and what **DNA ligase** does. It all follows from one rule: DNA polymerase adds nucleotides only to the **3′ end** of a growing strand, so new DNA is made 5′ to 3′."
+            },
+            {
+              "type": "rows",
               "items": [
-                "DNA polymerase can only add nucleotides to the 3′ end of a growing strand, so a new strand is always built 5′ to 3′.",
-                "The two template strands are antiparallel, so the two new strands are made differently.",
-                "The **leading strand** is made continuously, in the same direction as the helicase unwinds the helix.",
-                "The **lagging strand** is made in short fragments, each built 5′ to 3′ away from the unwinding fork, as more template is exposed.",
-                "DNA ligase joins the fragments of the lagging strand by forming phosphodiester bonds.",
-                "Replication takes place in the S phase of the cell cycle."
+                {
+                  "emoji": "➡️",
+                  "lead": "Leading strand:",
+                  "text": "polymerase moves along its template in the same direction as the fork, so it follows helicase and builds the strand **continuously**."
+                },
+                {
+                  "emoji": "↩️",
+                  "lead": "Lagging strand:",
+                  "text": "its template runs the other way, so polymerase must work away from the fork. It builds short pieces, **Okazaki fragments**, as more template is exposed."
+                },
+                {
+                  "emoji": "🪡",
+                  "lead": "DNA ligase:",
+                  "text": "joins the Okazaki fragments by forming **phosphodiester bonds**, giving one continuous sugar–phosphate backbone."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort each feature into the leading strand or the lagging strand.",
+                "prompt": "Leading strand or lagging strand?",
+                "groups": [
+                  "Leading strand",
+                  "Lagging strand"
+                ],
+                "items": [
+                  {
+                    "text": "Made in one continuous piece",
+                    "group": 0
+                  },
+                  {
+                    "text": "Built towards the replication fork",
+                    "group": 0
+                  },
+                  {
+                    "text": "Made as Okazaki fragments",
+                    "group": 1
+                  },
+                  {
+                    "text": "Built away from the replication fork",
+                    "group": 1
+                  },
+                  {
+                    "text": "Needs DNA ligase to join its pieces",
+                    "group": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can't both new strands be made continuously?",
+              "options": [
+                "DNA polymerase adds only to a 3′ end, and the templates are antiparallel",
+                "Helicase unwinds only one strand",
+                "Ligase blocks one strand"
+              ],
+              "answer": 0,
+              "right": "Right. One new strand would have to grow 3′ to 5′ to follow the fork, which polymerase can't do.",
+              "wrong": "Not quite. Which way can DNA polymerase build a strand?"
             }
           ]
         }
@@ -245,17 +596,69 @@
       "spec_codes": [
         "OCR 2.1.3e"
       ],
+      "worked_example": {
+        "exemplar_id": "55a4fd1f-fb22-4d87-84d2-e340831cf8eb",
+        "source": "OCR jun 2023, Paper 3, Q7(b)",
+        "question": "Scientists have compared the structures of molecules, such as DNA polymerase and helicase, in different groups of organisms.\n\n**State the roles of DNA polymerase and helicase in cells.**",
+        "marks": 2,
+        "think": [
+          "What bond does DNA polymerase make, and where?",
+          "What does helicase do to the double helix?"
+        ],
+        "answer_points": [
+          "DNA polymerase catalyses the formation of **phosphodiester bonds** between nucleotides in the new strand.",
+          "Helicase **unwinds** (separates) the DNA double helix."
+        ],
+        "tip": "Proofreading or adding nucleotides to the new strand is accepted for polymerase, and breaking the hydrogen bonds between base pairs for helicase."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "When copying goes wrong",
+          "stop": {
+            "emoji": "🎲",
+            "word": "Random, spontaneous mutations"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks about the mistakes replication sometimes makes. Copying is very accurate, but not perfect."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Replication conserves genetic information with accuracy, because each strand is copied by complementary base pairing.",
-                "Errors can still occur. Random, spontaneous mutations happen when a wrong base is paired during replication.",
-                "Mutations that arise this way are not caused by any outside agent, and are passed on if they are not corrected."
+                {
+                  "emoji": "❌",
+                  "lead": "A wrong base:",
+                  "text": "now and then a nucleotide with the wrong base is joined in, or one is missed out or added."
+                },
+                {
+                  "emoji": "🔍",
+                  "lead": "Proofreading:",
+                  "text": "DNA polymerase removes most of these, but a few are missed."
+                },
+                {
+                  "emoji": "🎲",
+                  "lead": "Random and spontaneous:",
+                  "text": "these **mutations** happen by chance, with no outside cause, anywhere in the DNA."
+                },
+                {
+                  "emoji": "📠",
+                  "lead": "Copied on:",
+                  "text": "a missed error becomes part of the base sequence, so it is copied into every cell made from that one."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is a replication error that proofreading misses passed to later cells?",
+              "options": [
+                "The changed strand is used as a template in the next round",
+                "Helicase copies errors twice",
+                "Mutations only happen in sex cells"
+              ],
+              "answer": 0,
+              "right": "Right. Once in the sequence, it is copied like any other base.",
+              "wrong": "Not quite. What happens to a strand at the next replication?"
             }
           ]
         }
@@ -264,8 +667,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "7ed4199c-4000-461b-b3da-3865a5866f63",
       "b8154843-4c8c-44ee-95be-812ea7784786",
@@ -273,8 +676,13 @@
       "3148fbec-0560-4e52-ac9e-da6ae4b47c14",
       "749e1639-6882-4805-a2a4-09524b86032e"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0f5d35ab-34c4-4274-b519-819e2604022d",
+      "672fb936-3d93-4029-8705-89d77139494a",
+      "461075a1-b665-44a1-9b65-40f1e1c20c75",
+      "55a4fd1f-fb22-4d87-84d2-e340831cf8eb"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

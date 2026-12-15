@@ -3,217 +3,322 @@
   "concept_id": "chem-060",
   "subject": "chemistry",
   "title": "Practical: temperature changes in reactions",
-  "key_idea": "To classify a reaction, react known amounts in an insulated cup and measure the temperature before and after. A rise shows an exothermic reaction and a fall shows an endothermic one. Fair tests and repeats make the result reliable.",
+  "key_idea": "React measured amounts in a **polystyrene cup** with a lid. Take the starting temperature, stir, and record the **highest** (or lowest) temperature reached. The difference shows how much energy was transferred, and a fair test changes only one variable.",
   "sections": [
     {
-      "heading": "The method",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Measure the heat" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This practical measures the temperature change when substances react or dissolve in water."
+          "text": "In this practical you mix two reactants and watch a thermometer. A rise means exothermic, a fall means endothermic. The size of the change tells you how much energy moved."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Insulator", "meaning": "A material that heat passes through slowly, such as polystyrene." },
+            { "term": "Temperature change", "meaning": "Final temperature − initial temperature, with its sign." },
+            { "term": "Maximum temperature", "meaning": "The highest temperature the mixture reaches, before it starts to cool." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "The steps for measuring a temperature change in a reaction, in order.",
-            "prompt": "Put the steps of the method in the correct order.",
-            "steps": [
-              "Measure a known volume of liquid into a polystyrene cup.",
-              "Measure the starting temperature with a thermometer.",
-              "Add the solid or second solution and stir.",
-              "Put a lid on the cup.",
-              "Record the highest or lowest temperature reached.",
-              "Work out the temperature change.",
-              "Repeat and calculate a mean."
+            "kind": "trail",
+            "alt": "The practical in five stages: measure the first solution into a cup, take its temperature, add the second reactant and stir, record the highest temperature, then work out the change.",
+            "stops": [
+              { "emoji": "🥤", "label": "Measure", "word": "Into the cup" },
+              { "emoji": "🌡️", "label": "Start", "word": "First reading" },
+              { "emoji": "🥄", "label": "Mix", "word": "Lid on, stir" },
+              { "emoji": "📈", "label": "Peak", "word": "Highest reading" },
+              { "emoji": "🧮", "label": "Change", "word": "Peak − start" }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "The temperature of the mixture falls. What type of reaction is it?",
+          "options": ["Endothermic", "Exothermic"],
+          "answer": 0,
+          "right": "Right. The reaction took energy in from the solution, so it cooled.",
+          "wrong": "Not quite. Did energy go into the reaction or out of it?"
+        }
+      ]
+    },
+    {
+      "heading": "The method",
+      "stop": { "emoji": "🥤", "word": "Cup, lid, stir" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is the method for an acid neutralising an alkali. Other reactions in solution work the same way."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Use a **polystyrene cup**. It is a better insulator than glass, so less energy is transferred to or from the surroundings.",
-            "Stir the mixture so the temperature is the same throughout.",
-            "Leave the thermometer in the mixture to read the final temperature.",
-            "For a solid that dissolves, record the lowest or highest temperature after it has dissolved."
+            { "lead": "Measure the alkali into a cup.", "text": "Use a measuring cylinder to put 25 cm³ of sodium hydroxide solution into a **polystyrene cup**. Stand the cup in a beaker.", "why": "Polystyrene is an **insulator**, so less heat escapes. The beaker stops the cup tipping over." },
+            { "lead": "Take the starting temperature.", "text": "Read the thermometer once the reading is steady.", "why": "You need it to work out the change." },
+            { "lead": "Add the acid.", "text": "Add 25 cm³ of hydrochloric acid, put on a **lid** and stir.", "why": "The lid cuts heat lost from the top. Stirring mixes the reactants, so they all react and the temperature is the same throughout." },
+            { "lead": "Record the highest temperature.", "text": "Keep the thermometer in the mixture and watch it.", "why": "Once the reaction ends, the mixture starts to lose heat. The highest reading is closest to the true change." },
+            { "lead": "Work out the change.", "text": "Temperature change = highest temperature − starting temperature." },
+            { "lead": "Repeat.", "text": "Do each run at least three times and find the mean.", "why": "Repeats show up an odd result, and the mean is more reliable." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Several types of change in solution can be tested. In each, the temperature change shows the heat change."
+          "type": "subheading",
+          "text": "What you can test this way"
         },
         {
           "type": "table",
           "columns": ["Type of change", "Example", "Temperature"],
           "rows": [
-            ["Salt dissolving in water", "Ammonium nitrate", "Falls: endothermic"],
-            ["Salt dissolving in water", "Calcium chloride", "Rises: exothermic"],
-            [
-              "Neutralisation",
-              "Dilute sulfuric acid with potassium hydroxide solution",
-              "Rises: exothermic"
-            ],
-            ["Displacement", "Magnesium powder with copper sulfate solution", "Rises: exothermic"],
-            [
-              "Acid with a carbonate",
-              "Citric acid with sodium hydrogencarbonate solution",
-              "Falls: endothermic"
-            ]
+            ["A salt dissolving", "Ammonium chloride in water", "Falls"],
+            ["A salt dissolving", "Sodium hydroxide pellets in water", "Rises"],
+            ["Neutralisation", "Sulfuric acid with potassium hydroxide", "Rises"],
+            ["Displacement", "Magnesium powder with iron(II) sulfate", "Rises"],
+            ["Precipitation", "Two salt solutions forming a solid", "Small change, either way"]
           ]
         },
         {
           "type": "paragraph",
-          "text": "Precipitation reactions can be tested in the same way."
+          "text": "For an endothermic change, record the **lowest** temperature instead of the highest."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Measure the start and final temperatures in an insulated cup, with a lid, and stir.",
-            "Temperature change = final temperature − initial temperature."
-          ]
+          "type": "quick-check",
+          "q": "Why is the polystyrene cup stood inside a beaker?",
+          "options": [
+            "To stop the light cup tipping over",
+            "To measure the volume of the solution",
+            "To make the reaction go faster"
+          ],
+          "answer": 0,
+          "right": "Yes. A polystyrene cup is light and tips easily, especially with a thermometer in it.",
+          "wrong": "Not quite. The beaker plays no part in the reaction. What is it holding up?"
         }
       ]
     },
     {
-      "heading": "Fair tests and accurate results",
+      "heading": "A fair test",
+      "stop": { "emoji": "🎛️", "word": "Change one thing" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the variables to control and how to improve accuracy."
+          "text": "Most investigations change one thing and see how the temperature change responds. Everything else stays the same."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Independent variable",
-              "meaning": "The variable you change, such as the mass of solid added."
-            },
-            {
-              "term": "Dependent variable",
-              "meaning": "The variable you measure, such as the temperature change or the highest temperature reached."
-            },
-            {
-              "term": "Control variable",
-              "meaning": "A variable kept the same so the test is fair."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Keep the same volume of liquid each time.",
-            "Keep the same starting temperature and the same concentration of any acid or solution.",
-            "To improve accuracy: use a polystyrene cup or insulate the beaker, add a lid, stir, and use a digital or more accurate thermometer.",
-            "Use a more accurate balance, and a measuring cylinder or pipette for volumes.",
-            "Repeat the experiment and calculate the mean, ignoring anomalous results."
+            { "term": "Independent variable", "meaning": "The one thing you change on purpose." },
+            { "term": "Dependent variable", "meaning": "What you measure: here, the temperature change." },
+            { "term": "Control variables", "meaning": "Everything you keep the same so the test is fair." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "An anomalous result does not fit the pattern. Leave it out when you work out the mean."
+          "text": "Say you test how the concentration of hydrochloric acid affects the temperature rise when it neutralises sodium hydroxide. Sort the variables for that investigation."
         },
         {
-          "type": "equation",
-          "label": "Mean temperature change",
-          "formula": "mean = sum of the results ÷ number of results",
-          "arrows": [
-            {
-              "point": "sum of the results",
-              "label": "Temperature changes added (°C)"
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort the variables of an acid concentration investigation into independent, dependent and control variables.",
+            "prompt": "Which kind of variable is each?",
+            "groups": ["Independent", "Dependent", "Control"],
+            "items": [
+              { "text": "Concentration of the acid", "group": 0 },
+              { "text": "Temperature rise", "group": 1 },
+              { "text": "Volume of acid", "group": 2 },
+              { "text": "Volume of sodium hydroxide", "group": 2 },
+              { "text": "Concentration of sodium hydroxide", "group": 2 },
+              { "text": "Starting temperature", "group": 2 },
+              { "text": "Type of cup, with a lid", "group": 2 }
+            ]
+          }
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "Spot the anomaly.",
-              "text": "Results are 9.1, 9.3, 12.0 and 9.2 °C. The 12.0 °C result is much higher than the others."
-            },
-            {
-              "lead": "Leave it out.",
-              "text": "Add the other three: 9.1 + 9.3 + 9.2 = 27.6 °C."
-            },
-            {
-              "lead": "Divide.",
-              "text": "Mean = 27.6 ÷ 3 = 9.2 °C."
-            }
+            { "emoji": "⚖️", "lead": "Testing a solid?", "text": "Keep its **mass** the same, and its form too: powder reacts faster than lumps." },
+            { "emoji": "⏱️", "lead": "Slow reaction?", "text": "You can read the temperature after a **set time** instead of waiting for the peak. Use the same time in every run." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A result such as 16.5 ± 0.3 °C shows the uncertainty. The values lie up to 0.3 °C either side of the mean.",
-            "In a reaction that has finished, the temperature of the mixture goes back towards room temperature, because energy is transferred to or from the surroundings.",
-            "When acid is added to alkali, the temperature rises until the reaction is complete. It then falls as more acid is added."
-          ]
+          "type": "tip",
+          "text": "Name a control variable fully: \"the same volume of acid\", not just \"the same amount\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the acid investigation, what is the dependent variable?",
+          "options": ["The temperature rise", "The concentration of the acid", "The volume of acid"],
+          "answer": 0,
+          "right": "Right. It is the thing you measure.",
+          "wrong": "Not quite. Which one do you read off the thermometer?"
+        }
+      ]
+    },
+    {
+      "heading": "The maximum change",
+      "stop": { "emoji": "📈", "word": "Find the peak" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can also read the thermometer every 30 seconds after mixing and plot a graph. The highest point on the line is the maximum temperature."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Temperature as acid is added",
-            "alt": "Temperature against the volume of hydrochloric acid added to 25 cm³ of sodium hydroxide solution of the same concentration: the temperature rises from 20.0 °C to a peak of 26.8 °C at 25 cm³, where neutralisation is complete, then falls as more acid is added.",
+            "title": "Temperature after mixing",
+            "alt": "Temperature of a neutralisation mixture against time after mixing: it rises from 20.0 °C to a peak of 26.8 °C at 1.5 minutes, when the reaction has finished, then slowly falls as the mixture loses heat.",
             "brief": {
               "kind": "line-graph",
-              "x": {
-                "title": "volume of acid in cm³",
-                "min": 0,
-                "max": 50,
-                "step": 5
-              },
-              "y": {
-                "title": "temperature in °C",
-                "min": 20,
-                "max": 28,
-                "step": 1
-              },
+              "x": { "title": "time after mixing in min", "min": 0, "max": 5, "step": 1 },
+              "y": { "title": "temperature in °C", "min": 20, "max": 28, "step": 1 },
               "series": [
                 {
                   "name": "temperature",
-                  "points": [
-                    [0, 20.0],
-                    [5, 22.3],
-                    [10, 23.9],
-                    [15, 25.1],
-                    [20, 26.1],
-                    [25, 26.8],
-                    [30, 26.2],
-                    [35, 25.7],
-                    [40, 25.2],
-                    [45, 24.9],
-                    [50, 24.5]
-                  ]
+                  "points": [[0, 20.0], [0.5, 24.1], [1, 26.2], [1.5, 26.8], [2, 26.6], [2.5, 26.3], [3, 26.0], [3.5, 25.7], [4, 25.4], [4.5, 25.1], [5, 24.8]]
                 }
               ]
             }
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Control the volume, starting temperature and concentration so the test is fair.",
-            "Insulate, add a lid, stir and repeat to improve accuracy."
+            { "emoji": "⬆️", "lead": "Rising part:", "text": "the reaction is still going, giving out energy to the solution." },
+            { "emoji": "🔝", "lead": "The peak:", "text": "the reaction has finished. This is the **maximum temperature**." },
+            { "emoji": "⬇️", "lead": "Falling part:", "text": "no more energy is given out, so the mixture **loses heat** to the surroundings and cools." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Starting temperature: 20.0 °C. Peak from the graph: 26.8 °C",
+            "Maximum temperature change = 26.8 − 20.0 = **+6.8 °C**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practise working out the maximum temperature change from a starting and a peak temperature.",
+            "question": "A mixture starts at **{s} °C** and peaks at **{h} °C**. What is the maximum temperature change?",
+            "variables": [
+              { "id": "s", "min": 17, "max": 23, "step": 0.5 },
+              { "id": "h", "min": 24.5, "max": 38.5, "step": 0.5 }
+            ],
+            "answer": { "formula": "h - s", "unit": "°C", "decimals": 1 },
+            "working": [
+              "Maximum change = peak − start",
+              "= {h} − {s} = **+{answer} °C**"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "On the graph, about when has the reaction just finished?",
+          "options": ["At 1.5 minutes", "At 5 minutes", "At 0 minutes"],
+          "answer": 0,
+          "right": "Yes. The peak is at 1.5 minutes: after that, the mixture only cools.",
+          "wrong": "Not quite. Find the highest point on the line."
+        }
+      ]
+    },
+    {
+      "heading": "Errors and how to cut them",
+      "stop": { "emoji": "🔍", "word": "Spot the errors" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your measured change is almost always a little smaller than the true one. These are the usual reasons, with the fix."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using a glass beaker with no lid: heat escapes, so the change is too small.", "right": "Use a **polystyrene cup with a lid**, or wrap the beaker in cotton wool." },
+            { "wrong": "Not stirring: the reactants don't all react, and the thermometer reads one spot.", "right": "**Stir** the whole time." },
+            { "wrong": "Reading too early or too late, so you miss the peak.", "right": "**Watch** the thermometer and record the highest reading." },
+            { "wrong": "Using a thermometer that reads to 1 °C.", "right": "Use one that reads to **0.1 °C**, such as a digital thermometer." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Odd results"
+        },
+        {
+          "type": "paragraph",
+          "text": "Repeats never agree exactly: that is **random error**, from things like small differences in stirring. A result far from the rest is **anomalous**. Leave it out of the mean."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Four repeats: 9.1, 9.3, 12.0 and 9.2 °C. The 12.0 °C is anomalous",
+            "Mean of the rest = (9.1 + 9.3 + 9.2) ÷ 3",
+            "= 27.6 ÷ 3 = **9.2 °C**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of the temperature change practical in order.",
+            "prompt": "Put the method in order",
+            "steps": [
+              "Measure 25 cm³ of the first solution into a polystyrene cup",
+              "Record the starting temperature",
+              "Add the second reactant, put on the lid and stir",
+              "Record the highest temperature reached",
+              "Work out the temperature change",
+              "Repeat and find the mean"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A student forgets to stir after adding a solid. How does this affect the temperature rise they measure?",
+          "options": ["It is too small", "It is too big", "No effect"],
+          "answer": 0,
+          "right": "Right. Some solid sits unreacted, and the thermometer may read a cooler spot.",
+          "wrong": "Not quite. Does all of the solid react if nothing mixes it?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Why is a polystyrene cup better than a glass beaker for this practical?",
-      "a": "Polystyrene is a better insulator, so it reduces energy transfer to or from the surroundings.",
-      "marks": 2
+      "q": "A student investigates how the concentration of zinc sulfate solution affects the temperature rise when excess magnesium powder is added. Name the independent variable, the dependent variable and one control variable.",
+      "a": "Independent: the concentration of zinc sulfate solution. Dependent: the temperature rise. Control: for example the volume of solution or the mass of magnesium.",
+      "marks": 3,
+      "points": [
+        "Independent: **concentration** of zinc sulfate",
+        "Dependent: **temperature rise**",
+        "Control: e.g. the same **volume** of solution, or the same **mass** of magnesium"
+      ]
     },
     {
-      "q": "The temperature changes in three repeats are 8.0, 8.4 and 8.2 °C. Calculate the mean.",
-      "a": "(8.0 + 8.4 + 8.2) ÷ 3 = 8.2 °C.",
-      "marks": 2
+      "q": "A student reads the temperature 30 seconds after mixing, while it is still going up. Explain how this affects the temperature change they record.",
+      "a": "The reaction has not finished giving out energy, so the reading is below the maximum. The temperature change recorded is too small.",
+      "marks": 2,
+      "points": ["The temperature has **not reached its maximum**", "So the recorded change is **too small**"]
     },
     {
-      "q": "Give two variables to keep the same when comparing the temperature change for different masses of a solid.",
-      "a": "The volume of liquid and the starting temperature of the liquid.",
-      "marks": 2
+      "q": "Repeat temperature rises are 10.4, 10.8, 13.9 and 10.6 °C. Which result is anomalous? Calculate the mean of the others.",
+      "a": "13.9 °C is anomalous. Mean = (10.4 + 10.8 + 10.6) ÷ 3 = 31.8 ÷ 3 = 10.6 °C.",
+      "marks": 2,
+      "points": ["**13.9 °C** is anomalous", "(10.4 + 10.8 + 10.6) ÷ 3 = **10.6 °C**"]
+    },
+    {
+      "q": "For an exothermic reaction, explain why you record the highest temperature, not the temperature at the end of the experiment.",
+      "a": "After the reaction finishes, the mixture loses heat to the surroundings and cools. The highest temperature is the closest to the full energy given out.",
+      "marks": 2,
+      "points": ["After the reaction ends the mixture **loses heat** and cools", "The **highest** reading best shows the energy given out"]
+    },
+    {
+      "q": "Give one advantage of a thermometer that reads to 0.1 °C over one that reads to 1 °C.",
+      "a": "It is more precise, so small temperature changes can be measured.",
+      "marks": 1,
+      "points": ["More **precise**: it can measure small changes"]
     }
   ],
   "boards": {
@@ -222,37 +327,48 @@
       "worked_example": {
         "exemplar_id": "4e539719-04c4-48ea-bb36-945b8fc09053",
         "source": "AQA jun 2019, Paper 1 (H), Q02.6",
-        "question": "This question is about salts. Ammonium nitrate solution is produced when ammonia gas reacts with nitric acid.\n\nDescribe a method to investigate how the temperature changes when different masses of ammonium nitrate are dissolved in water.\n\nYou do not need to write about safety precautions.",
+        "question": "Ammonium nitrate solution is produced when ammonia gas reacts with nitric acid.\n\n**Describe a method to investigate how the temperature changes when different masses of ammonium nitrate are dissolved in water.**\n\nYou do not need to write about safety precautions.",
         "marks": 6,
-        "answer_points": [
-          "Use a suitable container, such as a test tube, with insulation.",
-          "Add a measured volume of water.",
-          "Measure the initial temperature of the water with a thermometer.",
-          "Add a stated mass of ammonium nitrate, for example 1 g, and stir to dissolve it.",
-          "Measure the final (lowest) temperature of the solution.",
-          "Calculate the temperature difference, or determine it graphically.",
-          "Repeat with different masses, using the same volume of water each time."
+        "think": [
+          "Start with the container and a measured volume of water.",
+          "Temperature before, add a known mass, stir, temperature after.",
+          "Then repeat with different masses and the same volume of water."
         ],
-        "tip": "This is a levels question. For the top level, show how the temperature change is found for different masses in the same quantity of water."
+        "answer_points": [
+          "Use a suitable container, such as a test tube or cup, with **insulation**",
+          "Add a **measured volume** of water",
+          "Measure the **initial temperature** with a thermometer",
+          "Add a **stated mass** of ammonium nitrate, such as 1 g, and **stir** to dissolve it",
+          "Measure the **lowest temperature** of the solution",
+          "Work out the **temperature difference**",
+          "Repeat with **different masses**, using the **same volume of water** each time"
+        ],
+        "tip": "For the top level, say clearly how the temperature change is found for different masses in the same volume of water."
       },
       "extra": [
         {
-          "heading": "Required practical: comparing metals and changing the mass",
+          "heading": "Comparing metals",
+          "stop": { "emoji": "🥇", "word": "Bigger change, more reactive" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Acid with a metal, and displacement of one metal by another, are tested in the same way."
+              "text": "Your course also uses temperature changes to put metals in order of reactivity."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "To compare metals, use the **same mass** of each metal in the same form, such as powder, and the same volume and concentration of acid or solution.",
-                "The more reactive the metal, the larger the temperature change. Put the metals in order of reactivity using their temperature changes.",
-                "A metal that does not react gives no temperature change. Copper does not react with dilute hydrochloric acid.",
-                "To test the mass of a solid, you can also add successive masses to the same mixture.",
-                "Instead of the highest temperature, you can record the temperature after a set time.",
-                "Repeat results that vary slightly show **random error**. Different starting temperatures and inconsistent stirring can cause it."
+                { "emoji": "⚖️", "lead": "Keep it fair:", "text": "the **same mass** of each metal, in the same form (all powder), and the same volume and concentration of acid." },
+                { "emoji": "🔥", "lead": "Read the result:", "text": "the more reactive the metal, the **bigger** the temperature rise." },
+                { "emoji": "🚫", "lead": "No change?", "text": "Then the metal didn't react with that acid at all." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Metal X gives a rise of 4 °C and metal Y gives 15 °C with the same acid. Which is more reactive?",
+              "options": ["Metal Y", "Metal X"],
+              "answer": 0,
+              "right": "Yes. The bigger rise means the more reactive metal.",
+              "wrong": "Not quite. Which reaction gave out more energy?"
             }
           ]
         }
@@ -263,14 +379,19 @@
       "worked_example": {
         "exemplar_id": "264de51c-7b47-40bf-82a8-6fe329655b3f",
         "source": "EDEXCEL jun 2022, Paper 2 (F), Q4(b)(iv)",
-        "question": "In an experiment, a solid is mixed with a liquid.\n\nThe temperature change of the mixture is measured.\n\ntemperature of liquid at start = 18.6 °C\ntemperature of products at end = 16.1 °C\n\nCalculate the change in temperature.\n\nGive a sign and a unit in your answer.",
+        "question": "In an experiment, a solid is mixed with a liquid. The temperature change of the mixture is measured.\n\nTemperature of liquid at start: 18.6 °C\n\nTemperature of products at end: 16.1 °C\n\n**Calculate the change in temperature.**\n\n**Give a sign and a unit in your answer.**",
         "marks": 3,
-        "answer_points": [
-          "Change = final temperature − initial temperature = 16.1 − 18.6.",
-          "= −2.5.",
-          "The unit is °C, so the answer is −2.5 °C."
+        "think": [
+          "Change = final − start, in that order.",
+          "The temperature went down, so the answer is negative.",
+          "Finish with the unit."
         ],
-        "tip": "The answer −2.5 °C scores all three marks even without working. Without the sign it scores 2, and without the sign and unit it scores 1."
+        "answer_points": [
+          "16.1 − 18.6",
+          "= **−2.5**",
+          "Unit: **°C**"
+        ],
+        "tip": "Each part earns a mark: 2.5 °C without the minus sign scores 2, and 2.5 alone scores 1."
       }
     },
     "ocr": {
@@ -278,19 +399,22 @@
       "worked_example": {
         "exemplar_id": "63cbe95e-46aa-4bbd-b5b0-f8fe259f0f69",
         "source": "OCR jun 2025, Paper 3, Q18(a)",
-        "question": "A group of students are investigating chemical reactions.\n\nThey add magnesium powder to copper sulfate solution.\n\nThey predict this will cause an increase in temperature, as they believe the reaction is exothermic.\n\nThe students collect the apparatus needed to test their theory.\n\nDescribe an experiment the students can do to measure the increase in temperature.\n\nYou can include a labelled diagram in your answer.",
+        "question": "A group of students are investigating chemical reactions. They add magnesium powder to copper sulfate solution. They predict this will cause an increase in temperature, as they believe the reaction is exothermic.\n\nThe students collect the apparatus needed to test their theory.\n\n**Describe an experiment the students can do to measure the increase in temperature.**\n\nYou can include a labelled diagram in your answer.",
         "marks": 4,
-        "answer_points": [
-          "Any four from:",
-          "Pour a measured volume of copper sulfate solution into an insulated cup.",
-          "Measure and record the start temperature.",
-          "Add the magnesium powder and stir.",
-          "Put on a lid.",
-          "Measure and record the maximum (final) temperature.",
-          "Repeat the experiment, for example three times.",
-          "Calculate the temperature change."
+        "think": [
+          "Which container keeps the heat in?",
+          "Temperature before, add, stir, temperature after.",
+          "Finish by repeating and working out the change."
         ],
-        "tip": "One mark for each step. Labelled diagrams can also score."
+        "answer_points": [
+          "Pour a measured volume of copper sulfate solution into an **insulated cup**",
+          "Record the **start temperature**",
+          "Add the magnesium powder and **stir**, then put on a **lid**",
+          "Record the **maximum temperature**",
+          "**Repeat** the experiment",
+          "Calculate the **temperature change**"
+        ],
+        "tip": "Any four of these score full marks. Mix or swirl is accepted in place of stir."
       }
     },
     "edexcel_igcse": {
@@ -298,73 +422,57 @@
       "worked_example": {
         "exemplar_id": "0ede73ca-9822-4c43-923d-14ede3893fa0",
         "source": "EDEXCEL nov 2021, Paper 1 (C), Q9(a)(iii)",
-        "question": "A student investigates the temperature change when solid hydrated sodium carbonate reacts with dilute hydrochloric acid.\n\nShe pours 25.0 cm³ of dilute hydrochloric acid into a polystyrene cup, records the temperature, adds the solid and records the lowest temperature of the mixture.\n\nExplain why it is better to use a polystyrene cup instead of a glass beaker in this experiment.",
+        "question": "A student investigates the reaction between solid hydrated sodium carbonate and dilute hydrochloric acid. She uses this method.\n\nStep 1: pour 25.0 cm³ of dilute hydrochloric acid into a polystyrene cup\nStep 2: record the temperature of the dilute hydrochloric acid\nStep 3: add 0.5 g of sodium carbonate and stir the mixture\nStep 4: record the lowest temperature of the mixture\nStep 5: add further 0.5 g portions of sodium carbonate, one portion at a time, stir the mixture and record the lowest temperature each time\n\n**Explain why it is better to use a polystyrene cup instead of a glass beaker in this experiment.**",
         "marks": 2,
-        "answer_points": [
-          "Polystyrene is an insulator.",
-          "This reduces the energy transferred from the surroundings to the mixture.",
-          "So the temperature decrease is closer to the true value (the results are more accurate)."
+        "think": [
+          "What property does polystyrene have that glass lacks?",
+          "This reaction is endothermic: which way would heat flow through glass?"
         ],
-        "tip": "Any two points score. Link the insulator to what it does to the energy transfer."
+        "answer_points": [
+          "Polystyrene is an **insulator**",
+          "It reduces heat **coming in from the surroundings**, so the temperature fall is closer to the true value"
+        ],
+        "tip": "This reaction cools down, so heat flows in, not out. Saying the cup keeps the reading more accurate also earns a mark."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Burning fuels and Q = mcΔT",
+          "stop": { "emoji": "🕯️", "word": "Fuel heats water" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Combustion can be tested too. A burning fuel heats a known volume of water in a metal container."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Measure the temperature rise of the water.",
-                "Weigh the fuel burner before and after to find the mass of fuel burned."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "The heat energy change can be calculated from the temperature change."
-            },
-            {
-              "type": "equation",
-              "label": "Heat energy change",
-              "formula": "Q = m × c × ΔT",
-              "arrows": [
-                {
-                  "point": "Q",
-                  "label": "Heat energy change (J)"
-                },
-                {
-                  "point": "m",
-                  "label": "Mass of water (g)"
-                },
-                {
-                  "point": "c",
-                  "label": "Specific heat capacity of water (J/g °C)"
-                },
-                {
-                  "point": "ΔT",
-                  "label": "Temperature change (°C)"
-                }
-              ],
-              "where": ["c is 4.2 J/g °C."]
+              "text": "Your course also measures combustion. A burning fuel heats a known volume of water in a metal can."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Find the mass.",
-                  "text": "25 cm³ of water has a mass of 25 g."
-                },
-                {
-                  "lead": "Substitute.",
-                  "text": "The temperature rises by 7.0 °C, so Q = 25 × 4.2 × 7.0."
-                },
-                {
-                  "lead": "Calculate.",
-                  "text": "Q = 735 J."
-                }
+                { "lead": "Weigh the burner.", "text": "Weigh the spirit burner with its fuel.", "why": "You need the mass of fuel burned." },
+                { "lead": "Heat the water.", "text": "Put a measured volume of water in a copper can and take its temperature. Then light the burner under it and stir.", "why": "A metal can conducts heat into the water well." },
+                { "lead": "Stop and reweigh.", "text": "Put out the flame after a set temperature rise, then reweigh the burner." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The heat energy taken in by the water comes from its mass, its temperature change and its specific heat capacity."
+            },
+            {
+              "type": "equation",
+              "label": "Heat energy change",
+              "formula": "Q = mcΔT",
+              "arrows": [
+                { "point": "Q", "label": "Heat energy (J)" },
+                { "point": "m", "label": "Mass of water or solution (g)" },
+                { "point": "c", "label": "Specific heat capacity (J/g/°C)" },
+                { "point": "ΔT", "label": "Temperature change (°C)" }
+              ],
+              "where": ["For water, c is 4.2 J/g/°C, and 1 cm³ has a mass of 1 g."]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "25 cm³ of solution has a mass of 25 g. The temperature rises by 7.0 °C",
+                "Q = 25 × 4.2 × 7.0",
+                "= **735 J**"
               ]
             }
           ]
@@ -374,8 +482,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "a77f540b-93d3-446c-8381-522171c2c53e",
       "b7d1e919-98ea-4827-a7d3-fe7d3198aa19",
@@ -389,8 +499,6 @@
       "264de51c-7b47-40bf-82a8-6fe329655b3f",
       "63cbe95e-46aa-4bbd-b5b0-f8fe259f0f69",
       "0ede73ca-9822-4c43-923d-14ede3893fa0"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

@@ -3,109 +3,333 @@
   "concept_id": "aphys-005",
   "subject": "physics",
   "title": "Recording, graphing and evaluating data",
-  "key_idea": "Record results in tables with quantities and units, process them using the right significant figures and plot clear graphs. The gradient and intercept lead to a conclusion. Then judge the results: spot anomalies, state limitations, suggest improvements, keep records and cite your sources.",
+  "key_idea": "Record readings in a table headed quantity / unit, and give answers to the data's significant figures. Rearrange the equation into y = mx + c, plot a straight line, and read the gradient and intercept. Then spot anomalies, follow each error through, and suggest real improvements.",
   "sections": [
     {
-      "heading": "Recording and presenting data",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Record observations and measurements clearly as you collect them. A good table and clear records make later analysis possible."
+          "text": "Taking readings is only half a practical. The other half is what you do with them: set them out, process them, draw a graph, and judge how far you can trust the answer."
         },
         {
-          "type": "list",
-          "items": [
-            "Label each column with the quantity and unit, written as quantity / unit, such as speed / m s⁻¹.",
-            "Put the independent variable in the first column and the dependent variable next.",
-            "Write every value in a column to the same number of decimal places, matching the instrument's resolution.",
-            "Repeat readings in extra columns and show the mean.",
-            "Keep dated notes of what you did, including any changes to the plan."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Data moves through five stages: record it, process it, plot it, conclude from it, then evaluate it.",
+            "stops": [
+              {
+                "emoji": "📋",
+                "label": "Record",
+                "word": "Table with units"
+              },
+              {
+                "emoji": "🧮",
+                "label": "Process",
+                "word": "Means and sums"
+              },
+              {
+                "emoji": "📈",
+                "label": "Plot",
+                "word": "Straight line"
+              },
+              {
+                "emoji": "✅",
+                "label": "Conclude",
+                "word": "Answer the question"
+              },
+              {
+                "emoji": "🔍",
+                "label": "Evaluate",
+                "word": "Errors and fixes"
+              }
+            ]
+          }
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Significant figures",
-              "meaning": "The digits in a number that carry meaning, counting from the first non-zero digit."
+              "term": "Independent variable",
+              "meaning": "The one you change on purpose."
+            },
+            {
+              "term": "Dependent variable",
+              "meaning": "The one you measure each time."
+            },
+            {
+              "term": "Anomaly",
+              "meaning": "A result that doesn't fit the pattern of the others."
             }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You hang different loads on a spring and measure its length. Which is the dependent variable?",
+          "options": [
+            "The load",
+            "The length",
+            "The spring"
+          ],
+          "answer": 1,
+          "right": "Right. You change the load and measure the length.",
+          "wrong": "Not quite. Which one do you measure, rather than choose?"
+        }
+      ]
+    },
+    {
+      "heading": "Tables and significant figures",
+      "stop": {
+        "emoji": "📋",
+        "word": "Head every column"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers setting out a results table, dealing with repeats, and rounding what you calculate."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏷️",
+              "lead": "Headings:",
+              "text": "write **quantity / unit**, such as speed / m s⁻¹ or I / mA. The numbers below are then bare."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Order:",
+              "text": "independent variable in the first column, the dependent variable after it."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "Decimal places:",
+              "text": "every raw reading in a column to the same number, set by the instrument's resolution."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Repeats:",
+              "text": "a column for each repeat, then a column for the mean."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Logs:",
+              "text": "a log has no unit, so write it as ln (I / mA) or lg (R / Ω)."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "An anomaly in the repeats"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Five times are 2.41 s, 2.45 s, 2.43 s, **2.92 s** and 2.39 s.",
+            "2.92 s is far from the rest, so leave it out as an anomaly.",
+            "Mean = (2.41 + 2.45 + 2.43 + 2.39) ÷ 4 = **2.42 s**",
+            "Uncertainty = half the range of the rest = (2.45 − 2.39) ÷ 2 = **0.03 s**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Significant figures"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "Count from the first non-zero digit:",
+              "text": "0.0450 has 3 significant figures. The zeros in front only place the point."
+            },
+            {
+              "emoji": "🔟",
+              "lead": "Use standard form when it's unclear:",
+              "text": "2400 could be 2, 3 or 4 figures. 2.4 × 10³ says 2."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Answer:",
+              "text": "give a calculated value to the **fewest** significant figures in the data you used."
+            },
+            {
+              "emoji": "⏳",
+              "lead": "Round once:",
+              "text": "keep every digit until the final answer."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "V = 2.37 V (3 s.f.) and I = 0.85 A (2 s.f.).",
+            "R = V ÷ I = 2.37 ÷ 0.85 = 2.788 Ω",
+            "The least precise data, I, has 2 s.f., so R = **2.8 Ω**"
           ]
         },
         {
           "type": "list",
           "items": [
-            "Give a calculated answer to the same number of significant figures as the least precise data used.",
-            "Do not round in the middle of a calculation; round only the final answer.",
-            "0.0450 has three significant figures; 450 has two or three, depending on the measurement."
+            "Record readings as you take them, in a dated **lab book**, and note any change to the method.",
+            "Software such as a spreadsheet can process the data and plot the graph, but you still choose what to plot."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Label columns and axes as quantity / unit.",
-            "Give final answers to a sensible number of significant figures."
-          ]
+          "type": "quick-check",
+          "q": "Which is the correct heading for a column of times in seconds?",
+          "options": [
+            "Time (s) taken",
+            "t / s",
+            "t / seconds measured"
+          ],
+          "answer": 1,
+          "right": "Right. Quantity, a slash, then the unit's symbol.",
+          "wrong": "Not quite. Write quantity / unit, using the unit's symbol."
         }
       ]
     },
     {
-      "heading": "Plotting graphs and finding gradients",
+      "heading": "Graphs and gradients",
+      "stop": {
+        "emoji": "📈",
+        "word": "Line, triangle, read"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A graph shows the relationship between two variables. The gradient and intercept often give a quantity you want."
+          "text": "This stop covers drawing a graph properly, then reading its gradient and intercept."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Choose axes",
-              "text": "Put the independent variable on the x axis and the dependent variable on the y axis."
+              "lead": "Axes",
+              "text": "Independent variable along x, dependent up y. Label each as quantity / unit."
             },
             {
-              "lead": "Choose scales",
-              "text": "Use a scale that makes the points fill more than half of each axis, with simple steps."
+              "lead": "Scales",
+              "text": "Pick simple steps, such as 1, 2 or 5 per square, so the points fill more than half of each axis."
             },
             {
-              "lead": "Label",
-              "text": "Write the quantity and unit on each axis."
+              "lead": "Plot",
+              "text": "Mark each point with a small, neat cross."
             },
             {
-              "lead": "Plot and draw",
-              "text": "Plot with small crosses, then draw a smooth line or a straight line of best fit through the points."
+              "lead": "Best fit",
+              "text": "Draw one thin straight line, or a smooth curve, with points spread evenly either side. Ignore any anomaly.",
+              "why": "An anomaly would drag the line away from the true pattern."
             }
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Length of a spring against load",
+            "alt": "A scatter graph of spring length in centimetres against load in newtons, from 0 to 8 N. Seven points lie close to a straight line from 4.0 cm at 0 N to 8.0 cm at 8 N. One point, 7.2 cm at 5 N, sits well above the line: an anomaly.",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "F / N",
+                "min": 0,
+                "max": 8,
+                "step": 1
+              },
+              "y": {
+                "title": "L / cm",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "results",
+                  "points": [
+                    [
+                      1,
+                      4.48
+                    ],
+                    [
+                      2,
+                      5.02
+                    ],
+                    [
+                      3,
+                      5.47
+                    ],
+                    [
+                      4,
+                      6.03
+                    ],
+                    [
+                      5,
+                      7.2
+                    ],
+                    [
+                      6,
+                      7.01
+                    ],
+                    [
+                      7,
+                      7.49
+                    ],
+                    [
+                      8,
+                      8.02
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    4.0
+                  ],
+                  "to": [
+                    8,
+                    8.0
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "equation",
-          "label": "Gradient of a straight line",
+          "label": "Gradient",
           "formula": "gradient = Δy ÷ Δx",
           "arrows": [
             {
               "point": "Δy",
-              "label": "Change in y between two points"
+              "label": "Change up the y axis"
             },
             {
               "point": "Δx",
-              "label": "Change in x, same two points"
+              "label": "Change along x, same two points"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Use a large triangle, with points taken from the line and not from the data.",
-            "Include the unit of the gradient: the unit of y divided by the unit of x.",
-            "The intercept is the value of y where the line crosses the y axis, at x = 0.",
-            "Compare y = mx + c with the equation: the gradient m and the intercept c may be quantities you want."
+            "Pick two points far apart **on the line**: (0, 4.0) and (8.0, 8.0).",
+            "Gradient = (8.0 − 4.0) ÷ (8.0 − 0) = **0.50 cm N⁻¹**: the unit of y over the unit of x.",
+            "The intercept, where the line meets x = 0, is **4.0 cm**: the spring's length with no load.",
+            "Stiffness k = 1 ÷ gradient = 1 ÷ 0.50 = 2.0 N cm⁻¹, which is **200 N m⁻¹**."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Find the gradient of a straight-line graph from two points.",
-            "question": "Two points on a best-fit line are ({x1}, {y1}) and ({x2}, {y2}). Calculate the gradient.",
+            "alt": "Find a speed from the gradient of a straight distance–time graph.",
+            "question": "A graph of distance s / m against time t / s is a straight line. Two points on it are ({x1} s, {y1} m) and ({x2} s, {y2} m). Calculate the speed from the gradient.",
             "variables": [
               {
                 "id": "x1",
@@ -134,120 +358,357 @@
             ],
             "answer": {
               "formula": "(y2 - y1) / (x2 - x1)",
-              "decimals": 2
+              "decimals": 2,
+              "unit": "m s⁻¹"
             },
             "working": [
-              "gradient = Δy ÷ Δx",
-              "gradient = ({y2} − {y1}) ÷ ({x2} − {x1})",
-              "gradient = {answer}"
+              "speed = gradient = Δs ÷ Δt",
+              "speed = ({y2} − {y1}) ÷ ({x2} − {x1})",
+              "speed = {answer} m s⁻¹"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Gradient = Δy ÷ Δx, using a large triangle on the line.",
-            "Compare y = mx + c with the equation to see what the gradient and intercept mean."
+            {
+              "wrong": "Using a small triangle",
+              "right": "Use a triangle at least half the line's length"
+            },
+            {
+              "wrong": "Taking the gradient from data points off the line",
+              "right": "Read both points from the line itself"
+            },
+            {
+              "wrong": "Reading the intercept where the x axis doesn't start at 0",
+              "right": "Use y = mx + c with a point on the line to find c"
+            },
+            {
+              "wrong": "Leaving the gradient without a unit",
+              "right": "Unit of y ÷ unit of x"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A graph has V / V up the y axis and I / A along x. What is the unit of its gradient?",
+          "options": [
+            "A",
+            "V A",
+            "Ω"
+          ],
+          "answer": 2,
+          "right": "Right. V ÷ A is the ohm, so the gradient is a resistance.",
+          "wrong": "Not quite. Divide the unit of y by the unit of x."
         }
       ]
     },
     {
-      "heading": "Analysing results and drawing conclusions",
+      "heading": "Making a straight line",
+      "stop": {
+        "emoji": "📐",
+        "word": "Rearrange, then plot"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Process the data, then use it to say what the experiment shows. Judge how far the results can be trusted."
+          "text": "A curve is hard to test. A straight line is easy. So you rearrange the equation to look like y = mx + c, and plot whatever lands in the y and x places."
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "A straight line",
+          "formula": "y = mx + c",
+          "arrows": [
+            {
+              "point": "y",
+              "label": "Plotted up the side"
+            },
+            {
+              "point": "m",
+              "label": "Gradient"
+            },
+            {
+              "point": "x",
+              "label": "Plotted along the bottom"
+            },
+            {
+              "point": "c",
+              "label": "Intercept on the y axis"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Equation",
+            "Plot y against x",
+            "Gradient",
+            "Intercept"
+          ],
+          "rows": [
+            [
+              "s = ½gt²",
+              "s against t²",
+              "g ÷ 2",
+              "0"
+            ],
+            [
+              "T = 2π√(L ÷ g)",
+              "T² against L",
+              "4π² ÷ g",
+              "0"
+            ],
+            [
+              "y = kxⁿ",
+              "lg y against lg x",
+              "n",
+              "lg k"
+            ],
+            [
+              "y = ke⁻ⁿˣ",
+              "ln y against x",
+              "−n",
+              "ln k"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a power law, take logs of both sides: lg y = n lg x + lg k. It now matches y = mx + c, so the gradient is the power."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Use mathematical skills such as averages, percentages, logarithms, powers and graphs to process the data.",
-            "A valid conclusion must follow from the results and answer the original question.",
-            "Describe the pattern with numbers: for example, y is proportional to x because the line is straight and passes through the origin.",
-            "Compare your result with an accepted value and give the percentage difference."
+            "Test P = kRⁿ. Plot lg P against lg R.",
+            "The points lie on a straight line, so the relationship holds.",
+            "Gradient = 2.0, so **n = 2.0**",
+            "Intercept = −1.3, so lg k = −1.3 and **k = 0.050**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To test a relationship, say what the graph should look like: a straight line, and through the origin if c should be 0. Then say how you get each constant from the gradient or intercept."
+        },
+        {
+          "type": "quick-check",
+          "q": "You expect v = √(gd). Which graph gives a straight line through the origin?",
+          "options": [
+            "v against d",
+            "v² against d",
+            "v against d²"
+          ],
+          "answer": 1,
+          "right": "Right. Square both sides: v² = gd, so the gradient is g.",
+          "wrong": "Not quite. Square both sides first. What then looks like y = mx?"
+        }
+      ]
+    },
+    {
+      "heading": "Conclusions and evaluation",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Judge it fairly"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers saying what your results show, then saying what limited them and how to do better."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✅",
+              "lead": "A valid conclusion",
+              "text": "comes from your results and answers the question you set out to test."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Proportional",
+              "text": "means a straight line **through the origin**. A straight line that misses it is only linear."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Compare",
+              "text": "your value with the accepted one, as a percentage difference."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "You find g = 9.6 m s⁻². The accepted value is 9.81 m s⁻².",
+            "Percentage difference = (9.81 − 9.6) ÷ 9.81 × 100 = **2.1%**"
           ]
         },
         {
           "type": "subheading",
-          "text": "Anomalies"
+          "text": "Follow an error through"
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "A good evaluation says which way an error pushes the answer. Ask what it does to each reading, then to the line, then to the value you work out."
+        },
+        {
+          "type": "worked",
           "items": [
-            "An **anomaly** is a result that does not fit the pattern of the others.",
-            "Spot it as a point far from the line or a repeat far from the mean.",
-            "Check it, repeat it if you can, and say whether you included it in the mean."
+            "A rule's end is worn, so every spring length reads **2 mm too long**.",
+            "Every point moves up by the same 2 mm.",
+            "The gradient doesn't change, so the stiffness is still right.",
+            "The intercept is 2 mm too big, so the natural length comes out **too large**."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A conclusion must follow from the data and answer the question.",
-            "Identify anomalies and say how you dealt with them."
+          "type": "table",
+          "columns": [
+            "Limitation",
+            "Improvement"
+          ],
+          "rows": [
+            [
+              "Reaction time in hand timing",
+              "Light gates, or time many oscillations"
+            ],
+            [
+              "Too few readings or a narrow range",
+              "Take more readings over a wider range"
+            ],
+            [
+              "A small length with a big percentage uncertainty",
+              "Use a finer instrument, or measure many together"
+            ],
+            [
+              "A control variable drifted",
+              "Keep it fixed, or monitor it with a sensor"
+            ],
+            [
+              "Parallax when reading a scale",
+              "Read at eye level, or use a fiducial marker"
+            ]
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Name the limitation, then the exact change that fixes it. \"Be more careful\" or \"use better equipment\" names neither."
+        },
+        {
+          "type": "quick-check",
+          "q": "Every reading of d is too big by the same amount. You plot d against v. What changes?",
+          "options": [
+            "The gradient only",
+            "The intercept only",
+            "Both"
+          ],
+          "answer": 1,
+          "right": "Right. Every point moves up by the same amount, so only the intercept changes.",
+          "wrong": "Not quite. If every point moves up the same distance, does the slope change?"
         }
       ]
     },
     {
-      "heading": "Evaluating, researching and reporting",
+      "heading": "Research and sharing",
+      "stop": {
+        "emoji": "📚",
+        "word": "Cite and check"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Evaluate the method as well as the results. Then report your findings with research that is properly sourced."
+          "text": "Science moves forward only when others can check your work. This stop covers finding sources, citing them, and how results become accepted."
         },
         {
-          "type": "table",
-          "columns": ["Limitation", "Possible improvement"],
-          "rows": [
-            ["reaction time in timing", "use light gates or time many oscillations"],
-            ["few data values", "take more values over a wider range"],
-            [
-              "large percentage uncertainty in a small measurement",
-              "measure a larger quantity or use a finer instrument"
-            ],
-            ["a variable changed during the experiment", "control it, or monitor it with a sensor"],
-            ["manual recording is slow", "use a data logger"]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Say how each limitation affects the result, and which is most important.",
-            "Use software such as spreadsheets and graph-plotting tools to process data and report findings.",
-            "Research from websites, textbooks and printed sources, and judge how reliable each is.",
-            "Cite each source: author, title, date and where it can be found."
+            {
+              "emoji": "🌐",
+              "lead": "Research online and offline:",
+              "text": "websites, textbooks, journals and data books. Ask who wrote it, when, and whether it was checked."
+            },
+            {
+              "emoji": "🔖",
+              "lead": "Cite each source:",
+              "text": "author, title, year, publisher or web address, and the date you looked at a website."
+            },
+            {
+              "emoji": "👥",
+              "lead": "Peer review:",
+              "text": "other scientists check a paper's method and conclusions before it is published."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Repeat by others:",
+              "text": "results become accepted when other teams get the same results independently."
+            }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Scientists publish results so others can check them. Peer review and repeated experiments by others validate new knowledge and help keep science honest."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Suggest specific improvements linked to specific limitations.",
-            "Cite sources, and remember that other scientists must be able to check and repeat results."
-          ]
+          "type": "quick-check",
+          "q": "Why do scientists publish their full method?",
+          "options": [
+            "So others can repeat it and check the results",
+            "So the paper is longer",
+            "To protect the idea"
+          ],
+          "answer": 0,
+          "right": "Right. A result others can repeat is one they can trust.",
+          "wrong": "Not quite. What does another lab need to test the claim?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A column heading in a table reads \"v\". Write a correct heading for a speed measured in metres per second.",
-      "a": "speed / m s⁻¹ (or v / m s⁻¹).",
-      "marks": 1
+      "q": "Write a correct column heading for currents measured in milliamps.",
+      "a": "I / mA",
+      "marks": 1,
+      "points": [
+        "**I / mA**: quantity, slash, unit symbol."
+      ]
     },
     {
-      "q": "A graph of force (N) against extension (m) is a straight line through the points (0.02, 1.0) and (0.10, 5.0). Calculate the gradient and give its unit.",
-      "a": "Gradient = (5.0 − 1.0) ÷ (0.10 − 0.02) = 50 N m⁻¹.",
-      "marks": 3
+      "q": "A trolley travels 1.25 m in 0.36 s. Calculate its average speed to a suitable number of significant figures.",
+      "a": "1.25 ÷ 0.36 = 3.47. The time has 2 significant figures, so v = 3.5 m s⁻¹.",
+      "marks": 2,
+      "points": [
+        "v = 1.25 ÷ 0.36 = 3.47 m s⁻¹",
+        "Gives **3.5 m s⁻¹**, to 2 s.f., as the time has 2 s.f."
+      ]
     },
     {
-      "q": "A student's repeated times are 2.4 s, 2.5 s, 2.4 s and 3.6 s. Identify the anomaly and suggest what to do next.",
-      "a": "The 3.6 s reading is anomalous. Repeat that measurement; if it stays different, leave it out of the mean and say why.",
-      "marks": 2
+      "q": "A best-fit line of V / V against I / A passes through (0.50, 1.2) and (2.50, 5.2). Find the gradient and say what it stands for.",
+      "a": "Gradient = (5.2 − 1.2) ÷ (2.50 − 0.50) = 2.0 Ω. It is the resistance.",
+      "marks": 2,
+      "points": [
+        "Gradient = (5.2 − 1.2) ÷ (2.50 − 0.50) = **2.0 Ω**",
+        "It is the **resistance**."
+      ]
+    },
+    {
+      "q": "A pendulum's period is T = 2π√(L ÷ g). Which graph should you plot to find g, and how do you get g from it?",
+      "a": "Square both sides: T² = (4π² ÷ g)L. Plot T² against L. It is a straight line through the origin with gradient 4π² ÷ g, so g = 4π² ÷ gradient.",
+      "marks": 3,
+      "points": [
+        "Plot **T² against L**.",
+        "Straight line through the origin, gradient = 4π² ÷ g.",
+        "**g = 4π² ÷ gradient**."
+      ]
+    },
+    {
+      "q": "Every length a student records is 2 mm too long. She plots length against load. How does this affect the gradient and the intercept?",
+      "a": "Every point moves up by the same 2 mm, so the gradient is unchanged but the intercept is 2 mm too large.",
+      "marks": 2,
+      "points": [
+        "Gradient is **unchanged**.",
+        "Intercept is **2 mm too large**."
+      ]
+    },
+    {
+      "q": "Give two things a citation for a website should include.",
+      "a": "Any two of: the author, the title, the year, the web address, the date you accessed it.",
+      "marks": 2,
+      "points": [
+        "Any two from: author, title, year, web address, date accessed."
+      ]
     }
   ],
   "boards": {
@@ -270,31 +731,29 @@
         "OCR 1.2.1i",
         "OCR 2.1.2f"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use the mathematical skills in the course for analysing quantitative data, and reach valid conclusions where you can.",
-                "Evaluate how the scientific community uses results to validate new knowledge and ensure integrity.",
-                "Use online and offline research skills, including websites, textbooks and printed scientific sources.",
-                "Cite sources correctly, following the guidance for citing information.",
-                "Present information and data in a scientific way, and keep appropriate records of experimental activities."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "eccb2fe6-ab56-4c12-84c6-9f4a289c85cc",
+        "source": "OCR jun 2023, Paper 3, Q2(a)(ii)",
+        "question": "A student investigates the resistivity of a wire of diameter d. The student takes five measurements of the diameter of the wire:\n\nDiameter / mm: 0.460, 0.450, 0.455, 0.495, 0.455\n\nThe student calculates the value of the diameter as d = 0.455 ± 0.005 mm.\n\n**Explain how the student calculated the value of the diameter, and its uncertainty, from the data in the table above.**",
+        "marks": 3,
+        "think": [
+          "Look for a reading that doesn't fit. 0.495 mm is far from the others.",
+          "Check the mean of the other four: does it give 0.455 mm?",
+          "The uncertainty is small, so test half the range of those four."
+        ],
+        "answer_points": [
+          "Leave out **0.495 mm** as an anomaly.",
+          "Mean of the other four = (0.460 + 0.450 + 0.455 + 0.455) ÷ 4 = 0.455 mm",
+          "Uncertainty = **half the range** of those four = (0.460 − 0.450) ÷ 2 = 0.005 mm"
+        ],
+        "tip": "The first mark is for leaving out 0.495 mm. The mean and the uncertainty then both come from the other four values only."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "d0dbb983-4abc-432c-b6c9-020d1bda3c70",
       "16c7e740-2e1c-4f0f-95dc-2112c2e93a0f",
@@ -313,6 +772,10 @@
       "1e948aa1-f853-4bcb-8ddf-9e43c9d3caca",
       "9333fb70-f597-4e58-96da-c0419e264601"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "eccb2fe6-ab56-4c12-84c6-9f4a289c85cc"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

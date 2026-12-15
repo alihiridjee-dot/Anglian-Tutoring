@@ -3,384 +3,510 @@
   "concept_id": "aphys-009",
   "subject": "physics",
   "title": "Equations of uniform acceleration and free fall",
-  "key_idea": "When acceleration is constant, four equations link displacement s, initial velocity u, final velocity v, acceleration a and time t. They apply to free fall, where a is the acceleration of free fall g, about 9.81 m/s² downwards, when air resistance is ignored.",
+  "key_idea": "When acceleration is constant, four equations link s, u, v, a and t. Each leaves out one quantity. In free fall with no air resistance, a is g, 9.81 m s⁻² downwards, for every object.",
   "sections": [
     {
-      "heading": "The equations of motion",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "These equations apply only when acceleration is constant and motion is in a straight line. Each equation leaves out one of the five quantities."
+          "text": "If something speeds up or slows down at a steady rate, you can predict exactly where it will be and how fast it will go. Four equations, called the **suvat** equations, do the job."
         },
+        {
+          "type": "paragraph",
+          "text": "They work for a car braking, a sprinter starting, and anything falling freely. They only work when the acceleration is **constant** and the motion is in a **straight line**."
+        },
+        { "type": "subheading", "text": "The five letters" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "s",
-              "meaning": "Displacement, in metres."
-            },
-            {
-              "term": "u",
-              "meaning": "Initial velocity, in m/s."
-            },
-            {
-              "term": "v",
-              "meaning": "Final velocity, in m/s."
-            },
-            {
-              "term": "a",
-              "meaning": "Constant acceleration, in m/s²."
-            },
-            {
-              "term": "t",
-              "meaning": "Time taken, in seconds."
-            }
+            { "term": "s", "meaning": "Displacement (m)." },
+            { "term": "u", "meaning": "Initial velocity, at the start (m s⁻¹)." },
+            { "term": "v", "meaning": "Final velocity, at the end (m s⁻¹)." },
+            { "term": "a", "meaning": "Acceleration, which must be constant (m s⁻²)." },
+            { "term": "t", "meaning": "Time taken (s)." }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Equation",
-            "Leaves out"
-          ],
-          "rows": [
-            [
-              "v = u + at",
-              "s"
-            ],
-            [
-              "s = ½(u + v)t",
-              "a"
-            ],
-            [
-              "s = ut + ½at²",
-              "v"
-            ],
-            [
-              "v² = u² + 2as",
-              "t"
+          "type": "quick-check",
+          "q": "A car starts from rest. Which letter is zero?",
+          "options": ["u", "v", "a"],
+          "answer": 0,
+          "right": "Right. Starting from rest means the initial velocity u is 0.",
+          "wrong": "Not quite. Which letter is the velocity at the start?"
+        }
+      ]
+    },
+    {
+      "heading": "The four equations",
+      "stop": { "emoji": "🧮", "word": "Pick the right one" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each equation uses four of the five letters. Pick the one that leaves out the letter you don't know and don't want."
+        },
+        {
+          "type": "equation",
+          "label": "No s",
+          "formula": "v = u + at",
+          "arrows": [
+            { "point": "v", "label": "Final velocity (m s⁻¹)" },
+            { "point": "u", "label": "Initial velocity (m s⁻¹)" },
+            { "point": "a", "label": "Acceleration (m s⁻²)" },
+            { "point": "t", "label": "Time (s)" }
+          ]
+        },
+        { "type": "equation", "label": "No a", "formula": "s = ½(u + v)t" },
+        { "type": "equation", "label": "No v", "formula": "s = ut + ½at²" },
+        { "type": "equation", "label": "No t", "formula": "v² = u² + 2as" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Solving a suvat problem in four stages: choose a positive direction, list what you know and want, pick the equation without the missing letter, then substitute and solve.",
+            "stops": [
+              { "emoji": "➡️", "label": "Direction", "word": "Choose positive" },
+              { "emoji": "📝", "label": "List", "word": "Know three, want one" },
+              { "emoji": "🎯", "label": "Pick", "word": "Leaves out the fifth" },
+              { "emoji": "🔢", "label": "Solve", "word": "Substitute, then check" }
             ]
-          ]
+          }
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Choose one direction as positive. Give every vector a sign.",
-            "Write down the quantities you know and the one you want.",
-            "Pick the equation that contains those four and leaves out the fifth.",
-            "Solving v² = u² + 2as gives a square root, so check the sign of v."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Question",
-              "text": "A car accelerates from rest at 2.5 m/s² for 8.0 s. Find its displacement."
-            },
-            {
-              "lead": "Choose",
-              "text": "u = 0, a = 2.5, t = 8.0, and s is wanted. Use s = ut + ½at²."
-            },
-            {
-              "lead": "Substitute",
-              "text": "s = 0 + ½ × 2.5 × 8.0² = 80 m"
-            }
+            "A car accelerates from rest at **2.5 m s⁻²** for **8.0 s**. How far does it go?",
+            "Know: u = 0, a = 2.5, t = 8.0. Want: s. Not needed: v.",
+            "Use the equation with no v: s = ut + ½at²",
+            "s = 0 + ½ × 2.5 × 8.0² = **80 m**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing how displacement and final velocity change with initial velocity, acceleration and time for uniform acceleration.",
+            "alt": "Change the initial velocity, acceleration and time, and watch the final velocity and displacement change.",
             "inputs": [
-              {
-                "id": "u",
-                "label": "Initial velocity",
-                "unit": "m/s",
-                "min": 0,
-                "max": 20,
-                "step": 1,
-                "value": 5
-              },
-              {
-                "id": "a",
-                "label": "Acceleration",
-                "unit": "m/s²",
-                "min": 0,
-                "max": 10,
-                "step": 0.5,
-                "value": 2
-              },
-              {
-                "id": "t",
-                "label": "Time",
-                "unit": "s",
-                "min": 1,
-                "max": 10,
-                "step": 1,
-                "value": 4
-              }
+              { "id": "u", "label": "Initial velocity u", "unit": "m s⁻¹", "min": 0, "max": 20, "step": 1, "value": 5 },
+              { "id": "a", "label": "Acceleration a", "unit": "m s⁻²", "min": 0, "max": 10, "step": 0.5, "value": 2 },
+              { "id": "t", "label": "Time t", "unit": "s", "min": 1, "max": 10, "step": 1, "value": 4 }
             ],
             "outputs": [
-              {
-                "label": "Final velocity v = u + at",
-                "unit": "m/s",
-                "formula": "u + a * t",
-                "decimals": 1
-              },
-              {
-                "label": "Displacement s = ut + ½at²",
-                "unit": "m",
-                "formula": "u * t + 0.5 * a * t * t",
-                "decimals": 1
-              }
+              { "label": "Final velocity, v = u + at", "unit": "m s⁻¹", "formula": "u + a * t", "decimals": 1 },
+              { "label": "Displacement, s = ut + ½at²", "unit": "m", "formula": "u * t + 0.5 * a * t * t", "decimals": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The four equations need constant acceleration in a straight line.",
-            "Pick the equation that leaves out the quantity you neither know nor want.",
-            "Give each vector a sign, using one direction as positive."
+            { "wrong": "Using suvat when the acceleration changes", "right": "Only use it when a is constant" },
+            { "wrong": "Writing ½at instead of ½at²", "right": "Square the time" },
+            { "wrong": "Forgetting the square root in v² = u² + 2as", "right": "Find v², then take its root" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You know u, v and s, and you want a. Which equation do you use?",
+          "options": ["v = u + at", "s = ½(u + v)t", "v² = u² + 2as"],
+          "answer": 2,
+          "right": "Yes. You don't know t and don't need it, so use the one with no t.",
+          "wrong": "Not quite. Which letter don't you know or need? Find the equation without it."
         }
       ]
     },
     {
       "heading": "Where the equations come from",
+      "stop": { "emoji": "🧩", "word": "Build them yourself" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "All four follow from the definitions of velocity and acceleration for constant acceleration."
+          "text": "You may be asked to derive the equations. Two come straight from definitions. The other two come from putting those two together."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Definition",
-              "text": "a = (v − u) / t. Rearranging gives v = u + at."
+              "lead": "From acceleration",
+              "text": "Acceleration is change in velocity ÷ time: a = (v − u) ÷ t. Rearrange it: **v = u + at**."
             },
             {
-              "lead": "Average velocity",
-              "text": "With constant acceleration, the average velocity is ½(u + v)."
+              "lead": "From the average",
+              "text": "With constant acceleration, the average velocity is ½(u + v). Displacement = average velocity × time, so **s = ½(u + v)t**.",
+              "why": "It is also the area of the trapezium under a straight v–t line."
             },
             {
-              "lead": "Displacement",
-              "text": "s = average velocity × t, so s = ½(u + v)t. This is also the area under the v-t graph."
-            },
-            {
-              "lead": "Substitute v",
-              "text": "Put v = u + at into s = ½(u + v)t. This gives s = ut + ½at²."
+              "lead": "Remove v",
+              "text": "Put v = u + at into s = ½(u + v)t. Then s = ½(2u + at)t, so **s = ut + ½at²**."
             },
             {
               "lead": "Remove t",
-              "text": "Substitute t = (v − u) / a into s = ½(u + v)t. This gives v² = u² + 2as."
+              "text": "Rearrange the first to t = (v − u) ÷ a. Put it into s = ½(u + v)t to get s = (v² − u²) ÷ 2a. So **v² = u² + 2as**."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "v = u + at comes straight from the definition of acceleration.",
-            "s = ½(u + v)t comes from the area under the velocity-time graph.",
-            "The other two come from combining these."
-          ]
+          "type": "quick-check",
+          "q": "Which equation comes straight from the definition of acceleration?",
+          "options": ["v = u + at", "s = ut + ½at²", "v² = u² + 2as"],
+          "answer": 0,
+          "right": "Right. a = (v − u) ÷ t, rearranged.",
+          "wrong": "Not quite. Acceleration is change in velocity over time. Which equation is just that, rearranged?"
         }
       ]
     },
     {
-      "heading": "Free fall and measuring g",
+      "heading": "Free fall",
+      "stop": { "emoji": "🪂", "word": "Falling at g" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In free fall the only force is weight. All objects then have the same acceleration, wherever their mass."
+          "text": "An object in **free fall** has only its weight acting on it. With no air resistance, every object falls with the same acceleration, whatever its mass."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Free fall",
-              "meaning": "Motion under the force of gravity alone, with no air resistance."
-            },
-            {
-              "term": "g",
-              "meaning": "The acceleration of free fall. Near the Earth's surface it is about 9.81 m/s², directed downwards."
-            }
+            { "term": "Free fall", "meaning": "Motion under gravity alone, with no air resistance." },
+            { "term": "g", "meaning": "The acceleration of free fall: 9.81 m s⁻² downwards near the Earth's surface." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use a = g with the equations of motion. Take downwards as positive if the object falls.",
-            "For an object thrown upwards, take upwards as positive so a = −9.81 m/s².",
-            "At the highest point the velocity is momentarily zero, but the acceleration is still g.",
-            "Air resistance is ignored. It is small for dense, compact objects at low speed."
+            { "emoji": "⬇️", "lead": "Dropped from rest:", "text": "u = 0. Take down as positive, so a = +9.81 m s⁻²." },
+            { "emoji": "⬆️", "lead": "Thrown upwards:", "text": "take up as positive, so a = **−9.81 m s⁻²** the whole time, going up and coming down." },
+            { "emoji": "⏸️", "lead": "At the top:", "text": "v = 0 for an instant. The acceleration is still 9.81 m s⁻² downwards." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Determining g in the laboratory"
+          "type": "worked",
+          "items": [
+            "A stone is thrown straight up at **12 m s⁻¹**. How high does it go?",
+            "Up is positive: u = 12, v = 0 at the top, a = −9.81. Want s, no t: use v² = u² + 2as.",
+            "0 = 12² + 2 × (−9.81) × s, so 19.62s = 144",
+            "s = 144 ÷ 19.62 = **7.3 m**"
+          ]
+        },
+        { "type": "subheading", "text": "Landing below where it started" },
+        {
+          "type": "paragraph",
+          "text": "A ball is thrown up at 5.0 m s⁻¹ from a cliff top and lands at the bottom 2.0 s later. Up is positive, so the displacement will come out negative."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "s = ut + ½at², with u = +5.0, a = −9.81, t = 2.0",
+            "s = 5.0 × 2.0 + ½ × (−9.81) × 2.0² = 10 − 19.62 = −9.62 m",
+            "The minus sign means below the start: the cliff is **9.6 m** high."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find how long an object takes to fall from rest through a given height.",
+            "question": "A stone is dropped from rest down a well {h} m deep. Ignoring air resistance, how long does it take to reach the water? Use g = 9.81 m s⁻².",
+            "variables": [{ "id": "h", "min": 5, "max": 60, "step": 1 }],
+            "answer": { "formula": "sqrt(2 * h / 9.81)", "unit": "s", "decimals": 2 },
+            "working": ["s = ut + ½at², with u = 0, so s = ½gt²", "t = √(2s ÷ g) = √(2 × {h} ÷ 9.81)", "t = {answer} s"]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "When something goes up and then down, the **ut** term and the **½at²** term have opposite signs. Mark schemes give a mark for exactly that."
+        },
+        {
+          "type": "quick-check",
+          "q": "A heavy ball and a light ball are dropped together, with no air resistance. Which lands first?",
+          "options": ["The heavy ball", "The light ball", "They land together"],
+          "answer": 2,
+          "right": "Right. Both accelerate at g, whatever their mass.",
+          "wrong": "Not quite. Does g depend on mass?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring g",
+      "stop": { "emoji": "🔬", "word": "Drop, time, plot" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can find g in the lab by timing a ball as it falls from rest through several heights."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Hold",
-              "text": "Hold a steel ball with an electromagnet at a measured height h above a trapdoor."
-            },
+            { "lead": "Hold", "text": "An electromagnet holds a small steel ball above a trapdoor." },
             {
               "lead": "Release",
-              "text": "Switch the electromagnet off. This starts an electronic timer as the ball is released."
+              "text": "Switch off the electromagnet. This drops the ball and starts an electronic timer at the same moment.",
+              "why": "The timer starts and stops itself, so your reaction time doesn't matter."
             },
+            { "lead": "Stop", "text": "The ball hits the trapdoor, which breaks the circuit and stops the timer." },
             {
-              "lead": "Stop",
-              "text": "The ball hits the trapdoor, which opens a switch and stops the timer. Record the time t."
+              "lead": "Measure",
+              "text": "Measure s with a metre rule from the **bottom of the ball** to the top of the trapdoor. Read it at eye level.",
+              "why": "That is how far the bottom of the ball actually falls. Eye level avoids parallax error."
             },
-            {
-              "lead": "Repeat",
-              "text": "Repeat for a range of heights. Plot h against t² and find the gradient."
-            },
-            {
-              "lead": "Calculate",
-              "text": "With u = 0, h = ½gt², so the gradient is ½g and g = 2 × gradient."
+            { "lead": "Repeat", "text": "Time each height several times and take the mean. Then change the height." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The ball starts from rest, so s = ½gt². A graph of **s against t²** is a straight line through the origin, with gradient g ÷ 2."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Distance fallen against time squared",
+            "alt": "A straight line through the origin. Distance fallen in metres is plotted against time squared in seconds squared. It passes through 0.25 m at 0.05 s², 0.49 m at 0.10 s², 0.74 m at 0.15 s² and 0.98 m at 0.20 s².",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "t² in s²", "min": 0, "max": 0.3, "step": 0.1 },
+              "y": { "title": "s in m", "min": 0, "max": 1.2, "step": 0.2 },
+              "series": [
+                {
+                  "name": "results",
+                  "points": [[0, 0], [0.05, 0.25], [0.1, 0.49], [0.15, 0.74], [0.2, 0.98]]
+                }
+              ]
             }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Gradient = 0.98 ÷ 0.20 = 4.9 m s⁻²",
+            "The gradient is g ÷ 2, so g = 2 × 4.9 = **9.8 m s⁻²**"
           ]
         },
         {
           "type": "list",
           "items": [
-            "A light gate and timer can replace the trapdoor. A card of known width falling through the gate gives its velocity, and v² = 2gh gives g.",
-            "Use a large height to reduce the percentage uncertainty in h and t.",
-            "Take the mean of repeats at each height, and use a ball that is dense and small to limit air resistance."
+            "A **light gate** can replace the trapdoor. It measures the time a card of known length takes to pass, which gives a velocity.",
+            "Use a small, dense ball so air resistance is tiny.",
+            "Use large heights, so the times are longer and their percentage uncertainty is smaller."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Free fall has constant acceleration g ≈ 9.81 m/s² downwards.",
-            "Dropping a ball from rest gives h = ½gt², so a graph of h against t² has gradient ½g."
-          ]
+          "type": "quick-check",
+          "q": "Your graph of s against t² has a gradient of 4.8 m s⁻². What value of g do you get?",
+          "options": ["4.8 m s⁻²", "9.6 m s⁻²", "2.4 m s⁻²"],
+          "answer": 1,
+          "right": "Right. The gradient is g ÷ 2, so g = 2 × 4.8 = 9.6 m s⁻².",
+          "wrong": "Not quite. s = ½gt². What does the gradient stand for?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A ball is dropped from rest from a height of 1.8 m. Calculate the time taken to reach the ground. Ignore air resistance. (g = 9.81 m/s²)",
-      "a": "s = ½gt², so t = √(2s / g) = √(2 × 1.8 / 9.81) = 0.61 s.",
-      "marks": 3
+      "q": "A ball is dropped from rest from a height of 1.8 m. Ignoring air resistance, how long does it take to reach the ground?",
+      "a": "s = ½gt², so t = √(2 × 1.8 ÷ 9.81) = 0.61 s.",
+      "marks": 2,
+      "points": ["s = ½gt², or t = √(2s ÷ g)", "t = **0.61 s**"]
     },
     {
-      "q": "Derive v² = u² + 2as from v = u + at and s = ½(u + v)t.",
-      "a": "From the first, t = (v − u) / a. Substitute into the second: s = ½(u + v)(v − u) / a. So 2as = v² − u², giving v² = u² + 2as.",
-      "marks": 3
+      "q": "Starting from v = u + at and s = ½(u + v)t, derive v² = u² + 2as.",
+      "a": "From the first, t = (v − u) ÷ a. Substitute: s = ½(u + v)(v − u) ÷ a = (v² − u²) ÷ 2a. So v² = u² + 2as.",
+      "marks": 3,
+      "points": [
+        "Rearranges to **t = (v − u) ÷ a**.",
+        "Substitutes: s = ½(u + v)(v − u) ÷ a.",
+        "Expands to s = (v² − u²) ÷ 2a, so **v² = u² + 2as**."
+      ]
     },
     {
-      "q": "A stone is thrown vertically upwards at 15 m/s. Calculate the greatest height reached. (g = 9.81 m/s²)",
-      "a": "At the top v = 0. Using v² = u² + 2as: 0 = 15² + 2 × (−9.81) × s, so s = 225 / 19.6 = 11 m.",
-      "marks": 3
+      "q": "A stone is thrown straight up at 15 m s⁻¹. Find the greatest height it reaches.",
+      "a": "At the top v = 0. 0 = 15² + 2 × (−9.81) × s, so s = 225 ÷ 19.62 = 11 m.",
+      "marks": 2,
+      "points": ["Uses v² = u² + 2as with v = 0 and a = −9.81", "s = **11 m** (11.5 m)"]
+    },
+    {
+      "q": "A car moving at 25 m s⁻¹ brakes with a constant deceleration of 5.0 m s⁻². How far does it travel while braking?",
+      "a": "0 = 25² − 2 × 5.0 × s, so s = 625 ÷ 10 = 62.5 m.",
+      "marks": 2,
+      "points": ["Uses v² = u² + 2as with v = 0 and a = −5.0", "s = **63 m** (62.5 m)"]
+    },
+    {
+      "q": "A student drops a ball from rest through several heights s and times each fall, t. Explain how to find g from a graph.",
+      "a": "Plot s against t². Since s = ½gt², it is a straight line through the origin with gradient g ÷ 2, so g = 2 × gradient.",
+      "marks": 3,
+      "points": ["Plot **s against t²**.", "Find the **gradient**.", "Gradient = g ÷ 2, so **g = 2 × gradient**."]
     }
   ],
   "boards": {
-    "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.4.1.3"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Required practical 3 is the determination of g by a free-fall method, as described above.",
-                "The acceleration due to gravity is written g."
-              ]
-            }
-          ]
-        }
-      ]
-    },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 2.9"
-      ]
+      "spec_codes": ["EDEX 2.9"],
+      "worked_example": {
+        "exemplar_id": "a1535460-fac2-4ea5-8ed6-29002a0347f6",
+        "source": "EDEXCEL jun 2017, Paper 1, Q12(b)",
+        "question": "A shot is thrown from a height h above the ground with an initial velocity of 14.2 m s⁻¹ at an angle of 37.0° to the horizontal. The vertical component of this velocity is 8.55 m s⁻¹, upwards. The shot takes 1.98 s to reach the ground.\n\n**Calculate the height h above the ground from which the shot was thrown.**",
+        "marks": 3,
+        "think": [
+          "Work only in the vertical direction. Take up as positive: u = +8.55 m s⁻¹ and a = −9.81 m s⁻².",
+          "You know u, a and t and want s, so use **s = ut + ½at²**.",
+          "The shot lands below where it started, so s comes out negative. h is its size."
+        ],
+        "answer_points": [
+          "Uses s = ut + ½at² in the vertical direction.",
+          "With a = −9.81 m s⁻²: s = 8.55 × 1.98 + ½ × (−9.81) × 1.98² = 16.93 − 19.23 = −2.30 m",
+          "h = **2.3 m** above the ground."
+        ],
+        "tip": "A separate mark is given for using a = −9.81 m s⁻²: the opposite sign to u. With both positive, the answer can't be right."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 2.1.6",
-        "CAIE 2.1.7"
-      ]
+      "spec_codes": ["CAIE 2.1.6", "CAIE 2.1.7"],
+      "worked_example": {
+        "exemplar_id": "200040b3-b08d-4ac8-9b08-b77e4ef80bb5",
+        "source": "CAMBRIDGE jun 2025, Paper 23, Q1(b)",
+        "question": "In an experiment, two objects A and B are released from the side of a building.\n\nObject A is released from rest at a height of 10.0 m above horizontal ground. Object B is released with an initial upward velocity of 3.0 m s⁻¹ at a height h above the ground.\n\nBoth objects take the same time to reach the ground and they do not collide with each other. Air resistance is negligible.\n\n**Calculate h.**",
+        "marks": 3,
+        "think": [
+          "Find the time from A first: it falls 10.0 m from rest, so 10.0 = ½gt².",
+          "B takes the same time. Take down as positive, so B's u is **−3.0 m s⁻¹** and a = +9.81 m s⁻².",
+          "Use s = ut + ½at² for B with that time. Its displacement is h."
+        ],
+        "answer_points": [
+          "For A: t = √(2 × 10.0 ÷ 9.81) = 1.43 s",
+          "For B: h = −(3.0 × 1.43) + ½ × 9.81 × 1.43²",
+          "h = **5.7 m**"
+        ],
+        "tip": "B's upward start has the opposite sign to g. Treat it as positive with down as positive and you get the wrong height."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.1.2a",
-        "OCR 3.1.2b",
-        "OCR 3.1.2c"
-      ],
+      "spec_codes": ["OCR 3.1.2a", "OCR 3.1.2b", "OCR 3.1.2c"],
+      "worked_example": {
+        "exemplar_id": "343ab4b5-10d8-41a9-8875-e255f6e4a06e",
+        "source": "OCR jun 2019, Paper 1, Q19(a)",
+        "question": "A car is travelling along a straight road at 18 m s⁻¹.\n\nThe driver sees an obstacle and after 0.50 s applies the brakes.\n\nThe stopping distance of the car is 38 m.\n\n**Calculate the magnitude of the deceleration of the car when the brakes are applied.**",
+        "marks": 3,
+        "think": [
+          "For the first 0.50 s the car isn't braking. It moves at a steady 18 m s⁻¹: that's the **thinking distance**.",
+          "Take it off the stopping distance to get the **braking distance**.",
+          "While braking, u = 18, v = 0 and you know s. There's no t, so use v² = u² + 2as."
+        ],
+        "answer_points": [
+          "Thinking distance = 18 × 0.50 = 9.0 m, so braking distance = 38 − 9.0 = 29 m",
+          "a = (v² − u²) ÷ 2s = 18² ÷ (2 × 29)",
+          "Deceleration = **5.6 m s⁻²**"
+        ],
+        "tip": "Using the whole 38 m as the braking distance only gets 1 mark. Take the thinking distance off first."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Stopping distances",
+          "stop": { "emoji": "🛑", "word": "Think, then brake" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Investigating motion and collisions"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Apparatus may include trolleys, air-track gliders, ticker timers, light gates, data-loggers and video techniques.",
-                "A light gate records the time a card of known length takes to pass. Dividing length by time gives the velocity.",
-                "Two light gates, or one gate that records two times, give the acceleration.",
-                "An air track removes most friction, so the acceleration is close to constant.",
-                "For collisions, measure the velocities of each trolley or glider before and after."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Thinking, braking and stopping distances"
+              "type": "paragraph",
+              "text": "A car doesn't start braking the instant a hazard appears. The driver needs time to react first."
             },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Reaction time",
-                  "meaning": "The time between a driver seeing a hazard and applying the brakes."
-                },
-                {
-                  "term": "Thinking distance",
-                  "meaning": "The distance travelled during the reaction time, at constant speed."
-                },
-                {
-                  "term": "Braking distance",
-                  "meaning": "The distance travelled while the brakes slow the vehicle to rest."
-                },
-                {
-                  "term": "Stopping distance",
-                  "meaning": "Thinking distance plus braking distance."
-                }
+                { "term": "Reaction time", "meaning": "The time between seeing a hazard and pressing the brake." },
+                { "term": "Thinking distance", "meaning": "How far the car goes in the reaction time, at constant speed." },
+                { "term": "Braking distance", "meaning": "How far the car goes while the brakes bring it to rest." },
+                { "term": "Stopping distance", "meaning": "Thinking distance + braking distance." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A car moves at **20 m s⁻¹**. The reaction time is **0.70 s** and the brakes decelerate it at **5.0 m s⁻²**.",
+                "Thinking distance = 20 × 0.70 = 14 m",
+                "Braking distance = 20² ÷ (2 × 5.0) = 40 m",
+                "Stopping distance = 14 + 40 = **54 m**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📈", "lead": "Thinking distance ∝ speed.", "text": "Double the speed, double the thinking distance." },
+                { "emoji": "🚀", "lead": "Braking distance ∝ speed².", "text": "Double the speed and the braking distance is **four times** bigger." },
+                { "emoji": "🥱", "lead": "Longer reaction time:", "text": "tiredness, alcohol, drugs, distractions such as a phone." },
+                { "emoji": "🌧️", "lead": "Longer braking distance:", "text": "wet or icy roads, worn tyres or brakes, a heavier load." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A car's speed doubles. What happens to its braking distance, for the same deceleration?",
+              "options": ["It doubles", "It becomes four times bigger", "It stays the same"],
+              "answer": 1,
+              "right": "Right. Braking distance = v² ÷ 2a, so it depends on speed squared.",
+              "wrong": "Not quite. Look at v² = u² + 2as. How does s depend on u?"
+            }
+          ]
+        },
+        {
+          "heading": "Investigating motion",
+          "stop": { "emoji": "🚦", "word": "Light gates and trolleys" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "To study motion and collisions you can use trolleys, air-track gliders, ticker timers, light gates, data-loggers or video. Light gates are the most common."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A card **5.0 cm** long blocks a light gate for **0.025 s**.",
+                "v = length ÷ time = 0.050 ÷ 0.025 = **2.0 m s⁻¹**",
+                "At a second gate, 0.40 s later, it moves at 3.0 m s⁻¹.",
+                "a = (3.0 − 2.0) ÷ 0.40 = **2.5 m s⁻²**"
               ]
             },
             {
               "type": "list",
               "items": [
-                "Thinking distance = speed × reaction time. It is directly proportional to speed.",
-                "Braking distance from v² = 2as is proportional to v² for a constant deceleration, so doubling speed quadruples it.",
-                "Reaction time rises with tiredness, alcohol, drugs and distraction.",
-                "Braking distance rises with a heavier load, worn tyres or brakes, and wet or icy roads, because the deceleration is smaller."
+                "An **air track** floats gliders on air, so friction is almost zero.",
+                "For a collision, measure each trolley's velocity just before and just after it."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A 10 cm card takes 0.050 s to pass a light gate. What is its speed?",
+              "options": ["0.50 m s⁻¹", "2.0 m s⁻¹", "5.0 m s⁻¹"],
+              "answer": 1,
+              "right": "Right. 0.10 m ÷ 0.050 s = 2.0 m s⁻¹.",
+              "wrong": "Not quite. Change 10 cm to metres first, then divide by the time."
             }
           ]
         }
       ]
+    },
+    "aqa_alevel": {
+      "spec_codes": ["AQA 3.4.1.3"],
+      "worked_example": {
+        "exemplar_id": "9e1fd844-72c5-43b5-b877-8c1a4134f130",
+        "source": "AQA jun 2020, Paper 1, Q04.3",
+        "question": "The brakes of a car are applied when its speed is 31 m s⁻¹ and the car comes to rest.\n\nThe total mass of the car is 1200 kg. The average braking force acting on the car is 6.8 kN.\n\n**Calculate the time taken for the braking force to stop the car and the distance travelled by the car in this time.**",
+        "marks": 4,
+        "think": [
+          "Suvat needs an acceleration, and you're given a force. Use F = ma to get it.",
+          "Now u = 31, v = 0 and you know a. Use v = u + at for the time.",
+          "Then use s = ½(u + v)t, or any suvat equation, for the distance."
+        ],
+        "answer_points": [
+          "a = F ÷ m = 6800 ÷ 1200 = 5.7 m s⁻²",
+          "Uses a suvat equation, such as t = (u − v) ÷ a",
+          "t = **5.5 s**",
+          "s = ½ × 31 × 5.5 = **85 m**"
+        ],
+        "tip": "Change 6.8 kN to 6800 N before you divide. A wrong a still lets you earn the later marks if you use it correctly."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "b305343f-1dff-479d-8cf5-eb006bb125b9",
       "39a888ca-bd2e-4398-b1ed-1188395c20c2",
@@ -389,8 +515,11 @@
       "ef8ba7a7-4f82-4d8b-a640-3f4cc40ec28f",
       "73b27f1c-0451-45e0-bc14-352555802339"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "a1535460-fac2-4ea5-8ed6-29002a0347f6",
+      "200040b3-b08d-4ac8-9b08-b77e4ef80bb5",
+      "343ab4b5-10d8-41a9-8875-e255f6e4a06e",
+      "9e1fd844-72c5-43b5-b877-8c1a4134f130"
+    ]
   }
 }

@@ -3,224 +3,366 @@
   "concept_id": "aphys-038",
   "subject": "physics",
   "title": "Required practicals: waves",
-  "key_idea": "Wave practicals use v = fλ, the standing-wave condition on a string, Snell's law and d sin θ = nλ. Change one variable at a time, repeat, and use graphs and several orders or wavelengths to reduce uncertainty.",
+  "key_idea": "To find the wavelength of laser light, shine it normally through a grating of known spacing, measure where the maxima land, and use tan θ = x ÷ D then d sin θ = nλ. Big distances, higher orders and a graph cut the uncertainty.",
   "sections": [
     {
-      "heading": "Speed of sound with an oscilloscope",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This practical measures the wavelength of sound from the phase of two traces, then finds the speed from v = fλ."
+          "text": "This note is about doing wave experiments well. The main one measures the wavelength of light, which is under a millionth of a metre, using a ruler and a diffraction grating."
         },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "The physics is in other notes. Here you learn the method, what to measure, how to turn readings into a result, and how to make that result trustworthy."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
             {
-              "lead": "Set up",
-              "text": "Connect a signal generator to a loudspeaker and to one channel of a two-beam oscilloscope. Connect a microphone to the other channel."
+              "term": "Normal incidence",
+              "meaning": "Light meeting a surface at right angles."
             },
             {
-              "lead": "Frequency",
-              "text": "Set a frequency of about 2 kHz. Read the frequency from the generator, or find it from the trace as f = 1 / T."
+              "term": "Percentage uncertainty",
+              "meaning": "The uncertainty in a reading divided by the reading, × 100%."
             },
             {
-              "lead": "In phase",
-              "text": "Place the microphone close to the speaker. Adjust the settings until both traces are clear and the same size, in phase."
-            },
-            {
-              "lead": "Move",
-              "text": "Move the microphone slowly away from the speaker. The traces move out of step and then back into step."
-            },
-            {
-              "lead": "Measure",
-              "text": "Measure the distance d moved through n in-phase positions. The wavelength is λ = d / n."
-            },
-            {
-              "lead": "Calculate",
-              "text": "Calculate v = fλ. Repeat at other frequencies and take a mean."
+              "term": "Order, n",
+              "meaning": "The number of a maximum, counting out from the straight-through one, n = 0."
             }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why measure a long distance instead of a short one, using the same ruler?",
+          "options": [
+            "The ruler's uncertainty is a smaller fraction of it",
+            "A long distance has no uncertainty",
+            "Long distances are easier to read"
+          ],
+          "answer": 0,
+          "right": "Right. The ruler's uncertainty stays the same, so its percentage of a bigger reading is smaller.",
+          "wrong": "Not quite. Think about the ruler's uncertainty compared with the length."
+        }
+      ]
+    },
+    {
+      "heading": "Wavelength with a grating",
+      "stop": {
+        "emoji": "🔦",
+        "word": "Laser, grating, screen"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the method for finding the wavelength of a laser with a diffraction grating."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "A sequencing activity. Put the steps of the speed of sound practical in the correct order.",
-            "prompt": "Put these steps for finding the speed of sound in the correct order.",
-            "steps": [
-              "Connect the speaker and the microphone to a two-beam oscilloscope.",
-              "Set the frequency on the signal generator.",
-              "Put the microphone next to the speaker with the traces in phase.",
-              "Move the microphone until the traces are next in phase again several times.",
-              "Measure the distance moved and divide by the number of wavelengths.",
-              "Calculate the speed using v = fλ."
+            "kind": "trail",
+            "alt": "Laser light passes through a grating at right angles, spreads into maxima, and lands on a screen. Measure D and x, find θ, then λ.",
+            "stops": [
+              {
+                "emoji": "🔦",
+                "label": "Laser",
+                "word": "At right angles"
+              },
+              {
+                "emoji": "🌈",
+                "label": "Grating",
+                "word": "Known lines per mm"
+              },
+              {
+                "emoji": "🖥️",
+                "label": "Screen",
+                "word": "Spots of light"
+              },
+              {
+                "emoji": "📏",
+                "label": "Measure",
+                "word": "D and x"
+              },
+              {
+                "emoji": "🧮",
+                "label": "Calculate",
+                "word": "θ, then λ"
+              }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Measuring across many wavelengths gives a smaller percentage error than measuring one.",
-            "Ensure the speaker and microphone are in line and well away from walls, to reduce reflections.",
-            "The speed of sound in air is about 340 m/s at room temperature."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Distance between successive in-phase positions is one wavelength.",
-            "v = fλ, with f from the generator or the trace."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Vibrating strings and light through a grating",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Two core practicals use a standing wave on a string and an interference pattern from a laser."
-        },
-        {
-          "type": "subheading",
-          "text": "Frequency of a vibrating string"
-        },
-        {
           "type": "steps",
           "items": [
             {
               "lead": "Set up",
-              "text": "Fix a string or wire over a pulley with weights hanging from one end, and a vibrator and signal generator at the other."
+              "text": "Clamp the grating so the laser meets it at right angles, with the grating parallel to a white screen.",
+              "why": "d sin θ = nλ assumes normal incidence."
             },
             {
-              "lead": "Vary one thing",
-              "text": "Change one of length, tension or mass per unit length. Keep the other two fixed."
+              "lead": "D",
+              "text": "Measure the distance D from the grating to the screen with a tape measure."
             },
             {
-              "lead": "Find resonance",
-              "text": "Adjust the generator until the string vibrates in the first harmonic with one large loop."
-            },
-            {
-              "lead": "Record",
-              "text": "Record the frequency at resonance. Repeat for a range of values."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Tension is the weight of the hanging masses: T = mg.",
-            "Plot f against 1/l (a straight line through the origin), f against √T and f against 1/√μ.",
-            "Each of these graphs should be a straight line through the origin if f₁ = (1 / 2l) √(T / μ)."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Wavelength of light with a diffraction grating"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Set up",
-              "text": "Shine a laser at right angles to a diffraction grating, with a screen a measured distance D away."
-            },
-            {
-              "lead": "Measure",
-              "text": "Measure the distance from the central maximum to the first-order, second-order and further maxima."
+              "lead": "x",
+              "text": "Measure the distance between the two spots of the same order, either side of the centre. Halve it to get x."
             },
             {
               "lead": "Angle",
-              "text": "Find θ from tan θ = (distance from centre) / D for each order."
+              "text": "tan θ = x ÷ D. The angles are large, so use tan, not a small-angle shortcut."
             },
             {
-              "lead": "Calculate",
-              "text": "Use d sin θ = nλ, with d = 1 / lines per metre, to find λ for each order. Take the mean."
+              "lead": "d",
+              "text": "d = 1 ÷ (lines per metre)."
+            },
+            {
+              "lead": "λ",
+              "text": "λ = d sin θ ÷ n. Repeat for other orders."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Take measurements for both sides of the centre and use the mean to reduce error.",
-            "A graph of sin θ against n has gradient λ / d.",
-            "Never look along the laser beam, and use a low-power laser."
+            "A grating has **400 lines per mm**. The screen is **1.250 m** away. The two second-order spots are **1.48 m** apart. Find λ.",
+            "d = 1 ÷ (400 × 10³) = 2.5 × 10⁻⁶ m",
+            "x = 1.48 ÷ 2 = 0.740 m",
+            "tan θ = 0.740 ÷ 1.250 = 0.592, so θ = 30.63°",
+            "λ = d sin θ ÷ n = 2.5 × 10⁻⁶ × sin 30.63° ÷ 2 = **6.37 × 10⁻⁷ m**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Change one variable at a time; the others stay constant.",
-            "For the grating, a graph of sin θ against n has gradient λ / d."
+            {
+              "emoji": "👁️",
+              "lead": "Never look into the beam",
+              "text": "or its reflection. Use a low-power laser, keep it below eye level, and take shiny objects off the bench."
+            },
+            {
+              "emoji": "🌑",
+              "lead": "Dim the room",
+              "text": "so the spots are easy to see and mark."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using the spot-to-spot distance as x",
+              "right": "x is from the centre to one spot: halve the distance between the pair"
+            },
+            {
+              "wrong": "Using λ = ax ÷ D",
+              "right": "That is for two slits at small angles. A grating needs d sin θ = nλ"
+            },
+            {
+              "wrong": "Forgetting n for a higher order",
+              "right": "Divide d sin θ by the order you measured"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You know x and D. Which line gives the angle θ?",
+          "options": [
+            "tan θ = x ÷ D",
+            "sin θ = x ÷ D",
+            "θ = x × D"
+          ],
+          "answer": 0,
+          "right": "Right. x and D are the opposite and adjacent sides of a right-angled triangle.",
+          "wrong": "Not quite. Which sides of the triangle are x and D?"
         }
       ]
     },
     {
-      "heading": "Measuring the refractive index of a solid",
+      "heading": "A trustworthy result",
+      "stop": {
+        "emoji": "📈",
+        "word": "Graph and uncertainty"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The refractive index of a transparent block can be found from Snell's law, using a ray box and the block."
+          "text": "This stop turns several orders into one good value of λ, and shows how to cut the uncertainty."
         },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "Rearranged, d sin θ = nλ is sin θ = (λ ÷ d) × n. So a graph of sin θ against n is a straight line through the origin with gradient λ ÷ d."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Results for one laser",
+            "alt": "A graph of sin θ against order n for a laser and a grating with d = 4.0 × 10⁻⁶ m. The points are (1, 0.15), (2, 0.31), (3, 0.45) and (4, 0.60). A straight line of best fit runs from the origin to (4, 0.60).",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "order n",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "sin θ",
+                "min": 0,
+                "max": 0.7,
+                "step": 0.1
+              },
+              "series": [
+                {
+                  "name": "results",
+                  "points": [
+                    [
+                      1,
+                      0.15
+                    ],
+                    [
+                      2,
+                      0.31
+                    ],
+                    [
+                      3,
+                      0.45
+                    ],
+                    [
+                      4,
+                      0.6
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    4,
+                    0.6
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Gradient of the line = 0.60 ÷ 4 = 0.15",
+            "λ = gradient × d = 0.15 × 4.0 × 10⁻⁶ = **6.0 × 10⁻⁷ m**"
+          ]
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "lead": "Set up",
-              "text": "Place a rectangular block on paper. Shine a narrow ray from a ray box at one face and mark the incident and emergent rays."
+              "emoji": "📏",
+              "lead": "Big D:",
+              "text": "the spots land further apart, so each length has a smaller percentage uncertainty."
             },
             {
-              "lead": "Draw",
-              "text": "Remove the block, join the marks to find the path through it and draw the normal."
+              "emoji": "🔢",
+              "lead": "Higher orders:",
+              "text": "bigger x and bigger angles, for the same ruler uncertainty."
             },
             {
-              "lead": "Measure",
-              "text": "Measure the angle of incidence i and the angle of refraction r."
+              "emoji": "↔️",
+              "lead": "Both sides:",
+              "text": "measuring spot to spot doubles the length and averages out a grating that is not quite square."
             },
             {
-              "lead": "Repeat",
-              "text": "Repeat for at least five values of i."
-            },
-            {
-              "lead": "Plot",
-              "text": "Plot sin i against sin r. The gradient is the refractive index n."
+              "emoji": "📈",
+              "lead": "A graph:",
+              "text": "uses every order at once and shows up a bad reading."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "n = sin i / sin r for a ray entering the block from air.",
-            "Use a narrow ray and a protractor with a fine scale to reduce uncertainty in the angles.",
-            "A plotted line gives a better value than a single measurement."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The gradient of sin i against sin r is the refractive index.",
-            "Repeat and plot a graph rather than relying on one reading."
-          ]
+          "type": "quick-check",
+          "q": "A graph of sin θ against n should be a straight line. Where should it cross the axes?",
+          "options": [
+            "At the origin",
+            "At sin θ = 1",
+            "Where n = 1"
+          ],
+          "answer": 0,
+          "right": "Right. The n = 0 maximum is straight through, at θ = 0.",
+          "wrong": "Not quite. What is θ for the central maximum?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "In the speed of sound practical, the microphone is moved from one in-phase position to the fifth next in-phase position, a distance of 1.70 m. The frequency is 1.0 kHz. Calculate the speed of sound.",
-      "a": "Five wavelengths span 1.70 m, so λ = 1.70 / 5 = 0.34 m. v = fλ = 1000 × 0.34 = 340 m/s.",
-      "marks": 3
+      "q": "Laser light of wavelength 633 nm falls normally on a grating with 600 lines per mm. Calculate the angle of the first-order maximum.",
+      "a": "d = 1 ÷ (600 × 10³) = 1.667 × 10⁻⁶ m. sin θ = 633 × 10⁻⁹ ÷ (1.667 × 10⁻⁶) = 0.380, so θ = 22.3°.",
+      "marks": 3,
+      "points": [
+        "d = 1.667 × 10⁻⁶ m",
+        "sin θ = λ ÷ d = 0.380",
+        "θ = **22.3°**"
+      ]
     },
     {
-      "q": "A laser of wavelength 633 nm falls on a grating with 600 lines per mm. Calculate the angle of the first-order maximum.",
-      "a": "d = 1 / 600 000 = 1.67 × 10⁻⁶ m. sin θ = 633 × 10⁻⁹ / 1.67 × 10⁻⁶ = 0.38, so θ = 22.3°.",
-      "marks": 3
+      "q": "A graph of sin θ against n for a grating with d = 5.00 × 10⁻⁶ m has gradient 0.126. Calculate the wavelength.",
+      "a": "λ = gradient × d = 0.126 × 5.00 × 10⁻⁶ = 6.30 × 10⁻⁷ m.",
+      "marks": 2,
+      "points": [
+        "Gradient = λ ÷ d",
+        "λ = **6.30 × 10⁻⁷ m**"
+      ]
     },
     {
-      "q": "Describe how to find the refractive index of a glass block using a ray box.",
-      "a": "Shine a narrow ray at the block at several angles of incidence, mark the incident and emergent rays, and draw the path through the block. Measure i and r, and plot sin i against sin r. The gradient is the refractive index.",
-      "marks": 4
+      "q": "A laser shines normally on a grating with 350 lines per mm. On a screen 1.60 m away, the two first-order spots are 0.84 m apart. Calculate the wavelength.",
+      "a": "x = 0.42 m, so tan θ = 0.42 ÷ 1.60 = 0.2625 and θ = 14.71°. d = 2.857 × 10⁻⁶ m, so λ = d sin θ = 7.25 × 10⁻⁷ m.",
+      "marks": 3,
+      "points": [
+        "x = 0.84 ÷ 2 = 0.42 m; tan θ = 0.42 ÷ 1.60, so θ = 14.71°",
+        "d = 1 ÷ (350 × 10³) = 2.857 × 10⁻⁶ m",
+        "λ = d sin θ = **7.25 × 10⁻⁷ m**"
+      ]
+    },
+    {
+      "q": "In the speed of sound practical, the microphone moves from one in-phase position to the fifth in-phase position after it, a distance of 1.70 m. The frequency is 1.00 kHz. Calculate the speed of sound.",
+      "a": "Five wavelengths span 1.70 m, so λ = 1.70 ÷ 5 = 0.340 m. v = fλ = 1000 × 0.340 = 340 m s⁻¹.",
+      "marks": 3,
+      "points": [
+        "λ = 1.70 ÷ 5 = 0.340 m",
+        "v = fλ = 1000 × 0.340",
+        "v = **340 m s⁻¹**"
+      ]
+    },
+    {
+      "q": "A 1.50 m length of string has a mass of 2.7 g. Calculate its mass per unit length in kg m⁻¹.",
+      "a": "μ = 2.7 × 10⁻³ ÷ 1.50 = 1.8 × 10⁻³ kg m⁻¹.",
+      "marks": 2,
+      "points": [
+        "μ = mass ÷ length = 2.7 × 10⁻³ ÷ 1.50",
+        "μ = **1.8 × 10⁻³ kg m⁻¹**"
+      ]
+    },
+    {
+      "q": "A student plots sin r on the y-axis against sin i on the x-axis for light entering a block from air. The gradient is 0.68. Calculate the refractive index.",
+      "a": "Here the gradient is sin r ÷ sin i = 1 ÷ n, so n = 1 ÷ 0.68 = 1.47.",
+      "marks": 2,
+      "points": [
+        "Gradient = sin r ÷ sin i = **1 ÷ n**",
+        "n = 1 ÷ 0.68 = **1.47**"
+      ]
     }
   ],
   "boards": {
@@ -230,36 +372,251 @@
         "EDEX 5.69",
         "EDEX 5.74",
         "EDEX 5.85"
+      ],
+      "worked_example": {
+        "exemplar_id": "294b557c-e2dd-4801-92f0-2cce8f87da3d",
+        "source": "EDEXCEL jun 2017, Paper 3, Q12(b)(i)",
+        "question": "A diffraction grating of known grating spacing is used in a school laboratory to analyse the light emitted by a laser.\n\n**Describe how the diffraction grating is used and the measurements that should be taken.**",
+        "marks": 3,
+        "think": [
+          "How must the grating sit compared with the laser beam and the screen?",
+          "Which distance gives the size of the triangle?",
+          "Which distance on the screen do you measure?"
+        ],
+        "answer_points": [
+          "Set up the grating **at right angles** to the light from the laser (parallel to the screen).",
+          "Measure the distance from the **grating to the screen**.",
+          "Measure the distance between the two **first-order** images on the screen (or another stated order)."
+        ],
+        "tip": "A labelled diagram can earn these marks. Name the order you measure: any stated order is accepted."
+      },
+      "extra": [
+        {
+          "heading": "Sound, strings and glass",
+          "stop": {
+            "emoji": "🔊",
+            "word": "Three more practicals"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course has three more wave practicals: the speed of sound, a vibrating string, and the refractive index of a block."
+            },
+            {
+              "type": "subheading",
+              "text": "Speed of sound with an oscilloscope"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Set up",
+                  "text": "A signal generator drives a loudspeaker and also feeds one channel of a two-beam oscilloscope. A microphone feeds the other channel."
+                },
+                {
+                  "lead": "Start in phase",
+                  "text": "With the microphone near the speaker, move it until the two traces are in phase."
+                },
+                {
+                  "lead": "Move",
+                  "text": "Move the microphone away along a ruler, counting each time the traces come back into phase.",
+                  "why": "Each new in-phase position is one more wavelength."
+                },
+                {
+                  "lead": "Calculate",
+                  "text": "λ = distance moved ÷ number of wavelengths. v = fλ, with f from the signal generator."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the steps of the speed of sound practical in order.",
+                "prompt": "Put these steps for finding the speed of sound in order.",
+                "steps": [
+                  "Connect the speaker and the microphone to a two-beam oscilloscope.",
+                  "Set the frequency on the signal generator.",
+                  "Put the microphone near the speaker with the traces in phase.",
+                  "Move the microphone through several more in-phase positions.",
+                  "Divide the distance moved by the number of wavelengths.",
+                  "Calculate the speed using v = fλ."
+                ]
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "At **2.40 kHz**, the microphone moves **0.858 m** while the traces come back into phase **6** times.",
+                "λ = 0.858 ÷ 6 = 0.143 m",
+                "v = fλ = 2400 × 0.143 = **343 m s⁻¹**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔁",
+                  "lead": "Many wavelengths:",
+                  "text": "one wavelength is a short length to judge, so moving through several cuts the percentage uncertainty."
+                },
+                {
+                  "emoji": "📈",
+                  "lead": "Several frequencies:",
+                  "text": "plot λ against 1 ÷ f. The gradient is v."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "A vibrating string"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Set up",
+                  "text": "A string runs from a vibration generator over a pulley to hanging masses."
+                },
+                {
+                  "lead": "First harmonic",
+                  "text": "Raise the frequency slowly from low until one loop has its largest amplitude. Record f."
+                },
+                {
+                  "lead": "Tension",
+                  "text": "T = mg for the hanging masses."
+                },
+                {
+                  "lead": "μ",
+                  "text": "Weigh a long measured length of the same string: μ = mass ÷ length."
+                },
+                {
+                  "lead": "Vary",
+                  "text": "Change l, T or μ, keeping the other two fixed. Plot f against 1 ÷ l, against √T, or against 1 ÷ √μ: each is a straight line through the origin."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Refractive index of a block"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Trace",
+                  "text": "Draw round a glass block on paper. Aim a narrow ray from a ray box at one face, and mark the ray going in and coming out."
+                },
+                {
+                  "lead": "Join",
+                  "text": "Remove the block, join the marks through it and draw the normal where the ray enters."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Measure i and r with a protractor. Repeat for at least five angles of incidence."
+                },
+                {
+                  "lead": "Plot",
+                  "text": "Plot sin i against sin r. For light entering from air, the gradient is n."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Refraction into a block",
+                "alt": "A graph of sin i against sin r for light entering a glass block from air. The points are (0.12, 0.18), (0.23, 0.35), (0.34, 0.51), (0.45, 0.67) and (0.56, 0.84). A straight line of best fit runs from the origin to (0.6, 0.9), so the gradient is 1.5.",
+                "brief": {
+                  "kind": "scatter",
+                  "x": {
+                    "title": "sin r",
+                    "min": 0,
+                    "max": 0.6,
+                    "step": 0.1
+                  },
+                  "y": {
+                    "title": "sin i",
+                    "min": 0,
+                    "max": 0.9,
+                    "step": 0.1
+                  },
+                  "series": [
+                    {
+                      "name": "results",
+                      "points": [
+                        [
+                          0.12,
+                          0.18
+                        ],
+                        [
+                          0.23,
+                          0.35
+                        ],
+                        [
+                          0.34,
+                          0.51
+                        ],
+                        [
+                          0.45,
+                          0.67
+                        ],
+                        [
+                          0.56,
+                          0.84
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        0,
+                        0
+                      ],
+                      "to": [
+                        0.6,
+                        0.9
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Gradient = 0.9 ÷ 0.6 = 1.5",
+                "So the refractive index of the block is **n = 1.5**",
+                "Plotted the other way round, sin r against sin i, the gradient is 1 ÷ n."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the speed of sound practical, how far does the microphone move between one in-phase position and the next?",
+              "options": [
+                "Half a wavelength",
+                "One wavelength",
+                "Two wavelengths"
+              ],
+              "answer": 1,
+              "right": "Right. The traces are back in step when the path is one whole wavelength longer.",
+              "wrong": "Not quite. How much extra path puts the two signals back in step?"
+            }
+          ]
+        }
       ]
     },
     "cambridge_alevel": {
       "spec_codes": [
         "CAIE 8.4.2"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The diffraction grating practical needs the grating spacing and a measured angle; the spectrometer is not needed."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Shine light of unknown wavelength normally on a grating of known spacing d. It forms maxima at angles θ₁, θ₂, ... on each side of the straight-through beam.",
-                "Measure each angle, use d sin θ = nλ to calculate λ for each order, then take a mean."
-              ]
-            }
-          ]
-        }
       ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "c9a8579e-e81d-408a-8ac8-57ca81711e95",
       "f00f5877-a78d-4681-b790-a5226141a1e6",
@@ -267,8 +624,10 @@
       "c9723113-5596-4ea0-a45c-3adbd37f9268",
       "b7db8066-27b6-4f2e-ba8b-a4ba3155da42"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "294b557c-e2dd-4801-92f0-2cce8f87da3d"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

@@ -3,103 +3,193 @@
   "concept_id": "phys-060",
   "subject": "physics",
   "title": "Circular motion",
-  "key_idea": "(Higher tier, AQA: separate science) An object moving in a circle at constant speed has a changing velocity, because its direction keeps changing. So it is accelerating. This needs a resultant force towards the centre, called the centripetal force.",
+  "key_idea": "An object going round a circle at a constant speed keeps changing direction, so its **velocity** keeps changing and it is accelerating. That needs a resultant force towards the centre: the **centripetal force**.",
   "sections": [
     {
-      "heading": "Constant speed, changing velocity",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Round and round"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An object moving in a circle at constant speed does not have constant velocity. This section explains why."
+          "text": "Fairground rides, cyclists on a bend and the Moon round the Earth all move in circles. This note explains why something going round at a steady speed is still accelerating, and what force keeps it on the circle."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Speed",
-              "meaning": "How fast an object moves. It has size only, so it is a scalar."
+              "meaning": "How fast something moves. Size only: a **scalar**."
             },
             {
               "term": "Velocity",
-              "meaning": "Speed in a given direction. It has size and direction, so it is a vector."
+              "meaning": "Speed in a given direction. Size and direction: a **vector**."
             },
             {
-              "term": "Acceleration",
-              "meaning": "How quickly the velocity changes. It happens when the speed or the direction changes."
+              "term": "Centripetal force",
+              "meaning": "The resultant force that keeps an object moving in a circle. It points to the **centre**."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "(Higher tier) Everything in this note is Higher tier content on two courses."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) On one course, it is all Supplement content."
+        },
+        {
+          "type": "quick-check",
+          "q": "A carousel horse goes round at a steady speed. Which stays constant?",
+          "options": [
+            "Its speed only",
+            "Its velocity only",
+            "Both its speed and its velocity"
+          ],
+          "answer": 0,
+          "right": "Right. The speed is steady, but the direction keeps changing, so the velocity doesn't stay the same.",
+          "wrong": "Not quite. Velocity includes direction. Does the horse keep facing the same way?"
+        }
+      ]
+    },
+    {
+      "heading": "Constant speed, changing velocity",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Same speed, new direction"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows why a steady speed round a circle still means a changing velocity."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four points a quarter of a circle apart, going round anticlockwise. The speed is the same at each, but the direction of motion turns: right, up, left, down.",
+            "stops": [
+              {
+                "emoji": "➡️",
+                "label": "Bottom of the circle",
+                "word": "Moving right"
+              },
+              {
+                "emoji": "⬆️",
+                "label": "Right-hand side",
+                "word": "Moving up"
+              },
+              {
+                "emoji": "⬅️",
+                "label": "Top of the circle",
+                "word": "Moving left"
+              },
+              {
+                "emoji": "⬇️",
+                "label": "Left-hand side",
+                "word": "Moving down"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "On a circle, the direction of motion is always changing.",
-            "So the velocity is always changing, even though the speed is constant.",
-            "A change in velocity is an acceleration, so the object is accelerating."
+            {
+              "emoji": "🧭",
+              "lead": "Direction:",
+              "text": "on a circle, the direction of motion changes **all the time**."
+            },
+            {
+              "emoji": "🏹",
+              "lead": "Velocity:",
+              "text": "velocity is a vector, so a change of direction is a **change of velocity**, even at a steady speed."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "Acceleration:",
+              "text": "a changing velocity is an acceleration. So the object is **always accelerating**."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a moving object to see what changes and what does not.",
+            "alt": "Pick a moving object to see whether its speed, velocity and resultant force change.",
             "prompt": "Pick an object moving at a steady speed",
-            "result_labels": ["Speed", "Velocity", "Resultant force"],
+            "result_labels": [
+              "Speed",
+              "Velocity",
+              "Resultant force"
+            ],
             "options": [
               {
-                "label": "Satellite in a circular orbit",
+                "label": "A cyclist on a straight, flat road",
                 "results": [
                   "Constant",
-                  "Changing, because the direction changes",
-                  "Not zero: gravity, towards the centre of the orbit"
+                  "Constant: same speed, same direction",
+                  "Zero: the forces are balanced"
                 ]
               },
               {
-                "label": "Rubber bung whirled on a string",
+                "label": "A horse on a turning carousel",
                 "results": [
                   "Constant",
-                  "Changing, because the direction changes",
-                  "Not zero: the pull of the string, towards the centre"
+                  "Changing: the direction keeps changing",
+                  "Not zero: towards the centre of the carousel"
                 ]
               },
               {
-                "label": "Car going round a roundabout",
+                "label": "A skater gliding round a circle on ice",
                 "results": [
                   "Constant",
-                  "Changing, because the direction changes",
-                  "Not zero: towards the centre of the roundabout"
+                  "Changing: the direction keeps changing",
+                  "Not zero: friction, towards the centre of the circle"
                 ]
               },
               {
-                "label": "Car on a straight road",
-                "results": ["Constant", "Constant: same speed and same direction", "Zero"]
-              },
-              {
-                "label": "Car speeding up on a straight road",
+                "label": "A lift going straight up",
                 "results": [
-                  "Increasing",
-                  "Changing, because the speed changes",
-                  "Not zero: in the direction of travel"
+                  "Constant",
+                  "Constant: same speed, same direction",
+                  "Zero: the forces are balanced"
                 ]
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Speed can stay constant while velocity changes.",
-            "Velocity is a vector, so a change of direction is a change of velocity.",
-            "An object moving in a circle at constant speed is accelerating."
-          ]
+          "type": "quick-check",
+          "q": "A toy train goes round half of a circular track at a steady 3 m/s. At the start it moves north. What is its velocity half a circle later?",
+          "options": [
+            "3 m/s north",
+            "3 m/s south",
+            "0 m/s"
+          ],
+          "answer": 1,
+          "right": "Right. Same speed, but half a circle later it is moving the opposite way.",
+          "wrong": "Not quite. The speed hasn't changed. Which way is it facing after half a turn?"
         }
       ]
     },
     {
       "heading": "The centripetal force",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Pulled to the centre"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An accelerating object must have a resultant force on it. For circular motion this force is called the centripetal force."
+          "text": "This stop explains what force keeps an object on a circle, which way it points, and what provides it."
         },
         {
           "type": "diagram",
@@ -107,156 +197,272 @@
             "kind": "flow",
             "alt": "The chain of reasoning from changing direction to a force towards the centre.",
             "steps": [
-              "The direction of motion keeps changing",
+              "The direction keeps changing",
               "So the velocity keeps changing",
-              "The object is accelerating",
+              "So the object is accelerating",
               "So there is a resultant force",
-              "The force acts towards the centre of the circle"
+              "It points to the centre of the circle"
             ]
           }
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Centripetal force",
-              "meaning": "The resultant force on an object moving in a circle. It acts towards the centre of the circle."
+              "emoji": "🎯",
+              "lead": "Direction:",
+              "text": "the centripetal force points **towards the centre** of the circle."
+            },
+            {
+              "emoji": "📐",
+              "lead": "At right angles:",
+              "text": "it is **perpendicular** to the direction of motion. So it turns the object but doesn't speed it up or slow it down."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Not a new force:",
+              "text": "centripetal is a job, not a type. A real force, such as tension, friction or gravity, does it."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort examples of circular motion by the force that provides the centripetal force.",
+            "prompt": "What provides the force towards the centre?",
+            "groups": [
+              "Tension in a string or rope",
+              "Friction on the ground",
+              "Gravity"
+            ],
+            "items": [
+              {
+                "text": "A hammer thrower's hammer spinning round",
+                "group": 0
+              },
+              {
+                "text": "A yo-yo whirled round on its string",
+                "group": 0
+              },
+              {
+                "text": "A cyclist turning a corner",
+                "group": 1
+              },
+              {
+                "text": "A bus on a roundabout",
+                "group": 1
+              },
+              {
+                "text": "Io, a moon, going round Jupiter",
+                "group": 2
+              },
+              {
+                "text": "A spacecraft orbiting Mars",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "If the force suddenly stops, nothing turns the object any more. It carries on in a **straight line**, in the direction it was moving at that moment: along a tangent to the circle."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "A rubber bung whirled on a string: the pull of the string acts towards your hand.",
-            "A car round a bend or roundabout: the resultant force acts towards the centre.",
-            "If the force stops, the object moves off in a straight line."
+            {
+              "wrong": "\"A steady speed means no acceleration\"",
+              "right": "On a circle the direction changes, so the velocity changes: it is accelerating"
+            },
+            {
+              "wrong": "\"The force pushes outwards\"",
+              "right": "The resultant force points inwards, to the centre"
+            },
+            {
+              "wrong": "\"The force makes it speed up\"",
+              "right": "It acts at right angles to the motion, so it only changes the direction"
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Orbits (Separate science)"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Gravity provides the force that keeps planets, moons and satellites in circular orbits.",
-            "The force of gravity changes the velocity of the orbiting object but not its speed."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A resultant force towards the centre of the circle is needed to keep an object moving in a circle.",
-            "This force is called the centripetal force.",
-            "For an orbit, gravity provides the centripetal force."
-          ]
+          "type": "quick-check",
+          "q": "Which best describes the centripetal force?",
+          "options": [
+            "An extra kind of force that only appears on circles",
+            "Whatever real force points to the centre of the circle",
+            "A force pushing the object outwards"
+          ],
+          "answer": 1,
+          "right": "Right. Tension, friction or gravity can all do the job.",
+          "wrong": "Not quite. Think about what holds a yo-yo on its circle."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A car goes round a roundabout at a constant 8 m/s. Explain why its velocity is changing.",
-      "a": "Velocity is a vector with direction. The direction of the car keeps changing, so the velocity changes.",
-      "marks": 2
+      "q": "Velocity is a vector quantity. Explain what this means.",
+      "a": "It has both a size (the speed) and a direction.",
+      "marks": 1,
+      "points": [
+        "Has **size and direction**"
+      ]
     },
     {
-      "q": "What is the name and direction of the resultant force on an object moving in a circle?",
-      "a": "The centripetal force. It acts towards the centre of the circle.",
-      "marks": 2
+      "q": "Name the force that provides the centripetal force for: a conker whirled on a string; a space probe orbiting Venus; a car turning on a flat road.",
+      "a": "Tension in the string; the gravity of Venus; friction between the tyres and the road.",
+      "marks": 3,
+      "points": [
+        "Conker: **tension**",
+        "Probe: **gravity**",
+        "Car: **friction**"
+      ]
     },
     {
-      "q": "A student says: constant speed means zero acceleration. Is this correct for a satellite in orbit?",
-      "a": "No. The direction keeps changing, so the velocity changes. The satellite is accelerating towards the centre of the orbit.",
-      "marks": 2
+      "q": "A model aeroplane flies in a horizontal circle on a wire at a steady speed. At one moment it moves due east, and the centre of the circle is due north of it. State the direction of the resultant force on it at this moment, and a quarter of a turn later.",
+      "a": "Now: north, towards the centre. A quarter of a turn later the aeroplane is moving north, east of the centre, so the force points west, towards the centre.",
+      "marks": 2,
+      "points": [
+        "Now: **north** (towards the centre)",
+        "A quarter of a turn later: **west** (still towards the centre)"
+      ]
+    },
+    {
+      "q": "A stone is whirled in a horizontal circle on a string. The string breaks. Describe how the stone moves just afterwards, seen from above.",
+      "a": "It moves off in a straight line, in the direction it was moving when the string broke: along a tangent to the circle.",
+      "marks": 2,
+      "points": [
+        "Moves in a **straight line**",
+        "In the direction it had at that moment (along a **tangent**)"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.8.1.3"],
-      "worked_example": {
-        "exemplar_id": "6c58adf7-7bce-4d21-a531-9b7955ad3794",
-        "source": "AQA jun 2025, Paper 2 (H), Q04.7",
-        "question": "The James Webb Space Telescope is an artificial satellite that orbits the Sun at a constant speed.\n\nExplain why the velocity of the satellite changes as it orbits the Sun.",
-        "marks": 3,
-        "answer_points": [
-          "A gravitational (centripetal, resultant) force acts on the satellite",
-          "So the satellite accelerates towards the centre of the orbit",
-          "So the direction changes, which changes the velocity"
-        ],
-        "tip": "Do not accept 'acceleration causes a change in speed'. The speed stays constant."
-      },
-      "extra": [
-        {
-          "heading": "Orbits (Higher tier, Separate science)",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) For circular orbits, explain qualitatively how the force of gravity leads to a changing velocity but an unchanged speed."
-            },
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) For a stable orbit, the radius must change if the speed changes."
-            }
-          ]
-        }
+      "spec_codes": [
+        "AQA 4.8.1.3"
       ]
     },
     "edexcel": {
-      "spec_codes": ["EDEX 2.20", "EDEX 2.21", "EDEX 7.6P"],
+      "spec_codes": [
+        "EDEX 2.20",
+        "EDEX 2.21",
+        "EDEX 7.6P"
+      ],
       "worked_example": {
         "exemplar_id": "7db079a4-4798-401f-9f1f-9e5ef8df3c89",
         "source": "EDEXCEL jun 2024, Paper 1 (F), Q7(a)(ii)",
-        "question": "An artificial satellite is in orbit around the Earth.\nThe satellite travels at a constant speed around the Earth.\n\nExplain why the satellite is accelerating even though it travels at a constant speed.",
+        "question": "An artificial satellite is in orbit around the Earth. The satellite travels at a constant speed around the Earth.\n\n**Explain why the satellite is accelerating even though it travels at a constant speed.**",
         "marks": 2,
+        "think": [
+          "Acceleration is a change in velocity, not just in speed.",
+          "What keeps changing as the satellite goes round?",
+          "What does a changing velocity tell you about the force on it?"
+        ],
         "answer_points": [
-          "The velocity is changing",
-          "The direction is changing",
+          "Any two from:",
+          "Its velocity is changing",
+          "Its direction is changing",
           "There is a resultant force on the satellite"
         ],
-        "tip": "Any two points score. The direction of the velocity is changing scores both marks."
+        "tip": "Saying the direction of the velocity is changing scores both marks on its own."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR P2.2q", "OCR P8.3f"],
+      "spec_codes": [
+        "OCR P2.2q",
+        "OCR P8.3f"
+      ],
       "worked_example": {
-        "exemplar_id": "c68a154a-5a9f-47db-8c17-25900ad5c004",
-        "source": "OCR jun 2025, Paper 4, Q18(b)",
-        "question": "The James Webb space telescope orbits the Sun in a circular orbit.\n\nThe telescope is accelerating towards the Sun.\nExplain why the telescope is accelerating even though its speed remains constant.",
-        "marks": 2,
-        "answer_points": ["The telescope constantly changes direction", "So its velocity changes"],
-        "tip": "Ignore answers saying the velocity increases or decreases."
+        "exemplar_id": "6e3cddaf-543e-448c-9e17-08020c66c24e",
+        "source": "OCR jun 2022, Paper 4, Q22(a)",
+        "question": "Planet A moves in a circular orbit around the Sun. Read the two statements about planet A:\n\n• The speed of planet A is constant.\n• The velocity of planet A is changing.\n\n**Explain why these two statements are correct.** Write about forces.",
+        "marks": 3,
+        "think": [
+          "Which force acts on the planet, and which way does it point?",
+          "How does that direction compare with the way the planet moves? What does that mean for its speed?",
+          "What happens to the direction, and so to the velocity?"
+        ],
+        "answer_points": [
+          "Any three from:",
+          "The Sun's gravity provides the resultant (centripetal) force, towards the centre",
+          "The force is perpendicular to the direction of motion, so no work is done and the speed stays constant",
+          "The force makes the direction of motion change, so the velocity changes",
+          "So the planet is accelerating"
+        ],
+        "tip": "Saying velocity is a vector and speed is a scalar is also credited."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 1.5.1.12S"],
+      "spec_codes": [
+        "CAIE 1.5.1.12S"
+      ],
       "worked_example": {
         "exemplar_id": "12b72042-59b1-48f0-9e53-15123d6cbc3c",
         "source": "CAMBRIDGE jun 2023, Paper 41, Q2(b)(iii)",
-        "question": "A motorcyclist travels around a horizontal bend in a circular path at a constant speed.\n\nExplain why there must be a resultant force on the motorcyclist as she travels around the bend.",
+        "question": "A motorcyclist rides along a horizontal track. At the end of a straight section, the track stays horizontal but bends to the right. She travels around the bend in a circular path at a constant speed.\n\n**Explain why there must be a resultant force on the motorcyclist as she travels around the bend.**",
         "marks": 2,
-        "answer_points": [
-          "Her direction of motion is changing, so her velocity is changing.",
-          "A change in velocity is an acceleration, and an acceleration needs a resultant force.",
-          "The resultant force acts perpendicular to her motion."
+        "think": [
+          "Is anything about her motion changing, even at a steady speed?",
+          "What does a change in velocity need?",
+          "Which way does that force act compared with her motion?"
         ],
-        "tip": "Any two of these points score the two marks."
+        "answer_points": [
+          "Any two from:",
+          "Her direction is changing, so her velocity changes: she accelerates",
+          "An acceleration (change in velocity) needs a resultant force",
+          "The resultant force is perpendicular to her motion"
+        ],
+        "tip": "Any two of the points score both marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "(Supplement) Force, speed, radius and mass",
+          "stop": {
+            "emoji": "🎢",
+            "word": "Bigger pull, tighter turn"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) The centripetal force acts perpendicular to the motion. Changing one quantity at a time shows how the motion changes."
+              "text": "(Supplement) You need to describe, in words, how the force needed changes. Change one thing at a time and keep the others fixed."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "If the force increases (mass and radius constant), the speed increases.",
-                "If the force increases (mass and speed constant), the radius decreases, so the circle is tighter.",
-                "If the mass increases (speed and radius constant), a bigger force is needed."
+                {
+                  "emoji": "💨",
+                  "lead": "Speed:",
+                  "text": "with mass and radius fixed, a **bigger force** keeps the object going round **faster**."
+                },
+                {
+                  "emoji": "🌀",
+                  "lead": "Radius:",
+                  "text": "with mass and speed fixed, a **bigger force** makes it go round a **smaller circle**."
+                },
+                {
+                  "emoji": "🏋️",
+                  "lead": "Mass:",
+                  "text": "with speed and radius fixed, a **bigger mass** needs a **bigger force**."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You don't need an equation for this, only these three patterns."
+            },
+            {
+              "type": "quick-check",
+              "q": "A yo-yo is whirled round the same circle, but faster. What happens to the pull needed from the string?",
+              "options": [
+                "It gets bigger",
+                "It gets smaller",
+                "It stays the same"
+              ],
+              "answer": 0,
+              "right": "Right. Same mass, same radius, more speed: it needs a bigger force.",
+              "wrong": "Not quite. Think about how hard you must pull to whirl something faster."
             }
           ]
         }
@@ -265,8 +471,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "a42be171-a3be-4f24-8326-0eb06b0b516c",
       "dd260783-3697-47e9-bd5b-00ec30b5a01c",
@@ -274,12 +482,9 @@
       "01fc46bf-1a09-40a4-9947-1ea3a08bfbeb"
     ],
     "exemplar_ids": [
-      "6c58adf7-7bce-4d21-a531-9b7955ad3794",
       "7db079a4-4798-401f-9f1f-9e5ef8df3c89",
-      "c68a154a-5a9f-47db-8c17-25900ad5c004",
+      "6e3cddaf-543e-448c-9e17-08020c66c24e",
       "12b72042-59b1-48f0-9e53-15123d6cbc3c"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+    ]
   }
 }

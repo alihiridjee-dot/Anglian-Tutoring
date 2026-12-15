@@ -3,201 +3,423 @@
   "concept_id": "abio-033",
   "subject": "biology",
   "title": "Monoclonal antibodies",
-  "key_idea": "Monoclonal antibodies are identical antibodies, all made by one clone of cells, that bind to one specific antigen. They are made by fusing an antibody-producing B cell with a tumour cell. They are used to detect substances for diagnosis and to deliver drugs to particular cells.",
+  "key_idea": "**Monoclonal antibodies** are identical antibodies made by one clone of cells. Each has the same **antigen-binding site**, so all of them bind one antigen. A label lets them find that antigen for diagnosis; a drug attached to them is carried to the cells that carry it.",
   "sections": [
     {
-      "heading": "What monoclonal antibodies are",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An antibody binds to just one antigen. Monoclonal antibodies are many copies of one antibody, so they are very specific."
+          "text": "Your immune system makes antibodies that stick to one target and nothing else. Scientists can make huge numbers of one antibody in the lab. These **monoclonal antibodies** can find one molecule among millions, so they are used to test for disease and to treat it."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a locksmith who cuts thousands of keys from one master key. Every key is the same, so every key opens the same lock and no other.",
+          "map": [
+            { "emoji": "🔑", "lead": "The keys", "text": "are the **monoclonal antibodies**, all identical." },
+            { "emoji": "🔒", "lead": "The lock", "text": "is the **antigen** they all bind to." },
+            { "emoji": "🏭", "lead": "The key-cutting shop", "text": "is the **clone of cells** that makes them." },
+            { "emoji": "🏷️", "lead": "A tag on the key", "text": "is a **label** or a **drug** attached to the antibody." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Monoclonal antibody",
-              "meaning": "An antibody made by a single clone of cells. All the molecules are identical and bind to the same antigen."
-            },
-            {
-              "term": "Hybridoma",
-              "meaning": "A cell made by fusing a B cell that makes the wanted antibody with a tumour cell. It makes the antibody and divides without limit."
-            }
+            { "term": "Antigen", "meaning": "A molecule, often a protein on a cell surface, that triggers an immune response." },
+            { "term": "B cell", "meaning": "A white blood cell (a B lymphocyte) that makes antibodies. Each B cell, and the plasma cells it gives rise to, makes just one kind." },
+            { "term": "Antibody", "meaning": "A protein made by B cells (plasma cells) that binds to one specific antigen." },
+            { "term": "Monoclonal antibody", "meaning": "One of many identical antibodies made by a single clone of cells, all binding the same antigen." },
+            { "term": "Label", "meaning": "Something attached to an antibody so you can see where it is: a dye, gold particles, an enzyme or a radioactive or fluorescent marker." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A B cell makes the right antibody but cannot be grown for long in culture.",
-            "A tumour cell divides without limit but makes no useful antibody.",
-            "A hybridoma has both properties."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Monoclonal antibodies are identical and bind one antigen.",
-            "A hybridoma is a B cell fused with a tumour cell."
-          ]
+          "type": "quick-check",
+          "q": "Why do all the molecules in a batch of monoclonal antibodies bind the same antigen?",
+          "options": ["They were all made by one clone of cells", "They were all made in the same mouse", "They all carry the same label"],
+          "answer": 0,
+          "right": "Right. One clone makes identical antibodies, so they share one binding site.",
+          "wrong": "Not quite. Think about what \"mono\" and \"clonal\" mean together."
         }
       ]
     },
     {
-      "heading": "The hybridoma method",
+      "heading": "Why they are so specific",
+      "stop": { "emoji": "🧩", "word": "One shape, one antigen" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The steps below outline how monoclonal antibodies are produced."
+          "text": "This stop covers the part of an antibody that does the binding, and why every copy binds the same target."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧬", "lead": "Four chains:", "text": "an antibody is four polypeptide chains, two heavy and two light, held by disulfide bridges." },
+            { "emoji": "🎯", "lead": "Variable region:", "text": "the tips of the chains differ from one antibody to the next. They form the **antigen-binding site**." },
+            { "emoji": "🧩", "lead": "Complementary shape:", "text": "the binding site's shape fits one antigen, so they bind and form an **antigen–antibody complex**." },
+            { "emoji": "🧱", "lead": "Constant region:", "text": "the rest is the same in all antibodies of a class. Labels and drugs are attached here, away from the binding site." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Every cell in a clone has the same genes, so it makes antibodies with the same **primary structure**. The same amino acid sequence folds into the same tertiary structure, giving the same binding site every time."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The antibody's active site fits the antigen", "right": "Antibodies have an antigen-binding site. Active sites belong to enzymes" },
+            { "wrong": "The antibody and antigen have the same shape", "right": "Their shapes are complementary: they fit together" },
+            { "wrong": "Monoclonal antibodies bind many antigens", "right": "They all bind one antigen, because their binding sites are identical" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme refuses any mention of an **active site** for an antibody. Say **antigen-binding site** or variable region."
+        },
+        {
+          "type": "quick-check",
+          "q": "A label is attached to an antibody's variable region and the antibody stops working. Why?",
+          "options": ["The binding site's shape changed, so it no longer fits the antigen", "The label digested the antigen", "The antibody lost its constant region"],
+          "answer": 0,
+          "right": "Right. The binding site must keep its complementary shape.",
+          "wrong": "Not quite. Which part of the antibody touches the antigen?"
+        }
+      ]
+    },
+    {
+      "heading": "Finding disease",
+      "stop": { "emoji": "🩺", "word": "Label and look" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how a labelled antibody shows whether an antigen is there, and where. The antibody binds only its antigen, so wherever the label gathers, the antigen must be."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🤰", "lead": "Pregnancy tests:", "text": "antibodies bind **hCG**, a hormone in the urine of a pregnant woman." },
+            { "emoji": "🦠", "lead": "Infections:", "text": "antibodies bind an antigen or toxin from a pathogen, so it can be found early." },
+            { "emoji": "📡", "lead": "Cancer imaging:", "text": "a radioactive label on an antibody against a tumour antigen gathers at the tumour. A scan shows where it is and if it has spread." },
+            { "emoji": "🩸", "lead": "Blood clots:", "text": "a labelled antibody against a clot protein shows where a clot is." }
+          ]
+        },
+        { "type": "subheading", "text": "How a test strip works" },
+        {
+          "type": "paragraph",
+          "text": "A test strip uses two kinds of antibody. **Mobile** antibodies carry a label and wash along the strip with the sample. **Immobilised** antibodies are stuck to the strip in lines."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the stages of making monoclonal antibodies in order.",
-            "prompt": "Put the stages of the hybridoma method in order.",
-            "steps": [
-              "Inject a mouse with the antigen to be targeted.",
-              "Collect B cells that make the matching antibody from the mouse's spleen.",
-              "Fuse the B cells with tumour cells to make hybridoma cells.",
-              "Select the hybridoma cells that make the wanted antibody and let them divide.",
-              "Culture the clone in large fermenters.",
-              "Collect and purify the monoclonal antibody."
+            "kind": "trail",
+            "alt": "A test strip: the sample meets mobile labelled antibodies, any target binds them, the test line traps the complex, and the control line traps spare mobile antibodies.",
+            "stops": [
+              { "emoji": "💧", "label": "Sample pad", "word": "Sample soaks in" },
+              { "emoji": "🏷️", "label": "Mobile antibodies", "word": "Bind any target" },
+              { "emoji": "🎯", "label": "Test line", "word": "Traps target plus label" },
+              { "emoji": "✅", "label": "Control line", "word": "Traps spare antibody" }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "The method gives a continuous supply of one antibody.",
-            "Hybridoma cells are selected for the antibody they make."
+            "The **test line** has fixed antibodies against another part of the target. They trap the target with its labelled antibody, so a coloured line shows only if the target is there.",
+            "The **control line** has fixed antibodies that bind the mobile antibody itself. A line there shows the sample flowed and the test worked.",
+            "The two fixed antibodies have different binding sites, because they bind different things."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A test strip shows a control line but no test line. What does it mean?",
+          "options": ["The test worked and the target is absent", "The test failed", "The target is present"],
+          "answer": 0,
+          "right": "Right. The control line shows the strip worked; no test line means no target was trapped.",
+          "wrong": "Not quite. What does each line need in order to appear?"
         }
       ]
     },
     {
-      "heading": "Using monoclonal antibodies",
+      "heading": "Taking a drug to its target",
+      "stop": { "emoji": "🎯", "word": "Deliver the drug" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The antibody's specificity makes it useful for finding or hitting one molecule among many."
+          "text": "This stop covers how an antibody carries a drug to one type of cell. An antibody joined to a drug is an **antibody–drug conjugate (ADC)**. Its antibody binds an antigen on the target cells, such as a protein on cancer cells."
         },
         {
-          "type": "subheading",
-          "text": "Diagnosis"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "An antibody-drug conjugate binds an antigen on a cancer cell, is taken in by endocytosis, a lysosome fuses with the vesicle, its enzymes digest the antibody and the drug is released.",
+            "stops": [
+              { "emoji": "🧲", "label": "Binds", "word": "Antigen on the cell" },
+              { "emoji": "🫧", "label": "Engulfed", "word": "Endocytosis, in a vesicle" },
+              { "emoji": "🔀", "label": "Lysosome fuses", "word": "With the vesicle" },
+              { "emoji": "✂️", "label": "Digested", "word": "Hydrolytic enzymes free the drug" },
+              { "emoji": "💥", "label": "Drug acts", "word": "Cell is killed" }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Antibodies can be tagged with a dye or radioactive marker. They bind to a target antigen and show where it is.",
-            "Pregnancy tests use antibodies that bind to the hormone hCG in urine.",
-            "They can find a cancer by binding to antigens on tumour cells, or show up the site of a blood clot."
+            { "emoji": "✅", "lead": "Fewer side effects:", "text": "the drug reaches cells with the antigen and few others, so healthy cells are mostly spared." },
+            { "emoji": "💊", "lead": "Smaller doses:", "text": "less drug is wasted on the rest of the body. One antibody can carry several drug molecules." },
+            { "emoji": "☢️", "lead": "Other cargo:", "text": "a radioactive atom or a toxin can be carried instead of a drug." },
+            { "emoji": "⚠️", "lead": "Still some harm:", "text": "if some healthy cells carry the same antigen, the ADC binds them too and damages them." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Treatment"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "An antibody that binds to antigens on cancer cells can carry a drug or radioactive source straight to the tumour. Healthy cells are hardly harmed.",
-            "Antibodies can block receptors or signal molecules, for example to reduce an immune response.",
-            "Side effects are fewer than with drugs that act on all cells."
+            { "wrong": "The antibody kills the cancer cell", "right": "The drug it carries kills the cell. The antibody takes it there" },
+            { "wrong": "ADCs never harm healthy cells", "right": "They harm any healthy cells that carry the same antigen" },
+            { "wrong": "The drug is released outside the cell", "right": "The ADC is taken in, and lysosome enzymes free the drug inside" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Monoclonal antibodies find one antigen, so they target diagnosis and treatment.",
-            "A drug attached to an antibody goes to the right cells."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each use of a monoclonal antibody into diagnosis or treatment.",
+            "prompt": "Is each one diagnosis or treatment?",
+            "groups": ["Diagnosis", "Treatment"],
+            "items": [
+              { "text": "A line appears on a pregnancy test", "group": 0 },
+              { "text": "A drug is carried to tumour cells", "group": 1 },
+              { "text": "A scan shows where a radioactive label gathers", "group": 0 },
+              { "text": "A toxin is delivered to cancer cells", "group": 1 },
+              { "text": "A pathogen's antigen is found in a blood sample", "group": 0 },
+              { "text": "A radioactive atom is carried to kill tumour cells", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a cancer drug joined to an antibody, rather than given alone?",
+          "options": ["So it reaches mainly the cells with the antigen", "So it can't be digested", "So the immune system ignores it"],
+          "answer": 0,
+          "right": "Right. The antibody carries the drug to the cells it binds.",
+          "wrong": "Not quite. What does the antibody bind to?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why a hybridoma cell is used to make monoclonal antibodies.",
-      "a": "A hybridoma is formed by fusing a B cell, which makes the specific antibody, with a tumour cell, which divides without limit. The hybridoma therefore makes the wanted antibody and divides continuously, giving a large supply.",
-      "marks": 3
+      "q": "Explain why all the antibodies made by one clone of cells bind the same antigen.",
+      "a": "The cells of a clone have the same genes, so they make antibodies with the same primary structure. These fold the same way, so every antibody has the same antigen-binding site, complementary to one antigen.",
+      "marks": 2,
+      "points": [
+        "Same genes, so the same **primary structure** (amino acid sequence).",
+        "Same **antigen-binding site** / variable region, complementary to one antigen."
+      ]
     },
     {
-      "q": "Outline the hybridoma method.",
-      "a": "Inject a mouse with the antigen. Collect B cells that make the specific antibody from the spleen. Fuse them with tumour cells to form hybridomas. Select hybridomas that make the wanted antibody and clone them. Culture in fermenters and purify the antibody.",
-      "marks": 5
+      "q": "A radioactive atom is attached to a monoclonal antibody against an antigen found only on the surface of bone cancer cells. Explain how this lets doctors see whether the cancer has spread.",
+      "a": "The antibody is injected and binds only to the antigen on the cancer cells, because its binding site is complementary to it. The radioactivity gathers wherever there are cancer cells, so a scan shows their positions, including any new sites.",
+      "marks": 3,
+      "points": [
+        "The antibody binds **only** to the antigen on cancer cells.",
+        "Its binding site is **complementary** to that antigen.",
+        "The label gathers at the cancer cells, so a scan shows **where** they are."
+      ]
     },
     {
-      "q": "Explain how monoclonal antibodies can be used to treat cancer.",
-      "a": "The antibody is chosen to bind to an antigen found on the surface of the cancer cells. A drug is attached to the antibody. The antibody binds only to the cancer cells, delivering the drug to them, so healthy cells are not harmed.",
-      "marks": 3
+      "q": "Each antibody in a dose carries 4 drug molecules. The dose holds 2.5 × 10¹⁴ antibodies, and 80% of them bind to tumour cells. Calculate how many drug molecules reach the tumour cells.",
+      "a": "2.5 × 10¹⁴ × 0.80 = 2.0 × 10¹⁴ antibodies bind. 2.0 × 10¹⁴ × 4 = 8.0 × 10¹⁴ drug molecules.",
+      "marks": 2,
+      "points": [
+        "2.0 × 10¹⁴ antibodies bind.",
+        "**8.0 × 10¹⁴** drug molecules."
+      ]
+    },
+    {
+      "q": "Explain how a positive result appears on a pregnancy test strip.",
+      "a": "hCG in the urine binds to mobile antibodies carrying a coloured label. The complex moves up the strip to the test line, where fixed antibodies bind another part of the hCG. The label gathers there, so a coloured line appears.",
+      "marks": 3,
+      "points": [
+        "hCG binds **mobile labelled** antibodies.",
+        "**Immobilised** antibodies at the test line bind the hCG.",
+        "The label gathers, giving a **coloured line**."
+      ]
+    },
+    {
+      "q": "State why a label or drug is attached to an antibody's constant region and not its variable region.",
+      "a": "The variable region forms the antigen-binding site. Attaching something there could change its shape so it no longer fits the antigen.",
+      "marks": 2,
+      "points": [
+        "The **variable region** is the antigen-binding site.",
+        "Its shape must stay **complementary** to the antigen."
+      ]
     }
   ],
   "boards": {
-    "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 11.2.2",
-        "CAIE 11.2.3"
-      ],
+    "aqa_alevel": {
+      "spec_codes": ["AQA 3.2.4j", "AQA 3.2.4l", "AQA 3.2.4k"],
+      "worked_example": {
+        "exemplar_id": "80b1a5d8-8941-4e90-a8bd-6c4d0571734f",
+        "source": "AQA jun 2021, Paper 1, Q07.1",
+        "question": "ADCs are molecules made of a monoclonal antibody linked to a cancer drug. The process of entering the cell and the breakdown of the antibody to release the drug is very similar to phagocytosis.\n\n**Use your knowledge of phagocytosis to describe how an ADC enters and kills the tumour cell.**",
+        "marks": 3,
+        "think": [
+          "How does a phagocyte take in a bacterium? The tumour cell takes in the ADC the same way.",
+          "What fuses with the vesicle once it is inside?",
+          "What do its enzymes do to the antibody, and what does that release?"
+        ],
+        "answer_points": [
+          "The cell **engulfs** the ADC: its membrane surrounds it (endocytosis).",
+          "**Lysosomes fuse** with the vesicle holding the ADC.",
+          "Lysozymes (**hydrolytic enzymes**) digest the antibody, releasing the drug."
+        ],
+        "tip": "Endocytosis is accepted for engulfing, and hydrolytic enzyme for lysozyme."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The ELISA test",
+          "stop": { "emoji": "🧪", "word": "Colour means bound" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks how antibodies are used in an **ELISA** (enzyme-linked immunosorbent assay). It finds out whether a sample holds a particular antigen, or antibodies against one. An enzyme on an antibody turns a colourless substrate coloured."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Outline the method in terms of the mouse, the B cell and the tumour cell, as set out above.",
-                "Principles of diagnosis: an antibody tagged with a label binds only its antigen, so it shows where the antigen is or whether it is present.",
-                "Principles of treatment: antibodies carrying a drug bind to the target cells, or block a receptor, and deliver the effect only where it is wanted."
+                { "lead": "Fix the antigen", "text": "Antigen from the sample (or a known antigen) is stuck to the bottom of a well." },
+                { "lead": "Add an antibody", "text": "An antibody specific to the antigen is added. It binds if the antigen is there." },
+                { "lead": "Wash", "text": "The well is washed to remove antibody that has not bound.", "why": "Otherwise free antibody would give colour even with no antigen." },
+                { "lead": "Add the enzyme-linked antibody", "text": "A second antibody, with an enzyme attached, binds to the first antibody." },
+                { "lead": "Wash again", "text": "Unbound enzyme-linked antibody is washed away.", "why": "So any enzyme left in the well is held there only by bound antibody." },
+                { "lead": "Add substrate", "text": "A colourless substrate is added. The enzyme turns it into a coloured product.", "why": "Colour means the antigen was there. More colour means more antigen." }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the steps of an ELISA in order.",
+                "prompt": "Put the steps of an ELISA in order.",
+                "steps": [
+                  "Antigen is fixed to the bottom of the well",
+                  "An antibody specific to the antigen is added",
+                  "The well is washed to remove unbound antibody",
+                  "A second antibody with an enzyme attached is added",
+                  "The well is washed again",
+                  "Substrate is added and turns coloured if the enzyme is there"
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔍", "lead": "Finding an antigen:", "text": "a fixed antibody captures the antigen from the sample, then an enzyme-linked antibody binds the antigen." },
+                { "emoji": "🧫", "lead": "Finding antibodies:", "text": "a known antigen is fixed in the well. A patient's antibodies against it bind, then an enzyme-linked antibody binds them. An HIV test works this way." },
+                { "emoji": "⚖️", "lead": "Controls:", "text": "a well with no antigen, run the same way, should stay colourless. Colour there means the washing failed." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Making and testing antibodies raises ethical questions too, such as the use of mice, the cost of treatment and its side effects."
+            },
+            {
+              "type": "quick-check",
+              "q": "In an ELISA, the second wash is skipped. A sample with no antigen turns coloured. Why?",
+              "options": ["Unbound enzyme-linked antibody stayed in the well", "The substrate binds the antigen", "The first antibody is an enzyme"],
+              "answer": 0,
+              "right": "Right. Any enzyme left in the well turns the substrate coloured.",
+              "wrong": "Not quite. What does the wash remove?"
             }
           ]
         }
       ]
     },
-    "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.4j",
-        "AQA 3.2.4l",
-        "AQA 3.2.4k"
-      ],
+    "cambridge_alevel": {
+      "spec_codes": ["CAIE 11.2.2", "CAIE 11.2.3"],
+      "worked_example": {
+        "exemplar_id": "4681db91-5c42-440a-9751-d088ba284613",
+        "source": "CAMBRIDGE jun 2025, Paper 23, Q6(a)",
+        "question": "Monoclonal antibodies can be used in the treatment of disease.\n\n**Describe how monoclonal antibodies are produced using the hybridoma method.**",
+        "marks": 5,
+        "think": [
+          "Start with the mouse: what goes in, and how long do you wait?",
+          "Which cells come out, from which organ, and what are they fused with?",
+          "Finish with screening, selecting and cloning the right hybridoma."
+        ],
+        "answer_points": [
+          "Inject the **antigen** into a small mammal, such as a mouse.",
+          "Leave time, over several weeks, for an **immune response**.",
+          "Remove B cells (plasma cells) from the **spleen**.",
+          "**Fuse** them with **myeloma** (tumour) cells.",
+          "**Screen** and select the hybridoma cells that make the wanted antibody.",
+          "**Clone** the selected hybridoma cells."
+        ],
+        "tip": "Any five score. Using polyethylene glycol to fuse, one cell per well, HAT medium or humanising the antibody can each earn the extra point."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Making them, and other ways they treat disease",
+          "stop": { "emoji": "🐭", "word": "Mouse to hybridoma" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Targeting medication and diagnosis"
+              "type": "paragraph",
+              "text": "Your course also asks you to outline the **hybridoma method**. A B cell makes the right antibody but won't keep dividing. A **myeloma** (tumour) cell divides for ever but makes no useful antibody. Fused, a **hybridoma** does both."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "A therapeutic drug is attached to an antibody to deliver it to specific cell types.",
-                "Antibodies are used in medical diagnosis. Details of commercial or scientific production are not required."
+                { "lead": "Inject the antigen", "text": "A mouse is injected with the antigen, often more than once." },
+                { "lead": "Wait", "text": "Over several weeks the mouse's immune response makes B cells that produce antibodies against it." },
+                { "lead": "Take the spleen cells", "text": "B cells (plasma cells) are removed from the **spleen**.", "why": "Many different B cells come out: you can't yet tell which makes the right antibody." },
+                { "lead": "Fuse", "text": "They are fused with myeloma cells, using polyethylene glycol, to form **hybridoma cells**." },
+                { "lead": "Screen and select", "text": "Single hybridoma cells go into separate wells. Each well is tested for the wanted antibody.", "why": "A cell alone in a well grows into one clone, so its antibodies are identical." },
+                { "lead": "Clone and collect", "text": "The chosen hybridoma is grown in large cultures and the antibody is purified." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "The ELISA test"
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the stages of the hybridoma method in order.",
+                "prompt": "Put the stages of the hybridoma method in order.",
+                "steps": [
+                  "Inject a mouse with the antigen",
+                  "Wait several weeks for an immune response",
+                  "Remove B cells from the mouse's spleen",
+                  "Fuse the B cells with myeloma cells",
+                  "Screen hybridomas and select one making the wanted antibody",
+                  "Clone it and collect the antibody"
+                ]
+              }
             },
             {
-              "type": "list",
+              "type": "mistakes",
               "items": [
-                "ELISA uses antibodies to detect a protein, such as an antigen or a hormone, in a sample. It can show whether a pathogen is present.",
-                "The antigen is attached to the surface of a well. A first antibody that binds to the antigen is added.",
-                "A second antibody, linked to an enzyme, binds to the first. The well is washed to remove unbound antibody.",
-                "A colourless substrate is added. The enzyme converts it to a coloured product, and more colour means more antigen."
+                { "wrong": "Only the right B cell is taken from the spleen", "right": "Many B cells are taken and fused; the right hybridoma is found by screening" },
+                { "wrong": "The B cell keeps dividing on its own", "right": "It doesn't; the myeloma cell gives the hybridoma that power" },
+                { "wrong": "The B cell is fused with another B cell", "right": "It is fused with a myeloma (tumour) cell" }
+              ]
+            },
+            { "type": "subheading", "text": "Antibodies that act without a drug" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🚩", "lead": "Flag the cell:", "text": "the antibody sticks to a protein on a cancer cell, which marks it out for phagocytes and other immune cells to destroy." },
+                { "emoji": "🔓", "lead": "Release the brakes:", "text": "some cancer cells carry proteins that turn T cells off. An antibody that covers them leaves the T cells free to attack." },
+                { "emoji": "🛑", "lead": "Stop division:", "text": "an antibody can sit on the receptor a growth signal binds to, so the signal can't tell the cell to divide." },
+                { "emoji": "🧯", "lead": "Calm the immune system:", "text": "covering the receptors that set off an immune response damps it down. This treats autoimmune diseases, such as rheumatoid arthritis, rather than cancer." },
+                { "emoji": "🧑", "lead": "Humanised:", "text": "mouse antibodies are antigens to us, so a patient's immune system would destroy them. Swapping most of the mouse protein for human sequence stops this." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Ethical issues"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Use of animals to make antibodies, the cost of treatment, side effects, and fairness of access.",
-                "Evaluate evidence on the benefits and risks of using monoclonal antibodies."
-              ]
+              "type": "quick-check",
+              "q": "Why is each hybridoma cell put into its own well?",
+              "options": ["So it grows into a clone making one antibody", "So it can fuse with a myeloma cell", "So it makes several antibodies"],
+              "answer": 0,
+              "right": "Right. One cell grows into one clone, and a clone makes identical antibodies.",
+              "wrong": "Not quite. What does \"monoclonal\" need?"
             }
           ]
         }
@@ -206,16 +428,16 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "10d89409-3eff-43ca-88ca-05f803d177cf",
       "6b2d34f4-0e86-49e8-88a5-bf389534132d",
       "cab2e5e9-5df8-4a8b-a0e6-5b95350faaa8",
       "be78792f-f43e-44d7-b5cf-8a4d02b5e7af"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["80b1a5d8-8941-4e90-a8bd-6c4d0571734f", "4681db91-5c42-440a-9751-d088ba284613"]
   }
 }

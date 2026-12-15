@@ -3,14 +3,44 @@
   "concept_id": "chem-035",
   "subject": "chemistry",
   "title": "Concentration in g/dm³",
-  "key_idea": "The concentration of a solution is the mass of solute in a given volume of solution. It is measured in grams per cubic decimetre (g/dm³). A concentrated solution has more solute in the same volume than a dilute solution.",
+  "key_idea": "Concentration tells you how much solute is in each dm³ of solution. In g/dm³ it is the mass of solute divided by the volume in dm³. Always change cm³ to dm³ first by dividing by 1000.",
   "sections": [
     {
-      "heading": "What concentration means",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Solute in a volume"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A solution is made by dissolving a solute in a solvent. This section covers how concentration compares solutions."
+          "text": "Many reactions happen in solution. To use a solution, you need to know how much substance is dissolved in it. That is its **concentration**."
+        },
+        {
+          "type": "analogy",
+          "text": "Stir one spoon of squash into a small glass of water and it tastes strong. Stir the same spoon into a jug and it tastes weak. Same squash, more water.",
+          "map": [
+            {
+              "emoji": "🥄",
+              "lead": "The squash",
+              "text": "is the **solute**: the substance that dissolves."
+            },
+            {
+              "emoji": "💧",
+              "lead": "The water",
+              "text": "is the **solvent**: it does the dissolving."
+            },
+            {
+              "emoji": "🥤",
+              "lead": "The drink",
+              "text": "is the **solution**: solute and solvent together."
+            },
+            {
+              "emoji": "👅",
+              "lead": "How strong it tastes",
+              "text": "is the **concentration**."
+            }
+          ]
         },
         {
           "type": "definitions",
@@ -20,25 +50,32 @@
               "meaning": "The substance that dissolves."
             },
             {
+              "term": "Solvent",
+              "meaning": "The liquid it dissolves in, often water."
+            },
+            {
               "term": "Solution",
-              "meaning": "The solute and the solvent together."
+              "meaning": "A solute dissolved in a solvent."
             },
             {
               "term": "Concentration",
-              "meaning": "The mass of solute in a given volume of solution, such as g/dm³."
-            },
-            {
-              "term": "Dilute and concentrated",
-              "meaning": "(Higher tier) A dilute solution has a low ratio of solute to volume. A concentrated solution has a high ratio."
+              "meaning": "How much solute there is in a given volume of solution."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "(Higher tier) Putting more solute in the same volume makes a solution more concentrated.",
-            "(Higher tier) Putting the same solute in a bigger volume makes it more dilute.",
-            "(Higher tier) Dilute and concentrated describe the amount of solute. Strong and weak describe how far an acid ionises, which is a different idea."
+            {
+              "emoji": "⚖️",
+              "lead": "g/dm³",
+              "text": "grams of solute in each dm³ of solution. This note uses it."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "mol/dm³",
+              "text": "moles of solute in each dm³. The next note covers it."
+            }
           ]
         },
         {
@@ -53,27 +90,15 @@
                 {
                   "arrangement": "liquid",
                   "particles": [
-                    {
-                      "atoms": ["white"],
-                      "count": 22
-                    },
-                    {
-                      "atoms": ["black"],
-                      "count": 3
-                    }
+                    { "atoms": ["white"], "count": 22 },
+                    { "atoms": ["black"], "count": 3 }
                   ]
                 },
                 {
                   "arrangement": "liquid",
                   "particles": [
-                    {
-                      "atoms": ["white"],
-                      "count": 17
-                    },
-                    {
-                      "atoms": ["black"],
-                      "count": 8
-                    }
+                    { "atoms": ["white"], "count": 17 },
+                    { "atoms": ["black"], "count": 8 }
                   ]
                 }
               ]
@@ -81,279 +106,506 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Concentration = how much solute in a volume of solution.",
-            "(Higher tier) More solute in the same volume means more concentrated.",
-            "(Higher tier) Dilute and concentrated are not the same as weak and strong."
-          ]
+          "type": "quick-check",
+          "q": "Solution X has 5 g of salt in 1 dm³. Solution Y has 5 g of salt in 0.5 dm³. Which is more concentrated?",
+          "options": [
+            "Y",
+            "X",
+            "They are the same"
+          ],
+          "answer": 0,
+          "right": "Yes. The same mass is packed into half the volume.",
+          "wrong": "Not quite. Both have 5 g. Which has less room to spread it in?"
         }
       ]
     },
     {
-      "heading": "Calculating concentration",
+      "heading": "Getting the volume right",
+      "stop": {
+        "emoji": "📏",
+        "word": "cm³ to dm³"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The volume must be in dm³. Change cm³ to dm³ first by dividing by 1000."
+          "text": "Lab volumes are measured in cm³, but concentration uses dm³. So change the volume first, every time."
         },
         {
           "type": "equation",
-          "label": "Concentration",
-          "formula": "concentration (g/dm³) = mass of solute (g) ÷ volume of solution (dm³)",
+          "label": "Changing the unit",
+          "formula": "volume in dm³ = volume in cm³ ÷ 1000",
           "arrows": [
             {
-              "point": "volume of solution (dm³)",
+              "point": "1000",
               "label": "1 dm³ = 1000 cm³"
             }
           ]
         },
         {
-          "type": "steps",
+          "type": "table",
+          "columns": [
+            "Volume in cm³",
+            "÷ 1000",
+            "Volume in dm³"
+          ],
+          "rows": [
+            ["1000", "1000 ÷ 1000", "1"],
+            ["400", "400 ÷ 1000", "0.400"],
+            ["80", "80 ÷ 1000", "0.080"],
+            ["5", "5 ÷ 1000", "0.005"]
+          ]
+        },
+        {
+          "type": "mistakes",
           "items": [
             {
-              "lead": "Convert the volume.",
-              "text": "28.4 g of sodium sulfate is dissolved to make 250 cm³ of solution. 250 ÷ 1000 = 0.250 dm³."
+              "wrong": "Multiplying cm³ by 1000",
+              "right": "A dm³ is bigger, so the number gets **smaller**: divide by 1000."
             },
             {
-              "lead": "Divide.",
-              "text": "28.4 ÷ 0.250 = 113.6 g/dm³."
+              "wrong": "Leaving a mass in mg",
+              "right": "Change mg to g too: **divide by 1000**."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is 75 cm³ in dm³?",
+          "options": [
+            "0.075 dm³",
+            "75 000 dm³",
+            "0.75 dm³"
+          ],
+          "answer": 0,
+          "right": "Right. 75 ÷ 1000 = 0.075.",
+          "wrong": "Not quite. Divide by 1000, which moves the decimal point three places left."
+        }
+      ]
+    },
+    {
+      "heading": "Working out concentration",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Mass ÷ volume"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Divide the mass of solute by the volume of solution in dm³. This calculation is core on most courses. (Supplement) On one course it is Supplement content."
+        },
+        {
+          "type": "equation",
+          "label": "Concentration in g/dm³",
+          "formula": "concentration = mass ÷ volume",
+          "arrows": [
+            {
+              "point": "concentration",
+              "label": "g/dm³"
             },
             {
-              "lead": "Round.",
-              "text": "To 3 significant figures, 114 g/dm³."
+              "point": "mass",
+              "label": "Mass of solute (g)"
+            },
+            {
+              "point": "volume",
+              "label": "Volume of solution (dm³)"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "6.0 g of potassium nitrate is dissolved to make 80 cm³ of solution",
+            "Volume: 80 ÷ 1000 = 0.080 dm³",
+            "Concentration: 6.0 ÷ 0.080 = **75 g/dm³**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔀",
+              "lead": "Another route.",
+              "text": "Find grams per cm³, then times by 1000. 6.0 ÷ 80 = 0.075 g/cm³, and 0.075 × 1000 = 75 g/dm³."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Practise calculating concentration in g/dm³ from a mass and a volume in cm³.",
             "kind": "practice",
+            "alt": "Practise working out a concentration in g/dm³ from a mass and a volume in cm³.",
+            "question": "**{m} g** of potassium nitrate is dissolved to make **{V} cm³** of solution. Calculate the concentration in g/dm³.",
+            "variables": [
+              { "id": "m", "min": 2, "max": 12, "step": 2 },
+              { "id": "V", "min": 40, "max": 400, "step": 40 }
+            ],
             "answer": {
-              "unit": "g/dm³",
               "formula": "m / (V / 1000)",
+              "unit": "g/dm³",
               "decimals": 1
             },
             "working": [
-              "Convert the volume: {V} cm³ ÷ 1000 = {V} ÷ 1000 dm³",
-              "Concentration = mass ÷ volume = {m} ÷ ({V} ÷ 1000) = **{answer} g/dm³**"
-            ],
-            "question": "**{m} g** of sodium chloride is dissolved in water to make **{V} cm³** of solution. Calculate the concentration in g/dm³.",
+              "Volume in dm³ = {V} ÷ 1000",
+              "Concentration = {m} ÷ ({V} ÷ 1000) = **{answer} g/dm³**"
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "If a question asks for significant figures, give exactly that many. One mark scheme holds back the last mark for an answer left unrounded."
+        },
+        {
+          "type": "quick-check",
+          "q": "8.0 g of solute is dissolved to make 400 cm³ of solution. What is the concentration?",
+          "options": [
+            "20 g/dm³",
+            "0.02 g/dm³",
+            "3.2 g/dm³"
+          ],
+          "answer": 0,
+          "right": "Yes. 400 cm³ is 0.400 dm³, and 8.0 ÷ 0.400 = 20.",
+          "wrong": "Not quite. Change 400 cm³ to dm³ first, then divide the mass by it."
+        }
+      ]
+    },
+    {
+      "heading": "Finding a mass or a volume",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Turn it round"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rearrange the same equation to find the mass of solute, or the volume of solution. Keep the volume in dm³."
+        },
+        {
+          "type": "equation",
+          "label": "Mass of solute",
+          "formula": "mass = concentration × volume"
+        },
+        {
+          "type": "equation",
+          "label": "Volume of solution",
+          "formula": "volume = mass ÷ concentration"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What mass of glucose is in 60 cm³ of a 50 g/dm³ solution?",
+            "Volume: 60 ÷ 1000 = 0.060 dm³",
+            "Mass: 50 × 0.060 = **3.0 g**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What volume of the same 50 g/dm³ solution holds 2.0 g of glucose?",
+            "Volume: 2.0 ÷ 50 = 0.040 dm³",
+            "In cm³: 0.040 × 1000 = **40 cm³**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practise finding the mass of solute in a volume of solution of known concentration.",
+            "question": "A solution has a concentration of **{c} g/dm³**. What mass of solute is in **{V} cm³** of it?",
             "variables": [
+              { "id": "c", "min": 10, "max": 100, "step": 10 },
+              { "id": "V", "min": 20, "max": 200, "step": 20 }
+            ],
+            "answer": {
+              "formula": "c * V / 1000",
+              "unit": "g",
+              "decimals": 2
+            },
+            "working": [
+              "Volume in dm³ = {V} ÷ 1000",
+              "Mass = {c} × ({V} ÷ 1000) = **{answer} g**"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "How much solute is in 40 cm³ of a 30 g/dm³ solution?",
+          "options": [
+            "1.2 g",
+            "1200 g",
+            "0.75 g"
+          ],
+          "answer": 0,
+          "right": "Right. 40 cm³ is 0.040 dm³, and 30 × 0.040 = 1.2 g.",
+          "wrong": "Not quite. Mass = concentration × volume, with the volume in dm³."
+        }
+      ]
+    },
+    {
+      "heading": "(Higher tier) Changing mass or volume",
+      "stop": {
+        "emoji": "📈",
+        "word": "More solute, less water"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) Concentration is a ratio: mass of solute to volume of solution. Change either one and the concentration changes."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "More solute, same volume.",
+              "text": "More concentrated. Twice the mass gives **twice the concentration**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Same solute, more volume.",
+              "text": "More dilute. Twice the volume gives **half the concentration**."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Dilute and concentrated.",
+              "text": "A **dilute** solution has a low ratio of solute to volume. A **concentrated** one has a high ratio."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Not strong and weak.",
+              "text": "For acids, strong and weak mean how much the acid ionises. That is a different idea from concentration."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change the mass of solute and the volume of solution, and watch the concentration in g/dm³ change.",
+            "inputs": [
               {
                 "id": "m",
-                "max": 30,
-                "min": 5,
-                "step": 5
+                "label": "Mass of solute",
+                "unit": "g",
+                "min": 1,
+                "max": 20,
+                "step": 1,
+                "value": 5
               },
               {
-                "id": "V",
+                "id": "v",
+                "label": "Volume of solution",
+                "unit": "cm³",
+                "min": 50,
                 "max": 500,
-                "min": 100,
-                "step": 50
+                "step": 50,
+                "value": 250
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Concentration",
+                "unit": "g/dm³",
+                "formula": "m / (v / 1000)",
+                "decimals": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Concentration = mass ÷ volume in dm³.",
-            "Divide cm³ by 1000 to get dm³.",
-            "Check the number of significant figures asked for."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Mass or volume from concentration",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Rearrange the equation to find the mass of solute or the volume of solution. Keep the volume in dm³ until the end."
-        },
-        {
-          "type": "equation",
-          "label": "Mass of solute",
-          "formula": "mass (g) = concentration (g/dm³) × volume (dm³)"
-        },
-        {
-          "type": "equation",
-          "label": "Volume of solution",
-          "formula": "volume (dm³) = mass (g) ÷ concentration (g/dm³)",
-          "where": ["Multiply by 1000 to give cm³."]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Mass: convert.",
-              "text": "Barium chloride, 21 g/dm³, in 25 cm³. 25 ÷ 1000 = 0.025 dm³."
-            },
-            {
-              "lead": "Mass: multiply.",
-              "text": "21 × 0.025 = 0.525 g, which is 0.53 g to 2 significant figures."
-            },
-            {
-              "lead": "Volume: divide.",
-              "text": "A calcium chloride solution is 12 g/dm³. Volume containing 9.0 g = 9.0 ÷ 12 = 0.75 dm³."
-            },
-            {
-              "lead": "Volume: convert.",
-              "text": "0.75 × 1000 = 750 cm³."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Change other units too. 125 mg is 125 ÷ 1000 = 0.125 g.",
-            "A mean concentration comes from the mean mass, divided by the volume in dm³."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Mass = concentration × volume (in dm³).",
-            "Volume = mass ÷ concentration.",
-            "Convert all units before you calculate."
-          ]
+          "type": "quick-check",
+          "q": "You dissolve the same mass of salt in twice the volume of solution. What happens to the concentration?",
+          "options": [
+            "It halves",
+            "It doubles",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Yes. The same mass is spread through twice the volume.",
+          "wrong": "Not quite. Concentration is mass ÷ volume. What happens when the bottom number doubles?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is the unit of concentration used in this note?",
-      "a": "g/dm³ (grams per cubic decimetre).",
-      "marks": 1
+      "q": "Name the two units that concentration can be measured in.",
+      "a": "g/dm³ and mol/dm³.",
+      "marks": 1,
+      "points": [
+        "**g/dm³** and **mol/dm³**"
+      ]
     },
     {
-      "q": "45 g of glucose is dissolved in water to make 150 cm³ of solution. Calculate the concentration in g/dm³.",
-      "a": "150 ÷ 1000 = 0.15 dm³. 45 ÷ 0.15 = 300 g/dm³.",
-      "marks": 2
+      "q": "4.5 g of sodium nitrate is dissolved to make 120 cm³ of solution. Calculate the concentration in g/dm³.",
+      "a": "120 ÷ 1000 = 0.120 dm³. 4.5 ÷ 0.120 = 37.5 g/dm³.",
+      "marks": 2,
+      "points": [
+        "Volume = 120 ÷ 1000 = **0.120 dm³**",
+        "Concentration = 4.5 ÷ 0.120 = **37.5 g/dm³**"
+      ]
     },
     {
-      "q": "Calculate the mass of solute in 800 cm³ of a solution with a concentration of 258 g/dm³.",
-      "a": "800 ÷ 1000 = 0.8 dm³. 0.8 × 258 = 206.4 g, which is 206 g to 3 significant figures.",
-      "marks": 3
+      "q": "Calculate the mass of solute in 70 cm³ of a solution of concentration 60 g/dm³.",
+      "a": "70 ÷ 1000 = 0.070 dm³. 60 × 0.070 = 4.2 g.",
+      "marks": 2,
+      "points": [
+        "Volume = **0.070 dm³**",
+        "Mass = 60 × 0.070 = **4.2 g**"
+      ]
+    },
+    {
+      "q": "What volume, in cm³, of a 32 g/dm³ solution contains 0.64 g of solute?",
+      "a": "0.64 ÷ 32 = 0.02 dm³, which is 0.02 × 1000 = 20 cm³.",
+      "marks": 2,
+      "points": [
+        "Volume = 0.64 ÷ 32 = **0.02 dm³**",
+        "= **20 cm³**"
+      ]
+    },
+    {
+      "q": "(Higher tier) A student adds water to a solution but no more solute. Explain what happens to its concentration.",
+      "a": "The mass of solute stays the same but the volume of solution goes up, so the concentration goes down. The solution becomes more dilute.",
+      "marks": 2,
+      "points": [
+        "Same **mass of solute** in a **bigger volume**",
+        "So the concentration **decreases** (more dilute)"
+      ]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.3.2.5", "AQA T 5.3.2.5"],
       "worked_example": {
-        "exemplar_id": "02cc4c91-71c6-40f6-a8d9-2a56d1b42dd5",
-        "source": "AQA jun 2025, Paper 2 (H), Q01.5",
-        "question": "Four samples of sea water were tested. Each sample had a volume of 10.0 cm³.\n\nSea water sample A: 0.35 g of dissolved solids\nSea water sample B: 0.37 g of dissolved solids\nSea water sample C: 0.33 g of dissolved solids\nSea water sample D: 0.34 g of dissolved solids\n\nCalculate the mean concentration of dissolved solids in 10.0 cm³ samples of sea water A, B, C and D.\n\nUse the equation: mean concentration of dissolved solids (g/dm³) = mean mass of dissolved solids (g) ÷ volume of sample (dm³)\n\nGive your answer in g/dm³.",
-        "marks": 5,
-        "answer_points": [
-          "Mean mass = (0.35 + 0.37 + 0.33 + 0.34) ÷ 4 (1)",
-          "= 0.3475 g (1)",
-          "10 cm³ = 0.01 dm³ (1)",
-          "Mean concentration = 0.3475 ÷ 0.01 (1)",
-          "= 34.75 g/dm³ (1)"
+        "exemplar_id": "1538b157-0911-4b2a-91a8-7abcf6ac3f37",
+        "source": "AQA jun 2021, Paper 2 (F), Q06.4",
+        "question": "A solution of potash alum has a concentration of 258 g/dm³.\n\n**Calculate the mass of potash alum needed to make 800 cm³ of a solution of potash alum with a concentration of 258 g/dm³.**\n\nGive your answer to 3 significant figures.",
+        "marks": 4,
+        "think": [
+          "Change 800 cm³ to dm³.",
+          "Mass = concentration × volume.",
+          "Round to 3 significant figures."
         ],
-        "tip": "You can also find each concentration (35, 37, 33, 34) and then take the mean."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Concentration is directly proportional to the **mass of solute** in a fixed volume. Doubling the mass doubles the concentration.",
-                "Concentration is inversely proportional to the **volume of solution** for a fixed mass. Halving the volume doubles the concentration.",
-                "Changes multiply. Doubling the mass and halving the volume makes the solution four times as concentrated."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "800 ÷ 1000 = 0.8 dm³",
+          "Mass = 0.8 × 258",
+          "= 206.4 g",
+          "= **206 g** to 3 significant figures"
+        ],
+        "tip": "You can instead change 258 g/dm³ to 0.258 g/cm³ and multiply by 800. Both routes score full marks."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 1.49"],
       "worked_example": {
         "exemplar_id": "756dba57-5cbc-4516-be31-d9746a7b27c9",
         "source": "EDEXCEL nov 2020, Paper 1 (H), Q2(b)",
-        "question": "The sodium sulfate solution was made by dissolving 28.4 g of sodium sulfate in water to make 250 cm³ of solution.\n\nCalculate the concentration of this solution in g dm⁻³.\n\nGive your answer to three significant figures.",
+        "question": "The sodium sulfate solution was made by dissolving 28.4 g of sodium sulfate in water to make 250 cm³ of solution.\n\n**Calculate the concentration of this solution in g dm⁻³.**\n\nGive your answer to three significant figures.",
         "marks": 3,
-        "answer_points": [
-          "250 cm³ ÷ 1000 = 0.250 dm³ (1)",
-          "28.4 ÷ 0.250 = 113.6 (1)",
-          "= 114 g dm⁻³ (1)"
+        "think": [
+          "g dm⁻³ is another way to write g/dm³.",
+          "Change 250 cm³ to dm³, then divide the mass by it.",
+          "Round to three significant figures."
         ],
-        "tip": "The final mark needs three significant figures."
+        "answer_points": [
+          "250 ÷ 1000 = 0.250 dm³",
+          "28.4 ÷ 0.250 = 113.6",
+          "= **114 g dm⁻³**"
+        ],
+        "tip": "The last mark needs three significant figures. An answer of 0.114 shows the volume was left in cm³, and loses a mark."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR C3.3g", "OCR C5.1a", "OCR C5.1f"],
+      "spec_codes": ["OCR C5.1f", "OCR C3.3g", "OCR C5.1a"],
       "worked_example": {
         "exemplar_id": "a3f5d9c6-017c-4c7e-b29a-ca596ba947b0",
         "source": "OCR jun 2023, Paper 2, Q22(d)",
-        "question": "Barium chloride solid is toxic if swallowed and harmful if inhaled.\n\nBarium chloride solutions with concentrations of 21 g / dm³ are suitable for experiments in school.\n\nCalculate the mass of barium chloride that should be dissolved in 25 cm³ of water to make a solution with a concentration of 21 g / dm³.\n\nUse the equation: concentration = mass ÷ volume\n\nGive your answer to 2 significant figures.",
+        "question": "Barium chloride solid is toxic if swallowed and harmful if inhaled.\n\nBarium chloride solutions with concentrations of 21 g / dm³ are suitable for experiments in school.\n\n**Calculate the mass of barium chloride that should be dissolved in 25 cm³ of water to make a solution with a concentration of 21 g / dm³.**\n\nUse the equation:\n\nconcentration = mass ÷ volume\n\nGive your answer to 2 significant figures.",
         "marks": 3,
-        "answer_points": [
-          "Convert the volume: 25 ÷ 1000 = 0.025 dm³ (1)",
-          "mass = concentration × volume = 21 × 0.025 = 0.525 g (1)",
-          "To 2 significant figures = 0.53 g (1)"
+        "think": [
+          "Change 25 cm³ to dm³.",
+          "Rearrange: mass = concentration × volume.",
+          "Round to 2 significant figures."
         ],
-        "tip": "You can instead convert 21 g/dm³ to 0.021 g/cm³ and multiply by 25."
+        "answer_points": [
+          "25 ÷ 1000 = 0.025 dm³",
+          "Mass = 21 × 0.025 = 0.525 g",
+          "= **0.53 g** to 2 significant figures"
+        ],
+        "tip": "0.525 with no working still scores two marks. The third needs the 2 significant figures asked for."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 3.3.1", "CAIE 12.1.3"],
       "worked_example": {
-        "exemplar_id": "af89d609-d80d-4afc-b57b-30d5ef28b42f",
-        "source": "CAMBRIDGE jun 2025, Paper 62, Q4",
-        "question": "Magnesium sulfate is a salt. Magnesium sulfate is soluble in water.\n\nThe solubility of a salt is the mass of the salt, in g, that dissolves in 100 cm³ of water at a specified temperature.\n\nPlan an investigation to determine the solubility of magnesium sulfate in water at 50 °C. Your plan must include how the solubility of magnesium sulfate, in g per 100 cm³ of water, can be found.\n\nYou are provided with solid magnesium sulfate, distilled water and common laboratory apparatus.",
-        "marks": 6,
-        "answer_points": [
-          "Measure 100 cm³ of water with a measuring cylinder and put it in a beaker",
-          "Heat the water to 50 °C and keep it at that temperature",
-          "Add magnesium sulfate in excess, or in portions until no more dissolves, and stir",
-          "Filter off the undissolved solid, or use the known mass of solid that was added",
-          "Use the measurements to calculate the solubility: mass dissolved = mass added − mass of undissolved solid, in g per 100 cm³ of water"
+        "exemplar_id": "a2bac26f-182a-48a6-8efb-1d6886ffb027",
+        "source": "CAMBRIDGE nov 2023, Paper 43, Q4(b)(i)",
+        "question": "Zinc sulfate crystals are produced by heating aqueous zinc sulfate until a saturated solution is formed. When the saturated solution cools down, crystals of zinc sulfate start to form.\n\n**State what is meant by the term saturated solution.**",
+        "marks": 2,
+        "think": [
+          "A saturated solution can't take any more solute.",
+          "How much dissolves depends on temperature, so say that too."
         ],
-        "tip": "Any six marking points score. The plan needs a method for how the solubility is found."
+        "answer_points": [
+          "A solution with the **maximum amount of solute dissolved**, so no more can dissolve",
+          "**At a given temperature**"
+        ],
+        "tip": "The temperature earns its own mark. Leave it out and you lose half the marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Saturated solutions and filtering",
+          "stop": {
+            "emoji": "🫗",
+            "word": "Full up, then filter"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Concentration can be measured in g/dm³ or in mol/dm³. This note uses g/dm³."
+              "text": "A solvent can only hold so much solute. Keep adding solid and some stays undissolved. Filtering then splits the mixture in two."
             },
             {
               "type": "definitions",
               "items": [
                 {
-                  "term": "Solvent",
-                  "meaning": "A substance that dissolves a solute."
-                },
-                {
                   "term": "Saturated solution",
-                  "meaning": "A solution containing the maximum amount of solute dissolved in the solvent at a given temperature."
+                  "meaning": "Holds the most solute that can dissolve at that temperature."
                 },
                 {
                   "term": "Residue",
-                  "meaning": "The solid that remains after evaporation, distillation, filtration or a similar process."
+                  "meaning": "The solid left behind after filtering, evaporating or distilling."
                 },
                 {
                   "term": "Filtrate",
-                  "meaning": "The liquid or solution that has passed through a filter."
+                  "meaning": "The liquid or solution that passes through the filter."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "mol/dm³ is the number of moles of solute in 1 dm³ of solution.",
-                "Solubility is often given as the mass in g that dissolves in 100 cm³ of water at a stated temperature."
-              ]
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Add solid to water and stir until no more dissolves. Filter: the undissolved solid stays on the paper as the residue. The solution that passes through is the filtrate.",
+                "stops": [
+                  { "emoji": "🥄", "label": "Add solid", "word": "Stir in" },
+                  { "emoji": "🫗", "label": "Saturated", "word": "No more dissolves" },
+                  { "emoji": "🧻", "label": "Filter", "word": "Paper and funnel" },
+                  { "emoji": "🪨", "label": "Residue", "word": "Left on paper" },
+                  { "emoji": "💧", "label": "Filtrate", "word": "Passes through" }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Muddy water is poured through filter paper. What is the clear water that drips through called?",
+              "options": [
+                "The filtrate",
+                "The residue",
+                "The solute"
+              ],
+              "answer": 0,
+              "right": "Yes. Whatever passes through the filter is the filtrate. The mud left on the paper is the residue.",
+              "wrong": "Not quite. The residue is what stays on the paper. What is the name for what gets through?"
             }
           ]
         }
@@ -365,10 +617,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "801450c1-c607-4de7-a09b-7337a91475c1",
       "82d9f92f-3dcb-449e-a9be-0c7a2856d1c7",
@@ -379,10 +631,10 @@
       "e8409849-9374-4154-a96d-4655922c3ce7"
     ],
     "exemplar_ids": [
-      "02cc4c91-71c6-40f6-a8d9-2a56d1b42dd5",
+      "1538b157-0911-4b2a-91a8-7abcf6ac3f37",
       "756dba57-5cbc-4516-be31-d9746a7b27c9",
       "a3f5d9c6-017c-4c7e-b29a-ca596ba947b0",
-      "af89d609-d80d-4afc-b57b-30d5ef28b42f"
+      "a2bac26f-182a-48a6-8efb-1d6886ffb027"
     ]
   }
 }

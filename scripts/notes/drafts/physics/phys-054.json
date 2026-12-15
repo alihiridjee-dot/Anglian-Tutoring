@@ -3,372 +3,377 @@
   "concept_id": "phys-054",
   "subject": "physics",
   "title": "Acceleration and velocity–time graphs",
-  "key_idea": "Acceleration is how quickly velocity changes: the change in velocity divided by the time taken. On a velocity–time graph the gradient is the acceleration. (AQA and OCR: Higher tier) The area under the line is the distance travelled.",
+  "key_idea": "**Acceleration** is the change in velocity divided by the time taken. On a velocity–time graph, the gradient is the acceleration and the **area under the line** is the distance travelled.",
   "sections": [
     {
-      "heading": "Acceleration",
+      "heading": "Start here",
+      "stop": { "emoji": "🚀", "word": "Changing velocity" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to calculate acceleration from a change in velocity."
+          "text": "Acceleration tells you how quickly an object's velocity changes. A car pulling away, a ball slowing as it rolls, and a dropped stone all accelerate."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Acceleration",
-              "meaning": "How quickly the velocity of an object changes."
-            },
-            {
-              "term": "Deceleration",
-              "meaning": "An object that slows down is decelerating."
-            },
-            {
-              "term": "Uniform acceleration",
-              "meaning": "An acceleration that stays the same."
-            }
+            { "term": "Acceleration", "meaning": "The **change in velocity per unit time**, in m/s²." },
+            { "term": "Deceleration", "meaning": "Slowing down. It is a **negative acceleration**." },
+            { "term": "Uniform acceleration", "meaning": "An acceleration that stays the **same** the whole time." }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⏩", "lead": "2 m/s² means", "text": "the velocity goes up by 2 m/s every second." },
+            { "emoji": "⏪", "lead": "−2 m/s² means", "text": "the velocity goes down by 2 m/s every second." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A runner accelerates at 4 m/s². What happens to the runner's velocity each second?",
+          "options": ["It rises by 4 m/s", "It is 4 m/s", "It rises by 4 m"],
+          "answer": 0,
+          "right": "Right. Acceleration is the change in velocity every second.",
+          "wrong": "Not quite. Acceleration is how much the velocity changes in each second."
+        }
+      ]
+    },
+    {
+      "heading": "Calculating acceleration",
+      "stop": { "emoji": "➗", "word": "Change over time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the acceleration equation and shows how to use it."
         },
         {
           "type": "equation",
           "label": "Acceleration",
-          "formula": "a = Δv ÷ t = (v − u) ÷ t",
+          "formula": "a = (v − u) ÷ t",
           "arrows": [
-            {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
-            },
-            {
-              "point": "t",
-              "in": "Δv ÷ t",
-              "label": "Time taken (s)"
-            },
-            {
-              "point": "v",
-              "in": "(v −",
-              "label": "Final velocity (m/s)"
-            },
-            {
-              "point": "u",
-              "label": "Initial velocity (m/s)"
-            }
+            { "point": "a", "label": "Acceleration (m/s²)" },
+            { "point": "v", "label": "Final velocity (m/s)" },
+            { "point": "u", "label": "Initial velocity (m/s)" },
+            { "point": "t", "label": "Time taken (s)" }
           ],
-          "where": ["Δv is the change in velocity, in m/s."]
+          "where": ["v − u is the change in velocity, Δv. So a = Δv ÷ t."]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Use the change in velocity, not the final velocity alone.",
-            "An object that slows down has a negative acceleration. This is called deceleration."
+            "A go-kart speeds up from **5 m/s** to **19 m/s** in **5 s**. Calculate its acceleration.",
+            "Change in velocity = 19 − 5 = 14 m/s",
+            "a = 14 ÷ 5",
+            "a = **2.8 m/s²**"
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Find the change in velocity.",
-              "text": "A train goes from 16 m/s to 25 m/s: Δv = 25 − 16 = 9 m/s."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "The change takes 150 s: a = 9 ÷ 150"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "a = 0.06 m/s²"
-            }
+            "A bus slows from **12 m/s** to rest in **5 s**.",
+            "Change in velocity = 0 − 12 = −12 m/s",
+            "a = −12 ÷ 5 = −2.4 m/s²",
+            "The deceleration is **2.4 m/s²**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To find a time, rearrange: t = (v − u) ÷ a. To find a change in velocity, multiply: Δv = a × t."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing the final velocity by the time", "right": "Divide the change in velocity by the time" },
+            { "wrong": "Writing the unit as m/s", "right": "Acceleration is in m/s²" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate acceleration from the initial velocity, the final velocity and the time.",
-            "question": "A train accelerates from {u} m/s to {v} m/s in {t} s. Calculate the acceleration.",
+            "alt": "Calculate an acceleration from two velocities and a time.",
+            "question": "A motorbike speeds up from {u} m/s to {v} m/s in {t} s. Calculate the acceleration.",
             "variables": [
-              {
-                "id": "u",
-                "min": 2,
-                "max": 10,
-                "step": 2
-              },
-              {
-                "id": "v",
-                "min": 20,
-                "max": 30,
-                "step": 2
-              },
-              {
-                "id": "t",
-                "min": 20,
-                "max": 60,
-                "step": 5
-              }
+              { "id": "u", "min": 2, "max": 4, "step": 2 },
+              { "id": "v", "min": 19, "max": 27, "step": 4 },
+              { "id": "t", "min": 4, "max": 8, "step": 2 }
             ],
-            "answer": {
-              "formula": "(v - u) / t",
-              "unit": "m/s²",
-              "decimals": 2
-            },
-            "working": [
-              "Δv = v − u = {v} − {u}",
-              "a = Δv ÷ t = ({v} − {u}) ÷ {t}",
-              "a = {answer} m/s²"
-            ]
+            "answer": { "formula": "(v - u) / t", "unit": "m/s²", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["a = (v − u) ÷ t", "a = ({v} − {u}) ÷ {t}", "a = {answer} m/s²"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Acceleration is the change in velocity divided by the time taken, in m/s².",
-            "Always use the change in velocity.",
-            "A negative acceleration means the object is decelerating."
-          ]
+          "type": "quick-check",
+          "q": "A lift goes from rest to 3 m/s in 2.5 s. What is its acceleration?",
+          "options": ["1.2 m/s²", "7.5 m/s²", "0.83 m/s²"],
+          "answer": 0,
+          "right": "Yes. A change of 3 m/s in 2.5 s is 3 ÷ 2.5 = 1.2 m/s².",
+          "wrong": "Not quite. Divide the change in velocity by the time."
         }
       ]
     },
     {
-      "heading": "Acceleration and distance",
+      "heading": "When you don't know the time",
+      "stop": { "emoji": "🧮", "word": "No time needed" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the equation for uniform acceleration that links velocity, acceleration and distance."
+          "text": "For **uniform acceleration**, this equation links the two velocities, the acceleration and the distance. It has no time in it."
         },
         {
           "type": "equation",
           "label": "Uniform acceleration",
           "formula": "v² − u² = 2 × a × s",
           "arrows": [
-            {
-              "point": "v",
-              "label": "Final velocity (m/s)"
-            },
-            {
-              "point": "u",
-              "label": "Initial velocity (m/s)"
-            },
-            {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
-            },
-            {
-              "point": "s",
-              "label": "Distance (m), sometimes written x"
-            }
+            { "point": "v", "label": "Final velocity (m/s)" },
+            { "point": "u", "label": "Initial velocity (m/s)" },
+            { "point": "a", "label": "Acceleration (m/s²)" },
+            { "point": "s", "label": "Distance (m)" }
+          ]
+        },
+        { "type": "equation", "label": "The same equation, rearranged", "formula": "v² = u² + 2 × a × s" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🛑", "lead": "Starts from rest:", "text": "u = 0." },
+            { "emoji": "🏁", "lead": "Comes to rest:", "text": "v = 0." },
+            { "emoji": "🔢", "lead": "Finding a velocity:", "text": "take the **square root** at the end." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "If the object starts from rest, u = 0.",
-            "If the object comes to rest, v = 0.",
-            "Finding v or u: take the square root at the end.",
-            "Convert distances to metres first, for example 0.018 km = 18 m."
+            "A cyclist at **3 m/s** accelerates at **0.5 m/s²** over **40 m**. Find the final velocity.",
+            "v² = u² + 2 × a × s",
+            "v² = 3² + 2 × 0.5 × 40 = 9 + 40 = 49",
+            "v = √49 = **7 m/s**"
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Write the equation.",
-              "text": "v² − u² = 2 × a × s"
-            },
-            {
-              "lead": "Substitute.",
-              "text": "A car starts from rest and accelerates at 5.0 m/s² over 45 m: v² − 0² = 2 × 5.0 × 45"
-            },
-            {
-              "lead": "Square root.",
-              "text": "v² = 450, so v = 21 m/s to 2 significant figures."
-            }
+            "A lorry at **30 m/s** brakes to rest with a deceleration of **7.5 m/s²**. How far does it travel?",
+            "0² − 30² = 2 × (−7.5) × s",
+            "−900 = −15 × s",
+            "s = 900 ÷ 15 = **60 m**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Stopping at v², such as v² = 49", "right": "Square root it: v = 7 m/s" },
+            { "wrong": "Squaring the change in velocity", "right": "Square each velocity, then subtract" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "slider",
-            "alt": "Change the initial velocity, acceleration and distance to see the final velocity.",
-            "inputs": [
-              {
-                "id": "u",
-                "label": "Initial velocity",
-                "unit": "m/s",
-                "min": 0,
-                "max": 10,
-                "step": 1,
-                "value": 0
-              },
-              {
-                "id": "a",
-                "label": "Acceleration",
-                "unit": "m/s²",
-                "min": 1,
-                "max": 5,
-                "step": 0.5,
-                "value": 5
-              },
-              {
-                "id": "s",
-                "label": "Distance",
-                "unit": "m",
-                "min": 10,
-                "max": 100,
-                "step": 5,
-                "value": 45
-              }
+            "kind": "practice",
+            "alt": "Calculate a final velocity from rest using v² = u² + 2as.",
+            "question": "A roller coaster car is launched from rest and accelerates at {a} m/s² along {s} m of track. Calculate its final velocity.",
+            "variables": [
+              { "id": "a", "min": 10, "max": 16, "step": 2 },
+              { "id": "s", "min": 64, "max": 100, "step": 12 }
             ],
-            "outputs": [
-              {
-                "label": "v² − u²",
-                "unit": "m²/s²",
-                "formula": "2 * a * s",
-                "decimals": 0
-              },
-              {
-                "label": "Final velocity",
-                "unit": "m/s",
-                "formula": "sqrt(u^2 + 2 * a * s)",
-                "decimals": 1,
-                "bar": true
-              }
-            ]
+            "answer": { "formula": "sqrt(2 * a * s)", "unit": "m/s", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["v² = 0² + 2 × {a} × {s}", "v = √(2 × {a} × {s})", "v = {answer} m/s"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "The equation linking v, u, a and s applies to uniform acceleration only.",
-            "Starting from rest means u = 0. Coming to rest means v = 0.",
-            "Take the square root to find a velocity."
-          ]
+          "type": "quick-check",
+          "q": "A trolley starts from rest and accelerates uniformly. Which value is zero in v² − u² = 2as?",
+          "options": ["v", "u", "a"],
+          "answer": 1,
+          "right": "Right. u is the initial velocity, and it starts from rest.",
+          "wrong": "Not quite. Which letter is the velocity at the start?"
         }
       ]
     },
     {
       "heading": "Velocity–time graphs",
+      "stop": { "emoji": "📈", "word": "Slope and area" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers what the gradient and the area of a velocity–time graph tell you."
+          "text": "A velocity–time graph shows the velocity at each moment. Its gradient is the **acceleration**, and the area under it is the **distance travelled**."
         },
         {
-          "type": "table",
-          "columns": ["Line on the graph", "What it shows"],
-          "rows": [
-            ["Horizontal line", "Constant velocity. The acceleration is zero."],
-            ["Straight line sloping up", "Constant (uniform) acceleration."],
-            ["Steeper straight line", "A bigger acceleration."],
-            ["Straight line sloping down", "Deceleration."]
+          "type": "rows",
+          "items": [
+            { "emoji": "➖", "lead": "Flat line:", "text": "**constant velocity**. The acceleration is zero." },
+            { "emoji": "↗️", "lead": "Straight line sloping up:", "text": "**uniform acceleration**. Steeper means a bigger acceleration." },
+            { "emoji": "↘️", "lead": "Straight line sloping down:", "text": "**deceleration**." },
+            { "emoji": "0️⃣", "lead": "Line along the time axis:", "text": "the object is **at rest**." }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "The acceleration is the gradient of the velocity–time graph.",
-            "To find the acceleration, divide the change in velocity by the change in time between two points on the line.",
-            "(AQA and OCR: Higher tier) The distance travelled is the area between the graph line and the time axis.",
-            "(AQA and OCR: Higher tier) For a straight line, split the area into a rectangle and a triangle, or count squares.",
-            "Comparing two lines: the steeper line has the greater acceleration."
+            { "wrong": "A flat line means stopped, on any graph", "right": "Flat on a distance–time graph is at rest; flat on a velocity–time graph is a steady velocity" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Velocity–time graph of a car",
-            "alt": "A velocity–time graph of a car. It accelerates uniformly from rest to 20 m/s in 10 s, travels at a constant 20 m/s until 30 s, then decelerates uniformly to rest at 40 s. Lines at 10 s and 30 s split the area under the graph into a triangle (100 m), a rectangle (400 m) and a triangle (100 m): 600 m in all.",
+            "title": "A tram between two stops",
+            "alt": "Velocity–time graph. The line rises straight from (0 s, 4 m/s) to (6 s, 16 m/s), stays flat at 16 m/s until 16 s, then falls straight to (20 s, 0 m/s). Dashed lines at 6 s and 16 s split the area underneath into parts.",
             "brief": {
               "kind": "line-graph",
-              "x": {
-                "title": "time in s",
-                "min": 0,
-                "max": 40,
-                "step": 5
-              },
-              "y": {
-                "title": "velocity in m/s",
-                "min": 0,
-                "max": 25,
-                "step": 5
-              },
+              "x": { "title": "time in s", "min": 0, "max": 20, "step": 2 },
+              "y": { "title": "velocity in m/s", "min": 0, "max": 20, "step": 4 },
               "series": [
-                {
-                  "name": "car",
-                  "points": [
-                    [0, 0],
-                    [10, 20],
-                    [30, 20],
-                    [40, 0]
-                  ]
-                }
+                { "name": "tram", "points": [[0, 4], [6, 16], [16, 16], [20, 0]] }
               ],
               "lines": [
-                {
-                  "from": [10, 0],
-                  "to": [10, 20]
-                },
-                {
-                  "from": [30, 0],
-                  "to": [30, 20]
-                }
+                { "from": [6, 0], "to": [6, 16] },
+                { "from": [16, 0], "to": [16, 16] }
               ]
             }
           }
         },
+        { "type": "subheading", "text": "Gradient: the acceleration" },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Gradient of a velocity–time graph is acceleration.",
-            "(AQA and OCR: Higher tier) Area under a velocity–time graph is distance travelled.",
-            "A horizontal line means constant velocity."
+            "First part: from (0 s, 4 m/s) to (6 s, 16 m/s).",
+            "Change in velocity = 16 − 4 = 12 m/s",
+            "Change in time = 6 − 0 = 6 s",
+            "Acceleration = 12 ÷ 6 = **2 m/s²**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The last part falls 16 m/s in 4 s: 16 ÷ 4 = 4, so the deceleration is 4 m/s²."
+        },
+        { "type": "subheading", "text": "Area: the distance" },
+        {
+          "type": "paragraph",
+          "text": "Some courses ask for this at Higher tier only, and others ask everyone. Split the area into **rectangles and triangles**, find each one, then add."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "0 to 6 s, rectangle under 4 m/s: 6 × 4 = 24 m",
+            "0 to 6 s, triangle on top: ½ × 6 × 12 = 36 m",
+            "6 to 16 s, rectangle: 10 × 16 = 160 m",
+            "16 to 20 s, triangle: ½ × 4 × 16 = 32 m",
+            "Total distance = 24 + 36 + 160 + 32 = **252 m**"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rectangle area = width × height.",
+            "Triangle area = ½ × width × height.",
+            "Width is a time and height is a velocity, so each area is in metres."
+          ]
+        },
+        { "type": "subheading", "text": "Drawing one from results" },
+        {
+          "type": "list",
+          "items": [
+            "Put **time** on the x-axis and **velocity** on the y-axis, with units.",
+            "Plot each point, then join them with a ruler for uniform acceleration."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On a velocity–time graph, the line is flat at 10 m/s from 0 s to 5 s. How far does the object go?",
+          "options": ["2 m", "15 m", "50 m"],
+          "answer": 2,
+          "right": "Yes. The area is a rectangle: 5 × 10 = 50 m.",
+          "wrong": "Not quite. Find the area under the line: width × height."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "The velocity of a pin changes from 0 to 12 m/s in 0.15 s. Calculate the acceleration.",
-      "a": "a = (12 − 0) ÷ 0.15 = 80 m/s².",
-      "marks": 2
+      "q": "Define acceleration.",
+      "a": "The change in velocity per unit time.",
+      "marks": 1,
+      "points": ["**Change in velocity** per unit **time**"]
     },
     {
-      "q": "A lorry travels 84 m with a constant acceleration of 2.0 m/s² and reaches 19 m/s. Calculate its initial velocity.",
-      "a": "19² − u² = 2 × 2.0 × 84, so u² = 361 − 336 = 25 and u = 5 m/s.",
-      "marks": 3
+      "q": "A hare speeds up from 2.0 m/s to 17.0 m/s in 2.5 s. Calculate its acceleration.",
+      "a": "a = (17.0 − 2.0) ÷ 2.5 = 15.0 ÷ 2.5 = 6.0 m/s².",
+      "marks": 2,
+      "points": ["a = (17.0 − 2.0) ÷ 2.5", "**6.0 m/s²**"]
     },
     {
-      "q": "(AQA and OCR: Higher tier) State what the gradient and the area under a velocity–time graph represent.",
-      "a": "The gradient is the acceleration. The area is the distance travelled.",
-      "marks": 2
+      "q": "A sledge moving at 4.0 m/s accelerates uniformly at 0.6 m/s² down a slope 140 m long. Calculate its speed at the bottom.",
+      "a": "v² = 4.0² + 2 × 0.6 × 140 = 16 + 168 = 184, so v = √184 = 13.6 m/s.",
+      "marks": 3,
+      "points": ["v² = 4.0² + 2 × 0.6 × 140", "v² = 184", "**v = 13.6 m/s**"]
+    },
+    {
+      "q": "A velocity–time graph rises in a straight line from 2 m/s to 8 m/s in 4 s. Calculate the distance travelled in this time.",
+      "a": "Split the area into a rectangle, 4 × 2 = 8 m, and a triangle, ½ × 4 × 6 = 12 m. Distance = 8 + 12 = 20 m.",
+      "marks": 2,
+      "points": ["Area: 4 × 2 + ½ × 4 × 6", "**20 m**"]
+    },
+    {
+      "q": "State what the gradient of a velocity–time graph shows, and what a steeper gradient means.",
+      "a": "The gradient is the acceleration. A steeper gradient means a bigger acceleration.",
+      "marks": 2,
+      "points": ["Gradient = **acceleration**", "Steeper means a **bigger acceleration**"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.5.6.1", "AQA T 6.5.4.1"],
       "worked_example": {
-        "exemplar_id": "d9d0a839-165e-4470-9b1b-51761e105157",
-        "source": "AQA jun 2022, Paper 2 (F), Q05.6",
-        "question": "A car accelerates at 5.0 m/s² over a distance of 45 m. The initial velocity of the car is 0 m/s. Calculate the final velocity of the car. Give your answer to 2 significant figures.",
+        "exemplar_id": "84d5fb6d-f531-444d-b949-54f1f6d97925",
+        "source": "AQA jun 2025, Paper 2 (H), Q05.2",
+        "question": "In a world record attempt, a skydiver jumped from a height of 40 km above the Earth.\n\nDuring the first 2.5 minutes the mean acceleration of the skydiver was 0.64 m/s². The initial velocity of the skydiver was 0 m/s.\n\n**Calculate the velocity of the skydiver 2.5 minutes after the start of the jump.**",
         "marks": 4,
-        "answer_points": [
-          "v² − 0² = 2 × 5.0 × 45",
-          "v² = 450, or v = √450",
-          "v = 21.21320343",
-          "v = 21 m/s"
+        "think": [
+          "Change the time into seconds first.",
+          "Put the numbers into a = (v − u) ÷ t, with u = 0.",
+          "Rearrange to find v."
         ],
-        "tip": "One mark each for substituting, finding v², taking the square root and rounding to 2 significant figures."
+        "answer_points": [
+          "2.5 minutes = 150 s",
+          "0.64 = (v − 0) ÷ 150",
+          "v = 0.64 × 150",
+          "v = 96 m/s"
+        ],
+        "tip": "If you forget to change minutes into seconds, the later marks can still be awarded for correct working."
       },
       "extra": [
         {
-          "heading": "Higher tier and free fall",
+          "heading": "Counting squares (Higher tier)",
+          "stop": { "emoji": "🔲", "word": "Count the squares" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Higher tier) When the line on a velocity–time graph curves, you can't split the area into neat shapes. Count the squares under the line instead."
+            },
+            {
+              "type": "steps",
               "items": [
-                "(Higher tier) The distance travelled, or the displacement, is the area under a velocity–time graph. Measure the area by counting squares when needed.",
-                "Near the Earth's surface any object falling freely under gravity has an acceleration of about 9.8 m/s²."
+                { "lead": "Find one square's value.", "text": "Multiply its width (in s) by its height (in m/s) to get metres." },
+                { "lead": "Count the squares.", "text": "Count whole squares under the line. Count a square more than half under the line as one, and ignore one less than half under it." },
+                { "lead": "Multiply.", "text": "Distance = number of squares × the value of one square." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Each square is **2 s** wide and **1 m/s** high, so one square is 2 × 1 = 2 m.",
+                "About **37** squares lie under the curve.",
+                "Distance = 37 × 2 = **74 m**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) One square on a velocity–time graph is 5 s wide and 2 m/s high. What distance does it stand for?",
+              "options": ["7 m", "10 m", "2.5 m"],
+              "answer": 1,
+              "right": "Right. 5 × 2 = 10 m.",
+              "wrong": "Not quite. Multiply the width by the height."
             }
           ]
         }
@@ -379,91 +384,87 @@
       "worked_example": {
         "exemplar_id": "9127f2f5-fc8b-4360-9fd4-040db31213af",
         "source": "EDEXCEL jun 2018, Paper 1 (H), Q6(d)",
-        "question": "A car travelling at 15 m/s comes to rest in a distance of 14 m when the brakes are applied. Calculate the deceleration of the car. Use an equation selected from the list of equations.",
+        "question": "A car travelling at 15 m/s comes to rest in a distance of 14 m when the brakes are applied.\n\n**Calculate the deceleration of the car.**\n\nUse the equation v² − u² = 2 × a × x",
         "marks": 3,
-        "answer_points": [
-          "Rearrange: a = (v² − u²) ÷ 2x",
-          "Substitute: a = (−)15² ÷ (2 × 14)",
-          "Deceleration = 8(.04) m/s²"
+        "think": [
+          "The car comes to rest, so the final velocity is 0.",
+          "Rearrange to make a the subject.",
+          "Put in the numbers. The minus sign shows it is slowing down."
         ],
-        "tip": "Choose the equation that links velocities, acceleration and distance. Rearrangement and substitution can be in either order. 225 ÷ 28 scores 2 marks. A negative sign is accepted."
-      },
-      "extra": [
-        {
-          "heading": "Velocity–time graphs for uniform acceleration",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Calculating acceleration from the gradient and distance from the area is for uniform acceleration only."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "a = (v² − u²) ÷ 2x",
+          "a = (0 − 15²) ÷ (2 × 14)",
+          "Deceleration = 8.0 m/s²"
+        ],
+        "tip": "225 ÷ 28 written out scores 2 marks, and a minus sign on the answer is accepted."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P2.1e", "OCR P2.1f", "OCR P2.1h"],
       "worked_example": {
-        "exemplar_id": "2b7a5a67-575a-45be-8e93-12fa2558b145",
-        "source": "OCR jun 2024, Paper 4, Q20(b)(i)",
-        "question": "Car B brakes and comes to a stop. The deceleration of car B is 6 m/s². The initial speed of the car is 18 m/s. Calculate the braking distance of car B.",
-        "marks": 3,
-        "answer_points": [
-          "Select and rearrange: s = (v² − u²) ÷ 2a",
-          "Substitute: s = −18² ÷ −12, or 18² ÷ 12, or 324 ÷ 12",
-          "s = 27 m"
+        "exemplar_id": "34343219-c774-467e-9d3b-e5d733e23867",
+        "source": "OCR nov 2020, Paper 3, Q22(b)",
+        "question": "A boy of mass 70 kg stands on the end of a diving board. The boy dives vertically into the swimming pool. The water in the pool is 3.2 m below the diving board.\n\n**Calculate the velocity of the boy when he enters the water.**\n\nGravitational field strength on Earth = 10 N/kg.",
+        "marks": 4,
+        "think": [
+          "He starts at rest, so u = 0.",
+          "The acceleration is 10 m/s² and the distance is 3.2 m.",
+          "Use v² = u² + 2as, then square root."
         ],
-        "tip": "A correct answer of 27 m scores all 3 marks. A correct substitution into the unrearranged equation earns 1 mark."
+        "answer_points": [
+          "u = 0, so v² = 2as",
+          "v² = 2 × 10 × 3.2",
+          "v² = 64",
+          "v = 8 m/s"
+        ],
+        "tip": "Writing the equation alone scores nothing, as it is on the data sheet. The marks are for using it."
+      }
+    },
+    "cambridge_igcse": {
+      "spec_codes": ["CAIE 1.2.7", "CAIE 1.2.9S", "CAIE 1.2.10S", "CAIE 1.2.11S", "CAIE 1.2.12S", "CAIE 1.2.4", "CAIE 1.2.5"],
+      "worked_example": {
+        "exemplar_id": "abd3104e-98e0-4ce5-9f70-2064bb13741f",
+        "source": "CAMBRIDGE nov 2023, Paper 42, Q1(b)(ii)",
+        "question": "A car accelerates uniformly in a straight line from rest at time t = 0. At t = 3.2 s, the speed of the car is 13.0 m/s. The car travels at 13.0 m/s from t = 3.2 s to t = 12.0 s.\n\n**Determine the distance travelled by the car between t = 0 and t = 3.2 s.**",
+        "marks": 2,
+        "think": [
+          "Sketch the speed–time graph: a straight line from 0 up to 13.0 m/s at 3.2 s.",
+          "The distance is the area under it: a triangle.",
+          "Area = ½ × base × height."
+        ],
+        "answer_points": [
+          "Area under the speed–time graph, or average speed × time: ½ × 3.2 × 13.0",
+          "Distance = 21 m"
+        ]
       },
       "extra": [
         {
-          "heading": "Matching motion to the right graph",
+          "heading": "Changing acceleration (Supplement)",
+          "stop": { "emoji": "〰️", "word": "Curves on speed–time" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The same shape of line means different motion on the two kinds of graph."
+              "text": "(Supplement) Your course calls this a **speed–time graph**. Working out acceleration, from the equation or a gradient, is Supplement content for you."
             },
             {
-              "type": "table",
-              "columns": ["Line", "Distance–time graph", "Velocity–time graph"],
-              "rows": [
-                ["Horizontal line", "Stationary", "Constant velocity"],
-                ["Straight line sloping up", "Constant speed", "Constant acceleration"],
-                ["Line along the time axis", "Stationary at the start point", "Stationary"]
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 1.2.7",
-        "CAIE 1.2.9S",
-        "CAIE 1.2.10S",
-        "CAIE 1.2.11S",
-        "CAIE 1.2.12S",
-        "CAIE 1.2.4",
-        "CAIE 1.2.5"
-      ],
-      "worked_example": {
-        "exemplar_id": "c3204d78-927b-4401-b9c5-4a2cb1ee75d1",
-        "source": "CAMBRIDGE nov 2023, Paper 42, Q1(a)(i)",
-        "question": "A car accelerates uniformly in a straight line from rest at time t = 0. At t = 3.2 s, the speed of the car is 13.0 m/s.\n\nCalculate the acceleration of the car.",
-        "marks": 2,
-        "answer_points": ["a = Δv ÷ Δt", "a = 13.0 ÷ 3.2", "a = 4.1 m/s²"]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A speed–time graph for motion in one direction looks the same as a velocity–time graph, and it is read in the same way.",
-                "(Supplement) A straight sloping line means constant acceleration.",
-                "(Supplement) A curved line means the acceleration is changing: the steeper the curve, the greater the acceleration at that time.",
-                "(Supplement) A curve that gets steeper shows increasing acceleration. A curve that gets flatter shows decreasing acceleration."
+                { "emoji": "📐", "lead": "Straight sloping line:", "text": "**constant acceleration**." },
+                { "emoji": "⤴️", "lead": "Curve getting steeper:", "text": "the acceleration is **increasing**." },
+                { "emoji": "⤵️", "lead": "Curve getting flatter:", "text": "the acceleration is **decreasing**." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) A deceleration is a negative acceleration. Slowing from 9 m/s to 3 m/s in 2 s gives a = (3 − 9) ÷ 2 = −3 m/s²."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) A speed–time line curves upwards, getting steeper. What is happening to the acceleration?",
+              "options": ["It is increasing", "It is constant", "It is zero"],
+              "answer": 0,
+              "right": "Right. A steeper gradient means a bigger acceleration.",
+              "wrong": "Not quite. The gradient is the acceleration. Is the gradient changing?"
             }
           ]
         }
@@ -472,23 +473,31 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.6", "IGCSE 1.7", "IGCSE 1.8", "IGCSE 1.9", "IGCSE 1.10"],
       "worked_example": {
-        "exemplar_id": "5d2cd20d-cedb-47b7-b9af-a59c1254b873",
-        "source": "EDEXCEL jan 2021, Paper 2 (PR), Q5(a)",
-        "question": "An aircraft starts from rest and has a constant acceleration of 4.1 m/s².\n\nCalculate the distance required to reach a take-off speed of 75 m/s.",
-        "marks": 3,
+        "exemplar_id": "ff603f54-b780-4de3-9b19-26ca9a447e21",
+        "source": "EDEXCEL jun 2021, Paper 1 (P), Q9(a)",
+        "question": "A whale jumps out of the sea. At the top of the jump, the whale's velocity is 0 m/s.\n\nThe whale falls 2.2 m from the top of the jump to the surface of the sea.\n\n**Calculate the velocity of the whale when it hits the surface of the sea.**\n\n[acceleration of free fall = 10 m/s²]",
+        "marks": 4,
+        "think": [
+          "It starts at rest, so u = 0.",
+          "Use v² = u² + 2as with a = 10 m/s² and s = 2.2 m.",
+          "Square root to find v."
+        ],
         "answer_points": [
-          "v² = u² + 2 × a × s, with u = 0",
-          "75² = 2 × 4.1 × s",
-          "s = 5625 ÷ 8.2",
-          "s = 686 m, which is 690 m to 2 significant figures"
-        ]
+          "Use of v² = u² + 2as",
+          "v² = 0 + 2 × 10 × 2.2 = 44",
+          "v = √44",
+          "v = 6.6 m/s"
+        ],
+        "tip": "Giving 44 m/s, the value before the square root, scores only 2 marks."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "1b57deb5-df55-40e9-a040-9c78cd282448",
       "7456b522-8057-4373-a88b-8a2df550f080",
@@ -508,19 +517,11 @@
       "e5954028-bc86-481e-aa6c-05293a3dae7a"
     ],
     "exemplar_ids": [
-      "d9d0a839-165e-4470-9b1b-51761e105157",
-      "90824dbd-f1d7-407b-bc07-9cb5f8d1bef9",
-      "10c3c02b-dee8-41c6-b592-995d9a5e1599",
-      "8e341f96-65ff-4fe8-92d5-b8ea7cc7ff53",
+      "84d5fb6d-f531-444d-b949-54f1f6d97925",
       "9127f2f5-fc8b-4360-9fd4-040db31213af",
-      "0ef153f4-b69e-4b7e-b45b-5cdc51049a79",
-      "2b7a5a67-575a-45be-8e93-12fa2558b145",
       "34343219-c774-467e-9d3b-e5d733e23867",
-      "ea03c923-bc34-4373-93c9-41765561d52e",
-      "c3204d78-927b-4401-b9c5-4a2cb1ee75d1",
-      "5d2cd20d-cedb-47b7-b9af-a59c1254b873"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+      "abd3104e-98e0-4ce5-9f70-2064bb13741f",
+      "ff603f54-b780-4de3-9b19-26ca9a447e21"
+    ]
   }
 }

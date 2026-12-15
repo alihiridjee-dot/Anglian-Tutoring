@@ -3,204 +3,304 @@
   "concept_id": "chem-103",
   "subject": "chemistry",
   "title": "Life cycle assessment",
-  "key_idea": "A life cycle assessment (LCA) compares the environmental impact of a product at each stage of its life: raw materials, manufacture, use and disposal. Energy, water and resources can be measured. The effect of pollutants needs value judgements, so an LCA is not purely objective.",
+  "key_idea": "A **life cycle assessment** (LCA) judges a product's effect on the environment at every stage: raw materials, manufacture and packaging, use, and disposal. Energy, water and resources are easy to measure. Pollution needs value judgements, so an LCA is never fully objective.",
   "sections": [
     {
-      "heading": "What a life cycle assessment is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Cradle to grave" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A life cycle assessment (LCA) judges the effect a product has on the environment during its whole life. This section covers the stages and what is measured."
+          "text": "Every product does some harm to the environment, from the moment its raw materials are dug up to the day it is thrown away. A **life cycle assessment** adds up that harm, stage by stage, so two products can be compared fairly."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Life cycle assessment (LCA)",
-              "meaning": "A comparison of the environmental impact of a product at each stage of its life."
-            },
-            {
-              "term": "Carbon footprint",
-              "meaning": "The total carbon dioxide released over the whole life of a product, not just when it is used."
-            }
+            { "term": "Life cycle assessment (LCA)", "meaning": "A study of the environmental impact of a product at each stage of its life." },
+            { "term": "Finite resource", "meaning": "One that will run out, such as crude oil or a metal ore." },
+            { "term": "Renewable resource", "meaning": "One that can be replaced as fast as we use it, such as wood from trees." },
+            { "term": "Biodegradable", "meaning": "Broken down by microorganisms, so it rots away." }
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "flow",
-            "alt": "The stages of a life cycle assessment in order: raw materials, manufacture and packaging, use and operation, disposal.",
-            "steps": [
-              "Extracting and processing raw materials",
-              "Manufacturing and packaging",
-              "Use and operation",
-              "Disposal at end of useful life"
-            ]
-          }
-        },
-        {
-          "type": "paragraph",
-          "text": "Transport and distribution are considered at every stage."
-        },
-        {
-          "type": "subheading",
-          "text": "What is measured at each stage"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Raw materials: the resources used and the energy needed to extract and process them.",
-            "Manufacture: the energy and water used to make and package the product.",
-            "Use: the energy needed to operate it, and to clean or repair it. A reusable product may be used many times.",
-            "Disposal: whether it can be recycled or reused, whether it is biodegradable, and the landfill space it takes up."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "An LCA covers four stages: raw materials, manufacture, use and disposal.",
-            "Transport counts at every stage.",
-            "The carbon footprint of a product is more than the emissions when it is used."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is a renewable raw material?",
+          "options": ["Crude oil", "Iron ore", "Cotton"],
+          "answer": 2,
+          "right": "Right. Cotton plants can be grown again each year.",
+          "wrong": "Not quite. Which one can be grown again?"
         }
       ]
     },
     {
-      "heading": "Interpreting LCA data",
+      "heading": "The four stages",
+      "stop": { "emoji": "🔄", "word": "A product's life" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "LCAs are used to compare products, for example a glass bottle and a polymer bottle. This section covers what can be measured and what cannot."
+          "text": "An LCA looks at four stages in order. **Transport** is counted at every stage, and some exam questions treat it as a stage of its own."
         },
         {
-          "type": "subheading",
-          "text": "Easy to measure and harder to measure"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The four stages of a life cycle assessment: extracting and processing raw materials, manufacturing and packaging, use and operation, and disposal at the end of its useful life.",
+            "stops": [
+              { "emoji": "⛏️", "label": "Raw materials", "word": "Extract, process" },
+              { "emoji": "🏭", "label": "Manufacture", "word": "Make, package" },
+              { "emoji": "🛒", "label": "Use", "word": "Run, clean, repair" },
+              { "emoji": "🗑️", "label": "Disposal", "word": "End of its life" }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use of water, resources, energy and some wastes can be fairly easily quantified.",
-            "Giving a number to the effect of a pollutant is less straightforward. It needs value judgements.",
-            "So an LCA is not a purely objective process."
+            { "emoji": "⛏️", "lead": "Raw materials:", "text": "is the source **finite** or **renewable**? Mining and quarrying scar land and pollute. Growing crops or trees uses land that could grow food, and clearing it can harm wildlife." },
+            { "emoji": "🏭", "lead": "Manufacture and packaging:", "text": "the energy, water and other resources used. The energy often comes from burning fossil fuels, which releases carbon dioxide." },
+            { "emoji": "🛒", "lead": "Use and operation:", "text": "energy to run it, and energy or water to clean or repair it. A product used many times spreads its impact over every use." },
+            { "emoji": "🗑️", "lead": "Disposal:", "text": "**landfill** takes up space. **Burning** can give energy for electricity but releases carbon dioxide, and some polymers give off toxic gases. **Recycling** saves raw materials and energy." },
+            { "emoji": "🚚", "lead": "Transport:", "text": "a heavier product needs more fuel to move at every stage." }
           ]
+        },
+        { "type": "subheading", "text": "Reading an LCA chart" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "CO₂ released over a kettle's life",
+            "alt": "A bar chart of the carbon dioxide released at each stage of a kettle's life: raw materials 9 kg, manufacture 6 kg, use 140 kg and disposal 1 kg.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "stage of life", "categories": ["Raw", "Make", "Use", "Dispose"] },
+              "y": { "title": "CO₂ released in kg", "min": 0, "max": 160, "step": 20 },
+              "series": [{ "name": "Kettle", "values": [9, 6, 140, 1] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Add the four stages: 9 + 6 + 140 + 1 = 156 kg of CO₂",
+            "Share from use: 140 ÷ 156 × 100 = 89.7%",
+            "So for a kettle, **use** matters most: it boils water with electricity for years."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Washing a reusable coffee cup with hot water each day is part of which stage?",
+          "options": ["Manufacture", "Disposal", "Use and operation"],
+          "answer": 2,
+          "right": "Yes. Cleaning a product while it is in service counts as use.",
+          "wrong": "Not quite. Is the cup being made, used or thrown away?"
+        }
+      ]
+    },
+    {
+      "heading": "Easy and hard to measure",
+      "stop": { "emoji": "📏", "word": "Numbers and opinions" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some parts of an LCA are simple numbers. Others depend on what people think matters most."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✅", "lead": "Fairly easy to measure:", "text": "the **water**, **energy** and **resources** used, and the amount of some **wastes** made." },
+            { "emoji": "🤔", "lead": "Hard to measure:", "text": "how harmful a **pollutant** is. Is a tonne of carbon dioxide worse than a kilogram of a toxic gas? Giving it a number needs a **value judgement**." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Different people make different value judgements, so two honest LCAs can disagree. That is why an LCA is **not a purely objective** process."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each item into easily quantified or needs a value judgement.",
-            "prompt": "Which items in an LCA can be fairly easily quantified?",
-            "groups": ["Easily quantified", "Needs a value judgement"],
+            "alt": "Sort each part of an LCA into easy to measure or needs a value judgement.",
+            "prompt": "Can you measure it, or does it need a value judgement?",
+            "groups": ["Easy to measure", "Needs a value judgement"],
             "items": [
-              {
-                "text": "Energy used to make a bottle",
-                "group": 0
-              },
-              {
-                "text": "Water used to wash a reusable bottle",
-                "group": 0
-              },
-              {
-                "text": "Mass of raw materials used",
-                "group": 0
-              },
-              {
-                "text": "Mass of waste produced",
-                "group": 0
-              },
-              {
-                "text": "Deciding how harmful one pollutant is compared with another",
-                "group": 1
-              },
-              {
-                "text": "Giving a number to the effect of a pollutant",
-                "group": 1
-              }
+              { "text": "Litres of water used in the factory", "group": 0 },
+              { "text": "Kilojoules of energy to make one item", "group": 0 },
+              { "text": "Kilograms of ore dug up", "group": 0 },
+              { "text": "Mass of waste sent to landfill", "group": 0 },
+              { "text": "How much a gas harms wildlife", "group": 1 },
+              { "text": "Whether smoke is worse than a scarred hillside", "group": 1 }
             ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Comparing two products",
+      "stop": { "emoji": "⚖️", "word": "Compare, then judge" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is a simple LCA for two shopping bags. Work through it stage by stage."
+        },
+        {
+          "type": "table",
+          "columns": ["Feature", "Paper bag", "Plastic bag"],
+          "rows": [
+            ["Raw material", "Wood from trees", "Crude oil"],
+            ["Energy to make one bag (kJ)", "1600", "600"],
+            ["Mass of one bag (g)", "55", "8"],
+            ["Times used, on average", "2", "3"],
+            ["Biodegradable?", "Yes", "No"],
+            ["Recycled?", "Often", "Rarely"]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Energy per use, paper: 1600 ÷ 2 = 800 kJ",
+            "Energy per use, plastic: 600 ÷ 3 = 200 kJ",
+            "Compare: 800 ÷ 200 = 4, so paper needs **4 times** the energy for each use.",
+            "Mass: 55 ÷ 8 = 6.875, so paper is nearly **7 times** heavier and takes more fuel to transport."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📄", "lead": "For paper:", "text": "trees are **renewable**; it rots away, so it doesn't stay in landfill or harm wildlife; it is easy to recycle." },
+            { "emoji": "🛍️", "lead": "For plastic:", "text": "far less **energy** per use; it is lighter to transport; it lasts for more uses." },
+            { "emoji": "⚖️", "lead": "Judgement:", "text": "plastic wins on energy, paper wins on raw materials and disposal. Say which you think matters more, and why." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Go stage by stage", "text": "Raw materials, manufacture, use, then disposal." },
+            { "lead": "Compare", "text": "Use words like **more**, **less**, **heavier** or **renewable**, with the numbers that show it." },
+            { "lead": "Make it fair", "text": "Work out values **per use** or **per item** when the table lets you." },
+            { "lead": "Judge", "text": "Finish with which product is better overall, backed by your reasons." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the energy used to make a reusable bag, per use.",
+            "question": "A reusable shopping bag takes {e} kJ to make. It is used {n} times. Calculate the energy used to make it, per use.",
+            "variables": [
+              { "id": "e", "min": 2000, "max": 9000, "step": 500 },
+              { "id": "n", "min": 10, "max": 100, "step": 10 }
+            ],
+            "answer": { "formula": "e / n", "unit": "kJ", "decimals": 1, "tolerance_percent": 2 },
+            "working": ["Energy per use = energy to make ÷ number of uses", "Energy per use = {e} ÷ {n} = {answer} kJ"]
           }
         },
         {
-          "type": "subheading",
-          "text": "Evaluating a product"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Compare the products stage by stage using the data given, for example total energy to process and manufacture.",
-            "Use ratios or percentages where the data allows, such as the percentage recycled.",
-            "A reusable product spreads its impact over every use.",
-            "Finish with a judgement that is supported by the reasons you have given."
+            { "wrong": "Copying numbers from the table", "right": "Say which is higher or lower, and why it matters" },
+            { "wrong": "Comparing values per kilogram", "right": "Multiply by the mass of one item first" },
+            { "wrong": "Listing points with no conclusion", "right": "End with a reasoned judgement" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Misuse of LCAs"
+          "type": "tip",
+          "text": "A number quoted from a table with no comparison can earn nothing. Write \"less energy than\" or \"a higher percentage recycled than\"."
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Mug X takes 900 kJ to make and is used 300 times. Mug Y takes 60 kJ and is used once. Which uses less energy per use?",
+          "options": ["Mug Y", "Mug X", "They are the same"],
+          "answer": 1,
+          "right": "Right. 900 ÷ 300 = 3 kJ per use for X, against 60 kJ for Y.",
+          "wrong": "Not quite. Divide each energy by its number of uses."
+        }
+      ]
+    },
+    {
+      "heading": "How LCAs can mislead",
+      "stop": { "emoji": "📢", "word": "Picking the stages" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **selective** or **abbreviated** LCA looks at only some stages or some data. It can be used to reach a conclusion that was decided in advance."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A selective or abbreviated LCA looks at only some stages or some data.",
-            "It can be misused to reach a conclusion decided in advance, for example in advertising."
+            { "emoji": "📄", "lead": "An advert says:", "text": "\"Our paper bags come from renewable trees.\" True, but it skips the energy to make them and the fuel to transport them." },
+            { "emoji": "🛍️", "lead": "A rival says:", "text": "\"Our plastic bags need less energy to make.\" Also true, but it skips crude oil running out and the bags lasting for centuries." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Energy, water, resources and some wastes can be quantified.",
-            "Pollutant effects need value judgements, so an LCA is not purely objective.",
-            "Abbreviated LCAs can be misused to support advertising claims."
-          ]
+          "type": "paragraph",
+          "text": "Each company picked the stages that make it look good. To trust an LCA, check that it covers **every stage** and who paid for it."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why might a company publish only part of an LCA?",
+          "options": ["Full LCAs are against the law", "To support an advertising claim", "Only one stage can be measured"],
+          "answer": 1,
+          "right": "Yes. Leaving out the bad stages makes a product look better than it is.",
+          "wrong": "Not quite. Think about who benefits if the bad stages are left out."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the four stages of a life cycle assessment of a product.",
-      "a": "Extracting and processing raw materials; manufacturing and packaging; use and operation; disposal at the end of its useful life.",
-      "marks": 2
+      "q": "Explain why giving a number to the harm done by a pollutant makes an LCA less objective.",
+      "a": "There is no agreed scale for how harmful a pollutant is, so people must make value judgements, and different people judge differently.",
+      "marks": 2,
+      "points": ["Allocating a number to a pollutant's effect needs a **value judgement**", "Different people judge it differently, so the LCA is **not purely objective**"]
     },
     {
-      "q": "Explain why carbon dioxide emitted when a car is used is not its total carbon footprint.",
-      "a": "Carbon dioxide is also released when raw materials are extracted and processed, when the car is manufactured and when it is disposed of.",
-      "marks": 3
+      "q": "A wooden chair's LCA gives these energy values: raw materials 40 MJ, manufacture 25 MJ, transport 5 MJ, disposal 2 MJ. Calculate the total energy and the percentage used in manufacture.",
+      "a": "Total = 40 + 25 + 5 + 2 = 72 MJ. Manufacture = 25 ÷ 72 × 100 = 34.7%.",
+      "marks": 3,
+      "points": ["Total = **72 MJ**", "25 ÷ 72 × 100", "= **34.7%**"]
     },
     {
-      "q": "Explain why an LCA is not a purely objective process.",
-      "a": "Water, energy, resources and some wastes can be measured, but giving a number to the effect of a pollutant needs value judgements.",
-      "marks": 2
+      "q": "A company's LCA of its product leaves out the disposal stage. Explain why this could mislead people.",
+      "a": "Disposal might cause a large impact, such as landfill or toxic gases, so leaving it out could make the product look better than it is, for example to support an advert.",
+      "marks": 2,
+      "points": ["It is a **selective** LCA: disposal could have a **large impact** that is hidden", "So it can be used to reach a **chosen conclusion**, such as an advertising claim"]
+    },
+    {
+      "q": "Give one advantage and one disadvantage of using wood rather than crude oil as a raw material.",
+      "a": "Advantage: wood is renewable, but crude oil is finite. Disadvantage: growing trees uses land that could grow food, and clearing land can reduce biodiversity.",
+      "marks": 2,
+      "points": ["Advantage: wood is **renewable**; crude oil is **finite**", "Disadvantage: needs **land** that could grow food, or clearing it harms **biodiversity**"]
+    },
+    {
+      "q": "Burning a product at the end of its life can be good and bad. Give one of each.",
+      "a": "Good: the energy released can generate electricity, and it doesn't take up landfill. Bad: it releases carbon dioxide, and some polymers give off toxic gases.",
+      "marks": 2,
+      "points": ["Good: energy can **generate electricity** or less **landfill**", "Bad: releases **carbon dioxide** or **toxic gases**"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.10.2.1", "AQA T 5.10.2.1"],
       "worked_example": {
-        "exemplar_id": "5fef5df6-24fd-4a40-80b0-1607bc70d038",
-        "source": "AQA jun 2021, Paper 2 (H), Q05.6",
-        "question": "Emissions from cars contain carbon dioxide.\n\nExplain why carbon dioxide emissions during use and operation are not the total carbon footprint for a car.\n\nRefer to the stages of the life cycle assessment of a car in your answer.",
-        "marks": 3,
-        "answer_points": [
-          "Carbon dioxide is emitted when raw materials are extracted or processed.",
-          "Carbon dioxide is emitted during manufacturing.",
-          "Carbon dioxide is emitted during disposal at the end of the car's useful life."
+        "exemplar_id": "16ff6d9a-d2cc-41df-a347-f91b3e934104",
+        "source": "AQA jun 2020, Paper 2 (H), Q05.2",
+        "question": "This question is about materials used to make food plates.\n\nFood plates are made from paper, polymers or ceramics. The table shows information about plates of the same diameter made from each of these materials.\n\n| | Paper | Polymers | Ceramics |\n|---|---|---|---|\n| Raw material | Wood | Crude oil | Mined clay |\n| Number packaged in a 10 dm³ cardboard box | 500 | 100 | 50 |\n| Average number of times used | 1 | 400 | 1000 |\n| Biodegradable? | Yes | No | No |\n| Recyclable? | Yes | Yes | No |\n\n**Evaluate the use of these materials for making food plates.**\n\nYou should use features of life cycle assessments (LCAs).",
+        "marks": 4,
+        "think": [
+          "Go through the stages in order: raw materials, packaging, use, disposal.",
+          "For each row, say which plate is better and why it matters.",
+          "End with a judgement backed by those reasons."
         ],
-        "tip": "One mark for each stage other than use and operation."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Raw materials: say whether the source is **renewable** (trees, for paper bags) or finite (crude oil for plastic bags, or ores). Mining and quarrying pollute. Growing trees needs land that could grow food, and clearing land can reduce biodiversity.",
-                "Manufacture and transport: a heavier product takes more energy to transport. The energy often comes from burning fossil fuels, which releases carbon dioxide.",
-                "Disposal: burning releases carbon dioxide and, for some polymers, toxins, but the energy released can be used to generate electricity."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Raw materials: trees are **renewable**; crude oil and clay are **finite**.",
+          "Packaging: paper plates need the **least packaging** and **least transport**, as more fit in a box.",
+          "Use: paper plates are used once, so must be **replaced most often**; ceramic plates last longest.",
+          "Disposal: polymer and ceramic plates take up **landfill**; paper and polymer can be **recycled**, which conserves raw materials.",
+          "A **reasoned judgement** of which material is best overall."
+        ],
+        "tip": "This is marked by level. The top level needs a judgement that your reasons clearly support."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 4.11", "EDEX 4.12"]
@@ -210,37 +310,28 @@
       "worked_example": {
         "exemplar_id": "2b380ca1-1be8-418a-bbcc-b2f84376aaf0",
         "source": "OCR jun 2025, Paper 2, Q18(b)",
-        "question": "A life-cycle assessment is an analysis of the overall environmental impact that a product may have throughout its lifetime.\n\nA company does a life-cycle assessment to investigate two possible materials for making a single-use takeaway food container.\n\nTable 18.1 gives some of the information the company uses.\n\n| | Aluminium | Poly(propene) |\n| Mass of raw materials (g) | 8 | 31.5 |\n| Energy used (MJ / kg) | 61 | 73 |\n| Percentage recycled (%) | 54 | 11 |\n| Cost per kg (£) | 1.40 | 0.98 |\n\nThe company decides to use aluminium to make the food container.\n\nExplain why using aluminium is better than using poly(propene).\n\nUse information from Table 18.1.",
+        "question": "A company does a life-cycle assessment to investigate two possible materials for making a single-use takeaway food container. The table gives some of the information the company uses.\n\n| | Aluminium | Poly(propene) |\n|---|---|---|\n| Mass of raw materials (g) | 8 | 31.5 |\n| Energy used (MJ / kg) | 61 | 73 |\n| Percentage recycled (%) | 54 | 11 |\n| Cost per kg (£) | 1.40 | 0.98 |\n\nThe company decides to use aluminium to make the food container.\n\n**Explain why using aluminium is better than using poly(propene).**\n\nUse information from the table.",
         "marks": 3,
-        "answer_points": [
-          "Aluminium uses a smaller mass of raw materials (8 g compared with 31.5 g).",
-          "A higher percentage of aluminium is recycled (54% compared with 11%).",
-          "Aluminium uses less energy (61 MJ/kg compared with 73 MJ/kg).",
-          "Overall cost per container is less for aluminium, because the mass is so much smaller."
+        "think": [
+          "Take each row and say which material wins.",
+          "Cost is per kg, but one container's mass matters too.",
+          "Every point must be a comparison."
         ],
-        "tip": "Any three. The comparison must be stated, not just the figures."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Compare the figures: say which is higher or lower. Quoting a value on its own is not credited.",
-                "Energy and cost are often given **per kilogram**, but a container has a small mass. Multiply by the mass to compare containers, so a lighter container can cost less overall even if its cost per kilogram is higher.",
-                "A lifetime total adds the stages together. Carbon dioxide saved by recycling at the end of life is subtracted, and is often shown as a negative figure."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Any three from:",
+          "Aluminium uses a **smaller mass** of raw materials.",
+          "A **higher percentage** of aluminium is recycled.",
+          "Aluminium uses **less energy**.",
+          "The **overall cost per container** is less for aluminium, because its mass is so much smaller."
+        ],
+        "tip": "Saying aluminium costs less per kg is wrong and limits you to 2 marks. Mark schemes give no credit for values quoted with no comparison."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "1905c47e-c669-414d-88dd-453821ecf659",
       "4f686ad1-3d4a-46ae-be2c-22718e0fd287",
@@ -250,10 +341,10 @@
       "1f794896-5bc5-4d3f-9f0e-50310d0bb847"
     ],
     "exemplar_ids": [
-      "5fef5df6-24fd-4a40-80b0-1607bc70d038",
+      "16ff6d9a-d2cc-41df-a347-f91b3e934104",
       "2b380ca1-1be8-418a-bbcc-b2f84376aaf0"
     ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

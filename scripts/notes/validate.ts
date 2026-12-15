@@ -105,11 +105,12 @@ for (const subject of ["biology", "chemistry", "physics"]) {
 }
 console.log(`\n${checked - failures}/${checked} notes pass`);
 
-/** Every piece of text in a note. */
+/** Every piece of text in a note, except SMILES, which is code, not notation. */
 function strings(v: unknown, out: string[] = []): string[] {
   if (typeof v === "string") out.push(v);
   else if (Array.isArray(v)) v.forEach((x) => strings(x, out));
-  else if (v && typeof v === "object") Object.values(v).forEach((x) => strings(x, out));
+  else if (v && typeof v === "object")
+    Object.entries(v).forEach(([k, x]) => k !== "smiles" && strings(x, out));
   return out;
 }
 if (failures) process.exit(1);

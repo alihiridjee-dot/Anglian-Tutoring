@@ -3,40 +3,100 @@
   "concept_id": "abio-013",
   "subject": "biology",
   "title": "Stem cells and cell specialisation",
-  "key_idea": "Stem cells are undifferentiated cells that divide by mitosis and can become specialised. How many cell types they can form is called their potency. Specialised cells are organised into tissues, organs and systems. Stem cells can replace and repair tissue, and are used in medical therapies.",
+  "key_idea": "Stem cells are undifferentiated cells that divide by mitosis and can become specialised. Their potency is the range of cells they can form. A cell specialises by expressing only some of its genes. Specialised cells form tissues, organs and systems.",
   "sections": [
     {
-      "heading": "Stem cells and potency",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A stem cell can divide by mitosis again and again and can differentiate. The types of cell it can form depend on its potency."
+          "text": "You began as one cell. Now you have hundreds of kinds of cell, from nerve cells to red blood cells. They all came from **stem cells**, and they all still carry the same genes."
         },
+        {
+          "type": "analogy",
+          "text": "Every kitchen in a restaurant chain has the same huge recipe book. The bakery uses only the bread pages, and the grill only the meat pages. Same book, different dishes.",
+          "map": [
+            {
+              "emoji": "📖",
+              "lead": "The recipe book",
+              "text": "is the cell's **DNA**: every cell has all the genes."
+            },
+            {
+              "emoji": "🔖",
+              "lead": "The pages each kitchen uses",
+              "text": "are the genes that are **switched on** in that cell."
+            },
+            {
+              "emoji": "🍞",
+              "lead": "The dish",
+              "text": "is the **specialised cell**, shaped by the proteins it makes."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Stem cell",
-              "meaning": "An undifferentiated cell that can divide by mitosis and differentiate into specialised cells."
+              "meaning": "An undifferentiated cell that can divide by mitosis again and again, and can differentiate into specialised cells."
             },
             {
               "term": "Differentiation",
-              "meaning": "The process by which a cell becomes specialised for a particular function."
+              "meaning": "The process by which a cell becomes specialised for one function."
+            },
+            {
+              "term": "Specialised cell",
+              "meaning": "A cell whose structure suits one particular function."
             },
             {
               "term": "Potency",
-              "meaning": "The range of cell types a stem cell can form."
+              "meaning": "The range of cell types a stem cell can become."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "A nerve cell and a muscle cell from the same person have…",
+          "options": ["The same genes", "Different genes", "Only the genes they use"],
+          "answer": 0,
+          "right": "Right. They have the same genes, but switch different ones on.",
+          "wrong": "Not quite. Both came from the same fertilised egg by mitosis."
+        }
+      ]
+    },
+    {
+      "heading": "Types of stem cell",
+      "stop": { "emoji": "🌳", "word": "How much potential" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the levels of potency, from cells that can make anything to cells that make a few kinds."
+        },
+        {
+          "type": "rows",
           "items": [
-            "**Totipotent** cells can form any type of cell in the organism, and the extra-embryonic cells such as the placenta. They occur only for a short time in the early embryo.",
-            "**Pluripotent** cells can form almost any cell type, but not a whole organism. They are found in embryos.",
-            "**Multipotent** cells form a limited range of cell types, for example blood stem cells in bone marrow. They are found in mature mammals.",
-            "**Unipotent** cells form only one type of cell, for example cells that make cardiomyocytes."
+            {
+              "emoji": "🥇",
+              "lead": "Totipotent",
+              "text": "cells can become **any** cell type, including the placenta and other extra-embryonic cells, so they can form a whole organism. They exist only for a short time in the early embryo."
+            },
+            {
+              "emoji": "🥈",
+              "lead": "Pluripotent",
+              "text": "cells can become almost any cell type, but not extra-embryonic cells, so not a whole organism. They are in embryos and can divide in unlimited numbers."
+            },
+            {
+              "emoji": "🥉",
+              "lead": "Multipotent",
+              "text": "cells can become only a limited range of cells. They are found in adults, such as bone marrow stem cells, which make the blood cells."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Potency falls as genes are switched off. In a totipotent cell no genes are inactivated. A pluripotent cell has already inactivated some, so some cell types are no longer possible."
         },
         {
           "type": "diagram",
@@ -44,313 +104,564 @@
             "kind": "sort",
             "alt": "Sort descriptions into totipotent, pluripotent and multipotent stem cells.",
             "prompt": "Sort each description into the right type of stem cell.",
-            "groups": [
-              "Totipotent",
-              "Pluripotent",
-              "Multipotent"
-            ],
+            "groups": ["Totipotent", "Pluripotent", "Multipotent"],
             "items": [
-              {
-                "text": "Can form any cell, including the placenta",
-                "group": 0
-              },
-              {
-                "text": "Found only in the early embryo for a short time",
-                "group": 0
-              },
-              {
-                "text": "Can form almost every cell type, but not a whole organism",
-                "group": 1
-              },
-              {
-                "text": "Found in embryos and can divide in unlimited numbers",
-                "group": 1
-              },
-              {
-                "text": "Bone marrow cells that make different blood cells",
-                "group": 2
-              },
-              {
-                "text": "Found in mature mammals, forming a limited range of cells",
-                "group": 2
-              }
+              { "text": "Can form any cell, including the placenta", "group": 0 },
+              { "text": "No genes inactivated yet", "group": 0 },
+              { "text": "Can form almost every cell, but not a whole organism", "group": 1 },
+              { "text": "Found in embryos, divides in unlimited numbers", "group": 1 },
+              { "text": "Bone marrow cells that make the blood cells", "group": 2 },
+              { "text": "Found in adults, forms a limited range of cells", "group": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Totipotent is any cell; pluripotent is almost any; multipotent is a limited range; unipotent is one type.",
-            "Stem cells in adults are multipotent or unipotent."
-          ]
+          "type": "tip",
+          "text": "Adult stem cells are **multipotent**. A mark scheme refuses totipotent or pluripotent for them."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can't a pluripotent cell form a whole organism?",
+          "options": [
+            "It can't form extra-embryonic cells such as the placenta",
+            "It can't divide by mitosis",
+            "It has lost some of its genes"
+          ],
+          "answer": 0,
+          "right": "Yes. Some of its genes are switched off, so it can't make the placenta.",
+          "wrong": "Not quite. It still has every gene. What can a totipotent cell make that it can't?"
         }
       ]
     },
     {
-      "heading": "How cells become specialised",
+      "heading": "How a cell specialises",
+      "stop": { "emoji": "🧬", "word": "Switch genes on" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every cell in an organism has the same genes. A cell specialises because it translates only some of its genes."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Genes for the structures and enzymes of the cell's job are switched on.",
-            "Other genes are switched off, and are not translated.",
-            "Different proteins make a cell with a different shape and function.",
-            "Stem cells in tissues are a renewing source of undifferentiated cells. They divide by mitosis: some daughter cells stay as stem cells and others differentiate to replace dead or damaged cells, for example in skin and the gut lining."
-          ]
+          "text": "This stop covers how cells with the same genes end up so different. The answer is **differential gene expression**: each cell translates only part of its DNA."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "explorer",
-            "alt": "Specialised cells and how their structure suits their function.",
-            "prompt": "Tap a cell to see how its structure suits its function.",
-            "parts": [
-              {
-                "name": "Erythrocyte",
-                "detail": "A biconcave disc with no nucleus. The shape gives a large surface area and room for haemoglobin to carry oxygen."
-              },
-              {
-                "name": "Neutrophil",
-                "detail": "A white blood cell with a lobed nucleus and many lysosomes. It can squeeze through gaps and digest pathogens by phagocytosis."
-              },
-              {
-                "name": "Squamous epithelial cell",
-                "detail": "A thin, flat cell. It makes a short diffusion distance, for example in the lining of the alveoli."
-              },
-              {
-                "name": "Ciliated epithelial cell",
-                "detail": "Has cilia that beat to move mucus, and many mitochondria for energy."
-              },
-              {
-                "name": "Sperm cell",
-                "detail": "Has a flagellum to swim, many mitochondria for ATP and an acrosome with enzymes to enter the egg."
-              },
-              {
-                "name": "Palisade cell",
-                "detail": "A tall cell with many chloroplasts for photosynthesis, packed beneath the leaf's upper surface."
-              },
-              {
-                "name": "Root hair cell",
-                "detail": "A long extension greatly increases the surface area for absorbing water and mineral ions."
-              },
-              {
-                "name": "Guard cell",
-                "detail": "Pairs of cells that change shape with water content, opening and closing the stoma."
-              }
+            "kind": "trail",
+            "alt": "Differentiation: a stimulus reaches a stem cell, transcription factors switch some genes on and others off, mRNA from active genes is translated, and the new proteins make a specialised cell.",
+            "stops": [
+              { "emoji": "📡", "label": "Stimulus", "word": "A chemical signal" },
+              { "emoji": "🔛", "label": "Genes", "word": "Some on, others off" },
+              { "emoji": "📜", "label": "mRNA", "word": "Active genes transcribed" },
+              { "emoji": "🧱", "label": "Proteins", "word": "Translated" },
+              { "emoji": "🩸", "label": "Specialised cell", "word": "New structure, new job" }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Differentiation happens by switching different genes on and off.",
-            "A specialised cell's structure suits its function."
+            "A **stimulus**, such as a chemical signal, acts on the stem cell.",
+            "**Transcription factors** switch some genes on and others off.",
+            "Only the active genes are transcribed into mRNA and translated into proteins and enzymes.",
+            "Those proteins change the cell's shape, contents and function. Once specialised, it can divide only a limited number of times, or not at all."
           ]
+        },
+        { "type": "subheading", "text": "Example: a red blood cell" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Start",
+              "text": "A multipotent stem cell in the **bone marrow** receives a stimulus."
+            },
+            {
+              "lead": "Genes",
+              "text": "The **haemoglobin** genes are activated, and the cell makes lots of haemoglobin from their mRNA."
+            },
+            {
+              "lead": "Shape",
+              "text": "The cell loses its nucleus and most organelles, and becomes a **biconcave** disc.",
+              "why": "More room for haemoglobin, and a large surface area for oxygen to diffuse in."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Specialised cells lose the genes they don't need",
+              "right": "They keep every gene but don't express most of them"
+            },
+            {
+              "wrong": "A stem cell divides into a specialised cell",
+              "right": "It divides by mitosis, then a daughter cell differentiates"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say **some** genes are activated and others deactivated. One mark scheme ignores plain \"genes turned on or off\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "What makes a stem cell become a red blood cell rather than a white blood cell?",
+          "options": [
+            "Which genes are expressed",
+            "Which genes it inherited",
+            "How many times it divides"
+          ],
+          "answer": 0,
+          "right": "Right. Both have the same genes. The haemoglobin genes are switched on in one.",
+          "wrong": "Not quite. Both cells came from the same stem cell by mitosis."
+        }
+      ]
+    },
+    {
+      "heading": "Replacing and repairing",
+      "stop": { "emoji": "🩹", "word": "Divide and renew" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why adults keep stem cells: they are a **renewing source** of undifferentiated cells for repair."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➗",
+              "lead": "Divide",
+              "text": "A stem cell divides by **mitosis**, so its daughter cells are genetically identical."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Self-renew",
+              "text": "Some daughter cells stay as stem cells, so the pool of stem cells is kept up."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Differentiate",
+              "text": "Others differentiate into specialised cells that **replace** dead or worn-out cells, or repair damaged tissue."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This matters most where cells are short-lived or easily damaged: the lining of the small intestine, the skin, and the blood. Bone marrow replaces millions of red blood cells every second."
+        },
+        {
+          "type": "tip",
+          "text": "Dividing and differentiating are separate marks. A mark scheme says \"differentiate\" is not the same as divide or replicate."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must some daughter cells of a stem cell stay as stem cells?",
+          "options": [
+            "To keep up the number of stem cells",
+            "Because they can't differentiate",
+            "To make the tissue grow faster"
+          ],
+          "answer": 0,
+          "right": "Yes. Otherwise the stem cells would run out.",
+          "wrong": "Not quite. What would happen if every daughter cell specialised?"
         }
       ]
     },
     {
       "heading": "Tissues, organs and systems",
+      "stop": { "emoji": "🫁", "word": "Build up levels" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a multicellular organism, cells are organised in levels. Each level carries out a bigger job."
+          "text": "This stop covers how specialised cells are organised in a multicellular organism, each level doing a bigger job."
         },
         {
-          "type": "table",
-          "columns": [
-            "Level",
-            "Meaning",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Specialised cell",
-              "A cell adapted to one function",
-              "Ciliated epithelial cell, palisade cell"
-            ],
-            [
-              "Tissue",
-              "A group of similar cells working together",
-              "Squamous epithelium, ciliated epithelium, cartilage, muscle, xylem, phloem"
-            ],
-            [
-              "Organ",
-              "Different tissues working together",
-              "Stomach, lung, leaf"
-            ],
-            [
-              "Organ system",
-              "Organs working together for a major function",
-              "Digestive system, respiratory system, shoot system"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Levels of organisation: specialised cells form tissues, tissues form organs, and organs form organ systems.",
+            "stops": [
+              { "emoji": "🔬", "label": "Cell", "word": "Specialised" },
+              { "emoji": "🧶", "label": "Tissue", "word": "Similar cells together" },
+              { "emoji": "🍃", "label": "Organ", "word": "Several tissues together" },
+              { "emoji": "🧩", "label": "Organ system", "word": "Organs together" }
             ]
+          }
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Tissue",
+              "meaning": "A group of similar, specialised cells working together for a particular function."
+            },
+            {
+              "term": "Organ",
+              "meaning": "Several different tissues working together to carry out a function."
+            },
+            {
+              "term": "Organ system",
+              "meaning": "Several organs working together for a major function, such as digestion."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Xylem is a tissue of vessels and other cells. It carries water in plants.",
-            "Phloem is a tissue of sieve tubes and companion cells. It carries sugars in plants.",
-            "A leaf is an organ with palisade tissue, xylem, phloem and epidermis."
+            { "emoji": "🧱", "lead": "Squamous epithelium:", "text": "thin, flat cells lining the alveoli. A short diffusion distance." },
+            { "emoji": "🧹", "lead": "Ciliated epithelium:", "text": "cells whose cilia beat to move mucus along the airways." },
+            { "emoji": "🦴", "lead": "Cartilage:", "text": "a firm, flexible tissue that supports, as in the trachea." },
+            { "emoji": "💪", "lead": "Muscle:", "text": "cells that contract to cause movement." },
+            { "emoji": "💧", "lead": "Xylem:", "text": "carries water and mineral ions up a plant." },
+            { "emoji": "🍯", "lead": "Phloem:", "text": "carries sugars, such as sucrose, around a plant." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Cells form tissues, tissues form organs and organs form organ systems.",
-            "Each level gives the organism a more complex function."
-          ]
+          "type": "paragraph",
+          "text": "A **leaf** is an organ. Palisade mesophyll, spongy mesophyll, epidermis, xylem and phloem work together for photosynthesis."
+        },
+        {
+          "type": "tip",
+          "text": "Say a tissue is made of **similar** or specialised cells. One mark scheme ignores \"the same cells\", because a tissue can hold more than one kind."
+        },
+        {
+          "type": "quick-check",
+          "q": "The stomach contains muscle, epithelium and glandular tissue. What is the stomach?",
+          "options": ["An organ", "A tissue", "An organ system"],
+          "answer": 0,
+          "right": "Right. Several tissues working together make an organ.",
+          "wrong": "Not quite. Count how many kinds of tissue it has."
         }
       ]
     },
     {
-      "heading": "Uses of stem cells",
+      "heading": "Using stem cells",
+      "stop": { "emoji": "💉", "word": "Treat and research" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Stem cells are used to repair or replace damaged tissue. Their use also raises ethical questions."
+          "text": "This stop covers what stem cells are used for, where they come from, and the benefits and risks."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Bone marrow stem cells are used to treat leukaemia and other blood disorders.",
-            "Stem cells can repair damaged tissues and treat neurological conditions where nerve cells have been lost.",
-            "They are used in research into developmental biology and to test new drugs."
+            {
+              "emoji": "🩸",
+              "lead": "Bone marrow transplants",
+              "text": "treat leukaemia and inherited blood disorders such as sickle cell disease. The faulty marrow is destroyed, and donor stem cells divide and make healthy blood cells."
+            },
+            {
+              "emoji": "🩹",
+              "lead": "Repairing damaged tissue",
+              "text": "such as heart muscle after a heart attack, or skin after burns."
+            },
+            {
+              "emoji": "🧠",
+              "lead": "Neurological conditions",
+              "text": "where nerve cells have been lost: stem cells may replace them."
+            },
+            {
+              "emoji": "🔭",
+              "lead": "Research",
+              "text": "into developmental biology, how a single cell becomes an organism, and testing new drugs on grown tissue."
+            }
           ]
         },
+        { "type": "subheading", "text": "Where the cells come from" },
         {
-          "type": "table",
-          "columns": [
-            "For",
-            "Against"
-          ],
-          "rows": [
-            [
-              "Can treat conditions that are currently incurable",
-              "Embryonic stem cells involve the destruction of an embryo"
-            ],
-            [
-              "Replacement cells from a patient's own stem cells are not rejected",
-              "Cells that divide without control may form a tumour"
-            ],
-            [
-              "Spare embryos from fertility treatment would otherwise be thrown away",
-              "Treatments are expensive and mostly still experimental"
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Embryonic stem cells, adult stem cells and induced pluripotent stem cells compared by potency, source and main drawbacks.",
+            "items": ["Embryonic", "Adult", "iPS cells"],
+            "rows": [
+              { "feature": "Potency", "values": ["Pluripotent", "Multipotent", "Pluripotent"] },
+              { "feature": "Source", "values": ["Early embryos", "Bone marrow and other tissues", "The patient's own body cells"] },
+              { "feature": "Rejection", "values": ["Possible", "Possible from a donor", "Unlikely: a genetic match"] },
+              { "feature": "Drawbacks", "values": ["An embryo is destroyed", "Few cell types", "May carry mutations or form tumours"] }
             ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "**Induced pluripotent stem cells (iPS cells)** are adult body cells made pluripotent again. Protein **transcription factors** switch back on the genes that were switched off."
+        },
+        { "type": "subheading", "text": "For and against" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✅", "lead": "For:", "text": "may treat conditions with no cure now; cells from the patient aren't rejected; spare embryos from fertility treatment would otherwise be destroyed." },
+            { "emoji": "⚠️", "lead": "Against:", "text": "destroying an embryo; cells that divide out of control may form a **tumour**; donor cells may be rejected; treatments are costly and many are still experimental." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Stem cells can replace damaged tissue and may treat serious conditions.",
-            "Ethical objections are mainly to the use of embryos."
-          ]
+          "type": "quick-check",
+          "q": "Why are iPS cells from the patient less likely to be rejected?",
+          "options": [
+            "They are genetically identical to the patient's cells",
+            "They are totipotent",
+            "They come from an embryo"
+          ],
+          "answer": 0,
+          "right": "Yes. Same antigens, so the immune system doesn't attack them.",
+          "wrong": "Not quite. Whose body cells are they made from?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Distinguish between a totipotent stem cell and a multipotent stem cell.",
-      "a": "A totipotent cell can differentiate into any type of cell in the organism, whereas a multipotent cell can form only a limited range of cell types.",
-      "marks": 2
+      "q": "A cell taken from a 2-cell embryo is totipotent. A cell taken later, from the inner cell mass, is pluripotent. Give two ways the first cell differs from the second.",
+      "a": "Totipotent cells can form any cell type, including extra-embryonic cells, so a whole organism; pluripotent cells can form most cell types but not a whole organism. Totipotent cells have no genes inactivated; pluripotent cells have some.",
+      "marks": 2,
+      "points": [
+        "Totipotent cells can form **all** cell types and a whole organism; pluripotent cells can't form extra-embryonic cells.",
+        "Totipotent cells have **no genes inactivated**; pluripotent cells have some genes inactivated."
+      ]
     },
     {
-      "q": "Explain how cells with the same genes can become different types of specialised cell.",
-      "a": "Different genes are switched on in different cells, so only part of the DNA is translated. Different proteins are made, giving a different structure and function.",
-      "marks": 3
+      "q": "Every cell in your body has the same genes, yet some stem cells become insulin-secreting cells and others do not. Explain how a stem cell becomes specialised.",
+      "a": "A stimulus acts through transcription factors to activate some genes and deactivate others. Only the active genes are transcribed and translated, so the cell makes particular proteins that give it its structure and function.",
+      "marks": 3,
+      "points": [
+        "A stimulus or **transcription factors** act on the cell.",
+        "**Some genes are activated** and others deactivated.",
+        "mRNA from active genes is translated into **proteins** that specialise the cell."
+      ]
     },
     {
-      "q": "Describe how a squamous epithelial cell is adapted to its function.",
-      "a": "It is thin and flat, so there is a short diffusion distance for gases to pass through.",
-      "marks": 2
+      "q": "Your skin sheds thousands of cells every day, yet it stays the same thickness. Explain the role of stem cells in this.",
+      "a": "Skin cells are short-lived and easily damaged. Stem cells divide by mitosis and differentiate to replace them, while some daughter cells stay as stem cells.",
+      "marks": 2,
+      "points": [
+        "To **replace** dead or damaged cells, or repair tissue.",
+        "Stem cells **divide** and some **differentiate**; others stay as stem cells."
+      ]
+    },
+    {
+      "q": "The heart contains cardiac muscle, nervous tissue and connective tissue. Explain why the heart is called an organ, not a tissue.",
+      "a": "A structure made of several different tissues working together to carry out a function.",
+      "marks": 2,
+      "points": ["Made of **more than one type of tissue**.", "The tissues **work together** for a function."]
+    },
+    {
+      "q": "Give one advantage and one disadvantage of using iPS cells instead of embryonic stem cells.",
+      "a": "Advantage: no embryo is destroyed, or the cells are a genetic match so less likely to be rejected. Disadvantage: the adult cells may carry mutations, or iPS cells may form tumours.",
+      "marks": 2,
+      "points": [
+        "Advantage: **less risk of rejection**, or no embryo destroyed.",
+        "Disadvantage: may carry **mutations** or form **tumours**."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.8.2.1a",
-        "AQA 3.8.2.1b",
-        "AQA 3.8.2.1c",
-        "AQA 3.8.2.1d"
-      ],
+      "spec_codes": ["AQA 3.8.2.1a", "AQA 3.8.2.1b", "AQA 3.8.2.1c", "AQA 3.8.2.1d"],
+      "worked_example": {
+        "exemplar_id": "2a7bd253-cec6-4d97-82cd-e534b81d61b2",
+        "source": "AQA jun 2021, Paper 2, Q06.1",
+        "question": "Myelodysplastic syndromes (MDS) are a group of malignant cancers. In MDS, the bone marrow does not produce healthy blood cells.\n\nHaematopoietic stem cell transplantation (HSCT) is one treatment for MDS. In HSCT, the patient receives stem cells from the bone marrow of a person who does not have MDS. Before the treatment starts, the patient's faulty bone marrow is destroyed.\n\nFor some patients, HSCT is an effective treatment for MDS.\n\n**Explain how.**",
+        "marks": 3,
+        "think": [
+          "What do the donor stem cells make? Healthy blood cells.",
+          "Why are there no faulty cells any more? The patient's marrow was destroyed.",
+          "Why does it last? Stem cells keep dividing."
+        ],
+        "answer_points": [
+          "The stem cells produce **healthy** blood cells.",
+          "**No faulty**, cancerous blood cells are made.",
+          "The stem cells **divide** to keep making cells."
+        ],
+        "tip": "Naming the type of stem cell, such as multipotent, earns nothing here."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Unipotent cells and judging treatments",
+          "stop": { "emoji": "🫀", "word": "One type, weigh evidence" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course adds a fourth level of potency, and asks you to evaluate a stem cell treatment from data."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Pluripotent stem cells can divide in unlimited numbers and can be used to treat human disorders.",
-                "**Induced pluripotent stem cells (iPS cells)** are made from adult body (somatic) cells. Protein transcription factors switch on the genes that make the cell pluripotent.",
-                "Unipotent cells are shown by the formation of cardiomyocytes (heart muscle cells).",
-                "iPS cells avoid the ethical objection to embryos, and are a genetic match to the patient so are not rejected."
+                {
+                  "emoji": "1️⃣",
+                  "lead": "Unipotent",
+                  "text": "cells can divide but make only **one** cell type. Like multipotent cells, they are found in mature mammals."
+                },
+                {
+                  "emoji": "🫀",
+                  "lead": "Cardiomyocytes",
+                  "text": "(heart muscle cells) are made from unipotent cells."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Evaluating a treatment" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "For", "text": "Use the data: did the treated group do better than the untreated group?" },
+                { "lead": "Against", "text": "Was it fully effective? Compare the treated group with healthy ones." },
+                { "lead": "Limits", "text": "How many patients or animals? Only in mice, not humans? How long were they followed?" },
+                { "lead": "Risks", "text": "Rejection by the immune system, tumours, side effects of other treatments given at the same time." }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "To evaluate a treatment, weigh the benefit to the patient against the risks, such as tumours, the cost and the ethical views."
+              "type": "quick-check",
+              "q": "A stem cell treatment worked in 12 mice over 10 weeks. Which is a fair point against using it in humans?",
+              "options": [
+                "Long-term effects aren't known",
+                "Stem cells can't divide in humans",
+                "Mice have no immune system"
+              ],
+              "answer": 0,
+              "right": "Right. Ten weeks says nothing about years. And mice aren't humans.",
+              "wrong": "Not quite. Think about how long the study lasted."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 3.11",
-        "EDEX 3.13"
-      ],
+      "spec_codes": ["EDEX 3.11", "EDEX 3.13"],
+      "worked_example": {
+        "exemplar_id": "53b66e71-1479-42dc-a46d-161ed8eb36ab",
+        "source": "EDEXCEL jun 2024, Paper 2, Q6(c)(i)",
+        "question": "At fertilisation, a zygote is formed. The zygote is a totipotent cell. The zygote then divides repeatedly to form an embryo. There are pluripotent cells in a five-day-old embryo.\n\n**Describe the differences between pluripotent stem cells and totipotent stem cells.**",
+        "marks": 3,
+        "think": [
+          "Compare the range of cells each can make.",
+          "Then whether each can make a whole organism.",
+          "Then the genes: inactivated or not."
+        ],
+        "answer_points": [
+          "Totipotent stem cells can give rise to **all** cell types.",
+          "Pluripotent stem cells can give rise to **most** cell types.",
+          "Totipotent cells can give rise to a **whole organism**; pluripotent cells cannot.",
+          "Totipotent cells have **no genes inactivated**; pluripotent cells have some genes inactivated."
+        ],
+        "tip": "Saying pluripotent cells can't form extra-embryonic or placental cells is accepted."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How society decides",
+          "stop": { "emoji": "🏛️", "word": "Evidence and values" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Society uses scientific knowledge to decide whether stem cells may be used in therapies. The decisions weigh evidence against values."
+              "text": "Your course asks how society uses scientific knowledge to decide whether stem cells may be used in therapies."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Scientists provide evidence of the benefits, risks and cost.",
-                "People hold different ethical views about the use of embryos.",
-                "Governments and regulators set laws and licences, so that research is controlled.",
-                "Public debate and consultation take opinions into account."
+                { "emoji": "🔬", "lead": "Scientists", "text": "give evidence of benefits, risks and costs, shared through peer-reviewed papers." },
+                { "emoji": "💬", "lead": "The public", "text": "hold different ethical views, especially on using embryos. Debate and consultation take these into account." },
+                { "emoji": "📜", "lead": "Regulators", "text": "set laws and licences, such as limits on how old an embryo used in research may be." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Who decides whether embryonic stem cell research is allowed?",
+              "options": [
+                "Society, through laws and regulators, using scientists' evidence",
+                "Scientists alone",
+                "Each patient"
+              ],
+              "answer": 0,
+              "right": "Yes. Science gives evidence; society weighs it against values.",
+              "wrong": "Not quite. Who sets the laws?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 5.1.5"
-      ]
+      "spec_codes": ["CAIE 5.1.5"],
+      "worked_example": {
+        "exemplar_id": "85a952ec-206a-4f77-83fb-4ee6dcedc3b8",
+        "source": "CAMBRIDGE nov 2024, Paper 23, Q2(a)(i)",
+        "question": "Stem cells are found throughout the human body. Lgr5⁺ stem cells are found in the lining of the small intestine.\n\n**Explain why stem cells are required in places such as the lining of the small intestine.**",
+        "marks": 2,
+        "think": [
+          "The lining is worn away by food moving past, so its cells are short-lived.",
+          "Stem cells divide and differentiate to replace them.",
+          "Some daughter cells stay as stem cells to keep up the pool."
+        ],
+        "answer_points": [
+          "To **replace** old or dead cells, or repair damaged tissue.",
+          "Stem cells **divide** and **differentiate** into specialised cells.",
+          "Some stem cells **self-renew**, keeping up the number of stem cells."
+        ],
+        "tip": "\"Repair cells\" is ignored: say replace dead cells, or repair damaged tissue."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 2.1.6h",
-        "OCR 2.1.6i",
-        "OCR 2.1.6j",
-        "OCR 2.1.6k",
-        "OCR 2.1.6l",
-        "OCR 2.1.6m"
-      ],
+      "spec_codes": ["OCR 2.1.6h", "OCR 2.1.6i", "OCR 2.1.6j", "OCR 2.1.6k", "OCR 2.1.6l", "OCR 2.1.6m"],
+      "worked_example": {
+        "exemplar_id": "43abd7bb-63c6-463c-9765-7fdafc7c1ae3",
+        "source": "OCR jun 2017, Paper 1, Q18(d)",
+        "question": "**Explain why a plant leaf is described as an organ.**",
+        "marks": 4,
+        "think": [
+          "Start with what an organ is: a collection of tissues.",
+          "They carry out a function together.",
+          "Then make it about the leaf: name two of its tissues and its function."
+        ],
+        "answer_points": [
+          "An organ is a **collection of tissues**.",
+          "They work together to carry out a **function**.",
+          "A leaf has tissues such as **palisade mesophyll**, epidermis, xylem and phloem.",
+          "They carry out **photosynthesis**, or gas exchange."
+        ],
+        "tip": "\"Mesophyll\" on its own is ignored: say palisade or spongy mesophyll."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Specialised cells and where they come from",
+          "stop": { "emoji": "🔬", "word": "Shape fits job" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks how named cells suit their jobs, and how two stem cells each make different cells."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "explorer",
+                "alt": "Specialised cells and how their structure suits their function.",
+                "prompt": "Tap a cell to see how its structure suits its function.",
+                "parts": [
+                  { "name": "Erythrocyte", "detail": "A biconcave disc with no nucleus. A large surface area for oxygen to diffuse, and room for haemoglobin." },
+                  { "name": "Neutrophil", "detail": "A lobed nucleus that lets it squeeze through gaps, and many lysosomes to digest pathogens it engulfs by phagocytosis." },
+                  { "name": "Squamous epithelial cell", "detail": "Thin and flat, giving a short diffusion distance, as in the alveoli." },
+                  { "name": "Ciliated epithelial cell", "detail": "Cilia beat to move mucus. Many mitochondria release energy as ATP for the beating." },
+                  { "name": "Sperm cell", "detail": "A flagellum to swim, many mitochondria for ATP, and an acrosome of enzymes to get through the egg's outer layer." },
+                  { "name": "Palisade cell", "detail": "Tall, with many chloroplasts, packed just below the leaf's upper surface to absorb light." },
+                  { "name": "Root hair cell", "detail": "A long extension gives a large surface area to absorb water and mineral ions." },
+                  { "name": "Guard cell", "detail": "A pair of cells that become turgid or flaccid to open or close the stoma." }
+                ]
+              }
+            },
+            {
+              "type": "tip",
+              "text": "Mitochondria release energy as **ATP**. A mark scheme gives no credit for \"make energy\"."
+            },
+            { "type": "subheading", "text": "One stem cell, two outcomes" },
+            {
+              "type": "rows",
               "items": [
-                "Stem cells in the **bone marrow** divide to make both erythrocytes and neutrophils. The erythrocyte loses its nucleus; the neutrophil gets a lobed nucleus.",
-                "Stem cells in the **meristems** of plants make xylem vessels and phloem sieve tubes.",
-                "Xylem vessels become dead, with lignified walls and no end walls, forming hollow tubes.",
-                "Phloem sieve tubes have little cytoplasm and end walls with pores (sieve plates), next to companion cells."
+                { "emoji": "🩸", "lead": "Bone marrow:", "text": "the same stem cell makes **erythrocytes** (no nucleus, full of haemoglobin) and **neutrophils** (lobed nucleus, many lysosomes)." },
+                { "emoji": "🌱", "lead": "Meristems:", "text": "the cambium, between the xylem and phloem, makes cells that differentiate into **xylem vessels** or **phloem sieve tubes**." },
+                { "emoji": "🪵", "lead": "Xylem vessels:", "text": "lignin builds up in the walls, the cells die, and their end walls break down to form a continuous hollow tube." },
+                { "emoji": "🚰", "lead": "Phloem sieve tubes:", "text": "the cells lose their nucleus and most organelles. End walls become **sieve plates** with pores, and a companion cell sits beside each." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Where are new xylem cells made?",
+              "options": ["In meristems, by differentiation", "In the leaves, by meiosis", "Inside old xylem vessels"],
+              "answer": 0,
+              "right": "Right. Meristem cells divide, then differentiate into xylem or phloem.",
+              "wrong": "Not quite. Which tissue holds a plant's stem cells?"
             }
           ]
         }
@@ -359,8 +670,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "7aa8539c-3571-4808-a925-7bef2dbd31ac",
       "129455df-68ea-466b-8133-011072db9162",
@@ -376,8 +689,11 @@
       "6b84eb03-5e8f-4689-bf58-8cd4d7ef00e8",
       "b19d45f3-6c02-4ed7-ba55-995785a44184"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2a7bd253-cec6-4d97-82cd-e534b81d61b2",
+      "53b66e71-1479-42dc-a46d-161ed8eb36ab",
+      "85a952ec-206a-4f77-83fb-4ee6dcedc3b8",
+      "43abd7bb-63c6-463c-9765-7fdafc7c1ae3"
+    ]
   }
 }

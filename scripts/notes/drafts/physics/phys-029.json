@@ -3,14 +3,49 @@
   "concept_id": "phys-029",
   "subject": "physics",
   "title": "Required practical: specific heat capacity",
-  "key_idea": "To find a **specific heat capacity**, heat a known mass with an electric heater. Measure the energy supplied and the temperature change. Then use c = ΔE ÷ (m × Δθ). Insulating and stirring improve the result.",
+  "key_idea": "Heat a known mass with an electric heater. Measure the **energy supplied** and the **temperature rise**, then use c = ΔE ÷ (m × Δθ). Insulation cuts wasted energy. A graph of temperature against energy has a gradient of 1 ÷ (m × c).",
   "sections": [
     {
-      "heading": "Specific heat capacity and its equation",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Heat it, measure it"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers what specific heat capacity means and how the equation links the quantities you measure."
+          "text": "In this practical you find the **specific heat capacity** of a metal block or of water. You give it a measured amount of energy and see how much its temperature rises."
+        },
+        {
+          "type": "equation",
+          "label": "specific heat capacity = change in thermal energy ÷ (mass × temperature change)",
+          "formula": "c = ΔE ÷ (m × Δθ)",
+          "arrows": [
+            {
+              "point": "c",
+              "label": "Specific heat capacity (J/kg °C)"
+            },
+            {
+              "point": "ΔE",
+              "label": "Energy supplied (J)"
+            },
+            {
+              "point": "m",
+              "label": "Mass (kg)"
+            },
+            {
+              "point": "Δθ",
+              "label": "Temperature rise (°C)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So you need three measurements: the **mass**, the **energy supplied** and the **temperature change**."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) If your course has core and Supplement parts, this practical is in the Supplement."
         },
         {
           "type": "definitions",
@@ -18,55 +53,261 @@
             {
               "term": "Specific heat capacity",
               "meaning": "The energy needed to raise the temperature of 1 kg of a substance by 1 °C."
+            },
+            {
+              "term": "Joulemeter",
+              "meaning": "A meter that counts the energy, in J, passed to the heater."
+            },
+            {
+              "term": "Insulation",
+              "meaning": "A layer, such as foam or cotton wool, that slows energy escaping to the surroundings."
+            },
+            {
+              "term": "Thermal contact",
+              "meaning": "How well energy passes between two things that touch."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Change in thermal energy",
-          "formula": "ΔE = m × c × Δθ",
-          "arrows": [
-            {
-              "point": "ΔE",
-              "label": "Change in thermal energy (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "c",
-              "label": "Specific heat capacity (J/kg °C)"
-            },
-            {
-              "point": "Δθ",
-              "label": "Temperature change (°C)"
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "The apparatus for the specific heat capacity practical. Tap each piece to see what it is for.",
+            "prompt": "Tap a piece of apparatus.",
+            "parts": [
+              {
+                "name": "Metal block",
+                "detail": "A block with two holes: one for the heater and one for the thermometer. Its mass is usually 1 kg."
+              },
+              {
+                "name": "Immersion heater",
+                "detail": "Turns electrical energy into thermal energy inside the block. Run it from a low-voltage supply."
+              },
+              {
+                "name": "Thermometer",
+                "detail": "Measures the temperature at the start and the highest temperature at the end."
+              },
+              {
+                "name": "Joulemeter",
+                "detail": "Shows the energy supplied to the heater. Or use an ammeter, a voltmeter and a stopwatch instead."
+              },
+              {
+                "name": "Balance",
+                "detail": "Measures the mass of the block, or of the water, in g. Divide by 1000 for kg."
+              },
+              {
+                "name": "Insulation",
+                "detail": "Wrapped round the block or beaker, so less energy escapes to the air."
+              }
+            ]
+          }
         },
+        {
+          "type": "quick-check",
+          "q": "Which of these do you NOT need to measure to find c?",
+          "options": [
+            "The volume of the heater",
+            "The energy supplied",
+            "The temperature change"
+          ],
+          "answer": 0,
+          "right": "Right. You need mass, energy and temperature change, nothing else.",
+          "wrong": "Not quite. Look at the equation: which quantities appear in it?"
+        }
+      ]
+    },
+    {
+      "heading": "The method",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Step by step"
+      },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "In the practical you measure ΔE, m and Δθ. Rearrange the equation to find c."
-        },
-        {
-          "type": "equation",
-          "label": "Specific heat capacity",
-          "formula": "c = ΔE ÷ (m × Δθ)"
+          "text": "Here is the method for a metal block. Each step has a reason, and the reasons earn marks."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Data",
-              "text": "A 0.50 kg metal block gains 11 500 J of energy and its temperature rises by 25 °C."
+              "lead": "Weigh the block.",
+              "text": "Use a balance. Write the mass in kg.",
+              "why": "m is in the equation, in kg."
             },
             {
-              "lead": "Substitute",
-              "text": "c = 11 500 ÷ (0.50 × 25)"
+              "lead": "Insulate it.",
+              "text": "Wrap the block in insulation and stand it on a heatproof mat.",
+              "why": "Less energy escapes, so more of the energy supplied warms the block."
             },
             {
-              "lead": "Answer",
-              "text": "c = 920 J/kg °C"
+              "lead": "Put in the heater and thermometer.",
+              "text": "Add a few drops of water or oil to the thermometer hole.",
+              "why": "The liquid gives good thermal contact, so the thermometer reads the block's real temperature."
+            },
+            {
+              "lead": "Take the start readings.",
+              "text": "Record the starting temperature and the joulemeter reading."
+            },
+            {
+              "lead": "Heat.",
+              "text": "Switch on for about 10 minutes, then switch off and read the joulemeter again.",
+              "why": "Energy supplied = final reading − starting reading."
+            },
+            {
+              "lead": "Watch the thermometer.",
+              "text": "Keep reading it after switching off. Record the highest temperature.",
+              "why": "Energy takes time to spread through the block, so the temperature keeps rising for a while."
+            },
+            {
+              "lead": "Calculate.",
+              "text": "Δθ = highest − starting temperature. Then c = ΔE ÷ (m × Δθ)."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of the specific heat capacity practical in order.",
+            "prompt": "Put the method in order.",
+            "steps": [
+              "Measure the mass of the block",
+              "Wrap the block in insulation",
+              "Record the starting temperature and joulemeter reading",
+              "Switch the heater on for about 10 minutes",
+              "Switch off and read the joulemeter",
+              "Record the highest temperature reached",
+              "Calculate c = ΔE ÷ (m × Δθ)"
+            ],
+            "free": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Heating water instead"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Find the mass of the water: weigh the empty beaker, then the beaker with water, and subtract.",
+            "Put the heater and thermometer in the water. Keep the heater fully under the water.",
+            "**Stir** the water before each reading, so it is the same temperature all through.",
+            "Put a lid on the beaker as well as insulation round it."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "You measure:",
+              "text": "the mass, the energy supplied, and the starting and highest temperatures."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "You calculate:",
+              "text": "the temperature change, then **c**."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "You keep the same:",
+              "text": "the material, the insulation, and the p.d. across the heater."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧤",
+              "lead": "Stay safe:",
+              "text": "the block and heater get hot. Let them cool before you touch them, and keep water away from the plugs."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why keep reading the thermometer after the heater is switched off?",
+          "options": [
+            "The temperature can still rise for a while",
+            "To check the heater is off",
+            "The block starts to melt"
+          ],
+          "answer": 0,
+          "right": "Yes. Energy is still spreading from the heater through the block, so you wait for the highest reading.",
+          "wrong": "Not quite. Is all the energy in the block straight away?"
+        }
+      ]
+    },
+    {
+      "heading": "Finding the energy",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Joules in"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A joulemeter gives the energy directly. Without one, you work it out from the heater's power and the time it was on."
+        },
+        {
+          "type": "equation",
+          "label": "energy transferred = power × time",
+          "formula": "E = P × t",
+          "arrows": [
+            {
+              "point": "E",
+              "label": "Energy (J)"
+            },
+            {
+              "point": "P",
+              "label": "Power (W)"
+            },
+            {
+              "point": "t",
+              "label": "Time (s)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you have an ammeter and a voltmeter instead, the power is P = V × I. So the energy is E = V × I × t."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A heater runs at **12 V** and **3.0 A** for **10 minutes**. It warms a **1.0 kg** aluminium block from **20.0 °C** to **42.5 °C**.",
+            "P = V × I = 12 × 3.0 = 36 W",
+            "t = 10 × 60 = 600 s",
+            "E = P × t = 36 × 600 = 21 600 J",
+            "Δθ = 42.5 − 20.0 = 22.5 °C",
+            "c = 21 600 ÷ (1.0 × 22.5) = **960 J/kg °C**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using the time in minutes",
+              "right": "Change it to seconds: × 60"
+            },
+            {
+              "wrong": "Using the joulemeter's final reading as the energy",
+              "right": "Subtract the starting reading"
+            },
+            {
+              "wrong": "Using the mass in grams",
+              "right": "Divide by 1000 to get kg"
             }
           ]
         },
@@ -74,343 +315,593 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the energy needed to warm some water by a given temperature rise.",
-            "question": "Water has a mass of {m} kg. It is heated and its temperature rises by {dT} °C. The specific heat capacity of water is 4200 J/kg °C. Calculate the energy transferred to the water.",
+            "alt": "Calculate a specific heat capacity from a heater's power, the heating time, the mass and the temperature rise.",
+            "question": "A {P} W heater is switched on for {t} s. It warms a {m} kg block of a material by {d} °C. Calculate the specific heat capacity of the material.",
             "variables": [
               {
-                "id": "m",
-                "min": 0.1,
-                "max": 1,
-                "step": 0.1
+                "id": "P",
+                "min": 36,
+                "max": 48,
+                "step": 6
               },
               {
-                "id": "dT",
-                "min": 5,
-                "max": 50,
+                "id": "t",
+                "min": 400,
+                "max": 600,
+                "step": 100
+              },
+              {
+                "id": "m",
+                "min": 1,
+                "max": 1.5,
+                "step": 0.25
+              },
+              {
+                "id": "d",
+                "min": 20,
+                "max": 30,
                 "step": 5
               }
             ],
             "answer": {
-              "formula": "m * 4200 * dT",
-              "unit": "J",
-              "decimals": 0
+              "formula": "P * t / (m * d)",
+              "unit": "J/kg °C",
+              "decimals": 0,
+              "tolerance_percent": 1
             },
-            "working": ["ΔE = m × c × Δθ", "ΔE = {m} × 4200 × {dT}", "ΔE = {answer} J"]
+            "working": [
+              "E = P × t = {P} × {t}",
+              "c = E ÷ (m × Δθ)",
+              "c = ({P} × {t}) ÷ ({m} × {d})",
+              "c = {answer} J/kg °C"
+            ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Specific heat capacity is the energy to raise 1 kg by 1 °C.",
-            "ΔE = m × c × Δθ, with mass in kg and energy in J.",
-            "To find c, divide the energy by the mass and the temperature rise."
-          ]
+          "type": "quick-check",
+          "q": "A 40 W heater is on for 5 minutes. How much energy does it supply?",
+          "options": [
+            "12 000 J",
+            "200 J",
+            "2400 J"
+          ],
+          "answer": 0,
+          "right": "Right. 5 minutes = 300 s, and 40 × 300 = 12 000 J.",
+          "wrong": "Not quite. Change the minutes to seconds first."
         }
       ]
     },
     {
-      "heading": "Method: measuring specific heat capacity",
+      "heading": "Using a graph",
+      "stop": {
+        "emoji": "📈",
+        "word": "Gradient gives c"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An electric heater transfers energy to a block of metal or to water. You measure three things: mass, energy transferred and temperature change."
+          "text": "Instead of one pair of readings, you can record the temperature every time another 4 kJ goes in. Then plot **temperature** up the side against **energy supplied** along the bottom."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Heating a 2.0 kg steel block",
+            "alt": "A straight-line graph of temperature against energy supplied for a 2.0 kg steel block. It starts at 20 °C with 0 kJ and rises 4 °C for every 4 kJ, reaching 40 °C at 20 kJ.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "energy supplied in kJ",
+                "min": 0,
+                "max": 20,
+                "step": 4
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 10,
+                "max": 45,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "steel block",
+                  "points": [
+                    [
+                      0,
+                      20
+                    ],
+                    [
+                      4,
+                      24
+                    ],
+                    [
+                      8,
+                      28
+                    ],
+                    [
+                      12,
+                      32
+                    ],
+                    [
+                      16,
+                      36
+                    ],
+                    [
+                      20,
+                      40
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Rearrange ΔE = m × c × Δθ and you get Δθ ÷ ΔE = 1 ÷ (m × c). That is the gradient of this graph."
+        },
+        {
+          "type": "equation",
+          "label": "gradient of temperature against energy",
+          "formula": "gradient = 1 ÷ (m × c)",
+          "where": [
+            "So c = 1 ÷ (m × gradient). Use the energy in J, not kJ."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "From the graph: the temperature rises 40 − 20 = 20 °C while 20 kJ = 20 000 J goes in.",
+            "gradient = 20 ÷ 20 000 = 0.001 °C/J",
+            "c = 1 ÷ (2.0 × 0.001) = **500 J/kg °C**"
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Mass: use a balance. For water, measure the mass of the empty beaker, then the beaker with water, and subtract.",
-            "Energy transferred: use a joulemeter connected to the heater.",
-            "Temperature: use a thermometer to find the start and final temperatures.",
-            "Alternatively, find the energy from the potential difference, the current and the time on a stopwatch.",
-            "The electric heater does work. This is the energy that increases the thermal energy of the block or water.",
-            "Calculate the temperature change by subtraction."
+            "A straight line shows c stays the same over this temperature range.",
+            "A line of best fit uses all the readings, so one bad reading matters less.",
+            "If you plot temperature against **time** instead, the gradient is P ÷ (m × c). Then c = P ÷ (m × gradient)."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two blocks, X and Y, have the same mass and are heated the same way. Block X's line is steeper. Which has the bigger specific heat capacity?",
+          "options": [
+            "Block Y, the less steep line",
+            "Block X, the steeper line",
+            "They are the same"
+          ],
+          "answer": 0,
+          "right": "Yes. The gradient is 1 ÷ (m × c), so a bigger c gives a smaller gradient.",
+          "wrong": "Not quite. A steep line means each joule raises the temperature a lot. Is that a high c or a low c?"
+        }
+      ]
+    },
+    {
+      "heading": "Errors and real values",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Why c is high"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your answer will rarely match the book value. This stop says why, and how to get closer."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "Water:",
+              "text": "about 4200 J/kg °C."
+            },
+            {
+              "emoji": "🥫",
+              "lead": "Aluminium:",
+              "text": "about 900 J/kg °C."
+            },
+            {
+              "emoji": "🔩",
+              "lead": "Steel or iron:",
+              "text": "about 450 to 500 J/kg °C."
+            },
+            {
+              "emoji": "🥉",
+              "lead": "Copper:",
+              "text": "about 390 J/kg °C."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why the value is usually too high"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Why heating losses make the measured specific heat capacity too high: energy escapes, so the temperature rise is too small, so c comes out too big.",
+            "stops": [
+              {
+                "emoji": "💨",
+                "label": "Energy escapes",
+                "word": "To the air"
+              },
+              {
+                "emoji": "🌡️",
+                "label": "Smaller rise",
+                "word": "Δθ too small"
+              },
+              {
+                "emoji": "⬆️",
+                "label": "c too big",
+                "word": "Divide by less"
+              }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "Some energy heats the **surroundings**, the heater itself and the thermometer, not the block.",
+            "So the block warms less than it should. Δθ is on the bottom of c = ΔE ÷ (m × Δθ), so c comes out too big.",
+            "In the 1.0 kg aluminium example, 960 J/kg °C is above the true 900 J/kg °C for this reason."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "No insulation, or no lid on the water",
+              "right": "Insulate the block or beaker, and cover the water"
+            },
+            {
+              "wrong": "Poor contact between thermometer and block",
+              "right": "Add water or oil to the thermometer hole"
+            },
+            {
+              "wrong": "Water hotter at the top than the bottom",
+              "right": "Stir before every reading"
+            },
+            {
+              "wrong": "Reading the temperature as soon as you switch off",
+              "right": "Wait and record the highest temperature"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When asked to improve accuracy, name a specific step such as insulating or stirring. Some mark schemes give no mark for \"repeat the experiment\", though others accept it, so never give it as your only answer."
+        },
+        {
+          "type": "quick-check",
+          "q": "Energy escapes from an uninsulated block. What happens to the value of c you calculate?",
+          "options": [
+            "It is too high",
+            "It is too low",
+            "It is not affected"
+          ],
+          "answer": 0,
+          "right": "Right. The temperature rise is smaller than it should be, and dividing by a smaller Δθ gives a bigger c.",
+          "wrong": "Not quite. Does the block warm more or less? Then look where Δθ sits in the equation."
+        }
+      ]
+    },
+    {
+      "heading": "Other methods",
+      "stop": {
+        "emoji": "🧊",
+        "word": "Hot block, melting ice"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers two more practicals: dropping a hot block into cold water, and a temperature–time graph for melting ice."
+        },
+        {
+          "type": "subheading",
+          "text": "A hot block in cold water"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Heat the block.",
+              "text": "Hang it on a thread in boiling water for a few minutes. Measure the water's temperature.",
+              "why": "The block reaches the same temperature as the boiling water, so you know its starting temperature."
+            },
+            {
+              "lead": "Measure the cold water.",
+              "text": "Find the masses of the block and the cold water, and the water's starting temperature."
+            },
+            {
+              "lead": "Move the block quickly.",
+              "text": "Lower it into the cold water in an insulated cup. Stir.",
+              "why": "Moving it fast means less energy is lost on the way."
+            },
+            {
+              "lead": "Record the highest temperature.",
+              "text": "The block and the water end at this same temperature."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The energy the water gains comes from the block. So energy lost by the block = energy gained by the water."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **0.50 kg** block at **100 °C** goes into **0.30 kg** of water at **15 °C**. Both end at **37 °C**.",
+            "Water gains: 0.30 × 4200 × (37 − 15) = 0.30 × 4200 × 22 = 27 720 J",
+            "Block falls: 100 − 37 = 63 °C",
+            "c = 27 720 ÷ (0.50 × 63) = 27 720 ÷ 31.5 = **880 J/kg °C**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A graph for melting ice"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Put crushed ice and a thermometer in a beaker and heat it steadily. Stir once some has melted.",
+            "Read the temperature at regular times and plot temperature against time.",
+            "The line is **flat at 0 °C** while the ice melts. The energy is changing the state, not the temperature.",
+            "Once all the ice has melted, the temperature of the water rises again."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps for measuring specific heat capacity into order.",
-            "prompt": "Put the steps of the method in order.",
-            "steps": [
-              "Measure the mass of the block or of the water with a balance.",
-              "Insulate the block or beaker, and put the heater and thermometer in place.",
-              "Measure the starting temperature and the starting joulemeter reading.",
-              "Switch on the heater so the temperature increases.",
-              "Switch off and read the joulemeter. The energy transferred is the final minus the starting reading.",
-              "Measure the highest temperature reached and work out the temperature change.",
-              "Calculate c using c = ΔE ÷ (m × Δθ)."
-            ]
+            "kind": "figure",
+            "title": "Heating curve for crushed ice",
+            "alt": "A temperature–time graph for crushed ice heated steadily. The temperature rises from −10 °C to 0 °C in 2 minutes. It stays at 0 °C until 20 minutes while the ice melts, then rises steadily to 25 °C at 30 minutes once all of the ice is water.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in min",
+                "min": 0,
+                "max": 30,
+                "step": 5
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": -10,
+                "max": 25,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "ice, then water",
+                  "points": [
+                    [
+                      0,
+                      -10
+                    ],
+                    [
+                      1,
+                      -5
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      5,
+                      0
+                    ],
+                    [
+                      10,
+                      0
+                    ],
+                    [
+                      15,
+                      0
+                    ],
+                    [
+                      20,
+                      0
+                    ],
+                    [
+                      22,
+                      5
+                    ],
+                    [
+                      24,
+                      10
+                    ],
+                    [
+                      26,
+                      15
+                    ],
+                    [
+                      28,
+                      20
+                    ],
+                    [
+                      30,
+                      25
+                    ]
+                  ]
+                }
+              ]
+            }
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Measure the mass, the energy transferred and the temperature change.",
-            "Use a balance, a joulemeter and a thermometer.",
-            "Use c = ΔE ÷ (m × Δθ) to calculate the result."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Improving accuracy",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Some of the energy from the heater is wasted. These steps give a more accurate value of c."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Insulate the block or beaker, or add a lid. Less energy is wasted and the temperature rise is greater.",
-            "Stir the water so its temperature is even.",
-            "After switching off, keep watching the thermometer and record the highest temperature. Energy takes time to spread by conduction and convection.",
-            "Keep the heater fully in the water or block."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Insulation and a lid reduce wasted energy.",
-            "Stir, and record the highest temperature reached."
-          ]
+          "type": "quick-check",
+          "q": "In the hot block method, why must the block be moved into the water quickly?",
+          "options": [
+            "So it loses less energy to the air on the way",
+            "So the water doesn't boil",
+            "So the thread doesn't burn"
+          ],
+          "answer": 0,
+          "right": "Yes. Every second in the air, the block cools a little before it reaches the water.",
+          "wrong": "Not quite. What happens to a hot block held in the air?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the three measurements needed to find the specific heat capacity of a metal block.",
-      "a": "The mass of the block, the energy transferred to it, and the temperature change.",
-      "marks": 3
+      "q": "A student has no joulemeter. Name the instruments she could use instead to find the energy supplied to the heater.",
+      "a": "An ammeter, a voltmeter and a stopwatch. Then E = V × I × t.",
+      "marks": 2,
+      "points": [
+        "**Ammeter** and **voltmeter** (or the heater's power rating)",
+        "**Stopwatch**, then E = V × I × t"
+      ]
     },
     {
-      "q": "Why does wrapping the block in insulation make the value of specific heat capacity more accurate?",
-      "a": "Less energy is wasted, and the temperature increase of the block is greater.",
-      "marks": 2
+      "q": "A 48 W heater warms a 1.2 kg iron block. Iron has a specific heat capacity of 450 J/kg °C. Calculate how long the heater takes to warm the block by 20 °C.",
+      "a": "E = 1.2 × 450 × 20 = 10 800 J. t = E ÷ P = 10 800 ÷ 48 = 225 s.",
+      "marks": 3,
+      "points": [
+        "E = m × c × Δθ = 1.2 × 450 × 20 = **10 800 J**",
+        "t = E ÷ P = 10 800 ÷ 48",
+        "= **225 s**"
+      ]
     },
     {
-      "q": "A 0.40 kg block gains 18 000 J of energy and its temperature rises by 50 °C. Calculate its specific heat capacity.",
-      "a": "c = 18 000 ÷ (0.40 × 50) = 900 J/kg °C.",
-      "marks": 3
+      "q": "A 36 W heater warms a 2.0 kg block. A graph of temperature against time has a gradient of 0.02 °C/s. Calculate the specific heat capacity of the block.",
+      "a": "gradient = P ÷ (m × c), so c = P ÷ (m × gradient) = 36 ÷ (2.0 × 0.02) = 36 ÷ 0.04 = 900 J/kg °C.",
+      "marks": 2,
+      "points": [
+        "c = P ÷ (m × gradient) = 36 ÷ (2.0 × 0.02)",
+        "= **900 J/kg °C**"
+      ]
+    },
+    {
+      "q": "A student's value for aluminium is 1100 J/kg °C. The true value is about 900 J/kg °C. Explain how energy losses make the value too high.",
+      "a": "Some energy is transferred to the surroundings instead of the block. So the temperature rise is smaller than it should be. Dividing the energy by a smaller temperature rise gives a bigger c.",
+      "marks": 3,
+      "points": [
+        "Energy is transferred to the **surroundings**, not the block",
+        "So the **temperature rise** is smaller",
+        "Δθ is on the bottom of c = ΔE ÷ (m × Δθ), so **c is larger**"
+      ]
+    },
+    {
+      "q": "A student compares the specific heat capacities of two metal blocks. Give two things she should keep the same.",
+      "a": "Any two: the mass of each block; the p.d. or power of the heater; the heating time; the insulation; the starting temperature.",
+      "marks": 2,
+      "points": [
+        "Any two: **mass** of block, heater **power** or p.d., heating **time**, **insulation**, starting temperature"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.1.1.3", "AQA T 6.1.1.3"],
+      "spec_codes": [
+        "AQA 4.1.1.3",
+        "AQA T 6.1.1.3"
+      ],
       "worked_example": {
-        "exemplar_id": "dbd1e4dc-1a5d-4ed7-b295-7af4257159e4",
-        "source": "AQA jun 2019, Paper 1 (F), Q08.5",
-        "question": "A student carried out an experiment to determine the specific heat capacity of water. The energy transferred to the water was 26 400 J. The mass of water was 0.20 kg. The temperature increase of the water was 30 °C. Calculate the specific heat capacity of water using the data from this experiment. Choose the unit from J/kg, J/kg °C and J/°C.",
-        "marks": 4,
-        "answer_points": [
-          "26 400 = 0.20 × c × 30",
-          "c = 26 400 ÷ (0.20 × 30)",
-          "c = 4400",
-          "Unit: J/kg °C"
+        "exemplar_id": "6c40393e-c65b-4f3b-97e2-3cdb0098d6f4",
+        "source": "AQA jun 2025, Paper 1 (H), Q02.2",
+        "question": "A student investigated the specific heat capacity of aluminium.\n\nThe student used an electric heater to increase the temperature of an aluminium block. The student measured the:\n\n• mass of the block\n• energy transferred to the block\n• temperature change of the block.\n\nThe results were: mass 0.75 kg, energy transferred 13 800 J, temperature change 20 °C.\n\n**Describe a method the student could have used to obtain these results.**",
+        "marks": 6,
+        "think": [
+          "Three measurements, so three parts to the method.",
+          "Name the instrument for each one.",
+          "Energy and temperature each need a start and an end reading, then a subtraction.",
+          "Put the steps in the order you would do them."
         ],
-        "tip": "One mark each for the substitution, the rearrangement, the answer and the unit. A correct numerical answer of 4400 scores 3 marks."
+        "answer_points": [
+          "Measure the mass of the block with a top pan balance.",
+          "Connect the heater to a joulemeter and put the heater in the block.",
+          "Measure the starting temperature with a thermometer, and the starting joulemeter reading.",
+          "Switch the heater on, then switch it off after a set time.",
+          "Measure the final temperature and the final joulemeter reading.",
+          "Temperature change = final − starting temperature. Energy transferred = final − starting reading.",
+          "(Or: use an ammeter, a voltmeter and a stopwatch, and calculate the energy.)"
+        ],
+        "tip": "The top level needs all three measurements described, with the steps in a sensible order."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 14.11"],
+      "spec_codes": [
+        "EDEX 14.11"
+      ],
       "worked_example": {
         "exemplar_id": "0b09aa94-5d67-4ead-aa95-a2b7b643fdc3",
         "source": "EDEXCEL jun 2018, Paper 2 (F), Q8(a)(i)",
-        "question": "A student uses apparatus to determine the specific heat capacity of water. State the measurements needed to calculate the specific heat capacity of water.",
+        "question": "A student uses an electric heater, a joulemeter, a thermometer and a beaker of water to determine the specific heat capacity of water.\n\n**State the measurements needed to calculate the specific heat capacity of water.**",
         "marks": 4,
+        "think": [
+          "Which three quantities are in c = ΔE ÷ (m × Δθ)?",
+          "Say what you measure for each.",
+          "The fourth mark is for a detail, such as how you get a change from two readings."
+        ],
         "answer_points": [
           "The mass of the water.",
-          "The temperature rise (change).",
+          "The temperature change (rise) of the water.",
           "The energy supplied by the heater.",
-          "Detail of any of these, for example measure the temperature at the start and end, or take the start and end readings on the joulemeter."
+          "A detail of one of these, for example the temperature at the start and the end, the mass of the empty beaker, or the start and end joulemeter readings."
         ],
-        "tip": "One mark for each measurement and one mark for detail. Volume or weight of water is accepted. The word amount is ignored."
-      },
-      "extra": [
-        {
-          "heading": "Temperature-time graph for melting ice",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The practical also asks for a temperature-time graph for melting ice."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Heat ice and plot temperature against time.",
-                "The line is flat at 0 °C while the ice melts. This is a change of state, so the temperature does not change.",
-                "When all the ice has melted, the temperature of the water rises."
-              ]
-            },
-            {
-              "type": "diagram",
-              "diagram": {
-                "kind": "figure",
-                "title": "Heating curve for crushed ice",
-                "alt": "A temperature–time graph for crushed ice heated steadily, with example times. The temperature rises from −10 °C to 0 °C in 2 minutes. It stays at 0 °C until 20 minutes while the ice melts, then rises steadily to 25 °C at 30 minutes once all of the ice is water.",
-                "brief": {
-                  "kind": "line-graph",
-                  "x": {
-                    "title": "time in min",
-                    "min": 0,
-                    "max": 30,
-                    "step": 5
-                  },
-                  "y": {
-                    "title": "temperature in °C",
-                    "min": -10,
-                    "max": 25,
-                    "step": 5
-                  },
-                  "series": [
-                    {
-                      "name": "ice, then water",
-                      "points": [
-                        [0, -10],
-                        [1, -5],
-                        [2, 0],
-                        [5, 0],
-                        [10, 0],
-                        [15, 0],
-                        [20, 0],
-                        [22, 5],
-                        [24, 10],
-                        [26, 15],
-                        [28, 20],
-                        [30, 25]
-                      ]
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "heading": "Practical: hot block in cold water",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This method finds the specific heat capacity of a metal. The energy lost by the hot block equals the energy gained by the cold water."
-            },
-            {
-              "type": "equation",
-              "label": "Energy lost by the block = energy gained by the water",
-              "formula": "m₁ × c₁ × Δθ₁ = m₂ × c₂ × Δθ₂",
-              "arrows": [
-                {
-                  "point": "m₁",
-                  "label": "Mass of the block (kg)"
-                },
-                {
-                  "point": "Δθ₁",
-                  "label": "Temperature fall of the block (°C)"
-                },
-                {
-                  "point": "m₂",
-                  "label": "Mass of the water (kg)"
-                },
-                {
-                  "point": "Δθ₂",
-                  "label": "Temperature rise of the water (°C)"
-                }
-              ],
-              "where": [
-                "c₁ and c₂ are the specific heat capacities of the block and the water, in J/kg °C."
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Heat the block.",
-                  "text": "Leave it in boiling water until it reaches the temperature of the water. Measure that temperature with a thermometer."
-                },
-                {
-                  "lead": "Measure the cold water.",
-                  "text": "Find the masses of the water and the block with a balance. Measure the starting temperature of the water."
-                },
-                {
-                  "lead": "Transfer the block.",
-                  "text": "Move it into the cold water and stir the water."
-                },
-                {
-                  "lead": "Record the highest temperature.",
-                  "text": "Subtract to find the temperature rise of the water and the temperature fall of the block."
-                },
-                {
-                  "lead": "Calculate.",
-                  "text": "Find the energy gained by the water, then divide it by the mass of the block × its temperature fall to find c₁."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Cover or insulate the beaker, and transfer the block quickly.",
-                "Use a larger block or less water, so the temperature rise is larger and easier to measure."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Practical: melting crushed ice",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Put crushed ice and a thermometer in a beaker. Stand the beaker in a water bath heated by a Bunsen burner, and stir the ice. An electric heater can be used instead.",
-                "Read the temperature at regular time intervals with a stopwatch, then plot the temperature-time graph.",
-                "Do not touch the heater while it is switched on, and use a low-voltage supply, not the mains.",
-                "Use gloves or a cloth to handle the hot beaker or heater, to prevent burns."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "The volume or the weight of the water is accepted for the mass. \"Amount\" of water gets no credit."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 2.2.2.4S"],
+      "spec_codes": [
+        "CAIE 2.2.2.4S"
+      ],
       "worked_example": {
         "exemplar_id": "d1d9c418-e35c-405a-b196-5105a02b3f07",
         "source": "CAMBRIDGE nov 2024, Paper 41, Q4(a)",
-        "question": "Describe an experiment to determine the specific heat capacity of aluminium. You may draw a diagram. Include in your answer the measurements made and any equations needed.",
+        "question": "**Describe an experiment to determine the specific heat capacity of aluminium.** You may draw a diagram.\n\nInclude in your answer:\n\n• the measurements made\n• any equations needed.",
         "marks": 4,
-        "answer_points": [
-          "Heat an aluminium block with an electric heater, so that a measurable amount of thermal energy transfers to it",
-          "Find the energy transferred using E = Pt or E = IVt",
-          "Measure the mass of the block, the time of heating, and the initial and final temperatures",
-          "Use c = E / (mΔθ)"
+        "think": [
+          "Pick one method and say how energy gets into the aluminium.",
+          "Say how you find that energy.",
+          "List what you measure, then give the equation for c."
         ],
-        "tip": "Other workable methods score too, such as heating the block and placing it in a known mass of water."
+        "answer_points": [
+          "Heat an aluminium block with an electric heater, so a measurable amount of energy transfers to it.",
+          "Find the energy transferred using E = P × t or E = I × V × t.",
+          "Measure the mass of the block, the heating time, and the starting and final temperatures.",
+          "c = E ÷ (m × Δθ)."
+        ],
+        "tip": "Other workable methods score too, such as putting the hot block into a known mass of water."
       }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 5.14P", "IGCSE 5.11P"],
+      "spec_codes": [
+        "IGCSE 5.14P",
+        "IGCSE 5.11P"
+      ],
       "worked_example": {
         "exemplar_id": "d167fe96-4fb1-470a-a44f-563985cb558e",
         "source": "EDEXCEL jan 2023, Paper 2 (PR), Q6(a)",
-        "question": "A student does an investigation to find the specific heat capacity of water. The equipment is a 50 W heater, a power supply, a beaker, water, a thermometer, a stopwatch, connecting leads and a balance. Describe an investigation the student could use to find the specific heat capacity of water.",
+        "question": "A student does an investigation to find the specific heat capacity of water.\n\nThis is the list of equipment they use:\n\n• heater with a power output of 50 W\n• power supply\n• beaker\n• water\n• thermometer\n• stopwatch\n• connecting leads\n• balance\n\n**Describe an investigation the student could use to find the specific heat capacity of water.** You may draw a diagram to help your answer.",
         "marks": 5,
-        "answer_points": [
-          "Measure the mass of the water, by finding the difference between the empty beaker and the beaker with water",
-          "Measure the temperature increase (initial and final temperatures)",
-          "Measure the time taken",
-          "Allow the temperature to rise to its maximum after the heater is switched off",
-          "Calculate the energy using E = P × t, then use E = m × c × Δθ to find c"
+        "think": [
+          "There is no joulemeter, so the energy comes from the power and a time.",
+          "Mass by difference, using the balance and the beaker.",
+          "Start and highest temperatures, then the equation."
         ],
-        "tip": "Any five of these ideas score the marks. Plotting a temperature–time graph and using its gradient also scores."
+        "answer_points": [
+          "Measure the mass of the water: the difference between the empty beaker and the beaker with water.",
+          "Measure the starting and final temperatures to find the temperature increase.",
+          "Measure the time the heater is on.",
+          "After switching off, let the temperature rise to its highest.",
+          "Calculate the energy with E = P × t, then use E = m × c × Δθ to find c.",
+          "(Or: plot a temperature–time graph and use c = P ÷ (m × gradient).)"
+        ],
+        "tip": "Any five of these ideas score the marks."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "60e73727-82bc-489c-9aec-4905102a2a7b",
       "920d5b82-0da1-4056-ae3e-efd5805bc95c",
@@ -418,15 +909,8 @@
       "5ee45f15-242d-4d70-8dd5-b765388066b7"
     ],
     "exemplar_ids": [
-      "dbd1e4dc-1a5d-4ed7-b295-7af4257159e4",
-      "aa960a5e-73a8-4ecb-8ed6-40aa86d57936",
-      "ed4cbc64-280a-44ed-89f2-74336013d93e",
       "6c40393e-c65b-4f3b-97e2-3cdb0098d6f4",
-      "decffb6f-ca1b-4619-af91-8fcaab0d93a6",
       "0b09aa94-5d67-4ead-aa95-a2b7b643fdc3",
-      "cd9d0dc4-2adb-4585-91b2-17cfb6f4e3e8",
-      "5005ce70-83df-4530-93c3-15dc9a641d36",
-      "b4253d6d-fbd4-4702-986a-28cd63a140d3",
       "d1d9c418-e35c-405a-b196-5105a02b3f07",
       "d167fe96-4fb1-470a-a44f-563985cb558e"
     ]

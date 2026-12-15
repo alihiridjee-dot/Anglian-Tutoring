@@ -3,59 +3,243 @@
   "concept_id": "phys-091",
   "subject": "physics",
   "title": "Red-shift and the expanding Universe",
-  "key_idea": "Light from most distant galaxies has a longer wavelength than expected. This is red-shift, and it shows the galaxies are moving away. The further away a galaxy is, the faster it moves, which is evidence that the Universe is expanding.",
+  "key_idea": "Light from almost all distant galaxies arrives with a longer wavelength than it had when it was given out. This red-shift shows they are moving away. The further away a galaxy is, the faster it moves, so the Universe is expanding.",
   "sections": [
     {
-      "heading": "The Doppler effect",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Stretched light"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Physics only, not needed for Combined Science) When a wave source moves relative to an observer, the observed wavelength and frequency change."
+          "text": "When astronomers look at light from distant galaxies, it is stretched to longer wavelengths. That one clue tells us the galaxies are moving away, and that the whole Universe is getting bigger."
         },
         {
-          "type": "list",
-          "items": [
-            "A source moving **towards** the observer: the observed wavelength decreases and the observed frequency increases.",
-            "A source moving **away** from the observer: the observed wavelength increases and the observed frequency decreases.",
-            "The effect happens for sound and for light."
+          "type": "analogy",
+          "text": "Draw dots on a balloon and blow it up. Every dot moves away from every other dot. A dot far from yours moves away faster than a near one, because there is more rubber stretching between them.",
+          "map": [
+            {
+              "emoji": "⚫",
+              "lead": "The dots",
+              "text": "are **galaxies**."
+            },
+            {
+              "emoji": "🎈",
+              "lead": "The rubber",
+              "text": "is **space** itself."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Blowing it up",
+              "text": "is the **Universe expanding**."
+            }
           ]
         },
-        {
-          "type": "key-points",
-          "items": [
-            "Relative motion changes the observed frequency and wavelength.",
-            "Towards: shorter wavelength, higher frequency. Away: longer wavelength, lower frequency."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Red-shift",
-      "blocks": [
         {
           "type": "paragraph",
-          "text": "Light from most distant galaxies has an increased wavelength when we observe it."
+          "text": "(Physics only) On a GCSE course, this whole note is Physics only. On other courses, it is for everyone."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Doppler effect",
+              "meaning": "The change in observed frequency and wavelength when a wave source moves relative to an observer."
+            },
+            {
               "term": "Red-shift",
-              "meaning": "The observed increase in the wavelength of light from a galaxy that is moving away."
+              "meaning": "An increase in the observed wavelength of light from a galaxy that is moving away."
+            },
+            {
+              "term": "Spectrum",
+              "meaning": "Light spread out into its wavelengths, from violet (short) to red (long)."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which of these is the Doppler effect?",
+          "options": [
+            "An echo coming back from a cliff",
+            "The pitch of a passing motorbike dropping",
+            "White light splitting into a rainbow"
+          ],
+          "answer": 1,
+          "right": "Right. The motorbike moves relative to you, so the frequency you hear changes.",
+          "wrong": "Not quite. Look for a wave source that is moving."
+        }
+      ]
+    },
+    {
+      "heading": "The Doppler effect",
+      "stop": {
+        "emoji": "🦆",
+        "word": "Moving sources"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains why a moving source changes the waves you receive. Picture a duck bobbing on a pond at a steady rate as it swims forwards."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Why the Doppler effect happens: the source moves between making one wavefront and the next, so wavefronts bunch up ahead of it and spread out behind it. The wave speed doesn't change, so the frequency does.",
+            "stops": [
+              {
+                "emoji": "🦆",
+                "label": "Source moves",
+                "word": "Between waves"
+              },
+              {
+                "emoji": "⏩",
+                "label": "Ahead",
+                "word": "Wavefronts bunch up"
+              },
+              {
+                "emoji": "⏪",
+                "label": "Behind",
+                "word": "Wavefronts spread out"
+              },
+              {
+                "emoji": "🎵",
+                "label": "Same speed",
+                "word": "So f changes"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            "The spectral lines are shifted towards the red end of the spectrum.",
-            "The further away the galaxy, the faster it is moving.",
-            "The further away the galaxy, the bigger the increase in wavelength."
+            {
+              "lead": "Steady source",
+              "text": "The duck makes wavefronts at a **constant frequency**. But it moves a little between making each one."
+            },
+            {
+              "lead": "Ahead of it",
+              "text": "Each new wavefront starts a bit closer to someone in front. The wavefronts arrive **closer together**, so the wavelength is **shorter**."
+            },
+            {
+              "lead": "Behind it",
+              "text": "Each new wavefront starts a bit further from someone behind. The wavefronts arrive **further apart**, so the wavelength is **longer**.",
+              "why": "The distance between wavefronts is the wavelength."
+            },
+            {
+              "lead": "Frequency follows",
+              "text": "The wave speed doesn't change. So a longer wavelength means a **lower frequency**, and a shorter one a higher frequency."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Wave equation",
+          "formula": "f = v ÷ λ",
+          "arrows": [
+            {
+              "point": "f",
+              "label": "Frequency (Hz)"
+            },
+            {
+              "point": "v",
+              "label": "Wave speed (m/s): stays the same"
+            },
+            {
+              "point": "λ",
+              "label": "Wavelength (m)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬅️",
+              "lead": "Source moving towards you:",
+              "text": "shorter wavelength, higher frequency. A sound is higher pitched."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "Source moving away:",
+              "text": "longer wavelength, lower frequency. A sound is lower pitched."
+            },
+            {
+              "emoji": "🌈",
+              "lead": "It works for every wave,",
+              "text": "sound and light included."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where are the duck's ripples closest together?",
+          "options": [
+            "Behind the duck",
+            "Beside the duck",
+            "In front of the duck"
+          ],
+          "answer": 2,
+          "right": "Yes. The duck catches up a little on each ripple it has just made in front of it.",
+          "wrong": "Not quite. Which way is the duck moving between ripples?"
+        }
+      ]
+    },
+    {
+      "heading": "Red-shift",
+      "stop": {
+        "emoji": "🔴",
+        "word": "Towards the red"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Galaxies give out light, so they show the Doppler effect too. This stop shows how astronomers spot it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧾",
+              "lead": "A barcode of lines:",
+              "text": "each element absorbs light at its own set of wavelengths. This leaves dark **spectral lines** in a star's spectrum, in a pattern that identifies the element."
+            },
+            {
+              "emoji": "🔬",
+              "lead": "Compare with Earth:",
+              "text": "astronomers measure the same element's lines in a lab on the Earth. That shows where the lines would be if the galaxy weren't moving."
+            },
+            {
+              "emoji": "🔴",
+              "lead": "Shifted to the red:",
+              "text": "in light from almost every distant galaxy, the lines are moved to **longer wavelengths**, towards the red end. This is **red-shift**."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "So the galaxy is moving away",
+              "text": "from us. The bigger the shift, the faster it is moving."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Pick a galaxy and see how its light changes."
+          "text": "Red-shift doesn't make the light red. Every wavelength is stretched, so the whole pattern of lines slides along towards the red end."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧮",
+              "lead": "Working out the speed:",
+              "text": "some courses also use the size of the shift to calculate a galaxy's speed. That calculation has its own note."
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -63,59 +247,91 @@
             "kind": "predictor",
             "alt": "Pick a galaxy to see how the observed wavelength and frequency of its light change.",
             "prompt": "Pick a galaxy",
-            "result_labels": ["Observed wavelength", "Observed frequency", "Shift in the spectrum"],
+            "result_labels": [
+              "Observed wavelength",
+              "Observed frequency",
+              "Spectral lines"
+            ],
             "options": [
               {
                 "label": "A galaxy moving towards the Earth",
-                "results": ["Decreased", "Increased", "Towards shorter wavelengths"],
+                "results": [
+                  "Decreased",
+                  "Increased",
+                  "Shifted towards the blue end"
+                ],
                 "explanation": "A source moving towards the observer has its waves squashed together."
               },
               {
                 "label": "A galaxy not moving relative to the Earth",
-                "results": ["Unchanged", "Unchanged", "None"],
-                "explanation": "With no relative motion there is no change."
+                "results": [
+                  "Unchanged",
+                  "Unchanged",
+                  "Where they are in the lab"
+                ],
+                "explanation": "With no relative motion there is no shift."
               },
               {
                 "label": "A nearby galaxy moving away",
-                "results": ["Increased a little", "Decreased a little", "Small red-shift"],
+                "results": [
+                  "Increased a little",
+                  "Decreased a little",
+                  "A small red-shift"
+                ],
                 "explanation": "A source moving away has its waves stretched."
               },
               {
-                "label": "A distant galaxy moving away",
-                "results": ["Increased more", "Decreased more", "Larger red-shift"],
-                "explanation": "The further away the galaxy, the faster it moves and the bigger the increase in wavelength."
-              },
-              {
-                "label": "A much more distant galaxy",
-                "results": ["Increased most", "Decreased most", "Largest red-shift"],
-                "explanation": "The most distant galaxies are moving away the fastest."
+                "label": "A very distant galaxy",
+                "results": [
+                  "Increased a lot",
+                  "Decreased a lot",
+                  "A large red-shift"
+                ],
+                "explanation": "The further away a galaxy is, the faster it moves away and the bigger the stretch."
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Red-shift is an increase in the observed wavelength of light from a receding galaxy.",
-            "More distant galaxies show a bigger red-shift because they move faster."
-          ]
+          "type": "quick-check",
+          "q": "Light from a galaxy is red-shifted. What has happened to the frequency we observe?",
+          "options": [
+            "It has decreased",
+            "It has increased",
+            "It hasn't changed"
+          ],
+          "answer": 0,
+          "right": "Right. A longer wavelength at the same speed means a lower frequency.",
+          "wrong": "Not quite. Use f = v ÷ λ. The wavelength got longer."
         }
       ]
     },
     {
-      "heading": "Evidence that the Universe is expanding",
+      "heading": "The Universe is expanding",
+      "stop": {
+        "emoji": "🎈",
+        "word": "Getting bigger"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The pattern of red-shift shows that space itself is expanding."
+          "text": "Red-shift on its own says one galaxy is moving away. The pattern across many galaxies says much more."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Almost all distant galaxies are red-shifted, so they are moving away from us.",
-            "More distant galaxies have a bigger red-shift, so they are moving faster.",
-            "So galaxies are getting further apart: the Universe is expanding.",
-            "Since 1998, observations of supernovae suggest distant galaxies are receding ever faster."
+            {
+              "lead": "Almost all are red-shifted",
+              "text": "So almost every distant galaxy is moving **away** from us."
+            },
+            {
+              "lead": "Further means bigger",
+              "text": "The **further away** a galaxy is, the **bigger its red-shift**, so the faster it is moving away."
+            },
+            {
+              "lead": "So space is stretching",
+              "text": "Galaxies are getting further apart in every direction. This is evidence that **space itself is expanding**."
+            }
           ]
         },
         {
@@ -142,191 +358,320 @@
                 {
                   "name": "galaxies",
                   "points": [
-                    [20, 350],
-                    [40, 900],
-                    [60, 1150],
-                    [80, 1700],
-                    [100, 1950],
-                    [120, 2500],
-                    [140, 2750],
-                    [160, 3300],
-                    [180, 3550]
+                    [
+                      20,
+                      350
+                    ],
+                    [
+                      40,
+                      900
+                    ],
+                    [
+                      60,
+                      1150
+                    ],
+                    [
+                      80,
+                      1700
+                    ],
+                    [
+                      100,
+                      1950
+                    ],
+                    [
+                      120,
+                      2500
+                    ],
+                    [
+                      140,
+                      2750
+                    ],
+                    [
+                      160,
+                      3300
+                    ],
+                    [
+                      180,
+                      3550
+                    ]
                   ]
                 }
               ],
               "lines": [
                 {
-                  "from": [0, 0],
-                  "to": [180, 3600]
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    180,
+                    3600
+                  ]
                 }
               ]
             }
           }
         },
         {
-          "type": "paragraph",
-          "text": "There is still much about the Universe that is not understood."
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Red-shift shows galaxies are moving",
+              "right": "Say they are moving **away**"
+            },
+            {
+              "wrong": "Further galaxies are bigger or brighter",
+              "right": "Further galaxies have a **bigger red-shift**, so move away **faster**"
+            }
+          ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Mark schemes credit three linked steps: red-shift means moving away, a more distant galaxy has a bigger red-shift, so it is moving faster."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the graph, the points lie close to a straight line through the origin. What does that show?",
+          "options": [
+            "All galaxies move at the same speed",
+            "A galaxy's speed goes up in step with its distance",
+            "Nearer galaxies move faster"
+          ],
+          "answer": 1,
+          "right": "Yes. Twice as far away means about twice as fast: speed is proportional to distance.",
+          "wrong": "Not quite. Follow the line: what happens to speed as distance grows?"
+        }
+      ]
+    },
+    {
+      "heading": "Back to the beginning",
+      "stop": {
+        "emoji": "💥",
+        "word": "Run it backwards"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the galaxies are moving apart now, they must have been closer together in the past. This stop follows that idea back."
+        },
+        {
+          "type": "list",
           "items": [
-            "Red-shift shows distant galaxies are moving away from us.",
-            "The speed increasing with distance is evidence that the Universe is expanding.",
-            "Red-shift also supports the Big Bang model, covered in the next note."
+            "Run the expansion backwards, and everything gets squeezed into a smaller and smaller space.",
+            "The **Big Bang theory** says the Universe began from a **very small region** that was **extremely hot and dense**, and has been expanding ever since.",
+            "So red-shift is evidence that the Universe is expanding, and it **supports the Big Bang theory**."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The next note covers the other evidence for the Big Bang, and the theory it replaced."
+        },
+        {
+          "type": "quick-check",
+          "q": "According to the Big Bang theory, what was the early Universe like?",
+          "options": [
+            "Very large and cold",
+            "Very small, extremely hot and dense",
+            "The same as today"
+          ],
+          "answer": 1,
+          "right": "Right. It began tiny, extremely hot and dense, then expanded.",
+          "wrong": "Not quite. Imagine running the expansion backwards."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is red-shift?",
-      "a": "An increase in the observed wavelength of light from a distant galaxy that is moving away.",
-      "marks": 1
+      "q": "Astronomers measure the spectrum of hydrogen in a lab on the Earth before studying a galaxy's light. Explain why.",
+      "a": "The lab spectrum shows where hydrogen's lines are when the source isn't moving. Comparing the galaxy's lines with it shows whether they have shifted, and by how much.",
+      "marks": 2,
+      "points": [
+        "The lab shows the lines with **no motion**",
+        "Comparing shows whether, and how far, the galaxy's lines have **shifted**"
+      ]
     },
     {
-      "q": "A galaxy is moving towards the Earth. Describe how the wavelength and frequency of its light seem to change.",
-      "a": "The wavelength seems to decrease and the frequency seems to increase.",
-      "marks": 2
+      "q": "A student says: \"Red-shift means the light from a galaxy has turned red.\" Explain what is wrong with this.",
+      "a": "The light doesn't turn red. Every wavelength is stretched, so the pattern of spectral lines moves towards the red (longer wavelength) end of the spectrum.",
+      "marks": 2,
+      "points": [
+        "The light doesn't turn red: **every wavelength is stretched**",
+        "The **spectral lines** move towards longer wavelengths"
+      ]
     },
     {
-      "q": "Explain how red-shift shows that the Universe is expanding.",
-      "a": "Light from almost all distant galaxies is red-shifted, so the galaxies are moving away. More distant galaxies have a bigger red-shift, so they move faster. So the galaxies are getting further apart.",
-      "marks": 3
+      "q": "A police car's siren gives out sound of frequency 680 Hz. Sound travels at 340 m/s. Behind the moving car, the sound waves arrive 0.55 m apart. Calculate the frequency heard behind the car.",
+      "a": "f = v ÷ λ = 340 ÷ 0.55 = 618 Hz.",
+      "marks": 2,
+      "points": [
+        "f = 340 ÷ 0.55",
+        "**618 Hz**"
+      ]
+    },
+    {
+      "q": "Use the graph of galaxy speed against distance in this note. A galaxy is moving away at 3000 km/s. Estimate its distance.",
+      "a": "About 150 million light-years, read from the line.",
+      "marks": 1,
+      "points": [
+        "About **150 million light-years** (140 to 160 million)"
+      ]
+    },
+    {
+      "q": "Explain why the sound waves from a source moving away from you have a longer wavelength than those it gives out.",
+      "a": "The source moves away between giving out one wavefront and the next. So each wavefront starts further from you, and they arrive further apart. The distance between wavefronts is the wavelength.",
+      "marks": 2,
+      "points": [
+        "The source **moves away** between wavefronts",
+        "So the wavefronts arrive **further apart**: a longer wavelength"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.8.2"],
-      "extra": [
-        {
-          "heading": "Other ideas",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You also need to know that dark mass and dark energy are not yet understood."
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Scientists build theories from observations. A theory is changed when new observations or data do not fit it, but these should first be **peer reviewed**.",
-                "In peer review, other scientists check the work. It checks the observations are correct and detects mistakes, false claims or bias."
-              ]
-            }
-          ]
-        }
+      "spec_codes": [
+        "AQA 4.8.2"
       ],
       "worked_example": {
         "exemplar_id": "3896815f-0a62-4be9-98bb-9e1701b86432",
         "source": "AQA jun 2019, Paper 2 (H), Q05.8",
         "marks": 2,
-        "question": "The Andromeda galaxy is moving towards the Earth.\n\nDescribe how the wavelength and frequency of the light from Andromeda seem to have changed when viewed from the Earth.",
+        "question": "The Andromeda galaxy is moving towards the Earth.\n\n**Describe how the wavelength and frequency of the light from Andromeda seem to have changed when viewed from the Earth.**",
+        "think": [
+          "This galaxy is moving towards us, not away.",
+          "Towards means the wavefronts bunch up: what happens to the wavelength?",
+          "The speed of light is fixed, so the frequency changes the other way."
+        ],
         "answer_points": [
           "The wavelength seems to have decreased.",
           "The frequency seems to have increased."
         ],
-        "tip": "One mark for each. A galaxy moving towards us has the opposite change to a red-shifted galaxy."
-      }
+        "tip": "Each change earns its own mark, so state both the wavelength and the frequency."
+      },
+      "extra": [
+        {
+          "heading": "How the theory grew",
+          "stop": {
+            "emoji": "🔭",
+            "word": "Evidence first"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks how scientists reached the Big Bang theory, and what is still unknown."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "👀",
+                  "lead": "Observations first.",
+                  "text": "Scientists measured red-shifts and distances of many galaxies, then looked for a theory that explains them all."
+                },
+                {
+                  "emoji": "🔄",
+                  "lead": "Theories change",
+                  "text": "when new observations don't fit them."
+                },
+                {
+                  "emoji": "⏩",
+                  "lead": "Since 1998:",
+                  "text": "observations of supernovae suggest that distant galaxies are moving away **ever faster**."
+                },
+                {
+                  "emoji": "❓",
+                  "lead": "Still not understood:",
+                  "text": "**dark mass** and **dark energy**. There is much about the Universe we don't yet understand."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Since 1998, what have observations of supernovae suggested about distant galaxies?",
+              "options": [
+                "They are slowing down",
+                "They are moving away ever faster",
+                "They have stopped moving"
+              ],
+              "answer": 1,
+              "right": "Right. The expansion seems to be speeding up.",
+              "wrong": "Not quite. Think about what dark energy is used to explain."
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "spec_codes": ["EDEX 7.11P", "EDEX 7.12P", "EDEX 7.13P", "EDEX 7.14P"],
+      "spec_codes": [
+        "EDEX 7.11P",
+        "EDEX 7.12P",
+        "EDEX 7.13P",
+        "EDEX 7.14P"
+      ],
       "worked_example": {
         "exemplar_id": "3195f79b-2b51-4230-b3ad-429537fc4cb0",
         "source": "EDEXCEL jun 2024, Paper 1 (H), Q1(c)(ii)",
         "marks": 3,
-        "question": "Scientists have discovered that light from almost all distant galaxies has spectral lines shifted towards the red end of the spectrum.\n\nExplain how red shift in light, received from galaxies at different distances from the Earth, supports the idea that the Universe is expanding.",
+        "question": "Scientists have discovered that light from almost all distant galaxies has spectral lines shifted towards the red end of the spectrum.\n\n**Explain how red shift in light, received from galaxies at different distances from the Earth, supports the idea that the Universe is expanding.**",
+        "think": [
+          "What does red shift say about a galaxy's motion?",
+          "How does the red shift change with distance?",
+          "What does that mean for the speed of more distant galaxies?"
+        ],
         "answer_points": [
           "Red shift means the galaxies must be moving away from the Earth.",
           "More distant galaxies have a bigger red shift.",
-          "More distant galaxies are moving faster."
+          "So more distant galaxies are moving faster."
         ],
-        "tip": "One mark for each linked point. 'Galaxies getting further apart' is also credited."
+        "tip": "\"Galaxies are getting further apart\" is also credited, and the reverse argument for nearer galaxies is accepted."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR P8.3a"],
-      "extra": [
-        {
-          "heading": "Models",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A Doppler ball can be used to model changes in frequency and wavelength. An inflating balloon with marks on it can model galaxies moving apart."
-            }
-          ]
-        }
+      "spec_codes": [
+        "OCR P8.3a"
       ],
       "worked_example": {
         "exemplar_id": "308ea677-53aa-4ffc-b07f-4908d8af3c55",
         "source": "OCR jun 2023, Paper 4, Q19(b)",
         "marks": 4,
-        "question": "Line spectra give astronomers information about the motion of distant galaxies.\n\nThe wavelength of a line in the spectrum of hydrogen is 656 nm when observed in a laboratory on the Earth.\nThe same line observed from galaxy A has a wavelength of 712 nm.\nThe same line observed from galaxy B has a wavelength of 739 nm.\n\nExplain how this data can be used to compare the motion of galaxy A with galaxy B.",
+        "question": "Line spectra give astronomers information about the motion of distant galaxies.\n\nThe wavelength of a line in the spectrum of hydrogen is 656 nm when observed in a laboratory on the Earth. The same line observed from galaxy A has a wavelength of 712 nm. The same line observed from galaxy B has a wavelength of 739 nm.\n\n**Explain how this data can be used to compare the motion of galaxy A with galaxy B.**",
+        "think": [
+          "Compare each galaxy's line with the lab value: longer or shorter?",
+          "Which galaxy's line has moved further?",
+          "Link a bigger red-shift to distance and speed."
+        ],
         "answer_points": [
-          "Both lines show redshift.",
-          "The redshift for galaxy B is greater than for galaxy A.",
-          "Redshift means the galaxies are moving away from the Earth.",
+          "Both lines show red-shift.",
+          "The red-shift for galaxy B is greater than for galaxy A.",
+          "Red-shift means the galaxies are moving away from the Earth.",
           "Galaxy B is further away from the Earth than galaxy A.",
           "Galaxy B is moving faster than galaxy A.",
           "Galaxy B is moving away from galaxy A."
         ],
-        "tip": "Any four points score. Do not say that one galaxy is moving towards the Earth."
+        "tip": "Any four points score. Saying either galaxy is moving towards the Earth is not accepted."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 6.2.3.2", "CAIE 6.2.3.3", "CAIE 6.2.3.4", "CAIE 6.2.3.7S"],
+      "spec_codes": [
+        "CAIE 6.2.3.2",
+        "CAIE 6.2.3.3",
+        "CAIE 6.2.3.4",
+        "CAIE 6.2.3.7S"
+      ],
       "worked_example": {
         "exemplar_id": "0f8a59ae-b385-4887-8553-a58580ae7844",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q10(c)(i)",
-        "question": "Light from a distant galaxy is redshifted.\nExplain what is meant by redshift.",
+        "question": "Light from a distant galaxy is redshifted.\n\n**Explain what is meant by redshift.**",
         "marks": 2,
+        "think": [
+          "What happens to the wavelength of the light we observe?",
+          "What must the galaxy be doing for that to happen?"
+        ],
         "answer_points": [
-          "The wavelength of the light from distant galaxies increases.",
-          "It occurs when the galaxies are moving away from the Earth."
+          "The wavelength of the light from the galaxy increases.",
+          "It happens when the galaxy is moving away from the Earth."
         ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Light from distant galaxies is red-shifted when compared with light from the same source on the Earth.",
-                "Red-shift in the light from distant galaxies is evidence that the Universe is expanding. It supports the Big Bang theory.",
-                "(Supplement) The speed at which a galaxy moves away from the Earth can be found from the change in wavelength of its starlight."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Speed of a receding galaxy",
-              "formula": "Δλ ÷ λ₀ = v ÷ c",
-              "arrows": [
-                {
-                  "point": "Δλ",
-                  "label": "Change in wavelength: observed − Earth (m)"
-                },
-                {
-                  "point": "λ₀",
-                  "label": "Wavelength measured on Earth (m)"
-                },
-                {
-                  "point": "v",
-                  "label": "Galaxy's speed away from Earth (m/s)"
-                },
-                {
-                  "point": "c",
-                  "label": "Speed of light, 3.0 × 10⁸ m/s"
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      }
     },
     "edexcel_igcse": {
       "spec_codes": [
@@ -341,74 +686,29 @@
       "worked_example": {
         "exemplar_id": "91dcc1fb-4fca-466e-9e8f-6bf174cd228d",
         "source": "EDEXCEL jan 2021, Paper 1 (PR), Q9",
-        "question": "Two students hold a piece of string with a box attached. The box has a buzzer inside and can move along the string. The buzzer emits a loud sound of constant frequency.\nThe box moves away from student A at a constant speed.\nExplain why the sound heard by student A has a different frequency to the sound emitted by the buzzer.",
+        "question": "Two students hold a piece of string with a box attached. The box has a buzzer inside and can move along the string.\n\nThe buzzer in the box emits a loud sound of constant frequency. The box moves away from student A at a constant speed.\n\n**Explain why the sound heard by student A has a different frequency to the sound emitted by the buzzer.**",
         "marks": 5,
+        "think": [
+          "Name the effect.",
+          "The buzzer moves away between wavefronts: how far apart do they arrive?",
+          "The speed of sound is fixed, so use v = f × λ to link wavelength and frequency."
+        ],
         "answer_points": [
           "This is the Doppler effect.",
-          "The wavefronts are emitted at a constant frequency by the buzzer.",
-          "The wavefronts arrive at student A further apart than when they were emitted.",
-          "The distance between wavefronts is the wavelength, so the wavelength increases.",
-          "Wave speed = frequency × wavelength, and the speed of the waves is constant.",
-          "So as the wavelength has increased, the frequency must decrease, which is heard as a lower pitch."
+          "The buzzer gives out wavefronts at a constant frequency.",
+          "The wavefronts reach student A further apart than when they were given out.",
+          "The distance between wavefronts is the wavelength, so the wavelength has increased.",
+          "Speed = frequency × wavelength, and the speed of the waves is constant.",
+          "So the frequency must decrease, heard as a lower pitch."
         ],
-        "tip": "Link wavelength and frequency through the constant wave speed."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Why the Doppler effect happens"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A source emits wavefronts at a constant frequency.",
-                "If the source moves away, each wavefront starts further away than the last. The wavefronts reach the observer further apart, so the wavelength is longer.",
-                "The wave speed is constant, so a longer wavelength means a lower frequency.",
-                "If the source moves towards the observer, the wavefronts are closer together. The wavelength is shorter and the frequency is higher."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Calculating the speed of a galaxy"
-            },
-            {
-              "type": "equation",
-              "label": "Speed of a receding galaxy",
-              "formula": "(λ − λ₀) ÷ λ₀ = Δλ ÷ λ₀ = v ÷ c",
-              "arrows": [
-                {
-                  "point": "λ",
-                  "in": "(λ −",
-                  "label": "Observed wavelength (m)"
-                },
-                {
-                  "point": "λ₀",
-                  "in": "(λ − λ₀)",
-                  "label": "Reference wavelength, measured on Earth (m)"
-                },
-                {
-                  "point": "v",
-                  "label": "Velocity of the galaxy (m/s)"
-                },
-                {
-                  "point": "c",
-                  "label": "Speed of light, 3.0 × 10⁸ m/s"
-                }
-              ],
-              "where": ["Δλ is the change in wavelength, in metres, m."]
-            }
-          ]
-        }
-      ]
+        "tip": "Any five points score. Link the longer wavelength to the lower frequency through the constant wave speed."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "21f6736b-e06e-41f3-af75-a4fa4aed6497",
       "fbe119bc-813c-44b3-aff7-e8b90622bf0f",
@@ -422,8 +722,6 @@
       "308ea677-53aa-4ffc-b07f-4908d8af3c55",
       "0f8a59ae-b385-4887-8553-a58580ae7844",
       "91dcc1fb-4fca-466e-9e8f-6bf174cd228d"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

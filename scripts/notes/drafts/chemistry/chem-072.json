@@ -3,27 +3,81 @@
   "concept_id": "chem-072",
   "subject": "chemistry",
   "title": "Reversible reactions and dynamic equilibrium",
-  "key_idea": "In a **reversible reaction** the products can react to make the original reactants. If it is exothermic in one direction it is endothermic in the other, with the same energy change. In a closed system it reaches **dynamic equilibrium** when the forward and reverse rates are equal.",
+  "key_idea": "In a **reversible reaction** the products can react to make the reactants again, shown by ⇌. In a closed system it reaches **dynamic equilibrium**: both reactions keep going at the same rate, so the amounts stay constant.",
   "sections": [
     {
-      "heading": "Reversible reactions",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Both ways"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most reactions go one way. In a reversible reaction the products can react to make the reactants again."
+          "text": "Most reactions only go one way. Some can also run backwards. This topic is about those reactions, and the balance they can reach."
+        },
+        {
+          "type": "analogy",
+          "text": "A shop has two floors joined by an up escalator and a down escalator. People ride both all day. Once as many go up each minute as come down, the number on each floor stops changing, even though everyone keeps moving.",
+          "map": [
+            {
+              "emoji": "⬆️",
+              "lead": "The up escalator",
+              "text": "is the **forward reaction**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "The down escalator",
+              "text": "is the **reverse reaction**."
+            },
+            {
+              "emoji": "🧍",
+              "lead": "The crowd on each floor",
+              "text": "is the amount of reactants and products. It stays the same once both escalators carry people at the **same rate**."
+            }
+          ]
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Reversible reaction",
-              "meaning": "A reaction in which the products can react to produce the original reactants."
+              "meaning": "A reaction where the products can react to make the original reactants."
             },
             {
-              "term": "⇌",
-              "meaning": "The symbol for a reversible reaction. It has arrows in both directions."
+              "term": "Forward reaction",
+              "meaning": "Reactants turning into products: left to right."
+            },
+            {
+              "term": "Reverse reaction",
+              "meaning": "Products turning back into reactants: right to left."
             }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the escalator picture, what stands for the reverse reaction?",
+          "options": [
+            "The down escalator",
+            "The up escalator",
+            "The people"
+          ],
+          "answer": 0,
+          "right": "Right. It carries things back the other way.",
+          "wrong": "Not quite. Which one goes back the way the other came?"
+        }
+      ]
+    },
+    {
+      "heading": "Writing a reversible reaction",
+      "stop": {
+        "emoji": "🔄",
+        "word": "The two-way arrow"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how a reversible reaction is written, and how you can push it one way or the other."
         },
         {
           "type": "equation",
@@ -31,25 +85,80 @@
           "formula": "A + B ⇌ C + D",
           "arrows": [
             {
+              "point": "⇌",
+              "label": "Two-way arrow: reversible"
+            },
+            {
               "point": "A + B",
-              "label": "Made by the reverse reaction"
+              "label": "Reactants"
             },
             {
               "point": "C + D",
-              "label": "Made by the forward reaction"
+              "label": "Products"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The direction of a reversible reaction can be changed by changing the conditions.",
-            "Heating and adding water are two ways to change the direction of the copper sulfate reaction below."
+            {
+              "emoji": "➡️",
+              "lead": "Forwards:",
+              "text": "A and B react to make C and D."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Backwards:",
+              "text": "C and D react to make A and B again."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Change the conditions",
+              "text": "to change the **direction**. Heating, cooling or adding water are common ways."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In A + B ⇌ C + D, what does the reverse reaction make?",
+          "options": [
+            "A and B",
+            "C and D",
+            "All four substances"
+          ],
+          "answer": 0,
+          "right": "Yes. The reverse reaction runs right to left, so C and D react to make A and B again.",
+          "wrong": "Not quite. Which way along the arrow does the reverse reaction run?"
+        }
+      ]
+    },
+    {
+      "heading": "Two reactions you can reverse",
+      "stop": {
+        "emoji": "💧",
+        "word": "Blue to white"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the two examples you need. In both, heating pushes the reaction one way."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Hydrated",
+              "meaning": "Chemically combined with water."
+            },
+            {
+              "term": "Anhydrous",
+              "meaning": "Containing no water."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Example: hydrated copper sulfate"
+          "text": "Copper sulfate"
         },
         {
           "type": "equation",
@@ -58,81 +167,167 @@
           "arrows": [
             {
               "point": "CuSO₄·5H₂O",
-              "label": "Hydrated copper sulfate: blue solid"
+              "label": "Hydrated: blue solid"
             },
             {
               "point": "CuSO₄",
               "in": "⇌ CuSO₄",
-              "label": "Anhydrous copper sulfate: white solid"
+              "label": "Anhydrous: white solid"
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Direction", "What you do", "What you see", "Energy"],
-          "rows": [
-            [
-              "Forward",
-              "Heat the blue crystals",
-              "The solid turns white and steam (water vapour) is given off",
-              "Endothermic: energy is taken in"
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Heat the blue crystals.",
+              "text": "They turn **white** and steam is given off. This direction takes in energy (endothermic)."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Add water to the white powder.",
+              "text": "It turns **blue** again and gets hot. This direction gives out energy (exothermic)."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "A test for water:",
+              "text": "anhydrous copper sulfate turns from **white to blue** when water is added."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick what you do to copper sulfate or ammonium chloride to see the change.",
+            "prompt": "Pick what you do",
+            "result_labels": [
+              "What you see",
+              "Which way the reaction goes"
             ],
-            [
-              "Reverse",
-              "Add water to the white solid",
-              "The solid turns blue again",
-              "Exothermic: energy is released"
+            "options": [
+              {
+                "label": "Heat blue hydrated copper sulfate",
+                "results": [
+                  "Turns white; steam given off",
+                  "Forwards: water is driven off"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Before",
+                      "colour": "blue"
+                    },
+                    {
+                      "label": "After heating",
+                      "colour": "white"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Add water to white anhydrous copper sulfate",
+                "results": [
+                  "Turns blue; it gets hot",
+                  "Backwards: water rejoins"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Before",
+                      "colour": "white"
+                    },
+                    {
+                      "label": "After water",
+                      "colour": "blue"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Heat white ammonium chloride",
+                "results": [
+                  "Solid vanishes at the bottom, white solid forms near the cool top",
+                  "Forwards when hot, backwards when cool"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Hot bottom",
+                      "colour": "colourless"
+                    },
+                    {
+                      "label": "Cool top",
+                      "colour": "white"
+                    }
+                  ]
+                }
+              }
             ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Ammonium chloride"
+        },
+        {
+          "type": "equation",
+          "label": "Heating ammonium chloride",
+          "formula": "NH₄Cl ⇌ NH₃ + HCl",
+          "arrows": [
+            {
+              "point": "NH₄Cl",
+              "label": "Ammonium chloride: white solid"
+            },
+            {
+              "point": "NH₃ + HCl",
+              "label": "Ammonia + hydrogen chloride: gases"
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Adding water to white anhydrous copper sulfate is a test for water. The colour changes from white to blue.",
-            "When a hydrated solid is heated in an open tube, the mass decreases. Water vapour is made and escapes from the tube.",
-            "Hydrated cobalt chloride also loses water when heated. Its mass falls because water vapour escapes."
+            {
+              "emoji": "🔥",
+              "lead": "Heat it:",
+              "text": "it breaks down into **ammonia** and **hydrogen chloride** gases."
+            },
+            {
+              "emoji": "❄️",
+              "lead": "Cool the gases:",
+              "text": "they react to make white ammonium chloride again."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A reversible reaction can go in both directions, shown by ⇌.",
-            "Changing the conditions changes the direction.",
-            "Hydrated copper sulfate (blue) and anhydrous copper sulfate (white) is the standard example."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Energy changes in reversible reactions",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The energy change in the two directions is linked."
-        },
-        {
-          "type": "list",
-          "items": [
-            "If the reaction is **exothermic** in one direction, it is **endothermic** in the opposite direction.",
-            "The **same amount of energy** is transferred in each direction.",
-            "In the copper sulfate example, the energy taken in on heating equals the energy released when water is added."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Exothermic one way means endothermic the other way.",
-            "The amount of energy is the same in both directions."
-          ]
+          "type": "quick-check",
+          "q": "A white powder turns blue when a liquid is dropped on it. What does this show?",
+          "options": [
+            "The liquid contains water",
+            "The liquid is an acid",
+            "The powder has been heated"
+          ],
+          "answer": 0,
+          "right": "Right. That is the anhydrous copper sulfate test for water.",
+          "wrong": "Not quite. Which change turns white copper sulfate blue?"
         }
       ]
     },
     {
       "heading": "Dynamic equilibrium",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Equal rates"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a closed system a reversible reaction reaches a balance. This balance is called equilibrium."
+          "text": "This stop explains the balance a reversible reaction reaches when nothing can escape."
         },
         {
           "type": "definitions",
@@ -142,23 +337,26 @@
               "meaning": "Apparatus that stops reactants and products escaping, such as a sealed flask."
             },
             {
-              "term": "Equilibrium",
-              "meaning": "The state reached when the forward and reverse reactions occur at exactly the same rate."
-            },
-            {
-              "term": "Dynamic",
-              "meaning": "Both the forward and reverse reactions are still happening."
+              "term": "Dynamic equilibrium",
+              "meaning": "Forward and reverse reactions run at the same rate, so amounts don't change."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A closed system is needed. If a product escapes, equilibrium cannot be reached.",
-            "At equilibrium the **rates** of the forward and reverse reactions are equal.",
-            "The **concentrations** of reactants and products stay constant. They are not necessarily equal.",
-            "The reactions have not stopped. They carry on at the same rate in both directions."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps by which a reversible reaction reaches equilibrium in order.",
+            "prompt": "Put the steps to equilibrium in order",
+            "steps": [
+              "The reactants are mixed in a closed system",
+              "The forward reaction is fastest and there is no reverse reaction yet",
+              "Products form and the reverse reaction starts",
+              "The forward rate falls and the reverse rate rises",
+              "The forward and reverse rates become equal",
+              "The concentrations stay constant: dynamic equilibrium"
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -167,9 +365,17 @@
             "alt": "A graph of the rate of the forward and reverse reactions against time. The forward rate starts high and falls. The reverse rate starts at zero and rises. They meet and stay level at equilibrium.",
             "x": {
               "label": "Time",
+              "unit": "min",
               "min": 0,
-              "max": 100,
-              "ticks": [0, 20, 40, 60, 80, 100]
+              "max": 10,
+              "ticks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10
+              ]
             },
             "y": {
               "label": "Rate of reaction"
@@ -178,34 +384,103 @@
               {
                 "name": "Forward reaction",
                 "points": [
-                  [0, 0.9],
-                  [10, 0.7],
-                  [20, 0.6],
-                  [40, 0.5],
-                  [60, 0.45],
-                  [100, 0.45]
+                  [
+                    0,
+                    0.9
+                  ],
+                  [
+                    1,
+                    0.7
+                  ],
+                  [
+                    2,
+                    0.6
+                  ],
+                  [
+                    3,
+                    0.52
+                  ],
+                  [
+                    4,
+                    0.47
+                  ],
+                  [
+                    5,
+                    0.45
+                  ],
+                  [
+                    10,
+                    0.45
+                  ]
                 ]
               },
               {
                 "name": "Reverse reaction",
                 "points": [
-                  [0, 0],
-                  [10, 0.2],
-                  [20, 0.3],
-                  [40, 0.4],
-                  [60, 0.45],
-                  [100, 0.45]
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0.2
+                  ],
+                  [
+                    2,
+                    0.3
+                  ],
+                  [
+                    3,
+                    0.38
+                  ],
+                  [
+                    4,
+                    0.43
+                  ],
+                  [
+                    5,
+                    0.45
+                  ],
+                  [
+                    10,
+                    0.45
+                  ]
                 ]
               }
             ],
             "bands": [
               {
-                "from": 60,
-                "to": 100,
+                "from": 5,
+                "to": 10,
                 "label": "Equilibrium: rates equal"
               }
             ]
           }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔒",
+              "lead": "It needs a closed system.",
+              "text": "If a product escapes, the reverse reaction can't keep up."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "The rates are equal.",
+              "text": "The forward and reverse reactions go at **exactly the same rate**."
+            },
+            {
+              "emoji": "📏",
+              "lead": "The amounts stay constant.",
+              "text": "The **concentrations** of reactants and products **stop changing**. They are not usually equal to each other."
+            },
+            {
+              "emoji": "🏃",
+              "lead": "It is dynamic.",
+              "text": "Both reactions are **still happening**. Nothing has stopped."
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -232,30 +507,84 @@
                   "name": "reactant A",
                   "curve": true,
                   "points": [
-                    [0, 1.0],
-                    [1, 0.8],
-                    [2, 0.7],
-                    [3, 0.64],
-                    [4, 0.61],
-                    [5, 0.6],
-                    [6, 0.6],
-                    [8, 0.6],
-                    [10, 0.6]
+                    [
+                      0,
+                      1.0
+                    ],
+                    [
+                      1,
+                      0.8
+                    ],
+                    [
+                      2,
+                      0.7
+                    ],
+                    [
+                      3,
+                      0.64
+                    ],
+                    [
+                      4,
+                      0.61
+                    ],
+                    [
+                      5,
+                      0.6
+                    ],
+                    [
+                      6,
+                      0.6
+                    ],
+                    [
+                      8,
+                      0.6
+                    ],
+                    [
+                      10,
+                      0.6
+                    ]
                   ]
                 },
                 {
                   "name": "product C",
                   "curve": true,
                   "points": [
-                    [0, 0],
-                    [1, 0.2],
-                    [2, 0.3],
-                    [3, 0.36],
-                    [4, 0.39],
-                    [5, 0.4],
-                    [6, 0.4],
-                    [8, 0.4],
-                    [10, 0.4]
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0.2
+                    ],
+                    [
+                      2,
+                      0.3
+                    ],
+                    [
+                      3,
+                      0.36
+                    ],
+                    [
+                      4,
+                      0.39
+                    ],
+                    [
+                      5,
+                      0.4
+                    ],
+                    [
+                      6,
+                      0.4
+                    ],
+                    [
+                      8,
+                      0.4
+                    ],
+                    [
+                      10,
+                      0.4
+                    ]
                   ]
                 }
               ]
@@ -263,47 +592,77 @@
           }
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps by which a reversible reaction reaches equilibrium in order.",
-            "prompt": "Put the steps to equilibrium in order",
-            "steps": [
-              "The reactants are mixed in a closed system",
-              "The forward reaction is fastest and there is no reverse reaction yet",
-              "Products form and the reverse reaction starts",
-              "The forward rate falls and the reverse rate rises",
-              "The forward and reverse rates become equal",
-              "The concentrations stay constant: dynamic equilibrium"
-            ]
-          }
+          "type": "paragraph",
+          "text": "(Supplement) On one course, the two features of equilibrium are Supplement. Everyone else needs them too."
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Equilibrium needs a closed system.",
-            "At equilibrium the forward and reverse rates are equal and the concentrations do not change.",
-            "It is dynamic: both reactions carry on."
+            {
+              "wrong": "Saying the reaction has stopped at equilibrium.",
+              "right": "Both reactions **keep going**, at equal rates."
+            },
+            {
+              "wrong": "Saying the reactants and products are at equal concentrations.",
+              "right": "Their concentrations are **constant**, not equal."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write that the concentrations **stay constant** (or no longer change). Several mark schemes reject \"the concentrations are the same\" or \"equal\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the concentration graph, what is true from 5 minutes onwards?",
+          "options": [
+            "Both concentrations stay constant, at different values",
+            "Both reactions have stopped",
+            "The two concentrations are equal"
+          ],
+          "answer": 0,
+          "right": "Right. The lines are flat, but at 0.6 and 0.4 mol/dm³: constant, not equal.",
+          "wrong": "Not quite. Are the two flat lines at the same height?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What does the symbol ⇌ show?",
-      "a": "The reaction is reversible: the products can react to make the reactants again.",
-      "marks": 1
+      "q": "A student says that at equilibrium the reaction has stopped. Explain why the student is wrong.",
+      "a": "The forward and reverse reactions are both still happening. They go at the same rate, so the amounts don't change.",
+      "marks": 2,
+      "points": [
+        "Both reactions are **still happening** (dynamic)",
+        "At the **same rate**, so the amounts stay constant"
+      ]
     },
     {
-      "q": "Describe how a reversible reaction reaches equilibrium.",
-      "a": "It happens in a closed system, where reactants and products cannot escape. The forward and reverse reactions have the same rate.",
-      "marks": 2
+      "q": "A reversible reaction that makes a gas is done in an open beaker. Explain why it cannot reach equilibrium.",
+      "a": "The gas escapes, so the reverse reaction cannot happen at the same rate as the forward reaction. Equilibrium needs a closed system.",
+      "marks": 2,
+      "points": [
+        "The **gas escapes**, so the reverse reaction can't keep up",
+        "Equilibrium needs a **closed system**"
+      ]
     },
     {
-      "q": "The forward reaction in a reversible reaction is exothermic. State whether the reverse reaction is exothermic or endothermic, and compare the energy changes.",
-      "a": "The reverse reaction is endothermic. The same amount of energy is transferred in each direction.",
-      "marks": 2
+      "q": "White ammonium chloride is heated at the bottom of a test tube. Describe what you would see, and explain it.",
+      "a": "The solid disappears from the hot bottom and a white solid forms near the cool top. Heat breaks it into ammonia and hydrogen chloride; these react again where it is cooler.",
+      "marks": 3,
+      "points": [
+        "White solid **disappears** at the bottom and **reappears** near the cool top",
+        "Heating breaks it into **ammonia** and **hydrogen chloride**",
+        "**Cooling** makes the gases react to form ammonium chloride again"
+      ]
+    },
+    {
+      "q": "A mixture reaches equilibrium with 0.30 mol/dm³ of reactant and 0.50 mol/dm³ of product. Nothing is changed. What are the concentrations ten minutes later?",
+      "a": "Still 0.30 mol/dm³ of reactant and 0.50 mol/dm³ of product: at equilibrium they stay constant.",
+      "marks": 1,
+      "points": [
+        "**0.30** and **0.50 mol/dm³**: unchanged at equilibrium"
+      ]
     }
   ],
   "boards": {
@@ -317,110 +676,143 @@
         "AQA T 5.6.2.3"
       ],
       "worked_example": {
-        "exemplar_id": "f4d1c91a-24f8-4528-92d6-e0f8f2959fa7",
-        "source": "AQA jun 2022, Paper 2 (H), Q06.4",
-        "question": "The reversible reaction for the production of ammonia is:\n\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g)\n\nDescribe how a reversible chemical reaction is able to reach equilibrium.",
+        "exemplar_id": "25b3aa50-741c-42ea-acdc-df3505cbb959",
+        "source": "AQA jun 2023, Paper 2 (H), Q09.8",
+        "question": "This question is about reversible reactions.\n\nHydrochloric acid is added to an aqueous solution of copper compound A.\n\ncopper compound A (blue) + hydrochloric acid ⇌ copper compound B (yellow) + water\n\nThe concentrations of the substances in this reaction do not change at dynamic equilibrium.\n\n**Explain why.**",
         "marks": 2,
-        "answer_points": [
-          "The forward and reverse reactions have the same rate.",
-          "In apparatus which prevents the escape of reactants and products (a closed system)."
+        "think": [
+          "Two reactions are going on at once.",
+          "If each makes a substance as fast as the other uses it up, what happens to its amount?"
         ],
-        "tip": "One mark for each condition."
+        "answer_points": [
+          "The **forward and reverse reactions** are both taking place",
+          "At **exactly the same rate**"
+        ],
+        "tip": "Name both reactions for full marks. \"The reactions happen at the same rate\" alone gets one."
       },
       "extra": [
         {
-          "heading": "Another reversible reaction: ammonium chloride",
+          "heading": "Energy in both directions",
+          "stop": {
+            "emoji": "⚡",
+            "word": "Equal and opposite"
+          },
           "blocks": [
             {
-              "type": "equation",
-              "label": "Ammonium chloride",
-              "formula": "NH₄Cl ⇌ NH₃ + HCl",
-              "arrows": [
+              "type": "paragraph",
+              "text": "Your course also asks how the energy changes in the two directions compare."
+            },
+            {
+              "type": "rows",
+              "items": [
                 {
-                  "point": "NH₄Cl",
-                  "label": "Ammonium chloride"
+                  "emoji": "🔁",
+                  "lead": "Opposite:",
+                  "text": "if a reaction is **exothermic** one way, it is **endothermic** the other way."
                 },
                 {
-                  "point": "NH₃",
-                  "label": "Ammonia"
+                  "emoji": "🟰",
+                  "lead": "Equal:",
+                  "text": "the **same amount of energy** is transferred each way."
                 },
                 {
-                  "point": "HCl",
-                  "label": "Hydrogen chloride"
+                  "emoji": "📈",
+                  "lead": "In proportion:",
+                  "text": "react twice the mass, and twice the energy is transferred."
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "**Heating** makes the reaction go forwards. Ammonium chloride breaks down into ammonia and hydrogen chloride.",
-                "**Cooling** makes it go backwards. Ammonia and hydrogen chloride join to make ammonium chloride again.",
-                "The forward reaction takes in energy (endothermic). The backward reaction releases the same amount (exothermic)."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Energy and mass in a hydrated salt",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Heat a hydrated salt until its mass stops changing. Then the reaction is complete and no more water vapour is made.",
-                "The energy transferred is in proportion to the mass that reacts. Adding water back to the anhydrous salt that was made releases the same amount of energy."
+                "Heating 40.0 g of a hydrated salt takes in 10.0 kJ. How much energy for 6.00 g?",
+                "Energy = 6.00 × 10.0 ÷ 40.0 = **1.50 kJ** taken in",
+                "Add water back to the anhydrous salt made: **1.50 kJ** is given out"
               ]
             },
             {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Given.",
-                  "text": "Heating 238 g of hydrated cobalt chloride takes in 88.1 kJ. Find the energy taken in for 2.00 g."
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Practise scaling the energy taken in by the mass of hydrated salt heated.",
+                "question": "Heating 40.0 g of a hydrated salt takes in 10.0 kJ. How much energy is taken in when **{m} g** is heated?",
+                "variables": [
+                  {
+                    "id": "m",
+                    "min": 2,
+                    "max": 20,
+                    "step": 2
+                  }
+                ],
+                "answer": {
+                  "formula": "m * 10 / 40",
+                  "unit": "kJ",
+                  "decimals": 2
                 },
-                {
-                  "lead": "Scale.",
-                  "text": "Energy = 2.00 × 88.1 ÷ 238."
-                },
-                {
-                  "lead": "Answer.",
-                  "text": "0.740 kJ, to 3 significant figures."
-                }
-              ]
+                "working": [
+                  "Energy = mass heated × 10.0 ÷ 40.0",
+                  "= {m} × 10.0 ÷ 40.0 = **{answer} kJ**"
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "A reaction takes in 30 kJ going forwards. What happens going backwards?",
+              "options": [
+                "30 kJ is given out",
+                "30 kJ is taken in",
+                "No energy is transferred"
+              ],
+              "answer": 0,
+              "right": "Right. Same amount, opposite direction.",
+              "wrong": "Not quite. Endothermic one way means what the other way?"
             }
           ]
         }
       ]
     },
     "edexcel": {
-      "spec_codes": ["EDEX 4.13", "EDEX 4.14"],
+      "spec_codes": [
+        "EDEX 4.13",
+        "EDEX 4.14"
+      ],
       "worked_example": {
         "exemplar_id": "e8c7f52f-b860-4a2a-a8d5-4ca1e30251fd",
         "source": "EDEXCEL jun 2019, Paper 1 (H), Q6(a)",
-        "question": "Hydrated copper sulfate, CuSO₄·5H₂O, is a blue solid. Anhydrous copper sulfate, CuSO₄, is a white solid.\n\nHeat energy is needed to convert hydrated copper sulfate to anhydrous copper sulfate. This is a reversible reaction.\n\nCuSO₄·5H₂O ⇌ CuSO₄ + 5H₂O\n\nDevise an experiment to show that this is a reversible reaction.",
+        "question": "Hydrated copper sulfate, CuSO₄·5H₂O, is a blue solid. Anhydrous copper sulfate, CuSO₄, is a white solid.\n\nHeat energy is needed to convert hydrated copper sulfate to anhydrous copper sulfate. This is a reversible reaction.\n\nCuSO₄·5H₂O ⇌ CuSO₄ + 5H₂O\n\n**Devise an experiment to show that this is a reversible reaction.**",
         "marks": 4,
-        "answer_points": [
-          "Heat the hydrated crystals (solid).",
-          "The solid goes white, steam is seen, or water is produced.",
-          "Add water to the anhydrous solid (the water rejoins it).",
-          "The solid goes blue again, or heat is released."
+        "think": [
+          "Show the reaction going forwards first, and what you'd see.",
+          "Then make it go backwards, and say what you'd see then."
         ],
-        "tip": "The fourth mark does not depend on the third."
+        "answer_points": [
+          "**Heat** the hydrated crystals",
+          "The solid turns **white** (or steam is seen)",
+          "**Add water** to the anhydrous solid",
+          "It turns **blue** again (or heat is released)"
+        ],
+        "tip": "The last mark is for what you see. You can score it even if the step before it is missed."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR C5.3a", "OCR C5.3b"],
+      "spec_codes": [
+        "OCR C5.3a",
+        "OCR C5.3b"
+      ],
       "worked_example": {
-        "exemplar_id": "36f613f0-197d-41dd-a153-ccae8bd40eda",
-        "source": "OCR jun 2022, Paper 4, Q21(a)",
-        "question": "Hydrogen gas is made by the reaction between methane, CH₄, and steam. The reaction reaches a dynamic equilibrium.\n\nThis is the equation for the reaction.\n\nCH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g)\n\nState what is meant by a dynamic equilibrium.",
+        "exemplar_id": "46668d43-80e5-43bc-8fad-aec1370beb98",
+        "source": "OCR sample null, Paper 4, Q21(a)",
+        "question": "The reversible reaction between carbon dioxide and hydrogen makes methane and water.\n\ncarbon dioxide + hydrogen ⇌ methane + water\n\nIn a sealed container this reversible reaction forms a dynamic equilibrium.\n\n**What is meant by the term dynamic equilibrium?**\n\nRefer to both concentration and rate of reaction in your answer.",
         "marks": 2,
-        "answer_points": [
-          "Any two from:",
-          "The rates of the forward and backward reactions are equal (so it is an equilibrium).",
-          "The forward and backward reactions still happen (so it is dynamic).",
-          "The concentrations of the reactants and products do not change."
+        "think": [
+          "Rate: compare the forward and backward reactions.",
+          "Concentration: what happens to it over time?"
         ],
-        "tip": "Any two of the three statements score."
+        "answer_points": [
+          "The rate of the **forward reaction equals** the rate of the backward reaction",
+          "The **concentrations** of reactants and products **do not change**"
+        ],
+        "tip": "This scheme gives no mark for \"the concentrations are the same\". Say they don't change."
       }
     },
     "cambridge_igcse": {
@@ -433,61 +825,84 @@
         "CAIE 10.1.1"
       ],
       "worked_example": {
-        "exemplar_id": "d60be48f-96a6-4845-8b6d-74079ca1264b",
-        "source": "CAMBRIDGE jun 2024, Paper 43, Q4(a)",
-        "question": "Describe a reversible reaction at equilibrium in terms of:\n• the rate of the forward reaction and the rate of the reverse reaction\n• the concentration of reactants and products.",
+        "exemplar_id": "440c7b7d-2d0d-46a9-83bb-4c8d78b9c8dd",
+        "source": "CAMBRIDGE jun 2024, Paper 61, Q3(c)",
+        "question": "A solid F is heated in a boiling tube. The observations show that solid F is hydrated, and a liquid condenses at the top of the boiling tube.\n\n**Describe a chemical test to show that the condensation at the top of the boiling tube contains water.**\n\ntest ______\n\nresult ______",
         "marks": 2,
+        "think": [
+          "Which anhydrous solid changes colour with water?",
+          "Give the colour it starts and ends."
+        ],
         "answer_points": [
-          "The rates of the forward and reverse reactions are equal (M1)",
-          "The concentrations of reactants and products are no longer changing (M2)"
-        ]
+          "Test: add **anhydrous copper(II) sulfate**",
+          "Result: turns from white to **blue**",
+          "(Or: **anhydrous cobalt(II) chloride**, which turns from blue to **pink**)"
+        ],
+        "tip": "Say \"anhydrous\": it is the form with no water that changes colour."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Cobalt chloride and water of crystallisation",
+          "stop": {
+            "emoji": "🩷",
+            "word": "Blue to pink"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Water can be combined in a crystal, and removing or adding it is a reversible change."
+              "text": "Your course also asks for a second hydrated salt, and its test for water."
             },
             {
-              "type": "definitions",
-              "items": [
+              "type": "equation",
+              "label": "Hydrated cobalt(II) chloride",
+              "formula": "CoCl₂·6H₂O ⇌ CoCl₂ + 6H₂O",
+              "arrows": [
                 {
-                  "term": "Hydrated substance",
-                  "meaning": "A substance that is chemically combined with water."
+                  "point": "CoCl₂·6H₂O",
+                  "label": "Hydrated: pink"
                 },
                 {
-                  "term": "Anhydrous substance",
-                  "meaning": "A substance that contains no water."
+                  "point": "CoCl₂",
+                  "in": "⇌ CoCl₂",
+                  "label": "Anhydrous: blue"
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔥",
+                  "lead": "Heat the pink crystals:",
+                  "text": "water is driven off and they turn **blue**."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Add water to the blue solid:",
+                  "text": "it turns **pink** again."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "A test for water:",
+                  "text": "anhydrous cobalt(II) chloride turns from **blue to pink**."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) The water in hydrated crystals is called water of crystallisation. Examples are the 5H₂O in CuSO₄·5H₂O and the 6H₂O in CoCl₂·6H₂O."
+              "text": "(Supplement) The water in hydrated crystals is called **water of crystallisation**. It is the 5H₂O in CuSO₄·5H₂O and the 6H₂O in CoCl₂·6H₂O."
             },
             {
-              "type": "equation",
-              "formula": "CoCl₂·6H₂O ⇌ CoCl₂ + 6H₂O",
-              "label": "Hydrated cobalt(II) chloride"
-            },
-            {
-              "type": "table",
-              "columns": ["Compound", "Hydrated form", "Anhydrous form"],
-              "rows": [
-                ["Copper(II) sulfate", "CuSO₄·5H₂O, blue", "CuSO₄, white"],
-                ["Cobalt(II) chloride", "CoCl₂·6H₂O, pink", "CoCl₂, blue"]
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Heating the hydrated form drives off the water to give the anhydrous form.",
-                "Adding water to the anhydrous form gives the hydrated form again.",
-                "Test for water: anhydrous copper(II) sulfate turns from white to blue.",
-                "Test for water: anhydrous cobalt(II) chloride turns from blue to pink."
-              ]
+              "type": "quick-check",
+              "q": "Blue cobalt chloride paper is dipped in a liquid and turns pink. What does this show?",
+              "options": [
+                "The liquid contains water",
+                "The liquid is alkaline",
+                "The paper has been heated"
+              ],
+              "answer": 0,
+              "right": "Right. Water turns anhydrous cobalt chloride pink.",
+              "wrong": "Not quite. What turns the anhydrous form back into the hydrated form?"
             }
           ]
         }
@@ -503,41 +918,27 @@
         "IGCSE 1.31"
       ],
       "worked_example": {
-        "exemplar_id": "0e35ed3b-6f74-4189-9947-18d49662b293",
-        "source": "EDEXCEL jun 2019, Paper 2 (C), Q7(a)",
-        "question": "Dinitrogen tetraoxide, N₂O₄, is a colourless gas. Nitrogen dioxide, NO₂, is a brown gas.\n\nThe two gases can exist together in dynamic equilibrium according to the equation\n\nN₂O₄(g) ⇌ 2NO₂(g)\n\nExplain what is meant by the term dynamic equilibrium.",
+        "exemplar_id": "0ad6c9e5-d3c1-4311-9045-e8a66e70af1e",
+        "source": "EDEXCEL jun 2023, Paper 2 (CR), Q7(a)(i)",
+        "question": "Methanol is made by the reaction between hydrogen and carbon monoxide.\n\n2H₂(g) + CO(g) ⇌ CH₃OH(g)   ΔH = −119 kJ/mol\n\nA mixture of hydrogen and carbon monoxide is left until dynamic equilibrium is reached.\n\n**Give two characteristics of a reaction at dynamic equilibrium.**",
         "marks": 2,
-        "answer_points": [
-          "The reaction is taking place in both directions at the same time (M1)",
-          "at an equal rate (M2)"
+        "think": [
+          "One about the two reactions' rates.",
+          "One about what happens to the amounts."
         ],
-        "tip": "The concentrations of reactants and products staying constant is worth one mark. They are not the same as each other."
+        "answer_points": [
+          "The forward and reverse reactions occur at the **same rate**",
+          "So the **concentrations** of reactants and products **remain constant**"
+        ],
+        "tip": "This scheme rejects \"the concentrations are the same\". Write \"remain constant\"."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Ammonium chloride is a second example of a reversible reaction."
-            },
-            {
-              "type": "equation",
-              "formula": "NH₄Cl(s) ⇌ NH₃(g) + HCl(g)",
-              "label": "Heating ammonium chloride"
-            },
-            {
-              "type": "list",
-              "items": [
-                "When white ammonium chloride is heated, it decomposes into ammonia and hydrogen chloride gases.",
-                "On cooling, the two gases react to form white ammonium chloride again.",
-                "The solid re-forms on the cooler part of the tube."
-              ]
-            }
-          ]
-        },
-        {
           "heading": "Finding the water in a hydrated salt",
+          "stop": {
+            "emoji": "⚖️",
+            "word": "Heat and weigh"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -575,8 +976,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "383bb202-3f92-4e57-8ba9-5c8a08b48734",
       "c238a2f4-c8b0-41f5-afc7-5ff3461fa4f4",
@@ -601,13 +1004,11 @@
       "8124fc1d-c054-407d-8b2b-e57036c471bc"
     ],
     "exemplar_ids": [
-      "f4d1c91a-24f8-4528-92d6-e0f8f2959fa7",
+      "25b3aa50-741c-42ea-acdc-df3505cbb959",
       "e8c7f52f-b860-4a2a-a8d5-4ca1e30251fd",
-      "36f613f0-197d-41dd-a153-ccae8bd40eda",
-      "d60be48f-96a6-4845-8b6d-74079ca1264b",
-      "0e35ed3b-6f74-4189-9947-18d49662b293"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+      "46668d43-80e5-43bc-8fad-aec1370beb98",
+      "440c7b7d-2d0d-46a9-83bb-4c8d78b9c8dd",
+      "0ad6c9e5-d3c1-4311-9045-e8a66e70af1e"
+    ]
   }
 }

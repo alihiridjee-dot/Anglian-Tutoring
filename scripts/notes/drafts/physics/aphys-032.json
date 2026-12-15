@@ -3,32 +3,94 @@
   "concept_id": "aphys-032",
   "subject": "physics",
   "title": "Refraction and total internal reflection",
-  "key_idea": "Light changes speed and direction when it crosses a boundary: n = c / v and n₁ sin θ₁ = n₂ sin θ₂. Beyond the critical angle, where sin C = n₂ / n₁, light inside the denser material is totally internally reflected.",
+  "key_idea": "Light slows in a material with refractive index n = c ÷ v, and bends at a boundary so that n₁ sin θ₁ = n₂ sin θ₂. Inside the higher-index material, beyond the critical angle (sin C = n₂ ÷ n₁), all the light reflects back.",
   "sections": [
     {
-      "heading": "Refractive index and Snell's law",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Light changes speed when it moves from one transparent material to another. At an angle, this makes it change direction. This is refraction."
+          "text": "Light slows down when it goes from air into glass or water. If it meets the boundary at an angle, it changes direction. This is **refraction**, and it is how lenses, prisms and optical fibres work."
+        },
+        {
+          "type": "analogy",
+          "text": "A row of people marching arm in arm walks off a pavement onto sand, at an angle. The end that reaches the sand first slows down first, so the whole row swings round.",
+          "map": [
+            {
+              "emoji": "🛣️",
+              "lead": "The pavement",
+              "text": "is the fast material, such as air."
+            },
+            {
+              "emoji": "🏖️",
+              "lead": "The sand",
+              "text": "is the slow material, such as glass."
+            },
+            {
+              "emoji": "↪️",
+              "lead": "The row swinging round",
+              "text": "is **refraction**: the light bends towards the normal as it slows."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Refractive index (n)",
-              "meaning": "The ratio of the speed of light in a vacuum to the speed of light in the material."
+              "term": "Normal",
+              "meaning": "A line at right angles to the boundary, where the ray meets it."
             },
             {
-              "term": "Normal",
-              "meaning": "A line at right angles to the boundary. All angles are measured from it."
+              "term": "Angle of incidence",
+              "meaning": "The angle between the incoming ray and the normal."
+            },
+            {
+              "term": "Angle of refraction",
+              "meaning": "The angle between the refracted ray and the normal."
+            },
+            {
+              "term": "Refractive index (n)",
+              "meaning": "How much a material slows light: speed in a vacuum ÷ speed in the material."
             }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "The row of marchers walks onto the sand head-on, at right angles to its edge. What happens?",
+          "options": [
+            "It slows but doesn't turn",
+            "It swings round",
+            "It speeds up"
+          ],
+          "answer": 0,
+          "right": "Right. Both ends slow at once, so it goes straight on. Light along the normal isn't bent either.",
+          "wrong": "Not quite. Does one end reach the sand before the other?"
+        }
+      ]
+    },
+    {
+      "heading": "Refractive index",
+      "stop": {
+        "emoji": "🐢",
+        "word": "Slower means bigger n"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The refractive index compares the speed of light in a material with its speed in a vacuum."
+        },
+        {
           "type": "equation",
           "label": "Refractive index",
-          "formula": "n = c / v",
+          "formula": "n = c ÷ v",
           "arrows": [
             {
               "point": "n",
@@ -36,21 +98,91 @@
             },
             {
               "point": "c",
-              "label": "Speed of light in a vacuum (m/s)"
+              "label": "Speed in a vacuum (m s⁻¹)"
             },
             {
               "point": "v",
-              "label": "Speed of light in the material (m/s)"
+              "label": "Speed in the material (m s⁻¹)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The refractive index of air is about 1, so light in air is treated as travelling at c.",
-            "A larger n means light travels more slowly in the material.",
-            "Light entering a material with a higher n bends towards the normal; leaving one, it bends away."
+            {
+              "emoji": "🌬️",
+              "lead": "Air:",
+              "text": "n is about **1**, so light in air travels at very nearly c."
+            },
+            {
+              "emoji": "🐌",
+              "lead": "Bigger n:",
+              "text": "the light is slower in that material."
+            },
+            {
+              "emoji": "📏",
+              "lead": "No unit:",
+              "text": "n is a ratio of two speeds, and it is never less than 1."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A glass has n = **1.52**. Find the speed of light in it.",
+            "v = c ÷ n = 3.00 × 10⁸ ÷ 1.52 = 1.9737 × 10⁸ m s⁻¹",
+            "v = **1.97 × 10⁸ m s⁻¹**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a refractive index from the speed of light in a material.",
+            "question": "Light travels at {v} × 10⁸ m s⁻¹ in a clear plastic. Take c = 3.00 × 10⁸ m s⁻¹. Calculate the refractive index of the plastic.",
+            "variables": [
+              {
+                "id": "v",
+                "min": 1.85,
+                "max": 2.15,
+                "step": 0.1
+              }
+            ],
+            "answer": {
+              "formula": "3 / v",
+              "decimals": 2
+            },
+            "working": [
+              "n = c ÷ v",
+              "n = 3.00 × 10⁸ ÷ ({v} × 10⁸)",
+              "n = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Light travels faster in water than in glass. Which has the bigger refractive index?",
+          "options": [
+            "Water",
+            "Glass",
+            "They are equal"
+          ],
+          "answer": 1,
+          "right": "Right. Slower light means a bigger n, and light is slower in glass.",
+          "wrong": "Not quite. n = c ÷ v: what does a smaller v do to n?"
+        }
+      ]
+    },
+    {
+      "heading": "Snell's law",
+      "stop": {
+        "emoji": "📐",
+        "word": "n sin θ stays"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Snell's law tells you exactly how much a ray bends at a boundary between two materials."
         },
         {
           "type": "equation",
@@ -59,107 +191,173 @@
           "arrows": [
             {
               "point": "n₁",
-              "label": "Refractive index of medium 1"
+              "label": "Index of the first material"
             },
             {
               "point": "θ₁",
-              "label": "Angle to the normal in medium 1"
+              "label": "Angle to the normal there"
             },
             {
               "point": "n₂",
-              "label": "Refractive index of medium 2"
+              "label": "Index of the second material"
             },
             {
               "point": "θ₂",
-              "label": "Angle to the normal in medium 2"
+              "label": "Angle to the normal there"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "For one boundary, n sin θ is the same on both sides.",
-            "If light goes straight into the material along the normal, θ = 0° and it is not deviated."
+            {
+              "emoji": "⬇️",
+              "lead": "Into a bigger n:",
+              "text": "the ray bends **towards** the normal."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "Into a smaller n:",
+              "text": "the ray bends **away** from the normal."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "Along the normal:",
+              "text": "θ = 0°, so the ray goes straight on without bending."
+            },
+            {
+              "emoji": "🌈",
+              "lead": "Colour matters:",
+              "text": "n is slightly bigger for violet than for red, so violet bends more. This splits white light in a prism."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "Calculate a refractive index from the speed of light in a material.",
-            "question": "Light travels at {v} × 10⁸ m/s in a glass. Take c = 3.00 × 10⁸ m/s. Calculate the refractive index of the glass.",
-            "variables": [
-              {
-                "id": "v",
-                "min": 1.8,
-                "max": 2.5,
-                "step": 0.1
-              }
-            ],
-            "answer": {
-              "formula": "3 / v",
-              "decimals": 2
-            },
-            "working": ["n = c / v", "n = 3.00 × 10⁸ / ({v} × 10⁸)", "n = {answer}"]
+            "kind": "figure",
+            "title": "A ray through a glass block",
+            "alt": "A ray in air meets a glass block of refractive index 1.52 at 40° to the normal. Inside the glass it travels at 25° to the normal, bent towards it, and leaves parallel to its first direction.",
+            "brief": {
+              "kind": "ray-diagram",
+              "setup": "glass-block",
+              "incidence": 40,
+              "refraction": 25,
+              "index": 1.52,
+              "angles": [
+                {
+                  "at": "incidence",
+                  "label": "40°"
+                },
+                {
+                  "at": "refraction",
+                  "label": "25°"
+                }
+              ],
+              "names": true
+            }
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "n = c / v, and n₁ sin θ₁ = n₂ sin θ₂.",
-            "Angles are always measured from the normal."
+            "Light in air meets glass of n = **1.52** at **40°** to the normal. Find the angle of refraction.",
+            "1.00 × sin 40° = 1.52 × sin θ₂",
+            "sin θ₂ = 0.64279 ÷ 1.52 = 0.42289",
+            "θ₂ = **25.0°**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Measuring angles from the surface",
+              "right": "Measure from the normal"
+            },
+            {
+              "wrong": "v₁ sin θ₁ = v₂ sin θ₂",
+              "right": "Speeds go the other way: v₂ sin θ₁ = v₁ sin θ₂"
+            },
+            {
+              "wrong": "Dividing the angles, not their sines",
+              "right": "Take sin of each angle first"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "If you write Snell's law with speeds, one mark scheme gives no marks for v₁ sin θ₁ = v₂ sin θ₂. Safer: turn each speed into n = c ÷ v first."
+        },
+        {
+          "type": "quick-check",
+          "q": "A ray goes from glass into air at an angle. Which way does it bend?",
+          "options": [
+            "Towards the normal",
+            "Away from the normal",
+            "It doesn't bend"
+          ],
+          "answer": 1,
+          "right": "Right. Air has the smaller n, so the ray bends away from the normal.",
+          "wrong": "Not quite. Is the light speeding up or slowing down?"
         }
       ]
     },
     {
-      "heading": "Critical angle and total internal reflection",
+      "heading": "Total internal reflection",
+      "stop": {
+        "emoji": "🔦",
+        "word": "Too steep to leave"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When light goes from a material of higher refractive index to one of lower index, it bends away from the normal. At a large enough angle it cannot leave at all."
+          "text": "Light leaving a higher-index material bends away from the normal. At a steep enough angle it can't get out at all."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "As the angle of incidence inside glass grows, the refracted ray bends further from the normal, runs along the boundary at the critical angle, and then vanishes as all the light reflects.",
+            "stops": [
+              {
+                "emoji": "🔅",
+                "label": "Small angle",
+                "word": "Mostly refracts out"
+              },
+              {
+                "emoji": "📏",
+                "label": "Critical angle",
+                "word": "Runs along boundary"
+              },
+              {
+                "emoji": "🪞",
+                "label": "Bigger than C",
+                "word": "All reflects"
+              }
+            ]
+          }
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Critical angle (C)",
-              "meaning": "The angle of incidence in the denser material for which the refracted ray travels along the boundary, at 90° to the normal."
+              "meaning": "The angle of incidence in the higher-index material at which the refracted ray runs along the boundary (θ₂ = 90°)."
             },
             {
-              "term": "Total internal reflection",
-              "meaning": "All the light is reflected back into the denser material, with none refracted out."
+              "term": "Total internal reflection (TIR)",
+              "meaning": "All the light reflects back inside, and none refracts out."
             }
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Small angle",
-              "text": "Most light is refracted out, with a weak reflected ray."
-            },
-            {
-              "lead": "Critical angle",
-              "text": "The refracted ray runs along the boundary: angle of refraction 90°."
-            },
-            {
-              "lead": "Larger angle",
-              "text": "No refracted ray. All the light is reflected: total internal reflection."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Total internal reflection needs light in the material with the higher refractive index, meeting the boundary at an angle greater than C.",
-            "In Snell's law set θ₂ = 90° and sin 90° = 1."
-          ]
+          "type": "paragraph",
+          "text": "Put θ₂ = 90° into Snell's law. Since sin 90° = 1, n₁ sin C = n₂."
         },
         {
           "type": "equation",
           "label": "Critical angle",
-          "formula": "sin C = n₂ / n₁",
+          "formula": "sin C = n₂ ÷ n₁",
           "arrows": [
             {
               "point": "C",
@@ -167,140 +365,421 @@
             },
             {
               "point": "n₂",
-              "label": "Refractive index, less dense material"
+              "label": "Smaller index (outside)"
             },
             {
               "point": "n₁",
-              "label": "Refractive index, denser material"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "For glass to air, n₂ = 1, so sin C = 1 / n.",
-            "To predict whether total internal reflection occurs, compare the angle of incidence with C. TIR occurs if the angle is greater than C and n₁ > n₂.",
-            "Example: for n = 1.50, sin C = 0.667 and C = 41.8°."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "sin C = 1 / n for a boundary with air.",
-            "Total internal reflection needs n₁ > n₂ and an angle of incidence greater than C."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Optical fibres and investigating refraction",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Optical fibres use total internal reflection to carry light along a thin glass strand, even round bends."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The core has a high refractive index. The cladding around it has a lower one.",
-            "Light hits the core–cladding boundary at an angle greater than the critical angle and is totally internally reflected.",
-            "The cladding protects the core's surface from scratches, which would let light escape, and stops light crossing between neighbouring fibres."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Investigating with a ray box"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Set up",
-              "text": "Place a transparent block on paper and shine a narrow ray from a ray box at one face."
-            },
-            {
-              "lead": "Mark",
-              "text": "Mark the incident ray, the emerging ray and the outline of the block, then draw the normal."
-            },
-            {
-              "lead": "Measure",
-              "text": "Measure the angle of incidence and the angle of refraction."
-            },
-            {
-              "lead": "Repeat",
-              "text": "Repeat for several angles and plot sin (angle in air) against sin (angle in the block). The gradient gives n."
+              "label": "Bigger index (where light is)"
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "A semicircular block lets a ray enter along a radius without bending. Increase the angle until the emerging ray vanishes to find the critical angle."
+          "text": "When the outside is air, n₂ = 1 and this becomes sin C = 1 ÷ n."
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "An optical fibre has a high-index core inside a lower-index cladding.",
-            "A graph of sin (angle in air) against sin (angle in the block) has gradient n."
+            {
+              "emoji": "1️⃣",
+              "lead": "Condition one:",
+              "text": "the light is in the material with the **bigger** refractive index."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "Condition two:",
+              "text": "its angle of incidence is **greater than** C. At exactly C, some light still refracts along the boundary."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Diamond has n = **2.42**. Find its critical angle in air.",
+            "sin C = 1 ÷ 2.42 = 0.41322",
+            "C = **24.4°**",
+            "So any ray inside meeting a face at more than 24.4° is totally internally reflected. That is why diamonds sparkle."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick an angle of incidence for light inside glass of refractive index 1.52, whose critical angle is 41.1°, and see what happens at the glass–air boundary.",
+            "prompt": "Light inside glass (n = 1.52, C = 41.1°) meets the boundary with air. Pick its angle of incidence.",
+            "result_labels": [
+              "Refracted ray",
+              "Reflected ray",
+              "What happens"
+            ],
+            "options": [
+              {
+                "label": "30°",
+                "results": [
+                  "Leaves at 49.5° to the normal",
+                  "Weak",
+                  "Refraction: 30° is less than C"
+                ],
+                "explanation": "sin θ₂ = 1.52 × sin 30° = 0.76, so θ₂ = 49.5°."
+              },
+              {
+                "label": "41.1°",
+                "results": [
+                  "Runs along the boundary",
+                  "Strong, but not total",
+                  "This is the critical angle"
+                ],
+                "explanation": "1.52 × sin 41.1° is about 1, so θ₂ = 90°."
+              },
+              {
+                "label": "50°",
+                "results": [
+                  "None",
+                  "All the light",
+                  "Total internal reflection: 50° is more than C"
+                ],
+                "explanation": "1.52 × sin 50° = 1.16, and no angle has a sine bigger than 1."
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "TIR as light goes from air into glass",
+              "right": "It only happens going into a smaller n"
+            },
+            {
+              "wrong": "TIR at exactly the critical angle",
+              "right": "The angle must be greater than C"
+            },
+            {
+              "wrong": "sin C = n₁ ÷ n₂",
+              "right": "Smaller index on top, so sin C is below 1"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A clear plastic has a critical angle of 42.0° in air. What is its refractive index?",
+          "options": [
+            "0.67",
+            "1.49",
+            "2.38"
+          ],
+          "answer": 1,
+          "right": "Right. n = 1 ÷ sin 42.0° = 1 ÷ 0.669 = 1.49.",
+          "wrong": "Not quite. Rearrange sin C = 1 ÷ n to n = 1 ÷ sin C."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Light travels at 2.00 × 10⁸ m/s in a plastic. Calculate the refractive index of the plastic.",
-      "a": "n = c / v = 3.00 × 10⁸ / 2.00 × 10⁸ = 1.50.",
-      "marks": 2
+      "q": "Define the refractive index of a material.",
+      "a": "The speed of light in a vacuum divided by the speed of light in the material.",
+      "marks": 1,
+      "points": [
+        "n = **speed in a vacuum ÷ speed in the material**"
+      ]
     },
     {
-      "q": "Calculate the critical angle for a glass of refractive index 1.60 surrounded by air.",
-      "a": "sin C = 1 / 1.60 = 0.625, so C = 38.7°.",
-      "marks": 2
+      "q": "Light travels at 1.94 × 10⁸ m s⁻¹ in a plastic. Calculate the refractive index of the plastic.",
+      "a": "n = c ÷ v = 3.00 × 10⁸ ÷ (1.94 × 10⁸) = 1.55.",
+      "marks": 2,
+      "points": [
+        "n = c ÷ v",
+        "n = **1.55**"
+      ]
     },
     {
-      "q": "Explain why an optical fibre has a cladding of lower refractive index than the core.",
-      "a": "The core is optically denser, so light striking the boundary at an angle greater than the critical angle is totally internally reflected and stays in the core. The cladding also protects the core and stops light leaking between fibres.",
-      "marks": 3
+      "q": "A ray of light in water (n = 1.33) meets the water surface at 35° to the normal. Calculate the angle the ray makes with the normal in the air above.",
+      "a": "1.33 × sin 35° = 1.00 × sin θ, so sin θ = 0.763 and θ = 49.7°.",
+      "marks": 2,
+      "points": [
+        "1.33 × sin 35° = sin θ",
+        "θ = **49.7°**"
+      ]
+    },
+    {
+      "q": "Inside a glass of refractive index 1.58, a ray meets a glass–air boundary at 48° to the normal. Show whether it is totally internally reflected.",
+      "a": "sin C = 1 ÷ 1.58 = 0.633, so C = 39.3°. The angle of incidence, 48°, is greater than C, and the light is going into a lower index, so it is totally internally reflected.",
+      "marks": 3,
+      "points": [
+        "sin C = 1 ÷ 1.58",
+        "C = **39.3°**",
+        "48° > C (and light is going to a lower index), so **TIR occurs**"
+      ]
+    },
+    {
+      "q": "A sapphire (n = 1.77) is held under water (n = 1.33). Calculate its critical angle there, and say whether it is bigger or smaller than in air.",
+      "a": "sin C = 1.33 ÷ 1.77 = 0.751, so C = 48.7°. In air sin C = 1 ÷ 1.77, giving 34.4°, so the critical angle is bigger in water.",
+      "marks": 2,
+      "points": [
+        "sin C = 1.33 ÷ 1.77, so C = **48.7°**",
+        "**Bigger** than in air (34.4°)"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.2.3"],
+      "spec_codes": [
+        "AQA 3.3.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "64d1b459-8a3f-4eec-add5-dfca0372f904",
+        "source": "AQA sample null, Paper 1, Q05.1",
+        "question": "**Describe the structure of a step-index optical fibre outlining the purpose of the core and the cladding.**",
+        "marks": 3,
+        "think": [
+          "Three marks: one for the core, two for the cladding.",
+          "Say what the core does: it carries the light by total internal reflection.",
+          "Give the cladding two jobs: a lower index so TIR happens, and protection of the core's surface."
+        ],
+        "answer_points": [
+          "The **core** is the transparent glass the light travels along, by total internal reflection.",
+          "The **cladding** has a **lower refractive index** than the core, so total internal reflection happens at the boundary.",
+          "The cladding also **protects the boundary** from scratches, which would let light escape from the core."
+        ],
+        "tip": "A clearly labelled diagram can earn these marks too, so sketch the core and cladding if it helps."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Optical fibres",
+          "stop": {
+            "emoji": "🧵",
+            "word": "Core, cladding, spreading"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "An optical fibre carries pulses of light a long way by total internal reflection. You need its structure and what spoils its signal."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Optical fibres are step-index: the core has one constant refractive index and the cladding another.",
-                "The function of the cladding is to give total internal reflection at the boundary, to protect the core and to prevent crosstalk between fibres.",
-                "**Pulse broadening** makes a short pulse spread out as it travels, so pulses can overlap and be misread.",
-                "Modal dispersion: rays at different angles take paths of different length, so they arrive at different times.",
-                "Material dispersion: different wavelengths travel at different speeds in the glass, so a pulse with a range of wavelengths spreads.",
-                "Absorption in the glass reduces the amplitude of the signal, so repeaters are needed along long cables.",
-                "A narrow core, or a single wavelength, reduces pulse broadening."
+                {
+                  "emoji": "🎯",
+                  "lead": "Core:",
+                  "text": "a thin strand of very clear glass that carries the light."
+                },
+                {
+                  "emoji": "🧥",
+                  "lead": "Cladding:",
+                  "text": "glass of **lower refractive index** round the core, so TIR happens at the boundary."
+                },
+                {
+                  "emoji": "🛡️",
+                  "lead": "Cladding also:",
+                  "text": "protects the boundary from scratches that would let light out, and stops signals crossing to the next fibre."
+                },
+                {
+                  "emoji": "📶",
+                  "lead": "Step-index:",
+                  "text": "the index jumps in one step from core to cladding."
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A core has n = **1.48** and its cladding n = **1.46**. Find the critical angle at the boundary.",
+                "sin C = n₂ ÷ n₁ = 1.46 ÷ 1.48 = 0.98649",
+                "C = **80.6°**",
+                "Only rays meeting the boundary at more than 80.6° stay in the core."
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Why pulses spread"
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "A short pulse goes in, parts of it take different times, so a longer pulse comes out that can overlap the next one.",
+                "stops": [
+                  {
+                    "emoji": "📤",
+                    "label": "Short pulse in",
+                    "word": "Sharp"
+                  },
+                  {
+                    "emoji": "🔀",
+                    "label": "Parts arrive at different times",
+                    "word": "Dispersion"
+                  },
+                  {
+                    "emoji": "📥",
+                    "label": "Longer pulse out",
+                    "word": "Broadened"
+                  },
+                  {
+                    "emoji": "⚠️",
+                    "label": "Pulses overlap",
+                    "word": "Signal misread"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🛤️",
+                  "lead": "Modal dispersion:",
+                  "text": "rays at different angles take paths of different lengths, so they arrive at different times. Fix: a very **narrow core** (monomode), so there is only one path."
+                },
+                {
+                  "emoji": "🌈",
+                  "lead": "Material dispersion:",
+                  "text": "different wavelengths travel at different speeds in glass, because n depends on wavelength. Fix: a **monochromatic** source."
+                },
+                {
+                  "emoji": "📉",
+                  "lead": "Absorption:",
+                  "text": "the glass absorbs some energy, so the pulse's amplitude falls. Fix: very pure glass, and repeaters to boost the signal."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A fibre is fed from a source that gives several wavelengths. Which kind of pulse broadening does that cause?",
+              "options": [
+                "Modal dispersion",
+                "Material dispersion",
+                "Absorption"
+              ],
+              "answer": 1,
+              "right": "Right. Different wavelengths travel at different speeds, so they arrive at different times.",
+              "wrong": "Not quite. Which kind depends on the wavelength of the light?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.71", "EDEX 5.72", "EDEX 5.73"]
+      "spec_codes": [
+        "EDEX 5.71",
+        "EDEX 5.72",
+        "EDEX 5.73"
+      ],
+      "worked_example": {
+        "exemplar_id": "dc2ca6ec-6f27-435b-a696-6a0bbfd150c8",
+        "source": "EDEXCEL jun 2017, Paper 2, Q18(b)(ii)",
+        "question": "Light entering a normal eye is refracted by the cornea.\n\nA ray of light strikes the front of the cornea at an angle to the normal in air of 15°.\n\nspeed of light in air = 3.00 × 10⁸ m s⁻¹\nspeed of light in cornea = 2.18 × 10⁸ m s⁻¹\n\n**Calculate the angle of the ray to the normal in the cornea.**",
+        "marks": 3,
+        "think": [
+          "You have speeds, not refractive indices. Turn the speed into n first.",
+          "Then use Snell's law with n = 1 for air.",
+          "Expect a smaller angle: the ray bends towards the normal."
+        ],
+        "answer_points": [
+          "n = c ÷ v = 3.00 × 10⁸ ÷ (2.18 × 10⁸) = 1.376",
+          "1 × sin 15° = 1.376 × sin θ",
+          "θ = **11°** (10.8°)"
+        ],
+        "tip": "v₂ sin θ₁ = v₁ sin θ₂ earns the first two marks too, but v₁ sin θ₁ = v₂ sin θ₂ earns neither."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.4.2d", "OCR 4.4.2e"],
+      "spec_codes": [
+        "OCR 4.4.2d",
+        "OCR 4.4.2e"
+      ],
+      "worked_example": {
+        "exemplar_id": "6b88f4a6-ee4d-43ea-82d9-66532249a520",
+        "source": "OCR jun 2018, Paper 2, Q18(a)",
+        "question": "A narrow beam of light is incident on the boundary between air and glass. Part of it is reflected back into the air and part is refracted into the glass.\n\nThe refractive index of air is 1.00 and the refractive index of the glass is 1.50. The angle of incidence of the light is 56.3°.\n\n**Show that the angle θ between the refracted ray in the glass and the reflected ray in the air is 90.0°.**",
+        "marks": 3,
+        "think": [
+          "Find the angle of refraction with Snell's law.",
+          "The reflected ray is at 56.3° to the normal, on the air side.",
+          "Each ray's angle to the boundary is 90° minus its angle to the normal. θ is those two angles added together."
+        ],
+        "answer_points": [
+          "1.00 × sin 56.3° = 1.50 × sin r",
+          "r = **33.7°**",
+          "θ = 180° − (56.3° + 33.7°) = **90.0°**"
+        ],
+        "tip": "The last mark is for the working that leads to 90.0°, so write that line out in full."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Investigating refraction",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Ray box and blocks"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "You can measure a refractive index and a critical angle with a ray box and glass blocks."
+            },
+            {
+              "type": "subheading",
+              "text": "A rectangular block"
+            },
+            {
+              "type": "steps",
               "items": [
-                "Investigate refraction and total internal reflection with a ray box and rectangular and semi-circular blocks, as in the method above.",
-                "Refractive index can be found from n sin θ = constant, using the angle to the normal."
+                {
+                  "lead": "Set up",
+                  "text": "Put the block on paper and draw round it. Shine a narrow ray from a ray box at one face."
+                },
+                {
+                  "lead": "Mark",
+                  "text": "Mark the ray going in and coming out with crosses, then join them through the block. Draw the normal where the ray enters."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Measure the angle of incidence i and the angle of refraction r with a protractor."
+                },
+                {
+                  "lead": "Repeat",
+                  "text": "Repeat for at least five angles of incidence."
+                },
+                {
+                  "lead": "Plot",
+                  "text": "Plot sin i against sin r and draw a line of best fit.",
+                  "why": "sin i = n sin r, so the gradient is n."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "A semicircular block"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Aim at the centre",
+                  "text": "Shine the ray through the curved side towards the centre of the flat side.",
+                  "why": "It enters along a radius, which is a normal, so it doesn't bend going in."
+                },
+                {
+                  "lead": "Turn the block",
+                  "text": "Slowly increase the angle at the flat side until the ray coming out runs along the boundary."
+                },
+                {
+                  "lead": "Measure C",
+                  "text": "That angle of incidence is the critical angle. Then n = 1 ÷ sin C."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Your graph of sin i against sin r has a gradient of 1.47. What is the refractive index of the block?",
+              "options": [
+                "0.68",
+                "1.47",
+                "2.16"
+              ],
+              "answer": 1,
+              "right": "Right. sin i = n sin r, so the gradient is n itself.",
+              "wrong": "Not quite. Which quantity multiplies sin r?"
             }
           ]
         }
@@ -309,8 +788,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "42d9afff-8c3f-4ee5-a8b8-c6b795e676ae",
       "c43ed756-c4ad-4254-b212-f55dd71f5d3e",
@@ -319,8 +798,12 @@
       "9bf5ee0a-9332-4603-8612-91f325bd8730",
       "aaf18a11-62d8-4259-b746-cfc968a6e64f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "64d1b459-8a3f-4eec-add5-dfca0372f904",
+      "dc2ca6ec-6f27-435b-a696-6a0bbfd150c8",
+      "6b88f4a6-ee4d-43ea-82d9-66532249a520"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

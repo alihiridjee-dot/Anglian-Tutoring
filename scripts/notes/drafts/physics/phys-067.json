@@ -2,455 +2,309 @@
   "format": 1,
   "concept_id": "phys-067",
   "subject": "physics",
-  "title": "Required practical: measuring wave speed",
-  "key_idea": "Wave speed = frequency × wavelength. In a ripple tank, find the wavelength and frequency, or time a wave over a measured distance. The speed of sound is found by timing a sound over a known distance. For an echo, the sound travels there and back.",
+  "title": "Practical: measuring wave speed",
+  "key_idea": "To measure a wave's speed, time it over a measured distance, or find its frequency and wavelength and use v = f × λ. Long distances, repeats and electronic timing make the result more accurate.",
   "sections": [
     {
-      "heading": "Wave speed, frequency and wavelength",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Two ways to speed" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section links the three quantities that describe a wave. Every measurement in this practical comes back to them."
+          "text": "You can't see a sound wave, and ripples move fast. This practical shows how to measure the speed of each anyway, and how to make the result trustworthy."
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⏱️", "lead": "Route 1: distance and time.", "text": "Time the wave over a measured distance. Wave speed = distance ÷ time." },
+            { "emoji": "🧮", "lead": "Route 2: frequency and wavelength.", "text": "Measure both, then use wave speed = frequency × wavelength (v = f × λ)." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Amplitude",
-              "meaning": "The maximum displacement of a point on the wave from its undisturbed position."
-            },
-            {
-              "term": "Wavelength",
-              "meaning": "The distance from a point on one wave to the same point on the next wave."
-            },
-            {
-              "term": "Frequency",
-              "meaning": "The number of waves passing a point each second, in hertz (Hz)."
-            },
-            {
-              "term": "Period",
-              "meaning": "The time taken for one wave to pass a point."
-            },
-            {
-              "term": "Wave speed",
-              "meaning": "How fast the wave moves through the medium, or how fast it transfers energy."
-            }
+            { "term": "Reaction time", "meaning": "The short delay, about 0.2 s, between seeing or hearing something and pressing a stopwatch." },
+            { "term": "Mean", "meaning": "Add up repeated readings and divide by how many there are." },
+            { "term": "Anomaly", "meaning": "A reading that doesn't fit the pattern of the others. Leave it out of the mean, or repeat it." },
+            { "term": "Accurate", "meaning": "Close to the true value." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Wave equation",
-          "formula": "wave speed = frequency × wavelength",
-          "arrows": [
-            {
-              "point": "wave speed",
-              "label": "Wave speed v (m/s)"
-            },
-            {
-              "point": "frequency",
-              "label": "Frequency f (Hz)"
-            },
-            {
-              "point": "wavelength",
-              "label": "Wavelength λ (m)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Period",
-          "formula": "period = 1 ÷ frequency",
-          "arrows": [
-            {
-              "point": "period",
-              "label": "Period T (s)"
-            }
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Convert.",
-              "text": "A ripple has frequency 5 Hz and wavelength 3 cm. Change 3 cm to 0.03 m."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "v = 5 × 0.03"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "v = 0.15 m/s. The period is 1 ÷ 5 = 0.2 s."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "These ripples travel at 0.15 m/s. Change the frequency below: a higher frequency gives a shorter wavelength, and the speed stays the same. The amplitude changes the height of the wave but not the speed."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "slider",
-            "alt": "Change the frequency and amplitude of water ripples travelling at 0.15 m/s to see the wavelength, period and wave speed.",
-            "inputs": [
-              {
-                "id": "f",
-                "label": "Frequency",
-                "unit": "Hz",
-                "min": 4,
-                "max": 10,
-                "step": 1,
-                "value": 5
-              },
-              {
-                "id": "A",
-                "label": "Amplitude",
-                "unit": "cm",
-                "min": 1,
-                "max": 4,
-                "step": 0.5,
-                "value": 2
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Wavelength",
-                "unit": "cm",
-                "formula": "15 / f",
-                "decimals": 2
-              },
-              {
-                "label": "Period",
-                "unit": "s",
-                "formula": "1 / f",
-                "decimals": 3
-              },
-              {
-                "label": "Wave speed = frequency × wavelength",
-                "unit": "m/s",
-                "formula": "f * (15 / f) / 100",
-                "decimals": 2
-              }
-            ],
-            "scene": {
-              "kind": "wave",
-              "amplitude": "A",
-              "frequency": "f"
-            }
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "wave speed = frequency × wavelength.",
-            "period = 1 ÷ frequency.",
-            "Change centimetres to metres before you substitute."
-          ]
+          "type": "quick-check",
+          "q": "You know a wave's frequency and its wavelength. Which do you do to find its speed?",
+          "options": ["Multiply them", "Divide frequency by wavelength", "Add them"],
+          "answer": 0,
+          "right": "Right. v = f × λ.",
+          "wrong": "Not quite. Each second, f waves each λ long go past. How far is that?"
         }
       ]
     },
     {
-      "heading": "Measuring waves in a ripple tank",
+      "heading": "Ripples in a ripple tank",
+      "stop": { "emoji": "🌊", "word": "Freeze, count, time" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A ripple tank makes water waves. A lamp above it casts a shadow of the waves on a screen below, so the wave pattern can be seen and measured."
+          "text": "A ripple tank is a shallow tray of water. A vibrating bar dips in and out to make straight ripples. A lamp above shines through the water and casts a shadow of the ripples on a screen below."
         },
         {
-          "type": "subheading",
-          "text": "Wavelength"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A ripple tank set-up: a lamp above, a vibrating bar making ripples in the water, and the shadow of the ripples on a screen or paper below.",
+            "stops": [
+              { "emoji": "💡", "label": "Lamp", "word": "Shines down" },
+              { "emoji": "〰️", "label": "Bar", "word": "Makes ripples" },
+              { "emoji": "🌊", "label": "Tank", "word": "Shallow water" },
+              { "emoji": "📄", "label": "Screen", "word": "Shows the shadow" }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Place a metre rule against the screen, along the direction the waves travel.",
-            "Take a photograph of the shadow, or use a strobe light, so the waves are not moving.",
-            "Measure across several wavelengths, not just one.",
-            "Divide the distance by the number of wavelengths."
+            { "lead": "Wavelength.", "text": "Take a photo of the shadow, or use a strobe light, so the waves look still. Put a metre rule beside them. Measure across 10 waves and divide by 10.", "why": "One wavelength is tiny. Measuring across many makes the reading error a smaller part of it." },
+            { "lead": "Frequency.", "text": "Count how many waves pass a mark on the screen in a measured time, such as 10 s, using a stop clock. Frequency = number of waves ÷ time." },
+            { "lead": "Speed.", "text": "Use v = f × λ. Or time one ripple as it crosses a measured length of the tank, and divide the distance by the time." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Frequency"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Count the number of waves passing a point in a measured time, using a stop clock.",
-            "Divide the number of waves by the time taken.",
-            "A signal generator or vibrating bar may also show the frequency."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Frequency from a count",
-          "formula": "frequency = number of waves ÷ time taken",
-          "arrows": [
-            {
-              "point": "frequency",
-              "label": "Hertz (Hz)"
-            },
-            {
-              "point": "number of waves",
-              "label": "No unit"
-            },
-            {
-              "point": "time taken",
-              "label": "Seconds (s)"
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Wave speed"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Measure the distance one wavefront travels, such as the length of the tank, with a metre rule.",
-            "Time it over that distance with a stopwatch.",
-            "Divide the distance by the time.",
-            "Or use wave speed = frequency × wavelength with the two values already found."
+            "10 waves on the screen span **16 cm**. In **10 s**, **35** waves pass a mark.",
+            "λ = 16 ÷ 10 = 1.6 cm = 0.016 m",
+            "f = 35 ÷ 10 = 3.5 Hz",
+            "v = f × λ = 3.5 × 0.016",
+            "v = **0.056 m/s**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Test yourself with new numbers each time."
+          "text": "Ripples on a pond can be timed the same way: measure the distance a ripple travels, such as from where a stone dropped to the edge, and time it."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a photo or a strobe light used before measuring the wavelength?",
+          "options": ["To make the waves bigger", "So the waves look still and can be measured", "To change the frequency"],
+          "answer": 1,
+          "right": "Yes. Moving ripples are hard to line up with a ruler.",
+          "wrong": "Not quite. What makes moving ripples hard to measure?"
+        }
+      ]
+    },
+    {
+      "heading": "The speed of sound in air",
+      "stop": { "emoji": "🔊", "word": "Bang, then time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sound travels at about 330 to 350 m/s in air. It crosses a classroom in a hundredth of a second, so a hand-timed method needs a long distance outdoors."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "👀", "lead": "See, then hear.", "text": "One person bangs two blocks together, or fires a starting pistol, 100 m or more away. The other starts a stopwatch on **seeing** it and stops it on **hearing** it. Light arrives almost at once." },
+            { "emoji": "🧱", "lead": "Echo.", "text": "Stand at least 50 m from a large wall and clap. Time from the clap to the echo. The sound goes there and back, so the distance is **twice** the distance to the wall." },
+            { "emoji": "🎙️", "lead": "Two microphones.", "text": "Place them a measured distance apart, 1 m or more. The sound starts an electronic timer at the first and stops it at the second. No reaction time." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Distance:", "text": "a **tape measure** or **trundle wheel** for long distances; a metre rule between microphones." },
+            { "emoji": "⏱️", "lead": "Time:", "text": "a stopwatch by hand, or an electronic timer or oscilloscope with microphones." }
+          ]
+        },
+        { "type": "subheading", "text": "Timing many echoes" },
+        {
+          "type": "paragraph",
+          "text": "A single echo comes back too fast to time well. Instead, clap again each time you hear the echo, so the claps settle into a steady rhythm. A partner times many intervals, such as 25, and divides by that number."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A wall is **80 m** away. 25 clap-to-echo intervals take **12.0 s**.",
+            "Time for one interval = 12.0 ÷ 25 = 0.48 s",
+            "Distance there and back = 2 × 80 = 160 m",
+            "Speed = 160 ÷ 0.48 = **333 m/s**"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the wave speed of a wave on a string from its frequency and wavelength.",
-            "question": "A wave on a stretched string has a frequency of {f} Hz and a wavelength of {w} m. Calculate the wave speed.",
-            "variables": [
-              {
-                "id": "f",
-                "min": 10,
-                "max": 50,
-                "step": 5
-              },
-              {
-                "id": "w",
-                "min": 0.2,
-                "max": 1,
-                "step": 0.1
-              }
-            ],
-            "answer": {
-              "formula": "f * w",
-              "unit": "m/s",
-              "decimals": 1
-            },
-            "working": [
-              "wave speed = frequency × wavelength",
-              "wave speed = {f} × {w}",
-              "wave speed = {answer} m/s"
-            ]
+            "alt": "Calculate how long an echo takes to return from a wall.",
+            "question": "A student stands {d} m from a wall and claps. Sound travels at 340 m/s. Calculate the time until the echo is heard.",
+            "variables": [{ "id": "d", "min": 65, "max": 145, "step": 20 }],
+            "answer": { "formula": "2 * d / 340", "unit": "s", "decimals": 2 },
+            "working": ["Distance there and back = 2 × {d} m", "t = distance ÷ speed", "t = {answer} s"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Measure across many wavelengths and divide, to find the wavelength accurately.",
-            "Find the frequency by counting waves in a measured time.",
-            "Wave speed = distance ÷ time, or frequency × wavelength."
-          ]
+          "type": "tip",
+          "text": "Mark schemes for this method often give marks for a realistic distance, the instrument used for each measurement, repeating and taking a mean, and speed = distance ÷ time. Name the apparatus, not just the step."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the echo method, a student uses the distance to the wall but forgets to double it. Will the speed come out too big or too small?",
+          "options": ["Too big", "Too small"],
+          "answer": 1,
+          "right": "Right. The sound went twice as far as the distance used, so the answer is half what it should be.",
+          "wrong": "Not quite. Is the distance used bigger or smaller than the real path of the sound?"
         }
       ]
     },
     {
-      "heading": "Measuring the speed of sound in air",
+      "heading": "Better results",
+      "stop": { "emoji": "🎯", "word": "Cut the errors" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sound is too fast to time over a short distance, so the method needs a long distance and careful timing. There are two common methods."
+          "text": "Every method has errors. This stop shows how to shrink them, and how to pick equipment that suits the wave."
         },
         {
-          "type": "subheading",
-          "text": "Method 1: a starting pistol or clap"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "One student makes a sound, such as a starting pistol, cymbals or wooden blocks.",
-            "A second student stands a long way away and measures the distance with a tape measure or trundle wheel.",
-            "The second student starts a stopwatch on seeing the flash or smoke, and stops it on hearing the bang.",
-            "Divide the distance by the time."
+            { "wrong": "Standing 10 m apart for the see-then-hear method", "right": "Stand 100 m or more apart, so reaction time is a small part of the time" },
+            { "wrong": "Timing a single ripple or echo once", "right": "Time many, repeat, and take a mean" },
+            { "wrong": "Measuring one wavelength with a ruler", "right": "Measure across 10 or more and divide" },
+            { "wrong": "Measuring 100 m with a metre rule", "right": "Use a tape measure or trundle wheel" }
           ]
         },
+        { "type": "subheading", "text": "Waves in a solid" },
         {
-          "type": "subheading",
-          "text": "Method 2: an echo"
+          "type": "paragraph",
+          "text": "You can't see the waves inside a solid, and their frequency is too high to count. So the equipment must detect and measure for you."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Stand a measured distance from a large wall and make a sharp sound, such as banging two bricks together.",
-            "Time from the bang to the echo.",
-            "The sound travels to the wall and back, so the distance travelled is double the distance to the wall.",
-            "Or halve the time to the echo."
+            { "emoji": "🎸", "lead": "A stretched string:", "text": "a signal generator drives a vibration generator on the string. Adjust the frequency until a steady pattern of loops appears. Read f from the signal generator. Measure across several loops with a metre rule: each loop is **half a wavelength**." },
+            { "emoji": "🔨", "lead": "A metal rod:", "text": "tap one end with a hammer. A microphone connected to an oscilloscope or a frequency app measures f. The wavelength is twice the length of the rod." },
+            { "emoji": "🧮", "lead": "Then", "text": "v = f × λ, as for ripples." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Speed of sound",
-          "formula": "speed = distance ÷ time",
-          "arrows": [
-            {
-              "point": "speed",
-              "label": "Metres per second (m/s)"
-            },
-            {
-              "point": "distance",
-              "label": "Distance travelled (m)"
-            },
-            {
-              "point": "time",
-              "label": "Time taken (s)"
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort pieces of equipment by the wave they suit best.",
+            "prompt": "Which measurement does it suit best?",
+            "groups": ["Ripples in a tank", "Sound in air", "Waves in a solid"],
+            "items": [
+              { "text": "Strobe light and metre rule", "group": 0 },
+              { "text": "Stop clock to count waves past a mark", "group": 0 },
+              { "text": "Trundle wheel and stopwatch", "group": 1 },
+              { "text": "Two microphones and a timer", "group": 1 },
+              { "text": "Signal generator and vibration generator", "group": 2 },
+              { "text": "Hammer, microphone and oscilloscope", "group": 2 }
+            ]
+          }
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Distance.",
-              "text": "A wall is 85 m away. The sound travels there and back: 2 × 85 = 170 m."
-            },
-            {
-              "lead": "Divide.",
-              "text": "The echo comes back after 0.50 s. Speed = 170 ÷ 0.50 = 340 m/s."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Getting better results"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Repeat the timings and calculate a mean. Remove any anomalies.",
-            "Use a longer distance, so human reaction time is a smaller part of the time measured.",
-            "Waves on a string or spring can be measured too: use a vibration generator for a known frequency, measure the wavelength with a metre rule, then use the wave equation."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Speed = distance ÷ time.",
-            "For an echo, the sound travels twice the distance to the wall.",
-            "Repeat the readings and use a longer distance to improve the results."
-          ]
+          "type": "quick-check",
+          "q": "Why does timing with two microphones give a more accurate speed of sound than a stopwatch?",
+          "options": ["Microphones make the sound louder", "It removes human reaction time", "It makes the sound travel faster"],
+          "answer": 1,
+          "right": "Yes. The timer starts and stops itself, with no delay from a person.",
+          "wrong": "Not quite. What does a person add when they press a stopwatch?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A wave on a string has a frequency of 8 Hz and a wavelength of 0.50 m. Calculate the wave speed.",
-      "a": "wave speed = frequency × wavelength = 8 × 0.50 = 4.0 m/s.",
-      "marks": 2
+      "q": "In a ripple tank, 12 waves pass a mark in 8.0 s. On the screen, 6 wavelengths span 9.0 cm. Calculate the speed of the ripples.",
+      "a": "f = 12 ÷ 8.0 = 1.5 Hz. λ = 9.0 ÷ 6 = 1.5 cm = 0.015 m. v = 1.5 × 0.015 = 0.0225 m/s.",
+      "marks": 3,
+      "points": ["f = 1.5 Hz", "λ = 0.015 m", "**v = 0.0225 m/s** (0.023 m/s)"]
     },
     {
-      "q": "Describe how a student could measure the speed of sound in air using an echo from a wall.",
-      "a": "Measure the distance to a large wall with a tape measure or trundle wheel. Make a loud sound. Time from the sound to the echo with a stopwatch. The distance travelled is twice the distance to the wall. Speed = distance ÷ time. Repeat and calculate a mean.",
-      "marks": 4
+      "q": "A student sees a firework burst 820 m away and hears the bang 2.4 s later. Calculate the speed of sound from these results.",
+      "a": "Speed = distance ÷ time = 820 ÷ 2.4 = 342 m/s (340 m/s to 2 significant figures).",
+      "marks": 2,
+      "points": ["Speed = 820 ÷ 2.4", "**342 m/s**"]
     },
     {
-      "q": "Why measure the distance across ten wavelengths on the screen, instead of one?",
-      "a": "Measuring across more than one wavelength and dividing by the number of wavelengths gives a more accurate value of the wavelength.",
-      "marks": 2
+      "q": "A vibration generator makes a steady pattern of 4 loops along 1.2 m of string. The signal generator reads 50 Hz. Calculate the speed of the waves on the string.",
+      "a": "Each loop is half a wavelength, so 4 loops = 2 wavelengths. λ = 1.2 ÷ 2 = 0.60 m. v = f × λ = 50 × 0.60 = 30 m/s.",
+      "marks": 3,
+      "points": ["4 loops = 2 wavelengths, so λ = 0.60 m", "v = 50 × 0.60", "**30 m/s**"]
+    },
+    {
+      "q": "In the echo method, a student claps in time with the echoes and times 25 intervals, instead of timing one echo. Explain why.",
+      "a": "One echo comes back in well under a second, so reaction time would be a large part of the time measured. Timing 25 intervals gives a much longer time, so the same reaction time is a far smaller part of it. Dividing by 25 gives the time for one.",
+      "marks": 2,
+      "points": ["One echo is **too quick** to time well: reaction time is a large part of it", "25 intervals give a **longer time**, so reaction time matters less; divide by 25"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.6.1.2", "AQA T 6.6.1.2"],
-      "worked_example": {
-        "exemplar_id": "7500efce-d100-4697-b74f-e6b630da3b89",
-        "source": "AQA jun 2021, Paper 2 (H), Q06.3",
-        "question": "The teacher wanted to determine the speed of water waves in a ripple tank. The teacher did not measure the wavelength of the wave.\n\nExplain how the teacher could determine the speed of the wave.",
-        "marks": 3,
-        "answer_points": [
-          "Measure the distance travelled by a wave using a metre rule (or measure the length of the ripple tank).",
-          "Measure the time taken for the wave to travel that distance with a timer or stopwatch.",
-          "Divide the distance by the time."
-        ],
-        "tip": "The third mark is only given if the first two are scored."
-      },
-      "extra": [
-        {
-          "heading": "Required practical: waves on a stretched string",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The waves in a solid are measured on a stretched string. The string is made to show a steady, stationary wave pattern, so its wavelength can be measured."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Set up.",
-                  "text": "A signal generator drives a vibration generator attached to the string. Masses hang from the other end to stretch it."
-                },
-                {
-                  "lead": "Get a steady pattern.",
-                  "text": "Adjust the frequency, or move the wooden bridge, until a stationary wave pattern is seen."
-                },
-                {
-                  "lead": "Measure the wavelength.",
-                  "text": "Use a **metre rule** or tape measure. A short ruler is not suitable for a wavelength of about 80 cm."
-                },
-                {
-                  "lead": "Read the frequency.",
-                  "text": "Read it from the signal generator."
-                },
-                {
-                  "lead": "Calculate.",
-                  "text": "Wave speed = frequency × wavelength."
-                },
-                {
-                  "lead": "Repeat.",
-                  "text": "Keep the number of masses the same and repeat at different frequencies, to see how the wavelength changes."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["AQA 4.6.1.2", "AQA T 6.6.1.2"]
     },
     "edexcel": {
       "spec_codes": ["EDEX 4.7", "EDEX 4.17"],
       "worked_example": {
         "exemplar_id": "97da703a-2286-46b0-aeeb-893397417012",
         "source": "EDEXCEL jun 2024, Paper 1 (F), Q5(e)(i)",
-        "question": "Ripples travel out from the centre of a small circular pond to its edge.\n\nDescribe how a student could determine the wave speed of the ripples.",
+        "question": "Ripples travel out from the centre of a small circular pond to its edge.\n\n**Describe how a student could determine the wave speed of the ripples.**",
         "marks": 3,
-        "answer_points": [
-          "Use wave speed = distance ÷ time.",
-          "Find the relevant time, for example the time for a ripple to travel from the centre to the edge.",
-          "Measure the specified distance, for example the radius of the pond."
+        "think": [
+          "Speed needs a distance and a time.",
+          "Which distance does a ripple cross here? The centre to the edge.",
+          "Time the ripple over that distance, then divide."
         ],
-        "tip": "Using v = f × λ and counting waves in a measured time is also accepted."
+        "answer_points": [
+          "Use wave speed = distance ÷ time",
+          "Find the time for a ripple to travel from the centre to the edge",
+          "Measure that distance, such as the radius of the pond"
+        ],
+        "tip": "Using v = f × λ is also accepted, with the frequency from counting waves in a set time. The wavelength alone is not accepted as the distance."
       },
       "extra": [
         {
-          "heading": "Core practical: choosing suitable equipment",
+          "heading": "Judging a result with percentages",
+          "stop": { "emoji": "📊", "word": "How far off" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Equipment is suitable when it can follow the wave being measured. Ripples in a fluid are slow enough to watch, but waves in a solid are not."
+              "text": "Your course asks you to judge a method with numbers. Two percentages do this."
+            },
+            { "type": "subheading", "text": "Reaction time as a percentage" },
+            {
+              "type": "worked",
+              "items": [
+                "Sound crosses **300 m** at **340 m/s**. A timer's reaction time is **0.15 s**.",
+                "Time for the sound = 300 ÷ 340 = 0.88 s",
+                "Reaction time as a percentage = 0.15 ÷ 0.88 × 100",
+                "= **17%**, a big share, so the distance should be longer"
+              ]
+            },
+            { "type": "subheading", "text": "Percentage difference" },
+            {
+              "type": "fraction",
+              "lhs": "% difference =",
+              "top": "difference from the accepted value",
+              "bottom": "accepted value",
+              "rhs": "× 100"
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "A stop clock and a ruler suit ripples, because each wave can be seen and counted as it passes a point.",
-                "Counting by eye fails when the **frequency** is high. The waves arrive too fast to count, and waves inside a solid cannot be seen.",
-                "Sound travels faster in a solid than in air, so its travel time over a short distance is too small to measure with a hand-held stop clock.",
-                "For these waves, use a detector, such as a **microphone** connected to an oscilloscope or an electronic timer, instead of eyes and a stop clock."
+                "A class measures **325 m/s**. The accepted value is **340 m/s**.",
+                "Difference = 340 − 325 = 15 m/s",
+                "% difference = 15 ÷ 340 × 100",
+                "= **4.4%**"
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Doubling the distance between the two people halves the reaction time's percentage. Why?",
+              "options": ["The reaction time gets shorter", "The sound's travel time doubles, but the reaction time stays the same", "Sound goes faster over long distances"],
+              "answer": 1,
+              "right": "Right. The same delay becomes a smaller share of a longer time.",
+              "wrong": "Not quite. Which part of the time changes with distance?"
             }
           ]
         }
@@ -461,81 +315,78 @@
       "worked_example": {
         "exemplar_id": "5590639f-9630-4efe-9462-cc678d098b15",
         "source": "CAMBRIDGE jun 2025, Paper 42, Q5(a)",
-        "question": "Describe an experiment to determine the speed of sound in air.\nState the apparatus required, the measurements taken and how to calculate the speed of sound in air from the measurements.\nYou may draw a labelled diagram as part of your answer.",
+        "question": "**Describe an experiment to determine the speed of sound in air.**\n\nState the apparatus required, the measurements taken and how to calculate the speed of sound in air from the measurements.\n\nYou may draw a labelled diagram as part of your answer.",
         "marks": 4,
-        "answer_points": [
-          "Make a short, loud sound, such as a clap or two pieces of wood banged together.",
-          "Apparatus: a measuring tape or trundle wheel, a stopwatch and a large wall.",
-          "Stand a measured distance from the wall. Start the stopwatch on hearing the clap and stop it on hearing the echo.",
-          "Speed = 2 × distance to the wall ÷ time. (Direct method: speed = distance ÷ time, using a starting pistol and two people, or two microphones and a digital timer.)"
+        "think": [
+          "Pick one method and stick to it, such as the echo from a wall.",
+          "Say how you make the sound, and what you measure each quantity with.",
+          "Say when the stopwatch starts and stops, then give the calculation."
         ],
-        "tip": "One mark each for the sound source, the apparatus, the timing and the calculation."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You should know the usual speed of sound in air, and what a ripple tank can show."
-            },
-            {
-              "type": "list",
-              "items": [
-                "The speed of sound in air is approximately 330 to 350 m/s.",
-                "A straight barrier in the tank reflects the ripples.",
-                "Ripples slow down and the wavelength decreases when they pass from deep to shallow water. This is refraction.",
-                "Ripples spread out after passing through a gap or round the edge of a barrier. This is diffraction."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "A short, loud sound, such as a clap or two pieces of wood banged together",
+          "Apparatus: a measuring tape or trundle wheel, a stopwatch and a wall",
+          "Start the stopwatch at the clap and stop it when the echo is heard",
+          "Speed = 2 × measured distance ÷ time"
+        ],
+        "tip": "One mark each for the sound, the apparatus, the timing and the calculation. A see-then-hear method with a starting pistol, or two microphones and a digital timer, also scores, with speed = distance ÷ time."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 3.25P", "IGCSE 3.26P", "IGCSE 3.27P"],
       "worked_example": {
         "exemplar_id": "1de0b411-85d9-4177-8123-e933839546af",
         "source": "EDEXCEL jun 2019, Paper 2 (P), Q3(a)",
-        "question": "Describe an experiment to measure the speed of sound in air.\n\nYou may draw a diagram to help your answer.",
+        "question": "**Describe an experiment to measure the speed of sound in air.**\n\nYou may draw a diagram to help your answer.",
         "marks": 5,
-        "answer_points": [
-          "Measure the time for the sound to travel a set distance. Use a realistic distance, such as at least 1 m between two microphones, or 100 m or more for seeing and hearing a clap.",
-          "Name a suitable instrument: a stopwatch, a digital timer or an oscilloscope, with a tape measure or trundle wheel for the distance.",
-          "Give detail of the set-up, such as two microphones on a bench connected to a timer, or timing from the flash to the bang.",
-          "Repeat the measurement and take a mean.",
-          "Speed = distance ÷ time."
+        "think": [
+          "Choose a method: time a sound over a set distance.",
+          "Give a realistic distance and name the instruments.",
+          "Add detail of the set-up, repeat for a mean, and give the equation."
         ],
-        "tip": "A fully labelled diagram can earn all five marks. Any five points score."
+        "answer_points": [
+          "Measure the time for the sound to travel a set distance",
+          "A realistic distance: at least 1 m between microphones, at least 100 m to see and hear a clap, or at least 50 m from a wall for an echo",
+          "A suitable instrument: a stopwatch, digital timer or oscilloscope, with a tape measure or trundle wheel",
+          "Further detail of the set-up, such as two microphones connected to a timer",
+          "Repeat and take a mean",
+          "Speed = distance ÷ time"
+        ],
+        "tip": "Any five points score, and a fully labelled diagram can earn all five."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Sound on an oscilloscope",
+          "stop": { "emoji": "📺", "word": "Read the trace" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A microphone and an oscilloscope can display a sound wave and measure its frequency."
+              "text": "Your course asks how a microphone and an oscilloscope display a sound wave, and how to find its frequency."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Display.",
-                  "text": "Connect a microphone to an oscilloscope. The sound wave appears as a trace. Its height shows the amplitude."
-                },
-                {
-                  "lead": "Steady the trace.",
-                  "text": "Adjust the oscilloscope to get a steady trace. Set the time-base so at least one complete wave fits on the screen."
-                },
-                {
-                  "lead": "Read the period.",
-                  "text": "Count the squares for one complete wave, then multiply by the time-base setting to get the period, T."
-                },
-                {
-                  "lead": "Find the frequency.",
-                  "text": "Use f = 1 ÷ T."
-                }
+                { "lead": "Display.", "text": "Connect a microphone to the oscilloscope. The sound appears as a wave trace. Its height shows the amplitude." },
+                { "lead": "Steady the trace.", "text": "Adjust the oscilloscope until the trace stands still. Set the **time-base** (the time each square across represents) so at least one whole wave fits." },
+                { "lead": "Read the period.", "text": "Count the squares across one whole wave, or several and divide. Multiply by the time-base to get the period, T." },
+                { "lead": "Find the frequency.", "text": "f = 1 ÷ T." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "One whole wave spans **5 squares**. The time-base is **0.2 ms per square**.",
+                "T = 5 × 0.2 = 1.0 ms = 0.0010 s",
+                "f = 1 ÷ 0.0010",
+                "f = **1000 Hz**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The same sound is played louder. What changes on the trace?",
+              "options": ["The waves get taller", "The waves get closer together", "Nothing changes"],
+              "answer": 0,
+              "right": "Right. Louder means a bigger amplitude. The frequency, and so the spacing, stays the same.",
+              "wrong": "Not quite. Loudness is linked to which feature of a wave?"
             }
           ]
         }
@@ -544,8 +395,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "7cbb0d71-e891-45e9-ae6e-76fc113a6f6f",
       "6ffa8c0b-01a7-4ea9-9244-aa5e465e00d5",
@@ -557,12 +410,9 @@
       "95086576-3966-4237-bc06-1902d6c4d3e2"
     ],
     "exemplar_ids": [
-      "7500efce-d100-4697-b74f-e6b630da3b89",
       "97da703a-2286-46b0-aeeb-893397417012",
       "5590639f-9630-4efe-9462-cc678d098b15",
       "1de0b411-85d9-4177-8123-e933839546af"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

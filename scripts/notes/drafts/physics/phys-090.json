@@ -3,116 +3,192 @@
   "concept_id": "phys-090",
   "subject": "physics",
   "title": "Orbits and satellites",
-  "key_idea": "Gravity provides the force that keeps planets, moons and satellites in circular orbits. It changes the direction of motion but not the speed, so the velocity changes. For a stable orbit, a change in speed needs a change in orbit radius.",
+  "key_idea": "Gravity is the force that keeps moons, planets, comets and artificial satellites in orbit. It pulls towards the centre, so it changes the direction of motion but not the speed. For a stable orbit, a smaller radius needs a higher speed.",
   "sections": [
     {
-      "heading": "Gravity and orbits",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Going round" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Physics only, not needed for Combined Science) Gravity provides the force that keeps planets and satellites in their circular orbits."
+          "text": "The Moon goes round the Earth, and the Earth goes round the Sun. This path is an **orbit**, and gravity is what holds every orbit together."
+        },
+        {
+          "type": "analogy",
+          "text": "Tie a ball to a string and whirl it round your head. The string keeps tugging the ball towards your hand, so it goes round in a circle. Let go, and the ball flies off in a straight line.",
+          "map": [
+            { "emoji": "🎾", "lead": "The ball", "text": "is the **satellite** or planet." },
+            { "emoji": "🧵", "lead": "The string's pull", "text": "is **gravity**, always pulling towards the centre." },
+            { "emoji": "✋", "lead": "Your hand", "text": "is the planet or star at the centre of the orbit." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Physics only) On GCSE courses, this whole topic is Physics only."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Orbit", "meaning": "The path of one object round another, held by gravity." },
+            { "term": "Satellite", "meaning": "Any object that orbits a planet." },
+            { "term": "Natural satellite", "meaning": "A moon. Nobody built it." },
+            { "term": "Artificial satellite", "meaning": "A satellite built by people and launched by a rocket." },
+            { "term": "Orbital period", "meaning": "The time for one complete orbit." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "One of Jupiter's moons orbits Jupiter. What kind of satellite is it?",
+          "options": ["Artificial", "Natural", "It isn't a satellite"],
+          "answer": 1,
+          "right": "Right. A moon is a natural satellite of its planet.",
+          "wrong": "Not quite. Did anyone build it?"
+        }
+      ]
+    },
+    {
+      "heading": "What orbits what",
+      "stop": { "emoji": "🪐", "word": "Who goes round" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gravity makes four kinds of object orbit. This stop compares their orbits."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌙", "lead": "Moons", "text": "orbit planets. Some planets have many moons." },
+            { "emoji": "🌍", "lead": "Planets", "text": "orbit the Sun, each in its own orbit, all in roughly the same flat plane." },
+            { "emoji": "☄️", "lead": "Comets", "text": "orbit the Sun in long, stretched orbits, often tilted out of the planets' plane." },
+            { "emoji": "🛰️", "lead": "Artificial satellites", "text": "orbit the Earth, or another planet or the Sun." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Planets, moons, comets and artificial satellites compared: what each orbits, the shape of its orbit, and whether it gives out its own light.",
+            "items": ["Planet", "Moon", "Comet", "Artificial satellite"],
+            "rows": [
+              { "feature": "Orbits", "values": ["The Sun", "A planet", "The Sun", "Usually the Earth"] },
+              { "feature": "Shape of orbit", "values": ["Nearly circular", "Nearly circular", "Very stretched (elliptical)", "Usually circular"] },
+              { "feature": "Gives out its own light?", "values": ["No", "No", "No", "No"] },
+              { "feature": "Made by", "values": ["Nature", "Nature", "Nature", "People"] }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "A comet's distance from the Sun changes a lot. It moves fastest when it swings close to the Sun.",
+            "Planets and moons shine only because they reflect the Sun's light."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) On one course, the stretched (elliptical) orbits of comets are Supplement content."
+        },
+        { "type": "subheading", "text": "Two useful orbits" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📡", "lead": "Geostationary:", "text": "high above the equator, with a period of 24 hours. The satellite turns with the Earth, so it stays above one spot. Good for communications." },
+            { "emoji": "🧊", "lead": "Polar:", "text": "low, passing over both poles. The Earth turns beneath it, so it scans the whole surface. Good for weather and mapping." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these has the most stretched-out orbit?",
+          "options": ["The Moon", "The Earth", "A comet"],
+          "answer": 2,
+          "right": "Yes. A comet's orbit is a long ellipse, so its distance from the Sun changes a lot.",
+          "wrong": "Not quite. Two of these have nearly circular orbits."
+        }
+      ]
+    },
+    {
+      "heading": "Same speed, changing velocity (Higher tier)",
+      "stop": { "emoji": "🔄", "word": "Turning, not speeding" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On some GCSE courses, this stop is Higher tier. On other courses, it is for everyone."
+        },
+        {
+          "type": "paragraph",
+          "text": "In a circular orbit the speed stays the same, yet the velocity keeps changing. That sounds odd until you remember that **velocity is speed in a given direction**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Gravity pulls the satellite towards the centre, so it accelerates towards the centre, its direction changes, and so its velocity changes.",
+            "stops": [
+              { "emoji": "🧲", "label": "Gravity", "word": "Pulls to centre" },
+              { "emoji": "⏩", "label": "Accelerates", "word": "Towards centre" },
+              { "emoji": "↪️", "label": "Direction", "word": "Keeps changing" },
+              { "emoji": "🧭", "label": "Velocity", "word": "So it changes" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "↪️", "lead": "Velocity changes:", "text": "gravity is a resultant force towards the centre, so the satellite **accelerates** towards the centre. Its direction changes all the time." },
+            { "emoji": "📐", "lead": "Speed doesn't:", "text": "the force is always **at right angles** to the motion. It does no work on the satellite, so its kinetic energy, and its speed, stay the same." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Orbit",
-              "meaning": "The path of one body around another, held in place by gravity."
-            },
-            {
-              "term": "Natural satellite",
-              "meaning": "A moon, which orbits a planet."
-            },
-            {
-              "term": "Artificial satellite",
-              "meaning": "A human-made satellite, which orbits a planet or the Sun."
-            },
-            {
-              "term": "Centripetal force",
-              "meaning": "The resultant force towards the centre of a circular orbit. In an orbit it is provided by gravity."
-            }
+            { "term": "Centripetal force", "meaning": "The resultant force towards the centre that keeps an object moving in a circle. For an orbit, gravity provides it." }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Planets orbit the Sun.",
-            "Moons orbit planets.",
-            "Artificial satellites orbit the Earth or the Sun.",
-            "Comets orbit the Sun."
+            { "wrong": "The speed is steady, so there's no resultant force", "right": "There is one: gravity, towards the centre" },
+            { "wrong": "The acceleration speeds the satellite up", "right": "It changes the direction, not the speed" }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The Moon and the International Space Station both have circular orbits around the Earth. They differ in orbital period, height and speed."
+          "type": "tip",
+          "text": "Link three steps: gravity makes it **accelerate**, that changes its **direction**, so its **velocity** changes. A mark scheme can cancel a mark if you say the acceleration changes the speed."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Gravity provides the force for circular orbits.",
-            "Planets, moons, comets and artificial satellites all orbit because of gravity."
-          ]
+          "type": "quick-check",
+          "q": "A satellite moves round a circular orbit at a steady speed. Is it accelerating?",
+          "options": ["No, its speed is constant", "Yes, towards the centre", "Yes, forwards along its path"],
+          "answer": 1,
+          "right": "Right. Its velocity keeps changing direction, so it accelerates towards the centre.",
+          "wrong": "Not quite. Acceleration means a change in velocity. Which way is gravity pulling?"
         }
       ]
     },
     {
-      "heading": "Changing velocity, unchanged speed",
+      "heading": "Orbit radius and speed (Higher tier)",
+      "stop": { "emoji": "🎯", "word": "Closer means faster" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(AQA and OCR: Higher tier) In a circular orbit the speed stays the same but the velocity keeps changing."
+          "text": "(Higher tier) On some GCSE courses, this stop is Higher tier. On other courses, it is for everyone."
         },
-        {
-          "type": "list",
-          "items": [
-            "Velocity is speed in a given direction.",
-            "Gravity acts towards the centre of the orbit, at right angles to the motion.",
-            "So gravity changes the direction of motion but not the speed."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Force",
-              "text": "Gravity is a resultant force towards the centre."
-            },
-            {
-              "lead": "Acceleration",
-              "text": "The satellite accelerates towards the centre."
-            },
-            {
-              "lead": "Direction",
-              "text": "The direction of motion keeps changing."
-            },
-            {
-              "lead": "Velocity",
-              "text": "So the velocity changes, but the speed does not."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Gravity changes the direction of motion, not the speed.",
-            "A changing direction means a changing velocity, so the satellite is accelerating."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Orbit radius and speed",
-      "blocks": [
         {
           "type": "paragraph",
-          "text": "(AQA and OCR: Higher tier) A satellite can only keep a stable orbit at one radius for each speed. This is qualitative: no calculation is needed."
+          "text": "Each orbit radius goes with one speed. This stop explains why, without any calculation."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A slower satellite moves to a higher orbit, where gravity is weaker.",
-            "A faster satellite moves to a lower orbit, where gravity is stronger."
+            { "emoji": "⬇️", "lead": "Closer in,", "text": "gravity is **stronger**. The object must move **faster**, or the strong pull would drag it inwards." },
+            { "emoji": "⬆️", "lead": "Further out,", "text": "gravity is **weaker**. A **slower** speed is enough to stay in orbit." },
+            { "emoji": "🔁", "lead": "So if the speed changes,", "text": "the radius must change too, for the orbit to stay stable." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The planets show this. Mercury, closest to the Sun, moves fastest. Neptune, furthest out, moves slowest."
         },
         {
           "type": "diagram",
@@ -120,10 +196,7 @@
             "kind": "predictor",
             "alt": "Pick a change to a satellite's speed to see what happens to the radius of its stable orbit.",
             "prompt": "Pick a change to the satellite's speed",
-            "result_labels": [
-              "Radius of the new stable orbit",
-              "Gravitational force at that radius"
-            ],
+            "result_labels": ["Radius of the new stable orbit", "Gravitational force at that radius"],
             "options": [
               {
                 "label": "The satellite moves slower",
@@ -138,72 +211,151 @@
               {
                 "label": "The speed stays the same",
                 "results": ["Unchanged", "Unchanged"],
-                "explanation": "The orbit stays the same size, but the direction of the velocity keeps changing."
+                "explanation": "The orbit stays the same size, though the direction of the velocity keeps changing."
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "If the speed of a satellite changes, the radius of its stable orbit must change.",
-            "Slower means a higher orbit. Faster means a lower orbit."
+          "type": "quick-check",
+          "q": "Satellite P orbits closer to the Earth than satellite Q. Which one moves faster?",
+          "options": ["Q", "P", "They move at the same speed"],
+          "answer": 1,
+          "right": "Yes. Gravity is stronger closer in, so P needs a higher speed to stay in orbit.",
+          "wrong": "Not quite. Where is gravity stronger, and what does that need?"
+        }
+      ]
+    },
+    {
+      "heading": "Working out orbital speed",
+      "stop": { "emoji": "🧮", "word": "Distance over time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On GCSE courses you won't need this equation."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) On one other course, it is Supplement content. On another, it is for everyone."
+        },
+        { "type": "subheading", "text": "Speed for one lap" },
+        {
+          "type": "paragraph",
+          "text": "In one orbit, an object travels once round a circle, a distance of 2πr. It takes one orbital period, T. Speed is distance ÷ time."
+        },
+        {
+          "type": "equation",
+          "label": "Orbital speed",
+          "formula": "v = 2 × π × r ÷ T",
+          "arrows": [
+            { "point": "v", "label": "Orbital speed (m/s)" },
+            { "point": "r", "label": "Orbital radius (m)" },
+            { "point": "T", "label": "Orbital period (s)" }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The Moon orbits the Earth at a radius of **3.84 × 10⁸ m**. One orbit takes **27.3 days**. Calculate its orbital speed.",
+            "T = 27.3 × 24 × 60 × 60 = 2 358 720 s",
+            "v = 2 × π × r ÷ T",
+            "v = 2 × π × 3.84 × 10⁸ ÷ 2 358 720",
+            "v = 1022.9… m/s = **1.02 × 10³ m/s** (3 significant figures)"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the period in days or hours", "right": "Change it to seconds for m/s; keep km with seconds for km/s" },
+            { "wrong": "Rounding the period before dividing", "right": "Keep the full value and round only at the end" },
+            { "wrong": "Using the diameter for r", "right": "r is the radius: centre to the orbiting object" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write the time conversion on its own line. Mark schemes often give it a mark of its own."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the orbital speed of a moon from its orbital radius and period.",
+            "question": "A space probe orbits a distant planet at a radius of {r} km. One orbit takes {T} hours. Calculate its orbital speed in km/s.",
+            "variables": [
+              { "id": "r", "min": 200000, "max": 600000, "step": 100000 },
+              { "id": "T", "min": 50, "max": 150, "step": 25 }
+            ],
+            "answer": { "formula": "2 * 3.14159265 * r / (T * 3600)", "unit": "km/s", "decimals": 2, "tolerance_percent": 2 },
+            "working": [
+              "T = {T} × 60 × 60 s",
+              "v = 2 × π × r ÷ T",
+              "v = 2 × π × {r} ÷ ({T} × 3600)",
+              "v = {answer} km/s"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "In v = 2 × π × r ÷ T, what does 2 × π × r stand for?",
+          "options": ["The distance once round the orbit", "The orbital period", "The height above the surface"],
+          "answer": 0,
+          "right": "Right. It is the circumference of the circle: the distance for one lap.",
+          "wrong": "Not quite. Speed is distance ÷ time, and T is the time."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what provides the force that keeps a satellite in a circular orbit.",
-      "a": "Gravity (the gravitational force).",
-      "marks": 1
+      "q": "Describe two ways in which a comet's orbit is different from a planet's orbit.",
+      "a": "A comet's orbit is a very stretched ellipse, but a planet's is nearly circular. A comet's orbit is often tilted out of the plane the planets orbit in.",
+      "marks": 2,
+      "points": ["Comet's orbit very **elliptical**; planet's nearly **circular**", "Comet's orbit often **tilted** out of the planets' plane, or its distance from the Sun changes a lot"]
     },
     {
-      "q": "(AQA and OCR: Higher tier) Explain why the velocity of a satellite in a circular orbit changes while its speed stays the same.",
-      "a": "Gravity acts towards the centre and accelerates the satellite. This changes its direction of motion but not its speed. A change in direction means the velocity changes.",
-      "marks": 3
+      "q": "The Moon moves round the Earth at a steady speed. Explain whether the forces on the Moon are balanced.",
+      "a": "No. The Earth's gravity is a resultant force on the Moon, towards the centre of its orbit. It keeps changing the Moon's direction, so the Moon's velocity keeps changing.",
+      "marks": 2,
+      "points": ["Not balanced: **gravity** is a **resultant force** towards the Earth", "It keeps changing the **direction**, so the **velocity** changes"]
     },
     {
-      "q": "(AQA and OCR: Higher tier) A satellite in a stable orbit moves more slowly. Describe the change to its orbit.",
-      "a": "The orbit moves to a larger radius (a higher orbit), where gravity is weaker.",
-      "marks": 2
+      "q": "Two satellites are in stable circular orbits round the Earth, one much higher than the other. Explain why the higher one takes longer to go round once.",
+      "a": "Its orbit is a bigger circle, so it has further to travel. Gravity is weaker further out, so it also moves more slowly.",
+      "marks": 2,
+      "points": ["Bigger circle, so a **longer distance** for each orbit", "Gravity is **weaker** further out, so it moves **more slowly**"]
+    },
+    {
+      "q": "A navigation satellite moves at 3.87 km/s in an orbit of radius 26 600 km. Calculate its orbital period in hours.",
+      "a": "T = 2 × π × r ÷ v = 2 × π × 26 600 ÷ 3.87 = 43 187 s. 43 187 ÷ 3600 = 12.0 hours.",
+      "marks": 3,
+      "points": ["T = 2 × π × r ÷ v", "T = 2 × π × 26 600 ÷ 3.87 = 43 187 s", "43 187 ÷ 3600 = **12.0 hours**"]
+    },
+    {
+      "q": "State two features of a geostationary orbit.",
+      "a": "Its period is 24 hours, it is above the equator, and the satellite stays above the same point on the Earth.",
+      "marks": 2,
+      "points": ["Period of **24 hours**, or above the **equator**", "Stays above the **same point** on the Earth"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.8.1.3"],
-      "extra": [
-        {
-          "heading": "Tier",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The ideas about changing velocity and about radius changing with speed are Higher tier only in this course."
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Planets and moons are alike in two ways: both have circular orbits, and neither gives out its own visible light."
-            }
-          ]
-        }
-      ],
       "worked_example": {
         "exemplar_id": "6c58adf7-7bce-4d21-a531-9b7955ad3794",
         "source": "AQA jun 2025, Paper 2 (H), Q04.7",
         "marks": 3,
-        "question": "The James Webb Space Telescope is an artificial satellite that orbits the Sun at a constant speed.\n\nExplain why the velocity of the satellite changes as it orbits the Sun.",
+        "question": "The James Webb Space Telescope is an artificial satellite that orbits the Sun at a constant speed.\n\n**Explain why the velocity of the satellite changes as it orbits the Sun.**",
+        "think": [
+          "Which force acts on the satellite, and which way?",
+          "What does a resultant force do to a moving object?",
+          "Velocity has a direction. What is changing?"
+        ],
         "answer_points": [
           "A gravitational (centripetal or resultant) force acts on the satellite.",
           "So the satellite accelerates towards the centre of the orbit.",
-          "So the direction changes, which changes the velocity."
+          "So its direction changes, which changes its velocity."
         ],
-        "tip": "Do not say the acceleration causes a change in speed."
+        "tip": "Saying the acceleration changes the speed is not accepted."
       }
     },
     "edexcel": {
@@ -212,16 +364,21 @@
         "exemplar_id": "ed6c7f3c-d3ff-43d1-b82c-5c7b821c89f0",
         "source": "EDEXCEL jun 2022, Paper 1 (F), Q7(b)",
         "marks": 6,
-        "question": "Describe the Solar System in terms of the Sun, the planets, and the other objects which move in the Solar System.\n\nYour answer should include the patterns of movement of the planets and the other objects in the Solar System.\n\nYou may draw a labelled diagram if it helps your answer.",
+        "question": "**Describe the Solar System in terms of the Sun, the planets, and the other objects which move in the Solar System.**\n\nYour answer should include the patterns of movement of the planets and the other objects in the Solar System.\n\nYou may draw a labelled diagram if it helps your answer.",
+        "think": [
+          "Start with the Sun at the centre and the planets going round it.",
+          "Describe how the planets move: own orbits, one plane, spinning.",
+          "Then the other objects: moons, dwarf planets, asteroids and comets, and what each orbits."
+        ],
         "answer_points": [
-          "All planets orbit the Sun, each in its own orbit, and the orbits are in the same plane.",
-          "Planets spin on their own axes.",
+          "All the planets orbit the Sun, each in its own orbit.",
+          "The planets' orbits are in the same plane, and each planet spins on its own axis.",
           "Moons orbit planets, and some planets have several moons.",
           "Dwarf planets, asteroids and comets orbit the Sun.",
-          "Comet orbits are not in the same plane as the planets.",
-          "Name the planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+          "Comets' orbits are not in the same plane as the planets'.",
+          "The planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
         ],
-        "tip": "A six-mark level-marked answer. Detailed patterns of movement for two sets of objects reach the top level."
+        "tip": "This is level marked. The top level needs a clear, well-ordered description of how each kind of object moves, not just a list of names."
       }
     },
     "ocr": {
@@ -230,82 +387,64 @@
         "exemplar_id": "6e3cddaf-543e-448c-9e17-08020c66c24e",
         "source": "OCR jun 2022, Paper 4, Q22(a)",
         "marks": 3,
-        "question": "Read the two statements about planet A:\n\n• The speed of planet A is constant.\n• The velocity of planet A is changing.\n\nExplain why these two statements are correct. Write about forces.",
-        "answer_points": [
-          "Speed is constant because the resultant force is perpendicular to the direction of motion (a centripetal force).",
-          "No work is done on the planet.",
-          "Velocity is changing because the direction is changing.",
-          "The resultant force is provided by the gravitational pull of the Sun, which changes the direction of motion.",
-          "So the planet is accelerating."
+        "question": "Read the two statements about planet A:\n\n• The speed of planet A is constant.\n• The velocity of planet A is changing.\n\n**Explain why these two statements are correct.** Write about forces.",
+        "think": [
+          "Which force acts on the planet, and which way does it point?",
+          "Compare the direction of that force with the direction of motion.",
+          "Velocity has a direction. What is changing?"
         ],
-        "tip": "Any three points score."
-      },
-      "extra": [
-        {
-          "heading": "Tier",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The ideas about changing velocity with unchanged speed, and about orbit radius changing with speed, are Higher tier only in this course."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The Sun's gravitational pull is a resultant (centripetal) force on the planet, towards the centre of its orbit.",
+          "The force is at right angles to the motion, so no work is done on the planet and its speed stays constant.",
+          "The force changes the planet's direction, so its velocity changes: the planet is accelerating."
+        ],
+        "tip": "Any three ideas score. Saying velocity is a vector and speed is a scalar is also accepted."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 6.1.2.5",
-        "CAIE 6.1.2.6",
-        "CAIE 6.1.1.4S",
-        "CAIE 6.1.2.7S",
-        "CAIE 6.1.2.9S"
-      ],
+      "spec_codes": ["CAIE 6.1.2.5", "CAIE 6.1.2.6", "CAIE 6.1.1.4S", "CAIE 6.1.2.7S", "CAIE 6.1.2.9S"],
       "worked_example": {
         "exemplar_id": "ed92d6cd-a535-439b-8346-67ce71e006c6",
         "source": "CAMBRIDGE nov 2024, Paper 42, Q11(b)",
-        "question": "Venus has an average radius of orbit of 1.1 × 10¹¹ m and an orbital period of 220 Earth days.\nCalculate the average orbital speed of Venus. Give your answer in m/s.",
+        "question": "Venus has an average radius of orbit of 1.1 × 10¹¹ m and an orbital period of 220 Earth days.\n\n**Calculate the average orbital speed of Venus.** Give your answer in m/s.",
         "marks": 3,
-        "answer_points": [
-          "T = 220 × 24 × 60 × 60 = 1.9 × 10⁷ s.",
-          "v = 2πr ÷ T = 2π × 1.1 × 10¹¹ ÷ (220 × 24 × 60 × 60).",
-          "v = 3.6 × 10⁴ m/s."
+        "think": [
+          "Change the period from days to seconds first.",
+          "Use v = 2πr ÷ T with r in metres.",
+          "Round only at the end."
         ],
-        "tip": "Convert the time period to seconds before substituting."
+        "answer_points": [
+          "T = 220 × 24 × 60 × 60 = 19 008 000 s",
+          "v = 2π × 1.1 × 10¹¹ ÷ 19 008 000",
+          "v = 3.6 × 10⁴ m/s"
+        ],
+        "tip": "The time conversion and the equation each earn a mark, even if the final answer goes wrong."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Why the planets orbit the Sun",
+          "stop": { "emoji": "☀️", "word": "The Sun's pull" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "The Sun contains most of the mass of the Solar System. Its gravitational attraction is the force that keeps the planets in orbit around it.",
-                "(Supplement) Planets, minor planets and comets have elliptical orbits. The Sun is not at the centre of an ellipse, except when the orbit is almost circular.",
-                "(Supplement) The Sun's gravitational field gets weaker with distance from the Sun. So the orbital speeds of the planets decrease as the distance from the Sun increases."
-              ]
-            },
-            {
               "type": "paragraph",
-              "text": "(Supplement) The average orbital speed is the distance around the orbit divided by the orbital period."
+              "text": "Your course also asks why it is the Sun that everything orbits."
             },
             {
-              "type": "equation",
-              "label": "Average orbital speed",
-              "formula": "v = 2 × π × r ÷ T",
-              "arrows": [
-                {
-                  "point": "v",
-                  "label": "Average orbital speed (m/s)"
-                },
-                {
-                  "point": "r",
-                  "label": "Average radius of the orbit (m)"
-                },
-                {
-                  "point": "T",
-                  "label": "Orbital period: time for one orbit (s)"
-                }
+              "type": "rows",
+              "items": [
+                { "emoji": "⚖️", "lead": "Most of the mass:", "text": "the Sun contains most of the mass of the Solar System. That is why the planets orbit the Sun." },
+                { "emoji": "🧲", "lead": "The force:", "text": "the **gravitational attraction of the Sun** keeps each planet, comet and minor planet in its orbit." },
+                { "emoji": "📉", "lead": "(Supplement) Weaker further out:", "text": "the Sun's gravitational field gets weaker with distance, so planets further out orbit more slowly." },
+                { "emoji": "🥚", "lead": "(Supplement) Not at the centre:", "text": "in an elliptical orbit the Sun is not at the centre, unless the orbit is almost a circle." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why do the planets orbit the Sun, rather than the Sun orbiting a planet?",
+              "options": ["The Sun is hot", "The Sun has most of the mass", "The Sun is in the middle by chance"],
+              "answer": 1,
+              "right": "Right. The Sun holds most of the Solar System's mass, so its gravity dominates.",
+              "wrong": "Not quite. What does the strength of gravity depend on?"
             }
           ]
         }
@@ -316,59 +455,26 @@
       "worked_example": {
         "exemplar_id": "02279700-c535-489a-ac0c-6cc3989e6cfe",
         "source": "EDEXCEL jan 2023, Paper 1 (PR), Q2(b)",
-        "question": "The Earth orbits the Sun in 365 days with an orbital radius of 150 000 000 km.\nCalculate the Earth's orbital speed in km/s.",
+        "question": "Earth orbits the Sun in 365 days with an orbital radius of 150 000 000 km.\n\n**Calculate the Earth's orbital speed in km/s.**",
         "marks": 3,
-        "answer_points": [
-          "Convert the time to seconds: 365 × 24 × 60 × 60 = 31.5 × 10⁶ s.",
-          "Orbital speed = (2 × π × r) ÷ T = (2 × π × 150 000 000) ÷ (31.5 × 10⁶).",
-          "Orbital speed = 29.9 km/s (about 30 km/s)."
+        "think": [
+          "The answer is in km/s, so keep r in km and change T to seconds.",
+          "Use v = 2πr ÷ T.",
+          "Round only at the end."
         ],
-        "tip": "One mark is for converting days to seconds."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The orbital speed is the distance around the orbit divided by the time period."
-            },
-            {
-              "type": "equation",
-              "label": "Orbital speed",
-              "formula": "v = 2 × π × r ÷ T",
-              "arrows": [
-                {
-                  "point": "v",
-                  "label": "Orbital speed (m/s)"
-                },
-                {
-                  "point": "r",
-                  "label": "Orbital radius (m)"
-                },
-                {
-                  "point": "T",
-                  "label": "Time period: time for one orbit (s)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Moons and artificial satellites orbit a planet. Planets and comets orbit the Sun. Gravity provides the force in every case.",
-                "Moons, planets and artificial satellites have orbits that are nearly circular.",
-                "A comet has a much more elliptical orbit than a planet, so its speed and its distance from the Sun change a lot."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "T = 365 × 24 × 60 × 60 = 31 536 000 s",
+          "v = 2 × π × 150 000 000 ÷ 31 536 000",
+          "v = 29.9 km/s (about 30 km/s)"
+        ],
+        "tip": "Converting days to seconds earns a mark of its own."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "d6260182-34d7-42da-92b0-a1ce53836257",
       "d5bcc698-a2a3-49da-b5d7-50be5a30a823",
@@ -379,12 +485,10 @@
     ],
     "exemplar_ids": [
       "6c58adf7-7bce-4d21-a531-9b7955ad3794",
-      "6e3cddaf-543e-448c-9e17-08020c66c24e",
       "ed6c7f3c-d3ff-43d1-b82c-5c7b821c89f0",
+      "6e3cddaf-543e-448c-9e17-08020c66c24e",
       "ed92d6cd-a535-439b-8346-67ce71e006c6",
       "02279700-c535-489a-ac0c-6cc3989e6cfe"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

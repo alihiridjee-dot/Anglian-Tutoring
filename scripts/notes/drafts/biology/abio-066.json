@@ -3,176 +3,625 @@
   "concept_id": "abio-066",
   "subject": "biology",
   "title": "Climate change",
-  "key_idea": "Records show that atmospheric carbon dioxide and global temperature have risen together. Human activity releases greenhouse gases that enhance the greenhouse effect. Models predict future change but have limits, and the effects on organisms include shifts in distribution and life cycles.",
+  "key_idea": "Carbon dioxide in the air and global temperature have both risen. That **correlation** is not proof on its own. The cause comes from a known mechanism: **greenhouse gases** from human activity trap more heat. Models predict more change, with limits, and living things are shifting where and when they live.",
   "sections": [
     {
-      "heading": "Evidence for climate change",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Scientists use several types of evidence to study past and present climate. Each has strengths and limits."
+          "text": "The Earth's climate has warmed by about 1.1 °C since the late 1800s. This topic covers how scientists know, why it is happening, what may come next, and what it does to plants and animals."
         },
         {
-          "type": "list",
-          "items": [
-            "**Carbon dioxide records**: direct measurements of the atmosphere, and bubbles of ancient air trapped in ice cores.",
-            "**Temperature records**: thermometer measurements over the last 150 years or so.",
-            "**Pollen in peat bogs**: peat preserves pollen in layers. The species of pollen show which plants grew, and so what the climate was.",
-            "**Dendrochronology**: tree rings. Wide rings show good growth in warm, wet years; narrow rings show poor growth.",
-            "Older records come from these indirect (proxy) sources, so they are less precise than modern measurements."
+          "type": "analogy",
+          "text": "At night your body gives off heat. A thin duvet keeps some in, which is comfortable. Pile on a second duvet and you get too hot, though your body makes no more heat than before.",
+          "map": [
+            {
+              "emoji": "🧍",
+              "lead": "Your body",
+              "text": "is the **Earth's surface**, giving off heat."
+            },
+            {
+              "emoji": "🛏️",
+              "lead": "The thin duvet",
+              "text": "is the **natural greenhouse effect**, which keeps the Earth warm enough for life."
+            },
+            {
+              "emoji": "🥵",
+              "lead": "The second duvet",
+              "text": "is the extra greenhouse gas from human activity: the **enhanced greenhouse effect**."
+            }
           ]
         },
         {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Climate",
+              "meaning": "The average weather of a region over many years."
+            },
+            {
+              "term": "Greenhouse gas",
+              "meaning": "A gas, such as carbon dioxide or methane, that absorbs heat given off by the Earth."
+            },
+            {
+              "term": "Anthropogenic",
+              "meaning": "Caused by human activity."
+            },
+            {
+              "term": "Proxy",
+              "meaning": "Indirect evidence of past climate, such as tree rings, used where no measurements exist."
+            },
+            {
+              "term": "Correlation",
+              "meaning": "Two variables changing together. It does not show that one causes the other."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a greenhouse gas?",
+          "options": [
+            "Methane",
+            "Nitrogen",
+            "Oxygen"
+          ],
+          "answer": 0,
+          "right": "Right. Methane, like carbon dioxide, absorbs heat given off by the Earth.",
+          "wrong": "Not quite. Nitrogen and oxygen make up most of the air but absorb almost no heat."
+        }
+      ]
+    },
+    {
+      "heading": "The evidence",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Reading the records"
+      },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "Two variables that change together show a **correlation**. A correlation does not prove one causes the other. A causal link needs a known mechanism."
+          "text": "This stop covers the four kinds of evidence, and how to tell a correlation from a cause."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏔️",
+              "lead": "Carbon dioxide records:",
+              "text": "air has been sampled at Mauna Loa, Hawaii, since 1958. Older air is trapped in bubbles in **ice cores**, showing about 280 ppm before industry."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Temperature records:",
+              "text": "thermometer readings from around the world since about 1850. Direct and precise, but short."
+            },
+            {
+              "emoji": "🌼",
+              "lead": "Pollen in peat bogs:",
+              "text": "peat is acidic and waterlogged, so pollen isn't decomposed. Each species has its own pollen shape, which shows which plants grew, and so the climate. **Deeper layers are older**, and can be dated by radiocarbon."
+            },
+            {
+              "emoji": "🪵",
+              "lead": "Dendrochronology:",
+              "text": "a tree adds one ring each year. Count back from the bark to date a ring. A **wide ring** means a good growing year: warm and wet."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Carbon dioxide concentration and global temperature both rising over time.",
-            "x": { "label": "Year", "min": 1900, "max": 2020, "ticks": [1900, 1930, 1960, 1990, 2020] },
-            "y": { "label": "Relative level" },
-            "series": [
-              { "name": "Atmospheric carbon dioxide", "points": [[1900, 0.1], [1930, 0.15], [1960, 0.3], [1990, 0.6], [2020, 0.95]] },
-              { "name": "Global mean temperature", "points": [[1900, 0.15], [1930, 0.25], [1960, 0.3], [1990, 0.55], [2020, 0.9]] }
+            "kind": "figure",
+            "title": "Carbon dioxide at Mauna Loa, from 1960",
+            "alt": "A line graph of yearly mean carbon dioxide concentration measured at Mauna Loa, by years after 1960: 317 ppm at 0 (1960), 326 at 10, 339 at 20, 354 at 30, 370 at 40, 390 at 50 and 414 at 60 (2020).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "years after 1960",
+                "min": 0,
+                "max": 60,
+                "step": 10
+              },
+              "y": {
+                "title": "carbon dioxide / ppm",
+                "min": 300,
+                "max": 420,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "carbon dioxide",
+                  "points": [
+                    [
+                      0,
+                      317
+                    ],
+                    [
+                      10,
+                      326
+                    ],
+                    [
+                      20,
+                      339
+                    ],
+                    [
+                      30,
+                      354
+                    ],
+                    [
+                      40,
+                      370
+                    ],
+                    [
+                      50,
+                      390
+                    ],
+                    [
+                      60,
+                      414
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Carbon dioxide rose from **354 ppm** in 1990 to **414 ppm** in 2020.",
+            "Increase = 414 − 354 = **60 ppm**.",
+            "Percentage increase: 60 ÷ 354 × 100 = **16.9%**, rounded only at the end."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort six records into direct measurements and proxy evidence of climate.",
+            "prompt": "Is each record a direct measurement or a proxy?",
+            "groups": [
+              "Direct measurement",
+              "Proxy"
+            ],
+            "items": [
+              {
+                "text": "Thermometer readings at weather stations",
+                "group": 0
+              },
+              {
+                "text": "Air samples taken on a mountain",
+                "group": 0
+              },
+              {
+                "text": "Satellite readings of sea temperature",
+                "group": 0
+              },
+              {
+                "text": "Widths of tree rings",
+                "group": 1
+              },
+              {
+                "text": "Pollen types in peat layers",
+                "group": 1
+              },
+              {
+                "text": "Dated layers of plant remains in a lake bed",
+                "group": 1
+              }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Correlation or cause?"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Evidence comes from CO₂ records, temperature records, pollen in peat and tree rings.",
-            "Correlation shows a link; a mechanism is needed to show cause."
+            {
+              "emoji": "📈",
+              "lead": "Correlation:",
+              "text": "carbon dioxide and temperature have risen together. On its own, that could be chance, or both could be caused by a third factor."
+            },
+            {
+              "emoji": "⚙️",
+              "lead": "Cause:",
+              "text": "needs a **mechanism**. Carbon dioxide is known, from laboratory measurements, to absorb infrared radiation, which explains how more of it would warm the Earth."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Stronger still:",
+              "text": "controlled experiments and models that only match the records when human emissions are included."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The tree rings from one decade are much narrower than those either side. What does this most likely show?",
+          "options": [
+            "Poor growing conditions, such as cold or dry years",
+            "The tree was younger then",
+            "Warm, wet years"
+          ],
+          "answer": 0,
+          "right": "Right. Narrow rings mean little growth, which points to poor conditions.",
+          "wrong": "Not quite. A wide ring means a good year. What does a narrow one mean?"
         }
       ]
     },
     {
       "heading": "The greenhouse effect",
+      "stop": {
+        "emoji": "🌍",
+        "word": "Trapping the heat"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some gases in the atmosphere trap heat, which keeps the Earth warm. Human activity has increased their concentrations."
+          "text": "This stop covers how greenhouse gases warm the Earth, and which human activities add them."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Sunlight passes through the atmosphere and warms the surface, the surface gives off infrared, greenhouse gases absorb it and re-emit it, some back towards the surface, so the lower atmosphere warms.",
+            "stops": [
+              {
+                "emoji": "☀️",
+                "label": "Sunlight",
+                "word": "Passes through"
+              },
+              {
+                "emoji": "🌍",
+                "label": "Surface",
+                "word": "Warms up"
+              },
+              {
+                "emoji": "♨️",
+                "label": "Infrared",
+                "word": "Given off"
+              },
+              {
+                "emoji": "☁️",
+                "label": "Greenhouse gases",
+                "word": "Absorb, re-emit"
+              },
+              {
+                "emoji": "🌡️",
+                "label": "Warming",
+                "word": "Heat kept in"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            "Short-wave radiation from the Sun passes through the atmosphere and warms the Earth's surface.",
-            "The surface emits longer-wavelength infrared radiation.",
-            "**Greenhouse gases** such as carbon dioxide and methane absorb this and re-emit it, so heat is trapped and the Earth warms.",
-            "This natural greenhouse effect is needed for life. The enhanced effect raises temperatures further."
+            {
+              "lead": "In",
+              "text": "Short-wavelength radiation from the Sun passes through the atmosphere and warms the Earth's surface."
+            },
+            {
+              "lead": "Out",
+              "text": "The warm surface gives off **longer-wavelength infrared** radiation."
+            },
+            {
+              "lead": "Trapped",
+              "text": "Greenhouse gases absorb this infrared and re-emit it in all directions, some back down.",
+              "why": "Less heat escapes to space, so the lower atmosphere warms."
+            }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Anthropogenic (human) climate change comes from activities that raise greenhouse gases."
+          "type": "subheading",
+          "text": "Where the extra gas comes from"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Burning fossil fuels and deforestation release **carbon dioxide**.",
-            "Cattle, rice paddies and landfill release **methane**.",
-            "Cutting down forests also removes trees that take in carbon dioxide."
+            {
+              "emoji": "🏭",
+              "lead": "Carbon dioxide:",
+              "text": "burning **fossil fuels**, and **deforestation**, where trees are burned or decay and no longer remove carbon dioxide by photosynthesis."
+            },
+            {
+              "emoji": "🐄",
+              "lead": "Methane:",
+              "text": "made by microorganisms in the guts of **cattle** and sheep, in flooded **rice paddies** and in **landfill**. It traps far more heat per molecule than carbon dioxide."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Carbon dioxide and methane absorb infrared radiation and trap heat.",
-            "Fossil fuels, deforestation and farming add to the greenhouse gases."
-          ]
+          "type": "quick-check",
+          "q": "Molecule for molecule, how does methane compare with carbon dioxide as a greenhouse gas?",
+          "options": [
+            "It traps much more heat",
+            "It traps much less heat",
+            "It traps no heat"
+          ],
+          "answer": 0,
+          "right": "Right. There is less methane in the air, but each molecule has a much bigger warming effect.",
+          "wrong": "Not quite. Methane is less common in the air, but think about its effect per molecule."
         }
       ]
     },
     {
-      "heading": "Predictions and their limits",
+      "heading": "Predicting the future",
+      "stop": {
+        "emoji": "🔮",
+        "word": "Extend the trend"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Scientists extrapolate data and build models to predict future climate. These predictions are useful but uncertain."
+          "text": "This stop covers how scientists extrapolate data and build models, and why their predictions are uncertain."
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "**Extrapolation** extends a trend beyond the measured data, for example a rising CO₂ line.",
-            "Models combine many factors, such as emissions, oceans and clouds, to predict future temperature.",
-            "Models have limits: the climate is very complex, some factors are poorly understood, and the input data and assumptions may be incomplete.",
-            "Predictions depend on how much people reduce emissions, which cannot be known in advance."
+            {
+              "term": "Extrapolation",
+              "meaning": "Extending a trend beyond the range of the data you measured."
+            },
+            {
+              "term": "Climate model",
+              "meaning": "A computer program that combines many factors, such as emissions, oceans and clouds, to predict future climate."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Extrapolated data feed models of future climate.",
-            "Models have limitations, so predictions carry uncertainty."
+            "Carbon dioxide rose from 390 ppm in 2010 to 414 ppm in 2020: up **24 ppm** in 10 years.",
+            "Rate: 24 ÷ 10 = **2.4 ppm** per year.",
+            "If the trend holds, by 2030: 414 + 24 = **438 ppm**."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That last line hides an assumption: that the trend carries on unchanged. The graph curves upwards, so a straight line could be too low; cuts in emissions could make it too high."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧩",
+              "lead": "Very complex:",
+              "text": "the climate has many interacting parts, and some, such as clouds and ocean currents, are poorly understood."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Limited data:",
+              "text": "past records are short or indirect, and the model is only as good as its inputs."
+            },
+            {
+              "emoji": "🗳️",
+              "lead": "Human choices:",
+              "text": "future emissions depend on what people and governments do, which can't be known."
+            },
+            {
+              "emoji": "🎚️",
+              "lead": "So models give a range:",
+              "text": "different scenarios, each with its own predicted rise."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does every extrapolation assume?",
+          "options": [
+            "The trend will continue as it did in the data",
+            "The data contain no errors",
+            "The trend will speed up"
+          ],
+          "answer": 0,
+          "right": "Right. Extending a line only works if the pattern keeps going.",
+          "wrong": "Not quite. You are drawing the line on beyond your data. What must stay true?"
         }
       ]
     },
     {
-      "heading": "Effects on organisms, and who reaches conclusions",
+      "heading": "Effects on living things",
+      "stop": {
+        "emoji": "🦋",
+        "word": "Where and when"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Changes in temperature, rainfall patterns and seasonal cycles affect where organisms live and how they develop."
+          "text": "This stop covers how changing temperature, rainfall and seasons affect where species live and how they develop."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Distribution**: species move towards the poles or up mountains as their habitat warms. Some cannot move and decline.",
-            "**Development and life cycles**: warmer springs can bring earlier flowering, leaf burst, egg laying and insect emergence.",
-            "A mismatch can arise if the timing of a predator's or pollinator's life cycle no longer matches its food supply.",
-            "Changing rainfall patterns bring drought or flooding, which alter plant growth and the animals that depend on it."
+            {
+              "emoji": "🧭",
+              "lead": "Distribution:",
+              "text": "as a region warms, species that need cooler conditions spread **towards the poles** or **uphill**. Those that can't move, or have nowhere left to go, decline."
+            },
+            {
+              "emoji": "🌧️",
+              "lead": "Rainfall patterns:",
+              "text": "some places get more **drought**, others more **flooding**. Both change which plants can grow, and so which animals can live there."
+            },
+            {
+              "emoji": "🌸",
+              "lead": "Seasonal cycles:",
+              "text": "warmer springs bring earlier leaf burst, flowering, insect emergence, egg laying and migration."
+            },
+            {
+              "emoji": "🐛",
+              "lead": "Development:",
+              "text": "enzyme-controlled growth speeds up with temperature, so insects and other ectotherms may complete their life cycles faster."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Sex ratios:",
+              "text": "in some reptiles, such as sea turtles, nest temperature sets the sex of the young; warmer nests give more females."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Scientific conclusions on controversial issues can depend on who reaches them. Examples are what should be done to cut emissions, and how far humans are causing climate change."
+          "text": "Trouble comes when linked species respond to different cues. If a plant or insect shifts earlier with temperature but its consumer times itself by day length, their timings **mismatch**."
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "A mountain flower grows only where summers are cool. As the region warms, where would you expect to find it?",
+          "options": [
+            "Higher up the mountain",
+            "Lower down the mountain",
+            "In the same places as before"
+          ],
+          "answer": 0,
+          "right": "Right. Higher ground is cooler, so its range shifts uphill.",
+          "wrong": "Not quite. Where on a mountain is it coolest?"
+        }
+      ]
+    },
+    {
+      "heading": "Who says so",
+      "stop": {
+        "emoji": "🗣️",
+        "word": "Weigh the source"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why conclusions about controversial questions, such as how far humans are to blame or what should be done, can depend on who reaches them."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A group funded by an industry may emphasise evidence that suits its interests.",
-            "Check whether the source is independent, peer reviewed and based on sufficient data."
+            {
+              "emoji": "💼",
+              "lead": "Funding and interest:",
+              "text": "a group paid by a fossil fuel company, or by a campaign, may stress the evidence that suits it."
+            },
+            {
+              "emoji": "📰",
+              "lead": "Where it appears:",
+              "text": "a newspaper or website may simplify or pick out results; a scientific journal checks work by **peer review**."
+            },
+            {
+              "emoji": "🔬",
+              "lead": "How much evidence:",
+              "text": "one small study is weaker than many studies, with large samples, that agree."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Consensus:",
+              "text": "when independent scientists in many countries reach the same conclusion, it is more trustworthy."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Climate change alters distribution, development and life cycles.",
-            "Evaluate who produced a conclusion and whether it is unbiased."
-          ]
+          "type": "quick-check",
+          "q": "Which conclusion is most likely to be reliable?",
+          "options": [
+            "One reached in many peer-reviewed studies by independent scientists",
+            "One in a report paid for by an oil company",
+            "One from a single small survey reported online"
+          ],
+          "answer": 0,
+          "right": "Right. Independence, peer review and agreement between many studies all make bias less likely.",
+          "wrong": "Not quite. Ask who paid, whether it was checked, and how much evidence there is."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how tree rings are used as evidence of past climate.",
-      "a": "Each year a tree lays down a ring. Wider rings show better growth in warm, wet years and narrower rings show poorer growth, so ring width gives a record of past climate.",
-      "marks": 2
+      "q": "Explain how the width of tree rings can show the climate in one particular year.",
+      "a": "A tree lays down one ring a year, so the ring for that year is found by counting back from the bark. A wide ring shows good growth, so a warm, wet year; a narrow ring shows a cold or dry year.",
+      "marks": 2,
+      "points": [
+        "One ring a year: **count back** from the bark to find the year.",
+        "**Wide** ring = good growth, warm and wet; narrow = cold or dry."
+      ]
     },
     {
-      "q": "Explain how carbon dioxide and methane contribute to the greenhouse effect.",
-      "a": "They absorb infrared radiation emitted from the Earth's surface and re-emit it, so heat is trapped in the atmosphere and temperature rises.",
-      "marks": 3
+      "q": "Carbon dioxide in the air was 317 ppm in 1960 and 414 ppm in 2020. Calculate the percentage increase.",
+      "a": "(414 − 317) ÷ 317 × 100 = 97 ÷ 317 × 100 = 30.6%.",
+      "marks": 2,
+      "points": [
+        "414 − 317 = 97.",
+        "97 ÷ 317 × 100 = **30.6%**."
+      ]
     },
     {
-      "q": "Suggest two limitations of models used to predict future climate.",
-      "a": "Any two from: the climate system is very complex; some factors are not well understood; data are incomplete or uncertain; future human emissions cannot be known; extrapolation assumes the trend continues.",
-      "marks": 2
+      "q": "Carbon dioxide and global temperature have both risen since 1960. Explain why this correlation alone does not prove that carbon dioxide causes warming, and what else is needed.",
+      "a": "A correlation could be chance, or both could be caused by another factor. A mechanism is needed: carbon dioxide absorbs infrared radiation and so traps heat.",
+      "marks": 2,
+      "points": [
+        "The link could be **chance**, or due to **another factor**.",
+        "A **mechanism** is needed, such as CO₂ absorbing infrared."
+      ]
+    },
+    {
+      "q": "Give two reasons why a model's prediction of global temperature in 2100 is uncertain.",
+      "a": "Any two: the climate is very complex and some parts are poorly understood; the input data are limited; future emissions depend on human choices; extrapolation assumes trends continue.",
+      "marks": 2,
+      "points": [
+        "Climate is **complex**, with parts poorly understood, or data are limited.",
+        "Future **emissions** can't be known, or trends may not continue."
+      ]
+    },
+    {
+      "q": "Warmer springs make oak leaves open earlier, and the caterpillars that eat them hatch earlier too. Suggest why a bird that starts nesting according to day length might raise fewer chicks.",
+      "a": "Day length hasn't changed, so the bird nests at the same time. The caterpillar peak is now earlier, so the chicks hatch after it, when there is less food.",
+      "marks": 2,
+      "points": [
+        "The bird's **day-length cue** is unchanged, so it nests at the same time.",
+        "The caterpillar peak comes earlier: a **mismatch**, so less food for the chicks."
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.12", "EDEX 5.13", "EDEX 5.14", "EDEX 5.15", "EDEX 5.20"]
+      "spec_codes": [
+        "EDEX 5.12",
+        "EDEX 5.13",
+        "EDEX 5.14",
+        "EDEX 5.15",
+        "EDEX 5.20"
+      ],
+      "worked_example": {
+        "exemplar_id": "555082a4-6c63-408a-b20c-bebb413a3c75",
+        "source": "EDEXCEL jun 2019, Paper 1, Q9(b)",
+        "question": "Leaf rust is a disease caused by a species of fungus. Leaf rust affects cereal crops such as wheat.\n\nLeaf rust yeast spreads through cereal crops when the humidity is high.\n\n**Discuss the possible impact of climate change on the effects of leaf rust on the yield of wheat crops.**",
+        "marks": 4,
+        "think": [
+          "Which changes in climate could happen in a wheat-growing area: temperature, rainfall, humidity, drought?",
+          "How would each change affect the growth or spread of the fungus?",
+          "So would wheat yield go up or down? \"Discuss\" means both ways."
+        ],
+        "answer_points": [
+          "Climate change could bring **higher temperature**, **higher humidity**, changed rainfall or **drought**.",
+          "Higher temperature could increase the **growth** of the leaf rust.",
+          "More rain or humidity could increase its **spread**.",
+          "A drought could **reduce** its spread.",
+          "So wheat **yield** would fall where the rust spreads more, and could rise where it spreads less."
+        ],
+        "tip": "\"Discuss\" wants more than one outcome: give a change that helps the fungus and one that holds it back, then link each to yield."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "365424d8-74ff-4bcc-9211-e7961c112d06",
       "217722ec-8e06-4a84-815c-ea676045dfd0",
@@ -180,8 +629,8 @@
       "42cfd817-f30d-4bad-9c1c-d75dbd287602",
       "5e7bc122-9666-4500-b1c7-861203d18071"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "555082a4-6c63-408a-b20c-bebb413a3c75"
+    ]
   }
 }

@@ -3,280 +3,424 @@
   "concept_id": "abio-010",
   "subject": "biology",
   "title": "Prokaryotic cells and viruses",
-  "key_idea": "Prokaryotic cells such as bacteria are much smaller than eukaryotic cells and have no nucleus or membrane-bound organelles. Their DNA is circular and free in the cytoplasm. Viruses are not cells: they are non-living particles of nucleic acid in a protein coat.",
+  "key_idea": "Prokaryotic cells such as bacteria are small, with no nucleus and no membrane-bound organelles. Their DNA is circular, free in the cytoplasm and not bound to proteins. Viruses are not cells: they are non-living particles of DNA or RNA inside a protein capsid.",
   "sections": [
     {
-      "heading": "Structure of a prokaryotic cell",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A typical bacterium is a single cell, usually 1 to 5 µm across. It has the features of every cell, but much simpler organisation."
+          "text": "Living things are built from two kinds of cell. **Eukaryotic** cells, like yours, keep their DNA in a nucleus. **Prokaryotic** cells, such as bacteria, are smaller and simpler. Viruses are smaller again, and are not cells at all."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Picture a big house, a studio flat and a sealed letter. The house has separate rooms for each job. The studio flat does everything in one open room. The letter holds only a set of instructions, and needs someone else's house to act on them.",
+          "map": [
+            { "emoji": "🏠", "lead": "The house", "text": "is a **eukaryotic cell**, with membrane-bound organelles as rooms." },
+            { "emoji": "🛋️", "lead": "The studio flat", "text": "is a **prokaryotic cell**: everything happens in the one space of the cytoplasm." },
+            { "emoji": "✉️", "lead": "The letter", "text": "is a **virus**: genetic material in a coat, which only a host cell can copy." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "A **cell wall** made of murein (peptidoglycan), a glycoprotein, which supports the cell.",
-            "A cell surface membrane inside the wall, and cytoplasm with no membrane-bound organelles.",
-            "No nucleus. A single **circular DNA** molecule lies free in the cytoplasm and is not bound to proteins.",
-            "Smaller **70S ribosomes**, which make proteins.",
-            "No organelles surrounded by a double membrane, such as mitochondria or chloroplasts."
+            { "term": "Prokaryotic cell", "meaning": "A cell with no nucleus and no membrane-bound organelles, such as a bacterium." },
+            { "term": "Eukaryotic cell", "meaning": "A cell with its DNA in a nucleus, and membrane-bound organelles." },
+            { "term": "Acellular", "meaning": "Not made of cells." },
+            { "term": "Virus", "meaning": "An acellular, non-living particle of nucleic acid in a protein coat." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Many prokaryotic cells have extra structures."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Plasmids**: small circular loops of DNA, which often carry genes such as antibiotic resistance.",
-            "A **capsule**: a slime layer outside the wall that protects the cell from drying out and from white blood cells.",
-            "One or more **flagella**, which rotate to move the cell.",
-            "**Pili**: short hair-like projections that attach the cell to surfaces and to other bacteria."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Prokaryotes: 1 to 5 µm, murein wall, circular DNA, 70S ribosomes, no organelles with a double membrane.",
-            "Plasmids, a capsule and flagella are found in many, but not all, bacteria."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is a prokaryote?",
+          "options": ["A bacterium", "A yeast cell", "A virus"],
+          "answer": 0,
+          "right": "Right. Yeast is a eukaryotic fungus, and a virus is not a cell.",
+          "wrong": "Not quite. A prokaryote is a cell with no nucleus."
         }
       ]
     },
     {
-      "heading": "Prokaryotes compared with eukaryotes",
+      "heading": "Inside a bacterium",
+      "stop": { "emoji": "🦠", "word": "Small and simple" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The two cell types differ in size, in genetic material and in organelles. Mitochondria and chloroplasts are like prokaryotes: they have 70S ribosomes and circular DNA."
+          "text": "This stop covers the parts of a typical bacterium. It is a single cell, usually **1 to 5 μm** across, about a tenth of the width of a typical animal cell."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "The parts of a bacterial cell. Tap each one to see what it is and what it does.",
+            "prompt": "Tap a part of the bacterium to see what it does.",
+            "parts": [
+              { "name": "Cell wall", "detail": "Made of murein, also called peptidoglycan: sugar chains cross-linked by short peptides. It supports the cell and stops it bursting." },
+              { "name": "Cell surface membrane", "detail": "A phospholipid bilayer inside the wall. It controls what enters and leaves the cell." },
+              { "name": "Cytoplasm", "detail": "Where all the cell's reactions happen. It has no membrane-bound organelles." },
+              { "name": "Circular DNA", "detail": "One large loop of DNA, free in the cytoplasm and not bound to histone proteins. It carries most of the genes." },
+              { "name": "70S ribosomes", "detail": "Smaller than the 80S ribosomes in eukaryotic cytoplasm. Each has a large and a small subunit of rRNA and protein. They make proteins." },
+              { "name": "Plasmid", "detail": "Found in many bacteria. A small extra loop of DNA, often carrying genes such as antibiotic resistance." },
+              { "name": "Capsule", "detail": "Found in many bacteria. A slimy layer outside the wall that protects the cell from drying out and from phagocytes." },
+              { "name": "Flagellum", "detail": "Found in many bacteria. A long protein tail that rotates to move the cell." }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Structures are sorted into those in every prokaryote and those in only some.",
+            "prompt": "Sort each structure: in every prokaryote, or only some?",
+            "groups": ["Every prokaryote", "Only some"],
+            "items": [
+              { "text": "Cell surface membrane", "group": 0 },
+              { "text": "70S ribosomes", "group": 0 },
+              { "text": "Circular DNA", "group": 0 },
+              { "text": "Murein cell wall", "group": 0 },
+              { "text": "Plasmids", "group": 1 },
+              { "text": "Capsule", "group": 1 },
+              { "text": "Flagella", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Bacteria have a nucleus", "right": "Their DNA is free in the cytoplasm" },
+            { "wrong": "All bacteria have plasmids and flagella", "right": "Many do, but not all" },
+            { "wrong": "Bacterial DNA is wound round histones", "right": "It isn't bound to proteins at all" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are bacteria hard to see clearly with a light microscope?",
+          "options": ["They are only 1 to 5 μm across", "They have no nucleus to stain", "They move too fast"],
+          "answer": 0,
+          "right": "Right. They are tiny, close to the light microscope's limit of detail.",
+          "wrong": "Not quite. Think about their size against the 0.2 μm resolution of light."
+        }
+      ]
+    },
+    {
+      "heading": "Prokaryotes and eukaryotes compared",
+      "stop": { "emoji": "⚖️", "word": "Spot the difference" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop sets a bacterium beside typical animal and plant cells."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A prokaryotic cell compared with an animal cell and a plant cell.",
-            "items": [
-              "Prokaryotic cell",
-              "Animal cell",
-              "Plant cell"
-            ],
+            "alt": "A prokaryotic cell compared with animal and plant cells by size, DNA, ribosomes, organelles, cell wall and division.",
+            "items": ["Prokaryote", "Animal cell", "Plant cell"],
             "rows": [
-              {
-                "feature": "Diameter",
-                "values": [
-                  "1 to 5 µm",
-                  "10 to 30 µm",
-                  "10 to 100 µm"
-                ]
-              },
-              {
-                "feature": "Genetic material",
-                "values": [
-                  "Circular DNA free in cytoplasm, not bound to protein",
-                  "Linear DNA bound to protein, in a nucleus",
-                  "Linear DNA bound to protein, in a nucleus"
-                ]
-              },
-              {
-                "feature": "Ribosomes",
-                "values": [
-                  "70S, smaller",
-                  "80S in the cytoplasm",
-                  "80S in the cytoplasm"
-                ]
-              },
-              {
-                "feature": "Membrane-bound organelles",
-                "values": [
-                  "None",
-                  "Many",
-                  "Many"
-                ]
-              },
-              {
-                "feature": "Cell wall",
-                "values": [
-                  "Murein",
-                  "None",
-                  "Cellulose"
-                ]
-              }
+              { "feature": "Size, across", "values": ["1 to 5 μm", "About 10 to 30 μm", "About 10 to 100 μm"] },
+              { "feature": "DNA", "values": ["Circular, free in cytoplasm, no histones", "Linear, with histones, in a nucleus", "Linear, with histones, in a nucleus"] },
+              { "feature": "Ribosomes", "values": ["70S only", "80S, and 70S in mitochondria", "80S, and 70S in mitochondria and chloroplasts"] },
+              { "feature": "Membrane-bound organelles", "values": ["None", "Many", "Many"] },
+              { "feature": "Cell wall", "values": ["Always, of murein", "None", "Cellulose"] },
+              { "feature": "Division", "values": ["Binary fission", "Mitosis", "Mitosis"] }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "Prokaryotes are unicellular. Eukaryotes may be unicellular or multicellular.",
-            "Prokaryotes reproduce by binary fission, not mitosis.",
-            "Both types have a cell surface membrane, cytoplasm, ribosomes and DNA as genetic material."
+            "**Both** types have a cell surface membrane, cytoplasm, ribosomes and DNA, with the same sugar and bases.",
+            "Prokaryotes are single cells. Eukaryotes can be single cells or multicellular.",
+            "Only some eukaryotes have walls: cellulose in plants and algae, chitin in fungi. Every prokaryote has a murein wall.",
+            "Mitosis divides a nucleus, so bacteria can't use it. They copy their circular DNA and split in two by **binary fission**, with no spindle."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Prokaryotes are smaller and have no nucleus, no organelles with a membrane and smaller ribosomes.",
-            "Their DNA is circular and not bound to protein."
-          ]
+          "type": "paragraph",
+          "text": "Mitochondria and chloroplasts look like bacteria inside a eukaryotic cell. They are about the same size, with circular DNA and 70S ribosomes. That supports the idea that they began as bacteria taken in by another cell."
+        },
+        {
+          "type": "tip",
+          "text": "Asked for a feature of all prokaryotes that eukaryotes lack? Plasmids, capsules, flagella and \"chromosome\" earn nothing. Give circular DNA free in the cytoplasm, no histones, no membrane-bound organelles, murein wall or smaller ribosomes."
+        },
+        {
+          "type": "quick-check",
+          "q": "A bacterium can't add carbohydrate to a human protein to make a glycoprotein. Why?",
+          "options": ["It has no rough ER or Golgi apparatus", "It has no ribosomes", "Its DNA is circular"],
+          "answer": 0,
+          "right": "Right. Those membrane-bound organelles modify proteins, and bacteria lack them.",
+          "wrong": "Not quite. Bacteria can make proteins. Which organelles add carbohydrate?"
         }
       ]
     },
     {
       "heading": "Viruses",
+      "stop": { "emoji": "🧩", "word": "Not a cell" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Viruses are acellular and non-living. They have no cytoplasm, ribosomes or membrane, and they do not respire or grow."
+          "text": "This stop covers what a virus particle is made of, and why it isn't counted as living. Most viruses are about 20 to 300 nm across, far smaller than a bacterium."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Genetic material**: either DNA or RNA, which forms the core.",
-            "A **capsid**: a protein coat made of repeating units that protects the nucleic acid.",
-            "**Attachment proteins**: they stick out of the particle and bind to receptors on the surface of a host cell.",
-            "Viruses can only replicate inside a living host cell, so they cannot divide by themselves."
+            { "emoji": "🧬", "lead": "Genetic material:", "text": "a core of **DNA or RNA**, never both. It codes for the virus's proteins." },
+            { "emoji": "🛡️", "lead": "Capsid:", "text": "a protein coat made of repeating units, called capsomeres. It protects the nucleic acid." },
+            { "emoji": "🔑", "lead": "Attachment proteins:", "text": "stick out of the particle and **bind to receptors** on a host cell, so the virus can get in." },
+            { "emoji": "🫧", "lead": "Envelope:", "text": "some viruses also have an outer layer of **phospholipids**, taken from the host's membrane." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "A virus gets its nucleic acid into a host cell. The host cell then makes new virus particles."
+          "text": "HIV is an enveloped RNA virus. Inside its capsid it also carries an enzyme, **reverse transcriptase**, which makes DNA from the virus's RNA once it is in a host cell."
         },
+        { "type": "subheading", "text": "Why viruses are acellular and non-living" },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Bacterium",
-            "Virus"
-          ],
-          "rows": [
-            [
-              "Cells",
-              "A single cell",
-              "Not a cell (non-cellular)"
-            ],
-            [
-              "Size",
-              "1 to 5 µm",
-              "Much smaller, about 20 to 300 nm"
-            ],
-            [
-              "Genetic material",
-              "Circular DNA, free in the cytoplasm",
-              "DNA or RNA inside a capsid"
-            ],
-            [
-              "Ribosomes and cytoplasm",
-              "Present",
-              "Absent"
-            ],
-            [
-              "Cell wall or capsid",
-              "Murein cell wall",
-              "Protein capsid"
-            ],
-            [
-              "Reproduction",
-              "Binary fission, independently",
-              "Only inside host cells"
-            ],
-            [
-              "Living",
-              "Yes",
-              "No"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "A virus has a nucleic acid core, a protein capsid and attachment proteins.",
-            "Viruses are non-living and can only be replicated by a host cell."
+            "**Acellular**: no cell surface membrane, cytoplasm or ribosomes. They are not made of cells.",
+            "**Non-living**: no metabolism of their own. They don't respire, feed or move.",
+            "They can only be **replicated inside a host cell**, which makes new virus particles for them."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "The protein coat of a virus is the **capsid**. Writing \"capsule\", a bacterial slime layer, loses the mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which part of a virus binds to a host cell's receptors?",
+          "options": ["Attachment protein", "Capsid", "Nucleic acid core"],
+          "answer": 0,
+          "right": "Right. Its shape is complementary to the receptor.",
+          "wrong": "Not quite. The capsid protects. Which part sticks out to grip a cell?"
+        }
+      ]
+    },
+    {
+      "heading": "Bacteria and viruses compared",
+      "stop": { "emoji": "🆚", "word": "Alike and unlike" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop sets a bacterium beside a virus, and explains why antibiotics work on one and not the other."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "A bacterium compared with a virus by cells, size, genetic material, outer layers, ribosomes and how they reproduce.",
+            "items": ["Bacterium", "Virus"],
+            "rows": [
+              { "feature": "A cell?", "values": ["Yes, a single cell", "No, a particle"] },
+              { "feature": "Size", "values": ["1 to 5 μm", "About 20 to 300 nm"] },
+              { "feature": "Genetic material", "values": ["DNA, with RNA made from it", "DNA or RNA"] },
+              { "feature": "Outer layers", "values": ["Membrane, murein wall, sometimes a capsule", "Protein capsid, sometimes a phospholipid envelope"] },
+              { "feature": "Cytoplasm and ribosomes", "values": ["Yes", "No"] },
+              { "feature": "Reproduces", "values": ["By itself, by binary fission", "Only inside a host cell"] }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🤝", "lead": "Alike:", "text": "both have **genetic material**. An enveloped virus and a bacterium both have a **phospholipid bilayer**." },
+            { "emoji": "🚫", "lead": "Only bacteria:", "text": "cytoplasm, ribosomes, a cell membrane, a murein wall, and in many a capsule, flagella or plasmids." },
+            { "emoji": "🧩", "lead": "Only viruses:", "text": "a protein **capsid** and attachment proteins." }
+          ]
+        },
+        { "type": "subheading", "text": "Why antibiotics don't work on viruses" },
+        {
+          "type": "paragraph",
+          "text": "Antibiotics target structures only bacteria have, such as the murein wall or 70S ribosomes. A virus has neither, so an antibiotic has nothing to act on."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Features are sorted into bacterium only, virus only, or both.",
+            "prompt": "Sort each feature: bacterium, virus, or both?",
+            "groups": ["Bacterium only", "Virus only", "Both"],
+            "items": [
+              { "text": "Murein cell wall", "group": 0 },
+              { "text": "70S ribosomes", "group": 0 },
+              { "text": "Cytoplasm", "group": 0 },
+              { "text": "Protein capsid", "group": 1 },
+              { "text": "Attachment proteins", "group": 1 },
+              { "text": "Genetic material", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why has penicillin, which stops murein forming, no effect on HIV?",
+          "options": ["HIV has no murein cell wall", "HIV's RNA is protected by its capsid", "HIV is too small"],
+          "answer": 0,
+          "right": "Right. There is no murein to target.",
+          "wrong": "Not quite. What does penicillin act on, and does a virus have it?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State three differences between a prokaryotic cell and a eukaryotic cell.",
-      "a": "Any three from: prokaryotic cells are smaller; have no nucleus (DNA free in the cytoplasm); have circular DNA not bound to protein; have smaller 70S ribosomes; have no membrane-bound organelles; have a murein cell wall.",
-      "marks": 3
+      "q": "Give three differences between a bacterial cell and a plant cell.",
+      "a": "The bacterium is smaller; its DNA is circular and free in the cytoplasm, not in a nucleus with histones; it has only 70S ribosomes; it has no membrane-bound organelles; its wall is murein, not cellulose.",
+      "marks": 3,
+      "points": [
+        "Bacterium: **circular DNA** free in cytoplasm, not in a nucleus; no histones.",
+        "Bacterium: **70S ribosomes** only, not 80S.",
+        "Bacterium: **no membrane-bound organelles**; or murein wall, not cellulose; or smaller."
+      ]
     },
     {
-      "q": "Describe the structure of a virus.",
-      "a": "A core of genetic material (DNA or RNA), surrounded by a protein capsid, with attachment proteins on the outside.",
-      "marks": 3
+      "q": "What is the difference between a capsule and a capsid?",
+      "a": "A capsule is a slime layer outside the wall of some bacteria. A capsid is the protein coat round a virus's nucleic acid.",
+      "marks": 2,
+      "points": ["Capsule: a **slime layer** round some bacteria.", "Capsid: the **protein coat** of a virus."]
     },
     {
-      "q": "Explain why viruses are described as non-living.",
-      "a": "They have no cells, cytoplasm or ribosomes, do not carry out metabolism, and can only replicate inside a host cell.",
-      "marks": 2
+      "q": "A bacterium is 2 μm long. In an electron micrograph it is 40 mm long. Calculate the magnification.",
+      "a": "40 mm = 40 000 μm. 40 000 ÷ 2 = 20 000, so ×20 000.",
+      "marks": 2,
+      "points": ["Same units: 40 mm = **40 000 μm**.", "40 000 ÷ 2 = **×20 000**."]
+    },
+    {
+      "q": "Explain why a bacterium cannot make a glycoprotein the way a human cell does.",
+      "a": "Bacteria have no rough ER or Golgi apparatus, so the protein isn't modified: no carbohydrate is added.",
+      "marks": 2,
+      "points": ["No **rough ER** or **Golgi apparatus**.", "So **carbohydrate is not added** to the protein."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.1.2a",
-        "AQA 3.2.1.2b",
-        "AQA 3.2.1.2c"
-      ]
+      "spec_codes": ["AQA 3.2.1.2a", "AQA 3.2.1.2b", "AQA 3.2.1.2c"],
+      "worked_example": {
+        "exemplar_id": "406b79b2-cdf6-4017-be16-df2a364fdfd3",
+        "source": "AQA jun 2019, Paper 1, Q05.1",
+        "question": "**Describe the structure of the human immunodeficiency virus (HIV).**",
+        "marks": 4,
+        "think": [
+          "Work from the inside out: genetic material, enzyme, coat, outer layer.",
+          "Then add what sticks out of the surface.",
+          "Name each part precisely. It is not a cell, so no membrane, wall or nucleus."
+        ],
+        "answer_points": [
+          "**RNA** as its genetic material.",
+          "The enzyme **reverse transcriptase**.",
+          "A protein **capsid**, made of capsomeres.",
+          "A phospholipid **envelope**.",
+          "**Attachment proteins** on the surface."
+        ],
+        "tip": "\"Capsule\" is refused for capsid. Saying HIV has DNA, a nucleus, a cell membrane or a cell wall loses marks."
+      }
+    },
+    "ocr_alevel": {
+      "spec_codes": ["OCR 2.1.1k"],
+      "worked_example": {
+        "exemplar_id": "78d83f4b-b53b-4bfc-ba69-f984d5d588ff",
+        "source": "OCR nov 2020, Paper 1, Q19(c)(i)",
+        "question": "The endosymbiosis theory suggests that mitochondria may have evolved from bacteria that were taken inside other cells. These cells then evolved into eukaryotes.\n\n**Give two structural features of mitochondria that support this theory.**",
+        "marks": 2,
+        "think": [
+          "List what makes a bacterium different from a eukaryotic cell.",
+          "Which of those does a mitochondrion share?",
+          "Give two, one per line."
+        ],
+        "answer_points": [
+          "About the same **size** as a bacterium.",
+          "Contains **circular DNA**.",
+          "Contains small, **70S ribosomes**.",
+          "Has a **double membrane**."
+        ],
+        "tip": "Only the first answer on each line is marked, so don't list several on one line."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 3.4",
-        "EDEX 6.5"
-      ],
+      "spec_codes": ["EDEX 3.4", "EDEX 6.5"],
+      "worked_example": {
+        "exemplar_id": "5e0e3c0d-997f-42a8-8590-97f22c1303a8",
+        "source": "EDEXCEL jun 2018, Paper 3, Q7(k)",
+        "question": "**Compare and contrast the structure of a bacterium, such as the one that causes neurological syphilis, with the human immunodeficiency virus (HIV).**",
+        "marks": 3,
+        "think": [
+          "Compare and contrast means similarities and differences.",
+          "Similarities: what do both have? Think genetic material and a lipid layer.",
+          "Differences: what only the bacterium has, and what only HIV has."
+        ],
+        "answer_points": [
+          "**Both** contain genetic material, such as RNA.",
+          "**Both** have a phospholipid bilayer.",
+          "Only the bacterium has **cytoplasm, ribosomes**, a cell wall, a cell membrane or plasmids.",
+          "Only HIV has a **capsid**, or protein coat, or gp120."
+        ],
+        "tip": "\"Both have DNA\" earns nothing: HIV's genetic material is RNA."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Pili and mesosomes",
+          "stop": { "emoji": "🪝", "word": "Two more parts" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks for two more structures seen in bacteria."
+            },
+            {
+              "type": "rows",
               "items": [
-                "**Mesosomes** are infoldings of the cell surface membrane seen in electron micrographs. They were thought to be sites of respiration.",
-                "Many scientists now think mesosomes are artefacts produced when cells are prepared for the microscope.",
-                "**Pili** are hollow, hair-like tubes. They attach to surfaces and can pass plasmids between bacteria.",
-                "The flagellum is a rotating tail made of protein, which drives the bacterium forwards."
+                { "emoji": "🪝", "lead": "Pili", "text": "are short, hollow, hair-like protein tubes on the surface. They attach the bacterium to surfaces and to other bacteria, and can pass plasmids between them." },
+                { "emoji": "🌀", "lead": "Mesosomes", "text": "are infoldings of the cell surface membrane seen in electron micrographs. They were once thought to be sites of respiration." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Most scientists now think mesosomes are **artefacts**: folds made while the cells were prepared for the electron microscope, not real structures."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which structure lets one bacterium pass a plasmid to another?",
+              "options": ["Pilus", "Mesosome", "Capsule"],
+              "answer": 0,
+              "right": "Right. Pili link two bacteria so DNA can pass between them.",
+              "wrong": "Not quite. Which part is a hollow tube on the surface?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 1.2.5",
-        "CAIE 1.2.6",
-        "CAIE 1.2.7"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Bacteria are unicellular and generally 1 to 5 µm in diameter.",
-                "Some viruses have an outer **envelope** made of phospholipids, taken from the host cell membrane.",
-                "Enveloped viruses carry attachment proteins in the envelope.",
-                "All viruses have a capsid and a nucleic acid core."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "ocr_alevel": {
-      "spec_codes": [
-        "OCR 2.1.1k"
-      ]
+      "spec_codes": ["CAIE 1.2.5", "CAIE 1.2.6", "CAIE 1.2.7"],
+      "worked_example": {
+        "exemplar_id": "6d5fa2d4-1818-4e96-8561-d1846d29442e",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q8(c)",
+        "question": "Differences between members of the domain Eukarya and members of the domain Bacteria include the presence or absence of particular membrane-bound cell structures.\n\n**Outline other differences in the characteristic features of members of the domain Eukarya and members of the domain Bacteria.**",
+        "marks": 4,
+        "think": [
+          "Membrane-bound organelles are already covered, so leave them out.",
+          "Go feature by feature: DNA, histones, walls, ribosomes, size, division.",
+          "Write each as a pair: \"Eukarya have… whereas Bacteria have…\"."
+        ],
+        "answer_points": [
+          "Eukarya have **linear** DNA, whereas Bacteria have **circular** DNA and plasmids.",
+          "Eukarya have **histones**, whereas Bacteria have none.",
+          "Only some Eukarya have cell walls, of cellulose or chitin, whereas all Bacteria have **peptidoglycan** walls.",
+          "Eukarya divide by **mitosis**, whereas Bacteria divide by **binary fission**.",
+          "Eukarya have 80S and 70S ribosomes, whereas Bacteria have only **70S**.",
+          "Eukarya cells are over 5 μm across, whereas Bacteria are 1 to 5 μm.",
+          "Some Eukarya reproduce sexually, whereas Bacteria reproduce asexually."
+        ],
+        "tip": "Each mark needs a comparison: say what both groups have, not just one."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "998284a2-ebf2-412a-9efc-ef47686c375d",
       "a63adf56-b597-4077-9672-8bd3b0aab25d",
@@ -288,8 +432,11 @@
       "b2ce4df6-b29b-45e4-8ec7-b6762809f4a2",
       "c5c9c031-fbf7-449d-bf7c-62c1df761e9e"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "406b79b2-cdf6-4017-be16-df2a364fdfd3",
+      "78d83f4b-b53b-4bfc-ba69-f984d5d588ff",
+      "5e0e3c0d-997f-42a8-8590-97f22c1303a8",
+      "6d5fa2d4-1818-4e96-8561-d1846d29442e"
+    ]
   }
 }

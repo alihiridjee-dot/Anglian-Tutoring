@@ -3,88 +3,213 @@
   "concept_id": "chem-016",
   "subject": "chemistry",
   "title": "Chemical bonds and types of structure",
-  "key_idea": "There are three types of strong chemical bond: ionic, covalent and metallic. The bonding in a substance decides its structure, and the structure decides its properties. Metals with non-metals are ionic, non-metals with non-metals are covalent, and metals are metallic.",
+  "key_idea": "There are three strong bonds: **ionic**, **covalent** and **metallic**. Each is an attraction between opposite charges. The bond decides the structure, small molecules or giant, and the structure decides melting point, solubility and conductivity.",
   "sections": [
     {
-      "heading": "The three types of bond",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Three strong bonds"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every substance is held together by one of three strong bonds. This section covers what each one is and which elements form it."
+          "text": "Atoms join together using their outer electrons. There are three kinds of strong bond: **ionic**, **covalent** and **metallic**."
+        },
+        {
+          "type": "paragraph",
+          "text": "The bond decides the structure, and the structure decides how a substance behaves: whether it melts easily, dissolves or conducts."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Ionic bond",
-              "meaning": "The electrostatic attraction between oppositely charged ions, formed when electrons are transferred."
+              "term": "Ion",
+              "meaning": "An atom that has lost or gained electrons, so it has a charge."
             },
             {
-              "term": "Covalent bond",
-              "meaning": "A shared pair of electrons between two atoms."
+              "term": "Electrostatic force",
+              "meaning": "The pull between opposite charges, such as + and −."
             },
             {
-              "term": "Metallic bond",
-              "meaning": "The attraction between metal ions and delocalised electrons."
+              "term": "Delocalised electrons",
+              "meaning": "Electrons that are free to move through a whole structure, not stuck to one atom."
             }
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Bond", "Particles", "Found in"],
-          "rows": [
-            ["Ionic", "Oppositely charged ions", "Compounds of a metal with a non-metal"],
-            [
-              "Covalent",
-              "Atoms that share pairs of electrons",
-              "Most non-metal elements and compounds of non-metals"
-            ],
-            ["Metallic", "Atoms that share delocalised electrons", "Metals and alloys"]
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Pick a substance made from one or two elements to see its type of bonding and structure.",
+            "kind": "trail",
+            "alt": "The type of bond decides the structure, and the structure decides the properties.",
+            "stops": [
+              {
+                "emoji": "🔗",
+                "label": "Bond",
+                "word": "Ionic, covalent, metallic"
+              },
+              {
+                "emoji": "🏗️",
+                "label": "Structure",
+                "word": "Small or giant"
+              },
+              {
+                "emoji": "🌡️",
+                "label": "Properties",
+                "word": "Melt, conduct, dissolve"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "What do all three strong bonds have in common?",
+          "options": [
+            "Opposite charges attract",
+            "Atoms swap protons",
+            "Atoms touch but do not attract"
+          ],
+          "answer": 0,
+          "right": "Yes. Every strong bond is an electrostatic attraction.",
+          "wrong": "Not quite. Think about + and − charges."
+        }
+      ]
+    },
+    {
+      "heading": "Give, share or pool",
+      "stop": {
+        "emoji": "🤝",
+        "word": "Give, share, pool"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each kind of bond uses electrons in a different way. In every case, the bond is an attraction between opposite charges."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔄",
+              "lead": "Ionic: metal + non-metal.",
+              "text": "The metal atom **transfers** electrons to the non-metal atom. This makes a positive ion and a negative ion, and the opposite charges attract strongly."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Covalent: non-metals.",
+              "text": "Two atoms **share** a pair of electrons. Both nuclei attract the shared pair, and that holds the atoms together."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Metallic: metals and alloys.",
+              "text": "Metal atoms lose their outer electrons into a sea of **delocalised** electrons. The positive metal ions attract the sea around them."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Sodium chloride: ions",
+            "alt": "The ions in sodium chloride, Na⁺ and Cl⁻, each drawn with its outer shell and its charge.",
+            "brief": {
+              "kind": "ionic-bonding",
+              "smiles": "[Na+].[Cl-]",
+              "ions": [
+                {
+                  "element": "Na",
+                  "charge": 1
+                },
+                {
+                  "element": "Cl",
+                  "charge": -1
+                }
+              ],
+              "shells": "outer"
+            }
+          }
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Bond",
+            "Particles",
+            "Found in"
+          ],
+          "rows": [
+            [
+              "Ionic",
+              "Oppositely charged ions",
+              "Compounds of a metal with a non-metal"
+            ],
+            [
+              "Covalent",
+              "Atoms sharing pairs of electrons",
+              "Most non-metal elements, and compounds of non-metals"
+            ],
+            [
+              "Metallic",
+              "Atoms sharing delocalised electrons",
+              "Metal elements and alloys"
+            ]
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "predictor",
+            "alt": "Pick a substance made from one or two elements to see its type of bonding and structure.",
             "prompt": "Pick the elements in the substance",
+            "result_labels": [
+              "Type of bonding",
+              "What holds it together",
+              "Structure"
+            ],
             "options": [
               {
                 "label": "Sodium and chlorine",
                 "results": [
                   "**Ionic**",
                   "Attraction between Na⁺ and Cl⁻ ions",
-                  "Giant structure of ions"
+                  "Giant ionic lattice"
                 ],
                 "explanation": "A metal joined to a non-metal."
               },
               {
-                "label": "Magnesium and oxygen",
+                "label": "Potassium and oxygen",
                 "results": [
                   "**Ionic**",
-                  "Attraction between Mg²⁺ and O²⁻ ions",
-                  "Giant structure of ions"
+                  "Attraction between K⁺ and O²⁻ ions",
+                  "Giant ionic lattice"
                 ],
                 "explanation": "A metal joined to a non-metal."
               },
               {
                 "label": "Hydrogen and oxygen",
-                "results": ["**Covalent**", "Shared pairs of electrons in H₂O", "Simple molecules"],
+                "results": [
+                  "**Covalent**",
+                  "Shared pairs of electrons in H₂O",
+                  "Simple molecules"
+                ],
                 "explanation": "Two non-metals."
               },
               {
                 "label": "Carbon and hydrogen",
-                "results": ["**Covalent**", "Shared pairs of electrons in CH₄", "Simple molecules"],
+                "results": [
+                  "**Covalent**",
+                  "Shared pairs of electrons in CH₄",
+                  "Simple molecules"
+                ],
                 "explanation": "Two non-metals."
               },
               {
-                "label": "Silicon and oxygen",
+                "label": "Carbon only (diamond)",
                 "results": [
                   "**Covalent**",
-                  "Shared pairs of electrons throughout the structure",
-                  "Giant covalent structure (SiO₂)"
+                  "Shared pairs of electrons all through the structure",
+                  "Giant covalent"
                 ],
-                "explanation": "Two non-metals, but joined in a huge network, not in small molecules."
+                "explanation": "A non-metal, but joined in one huge network, not small molecules."
               },
               {
                 "label": "Chlorine only",
@@ -100,7 +225,7 @@
                 "results": [
                   "**Metallic**",
                   "Metal ions and delocalised electrons",
-                  "Giant metallic structure (an alloy)"
+                  "Giant metallic (an alloy, brass)"
                 ],
                 "explanation": "Metals only."
               },
@@ -109,140 +234,270 @@
                 "results": [
                   "**Metallic**",
                   "Metal ions and delocalised electrons",
-                  "Giant metallic structure"
+                  "Giant metallic"
                 ],
                 "explanation": "A metal element."
               }
-            ],
-            "result_labels": ["Type of bonding", "What holds it together", "Structure"]
+            ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Ionic bonding: a metal with a non-metal, with electrons transferred.",
-            "Covalent bonding: non-metal atoms sharing pairs of electrons.",
-            "Metallic bonding: metal atoms sharing delocalised electrons."
-          ]
+          "type": "quick-check",
+          "q": "Which pair of elements would join with ionic bonding?",
+          "options": [
+            "Lithium and fluorine",
+            "Carbon and oxygen",
+            "Copper and tin"
+          ],
+          "answer": 0,
+          "right": "Right. Lithium is a metal and fluorine a non-metal, so electrons are transferred.",
+          "wrong": "Not quite. Ionic bonding needs a metal and a non-metal."
         }
       ]
     },
     {
-      "heading": "Structure and properties",
+      "heading": "Small or giant",
+      "stop": {
+        "emoji": "🏗️",
+        "word": "Small or giant"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bonding gives four main types of structure. Their properties follow from the bonds and how the particles are arranged."
+          "text": "Bonded particles build one of four main structures. The key question is whether the strong bonds stop at small molecules or run all through."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧂",
+              "lead": "Giant ionic lattice:",
+              "text": "a huge regular 3D pattern of positive and negative ions, held by strong attraction in all directions. Example: sodium chloride."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "Simple molecules:",
+              "text": "small groups of atoms joined by covalent bonds. The molecules are held to each other only by weak **intermolecular forces**. Example: water."
+            },
+            {
+              "emoji": "💎",
+              "lead": "Giant covalent:",
+              "text": "millions of atoms all joined by covalent bonds in one network. Examples: diamond and silicon dioxide."
+            },
+            {
+              "emoji": "🔩",
+              "lead": "Giant metallic:",
+              "text": "layers of positive metal ions in a sea of delocalised electrons. Example: copper."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "\"Covalent means a low melting point\"",
+              "right": "Only **simple** molecules melt low. Giant covalent structures melt very high."
+            },
+            {
+              "wrong": "\"Sodium chloride is made of molecules\"",
+              "right": "It is a giant lattice of **ions**, with no separate molecules."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which structure has weak forces between small separate particles?",
+          "options": [
+            "Simple molecular",
+            "Giant covalent",
+            "Giant ionic"
+          ],
+          "answer": 0,
+          "right": "Yes. Simple molecules are held to each other by weak intermolecular forces.",
+          "wrong": "Not quite. The giant structures have strong bonds all through."
+        }
+      ]
+    },
+    {
+      "heading": "Structure decides properties",
+      "stop": {
+        "emoji": "🌡️",
+        "word": "Why it behaves"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Melting point, solubility and conductivity all follow from the structure. Learn the table, then the reasons."
         },
         {
           "type": "table",
-          "rows": [
-            [
-              "Ionic",
-              "High",
-              "Only when molten or dissolved",
-              "Usually soluble",
-              "Sodium chloride"
-            ],
-            ["Simple molecular", "Low", "No", "Usually insoluble", "Water, methane"],
-            ["Giant covalent", "Very high", "Usually not", "Insoluble", "Silicon dioxide"],
-            ["Metallic", "High", "Yes", "Insoluble", "Copper, iron"],
-            ["Polymer", "Higher than simple molecules: solids at room temperature", "No", "Insoluble", "Poly(ethene)"]
-          ],
           "columns": [
             "Structure",
             "Melting and boiling points",
-            "Conducts electricity?",
-            "Soluble in water?",
-            "Example"
+            "Conducts as a solid?",
+            "Conducts melted or dissolved?",
+            "Soluble in water?"
+          ],
+          "rows": [
+            [
+              "Giant ionic",
+              "High",
+              "No",
+              "Yes",
+              "Usually"
+            ],
+            [
+              "Simple molecular",
+              "Low",
+              "No",
+              "No",
+              "Usually not"
+            ],
+            [
+              "Giant covalent",
+              "Very high",
+              "No (graphite is an exception)",
+              "No",
+              "No"
+            ],
+            [
+              "Giant metallic",
+              "High",
+              "Yes",
+              "Yes, when molten",
+              "No"
+            ]
           ]
         },
         {
           "type": "subheading",
-          "text": "Why the properties differ"
+          "text": "The reasons"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Ionic and metallic substances have strong forces between their particles, so a lot of energy is needed to melt them.",
-            "Giant covalent substances have many strong covalent bonds to break.",
-            "Simple molecular substances have only weak forces **between** molecules, so they melt and boil easily. The covalent bonds inside the molecules do not break.",
-            "Ions can carry charge only when they are free to move, which is when an ionic compound is molten or dissolved.",
-            "Metals conduct because their delocalised electrons can move."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Atoms themselves do not have these bulk properties. A single atom or molecule has no melting point."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The type of bonding and structure explains the properties.",
-            "Simple molecules: weak forces between molecules, so low melting and boiling points.",
-            "Ionic, giant covalent and metallic: strong forces or bonds throughout, so high melting points."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Models of bonding and their limits",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Diagrams and models show bonding, but every one leaves something out. This section covers what each model shows and what it hides."
-        },
-        {
-          "type": "table",
-          "columns": ["Model", "What it shows", "What it does not show"],
-          "rows": [
-            [
-              "Dot and cross diagram",
-              "Which atom each outer electron comes from",
-              "The shape of the molecule or the size of the atoms"
-            ],
-            [
-              "Ball and stick model",
-              "The 3D arrangement of atoms, and single or double bonds",
-              "The electrons, or the true size and spacing of the atoms"
-            ],
-            [
-              "3D space-filling model",
-              "How much space the atoms fill",
-              "The bonds between the atoms"
-            ],
-            [
-              "2D drawing of a 3D object",
-              "The atoms and bonds on a flat page",
-              "The true three-dimensional shape"
-            ]
+            {
+              "emoji": "🔥",
+              "lead": "High melting points:",
+              "text": "giant structures have strong bonds all through. A lot of energy is needed to overcome them."
+            },
+            {
+              "emoji": "❄️",
+              "lead": "Low melting points:",
+              "text": "in simple molecules, only the weak forces **between** molecules are overcome. The covalent bonds inside stay whole."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Conducting:",
+              "text": "needs charged particles that can **move**. Ions move only when melted or dissolved; delocalised electrons move in a metal all the time."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Simple molecules do not conduct:",
+              "text": "the molecules have no overall charge, so there is nothing charged to carry the current. A few, such as hydrogen chloride, react with water to make ions, so their solutions do conduct."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "sort",
+            "alt": "Sort each property into giant ionic, simple molecular or giant metallic.",
+            "prompt": "Which structure shows this?",
+            "groups": [
+              "Giant ionic",
+              "Simple molecular",
+              "Giant metallic"
+            ],
+            "items": [
+              {
+                "text": "Conducts only when dissolved",
+                "group": 0
+              },
+              {
+                "text": "Brittle crystals",
+                "group": 0
+              },
+              {
+                "text": "Gas at room temperature",
+                "group": 1
+              },
+              {
+                "text": "Weak forces between molecules",
+                "group": 1
+              },
+              {
+                "text": "Does not conduct when melted",
+                "group": 1
+              },
+              {
+                "text": "Conducts as a solid",
+                "group": 2
+              },
+              {
+                "text": "Bends without breaking",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "For a simple molecular substance, mark schemes credit weak forces **between molecules**. Saying its covalent bonds are weak, or that they break when it melts, does not earn that mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Solid potassium iodide does not conduct, but its solution does. Why?",
+          "options": [
+            "In solution its ions can move",
+            "In solution it has delocalised electrons",
+            "Water molecules carry the charge"
+          ],
+          "answer": 0,
+          "right": "Right. The ions are fixed in the solid and free in solution.",
+          "wrong": "Not quite. Which charged particles does an ionic compound have?"
+        }
+      ]
+    },
+    {
+      "heading": "Models and their limits",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Every model misses"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We draw bonding with diagrams and build it with models. Each one shows some things and hides others."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "figure",
-            "title": "Methane: dot and cross diagram",
-            "alt": "A dot and cross diagram of methane, CH₄: the carbon atom shares one pair of electrons with each of four hydrogen atoms, showing which atom each electron came from.",
+            "title": "Water: dot and cross",
+            "alt": "A dot-and-cross diagram of a water molecule, H₂O: the oxygen atom shares one pair of electrons with each hydrogen atom and keeps two lone pairs.",
             "brief": {
               "kind": "dot-and-cross",
-              "centre": "C",
-              "around": [
+              "smiles": "O",
+              "atoms": [
+                "O",
+                "H",
+                "H"
+              ],
+              "bonds": [
                 {
-                  "symbol": "H",
-                  "bonds": 1
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
                 },
                 {
-                  "symbol": "H",
-                  "bonds": 1
-                },
-                {
-                  "symbol": "H",
-                  "bonds": 1
-                },
-                {
-                  "symbol": "H",
-                  "bonds": 1
+                  "atoms": [
+                    0,
+                    2
+                  ],
+                  "order": 1
                 }
               ],
               "letter": null
@@ -250,143 +505,226 @@
           }
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Methane: displayed formula",
-            "alt": "The displayed formula of methane, CH₄: a carbon atom joined to four hydrogen atoms by single bonds, drawn flat on the page.",
-            "brief": {
-              "kind": "displayed-formula",
-              "atoms": [
-                {
-                  "symbol": "H",
-                  "cell": [0, 1]
-                },
-                {
-                  "symbol": "C",
-                  "cell": [1, 1]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [2, 1]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [1, 0]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [1, 2]
-                }
-              ],
-              "bonds": [
-                {
-                  "atoms": [0, 1],
-                  "order": 1
-                },
-                {
-                  "atoms": [1, 2],
-                  "order": 1
-                },
-                {
-                  "atoms": [1, 3],
-                  "order": 1
-                },
-                {
-                  "atoms": [1, 4],
-                  "order": 1
-                }
-              ],
-              "polymer": null
-            }
-          }
+          "type": "table",
+          "columns": [
+            "Model",
+            "Shows",
+            "Does not show"
+          ],
+          "rows": [
+            [
+              "Dot and cross diagram",
+              "Which atom each outer electron came from, and the shared pairs",
+              "The shape of the molecule or the sizes of the atoms; real electrons are all identical"
+            ],
+            [
+              "Ball and stick model",
+              "The 3D arrangement of atoms, and single or double bonds",
+              "The electrons; the atoms' true sizes; it shows big gaps that are not really there"
+            ],
+            [
+              "3D space-filling model",
+              "How the atoms fill space and their relative sizes",
+              "The bonds, and the electrons"
+            ],
+            [
+              "2D drawing",
+              "Which atoms are joined, on a flat page",
+              "The real 3D shape"
+            ]
+          ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "No single model shows everything about a structure.",
-            "A ball and stick model shows single and double bonds, but not the electrons."
-          ]
+          "type": "quick-check",
+          "q": "Which model shows which atom each electron in a bond came from?",
+          "options": [
+            "Dot and cross diagram",
+            "Ball and stick model",
+            "Space-filling model"
+          ],
+          "answer": 0,
+          "right": "Yes. Dots and crosses tell the two atoms' electrons apart.",
+          "wrong": "Not quite. Which model draws electrons at all?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the type of bonding in a compound of a metal and a non-metal.",
-      "a": "Ionic.",
-      "marks": 1
+      "q": "In a covalent bond, the shared electrons stay between two atoms. Where are the bonding electrons in a metal, and what attracts them?",
+      "a": "They are delocalised: free to move through the whole structure. They are attracted to the positive metal ions.",
+      "marks": 2,
+      "points": [
+        "The electrons are **delocalised**, free to move through the whole metal.",
+        "They are attracted to the **positive metal ions**."
+      ]
     },
     {
-      "q": "Ammonia, NH₃, boils at -33 °C. Silicon dioxide, SiO₂, boils at 2230 °C. Explain the difference.",
-      "a": "Ammonia is simple molecular with weak forces between molecules, which need little energy to overcome. Silicon dioxide is giant covalent with many strong covalent bonds, which need much more energy to break.",
-      "marks": 3
+      "q": "Explain what holds the atoms together in a covalent bond, in terms of electrostatic forces.",
+      "a": "A pair of electrons is shared between the two atoms. Both nuclei are attracted to the shared pair.",
+      "marks": 2,
+      "points": [
+        "A **shared pair** of electrons.",
+        "Electrostatic attraction between the shared pair and **both nuclei**."
+      ]
     },
     {
-      "q": "A solid melts at 1085 °C, conducts electricity and is insoluble in water. Name its structure and bonding.",
-      "a": "Metallic: a giant structure of metal ions and delocalised electrons.",
-      "marks": 2
+      "q": "Explain why solid calcium oxide does not conduct electricity, but molten calcium oxide does.",
+      "a": "It is ionic. In the solid the ions are fixed in place; when molten the ions can move and carry the charge.",
+      "marks": 2,
+      "points": [
+        "In the solid the **ions cannot move**.",
+        "When molten the **ions are free to move** and carry charge."
+      ]
+    },
+    {
+      "q": "A compound melts at −95 °C. Name its likely structure. Explain its low melting point and why it does not conduct electricity.",
+      "a": "Simple molecular. Only weak intermolecular forces are overcome, which needs little energy. The molecules have no overall charge, and there are no ions or delocalised electrons to move.",
+      "marks": 3,
+      "points": [
+        "**Simple molecular**.",
+        "Weak **intermolecular forces** need little energy to overcome.",
+        "No **ions or delocalised electrons** that can move."
+      ]
+    },
+    {
+      "q": "A student wants to show that a water molecule is bent and that its oxygen atom has two lone pairs. Explain why neither a dot-and-cross diagram nor a ball-and-stick model shows both.",
+      "a": "A dot-and-cross diagram shows the lone pairs but not the 3D shape. A ball-and-stick model shows the shape but not the electrons.",
+      "marks": 2,
+      "points": [
+        "Dot and cross: shows the **lone pairs** but not the **shape**.",
+        "Ball and stick: shows the **shape** but not the **electrons**."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.2.1.1", "AQA T 5.2.1.1"],
+      "spec_codes": [
+        "AQA 4.2.1.1",
+        "AQA T 5.2.1.1"
+      ],
       "worked_example": {
         "exemplar_id": "06911976-6534-4653-8d85-3cc17d77a943",
         "source": "AQA jun 2022, Paper 1 (F), Q09.7",
-        "question": "Magnesium oxide is a compound formed from the metal magnesium and the non-metal oxygen. Describe what happens when a magnesium atom reacts with an oxygen atom. You should refer to electrons in your answer.",
+        "question": "This question is about metals and non-metals.\n\nMagnesium oxide is a compound formed from the metal magnesium and the non-metal oxygen.\n\n**Describe what happens when a magnesium atom reacts with an oxygen atom.**\n\nYou should refer to electrons in your answer.",
         "marks": 4,
-        "answer_points": [
-          "The magnesium atom loses electrons.",
-          "The oxygen atom gains electrons.",
-          "Two electrons are transferred.",
-          "Magnesium ions and oxide ions are formed, Mg²⁺ and O²⁻."
+        "think": [
+          "A metal with a non-metal: ionic, so electrons are transferred.",
+          "Magnesium is in Group 2; oxygen is in Group 6.",
+          "Say who loses, who gains, how many, and the ions made."
         ],
-        "tip": "One mark each. Say how many electrons are transferred."
+        "answer_points": [
+          "The magnesium atom **loses** electrons.",
+          "The oxygen atom **gains** electrons.",
+          "**Two** electrons are transferred.",
+          "Magnesium ions and oxide ions form: **Mg²⁺** and **O²⁻**."
+        ],
+        "tip": "Four marks, four facts. Saying how many electrons move is a mark of its own."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 1.32", "EDEX 1.41"],
+      "spec_codes": [
+        "EDEX 1.32",
+        "EDEX 1.41"
+      ],
       "worked_example": {
         "exemplar_id": "75df3c1f-ddb0-4196-b33c-81c6f9990463",
         "source": "EDEXCEL jun 2023, Paper 2 (H), Q8(c)",
-        "question": "Ammonia, NH₃, and silicon dioxide, SiO₂, are both compounds that are made of two non-metallic elements. Ammonia has a boiling point of -33 °C. Silicon dioxide has a boiling point of 2230 °C. Explain why the boiling points of ammonia and silicon dioxide are so different.",
+        "question": "Ammonia, NH₃, and silicon dioxide, SiO₂, are both compounds that are made of two non-metallic elements.\n\nAmmonia has a boiling point of −33 °C. Silicon dioxide has a boiling point of 2230 °C.\n\n**Explain why the boiling points of ammonia and silicon dioxide are so different.**",
         "marks": 3,
-        "answer_points": [
-          "Ammonia is simple molecular and has weak intermolecular forces.",
-          "Silicon dioxide is giant covalent and has strong covalent bonds.",
-          "More energy is needed to break the bonds in silicon dioxide than the intermolecular forces in ammonia."
+        "think": [
+          "Both are covalent, so the difference is the structure.",
+          "Ammonia is small molecules: only weak forces between them are overcome.",
+          "Silicon dioxide is a giant network: strong covalent bonds must break."
         ],
-        "tip": "Each point is marked independently. Name the structure and what is broken for both substances."
+        "answer_points": [
+          "Ammonia is **simple molecular**, with weak intermolecular forces.",
+          "Silicon dioxide is **giant covalent**, with strong covalent bonds.",
+          "More **energy** is needed to break the bonds in silicon dioxide than to overcome the intermolecular forces in ammonia."
+        ],
+        "tip": "Each point is marked on its own. Calling either substance ionic loses that point."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR C2.2d", "OCR C2.2e", "OCR C2.2g", "OCR C2.3f"],
+      "spec_codes": [
+        "OCR C2.2d",
+        "OCR C2.2e",
+        "OCR C2.2g",
+        "OCR C2.3f"
+      ],
       "worked_example": {
         "exemplar_id": "768f4a0a-eaa4-416f-9e79-763cd759dc15",
         "source": "OCR jun 2025, Paper 3, Q20",
-        "question": "The table shows some information about three different substances. Substance J: melting point 734 °C, boiling point 1435 °C, conducts electricity when molten or in solution. Substance K: melting point -182 °C, boiling point -162 °C, does not conduct electricity. Substance L: melting point 3422 °C, boiling point 5930 °C, conducts electricity. Substance L is also malleable. Identify the type of structure and bonding in each substance. Explain the properties shown in the table for each substance in terms of the type of structure and bonding.",
+        "question": "This question is about structure and bonding.\n\nThe table shows some information about three different substances.\n\nJ: melting point 734 °C, boiling point 1435 °C, conducts electricity when molten or in solution\nK: melting point −182 °C, boiling point −162 °C, does not conduct electricity\nL: melting point 3422 °C, boiling point 5930 °C, conducts electricity\n\nIt is also known that substance L is malleable.\n\n**Identify the type of structure and bonding in each substance.**\n\n**Explain the properties shown in the table for each substance in terms of the type of structure and bonding.**",
         "marks": 6,
-        "answer_points": [
-          "J is ionic. It has a high melting point because strong electrostatic forces between oppositely charged ions take lots of energy to overcome.",
-          "J conducts only when molten or in solution, because the ions can then move. They cannot move when solid.",
-          "K is simple covalent. It has a low melting point because the weak intermolecular forces need little energy to overcome.",
-          "K does not conduct because it has no ions or delocalised electrons that can move.",
-          "L is metallic. It has a high melting point because of strong electrostatic forces between metal ions and delocalised electrons.",
-          "L conducts because its delocalised electrons can move."
+        "think": [
+          "Conducts only when molten or dissolved: ionic. Very low points: simple molecular. Conducts as a solid and malleable: metallic.",
+          "For each, link the melting point to the strength of what is overcome.",
+          "For each, link conducting to whether charged particles can move."
         ],
-        "tip": "A six-mark question is marked by level. Identify all three structures, then explain each property with a clear line of reasoning."
+        "answer_points": [
+          "J is **ionic**: strong electrostatic forces between oppositely charged ions need a lot of energy to overcome, so the melting point is high.",
+          "J conducts only when molten or in solution, because the **ions can then move**.",
+          "K is **simple molecular**: weak intermolecular forces need little energy to overcome, so the melting point is low.",
+          "K does not conduct: it has **no ions or delocalised electrons**.",
+          "L is **metallic**: strong attraction between metal ions and delocalised electrons gives a high melting point.",
+          "L conducts because its **delocalised electrons** can move."
+        ],
+        "tip": "Marked by level: identify all three structures, then explain every property with a clear line of reasoning."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Polymers and bulk properties",
+          "stop": {
+            "emoji": "🧶",
+            "word": "Long chains"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks about polymers, and why a material's properties belong to the bulk, not to its atoms."
+            },
+            {
+              "type": "rows",
               "items": [
-                "In a **polymer**, the atoms in each long chain are joined by strong covalent bonds.",
-                "The chains are held to each other by **intermolecular forces**, which are weaker than the covalent bonds in the chains."
+                {
+                  "emoji": "🔗",
+                  "lead": "Inside each chain:",
+                  "text": "atoms are joined by strong **covalent bonds**."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "Between chains:",
+                  "text": "**intermolecular forces**. These are weaker than covalent bonds, but stronger than between small molecules because the chains are so big."
+                },
+                {
+                  "emoji": "🧱",
+                  "lead": "So polymers",
+                  "text": "are solids at room temperature, but melt or soften at fairly low temperatures, and do not conduct."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⚛️",
+                  "lead": "Bulk properties",
+                  "text": "such as melting point, conducting or strength belong to huge numbers of particles bonded together. A single atom has none of them."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is poly(ethene) a solid at room temperature when ethene is a gas?",
+              "options": [
+                "Its huge chains have stronger forces between them",
+                "Its covalent bonds are stronger",
+                "It has ions"
+              ],
+              "answer": 0,
+              "right": "Right. Bigger molecules mean stronger intermolecular forces.",
+              "wrong": "Not quite. The covalent bonds are similar in both. What changes between the molecules?"
             }
           ]
         }
@@ -395,10 +733,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "c29f3c30-d7b0-4acb-adca-c7c21c5c4e7a",
       "0a0cdeb8-9a0e-478b-a7f3-aed7cf9aaf3a",
@@ -413,6 +749,8 @@
       "06911976-6534-4653-8d85-3cc17d77a943",
       "75df3c1f-ddb0-4196-b33c-81c6f9990463",
       "768f4a0a-eaa4-416f-9e79-763cd759dc15"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

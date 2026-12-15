@@ -3,261 +3,277 @@
   "concept_id": "bio-120",
   "subject": "biology",
   "title": "The water cycle and potable water",
-  "key_idea": "The water cycle moves water between the sea, the air and the land. It supplies fresh water to plants and animals on land. In places with too little fresh water, **potable** (safe to drink) water can be made from seawater by **desalination**.",
+  "key_idea": "Water is continuously **evaporated** and **precipitated**. The water cycle carries fresh water from the sea to plants and animals on land before it drains back to the sea. Where fresh water is scarce, **desalination** can make drinking water from seawater.",
   "sections": [
     {
-      "heading": "The water cycle",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Water goes round" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Water is continuously evaporated and precipitated. This section covers the processes in the cycle and why living things depend on it."
+          "text": "Almost all the Earth's water is salty sea water, which land plants and animals can't use. The water cycle turns some of it into fresh water and drops it on the land. Every living thing on land depends on that."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a pan of boiling water with a cold lid held over it. Steam rises, hits the cold lid, and drips back down.",
+          "map": [
+            { "emoji": "🍲", "lead": "The pan:", "text": "the **sea**, heated by the Sun." },
+            { "emoji": "♨️", "lead": "The steam:", "text": "**water vapour** rising into the air." },
+            { "emoji": "🫕", "lead": "The cold lid:", "text": "the cool air high up, where vapour **condenses**." },
+            { "emoji": "💧", "lead": "The drips:", "text": "**precipitation**, falling back down." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Evaporation",
-              "meaning": "Liquid water changing into water vapour, mainly from the sea, lakes and soil."
-            },
-            {
-              "term": "Transpiration",
-              "meaning": "Water vapour lost from the leaves of plants."
-            },
-            {
-              "term": "Condensation",
-              "meaning": "Water vapour cooling and changing into tiny droplets of liquid water, forming clouds."
-            },
-            {
-              "term": "Precipitation",
-              "meaning": "Water falling from the clouds to the ground as rain, snow, sleet or hail."
-            },
-            {
-              "term": "Run-off",
-              "meaning": "Water flowing over the land into streams, rivers, lakes and the sea."
+            { "term": "Evaporation", "meaning": "Liquid water turning into water vapour, from the sea, lakes and wet ground." },
+            { "term": "Transpiration", "meaning": "Plants losing water vapour from their **leaves**." },
+            { "term": "Condensation", "meaning": "Water vapour turning back into tiny liquid droplets, which form clouds." },
+            { "term": "Precipitation", "meaning": "Water falling from clouds as rain, snow, sleet or hail." },
+            { "term": "Run-off", "meaning": "Water flowing over the ground into streams, rivers and lakes." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which process puts water vapour into the air from plants?",
+          "options": ["Precipitation","Transpiration","Run-off"],
+          "answer": 1,
+          "right": "Right. Water vapour escapes from the leaves.",
+          "wrong": "Not quite. Which process happens in leaves?"
+        }
+      ]
+    },
+    {
+      "heading": "Round the cycle",
+      "stop": { "emoji": "🌧️", "word": "Up, then down" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop follows water all the way round, one process at a time." },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The water cycle",
+            "alt": "The water cycle. Water from the sea, lakes and rivers evaporates into the air (A). Plants transpire water vapour into the air (B). Water vapour condenses into clouds (C). Clouds drop precipitation onto the land (D). Water runs off and drains from the land into the sea, lakes and rivers (E). Plants take in water from the soil (F).",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                ["Clouds", "Water vapour in the air"],
+                ["Plants"],
+                ["Land and soil", "Sea, lakes and rivers"]
+              ],
+              "arrows": [
+                { "from": "Sea, lakes and rivers", "to": "Water vapour in the air", "letter": "A" },
+                { "from": "Plants", "to": "Water vapour in the air", "letter": "B" },
+                { "from": "Water vapour in the air", "to": "Clouds", "letter": "C" },
+                { "from": "Clouds", "to": "Land and soil", "letter": "D" },
+                { "from": "Land and soil", "to": "Sea, lakes and rivers", "letter": "E" },
+                { "from": "Land and soil", "to": "Plants", "letter": "F" }
+              ]
             }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☀️", "lead": "A, evaporation:", "text": "the Sun heats the sea, lakes and rivers, and water turns to vapour." },
+            { "emoji": "🌿", "lead": "B, transpiration:", "text": "plants lose water vapour from their leaves." },
+            { "emoji": "☁️", "lead": "C, condensation:", "text": "the vapour rises and **cools**, and turns into droplets that form clouds." },
+            { "emoji": "🌧️", "lead": "D, precipitation:", "text": "the droplets join up and fall as rain, snow, sleet or hail. Some falls straight back into the sea." },
+            { "emoji": "🏞️", "lead": "E, run-off and drainage:", "text": "water flows over the ground, or soaks through the soil, into rivers and lakes and back to the sea." },
+            { "emoji": "🌱", "lead": "F, uptake:", "text": "plant roots take in water from the soil." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the stages of the water cycle in order, starting with water evaporating from the sea and ending with water flowing back to the sea.",
-            "prompt": "Put the water cycle in the correct order",
+            "alt": "Put five stages of the water cycle in order, from water leaving the sea to water returning to it.",
+            "prompt": "Put the water cycle in order, starting at the sea.",
             "steps": [
-              "Water evaporates from the sea, lakes and soil, and plants lose water vapour by transpiration",
-              "The water vapour rises and cools",
-              "The water vapour condenses to form clouds",
-              "Water falls as precipitation, such as rain or snow",
-              "Water runs off the land into rivers and lakes, or soaks into the soil, and drains back to the sea"
+              "Water evaporates from the sea",
+              "Water vapour rises and cools",
+              "Water vapour condenses into clouds",
+              "Rain falls on the land",
+              "Water runs off into rivers and back to the sea"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Water is continuously evaporated and precipitated.",
-            "Evaporation and transpiration lift water into the air. Condensation forms clouds. Precipitation brings it back down."
-          ]
+          "type": "quick-check",
+          "q": "Which two processes in the cycle are driven by the Sun's heat?",
+          "options": ["Condensation and precipitation","Run-off and condensation","Evaporation and transpiration"],
+          "answer": 2,
+          "right": "Right. Heat turns liquid water into vapour, from the sea and from leaves.",
+          "wrong": "Not quite. Which processes turn liquid water into vapour?"
         }
       ]
     },
     {
-      "heading": "Why the water cycle matters to living things",
+      "heading": "Why it matters",
+      "stop": { "emoji": "🐸", "word": "Fresh water for life" },
       "blocks": [
+        { "type": "paragraph", "text": "This stop covers why living things need the water cycle." },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚰", "lead": "Fresh water on land:", "text": "the cycle provides **fresh water** for plants and animals on land before it drains into the seas." },
+            { "emoji": "🌱", "lead": "For plants:", "text": "rain refills the soil, so roots can take in water for photosynthesis and to stay firm." },
+            { "emoji": "🏞️", "lead": "Maintaining habitats:", "text": "rain and run-off keep rivers, lakes and ponds topped up, so the organisms living in them don't dry out." },
+            { "emoji": "🧂", "lead": "Moving nutrients:", "text": "water running through the soil carries dissolved **mineral ions** into rivers and lakes." }
+          ]
+        },
         {
           "type": "paragraph",
-          "text": "All living things need water. The water cycle provides fresh water for plants and animals on land before it drains into the seas."
+          "text": "Water also cycles between the living and non-living parts of an ecosystem. Plants take it in and transpire it, and animals drink it and lose it in breath, sweat and urine."
         },
         {
-          "type": "list",
-          "items": [
-            "Plants take in water through their roots from the soil, which rain has refilled.",
-            "Animals drink fresh water from rivers, lakes and puddles.",
-            "Rain and run-off keep rivers and lakes full, so the organisms that live in them do not dry out.",
-            "Run-off can wash minerals into lakes and rivers.",
-            "Without precipitation, soil dries out and land can turn to desert."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The water cycle supplies fresh water to organisms on land.",
-            "If the supply of fresh water falls, plants and animals suffer."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Potable water and desalination",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Potable water is safe to drink. In places with a drought, or too little fresh water, it can be made from seawater."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Potable water",
-              "meaning": "Water that is safe to drink."
-            },
-            {
-              "term": "Desalination",
-              "meaning": "Removing the salt from seawater to make fresh water."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Treating fresh water"
-        },
-        {
-          "type": "list",
-          "items": [
-            "River water is **filtered** to remove solids such as debris.",
-            "It is then treated with chemicals, such as chlorine, to destroy **pathogens**.",
-            "Chemicals can also remove other dissolved substances and improve the taste."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Desalination of seawater"
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "flow",
-            "alt": "Desalination: seawater is heated, the water evaporates leaving the salt behind, the water vapour condenses, and the fresh water is collected.",
-            "steps": [
-              "Seawater is heated",
-              "The water evaporates, leaving the salt behind",
-              "The water vapour is cooled and condenses",
-              "The fresh water is collected"
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Fresh water is filtered to remove solids, then treated with chemicals to destroy pathogens.",
-            "Desalination makes potable water from seawater: evaporate, condense and collect."
-          ]
+          "type": "quick-check",
+          "q": "There is no rain on a heath for months. Why do the plants there suffer first?",
+          "options": ["They can't get carbon dioxide","The soil dries out, so roots can't take in water","Run-off washes them away"],
+          "answer": 1,
+          "right": "Right. Rain is what refills the soil the roots draw on.",
+          "wrong": "Not quite. Where do plants get their water from?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the process by which water vapour changes into liquid droplets to form clouds.",
-      "a": "Condensation.",
-      "marks": 1
+      "q": "Name the process in which plants lose water vapour from their leaves.",
+      "a": "Transpiration.",
+      "marks": 1,
+      "points": ["**Transpiration**."]
     },
     {
-      "q": "Explain why the water cycle is important to organisms living on land.",
-      "a": "It provides fresh water, as rain, for plants and animals on land before the water drains into the seas. Plants take it in from the soil and animals drink it.",
-      "marks": 2
+      "q": "Describe how water from the sea ends up falling as rain on land.",
+      "a": "The Sun heats the sea and water evaporates. The vapour rises and cools, and condenses into clouds. The water falls as rain.",
+      "marks": 3,
+      "points": ["Water **evaporates** from the sea, heated by the Sun.", "The vapour rises, cools and **condenses** into clouds.", "It falls as **precipitation**."]
     },
     {
-      "q": "Describe how seawater can be turned into drinking water.",
-      "a": "Desalination: heat the seawater so the water evaporates and the salt is left behind, then condense the water vapour and collect the liquid water.",
-      "marks": 2
+      "q": "Give two ways the water cycle helps living things on land.",
+      "a": "Any two: provides fresh water for plants and animals; refills the soil for roots; keeps rivers and lakes from drying out; carries mineral ions.",
+      "marks": 2,
+      "points": ["Any two: **fresh water** for plants and animals to take in; refills the **soil**;", "keeps **habitats** such as lakes from drying out; carries **mineral ions**."]
+    },
+    {
+      "q": "A large forest is cut down. Suggest why less rain might fall in the area afterwards.",
+      "a": "There are fewer trees transpiring, so less water vapour goes into the air, so fewer clouds form.",
+      "marks": 2,
+      "points": ["Less **transpiration**, so less water vapour in the air.", "So fewer **clouds** form and less rain falls."]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA T 4.7.2.2",
-        "AQA 7.5"
-      ],
-      "worked_example": {
-        "exemplar_id": "8e62a5e3-0264-4c68-aa61-b25f4682fb91",
-        "source": "AQA jun 2022, Paper 2 (F), Q05.3",
-        "question": "The water cycle provides water for plants and animals on land before the water goes into lakes and seas.\n\nIn 2007 the population of the world was 6 000 000 000. A study found that 4.5% of the population had severe water shortage.\n\nCalculate how many people had severe water shortage.\n\nGive your answer in standard form.",
-        "marks": 3,
-        "answer_points": [
-          "Number of people = 6 000 000 000 × 4.5 ÷ 100 (or × 0.045).",
-          "= 270 000 000 people.",
-          "In standard form: 2.7 × 10⁸."
-        ],
-        "tip": "One mark for the method, one for 270 000 000 and one for standard form. A wrong number written correctly in standard form still earns the final mark."
-      }
+      "spec_codes": ["AQA T 4.7.2.2", "AQA 7.5"]
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 9.14"
-      ],
+      "spec_codes": ["EDEX 9.14"],
       "worked_example": {
         "exemplar_id": "e312f066-d24a-471c-b8b3-a61413e74d4c",
         "source": "EDEXCEL jun 2019, Paper 2 (F), Q1(c)",
-        "question": "The Canary Islands do not have enough fresh water.\n\nDescribe how seawater can be turned into drinking water.",
+        "question": "The Canary Islands do not have enough fresh water.\n\n**Describe how seawater can be turned into drinking water.**",
         "marks": 2,
-        "answer_points": [
-          "Desalination removes the salt from the water.",
-          "The water is heated so it evaporates.",
-          "The water vapour is condensed and collected."
+        "think": [
+          "What has to come out of seawater to make it drinkable?",
+          "Which two changes of state leave the salt behind?"
         ],
-        "tip": "Two of the three points score. Distillation is accepted for both the evaporate and condense points."
-      }
-    },
-    "ocr": {
-      "spec_codes": [
-        "OCR 4.1c"
-      ],
-      "worked_example": {
-        "exemplar_id": "f3a7de99-519f-4118-b87c-a06dc2ae739c",
-        "source": "OCR nov 2020, Paper 2, Q22(b)",
-        "question": "The water cycle takes place around a lake. Surface run-off water passes through soil and back into the lake.\n\nWrite down one reason why surface run-off water is important to organisms living in the lake.",
-        "marks": 1,
         "answer_points": [
-          "It prevents the lake drying out, or replenishes the lake water.",
-          "Or: it washes minerals into the lake."
+          "**Desalination**: remove the salt from the water.",
+          "Heat the water so it **evaporates**.",
+          "**Condense** the water vapour and collect it."
         ],
-        "tip": "Any one of these scores the mark."
-      }
-    },
-    "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 10.1.5"
-      ],
+        "tip": "Any two of these points score. Distillation is accepted for both the evaporate and the condense points."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Making water safe to drink",
+          "stop": { "emoji": "🚰", "word": "Potable water" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Disease spreads through dirty water, food and waste. These measures control it."
+              "text": "In areas of **drought**, people can run short of water that is safe to drink. Your course asks how that water is made."
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "**Clean water:** treated water has no pathogens, so it does not spread diseases such as cholera.",
-                "**Hygienic food preparation:** washing hands and surfaces, and cooking and storing food properly, stops pathogens reaching food.",
-                "**Personal hygiene:** washing hands stops pathogens passing from person to person.",
-                "**Waste disposal:** removing rubbish and waste stops pathogens breeding and spreading to food and water.",
-                "**Sewage treatment:** sewage is treated so that pathogens are removed before the water is released. Untreated sewage would contaminate drinking water."
+                { "term": "Potable water", "meaning": "Water that is safe to drink." },
+                { "term": "Desalination", "meaning": "Removing the salt from seawater to make fresh water." }
               ]
+            },
+            { "type": "subheading", "text": "From fresh water" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🕸️", "lead": "Filter:", "text": "remove solids such as twigs, leaves and grit." },
+                { "emoji": "🧪", "lead": "Sterilise:", "text": "add chemicals such as chlorine to kill **pathogens**." }
+              ]
+            },
+            { "type": "subheading", "text": "From seawater" },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Desalination by distillation: seawater is heated, the water evaporates and leaves the salt behind, the vapour is cooled and condenses, and fresh water is collected.",
+                "stops": [
+                  { "emoji": "🌊", "label": "Heat", "word": "Seawater boils" },
+                  { "emoji": "♨️", "label": "Evaporate", "word": "Salt left behind" },
+                  { "emoji": "❄️", "label": "Condense", "word": "Vapour cooled" },
+                  { "emoji": "🚰", "label": "Collect", "word": "Fresh water" }
+                ]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "Desalination needs a lot of **energy** to heat the water, so it is expensive. It is used mainly where there is little fresh water and plenty of sea."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is desalination not used everywhere to make drinking water?",
+              "options": ["It leaves pathogens in the water","It only works on rainwater","It uses a lot of energy, so it is expensive"],
+              "answer": 2,
+              "right": "Right. Boiling large amounts of water takes a lot of energy.",
+              "wrong": "Not quite. Think about what it takes to boil the sea."
             }
           ]
         }
       ]
+    },
+    "ocr": {
+      "spec_codes": ["OCR 4.1c"],
+      "worked_example": {
+        "exemplar_id": "53b53884-24be-4f47-aec1-51292ef83dc3",
+        "source": "OCR nov 2020, Paper 4, Q16(b)",
+        "question": "The water cycle takes place around a lake. Surface run-off water passes through soil and back into the lake.\n\n**Write down one reason why surface run-off water is important to organisms living in the lake.**",
+        "marks": 1,
+        "think": [
+          "What would happen to the lake if no water flowed back into it?",
+          "What else does water pick up as it passes through soil?"
+        ],
+        "answer_points": [
+          "It **stops the lake drying out** (it replenishes the lake water).",
+          "Or: it washes **minerals** into the lake."
+        ],
+        "tip": "Any one of these scores. This scheme gives no mark for just \"more water\" or \"nutrients\": say the lake would dry out, or name minerals."
+      }
+    },
+    "cambridge_igcse": {
+      "spec_codes": ["CAIE 10.1.5"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "90544310-d6c3-4c49-8fd4-bb5317278687",
       "e38c4fde-704d-49db-af8d-cc81020f70ca",
       "42fa6cb6-43c4-429e-8c20-13f176496e10",
       "e20f41ea-7788-440a-84ad-f0d1bc8682be"
     ],
-    "exemplar_ids": [
-      "8e62a5e3-0264-4c68-aa61-b25f4682fb91",
-      "e312f066-d24a-471c-b8b3-a61413e74d4c",
-      "f3a7de99-519f-4118-b87c-a06dc2ae739c"
-    ]
+    "exemplar_ids": ["e312f066-d24a-471c-b8b3-a61413e74d4c", "53b53884-24be-4f47-aec1-51292ef83dc3"]
   }
 }

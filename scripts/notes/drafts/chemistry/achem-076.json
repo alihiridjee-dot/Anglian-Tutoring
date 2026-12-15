@@ -3,79 +3,556 @@
   "concept_id": "achem-076",
   "subject": "chemistry",
   "title": "Alcohols: production and properties",
-  "key_idea": "Alcohols contain the –OH group. They are classified as primary, secondary or tertiary. Hydrogen bonding makes them soluble in water and less volatile than alkanes. Industrially, ethanol is made by hydrating ethene or by fermenting glucose.",
+  "key_idea": "An alcohol has an –OH group on a carbon atom. Count the carbons bonded to that carbon: one makes it primary, two secondary, three tertiary. Industry makes alcohols by adding steam across the C=C of an alkene, with an acid catalyst.",
   "sections": [
     {
-      "heading": "Classifying alcohols",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alcohols are classified by the carbon that carries the –OH group. This section covers the three types."
+          "text": "Alcohols are everywhere: in fuels, solvents, hand gels and drinks. They are also the crossroads of organic chemistry, because you can turn an alcohol into an alkene, a halogenoalkane, an aldehyde, a ketone or an acid."
         },
         {
-          "type": "table",
-          "columns": ["Type", "Carbon bonded to –OH is attached to", "Example"],
-          "rows": [
-            ["Primary", "one other carbon atom (or none)", "propan-1-ol, CH₃CH₂CH₂OH"],
-            ["Secondary", "two other carbon atoms", "propan-2-ol, CH₃CH(OH)CH₃"],
-            ["Tertiary", "three other carbon atoms", "2-methylpropan-2-ol, (CH₃)₃COH"]
-          ]
+          "type": "paragraph",
+          "text": "This note covers what an alcohol is, how to sort alcohols into three classes, and how industry makes them from alkenes."
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "Some alcohols contain more than one –OH group, for example ethane-1,2-diol. Classify each –OH group separately.",
-            "The type decides how the alcohol is oxidised. See the note on reactions of alcohols."
+            {
+              "term": "Alcohol",
+              "meaning": "A compound with an –OH group bonded to a saturated carbon atom."
+            },
+            {
+              "term": "Hydroxyl group",
+              "meaning": "The –OH functional group. Never call it hydroxide: that is the ion OH⁻."
+            },
+            {
+              "term": "General formula",
+              "meaning": "CₙH₂ₙ₊₁OH for alcohols with one –OH and no rings or C=C."
+            },
+            {
+              "term": "Suffix",
+              "meaning": "-ol, with a number for the carbon carrying the –OH: propan-2-ol."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Count the carbon atoms attached to the C–OH carbon: one, two or three.",
-            "Primary, secondary and tertiary alcohols react differently with oxidising agents."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of methanol: one carbon bonded to an OH group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CO",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Methanol, CH₃OH: the smallest alcohol"
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which formula fits the general formula of the alcohols, CₙH₂ₙ₊₁OH?",
+          "options": [
+            "C₃H₇OH",
+            "C₃H₈OH",
+            "C₃H₅OH"
+          ],
+          "answer": 0,
+          "right": "Right. n = 3, so 2n + 1 = 7 hydrogens on the carbons, then the OH.",
+          "wrong": "Not quite. Put n = 3 into 2n + 1 for the hydrogens on carbon."
         }
       ]
     },
     {
-      "heading": "Physical properties",
+      "heading": "Primary, secondary and tertiary",
+      "stop": {
+        "emoji": "🔢",
+        "word": "Count the carbons"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The –OH group gives alcohols properties that alkanes lack. This section explains solubility, volatility, combustion and acidity."
+          "text": "Alcohols fall into three classes. The class decides how an alcohol reacts with oxidising agents, so you need to spot it fast."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Find the carbon that carries the –OH. Then count how many **other carbon atoms** are bonded to that carbon."
+        },
+        {
+          "type": "rows",
           "items": [
-            "The O–H bond is polar. Oxygen is δ– and hydrogen is δ+.",
-            "Alcohol molecules form **hydrogen bonds** with each other. Hydrogen bonds are stronger than the London forces between alkane molecules.",
-            "More energy is needed to separate alcohol molecules, so alcohols have higher boiling points and lower volatility than alkanes of similar size.",
-            "Alcohols form hydrogen bonds with water, so short-chain alcohols dissolve in water.",
-            "Solubility falls as the carbon chain gets longer, because the non-polar chain does not form hydrogen bonds."
+            {
+              "emoji": "1️⃣",
+              "lead": "Primary:",
+              "text": "the C–OH carbon is bonded to **one** other carbon (or none, as in methanol). It carries two H atoms: –CH₂OH."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "Secondary:",
+              "text": "the C–OH carbon is bonded to **two** other carbons. It carries one H atom."
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "Tertiary:",
+              "text": "the C–OH carbon is bonded to **three** other carbons. It carries no H atom."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-methylpropan-1-ol: a branched four-carbon chain with OH on an end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(C)CO",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Primary: 2-methylpropan-1-ol"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of cyclohexanol: a six-membered ring with one OH group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "OC1CCCCC1",
+              "atoms": [
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Secondary: cyclohexanol"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-methylpropan-2-ol: a central carbon bonded to three methyl groups and an OH group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(C)(C)O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Tertiary: 2-methylpropan-2-ol"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "In a skeletal formula, each line end or corner is a carbon. Count the lines leaving the C–OH carbon, other than the one to O."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Alcohols burn in plenty of air to give carbon dioxide and water, for example C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.",
-            "Combustion is exothermic, so alcohols are used as fuels."
+            {
+              "wrong": "Counting the atoms bonded to the oxygen.",
+              "right": "Count the carbons bonded to the **carbon** that carries the –OH."
+            },
+            {
+              "wrong": "Calling 2-methylpropan-1-ol secondary because the chain is branched.",
+              "right": "Branching elsewhere doesn't matter. Its C–OH carbon has only one carbon neighbour, so it is primary."
+            },
+            {
+              "wrong": "Leaving methanol out because it has no carbon neighbour.",
+              "right": "Methanol behaves as a primary alcohol."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Hydrogen bonding explains the water solubility and low volatility of alcohols compared with alkanes.",
-            "Alcohols burn completely to carbon dioxide and water."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort eight alcohols into primary, secondary and tertiary.",
+            "prompt": "Sort each alcohol into its class",
+            "groups": [
+              "Primary",
+              "Secondary",
+              "Tertiary"
+            ],
+            "items": [
+              {
+                "text": "CH₃OH",
+                "group": 0
+              },
+              {
+                "text": "HOCH₂CH₂Cl",
+                "group": 0
+              },
+              {
+                "text": "(CH₃)₂CHCH₂OH",
+                "group": 0
+              },
+              {
+                "text": "CH₃CH(OH)CH₂Cl",
+                "group": 1
+              },
+              {
+                "text": "(CH₃)₂CHCH(OH)CH(CH₃)₂",
+                "group": 1
+              },
+              {
+                "text": "Cyclohexanol",
+                "group": 1
+              },
+              {
+                "text": "(CH₃)₃COH",
+                "group": 2
+              },
+              {
+                "text": "(CH₃)₂C(OH)CH₂Cl",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "In (CH₃CH₂)₃COH, how many carbons are bonded to the C–OH carbon?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 2,
+          "right": "Right. Three ethyl groups hang off it, so it is tertiary.",
+          "wrong": "Not quite. Look at what is written round the C in COH."
         }
       ]
     },
     {
-      "heading": "Making alcohols",
+      "heading": "Steam and an alkene",
+      "stop": {
+        "emoji": "💨",
+        "word": "Add water across"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Industrially, alcohols are made from alkenes, or by fermentation. This section covers hydration of an alkene."
+          "text": "Industry makes alcohols by **hydration**: water, as steam, adds across the C=C of an alkene. H goes to one carbon and OH to the other."
         },
         {
           "type": "equation",
@@ -84,224 +561,1053 @@
           "arrows": [
             {
               "point": "H₂O(g)",
-              "label": "Steam, the reagent"
+              "label": "Steam, not liquid water"
             },
             {
               "point": "⇌",
-              "label": "Acid catalyst, H₃PO₄"
+              "label": "Reversible"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "This is electrophilic addition of steam across the C=C bond.",
-            "The reaction is reversible and exothermic. Typical industrial conditions are about 300 °C and 60–70 atm.",
-            "Alcohols can also be made by substitution of a halogenoalkane with aqueous alkali, as covered in the halogenoalkane notes."
+            {
+              "emoji": "🧪",
+              "lead": "Catalyst:",
+              "text": "an acid, **phosphoric acid, H₃PO₄**, held on a solid support."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Temperature:",
+              "text": "about **300 °C**."
+            },
+            {
+              "emoji": "🗜️",
+              "lead": "Pressure:",
+              "text": "high, about **60–70 atm**."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Recycling:",
+              "text": "only a small fraction reacts on each pass, so unreacted ethene and steam go round again."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "compare",
-            "alt": "A comparison of hydration of ethene and fermentation of glucose as ways to make ethanol.",
-            "items": ["Hydration of ethene", "Fermentation of glucose"],
-            "rows": [
-              {
-                "feature": "Starting material",
-                "values": ["Ethene, from crude oil", "Glucose, from plants"]
-              },
-              {
-                "feature": "Conditions",
-                "values": [
-                  "Steam, H₃PO₄ catalyst, high temperature and pressure",
-                  "Yeast, about 30–40 °C, no oxygen"
-                ]
-              },
-              {
-                "feature": "Rate",
-                "values": ["Fast", "Slow"]
-              },
-              {
-                "feature": "Product",
-                "values": ["Pure ethanol", "Dilute ethanol, then fractional distillation"]
-              },
-              {
-                "feature": "Process",
-                "values": ["Continuous", "Batch"]
-              }
-            ]
+            "kind": "figure",
+            "alt": "Skeletal formula of ethene: two carbons joined by a double bond.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C=C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Ethene"
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of ethanol: a two-carbon chain with OH on the end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCO",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Ethanol"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "It is an **electrophilic addition**: the C=C attacks H⁺ from the acid first, then water bonds to the carbocation. The acid is given back at the end."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every atom of the reactants ends up in the alcohol, so the atom economy is **100%**. A symmetrical alkene gives one alcohol. An unsymmetrical one can give two, as the alkenes note explains."
+        },
+        {
+          "type": "subheading",
+          "text": "How much alcohol"
+        },
+        {
+          "type": "worked",
           "items": [
-            "Ethene plus steam with an acid catalyst gives ethanol.",
-            "Fermentation is slower than hydration and uses a renewable raw material."
+            "Cyclohexene, C₆H₁₀, is hydrated to cyclohexanol, C₆H₁₂O. How much alcohol can 4.10 g of alkene make?",
+            "Mᵣ of C₆H₁₀ = (6 × 12.0) + (10 × 1.0) = 82.0",
+            "Moles of alkene = 4.10 ÷ 82.0 = 0.0500 mol",
+            "One alkene gives one alcohol, so 0.0500 mol of C₆H₁₂O.",
+            "Mᵣ of C₆H₁₂O = (6 × 12.0) + (12 × 1.0) + 16.0 = 100.0",
+            "Maximum mass = 0.0500 × 100.0 = **5.00 g**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which set of conditions hydrates an alkene to an alcohol?",
+          "options": [
+            "Liquid water at room temperature",
+            "Steam, H₃PO₄ catalyst, about 300 °C and 60–70 atm",
+            "Aqueous NaOH, heated under reflux"
+          ],
+          "answer": 1,
+          "right": "Right. Steam, an acid catalyst, heat and high pressure.",
+          "wrong": "Not quite. The water must be a gas, and the catalyst is an acid."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why ethanol is soluble in water but hexane is not.",
-      "a": "Ethanol forms hydrogen bonds with water molecules. Hexane is non-polar and cannot form hydrogen bonds with water.",
-      "marks": 2
+      "q": "State what is meant by a tertiary alcohol.",
+      "a": "An alcohol in which the carbon bonded to the –OH group is bonded to three other carbon atoms.",
+      "marks": 1,
+      "points": [
+        "The C–OH carbon is bonded to **three other carbon atoms**"
+      ]
     },
     {
-      "q": "Classify (CH₃)₂CHCH₂OH and CH₃CH(OH)CH₂CH₃ as primary, secondary or tertiary.",
-      "a": "(CH₃)₂CHCH₂OH is primary. CH₃CH(OH)CH₂CH₃ is secondary.",
-      "marks": 2
+      "q": "Classify cyclohexylmethanol, C₆H₁₁CH₂OH, and 1-methylcyclohexan-1-ol as primary, secondary or tertiary.",
+      "a": "Cyclohexylmethanol is primary. 1-methylcyclohexan-1-ol is tertiary.",
+      "marks": 2,
+      "points": [
+        "Cyclohexylmethanol: **primary** (the CH₂OH carbon has one carbon neighbour)",
+        "1-methylcyclohexan-1-ol: **tertiary** (the C–OH carbon has three carbon neighbours)"
+      ]
     },
     {
-      "q": "Give the reagent and catalyst used to make ethanol from ethene.",
-      "a": "Steam (water vapour) with a phosphoric acid (H₃PO₄) catalyst.",
-      "marks": 2
+      "q": "Give the reagent, catalyst and conditions used to make an alcohol from an alkene in industry.",
+      "a": "Steam, with a phosphoric acid catalyst, at about 300 °C and 60–70 atm.",
+      "marks": 2,
+      "points": [
+        "**Steam**, H₂O(g), with **H₃PO₄** (acid) catalyst",
+        "About **300 °C** and **high pressure** (60–70 atm)"
+      ]
+    },
+    {
+      "q": "Explain why the hydration of an alkene has an atom economy of 100%.",
+      "a": "It is an addition reaction: the alkene and water combine to give the alcohol as the only product.",
+      "marks": 1,
+      "points": [
+        "**Addition**: the alcohol is the **only product**, so no atoms are wasted"
+      ]
+    },
+    {
+      "q": "Calculate the maximum mass of ethanol that can be made from 7.00 kg of ethene.",
+      "a": "7000 ÷ 28.0 = 250 mol of ethene, which gives 250 mol of ethanol. 250 × 46.0 = 11 500 g = 11.5 kg.",
+      "marks": 2,
+      "points": [
+        "Moles of ethene = 7000 ÷ 28.0 = **250 mol**",
+        "Mass of ethanol = 250 × 46.0 = 11 500 g = **11.5 kg**"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.1a", "OCR 4.2.1b"],
+      "spec_codes": [
+        "OCR 4.2.1a",
+        "OCR 4.2.1b"
+      ],
+      "worked_example": {
+        "exemplar_id": "ebfdff56-590e-465b-987c-bc2e84a609e2",
+        "source": "OCR jun 2023, Paper 2, Q17(a)",
+        "question": "This question is about alcohols.\n\nAn unsaturated alcohol has 6 carbon atoms and contains one C=C bond.\n\n**Construct an equation for the complete combustion of this alcohol.**",
+        "marks": 2,
+        "think": [
+          "A saturated alcohol with 6 carbons is C₆H₁₃OH. One C=C removes two H atoms, so it is C₆H₁₁OH (C₆H₁₂O).",
+          "Complete combustion gives only CO₂ and H₂O: 6 C makes 6CO₂, and 12 H makes 6H₂O.",
+          "Oxygen atoms on the right: 12 + 6 = 18. The alcohol brings 1, so O₂ supplies 17: that is 8½O₂."
+        ],
+        "answer_points": [
+          "The alcohol is **C₆H₁₁OH** (or C₆H₁₂O).",
+          "**C₆H₁₁OH + 8½O₂ → 6CO₂ + 6H₂O**"
+        ],
+        "tip": "Any correct formula for the alcohol earns the first mark, written molecular, structural or skeletal. Multiples of the balanced equation are fine."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Hydrogen bonds and burning",
+          "stop": {
+            "emoji": "🔥",
+            "word": "Polar, then burnt"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks why alcohols behave so differently from alkanes, and how to write their combustion equations."
+            },
+            {
+              "type": "subheading",
+              "text": "A polar O–H bond"
+            },
+            {
+              "type": "rows",
               "items": [
-                "Explain the polarity of alcohols, and in terms of hydrogen bonding their water solubility and relatively low volatility compared with alkanes.",
-                "Know the combustion of alcohols, and be able to write equations for complete combustion."
+                {
+                  "emoji": "🧲",
+                  "lead": "Polar bond:",
+                  "text": "oxygen is far more electronegative than hydrogen, so O–H is **Oδ−–Hδ+**."
+                },
+                {
+                  "emoji": "🤝",
+                  "lead": "Hydrogen bonds:",
+                  "text": "the Hδ+ of one molecule is attracted to a **lone pair** on the O of another."
+                },
+                {
+                  "emoji": "🌫️",
+                  "lead": "Low volatility:",
+                  "text": "alcohols have hydrogen bonds as well as London forces. Alkanes have only London forces, which are weaker. More energy is needed to break the hydrogen bonds."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Soluble:",
+                  "text": "the –OH forms hydrogen bonds with water, so small alcohols mix with water. Alkanes don't."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Longer chains:",
+                  "text": "solubility falls as the non-polar carbon chain grows, because the chain can't hydrogen bond."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Methanol (Mᵣ 32.0) and ethane (Mᵣ 30.0) have almost the same mass. Methanol boils at 65 °C, ethane at −89 °C. The difference is the hydrogen bonding."
+            },
+            {
+              "type": "tip",
+              "text": "Say that **more energy** is needed to break the hydrogen bonds. Saying they are harder to break, with no mention of energy, earns nothing. So do separating the molecules and breaking covalent bonds."
+            },
+            {
+              "type": "subheading",
+              "text": "Complete combustion"
+            },
+            {
+              "type": "paragraph",
+              "text": "In excess oxygen an alcohol burns to **carbon dioxide and water**. Balance C, then H, then O last, and count the O already in the alcohol."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Methanol: CH₃OH + O₂ → CO₂ + H₂O",
+                "1 C gives 1CO₂. 4 H gives 2H₂O.",
+                "O on the right = 2 + 2 = 4. The alcohol brings 1, so O₂ supplies 3: 1½O₂.",
+                "**CH₃OH + 1½O₂ → CO₂ + 2H₂O**, or 2CH₃OH + 3O₂ → 2CO₂ + 4H₂O"
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Ethane-1,2-diol, HOCH₂CH₂OH, is C₂H₆O₂: it brings 2 O.",
+                "2 C gives 2CO₂. 6 H gives 3H₂O.",
+                "O on the right = 4 + 3 = 7. Take away the 2 in the diol: O₂ supplies 5, which is 2½O₂.",
+                "**C₂H₆O₂ + 2½O₂ → 2CO₂ + 3H₂O**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does dodecan-1-ol, C₁₂H₂₅OH, barely dissolve in water while methanol mixes completely?",
+              "options": [
+                "Dodecan-1-ol has no –OH group",
+                "Its long non-polar chain can't hydrogen bond with water",
+                "Methanol forms ionic bonds with water"
+              ],
+              "answer": 1,
+              "right": "Right. One –OH can't carry a twelve-carbon chain into water.",
+              "wrong": "Not quite. Both have one –OH. What is different about the rest of the molecule?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 6E.37"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know that alcohols can be classified as primary, secondary or tertiary.",
-                "Know that the type of alcohol decides its oxidation behaviour. This is covered in the next note."
-              ]
-            }
-          ]
-        }
+      "spec_codes": [
+        "EDEX 6E.37"
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.5.1"],
+      "spec_codes": [
+        "AQA 3.3.5.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "d9393a13-b665-4be9-9372-1f2bcb6ce583",
+        "source": "AQA jun 2021, Paper 2, Q02.6",
+        "question": "Bioethanol is used as an alternative to fossil fuels.\n\nThis statement appeared on a website.\n\n“The fact that bioethanol is a carbon-neutral fuel outweighs the environmental disadvantages of producing bioethanol.”\n\n**Evaluate this statement.**\n\nIn your answer you should include:\n• an outline of how bioethanol is produced\n• relevant equations\n• analysis of the environmental impacts.",
+        "marks": 6,
+        "think": [
+          "Plan three stages: the processes, the equations, then the environmental argument.",
+          "Processes: plants take in CO₂ by photosynthesis; fermentation releases some CO₂; burning releases the rest.",
+          "Equations: add them up to show 6CO₂ taken in and 6CO₂ given out.",
+          "Then weigh it: fuel burnt in farming, transport and distillation means it isn't really carbon neutral, and the land use has costs."
+        ],
+        "answer_points": [
+          "**Photosynthesis** in the plants takes CO₂ from the air; **fermentation** of the sugar makes bioethanol and releases CO₂; **combustion** of the bioethanol releases CO₂.",
+          "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+          "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+          "2C₂H₅OH + 6O₂ → 4CO₂ + 6H₂O",
+          "6CO₂ are taken in and 6CO₂ given out, but it is **not truly carbon neutral**: fossil fuel is used in production and distribution (farming, transport, distillation).",
+          "Land cleared for fuel crops causes **deforestation** and takes land that could grow **food**.",
+          "Loss of **habitat and biodiversity**."
+        ],
+        "tip": "This is marked by levels. The top level needs all three stages, with at least two process names, two equations and three points on carbon neutrality and the environment."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Fermentation, biofuels and the hydration mechanism",
+          "stop": {
+            "emoji": "🍇",
+            "word": "Sugar to fuel"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "Your course also asks how ethanol is made from sugar, whether it is a fair fuel, and the mechanism of hydration."
+            },
+            {
               "type": "subheading",
-              "text": "Fermentation and biofuels"
+              "text": "Fermentation"
+            },
+            {
+              "type": "equation",
+              "label": "Fermentation of glucose",
+              "formula": "C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g)",
+              "arrows": [
+                {
+                  "point": "→",
+                  "label": "Enzymes in yeast"
+                },
+                {
+                  "point": "2CO₂(g)",
+                  "label": "Released as the sugar breaks down"
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "1. Yeast",
+                  "text": "Add yeast to a sugar solution.",
+                  "why": "Its enzymes catalyse the reaction."
+                },
+                {
+                  "lead": "2. About 35 °C",
+                  "text": "Keep it at around 30–40 °C.",
+                  "why": "Colder is too slow. Hotter **denatures** the enzymes."
+                },
+                {
+                  "lead": "3. No air",
+                  "text": "Keep oxygen out: the process is **anaerobic**.",
+                  "why": "With oxygen, the ethanol is oxidised to ethanoic acid."
+                },
+                {
+                  "lead": "4. Fractional distillation",
+                  "text": "The mixture is only about 15% ethanol, so it is **fractionally distilled** to separate the ethanol."
+                }
+              ]
             },
             {
               "type": "definitions",
               "items": [
                 {
                   "term": "Biofuel",
-                  "meaning": "A fuel made from plant or animal material that is renewable on a short timescale."
+                  "meaning": "A fuel made from recently living material, such as plant crops."
                 }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Fermentation of glucose",
-              "formula": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
-              "arrows": [
-                {
-                  "point": "→",
-                  "label": "Yeast enzymes, no oxygen (anaerobic)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Justify the conditions: about 30–40 °C is the optimum for yeast enzymes. A lower temperature makes the reaction too slow. A higher temperature denatures the enzymes.",
-                "Oxygen is excluded. With oxygen, ethanol would be oxidised to ethanoic acid.",
-                "Ethanol is separated from the mixture by fractional distillation. It can then be used as a biofuel.",
-                "Carbon-neutral claim: the CO₂ released on burning is equal to the CO₂ absorbed by the plants as they grew. Equations: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, then fermentation, then combustion C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.",
-                "Why the claim is not valid: fuel is used for farming, transport, fertiliser and distillation, and these release CO₂."
               ]
             },
             {
               "type": "subheading",
-              "text": "Mechanism of hydration"
+              "text": "Carbon neutral, or not"
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "The carbon path of bioethanol: photosynthesis takes in carbon dioxide, fermentation releases some, burning releases the rest.",
+                "stops": [
+                  {
+                    "emoji": "🌱",
+                    "label": "Grow",
+                    "word": "Takes in 6CO₂"
+                  },
+                  {
+                    "emoji": "🍺",
+                    "label": "Ferment",
+                    "word": "Gives out 2CO₂"
+                  },
+                  {
+                    "emoji": "🔥",
+                    "label": "Burn",
+                    "word": "Gives out 4CO₂"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+                "Fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+                "Combustion: 2C₂H₅OH + 6O₂ → 4CO₂ + 6H₂O"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "On paper, 6CO₂ go in and 6CO₂ come out: **carbon neutral**. In practice it isn't, because fossil fuels are burnt to farm, fertilise, transport and distil."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "♻️",
+                  "lead": "For:",
+                  "text": "the crop is **renewable** and saves crude oil."
+                },
+                {
+                  "emoji": "🌾",
+                  "lead": "Against:",
+                  "text": "land for fuel crops can't grow **food**, which raises food prices."
+                },
+                {
+                  "emoji": "🌳",
+                  "lead": "Against:",
+                  "text": "clearing forest for crops destroys **habitats** and cuts biodiversity."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Feature",
+                "Hydration of ethene",
+                "Fermentation"
+              ],
+              "rows": [
+                [
+                  "Raw material",
+                  "Ethene from crude oil: finite",
+                  "Sugar from crops: renewable"
+                ],
+                [
+                  "Rate",
+                  "Fast",
+                  "Slow"
+                ],
+                [
+                  "Process",
+                  "Continuous",
+                  "Batch"
+                ],
+                [
+                  "Product",
+                  "Almost pure ethanol",
+                  "About 15% ethanol: must be distilled"
+                ],
+                [
+                  "Energy",
+                  "300 °C and 60–70 atm",
+                  "About 35 °C, normal pressure"
+                ]
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "The hydration mechanism"
+            },
+            {
+              "type": "paragraph",
+              "text": "The acid catalyst provides H⁺. Each curly arrow starts at a **bond or a lone pair**."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of ethene: two carbons joined by a double bond.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C=C",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Ethene"
+              }
             },
             {
               "type": "steps",
               "items": [
                 {
-                  "lead": "Protonation",
-                  "text": "A curly arrow goes from the C=C bond to H⁺ from the acid. A carbocation forms."
+                  "lead": "1. Arrow from the C=C",
+                  "text": "A curly arrow goes from the C=C bond to the **H⁺**. A new C–H bond forms.",
+                  "why": "The π electrons are the electron pair the electrophile accepts."
                 },
                 {
-                  "lead": "Attack by water",
-                  "text": "A lone pair on the oxygen of a water molecule attacks the carbocation."
+                  "lead": "2. The carbocation",
+                  "text": "The other carbon is left with a **positive charge**: CH₃CH₂⁺."
                 },
                 {
-                  "lead": "Loss of H⁺",
-                  "text": "The O–H bond breaks and the H⁺ is released, regenerating the acid catalyst. The alcohol forms."
+                  "lead": "3. Arrow from water's lone pair",
+                  "text": "A curly arrow goes from a **lone pair on the O** of H₂O to the C⁺. A C–O bond forms and O carries the + charge."
+                },
+                {
+                  "lead": "4. Arrow from the O–H bond",
+                  "text": "A curly arrow goes from an O–H bond onto the O. H⁺ leaves and the catalyst is **regenerated**."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Discuss the environmental and ethical issues of biofuels. These include land used for fuel crops instead of food, deforestation, and the carbon footprint of production.",
-                "Weigh the benefits, such as a renewable source and less use of fossil fuels, against these issues when making decisions."
-              ]
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of the ethyl carbocation: a two-carbon chain with a positive charge on one carbon.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C[CH2+]",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 1
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "The carbocation"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of the protonated alcohol: a two-carbon chain ending in an oxygen with two hydrogens and a positive charge.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC[OH2+]",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 1
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "After water attacks"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of ethanol: a two-carbon chain with OH on the end carbon.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCO",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Ethanol, after H⁺ leaves"
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is fermentation kept free of air?",
+              "options": [
+                "Oxygen would denature the yeast enzymes",
+                "Oxygen would oxidise the ethanol to ethanoic acid",
+                "Oxygen would stop CO₂ escaping"
+              ],
+              "answer": 1,
+              "right": "Right. Fermentation must be anaerobic.",
+              "wrong": "Not quite. Think what oxygen does to an alcohol."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 16.1.1", "CAIE 16.1.3", "CAIE 16.1.5"],
+      "spec_codes": [
+        "CAIE 16.1.1",
+        "CAIE 16.1.3",
+        "CAIE 16.1.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "8deda5ab-70ad-4da8-93c6-02c89f7adcb2",
+        "source": "CAMBRIDGE nov 2024, Paper 22, Q2(b)(iv)",
+        "question": "Oxygen is a Group 16 element.\n\n**Explain why alcohols are less acidic than water.**",
+        "marks": 2,
+        "think": [
+          "Acidity means losing H⁺ from the O–H. Compare R–O–H with H–O–H.",
+          "The difference is the alkyl group R, which pushes electrons towards the O.",
+          "More electron density on O holds the H more tightly, so H⁺ is lost less readily."
+        ],
+        "answer_points": [
+          "Alkyl groups are **electron donating** (positive inductive effect).",
+          "This **strengthens the O–H bond**, so H⁺ is less likely to be donated."
+        ],
+        "tip": "Name the alkyl group's electron-donating (positive inductive) effect for the first mark. The second needs its result: a stronger O–H bond, or H⁺ less readily lost."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Six routes, a colour test and acidity",
+          "stop": {
+            "emoji": "🛣️",
+            "word": "Routes, test, acidity"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "Your course asks for every route to an alcohol, how to classify diols, a test that tells the classes apart, and why alcohols are such weak acids."
+            },
+            {
               "type": "subheading",
-              "text": "Routes to alcohols"
+              "text": "Six ways to make an alcohol"
             },
             {
               "type": "table",
-              "columns": ["Route", "Reagent and conditions"],
+              "columns": [
+                "Start from",
+                "Reagent and conditions",
+                "Example"
+              ],
               "rows": [
-                ["Alkene (hydration)", "H₂O(g) with H₃PO₄ catalyst"],
-                ["Alkene to a diol", "cold dilute acidified KMnO₄"],
-                ["Halogenoalkane", "NaOH(aq) and heat"],
-                ["Aldehyde or ketone", "reduction with NaBH₄ or LiAlH₄"],
-                ["Carboxylic acid", "reduction with LiAlH₄"],
-                ["Ester", "hydrolysis with dilute acid or dilute alkali and heat"]
+                [
+                  "Alkene",
+                  "H₂O(g), H₃PO₄ catalyst (electrophilic addition)",
+                  "Ethene → ethanol"
+                ],
+                [
+                  "Alkene",
+                  "Cold, dilute, acidified KMnO₄",
+                  "Ethene → ethane-1,2-diol"
+                ],
+                [
+                  "Halogenoalkane",
+                  "NaOH(aq), heat (substitution)",
+                  "Bromoethane → ethanol"
+                ],
+                [
+                  "Aldehyde or ketone",
+                  "NaBH₄ or LiAlH₄ (reduction)",
+                  "Cyclohexanone → cyclohexanol"
+                ],
+                [
+                  "Carboxylic acid",
+                  "LiAlH₄ only (reduction)",
+                  "Ethanoic acid → ethanol"
+                ],
+                [
+                  "Ester",
+                  "Dilute acid or dilute alkali, heat (hydrolysis)",
+                  "Methyl ethanoate → methanol"
+                ]
               ]
-            },
-            {
-              "type": "subheading",
-              "text": "Classification and acidity"
             },
             {
               "type": "list",
               "items": [
-                "Classify alcohols with more than one –OH group, such as ethane-1,2-diol, by looking at each –OH.",
-                "Distinguishing reaction: mild oxidation with acidified K₂Cr₂O₇ gives an orange to green colour change with primary and secondary alcohols but not with tertiary alcohols.",
-                "Alcohols are very weak acids, weaker than water. They do not react with alkalis.",
-                "In an alkoxide ion, RO⁻, the alkyl group pushes electrons towards the oxygen. This makes the negative charge less stable, so ionisation is less likely than for water.",
-                "A tertiary alcohol is even less acidic than a primary alcohol, because it has three electron-donating alkyl groups."
+                "CH₂=CH₂ + [O] + H₂O → HOCH₂CH₂OH",
+                "CH₃CH₂Br + NaOH → CH₃CH₂OH + NaBr",
+                "C₆H₁₀O + 2[H] → C₆H₁₁OH",
+                "CH₃COOH + 4[H] → CH₃CH₂OH + H₂O",
+                "CH₃COOCH₃ + NaOH → CH₃COONa + CH₃OH"
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🅰️",
+                  "lead": "Aldehydes",
+                  "text": "reduce to **primary** alcohols. Ketones reduce to **secondary** alcohols."
+                },
+                {
+                  "emoji": "💪",
+                  "lead": "Acids",
+                  "text": "need the stronger reducing agent, **LiAlH₄** in dry ether. NaBH₄ doesn't reduce them."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of propane-1,2-diol: a three-carbon chain with OH on carbons 1 and 2.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "OCC(O)C",
+                  "atoms": [
+                    {
+                      "symbol": "O",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Propane-1,2-diol"
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "With more than one –OH, classify **each –OH on its own**. In propane-1,2-diol the OH on carbon 1 is primary and the OH on carbon 2 is secondary."
+            },
+            {
+              "type": "subheading",
+              "text": "The dichromate test"
+            },
+            {
+              "type": "paragraph",
+              "text": "Warm the alcohol with acidified potassium dichromate(VI). Primary and secondary alcohols are oxidised, and the dichromate is reduced to Cr³⁺."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🟢",
+                  "lead": "Primary or secondary:",
+                  "text": "**orange to green**."
+                },
+                {
+                  "emoji": "🟠",
+                  "lead": "Tertiary:",
+                  "text": "stays **orange**. There is no H on the C–OH carbon to remove."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Acidity"
+            },
+            {
+              "type": "paragraph",
+              "text": "An alcohol can lose H⁺ from its O–H, like water, to form an **alkoxide** ion, RO⁻. It does so even less readily than water does."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "➡️",
+                  "lead": "Alkyl groups push electrons",
+                  "text": "towards the O (positive inductive effect)."
+                },
+                {
+                  "emoji": "🔒",
+                  "lead": "The O–H gets stronger",
+                  "text": "and the RO⁻ ion is less stable, because its negative charge is made more intense."
+                },
+                {
+                  "emoji": "📉",
+                  "lead": "So H⁺ is lost less readily:",
+                  "text": "alcohols are **weaker acids than water**. They react with sodium but not with NaOH(aq)."
+                },
+                {
+                  "emoji": "🪜",
+                  "lead": "More alkyl groups,",
+                  "text": "weaker acid: a tertiary alcohol is less acidic than a primary one."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Warmed with acidified K₂Cr₂O₇, which alcohol leaves the solution orange?",
+              "options": [
+                "Cyclohexanol",
+                "2-methylpropan-2-ol",
+                "2-methylpropan-1-ol"
+              ],
+              "answer": 1,
+              "right": "Right. It is tertiary, so it isn't oxidised.",
+              "wrong": "Not quite. Which one has no H on its C–OH carbon?"
             }
           ]
         }
@@ -310,8 +1616,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "dca33254-6a9e-4883-a762-05a1914c8498",
       "33daf6d4-6385-4f57-b800-fa8dd4508cca",
@@ -321,8 +1629,10 @@
       "40832d51-d63a-4114-87bd-21e67d715088",
       "294645fb-22a1-4874-a975-5e3728a5a4f0"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "ebfdff56-590e-465b-987c-bc2e84a609e2",
+      "d9393a13-b665-4be9-9372-1f2bcb6ce583",
+      "8deda5ab-70ad-4da8-93c6-02c89f7adcb2"
+    ]
   }
 }

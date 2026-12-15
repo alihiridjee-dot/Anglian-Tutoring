@@ -3,14 +3,43 @@
   "concept_id": "abio-006",
   "subject": "biology",
   "title": "How enzymes work",
-  "key_idea": "Enzymes are globular proteins that act as biological catalysts. A substrate fits the active site, forming an enzyme-substrate complex, and the enzyme lowers the activation energy of the reaction. The active site's tertiary structure makes each enzyme specific.",
+  "key_idea": "Enzymes are globular proteins that speed up reactions by lowering the activation energy. The substrate binds to a complementary active site to form an enzyme-substrate complex. In the induced-fit model the active site changes shape slightly as it binds.",
   "sections": [
     {
-      "heading": "Enzymes as biological catalysts",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Enzymes catalyse the reactions of metabolism. This section covers what they are and where they work."
+          "text": "Almost every reaction in a living thing is catalysed by an enzyme. Without them, digestion, respiration and building new cells would be far too slow to keep you alive. This note covers how an enzyme does it."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of putting a hand into a glove. Only a hand fits a glove, not a foot. As your hand goes in, the glove stretches a little to grip it closely.",
+          "map": [
+            {
+              "emoji": "🧤",
+              "lead": "The glove",
+              "text": "is the **active site**: the part of the enzyme the substrate fits into."
+            },
+            {
+              "emoji": "✋",
+              "lead": "The hand",
+              "text": "is the **substrate**: the molecule the enzyme acts on."
+            },
+            {
+              "emoji": "🤏",
+              "lead": "The glove gripping",
+              "text": "is **induced fit**: the active site changes shape slightly to fit the substrate closely."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
@@ -20,16 +49,20 @@
               "meaning": "A substance that speeds up a reaction without being used up."
             },
             {
-              "term": "Active site",
-              "meaning": "The region of an enzyme where the substrate binds and the reaction takes place."
-            },
-            {
               "term": "Substrate",
               "meaning": "The molecule an enzyme acts on."
             },
             {
+              "term": "Active site",
+              "meaning": "The region of the enzyme where the substrate binds and reacts."
+            },
+            {
+              "term": "Complementary",
+              "meaning": "Matching in shape and charge, so the two fit together."
+            },
+            {
               "term": "Enzyme-substrate complex",
-              "meaning": "The temporary structure formed when a substrate is bound to the active site."
+              "meaning": "The enzyme with its substrate bound in the active site."
             },
             {
               "term": "Activation energy",
@@ -38,29 +71,126 @@
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Enzymes are **globular proteins**. Their folded tertiary structure forms the active site.",
-            "**Intracellular enzymes** work inside cells. Catalase breaks down hydrogen peroxide, a toxic product of metabolism, inside cells.",
-            "**Extracellular enzymes** are made in cells and secreted to work outside. Amylase digests starch in the gut.",
-            "Enzymes catalyse reactions at every level, from cell to whole organism. They affect **structure** (for example by building collagen and cell walls) and **function** (for example respiration and digestion)."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Enzymes are globular proteins that catalyse metabolic reactions.",
-            "Intracellular enzymes work inside cells; extracellular enzymes are secreted."
-          ]
+          "type": "quick-check",
+          "q": "What happens to an enzyme at the end of the reaction it catalyses?",
+          "options": [
+            "It is unchanged and can be used again",
+            "It becomes part of the product",
+            "It is broken down"
+          ],
+          "answer": 0,
+          "right": "Right. A catalyst isn't used up, so one enzyme molecule works over and over.",
+          "wrong": "Not quite. Is a catalyst used up?"
         }
       ]
     },
     {
-      "heading": "Activation energy and the enzyme-substrate complex",
+      "heading": "Enzymes in and out of cells",
+      "stop": {
+        "emoji": "🏠",
+        "word": "Inside or outside"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A reaction needs a minimum energy to start. An enzyme provides a route with a lower activation energy."
+          "text": "This stop covers what enzymes are made of and where they work."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Enzymes are **globular proteins**. Their tertiary structure forms the active site.",
+            "They catalyse reactions in cells and in whole organisms. They build **structures**, such as cell walls and collagen, and run **functions**, such as respiration and digestion."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏠",
+              "lead": "Intracellular enzymes",
+              "text": "work inside the cell that made them. **Catalase** breaks down toxic hydrogen peroxide into harmless water and oxygen."
+            },
+            {
+              "emoji": "📤",
+              "lead": "Extracellular enzymes",
+              "text": "are secreted and work outside the cell. **Amylase** digests starch in the mouth and small intestine."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why work outside? Large molecules such as starch, proteins and cellulose are too big to enter cells. So they are broken down outside, and the small products are absorbed."
+        },
+        {
+          "type": "paragraph",
+          "text": "An intracellular enzyme found in the blood is a sign of damage. Its cells have burst and let it out."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Enzymes and reactions are sorted into intracellular and extracellular.",
+            "prompt": "Sort each into where the enzyme works.",
+            "groups": [
+              "Intracellular",
+              "Extracellular"
+            ],
+            "items": [
+              {
+                "text": "Catalase breaking down hydrogen peroxide",
+                "group": 0
+              },
+              {
+                "text": "Enzymes of respiration in mitochondria",
+                "group": 0
+              },
+              {
+                "text": "Enzymes making DNA in the nucleus",
+                "group": 0
+              },
+              {
+                "text": "Amylase digesting starch in the gut",
+                "group": 1
+              },
+              {
+                "text": "Proteases digesting protein in the stomach",
+                "group": 1
+              },
+              {
+                "text": "Bacterial enzymes digesting cellulose in a cow's gut",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must enzymes that digest cellulose work outside cells?",
+          "options": [
+            "Cellulose is too large to enter cells",
+            "Cellulose is toxic inside cells",
+            "Enzymes can't work inside cells"
+          ],
+          "answer": 0,
+          "right": "Yes. It is broken down outside, and the small sugars are absorbed.",
+          "wrong": "Not quite. Think about the size of a cellulose molecule."
+        }
+      ]
+    },
+    {
+      "heading": "Lowering the activation energy",
+      "stop": {
+        "emoji": "⛰️",
+        "word": "A lower hill"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what an enzyme does to the energy of a reaction, and how the enzyme-substrate complex does it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every reaction must get over an energy hill before it can go. The height of the hill is the **activation energy**. An enzyme gives the reaction a route over a lower hill, so it goes much faster at body temperature."
         },
         {
           "type": "diagram",
@@ -136,11 +266,107 @@
         {
           "type": "list",
           "items": [
-            "The substrate binds to the active site, forming an **enzyme-substrate complex**.",
-            "Bonds in the substrate are strained or held in the correct position, so the reaction needs less energy.",
-            "The substrate is converted to product, forming an **enzyme-product complex**.",
-            "The product leaves, and the enzyme is unchanged and free to bind another substrate."
+            "The enzyme lowers only the peak. The energy of the substrates and products stays the same.",
+            "Breaking a substrate: binding puts **strain** on its bonds, so they break more easily.",
+            "Joining two substrates: the active site holds them **close together** in the right position, so bonds form more easily."
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "How much faster?"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "With an enzyme, 578 amino acids are released per second. Without it, 3.0 × 10⁻⁹ per second.",
+            "Divide the rate with the enzyme by the rate without it.",
+            "578 ÷ (3.0 × 10⁻⁹) = 1.93 × 10¹¹.",
+            "So the reaction is about 1.93 × 10¹¹ times faster with the enzyme."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate how many times faster a reaction is with an enzyme.",
+            "question": "With an enzyme, {a} molecules react per second. Without it, {b} × 10⁻⁶ react per second. How many million times faster is it with the enzyme?",
+            "variables": [
+              {
+                "id": "a",
+                "min": 100,
+                "max": 900,
+                "step": 10
+              },
+              {
+                "id": "b",
+                "min": 1,
+                "max": 9,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "a / b",
+              "unit": "million times",
+              "decimals": 1,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "Times faster = rate with enzyme ÷ rate without.",
+              "{a} ÷ ({b} × 10⁻⁶) = {answer} × 10⁶.",
+              "So about {answer} million times faster."
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "An enzyme speeds up a reaction by…",
+          "options": [
+            "lowering the activation energy",
+            "raising the temperature",
+            "giving the substrates more energy"
+          ],
+          "answer": 0,
+          "right": "Right. The hill is lower, so more molecules can get over it.",
+          "wrong": "Not quite. Look at what changes on the graph: the start, the end or the peak?"
+        }
+      ]
+    },
+    {
+      "heading": "Specificity and the active site",
+      "stop": {
+        "emoji": "🔑",
+        "word": "Only one fits"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why each enzyme works on only one substrate, and the steps of the reaction."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Primary structure",
+              "text": "The sequence of amino acids is set by the gene."
+            },
+            {
+              "lead": "Bonds",
+              "text": "It decides where hydrogen bonds, ionic bonds and disulfide bridges form between R groups."
+            },
+            {
+              "lead": "Tertiary structure",
+              "text": "So it decides how the chain folds into its **tertiary structure**."
+            },
+            {
+              "lead": "Active site",
+              "text": "That gives the active site a specific shape and charge.",
+              "why": "Only a substrate **complementary** to it can bind. This is specificity."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So a mutation that changes even one amino acid can change the active site. Then the substrate no longer fits, and no enzyme-substrate complexes form."
         },
         {
           "type": "diagram",
@@ -158,81 +384,160 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Anything that changes the active site or how often substrates meet it changes the rate. Temperature, pH, concentration and inhibitors are the next note."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Enzymes lower the activation energy; they do not change the energy of reactants or products.",
-            "The enzyme is not used up and can be reused."
+            {
+              "wrong": "The substrate has the same shape as the active site",
+              "right": "The substrate is complementary to the active site"
+            },
+            {
+              "wrong": "The enzyme is used up",
+              "right": "The enzyme is unchanged and released with the product"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Maltase also hydrolyses maltotriose, a chain of three glucoses. Why?",
+          "options": [
+            "Maltotriose is complementary to its active site too",
+            "Maltase is not specific",
+            "Maltotriose is a protein"
+          ],
+          "answer": 0,
+          "right": "Yes. It has the same α-1,4 glycosidic bonds, so the part that binds fits.",
+          "wrong": "Not quite. Specific means a complementary fit. Does maltotriose fit?"
         }
       ]
     },
     {
-      "heading": "Specificity and models of enzyme action",
+      "heading": "Two models of enzyme action",
+      "stop": {
+        "emoji": "🧤",
+        "word": "Lock or glove"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each enzyme normally catalyses one reaction. The shape and charges of its active site decide this."
+          "text": "This stop covers the two models scientists have used to explain how enzymes work, and why the model changed."
         },
         {
-          "type": "list",
-          "items": [
-            "The active site has a specific shape, set by the tertiary structure of the enzyme.",
-            "Only a substrate with a **complementary** shape and charges can bind. This is **specificity**.",
-            "A different primary structure gives a different tertiary structure and a different active site."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Model",
-            "How the active site behaves",
-            "Explains"
-          ],
-          "rows": [
-            [
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "The lock-and-key model and the induced-fit model compared.",
+            "items": [
               "Lock-and-key",
-              "The active site is a fixed shape, exactly complementary to the substrate.",
-              "Why enzymes are specific."
+              "Induced fit"
             ],
-            [
-              "Induced-fit",
-              "The active site is flexible. It changes shape slightly as the substrate binds, so the R groups fit closely and strain the substrate's bonds.",
-              "Specificity, and also how binding lowers activation energy. Better fits the evidence."
+            "rows": [
+              {
+                "feature": "Active site",
+                "values": [
+                  "Rigid, a fixed shape",
+                  "Flexible"
+                ]
+              },
+              {
+                "feature": "Before binding",
+                "values": [
+                  "Already exactly complementary",
+                  "Close to complementary"
+                ]
+              },
+              {
+                "feature": "As substrate binds",
+                "values": [
+                  "No change in shape",
+                  "Changes shape slightly to fit closely"
+                ]
+              },
+              {
+                "feature": "Explains",
+                "values": [
+                  "Specificity",
+                  "Specificity, and how bonds are strained"
+                ]
+              }
             ]
-          ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "The lock-and-key model came first. It was changed to the induced-fit model as new evidence showed that active sites are flexible.",
-            "Models of science change when new evidence does not fit the old model."
+            "Some early ideas said an enzyme speeds up a reaction without ever binding to its substrate. Both models here say the substrate binds, forming an **enzyme-substrate complex**.",
+            "Lock and key said the active site is rigid. Then evidence showed active sites change shape as substrates bind, so it was replaced by **induced fit**.",
+            "What has stayed the same: enzymes aren't used up, and they let reactions go fast at ordinary temperatures."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Specificity comes from the complementary shape of the active site.",
-            "Induced-fit is the current model: the active site moulds to the substrate."
-          ]
+          "type": "tip",
+          "text": "For induced fit, say the active site **changes shape** when the substrate binds. Describing a fixed shape describes lock and key."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which observation supports induced fit over lock and key?",
+          "options": [
+            "The active site changes shape when the substrate binds",
+            "Each enzyme has one substrate",
+            "Enzymes are proteins"
+          ],
+          "answer": 0,
+          "right": "Right. A rigid lock wouldn't change shape.",
+          "wrong": "Not quite. Both models explain specificity. What does only induced fit say?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how an enzyme lowers the activation energy of a reaction.",
-      "a": "The substrate binds to the active site, forming an enzyme-substrate complex. This holds the substrate in position and strains its bonds, so less energy is needed to start the reaction.",
-      "marks": 3
+      "q": "State the difference between an intracellular and an extracellular enzyme, with an example of each.",
+      "a": "An intracellular enzyme works inside the cell that made it, such as catalase. An extracellular enzyme is secreted and works outside cells, such as amylase.",
+      "marks": 2,
+      "points": [
+        "**Intracellular** works inside cells, e.g. **catalase**.",
+        "**Extracellular** is secreted and works outside cells, e.g. **amylase**."
+      ]
     },
     {
-      "q": "Explain why an enzyme is specific to one substrate.",
-      "a": "The enzyme's tertiary structure gives the active site a particular shape. Only a substrate with a complementary shape fits and forms an enzyme-substrate complex.",
-      "marks": 2
+      "q": "Explain how the induced-fit model accounts for an enzyme lowering activation energy.",
+      "a": "The substrate binds to the active site, forming an enzyme-substrate complex. The active site changes shape slightly to fit closely, which strains bonds in the substrate, lowering the activation energy.",
+      "marks": 3,
+      "points": [
+        "Substrate binds, forming an **enzyme-substrate complex**.",
+        "The active site **changes shape** slightly to fit the substrate.",
+        "This **strains bonds**, so the activation energy is lower."
+      ]
     },
     {
-      "q": "Describe one difference between the lock-and-key and induced-fit models.",
-      "a": "In lock-and-key the active site is rigid and already complementary to the substrate. In induced-fit the active site changes shape slightly when the substrate binds, so it fits more closely.",
-      "marks": 2
+      "q": "Explain why an enzyme only catalyses one reaction.",
+      "a": "Its tertiary structure gives the active site a specific shape. Only a substrate complementary to that shape can bind and form an enzyme-substrate complex.",
+      "marks": 2,
+      "points": [
+        "The **tertiary structure** gives the active site a **specific shape**.",
+        "Only a **complementary** substrate can bind."
+      ]
+    },
+    {
+      "q": "A reaction goes at 400 molecules per second with an enzyme and 2.0 × 10⁻⁶ without it. How many times faster is it with the enzyme?",
+      "a": "400 ÷ (2.0 × 10⁻⁶) = 2.0 × 10⁸ times faster.",
+      "marks": 2,
+      "points": [
+        "Divide: 400 ÷ (2.0 × 10⁻⁶).",
+        "**2.0 × 10⁸** times."
+      ]
+    },
+    {
+      "q": "Why can high levels of an intracellular enzyme in the blood show that tissue is damaged?",
+      "a": "The enzyme normally stays inside cells, so it reaches the blood only if cells have been damaged and burst.",
+      "marks": 1,
+      "points": [
+        "It is **intracellular**, so it only leaks into the blood from **damaged** cells."
+      ]
     }
   ],
   "boards": {
@@ -241,31 +546,105 @@
         "AQA 3.1.4.2a",
         "AQA 3.1.4.2b",
         "AQA 3.1.4.2c"
-      ]
-    },
-    "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 2.10"
-      ]
-    },
-    "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 3.1.1",
-        "CAIE 3.1.2"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "c38f1080-9bef-4d06-88b5-de4be1179f00",
+        "source": "AQA jun 2021, Paper 1, Q01.1",
+        "question": "**Describe the induced-fit model of enzyme action and how an enzyme acts as a catalyst.**",
+        "marks": 3,
+        "think": [
+          "Start with binding: the substrate enters the **active site**.",
+          "Then the induced-fit part: the active site **changes shape**.",
+          "Then the catalyst part: what that does to the **activation energy**."
+        ],
+        "answer_points": [
+          "The substrate binds to the active site, forming an **enzyme-substrate complex**.",
+          "The active site **changes shape** slightly so it is complementary to the substrate, distorting bonds in it.",
+          "This **reduces the activation energy**."
+        ],
+        "tip": "\"Fits\" is accepted for binds. The shape change must be the active site's, not the substrate's."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
         "OCR 2.1.4a",
         "OCR 2.1.4b",
         "OCR 2.1.4c"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "24845f41-dbdb-4d19-b41c-5ec0d4ef82c1",
+        "source": "OCR nov 2021, Paper 1, Q18(b)",
+        "question": "Liver is a rich source of the enzyme catalase.\n\nChoose from this list: coenzyme, competitive inhibition, enzyme-product complex, induced-fit, lock and key, non-competitive inhibition, prosthetic group, secondary structure, tertiary structure.\n\n**Give the term that matches each example.**\n\n1. The haem molecule bound to each polypeptide chain of catalase.\n2. Binding of the hydrogen peroxide substrate to catalase causes a change in the shape of the active site of catalase.\n3. Cyanide ions decrease the action of catalase even at high concentrations of hydrogen peroxide.",
+        "marks": 3,
+        "think": [
+          "A non-protein part bound to a protein is a **prosthetic group**.",
+          "An active site changing shape as substrate binds is **induced fit**.",
+          "An inhibitor that still works when there is lots of substrate isn't competing for the active site."
+        ],
+        "answer_points": [
+          "1: **prosthetic group**.",
+          "2: **induced fit**.",
+          "3: **non-competitive inhibition**."
+        ],
+        "tip": "One mark for each row. Only the term from the list is credited."
+      }
+    },
+    "edexcel_alevel": {
+      "spec_codes": [
+        "EDEX 2.10"
+      ],
+      "worked_example": {
+        "exemplar_id": "9ffb1369-a875-4051-a4f7-848c921757e4",
+        "source": "EDEXCEL jun 2019, Paper 2, Q5(c)(ii)",
+        "question": "Muscle fibres contain a number of proteins, including actin, myosin and collagen.\n\nThe thick filament in a myofibril contains myosin. The myosin head contains the enzyme ATPase.\n\n**Explain the importance of the primary structure for the functioning of this enzyme.**",
+        "marks": 3,
+        "think": [
+          "Primary structure is the order of amino acids, so its R groups.",
+          "R groups decide the bonds, so the **folding**.",
+          "Folding decides the **active site**, and what it is complementary to: ATP."
+        ],
+        "answer_points": [
+          "The primary structure decides the **interactions between R groups**.",
+          "So it decides the folding: the **tertiary structure**.",
+          "This decides the **shape of the active site**.",
+          "So the active site is **complementary to ATP**."
+        ],
+        "tip": "3D shape is accepted for tertiary structure. Naming the substrate, ATP, earns the last mark."
+      }
+    },
+    "cambridge_alevel": {
+      "spec_codes": [
+        "CAIE 3.1.1",
+        "CAIE 3.1.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "b06f9d2c-0f54-4a2c-8bde-310d845b4c7e",
+        "source": "CAMBRIDGE nov 2023, Paper 23, Q2(b)",
+        "question": "Glucose is used in the synthesis of amylose. Glucose is first converted to glucose 1-phosphate (G 1-P). Starch phosphorylase is an intracellular enzyme that can catalyse the synthesis of amylose from G 1-P, which is the substrate for the reaction.\n\nThe reaction catalysed by starch phosphorylase occurs at the ends of amylose molecules.\n\n**Describe the sequence of events that occurs when starch phosphorylase catalyses the addition of a molecule of glucose to the end of an amylose molecule.**",
+        "marks": 4,
+        "think": [
+          "Two things bind: the **G 1-P** and the **end of the amylose**.",
+          "Then induced fit: the **active site changes shape**.",
+          "Then what forms: which bond, and what the enzyme does to the activation energy."
+        ],
+        "answer_points": [
+          "G 1-P binds to the active site, forming an **enzyme-substrate complex**.",
+          "The glucose at the end of the amylose also binds to the active site.",
+          "The **active site changes shape** as they bind: induced fit.",
+          "The enzyme **lowers the activation energy**.",
+          "An **α-1,4 glycosidic bond** forms.",
+          "The **phosphate ion** leaves the active site."
+        ],
+        "tip": "Name the bond. A glycosidic bond, or glucosidic, earns a mark of its own."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "82de60ac-d4e4-40a8-ab26-321aef9cb457",
       "99766984-137d-47a2-913d-ed1997587b29",
@@ -277,8 +656,11 @@
       "5690126a-5a40-497c-9301-9e4e2a5a2c07",
       "626eff1e-5c86-4e8a-9f6a-e0e11ba5576e"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c38f1080-9bef-4d06-88b5-de4be1179f00",
+      "24845f41-dbdb-4d19-b41c-5ec0d4ef82c1",
+      "9ffb1369-a875-4051-a4f7-848c921757e4",
+      "b06f9d2c-0f54-4a2c-8bde-310d845b4c7e"
+    ]
   }
 }

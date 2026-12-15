@@ -3,233 +3,416 @@
   "concept_id": "phys-020",
   "subject": "physics",
   "title": "The National Grid",
-  "key_idea": "The National Grid links power stations to consumers. Step-up transformers raise the potential difference for transmission, which lowers the current and so reduces energy lost as heat in the cables. Step-down transformers lower it for homes.",
+  "key_idea": "The **National Grid** links power stations to homes. Step-up transformers raise the p.d. for the long cables, so the current is small and less energy is wasted heating them. Step-down transformers lower the p.d. for safe use at home.",
   "sections": [
     {
-      "heading": "How the National Grid works",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Station to home"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The National Grid is a system of cables and transformers linking power stations to consumers. Electrical power is transferred from power stations to consumers through it."
+          "text": "Power stations are often far from the homes and factories that use their electricity. The **National Grid** is the system of cables and transformers that carries the power between them."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "National Grid",
-              "meaning": "A system of cables and transformers linking power stations to consumers."
+              "term": "Transformer",
+              "meaning": "A device that changes the size of an alternating potential difference (p.d.)."
             },
             {
               "term": "Step-up transformer",
-              "meaning": "A transformer that increases the potential difference."
+              "meaning": "Increases the p.d."
             },
             {
               "term": "Step-down transformer",
-              "meaning": "A transformer that decreases the potential difference."
+              "meaning": "Decreases the p.d."
+            },
+            {
+              "term": "Transmission cables",
+              "meaning": "The long cables, often on pylons, that carry power across the country."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Stage", "What happens", "Potential difference"],
-          "rows": [
-            ["Power station", "Electricity is generated as a.c.", "25 kV, for example"],
-            [
-              "Step-up transformer",
-              "Increases the potential difference for transmission.",
-              "Up to 400 kV, for example"
-            ],
-            ["Overhead cables", "Transmit the power over long distances.", "Very high"],
-            [
-              "Step-down transformers",
-              "Decrease it, to a much lower value, in each locality.",
-              "230 V for homes"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The National Grid: the power station generates electricity, a step-up transformer raises the p.d., transmission cables carry it a long way at a very high p.d., a step-down transformer lowers it near homes, and homes use it at 230 V.",
+            "stops": [
+              {
+                "emoji": "🏭",
+                "label": "Power station",
+                "word": "Generates a.c."
+              },
+              {
+                "emoji": "⬆️",
+                "label": "Step-up",
+                "word": "P.d. raised"
+              },
+              {
+                "emoji": "🗼",
+                "label": "Cables",
+                "word": "Very high p.d."
+              },
+              {
+                "emoji": "⬇️",
+                "label": "Step-down",
+                "word": "P.d. lowered"
+              },
+              {
+                "emoji": "🏠",
+                "label": "Homes",
+                "word": "230 V"
+              }
             ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "The p.d. in the transmission cables is **hundreds of thousands of volts**.",
+            "The grid uses **alternating current**, because transformers only work with a.c."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Electrical power is transferred at a high potential difference from power stations.",
-            "Step-up transformers increase the p.d. for transmission. Step-down transformers decrease it for domestic use.",
-            "The National Grid uses a.c."
-          ]
+          "type": "quick-check",
+          "q": "Which part of the grid carries electricity over long distances?",
+          "options": [
+            "Transmission cables",
+            "A step-down transformer",
+            "The power station"
+          ],
+          "answer": 0,
+          "right": "Right. The cables on pylons carry it across the country.",
+          "wrong": "Not quite. Look at the middle of the trail."
         }
       ]
     },
     {
-      "heading": "Why a high potential difference is efficient",
+      "heading": "Why such a high p.d.",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Less heat lost"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cables have resistance, so some energy is transferred to the surroundings as heat. A high potential difference reduces this loss."
-        },
-        {
-          "type": "equation",
-          "label": "Power from potential difference and current",
-          "formula": "power = potential difference × current    (P = V I)",
-          "arrows": [
-            {
-              "point": "P",
-              "label": "Power (W)"
-            },
-            {
-              "point": "V",
-              "label": "Potential difference (V)"
-            },
-            {
-              "point": "I",
-              "label": "Current (A)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Power lost in a cable",
-          "formula": "power = current² × resistance    (P = I²R)",
-          "arrows": [
-            {
-              "point": "P",
-              "label": "Power lost (W)"
-            },
-            {
-              "point": "R",
-              "label": "Resistance of the cable (Ω)"
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "(Edexcel: Higher tier) The argument in four steps"
+          "text": "This stop explains why raising the p.d. makes the grid an efficient way to transfer energy."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Raise the potential difference.",
-              "text": "A step-up transformer increases V for transmission."
+              "lead": "Cables have resistance.",
+              "text": "So a current heats them, and energy is wasted to the surroundings."
+            },
+            {
+              "lead": "Raise the p.d.",
+              "text": "A step-up transformer increases the p.d. for transmission."
             },
             {
               "lead": "The current falls.",
-              "text": "For the same power, P = V I means a larger V gives a smaller I."
+              "text": "For the same power, P = I × V: a bigger V means a smaller I.",
+              "why": "This is the key link."
             },
             {
-              "lead": "The heating falls.",
-              "text": "Power lost is I²R, so a small current means much less thermal energy is transferred to the surroundings."
+              "lead": "Less heating.",
+              "text": "A smaller current heats the cables much less, so less energy is wasted."
             },
             {
-              "lead": "Efficiency rises.",
-              "text": "Less energy is wasted, so the transmission is more efficient."
+              "lead": "More efficient.",
+              "text": "More of the energy sent out reaches the consumers."
             }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "power wasted in a cable = current² × resistance",
+          "formula": "P = I² × R",
+          "arrows": [
+            {
+              "point": "P",
+              "label": "Power wasted (W)"
+            },
+            {
+              "point": "I²",
+              "label": "Current squared (A²)"
+            },
+            {
+              "point": "R",
+              "label": "Cable resistance (Ω)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) On one course, using P = I² × R to explain the smaller losses is Supplement content. On every course, the core idea is the chain above: a smaller current heats the cables less."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A power station sends **6 MW** through cables of resistance **2 Ω**.",
+            "At 20 kV: I = P ÷ V = 6 000 000 ÷ 20 000 = **300 A**. Wasted: 300² × 2 = **180 000 W**",
+            "At 120 kV: I = 6 000 000 ÷ 120 000 = **50 A**. Wasted: 50² × 2 = **5000 W**",
+            "Six times the p.d. gives one sixth of the current, and 180 000 ÷ 5000 = 36 times less waste."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Choose the transmission potential difference and the power sent to see the current and the power lost in the cables.",
+            "alt": "Choose the power sent and the transmission p.d. to see the current in the cables and the power wasted heating them, for cables of resistance 0.5 Ω.",
             "inputs": [
               {
                 "id": "P",
                 "label": "Power sent",
                 "unit": "MW",
                 "min": 10,
-                "max": 100,
+                "max": 50,
                 "step": 10,
-                "value": 50
+                "value": 20
               },
               {
                 "id": "V",
-                "label": "Transmission potential difference",
+                "label": "Transmission p.d.",
                 "choices": [
                   {
-                    "label": "25 kV",
-                    "value": 25
+                    "label": "10 kV",
+                    "value": 10
                   },
                   {
-                    "label": "132 kV",
-                    "value": 132
+                    "label": "50 kV",
+                    "value": 50
                   },
                   {
-                    "label": "275 kV",
-                    "value": 275
+                    "label": "100 kV",
+                    "value": 100
                   },
                   {
-                    "label": "400 kV",
-                    "value": 400
+                    "label": "200 kV",
+                    "value": 200
                   }
                 ]
               }
             ],
             "outputs": [
               {
-                "label": "Current in the cables, I = P / V",
+                "label": "Current, I = P ÷ V",
                 "unit": "A",
                 "formula": "P * 1000 / V",
                 "decimals": 0
               },
               {
-                "label": "Power lost, I² × R (cable resistance 2 Ω)",
+                "label": "Power wasted, I² × R (R = 0.5 Ω)",
                 "unit": "MW",
-                "formula": "(P * 1000 / V)^2 * 2 / 1000000",
-                "decimals": 2,
-                "bar": true
+                "formula": "(P * 1000 / V) * (P * 1000 / V) * 0.5 / 1000000",
+                "decimals": 3
               },
               {
-                "label": "Share of the power lost",
+                "label": "Share of the power wasted",
                 "unit": "%",
-                "formula": "(P * 1000 / V)^2 * 2 / 1000000 / P * 100",
-                "decimals": 1
+                "formula": "(P * 1000 / V) * (P * 1000 / V) * 0.5 / 1000000 / P * 100",
+                "decimals": 2
               }
             ]
           }
         },
         {
-          "type": "paragraph",
-          "text": "Increase the potential difference 16 times and the current falls 16 times. The power lost depends on the current squared, so it falls 256 times. The cable resistance here is illustrative."
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "A high p.d. means no energy is lost",
+              "right": "It means **less** energy is lost; the cables still warm a little"
+            },
+            {
+              "wrong": "A high p.d. lowers the cables' resistance",
+              "right": "The resistance is the same; the **current** is lower"
+            },
+            {
+              "wrong": "Saying only that the grid is more efficient",
+              "right": "Give the chain: higher p.d., lower current, less heating"
+            }
+          ]
         },
         {
-          "type": "paragraph",
-          "text": "Never say that a high potential difference means no energy is lost. It means less energy is lost."
+          "type": "tip",
+          "text": "Mark schemes give no mark for saying that no energy, or no heat, is lost. Write \"less energy is wasted\"."
         },
         {
-          "type": "subheading",
-          "text": "(Higher tier) The transformer equation"
+          "type": "quick-check",
+          "q": "A grid sends the same power at three different p.d.s. Which gives the smallest current in the cables?",
+          "options": [
+            "The highest p.d.",
+            "The lowest p.d.",
+            "They all give the same current"
+          ],
+          "answer": 0,
+          "right": "Yes. For the same power, P = I × V, so the biggest V gives the smallest I.",
+          "wrong": "Not quite. Hold P fixed in P = I × V. What must happen to I as V grows?"
+        }
+      ]
+    },
+    {
+      "heading": "Stepping down for homes",
+      "stop": {
+        "emoji": "🏘️",
+        "word": "Safe at home"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before it reaches homes, the p.d. is lowered again, in each local area. This stop says where and why."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🦺",
+              "lead": "Safer",
+              "text": "A very high p.d. would be deadly in a home. A **much lower** p.d. is used: 230 V in the UK."
+            },
+            {
+              "emoji": "🔌",
+              "lead": "Right for appliances",
+              "text": "Household appliances are designed to work at 230 V."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Short local cables",
+              "text": "The cables after the step-down are short, so the energy wasted in them matters much less."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each statement into step-up transformer or step-down transformer.",
+            "prompt": "Which transformer does each statement describe?",
+            "groups": [
+              "Step-up",
+              "Step-down"
+            ],
+            "items": [
+              {
+                "text": "Found at the power station end",
+                "group": 0
+              },
+              {
+                "text": "Makes the current in the long cables smaller",
+                "group": 0
+              },
+              {
+                "text": "Raises the p.d. before the pylons",
+                "group": 0
+              },
+              {
+                "text": "Found in each local area",
+                "group": 1
+              },
+              {
+                "text": "Brings the p.d. down to 230 V",
+                "group": 1
+              },
+              {
+                "text": "Makes the supply safe for homes",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the p.d. lowered near homes, not at the power station?",
+          "options": [
+            "So the long cables still carry a small current",
+            "Because transformers work better in towns",
+            "To make the current in the long cables bigger"
+          ],
+          "answer": 0,
+          "right": "Right. Keeping the p.d. high until the end keeps the current, and the waste, small on the long run.",
+          "wrong": "Not quite. Think about what a low p.d. would do to the current in the long cables."
+        }
+      ]
+    },
+    {
+      "heading": "(Higher tier) Power in, power out",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Power in = out"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) A transformer that wastes no energy gives out the same power it takes in. This stop shows how that links the p.d. and the current."
         },
         {
           "type": "equation",
-          "label": "Power in a transformer",
-          "formula": "potential difference across primary coil × current in primary coil = potential difference across secondary coil × current in secondary coil    (Vp Ip = Vs Is)",
-          "where": ["Vp and Vs, in volts, V", "Ip and Is, in amperes, A"]
+          "label": "p.d. across primary × current in primary = p.d. across secondary × current in secondary",
+          "formula": "Vp × Ip = Vs × Is",
+          "arrows": [
+            {
+              "point": "Vp",
+              "label": "Primary coil p.d. (V)"
+            },
+            {
+              "point": "Ip",
+              "label": "Primary coil current (A)"
+            },
+            {
+              "point": "Vs",
+              "label": "Secondary coil p.d. (V)"
+            },
+            {
+              "point": "Is",
+              "label": "Secondary coil current (A)"
+            }
+          ]
         },
         {
-          "type": "paragraph",
-          "text": "The power out equals the power in. If a step-up transformer raises the p.d. 16 times, the current in the secondary coil falls 16 times."
+          "type": "list",
+          "items": [
+            "(Higher tier) The primary coil is the input; the secondary coil is the output.",
+            "(Higher tier) Raise the p.d. by some factor, and the current falls by the same factor.",
+            "(Higher tier) (Physics only) A step-up transformer has **more turns** on its secondary coil than on its primary. The p.d. rises in the same ratio as the turns."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A step-up transformer has Vp = **20 000 V** and Ip = **150 A**. Its output is Vs = **120 000 V**.",
+            "20 000 × 150 = 120 000 × Is",
+            "Is = 3 000 000 ÷ 120 000 = **25 A**"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the current in the secondary coil of a step-down transformer using Vp x Ip = Vs x Is.",
-            "question": "(Higher tier) The potential difference across the primary coil is {Vp} V and the current in it is {Ip} A. The potential difference across the secondary coil is {Vs} V. Calculate the current in the secondary coil.",
+            "alt": "Use Vp × Ip = Vs × Is to find the current in the secondary coil of a step-up transformer, with new numbers each time.",
+            "question": "(Higher tier) A step-up transformer has a primary p.d. of {Vp} V and a primary current of {Ip} A. Its secondary p.d. is {Vs} V. Calculate the current in the secondary coil.",
             "variables": [
               {
                 "id": "Vp",
-                "min": 20000,
-                "max": 40000,
-                "step": 10000
+                "min": 10000,
+                "max": 30000,
+                "step": 5000
               },
               {
                 "id": "Ip",
-                "min": 10,
-                "max": 50,
-                "step": 10
+                "min": 100,
+                "max": 500,
+                "step": 100
               },
               {
                 "id": "Vs",
-                "min": 200,
-                "max": 400,
-                "step": 100
+                "min": 100000,
+                "max": 300000,
+                "step": 50000
               }
             ],
             "answer": {
@@ -238,186 +421,303 @@
               "decimals": 1
             },
             "working": [
-              "Use Vp × Ip = Vs × Is.",
-              "{Vp} × {Ip} = {Vs} × Is",
+              "Vp × Ip = Vs × Is",
               "Is = ({Vp} × {Ip}) ÷ {Vs}",
               "Is = {answer} A"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "High p.d. means low current for the same power.",
-            "Power lost in the cables is I²R, so a low current means much less heating.",
-            "Less energy is wasted, not none, so the transmission is more efficient."
-          ]
+          "type": "quick-check",
+          "q": "(Higher tier) A transformer has Vp = 1000 V, Ip = 2.0 A and Vs = 4000 V. What is Is?",
+          "options": [
+            "0.50 A",
+            "8.0 A",
+            "2.0 A"
+          ],
+          "answer": 0,
+          "right": "Right. 1000 × 2.0 = 2000 W, and 2000 ÷ 4000 = 0.50 A.",
+          "wrong": "Not quite. Work out the power in, then divide by Vs."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is the job of a step-up transformer in the National Grid?",
-      "a": "It increases the potential difference from the power station to the transmission cables.",
-      "marks": 1
+      "q": "A power station sends out 12 MW. Calculate the current in the cables if the p.d. is 40 kV, and again if it is 120 kV.",
+      "a": "I = P ÷ V. At 40 kV: 12 000 000 ÷ 40 000 = 300 A. At 120 kV: 12 000 000 ÷ 120 000 = 100 A.",
+      "marks": 3,
+      "points": [
+        "I = P ÷ V",
+        "At 40 kV: **300 A**",
+        "At 120 kV: **100 A**"
+      ]
     },
     {
-      "q": "Explain why electricity is transmitted at a very high potential difference.",
-      "a": "A very high potential difference means a very low current. Less thermal energy is transferred to the surroundings, which increases the efficiency of power transmission.",
-      "marks": 3
+      "q": "A cable of resistance 4 Ω carries a current of 100 A. Calculate the power wasted in it. Then calculate it again for a current of 50 A.",
+      "a": "P = I² × R = 100² × 4 = 40 000 W. At 50 A: 50² × 4 = 10 000 W.",
+      "marks": 3,
+      "points": [
+        "P = I² × R",
+        "100 A: **40 000 W**",
+        "50 A: **10 000 W**"
+      ]
     },
     {
-      "q": "What does a step-down transformer do, and where is one used?",
-      "a": "It decreases the potential difference to a much lower value, for domestic use in each locality.",
-      "marks": 2
+      "q": "A student says high-voltage transmission means no energy is lost in the cables. Correct the student.",
+      "a": "Less energy is lost, not none. The cables still have resistance and still carry a current, so they are still heated a little.",
+      "marks": 2,
+      "points": [
+        "**Less** energy is lost, not none",
+        "Cables still have resistance and carry a current, so some **heating**"
+      ]
+    },
+    {
+      "q": "(Higher tier) A transformer has a primary p.d. of 50 000 V and a primary current of 40 A. Its secondary p.d. is 10 000 V. Calculate the secondary current, and say whether it is step-up or step-down.",
+      "a": "Vp × Ip = Vs × Is, so Is = 50 000 × 40 ÷ 10 000 = 200 A. The p.d. goes down, so it is a step-down transformer.",
+      "marks": 3,
+      "points": [
+        "50 000 × 40 = 10 000 × Is",
+        "Is = **200 A**",
+        "**Step-down** (p.d. decreases)"
+      ]
+    },
+    {
+      "q": "Give two reasons why the p.d. from the transmission cables is lowered before it reaches homes.",
+      "a": "A very high p.d. would be dangerous in a home, so a lower p.d. is safer. Household appliances are designed to work at 230 V.",
+      "marks": 2,
+      "points": [
+        "A lower p.d. is **safer** for people at home",
+        "Appliances are designed to work at **230 V**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.2.4.3", "AQA T 6.2.4.3"],
+      "spec_codes": [
+        "AQA 4.2.4.3",
+        "AQA T 6.2.4.3"
+      ],
       "worked_example": {
         "exemplar_id": "b2b3a421-8ba3-4b51-80e5-e2ce2b2e3d7c",
         "source": "AQA jun 2022, Paper 1 (H), Q01.4",
-        "question": "A network of transformers and transmission cables transfers electrical power from power stations to consumers. Explain how using step-up transformers makes the network efficient.",
+        "question": "A network of transformers and transmission cables transfers electrical power from power stations to consumers.\n\n**Explain how using step-up transformers makes the network efficient.**",
         "marks": 3,
+        "think": [
+          "What does a step-up transformer change? The p.d.",
+          "What happens to the current for the same power?",
+          "What does a smaller current do to the heating in the cables?"
+        ],
         "answer_points": [
           "The potential difference increases.",
           "The current is reduced.",
           "So there is less energy loss to the surroundings (less heating in the transmission cables)."
         ],
-        "tip": "One mark each. Say less energy loss, never no energy loss."
+        "tip": "Writing about resistance earns nothing here: the marks are for p.d., current and energy loss."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 13.8", "EDEX 13.9", "EDEX 13.11P"],
+      "spec_codes": [
+        "EDEX 13.8",
+        "EDEX 13.9",
+        "EDEX 13.11P"
+      ],
       "worked_example": {
-        "exemplar_id": "dffd3e4e-0df3-4414-a16f-e1198cfc941e",
-        "source": "EDEXCEL jun 2023, Paper 2 (F), Q5(b)",
-        "question": "Explain why the National Grid uses high voltages with small currents to transfer electricity from power stations.",
-        "marks": 2,
-        "answer_points": [
-          "Smaller currents reduce the heating effect in the cables.",
-          "So less energy or power is wasted in the cables, which increases efficiency."
+        "exemplar_id": "cdeaaf2a-96e5-419b-83b9-a46ad6b965d7",
+        "source": "EDEXCEL jun 2018, Paper 2 (H), Q9(c)",
+        "question": "High voltage transmission cables and transformers are used in the national grid.\n\n**Explain how using high voltage transmission cables and transformers allows the distribution of electrical power around the United Kingdom to be as efficient as possible.**\n\nRefer to the following equations in your answer.\n\nP = I² × R\n\nVp × Ip = Vs × Is",
+        "marks": 6,
+        "think": [
+          "Start with the problem: long cables have resistance, so energy is wasted as heat (P = I² × R).",
+          "Then the fix: step up the p.d. With Vp × Ip = Vs × Is, a high p.d. means a low current.",
+          "So the power wasted is much smaller.",
+          "Finish with the step-down: a safer p.d. for consumers, on short cables."
         ],
-        "tip": "Link any two points. Thermal energy is accepted for heat energy, and 'reduces heat energy loss' scores both marks."
+        "answer_points": [
+          "Long transmission cables have resistance, so thermal energy is dissipated in them.",
+          "This is a power loss, given by P = I² × R; it also lowers the p.d. reaching the destination.",
+          "Transformers step the p.d. up to a high value for transmission.",
+          "From Vp × Ip = Vs × Is, a high p.d. means a low current.",
+          "So the power loss, which depends on the current squared, is much smaller.",
+          "Transformers then step the p.d. down to a safer value for consumers, whose cables are shorter, so the loss there matters less."
+        ],
+        "tip": "The top level needs a clear, ordered chain that uses both equations."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "(Higher tier) (Physics only) Using the equations",
+          "stop": {
+            "emoji": "🧮",
+            "word": "Chain the equations"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Higher tier) (Physics only) Your course asks you to explain the grid using four equations together."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Step-down transformers are used in each locality because a lower p.d. is **safer** for consumers.",
-                "(Higher tier, Separate science) Long transmission cables have **resistance**. A large current would cause a large p.d. across the cables, so a lower p.d. would reach consumers.",
-                "(Higher tier, Separate science) The cables in a locality are much shorter, so the energy lost in them after the p.d. is stepped down matters less.",
-                "(Higher tier, Separate science) Power lost is the energy wasted each second (P = E ÷ t). A smaller I²R loss means less energy is wasted every second."
+                {
+                  "lead": "Turns.",
+                  "text": "Vp ÷ Vs = Np ÷ Ns: more turns on the secondary coil gives a higher p.d."
+                },
+                {
+                  "lead": "Power in = out.",
+                  "text": "Vp × Ip = Vs × Is: a higher p.d. means a lower current."
+                },
+                {
+                  "lead": "Heating.",
+                  "text": "P = I² × R: a lower current wastes far less power in the cables."
+                },
+                {
+                  "lead": "Energy.",
+                  "text": "P = E ÷ t: less power wasted means less energy wasted every second."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) (Physics only) A step-up transformer has 200 turns on its primary coil and 2000 on its secondary. The primary p.d. is 12 kV. What is the secondary p.d.?",
+              "options": [
+                "120 kV",
+                "1.2 kV",
+                "24 kV"
+              ],
+              "answer": 0,
+              "right": "Yes. Ten times the turns gives ten times the p.d.",
+              "wrong": "Not quite. The p.d. changes in the same ratio as the turns."
             }
           ]
         }
       ]
     },
     "ocr": {
-      "spec_codes": ["OCR P8.2c", "OCR P8.2d", "OCR P8.2e", "OCR P8.2f"],
+      "spec_codes": [
+        "OCR P8.2c",
+        "OCR P8.2d",
+        "OCR P8.2e",
+        "OCR P8.2f"
+      ],
       "worked_example": {
-        "exemplar_id": "910916e1-2aab-479b-8d02-0c936962c6a3",
-        "source": "OCR jun 2023, Paper 4, Q21(c)(ii)",
-        "question": "Explain why step-up transformers are used in the national grid.",
-        "marks": 2,
-        "answer_points": [
-          "Transformers increase the voltage or potential difference (before the national grid).",
-          "Transformers decrease the current.",
-          "Transformers decrease power or energy losses."
+        "exemplar_id": "17314520-eab1-44b2-9f22-322b2f18bc51",
+        "source": "OCR jun 2022, Paper 4, Q21(c)(ii)",
+        "question": "A wind turbine generates electricity at 900 V. The wind turbine is connected to the national grid using a transformer.\n\nThe potential difference across the primary coil is 900 V. The potential difference across the secondary coil is 36 000 V. The current in the primary coil is 2800 A.\n\n**Explain why the use of this transformer reduces power loss in the national grid.**",
+        "marks": 3,
+        "think": [
+          "Compare the two p.d.s: is this step-up or step-down?",
+          "What happens to the current in the power lines?",
+          "How does the power loss depend on the current?"
         ],
-        "tip": "Any two of the three points. Do not write that energy losses stop completely."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The step-up transformer at a power station has more **turns** on its secondary coil than on its primary coil.",
-                "The p.d. rises by the same ratio as the turns. Power in equals power out, so the current falls by that ratio and the I²R loss in the cables falls even more."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "It is a step-up transformer: it increases the p.d.",
+          "So the current in the power lines decreases.",
+          "So less energy is wasted as heat in the power lines.",
+          "Because the power loss depends on the current squared."
+        ],
+        "tip": "Any three points score. \"No energy is wasted\" earns no mark."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 4.5.6.4", "CAIE 4.5.6.5", "CAIE 4.5.6.8S"],
+      "spec_codes": [
+        "CAIE 4.5.6.4",
+        "CAIE 4.5.6.5",
+        "CAIE 4.5.6.8S"
+      ],
       "worked_example": {
         "exemplar_id": "3776f307-56cc-4ff8-aaf0-3447ced9969b",
         "source": "CAMBRIDGE mar 2024, Paper 42, Q8(b)",
-        "question": "Electricity is transmitted at high voltage. Explain why a high voltage increases the efficiency of transmission even with thinner wires.",
+        "question": "Electricity is transmitted at high voltage.\n\n**Explain why a high voltage increases the efficiency of transmission even with thinner wires.**",
         "marks": 3,
-        "answer_points": [
-          "Power lost = I²R",
-          "A high voltage means a low current for the same power, so less energy is lost",
-          "Thin wires have a high resistance, but the low current has a greater effect on the energy lost than the high resistance"
+        "think": [
+          "Write the equation for the power lost: P = I² × R.",
+          "A high voltage gives a low current for the same power.",
+          "Thin wires raise R, but the current is squared, so the low current wins."
         ],
-        "tip": "Any three of these ideas score the marks."
+        "answer_points": [
+          "Power lost = I² × R.",
+          "A high voltage allows a low current, so less power is lost for the same power sent.",
+          "Thin wires have a higher resistance, which on its own would lose more power.",
+          "But the low current has a greater effect on the power lost than the higher resistance."
+        ],
+        "tip": "Any three of these four points earn the marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Advantages of high-voltage transmission",
+          "stop": {
+            "emoji": "🗼",
+            "word": "Why it pays"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) A high voltage lets the grid use thinner, cheaper cables. Thin cables have more resistance, but the current is so small that the power lost is still low."
+              "text": "Your course also asks you to state the advantages of transmitting at a high voltage."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Power lost = I²R, so the current matters more than the resistance.",
-                "Halving the current cuts the power lost to a quarter.",
-                "The cables can be thinner, so they are lighter and cheaper to build."
+                {
+                  "emoji": "🔥",
+                  "lead": "Less power lost",
+                  "text": "A small current means less heating in the cables."
+                },
+                {
+                  "emoji": "🧵",
+                  "lead": "Thinner cables",
+                  "text": "A small current can use thinner cables, which are lighter and cheaper."
+                },
+                {
+                  "emoji": "🗼",
+                  "lead": "Fewer pylons",
+                  "text": "Lighter cables mean the pylons can be further apart."
+                },
+                {
+                  "emoji": "🛣️",
+                  "lead": "Longer distances",
+                  "text": "Energy can be sent much further before too much is lost."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) Thinner cables have more resistance. But P = I² × R: halve the current and the loss falls to a quarter, so the small current wins."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 6.18P"],
+      "spec_codes": [
+        "IGCSE 6.18P"
+      ],
       "worked_example": {
-        "exemplar_id": "483f7c95-c3ac-4a24-a2f6-ceb3b717e15f",
-        "source": "EDEXCEL jun 2022, Paper 2 (PR), Q5(a)",
-        "question": "There is a step-up transformer at the power station end of a transmission line and a step-down transformer at a distant town. Explain why step-up transformers and step-down transformers are used in this way.",
-        "marks": 4,
+        "exemplar_id": "2c3e0328-e43b-48de-90e4-48e03981fc52",
+        "source": "EDEXCEL jan 2021, Paper 2 (P), Q5(b)",
+        "question": "Transformers are useful in the transmission of electricity.\n\n**Explain how transformers are useful in the large-scale transmission of electricity.**",
+        "marks": 5,
+        "think": [
+          "Where is the first transformer, and what does it do to the voltage?",
+          "What does that do to the current, and to the heating?",
+          "Where is the second transformer, and why is it needed?"
+        ],
         "answer_points": [
-          "The step-up transformer increases the voltage (the step-down transformer decreases it)",
-          "The step-up transformer reduces the current",
-          "A lower current means less heating, so less energy is lost",
-          "The town needs a low voltage, for safety or so that appliances work correctly"
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A step-down transformer lowers the voltage before it reaches homes.",
-                "A low voltage is safer for people and is the voltage that appliances are designed to use."
-              ]
-            }
-          ]
-        }
-      ]
+          "A step-up transformer is used before transmission.",
+          "It increases the voltage before transmission.",
+          "So the current is reduced in the transmission cables.",
+          "So there is less heating in the cables, and less energy is wasted.",
+          "A step-down transformer is used after transmission, to decrease the voltage for safety."
+        ],
+        "tip": "Each idea earns a mark, so name both transformers and say where each one goes."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "bac89603-adb4-493d-afa7-3891eab71e00",
       "0e6ba1a4-54d2-44aa-aadb-823b6d927f13",
@@ -434,10 +734,10 @@
     ],
     "exemplar_ids": [
       "b2b3a421-8ba3-4b51-80e5-e2ce2b2e3d7c",
-      "dffd3e4e-0df3-4414-a16f-e1198cfc941e",
-      "910916e1-2aab-479b-8d02-0c936962c6a3",
+      "cdeaaf2a-96e5-419b-83b9-a46ad6b965d7",
+      "17314520-eab1-44b2-9f22-322b2f18bc51",
       "3776f307-56cc-4ff8-aaf0-3447ced9969b",
-      "483f7c95-c3ac-4a24-a2f6-ceb3b717e15f"
+      "2c3e0328-e43b-48de-90e4-48e03981fc52"
     ]
   }
 }

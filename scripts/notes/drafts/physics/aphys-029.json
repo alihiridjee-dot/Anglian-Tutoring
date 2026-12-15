@@ -3,137 +3,244 @@
   "concept_id": "aphys-029",
   "subject": "physics",
   "title": "Required practicals: electricity",
-  "key_idea": "Three practicals test the electricity theory. Resistivity comes from the gradient of a graph of resistance against length. E.m.f. and internal resistance come from the intercept and gradient of a graph of terminal p.d. against current. A thermistor in a potential divider can be calibrated to act as a thermostat.",
+  "key_idea": "Three practicals turn electricity theory into measurements. Resistivity is the gradient of resistance against length, times the area. E.m.f. and internal resistance are the intercept and minus the gradient of terminal p.d. against current. A calibrated thermistor divider works as a thermostat.",
   "sections": [
     {
-      "heading": "Determining the resistivity of a material",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Measure the resistance of different lengths of a wire of known diameter, then use R = ρL / A."
+          "text": "These are the three electricity practicals you must be able to describe and analyse. Each one measures pairs of readings, plots a graph, and reads a quantity from its gradient, intercept or curve."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The three practicals: resistivity of a wire from resistance against length, e.m.f. and internal resistance from terminal p.d. against current, and a thermistor calibrated against temperature.",
+            "stops": [
+              { "emoji": "📏", "label": "Resistivity", "word": "R against L" },
+              { "emoji": "🔋", "label": "E and r", "word": "V against I" },
+              { "emoji": "🌡️", "label": "Thermostat", "word": "V against θ" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            {
-              "lead": "Diameter",
-              "text": "Use a micrometer to measure the diameter at several points along the wire and in two perpendicular directions. Take the mean and find A = πd²/4."
-            },
-            {
-              "lead": "Circuit",
-              "text": "Connect the wire in series with a cell and an ammeter. Connect a voltmeter across the wire."
-            },
-            {
-              "lead": "Lengths",
-              "text": "Clip to the wire at measured lengths along a metre rule, for example every 10 cm from 10 cm to 100 cm."
-            },
-            {
-              "lead": "Readings",
-              "text": "At each length record V and I, and calculate R = V / I. Keep the current small and switch off between readings."
-            },
-            {
-              "lead": "Graph",
-              "text": "Plot R against L. Draw the line of best fit through the origin."
-            },
-            {
-              "lead": "Resistivity",
-              "text": "The gradient is ρ / A, so ρ = gradient × A."
-            }
+            { "term": "Resistivity, ρ", "meaning": "A property of a material: the resistance of a 1 m length with a 1 m² cross-section, in Ω m." },
+            { "term": "Micrometer screw gauge", "meaning": "An instrument that measures small thicknesses, such as a wire's diameter, to 0.01 mm." },
+            { "term": "Zero error", "meaning": "A reading that is not zero when it should be, such as a closed micrometer not reading 0.00 mm." },
+            { "term": "Random error", "meaning": "Scatter of repeated readings either side of the true value. A mean of repeats reduces its effect." },
+            { "term": "Calibration", "meaning": "Matching an instrument's readings to known values, so you can read one from the other." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A small current prevents the wire heating, which would raise its resistance.",
-            "The diameter is the biggest source of uncertainty, because A depends on d², so a small percentage error in d doubles in A.",
-            "Poor contact at the clip, or a zero error on the ammeter, gives a non-zero intercept.",
-            "Repeat the readings and average, and check the ammeter for zero errors."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "ρ = gradient of R against L × cross-sectional area.",
-            "Use a low current, and measure d with a micrometer at several places."
-          ]
+          "type": "quick-check",
+          "q": "Taking a mean of several repeated diameter readings mainly reduces the effect of which kind of error?",
+          "options": ["Zero error", "Random error", "Neither"],
+          "answer": 1,
+          "right": "Right. Random errors scatter both ways, so they partly cancel in a mean. A zero error shifts every reading the same way.",
+          "wrong": "Not quite. Which kind of error scatters readings either side of the true value?"
         }
       ]
     },
     {
-      "heading": "Determining the e.m.f. and internal resistance of a cell",
+      "heading": "Resistivity of a wire",
+      "stop": { "emoji": "📏", "word": "Lengths and a gradient" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Change the current taken from a cell and record its terminal p.d."
+          "text": "This stop measures the resistance of different lengths of one wire, and uses the gradient to find the resistivity of its metal."
         },
+        {
+          "type": "equation",
+          "label": "Resistance of a wire",
+          "formula": "R = ρL ÷ A",
+          "arrows": [
+            { "point": "R", "label": "Resistance (Ω)" },
+            { "point": "ρ", "label": "Resistivity (Ω m)" },
+            { "point": "L", "label": "Length (m)" },
+            { "point": "A", "label": "Cross-sectional area (m²)" }
+          ]
+        },
+        { "type": "subheading", "text": "Measuring the diameter" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Circuit",
-              "text": "Connect the cell, an ammeter, a switch and a variable resistor in series. Connect a voltmeter across the cell terminals."
-            },
-            {
-              "lead": "Readings",
-              "text": "Close the switch, adjust the variable resistor and record V and I. Do at least six readings across a wide range of current."
-            },
-            {
-              "lead": "Switch off",
-              "text": "Open the switch between readings, so the cell does not warm up or run down."
-            },
-            {
-              "lead": "Graph",
-              "text": "Plot V against I. Use V = E − Ir to find E from the y-intercept and r from the negative of the gradient."
+            { "lead": "Zero", "text": "Close the micrometer and check that it reads zero. If it doesn't, correct every reading for the zero error." },
+            { "lead": "Grip", "text": "Close it on the wire using the ratchet.", "why": "The ratchet stops you squashing the wire, and closes it the same way every time." },
+            { "lead": "Repeat", "text": "Measure the diameter at several places along the wire, and in two directions at right angles. Take the mean.", "why": "A mean reduces the effect of random error." },
+            { "lead": "Area", "text": "A = πd² ÷ 4, with d in metres." }
+          ]
+        },
+        { "type": "subheading", "text": "Measuring resistance against length" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Circuit", "text": "Tape the wire along a metre rule. Connect it in series with a cell, a switch and an ammeter, using a crocodile clip as a sliding contact. Put a voltmeter across the length in use." },
+            { "lead": "Readings", "text": "For lengths from about 0.10 m to 1.00 m, record V and I and work out R = V ÷ I." },
+            { "lead": "Keep it cool", "text": "Use a small current and switch off between readings.", "why": "A hot wire has a higher resistance, which spoils the graph." },
+            { "lead": "Plot", "text": "Plot R against L and draw the line of best fit. Don't force it through the origin." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Resistance against length",
+            "alt": "Resistance against length for a wire. A straight line rises from 0.3 Ω at zero length to 5.3 Ω at 1.0 m. Its gradient is 5.0 Ω per metre. The small intercept comes from the resistance of the contacts.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "length in m", "min": 0, "max": 1, "step": 0.2 },
+              "y": { "title": "resistance in Ω", "min": 0, "max": 6, "step": 1 },
+              "series": [{ "name": "resistance", "points": [[0, 0.3], [1, 5.3]] }]
             }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📐", "lead": "Gradient = ρ ÷ A,", "text": "so **ρ = gradient × A**." },
+            { "emoji": "📍", "lead": "The intercept", "text": "is the extra resistance of the clips and contacts. It adds the same to every reading, so it does not change the gradient." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A cell with a small internal resistance gives a shallow line, so use as wide a range of current as is safe.",
-            "A large current heats the cell and changes r, so switch off between readings.",
-            "Read the intercept from a graph that extends back to I = 0, not by extrapolating from a small range."
+            "The graph's gradient is **5.0 Ω m⁻¹**. The mean diameter of the wire is **0.32 mm**. Find ρ.",
+            "d = 0.32 × 10⁻³ m",
+            "A = π × (0.32 × 10⁻³)² ÷ 4 = 8.0425 × 10⁻⁸ m²",
+            "ρ = gradient × A = 5.0 × 8.0425 × 10⁻⁸ = **4.0 × 10⁻⁷ Ω m**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find a wire's resistivity from the gradient of its resistance–length graph and its diameter.",
+            "question": "A graph of R against L has a gradient of {g} Ω m⁻¹. The wire's diameter is {d} mm. Calculate the resistivity, in units of 10⁻⁷ Ω m.",
+            "variables": [
+              { "id": "g", "min": 2, "max": 10, "step": 0.5 },
+              { "id": "d", "min": 0.2, "max": 0.4, "step": 0.01 }
+            ],
+            "answer": { "formula": "g * 3.14159265 * (d / 1000) ^ 2 / 4 * 10000000", "unit": "× 10⁻⁷ Ω m", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["A = π × ({d} × 10⁻³)² ÷ 4", "ρ = gradient × A = {g} × A", "ρ = {answer} × 10⁻⁷ Ω m"]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "V = E − Ir: y-intercept = E, gradient = −r.",
-            "Switch off between readings to stop the cell warming."
+            { "wrong": "Using the diameter in A = πr²", "right": "Halve it first, or use A = πd² ÷ 4" },
+            { "wrong": "Leaving d in mm", "right": "Change it to metres before squaring" },
+            { "wrong": "Forcing the line through the origin", "right": "Draw the best fit. Only the gradient matters" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "To reduce the uncertainty in the diameter, the marks are for **repeating at different places and directions**, taking a **mean**, and saying it **reduces the effect of random error**. Talk of the instrument's resolution earns nothing here."
+        },
+        {
+          "type": "quick-check",
+          "q": "A student's R–L line has a small positive intercept. What does this do to the resistivity found from the gradient?",
+          "options": ["Makes it too big", "Makes it too small", "Nothing"],
+          "answer": 2,
+          "right": "Right. A constant extra resistance moves the whole line up but leaves its gradient the same.",
+          "wrong": "Not quite. Which feature of the graph gives ρ, and does a constant offset change it?"
         }
       ]
     },
     {
-      "heading": "Calibrating a thermistor as a thermostat",
+      "heading": "E.m.f. and internal resistance of a cell",
+      "stop": { "emoji": "🔋", "word": "Vary the current" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An NTC thermistor in a potential divider gives an output p.d. that changes with temperature. A calibration graph turns that p.d. into a temperature."
+          "text": "This stop changes the current from a cell, measures its terminal p.d. each time, and reads E and r from the graph of V = E − Ir."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Circuit",
-              "text": "Connect the thermistor in series with a fixed resistor across a supply of known p.d. Connect a voltmeter across the fixed resistor."
-            },
-            {
-              "lead": "Water bath",
-              "text": "Place the thermistor in a waterproof sleeve in a beaker of water, with a thermometer beside it."
-            },
-            {
-              "lead": "Readings",
-              "text": "Change the water temperature in steps, for example every 10 °C from near 0 °C to near 80 °C. Stir, wait for the temperature to settle, then record the temperature and the output p.d."
-            },
-            {
-              "lead": "Calibrate",
-              "text": "Plot output p.d. against temperature and draw a smooth curve. Use it to read the p.d. that matches the switching temperature."
-            },
-            {
-              "lead": "Thermostat",
-              "text": "Set a comparator or switching circuit to operate at that p.d., so the circuit switches a heater at the chosen temperature."
+            { "lead": "Circuit", "text": "Connect the cell in series with a switch, an ammeter, a variable resistor and a small fixed resistor. Put a voltmeter across the cell's terminals.", "why": "The fixed resistor stops a dangerously large current if the variable resistor is set to zero." },
+            { "lead": "Readings", "text": "Adjust the variable resistor and record V and I. Take at least six readings over as wide a range of current as is safe." },
+            { "lead": "Switch off", "text": "Open the switch between readings.", "why": "A large current warms the cell and runs it down, which changes E and r." },
+            { "lead": "Plot", "text": "Plot V against I and draw the line of best fit. Extend it back to I = 0." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📍", "lead": "y-intercept:", "text": "the **e.m.f.** E, the terminal p.d. when no current flows." },
+            { "emoji": "↘️", "lead": "Gradient:", "text": "**−r**, so the internal resistance is minus the gradient." },
+            { "emoji": "⏱️", "lead": "Slow changes:", "text": "a **data logger** records V and I automatically, so it suits readings that must be taken over many hours, or changes too fast to read by eye." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A best-fit line runs from **2.95 V** at 0 A to **2.35 V** at **0.80 A**. Find E and r.",
+            "E = y-intercept = **2.95 V**",
+            "Gradient = (2.35 − 2.95) ÷ 0.80 = −0.75 Ω",
+            "r = −gradient = **0.75 Ω**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a cell with a very small internal resistance give a hard graph to read r from?",
+          "options": ["The line is almost flat", "The line goes through the origin", "The intercept is zero"],
+          "answer": 0,
+          "right": "Right. The gradient is −r, so a tiny r gives a nearly flat line and a big percentage uncertainty in r.",
+          "wrong": "Not quite. The gradient is −r. What does a small r make the line look like?"
+        }
+      ]
+    },
+    {
+      "heading": "A thermistor as a thermostat",
+      "stop": { "emoji": "🌡️", "word": "Calibrate, then switch" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop calibrates a thermistor potential divider against temperature, so its output p.d. can switch a heater at a chosen temperature."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏠", "lead": "A thermostat", "text": "keeps something near a set temperature. It switches a heater off when the temperature passes the set point, and back on when it falls." },
+            { "emoji": "⚖️", "lead": "The divider:", "text": "an NTC thermistor in series with a fixed resistor. As the thermistor warms, its resistance falls, so the p.d. across the fixed resistor **rises**." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Circuit", "text": "Connect the thermistor in series with a fixed resistor across a supply. Put a voltmeter across the fixed resistor." },
+            { "lead": "Water bath", "text": "Put the thermistor, in a waterproof sleeve, in a beaker of water beside a thermometer.", "why": "The sleeve keeps water off the electrical contacts." },
+            { "lead": "Readings", "text": "Heat the water in steps from near 0 °C to about 80 °C. At each step, stir, wait, then record the temperature and the output p.d.", "why": "Stirring and waiting bring the thermistor to the thermometer's temperature." },
+            { "lead": "Calibrate", "text": "Plot output p.d. against temperature and draw a smooth curve." },
+            { "lead": "Set the switch", "text": "Read off the p.d. at the temperature you want. Set the switching circuit to act at that p.d." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A thermistor calibration curve",
+            "alt": "Output p.d. across the fixed resistor against temperature. The curve rises from 0.8 V at 0 °C through 2.0 V at 20 °C, 2.9 V at 40 °C and 3.6 V at 60 °C to 4.1 V at 80 °C, getting less steep as it rises.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "temperature in °C", "min": 0, "max": 80, "step": 20 },
+              "y": { "title": "output p.d. in V", "min": 0, "max": 5, "step": 1 },
+              "series": [{ "name": "output p.d.", "curve": true, "points": [[0, 0.8], [20, 2.0], [40, 2.9], [60, 3.6], [80, 4.1]] }]
             }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Use the curve above. The heater must switch off at **50 °C**. What p.d. should the switching circuit act at?",
+            "Go up from 50 °C on the x-axis to the curve",
+            "Read across: the curve is between 2.9 V at 40 °C and 3.6 V at 60 °C, a little above halfway because it bends",
+            "Switch at about **3.3 V**"
           ]
         },
         {
@@ -153,61 +260,90 @@
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Stirring and waiting make the thermistor temperature equal the thermometer reading.",
-            "Using a thermistor in a sleeve keeps water away from the electrical contacts.",
-            "A small current avoids heating the thermistor above the water temperature.",
-            "The output p.d. across the fixed resistor rises as the temperature rises, because the thermistor resistance falls."
+            { "wrong": "Reading straight after heating", "right": "Stir and wait until the reading is steady" },
+            { "wrong": "A large current in the divider", "right": "Keep it small, so the thermistor doesn't heat itself" },
+            { "wrong": "Drawing straight lines between points", "right": "A calibration curve is smooth" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The output p.d. is calibrated against temperature using a water bath.",
-            "Stir and wait so the thermistor and thermometer agree."
-          ]
+          "type": "quick-check",
+          "q": "The fixed resistor is replaced with a variable resistor. What does this let you do?",
+          "options": ["Change the temperature at which it switches", "Make the thermistor more sensitive to light", "Stop the thermistor heating"],
+          "answer": 0,
+          "right": "Right. Changing the fixed resistance changes the output at each temperature, so the switching p.d. is reached at a different temperature.",
+          "wrong": "Not quite. What does the fixed resistor's value change in a potential divider?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "In the resistivity experiment, the gradient of a graph of R against L is 5.2 Ω/m and the wire's diameter is 0.28 mm. Calculate the resistivity.",
-      "a": "A = π × (0.28 × 10⁻³)² ÷ 4 = 6.2 × 10⁻⁸ m². ρ = gradient × A = 5.2 × 6.2 × 10⁻⁸ = 3.2 × 10⁻⁷ Ω m.",
-      "marks": 3
+      "q": "A graph of resistance against length for a wire has a gradient of 8.0 Ω m⁻¹. The wire's diameter is 0.40 mm. Calculate the resistivity of the metal.",
+      "a": "A = π × (0.40 × 10⁻³)² ÷ 4 = 1.2566 × 10⁻⁷ m². ρ = 8.0 × 1.2566 × 10⁻⁷ = 1.0 × 10⁻⁶ Ω m.",
+      "marks": 3,
+      "points": ["A = π × (0.40 × 10⁻³)² ÷ 4 = 1.2566 × 10⁻⁷ m²", "ρ = gradient × A", "ρ = **1.0 × 10⁻⁶ Ω m**"]
     },
     {
-      "q": "A graph of terminal p.d. against current for a cell is a straight line from 1.55 V at 0 A to 1.10 V at 0.90 A. State the e.m.f. and calculate the internal resistance.",
-      "a": "E = 1.55 V. r = (1.55 − 1.10) ÷ 0.90 = 0.50 Ω.",
-      "marks": 3
+      "q": "A student's graph of resistance against length does not pass through the origin. Suggest why, and explain why the resistivity found is still correct.",
+      "a": "The clips and contacts add a constant extra resistance. This moves the whole line up but does not change its gradient, and ρ comes from the gradient.",
+      "marks": 2,
+      "points": ["A **contact resistance** (or zero error) adds the same to every reading.", "The **gradient is unchanged**, and ρ = gradient × A."]
     },
     {
-      "q": "Explain why the water must be stirred and left to settle before each reading when calibrating the thermistor.",
-      "a": "Stirring makes the temperature the same throughout the water, and waiting lets the thermistor reach the same temperature as the thermometer, so the p.d. matches the recorded temperature.",
-      "marks": 2
+      "q": "A graph of terminal p.d. against current for a battery is a straight line from 4.5 V at 0 A to 3.3 V at 1.5 A. State the e.m.f. and calculate the internal resistance.",
+      "a": "E = 4.5 V. Gradient = (3.3 − 4.5) ÷ 1.5 = −0.80 Ω, so r = 0.80 Ω.",
+      "marks": 3,
+      "points": ["E = y-intercept = **4.5 V**", "Gradient = (3.3 − 4.5) ÷ 1.5 = −0.80 Ω", "r = **0.80 Ω**"]
+    },
+    {
+      "q": "In the internal resistance practical, explain why the switch is opened between readings.",
+      "a": "A current warms the cell and runs it down. That would change its e.m.f. and internal resistance during the experiment.",
+      "marks": 2,
+      "points": ["A current **heats the cell** and runs it down.", "This would **change E and r** while you measure them."]
+    },
+    {
+      "q": "When calibrating a thermistor, explain why the water is stirred and left to settle before each reading.",
+      "a": "Stirring makes the water the same temperature throughout. Waiting lets the thermistor reach the same temperature as the thermometer, so the p.d. matches the recorded temperature.",
+      "marks": 2,
+      "points": ["Stirring gives the **same temperature throughout** the water.", "Waiting lets the **thermistor reach the thermometer's temperature**."]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 3.40",
-        "EDEX 3.46",
-        "EDEX 9.145"
-      ]
+      "spec_codes": ["EDEX 3.40", "EDEX 3.46", "EDEX 9.145"],
+      "worked_example": {
+        "exemplar_id": "848c200e-7faa-4dfc-9ba3-c568c30be0b5",
+        "source": "EDEXCEL jun 2025, Paper 3, Q5(a)",
+        "question": "Fuse wire is made of a metal that has a low melting point. The wire melts when the current exceeds a maximum value.\n\nA student investigated how the cross-sectional area affected the current at which a wire melted. She used wires of the same length and metal, but different diameters. She steadily increased the current through each wire and recorded the maximum current before it melted.\n\n**Describe how the student could determine an accurate value for the cross-sectional area of a wire.**",
+        "marks": 4,
+        "think": [
+          "Which instrument measures a thin wire's diameter well?",
+          "What should you check, or use, on that instrument before trusting it?",
+          "Where and how often do you measure, and how do you get from diameter to area?"
+        ],
+        "answer_points": [
+          "Use a **micrometer** screw gauge.",
+          "Check for (and correct) any **zero error**, or use the **ratchet**.",
+          "Measure the diameter at **different positions** along the wire, or in different directions, and find a **mean**.",
+          "Calculate the area from **A = πd² ÷ 4** (or find the radius and use πr²)."
+        ],
+        "tip": "Digital calipers are accepted in place of a micrometer, but vernier calipers are not."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "0c266f4f-c0dd-490f-a5b0-112801d1a821",
       "8f51043c-daad-45a0-9555-b17a4062f76b",
       "970f03ab-64a4-4f16-bd28-4c433347c739"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["848c200e-7faa-4dfc-9ba3-c568c30be0b5"]
   }
 }

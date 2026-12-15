@@ -3,165 +3,299 @@
   "concept_id": "abio-025",
   "subject": "biology",
   "title": "Cardiovascular disease and health risk",
-  "key_idea": "**Cardiovascular disease (CVD)** is damage to the heart or blood vessels. It often starts with **atherosclerosis**, where plaque builds up in an artery wall. Many risk factors raise the chance of CVD, and you must judge the data and studies behind them carefully.",
+  "key_idea": "**Cardiovascular disease (CVD)** usually starts with **atherosclerosis**: damage to an artery lining leads to an atheroma that narrows the lumen. A clot there can block the artery. Risk factors raise the chance of CVD, and you judge them from data and well-designed studies.",
   "sections": [
     {
-      "heading": "Atherosclerosis and blood clotting",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atherosclerosis narrows arteries and can lead to a clot. If a coronary artery is blocked, the heart muscle is starved of oxygen."
+          "text": "Cardiovascular disease is disease of the heart and blood vessels. It kills more people in the UK than almost anything else, and much of the risk comes from how people live."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "An activity: put the stages of atherosclerosis in order.",
-            "prompt": "Put these stages of atherosclerosis into the correct order.",
-            "steps": [
-              "The endothelium of the artery is damaged, for example by high blood pressure or smoking",
-              "White blood cells move into the damaged area, causing an inflammatory response",
-              "Cholesterol builds up in the wall and forms a fatty plaque",
-              "The plaque hardens and the artery wall becomes thick and less elastic",
-              "The lumen narrows and blood pressure rises further"
-            ]
-          }
+          "type": "analogy",
+          "text": "Think of a water pipe. Scratch its lining and gunk starts to build up underneath it. The pipe narrows, the pressure rises and more scratches appear. One day a lump breaks loose and blocks the pipe completely.",
+          "map": [
+            { "emoji": "🚰", "lead": "The pipe", "text": "is an artery." },
+            { "emoji": "🪨", "lead": "The gunk", "text": "is the **atheroma**: fatty, fibrous material in the artery wall." },
+            { "emoji": "📈", "lead": "The rising pressure", "text": "is high blood pressure, which damages more of the lining." },
+            { "emoji": "🧱", "lead": "The blockage", "text": "is a blood clot that cuts off the blood supply." }
+          ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "Damage to the endothelium is called **endothelial dysfunction**.",
-            "The inflammatory response draws in white blood cells, which take up cholesterol and build up a fatty deposit called a **plaque**.",
-            "The artery wall loses its elasticity and the lumen narrows, so blood pressure rises.",
-            "A plaque can rupture. This triggers blood clotting at the damaged site."
+            { "term": "Endothelium", "meaning": "The thin layer of cells lining the inside of a blood vessel." },
+            { "term": "Atheroma", "meaning": "A build-up of cholesterol, white blood cells and fibrous tissue in an artery wall." },
+            { "term": "Atherosclerosis", "meaning": "The hardening and narrowing of arteries caused by atheromas." },
+            { "term": "Risk factor", "meaning": "Something that raises the chance of a disease, without making it certain." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Blood clotting"
+          "type": "quick-check",
+          "q": "What does a risk factor do?",
+          "options": [
+            "Raises the chance of a disease",
+            "Always causes the disease",
+            "Protects against the disease"
+          ],
+          "answer": 0,
+          "right": "Right. Plenty of people with a risk factor never get the disease.",
+          "wrong": "Not quite. Is it a certainty or a chance?"
+        }
+      ]
+    },
+    {
+      "heading": "How atherosclerosis develops",
+      "stop": { "emoji": "🩹", "word": "Damage, then atheroma" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the four events that lead to atherosclerosis, in order."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Damage.",
-              "text": "Platelets and the damaged vessel wall release **thromboplastin**."
+              "lead": "Endothelial dysfunction",
+              "text": "The endothelium of an artery is damaged, for example by high blood pressure or chemicals from cigarette smoke."
             },
             {
-              "lead": "Thrombin.",
-              "text": "Thromboplastin, with calcium ions, converts the soluble plasma protein prothrombin into the enzyme thrombin."
+              "lead": "Inflammatory response",
+              "text": "White blood cells (macrophages) move into the artery wall. They build up chemicals from the blood, especially **cholesterol**."
             },
             {
-              "lead": "Fibrin.",
-              "text": "Thrombin converts soluble fibrinogen into insoluble **fibrin**."
+              "lead": "Plaque forms",
+              "text": "Calcium salts and fibrous tissue build up too, making a hard **atheroma**, or plaque. The wall loses its elasticity and the lumen narrows."
             },
             {
-              "lead": "Clot.",
-              "text": "Fibrin forms a mesh of fibres that traps red blood cells and platelets. This forms a clot."
+              "lead": "Blood pressure rises",
+              "text": "Pushing blood through a narrower artery raises the blood pressure.",
+              "why": "Higher pressure damages more endothelium, so the process feeds itself."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "An activity: put the events that lead to atherosclerosis in order.",
+            "prompt": "Put the events of atherosclerosis in order.",
+            "steps": [
+              "The endothelium of an artery is damaged",
+              "White blood cells move into the artery wall in an inflammatory response",
+              "Cholesterol, calcium salts and fibrous tissue build up into an atheroma",
+              "The lumen narrows and the wall becomes less elastic",
+              "Blood pressure rises, damaging more of the endothelium"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "A clot in a coronary artery can cause a **heart attack** (myocardial infarction), because the heart muscle is cut off from oxygen and dies.",
-            "A clot in an artery to the brain causes a **stroke**.",
-            "A clot in a narrow, plaque-roughened artery can block it completely."
+            { "wrong": "The atheroma forms on the inside surface of the artery", "right": "It forms inside the artery wall, under the endothelium" },
+            { "wrong": "Cholesterol is the first step", "right": "Damage to the endothelium comes first" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Atherosclerosis begins with damage to the endothelium, followed by inflammation and a build-up of plaque.",
-            "Clotting converts prothrombin to thrombin, and thrombin converts fibrinogen to fibrin.",
-            "A clot in a coronary artery can cause a heart attack."
-          ]
+          "type": "quick-check",
+          "q": "Why does atherosclerosis tend to get worse once it starts?",
+          "options": [
+            "The narrow lumen raises blood pressure, which damages more endothelium",
+            "White blood cells destroy the artery",
+            "The artery becomes wider and weaker"
+          ],
+          "answer": 0,
+          "right": "Yes. Each step makes the first step more likely.",
+          "wrong": "Not quite. What does a narrower lumen do to blood pressure?"
         }
       ]
     },
     {
-      "heading": "Risk factors for cardiovascular disease",
+      "heading": "Blood clotting",
+      "stop": { "emoji": "🧱", "word": "Clots and blockages" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A risk factor is something that raises the chance of disease. It does not mean you will definitely get it."
+          "text": "This stop covers how a clot forms, and why a clot in a narrowed artery is so dangerous."
         },
         {
-          "type": "table",
-          "columns": ["Risk factor", "How it increases the risk"],
-          "rows": [
-            [
-              "Genetics",
-              "Some people inherit genes that raise blood cholesterol or blood pressure."
-            ],
-            ["Age", "Arteries gradually lose elasticity and plaque accumulates over time."],
-            [
-              "Gender",
-              "Men have a higher risk at a younger age. Women's risk rises after the menopause."
-            ],
-            ["High blood pressure", "Damages the endothelium and starts atherosclerosis."],
-            [
-              "Smoking",
-              "Carbon monoxide reduces oxygen carried in the blood, and chemicals damage the artery lining. Nicotine raises blood pressure."
-            ],
-            ["Inactivity", "Raises blood pressure and increases weight and blood cholesterol."],
-            ["Diet", "Saturated fat and salt raise cholesterol and blood pressure."]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Blood clotting: damage releases thromboplastin, which turns prothrombin into thrombin, which turns fibrinogen into fibrin, which forms a mesh that traps cells as a clot.",
+            "stops": [
+              { "emoji": "🩸", "label": "Damage", "word": "Thromboplastin released" },
+              { "emoji": "⚙️", "label": "Thrombin", "word": "From prothrombin" },
+              { "emoji": "🕸️", "label": "Fibrin", "word": "From fibrinogen" },
+              { "emoji": "🧱", "label": "Clot", "word": "Mesh traps cells" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Thromboplastin", "text": "Damaged tissue and platelets release **thromboplastin**, an enzyme." },
+            {
+              "lead": "Thrombin",
+              "text": "Thromboplastin catalyses the conversion of **prothrombin**, a soluble plasma protein, into **thrombin**. Calcium ions are needed."
+            },
+            { "lead": "Fibrin", "text": "Thrombin is an enzyme too. It converts soluble **fibrinogen** into insoluble **fibrin**." },
+            { "lead": "Clot", "text": "Fibrin fibres form a mesh that traps platelets and red blood cells." }
           ]
         },
+        { "type": "subheading", "text": "Clots and CVD" },
         {
-          "type": "subheading",
-          "text": "Cholesterol, HDL and LDL"
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
+            { "emoji": "💥", "lead": "Trigger:", "text": "an atheroma can break through the endothelium. The rough surface sets off clotting inside the artery." },
+            { "emoji": "🚧", "lead": "Blockage:", "text": "in an artery already narrowed by atheroma, a clot can block it completely." },
             {
-              "term": "Low-density lipoprotein (LDL)",
-              "meaning": "Carries cholesterol from the liver to body tissues. High levels raise the risk of CVD because LDL cholesterol builds up in artery walls."
+              "emoji": "❤️",
+              "lead": "Coronary artery:",
+              "text": "heart muscle beyond the block gets too little oxygen and dies: a **heart attack** (myocardial infarction)."
             },
+            { "emoji": "🧠", "lead": "Brain artery:", "text": "brain tissue is starved of oxygen: a **stroke**." },
             {
-              "term": "High-density lipoprotein (HDL)",
-              "meaning": "Carries cholesterol from tissues back to the liver. High levels lower the risk of CVD."
+              "emoji": "😣",
+              "lead": "Partly narrowed:",
+              "text": "if heart muscle gets too little oxygen when it works harder, it respires **anaerobically**, lactate builds up and there is chest pain (angina)."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "tip",
+          "text": "Say thrombin is an **enzyme** that converts fibrinogen to fibrin. One mark scheme gives a mark just for calling it an enzyme."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which change makes a clot solid?",
+          "options": [
+            "Soluble fibrinogen becomes insoluble fibrin",
+            "Thrombin becomes prothrombin",
+            "Platelets become red blood cells"
+          ],
+          "answer": 0,
+          "right": "Right. The insoluble fibrin fibres make the mesh.",
+          "wrong": "Not quite. Which protein goes from soluble to insoluble?"
+        }
+      ]
+    },
+    {
+      "heading": "Risk factors",
+      "stop": { "emoji": "⚠️", "word": "What raises risk" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what raises the risk of CVD, and the evidence that blood cholesterol is a cause."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A high total blood cholesterol and a high LDL level are linked to a higher risk of CVD.",
-            "A causal link is supported by evidence that cholesterol is found in plaque. It is also supported by studies where lowering LDL cholesterol lowered the rate of CVD.",
-            "A high ratio of HDL to total cholesterol is better."
+            { "emoji": "🧬", "lead": "Genetics:", "text": "some people inherit alleles that raise blood pressure or blood cholesterol." },
+            { "emoji": "⏳", "lead": "Age:", "text": "arteries lose elasticity and atheromas build up over the years." },
+            { "emoji": "🚻", "lead": "Gender:", "text": "men are at higher risk younger. Oestrogen protects women until the menopause." },
+            { "emoji": "📈", "lead": "High blood pressure:", "text": "damages the endothelium, the first step of atherosclerosis." },
+            {
+              "emoji": "🚬",
+              "lead": "Smoking:",
+              "text": "chemicals damage the endothelium, nicotine raises blood pressure and makes platelets **stickier**, and carbon monoxide cuts the oxygen the blood carries."
+            },
+            { "emoji": "🛋️", "lead": "Inactivity:", "text": "raises blood pressure, body mass and blood cholesterol." },
+            { "emoji": "🍔", "lead": "Diet:", "text": "much saturated fat raises LDL cholesterol; much salt raises blood pressure." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Energy balance and obesity"
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Risk factors for CVD are sorted into those a person can change and those they cannot.",
+            "prompt": "Sort each risk factor: can a person change it?",
+            "groups": ["Can change", "Can't change"],
+            "items": [
+              { "text": "Smoking", "group": 0 },
+              { "text": "Diet high in saturated fat", "group": 0 },
+              { "text": "Inactivity", "group": 0 },
+              { "text": "High salt intake", "group": 0 },
+              { "text": "Age", "group": 1 },
+              { "text": "Gender", "group": 1 },
+              { "text": "Inherited alleles", "group": 1 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Cholesterol, LDL and HDL" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "LDL (low-density lipoprotein)", "meaning": "Carries cholesterol from the liver to the tissues. High LDL raises the risk of CVD." },
+            { "term": "HDL (high-density lipoprotein)", "meaning": "Carries cholesterol from the tissues back to the liver. High HDL lowers the risk." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "An **energy budget** compares the energy taken in from food with the energy used.",
-            "If energy in is more than energy used, the extra is stored as fat and body mass rises. If it is less, body mass falls.",
-            "Long-term energy imbalance causes weight gain and **obesity**, which raises blood pressure and the risk of CVD."
+            "High **total cholesterol** and high **LDL cholesterol** both go with more CVD. A high ratio of HDL to LDL is healthier.",
+            "Evidence that cholesterol is a cause: atheromas contain cholesterol, and the higher the LDL, the higher the CVD rate (a **dose-response**).",
+            "People who inherit very high LDL get CVD young, whatever their lifestyle.",
+            "In controlled trials, drugs that lower LDL also lower the rate of CVD."
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "Why does a high level of HDL lower the risk of CVD?",
+          "options": [
+            "HDL carries cholesterol away from the tissues to the liver",
+            "HDL carries cholesterol into artery walls",
+            "HDL raises blood pressure"
+          ],
+          "answer": 0,
+          "right": "Right. Less cholesterol is left to build up in atheromas.",
+          "wrong": "Not quite. Which way does HDL carry cholesterol?"
+        }
+      ]
+    },
+    {
+      "heading": "Energy balance and body mass",
+      "stop": { "emoji": "⚖️", "word": "Energy in, out" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers energy budgets, what happens when they don't balance, and the measures people use to cut their own risk."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🍽️", "lead": "Energy in:", "text": "the energy in the food eaten each day." },
+            {
+              "emoji": "🔥",
+              "lead": "Energy out:",
+              "text": "the **basal metabolic rate** (BMR), the energy used at rest to stay alive, plus the energy used in activity."
+            },
+            { "emoji": "⬆️", "lead": "Surplus:", "text": "more in than out. The extra is stored as fat and body mass rises. Over years this leads to **obesity**." },
+            { "emoji": "⬇️", "lead": "Deficit:", "text": "more out than in. Fat stores are used and body mass falls." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A person eats 10500 kJ a day. Their BMR uses 7200 kJ and activity uses 2600 kJ.",
+            "Energy out = 7200 + 2600 = 9800 kJ a day.",
+            "Surplus = 10500 − 9800 = 700 kJ a day.",
+            "Over 30 days: 700 × 30 = 21000 kJ.",
+            "1 g of fat stores about 37 kJ, so fat gained = 21000 ÷ 37 = 567.6 g."
+          ]
+        },
+        { "type": "subheading", "text": "Measuring body mass" },
         {
           "type": "equation",
           "label": "Body mass index (BMI)",
           "formula": "BMI = body mass ÷ height²",
           "arrows": [
-            {
-              "point": "BMI",
-              "label": "Kilograms per square metre (kg/m²)"
-            },
-            {
-              "point": "body mass",
-              "label": "Kilograms (kg)"
-            },
-            {
-              "point": "height",
-              "label": "Metres (m)"
-            }
+            { "point": "BMI", "label": "Kilograms per square metre (kg/m²)" },
+            { "point": "body mass", "label": "Kilograms (kg)" },
+            { "point": "height", "label": "Metres (m)" }
           ]
         },
         {
@@ -171,176 +305,249 @@
             "alt": "A practice calculation of body mass index with new numbers each time.",
             "question": "A person has a body mass of {mass} kg and a height of {height} m. Calculate their BMI to 1 decimal place.",
             "variables": [
-              {
-                "id": "mass",
-                "min": 55,
-                "max": 95,
-                "step": 5
-              },
-              {
-                "id": "height",
-                "min": 1.55,
-                "max": 1.85,
-                "step": 0.05
-              }
+              { "id": "mass", "min": 55, "max": 95, "step": 5 },
+              { "id": "height", "min": 1.55, "max": 1.85, "step": 0.05 }
             ],
-            "answer": {
-              "formula": "mass / (height * height)",
-              "unit": "kg/m²",
-              "decimals": 1
-            },
-            "working": [
-              "BMI = mass ÷ height²",
-              "BMI = {mass} ÷ ({height} × {height}) = {answer} kg/m²"
-            ]
+            "answer": { "formula": "mass / (height * height)", "unit": "kg/m²", "decimals": 1 },
+            "working": ["BMI = mass ÷ height²", "BMI = {mass} ÷ ({height} × {height}) = {answer} kg/m²"]
           }
         },
         {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "BMI bands:", "text": "18.5 to 24.9 is healthy, 25 to 29.9 overweight, 30 or more obese." },
+            { "emoji": "💪", "lead": "Its weak spot:", "text": "BMI can't tell fat from muscle, so a very muscular person can score high." },
+            {
+              "emoji": "📐",
+              "lead": "Waist-to-hip ratio:",
+              "text": "waist ÷ hip circumference. A waist of 96 cm and hips of 104 cm give 96 ÷ 104 = 0.92. Above about 0.9 for men or 0.85 for women means more fat round the abdomen and a higher risk."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Using the science to cut risk" },
+        {
           "type": "list",
           "items": [
-            "A BMI of 25 to 29.9 is classed as overweight. A BMI of 30 or over is classed as obese.",
-            "**Waist-to-hip ratio** = waist circumference ÷ hip circumference. A high ratio means fat is stored around the abdomen, which carries a higher risk of CVD.",
-            "BMI does not tell fat from muscle, so a very muscular person can have a high BMI but little fat."
+            "Eat less saturated fat and salt, and balance energy in with energy out.",
+            "Exercise regularly: it lowers blood pressure and LDL, and raises HDL.",
+            "Stop smoking.",
+            "Check BMI and waist-to-hip ratio to see whether body mass is in a healthy range."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Risk factors include genetics, age, gender, high blood pressure, smoking, inactivity and diet.",
-            "High LDL cholesterol raises risk. HDL cholesterol lowers it.",
-            "Energy intake greater than energy use leads to obesity, which raises the risk of CVD."
-          ]
+          "type": "quick-check",
+          "q": "A person uses 9500 kJ a day and eats 9000 kJ a day. What happens to their body mass?",
+          "options": ["It falls", "It rises", "It stays the same"],
+          "answer": 0,
+          "right": "Right. A 500 kJ daily deficit is met from fat stores.",
+          "wrong": "Not quite. Is energy in more or less than energy out?"
         }
       ]
     },
     {
-      "heading": "Treatments and judging the evidence",
+      "heading": "Treatments",
+      "stop": { "emoji": "💊", "word": "Benefits and risks" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "People can lower their risk by changing their lifestyle, and doctors can prescribe drugs. This section covers the drugs and how to judge data on health risks."
+          "text": "This stop covers four kinds of drug: what each one stops, and what it can cost the patient."
         },
         {
-          "type": "table",
-          "columns": ["Treatment", "How it works", "Risk or drawback"],
-          "rows": [
-            [
-              "Antihypertensives",
-              "Lower blood pressure, for example by relaxing arteries or removing excess water.",
-              "Can cause dizziness, and low blood pressure that makes the person faint."
-            ],
-            [
-              "Statins",
-              "Reduce the production of LDL cholesterol in the liver.",
-              "Can cause muscle pain and liver problems."
-            ],
-            [
-              "Anticoagulants",
-              "Stop blood clotting, for example by blocking the formation of thrombin or fibrin.",
-              "Can cause excessive bleeding and bruising."
-            ],
-            [
-              "Platelet inhibitors",
-              "Stop platelets sticking together, so a clot is less likely to form.",
-              "Can cause bleeding, especially in the stomach."
-            ]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📉",
+              "lead": "Antihypertensives:",
+              "text": "lower blood pressure, for example diuretics, beta blockers and ACE inhibitors. Benefit: less endothelial damage, so fewer atheromas. Risks: dizziness, tiredness, fainting if pressure falls too low."
+            },
+            {
+              "emoji": "🧈",
+              "lead": "Statins:",
+              "text": "block an enzyme in the liver that makes cholesterol, so LDL falls. Benefit: less cholesterol for atheromas. Risks: muscle pain, liver and digestive problems."
+            },
+            {
+              "emoji": "🩸",
+              "lead": "Anticoagulants:",
+              "text": "such as warfarin and heparin, slow the clotting cascade. Benefit: fewer clots to block arteries. Risk: heavy bleeding after an injury."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Platelet inhibitors:",
+              "text": "such as aspirin, stop platelets sticking together. Benefit: fewer clots. Risks: bleeding, often in the stomach, and rashes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A doctor weighs the benefit against the risk for each patient. Lifestyle changes carry fewer side effects, but they take effort and time."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Statins remove atheromas", "right": "They lower LDL, so atheromas build up more slowly" },
+            { "wrong": "Anticoagulants lower blood pressure", "right": "They reduce clotting; antihypertensives lower blood pressure" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which drug would most directly lower a patient's LDL cholesterol?",
+          "options": ["A statin", "An anticoagulant", "A platelet inhibitor", "A diuretic"],
+          "answer": 0,
+          "right": "Yes. Statins cut how much cholesterol the liver makes.",
+          "wrong": "Not quite. Which drug acts on the liver's cholesterol-making enzyme?"
+        }
+      ]
+    },
+    {
+      "heading": "Judging the evidence",
+      "stop": { "emoji": "🔎", "word": "Data, studies, perception" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to read health data, how to judge a study, and why people misjudge their own risk."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "CVD deaths and smoking",
+            "alt": "A bar chart of CVD deaths per 100 000 people per year. Non-smokers 150, 1 to 9 cigarettes a day 210, 10 to 19 a day 280, 20 or more (20+) a day 360.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "cigarettes a day", "categories": ["none", "1–9", "10–19", "20+"] },
+              "y": { "title": "deaths per 100 000", "min": 0, "max": 400, "step": 100 },
+              "series": [{ "name": "CVD deaths", "values": [150, 210, 280, 360] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Describe the trend: the more cigarettes a day, the higher the death rate, a dose-response.",
+            "Quantify it: 360 ÷ 150 = 2.4, so the heaviest smokers die of CVD 2.4 times as often.",
+            "Rates make groups of different sizes fair: 126 deaths among 72000 people = 126 ÷ 72000 × 100000 = 175 per 100 000."
+          ]
+        },
+        { "type": "subheading", "text": "Correlation and cause" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔗", "lead": "Correlation:", "text": "two variables change together." },
+            { "emoji": "👉", "lead": "Causation:", "text": "a change in one variable causes the change in the other." },
+            { "emoji": "🎭", "lead": "A third factor:", "text": "age, income or another habit may cause both, so a correlation alone proves nothing." },
+            {
+              "emoji": "✅",
+              "lead": "Signs of cause:",
+              "text": "a dose-response, a mechanism that makes sense, and controlled studies that agree."
+            },
+            { "emoji": "⚔️", "lead": "Conflicting evidence:", "text": "studies may disagree because they used different groups, sizes or measurements." }
+          ]
+        },
+        { "type": "subheading", "text": "Judging a study" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Valid", "meaning": "The study measures what it claims to, because other variables are controlled." },
+            { "term": "Reliable", "meaning": "Repeating it, or a similar study, gives similar results." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "To reduce risk, people eat less saturated fat and salt, take more exercise and stop smoking.",
-            "They can check their BMI and waist-to-hip ratio to see whether their weight is in a healthy range."
+            "A **large sample** cuts the effect of chance and of a few unusual people.",
+            "Choose the sample **at random**, or match groups for age, gender and lifestyle, so it represents the population.",
+            "Control or record other risk factors, so the one you study is the only difference.",
+            "Run the study for long enough, and repeat it with other groups."
           ]
         },
-        {
-          "type": "subheading",
-          "text": "Interpreting health data"
-        },
+        { "type": "subheading", "text": "Perceived and actual risk" },
         {
           "type": "list",
           "items": [
-            "A **correlation** is a link between two variables. A **causal** relationship means one variable causes the change in the other.",
-            "A correlation does not prove causation. A third factor, such as age or income, may affect both.",
-            "To support causation, look for a plausible mechanism, a dose–response effect and evidence from controlled studies.",
-            "Evidence can conflict. Different studies may use different groups of people or measure different things."
+            "People **overestimate** rare, dramatic risks that the media covers, such as plane crashes.",
+            "They **underestimate** common, slow risks such as diet, inactivity and smoking, because the harm comes years later.",
+            "Many people think \"it won't happen to me\", or judge by someone they know who smoked and lived long."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Evaluating studies"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A large **sample size** gives more reliable results and reduces the effect of chance.",
-            "The sample should be chosen to represent the whole population: a mix of ages, genders and lifestyles.",
-            "Control or match other variables, such as age, to keep results valid.",
-            "Repeat the study with other groups to check that results are reliable."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Perceived and actual risk"
-        },
-        {
-          "type": "list",
-          "items": [
-            "People often **overestimate** rare, dramatic risks and **underestimate** common ones that build slowly, such as diet.",
-            "Media coverage, personal experience and the fact that the effect is delayed all change how risky something feels.",
-            "People may ignore advice because they think CVD will not happen to them, or because they find lifestyle change difficult."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Statins lower cholesterol, antihypertensives lower blood pressure, and anticoagulants and platelet inhibitors reduce clotting.",
-            "A correlation is not proof of cause. Look at sample size, controls and a possible mechanism.",
-            "People's perception of risk is often different from the actual risk."
-          ]
+          "type": "quick-check",
+          "q": "Two studies of the same risk factor disagree. Which is the most likely reason?",
+          "options": [
+            "They used different samples or measured different things",
+            "One of them used a large sample",
+            "Both controlled other variables"
+          ],
+          "answer": 0,
+          "right": "Right. Different groups or methods can give different answers.",
+          "wrong": "Not quite. Think about who was studied and how."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how atherosclerosis develops.",
-      "a": "The endothelium is damaged, for example by high blood pressure. White blood cells move in, causing an inflammatory response, and cholesterol builds up to form a plaque. The artery wall thickens and hardens, and the lumen narrows.",
-      "marks": 4
+      "q": "State the role of thromboplastin in blood clotting.",
+      "a": "Thromboplastin is an enzyme that catalyses the conversion of prothrombin into thrombin.",
+      "marks": 1,
+      "points": ["An **enzyme** that converts **prothrombin** into **thrombin**."]
     },
     {
-      "q": "Describe the blood clotting process.",
-      "a": "Thromboplastin is released from damaged tissue and platelets. It converts prothrombin to thrombin. Thrombin converts soluble fibrinogen into insoluble fibrin, which forms a mesh that traps blood cells and forms a clot.",
-      "marks": 3
+      "q": "Explain why high LDL raises the risk of CVD, but high HDL lowers it.",
+      "a": "LDL carries cholesterol from the liver to the tissues, where it can build up in atheromas in artery walls. HDL carries cholesterol from the tissues back to the liver, so less is left to form atheromas.",
+      "marks": 2,
+      "points": ["**LDL** carries cholesterol **to the tissues**, where it builds up in atheromas.", "**HDL** carries cholesterol **to the liver**, away from artery walls."]
     },
     {
-      "q": "A study finds that people who eat more red meat have more heart disease. Explain why this does not prove that red meat causes heart disease.",
-      "a": "It shows a correlation only. Another factor may affect both, such as smoking, inactivity, age or income. The study would need controls for these, a large and representative sample, and a plausible mechanism before cause could be concluded.",
-      "marks": 3
+      "q": "A person eats 9800 kJ a day and uses 10600 kJ a day for 14 days. 1 g of fat stores about 37 kJ. Calculate the mass of fat they use up. Give your answer to the nearest gram.",
+      "a": "Deficit = 10600 − 9800 = 800 kJ a day. Over 14 days: 800 × 14 = 11200 kJ. Fat used = 11200 ÷ 37 = 303 g.",
+      "marks": 3,
+      "points": ["Deficit = 800 kJ a day.", "800 × 14 = 11200 kJ.", "11200 ÷ 37 = **303 g**."]
+    },
+    {
+      "q": "A person has a mass of 78 kg and a height of 1.70 m. Calculate their BMI and say which band it falls in.",
+      "a": "BMI = 78 ÷ 1.70² = 78 ÷ 2.89 = 27.0 kg/m². This is overweight.",
+      "marks": 2,
+      "points": ["78 ÷ 2.89 = **27.0 kg/m²**.", "**Overweight** (25 to 29.9)."]
+    },
+    {
+      "q": "A survey finds that people who drink more coffee have more CVD. Explain why this does not show that coffee causes CVD.",
+      "a": "It shows only a correlation. A third factor, such as smoking, which is common among heavy coffee drinkers, may cause the CVD. A cause would need a mechanism and controlled studies.",
+      "marks": 3,
+      "points": [
+        "Only a **correlation**.",
+        "Another factor may be responsible, e.g. smoking or stress.",
+        "Needs a **mechanism** or **controlled** studies to show cause."
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 1.5",
-        "EDEX 1.6",
-        "EDEX 1.7",
-        "EDEX 1.8",
-        "EDEX 1.9",
-        "EDEX 1.10",
-        "EDEX 1.11",
-        "EDEX 1.15",
-        "EDEX 1.16",
-        "EDEX 1.18"
-      ]
+      "spec_codes": ["EDEX 1.5", "EDEX 1.6", "EDEX 1.7", "EDEX 1.8", "EDEX 1.9", "EDEX 1.10", "EDEX 1.11", "EDEX 1.15", "EDEX 1.16", "EDEX 1.18"],
+      "worked_example": {
+        "exemplar_id": "19d5ccf3-a795-4f46-85b8-4f9e11d86177",
+        "source": "EDEXCEL jun 2024, Paper 2, Q5(b)(iii)",
+        "question": "The resting heart rate varies between individuals for a variety of reasons. Some people with high blood pressure have a 100% increased risk of developing CVD.\n\n**Explain how antihypertensives can reduce the risk of developing CVD.**",
+        "marks": 4,
+        "think": [
+          "Start with what the drug does: it **lowers blood pressure**.",
+          "Then walk forward through atherosclerosis, one event at a time.",
+          "End with the artery: is it now less likely to narrow or block?"
+        ],
+        "answer_points": [
+          "Antihypertensives **reduce blood pressure**.",
+          "So the artery **endothelium** is less likely to be damaged.",
+          "So an **inflammatory response** is less likely.",
+          "So there is less risk of an **atheroma** forming.",
+          "So less risk of the artery **lumen** being narrowed or blocked."
+        ],
+        "tip": "Any four of the five links earn the four marks, so walk the whole chain from blood pressure to the narrowed lumen. \"Endothelial dysfunction\" is accepted for damage to the endothelium."
+      }
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "9bad18e2-c132-4037-8f0f-7b9b0780367c",
       "0eff5e61-5a2c-4821-adba-e0103bff3b61",
@@ -353,6 +560,8 @@
       "f6d8c725-2aa5-4546-9bbc-714e854a5e3e",
       "728917c8-2bc5-4835-b254-66228c57ac67"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": ["19d5ccf3-a795-4f46-85b8-4f9e11d86177"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

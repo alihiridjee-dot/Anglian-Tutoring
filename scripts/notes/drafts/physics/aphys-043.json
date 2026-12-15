@@ -3,175 +3,617 @@
   "concept_id": "aphys-043",
   "subject": "physics",
   "title": "The nuclear atom and nuclear size",
-  "key_idea": "Alpha scattering showed that an atom has a tiny, dense, positive nucleus with electrons around it. The nucleus holds protons and neutrons. Its radius grows as the cube root of the nucleon number, so every nucleus has about the same enormous density.",
+  "key_idea": "Alpha scattering showed that an atom is mostly empty space, with a tiny, dense, positive nucleus of protons and neutrons. The strong force holds the nucleus together. Its radius grows as A^⅓, so every nucleus has about the same huge density.",
   "sections": [
     {
-      "heading": "Evidence from alpha-particle scattering",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alpha particles were fired at a thin gold foil in a vacuum and detected after passing through. The pattern of deflections gave the first evidence for a nuclear atom."
+          "text": "Every atom has a tiny, heavy, positive **nucleus** at its centre, with electrons far out around it. This note shows the evidence for that, what the nucleus is made of, and how big and dense it is."
         },
         {
-          "type": "table",
-          "columns": ["Observation", "Conclusion"],
-          "rows": [
-            ["Most alpha particles pass straight through", "An atom is mostly empty space"],
-            [
-              "A few are deflected by small angles",
-              "The nucleus is positive, so it repels the positive alpha particles"
-            ],
-            [
-              "Very few (about 1 in 10⁴) are deflected by more than 90°",
-              "The positive charge and most of the mass are in a very small, dense nucleus"
-            ]
+          "type": "analogy",
+          "text": "Picture throwing tennis balls into a dark barn that is empty except for a few thin steel posts. Almost every ball flies straight out the far side. Now and then one hits a post head on and comes straight back at you.",
+          "map": [
+            {
+              "emoji": "🎾",
+              "lead": "The tennis balls",
+              "text": "are the **alpha particles** fired at the atoms."
+            },
+            {
+              "emoji": "🏚️",
+              "lead": "The empty barn",
+              "text": "is the atom: mostly **empty space**."
+            },
+            {
+              "emoji": "🔩",
+              "lead": "A steel post",
+              "text": "is the **nucleus**: tiny, but heavy enough to turn a ball back."
+            }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The nucleus is **tiny**: only a head-on approach to a small target can send an alpha particle back.",
-            "The nucleus is **positively charged**: it repels the alpha particles.",
-            "The nucleus is **massive**: a light electron could never turn an alpha particle back."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "This replaced the earlier plum-pudding model, in which positive charge was spread through the whole atom. Models change when new evidence does not fit them."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Most alpha particles go straight through, so an atom is mostly empty space.",
-            "Rare large-angle deflections show a small, dense, positive nucleus.",
-            "The nuclear model replaced the plum-pudding model because of this evidence."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The nuclear model and nuclide notation",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "In the simple nuclear model, protons and neutrons sit in a tiny nucleus. Electrons orbit it."
-        },
-        {
-          "type": "table",
-          "columns": ["Particle", "Relative charge", "Relative mass", "Where"],
-          "rows": [
-            ["Proton", "+1", "1", "Nucleus"],
-            ["Neutron", "0", "1", "Nucleus"],
-            ["Electron", "−1", "about 1/1840", "Orbiting the nucleus"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Protons and neutrons are together called **nucleons**.",
-            "The atom is about 10⁻¹⁰ m across. The nucleus is about 10⁻¹⁵ m to 10⁻¹⁴ m across.",
-            "The atom is therefore about 10⁴ to 10⁵ times wider than its nucleus.",
-            "Almost all the mass of the atom is in the nucleus."
-          ]
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Nucleus",
+              "meaning": "The tiny centre of an atom, holding nearly all its mass and all its positive charge."
+            },
+            {
+              "term": "Nucleon",
+              "meaning": "A proton or a neutron: the particles in the nucleus. Nucleons are hadrons, particles made of quarks that feel the strong force."
+            },
+            {
               "term": "Proton number Z",
-              "meaning": "The number of protons in the nucleus. It decides which element the atom is."
+              "meaning": "The number of protons in the nucleus. It fixes the element."
             },
             {
               "term": "Nucleon number A",
-              "meaning": "The total number of protons and neutrons in the nucleus."
+              "meaning": "The number of protons plus neutrons in the nucleus."
             },
             {
               "term": "Isotopes",
-              "meaning": "Atoms of the same element (same Z) with different numbers of neutrons, so different A."
+              "meaning": "Nuclei of the same element (same Z) with different numbers of neutrons."
+            },
+            {
+              "term": "Femtometre (fm)",
+              "meaning": "1 fm = 10⁻¹⁵ m, the scale of a nucleus."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where is almost all the mass of an atom?",
+          "options": [
+            "Spread evenly through the atom",
+            "In the electrons",
+            "In the nucleus"
+          ],
+          "answer": 2,
+          "right": "Right. The nucleus is tiny but holds nearly all the mass.",
+          "wrong": "Not quite. Think of the steel posts in the barn."
+        }
+      ]
+    },
+    {
+      "heading": "Firing alpha particles at gold",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Evidence from scattering"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rutherford's team fired alpha particles at a very thin gold foil, in a vacuum, and counted how many came off at each angle."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Three paths of alpha particles past a nucleus. Far from any nucleus an alpha particle goes straight through. Passing fairly close, it is pushed aside by a small angle. Heading almost straight at a nucleus, it is turned back through more than 90 degrees.",
+            "stops": [
+              {
+                "emoji": "➡️",
+                "label": "Far from a nucleus",
+                "word": "Straight through"
+              },
+              {
+                "emoji": "↗️",
+                "label": "Fairly close",
+                "word": "Small deflection"
+              },
+              {
+                "emoji": "↩️",
+                "label": "Nearly head on",
+                "word": "Turned back"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🕳️",
+              "lead": "Most go straight through,",
+              "text": "so the atom is mostly **empty space**."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Some are deflected,",
+              "text": "so the centre is **charged**. It repels the positive alpha particles, so it is positive."
+            },
+            {
+              "emoji": "↩️",
+              "lead": "A very few turn back through more than 90°,",
+              "text": "so the charge and most of the **mass** are packed into a very **small** nucleus. Only a head-on approach to a tiny, heavy target can do that."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Electrons are far too light to turn an alpha particle back.",
+            "A target with more protons repels harder, so more alpha particles scatter at every angle.",
+            "A lighter target nucleus recoils when it is hit, so the scattered alpha particle keeps less of its kinetic energy."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each statement into what was seen or what it showed.",
+            "prompt": "Was this seen, or is it what the results showed?",
+            "groups": [
+              "Seen in the experiment",
+              "What it showed"
+            ],
+            "items": [
+              {
+                "text": "Most alpha particles were not deflected",
+                "group": 0
+              },
+              {
+                "text": "A few bounced back",
+                "group": 0
+              },
+              {
+                "text": "Some changed direction slightly",
+                "group": 0
+              },
+              {
+                "text": "The atom is mostly empty space",
+                "group": 1
+              },
+              {
+                "text": "The nucleus is positive",
+                "group": 1
+              },
+              {
+                "text": "Most of the mass is in a tiny centre",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "How the model changed"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scientists change a model when new evidence does not fit it. The model of the atom changed several times."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How the model of the atom changed: a solid sphere, then the plum-pudding model, then the nuclear model from alpha scattering, then the neutron added to the nucleus, then nuclear sizes measured by electron diffraction.",
+            "stops": [
+              {
+                "emoji": "⚪",
+                "label": "Indivisible atom",
+                "word": "Solid sphere"
+              },
+              {
+                "emoji": "🍮",
+                "label": "Plum pudding",
+                "word": "Charge spread out"
+              },
+              {
+                "emoji": "🎯",
+                "label": "Nuclear atom",
+                "word": "Alpha scattering"
+              },
+              {
+                "emoji": "⚛️",
+                "label": "Neutron found",
+                "word": "Mass explained"
+              },
+              {
+                "emoji": "🔬",
+                "label": "Electron diffraction",
+                "word": "Size measured"
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "A few alpha particles are deflected, so the nucleus is small",
+              "right": "Being deflected shows charge; turning back through more than 90° shows small and massive"
+            },
+            {
+              "wrong": "The alpha particles bounce off electrons",
+              "right": "Electrons are far too light; the nucleus does the turning"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "In a long answer, give each observation and then what it shows. Marks go to the reasoning that links them as well as to the facts."
+        },
+        {
+          "type": "quick-check",
+          "q": "What does the fact that most alpha particles pass straight through tell you?",
+          "options": [
+            "The nucleus is positive",
+            "The atom is mostly empty space",
+            "The nucleus is massive"
+          ],
+          "answer": 1,
+          "right": "Right. Nothing gets in the way of most of them.",
+          "wrong": "Not quite. What would let a particle pass with no push at all?"
+        }
+      ]
+    },
+    {
+      "heading": "How close an alpha particle gets",
+      "stop": {
+        "emoji": "📏",
+        "word": "Energy in, distance out"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An alpha particle fired straight at a nucleus slows down as it is repelled. It stops for an instant at its closest point, then comes back."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Start",
+              "text": "Far away, the alpha particle has only kinetic energy Eₖ."
+            },
+            {
+              "lead": "Closest point",
+              "text": "It stops, so all of Eₖ has become electric potential energy.",
+              "why": "This energy swap is the first mark in a closest-approach sum."
+            },
+            {
+              "lead": "Set equal",
+              "text": "Eₖ = Qq ÷ (4πε₀r), then solve for r."
+            },
+            {
+              "lead": "Read it",
+              "text": "r is an upper limit for the nuclear radius: the alpha particle never touches the nucleus."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Number of neutrons",
-          "formula": "N = A − Z"
-        },
-        {
-          "type": "equation",
-          "label": "How a nuclide is written",
-          "formula": "²³⁸₉₂U",
+          "label": "Closest approach",
+          "formula": "Eₖ = Qq ÷ (4πε₀r)",
           "arrows": [
             {
-              "point": "²³⁸",
-              "label": "Nucleon number A = 238"
+              "point": "Eₖ",
+              "label": "Starting kinetic energy (J)"
             },
             {
-              "point": "₉₂",
-              "label": "Proton number Z = 92"
+              "point": "Q",
+              "label": "Charge of nucleus, Ze (C)"
+            },
+            {
+              "point": "q",
+              "label": "Charge of alpha, 2e (C)",
+              "in": "Qq"
+            },
+            {
+              "point": "r",
+              "label": "Closest distance (m)",
+              "in": "ε₀r"
             }
           ],
-          "where": ["N = 238 − 92 = 146 neutrons."]
+          "where": [
+            "1 ÷ (4πε₀) = 8.99 × 10⁹ N m² C⁻², and 1 MeV = 1.60 × 10⁻¹³ J."
+          ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Isotopes have the same chemical properties, because they have the same number of electrons.",
-            "Isotopes differ in mass and in how stable the nucleus is.",
-            "A neutral atom has as many electrons as protons."
+            "A **6.0 MeV** alpha particle heads straight at a silver nucleus, Z = **47**. How close does it get?",
+            "Eₖ = 6.0 × 10⁶ × 1.60 × 10⁻¹⁹ = 9.6 × 10⁻¹³ J",
+            "q = 2 × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹⁹ C and Q = 47 × 1.60 × 10⁻¹⁹ = 7.52 × 10⁻¹⁸ C",
+            "r = 8.99 × 10⁹ × 7.52 × 10⁻¹⁸ × 3.2 × 10⁻¹⁹ ÷ (9.6 × 10⁻¹³)",
+            "r = **2.3 × 10⁻¹⁴ m**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation. Find the number of neutrons in a nuclide from its nucleon number and proton number.",
-            "question": "A nuclide has nucleon number {A} and proton number {Z}. How many neutrons does its nucleus contain?",
+            "alt": "Calculate the distance of closest approach of an alpha particle fired straight at a nucleus.",
+            "question": "An alpha particle with kinetic energy {E} MeV is fired straight at a nucleus with proton number {Z}. Calculate its distance of closest approach, in units of 10⁻¹⁴ m. Use 1 ÷ (4πε₀) = 8.99 × 10⁹ N m² C⁻².",
             "variables": [
               {
-                "id": "A",
-                "min": 40,
-                "max": 238,
-                "step": 2
+                "id": "E",
+                "min": 3,
+                "max": 9,
+                "step": 0.5
               },
               {
                 "id": "Z",
-                "min": 18,
-                "max": 38,
+                "min": 50,
+                "max": 92,
                 "step": 1
               }
             ],
             "answer": {
-              "formula": "A - Z",
-              "decimals": 0
+              "formula": "0.28768 * Z / E",
+              "unit": "× 10⁻¹⁴ m",
+              "decimals": 2,
+              "tolerance_percent": 2
             },
-            "working": ["N = A − Z", "N = {A} − {Z}", "N = {answer}"]
+            "working": [
+              "Eₖ = {E} × 10⁶ × 1.60 × 10⁻¹⁹ J",
+              "Qq = ({Z} × 1.60 × 10⁻¹⁹) × (2 × 1.60 × 10⁻¹⁹)",
+              "r = 8.99 × 10⁹ × Qq ÷ Eₖ",
+              "r = {answer} × 10⁻¹⁴ m"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The nucleus holds protons and neutrons. Electrons orbit it.",
-            "Z is the number of protons. A is the number of protons plus neutrons.",
-            "Isotopes have the same Z and different A."
+            {
+              "wrong": "Using e for the alpha particle's charge",
+              "right": "An alpha particle is a helium-4 nucleus, two protons: q = 2e"
+            },
+            {
+              "wrong": "Leaving Eₖ in MeV",
+              "right": "Multiply by 1.60 × 10⁻¹³ to get joules"
+            },
+            {
+              "wrong": "Calling r the radius of the nucleus",
+              "right": "It is only an upper limit: the true radius is smaller"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The alpha particles are given more kinetic energy. What happens to the closest distance?",
+          "options": [
+            "It gets smaller",
+            "It stays the same",
+            "It gets bigger"
+          ],
+          "answer": 0,
+          "right": "Right. More energy means it can climb further against the repulsion, so r is smaller.",
+          "wrong": "Not quite. Look at where Eₖ sits in the equation."
         }
       ]
     },
     {
-      "heading": "The strong nuclear force",
+      "heading": "What an atom is made of",
+      "stop": {
+        "emoji": "⚛️",
+        "word": "Protons, neutrons, electrons"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Protons repel each other, so something must hold the nucleus together. That is the strong nuclear force, which acts between nucleons."
+          "text": "In the simple nuclear model, protons and neutrons sit in the nucleus and electrons orbit far outside it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Particle",
+            "Charge",
+            "Mass",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Proton",
+              "+1, or +1.60 × 10⁻¹⁹ C",
+              "1, or 1.67 × 10⁻²⁷ kg",
+              "Nucleus"
+            ],
+            [
+              "Neutron",
+              "0",
+              "1, or 1.67 × 10⁻²⁷ kg",
+              "Nucleus"
+            ],
+            [
+              "Electron",
+              "−1, or −1.60 × 10⁻¹⁹ C",
+              "1/1840, or 9.11 × 10⁻³¹ kg",
+              "Orbits the nucleus"
+            ]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔵",
+              "lead": "Atom:",
+              "text": "about 10⁻¹⁰ m across."
+            },
+            {
+              "emoji": "🔴",
+              "lead": "Nucleus:",
+              "text": "about 10⁻¹⁵ m to 10⁻¹⁴ m across, so the atom is roughly **10⁴ to 10⁵ times** wider."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Writing a nuclide"
+        },
+        {
+          "type": "equation",
+          "label": "Nuclide notation",
+          "formula": "⁵⁶₂₆Fe",
+          "arrows": [
+            {
+              "point": "⁵⁶",
+              "label": "Nucleon number A"
+            },
+            {
+              "point": "₂₆",
+              "label": "Proton number Z"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Number of neutrons",
+          "formula": "N = A − Z",
+          "arrows": [
+            {
+              "point": "N",
+              "label": "Neutrons"
+            },
+            {
+              "point": "A",
+              "label": "Nucleons"
+            },
+            {
+              "point": "Z",
+              "label": "Protons"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "How many neutrons does ⁵⁶₂₆Fe have?",
+            "N = 56 − 26 = **30**"
+          ]
         },
         {
           "type": "list",
           "items": [
-            "It is **attractive** between nucleons separated by up to about 3 fm.",
-            "It is **repulsive** at separations below about 0.5 fm, which stops the nucleus collapsing.",
-            "It is **short range**: it has almost no effect beyond a few femtometres.",
-            "It is stronger than the electrostatic repulsion between protons at nuclear distances.",
-            "1 fm (femtometre) = 10⁻¹⁵ m."
+            "**Isotopes** have the same Z but different N, for example ¹²₆C and ¹³₆C.",
+            "Isotopes have the same chemistry, because they have the same number of electrons.",
+            "A neutral atom has as many electrons as protons. An ion has gained or lost some."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Specific charge"
+        },
+        {
+          "type": "equation",
+          "label": "Specific charge",
+          "formula": "specific charge = Q ÷ m",
+          "arrows": [
+            {
+              "point": "Q",
+              "label": "Charge (C)"
+            },
+            {
+              "point": "m",
+              "label": "Mass (kg)"
+            }
+          ],
+          "where": [
+            "Its unit is C kg⁻¹. For a nucleus, Q = Ze and m ≈ A × 1.66 × 10⁻²⁷ kg."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find the specific charge of an alpha particle, ⁴₂He.",
+            "Q = 2 × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹⁹ C",
+            "m = 4 × 1.66 × 10⁻²⁷ = 6.64 × 10⁻²⁷ kg",
+            "Q ÷ m = 3.2 × 10⁻¹⁹ ÷ (6.64 × 10⁻²⁷) = **4.82 × 10⁷ C kg⁻¹**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➕",
+              "lead": "Proton:",
+              "text": "about 9.58 × 10⁷ C kg⁻¹."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Electron:",
+              "text": "about 1.76 × 10¹¹ C kg⁻¹, nearly 2000 times bigger, because it is so light."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "An ion:",
+              "text": "Q is the number of electrons lost or gained × e, and m is the mass of the whole ion."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Q for a nucleus is A × e",
+              "right": "Only protons are charged: Q = Ze"
+            },
+            {
+              "wrong": "Rounding the nucleon mass to 1.7 × 10⁻²⁷ kg",
+              "right": "Keep 1.66 or 1.67: rounding can change a whole-number count"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many neutrons are in ²⁰⁹₈₃Bi?",
+          "options": [
+            "83",
+            "126",
+            "209"
+          ],
+          "answer": 1,
+          "right": "Right. N = 209 − 83 = 126.",
+          "wrong": "Not quite. The top number counts protons and neutrons together."
+        }
+      ]
+    },
+    {
+      "heading": "What holds the nucleus together",
+      "stop": {
+        "emoji": "🧲",
+        "word": "The strong force"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Protons repel each other, yet a nucleus stays together. The **strong nuclear force** between nucleons holds it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🤝",
+              "lead": "Acts between nucleons:",
+              "text": "proton–proton, proton–neutron and neutron–neutron alike."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Attractive",
+              "text": "from about 0.5 fm out to about **3 fm**."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Repulsive below about 0.5 fm,",
+              "text": "which stops the nucleus collapsing."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Short range:",
+              "text": "beyond a few fm it is almost zero, so each nucleon only feels its near neighbours."
+            }
           ]
         },
         {
@@ -183,25 +625,55 @@
               "label": "Separation of nucleons",
               "min": 0,
               "max": 4,
-              "ticks": [0, 1, 2, 3, 4],
+              "ticks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
               "unit": "fm"
             },
             "y": {
-              "label": "Force (attractive above the zero line)",
+              "label": "Force (attractive above zero)",
               "zero": 0.5
             },
             "series": [
               {
                 "name": "Strong nuclear force",
                 "points": [
-                  [0.1, 0.1],
-                  [0.3, 0.3],
-                  [0.5, 0.5],
-                  [0.8, 0.85],
-                  [1.2, 0.78],
-                  [2, 0.62],
-                  [3, 0.52],
-                  [4, 0.5]
+                  [
+                    0.1,
+                    0.1
+                  ],
+                  [
+                    0.3,
+                    0.3
+                  ],
+                  [
+                    0.5,
+                    0.5
+                  ],
+                  [
+                    0.8,
+                    0.85
+                  ],
+                  [
+                    1.2,
+                    0.78
+                  ],
+                  [
+                    2,
+                    0.62
+                  ],
+                  [
+                    3,
+                    0.52
+                  ],
+                  [
+                    4,
+                    0.5
+                  ]
                 ]
               }
             ],
@@ -218,20 +690,57 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "The other forces in a nucleus"
+        },
+        {
+          "type": "rows",
           "items": [
-            "The strong force is attractive up to about 3 fm and repulsive below about 0.5 fm.",
-            "It acts over a very short range and holds the nucleus together."
+            {
+              "emoji": "⚡",
+              "lead": "Electrostatic repulsion",
+              "text": "acts only between **protons**. It is long range, so every proton repels every other proton in the nucleus."
+            },
+            {
+              "emoji": "🌍",
+              "lead": "Gravity",
+              "text": "attracts every nucleon, but it is far too weak to matter here."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Bigger nuclei need extra neutrons.",
+              "text": "Neutrons add strong-force attraction with no extra repulsion, so heavy stable nuclei have more neutrons than protons."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Never say the strong force is always attractive. One mark scheme takes a mark off for that; give the repulsion below about 0.5 fm."
+        },
+        {
+          "type": "quick-check",
+          "q": "Two nucleons are 1.5 fm apart. What does the strong force between them do?",
+          "options": [
+            "Pulls them together",
+            "Pushes them apart",
+            "Nothing at all"
+          ],
+          "answer": 0,
+          "right": "Right. Between about 0.5 fm and 3 fm it is attractive.",
+          "wrong": "Not quite. Find 1.5 fm on the graph."
         }
       ]
     },
     {
-      "heading": "Nuclear radius and density",
+      "heading": "How big a nucleus is",
+      "stop": {
+        "emoji": "📐",
+        "word": "Radius and density"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Scattering experiments show that nuclear radius depends on the nucleon number in a simple way."
+          "text": "Experiments show that a nucleus with more nucleons is bigger, but only slowly: radius grows with the cube root of A."
         },
         {
           "type": "equation",
@@ -240,7 +749,7 @@
           "arrows": [
             {
               "point": "R",
-              "label": "Radius of the nucleus (m or fm)"
+              "label": "Radius of nucleus (m)"
             },
             {
               "point": "r₀",
@@ -248,55 +757,29 @@
             },
             {
               "point": "A",
-              "label": "Nucleon number"
+              "label": "Nucleon number",
+              "in": "A^⅓"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Nuclear volume is proportional to R³, so volume is proportional to A.",
-            "Mass is proportional to A as well, so the mass per unit volume is the same for every nucleus.",
-            "This is evidence that nuclear material has a **constant density**."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Density of a nucleus",
-          "formula": "ρ = m / V = (A × 1.66 × 10⁻²⁷) / (4⁄3 π R³)",
-          "arrows": [
-            {
-              "point": "ρ",
-              "label": "Density (kg/m³)"
-            },
-            {
-              "point": "m",
-              "label": "Mass: about A atomic mass units (kg)"
-            },
-            {
-              "point": "V",
-              "label": "Volume of the nucleus (m³)"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Nuclear density is about 2 × 10¹⁷ kg/m³.",
-            "Atomic density is about 10³ kg/m³, around 10¹⁴ times smaller.",
-            "An atom is mostly empty space, so its mean density is low. The nucleus is not."
+            "Find the radius of a nucleus with **A = 64**.",
+            "64^⅓ = 4",
+            "R = 1.2 × 4 = **4.8 fm**, or 4.8 × 10⁻¹⁵ m"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation. Find the radius of a nucleus from its nucleon number.",
+            "alt": "Calculate the radius of a nucleus from its nucleon number.",
             "question": "Use R = r₀A^⅓ with r₀ = 1.2 fm to find the radius of a nucleus with nucleon number {A}. Give your answer in fm.",
             "variables": [
               {
                 "id": "A",
-                "min": 8,
+                "min": 4,
                 "max": 238,
                 "step": 1
               }
@@ -304,152 +787,397 @@
             "answer": {
               "formula": "1.2 * A^(1/3)",
               "unit": "fm",
-              "decimals": 1
+              "decimals": 2,
+              "tolerance_percent": 1
             },
-            "working": ["R = 1.2 × A^⅓", "R = 1.2 × {A}^⅓", "R = {answer} fm"]
+            "working": [
+              "R = 1.2 × A^⅓",
+              "R = 1.2 × {A}^⅓",
+              "R = {answer} fm"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Why every nucleus has the same density"
+        },
+        {
+          "type": "steps",
           "items": [
-            "R = r₀A^⅓, so volume is proportional to A.",
-            "Constant density: every nucleus has about 2 × 10¹⁷ kg/m³.",
-            "The nucleus is about 10⁴ to 10⁵ times narrower than the atom."
+            {
+              "lead": "Mass",
+              "text": "Each nucleon has about the same mass, so the mass of a nucleus ∝ A."
+            },
+            {
+              "lead": "Volume",
+              "text": "V = 4⁄3πR³, and R³ = r₀³A, so V ∝ A."
+            },
+            {
+              "lead": "Density",
+              "text": "ρ = m ÷ V, and both are ∝ A, so A cancels.",
+              "why": "This cancelling is what shows the density is constant."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find the density of the nucleus with **A = 64** and R = 4.8 × 10⁻¹⁵ m.",
+            "m = 64 × 1.66 × 10⁻²⁷ = 1.0624 × 10⁻²⁵ kg",
+            "V = 4⁄3 × π × (4.8 × 10⁻¹⁵)³ = 4.632 × 10⁻⁴³ m³",
+            "ρ = 1.0624 × 10⁻²⁵ ÷ (4.632 × 10⁻⁴³) = **2.3 × 10¹⁷ kg m⁻³**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Atom versus nucleus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Treat an atom as a sphere too. Its mass is nearly all in the nucleus, but its volume is set by the electrons, far out."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An aluminium atom, A = **27**, has radius **1.4 × 10⁻¹⁰ m**. Find its mean density and how many times wider it is than its nucleus.",
+            "m = 27 × 1.66 × 10⁻²⁷ = 4.482 × 10⁻²⁶ kg",
+            "V = 4⁄3 × π × (1.4 × 10⁻¹⁰)³ = 1.149 × 10⁻²⁹ m³",
+            "ρ = 4.482 × 10⁻²⁶ ÷ (1.149 × 10⁻²⁹) = **3.9 × 10³ kg m⁻³**",
+            "Nucleus: R = 1.2 × 27^⅓ = 1.2 × 3 = 3.6 fm",
+            "Ratio = 1.4 × 10⁻¹⁰ ÷ (3.6 × 10⁻¹⁵) = **3.9 × 10⁴**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🪨",
+              "lead": "Atoms:",
+              "text": "about 10³ to 10⁴ kg m⁻³, like the solids around you."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Nuclei:",
+              "text": "about 10¹⁷ kg m⁻³, around 10¹⁴ times denser, because the mass is packed into a tiny volume."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Doubling A doubles R",
+              "right": "R grows with A^⅓: doubling A makes R about 1.26 times bigger"
+            },
+            {
+              "wrong": "Using the diameter in 4⁄3πR³",
+              "right": "R is the radius"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A nucleus has 8 times as many nucleons as another. How do their radii compare?",
+          "options": [
+            "8 times bigger",
+            "2 times bigger",
+            "The same"
+          ],
+          "answer": 1,
+          "right": "Right. 8^⅓ = 2.",
+          "wrong": "Not quite. Take the cube root of 8."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State two conclusions from the alpha-particle scattering experiment and the observation that supports each.",
-      "a": "Most alpha particles pass straight through, so an atom is mostly empty space. A few are deflected by more than 90°, so the positive charge and most of the mass are concentrated in a small, dense nucleus.",
-      "marks": 4
+      "q": "An electron has about 1/7000 of the mass of an alpha particle. Explain why the electrons in the foil could not have turned any alpha particles back.",
+      "a": "A very light particle can only nudge a much heavier one, so the alpha particle carries on almost undeflected. Turning it back needs a target much more massive than the alpha particle, which is the nucleus.",
+      "marks": 2,
+      "points": [
+        "Electrons are far **too light** to reverse a heavy alpha particle",
+        "Only a centre **much more massive** than the alpha, the nucleus, can turn it back"
+      ]
     },
     {
-      "q": "An isotope of uranium is written ²³⁵₉₂U. State its proton number, nucleon number and number of neutrons, and explain how it differs from ²³⁸₉₂U.",
-      "a": "Proton number 92, nucleon number 235, so 143 neutrons. It has the same number of protons but 3 fewer neutrons than ²³⁸₉₂U, so it is an isotope of the same element.",
-      "marks": 4
+      "q": "Calculate the specific charge of a ²³₁₁Na nucleus. Take the mass of a nucleon as 1.66 × 10⁻²⁷ kg.",
+      "a": "Q = 11 × 1.60 × 10⁻¹⁹ = 1.76 × 10⁻¹⁸ C. m = 23 × 1.66 × 10⁻²⁷ = 3.818 × 10⁻²⁶ kg. Q ÷ m = 4.61 × 10⁷ C kg⁻¹.",
+      "marks": 2,
+      "points": [
+        "Q = 1.76 × 10⁻¹⁸ C and m = 3.818 × 10⁻²⁶ kg",
+        "Q ÷ m = **4.61 × 10⁷ C kg⁻¹**"
+      ]
     },
     {
-      "q": "Show that the radius of a nucleus is proportional to the cube root of its nucleon number, and say what this tells you about its density.",
-      "a": "Volume is proportional to R³ and, with a fixed mass per nucleon, the mass is proportional to A, so R³ is proportional to A and R is proportional to A^⅓. Mass divided by volume is then constant, so all nuclei have the same density.",
-      "marks": 3
+      "q": "Two nucleons are first 2 fm apart and then 0.3 fm apart. State whether the strong force between them is attractive or repulsive at each separation, and why the second matters for a nucleus.",
+      "a": "At 2 fm it is attractive. At 0.3 fm it is repulsive, which stops the nucleons getting closer, so the nucleus does not collapse.",
+      "marks": 3,
+      "points": [
+        "2 fm: **attractive**",
+        "0.3 fm: **repulsive**",
+        "The repulsion stops the nucleus collapsing"
+      ]
+    },
+    {
+      "q": "An alpha particle of kinetic energy 5.0 MeV is fired straight at a tin nucleus (Z = 50). Calculate the distance of closest approach. 1 ÷ (4πε₀) = 8.99 × 10⁹ N m² C⁻².",
+      "a": "Eₖ = 5.0 × 10⁶ × 1.60 × 10⁻¹⁹ = 8.0 × 10⁻¹³ J. r = 8.99 × 10⁹ × (50 × 1.60 × 10⁻¹⁹) × (2 × 1.60 × 10⁻¹⁹) ÷ (8.0 × 10⁻¹³) = 2.9 × 10⁻¹⁴ m.",
+      "marks": 3,
+      "points": [
+        "Eₖ = 8.0 × 10⁻¹³ J",
+        "Eₖ = Qq ÷ (4πε₀r) with Q = 50e and q = 2e",
+        "r = **2.9 × 10⁻¹⁴ m**"
+      ]
+    },
+    {
+      "q": "A nucleus has nucleon number 125. Using r₀ = 1.2 fm and a nucleon mass of 1.66 × 10⁻²⁷ kg, find its radius and its density.",
+      "a": "R = 1.2 × 125^⅓ = 1.2 × 5 = 6.0 fm. m = 125 × 1.66 × 10⁻²⁷ = 2.075 × 10⁻²⁵ kg. V = 4⁄3 × π × (6.0 × 10⁻¹⁵)³ = 9.05 × 10⁻⁴³ m³. ρ = 2.075 × 10⁻²⁵ ÷ (9.05 × 10⁻⁴³) = 2.3 × 10¹⁷ kg m⁻³.",
+      "marks": 3,
+      "points": [
+        "R = **6.0 fm**",
+        "m = 2.075 × 10⁻²⁵ kg and V = 9.05 × 10⁻⁴³ m³",
+        "ρ = **2.3 × 10¹⁷ kg m⁻³**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.2.1.1", "AQA 3.2.1.2", "AQA 3.8.1.1", "AQA 3.8.1.5"],
+      "spec_codes": [
+        "AQA 3.2.1.1",
+        "AQA 3.2.1.2",
+        "AQA 3.8.1.1",
+        "AQA 3.8.1.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "c47af495-86a5-4f6d-801d-addfb675e9f5",
+        "source": "AQA jun 2023, Paper 2, Q06.5",
+        "question": "The measured radius R of ³⁵₁₇Cl is 4.02 × 10⁻¹⁵ m.\n\n**Calculate an estimate of the constant R₀ and the density of nuclear material.**",
+        "marks": 3,
+        "think": [
+          "R = R₀A^⅓, so divide R by the cube root of 35.",
+          "Mass of the nucleus is A nucleon masses.",
+          "Density is mass ÷ (4⁄3πR³), using the radius you were given."
+        ],
+        "answer_points": [
+          "R₀ = 4.02 × 10⁻¹⁵ ÷ 35^⅓ = **1.23 × 10⁻¹⁵ m**",
+          "Density = 35 × 1.67 × 10⁻²⁷ ÷ (4⁄3 × π × (4.02 × 10⁻¹⁵)³)",
+          "Density = **2.1 × 10¹⁷ kg m⁻³**"
+        ],
+        "tip": "Show the density equation with your numbers in it. The last mark needs evidence of the calculation, not just the answer."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Decay, isotope data and diffraction",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Three more tools"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Charge and mass of the particles can be given in SI units as well as relative units."
+              "text": "Your course also asks you to use isotope data, write decay equations and read an electron-diffraction graph."
             },
             {
-              "type": "table",
-              "columns": ["Particle", "Charge (C)", "Mass (kg)"],
-              "rows": [
-                ["Proton", "+1.60 × 10⁻¹⁹", "1.67 × 10⁻²⁷"],
-                ["Neutron", "0", "1.67 × 10⁻²⁷"],
-                ["Electron", "−1.60 × 10⁻¹⁹", "9.11 × 10⁻³¹"]
-              ]
+              "type": "subheading",
+              "text": "Isotopic data"
             },
             {
-              "type": "equation",
-              "label": "Specific charge",
-              "formula": "specific charge = Q / m",
-              "arrows": [
-                {
-                  "point": "Q",
-                  "label": "Charge of particle, nucleus or ion (C)"
-                },
-                {
-                  "point": "m",
-                  "label": "Its mass (kg)"
-                }
-              ]
-            },
-            {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "Specific charge is charge per unit mass, in C/kg.",
-                "The proton has a specific charge of about 9.6 × 10⁷ C/kg. The electron's is about 1.76 × 10¹¹ C/kg.",
-                "For a nucleus or an ion, use its total charge and its total mass.",
-                "Isotopic data can be used, for example to find the mean relative mass of an element from the abundances of its isotopes."
+                "Copper is **69%** copper-63 and **31%** copper-65. Find its mean relative atomic mass.",
+                "0.69 × 63 + 0.31 × 65 = 43.47 + 20.15 = **63.62**"
               ]
             },
             {
               "type": "subheading",
-              "text": "Stability and decay"
+              "text": "Alpha and beta decay"
             },
             {
               "type": "list",
               "items": [
-                "Nuclei with too many nucleons or an unbalanced mix of protons and neutrons are unstable.",
-                "An unstable nucleus decays by alpha or beta emission.",
-                "In alpha decay the nucleus loses ⁴₂α, so A falls by 4 and Z by 2.",
-                "In β⁻ decay a neutron changes to a proton. An electron and an antineutrino are emitted.",
-                "The neutrino was suggested to explain how energy is conserved in beta decay."
+                "An unstable nucleus has too many nucleons, or the wrong mix of protons and neutrons.",
+                "Alpha decay: the nucleus loses ⁴₂α, so A falls by 4 and Z by 2. For example ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂α.",
+                "β⁻ decay: a neutron becomes a proton, giving out an electron and an antineutrino. A stays the same and Z rises by 1. For example ⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁β + ν̄ₑ.",
+                "Beta electrons come out with a **range of energies**, not one value. Energy seemed to go missing.",
+                "The **neutrino** was proposed to carry the missing energy, so energy is conserved."
               ]
             },
             {
               "type": "subheading",
-              "text": "Estimating nuclear radius"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Closest approach: an alpha particle fired straight at a nucleus stops where all its kinetic energy has become electric potential energy.",
-                "Equating the two gives the closest distance, which is an upper limit for the nuclear radius.",
-                "A 5 MeV alpha particle approaching gold gets to about 4.5 × 10⁻¹⁴ m.",
-                "Electron diffraction gives a better value: a beam of high-energy electrons diffracts from the nucleus and gives a graph of intensity against angle with a first minimum.",
-                "The first minimum is at a larger angle for a smaller nucleus, so its position gives the radius."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Closest approach",
-              "formula": "½mv² = Qq / (4πε₀r), so r = Qq / (4πε₀ × ½mv²)",
-              "arrows": [
-                {
-                  "point": "½mv²",
-                  "in": "½mv² =",
-                  "label": "Alpha particle's initial kinetic energy (J)"
-                },
-                {
-                  "point": "Q",
-                  "in": "Qq / (4πε₀r)",
-                  "label": "Charge of the nucleus (C)"
-                },
-                {
-                  "point": "q",
-                  "in": "Qq / (4πε₀r)",
-                  "label": "Charge of the alpha particle (C)"
-                },
-                {
-                  "point": "r",
-                  "in": "so r",
-                  "label": "Distance of closest approach (m)"
-                }
-              ],
-              "where": ["ε₀ = permittivity of free space"]
+              "text": "Radius from electron diffraction"
             },
             {
               "type": "paragraph",
-              "text": "Electrons must have a de Broglie wavelength about as small as the nucleus for the diffraction to show its size."
+              "text": "High-energy electrons have a de Broglie wavelength about the size of a nucleus, so a nucleus diffracts them. Electrons feel only the electric force, not the strong force, so they probe the nucleus cleanly."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "Intensity of diffracted electrons against angle. The intensity is highest at 0 degrees, falls to a first minimum, which is not zero, at about 38 degrees, rises slightly, then falls again.",
+                "x": {
+                  "label": "Diffraction angle",
+                  "min": 0,
+                  "max": 70,
+                  "ticks": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40,
+                    50,
+                    60,
+                    70
+                  ],
+                  "unit": "°"
+                },
+                "y": {
+                  "label": "Relative intensity"
+                },
+                "series": [
+                  {
+                    "name": "Electrons scattered by a nucleus",
+                    "points": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        10,
+                        0.72
+                      ],
+                      [
+                        20,
+                        0.36
+                      ],
+                      [
+                        30,
+                        0.13
+                      ],
+                      [
+                        38,
+                        0.06
+                      ],
+                      [
+                        45,
+                        0.1
+                      ],
+                      [
+                        52,
+                        0.09
+                      ],
+                      [
+                        60,
+                        0.05
+                      ],
+                      [
+                        70,
+                        0.03
+                      ]
+                    ]
+                  }
+                ],
+                "markers": [
+                  {
+                    "x": 38,
+                    "label": "First minimum"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "equation",
+              "label": "First minimum",
+              "formula": "sin θ ≈ 0.61λ ÷ R",
+              "arrows": [
+                {
+                  "point": "θ",
+                  "label": "Angle of first minimum"
+                },
+                {
+                  "point": "λ",
+                  "label": "de Broglie wavelength (m)"
+                },
+                {
+                  "point": "R",
+                  "label": "Radius of nucleus (m)"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "The minimum never reaches zero, because the nucleus has no sharp edge.",
+                "A smaller nucleus puts the first minimum at a bigger angle.",
+                "Electron diffraction gives a better value than closest approach, which only sets an upper limit. Your course writes the constant as R₀."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why were neutrinos proposed?",
+              "options": [
+                "To explain why beta electrons have a range of energies",
+                "To hold the nucleus together",
+                "To carry the charge in alpha decay"
+              ],
+              "answer": 0,
+              "right": "Right. Something else had to carry the energy the electron did not.",
+              "wrong": "Not quite. Think about the energy of the beta electrons."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 8.130", "EDEX 8.131"]
+      "spec_codes": [
+        "EDEX 8.130",
+        "EDEX 8.131"
+      ],
+      "worked_example": {
+        "exemplar_id": "7c157dba-5936-4705-a6ed-79027427a77e",
+        "source": "EDEXCEL nov 2021, Paper 1, Q15(c)",
+        "question": "Rutherford carried out large-angle alpha particle scattering experiments using gold (¹⁹⁷₇₉Au) foil. The vast majority of the alpha particles went straight through the foil whilst a few were deflected straight back.\n\nRutherford also carried out the experiment with aluminium (²⁷₁₃Al) foil. The aluminium foil had the same thickness as the gold foil and the alpha particles had the same initial kinetic energy.\n\nObservation 1: the fraction of alpha particles scattered at any particular angle for aluminium foil was always much less than for gold foil.\n\nObservation 2: the alpha particles scattered from aluminium foil had less kinetic energy than the alpha particles scattered from gold foil.\n\n**Explain how these observations can be used to deduce how an aluminium nucleus compares to a gold nucleus.**",
+        "marks": 4,
+        "think": [
+          "Less scattering means a weaker push at each distance.",
+          "A weaker push comes from a smaller charge.",
+          "If the alpha particle loses energy, something else gained it: the nucleus recoiled.",
+          "A nucleus recoils more when it is lighter."
+        ],
+        "answer_points": [
+          "Less scattering at each angle, so the repulsive force is smaller",
+          "So an aluminium nucleus has **less charge** than a gold nucleus",
+          "Scattered alphas have less Eₖ, so the aluminium nucleus **recoils** and gains kinetic energy",
+          "So an aluminium nucleus has **less mass** than a gold nucleus"
+        ],
+        "tip": "Each observation is worth two marks: say what it shows about the force or the energy, then what that says about the nucleus."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 11.1.1", "CAIE 11.1.2", "CAIE 11.1.3", "CAIE 11.1.4", "CAIE 11.1.5"]
+      "spec_codes": [
+        "CAIE 11.1.1",
+        "CAIE 11.1.2",
+        "CAIE 11.1.3",
+        "CAIE 11.1.4",
+        "CAIE 11.1.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "22e99914-246c-439b-9fc5-eb6f4bdaf467",
+        "source": "CAMBRIDGE jun 2025, Paper 22, Q7(b)(i)",
+        "question": "A nucleus X has 14 nucleons and p protons. The ratio of charge to mass for nucleus X is 4.1 × 10⁷ C kg⁻¹.\n\n**Determine p.**",
+        "marks": 3,
+        "think": [
+          "The charge is p × e.",
+          "The mass is 14 atomic mass units, 14u.",
+          "Set pe ÷ 14u equal to the ratio and solve for p."
+        ],
+        "answer_points": [
+          "pe ÷ 14u = 4.1 × 10⁷",
+          "p = 4.1 × 10⁷ × 14 × 1.66 × 10⁻²⁷ ÷ (1.60 × 10⁻¹⁹)",
+          "p = **6**"
+        ],
+        "tip": "A number of protons must be a whole number, so give 6, not 5.96."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -460,13 +1188,31 @@
         "OCR 6.4.1e",
         "OCR 6.4.1f",
         "OCR 6.4.1g"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "ad21e1a3-8019-41c1-bc11-b3be0e625219",
+        "source": "OCR jun 2022, Paper 2, Q20(a)",
+        "question": "Deuterium is an isotope of hydrogen. A nucleus of deuterium has a proton and a neutron.\n\n**Describe the nature and range of the two forces acting between these two hadrons.**",
+        "marks": 4,
+        "think": [
+          "The neutron has no charge, so there is no electrostatic force.",
+          "That leaves the strong nuclear force and gravity.",
+          "For each, say attractive or repulsive, and its range."
+        ],
+        "answer_points": [
+          "**Strong nuclear force**",
+          "Short range: attractive to about 3 fm, repulsive below about 0.5 fm",
+          "**Gravitational force**",
+          "Attractive, infinite range, and negligible"
+        ],
+        "tip": "Only the first two forces you name are marked. Saying the strong force is always attractive loses a mark."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "cbe7c68a-c38a-4d88-aab4-f27f37b24089",
       "7fcb9281-3a6d-4136-8e77-40458c748e3b",
@@ -487,8 +1233,13 @@
       "654edc29-c49c-40aa-8d26-6047bb872969",
       "fb17eb84-d27c-416c-82f7-d8d778dea1e1"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c47af495-86a5-4f6d-801d-addfb675e9f5",
+      "7c157dba-5936-4705-a6ed-79027427a77e",
+      "22e99914-246c-439b-9fc5-eb6f4bdaf467",
+      "ad21e1a3-8019-41c1-bc11-b3be0e625219"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

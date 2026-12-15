@@ -3,94 +3,250 @@
   "concept_id": "aphys-056",
   "subject": "physics",
   "title": "Kinetic theory of gases",
-  "key_idea": "Pressure comes from molecules changing momentum at the walls, giving pV = ⅓Nm⟨c²⟩. Comparing this with pV = NkT shows that the mean kinetic energy of a molecule is (3/2)kT, which depends only on temperature.",
+  "key_idea": "Gas pressure comes from molecules changing momentum at the walls, giving pV = ⅓Nm⟨c²⟩. Comparing it with pV = NkT shows that a molecule's mean kinetic energy is (3/2)kT, set by temperature alone.",
   "sections": [
     {
-      "heading": "The kinetic theory model",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Kinetic theory explains the behaviour of a gas by the motion of its molecules. This section covers the assumptions and how they give pressure."
+          "text": "The gas laws say what a gas does. **Kinetic theory** explains why, using molecules in motion and Newton's laws. It ends by showing what temperature really measures."
         },
         {
-          "type": "subheading",
-          "text": "Assumptions"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A gas contains a very large number of molecules in rapid, random motion.",
-            "The molecules occupy a negligible volume compared with the volume of the gas.",
-            "All collisions, with each other and with the walls, are perfectly elastic.",
-            "The time of a collision is negligible compared with the time between collisions.",
-            "There are no forces between molecules except during collisions."
+          "type": "analogy",
+          "text": "Think of hail drumming on a tin roof. Each stone gives one tiny knock, but thousands a second feel like a steady push.",
+          "map": [
+            {
+              "emoji": "🧊",
+              "lead": "Each hailstone",
+              "text": "is a **molecule**."
+            },
+            {
+              "emoji": "🏠",
+              "lead": "The roof",
+              "text": "is the **container wall**."
+            },
+            {
+              "emoji": "🥁",
+              "lead": "Each knock",
+              "text": "is a **change in momentum** at the wall."
+            },
+            {
+              "emoji": "🌧️",
+              "lead": "The steady drumming",
+              "text": "is the **pressure**."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "How molecules cause pressure"
+          "text": "Key words"
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "A molecule hitting a wall bounces back, so its **momentum changes**.",
-            "By Newton's second law, the force on the molecule equals its rate of change of momentum. By Newton's third law, the wall feels an equal and opposite force.",
-            "Very many collisions each second give a steady force on the wall.",
-            "Pressure is this force divided by the area of the wall."
+            {
+              "term": "Elastic collision",
+              "meaning": "A collision in which no kinetic energy is lost."
+            },
+            {
+              "term": "Mean-square speed, ⟨c²⟩",
+              "meaning": "Square every molecule's speed, then take the mean."
+            },
+            {
+              "term": "Root-mean-square speed, c_rms",
+              "meaning": "The square root of the mean-square speed: c_rms = √⟨c²⟩."
+            }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Brownian motion is evidence for this model. Visible specks in smoke or pollen grains in water move randomly because unseen molecules hit them unevenly."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Molecules are point-like, elastic and do not attract each other between collisions.",
-            "Pressure comes from the change in momentum of molecules hitting the wall."
-          ]
+          "type": "quick-check",
+          "q": "In the model, a molecule bounces off a wall. What happens to its kinetic energy?",
+          "options": [
+            "It stays the same",
+            "It falls a little",
+            "It becomes zero"
+          ],
+          "answer": 0,
+          "right": "Right. Collisions are elastic, so it bounces back at the same speed.",
+          "wrong": "Not quite. Look again at what an elastic collision means."
         }
       ]
     },
     {
-      "heading": "The pressure equation",
+      "heading": "The model's assumptions",
+      "stop": {
+        "emoji": "📋",
+        "word": "The rules"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Applying Newton's laws to the molecules in a box gives a link between pressure, volume and the speed of the molecules."
+          "text": "This stop lists what kinetic theory assumes about an ideal gas."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔢",
+              "lead": "Very many molecules,",
+              "text": "identical, in rapid, continuous, **random** motion."
+            },
+            {
+              "emoji": "🔬",
+              "lead": "Negligible volume:",
+              "text": "the molecules take up almost none of the container."
+            },
+            {
+              "emoji": "🎱",
+              "lead": "Perfectly elastic collisions,",
+              "text": "with each other and with the walls."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Instant collisions:",
+              "text": "a collision lasts a negligible time compared with the time between collisions."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "No forces between molecules",
+              "text": "except during collisions."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Molecules never collide with each other",
+              "right": "They do; those collisions are elastic"
+            },
+            {
+              "wrong": "Molecules have no mass",
+              "right": "They have mass; their volume is negligible"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas is squeezed to a very high pressure. Which assumption is the first to fail?",
+          "options": [
+            "The motion is random",
+            "The molecules' volume is negligible",
+            "Collisions are elastic"
+          ],
+          "answer": 1,
+          "right": "Right. Packed tightly, the molecules fill a real share of the container.",
+          "wrong": "Not quite. Think about how much space the molecules themselves take up when squeezed."
+        }
+      ]
+    },
+    {
+      "heading": "Pressure from molecules",
+      "stop": {
+        "emoji": "💥",
+        "word": "Bounce, push, pressure"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains pressure with Newton's laws, then derives the kinetic theory equation."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A molecule hits a wall and its momentum changes. The wall exerts a force on the molecule, so the molecule exerts an equal and opposite force on the wall. Many such forces spread over the wall's area give the pressure.",
+            "stops": [
+              {
+                "emoji": "🎯",
+                "label": "Molecule hits wall",
+                "word": "Collision"
+              },
+              {
+                "emoji": "🔄",
+                "label": "Momentum reverses",
+                "word": "Change of 2mu"
+              },
+              {
+                "emoji": "🤜",
+                "label": "Wall pushes molecule",
+                "word": "Newton's second law"
+              },
+              {
+                "emoji": "🤛",
+                "label": "Molecule pushes wall",
+                "word": "Newton's third law"
+              },
+              {
+                "emoji": "🧱",
+                "label": "Many hits over the area",
+                "word": "p = F ÷ A"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Hotter gas:",
+              "text": "molecules move faster, so each hit changes momentum more and the hits come more often. The force and the pressure rise."
+            },
+            {
+              "emoji": "🗜️",
+              "lead": "Smaller volume, same temperature:",
+              "text": "the speed is unchanged, but the molecules reach the walls more often. The rate of change of momentum rises, so the pressure rises."
+            },
+            {
+              "emoji": "➕",
+              "lead": "More molecules:",
+              "text": "more hits each second on the same area, so a higher pressure."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Deriving pV = ⅓Nm⟨c²⟩"
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "One molecule",
-              "text": "A molecule of mass m moves at speed cₓ along a box of length L. Each wall collision changes its momentum by 2mcₓ."
+              "text": "A molecule of mass m moves at speed u along a cube of side L. It hits a wall and rebounds at −u: its momentum changes by 2mu."
             },
             {
               "lead": "Time between hits",
-              "text": "It hits the same wall every 2L / cₓ, so it hits cₓ / 2L times each second."
+              "text": "It crosses the box and back, 2L, between hits on that wall, so it hits it every 2L ÷ u."
             },
             {
               "lead": "Force from one molecule",
-              "text": "Force = change in momentum per second = 2mcₓ × cₓ / 2L = mcₓ² / L."
+              "text": "F = change in momentum ÷ time = 2mu ÷ (2L ÷ u) = mu² ÷ L."
             },
             {
-              "lead": "Force from N molecules",
-              "text": "F = Nm⟨cₓ²⟩ / L, where ⟨cₓ²⟩ is the mean of cₓ² for all the molecules."
+              "lead": "All N molecules",
+              "text": "Add them up: F = Nm⟨u²⟩ ÷ L, where ⟨u²⟩ is the mean of u² along this direction."
             },
             {
               "lead": "Pressure",
-              "text": "p = F / L² = Nm⟨cₓ²⟩ / L³ = Nm⟨cₓ²⟩ / V."
+              "text": "The wall's area is L², so p = Nm⟨u²⟩ ÷ L³ = Nm⟨u²⟩ ÷ V."
             },
             {
               "lead": "Three dimensions",
-              "text": "Molecules move randomly in all directions, so ⟨c²⟩ = ⟨cₓ²⟩ + ⟨cᵧ²⟩ + ⟨c_z²⟩ = 3⟨cₓ²⟩, and ⟨cₓ²⟩ = ⅓⟨c²⟩."
+              "text": "c² = u² + v² + w², and random motion favours no direction, so ⟨u²⟩ = ⅓⟨c²⟩.",
+              "why": "This turns the one-direction result into pV = ⅓Nm⟨c²⟩."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Pressure of an ideal gas",
+          "label": "Kinetic theory equation",
           "formula": "pV = ⅓Nm⟨c²⟩",
           "arrows": [
             {
@@ -110,43 +266,59 @@
               "label": "Mean-square speed (m² s⁻²)"
             }
           ],
-          "where": ["V is the volume (m³)"]
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Mean-square speed, ⟨c²⟩",
-              "meaning": "The mean of the squares of the speeds of the molecules."
-            },
-            {
-              "term": "Root-mean-square speed, c_rms",
-              "meaning": "The square root of the mean-square speed: c_rms = √⟨c²⟩."
-            }
+          "where": [
+            "V is the volume (m³). Nm ÷ V is the density ρ, so p = ⅓ρ⟨c²⟩."
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "pV = ⅓Nm⟨c²⟩ follows from momentum change in one dimension, extended to three.",
-            "The rms speed is the square root of the mean-square speed."
+            "Three molecules move at **300, 400 and 500 m s⁻¹**. Find the mean speed and the rms speed.",
+            "Mean speed = (300 + 400 + 500) ÷ 3 = 400 m s⁻¹",
+            "⟨c²⟩ = (90 000 + 160 000 + 250 000) ÷ 3 = 166 667 m² s⁻²",
+            "c_rms = √166 667 = **408 m s⁻¹**, a little more than the mean speed"
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Helium in a party balloon is at **1.0 × 10⁵ Pa** and has a density of 0.16 kg m⁻³. Find the rms speed of its atoms.",
+            "p = ⅓ρ⟨c²⟩, so ⟨c²⟩ = 3p ÷ ρ",
+            "⟨c²⟩ = 3 × 1.0 × 10⁵ ÷ 0.16 = 1.875 × 10⁶ m² s⁻²",
+            "c_rms = √(1.875 × 10⁶) = **1370 m s⁻¹**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the derivation, why is ⟨u²⟩ equal to ⅓⟨c²⟩?",
+          "options": [
+            "The box has three walls",
+            "Random motion favours no direction",
+            "Only a third of molecules hit the wall"
+          ],
+          "answer": 1,
+          "right": "Right. On average the three directions share ⟨c²⟩ equally.",
+          "wrong": "Not quite. c² = u² + v² + w². What does random motion say about the three parts?"
         }
       ]
     },
     {
-      "heading": "Molecular kinetic energy and temperature",
+      "heading": "Kinetic energy and temperature",
+      "stop": {
+        "emoji": "🌡️",
+        "word": "What T measures"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Comparing the kinetic theory equation with the equation of state links molecular energy directly to temperature."
+          "text": "This stop compares the kinetic theory equation with the ideal gas equation."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Start with two equations",
-              "text": "pV = ⅓Nm⟨c²⟩ and pV = NkT."
+              "lead": "Two equations",
+              "text": "pV = ⅓Nm⟨c²⟩ from theory, and pV = NkT from experiment."
             },
             {
               "lead": "Equate them",
@@ -160,38 +332,55 @@
         },
         {
           "type": "equation",
-          "label": "Mean translational kinetic energy of a molecule",
+          "label": "Mean kinetic energy of a molecule",
           "formula": "½m⟨c²⟩ = (3/2)kT",
           "arrows": [
             {
               "point": "½m⟨c²⟩",
-              "label": "Mean kinetic energy of one molecule (J)"
+              "label": "Mean kinetic energy (J)"
             },
             {
               "point": "k",
-              "label": "Boltzmann constant, 1.38 × 10⁻²³ J K⁻¹"
+              "label": "Boltzmann constant (J K⁻¹)"
             },
             {
               "point": "T",
-              "label": "Thermodynamic temperature (K)"
+              "label": "Temperature (K)"
+            }
+          ],
+          "where": [
+            "k = 1.38 × 10⁻²³ J K⁻¹. With k = R ÷ N_A, it is also 3RT ÷ 2N_A."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎯",
+              "lead": "Temperature alone:",
+              "text": "the mean kinetic energy of a molecule is proportional to T, whatever the gas."
+            },
+            {
+              "emoji": "🏎️",
+              "lead": "Lighter is faster:",
+              "text": "c_rms = √(3kT ÷ m), so at one temperature light molecules move faster."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The mean kinetic energy of a molecule is proportional to the thermodynamic temperature.",
-            "Using k = R / N_A, the same result is ½m⟨c²⟩ = 3RT / (2N_A).",
-            "In an ideal gas there are no forces between molecules, so there is no potential energy.",
-            "The **internal energy** of an ideal gas is therefore the total kinetic energy of its molecules. For a monatomic gas this is (3/2)NkT or (3/2)nRT.",
-            "At the same temperature, molecules of lower mass have a higher rms speed."
+            "Find the mean kinetic energy and c_rms of oxygen molecules at **200 K**. Molar mass of O₂ = 0.032 kg mol⁻¹.",
+            "Mean kinetic energy = 1.5 × 1.38 × 10⁻²³ × 200 = 4.14 × 10⁻²¹ J",
+            "m = 0.032 ÷ (6.02 × 10²³) = 5.32 × 10⁻²⁶ kg",
+            "c_rms = √(3 × 1.38 × 10⁻²³ × 200 ÷ 5.32 × 10⁻²⁶) = **395 m s⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider that changes temperature and gas to show the mean kinetic energy of a molecule and the root-mean-square speed.",
+            "alt": "A slider that sets the temperature and the gas, and shows the mean kinetic energy of a molecule (using k = 1.38 × 10⁻²³ J K⁻¹) and the rms speed (using R = 8.31 J mol⁻¹ K⁻¹).",
             "inputs": [
               {
                 "id": "T",
@@ -204,18 +393,18 @@
               },
               {
                 "id": "M",
-                "label": "Gas (molar mass in kg/mol)",
+                "label": "Gas (molar mass in kg mol⁻¹)",
                 "choices": [
                   {
-                    "label": "Helium",
+                    "label": "Helium, 0.004",
                     "value": 0.004
                   },
                   {
-                    "label": "Nitrogen",
+                    "label": "Nitrogen, 0.028",
                     "value": 0.028
                   },
                   {
-                    "label": "Oxygen",
+                    "label": "Oxygen, 0.032",
                     "value": 0.032
                   }
                 ]
@@ -223,14 +412,14 @@
             ],
             "outputs": [
               {
-                "label": "Mean translational kinetic energy",
+                "label": "Mean kinetic energy of a molecule",
                 "unit": "× 10⁻²¹ J",
                 "formula": "1.5 * 1.38 * T / 100",
                 "decimals": 2
               },
               {
                 "label": "rms speed",
-                "unit": "m/s",
+                "unit": "m s⁻¹",
                 "formula": "sqrt(3 * 8.31 * T / M)",
                 "decimals": 0
               }
@@ -238,60 +427,332 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice question. Find the rms speed of a gas from its molar mass and temperature.",
+            "question": "A gas has molar mass {M} g mol⁻¹ and is at {T} K. Calculate the rms speed of its molecules. R = 8.31 J mol⁻¹ K⁻¹.",
+            "variables": [
+              {
+                "id": "M",
+                "min": 4,
+                "max": 44,
+                "step": 4
+              },
+              {
+                "id": "T",
+                "min": 165,
+                "max": 735,
+                "step": 30
+              }
+            ],
+            "answer": {
+              "formula": "sqrt(3 * 8.31 * T / (M / 1000))",
+              "unit": "m s⁻¹",
+              "decimals": 0,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "c_rms = √(3RT ÷ M), with M in kg mol⁻¹",
+              "c_rms = √(3 × 8.31 × {T} ÷ ({M} × 10⁻³))",
+              "c_rms = {answer} m s⁻¹"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "½m⟨c²⟩ = (3/2)kT: mean kinetic energy depends only on temperature.",
-            "The internal energy of an ideal gas is the kinetic energy of its molecules."
+            {
+              "wrong": "Using °C in (3/2)kT",
+              "right": "T is always in kelvin"
+            },
+            {
+              "wrong": "Using molar mass as the mass of a molecule",
+              "right": "m = M ÷ N_A, in kg"
+            },
+            {
+              "wrong": "Forgetting the square root",
+              "right": "⟨c²⟩ is a mean-square speed; c_rms is its root"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas is heated from 250 K to 1000 K. What happens to c_rms?",
+          "options": [
+            "It doubles",
+            "It quadruples",
+            "It rises by 750 m s⁻¹"
+          ],
+          "answer": 0,
+          "right": "Right. T is four times bigger, and c_rms ∝ √T.",
+          "wrong": "Not quite. Mean kinetic energy ∝ T. How does speed depend on kinetic energy?"
+        }
+      ]
+    },
+    {
+      "heading": "Internal energy of an ideal gas",
+      "stop": {
+        "emoji": "⚡",
+        "word": "All kinetic"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop works out the total energy stored in an ideal gas."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🚫",
+              "lead": "No potential energy:",
+              "text": "there are no forces between the molecules, so they store no potential energy."
+            },
+            {
+              "emoji": "🏃",
+              "lead": "So internal energy is all kinetic:",
+              "text": "the number of molecules times the mean kinetic energy of each."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Temperature alone:",
+              "text": "for a fixed amount of ideal gas, U depends only on T."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Internal energy of an ideal gas",
+          "formula": "U = (3/2)NkT = (3/2)nRT",
+          "arrows": [
+            {
+              "point": "U",
+              "label": "Internal energy (J)"
+            },
+            {
+              "point": "N",
+              "label": "Number of molecules"
+            },
+            {
+              "point": "n",
+              "label": "Amount of gas (mol)"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find the internal energy of **2.5 mol** of argon, an ideal gas, at 320 K.",
+            "U = 1.5 × 2.5 × 8.31 × 320 = 9972 J",
+            "U = **1.0 × 10⁴ J**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A sealed sample of ideal gas is cooled from 600 K to 300 K. What happens to its internal energy?",
+          "options": [
+            "It halves",
+            "It stays the same",
+            "It falls by 300 J"
+          ],
+          "answer": 0,
+          "right": "Right. U ∝ T for a fixed amount of ideal gas.",
+          "wrong": "Not quite. Which equation links U and T?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State three assumptions of the kinetic theory of gases.",
-      "a": "Any three: very many molecules in rapid random motion; molecules have negligible volume compared with the gas; collisions are perfectly elastic; collision time is negligible compared with the time between collisions; no forces between molecules except in collisions.",
-      "marks": 3
+      "q": "State the assumption of kinetic theory that means an ideal gas has no potential energy, and explain why.",
+      "a": "There are no forces between molecules except during collisions. Potential energy comes from these forces, so there is none.",
+      "marks": 2,
+      "points": [
+        "**No forces** between molecules except in collisions",
+        "Potential energy needs forces between molecules, so it is **zero**"
+      ]
     },
     {
-      "q": "Explain how the molecules of a gas exert a pressure on the walls of a container.",
-      "a": "Molecules collide with the wall and rebound, so their momentum changes. The force on the wall equals the rate of change of momentum. Many collisions give a steady force; pressure is force divided by area.",
-      "marks": 3
+      "q": "Neon has a molar mass of 0.020 kg mol⁻¹. Calculate the rms speed of neon atoms at 500 K.",
+      "a": "c_rms = √(3RT ÷ M) = √(3 × 8.31 × 500 ÷ 0.020) = 789 m s⁻¹.",
+      "marks": 2,
+      "points": [
+        "c_rms = √(3RT ÷ M), or m = M ÷ N_A with √(3kT ÷ m)",
+        "c_rms = **789 m s⁻¹** (790 m s⁻¹)"
+      ]
     },
     {
-      "q": "The mean kinetic energy of a nitrogen molecule at 300 K is 6.2 × 10⁻²¹ J. The mass of a molecule is 4.65 × 10⁻²⁶ kg. Calculate the root-mean-square speed.",
-      "a": "⟨c²⟩ = 2 × 6.2 × 10⁻²¹ / 4.65 × 10⁻²⁶ = 2.7 × 10⁵ m² s⁻². c_rms = √(2.7 × 10⁵) = 5.2 × 10² m/s.",
-      "marks": 3
+      "q": "Calculate the temperature at which the mean kinetic energy of a gas molecule is 1.0 × 10⁻²⁰ J.",
+      "a": "T = 2 × 1.0 × 10⁻²⁰ ÷ (3 × 1.38 × 10⁻²³) = 483 K.",
+      "marks": 2,
+      "points": [
+        "(3/2)kT = 1.0 × 10⁻²⁰ J",
+        "T = **483 K**"
+      ]
+    },
+    {
+      "q": "More gas is pumped into a rigid container at constant temperature until it holds twice as many molecules. Use kinetic theory to explain what happens to the pressure.",
+      "a": "The temperature is the same, so the molecules have the same mean speed and the same change in momentum per collision. Twice as many molecules hit the walls each second, so the rate of change of momentum, the force and the pressure all double.",
+      "marks": 3,
+      "points": [
+        "Same temperature, so **same speed** and momentum change per hit",
+        "**Twice as many collisions** with the walls each second",
+        "Force doubles, so **pressure doubles** (p = F ÷ A)"
+      ]
+    },
+    {
+      "q": "Explain why the internal energy of a fixed amount of ideal gas depends only on its temperature.",
+      "a": "An ideal gas has no forces between its molecules, so no potential energy. Its internal energy is the total kinetic energy, N × (3/2)kT, which depends only on T when N is fixed.",
+      "marks": 2,
+      "points": [
+        "No intermolecular forces, so **no potential energy**",
+        "U = N × (3/2)kT, so it depends **only on T**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.6.2.3"],
+      "spec_codes": [
+        "AQA 3.6.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "9e37f649-a6c2-453d-9803-230f206c2d23",
+        "source": "AQA jun 2019, Paper 2, Q02.3",
+        "question": "A mixture of argon atoms and helium atoms is in a cylinder enclosed with a piston. The mixture is at a temperature of 310 K.\n\nmolar mass of argon = 4.0 × 10⁻² kg mol⁻¹\n\n**Calculate the root mean square speed (c_rms) of the argon atoms in the mixture.**",
+        "marks": 3,
+        "think": [
+          "Every atom in the mixture is at 310 K, so use (3/2)kT for argon alone.",
+          "Mass of one argon atom = molar mass ÷ N_A.",
+          "Rearrange ½m(c_rms)² = (3/2)kT for c_rms."
+        ],
+        "answer_points": [
+          "m = 4.0 × 10⁻² ÷ (6.02 × 10²³) = **6.64 × 10⁻²⁶ kg**",
+          "c_rms = √(3kT ÷ m) = √(3 × 1.38 × 10⁻²³ × 310 ÷ 6.64 × 10⁻²⁶)",
+          "c_rms = **440 m s⁻¹**"
+        ],
+        "tip": "The last mark is for the correct answer only, with no credit carried from a slip. A correct final answer earns all three marks."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Models and evidence",
+          "stop": {
+            "emoji": "📜",
+            "word": "Theory meets experiment"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Models and evidence"
+              "type": "paragraph",
+              "text": "This stop covers where the gas laws and kinetic theory came from, and the evidence for atoms."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The gas laws are empirical: they come from experiments. Kinetic theory is a model that arises from theory and explains them.",
-                "Brownian motion gave evidence for the existence of atoms and molecules.",
-                "Knowledge of gases developed over time: experiments on pressure, volume and temperature came first, and the molecular model explained them later."
+                {
+                  "emoji": "🧪",
+                  "lead": "The gas laws are empirical:",
+                  "text": "they were found by measuring p, V and T, with no idea of molecules needed."
+                },
+                {
+                  "emoji": "🧠",
+                  "lead": "Kinetic theory is a model:",
+                  "text": "it starts from assumptions about molecules and uses Newton's laws to explain the gas laws."
+                },
+                {
+                  "emoji": "🔬",
+                  "lead": "Brownian motion:",
+                  "text": "tiny smoke or pollen particles jiggle at random because unseen molecules hit them unevenly. This was key evidence that atoms and molecules exist."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "How ideas about gases grew: first the gas laws were found by experiment, then kinetic theory explained them with moving molecules, then Brownian motion was explained by molecular collisions, confirming that atoms exist.",
+                "stops": [
+                  {
+                    "emoji": "⚗️",
+                    "label": "Gas laws measured",
+                    "word": "Experiment"
+                  },
+                  {
+                    "emoji": "🎱",
+                    "label": "Kinetic theory",
+                    "word": "Molecules explain them"
+                  },
+                  {
+                    "emoji": "🔬",
+                    "label": "Brownian motion explained",
+                    "word": "Atoms are real"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is Boyle's law called empirical?",
+              "options": [
+                "It was derived from Newton's laws",
+                "It was found from measurements",
+                "It only works for ideal gases"
+              ],
+              "answer": 1,
+              "right": "Right. It came from experiment, before anyone could explain it with molecules.",
+              "wrong": "Not quite. Was it measured first, or worked out from a model?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 9.149", "EDEX 9.152"]
+      "spec_codes": [
+        "EDEX 9.149",
+        "EDEX 9.152"
+      ],
+      "worked_example": {
+        "exemplar_id": "93559bd9-f70c-4c0d-89f3-f9b50ad26b53",
+        "source": "EDEXCEL jun 2024, Paper 2, Q17(b)(iii)",
+        "question": "**Calculate the root-mean-square speed of nitrogen molecules at a temperature of 120 °C.**\n\nmass of nitrogen molecule = 28 u (1 u = 1.66 × 10⁻²⁷ kg)",
+        "marks": 3,
+        "think": [
+          "Change the mass from u to kg.",
+          "Change 120 °C to kelvin.",
+          "Use ½m⟨c²⟩ = (3/2)kT, then take the square root."
+        ],
+        "answer_points": [
+          "m = 28 × 1.66 × 10⁻²⁷ = **4.65 × 10⁻²⁶ kg**",
+          "½m⟨c²⟩ = (3/2)kT with T = **393 K**: ⟨c²⟩ = 3 × 1.38 × 10⁻²³ × 393 ÷ 4.65 × 10⁻²⁶ = 3.50 × 10⁵ m² s⁻²",
+          "c_rms = **590 m s⁻¹**"
+        ],
+        "tip": "The middle mark needs T in kelvin. Using 120 straight from °C gives a speed far too small."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 15.3.1", "CAIE 15.3.2", "CAIE 15.3.3", "CAIE 15.3.4"]
+      "spec_codes": [
+        "CAIE 15.3.1",
+        "CAIE 15.3.2",
+        "CAIE 15.3.3",
+        "CAIE 15.3.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "23c32591-7a43-4eb3-b9e1-7fd10008c882",
+        "source": "CAMBRIDGE nov 2024, Paper 42, Q4(b)",
+        "question": "**Explain how molecular movement causes the pressure exerted by a gas.**",
+        "marks": 3,
+        "think": [
+          "Where do the molecules collide, and what happens to their momentum?",
+          "What does a change in momentum need, and what does the molecule do back?",
+          "How do many such forces become a pressure?"
+        ],
+        "answer_points": [
+          "Molecules **collide with the walls** of the container",
+          "Their **momentum changes**, so the wall exerts a force on each molecule",
+          "So each molecule exerts a **force on the wall**",
+          "Many molecules' forces spread over the **area** of the wall give the pressure"
+        ],
+        "tip": "Any three of these points earn the marks. Name the walls: collisions between molecules don't cause the pressure."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -302,29 +763,196 @@
         "OCR 5.1.4h",
         "OCR 5.1.4i"
       ],
+      "worked_example": {
+        "exemplar_id": "58d60036-5f0d-4975-95aa-38903ca2966f",
+        "source": "OCR jun 2019, Paper 1, Q21(d)(ii)",
+        "question": "A substance is heated until it becomes a gas. Beyond a certain point, the substance behaves as an ideal gas.\n\n**Calculate the internal energy of 1.3 moles of the gas at 250 °C.**",
+        "marks": 3,
+        "think": [
+          "An ideal gas has no potential energy, so U is the total kinetic energy.",
+          "Number of molecules N = nN_A; temperature in kelvin.",
+          "U = N × (3/2)kT."
+        ],
+        "answer_points": [
+          "N = 1.3 × 6.02 × 10²³ = **7.83 × 10²³**",
+          "Mean kinetic energy = 3/2 × 1.38 × 10⁻²³ × 523 = **1.08 × 10⁻²⁰ J**",
+          "Internal energy = total kinetic energy = **8.5 × 10³ J**"
+        ],
+        "tip": "Convert 250 °C to 523 K first. Using 250 caps the answer at two marks."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The spread of speeds",
+          "stop": {
+            "emoji": "📊",
+            "word": "Maxwell–Boltzmann"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Derivation and distribution of speeds"
+              "type": "paragraph",
+              "text": "The molecules in a gas do not all move at one speed. This stop shows how the speeds are spread out."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Speeds of nitrogen molecules",
+                "alt": "Maxwell–Boltzmann curves for nitrogen at 300 K and 900 K: fraction of molecules per km s⁻¹ against speed in km s⁻¹. The 300 K curve rises from zero to a peak of about 1.97 at 0.42 km s⁻¹ and falls to nearly zero by 1.2 km s⁻¹. The 900 K curve is lower and wider, peaking at about 1.14 at 0.73 km s⁻¹, with a long tail past 1.6 km s⁻¹.",
+                "brief": {
+                  "kind": "line-graph",
+                  "curve": true,
+                  "x": {
+                    "title": "speed in km s⁻¹",
+                    "min": 0,
+                    "max": 2,
+                    "step": 0.5
+                  },
+                  "y": {
+                    "title": "fraction per km s⁻¹",
+                    "min": 0,
+                    "max": 2.5,
+                    "step": 0.5
+                  },
+                  "series": [
+                    {
+                      "name": "300 K",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0.2,
+                          0.96
+                        ],
+                        [
+                          0.4,
+                          1.96
+                        ],
+                        [
+                          0.42,
+                          1.97
+                        ],
+                        [
+                          0.6,
+                          1.43
+                        ],
+                        [
+                          0.8,
+                          0.53
+                        ],
+                        [
+                          1.0,
+                          0.11
+                        ],
+                        [
+                          1.2,
+                          0.01
+                        ],
+                        [
+                          1.4,
+                          0
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "900 K",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0.2,
+                          0.21
+                        ],
+                        [
+                          0.4,
+                          0.69
+                        ],
+                        [
+                          0.6,
+                          1.06
+                        ],
+                        [
+                          0.73,
+                          1.14
+                        ],
+                        [
+                          0.8,
+                          1.12
+                        ],
+                        [
+                          1.0,
+                          0.89
+                        ],
+                        [
+                          1.2,
+                          0.56
+                        ],
+                        [
+                          1.4,
+                          0.29
+                        ],
+                        [
+                          1.6,
+                          0.12
+                        ],
+                        [
+                          1.8,
+                          0.04
+                        ],
+                        [
+                          2.0,
+                          0.01
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "The derivation of pV = ⅓Nm⟨c²⟩ is not required, but the equation and its meaning are.",
-                "The derivation of ½m⟨c²⟩ = (3/2)kT from pV = ⅓Nm⟨c²⟩ and pV = NkT is required."
+                {
+                  "emoji": "0️⃣",
+                  "lead": "No molecule at zero speed:",
+                  "text": "the curve starts at the origin."
+                },
+                {
+                  "emoji": "⛰️",
+                  "lead": "Not symmetrical:",
+                  "text": "a peak at the most likely speed, then a long tail to high speeds."
+                },
+                {
+                  "emoji": "📐",
+                  "lead": "Area under the curve",
+                  "text": "stands for all the molecules, a fraction of 1, so it stays the same at any temperature."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Hotter:",
+                  "text": "the peak moves to a higher speed, and the curve is lower and wider."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Order of speeds:",
+                  "text": "most likely speed < mean speed < rms speed."
+                }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "The molecules in a gas have a range of speeds, shown by a Maxwell–Boltzmann distribution.",
-                "The distribution is not symmetrical. It has a peak and a long tail to high speeds.",
-                "No molecules have zero speed, and the area under the curve is the total number of molecules.",
-                "At a higher temperature the peak moves to a higher speed, and the curve is lower and wider."
-              ]
+              "type": "quick-check",
+              "q": "Why is the 900 K curve lower at its peak than the 300 K curve?",
+              "options": [
+                "Some molecules are lost",
+                "The same area is spread over a wider range of speeds",
+                "The gas is denser"
+              ],
+              "answer": 1,
+              "right": "Right. The number of molecules is fixed, so a wider spread means a lower peak.",
+              "wrong": "Not quite. What does the area under each curve stand for?"
             }
           ]
         }
@@ -332,11 +960,9 @@
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "ddb634ab-e31e-4345-8c2a-b713e1cfe430",
       "adfc29fe-2a6a-4bd2-a242-3fa296be5b27",
@@ -352,6 +978,13 @@
       "a7928454-21b3-4760-8890-9a8cadabf785",
       "fe7fce91-d3d4-4b8b-ac19-378c5dc97aaf"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "9e37f649-a6c2-453d-9803-230f206c2d23",
+      "93559bd9-f70c-4c0d-89f3-f9b50ad26b53",
+      "23c32591-7a43-4eb3-b9e1-7fd10008c882",
+      "58d60036-5f0d-4975-95aa-38903ca2966f"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

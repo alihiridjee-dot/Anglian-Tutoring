@@ -2,237 +2,342 @@
   "format": 1,
   "concept_id": "bio-129",
   "subject": "biology",
-  "title": "Trophic levels and pyramids of biomass (Separate science)",
-  "key_idea": "Organisms in a food chain are placed in trophic levels, starting with the producers. A pyramid of biomass shows the biomass at each level. Biomass falls at each step because some is lost through egestion, excretion and respiration.",
+  "title": "Trophic levels and pyramids of biomass",
+  "key_idea": "Every organism in a food chain sits at a **trophic level**, starting with the producers at level 1. A **pyramid of biomass** shows the mass of living material at each level, drawn to scale. It narrows going up, because biomass and energy are lost at every step.",
   "sections": [
     {
-      "heading": "Trophic levels",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Who feeds whom" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) A food chain shows what eats what. This section covers how each organism is placed in a trophic level."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Trophic level",
-              "meaning": "The position of an organism in a food chain, numbered from level 1 at the start."
-            },
-            {
-              "term": "Biomass",
-              "meaning": "The mass of living material in organisms."
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Trophic level", "Name", "Example", "How it gets its energy"],
-          "rows": [
-            [
-              "1",
-              "Producer",
-              "Algae",
-              "Makes food by photosynthesis, using light absorbed by chlorophyll"
-            ],
-            ["2", "Primary consumer", "Invertebrate animals", "Eats the producers"],
-            ["3", "Secondary consumer", "Small fish", "Eats the primary consumers"],
-            ["4", "Tertiary consumer", "Large fish", "Eats the secondary consumers"]
-          ]
+          "text": "A food chain shows what eats what. Food chains have their own note: here you give each organism in a chain its **level**, then draw how much living material each level holds."
         },
         {
           "type": "paragraph",
-          "text": "An apex predator is a carnivore at the top of the chain with no predators. Decomposers break down dead plants and animals."
+          "text": "(Biology only) On a GCSE course this topic is for GCSE Biology, not combined science."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Trophic level", "meaning": "The position of an organism in a food chain, food web or pyramid." },
+            { "term": "Producer", "meaning": "An organism that makes its own food by photosynthesis: plants and algae." },
+            { "term": "Consumer", "meaning": "An organism that gets its food by eating other organisms." },
+            { "term": "Biomass", "meaning": "The mass of living material in organisms." },
+            { "term": "Decomposer", "meaning": "A microorganism, such as a bacterium or fungus, that breaks down dead material and waste." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a producer?",
+          "options": ["A fungus on a fallen branch", "A patch of algae in a pond", "A snail eating lettuce"],
+          "answer": 1,
+          "right": "Right. Algae make their own food by photosynthesis.",
+          "wrong": "Not quite. Which one makes its own food from light?"
+        }
+      ]
+    },
+    {
+      "heading": "Naming the trophic levels",
+      "stop": { "emoji": "🪜", "word": "Count up the chain" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop numbers the levels. Start at the producer, which is level 1, and count one level for each step along the chain."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A rocky-shore food chain in four stops: seaweed at level 1, periwinkles at level 2, shore crabs at level 3 and gulls at level 4.",
+            "stops": [
+              { "emoji": "🌿", "label": "Seaweed", "word": "Level 1" },
+              { "emoji": "🐌", "label": "Periwinkles", "word": "Level 2" },
+              { "emoji": "🦀", "label": "Shore crabs", "word": "Level 3" },
+              { "emoji": "🐦", "label": "Gulls", "word": "Level 4" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "Producers:", "text": "plants and algae. They make their own food by **photosynthesis**." },
+            { "emoji": "2️⃣", "lead": "Primary consumers:", "text": "**herbivores** that eat the producers." },
+            { "emoji": "3️⃣", "lead": "Secondary consumers:", "text": "**carnivores** that eat the herbivores." },
+            { "emoji": "4️⃣", "lead": "Tertiary consumers:", "text": "carnivores that eat other carnivores." },
+            { "emoji": "🍄", "lead": "Decomposers:", "text": "they break down dead plants and animals by **secreting enzymes** onto them. The small soluble food molecules made then diffuse into the decomposer." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "explorer",
             "alt": "Tap each role in a food chain to learn what it does.",
-            "prompt": "Tap a role to see where it fits in a food chain, then test yourself.",
+            "prompt": "Tap a role to see where it fits, then test yourself.",
             "parts": [
-              {
-                "name": "Producer",
-                "detail": "Makes its own food by photosynthesis. It is trophic level 1, at the start of every food chain."
-              },
-              {
-                "name": "Primary consumer",
-                "detail": "A herbivore that eats the producers. It is trophic level 2."
-              },
-              {
-                "name": "Secondary consumer",
-                "detail": "A carnivore that eats primary consumers. It is trophic level 3."
-              },
-              {
-                "name": "Tertiary consumer",
-                "detail": "A carnivore that eats secondary consumers. It is trophic level 4."
-              },
-              {
-                "name": "Apex predator",
-                "detail": "A carnivore with no predators, at the top of the food chain."
-              },
-              {
-                "name": "Decomposer",
-                "detail": "Breaks down dead plant and animal material. This returns materials to the environment."
-              }
+              { "name": "Producer", "detail": "Makes its own food by photosynthesis. It is level 1, at the start of every food chain." },
+              { "name": "Primary consumer", "detail": "A herbivore that eats the producers. It is level 2." },
+              { "name": "Secondary consumer", "detail": "A carnivore that eats primary consumers. It is level 3." },
+              { "name": "Tertiary consumer", "detail": "A carnivore that eats secondary consumers. It is level 4." },
+              { "name": "Decomposer", "detail": "Secretes enzymes onto dead material and absorbs the small molecules made. This returns materials to the environment." }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Producers are level 1. Consumers follow in order: primary, secondary, tertiary.",
-            "Producers get their energy from light by photosynthesis."
+            { "wrong": "Every animal has one fixed trophic level.", "right": "In a food web an animal can be at **two levels**, if it eats both herbivores and carnivores." },
+            { "wrong": "Counting the first consumer as level 1.", "right": "The **producer** is level 1. The first consumer is level 2." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the rocky-shore chain, which trophic level are the shore crabs, and what do they eat?",
+          "options": ["Primary consumers: they eat seaweed", "Tertiary consumers: they eat gulls", "Secondary consumers: they eat periwinkles"],
+          "answer": 2,
+          "right": "Right. They are level 3, carnivores that eat the herbivores.",
+          "wrong": "Not quite. Count from the seaweed, which is level 1."
         }
       ]
     },
     {
-      "heading": "Pyramids of biomass",
+      "heading": "Drawing a pyramid of biomass",
+      "stop": { "emoji": "🔺", "word": "Draw it to scale" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A pyramid of biomass shows how much biomass there is at each trophic level. This section covers how to draw one."
+          "text": "A **pyramid of biomass** shows the relative amount of biomass at each level. Each level is one bar, and the producers (level 1) go at the **bottom**. Each bar's width is in proportion to its biomass."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Order.",
-              "text": "List the trophic levels from the producer to the top consumer."
-            },
-            {
-              "lead": "Scale.",
-              "text": "Choose a scale so that the widest bar fits the page."
-            },
-            {
-              "lead": "Bars.",
-              "text": "Draw one bar for each level. Make its width in proportion to the biomass at that level."
-            },
-            {
-              "lead": "Label.",
-              "text": "Put the producers at the bottom, and label each bar with the organism."
-            }
+            { "lead": "Order", "text": "List the levels from the producers up to the top consumer." },
+            { "lead": "Scale", "text": "Choose a scale so the widest bar, the producers, fits across the page.", "why": "Bars drawn by eye are not accurate, and accuracy earns the marks." },
+            { "lead": "Work out", "text": "Width of each bar = biomass ÷ the value 1 cm stands for." },
+            { "lead": "Draw", "text": "Draw each bar the same height, centred, with the producers at the bottom and each level on top of the one below." },
+            { "lead": "Label", "text": "Write the level or organism beside each bar." }
           ]
         },
+        { "type": "subheading", "text": "A worked pyramid" },
         {
           "type": "paragraph",
-          "text": "Each bar is narrower than the one below it, because biomass falls at each trophic level. This gives the pyramid shape."
+          "text": "In a pond, pondweed is eaten by water snails, and the snails are eaten by tench, a kind of fish. The biomass in g per m² is: pondweed 1600, water snails 280, tench 48."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Choose a scale: 1 cm = 200 g per m², so the widest bar fits.",
+            "Pondweed: 1600 ÷ 200 = 8 cm.",
+            "Water snails: 280 ÷ 200 = 1.4 cm.",
+            "Tench: 48 ÷ 200 = 0.24 cm, a thin bar 2.4 mm wide."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "A pyramid of biomass",
-            "alt": "A pyramid of biomass with producers at the bottom, then primary consumers, then secondary consumers, each bar narrower than the one below it.",
+            "title": "Pyramid of biomass for a pond, in g per m²",
+            "alt": "A pyramid of biomass with three bars: pondweed 1600 g per m² at the bottom, water snails 280 in the middle and tench 48 at the top, each bar as wide as its biomass.",
             "brief": {
               "kind": "pyramid",
               "of": "biomass",
               "levels": [
-                {
-                  "name": "producers",
-                  "value": 600
-                },
-                {
-                  "name": "primary consumers",
-                  "value": 150
-                },
-                {
-                  "name": "secondary consumers",
-                  "value": 30
-                }
+                { "name": "pondweed", "value": 1600 },
+                { "name": "water snails", "value": 280 },
+                { "name": "tench", "value": 48 }
               ],
-              "showValues": false
+              "showValues": true
             }
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A pyramid of biomass has one bar per trophic level, with the producers at the bottom.",
-            "Bar widths are in proportion to biomass."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out how wide a bar in a pyramid of biomass should be.",
+            "question": "A pyramid of biomass uses the scale 1 cm = {s} g per m². One level has a biomass of {b} g per m². How wide should its bar be?",
+            "variables": [
+              { "id": "b", "min": 150, "max": 950, "step": 50 },
+              { "id": "s", "min": 100, "max": 200, "step": 100 }
+            ],
+            "answer": { "formula": "b / s", "unit": "cm", "decimals": 2 },
+            "working": ["Width = biomass ÷ the value 1 cm stands for.", "{b} ÷ {s} = {answer} cm."]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "One level has twice the biomass of the level above it. How do their bars compare?",
+          "options": ["They are the same width", "The lower bar is twice as wide", "The lower bar is twice as tall"],
+          "answer": 1,
+          "right": "Right. Width is in proportion to biomass, and every bar is the same height.",
+          "wrong": "Not quite. Which measurement of a bar shows its biomass?"
         }
       ]
     },
     {
-      "heading": "Why biomass is lost between levels",
+      "heading": "Why the pyramid narrows",
+      "stop": { "emoji": "📉", "word": "Lost at each step" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Not all of the biomass at one level reaches the next. This section covers the ways it is lost."
+          "text": "Only part of the biomass at one level becomes biomass at the next. This stop covers where the rest goes, which is why each bar is narrower than the one below."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Egestion",
-              "meaning": "Removing undigested material from the gut, as faeces."
-            },
-            {
-              "term": "Excretion",
-              "meaning": "Removing waste made by the body, such as urea and carbon dioxide."
-            }
+            { "emoji": "🦴", "lead": "Not all eaten:", "text": "roots, bones, shells and fur are often left." },
+            { "emoji": "💩", "lead": "Egestion:", "text": "some food is not digested or absorbed, and passes out as **faeces**." },
+            { "emoji": "🚽", "lead": "Excretion:", "text": "some absorbed material leaves as waste, such as **urea** in urine." },
+            { "emoji": "🍂", "lead": "Death:", "text": "organisms that die without being eaten pass their biomass to **decomposers**, not to the next level." },
+            { "emoji": "🔥", "lead": "Respiration:", "text": "lots of glucose is used in **respiration**. It leaves as carbon dioxide and water, and the energy released ends up as **heat** in the surroundings." }
           ]
         },
+        {
+          "type": "paragraph",
+          "text": "So each level up has less biomass to pass on, and the pyramid narrows. The next note works out how much is passed on as a percentage."
+        },
+        {
+          "type": "tip",
+          "text": "Name the process: **egestion**, **excretion** or **respiration**. Some mark schemes ignore \"movement\" or \"waste\" on their own."
+        },
+        {
+          "type": "quick-check",
+          "q": "A kestrel eats a vole but leaves its fur and tail. Which loss is this?",
+          "options": ["Egestion", "Not all of the organism is eaten", "Excretion"],
+          "answer": 1,
+          "right": "Right. The fur and tail never enter the kestrel at all.",
+          "wrong": "Not quite. Egestion and excretion only happen to food that was eaten."
+        }
+      ]
+    },
+    {
+      "heading": "Pyramids of numbers and energy",
+      "stop": { "emoji": "⚖️", "word": "Count, weigh, measure" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There are two other ways to draw the levels. Each bar shows something different."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔢", "lead": "Pyramid of numbers:", "text": "each bar shows the **number of organisms** at that level." },
+            { "emoji": "⚖️", "lead": "Pyramid of biomass:", "text": "each bar shows the **mass** of living material at that level." },
+            { "emoji": "⚡", "lead": "Pyramid of energy:", "text": "each bar shows the **energy** at that level, in kJ per m² per year." }
+          ]
+        },
+        { "type": "subheading", "text": "Pyramids of numbers" },
+        {
+          "type": "paragraph",
+          "text": "A pyramid of numbers ignores size. One big tree can feed hundreds of small insects, so its bottom bar can be narrower than the bar above it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Pyramid of numbers for a small wood",
+            "alt": "A pyramid of numbers with a narrow bottom bar of 50 sycamore trees, a wide middle bar of 1800 leaf weevils and a top bar of 400 spiders.",
+            "brief": {
+              "kind": "pyramid",
+              "of": "numbers",
+              "levels": [
+                { "name": "sycamore trees", "value": 50 },
+                { "name": "leaf weevils", "value": 1800 },
+                { "name": "spiders", "value": 400 }
+              ],
+              "showValues": true
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Drawn as a pyramid of biomass, the same wood is a true pyramid: 50 trees weigh far more than all the weevils."
+        },
+        { "type": "subheading", "text": "Pyramids of energy" },
         {
           "type": "list",
           "items": [
-            "**Not all of an organism is eaten.** Parts such as bones or shells are left.",
-            "**Egestion**: some of what is eaten is not digested or absorbed.",
-            "**Excretion**: urea in urine and carbon dioxide breathed out.",
-            "**Respiration** breaks down glucose and releases carbon dioxide. The energy released is used for movement and keeping warm, and is lost as heat.",
-            "Dead material is broken down by decomposers."
+            "(Supplement) Each bar is in proportion to the energy at that level over a set time.",
+            "(Supplement) Energy is lost at every level, mostly as heat, so a pyramid of energy is **always** a pyramid shape.",
+            "If your course has no Supplement, pyramids of energy are core for you: learn them."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Animals that keep a constant body temperature, such as seals, lose more heat. They use more food, so less of it becomes biomass."
-        },
-        {
-          "type": "paragraph",
-          "text": "Because biomass falls at every level, there is too little left to support many more. This limits the length of a food chain."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Biomass is lost through uneaten parts, egestion, excretion and respiration.",
-            "This is why each trophic level has less biomass than the one below."
-          ]
+          "type": "quick-check",
+          "q": "Which kind of pyramid can have a bottom bar narrower than the bar above it?",
+          "options": ["A pyramid of energy", "A pyramid of biomass of the same wood", "A pyramid of numbers"],
+          "answer": 2,
+          "right": "Right. Numbers ignore size, so one large producer can feed many small consumers.",
+          "wrong": "Not quite. Which kind ignores how big each organism is?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "In the food chain algae → invertebrate animals → small fish → large fish, name the producer and the secondary consumer.",
-      "a": "Producer: algae. Secondary consumer: small fish.",
-      "marks": 2
+      "q": "In the food chain grass → grasshopper → shrew → fox, name the primary consumer and give the trophic level number of the fox.",
+      "a": "The grasshopper is the primary consumer. The fox is at trophic level 4.",
+      "marks": 2,
+      "points": ["**Grasshopper**.", "Fox: level **4** (tertiary consumer)."]
     },
     {
-      "q": "Give two ways biomass is lost between trophic levels.",
-      "a": "Any two from: not all of the organism is eaten, egestion (faeces), excretion (urea, carbon dioxide), respiration.",
-      "marks": 2
+      "q": "What does the width of each bar in a pyramid of biomass show, and which level goes at the bottom?",
+      "a": "The biomass at that level, to scale. The producers go at the bottom.",
+      "marks": 2,
+      "points": ["The **biomass** (mass of living material) at that level, in proportion.", "The **producers** (level 1) at the bottom."]
     },
     {
-      "q": "Describe how to draw a pyramid of biomass.",
-      "a": "Draw one bar for each trophic level in order, with the producers at the bottom. Make each bar's width in proportion to its biomass, using a scale, and label each bar.",
-      "marks": 3
+      "q": "A pyramid of biomass uses the scale 1 cm = 50 g per m². How wide should the bar be for a level with 325 g per m²?",
+      "a": "325 ÷ 50 = 6.5 cm.",
+      "marks": 2,
+      "points": ["Width = biomass ÷ the value 1 cm stands for: 325 ÷ 50.", "**6.5 cm**."]
+    },
+    {
+      "q": "Explain why the energy a consumer releases in respiration does not reach the next trophic level.",
+      "a": "It is used for processes such as movement and ends up as heat in the surroundings, which no organism can use as food.",
+      "marks": 2,
+      "points": ["Energy released is used for life processes, such as **movement**.", "It is transferred to the surroundings as **heat**, so it is not in the consumer's biomass."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 7.11"],
+      "worked_example": {
+        "exemplar_id": "98c6d263-b2db-49a5-b50c-57b88031e9fc",
+        "source": "AQA jun 2024, Paper 2 (H), Q07.3",
+        "question": "A farmer produced 4200 kg of maize seeds in a field. The farmer fed the maize to 1000 chickens. At full size, the mean mass of one chicken was 2.2 kg.\n\n**Calculate the ratio of chicken biomass to maize seed biomass.**\n\nGive your answer in its simplest form.",
+        "marks": 2,
+        "think": [
+          "First find the total chicken biomass: number of chickens × mean mass.",
+          "Write it as chicken : maize, in that order.",
+          "Divide both sides by the same number until they can't be divided any more."
+        ],
+        "answer_points": [
+          "Chicken biomass = 1000 × 2.2 = **2200 kg**.",
+          "2200 : 4200 = **11 : 21** (or 1 : 1.9)."
+        ],
+        "tip": "Keep the order the question asks for: chicken first. A rounded value such as 1 : 1.9 is allowed."
+      },
       "extra": [
         {
-          "heading": "(Separate science) How decomposers feed",
+          "heading": "Apex predators",
+          "stop": { "emoji": "🦅", "word": "Top of the chain" },
           "blocks": [
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Decomposers break down dead plant and animal matter by **secreting enzymes** into the environment.",
-                "The small soluble food molecules this makes then **diffuse** into the microorganism."
+                { "emoji": "🦅", "lead": "Apex predator:", "text": "a **carnivore with no predators**. Nothing eats it, so it sits at the top of its food chain." },
+                { "emoji": "🐦", "lead": "On the rocky shore:", "text": "the gulls are the apex predators." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which of these best describes an apex predator?",
+              "options": ["Any animal that eats meat", "A carnivore that nothing preys on", "A herbivore at level 2"],
+              "answer": 1,
+              "right": "Right. It has no predators of its own.",
+              "wrong": "Not quite. Think about what eats it."
             }
           ]
         }
@@ -243,47 +348,60 @@
       "worked_example": {
         "exemplar_id": "c060fc0a-7c18-4eed-a8f1-40df1e2fb100",
         "source": "EDEXCEL jun 2022, Paper 2 (F), Q10(c)(iii)",
-        "question": "Frogs also eat large beetles.\n\nGive two reasons why only some of the energy in the biomass of the large beetles is transferred to the biomass of the frog.",
+        "question": "Frogs eat large beetles.\n\n**Give two reasons why only some of the energy in the biomass of the large beetles is transferred to the biomass of the frog.**",
         "marks": 2,
-        "answer_points": [
-          "Not all of the beetle is eaten.",
-          "Not all of the beetle can be digested.",
-          "Movement of the frog.",
-          "Respiration by the frog.",
-          "Energy is transferred to the surroundings as heat."
+        "think": [
+          "Two marks, two different reasons.",
+          "Does the frog eat and digest every part of the beetle?",
+          "What happens to energy the frog releases in respiration?"
         ],
-        "tip": "Any two score one mark each. \"Maintaining body temperature\" is ignored here."
+        "answer_points": [
+          "Not all of the beetle is **eaten**.",
+          "Not all of the beetle can be **digested**.",
+          "Energy is used in the frog's **respiration**.",
+          "Energy is used for the frog's **movement**.",
+          "Energy is transferred to the surroundings as **heat**."
+        ],
+        "tip": "Any two score, one mark each. \"Maintaining body temperature\" is ignored here."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "Energy, numbers and chain length",
+          "stop": { "emoji": "⚡", "word": "Less useful energy" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "The arrows in a food chain show the **transfer of energy** from one organism to the next. At each level, some energy is transferred to **less useful forms**."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Four stops: energy is released in respiration, it heats the surroundings, less energy reaches the next level, and so fewer organisms can be supported.",
+                "stops": [
+                  { "emoji": "🔥", "label": "Respiration", "word": "Energy released" },
+                  { "emoji": "🌡️", "label": "Heat", "word": "Less useful form" },
+                  { "emoji": "📉", "label": "Next level", "word": "Gets less" },
+                  { "emoji": "🔢", "label": "Fewer organisms", "word": "Higher up" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "The arrows in a food chain show the **transfer of energy** from one organism to the next.",
-                "Some energy is transferred to the surroundings as heat. This is a **less useful form**, because the next trophic level cannot use it.",
-                "Less energy is passed on at each level, so each higher trophic level can usually support fewer organisms."
+                { "emoji": "🌡️", "lead": "Less useful:", "text": "heat spreads into the surroundings, and the next level cannot use it as food." },
+                { "emoji": "🔢", "lead": "Fewer organisms:", "text": "less energy reaches each level up, so a higher level can usually support **fewer** organisms." },
+                { "emoji": "🔺", "lead": "Pyramid shape:", "text": "this is what makes each bar of a pyramid of biomass narrower than the one below." },
+                { "emoji": "⛓️", "lead": "Short chains:", "text": "after a few levels too little energy is left to support another, which **limits the length** of a food chain." }
               ]
             },
             {
-              "type": "equation",
-              "label": "Biomass of a population",
-              "formula": "biomass of population = number of organisms × mean biomass of each organism",
-              "where": ["Both biomasses in grams (g)."]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Data",
-                  "text": "A garden has 620 earthworms. Each has a mean biomass of 3.4 g."
-                },
-                {
-                  "lead": "Calculate",
-                  "text": "620 × 3.4 = 2108 g."
-                }
-              ]
+              "type": "quick-check",
+              "q": "Why can't the heat from a shrew's respiration be passed on to the fox that eats it?",
+              "options": ["The heat is stored as fat", "The heat spreads into the surroundings", "The fox gets it all back"],
+              "answer": 1,
+              "right": "Right. Heat lost to the surroundings is a less useful form: no level can eat it.",
+              "wrong": "Not quite. Where does heat go?"
             }
           ]
         }
@@ -294,68 +412,64 @@
       "worked_example": {
         "exemplar_id": "9bdf587c-222b-4056-a128-d874ab8679a3",
         "source": "OCR jun 2018, Paper 4, Q23(a)(ii)",
-        "question": "Write down two ways that biomass is lost from the food chain.",
+        "question": "**Write down two ways that biomass is lost from the food chain.**",
         "marks": 2,
-        "answer_points": [
-          "Any two from: egestion (faeces or undigested food), excretion (a named excretory product or urine), respiration, decomposition, uneaten parts.",
-          "Heat is also allowed."
+        "think": [
+          "Two marks: name two different processes.",
+          "Think about food that is not eaten, food that is not digested, waste the body makes, and glucose used up."
         ],
-        "tip": "Movement is ignored."
+        "answer_points": [
+          "Any two from: **egestion** (faeces or undigested food), **excretion** (urine or a named waste such as urea), **respiration** (heat is allowed), **decomposition**, **uneaten parts**."
+        ],
+        "tip": "Movement gets no mark here: give a process."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 19.2.11",
-        "CAIE 19.2.13",
-        "CAIE 19.2.14",
-        "CAIE 19.2.12",
-        "CAIE 19.2.15S"
-      ],
+      "spec_codes": ["CAIE 19.2.11", "CAIE 19.2.13", "CAIE 19.2.14", "CAIE 19.2.12", "CAIE 19.2.15S"],
       "worked_example": {
         "exemplar_id": "c8a7a50d-4122-4d35-8828-f464f39bdabd",
         "source": "CAMBRIDGE jun 2023, Paper 42, Q4(a)(ii)",
-        "question": "A student recorded information about an aquatic habitat.\n\nAquatic plants provide food for freshwater shrimps and midges. Mayflies also feed on aquatic plants. The mayflies provide food for salmon. Stoneflies feed on midges and are eaten by salmon. Salmon also eat freshwater shrimps. Herons feed on salmon.\n\nComplete the table by naming the missing trophic levels and giving one organism at each different trophic level.\n\nproducer: aquatic plants\nprimary consumer: ______\nsecondary consumer: ______\n______: ______\n______: ______",
+        "question": "A student recorded these notes about an aquatic habitat.\n\nAquatic plants provide food for freshwater shrimps and midges. Mayflies also feed on aquatic plants. The mayflies provide food for salmon. Stoneflies feed on midges and are eaten by salmon. Salmon also eat freshwater shrimps. Herons feed on salmon.\n\n**Complete the table by naming the missing trophic levels and giving one organism at each different trophic level.**\n\nproducer: aquatic plants\nprimary consumer: ______\nsecondary consumer: ______\n______: ______\n______: ______",
         "marks": 3,
-        "answer_points": [
-          "Primary consumer: mayflies, midges or freshwater shrimps.",
-          "Secondary consumer: salmon or stoneflies.",
-          "Tertiary consumer: salmon or herons.",
-          "Quaternary consumer: herons."
+        "think": [
+          "Find every animal that eats the plants: those are primary consumers.",
+          "Follow each chain up. Salmon eat both primary and secondary consumers, so they appear at two levels.",
+          "The longest chain is plants → midges → stoneflies → salmon → herons, which gives five levels."
         ],
-        "tip": "One mark for a correct primary and a correct secondary consumer, one for tertiary consumer with an organism, one for quaternary consumer with an organism."
+        "answer_points": [
+          "Primary consumer: **mayflies, midges or freshwater shrimps**; secondary consumer: **salmon or stoneflies**.",
+          "**Tertiary consumer**: salmon or herons.",
+          "**Quaternary consumer**: herons."
+        ],
+        "tip": "The first mark needs a right organism in both the primary and secondary rows. The other two need the level's name and an organism."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Quaternary consumers and the best pyramid",
+          "stop": { "emoji": "5️⃣", "word": "One more level" },
           "blocks": [
             {
-              "type": "paragraph",
-              "text": "Some food chains have a fourth consumer. It eats the tertiary consumers and is called a **quaternary consumer**."
-            },
-            {
-              "type": "subheading",
-              "text": "Pyramids of numbers"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A pyramid of numbers has one bar for each trophic level.",
-                "The length of each bar is in proportion to the number of organisms at that level.",
-                "It can differ from a pyramid of biomass: one large tree can feed thousands of insects, so a bar can be shorter than the one above it.",
-                "A pyramid of biomass is more reliable. Mass allows for the size of organisms, and it never gives an inverted shape."
+                { "emoji": "5️⃣", "lead": "Quaternary consumer:", "text": "a carnivore that eats **tertiary consumers**. It is level 5." }
+              ]
+            },
+            { "type": "subheading", "text": "Biomass or numbers?" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⚖️", "lead": "Allows for size:", "text": "a pyramid of biomass shows one huge tree and one tiny insect fairly; a pyramid of numbers counts them both as 1." },
+                { "emoji": "🔺", "lead": "Shape:", "text": "a pyramid of biomass is almost always a true pyramid, so it shows the losses up a food chain more clearly." },
+                { "emoji": "🔢", "lead": "Easier to count:", "text": "numbers are quicker to collect. Biomass means drying and weighing organisms, which kills them." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Pyramids of energy"
-            },
-            {
-              "type": "list",
-              "items": [
-                "(Supplement) A pyramid of energy has one bar for each trophic level.",
-                "(Supplement) Each bar is in proportion to the energy at that level, for example in kJ per m² per year.",
-                "(Supplement) It is always a pyramid shape, because energy is lost as heat at each level."
-              ]
+              "type": "quick-check",
+              "q": "Which is an advantage of a pyramid of biomass over a pyramid of numbers?",
+              "options": ["It takes the size of each organism into account", "It never needs organisms to be weighed", "It is quicker to collect the data"],
+              "answer": 0,
+              "right": "Right. Mass allows for size, so big producers are shown fairly.",
+              "wrong": "Not quite. Those are really advantages of counting."
             }
           ]
         }
@@ -366,59 +480,31 @@
       "worked_example": {
         "exemplar_id": "8604003b-a15b-43c9-abf8-1b2ee9e894a3",
         "source": "EDEXCEL nov 2021, Paper 1 (B), Q9(b)(ii)",
-        "question": "This food chain is found in a food web.\n\nmicroscopic algae → limpet → lobster → common seal\n\nExplain why the amount of energy available to the organisms changes along this food chain.",
+        "question": "This food chain is found in a food web.\n\nmicroscopic algae → limpet → lobster → common seal\n\n**Explain why the amount of energy available to the organisms changes along this food chain.**",
         "marks": 3,
-        "answer_points": [
-          "Energy is lost between each level.",
-          "It is lost as heat, or used in respiration or movement.",
-          "It is lost in excretion (urine).",
-          "Some material is not eaten, not digested or is egested (faeces).",
-          "Some organisms die and decompose."
+        "think": [
+          "Say which way it changes: less energy at each level.",
+          "Then give different ways the energy is lost between levels.",
+          "Three marks: aim for three separate points."
         ],
-        "tip": "Any three different ways energy is lost score the marks."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The course also asks for pyramids of number and pyramids of energy."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A pyramid of numbers has one bar for each trophic level. Each bar is in proportion to the number of organisms.",
-                "It can differ from a pyramid of biomass: one large tree can feed thousands of insects, so a bar can be shorter than the one above it.",
-                "A pyramid of energy has one bar for each level, in proportion to the energy transferred. Energy is lost as heat at each level, so it is always a pyramid shape."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Energy is **lost** between each level, so less is available further along.",
+          "It is lost as **heat**, or used in **respiration** or movement.",
+          "It is lost in **excretion** (urine).",
+          "Some material is **not eaten**, **not digested** or **egested** as faeces.",
+          "Some organisms **die and decompose**."
+        ],
+        "tip": "Any three of these points score."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "spec_point_ids": [
-      "dae1f22e-6b50-4c41-b9de-19643a4465d0",
-      "fdc5f7b9-4bf9-4c50-9c82-2e700d379cc4",
-      "cb63e6bb-aa28-4980-8eb9-0db87358ad75",
-      "a77d6af8-ddad-4b1b-ab5c-432b30720118",
-      "1f96be20-6921-42b8-b7c7-262fccb1ace0",
-      "7336ed1c-590a-4adb-a3c5-459fa5f5ead0",
-      "3a76c683-342f-4ece-91a1-750be15eeec6",
-      "b3b63f0a-d0e5-4d89-bda8-c1284124514c"
-    ],
-    "exemplar_ids": [
-      "9bdf587c-222b-4056-a128-d874ab8679a3",
-      "c060fc0a-7c18-4eed-a8f1-40df1e2fb100",
-      "c8a7a50d-4122-4d35-8828-f464f39bdabd",
-      "8604003b-a15b-43c9-abf8-1b2ee9e894a3"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "spec_point_ids": ["dae1f22e-6b50-4c41-b9de-19643a4465d0","fdc5f7b9-4bf9-4c50-9c82-2e700d379cc4","cb63e6bb-aa28-4980-8eb9-0db87358ad75","a77d6af8-ddad-4b1b-ab5c-432b30720118","1f96be20-6921-42b8-b7c7-262fccb1ace0","7336ed1c-590a-4adb-a3c5-459fa5f5ead0","3a76c683-342f-4ece-91a1-750be15eeec6","b3b63f0a-d0e5-4d89-bda8-c1284124514c"],
+    "exemplar_ids": ["98c6d263-b2db-49a5-b50c-57b88031e9fc","c060fc0a-7c18-4eed-a8f1-40df1e2fb100","9bdf587c-222b-4056-a128-d874ab8679a3","c8a7a50d-4122-4d35-8828-f464f39bdabd","8604003b-a15b-43c9-abf8-1b2ee9e894a3"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

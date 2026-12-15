@@ -3,26 +3,34 @@
   "concept_id": "chem-040",
   "subject": "chemistry",
   "title": "Molar gas volume",
-  "key_idea": "(Higher tier, separate chemistry) One mole of any gas occupies 24 dm³ at room temperature and pressure. Use this to convert between moles and volume of a gas. Gas volumes in a reaction are in the same ratio as the moles in the balanced equation.",
+  "key_idea": "At room temperature and pressure, one mole of **any** gas takes up 24 dm³. So volume = moles × 24. In a reaction, gas volumes are in the same ratio as the big numbers in the balanced equation.",
   "sections": [
     {
-      "heading": "The molar gas volume",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Same space each" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier, separate chemistry) Equal amounts in moles of gases occupy the same volume under the same conditions. This section covers the value to use and how to convert."
+          "text": "Gases are hard to weigh but easy to measure by volume. This note turns a gas volume into moles and back, so you can use gases in reacting-mass sums."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) (Chemistry only) On the GCSE courses this whole topic is Higher tier and for separate chemistry. (Supplement) On one international course it is Supplement. On the other international course everyone learns it."
+        },
+        {
+          "type": "analogy",
+          "text": "Dancers spread out across a huge dance floor. Each dancer keeps the same big circle of space around them, whether they are small or tall. Count the dancers and you know how much floor they cover.",
+          "map": [
+            { "emoji": "💃", "lead": "Each dancer", "text": "is a gas **molecule**. Its own size hardly matters." },
+            { "emoji": "⭕", "lead": "The circle of space", "text": "is the empty space between gas particles, the same for every gas." },
+            { "emoji": "🏟️", "lead": "The floor used", "text": "is the **volume**. Same number of dancers, same floor." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Room temperature and pressure (RTP)",
-              "meaning": "20 °C and 1 atmosphere pressure."
-            },
-            {
-              "term": "Molar gas volume",
-              "meaning": "The volume of one mole of any gas at RTP: 24 dm³ (24 000 cm³)."
-            }
+            { "term": "Room temperature and pressure (RTP)", "meaning": "20 °C and 1 atmosphere pressure." },
+            { "term": "Molar gas volume", "meaning": "The volume of one mole of any gas at RTP: 24 dm³, which is 24 000 cm³." }
           ]
         },
         {
@@ -34,223 +42,250 @@
             "brief": {
               "kind": "particle-diagram",
               "boxes": [
-                {
-                  "arrangement": "gas",
-                  "particles": [
-                    {
-                      "atoms": ["white", "white"],
-                      "count": 6
-                    }
-                  ]
-                },
-                {
-                  "arrangement": "gas",
-                  "particles": [
-                    {
-                      "atoms": ["white", "black", "white"],
-                      "count": 6
-                    }
-                  ]
-                }
+                { "arrangement": "gas", "particles": [{ "atoms": ["white", "white"], "count": 6 }] },
+                { "arrangement": "gas", "particles": [{ "atoms": ["white", "black", "white"], "count": 6 }] }
               ]
             }
           }
         },
         {
-          "type": "equation",
-          "label": "Volume of a gas",
-          "formula": "volume (dm³) = number of moles × 24",
-          "arrows": [
-            {
-              "point": "24",
-              "label": "Molar gas volume at RTP (dm³/mol)"
-            }
-          ],
-          "where": ["Multiply by 24 000 to give cm³."]
-        },
-        {
-          "type": "equation",
-          "label": "Moles of a gas",
-          "formula": "number of moles = volume (dm³) ÷ 24",
-          "where": ["For cm³, divide by 24 000."]
-        },
-        {
-          "type": "list",
-          "items": [
-            "It works for any gas: hydrogen, oxygen, carbon dioxide or a mixture.",
-            "Check the units: 1 dm³ = 1000 cm³.",
-            "To find the volume from a mass, first find the moles using mass ÷ Mr."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Moles.",
-              "text": "48 g of oxygen, O₂ (Mr = 32): 48 ÷ 32 = 1.5 mol."
-            },
-            {
-              "lead": "Volume.",
-              "text": "1.5 × 24 = 36 dm³."
-            }
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "alt": "Practise calculating the volume of oxygen gas from its mass at room temperature and pressure.",
-            "kind": "practice",
-            "answer": {
-              "unit": "dm³",
-              "formula": "m / 32 * 24",
-              "decimals": 1
-            },
-            "working": [
-              "Mr of O₂ = 2 × 16 = 32",
-              "Moles = mass ÷ Mr = {m} ÷ 32",
-              "Volume = moles × 24 = {m} ÷ 32 × 24 = **{answer} dm³**"
-            ],
-            "question": "Calculate the volume of **{m} g** of oxygen gas, O₂, at room temperature and pressure. One mole of any gas occupies 24 dm³. (Ar: O = 16)",
-            "variables": [
-              {
-                "id": "m",
-                "max": 64,
-                "min": 8,
-                "step": 8
-              }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "One mole of any gas = 24 dm³ at RTP.",
-            "Volume = moles × 24, and moles = volume ÷ 24.",
-            "Convert between dm³ and cm³ by 1000."
-          ]
+          "type": "quick-check",
+          "q": "At RTP, which takes up more space: 1 mol of hydrogen or 1 mol of carbon dioxide?",
+          "options": ["They take up the same space", "Carbon dioxide", "Hydrogen"],
+          "answer": 0,
+          "right": "Yes. One mole of any gas takes up 24 dm³ at RTP.",
+          "wrong": "Not quite. In a gas the particles are far apart, so their own size hardly matters."
         }
       ]
     },
     {
-      "heading": "Gas volumes in reactions",
+      "heading": "Moles and volume",
+      "stop": { "emoji": "🎈", "word": "Times 24" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier, separate chemistry) The balanced equation gives the mole ratio. For gases, it also gives the ratio of volumes at the same temperature and pressure."
+          "text": "Multiply moles by 24 to get the volume in dm³. Divide a volume in dm³ by 24 to get moles."
         },
         {
           "type": "equation",
-          "label": "Propane burning",
-          "formula": "C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)",
+          "label": "Volume of a gas at RTP",
+          "formula": "volume = moles × 24",
           "arrows": [
-            {
-              "point": "C₃H₈",
-              "label": "1 volume"
-            },
-            {
-              "point": "5",
-              "label": "5 volumes"
-            },
-            {
-              "point": "3",
-              "label": "3 volumes"
-            },
-            {
-              "point": "(l)",
-              "label": "Liquid: negligible volume"
-            }
+            { "point": "volume", "label": "Volume of gas (dm³)" },
+            { "point": "moles", "label": "Amount of gas (mol)" },
+            { "point": "24", "label": "dm³ per mole at RTP" }
+          ],
+          "where": ["For cm³, use 24 000 instead of 24."]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Change cm³ to dm³ by dividing by 1000, then divide by 24 to get moles. Going back, multiply moles by 24 for dm³, then by 1000 for cm³.",
+            "stops": [
+              { "emoji": "🧪", "label": "Volume in cm³", "word": "÷ 1000" },
+              { "emoji": "🎈", "label": "Volume in dm³", "word": "÷ 24" },
+              { "emoji": "🔢", "label": "Moles of gas", "word": "Done" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What volume does 11 g of carbon dioxide take up at RTP? Mᵣ of CO₂ = 44",
+            "Moles of CO₂ = 11 ÷ 44 = 0.25 mol",
+            "Volume = 0.25 × 24 = **6 dm³**, which is 6 × 1000 = 6000 cm³"
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Ratio.",
-              "text": "3.60 dm³ of CO₂ is made when propane burns in 7.25 dm³ of oxygen. O₂ : CO₂ = 5 : 3."
-            },
-            {
-              "lead": "Oxygen used.",
-              "text": "3.60 × 5 ÷ 3 = 6.0 dm³."
-            },
-            {
-              "lead": "Oxygen left over.",
-              "text": "7.25 − 6.0 = 1.25 dm³ = 1250 cm³."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "From a mass of one substance to a volume of a gas"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Moles of the known substance.",
-              "text": "CH₄ + 2H₂O → 4H₂ + CO₂. 0.40 g of CH₄ (Mr = 16): 0.40 ÷ 16 = 0.025 mol."
-            },
-            {
-              "lead": "Use the ratio.",
-              "text": "CH₄ : H₂ = 1 : 4, so 0.025 × 4 = 0.1 mol of H₂."
-            },
-            {
-              "lead": "Volume.",
-              "text": "0.1 × 24 = 2.4 dm³ of hydrogen."
-            }
+            "How many moles of oxygen are in 480 cm³ at RTP?",
+            "480 cm³ = 480 ÷ 1000 = 0.48 dm³",
+            "Moles = 0.48 ÷ 24 = **0.02 mol**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Practise calculating the volume of hydrogen gas produced when zinc reacts with an acid.",
             "kind": "practice",
-            "answer": {
-              "unit": "cm³",
-              "formula": "m / 65 * 24 * 1000",
-              "decimals": 0
-            },
+            "alt": "Practise finding the volume of a mass of ethane gas at room temperature and pressure.",
+            "question": "Calculate the volume of **{m} g** of ethane, C₂H₆, at room temperature and pressure. (Mᵣ of C₂H₆ = 30; one mole of any gas takes up 24 dm³)",
+            "variables": [{ "id": "m", "min": 1.5, "max": 30, "step": 1.5 }],
+            "answer": { "formula": "m / 30 * 24", "unit": "dm³", "decimals": 1 },
             "working": [
-              "Moles of Zn = {m} ÷ 65",
-              "Ratio Zn : H₂ = 1 : 1, so moles of H₂ are the same",
-              "Volume = moles × 24 dm³ × 1000 = {m} ÷ 65 × 24 000 = **{answer} cm³**"
-            ],
-            "question": "Zn + H₂SO₄ → ZnSO₄ + H₂. Calculate the volume of hydrogen, in cm³, made at room temperature and pressure from **{m} g** of zinc. One mole of any gas occupies 24 dm³. (Ar: Zn = 65)",
-            "variables": [
-              {
-                "id": "m",
-                "max": 3.25,
-                "min": 0.65,
-                "step": 0.65
-              }
+              "Moles of C₂H₆ = {m} ÷ 30",
+              "Volume = moles × 24 = {m} ÷ 30 × 24 = **{answer} dm³**"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Gas volumes are in the same ratio as the moles in the equation.",
-            "Mass → moles → ratio → moles → volume.",
-            "Use 24 000 to give cm³ or 24 to give dm³."
+            { "wrong": "Using 24 with a volume in cm³", "right": "Use **24 000** for cm³, or change to dm³ first." },
+            { "wrong": "Multiplying the mass by 24", "right": "Change the mass to **moles** first: mass ÷ Mᵣ." },
+            { "wrong": "Using 24 dm³ for a solid or a liquid", "right": "It is for **gases only**." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Check which unit the question asks for. An answer left in dm³ when the question wants cm³ can lose a mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "What volume does 0.5 mol of nitrogen take up at RTP?",
+          "options": ["12 dm³", "48 dm³", "0.5 dm³"],
+          "answer": 0,
+          "right": "Yes. 0.5 × 24 = 12 dm³.",
+          "wrong": "Not quite. Volume = moles × 24."
+        }
+      ]
+    },
+    {
+      "heading": "Gas volumes in an equation",
+      "stop": { "emoji": "⚗️", "word": "Volumes follow moles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Equal volumes of gases hold equal numbers of molecules, at the same temperature and pressure. So gas volumes react in the same ratio as the big numbers."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Avogadro's law", "meaning": "Equal volumes of gases at the same temperature and pressure contain the same number of molecules." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Volumes from an equation",
+          "formula": "2CO(g) + O₂(g) → 2CO₂(g)",
+          "arrows": [
+            { "point": "2", "in": "2CO(g) +", "label": "2 volumes of CO" },
+            { "point": "O₂", "in": "+ O₂(g)", "label": "1 volume of O₂" },
+            { "point": "(g)", "in": "2CO₂(g)", "label": "Gas, so it has a volume" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "60 cm³ of carbon monoxide burns in 50 cm³ of oxygen: 2CO(g) + O₂(g) → 2CO₂(g). What is the total volume of gas at the end?",
+            "Oxygen used = 60 ÷ 2 = 30 cm³, so oxygen left over = 50 − 30 = 20 cm³",
+            "Carbon dioxide made = 60 cm³ (CO : CO₂ is 2 : 2)",
+            "Total gas at the end = 60 + 20 = **80 cm³**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💧", "lead": "Only gases count.", "text": "Check the state symbols. A solid (s) or liquid (l) has almost no volume compared with a gas." },
+            { "emoji": "📏", "lead": "No need for moles.", "text": "If every amount is a gas volume, use the ratio straight on the volumes." },
+            { "emoji": "🌬️", "lead": "Oxygen from air.", "text": "If air is 20% oxygen, the volume of air is 5 times the volume of oxygen." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(l). What volume of oxygen reacts with 20 cm³ of ethene?",
+          "options": ["60 cm³", "20 cm³", "40 cm³"],
+          "answer": 0,
+          "right": "Yes. 1 : 3, so 20 × 3 = 60 cm³.",
+          "wrong": "Not quite. Look at the big number in front of O₂."
+        }
+      ]
+    },
+    {
+      "heading": "From a mass to a gas volume",
+      "stop": { "emoji": "🔗", "word": "Mass, moles, volume" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use the reacting-mass steps, then turn the moles of gas into a volume. It works backwards too."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Mass of a solid divided by its Mᵣ gives moles, the equation's ratio gives moles of gas, and times 24 gives the volume.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Mass you know", "word": "÷ Mᵣ" },
+              { "emoji": "🔀", "label": "Moles of gas", "word": "× ratio" },
+              { "emoji": "🎈", "label": "Volume of gas", "word": "× 24" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g). What volume of CO₂ forms from 3.18 g of Na₂CO₃? Mᵣ of Na₂CO₃ = 106",
+            "Moles of Na₂CO₃ = 3.18 ÷ 106 = 0.03 mol",
+            "Ratio Na₂CO₃ : CO₂ = 1 : 1, so 0.03 mol of CO₂",
+            "Volume = 0.03 × 24 000 = **720 cm³**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Backwards: Mg + 2HCl → MgCl₂ + H₂. What mass of magnesium makes 180 cm³ of hydrogen? Aᵣ: Mg = 24",
+            "Moles of H₂ = 180 ÷ 24 000 = 0.0075 mol",
+            "Ratio Mg : H₂ = 1 : 1, so 0.0075 mol of Mg",
+            "Mass of Mg = 0.0075 × 24 = **0.18 g**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practise finding the volume of carbon dioxide made from a mass of sodium carbonate.",
+            "question": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Calculate the volume of carbon dioxide, in cm³ at RTP, made from **{m} g** of sodium carbonate. (Mᵣ of Na₂CO₃ = 106; one mole of gas = 24 000 cm³)",
+            "variables": [{ "id": "m", "min": 0.53, "max": 5.3, "step": 0.53 }],
+            "answer": { "formula": "m / 106 * 24000", "unit": "cm³", "decimals": 0 },
+            "working": [
+              "Moles of Na₂CO₃ = {m} ÷ 106",
+              "Ratio 1 : 1, so the moles of CO₂ are the same",
+              "Volume = {m} ÷ 106 × 24 000 = **{answer} cm³**"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A reaction makes 0.1 mol of a gas. What is its volume at RTP in cm³?",
+          "options": ["2400 cm³", "2.4 cm³", "240 cm³"],
+          "answer": 0,
+          "right": "Yes. 0.1 × 24 000 = 2400 cm³.",
+          "wrong": "Not quite. One mole is 24 000 cm³."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the volume of one mole of any gas at room temperature and pressure.",
-      "a": "24 dm³ (24 000 cm³).",
-      "marks": 1
+      "q": "State the volume of one mole of any gas at room temperature and pressure, in cm³.",
+      "a": "24 000 cm³.",
+      "marks": 1,
+      "points": ["**24 000 cm³** (24 dm³)"]
     },
     {
-      "q": "Calculate the volume of 2.1 g of C₃H₆ at room temperature and pressure, in cm³. (Ar: H = 1, C = 12)",
-      "a": "Mr = 42. Moles = 2.1 ÷ 42 = 0.05. Volume = 0.05 × 24 000 = 1200 cm³.",
-      "marks": 3
+      "q": "Calculate the volume of 5.1 g of ammonia, NH₃, at room temperature and pressure. (Mᵣ of NH₃ = 17)",
+      "a": "Moles = 5.1 ÷ 17 = 0.3 mol. Volume = 0.3 × 24 = 7.2 dm³.",
+      "marks": 2,
+      "points": ["5.1 ÷ 17 = **0.3 mol**", "0.3 × 24 = **7.2 dm³**"]
     },
     {
-      "q": "2H₂ + O₂ → 2H₂O. What volume of oxygen reacts exactly with 3.50 dm³ of hydrogen at the same temperature and pressure?",
-      "a": "The ratio H₂ : O₂ is 2 : 1, so 3.50 × ½ = 1.75 dm³.",
-      "marks": 2
+      "q": "Calculate the mass of 840 cm³ of oxygen, O₂, at room temperature and pressure. (Aᵣ: O = 16)",
+      "a": "840 ÷ 24 000 = 0.035 mol. Mᵣ of O₂ = 32. Mass = 0.035 × 32 = 1.12 g.",
+      "marks": 2,
+      "points": ["840 ÷ 24 000 = **0.035 mol**", "0.035 × 32 = **1.12 g**"]
+    },
+    {
+      "q": "Methane burns: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). What volume of oxygen reacts with 25 cm³ of methane, and what volume of carbon dioxide forms? All volumes are at the same temperature and pressure.",
+      "a": "Oxygen = 25 × 2 = 50 cm³. Carbon dioxide = 25 cm³. The water is a liquid, so it has almost no volume.",
+      "marks": 2,
+      "points": ["**50 cm³** of oxygen", "**25 cm³** of carbon dioxide"]
+    },
+    {
+      "q": "Zinc reacts with hydrochloric acid: Zn + 2HCl → ZnCl₂ + H₂. Calculate the volume of hydrogen, in cm³ at RTP, made from 1.3 g of zinc. (Aᵣ: Zn = 65)",
+      "a": "Moles of Zn = 1.3 ÷ 65 = 0.02 mol. Ratio 1 : 1, so 0.02 mol of H₂. Volume = 0.02 × 24 000 = 480 cm³.",
+      "marks": 3,
+      "points": ["1.3 ÷ 65 = **0.02 mol** of Zn", "**0.02 mol** of H₂ (ratio 1 : 1)", "0.02 × 24 000 = **480 cm³**"]
     }
   ],
   "boards": {
@@ -259,142 +294,82 @@
       "worked_example": {
         "exemplar_id": "a0305ce2-2dab-4d3a-b69d-d01636abe699",
         "source": "AQA jun 2025, Paper 2 (H), Q05.7",
-        "question": "C₃H₆ is a gas at room temperature and pressure.\n\nThe volume of one mole of any gas at room temperature and pressure is 24 dm³.\n\nRelative atomic masses (Ar): H = 1, C = 12\n\nCalculate the volume of 2.1 g of C₃H₆ at room temperature and pressure.\n\nGive your answer in cm³.",
+        "question": "C₃H₆ is a gas at room temperature and pressure.\n\n**Calculate the volume of 2.1 g of C₃H₆ at room temperature and pressure.**\n\nGive your answer in cm³.\n\nThe volume of one mole of any gas at room temperature and pressure is 24 dm³.\n\nRelative atomic masses (Aᵣ): H = 1, C = 12",
         "marks": 5,
-        "answer_points": [
-          "24 dm³ = 24 000 cm³ (1)",
-          "Mr = (3 × 12) + (6 × 1) = 42 (1)",
-          "Moles = 2.1 ÷ 42 = 0.05 (1)",
-          "Volume = 24 000 × 0.05 (1)",
-          "= 1200 cm³ (1)"
+        "think": [
+          "Work out the Mᵣ of C₃H₆ from the Aᵣ values.",
+          "Moles = mass ÷ Mᵣ.",
+          "The answer is wanted in cm³, so use 24 000 cm³ per mole."
         ],
-        "tip": "The conversion to cm³ can be done at any point in the method."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier, Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Only gases count towards a volume. Use the state symbols: solids (s) and liquids (l) take up a negligible volume.",
-                "The total volume of gas after a reaction is the volume of each gaseous product plus the volume of any gas left over.",
-                "If a question gives air as 20% oxygen, the volume of air = volume of oxygen × 100 ÷ 20."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "24 dm³ = 24 000 cm³",
+          "Mᵣ = (3 × 12) + (6 × 1) = 42",
+          "Moles = 2.1 ÷ 42 = 0.05",
+          "Volume = 24 000 × 0.05",
+          "= **1200 cm³**"
+        ],
+        "tip": "The change to cm³ earns its own mark, and it can come anywhere in the working."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 5.16C", "EDEX 5.17C", "EDEX 5.18C"],
       "worked_example": {
         "exemplar_id": "d1cefb1b-b4f9-46da-91a7-c6f7c097542e",
         "source": "EDEXCEL nov 2020, Paper 1 (H), Q7(a)(ii)",
-        "question": "Methane reacts with steam to form hydrogen and carbon dioxide.\n\nThe overall equation for the process is\n\nCH₄(g) + 2H₂O(g) → 4H₂(g) + CO₂(g)\n\n0.40 g of methane were fully reacted with steam to form carbon dioxide and hydrogen.\n\nCalculate the maximum volume of hydrogen in dm³, measured at room temperature and pressure, that could be made in this reaction.\n\n(relative formula mass: CH₄ = 16; 1 mol of any gas at room temperature and pressure occupies 24 dm³)",
+        "question": "Methane reacts with steam to form hydrogen and carbon dioxide.\n\nThe overall equation for the process is\n\nCH₄(g) + 2H₂O(g) → 4H₂(g) + CO₂(g)\n\n0.40 g of methane were fully reacted with steam to form carbon dioxide and hydrogen.\n\n**Calculate the maximum volume of hydrogen in dm³, measured at room temperature and pressure, that could be made in this reaction.**\n\n(relative formula mass: CH₄ = 16; 1 mol of any gas at room temperature and pressure occupies 24 dm³)",
         "marks": 3,
-        "answer_points": [
-          "0.40 ÷ 16 = 0.025 mol of CH₄ (1)",
-          "0.025 × 4 = 0.1 mol of H₂ (1)",
-          "0.1 × 24 = 2.4 dm³ (1)"
+        "think": [
+          "Moles of methane = mass ÷ Mᵣ.",
+          "CH₄ : H₂ is 1 : 4.",
+          "Moles of hydrogen × 24 gives dm³."
         ],
-        "tip": "The correct answer, 2.4, scores all three marks without working."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier, Separate science) Avogadro's law and gas volumes",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Avogadro's law",
-                  "meaning": "Equal volumes of different gases, at the same temperature and pressure, contain the same number of molecules."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "So the volumes of gases in a reaction are in the same ratio as their balancing numbers.",
-                "Only gases count towards a volume. Solids (s) and liquids (l) take up a negligible volume.",
-                "In CH₄(g) + 2H₂O(g) → 4H₂(g) + CO₂(g), 1 volume of methane makes 5 volumes of gaseous products.",
-                "If a question gives air as 20% oxygen, the volume of air = volume of oxygen × 100 ÷ 20."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Higher tier, Separate science) From a volume of gas to a mass",
-          "blocks": [
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Equation.",
-                  "text": "CH₄ + 2H₂O → 4H₂ + CO₂. Find the mass of CO₂ made with 1800 dm³ of H₂."
-                },
-                {
-                  "lead": "Moles of the gas given.",
-                  "text": "1800 ÷ 24 = 75 mol of H₂."
-                },
-                {
-                  "lead": "Use the ratio.",
-                  "text": "H₂ : CO₂ = 4 : 1, so 75 ÷ 4 = 18.75 mol of CO₂."
-                },
-                {
-                  "lead": "Mass.",
-                  "text": "Mr of CO₂ = 44. 18.75 × 44 = 825 g."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "0.40 ÷ 16 = 0.025 mol of CH₄",
+          "0.025 × 4 = 0.1 mol of H₂",
+          "0.1 × 24 = **2.4 dm³**"
+        ],
+        "tip": "2.4 on its own scores all three marks."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C5.1d", "OCR C5.1e"],
       "worked_example": {
         "exemplar_id": "98b71828-ccf9-48c2-83cf-42866f2597fc",
         "source": "OCR jun 2022, Paper 4, Q18(g)(ii)",
-        "question": "Most cars have catalytic converters which catalyse the reaction between nitrogen monoxide and carbon monoxide to make nitrogen and carbon dioxide gases.\n\nThe equation shows the reaction that takes place in a catalytic converter.\n\n2CO + 2NO → N₂ + 2CO₂\n\nDuring a car journey, 187 g of carbon dioxide is made by the catalytic converter.\n\nCalculate the volume of carbon monoxide, in dm³, removed from the exhaust gases.\n\nRelative atomic mass (Ar): C = 12.0, O = 16.0",
+        "question": "Most cars have catalytic converters which catalyse the reaction between nitrogen monoxide and carbon monoxide to make nitrogen and carbon dioxide gases.\n\nThe equation shows the reaction that takes place in a catalytic converter.\n\n2CO + 2NO → N₂ + 2CO₂\n\nDuring a car journey, 187 g of carbon dioxide is made by the catalytic converter.\n\n**Calculate the volume of carbon monoxide, in dm³, removed from the exhaust gases.**\n\nRelative atomic mass (Aᵣ): C = 12.0, O = 16.0",
         "marks": 4,
-        "answer_points": [
-          "Moles of CO₂ = 187 ÷ 44.0 = 4.25 (1)",
-          "Moles of CO = moles of CO₂ = 4.25 (1)",
-          "Volume of CO = moles × 24 = 4.25 × 24 (1)",
-          "= 102 dm³ (1)"
+        "think": [
+          "Moles of CO₂ = 187 ÷ 44.0.",
+          "CO : CO₂ is 2 : 2, so the moles are the same.",
+          "Moles × 24 gives dm³ at room temperature and pressure."
         ],
-        "tip": "The mole ratio CO : CO₂ is 2 : 2, which is 1 : 1. The molar gas volume at room temperature and pressure is 24 dm³."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Only gases count towards a volume. Solids (s) and liquids (l) take up a negligible volume.",
-                "For the total volume of gas, add the moles of every gaseous product, then multiply by 24 to get dm³. In 2Zn(NO₃)₂(s) → 2ZnO(s) + 4NO₂(g) + O₂(g), 2 mol of zinc nitrate makes 5 mol of gas."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Moles of CO₂ = 187 ÷ 44.0 = 4.25",
+          "Moles of CO = moles of CO₂ = 4.25",
+          "Volume of CO = 4.25 × 24",
+          "= **102 dm³**"
+        ],
+        "tip": "102 dm³ on the answer line scores all four marks. A slip in the moles still earns the later marks."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 3.3.4S", "CAIE 3.3.5S"],
       "worked_example": {
         "exemplar_id": "b51b9ab0-7a4b-43eb-8ff5-9df060ea3de3",
         "source": "CAMBRIDGE jun 2025, Paper 43, Q4(d)",
-        "question": "Dilute sulfuric acid reacts with sodium hydrogencarbonate, NaHCO₃, to produce carbon dioxide gas, CO₂.\n\nH₂SO₄(aq) + 2NaHCO₃(s) → Na₂SO₄(aq) + 2CO₂(g) + 2H₂O(l)\n\n4.20 g of NaHCO₃ is added to excess dilute sulfuric acid.\n\nCalculate the volume of CO₂(g), measured at r.t.p., produced using the following steps.\n● Calculate the number of moles of NaHCO₃ in 4.20 g. The Mr of NaHCO₃ is 84.\n● Deduce the number of moles of CO₂(g) that are produced.\n● Calculate the volume of CO₂(g) produced in cm³. One mole of any gas occupies 24 000 cm³ at r.t.p.",
+        "question": "Dilute sulfuric acid reacts with sodium hydrogencarbonate, NaHCO₃, to produce carbon dioxide gas, CO₂.\n\nH₂SO₄(aq) + 2NaHCO₃(s) → Na₂SO₄(aq) + 2CO₂(g) + 2H₂O(l)\n\n4.20 g of NaHCO₃ is added to excess dilute sulfuric acid.\n\n**Calculate the volume of CO₂(g), measured at r.t.p., produced using the following steps.**\n\n● Calculate the number of moles of NaHCO₃ in 4.20 g. The Mᵣ of NaHCO₃ is 84.\n● Deduce the number of moles of CO₂(g) that are produced.\n● Calculate the volume of CO₂(g) produced in cm³. One mole of any gas occupies 24 000 cm³ at r.t.p.",
         "marks": 3,
+        "think": [
+          "Moles = mass ÷ Mᵣ.",
+          "NaHCO₃ : CO₂ is 2 : 2, so the moles are the same.",
+          "Multiply by 24 000 for cm³."
+        ],
         "answer_points": [
           "Moles of NaHCO₃ = 4.20 ÷ 84 = 0.0500 mol",
-          "Moles of CO₂ = 0.0500 mol, because the ratio NaHCO₃ : CO₂ is 2 : 2",
-          "Volume of CO₂ = 0.0500 × 24 000 = 1200 cm³"
+          "Moles of CO₂ = 0.0500 mol",
+          "Volume of CO₂ = 0.05 × 24 000 = **1200 cm³**"
         ],
-        "tip": "(Supplement) One mark for each step."
+        "tip": "(Supplement) Each step has its own mark, so write each answer on its own line."
       }
     },
     "edexcel_igcse": {
@@ -402,21 +377,28 @@
       "worked_example": {
         "exemplar_id": "64a4f5c3-85fa-4eb9-bde8-81775d6905b0",
         "source": "EDEXCEL nov 2020, Paper 2 (C), Q7(a)",
-        "question": "Potassium carbonate reacts with dilute hydrochloric acid to produce carbon dioxide gas.\n\nThe equation for the reaction is\n\nK₂CO₃(s) + 2HCl(aq) → 2KCl(aq) + H₂O(l) + CO₂(g)\n\nCalculate the volume, in cm³, of carbon dioxide gas produced when 6.9 g of potassium carbonate reacts with excess dilute hydrochloric acid.\n\n[Mr of K₂CO₃ = 138]\n[molar volume of CO₂ at rtp = 24 dm³]",
+        "question": "Potassium carbonate reacts with dilute hydrochloric acid to produce carbon dioxide gas.\n\nThe equation for the reaction is\n\nK₂CO₃(s) + 2HCl(aq) → 2KCl(aq) + H₂O(l) + CO₂(g)\n\n**Calculate the volume, in cm³, of carbon dioxide gas produced when 6.9 g of potassium carbonate reacts with excess dilute hydrochloric acid.**\n\n[Mᵣ of K₂CO₃ = 138]\n[molar volume of CO₂ at rtp = 24 dm³]",
         "marks": 3,
-        "answer_points": [
-          "Moles of K₂CO₃ = 6.9 ÷ 138 = 0.05 mol",
-          "Moles of CO₂ = 0.05 mol, so volume = 0.05 × 24 = 1.2 dm³",
-          "Volume in cm³ = 1.2 × 1000 = 1200 cm³"
+        "think": [
+          "Moles of K₂CO₃ = mass ÷ Mᵣ.",
+          "K₂CO₃ : CO₂ is 1 : 1.",
+          "× 24 gives dm³; × 1000 more gives cm³."
         ],
-        "tip": "One mark for the moles, one for multiplying by the molar volume and one for the answer in cm³."
+        "answer_points": [
+          "Moles of K₂CO₃ = 6.9 ÷ 138 = 0.05",
+          "Volume of CO₂ = 0.05 × 24 = 1.2 dm³",
+          "= **1200 cm³**"
+        ],
+        "tip": "1.2 without the change to cm³ scores two of the three marks."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "39761e3f-462b-4016-afd8-90792e6a11a7",
       "27c0f24b-b0c5-4b32-bd0a-dfa8e63bf48d",
@@ -433,8 +415,6 @@
       "98b71828-ccf9-48c2-83cf-42866f2597fc",
       "b51b9ab0-7a4b-43eb-8ff5-9df060ea3de3",
       "64a4f5c3-85fa-4eb9-bde8-81775d6905b0"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

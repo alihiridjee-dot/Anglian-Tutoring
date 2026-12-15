@@ -3,326 +3,478 @@
   "concept_id": "achem-024",
   "subject": "chemistry",
   "title": "Entropy",
-  "key_idea": "**Entropy**, S, measures how dispersed the energy and particles in a system are: the more ways they can be arranged, the higher the entropy. Change goes in the direction of increasing total entropy. This is why some endothermic reactions happen.",
+  "key_idea": "**Entropy**, S, measures how spread out a system's energy is: the number of ways its particles and their energy can be arranged. Gases have far more than liquids or solids. The natural direction of change is towards greater total entropy.",
   "sections": [
     {
-      "heading": "What entropy is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Enthalpy alone cannot explain why reactions happen. Some endothermic reactions go ahead at room temperature, so another factor must be involved."
+          "text": "Most reactions that happen on their own give out heat. But some take heat in: ammonium nitrate dissolving in water makes it go cold. So enthalpy alone can't decide whether a change happens. Entropy is the other part of the story."
         },
+        {
+          "type": "analogy",
+          "text": "Take a new pack of cards, in perfect order, and shuffle it. There is only one perfectly ordered arrangement, but an enormous number of mixed-up ones. So shuffling almost always gives a mess, and you'll almost never shuffle it back into order.",
+          "map": [
+            { "emoji": "🃏", "lead": "The cards", "text": "are the **particles** and the packets of energy they hold." },
+            { "emoji": "🔀", "lead": "The shuffling", "text": "is the particles moving and swapping energy all the time." },
+            { "emoji": "🎲", "lead": "The number of mixed-up orders", "text": "is the **entropy**. Change heads towards the state with more ways." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Entropy, S",
-              "meaning": "A measure of the dispersal of energy in a system. It is greater the more disordered the system, and the more ways the particles and their energy can be arranged."
-            },
-            {
-              "term": "Entropy change, ΔS",
-              "meaning": "The final entropy minus the initial entropy. It is positive when the system becomes more disordered."
-            },
-            {
-              "term": "Standard entropy, S⦵",
-              "meaning": "The entropy of 1 mol of a substance under standard conditions. Its units are J K⁻¹ mol⁻¹."
-            }
+            { "term": "System", "meaning": "The chemicals you are studying: the reactants and products." },
+            { "term": "Surroundings", "meaning": "Everything else, such as the water, the flask and the air round it." },
+            { "term": "Dispersal of energy", "meaning": "Energy spreading out over more particles and more ways of moving." },
+            { "term": "Feasible", "meaning": "Able to happen on its own, without a continuous input of energy." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Energy and matter tend to spread out. A hot object cools by spreading energy to its surroundings, and a gas expands to fill its container.",
-            "The natural direction of change is towards an increase in the total entropy of the system and its surroundings.",
-            "Entropy values are never negative. A perfect crystal at 0 K has zero entropy.",
-            "Entropy changes are small, so they are measured in J K⁻¹ mol⁻¹, not kJ."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Entropy measures the dispersal of energy and particles.",
-            "Total entropy tends to increase, so ΔS(total) is positive for a change that happens.",
-            "Units of entropy are J K⁻¹ mol⁻¹."
-          ]
+          "type": "quick-check",
+          "q": "Why can't enthalpy alone decide whether a reaction happens?",
+          "options": ["Every reaction is exothermic", "Some endothermic reactions happen on their own at room temperature", "Enthalpy can't be measured"],
+          "answer": 1,
+          "right": "Right. If only enthalpy mattered, an endothermic change could never happen on its own.",
+          "wrong": "Not quite. Think of a salt that makes water go cold as it dissolves."
         }
       ]
     },
     {
-      "heading": "Predicting the sign of ΔS",
+      "heading": "What entropy measures",
+      "stop": { "emoji": "🎲", "word": "Ways to arrange" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You can predict whether ΔS for a system is positive or negative by asking whether the particles end up with more freedom."
+          "text": "This stop gives the definitions and the units. Learn both wordings of entropy: they say the same thing."
         },
         {
-          "type": "table",
-          "columns": ["Change", "Sign of ΔS", "Reason"],
-          "rows": [
-            [
-              "Solid to liquid to gas",
-              "Positive",
-              "Particles move more freely, so there are more arrangements"
-            ],
-            ["Gas to liquid to solid", "Negative", "Particles are more ordered"],
-            [
-              "Heating a substance",
-              "Positive",
-              "Particles have more energy, spread over more energy levels"
-            ],
-            [
-              "Dissolving an ionic solid",
-              "Usually positive",
-              "The ordered lattice breaks up and ions disperse in solution"
-            ],
-            [
-              "More moles of gas on the right",
-              "Positive",
-              "Gases have far greater entropy than solids and liquids"
-            ],
-            [
-              "Fewer moles of gas on the right",
-              "Negative",
-              "The gas molecules are fewer and more ordered"
-            ]
+          "type": "definitions",
+          "items": [
+            { "term": "Entropy, S", "meaning": "The **number of possible arrangements** of the particles and their energy in a system. Also: a measure of the **dispersal of energy**, greater the more disordered the system." },
+            { "term": "Entropy change, ΔS", "meaning": "Final entropy minus starting entropy. Positive when the system gets more disordered." },
+            { "term": "Standard entropy, S⦵", "meaning": "The entropy of 1 mol of a substance at 298 K and 100 kPa." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Order of entropy for a substance: solid < liquid << gas. The step from liquid to gas is the largest.",
-            "For a reaction, count the moles of gas on each side. A change in gas moles has a bigger effect than any other.",
-            "Some dissolving is the exception: ions with a high charge density order the water molecules around them, which can make ΔS negative."
+            { "emoji": "📏", "lead": "Units:", "text": "**J K⁻¹ mol⁻¹**. Joules, not kilojoules: entropy values are small." },
+            { "emoji": "❄️", "lead": "Zero point:", "text": "a perfect crystal at 0 K has zero entropy. It has only one arrangement." },
+            { "emoji": "➕", "lead": "Every substance:", "text": "above 0 K, every pure substance has a positive standard entropy. Even elements do, unlike their enthalpy of formation." },
+            { "emoji": "➡️", "lead": "Direction of change:", "text": "a change happens naturally if the **total** entropy, of the system and the surroundings together, increases." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What are the units of standard entropy?",
+          "options": ["kJ mol⁻¹", "J K⁻¹ mol⁻¹", "kJ K mol⁻¹"],
+          "answer": 1,
+          "right": "Yes. Joules per kelvin per mole.",
+          "wrong": "Not quite. Entropy has a per-kelvin part, and uses joules, not kilojoules."
+        }
+      ]
+    },
+    {
+      "heading": "Solids, liquids and gases",
+      "stop": { "emoji": "🧊", "word": "Freedom to move" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The freer the particles are to move, the more ways they and their energy can be arranged."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "Solid:", "text": "particles vibrate about fixed positions. Few arrangements, so **low** entropy." },
+            { "emoji": "💧", "lead": "Liquid:", "text": "particles move past each other. More arrangements, so higher entropy." },
+            { "emoji": "💨", "lead": "Gas:", "text": "particles move fast and randomly through the whole container. Far more arrangements, so **much higher** entropy." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sort",
-            "alt": "Sort six changes into those where entropy increases and those where it decreases.",
-            "prompt": "Sort each change by what happens to the entropy of the system",
-            "groups": ["Entropy increases", "Entropy decreases"],
-            "items": [
-              {
-                "text": "Ice melts to water",
-                "group": 0
-              },
-              {
-                "text": "Steam condenses to water",
-                "group": 1
-              },
-              {
-                "text": "CaCO₃(s) → CaO(s) + CO₂(g)",
-                "group": 0
-              },
-              {
-                "text": "N₂(g) + 3H₂(g) → 2NH₃(g)",
-                "group": 1
-              },
-              {
-                "text": "A gas is heated",
-                "group": 0
-              },
-              {
-                "text": "Water freezes to ice",
-                "group": 1
-              }
+            "kind": "figure",
+            "title": "Standard entropies at 298 K",
+            "alt": "A bar chart of standard entropies at 298 K: Cu(s) 33, H₂O(l) 70, Br₂(l) 152, H₂O(g) 189 and CO₂(g) 214 J K⁻¹ mol⁻¹. The gases are highest.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "substance", "categories": ["Cu(s)", "H₂O(l)", "Br₂(l)", "H₂O(g)", "CO₂(g)"] },
+              "y": { "title": "S⦵ in J K⁻¹ mol⁻¹", "min": 0, "max": 250, "step": 50 },
+              "series": [{ "name": "standard entropy", "values": [33, 70, 152, 189, 214] }]
+            }
+          }
+        },
+        { "type": "subheading", "text": "Heating a substance" },
+        {
+          "type": "paragraph",
+          "text": "As you heat a substance, its particles gain energy and move more. The energy can be spread in more ways, so entropy **rises with temperature**. It jumps at melting, and jumps far more at boiling."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Entropy of water against temperature. It rises slowly through the solid, jumps up at 273 K on melting, rises through the liquid, then jumps up much more at 373 K on boiling.",
+            "x": { "label": "Temperature", "min": 0, "max": 500, "ticks": [0, 100, 200, 300, 400, 500], "unit": "K" },
+            "y": { "label": "Entropy" },
+            "series": [
+              { "name": "Water", "points": [[0, 0], [100, 0.07], [200, 0.13], [273, 0.17], [273, 0.25], [373, 0.35], [373, 0.8], [500, 0.85]] }
+            ],
+            "markers": [
+              { "x": 273, "label": "Melts" },
+              { "x": 373, "label": "Boils" }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Gases have much higher entropy than liquids and solids.",
-            "More moles of gas gives a positive ΔS; fewer gives a negative ΔS.",
-            "Melting, boiling, dissolving and heating usually raise entropy."
-          ]
+          "type": "paragraph",
+          "text": "The boiling jump is the biggest because the particles go from close together to completely free and far apart."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which change gives the largest increase in entropy for one substance?",
+          "options": ["Solid to liquid", "Liquid to gas", "Warming the liquid by 10 K"],
+          "answer": 1,
+          "right": "Right. A gas has far more arrangements than a liquid.",
+          "wrong": "Not quite. Which change frees the particles most?"
         }
       ]
     },
     {
-      "heading": "Calculating entropy changes",
+      "heading": "Predicting the sign of ΔS",
+      "stop": { "emoji": "🔮", "word": "Count the gas" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Use standard entropy values to find ΔS for the system. Then use the enthalpy change to find ΔS for the surroundings. The two add up to the total."
+          "text": "You can usually tell whether ΔS of the system is positive or negative just from the equation."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Moles of gas", "text": "Count the moles of gas on each side. More gas on the right means ΔS is **positive**; less means negative.", "why": "Gases have by far the most entropy, so this outweighs everything else." },
+            { "lead": "States", "text": "If no gas changes, look for solids becoming liquids or solutions (positive), or a precipitate forming (negative)." },
+            { "lead": "Particles", "text": "Otherwise, count all the particles. More particles on the right means more arrangements, so ΔS is positive." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔥", "lead": "CaCO₃(s) → CaO(s) + CO₂(g):", "text": "0 → 1 mol of gas. **Positive**." },
+            { "emoji": "🏭", "lead": "N₂(g) + 3H₂(g) → 2NH₃(g):", "text": "4 → 2 mol of gas. **Negative**." },
+            { "emoji": "⬇️", "lead": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s):", "text": "free ions become an ordered solid. **Negative**." },
+            { "emoji": "🧪", "lead": "[Cu(H₂O)₆]²⁺ + 3en → [Cu(en)₃]²⁺ + 6H₂O:", "text": "4 particles → 7 particles. **Positive**." }
+          ]
+        },
+        { "type": "subheading", "text": "Dissolving an ionic solid" },
+        {
+          "type": "paragraph",
+          "text": "The ordered lattice breaks up and the ions spread through the water, so ΔS is **usually positive**. Small, highly charged ions are the exception: they hold water molecules tightly round them, which can make ΔS negative."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change by whether the entropy of the system increases or decreases.",
+            "prompt": "Does the entropy of the system increase or decrease?",
+            "groups": ["Increases", "Decreases"],
+            "items": [
+              { "text": "Iodine sublimes: I₂(s) → I₂(g)", "group": 0 },
+              { "text": "Steam condenses", "group": 1 },
+              { "text": "2NO₂(g) → N₂O₄(g)", "group": 1 },
+              { "text": "NH₄NO₃(s) dissolves in water", "group": 0 },
+              { "text": "A gas is heated", "group": 0 },
+              { "text": "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)", "group": 1 },
+              { "text": "2H₂O(l) → 2H₂(g) + O₂(g)", "group": 0 },
+              { "text": "Liquid wax sets", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Counting every mole, including solids and liquids, as the main test", "right": "Count the moles of gas first: they dominate" },
+            { "wrong": "Calling ions \"molecules\" when you count particles", "right": "Say particles, species or moles" },
+            { "wrong": "\"There is more disorder\" with no reason", "right": "Say why: a gas forms, or there are more moles of gas" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the sign of ΔS for C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)?",
+          "options": ["Positive", "Negative", "About zero"],
+          "answer": 1,
+          "right": "Yes. 6 mol of gas become 3 mol of gas and a liquid, so fewer arrangements.",
+          "wrong": "Not quite. Count the moles of gas on each side."
+        }
+      ]
+    },
+    {
+      "heading": "Calculating ΔS",
+      "stop": { "emoji": "🧮", "word": "Products minus reactants" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use the standard entropies of every substance in the equation. Multiply each by its number in the equation."
         },
         {
           "type": "equation",
-          "label": "Entropy change of the system",
-          "formula": "ΔS(system) = ΣS⦵(products) − ΣS⦵(reactants)",
+          "label": "Entropy change of a reaction",
+          "formula": "ΔS⦵ = ΣS⦵(products) − ΣS⦵(reactants)",
           "arrows": [
-            {
-              "point": "ΔS(system)",
-              "label": "Entropy change (J K⁻¹ mol⁻¹)"
-            },
-            {
-              "point": "ΣS⦵",
-              "in": "ΣS⦵(products)",
-              "label": "Sum of (moles × standard entropy)"
-            }
+            { "point": "ΔS⦵", "label": "Entropy change (J K⁻¹ mol⁻¹)" },
+            { "point": "ΣS⦵", "in": "ΣS⦵(products)", "label": "Sum of moles × S⦵" }
+          ]
+        },
+        { "type": "subheading", "text": "Making sulfur trioxide" },
+        {
+          "type": "worked",
+          "items": [
+            "2SO₂(g) + O₂(g) → 2SO₃(g). S⦵: SO₂ 248.1, O₂ 205.0, SO₃ 256.7 J K⁻¹ mol⁻¹.",
+            "Products: 2 × 256.7 = 513.4",
+            "Reactants: 2 × 248.1 + 205.0 = 701.2",
+            "ΔS⦵ = 513.4 − 701.2 = **−187.8 J K⁻¹ mol⁻¹**",
+            "Negative, as predicted: 3 mol of gas become 2."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the entropy change of the system for the formation of ammonia from nitrogen and hydrogen.",
-            "question": "N₂(g) + 3H₂(g) → 2NH₃(g). S⦵ values: N₂ **{n}**, H₂ **{h}**, NH₃ **{a}** J K⁻¹ mol⁻¹. Calculate ΔS(system).",
+            "alt": "Practise calculating the entropy change for a gas reaction, 2A + B → 2C, from new standard entropies each time.",
+            "question": "2A(g) + B(g) → 2C(g). S⦵: A **{a}**, B **{b}**, C **{c}** J K⁻¹ mol⁻¹. Calculate ΔS⦵.",
             "variables": [
-              {
-                "id": "n",
-                "min": 190,
-                "max": 193,
-                "step": 1
-              },
-              {
-                "id": "h",
-                "min": 130,
-                "max": 131,
-                "step": 1
-              },
-              {
-                "id": "a",
-                "min": 192,
-                "max": 193,
-                "step": 1
-              }
+              { "id": "a", "min": 150, "max": 250, "step": 1 },
+              { "id": "b", "min": 150, "max": 250, "step": 1 },
+              { "id": "c", "min": 180, "max": 300, "step": 1 }
             ],
-            "answer": {
-              "formula": "2 * a - n - 3 * h",
-              "unit": "J K⁻¹ mol⁻¹",
-              "decimals": 0
-            },
+            "answer": { "formula": "2*c - 2*a - b", "unit": "J K⁻¹ mol⁻¹", "decimals": 0 },
             "working": [
-              "ΣS(products) = 2 × {a}",
-              "ΣS(reactants) = {n} + 3 × {h}",
-              "ΔS(system) = products − reactants = **{answer}** J K⁻¹ mol⁻¹ (negative: 4 mol of gas becomes 2 mol)"
+              "Products: 2 × {c}",
+              "Reactants: 2 × {a} + {b}",
+              "ΔS⦵ = 2 × {c} − (2 × {a} + {b}) = **{answer}** J K⁻¹ mol⁻¹"
             ]
           }
         },
+        { "type": "subheading", "text": "Finding one missing entropy" },
         {
-          "type": "equation",
-          "label": "Entropy change of the surroundings",
-          "formula": "ΔS(surroundings) = −ΔH ÷ T",
-          "arrows": [
-            {
-              "point": "ΔS(surroundings)",
-              "label": "Entropy change (J K⁻¹ mol⁻¹)"
-            },
-            {
-              "point": "ΔH",
-              "label": "Enthalpy change (J mol⁻¹: kJ × 1000)"
-            },
-            {
-              "point": "T",
-              "label": "Temperature (K)"
-            }
-          ]
+          "type": "paragraph",
+          "text": "If you are given ΔS⦵, you can work back to the entropy of one substance. Write the full expression, then solve for the unknown."
         },
         {
-          "type": "equation",
-          "label": "Total entropy change",
-          "formula": "ΔS(total) = ΔS(system) + ΔS(surroundings)",
-          "where": ["all terms in J K⁻¹ mol⁻¹"]
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "An exothermic reaction releases heat. This disperses energy into the surroundings, so ΔS(surroundings) is positive.",
-            "An endothermic reaction takes heat in, so ΔS(surroundings) is negative.",
-            "A reaction can happen if ΔS(total) is positive, even if ΔS(system) is negative.",
-            "An endothermic reaction can happen when ΔS(system) is positive and large enough to make ΔS(total) positive."
+            "H₂(g) + Cl₂(g) → 2HCl(g), ΔS⦵ = +20.0 J K⁻¹ mol⁻¹. S⦵: H₂ 130.6, HCl 186.8.",
+            "20.0 = 2 × 186.8 − (130.6 + S⦵(Cl₂))",
+            "S⦵(Cl₂) = 373.6 − 130.6 − 20.0 = **223.0 J K⁻¹ mol⁻¹**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "ΔS(system) = Σproducts − Σreactants.",
-            "ΔS(surroundings) = −ΔH ÷ T, with ΔH converted to J.",
-            "The reaction happens when ΔS(total) is positive."
+            { "wrong": "Leaving out an element because \"elements are zero\"", "right": "That is ΔfH. Every element has a real S⦵: put it in" },
+            { "wrong": "Forgetting the numbers in front of each formula", "right": "Multiply each S⦵ by its number in the equation" },
+            { "wrong": "Reactants minus products", "right": "Always products minus reactants" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write the whole expression with the numbers in before you work it out. One mark scheme gives a mark for the expression alone, so a slip later doesn't cost you everything."
+        },
+        {
+          "type": "quick-check",
+          "q": "2Mg(s) + O₂(g) → 2MgO(s). S⦵: Mg 32.7, O₂ 205.0, MgO 26.9 J K⁻¹ mol⁻¹. What is ΔS⦵?",
+          "options": ["−210.8 J K⁻¹ mol⁻¹", "−216.6 J K⁻¹ mol⁻¹", "+216.6 J K⁻¹ mol⁻¹"],
+          "answer": 1,
+          "right": "Right. 2 × 26.9 − (2 × 32.7 + 205.0) = −216.6. The gas is used up, so it is negative.",
+          "wrong": "Not quite. Multiply both Mg and MgO by 2, then take products minus reactants."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Predict the sign of ΔS for 2H₂O₂(l) → 2H₂O(l) + O₂(g). Explain your answer.",
-      "a": "Positive. A gas is produced from liquids, and gases have much higher entropy because their particles can be arranged in many more ways.",
-      "marks": 2
+      "q": "State what is meant by the entropy of a system.",
+      "a": "The number of possible arrangements of the particles and their energy in the system. It measures the dispersal of energy: the more disordered, the greater the entropy.",
+      "marks": 1,
+      "points": ["The **number of ways** the particles and their energy can be arranged (or the dispersal of energy / disorder)."]
     },
     {
-      "q": "A reaction has ΔH = −92 kJ mol⁻¹ at 298 K. Calculate ΔS(surroundings).",
-      "a": "ΔS(surroundings) = −ΔH ÷ T = +92 000 ÷ 298 = +309 J K⁻¹ mol⁻¹.",
-      "marks": 2
+      "q": "Predict the sign of ΔS for NH₃(g) + HCl(g) → NH₄Cl(s). Explain your answer.",
+      "a": "Negative. Two moles of gas become one mole of solid, so there are far fewer ways to arrange the particles and their energy.",
+      "marks": 2,
+      "points": ["ΔS is **negative**.", "2 mol of **gas** become a **solid**: fewer arrangements, less disorder."]
     },
     {
-      "q": "Explain how an endothermic reaction can occur at room temperature.",
-      "a": "ΔS(surroundings) is negative, but if ΔS(system) is positive and larger in size, ΔS(total) is positive, so the reaction is favoured.",
-      "marks": 2
+      "q": "C(s) + H₂O(g) → CO(g) + H₂(g). S⦵ / J K⁻¹ mol⁻¹: C(s) 5.7, H₂O(g) 188.8, CO(g) 197.7, H₂(g) 130.7. Calculate ΔS⦵.",
+      "a": "ΔS⦵ = (197.7 + 130.7) − (5.7 + 188.8) = 328.4 − 194.5 = +133.9 J K⁻¹ mol⁻¹.",
+      "marks": 2,
+      "points": ["(197.7 + 130.7) − (5.7 + 188.8).", "**+133.9 J K⁻¹ mol⁻¹**."]
+    },
+    {
+      "q": "2NO(g) + O₂(g) → 2NO₂(g) has ΔS⦵ = −146.2 J K⁻¹ mol⁻¹. S⦵: NO 210.8, O₂ 205.0 J K⁻¹ mol⁻¹. Calculate S⦵ of NO₂.",
+      "a": "−146.2 = 2S⦵(NO₂) − (2 × 210.8 + 205.0). So 2S⦵(NO₂) = −146.2 + 626.6 = 480.4, and S⦵(NO₂) = 240.2 J K⁻¹ mol⁻¹.",
+      "marks": 3,
+      "points": ["−146.2 = 2S⦵(NO₂) − (2 × 210.8 + 205.0).", "2S⦵(NO₂) = 480.4.", "S⦵(NO₂) = **240.2 J K⁻¹ mol⁻¹**."]
+    },
+    {
+      "q": "Explain why the entropy of bromine increases much more when it boils than when it melts.",
+      "a": "On boiling, the particles go from close together and touching to fast-moving and far apart, so the number of arrangements rises enormously. On melting, they only gain the freedom to move past each other.",
+      "marks": 2,
+      "points": ["A gas's particles are **far apart and move randomly**: many more arrangements.", "Melting only lets them move past each other: a smaller increase."]
+    },
+    {
+      "q": "Explain why the entropy of a liquid increases as it is warmed.",
+      "a": "The particles gain energy and move more, so there are more ways to arrange them and their energy.",
+      "marks": 1,
+      "points": ["More energy, more movement, so **more ways** to arrange the particles and energy."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 5.2.2a", "OCR 5.2.2b", "OCR 5.2.2c"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Explain why entropy differs between solids, liquids and gases.",
-                "Explain the effect of a change in the number of gaseous molecules in a reaction on the entropy.",
-                "Calculate ΔS for a reaction from the entropies of the reactants and products."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "5aa80c4e-08f7-487c-92f8-c20abb27e5ab",
+        "source": "OCR jun 2025, Paper 1, Q17(a)(iv)",
+        "question": "Iron(III) oxide can be reduced by carbon monoxide.\n\nFe₂O₃(s) + 3CO(g) ⇌ 2Fe(s) + 3CO₂(g)\n\nStandard entropies, S⦵ / J K⁻¹ mol⁻¹: Fe₂O₃(s) 87, CO(g) 198, CO₂(g) 214.\n\nThe standard entropy change, ΔS⦵, for the forward reaction is +15 J K⁻¹ mol⁻¹.\n\n**Use the data to calculate the standard entropy, S⦵, of Fe.**",
+        "marks": 2,
+        "think": [
+          "Write ΔS⦵ = products − reactants, with every number in front.",
+          "Products: 2 × S(Fe) + 3 × 214. Reactants: 87 + 3 × 198.",
+          "Solve for 2 × S(Fe), then halve it."
+        ],
+        "answer_points": [
+          "15 = 3(214) + 2S(Fe) − 87 − 3(198), so 2S(Fe) = **54**.",
+          "S⦵(Fe) = **27 J K⁻¹ mol⁻¹**."
+        ],
+        "tip": "Leaving out the 3 in front of CO₂ or CO, or subtracting the wrong way round, earns only 1 of the 2 marks."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 13B.12",
-        "EDEX 13B.13",
-        "EDEX 13B.14",
-        "EDEX 13B.15",
-        "EDEX 13B.16",
-        "EDEX 13B.17"
-      ],
+      "spec_codes": ["EDEX 13B.12", "EDEX 13B.13", "EDEX 13B.14", "EDEX 13B.15", "EDEX 13B.16", "EDEX 13B.17"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The surroundings and the total",
+          "stop": { "emoji": "🌍", "word": "System plus surroundings" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Discuss typical reactions in terms of disorder and enthalpy change: dissolving ammonium nitrate crystals in water, ethanoic acid with ammonium carbonate, burning magnesium ribbon in air, and solid barium hydroxide (Ba(OH)₂·8H₂O) with solid ammonium chloride.",
-                "The first, second and fourth are endothermic and still go ahead: ΔS(system) is positive and large, because a solid becomes liquid or gas. Burning magnesium is exothermic: it releases so much heat that ΔS(surroundings) is large and positive, even though ΔS(system) is negative."
+              "type": "paragraph",
+              "text": "Heat given out by a reaction spreads into the surroundings and raises their entropy. Heat taken in lowers it. So ΔH tells you the entropy change of the surroundings."
+            },
+            {
+              "type": "equation",
+              "label": "Entropy change of the surroundings",
+              "formula": "ΔSsurroundings = −ΔH ÷ T",
+              "arrows": [
+                { "point": "ΔSsurroundings", "label": "In J K⁻¹ mol⁻¹" },
+                { "point": "ΔH", "label": "In J mol⁻¹: kJ × 1000" },
+                { "point": "T", "label": "Temperature (K)" }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Total entropy change",
+              "formula": "ΔStotal = ΔSsystem + ΔSsurroundings"
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔥", "lead": "Exothermic:", "text": "ΔH is negative, so ΔSsurroundings is **positive**." },
+                { "emoji": "🧊", "lead": "Endothermic:", "text": "ΔH is positive, so ΔSsurroundings is **negative**." },
+                { "emoji": "✅", "lead": "Feasible:", "text": "the reaction can happen when **ΔStotal is positive**." }
+              ]
+            },
+            { "type": "subheading", "text": "Burning magnesium at 298 K" },
+            {
+              "type": "worked",
+              "items": [
+                "2Mg(s) + O₂(g) → 2MgO(s), ΔH = −1203.2 kJ mol⁻¹, ΔSsystem = −216.6 J K⁻¹ mol⁻¹.",
+                "ΔSsurroundings = −(−1203200) ÷ 298 = +4037.58 J K⁻¹ mol⁻¹",
+                "ΔStotal = −216.6 + 4037.58 = **+3821 J K⁻¹ mol⁻¹**",
+                "Positive, so feasible, even though ΔSsystem is negative."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Practise calculating the entropy change of the surroundings from the enthalpy change and the temperature.",
+                "question": "A reaction has ΔH = −{h} kJ mol⁻¹ at {T} K. Calculate ΔSsurroundings.",
+                "variables": [
+                  { "id": "h", "min": 20, "max": 200, "step": 5 },
+                  { "id": "T", "min": 273, "max": 573, "step": 25 }
+                ],
+                "answer": { "formula": "h*1000/T", "unit": "J K⁻¹ mol⁻¹", "decimals": 1 },
+                "working": [
+                  "ΔH = −{h} × 1000 J mol⁻¹",
+                  "ΔSsurroundings = −ΔH ÷ T = {h} × 1000 ÷ {T}",
+                  "= **+{answer}** J K⁻¹ mol⁻¹"
+                ]
+              }
+            },
+            { "type": "subheading", "text": "Four reactions to explain" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🧂", "lead": "Ammonium nitrate dissolving:", "text": "endothermic, so ΔSsurroundings is negative. But the lattice breaks into free aqueous ions, so ΔSsystem is large and positive." },
+                { "emoji": "🫧", "lead": "Ethanoic acid with ammonium carbonate:", "text": "endothermic, but CO₂ gas is made from a solid and a solution. ΔSsystem is large and positive." },
+                { "emoji": "✨", "lead": "Burning magnesium ribbon:", "text": "O₂ gas is used up to make a solid, so ΔSsystem is negative. It is very exothermic, so ΔSsurroundings is large and positive." },
+                { "emoji": "🥶", "lead": "Ba(OH)₂·8H₂O with NH₄Cl, both solid:", "text": "very endothermic, but 3 mol of solid make 13 mol of solution, water and ammonia gas. ΔSsystem is large and positive." }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "ΔH is in kJ but entropy is in J. Convert one so the units match before you add: there is a mark for consistent units."
+            },
+            {
+              "type": "quick-check",
+              "q": "A reaction has ΔH = +30 kJ mol⁻¹ and ΔSsystem = +120 J K⁻¹ mol⁻¹ at 300 K. Is it feasible?",
+              "options": ["Yes: ΔStotal is +20 J K⁻¹ mol⁻¹", "No: ΔStotal is −80 J K⁻¹ mol⁻¹", "Yes: ΔStotal is +220 J K⁻¹ mol⁻¹"],
+              "answer": 0,
+              "right": "Right. ΔSsurroundings = −30000 ÷ 300 = −100, and 120 − 100 = +20.",
+              "wrong": "Not quite. Find −ΔH ÷ T in J first, then add ΔSsystem."
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "3dc638e0-e890-47f4-a144-a2cde7d71255",
+        "source": "EDEXCEL jun 2023, Paper 3, Q10(b)(i)",
+        "question": "Nickel can be purified by passing carbon monoxide over impure nickel at 323 K.\n\nNi(s) + 4CO(g) → Ni(CO)₄(g)    ΔrH⦵ = −191 kJ mol⁻¹\n\nS⦵ / J mol⁻¹ K⁻¹: Ni(s) +29.9, CO(g) +197.6, Ni(CO)₄(g) +313.4.\n\n**Calculate the total entropy change, ΔS⦵total, for this reaction. Include a sign and units in your answer.**",
+        "marks": 5,
+        "think": [
+          "ΔSsystem: products minus reactants, with 4 × CO.",
+          "ΔSsurroundings = −ΔH ÷ T, with ΔH in J and T = 323 K.",
+          "Add the two."
+        ],
+        "answer_points": [
+          "ΔSsystem = 313.4 − (4 × 197.6 + 29.9)",
+          "ΔSsystem = **−506.9 J mol⁻¹ K⁻¹**",
+          "ΔSsurroundings = −ΔH ÷ T = −(−191000 ÷ 323)",
+          "ΔSsurroundings = **+591.3 J mol⁻¹ K⁻¹**",
+          "ΔStotal = 591.3 − 506.9 = **+84.4 J mol⁻¹ K⁻¹**"
+        ],
+        "tip": "The last mark needs the + sign and the units. +0.0844 kJ mol⁻¹ K⁻¹ is also accepted."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 23.3.1", "CAIE 23.3.2", "CAIE 23.3.3"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Define entropy as the number of possible arrangements of the particles and their energy in a given system.",
-                "Predict and explain the sign of ΔS for a change of state, a temperature change, and a reaction that changes the number of gaseous molecules.",
-                "ΔS⦵ = ΣS⦵(products) − ΣS⦵(reactants). Using ΔS(total) = ΔS(surroundings) + ΔS(system) is not required."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "9b91d3ca-cad2-4e7a-ab63-bb9c849bc053",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q1(c)(i)",
+        "question": "Potassium iodide slowly oxidises in air.\n\n4KI(s) + 2CO₂(g) + O₂(g) → 2K₂CO₃(s) + 2I₂(s)\n\nS⦵ / J K⁻¹ mol⁻¹: CO₂(g) 213.6, I₂(s) 116.1, K₂CO₃(s) 155.5, KI(s) 106.3, O₂(g) 205.2.\n\n**Calculate the standard entropy change, ΔS⦵, of this reaction.**",
+        "marks": 2,
+        "think": [
+          "Expect a negative answer: 3 mol of gas are used up and only solids are made.",
+          "Products: 2 × 155.5 + 2 × 116.1.",
+          "Reactants: 4 × 106.3 + 2 × 213.6 + 205.2."
+        ],
+        "answer_points": [
+          "ΔS⦵ = 2(155.5) + 2(116.1) − 4(106.3) − 2(213.6) − 205.2",
+          "ΔS⦵ = **−514.4 J K⁻¹ mol⁻¹**"
+        ],
+        "tip": "Give at least 3 significant figures. A slip early on still lets the second mark follow through."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.8.2"]
@@ -330,8 +482,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "9a6396a6-72a1-4cf1-a69b-cbf2a0bb01d9",
       "8744002a-a763-4816-8036-3894aca09227",
@@ -346,8 +498,12 @@
       "100e76ef-0640-4f17-841f-6bdb14b2f453",
       "f04238ef-5250-448a-a550-0b5dd962b622"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "5aa80c4e-08f7-487c-92f8-c20abb27e5ab",
+      "3dc638e0-e890-47f4-a144-a2cde7d71255",
+      "9b91d3ca-cad2-4e7a-ab63-bb9c849bc053"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

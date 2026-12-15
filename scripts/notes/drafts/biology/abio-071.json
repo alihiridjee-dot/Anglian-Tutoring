@@ -3,212 +3,364 @@
   "concept_id": "abio-071",
   "subject": "biology",
   "title": "Brain development and research",
-  "key_idea": "Brain scans show structure or activity. The visual cortex has a critical period when it needs normal input to develop. Animal research gives knowledge but raises ethical questions. Both nature and nurture shape the brain.",
+  "key_idea": "Scans show the brain's **structure** or its **activity**. Early in life the visual cortex must get input from both eyes in a **critical period**, or its connections are lost. Animal studies showed this, and raise ethical questions. Both genes and experience shape the brain.",
   "sections": [
     {
-      "heading": "Brain imaging",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Scans let doctors and researchers see the brain without surgery. Each method shows something different."
+          "text": "Your brain is not fully wired at birth. Genes lay down the plan, and experience strengthens some connections and removes others. This topic covers how we look inside a living brain, how vision develops, and how scientists study it."
         },
         {
-          "type": "table",
-          "columns": [
-            "Scan",
-            "How it works",
-            "Used for"
-          ],
-          "rows": [
-            [
-              "CT (computed tomography)",
-              "X-rays taken from many angles build a 3D picture of structure",
-              "Quick diagnosis of bleeding, tumours and damage after injury or stroke"
-            ],
-            [
-              "MRI (magnetic resonance imaging)",
-              "Strong magnetic fields and radio waves make hydrogen atoms in tissue give a signal",
-              "Detailed pictures of brain structure, with good contrast between soft tissues"
-            ],
-            [
-              "fMRI (functional MRI)",
-              "Detects changes in blood flow and oxygen use in active areas",
-              "Showing which areas are active during a task"
-            ],
-            [
-              "PET (positron emission tomography)",
-              "A radioactive tracer, such as glucose, is injected and its gamma rays are detected",
-              "Showing which areas use more glucose, so are more active, and finding disease"
+          "type": "analogy",
+          "text": "Picture a new park with grass everywhere. People walk across it, and the routes they use most wear into clear paths. Routes nobody uses grow over. After a few years the paths are fixed and hard to change.",
+          "map": [
+            { "emoji": "🌱", "lead": "The new grass", "text": "is the young brain, with many possible **connections**." },
+            { "emoji": "🚶", "lead": "People walking", "text": "are **nerve impulses** from experience, such as light reaching the eyes." },
+            { "emoji": "🛤️", "lead": "Worn paths", "text": "are **synapses** that are used and so strengthened." },
+            { "emoji": "📅", "lead": "The first few years", "text": "are the **critical period**, when paths can still form." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Visual cortex", "meaning": "The part of the cerebrum at the back of the brain that processes impulses from the eyes." },
+            { "term": "Critical period", "meaning": "A time early in life when a brain pathway must be stimulated to develop normally." },
+            { "term": "Habituation", "meaning": "Learning to stop responding to a stimulus that is repeated and harmless." },
+            { "term": "Nature and nurture", "meaning": "The effects of genes (nature) and of environment and experience (nurture)." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the park picture, what happens to a route that nobody walks?",
+          "options": ["It grows over and is lost", "It becomes the widest path", "It stays exactly as it was"],
+          "answer": 0,
+          "right": "Right. In the brain, synapses that carry no impulses are weakened and removed.",
+          "wrong": "Not quite. Think about grass that nobody treads on."
+        }
+      ]
+    },
+    {
+      "heading": "Scanning the brain",
+      "stop": { "emoji": "🩻", "word": "Seeing inside" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers four scans. Two show the brain's **structure**; two show which parts are **active**."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☢️", "lead": "CT (computed tomography):", "text": "thin beams of **X-rays** pass through the head from many angles. Denser tissue absorbs more. A computer builds slices. Quick, so used for bleeding, stroke and injuries. Shows structure only, and gives a dose of radiation." },
+            { "emoji": "🧲", "lead": "MRI (magnetic resonance imaging):", "text": "a strong **magnetic field** and **radio waves** make hydrogen nuclei in the tissue give out signals. Sharper detail of soft tissue than CT, with no ionising radiation. Used to find tumours and damaged tissue." },
+            { "emoji": "💡", "lead": "fMRI (functional MRI):", "text": "MRI that tracks **oxygenated blood**. Shows which areas are active during a task, in real time." },
+            { "emoji": "🍬", "lead": "PET (positron emission tomography):", "text": "a **radioactive tracer**, usually labelled glucose, is injected. Active cells take up more of it. The scanner detects the gamma rays given off. Used to study activity and diseases such as Alzheimer's." }
+          ]
+        },
+        { "type": "subheading", "text": "Why an active area lights up in fMRI" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "More activity", "text": "Neurones in the area respire aerobically faster, so they need more oxygen." },
+            { "lead": "More blood", "text": "Blood flow to the area rises, bringing more **oxyhaemoglobin**." },
+            { "lead": "Less absorbed", "text": "Oxyhaemoglobin absorbs less of the radio-wave signal than deoxyhaemoglobin.", "why": "So more signal comes back from active areas, and they show up lighter." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort six facts into those about CT and MRI scans, which show structure, and those about fMRI and PET scans, which show activity.",
+            "prompt": "Does each fact describe a structure scan (CT, MRI) or an activity scan (fMRI, PET)?",
+            "groups": ["Structure: CT or MRI", "Activity: fMRI or PET"],
+            "items": [
+              { "text": "Finds a blood clot after a head injury", "group": 0 },
+              { "text": "Measures how much brain tissue has shrunk in dementia", "group": 0 },
+              { "text": "X-ray beams from many angles", "group": 0 },
+              { "text": "Tracks oxygenated blood during a memory task", "group": 1 },
+              { "text": "Shows where labelled glucose is taken up", "group": 1 },
+              { "text": "Shows which area works while a person speaks", "group": 1 }
             ]
-          ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "CT and MRI show structure. fMRI and PET show function.",
-            "MRI and fMRI do not use ionising radiation. CT and PET do, so the dose must be justified."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "CT and MRI show structure. fMRI and PET show activity.",
-            "Active brain areas use more oxygen and glucose, which fMRI and PET detect."
-          ]
+          "type": "quick-check",
+          "q": "Which two scans expose the patient to ionising radiation?",
+          "options": ["CT and PET", "MRI and fMRI", "fMRI and PET"],
+          "answer": 0,
+          "right": "Right. CT uses X-rays and PET a radioactive tracer. MRI and fMRI use magnets and radio waves.",
+          "wrong": "Not quite. Which scans use X-rays or a radioactive substance?"
         }
       ]
     },
     {
-      "heading": "Visual development and animal research",
+      "heading": "The critical period in vision",
+      "stop": { "emoji": "👁️", "word": "Used or lost" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some brain pathways need experience to develop. There is a critical period when this must happen."
+          "text": "This stop covers how the visual cortex is wired in early life, and what happens if one eye gets no light."
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "In mammals, the visual cortex develops during a critical period early in life, if both eyes receive normal input.",
-            "Connections that are used are strengthened. Those that are not used are lost.",
-            "If vision is blocked in one eye during this period, the brain cannot develop normal sight in that eye, even if the eye itself is healthy.",
-            "The same deprivation in an adult does not cause permanent damage."
+            { "term": "Ocular dominance columns", "meaning": "Columns of cells in the visual cortex that each respond to one eye. Left-eye and right-eye columns alternate, in stripes of similar width." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Hubel and Wiesel sewed shut one eye of kittens and monkeys at different ages.",
-            "If the eye was closed during the critical period, the animal did not develop normal vision in that eye after it was reopened.",
-            "Neurones in the visual cortex responded to the open eye only.",
-            "Their work showed the importance of early visual experience in children, for example in treating a squint or cataracts early."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The critical period is a time when the visual cortex must receive input to develop properly.",
-            "Hubel and Wiesel's experiments with kittens and monkeys showed this."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Ethics of animal research",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Animal models help to find out how the human brain works, but raise moral questions."
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Standpoint",
-            "View"
-          ],
-          "rows": [
-            [
-              "Utilitarian",
-              "Actions are right if they give the greatest benefit to the greatest number. Animal suffering may be justified if it leads to treatments that help many people"
-            ],
-            [
-              "Animal rights",
-              "Animals have a right not to be harmed or used as a means to an end, so experiments on them are wrong whatever the benefit"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "At birth, neurones from both eyes connect to overlapping areas of the visual cortex. Light makes impulses travel from each eye. Synapses that carry impulses are strengthened, and unused ones are weakened and lost. By the end of the critical period, the columns for each eye are fixed.",
+            "stops": [
+              { "emoji": "👶", "label": "At birth", "word": "Inputs overlap" },
+              { "emoji": "💡", "label": "Light", "word": "Impulses arrive" },
+              { "emoji": "💪", "label": "Used synapses", "word": "Strengthened" },
+              { "emoji": "✂️", "label": "Unused synapses", "word": "Weakened, lost" },
+              { "emoji": "🔒", "label": "Period ends", "word": "Columns fixed" }
             ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The two eyes **compete** for space in the cortex. If both get normal light, they end up with columns of equal width. If one eye is kept dark, the other eye's neurones take over its space."
+        },
+        { "type": "subheading", "text": "Hubel and Wiesel" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐈", "lead": "Method:", "text": "they stitched one eye shut in newborn kittens and monkeys. Months later they opened it and recorded impulses from single neurones in the visual cortex with **microelectrodes**." },
+            { "emoji": "🙈", "lead": "Result:", "text": "the animals were **blind in the closed eye**, though the eye itself was healthy. Few cortex cells responded to it, and the open eye's columns had widened." },
+            { "emoji": "🧑", "lead": "Adults:", "text": "closing one eye of an adult animal for the same time did no lasting harm. The wiring was already fixed." },
+            { "emoji": "🏥", "lead": "Why it matters:", "text": "children born with a cataract or a squint are treated early, while the critical period lasts." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Animal research can give benefits to humans but causes suffering.",
-            "Discuss using at least two ethical standpoints."
-          ]
+          "type": "quick-check",
+          "q": "An adult cat has one eye covered for three months. The cover is then removed. How well does it see with that eye?",
+          "options": ["Normally", "It is blind in that eye", "It sees only bright light"],
+          "answer": 0,
+          "right": "Right. The critical period is long over, so the wiring was already fixed and nothing was lost.",
+          "wrong": "Not quite. Is an adult still in its critical period?"
         }
       ]
     },
     {
-      "heading": "Habituation and learning",
+      "heading": "Animals in brain research",
+      "stop": { "emoji": "🐁", "word": "Models and morals" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Habituation is a simple form of learning. An animal stops responding to a stimulus that is harmless and repeated."
+          "text": "This stop covers why animals are used as models of the human brain, and how to argue about whether it is right."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Repeated stimulation reduces the response of the neurone at the synapse.",
-            "Fewer calcium ions enter the presynaptic knob, so less neurotransmitter is released.",
-            "This saves energy, because the animal does not waste effort on responses to harmless stimuli, and lets it react to new ones."
+            { "emoji": "🧬", "lead": "Similar:", "text": "other mammals have brains and nervous systems built like ours, so they are likely to respond in a similar way." },
+            { "emoji": "🎛️", "lead": "Controlled:", "text": "their diet, rearing and even genes can be kept the same, so only one variable changes." },
+            { "emoji": "🚫", "lead": "Not possible in people:", "text": "experiments like closing a baby's eye, or removing part of a healthy brain, would be unethical in humans." },
+            { "emoji": "⚠️", "lead": "But:", "text": "an animal is not a human. A result may not apply to us." }
+          ]
+        },
+        { "type": "subheading", "text": "Two sides of the argument" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Utilitarian:", "text": "an act is right if it brings the greatest good to the most people. Suffering of a few animals is justified if treatments then help many people." },
+            { "emoji": "🏡", "lead": "Welfare:", "text": "animals may be used if their suffering is kept as low as possible. Researchers follow the **3Rs**: replace animals where they can, reduce the number, and refine methods." },
+            { "emoji": "🛡️", "lead": "Rights:", "text": "animals have rights, as humans do, so using them as a means to an end is wrong whatever the benefit." },
+            { "emoji": "✋", "lead": "Consent:", "text": "people in a medical trial must agree to take part. An animal cannot give consent." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "\"Discuss\" questions on animal research reward points on both sides. Name the standpoint, then give its reason."
+        },
+        {
+          "type": "quick-check",
+          "q": "\"Testing on 50 rats is acceptable because the drug could help millions.\" Which standpoint is this?",
+          "options": ["Utilitarian", "Animal rights", "Consent"],
+          "answer": 0,
+          "right": "Right. It weighs the total good against the total harm.",
+          "wrong": "Not quite. The argument is about the greatest benefit to the greatest number."
+        }
+      ]
+    },
+    {
+      "heading": "Habituation",
+      "stop": { "emoji": "🐌", "word": "Learning to ignore" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers a simple kind of learning. Touch a snail's tentacle and it pulls it in. Touch it again and again, harmlessly, and it pulls it in less each time, then not at all."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A snail's response to repeated touches",
+            "alt": "A line graph of the time a snail kept its tentacle withdrawn against touch number: 30 s at touch 1, 24 at 2, 19 at 3, 15 at 4, 11 at 5, 8 at 6, 6 at 7, 5 at 8, 4 at 9 and 4 at 10.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "touch number", "min": 0, "max": 10, "step": 1 },
+              "y": { "title": "time withdrawn / s", "min": 0, "max": 35, "step": 5 },
+              "series": [
+                { "name": "time withdrawn", "points": [[1, 30], [2, 24], [3, 19], [4, 15], [5, 11], [6, 8], [7, 6], [8, 5], [9, 4], [10, 4]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Habituation is a reduced response to a repeated, harmless stimulus.",
-            "It is due to less neurotransmitter being released at the synapse."
+            "Time withdrawn fell from **30 s** at touch 1 to **4 s** at touch 10.",
+            "Decrease = 30 − 4 = **26 s**.",
+            "Percentage decrease = 26 ÷ 30 × 100 = **86.7%**."
           ]
+        },
+        { "type": "subheading", "text": "What changes at the synapse" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Repeated stimulation makes calcium ion channels in the presynaptic membrane less responsive, so fewer calcium ions enter, fewer vesicles fuse with the membrane, less neurotransmitter is released, and the postsynaptic membrane is not depolarised enough for an action potential.",
+            "stops": [
+              { "emoji": "🔁", "label": "Repeated stimulus", "word": "Same, harmless" },
+              { "emoji": "🚪", "label": "Ca²⁺ channels", "word": "Less responsive" },
+              { "emoji": "📦", "label": "Vesicles", "word": "Fewer fuse" },
+              { "emoji": "💧", "label": "Transmitter", "word": "Less released" },
+              { "emoji": "🔕", "label": "Postsynaptic", "word": "No action potential" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔋", "lead": "Why it helps:", "text": "the animal stops wasting energy and time on stimuli that do no harm, and stays alert for new ones." },
+            { "emoji": "🔄", "lead": "Not tiredness:", "text": "after a rest, or a different stimulus, the full response comes back at once. So the muscles and sense organs were working all along." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "After habituating, the snail is touched on its shell instead. It pulls its tentacles in fully. What does this show?",
+          "options": [
+            "The muscles were not fatigued; only the response to the first stimulus was reduced",
+            "Habituation is permanent",
+            "The snail's sense organs had stopped working"
+          ],
+          "answer": 0,
+          "right": "Right. A new stimulus brings back the full response, so the change was in the pathway for the repeated one.",
+          "wrong": "Not quite. Could tired muscles give a full response to a new touch?"
         }
       ]
     },
     {
       "heading": "Nature and nurture",
+      "stop": { "emoji": "🧬", "word": "Genes or experience" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Brain development depends on both genes (nature) and experience (nurture). Scientists use several methods to separate them."
+          "text": "This stop covers five ways to find out how much of brain development is down to genes, and how much to experience. Each has a weakness."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "New-born babies: abilities present at birth, such as recognising faces or a mother's voice, are more likely to be inherited, though some may be learned in the womb.",
-            "Animal experiments: the environment can be controlled, for example raising animals in the dark.",
-            "Individuals with damaged brain areas: loss of a function shows what that region controls.",
-            "Twin studies: identical twins share all genes. Differences between them are due to the environment, and similarities between twins raised apart suggest genes.",
-            "Cross-cultural studies: abilities found in every culture are more likely to be inherited. Differences point to learning."
+            { "emoji": "👶", "lead": "New-born babies:", "text": "an ability present at birth, such as following a face, has had little time to be learned, so it is likely to be inherited. But a baby may have learned some things in the womb, such as its mother's voice." },
+            { "emoji": "🐀", "lead": "Animal experiments:", "text": "rear animals in controlled conditions, such as darkness, and see which abilities still develop. Results may not apply to humans." },
+            { "emoji": "🤕", "lead": "Damaged brain areas:", "text": "if damage to one region removes an ability, that region controls it. If a child recovers the ability, another region has taken over, which shows the brain can adapt." },
+            { "emoji": "👯", "lead": "Twin studies:", "text": "identical twins share all their genes. A difference between them must come from the environment. Twins raised apart who are still alike suggest genes matter. Samples are small, and twins often share an environment." },
+            { "emoji": "🌍", "lead": "Cross-cultural studies:", "text": "an ability found the same way in every culture is likely to be inherited. One that differs between cultures is likely to be learned." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Nature is the effect of genes. Nurture is the effect of the environment.",
-            "Twin, animal and cross-cultural studies help to separate the two."
-          ]
+          "type": "quick-check",
+          "q": "Identical twins raised together score very differently on a memory test. What is the most likely cause of the difference?",
+          "options": ["Their environment and experience", "Their genes", "Their sex"],
+          "answer": 0,
+          "right": "Right. Their genes are the same, so a difference must come from nurture.",
+          "wrong": "Not quite. What do identical twins have exactly the same?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State one difference between a CT scan and a PET scan.",
-      "a": "A CT scan shows the structure of the brain, using X-rays. A PET scan shows activity, using a radioactive tracer that is taken up by active tissue.",
-      "marks": 2
+      "q": "A researcher wants to see which part of a volunteer's brain works harder while she does mental arithmetic. The volunteer must not be exposed to ionising radiation. Which scan should be used? Give two reasons.",
+      "a": "fMRI. It shows activity, by tracking oxygenated blood to active areas, as the task is done. It uses a magnetic field and radio waves, not X-rays or a radioactive tracer.",
+      "marks": 3,
+      "points": [
+        "**fMRI**.",
+        "It shows **activity** as the task is done, by detecting more **oxygenated blood** in active areas.",
+        "It uses a magnetic field and **radio waves**, so no ionising radiation."
+      ]
     },
     {
-      "q": "Explain what is meant by the critical period in the development of vision.",
-      "a": "A time early in life when the visual cortex needs normal input from both eyes to develop. If vision is blocked then, the connections do not form properly and sight is permanently impaired.",
-      "marks": 3
+      "q": "A child is born with a cataract that blocks light into one eye. It is removed when she is 12. Explain why her sight in that eye stays poor.",
+      "a": "During the critical period that eye sent no impulses to the visual cortex. Its synapses were not strengthened and were lost, and the other eye's ocular dominance columns took over the space. After the critical period the connections cannot form.",
+      "marks": 3,
+      "points": [
+        "No light, so no **impulses** from that eye reached the visual cortex during the **critical period**.",
+        "Its synapses were weakened and lost; the other eye's **ocular dominance columns** took over.",
+        "The critical period is over, so the connections **cannot form** now."
+      ]
     },
     {
-      "q": "Explain why identical twins raised apart are used to study nature and nurture.",
-      "a": "They have identical genes, so any differences between them are due to the environment, and similarities suggest a genetic influence.",
-      "marks": 2
+      "q": "A sea slug kept its gill withdrawn for 40 s after the first touch and for 6 s after the fifteenth. Calculate the percentage decrease.",
+      "a": "40 − 6 = 34 s. 34 ÷ 40 × 100 = 85%.",
+      "marks": 2,
+      "points": [
+        "Decrease = 40 − 6 = **34 s**.",
+        "34 ÷ 40 × 100 = **85%**."
+      ]
+    },
+    {
+      "q": "Identical twins raised in different homes turn out more alike in a spatial skill than non-identical twins raised in the same home. What does this suggest, and give one limitation of the evidence.",
+      "a": "Genes (nature) make a large contribution to the skill, because twins with the same genes are alike despite different environments. Limitations: samples are small, and the separated twins shared a womb and may have been placed in similar homes.",
+      "marks": 2,
+      "points": [
+        "**Genes** (nature) contribute strongly, since identical genes give similar skill despite different environments.",
+        "One limitation: **small samples**, or the twins shared a **womb** or were raised in similar homes."
+      ]
+    },
+    {
+      "q": "Suggest why a study of new-born babies cannot show for certain that an ability is inherited.",
+      "a": "The baby may have learned it in the womb, for example by hearing sounds, so it may come from experience, not genes.",
+      "marks": 1,
+      "points": [
+        "Some learning happens **in the womb**, so the ability may not be inherited."
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 8.9",
-        "EDEX 8.10",
-        "EDEX 8.11",
-        "EDEX 8.12",
-        "EDEX 8.13",
-        "EDEX 8.19"
-      ]
+      "spec_codes": ["EDEX 8.9", "EDEX 8.10", "EDEX 8.11", "EDEX 8.12", "EDEX 8.13", "EDEX 8.19"],
+      "worked_example": {
+        "exemplar_id": "4f1691f1-91f0-4b54-978a-45f181606d76",
+        "source": "EDEXCEL jun 2024, Paper 2, Q9(a)(ii)",
+        "question": "Many organisms that live in the sea produce poisonous chemicals called neurotoxins. Pufferfish produce a neurotoxin called tetrodotoxin (TTX).\n\nAn investigation tested how toxic the liver, muscle, gonads and skin of five pufferfish were. The level of toxicity was tested in mice. Some humans eat pufferfish.\n\n**Describe why mice were used to determine the level of toxicity.**",
+        "marks": 3,
+        "think": [
+          "What do mice and humans have in common?",
+          "So how would a mouse's body deal with the toxin?",
+          "Why not test it on people, and what can you control in a lab animal?"
+        ],
+        "answer_points": [
+          "Mice, like humans, are **mammals**, so they are a good model for humans.",
+          "So they are likely to **react to** or **metabolise** the toxin in a similar way.",
+          "There is no risk to humans: testing a poison on people would be **unethical**.",
+          "Variables can be **controlled**, for example by using genetically identical mice."
+        ],
+        "tip": "Three marks from four points: link \"mammal\" to \"reacts in the same way\" to earn two of them."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "d29d97bc-6755-4c5d-84c8-8ceafb1ba2bb",
       "0846dc35-05f4-44c9-83ae-3bea8180870f",
@@ -217,8 +369,8 @@
       "5110f4aa-e7e9-4210-aa4c-b19db8c710b0",
       "7c9e87f6-63e8-4d53-9e3a-6c5b76a06288"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["4f1691f1-91f0-4b54-978a-45f181606d76"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

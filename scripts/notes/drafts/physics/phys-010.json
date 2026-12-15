@@ -3,135 +3,143 @@
   "concept_id": "phys-010",
   "subject": "physics",
   "title": "Circuit symbols and measuring current and potential difference",
-  "key_idea": "Circuit diagrams use standard symbols for each component. An ammeter measures current and is connected in series. A voltmeter measures potential difference and is connected in parallel across the component.",
+  "key_idea": "Circuit diagrams use a standard symbol for each component. An **ammeter** measures current and goes **in series**. A **voltmeter** measures potential difference and goes **in parallel**, across the component.",
   "sections": [
     {
-      "heading": "Circuit symbols",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Pictures of circuits" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A circuit diagram uses a standard symbol for each component, joined by straight lines for wires. This section covers the symbols you need to recognise and draw."
+          "text": "A real circuit is a tangle of wires. A **circuit diagram** draws it neatly, with a simple symbol for each part. This note covers the symbols, and how to measure current and potential difference."
         },
         {
-          "type": "table",
-          "columns": [
-            "Component",
-            "Symbol",
-            "What it does"
-          ],
-          "rows": [
-            [
-              "Cell",
-              "One long line and one short line",
-              "Supplies energy to the circuit. The long line is the positive terminal."
-            ],
-            [
-              "Battery",
-              "Two or more cells joined end to end",
-              "Supplies energy. Cells in series add their potential differences."
-            ],
-            [
-              "Switch",
-              "A gap in the wire with a hinged contact",
-              "Opens or closes the circuit."
-            ],
-            [
-              "Fixed resistor",
-              "A rectangle on the wire",
-              "Has a constant resistance."
-            ],
-            [
-              "Variable resistor",
-              "A rectangle with an arrow through it",
-              "Resistance can be changed by hand."
-            ],
-            [
-              "Filament lamp",
-              "A circle with a cross inside",
-              "Transfers energy as light."
-            ],
-            [
-              "Motor",
-              "A circle with an M inside",
-              "Transfers energy as movement."
-            ],
-            [
-              "Diode",
-              "A triangle pointing at a bar",
-              "Lets current pass in one direction only: the direction the triangle points."
-            ],
-            [
-              "LED",
-              "A diode symbol in a circle with two arrows pointing away",
-              "A light emitting diode. Gives out light."
-            ],
-            [
-              "Thermistor",
-              "A rectangle with a bent line through it",
-              "Resistance changes with temperature."
-            ],
-            [
-              "LDR",
-              "A rectangle in a circle with two arrows pointing in",
-              "Resistance changes with light intensity."
-            ],
-            [
-              "Ammeter",
-              "A circle with an A inside",
-              "Measures current."
-            ],
-            [
-              "Voltmeter",
-              "A circle with a V inside",
-              "Measures potential difference."
-            ]
+          "type": "analogy",
+          "text": "A map does not draw every tree and house. It uses a small symbol for a church, a station or a car park, and straight lines for roads.",
+          "map": [
+            { "emoji": "🗺️", "lead": "The map", "text": "is the **circuit diagram**." },
+            { "emoji": "⛪", "lead": "Each map symbol", "text": "is a **component symbol**, the same everywhere." },
+            { "emoji": "🛣️", "lead": "The roads", "text": "are the **wires**, drawn as straight lines." }
           ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Draw wires as straight lines with no gaps, except where a switch is open.",
-            "Show the positive and negative terminals of a cell or power supply the right way round.",
-            "A d.c. circuit has a **closed loop** from one terminal of the supply to the other."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Learn the standard symbol for every component in the table.",
-            "The long line on a cell is the positive terminal.",
-            "A diode passes current one way. An LED is a diode that gives out light."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Measuring current and potential difference",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Two meters test a circuit. Each one is connected in a different way."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Ammeter",
-              "meaning": "Measures the current, in amperes (A), in a component."
-            },
-            {
-              "term": "Voltmeter",
-              "meaning": "Measures the potential difference, in volts (V), across a component."
-            }
+            { "term": "Current", "meaning": "The flow of charge round a circuit, measured in amperes (A)." },
+            { "term": "Potential difference (p.d.)", "meaning": "The push that drives the current, measured in volts (V). Also called voltage." },
+            { "term": "Terminal", "meaning": "One of the two ends of a cell or power supply: positive (+) or negative (−)." },
+            { "term": "Series", "meaning": "Joined one after another in a single loop." },
+            { "term": "Parallel", "meaning": "Joined side by side, on separate branches between the same two points." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Connect the **ammeter** in series with the component. The current in the component goes through the ammeter.",
-            "Connect the **voltmeter** in parallel with the component. It is placed across the component, on its own branch.",
-            "Build the circuit first as one series loop. Then add the voltmeter across the component last."
+            "Draw wires as **straight lines**, with no gaps except at an open switch.",
+            "A current flows only if there is a **complete loop** from one terminal to the other.",
+            "Show the + and − terminals of each cell the right way round."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On the symbol for a cell, what does the long line stand for?",
+          "options": ["The positive terminal", "The negative terminal", "The switch"],
+          "answer": 0,
+          "right": "Right. Long line positive, short line negative.",
+          "wrong": "Not quite. The two lines are the cell's two terminals."
+        }
+      ]
+    },
+    {
+      "heading": "The symbols",
+      "stop": { "emoji": "🧩", "word": "Know the symbols" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers each symbol you need to draw and recognise. Tap each one to learn what it looks like and what it does."
+        },
+        {
+          "type": "subheading",
+          "text": "Supplies, switches, lamps and meters"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Tap each component to learn its symbol and what it does.",
+            "prompt": "Tap a component to see its symbol and job.",
+            "parts": [
+              { "name": "Cell", "detail": "A long thin line (+) beside a short thick line (−). It pushes current round the circuit." },
+              { "name": "Battery", "detail": "Two or more cell symbols joined + to −. Their potential differences add up." },
+              { "name": "d.c. power supply", "detail": "Drawn as a battery, or as two small circles marked + and −. It gives a p.d. that pushes current one way." },
+              { "name": "Switch", "detail": "Open: a line tilted up, leaving a gap, so no current flows. Closed: the line lies across the gap, so the loop is complete." },
+              { "name": "Filament lamp", "detail": "A circle with a cross inside. It lights up when a current flows." },
+              { "name": "Motor", "detail": "A circle with an M inside. It spins when a current flows." },
+              { "name": "Ammeter", "detail": "A circle with an A inside. It measures current, in amperes." },
+              { "name": "Voltmeter", "detail": "A circle with a V inside. It measures potential difference, in volts." }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Resistors and diodes"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Tap each resistor or diode to learn its symbol and how it behaves.",
+            "prompt": "Tap a component to see its symbol and how it behaves.",
+            "parts": [
+              { "name": "Fixed resistor", "detail": "A small rectangle. Its resistance stays the same." },
+              { "name": "Variable resistor", "detail": "A rectangle with a diagonal arrow through it. You can turn or slide it to change its resistance, and so the current." },
+              { "name": "Thermistor", "detail": "A rectangle with a line through it, bent flat at one end. In an NTC thermistor the resistance falls as the temperature rises." },
+              { "name": "LDR", "detail": "A light-dependent resistor: a rectangle in a circle, with two arrows pointing in. Its resistance falls as the light gets brighter." },
+              { "name": "Diode", "detail": "A triangle pointing at a short bar. It lets current through only in the direction the triangle points." },
+              { "name": "LED", "detail": "A light-emitting diode: a diode symbol with two arrows pointing out. It gives out light when current flows the right way through it." }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) Diodes and LEDs are Supplement content on one course and core on the others."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Mixing up the LDR and LED arrows", "right": "LDR: arrows point **in** (light falls on it). LED: arrows point **out** (it gives light)" },
+            { "wrong": "Mixing up the thermistor and LDR", "right": "Thermistor: temperature. LDR: light" },
+            { "wrong": "Drawing a lamp as a plain circle", "right": "A lamp has a cross inside; a plain circle with a letter is a meter or motor" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which component is drawn as a circle with an M inside?",
+          "options": ["A motor", "A meter", "A filament lamp"],
+          "answer": 0,
+          "right": "Yes. M is for motor. Meters have A or V inside.",
+          "wrong": "Not quite. Meters show A or V, and a lamp shows a cross."
+        }
+      ]
+    },
+    {
+      "heading": "Ammeters and voltmeters",
+      "stop": { "emoji": "📏", "word": "Two meters" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two meters and where each one goes. Each is connected in a different way."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔁", "lead": "Ammeter: in series.", "text": "Break the loop and put it in the gap, so the **current flows through it**. It reads the current in that part of the loop." },
+            { "emoji": "🔀", "lead": "Voltmeter: in parallel.", "text": "Connect one lead to **each side** of the component. It compares the two ends, so it reads the p.d. across it." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Think of the ammeter as a counter on a gate: the charge must pass through it. The voltmeter is like a person standing beside a hill, comparing the top and the bottom."
         },
         {
           "type": "diagram",
@@ -139,290 +147,349 @@
             "kind": "sort",
             "alt": "Sort each statement into ammeter or voltmeter.",
             "prompt": "Ammeter or voltmeter?",
-            "groups": [
-              "Ammeter",
-              "Voltmeter"
-            ],
+            "groups": ["Ammeter", "Voltmeter"],
             "items": [
-              {
-                "text": "Connected in series with the component",
-                "group": 0
-              },
-              {
-                "text": "Measures current",
-                "group": 0
-              },
-              {
-                "text": "Reading is in amperes (A)",
-                "group": 0
-              },
-              {
-                "text": "Connected in parallel with the component",
-                "group": 1
-              },
-              {
-                "text": "Measures potential difference",
-                "group": 1
-              },
-              {
-                "text": "Reading is in volts (V)",
-                "group": 1
-              }
+              { "text": "The current passes through it", "group": 0 },
+              { "text": "Goes in the loop next to the component", "group": 0 },
+              { "text": "Shows a reading in A", "group": 0 },
+              { "text": "One lead on each side of the component", "group": 1 },
+              { "text": "Added on its own branch", "group": 1 },
+              { "text": "Shows a reading in V", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Ammeter: in series, measures current in amperes.",
-            "Voltmeter: in parallel, measures potential difference in volts.",
-            "Name the meter by what it measures: ammeter for current, voltmeter for potential difference."
+            { "wrong": "Saying \"voltage meter\" or \"current meter\"", "right": "Use the names: **voltmeter** and **ammeter**" },
+            { "wrong": "Putting the voltmeter in the main loop", "right": "Add it last, across the component only" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You want the p.d. across a motor. Where do the voltmeter's two leads go?",
+          "options": ["One on each side of the motor", "Both on the same wire", "Between the cell and the switch"],
+          "answer": 0,
+          "right": "Right. It compares the two ends of the motor.",
+          "wrong": "Not quite. A voltmeter measures across a component."
         }
       ]
     },
     {
-      "heading": "Using a circuit to test a component",
+      "heading": "A circuit to test a component",
+      "stop": { "emoji": "🔬", "word": "Build a test circuit" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A test circuit measures the current in a component and the potential difference across it. The same circuit works for a lamp or a fixed resistor."
+          "text": "This stop covers the circuit you use to test any component, such as a lamp, a resistor or a diode. You measure the current through it for different potential differences."
         },
         {
-          "type": "subheading",
-          "text": "Testing a different component"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Building a test circuit: a series loop of supply, switch, variable resistor, ammeter and the component, then a voltmeter across the component, then readings at several settings.",
+            "stops": [
+              { "emoji": "🔋", "label": "Supply", "word": "Start the loop" },
+              { "emoji": "🎚️", "label": "Variable resistor", "word": "In series" },
+              { "emoji": "🅰️", "label": "Ammeter", "word": "In series" },
+              { "emoji": "💡", "label": "Component", "word": "Close the loop" },
+              { "emoji": "📐", "label": "Voltmeter", "word": "Across it" },
+              { "emoji": "📝", "label": "Record", "word": "I and V" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Loop.", "text": "Join the supply, a switch, a **variable resistor**, the ammeter and the component in one series loop." },
+            { "lead": "Voltmeter.", "text": "Connect the voltmeter in parallel, across the component only." },
+            { "lead": "Measure.", "text": "Close the switch. Record the current and the p.d.", "why": "You need both to work out the resistance." },
+            { "lead": "Change.", "text": "Adjust the variable resistor and take more pairs of readings. Repeat them.", "why": "Changing its resistance changes the current and the p.d. across the component." },
+            { "lead": "Reverse.", "text": "Swap the supply's connections and repeat, for negative values.", "why": "A diode behaves differently each way round." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Swap the lamp for the fixed resistor.",
-            "Measure the current for different potential differences.",
-            "Repeat the experiment to check the results."
+            "To test a different component, swap it in and repeat the same readings.",
+            "A supply with fixed settings only gives whole volts. A variable resistor in series, or a **potential divider** across the supply, gives a p.d. that changes smoothly.",
+            "Switch off between readings so the component does not heat up."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Changing the potential difference smoothly"
+          "type": "tip",
+          "text": "When asked which component gives a smooth change in p.d., name it first. The mark for where it goes counts only if the component is right."
         },
         {
-          "type": "paragraph",
-          "text": "A power supply with fixed settings only gives whole numbers of volts. A component added to the circuit can make the potential difference across the lamp change continuously."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Add a **variable resistor** in series with the lamp. Changing its resistance changes the current and the potential difference.",
-            "Or add a **potential divider** in parallel with the power supply."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "To test a component, measure current and potential difference together.",
-            "A variable resistor in series gives a continuously variable potential difference."
-          ]
+          "type": "quick-check",
+          "q": "You are testing a diode and want readings with the current the other way. What do you change?",
+          "options": ["Swap the supply's connections", "Move the ammeter across the diode", "Take the voltmeter out"],
+          "answer": 0,
+          "right": "Yes. Reversing the supply reverses the p.d. across the diode, and the meters stay where they are.",
+          "wrong": "Not quite. The meters keep their places. What sets the direction of the current?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "How is an ammeter connected to a component?",
-      "a": "In series with the component. It measures the current in the component.",
-      "marks": 2
+      "q": "Describe how the circuit symbol for an LED differs from the symbol for an LDR.",
+      "a": "An LED is a diode symbol (a triangle pointing at a bar) with arrows pointing out. An LDR is a resistor rectangle in a circle with arrows pointing in.",
+      "marks": 2,
+      "points": ["LED: a **diode** symbol with arrows pointing **out**.", "LDR: a **resistor** rectangle with arrows pointing **in**."]
     },
     {
-      "q": "A student wants to measure the potential difference across a lamp. Name the meter and say how it is connected.",
-      "a": "A voltmeter, connected in parallel with (across) the lamp.",
-      "marks": 2
+      "q": "A student wants to see how the current in an NTC thermistor changes with the p.d. across it. Describe the circuit she should build.",
+      "a": "A series loop of power supply, variable resistor, ammeter and thermistor, with a voltmeter connected in parallel across the thermistor.",
+      "marks": 3,
+      "points": ["Ammeter **in series** with the thermistor.", "Voltmeter **in parallel** (across) the thermistor.", "A **variable resistor** in series to change the p.d."]
     },
     {
-      "q": "A power supply only gives whole numbers of volts. Describe how to add a component so the potential difference across a lamp can be changed continuously.",
-      "a": "Add a variable resistor in series with the lamp (or in series with the power supply).",
-      "marks": 2
+      "q": "An NTC thermistor is moved from cold water into hot water. State what happens to its resistance.",
+      "a": "It decreases.",
+      "marks": 1,
+      "points": ["Resistance **decreases**."]
+    },
+    {
+      "q": "Explain why an ammeter must be connected in series to measure the current in a lamp.",
+      "a": "The current in the lamp must flow through the ammeter. In series, the same current passes through both.",
+      "marks": 2,
+      "points": ["The current must pass **through** the ammeter.", "Components in series have the **same current**."]
+    },
+    {
+      "q": "Give one way an LED is the same as a diode and one way it is different.",
+      "a": "Both let current through in one direction only. An LED also gives out light.",
+      "marks": 2,
+      "points": ["Same: current flows in **one direction** only.", "Different: an LED **gives out light**."]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 4.2.1.1",
-        "AQA T 6.2.1.1"
-      ]
+      "spec_codes": ["AQA 4.2.1.1", "AQA T 6.2.1.1"]
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 10.2",
-        "EDEX 10.4",
-        "EDEX 10.7",
-        "EDEX 10.16"
-      ],
+      "spec_codes": ["EDEX 10.2", "EDEX 10.4", "EDEX 10.7", "EDEX 10.16"],
       "worked_example": {
         "exemplar_id": "0d2734c3-fe7f-417d-a0e7-c749e28c8bf0",
         "source": "EDEXCEL jun 2019, Paper 2 (H), Q3(b)(iii)",
-        "question": "A student investigates how the current in a lamp changes with the potential difference across the lamp.\n\nThe student used a power supply that had fixed output voltage settings.\nEach of these outputs was a whole number of volts.\n\nDescribe how the student could add a component to the circuit that would provide a continuously variable voltage across the lamp.",
+        "question": "A student investigates how the current in a lamp changes with the potential difference across the lamp.\n\nThe student used a power supply that had fixed output voltage settings. Each of these outputs was a whole number of volts.\n\n**Describe how the student could add a component to the circuit that would provide a continuously variable voltage across the lamp.**",
         "marks": 2,
-        "answer_points": [
-          "Add a variable resistor (rheostat).",
-          "Connect it in series with the lamp or the power supply.",
-          "Or add a potential divider (potentiometer), connected in parallel with the power supply."
+        "think": [
+          "Which component can change its resistance smoothly?",
+          "Then say where it goes in the circuit."
         ],
-        "tip": "Name the component for one mark and give its position for the second. The second mark depends on the first."
+        "answer_points": [
+          "Add a **variable resistor** (rheostat).",
+          "Connect it **in series** with the lamp or the power supply.",
+          "Or: add a potential divider, connected in parallel with (across) the power supply."
+        ],
+        "tip": "The second mark needs the right component first. A new power supply, a fixed resistor, an LDR or a thermistor scores nothing."
       }
     },
     "ocr": {
-      "spec_codes": [
-        "OCR P3.2b",
-        "OCR P3.2k",
-        "OCR P3.2a"
-      ],
+      "spec_codes": ["OCR P3.2b", "OCR P3.2k", "OCR P3.2a"],
       "worked_example": {
         "exemplar_id": "02d778ff-a56f-4799-8ed5-69069b84ae04",
         "source": "OCR jun 2024, Paper 3, Q18(c)",
-        "question": "A student has written two sentences about the resistance of different electrical components.\n\nThe resistance of a filament lamp is so high in one direction, that no current can pass through.\n\nThe resistance of a thermistor changes as the light intensity changes.\n\nThe student has made two mistakes about the components.\n\nIdentify the mistakes and write the correct word or words to replace each of them.",
+        "question": "A student has written two sentences about the resistance of different electrical components.\n\nThe resistance of a filament lamp is so high in one direction, that no current can pass through.\n\nThe resistance of a thermistor changes as the light intensity changes.\n\nThe student has made two mistakes about the components.\n\n**Identify the mistakes and write the correct word or words to replace each of them.**",
         "marks": 4,
-        "answer_points": [
-          "Mistake: filament lamp. Correction: diode.",
-          "Mistake: thermistor. Correction: light dependent resistor (LDR).",
-          "Or the second mistake is light intensity. Correction: temperature."
+        "think": [
+          "Which component lets current through only one way? That is not a lamp.",
+          "Which component responds to light, and which to temperature?"
         ],
-        "tip": "Each mistake needs its correction. Light emitting diode or LED is allowed for diode."
+        "answer_points": [
+          "Mistake 1: filament lamp. Correct word: **diode**.",
+          "Mistake 2: thermistor. Correct words: **light-dependent resistor** (LDR).",
+          "Or mistake 2: light intensity. Correct word: **temperature**."
+        ],
+        "tip": "Either fix for the second sentence scores. Light-emitting diode or LED is allowed for diode."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 4.2.2.2",
-        "CAIE 4.2.3.5",
-        "CAIE 4.3.1.1",
-        "CAIE 4.3.1.2S",
-        "CAIE 4.3.2.2",
-        "CAIE 4.3.3.2S"
-      ],
+      "spec_codes": ["CAIE 4.2.2.2", "CAIE 4.2.3.5", "CAIE 4.3.1.1", "CAIE 4.3.1.2S", "CAIE 4.3.2.2", "CAIE 4.3.3.2S"],
       "worked_example": {
         "exemplar_id": "5ef1eb17-06e9-47bd-bd28-987386f691ac",
         "source": "CAMBRIDGE jun 2023, Paper 41, Q7(a)",
-        "question": "A circuit contains a battery, a switch, a voltmeter and three 40 Ω resistors, R₁, R₂ and R₃. With the switch open, resistors R₁ and R₂ form a potential divider.\n\nDescribe what is meant by a potential divider.",
+        "question": "A circuit contains a battery, a switch, a voltmeter and three 40 Ω resistors, R₁, R₂ and R₃. The switch is open and resistors R₁ and R₂ form a potential divider.\n\n**Describe what is meant by a potential divider.**",
         "marks": 2,
+        "think": [
+          "What does it do to the p.d. of the supply?",
+          "Between what, and in what proportion?"
+        ],
         "answer_points": [
-          "It splits (shares) the potential difference of the power source between two resistors or components connected in series.",
-          "The potential difference is shared in proportion to the resistances."
+          "It **splits** (shares) the p.d. of the power source.",
+          "The p.d. is shared between two resistors in series with the source.",
+          "It is shared **in proportion to their resistances**."
         ],
         "tip": "Any two of these ideas earn the two marks."
       },
       "extra": [
         {
-          "heading": "More components and how they behave",
+          "heading": "More components",
+          "stop": { "emoji": "🔔", "word": "More symbols" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "These components also appear in circuit diagrams."
+              "text": "Your course also uses these components. Tap each one to learn how it behaves in a circuit."
             },
             {
-              "type": "table",
-              "columns": [
-                "Component",
-                "How it behaves in the circuit"
-              ],
-              "rows": [
-                [
-                  "Power supply",
-                  "Gives a potential difference to the circuit. A d.c. supply pushes current one way."
-                ],
-                [
-                  "Generator",
-                  "Transfers kinetic energy to electrical energy."
-                ],
-                [
-                  "Heater",
-                  "Transfers electrical energy as thermal energy."
-                ],
-                [
-                  "Bell",
-                  "Rings when a current flows through it."
-                ],
-                [
-                  "Fuse",
-                  "Melts and breaks the circuit if the current is too large."
-                ],
-                [
-                  "Magnetising coil",
-                  "Becomes a magnet when a current flows in it."
-                ],
-                [
-                  "Relay",
-                  "A switch that is turned on by a small current in a coil. It switches a separate circuit."
-                ],
-                [
-                  "Transformer",
-                  "Two coils that change the size of an alternating potential difference."
+              "type": "diagram",
+              "diagram": {
+                "kind": "explorer",
+                "alt": "Tap each component to learn how it behaves in a circuit.",
+                "prompt": "Tap a component to see how it behaves.",
+                "parts": [
+                  { "name": "Generator", "detail": "Produces a p.d. when it is turned, transferring energy from a kinetic store." },
+                  { "name": "Heater", "detail": "Transfers energy to the thermal store of its surroundings when current flows." },
+                  { "name": "Bell", "detail": "Rings when a current flows through it." },
+                  { "name": "Fuse", "detail": "A thin wire that melts and breaks the circuit if the current gets too large." },
+                  { "name": "Magnetising coil", "detail": "A coil of wire that becomes a magnet while current flows in it." },
+                  { "name": "Relay", "detail": "A switch worked by a coil: a small current in the coil switches on a separate circuit." },
+                  { "name": "Transformer", "detail": "Two coils on an iron core. It changes the size of an alternating p.d." },
+                  { "name": "Potential divider", "detail": "Two resistors in series across a supply, or one resistor with a sliding contact. It gives out part of the supply's p.d." }
                 ]
-              ]
+              }
             },
             {
-              "type": "list",
-              "items": [
-                "**Thermistor (NTC only):** its resistance falls as the temperature rises.",
-                "**LDR:** its resistance falls as the light intensity rises.",
-                "**Variable resistor:** moving the slider changes the resistance and so the current."
-              ]
+              "type": "quick-check",
+              "q": "Which component protects a circuit by melting when the current is too large?",
+              "options": ["A fuse", "A relay", "A bell"],
+              "answer": 0,
+              "right": "Right. Its thin wire melts and breaks the circuit.",
+              "wrong": "Not quite. Look for the one that breaks on purpose."
             }
           ]
         },
         {
-          "heading": "Meter ranges and potential dividers",
+          "heading": "Reading meters and choosing a range",
+          "stop": { "emoji": "🎛️", "word": "Pick the range" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Meters can be analogue (a pointer on a scale) or digital (a number on a display). Many have more than one range."
+              "text": "Ammeters and voltmeters are **analogue** (a pointer on a scale) or **digital** (a number on a screen). Many have several ranges."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "An analogue ammeter on its 0 to 1 A range",
+                "alt": "An ammeter dial from 0 to 1 A, numbered every 0.2 A with four small divisions between numbers, so each small division is 0.05 A. The pointer reads 0.65 A.",
+                "brief": {
+                  "kind": "scale-reading",
+                  "instrument": "ammeter",
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.2,
+                  "minor": 4,
+                  "readings": [0.65],
+                  "unit": "A"
+                }
+              }
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Start high.", "text": "Begin on the largest range if you don't know the size.", "why": "Too small a range can overload the meter." },
+                { "lead": "Step down.", "text": "Choose the smallest range that is still bigger than the reading.", "why": "The pointer moves further, so the reading is more precise." },
+                { "lead": "Read it.", "text": "Use the scale that matches the range, and work out what one small division is worth." },
+                { "lead": "Check zero.", "text": "With no current, an analogue pointer should sit on zero." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The dial is numbered every 0.2 A with 4 small divisions between numbers.",
+                "One small division = 0.2 ÷ 4 = 0.05 A",
+                "The pointer is 1 division past 0.6, so the reading is 0.6 + 0.05 = **0.65 A**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A current is about 0.3 A. Which ammeter range gives the most precise reading?",
+              "options": ["0 to 1 A", "0 to 10 A", "0 to 100 mA"],
+              "answer": 0,
+              "right": "Yes. It is the smallest range that still fits 0.3 A.",
+              "wrong": "Not quite. 100 mA is only 0.1 A, and 10 A barely moves the pointer."
+            }
+          ]
+        },
+        {
+          "heading": "Potential dividers (Supplement)",
+          "stop": { "emoji": "➗", "word": "Sharing the p.d." },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "(Supplement) Two resistors in series across a supply share its p.d. The bigger resistor gets the bigger share, in proportion to its resistance."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 9.0 V supply is across a 30 Ω and a 60 Ω resistor in series. Total resistance = 30 + 60 = 90 Ω",
+                "p.d. across 30 Ω = 9.0 × 30 ÷ 90 = **3.0 V**",
+                "p.d. across 60 Ω = 9.0 × 60 ÷ 90 = **6.0 V**",
+                "Check: 3.0 + 6.0 = 9.0 V"
+              ]
             },
             {
               "type": "list",
               "items": [
-                "Choose the range just above the largest current or potential difference you expect.",
-                "Read the scale that belongs to the range selected.",
-                "If the reading is very small on a large range, switch to a smaller range for a more precise reading."
+                "(Supplement) A **variable potential divider** gives an output p.d. you can change.",
+                "Swap one resistor for a variable resistor, an LDR or a thermistor.",
+                "If that resistor's resistance rises, it takes a bigger share of the p.d., and the other takes less."
               ]
             },
             {
-              "type": "paragraph",
-              "text": "(Supplement) A potential divider splits the potential difference of the supply between resistors in series, in proportion to their resistances."
-            },
-            {
-              "type": "paragraph",
-              "text": "(Supplement) A variable potential divider lets the output potential difference be changed. Change the resistance of one resistor, for example with a variable resistor, an LDR or a thermistor."
+              "type": "quick-check",
+              "q": "A variable resistor and a fixed resistor share a supply's p.d. You slide the variable resistor to a higher resistance. What happens to the p.d. across the fixed resistor?",
+              "options": ["It decreases", "It increases", "It stays the same"],
+              "answer": 0,
+              "right": "Right. The variable resistor now takes a bigger share, so less is left for the fixed one.",
+              "wrong": "Not quite. The two shares always add up to the supply's p.d."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 2.12"
-      ],
+      "spec_codes": ["IGCSE 2.12"],
       "worked_example": {
-        "exemplar_id": "01f6b050-938a-4495-9c5b-a08097c651b0",
-        "source": "EDEXCEL jan 2023, Paper 1 (P), Q7(c)",
-        "question": "A student replaces a filament lamp in a circuit with a light emitting diode (LED). The student also replaces the cell with an alternating current (a.c.) power supply.\n\nExplain why the LED flashes on and off in this circuit.",
-        "marks": 2,
-        "answer_points": [
-          "The current changes direction.",
-          "An LED only allows current in one direction, so it does not light when the current is reversed."
+        "exemplar_id": "57f1294d-eb6e-4402-a55d-01ffa1be8dcd",
+        "source": "EDEXCEL jun 2022, Paper 1 (P), Q7(b)(i)",
+        "question": "An electric circuit is used to test a fuse. The circuit includes an LED.\n\n**Give a reason why an LED is included in the circuit.**",
+        "marks": 1,
+        "think": [
+          "What does it mean when the LED is lit?",
+          "What would it mean if it went out?"
         ],
-        "tip": "Any two of these ideas earn the two marks."
+        "answer_points": [
+          "It shows that a **current is flowing**, so the fuse still works (or, when it goes out, that the fuse has blown)."
+        ],
+        "tip": "Link the LED to the current, not just to \"showing it is on\"."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Lamps and LEDs as indicators",
+          "stop": { "emoji": "🚦", "word": "Is current flowing" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A lamp or an LED can be used as an indicator in a circuit."
+              "text": "A lamp or an LED can show whether a current is flowing in a circuit."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "If the lamp or LED lights, a current is flowing in that part of the circuit.",
-                "If it is off, there is no current in that part."
+                { "emoji": "💡", "lead": "Lit:", "text": "a current is flowing in that part of the circuit." },
+                { "emoji": "⚫", "lead": "Off:", "text": "no current, so the loop is broken somewhere." },
+                { "emoji": "↔️", "lead": "LED:", "text": "lights only when current flows the right way through it." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A lamp in one branch stays off while the battery is connected. What does this show?",
+              "options": ["No current flows in that branch", "The battery is too strong", "The current is flowing backwards everywhere"],
+              "answer": 0,
+              "right": "Yes. An unlit indicator means no current in its part of the circuit.",
+              "wrong": "Not quite. What does a lit lamp tell you?"
             }
           ]
         }
@@ -431,8 +498,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "0ebdbe4d-7377-407f-8433-ee3450a16868",
       "8434f25b-e3f4-4b19-b78d-f85739384d94",
@@ -451,15 +518,10 @@
     "exemplar_ids": [
       "0d2734c3-fe7f-417d-a0e7-c749e28c8bf0",
       "02d778ff-a56f-4799-8ed5-69069b84ae04",
-      "e3a54324-36a7-4673-9af4-4af3299af19e",
-      "a3c84ea7-57c4-46ed-92c4-33827ca33a22",
-      "6102753a-0d37-4411-bd16-eb6f5b156657",
-      "65ff13ab-11cb-423e-8431-66b7768c53fb",
-      "95ba9a1c-7409-4d77-b13b-c1b73ecdfa0b",
       "5ef1eb17-06e9-47bd-bd28-987386f691ac",
-      "01f6b050-938a-4495-9c5b-a08097c651b0"
+      "57f1294d-eb6e-4402-a55d-01ffa1be8dcd"
     ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

@@ -3,117 +3,230 @@
   "concept_id": "bio-118",
   "subject": "biology",
   "title": "Required practical: sampling with quadrats and transects",
-  "key_idea": "Ecologists sample a habitat because they cannot count every organism. **Random quadrats** estimate the population size of a species. A **transect** shows how distribution changes along a line, for example away from a woodland.",
+  "key_idea": "You can't count every organism in a habitat, so you count a **sample** and scale up. **Random quadrats** estimate how many there are. A **transect** shows how they change along a line. **Capture-recapture** estimates animals that move.",
   "sections": [
     {
-      "heading": "Sampling with random quadrats",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Count a sample"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A habitat is usually too large to count every organism. Instead, scientists count a sample. This section covers how to take a fair random sample."
+          "text": "Ecologists want to know how many of a species live in a habitat, and where they live. A field may hold thousands of plants, far too many to count. So you count a few small areas and work out the rest."
+        },
+        {
+          "type": "analogy",
+          "text": "Guessing the sweets in a giant jar? Count the sweets in one scoopful, then work out how many scoopfuls fit in the jar.",
+          "map": [
+            {
+              "emoji": "🥄",
+              "lead": "One scoop:",
+              "text": "a **quadrat**, a small area you count fully."
+            },
+            {
+              "emoji": "🫙",
+              "lead": "The whole jar:",
+              "text": "the **habitat**, too big to count."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "Scoops that fit:",
+              "text": "**scaling up** from the sample to the whole area."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Quadrat",
-              "meaning": "A square frame, often 1 m by 1 m or 0.25 m², that marks out a known area to sample."
+              "term": "Population",
+              "meaning": "All the organisms of one species living in a habitat."
             },
             {
               "term": "Abundance",
-              "meaning": "How many individuals of a species there are in an area."
+              "meaning": "How many of a species there are in an area."
             },
             {
               "term": "Distribution",
-              "meaning": "Where in a habitat a species is found."
+              "meaning": "Where a species is found in a habitat."
             },
             {
-              "term": "Random sample",
-              "meaning": "A sample where every part of the area has an equal chance of being chosen."
+              "term": "Quadrat",
+              "meaning": "A square frame that marks out a known area, such as 1 m² or 0.25 m²."
+            },
+            {
+              "term": "Transect",
+              "meaning": "A line across a habitat, such as a tape measure, that you sample along."
             }
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps for estimating a population with random quadrats in order.",
-            "prompt": "Put the steps for estimating a population size in order.",
-            "steps": [
-              "Mark out the whole area and measure its length and width",
-              "Place a quadrat at random coordinates",
-              "Count the organisms in the quadrat",
-              "Repeat with a large number of quadrats",
-              "Calculate the mean number per quadrat",
-              "Scale up to the area of the whole field"
-            ]
-          }
+          "type": "quick-check",
+          "q": "You want to know where in a meadow a plant grows. Which word describes that?",
+          "options": [
+            "Abundance",
+            "Distribution",
+            "Population"
+          ],
+          "answer": 1,
+          "right": "Right. Distribution is about where a species is found.",
+          "wrong": "Not quite. Which word is about where, not how many?"
+        }
+      ]
+    },
+    {
+      "heading": "Random quadrats",
+      "stop": {
+        "emoji": "🎲",
+        "word": "Random squares"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to place quadrats so your sample is fair."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Choose positions at random, for example with random coordinates from a calculator. This avoids bias.",
-            "Use a large number of quadrats, such as 10 or more, so the sample is representative.",
-            "Use the same size of quadrat each time.",
-            "Sampling only one part, such as the centre, may miss plants that grow elsewhere."
+            {
+              "lead": "Make a grid.",
+              "text": "Lay two tape measures at right angles along two edges of the area."
+            },
+            {
+              "lead": "Pick coordinates.",
+              "text": "Use a **random number generator** to choose two numbers, one for each tape. Put the quadrat where they meet.",
+              "why": "Random positions avoid **bias**: you can't pick spots with lots of plants, or avoid them."
+            },
+            {
+              "lead": "Count.",
+              "text": "Count the organisms of your species inside the quadrat. Use a **key** if you need to identify them."
+            },
+            {
+              "lead": "Repeat.",
+              "text": "Use **lots of quadrats**, 10 or more, all the same size.",
+              "why": "More samples make the result more **representative** of the whole area."
+            },
+            {
+              "lead": "Work out the mean.",
+              "text": "Add up all the counts and divide by the number of quadrats."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "A quadrat marks a known area. Place it at random, many times.",
-            "A larger number of random samples gives a more representative result."
+            {
+              "emoji": "🚫",
+              "lead": "Coordinates beat throwing.",
+              "text": "If you throw a quadrat, you might aim for, or away from, the plants, and you can only throw so far. The sample could be **biased**."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Comparing two areas?",
+              "text": "Use the same size of quadrat and the same number of quadrats in each, so the comparison is fair."
+            },
+            {
+              "emoji": "🟩",
+              "lead": "Hard to count?",
+              "text": "For grass or moss, use a quadrat split into 100 small squares. Count the squares more than half covered: that is the **percentage cover**."
+            },
+            {
+              "emoji": "🌈",
+              "lead": "Measuring biodiversity:",
+              "text": "use a key to identify every species in each quadrat and count **how many different species** there are."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do you use random coordinates to place a quadrat?",
+          "options": [
+            "So you count more plants",
+            "So the quadrat lands on flat ground",
+            "To avoid bias in where you sample"
+          ],
+          "answer": 2,
+          "right": "Right. Random positions stop you choosing spots that suit you.",
+          "wrong": "Not quite. Think about what could go wrong if you chose the spots yourself."
         }
       ]
     },
     {
       "heading": "Estimating population size",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Mean, then scale"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Use the mean count per quadrat, and the area of the whole habitat, to estimate the population."
-        },
-        {
-          "type": "subheading",
-          "text": "Mean, median and mode"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Mean:** add up all the counts and divide by the number of quadrats.",
-            "**Median:** the middle value when the counts are put in order.",
-            "**Mode:** the value that occurs most often."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Mean number per quadrat",
-          "formula": "mean = total number of organisms counted ÷ number of quadrats"
+          "text": "This stop turns your quadrat counts into a number for the whole habitat."
         },
         {
           "type": "equation",
           "label": "Estimated population size",
-          "formula": "population size = mean number per m² × total area of the habitat",
+          "formula": "population = mean per quadrat × total area ÷ area of one quadrat",
           "arrows": [
             {
-              "point": "total area of the habitat",
+              "point": "mean per quadrat",
+              "label": "Total counted ÷ number of quadrats"
+            },
+            {
+              "point": "total area",
               "label": "Length × width (m²)"
+            },
+            {
+              "point": "area of one quadrat",
+              "label": "In m², such as 0.25 m²"
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "If a quadrat is not 1 m², scale up using the area of one quadrat instead."
+          "text": "Total area ÷ area of one quadrat tells you how many quadrats would fit in the habitat. If your quadrat is 1 m², that step changes nothing."
         },
         {
-          "type": "equation",
-          "label": "Estimated population size (any quadrat size)",
-          "formula": "population size = mean number per quadrat × (total area of the habitat ÷ area of one quadrat)",
-          "arrows": [
+          "type": "subheading",
+          "text": "Step by step"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students count cowslips in 8 random quadrats, each 0.25 m², in a meadow 30 m long and 20 m wide. Their counts are 2, 5, 0, 4, 7, 2, 3 and 1."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Add up the counts: 2 + 5 + 0 + 4 + 7 + 2 + 3 + 1 = 24",
+            "Mean per quadrat: 24 ÷ 8 = 3",
+            "Area of the meadow: 30 × 20 = 600 m²",
+            "Quadrats that fit in the meadow: 600 ÷ 0.25 = 2400",
+            "Population: 3 × 2400 = **7200 cowslips**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also go via 1 m² first: 3 ÷ 0.25 = 12 cowslips per m², and 12 × 600 = 7200. Same answer."
+        },
+        {
+          "type": "mistakes",
+          "items": [
             {
-              "point": "area of one quadrat",
-              "label": "In m², for example 0.25 m²"
+              "wrong": "Multiplying the total count by the area",
+              "right": "Use the **mean** per quadrat, not the total."
+            },
+            {
+              "wrong": "3 × 600 = 1800 cowslips",
+              "right": "A 0.25 m² quadrat is a quarter of 1 m², so divide by 0.25 as well."
+            },
+            {
+              "wrong": "Leaving the empty quadrat out of the mean",
+              "right": "A count of 0 is a real result. Divide by **all** 8 quadrats."
             }
           ]
         },
@@ -121,95 +234,113 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Estimate the size of a population from the mean number per square metre and the area of a rectangular field.",
-            "question": "A quadrat of area 1 m² is placed at random many times in a rectangular field measuring {L} m by {W} m. The mean number of ragwort plants per quadrat is {m}. Estimate the number of ragwort plants in the field.",
+            "alt": "Estimate a plant population from the mean per 0.25 m² quadrat and the size of a rectangular meadow.",
+            "question": "You place 0.25 m² quadrats at random in a meadow {L} m long and {W} m wide. The mean is {m} wild orchids per quadrat. Estimate the number of wild orchids in the meadow.",
             "variables": [
               {
                 "id": "m",
-                "min": 2,
-                "max": 8,
+                "min": 1.5,
+                "max": 6,
                 "step": 0.5
               },
               {
                 "id": "L",
-                "min": 20,
-                "max": 60,
-                "step": 10
+                "min": 24,
+                "max": 48,
+                "step": 8
               },
               {
                 "id": "W",
-                "min": 10,
-                "max": 40,
-                "step": 5
+                "min": 12,
+                "max": 30,
+                "step": 6
               }
             ],
             "answer": {
-              "formula": "m * L * W",
-              "unit": "plants",
+              "formula": "m * L * W / 0.25",
+              "unit": "orchids",
               "decimals": 0
             },
             "working": [
-              "Area of the field = {L} × {W} m²",
-              "Population size = mean per m² × area = {m} × {L} × {W}",
-              "Population size = {answer} plants"
+              "Area of the meadow = {L} × {W} m²",
+              "Population = mean per quadrat × area ÷ area of one quadrat",
+              "Population = {m} × {L} × {W} ÷ 0.25 = {answer} orchids"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Mean per quadrat, then multiply by the total area.",
-            "Use length × width to find the area of a rectangular field."
-          ]
+          "type": "quick-check",
+          "q": "The mean is 5 plants per 1 m² quadrat, and the field is 200 m². About how many plants are in the field?",
+          "options": [
+            "40",
+            "205",
+            "1000"
+          ],
+          "answer": 2,
+          "right": "Right. 5 × 200 = 1000. With a 1 m² quadrat you just multiply by the area.",
+          "wrong": "Not quite. Multiply the mean per m² by the area of the field."
         }
       ]
     },
     {
-      "heading": "Using a transect to investigate distribution",
+      "heading": "Transects",
+      "stop": {
+        "emoji": "📏",
+        "word": "Along a line"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A random sample shows how many organisms there are. A transect shows how their numbers change from place to place."
-        },
-        {
-          "type": "table",
-          "columns": ["Feature", "Random quadrats", "Transect"],
-          "rows": [
-            [
-              "Used for",
-              "Estimating how many of a species there are in an area",
-              "Investigating how distribution changes along a line, such as away from a woodland"
-            ],
-            ["Quadrat positions", "Chosen at random", "At regular intervals along a line"],
-            [
-              "Factor measured",
-              "Not needed to estimate a population",
-              "Measure the factor, such as light intensity, at each quadrat"
-            ]
-          ]
+          "text": "Random quadrats tell you how many. A **transect** tells you how numbers change from place to place, and lets you link that to a factor such as light or water."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Lay a line.",
-              "text": "Place a tape measure in a straight line from the edge of the woodland out into the field."
+              "lead": "Lay the line.",
+              "text": "Stretch a tape measure in a straight line across the change, such as from the edge of a pond out into a field."
             },
             {
-              "lead": "Place a quadrat.",
-              "text": "Put a quadrat against the tape at regular intervals."
+              "lead": "Place quadrats.",
+              "text": "Put a quadrat against the tape at **regular intervals**, such as every 3 m. A row of touching quadrats is a **belt transect**."
             },
             {
               "lead": "Count.",
-              "text": "Count the organisms of the species in each quadrat."
+              "text": "Count your species, or its percentage cover, in each quadrat."
             },
             {
               "lead": "Measure the factor.",
-              "text": "Measure the abiotic factor, such as light intensity, at each quadrat."
+              "text": "At each quadrat, measure the abiotic factor you are testing.",
+              "why": "You need both numbers at each point to see if they change together."
             },
             {
-              "lead": "Compare.",
-              "text": "See whether the number of organisms changes as the factor changes."
+              "lead": "Repeat.",
+              "text": "Lay more transects nearby and work out a mean at each distance."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💡",
+              "lead": "Light intensity:",
+              "text": "a light meter."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Soil moisture:",
+              "text": "a soil moisture meter."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Temperature:",
+              "text": "a thermometer."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Soil pH:",
+              "text": "a pH meter, or universal indicator."
             }
           ]
         },
@@ -217,37 +348,50 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Results of a transect",
-            "alt": "A line graph of the number of plants per quadrat along a transect out from a wood: 1 at the edge of the wood, rising to 18 at 20 m.",
+            "title": "Rushes along a transect from a pond",
+            "alt": "A line graph of the number of rushes per quadrat against distance from the edge of a pond: 15 at 0 m, 12 at 3 m, 8 at 6 m, 4 at 9 m, 1 at 12 m and 0 at 15 m.",
             "brief": {
               "kind": "line-graph",
               "x": {
-                "title": "distance from wood in m",
+                "title": "distance from pond in m",
                 "min": 0,
-                "max": 20,
-                "step": 2
+                "max": 15,
+                "step": 3
               },
               "y": {
-                "title": "plants per quadrat",
+                "title": "rushes per quadrat",
                 "min": 0,
-                "max": 20,
+                "max": 16,
                 "step": 2
               },
               "series": [
                 {
-                  "name": "plants",
+                  "name": "rushes",
                   "points": [
-                    [0, 1],
-                    [2, 2],
-                    [4, 4],
-                    [6, 7],
-                    [8, 10],
-                    [10, 13],
-                    [12, 15],
-                    [14, 16],
-                    [16, 17],
-                    [18, 17],
-                    [20, 18]
+                    [
+                      0,
+                      15
+                    ],
+                    [
+                      3,
+                      12
+                    ],
+                    [
+                      6,
+                      8
+                    ],
+                    [
+                      9,
+                      4
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      15,
+                      0
+                    ]
                   ]
                 }
               ]
@@ -255,318 +399,367 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Rushes are most common at the wet pond edge and thin out as the ground gets drier. Soil moisture readings at each quadrat would test that idea."
+        },
+        {
+          "type": "quick-check",
+          "q": "You want to see if a moss grows less as you move out of the shade of a wall. What should you use?",
+          "options": [
+            "Random quadrats across the whole garden",
+            "A transect out from the wall, measuring light at each quadrat",
+            "One quadrat by the wall"
+          ],
+          "answer": 1,
+          "right": "Right. A transect follows the change, and the light readings let you link it to the moss.",
+          "wrong": "Not quite. You need to sample along the change and measure the factor too."
+        }
+      ]
+    },
+    {
+      "heading": "Counting animals",
+      "stop": {
+        "emoji": "🪤",
+        "word": "Catch, mark, recount"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Animals move, so they walk out of a quadrat or get counted twice. To count them you catch them first, and for a population you use **capture-recapture**."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A transect samples along a line to show how distribution changes.",
-            "Measure the factor at every quadrat so the results can be compared."
+            {
+              "emoji": "🥅",
+              "lead": "Sweep net:",
+              "text": "swept through long grass to catch insects."
+            },
+            {
+              "emoji": "🫙",
+              "lead": "Pitfall trap:",
+              "text": "a jar sunk in the ground that small animals fall into."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "Pooter:",
+              "text": "you suck through one tube and small insects are drawn into a pot."
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Capture-recapture in four stops: catch a sample, mark and release them, catch a second sample later, then count the marked ones and calculate.",
+            "stops": [
+              {
+                "emoji": "🪤",
+                "label": "Catch",
+                "word": "First sample"
+              },
+              {
+                "emoji": "🖊️",
+                "label": "Mark",
+                "word": "Then release"
+              },
+              {
+                "emoji": "⏳",
+                "label": "Wait",
+                "word": "Let them mix"
+              },
+              {
+                "emoji": "🔢",
+                "label": "Recatch",
+                "word": "Count the marked"
+              }
+            ]
+          }
+        },
+        {
+          "type": "fraction",
+          "lhs": "population =",
+          "top": "number marked in first sample × number in second sample",
+          "bottom": "number of marked ones in second sample"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students catch 36 woodlice, mark each with a dot of paint and release them. A week later they catch 45, and 12 of these are marked."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Multiply the two sample sizes: 36 × 45 = 1620",
+            "Divide by the number recaptured: 1620 ÷ 12 = 135",
+            "Population ≈ **135 woodlice**"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "The mark must not harm the animal or make it easier for predators to see.",
+            "The mark must not rub off before the second sample.",
+            "Marked animals must have time to **mix back** into the population.",
+            "Few animals should be born, die, arrive or leave between the two samples."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Estimate an animal population by capture-recapture.",
+            "question": "{M} woodlice are caught, marked and released. A week later {S} are caught, and {R} of them are marked. Estimate the population of woodlice.",
+            "variables": [
+              {
+                "id": "M",
+                "min": 24,
+                "max": 40,
+                "step": 4
+              },
+              {
+                "id": "S",
+                "min": 30,
+                "max": 60,
+                "step": 10
+              },
+              {
+                "id": "R",
+                "min": 5,
+                "max": 10,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "M * S / R",
+              "unit": "woodlice",
+              "decimals": 0
+            },
+            "working": [
+              "Population = number marked × number in second sample ÷ number recaptured",
+              "Population = {M} × {S} ÷ {R} = {answer} woodlice"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "In the second sample, a large share of the animals caught are marked. What does that suggest?",
+          "options": [
+            "The population is small",
+            "The population is large",
+            "The marks have rubbed off"
+          ],
+          "answer": 0,
+          "right": "Right. The marked animals make up a big share of the catch, so they are a big share of a small population.",
+          "wrong": "Not quite. Think about what share of the whole population you marked in the first sample."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how a quadrat is used to estimate the population of a plant species in a field.",
-      "a": "Place the quadrat at random positions (for example using random coordinates). Count the plants in each quadrat. Use a large number of quadrats and calculate the mean per quadrat (or per m²). Multiply by the area of the field.",
-      "marks": 4
+      "q": "A field is 50 m by 40 m. The mean is 2.4 plants per 0.25 m² quadrat. Estimate the number of plants in the field.",
+      "a": "Area = 50 × 40 = 2000 m². 2000 ÷ 0.25 = 8000 quadrats. 2.4 × 8000 = 19200 plants.",
+      "marks": 2,
+      "points": [
+        "Area = 50 × 40 = 2000 m², and 2000 ÷ 0.25 = 8000",
+        "2.4 × 8000 = **19200** plants"
+      ]
     },
     {
-      "q": "A field is 40 m by 25 m. The mean number of daisies per m² is 3. Estimate the population of daisies.",
-      "a": "Area = 40 × 25 = 1000 m². Population = 3 × 1000 = 3000 daisies.",
-      "marks": 2
+      "q": "30 voles are caught, marked and released. Later 28 are caught, and 7 of them are marked. Estimate the population.",
+      "a": "30 × 28 ÷ 7 = 120 voles.",
+      "marks": 2,
+      "points": [
+        "30 × 28 ÷ 7",
+        "= **120** voles"
+      ]
     },
     {
-      "q": "Describe how a transect could be used to investigate the effect of light intensity on the distribution of a plant.",
-      "a": "Lay a line from the edge of the woodland. Place a quadrat at regular distances along it and count the plants in each. Measure the light intensity at each quadrat. Compare the numbers with the light intensity.",
-      "marks": 4
+      "q": "Why is a transect better than random quadrats for seeing how a plant changes from a hedge into a field?",
+      "a": "Quadrats along a transect sample at known distances across the change, so you can see how numbers change with distance and with a factor measured at each point.",
+      "marks": 2,
+      "points": [
+        "Samples at **regular distances** along the change.",
+        "Shows how numbers change with distance or a **measured factor**."
+      ]
+    },
+    {
+      "q": "Give two things that must be true for a capture-recapture estimate to be accurate.",
+      "a": "Any two: marks don't harm the animal or make it easier to see; marks don't come off; marked animals mix back in; few births, deaths or movements between samples.",
+      "marks": 2,
+      "points": [
+        "Any two: marks **don't harm** the animal or help predators see it; marks **don't come off**;",
+        "marked animals **mix back** into the population; few **births, deaths or migrations** between samples."
+      ]
+    },
+    {
+      "q": "Two students each use 10 quadrats to compare a plant in two woods. One uses 1 m² quadrats and the other 0.25 m². Why is that a problem?",
+      "a": "The quadrats are different sizes, so the counts aren't a fair comparison. They should use the same size in both woods.",
+      "marks": 1,
+      "points": [
+        "Different **quadrat sizes** mean the counts can't be compared fairly."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 7.4", "AQA T 4.7.2.1"],
+      "spec_codes": [
+        "AQA 7.4",
+        "AQA T 4.7.2.1"
+      ],
       "worked_example": {
         "exemplar_id": "6837c0a6-4bcb-4c32-ad66-d61f4e41f0de",
         "source": "AQA jun 2019, Paper 2 (H), Q07.1",
-        "question": "Ragwort is a weed that grows on farmland. Ragwort is poisonous to horses.\n\nPlan an investigation to estimate the size of a population of ragwort growing in a rectangular field on a farm.",
+        "question": "Ragwort is a weed that grows on farmland. Ragwort is poisonous to horses.\n\n**Plan an investigation to estimate the size of a population of ragwort growing in a rectangular field on a farm.**",
         "marks": 4,
+        "think": [
+          "What will you count in, and how will you place it fairly?",
+          "How many samples do you need, and what do you do with the counts?",
+          "How do you get from a mean to the whole field?"
+        ],
         "answer_points": [
-          "Use a quadrat of known area, for example 1 m × 1 m or 0.25 m².",
-          "Place the quadrats randomly, using a method such as random coordinates from a calculator.",
-          "Use a suitable number of quadrats, such as 10 or more.",
-          "Count the number of plants in each quadrat.",
-          "Calculate the mean per quadrat or per unit area.",
-          "Work out the area of the field (length × width).",
+          "Use a **quadrat** of known size, such as 1 m × 1 m or 0.25 m².",
+          "Place the quadrats **randomly**, for example at random coordinates from a calculator.",
+          "Use a suitable number of quadrats: **10 or more**.",
+          "**Count** the ragwort plants in each quadrat.",
+          "Calculate the **mean** per quadrat or per m².",
+          "Find the area of the field: **length × width**.",
           "Population = mean per m² × area of the field."
         ],
-        "tip": "Marked by level. A valid plan has all the key steps in a logical order."
+        "tip": "This is marked by level. A plan that would give a valid estimate, with all the key steps in a logical order, reaches the top level."
       },
       "extra": [
         {
-          "heading": "Required practical: placing quadrats and running a transect",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Place each quadrat at **random** coordinates. Lay tape measures along two sides of the area and choose the numbers with a random number generator.",
-                "Do not throw a quadrat. Where it lands is **biased** by where the thrower aims and how far they can throw, so the sample is not representative.",
-                "Lay the transect line at right angles to the edge, such as a river or woodland.",
-                "Repeat the transect at least twice more and calculate the mean at each distance. Soil moisture can be measured with a soil moisture meter."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Percentage cover",
+          "heading": "Mean, median and mode",
+          "stop": {
+            "emoji": "📊",
+            "word": "Three averages"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Plants that are hard to count are measured by percentage cover, which is how much of the ground they cover."
+              "text": "Your course asks you to know three kinds of average. Take the cowslip counts again: 2, 5, 0, 4, 7, 2, 3, 1."
             },
             {
-              "type": "equation",
-              "label": "Percentage cover (point quadrat)",
-              "formula": "percentage cover = (number of pins touching the plant ÷ total number of pins used) × 100",
-              "arrows": [
+              "type": "rows",
+              "items": [
                 {
-                  "point": "total number of pins used",
-                  "label": "Add up the pins from every quadrat"
+                  "emoji": "➗",
+                  "lead": "Mean:",
+                  "text": "add them up and divide by how many: 24 ÷ 8 = 3."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "Median:",
+                  "text": "put them in order, 0, 1, 2, 2, 3, 4, 5, 7, and take the middle. With two middle values, take halfway: (2 + 3) ÷ 2 = 2.5."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "Mode:",
+                  "text": "the value that comes up most often: **2**."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "In a quadrat divided into squares, count the squares that are at least half covered by the plant. The percentage of all the squares that are counted is the percentage cover.",
-                "A **point quadrat** uses pins pushed down to the soil. Compared with counting squares, a plant smaller than half a square is more likely to be counted, and no judgement of cover is needed."
-              ]
+              "type": "paragraph",
+              "text": "When you plot your results, choose scales that make the points fill most of the graph, and put distance or the factor you changed on the x-axis."
+            },
+            {
+              "type": "quick-check",
+              "q": "Quadrat counts are 3, 1, 6, 1 and 4. What is the mode?",
+              "options": [
+                "3",
+                "1",
+                "4"
+              ],
+              "answer": 1,
+              "right": "Right. 1 comes up twice; every other count comes up once.",
+              "wrong": "Not quite. The mode is the most common value, not the middle one."
             }
           ]
         }
       ]
     },
     "edexcel": {
-      "spec_codes": ["EDEX 9.5", "EDEX 9.6"],
+      "spec_codes": [
+        "EDEX 9.5",
+        "EDEX 9.6"
+      ],
       "worked_example": {
         "exemplar_id": "4602cadc-a82c-49ec-9c77-4c32aca8104c",
         "source": "EDEXCEL jun 2023, Paper 2 (F), Q6(d)",
-        "question": "A scientist observes that trees at the edge of a forest shade part of a field.\n\nDescribe how a belt transect could be used to see how light intensity affects the biodiversity of plants growing in the field.",
+        "question": "A scientist observes that trees at the edge of a forest shade part of a field.\n\n**Describe how a belt transect could be used to see how light intensity affects the biodiversity of plants growing in the field.**",
         "marks": 3,
-        "answer_points": [
-          "Place a line (at 90°) from the edge of the forest.",
-          "Place a quadrat against the line.",
-          "Count or record the number of species (or plants) in the quadrat.",
-          "Measure the light intensity.",
-          "Move along the line, or repeat at different distances from the forest."
+        "think": [
+          "Where does the line go? It must cross from shade into light.",
+          "What goes on the line, and what do you record in it?",
+          "What else do you measure, and where?"
         ],
-        "tip": "Any three score one mark each."
-      },
-      "extra": [
-        {
-          "heading": "Mark and recapture for animals",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Animals move, so quadrats do not work well. Capture-recapture estimates the size of an animal population. A question may describe this method and give its equation, then ask you to use it."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Capture.",
-                  "text": "Catch a sample of animals, for example butterflies in nets."
-                },
-                {
-                  "lead": "Mark and release.",
-                  "text": "Mark each animal harmlessly and release it."
-                },
-                {
-                  "lead": "Recapture.",
-                  "text": "After a period of time catch a second sample. Count how many are marked."
-                },
-                {
-                  "lead": "Calculate.",
-                  "text": "Use the equation to estimate the population."
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Population size (capture-recapture)",
-              "formula": "population size = (number marked in first sample × size of second sample) ÷ number recaptured",
-              "arrows": [
-                {
-                  "point": "number recaptured",
-                  "label": "Marked animals in the second sample"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "For example, 20 marked, a second sample of 30 and 5 recaptured gives 20 × 30 ÷ 5 = 120 animals."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Plants do not move, so they are easy to count with quadrats.",
-                "Animals can move away, or be counted twice, or be missed if they burrow.",
-                "A pooter or a pitfall trap can be used to catch small animals."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "If the answer is not a whole number, give a whole number of animals, because you cannot have part of an animal."
-            }
-          ]
-        },
-        {
-          "heading": "Core practical: belt transect",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use a **key** to identify the plants in each quadrat. Record the number of different species, or the number of plants.",
-                "To investigate growth, measure something in each quadrat, such as plant height, number of leaves or dry mass.",
-                "Make the light readings comparable. Use the same light meter, held in the same position, at the same time of day."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Place a line from the **edge of the forest** (at 90°) out into the field.",
+          "Place a **quadrat** against the line.",
+          "Count or record the number of plant **species** (or plants) in the quadrat.",
+          "Measure the **light intensity**.",
+          "Move along the line, repeating at **different distances** from the forest."
+        ],
+        "tip": "Any three of these score, one mark each. Sampling a shaded area and a sunny area is also accepted."
+      }
     },
     "ocr": {
-      "spec_codes": ["OCR 6.1a", "OCR 7.6"],
+      "spec_codes": [
+        "OCR 6.1a",
+        "OCR 7.6"
+      ],
       "worked_example": {
         "exemplar_id": "882e3d58-44d4-4ea1-a2d4-bea2a1ae5ee4",
         "source": "OCR jun 2025, Paper 2, Q23(a)",
-        "question": "Some students investigate the number of dandelion plants growing in three different parts of a football pitch. The students sample the pitch to find the mean number of dandelion plants per m² in each part.\n\nExplain how the students use a quadrat to find the mean number of dandelion plants per m² in a part of the pitch.",
+        "question": "Some students investigate the number of dandelion plants growing in three different parts of a football pitch. The students sample the pitch to find the mean number of dandelion plants per m² in each part.\n\n**Explain how the students use a quadrat to find the mean number of dandelion plants per m² in a part of the pitch.**",
         "marks": 3,
-        "answer_points": [
-          "Position the quadrat at random in that part of the pitch (random number generator, grid references or co-ordinates).",
-          "Count the number of dandelions in the quadrat.",
-          "Repeat with several quadrats.",
-          "Mean = total number of dandelions divided by the number of quadrats."
+        "think": [
+          "How do you choose where each quadrat goes?",
+          "What do you record in each one, and how many quadrats do you use?",
+          "How do you turn the counts into a mean?"
         ],
-        "tip": "Marks are for a random position, counting the plants, repeating with several quadrats and working out the mean. A transect line is not accepted for the quadrat point."
-      },
-      "extra": [
-        {
-          "heading": "Capture-recapture for animals",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Animals move, so quadrats do not work well. Capture-recapture estimates the size of an animal population."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Capture.",
-                  "text": "Catch a sample of animals, for example butterflies in nets."
-                },
-                {
-                  "lead": "Mark and release.",
-                  "text": "Mark each animal harmlessly and release it."
-                },
-                {
-                  "lead": "Recapture.",
-                  "text": "After a period of time catch a second sample. Count how many are marked."
-                },
-                {
-                  "lead": "Calculate.",
-                  "text": "Use the equation to estimate the population."
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Population size (capture-recapture)",
-              "formula": "population size = (number marked in first sample × size of second sample) ÷ number recaptured",
-              "arrows": [
-                {
-                  "point": "number recaptured",
-                  "label": "Marked animals in the second sample"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "For example, 20 marked, a second sample of 30 and 5 recaptured gives 20 × 30 ÷ 5 = 120 animals."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Plants do not move, so they are easy to count with quadrats.",
-                "Animals can move away, or be counted twice, or be missed if they burrow.",
-                "A pooter or a pitfall trap can be used to catch small animals."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Practical: sampling a habitat",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Lay two tape measures at right angles to make a grid. Use random numbers as the coordinates for each quadrat, so the sample is not biased.",
-                "Use a **key** to identify each species in the quadrat, so the number of different species can be counted.",
-                "In capture-recapture, put a small mark on the underside of the animal. It is less visible to predators, so marking does not make the animal more likely to be eaten.",
-                "Measure an abiotic factor in each area, such as soil pH: test soil samples with universal indicator or a pH meter. Check that the other abiotic factors are the same in each area, so the comparison is fair."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Position the quadrat **at random**, for example with a random number generator or grid coordinates.",
+          "**Count** the number of dandelions in the quadrat.",
+          "**Repeat** with several quadrats.",
+          "Mean = total number of dandelions ÷ **number of quadrats**."
+        ],
+        "tip": "Two marks come from placing at random, counting and repeating. The third is for the mean: the total divided by the number of quadrats. A transect line gets no credit."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 4.2", "IGCSE 4.4B"],
+      "spec_codes": [
+        "IGCSE 4.2",
+        "IGCSE 4.4B"
+      ],
       "worked_example": {
         "exemplar_id": "1adb7068-f454-4399-a792-1ce4216bf7e2",
         "source": "EDEXCEL jun 2022, Paper 1 (B), Q4(a)(ii)",
-        "question": "Scientists collect data from a grassland ecosystem. For each trophic level they determine the mean number of organisms in a square metre.\n\nDescribe how you could collect data to find the mean number of producers per square metre in the ecosystem.",
+        "question": "Scientists collect data from a grassland ecosystem. For each trophic level they determine the mean number of organisms in a square metre.\n\n**Describe how you could collect data to find the mean number of producers per square metre in the ecosystem.**",
         "marks": 3,
-        "answer_points": [
-          "Use a quadrat (a grid).",
-          "Place the quadrat at random positions (a random sample).",
-          "Count all the plants (producers) in the quadrat.",
-          "Repeat, then divide the total number of plants by the area sampled."
+        "think": [
+          "Producers here are plants. What frame do you count them in?",
+          "How do you make the sample fair?",
+          "How do you get from your counts to a number per square metre?"
         ],
-        "tip": "Any three of these score one mark each."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Quadrats can also measure biodiversity, which is the number of different species in a habitat."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Sample.",
-                  "text": "Place quadrats at random in each habitat."
-                },
-                {
-                  "lead": "Count species.",
-                  "text": "Record how many different species are in each quadrat."
-                },
-                {
-                  "lead": "Compare.",
-                  "text": "The habitat with more species has the higher biodiversity."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Use a **quadrat** (or a grid).",
+          "Take a **random sample**.",
+          "**Count** all the plants (producers) in the quadrat.",
+          "**Repeat**, then divide the total number of plants by the area sampled."
+        ],
+        "tip": "Any three of these score. Say plants or producers: \"organisms\" alone gets no credit."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "e9360c59-9dd0-4970-948b-a88733144caf",
       "872079da-e686-47aa-b1c6-3952b0e6cf47",
@@ -580,17 +773,7 @@
       "6837c0a6-4bcb-4c32-ad66-d61f4e41f0de",
       "4602cadc-a82c-49ec-9c77-4c32aca8104c",
       "882e3d58-44d4-4ea1-a2d4-bea2a1ae5ee4",
-      "4ebd0258-e110-484c-9595-b23a3da7a5f4",
-      "1ce11988-e790-47c4-8a34-f511e08d79a2",
-      "c1635c9c-2c0a-49b1-812b-c06f4602545a",
-      "bbb7d64a-0edf-4cf7-aedc-b2fb0eb1aa74",
-      "fe348284-a98c-40fe-aa47-b1b66e21c52d",
-      "d577d350-3456-4ba5-9303-3367d60f7ac7",
-      "68164a6e-701f-4f59-ac62-66a24739909c",
-      "5e7ea7fc-aeff-41a3-8346-996f061f8696",
       "1adb7068-f454-4399-a792-1ce4216bf7e2"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

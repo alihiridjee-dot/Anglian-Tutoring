@@ -3,91 +3,145 @@
   "concept_id": "phys-011",
   "subject": "physics",
   "title": "Charge and current",
-  "key_idea": "Electric current is the rate of flow of charge. Charge flows only in a closed circuit that includes a source of potential difference. Charge flow = current × time.",
+  "key_idea": "**Current** is the rate of flow of charge. In a metal wire the charge is carried by free electrons. Charge flows only round a closed circuit with a source of potential difference. Charge flow = current × time.",
   "sections": [
     {
-      "heading": "What current is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Charge on the move" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Current is a flow of electrical charge. In a metal wire the charge that flows is made of electrons."
+          "text": "Switch on a lamp and something flows through the wires straight away. That something is **charge**. This note covers what current is, what makes it flow, and how to calculate charge."
+        },
+        {
+          "type": "analogy",
+          "text": "Picture people going through the gates at a football ground. A counter clicks every time someone passes. The more people per second, the faster the crowd is flowing.",
+          "map": [
+            { "emoji": "🚶", "lead": "The people", "text": "are the **charge**." },
+            { "emoji": "🎟️", "lead": "People through the gate each second", "text": "is the **current**." },
+            { "emoji": "⏱️", "lead": "Everyone through in an hour", "text": "is the total **charge flow**: rate × time." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Electric current",
-              "meaning": "The rate of flow of electrical charge. Measured in amperes (A)."
-            },
-            {
-              "term": "Charge flow",
-              "meaning": "The amount of charge that passes a point. Measured in coulombs (C)."
-            }
+            { "term": "Charge (Q)", "meaning": "A property of particles such as electrons. Measured in **coulombs** (C)." },
+            { "term": "Current (I)", "meaning": "The rate of flow of charge: the charge passing a point each second. Measured in **amperes** (A)." },
+            { "term": "1 ampere", "meaning": "1 coulomb of charge passing a point every second." },
+            { "term": "Free electrons", "meaning": "Electrons in a metal that are not tied to one atom, so they can move through it." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Conditions for charge to flow"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The circuit must include a **source of potential difference**, such as a cell, battery or power supply.",
-            "The circuit must be a **closed circuit**, with no gaps, so the charge has a complete path.",
-            "If either is missing, there is no current in the circuit."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Current in a single loop"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A current has the same value at any point in a single closed loop.",
-            "An ammeter placed before a lamp and one placed after it show the same reading.",
-            "Components do not use up current. They transfer energy."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Current is the rate of flow of charge. In metals, the charge is carried by electrons.",
-            "Charge flows only with a source of potential difference and a closed circuit.",
-            "The current is the same everywhere in a single closed loop."
-          ]
+          "type": "quick-check",
+          "q": "What is the unit of charge?",
+          "options": ["The coulomb (C)", "The ampere (A)", "The volt (V)"],
+          "answer": 0,
+          "right": "Right. Charge is in coulombs; current, the rate it flows, is in amperes.",
+          "wrong": "Not quite. Amperes measure how fast charge flows, not the charge itself."
         }
       ]
     },
     {
-      "heading": "Calculating charge flow",
+      "heading": "What makes charge flow",
+      "stop": { "emoji": "🔋", "word": "Push and path" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Charge flow, current and time are linked by one equation. Use it for any current that stays steady."
+          "text": "This stop covers the two things a circuit needs before any charge can flow, and what the charge actually is in a wire."
         },
         {
-          "type": "equation",
-          "label": "Charge flow",
-          "formula": "Q = I × t",
-          "arrows": [
-            {
-              "point": "Q",
-              "label": "Charge flow (C)"
-            },
-            {
-              "point": "I",
-              "label": "Current (A)"
-            },
-            {
-              "point": "t",
-              "label": "Time (s)"
-            }
+          "type": "rows",
+          "items": [
+            { "emoji": "🔋", "lead": "A push:", "text": "a **source of potential difference**, such as a cell, battery or power supply." },
+            { "emoji": "⭕", "lead": "A path:", "text": "a **closed circuit**, a complete loop with no gaps." },
+            { "emoji": "🚫", "lead": "Miss either one", "text": "and there is no current." }
           ]
         },
         {
+          "type": "subheading",
+          "text": "Inside a metal wire"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "What happens in a metal wire: the free electrons drift at random, a cell is connected, they are pushed the same way, and this flow of charge is the current.",
+            "stops": [
+              { "emoji": "🎲", "label": "Free electrons", "word": "Move at random" },
+              { "emoji": "🔋", "label": "Cell connected", "word": "Gives a push" },
+              { "emoji": "➡️", "label": "Electrons drift", "word": "All one way" },
+              { "emoji": "⚡", "label": "Current", "word": "Charge flowing" }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "In a solid metal the current is a flow of **electrons**.",
+            "Electrons carry **negative** charge.",
+            "Every part of the loop starts moving at once, so the lamp lights straight away."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A lamp is joined into a complete loop of copper wire, but there is no cell. Does a current flow?",
+          "options": ["No, there is nothing to push the charge", "Yes, the loop is complete", "Yes, but only a small one"],
+          "answer": 0,
+          "right": "Right. A complete loop is not enough: it needs a source of potential difference too.",
+          "wrong": "Not quite. Which of the two things is missing?"
+        }
+      ]
+    },
+    {
+      "heading": "The same current all round",
+      "stop": { "emoji": "🔁", "word": "Same everywhere" },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "Rearrange the equation to find current or time."
+          "text": "This stop covers a rule that surprises many students. In a **single closed loop**, the current is the same at every point."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔄", "lead": "Charge is not used up.", "text": "Every coulomb that leaves the cell comes back to it." },
+            { "emoji": "💡", "lead": "Components transfer energy,", "text": "not charge. A lamp takes energy from the charge, then the charge flows on." },
+            { "emoji": "📏", "lead": "So any ammeter in the loop", "text": "shows the same reading, before or after a component." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The current is smaller after the lamp", "right": "The current is the same; the charge has less energy" },
+            { "wrong": "The lamp uses up current", "right": "The lamp transfers energy; the charge keeps flowing" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A cell, a motor and a lamp are in one loop. Where is the current biggest?",
+          "options": ["It is the same everywhere", "Next to the cell", "After the lamp"],
+          "answer": 0,
+          "right": "Yes. In a single loop the current has the same value at every point.",
+          "wrong": "Not quite. Is any charge lost on the way round?"
+        }
+      ]
+    },
+    {
+      "heading": "Calculating charge",
+      "stop": { "emoji": "🧮", "word": "Q equals I t" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the equation linking charge, current and time. Learn it, and its two rearranged forms."
+        },
+        {
+          "type": "equation",
+          "label": "charge flow = current × time",
+          "formula": "Q = I × t",
+          "arrows": [
+            { "point": "Q", "label": "Charge flow (C)" },
+            { "point": "I", "label": "Current (A)" },
+            { "point": "t", "label": "Time (s)" }
+          ]
         },
         {
           "type": "equation",
@@ -100,185 +154,242 @@
           "formula": "t = Q ÷ I"
         },
         {
-          "type": "subheading",
-          "text": "Convert units first"
+          "type": "paragraph",
+          "text": "(Supplement) Defining current as charge per unit time and using I = Q ÷ t is Supplement content on one course and core on the others."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four steps for a charge calculation: convert to amperes and seconds, substitute, calculate, give the unit.",
+            "stops": [
+              { "emoji": "🔁", "label": "Convert", "word": "A and s" },
+              { "emoji": "✏️", "label": "Substitute", "word": "Numbers in" },
+              { "emoji": "🧮", "label": "Calculate", "word": "Multiply or divide" },
+              { "emoji": "🏷️", "label": "Unit", "word": "C, A or s" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Time must be in **seconds**. Multiply minutes by 60 and hours by 3600.",
-            "Current must be in **amperes**. Divide milliamperes (mA) by 1000.",
-            "Forgetting to convert is the most common way to lose marks in this calculation."
+            "A hairdryer has a current of **6.5 A** for **4 minutes**. Find the charge.",
+            "Convert: 4 min = 4 × 60 = 240 s",
+            "Q = I × t = 6.5 × 240 = **1560 C**"
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Convert.",
-              "text": "A current of 15 A flows for 2 minutes. t = 2 × 60 = 120 s."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "Q = I × t = 15 × 120."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "Q = 1800 C."
-            }
+            "A phone screen draws **350 mA** for **20 minutes**. Find the charge.",
+            "Convert: 350 mA = 350 ÷ 1000 = 0.35 A and 20 min = 1200 s",
+            "Q = 0.35 × 1200 = **420 C**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**1260 C** passes through a heater in **7.5 minutes**. Find the current.",
+            "Convert: 7.5 min = 7.5 × 60 = 450 s",
+            "I = Q ÷ t = 1260 ÷ 450 = **2.8 A**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **0.75 A** lamp passes **810 C**. Find the time in minutes.",
+            "t = Q ÷ I = 810 ÷ 0.75 = 1080 s",
+            "In minutes: 1080 ÷ 60 = **18 minutes**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the charge flow from a current and a time, with new numbers each time.",
-            "question": "A current of {I} A flows in a wire for {t} seconds. Calculate the charge flow.",
+            "alt": "Calculate the charge from a current in milliamperes and a time in minutes, with new numbers each time.",
+            "question": "A lamp has a current of {I} mA. It is switched on for {t} minutes. Calculate the charge that flows.",
             "variables": [
-              {
-                "id": "I",
-                "min": 0.5,
-                "max": 5,
-                "step": 0.5
-              },
-              {
-                "id": "t",
-                "min": 10,
-                "max": 120,
-                "step": 10
-              }
+              { "id": "I", "min": 110, "max": 470, "step": 40 },
+              { "id": "t", "min": 3, "max": 9, "step": 1 }
             ],
-            "answer": {
-              "formula": "I * t",
-              "unit": "C",
-              "decimals": 1
-            },
-            "working": ["Q = I × t", "Q = {I} × {t}", "Q = {answer} C"]
+            "answer": { "formula": "I / 1000 * t * 60", "unit": "C", "decimals": 1 },
+            "working": ["Convert: I = {I} ÷ 1000 A and t = {t} × 60 s", "Q = I × t", "Q = {answer} C"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Charge flow (C) = current (A) × time (s).",
-            "Convert minutes to seconds and milliamperes to amperes before substituting.",
-            "Give the unit: coulombs, C."
+            { "wrong": "Using minutes or hours as they stand", "right": "× 60 for minutes, × 3600 for hours" },
+            { "wrong": "Using mA as amperes", "right": "Divide mA by 1000 first" },
+            { "wrong": "Working out t ÷ Q for the current", "right": "Current is charge ÷ time: I = Q ÷ t" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "If the question asks for the unit, write **C** (coulombs). On many papers that mark is separate, so it scores even if the number slips."
+        },
+        {
+          "type": "quick-check",
+          "q": "A current of 0.3 A flows for 40 s. How much charge flows?",
+          "options": ["12 C", "133 C", "0.0075 C"],
+          "answer": 0,
+          "right": "Right. 0.3 × 40 = 12 C.",
+          "wrong": "Not quite. Charge is current multiplied by time."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the two conditions needed for charge to flow in a circuit.",
-      "a": "A source of potential difference and a closed (complete) circuit.",
-      "marks": 2
+      "q": "A cell, a buzzer and a resistor are joined in a single loop. The current in the buzzer is 25 mA. State the current in the resistor and explain your answer.",
+      "a": "25 mA. The current is the same at every point in a single closed loop, because charge is not used up.",
+      "marks": 2,
+      "points": ["**25 mA**", "Current is the **same everywhere** in a single loop (charge is not used up)."]
     },
     {
-      "q": "A current of 2.5 A flows for 30 seconds. Calculate the charge that flows.",
-      "a": "Q = I × t = 2.5 × 30 = 75 C.",
-      "marks": 3
+      "q": "A desk fan has a current of 0.36 A. Calculate the charge that flows through it in 25 minutes.",
+      "a": "t = 25 × 60 = 1500 s. Q = 0.36 × 1500 = 540 C.",
+      "marks": 3,
+      "points": ["t = **1500 s**", "Q = 0.36 × 1500", "Q = **540 C**"]
     },
     {
-      "q": "A current of 40 mA transfers a charge of 3.6 C. Calculate how long this takes.",
-      "a": "40 mA = 0.04 A. t = Q ÷ I = 3.6 ÷ 0.04 = 90 s.",
-      "marks": 3
+      "q": "A car's starter motor takes 480 C of charge in 3.0 s. Calculate the mean current.",
+      "a": "I = Q ÷ t = 480 ÷ 3.0 = 160 A",
+      "marks": 2,
+      "points": ["I = 480 ÷ 3.0", "I = **160 A**"]
+    },
+    {
+      "q": "An electric scooter battery is charged with a current of 4.0 A until 43 200 C has flowed. Calculate the time taken in hours.",
+      "a": "t = Q ÷ I = 43 200 ÷ 4.0 = 10 800 s. 10 800 ÷ 3600 = 3.0 hours.",
+      "marks": 3,
+      "points": ["t = 43 200 ÷ 4.0", "t = **10 800 s**", "= **3.0 hours**"]
+    },
+    {
+      "q": "A metal wire is connected across a cell. Describe what happens to the free electrons in the wire.",
+      "a": "They are pushed so that they drift through the wire in one direction. This flow of charge is the current.",
+      "marks": 2,
+      "points": ["Free electrons **move (drift) through the wire** in one direction.", "This **flow of charge** is the current."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.2.1.2", "AQA T 6.2.1.2"],
       "worked_example": {
-        "exemplar_id": "2d2c368a-7353-4d8c-97c0-9c02ca20762c",
-        "source": "AQA jun 2022, Paper 1 (F), Q07.4",
-        "question": "The battery supplies a current of 130 000 A.\n\nCalculate the charge flow from the battery in 5 minutes.\n\nChoose the unit from the box.\n\ncoulombs   newtons   watts\n\nCharge flow = ______ Unit ______",
+        "exemplar_id": "7a24720c-56fc-48cd-914c-597017c1c53a",
+        "source": "AQA jun 2021, Paper 1 (H), Q05.2",
+        "question": "A house has a solar power system. The solar cells generate electricity. When the electricity generated by the solar cells is not needed, the energy is stored in a large battery.\n\nThe charge flow through the cable between the solar cells and the battery in 24 hours was 27 000 coulombs.\n\n**Calculate the mean current in the cable.**",
         "marks": 4,
-        "answer_points": [
-          "Convert the time: t = 5 × 60 = 300 s.",
-          "Substitute: Q = 130 000 × 300.",
-          "Q = 39 000 000 C (or 3.9 × 10⁷ C).",
-          "Unit: coulombs (C)."
+        "think": [
+          "Change 24 hours to seconds: × 3600.",
+          "Put the numbers into Q = I × t, then rearrange for I."
         ],
-        "tip": "One mark for converting the time, one for the substitution, one for the answer and one for the unit."
+        "answer_points": [
+          "t = 24 × 3600 = **86 400 s**",
+          "27 000 = I × 86 400",
+          "I = 27 000 ÷ 86 400",
+          "I = **0.3125 A**"
+        ],
+        "tip": "An answer rounded to 0.313 A or 0.31 A is fine. If the time slips, the later marks can still score with your value."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 10.8", "EDEX 10.9", "EDEX 10.10"],
       "worked_example": {
-        "exemplar_id": "d94691f8-deb2-4e94-9475-e87b80c3a7fe",
-        "source": "EDEXCEL jun 2022, Paper 2 (F), Q1(b)(ii)",
-        "question": "The current in a lamp is 0.21 A.\n\nCalculate the charge that flows through the lamp in a time of 300 s.\nState the unit of charge.\n\nUse the equation\ncharge = current × time",
+        "exemplar_id": "3d3f0619-451b-4b32-913c-6c7fec3a648f",
+        "source": "EDEXCEL jun 2018, Paper 2 (H), Q8(a)(ii)",
+        "question": "A resistor is connected to a power supply. The potential difference across the resistor is 6.0 V. The current in the resistor is 200 mA. A total charge of 42 C flows through the resistor.\n\n**Calculate, in minutes, the time taken for this amount of charge to flow through the resistor.**",
         "marks": 3,
-        "answer_points": [
-          "Substitution: charge = 0.21 × 300.",
-          "Evaluation: charge = 63.",
-          "Unit: coulombs (C)."
+        "think": [
+          "The p.d. is not needed. Change 200 mA to amperes.",
+          "Use t = Q ÷ I, then divide by 60 for minutes."
         ],
-        "tip": "The unit is an independent mark. C, c and As are all accepted."
+        "answer_points": [
+          "200 mA = 0.2 A, so 42 = 0.2 × t",
+          "t = 42 ÷ 0.2 = 210 s",
+          "t = 210 ÷ 60 = **3.5 minutes**"
+        ],
+        "tip": "3 minutes 30 seconds is also right. A power-of-ten slip, such as 2.1 or 35, still earns 2 marks."
       }
     },
     "ocr": {
       "spec_codes": ["OCR P3.1e", "OCR P3.1f", "OCR P3.1g"],
       "worked_example": {
-        "exemplar_id": "8315952d-1964-4836-ae6a-d35de3fe3594",
-        "source": "OCR jun 2024, Paper 1, Q18(c)",
-        "question": "Calculate the charge flow in a circuit when there is a current of 15 A for 2 minutes.\n\nUse the equation: charge flow = current × time\n\nCharge flow = ______ C",
+        "exemplar_id": "eaff61bb-27b1-46f0-b04f-57e44e89be95",
+        "source": "OCR jun 2023, Paper 3, Q22(c)",
+        "question": "An electrostatic dust precipitator uses static electricity to remove smoke particles from gases before the gases are released from a chimney in a factory.\n\nThe collectors receive 360 C of charge every two minutes.\n\n**Calculate the current in the collectors.**\n\nUse the equation: charge flow = current × time",
         "marks": 3,
-        "answer_points": [
-          "Convert the time: t = 2 × 60 = 120 s.",
-          "Substitute: Q = 15 × 120.",
-          "Q = 1800 C."
+        "think": [
+          "Change two minutes to seconds.",
+          "Rearrange for current: I = Q ÷ t."
         ],
-        "tip": "Check the answer line first. 1800 C scores all 3 marks. 30 C, with the time not converted, scores 2 marks."
+        "answer_points": [
+          "t = 2 × 60 = 120 s",
+          "I = 360 ÷ 120",
+          "I = **3 A**"
+        ],
+        "tip": "Forgetting to convert gives 180 A, which still earns 2 of the 3 marks."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 4.2.1.7S",
-        "CAIE 4.2.2.1",
-        "CAIE 4.2.2.3",
-        "CAIE 4.2.2.5S",
-        "CAIE 4.2.2.6S",
-        "CAIE 4.2.1.5",
-        "CAIE 4.2.1.6"
-      ],
+      "spec_codes": ["CAIE 4.2.1.7S", "CAIE 4.2.2.1", "CAIE 4.2.2.3", "CAIE 4.2.2.5S", "CAIE 4.2.2.6S", "CAIE 4.2.1.5", "CAIE 4.2.1.6"],
       "worked_example": {
         "exemplar_id": "23bbaa42-48a9-4414-aaf6-0010b0ce5ade",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q6(d)",
-        "question": "In a lightning strike, there is a current of 3.0 × 10⁴ A for 48 ms.\n\nCalculate the charge that flows.",
+        "question": "In a lightning strike, there is a current of 3.0 × 10⁴ A for 48 ms.\n\n**Calculate the charge that flows.**",
         "marks": 3,
-        "answer_points": [
-          "Q = I × t (or I = Q / t).",
-          "Convert the time to seconds: 48 ms = 48 × 10⁻³ s = 0.048 s.",
-          "Q = 3.0 × 10⁴ × 0.048 = 1400 C (1440 C before rounding)."
+        "think": [
+          "Change milliseconds to seconds: ÷ 1000.",
+          "Then Q = I × t."
         ],
-        "tip": "Marks are given for the equation, for converting milliseconds to seconds, and for the final answer."
+        "answer_points": [
+          "Q = I × t (or I = Q ÷ t)",
+          "t = 48 ms = 0.048 s",
+          "Q = 3.0 × 10⁴ × 0.048 = **1440 C**, which is 1400 C to 2 significant figures"
+        ],
+        "tip": "Writing the equation and showing 0.048 s each earn a mark, even if the final answer slips."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Conductors, insulators and direction",
+          "stop": { "emoji": "🧪", "word": "Conduct or not" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Conductors and insulators"
+              "type": "paragraph",
+              "text": "Your course also asks how to tell conductors from insulators, and which way current is said to flow."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A **conductor** has free (mobile) electrons that can carry charge through it. Metals are conductors.",
-                "An **insulator** has no free electrons, so charge cannot flow through it. Plastic and rubber are insulators.",
-                "To test a material, connect it in a circuit with a cell and a lamp. If the lamp lights, the material is a conductor."
+                { "emoji": "🔩", "lead": "Conductor:", "text": "has **free electrons** that can move through it. Metals such as copper, and graphite." },
+                { "emoji": "🧤", "lead": "Insulator:", "text": "has no free electrons, so charge cannot flow. Plastic, rubber, glass and dry wood." }
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Build.", "text": "Make a loop with a cell, a lamp (or ammeter) and two leads with a gap between them." },
+                { "lead": "Test.", "text": "Clip the material across the gap." },
+                { "lead": "Decide.", "text": "If the lamp lights (or the ammeter reads), it is a conductor. If not, it is an insulator." }
               ]
             },
             {
               "type": "subheading",
-              "text": "Direction of current"
+              "text": "(Supplement) Which way current flows"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "(Supplement) Conventional current is drawn from the positive terminal to the negative terminal.",
-                "(Supplement) The free electrons in a metal flow the other way, from the negative terminal to the positive terminal."
+                { "emoji": "➕", "lead": "Conventional current", "text": "is drawn from the **positive** terminal round to the **negative** terminal." },
+                { "emoji": "➖", "lead": "Free electrons", "text": "actually flow the other way, from **negative** to **positive**." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) In a wire, electrons flow from left to right. Which way is the conventional current?",
+              "options": ["Right to left", "Left to right", "There is none"],
+              "answer": 0,
+              "right": "Right. Conventional current is opposite to the electron flow.",
+              "wrong": "Not quite. Electrons are negative, so they move the opposite way."
             }
           ]
         }
@@ -289,39 +400,25 @@
       "worked_example": {
         "exemplar_id": "003de273-0dc6-4095-b560-8a31af317f02",
         "source": "EDEXCEL jun 2024, Paper 1 (P), Q11(b)(i)",
-        "question": "An electronic device is recharged from a power bank. It receives a constant current of 2.4 A and 3.8 × 10³ C of charge is transferred.\n\nCalculate the time taken to recharge the device.\nGive your answer in minutes.",
+        "question": "An electronic device is connected to a power bank. Whilst recharging, the electronic device receives a constant current of 2.4 A and 3.8 × 10³ C of charge is transferred.\n\n**Calculate the time taken to recharge the electronic device.**\n\nGive your answer in minutes.",
         "marks": 3,
-        "answer_points": [
-          "Substitute into Q = I × t: 3.8 × 10³ = 2.4 × t, so t = Q ÷ I.",
-          "t = 3.8 × 10³ ÷ 2.4 = 1583 s (1600 s to 2 significant figures).",
-          "Convert to minutes: 1583 ÷ 60 = 26 minutes."
+        "think": [
+          "Rearrange Q = I × t to t = Q ÷ I.",
+          "Work out the time in seconds, then divide by 60."
         ],
-        "tip": "One mark each for the substitution or rearrangement, the time in seconds and the conversion to minutes."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "In a solid metal, the current is a flow of electrons. Electrons carry a negative charge."
-            },
-            {
-              "type": "list",
-              "items": [
-                "The electrons are free to move through the metal.",
-                "They flow from the negative terminal towards the positive terminal."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "3.8 × 10³ = 2.4 × t, so t = Q ÷ I",
+          "t = 3800 ÷ 2.4 = 1583.3… s (about 1600 s)",
+          "In minutes: 3800 ÷ 2.4 ÷ 60 = 26.4, so about **26 minutes**"
+        ],
+        "tip": "Each step is marked on its own, so a slip in the seconds still lets the conversion to minutes score."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "2f7d6d21-3f08-4476-89a0-5b8a407ee5ee",
       "e0a5b4ed-3675-4f14-aef6-1fe664f228f2",
@@ -341,20 +438,13 @@
       "977959df-3e44-45df-840c-0240b48721cd"
     ],
     "exemplar_ids": [
-      "2d2c368a-7353-4d8c-97c0-9c02ca20762c",
-      "d94691f8-deb2-4e94-9475-e87b80c3a7fe",
-      "8315952d-1964-4836-ae6a-d35de3fe3594",
-      "b74d28e7-f41c-4a78-ac0d-d1aea05c3311",
-      "f5121c6c-4d32-469c-b35a-92a32f444acd",
-      "8abd97a8-b45a-4619-8579-43942639aa36",
-      "92d6ed5e-8b52-4967-aff5-8b5dfa83041f",
-      "62820b64-5006-47ef-96dc-16a76d54f35a",
-      "e2fd9564-1b39-4c74-908d-2e0c1a7007e4",
-      "5b3a7967-fc9d-472e-9ef0-98c1762b4a7f",
+      "7a24720c-56fc-48cd-914c-597017c1c53a",
+      "3d3f0619-451b-4b32-913c-6c7fec3a648f",
+      "eaff61bb-27b1-46f0-b04f-57e44e89be95",
       "23bbaa42-48a9-4414-aaf6-0010b0ce5ade",
       "003de273-0dc6-4095-b560-8a31af317f02"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

@@ -3,64 +3,282 @@
   "concept_id": "aphys-034",
   "subject": "physics",
   "title": "Doppler effect for sound",
-  "key_idea": "When a source of sound moves relative to a stationary observer, the observed frequency differs from the source frequency. Approaching gives a higher frequency, receding a lower one: fₒ = fₛ v / (v ± vₛ).",
+  "key_idea": "A source of sound moving towards a stationary observer bunches its wavefronts up, so the observer hears a higher frequency. Moving away, they stretch out and the frequency is lower: fₒ = fₛv ÷ (v ± vₛ).",
   "sections": [
     {
-      "heading": "Why the pitch seems to change",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A moving source of sound makes a stationary observer hear a different frequency from the one it emits. This is the Doppler effect."
+          "text": "A siren sounds higher as it comes towards you and lower as it goes away. The siren itself never changes. What changes is how often its waves reach you. This is the **Doppler effect**."
+        },
+        {
+          "type": "analogy",
+          "text": "A friend walks towards you, throwing you a ball exactly once a second. Each ball starts a little closer than the one before, so the balls reach you less than a second apart. If your friend walks away, they arrive more than a second apart.",
+          "map": [
+            {
+              "emoji": "⚾",
+              "lead": "Each throw",
+              "text": "is a **wavefront** leaving the source, at the source frequency."
+            },
+            {
+              "emoji": "🚶",
+              "lead": "Your friend walking",
+              "text": "is the **moving source**."
+            },
+            {
+              "emoji": "🙋",
+              "lead": "Catching more often",
+              "text": "is hearing a **higher frequency**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Source frequency (fₛ)",
+              "meaning": "The frequency the source actually gives out."
+            },
+            {
+              "term": "Observed frequency (fₒ)",
+              "meaning": "The frequency the observer detects."
+            },
+            {
+              "term": "Stationary observer",
+              "meaning": "A listener who is not moving through the air."
+            },
+            {
+              "term": "Doppler effect",
+              "meaning": "The change in observed frequency when the source moves relative to the observer."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A buzzer moves away from you. What happens to the frequency the buzzer itself gives out?",
+          "options": [
+            "It falls",
+            "It stays the same",
+            "It rises"
+          ],
+          "answer": 1,
+          "right": "Right. The source frequency never changes. Only the frequency you hear does.",
+          "wrong": "Not quite. Think of your friend: do they throw any slower?"
+        }
+      ]
+    },
+    {
+      "heading": "Why the pitch changes",
+      "stop": {
+        "emoji": "🔊",
+        "word": "Bunched or stretched"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each wavefront spreads out from where the source was when it gave it out. A moving source keeps chasing its own waves."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A source gives out a wavefront, moves forward before the next one, so the wavefronts ahead bunch up. A shorter wavelength reaches the observer, who hears a higher frequency.",
+            "stops": [
+              {
+                "emoji": "🔊",
+                "label": "Wavefront given out",
+                "word": "At fₛ"
+              },
+              {
+                "emoji": "🏃",
+                "label": "Source moves on",
+                "word": "Before the next"
+              },
+              {
+                "emoji": "〰️",
+                "label": "Wavefronts ahead",
+                "word": "Bunched up"
+              },
+              {
+                "emoji": "👂",
+                "label": "Shorter wavelength",
+                "word": "Reaches you"
+              },
+              {
+                "emoji": "⬆️",
+                "label": "Frequency heard",
+                "word": "Higher"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "Ahead of the source:",
+              "text": "the wavefronts are closer together. The wavelength is shorter, so you hear a **higher** frequency."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Behind the source:",
+              "text": "the wavefronts are further apart. The wavelength is longer, so you hear a **lower** frequency."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Speed of sound:",
+              "text": "set by the air, not by the source. So a shorter wavelength must mean a higher frequency, as f = v ÷ λ."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Only the line counts:",
+              "text": "only the part of the source's velocity **along the line** to you matters. Moving straight across your line of sight, it makes no change."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A 500 Hz source passing you",
+            "alt": "Observed frequency against time as a 500 Hz source drives past at 25 m s⁻¹, 15 m from the observer. It is about 539 Hz while far away and approaching, falls steeply through 500 Hz at 4 s as the source passes, and levels off at about 466 Hz as it moves away.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 8,
+                "step": 1
+              },
+              "y": {
+                "title": "observed frequency in Hz",
+                "min": 460,
+                "max": 540,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "observed",
+                  "curve": true,
+                  "points": [
+                    [
+                      0,
+                      538.8
+                    ],
+                    [
+                      1,
+                      538.5
+                    ],
+                    [
+                      2,
+                      537.5
+                    ],
+                    [
+                      3,
+                      533.3
+                    ],
+                    [
+                      3.5,
+                      524.5
+                    ],
+                    [
+                      4,
+                      500
+                    ],
+                    [
+                      4.5,
+                      477.7
+                    ],
+                    [
+                      5,
+                      470.6
+                    ],
+                    [
+                      6,
+                      467.4
+                    ],
+                    [
+                      7,
+                      466.6
+                    ],
+                    [
+                      8,
+                      466.4
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "Far away and coming straight at you, the note is steady and high.",
+            "As the source goes past, the note falls quickly. At the closest point it moves across your line of sight, so you hear fₛ.",
+            "Going away, the note is steady and low."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A source moves straight towards you. Compared with when it is still, what is the wavelength of the sound reaching you?",
+          "options": [
+            "Shorter",
+            "The same",
+            "Longer"
+          ],
+          "answer": 0,
+          "right": "Right. The wavefronts bunch up ahead of the source.",
+          "wrong": "Not quite. The source moves forward between wavefronts. Are they closer or further apart ahead of it?"
+        }
+      ]
+    },
+    {
+      "heading": "The Doppler equation",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Minus towards, plus away"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The bunching can be worked out exactly, for a source moving along the line to a stationary observer."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Emit",
-              "text": "The source emits waves at its source frequency fₛ."
+              "lead": "One period",
+              "text": "The source gives out one wavefront every T = 1 ÷ fₛ."
             },
             {
-              "lead": "Approaching",
-              "text": "Each wavefront is emitted closer to the observer than the last, so the wavefronts bunch up. The wavelength is shorter."
+              "lead": "In that time",
+              "text": "the wavefront moves vT, and the source follows it by vₛT."
             },
             {
-              "lead": "Hear",
-              "text": "The speed of sound is fixed by the air, so a shorter wavelength means a higher observed frequency."
+              "lead": "The gap ahead",
+              "text": "So the wavelength ahead is λ = (v − vₛ) ÷ fₛ."
             },
             {
-              "lead": "Receding",
-              "text": "The wavefronts spread out behind the source. The wavelength is longer and the observed frequency is lower."
+              "lead": "What you hear",
+              "text": "fₒ = v ÷ λ = fₛv ÷ (v − vₛ). Behind the source the gap is v + vₛ instead."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The effect depends on relative motion along the line between source and observer.",
-            "The source frequency does not change. Only the frequency the observer detects changes.",
-            "The effect for a moving observer and a stationary source is not needed."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A source moving towards a stationary observer gives a higher observed frequency.",
-            "A source moving away gives a lower observed frequency."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Calculating the observed frequency",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "For a source moving along the line to a stationary observer, use this expression."
-        },
-        {
           "type": "equation",
           "label": "Observed frequency",
-          "formula": "fₒ = fₛ v / (v ± vₛ)",
+          "formula": "fₒ = fₛv ÷ (v ± vₛ)",
           "arrows": [
             {
               "point": "fₒ",
@@ -72,28 +290,101 @@
             },
             {
               "point": "v",
-              "in": "fₛ v",
-              "label": "Speed of sound in air (m/s)"
+              "in": "fₛv",
+              "label": "Speed of sound (m s⁻¹)"
             },
             {
               "point": "vₛ",
-              "label": "Speed of the source (m/s)"
+              "label": "Speed of the source (m s⁻¹)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use v − vₛ when the source moves towards the observer. The denominator is smaller, so fₒ is greater.",
-            "Use v + vₛ when the source moves away. The denominator is larger, so fₒ is smaller."
+            {
+              "emoji": "⬆️",
+              "lead": "Towards you: v − vₛ.",
+              "text": "A smaller bottom line gives a **higher** fₒ."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Away from you: v + vₛ.",
+              "text": "A bigger bottom line gives a **lower** fₒ."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **300 Hz** source moves at **40 m s⁻¹**. The speed of sound is **343 m s⁻¹**. Find what you hear as it comes towards you, then as it goes away.",
+            "Towards: fₒ = 300 × 343 ÷ (343 − 40) = 102900 ÷ 303 = 339.60 Hz",
+            "fₒ = **340 Hz**",
+            "Away: fₒ = 300 × 343 ÷ (343 + 40) = 102900 ÷ 383 = 268.67 Hz",
+            "fₒ = **269 Hz**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "slider",
+            "alt": "Change the source frequency, the source speed and its direction to see the frequency and wavelength a stationary observer detects. The speed of sound is 343 m s⁻¹.",
+            "inputs": [
+              {
+                "id": "fs",
+                "label": "Source frequency",
+                "unit": "Hz",
+                "min": 200,
+                "max": 1000,
+                "step": 50,
+                "value": 500
+              },
+              {
+                "id": "vs",
+                "label": "Source speed",
+                "unit": "m s⁻¹",
+                "min": 0,
+                "max": 80,
+                "step": 5,
+                "value": 25
+              },
+              {
+                "id": "d",
+                "label": "Direction",
+                "choices": [
+                  {
+                    "label": "Towards you",
+                    "value": -1
+                  },
+                  {
+                    "label": "Away from you",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Frequency you hear",
+                "unit": "Hz",
+                "formula": "fs * 343 / (343 + d * vs)",
+                "decimals": 0
+              },
+              {
+                "label": "Wavelength reaching you",
+                "unit": "m",
+                "formula": "(343 + d * vs) / fs",
+                "decimals": 3
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "practice",
-            "alt": "Calculate the frequency heard from an approaching source of sound.",
-            "question": "An ambulance siren has a frequency of {fs} Hz. It moves towards a stationary observer at {vs} m/s. Take the speed of sound as 340 m/s. Calculate the observed frequency.",
+            "alt": "Calculate the frequency heard from a source of sound moving towards a stationary observer.",
+            "question": "The buzzer on a remote-control car gives out {fs} Hz. The car drives straight towards you at {vs} m s⁻¹. The speed of sound is 343 m s⁻¹. Calculate the frequency you hear.",
             "variables": [
               {
                 "id": "fs",
@@ -103,65 +394,183 @@
               },
               {
                 "id": "vs",
-                "min": 10,
-                "max": 40,
+                "min": 5,
+                "max": 30,
                 "step": 5
               }
             ],
             "answer": {
-              "formula": "fs * 340 / (340 - vs)",
+              "formula": "fs * 343 / (343 - vs)",
               "unit": "Hz",
               "decimals": 0
             },
             "working": [
-              "fₒ = fₛ v / (v − vₛ)",
-              "fₒ = {fs} × 340 / (340 − {vs})",
+              "fₒ = fₛv ÷ (v − vₛ)",
+              "fₒ = {fs} × 343 ÷ (343 − {vs})",
               "fₒ = {answer} Hz"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "fₒ = fₛ v / (v ± vₛ): minus when approaching, plus when receding.",
-            "The expression is for a source moving more slowly than sound."
+            {
+              "wrong": "v + vₛ for a source coming towards you",
+              "right": "Towards means a higher fₒ, so the bottom line must be smaller: v − vₛ"
+            },
+            {
+              "wrong": "Putting vₛ on the top line",
+              "right": "Only fₛ and v go on top"
+            },
+            {
+              "wrong": "Using the speed of a source moving across your line of sight",
+              "right": "Use only the part along the line to you"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write the equation with your numbers in it as its own line. That line earns the first mark, even if your final answer slips."
+        },
+        {
+          "type": "quick-check",
+          "q": "A 600 Hz source moves away from you. Which of these could you hear?",
+          "options": [
+            "560 Hz",
+            "600 Hz",
+            "640 Hz"
+          ],
+          "answer": 0,
+          "right": "Right. A source moving away always sounds lower than fₛ.",
+          "wrong": "Not quite. Moving away, the wavefronts are stretched out."
+        }
+      ]
+    },
+    {
+      "heading": "Working backwards",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Find the speed"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you know both frequencies, you can find how fast the source is moving. First decide which way it goes: a higher note means it is coming towards you."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The alarm on a quad bike gives out **420 Hz**. You hear **450 Hz**. The speed of sound is **343 m s⁻¹**. How fast is the source moving?",
+            "You hear a higher note, so it is approaching: 450 = 420 × 343 ÷ (343 − vₛ)",
+            "343 − vₛ = 420 × 343 ÷ 450 = 320.13",
+            "vₛ = 343 − 320.13 = **22.9 m s⁻¹**, towards you"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Picking + or − before checking the frequencies",
+              "right": "fₒ bigger than fₛ means towards; smaller means away"
+            },
+            {
+              "wrong": "Stopping at 343 − vₛ = 320.13",
+              "right": "Take it away from 343 to get vₛ"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A source gives out 420 Hz and you hear 400 Hz. Which way is it moving?",
+          "options": [
+            "Towards you",
+            "Away from you",
+            "You can't tell"
+          ],
+          "answer": 1,
+          "right": "Right. You hear a lower note, so the wavefronts are stretched: it is moving away.",
+          "wrong": "Not quite. Is 400 Hz higher or lower than the source frequency?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A source of frequency 600 Hz moves at 20 m/s towards a stationary observer. The speed of sound is 340 m/s. Calculate the observed frequency.",
-      "a": "fₒ = 600 × 340 / (340 − 20) = 638 Hz.",
-      "marks": 2
+      "q": "Explain, in terms of wavefronts, why a source of sound moving away from a stationary observer sounds lower.",
+      "a": "Each wavefront is given out further from the observer than the last, so the wavefronts reaching the observer are further apart. The wavelength is longer while the speed of sound is unchanged, so the observed frequency is lower.",
+      "marks": 2,
+      "points": [
+        "Wavefronts are **further apart**, so the wavelength is **longer**",
+        "Speed of sound unchanged, so f = v ÷ λ is **lower**"
+      ]
     },
     {
-      "q": "The same source moves away at 20 m/s. Calculate the observed frequency.",
-      "a": "fₒ = 600 × 340 / (340 + 20) = 567 Hz.",
-      "marks": 2
+      "q": "A motorbike's engine note is 640 Hz. It passes a stationary observer at a steady 30 m s⁻¹, along a straight road. The speed of sound is 343 m s⁻¹. Calculate the drop in frequency the observer hears as it passes.",
+      "a": "Approaching: fₒ = 640 × 343 ÷ 313 = 701.3 Hz. Moving away: fₒ = 640 × 343 ÷ 373 = 588.5 Hz. Drop = 701.3 − 588.5 = 113 Hz.",
+      "marks": 3,
+      "points": [
+        "Approaching: 640 × 343 ÷ (343 − 30) = 701.3 Hz",
+        "Moving away: 640 × 343 ÷ (343 + 30) = 588.5 Hz",
+        "Drop = **113 Hz**"
+      ]
     },
     {
-      "q": "Explain, in terms of wavefronts, why the observed frequency rises when a source approaches.",
-      "a": "Successive wavefronts are emitted from positions closer to the observer, so the wavelength reaching the observer is shorter. The wave speed is unchanged, so the frequency (v / λ) is higher.",
-      "marks": 3
+      "q": "A speedboat's horn gives out a steady 512 Hz. Someone standing on the shore hears 490 Hz. The speed of sound is 343 m s⁻¹. Is the boat coming in or heading away, and how fast?",
+      "a": "490 Hz is lower than 512 Hz, so the boat is heading away. 490 = 512 × 343 ÷ (343 + vₛ), so 343 + vₛ = 358.4 and vₛ = 15.4 m s⁻¹.",
+      "marks": 3,
+      "points": [
+        "Lower frequency, so **heading away**",
+        "490 = 512 × 343 ÷ (343 + vₛ)",
+        "vₛ = **15.4 m s⁻¹**"
+      ]
+    },
+    {
+      "q": "State two conditions for using fₒ = fₛv ÷ (v ± vₛ) as it is written.",
+      "a": "The observer is stationary, and the source moves along the line joining it to the observer (towards or away). It also needs the source to be slower than sound.",
+      "marks": 2,
+      "points": [
+        "The **observer is stationary**",
+        "The source moves **along the line** to the observer, slower than sound"
+      ]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.3.1", "CAIE 7.3.2"]
+      "spec_codes": [
+        "CAIE 7.3.1",
+        "CAIE 7.3.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "bf6c68ce-c96f-4e50-8c5f-86b22a19080e",
+        "source": "CAMBRIDGE nov 2023, Paper 23, Q6(a)",
+        "question": "A train travels at constant speed along a straight horizontal track towards an observer standing beside the track.\n\nThe train sounds its horn continuously as it approaches the observer. The horn emits a sound of constant frequency 251 Hz. The frequency of sound heard by the observer is 291 Hz. The speed of sound in air is 340 m s⁻¹.\n\n**Calculate the speed of the train.**",
+        "marks": 2,
+        "think": [
+          "The train is approaching, so use v − vₛ.",
+          "Put the numbers into fₒ = fₛv ÷ (v − vₛ).",
+          "Rearrange for 340 − vₛ, then for vₛ."
+        ],
+        "answer_points": [
+          "291 = 251 × 340 ÷ (340 − vₛ)",
+          "340 − vₛ = 251 × 340 ÷ 291 = 293.26",
+          "vₛ = **47 m s⁻¹**"
+        ],
+        "tip": "The first mark is for the equation with all three numbers in it. Write that line before you rearrange."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "59fc7a79-425d-4107-adac-24a883275406",
       "9b57b82e-c067-497f-94f6-576aec5a9636"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "bf6c68ce-c96f-4e50-8c5f-86b22a19080e"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

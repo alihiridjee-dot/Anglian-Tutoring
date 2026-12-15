@@ -3,29 +3,103 @@
   "concept_id": "achem-074",
   "subject": "chemistry",
   "title": "Elimination from halogenoalkanes",
-  "key_idea": "A halogenoalkane heated with hydroxide ions can give an alkene by elimination as well as an alcohol by substitution. Hot ethanolic hydroxide favours elimination. In elimination the hydroxide ion acts as a base, not a nucleophile.",
+  "key_idea": "Heated with hydroxide, a halogenoalkane can lose **HX** to give an alkene. Here OH⁻ acts as a **base**, taking H⁺ from the carbon next to the C–X carbon. Ethanol as solvent and heat favour elimination; water favours substitution.",
   "sections": [
     {
-      "heading": "Substitution or elimination",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hydroxide ions can react with a halogenoalkane in two ways. This section covers both and the conditions that decide between them."
+          "text": "Heat a halogenoalkane with hydroxide ions and two things can happen. You may get an alcohol by substitution, or an **alkene** by elimination. This note shows how elimination works and how to steer a reaction towards it."
+        },
+        {
+          "type": "analogy",
+          "text": "A claw hammer can do two jobs. Swing it one way and it drives a nail in. Turn it round and it pulls a nail out. The tool is the same; how you hold it decides the job.",
+          "map": [
+            {
+              "emoji": "🔨",
+              "lead": "The hammer",
+              "text": "is the **hydroxide ion**, OH⁻."
+            },
+            {
+              "emoji": "📌",
+              "lead": "Driving a nail in",
+              "text": "is **substitution**: OH ends up in the molecule."
+            },
+            {
+              "emoji": "🪝",
+              "lead": "Pulling a nail out",
+              "text": "is **elimination**: H and X are pulled off, leaving a C=C."
+            },
+            {
+              "emoji": "✋",
+              "lead": "How you hold it",
+              "text": "is the **solvent and temperature**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Elimination",
-              "meaning": "A reaction in which a small molecule, here HBr or HCl, is removed from a molecule to leave a double bond."
+              "meaning": "A small molecule is removed from a larger one, leaving a double bond. Here it is HX."
             },
             {
               "term": "Base",
-              "meaning": "A proton acceptor."
+              "meaning": "A **proton acceptor**. It uses a lone pair to take an H⁺."
             },
             {
               "term": "Nucleophile",
               "meaning": "An electron pair donor that attacks a δ+ carbon."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In elimination from a bromoalkane, which small molecule is removed?",
+          "options": [
+            "H₂O",
+            "HBr",
+            "Br₂"
+          ],
+          "answer": 1,
+          "right": "Right. An H from one carbon and a Br from the next go together.",
+          "wrong": "Not quite. Two atoms are lost from neighbouring carbons. Which two?"
+        }
+      ]
+    },
+    {
+      "heading": "One ion, two jobs",
+      "stop": {
+        "emoji": "🔀",
+        "word": "Nucleophile or base"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The same hydroxide ion can attack the molecule in two places. Where it attacks decides the product."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎯",
+              "lead": "As a nucleophile,",
+              "text": "OH⁻ gives its lone pair to the **δ+ carbon**. The halogen leaves and an alcohol forms."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "As a base,",
+              "text": "OH⁻ uses its lone pair to take an **H⁺** from the carbon next to the C–X carbon. A C=C forms and the halogen leaves."
             }
           ]
         },
@@ -39,135 +113,1386 @@
           "rows": [
             [
               "Reagent",
-              "hydroxide ions in water (aqueous NaOH or KOH)",
-              "hydroxide ions in ethanol (ethanolic NaOH or KOH)"
+              "KOH or NaOH in **water**",
+              "KOH or NaOH in **ethanol**"
             ],
             [
               "Conditions",
-              "warm or heat",
-              "heat"
+              "Heat under reflux",
+              "Heat under reflux"
             ],
             [
-              "Role of OH⁻",
-              "nucleophile",
-              "base"
+              "OH⁻ acts as",
+              "Nucleophile",
+              "Base"
             ],
             [
               "Organic product",
-              "alcohol",
-              "alkene"
+              "Alcohol",
+              "Alkene"
             ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Substitution: CH₃CH₂CH₂Br + OH⁻ → CH₃CH₂CH₂OH + Br⁻",
-            "Elimination: CH₃CH₂CH₂Br + OH⁻ → CH₃CH=CH₂ + H₂O + Br⁻",
-            "The two reactions happen at the same time. The conditions only change which one is the main reaction."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of bromocyclohexane: a six-membered ring of carbons with one bromine.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "BrC1CCCCC1",
+              "atoms": [
+                {
+                  "symbol": "Br",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Bromocyclohexane"
+          }
+        },
+        {
+          "type": "equation",
+          "label": "Substitution",
+          "formula": "C₆H₁₁Br + KOH → C₆H₁₁OH + KBr",
+          "arrows": [
+            {
+              "point": "C₆H₁₁OH",
+              "label": "Cyclohexanol"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Elimination",
+          "formula": "C₆H₁₁Br + KOH → C₆H₁₀ + KBr + H₂O",
+          "arrows": [
+            {
+              "point": "C₆H₁₀",
+              "label": "Cyclohexene"
+            },
+            {
+              "point": "H₂O",
+              "label": "From OH⁻ + H⁺"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of cyclohexanol: a six-membered ring with one OH group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "OC1CCCCC1",
+              "atoms": [
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Cyclohexanol: substitution"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of cyclohexene: a six-membered ring with one double bond.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C1=CCCCC1",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    34.00000000000001
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    51.000000000000014
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    34
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734183,
+                    -7.549516567451066e-15
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -16.999999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    0,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Cyclohexene: elimination"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "predictor",
-            "alt": "Pick the conditions for heating 2-bromopropane with hydroxide ions and see which reaction is favoured and what forms.",
-            "prompt": "Pick the conditions for 2-bromopropane with sodium hydroxide.",
+            "alt": "Pick the conditions for heating bromocyclohexane with potassium hydroxide and see the role of hydroxide and the main product.",
+            "prompt": "Pick the conditions for bromocyclohexane with KOH",
             "result_labels": [
-              "Role of hydroxide",
-              "Main organic product",
-              "Type of reaction"
+              "OH⁻ acts as",
+              "Main product",
+              "Reaction"
             ],
             "options": [
               {
-                "label": "Aqueous NaOH, warm",
+                "label": "KOH in water, heat",
                 "results": [
                   "Nucleophile",
-                  "Propan-2-ol, CH₃CH(OH)CH₃",
-                  "Nucleophilic substitution"
-                ]
+                  "Cyclohexanol",
+                  "Substitution"
+                ],
+                "explanation": "Water as solvent favours attack on the δ+ carbon."
               },
               {
-                "label": "NaOH in ethanol, heat",
+                "label": "KOH in ethanol, heat",
                 "results": [
                   "Base",
-                  "Propene, CH₃CH=CH₂",
+                  "Cyclohexene",
                   "Elimination"
-                ]
+                ],
+                "explanation": "In ethanol, OH⁻ mostly takes an H⁺ from the next carbon."
+              },
+              {
+                "label": "KOH in water and ethanol, heat",
+                "results": [
+                  "Both",
+                  "A mixture",
+                  "Both at once"
+                ],
+                "explanation": "With a mixed solvent, both reactions run side by side."
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Aqueous hydroxide favours substitution. Hot ethanolic hydroxide favours elimination.",
-            "Hydroxide is a nucleophile in substitution and a base in elimination."
-          ]
+          "type": "quick-check",
+          "q": "When OH⁻ acts as a base, what does its lone pair bond to?",
+          "options": [
+            "The δ+ carbon",
+            "An H atom on the next carbon",
+            "The halogen"
+          ],
+          "answer": 1,
+          "right": "Right. A base accepts a proton.",
+          "wrong": "Not quite. A base is a proton acceptor. Which atom is the proton?"
         }
       ]
     },
     {
-      "heading": "The elimination mechanism",
+      "heading": "Which alkene forms",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Find the next H"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In elimination the hydroxide ion removes a hydrogen from the carbon next to the C–X carbon. This section covers the steps for 2-bromopropane."
+          "text": "The new C=C always forms between the C–X carbon and a **neighbouring carbon that has an H**. This stop shows how to find every alkene you could get."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Attack on H",
-              "text": "A lone pair on the hydroxide ion forms a bond to a hydrogen atom on a carbon next to the C–Br carbon."
+              "lead": "1. Find the C–X carbon",
+              "text": "This carbon loses the halogen."
             },
             {
-              "lead": "Double bond",
-              "text": "The electrons from the C–H bond move to form a C=C bond between the two carbons."
+              "lead": "2. Look at each neighbour",
+              "text": "Each carbon bonded to it that carries an H can lose that H.",
+              "why": "No H on a neighbour means no C=C on that side."
             },
             {
-              "lead": "Halide leaves",
-              "text": "The C–Br bond breaks. Both of its electrons go to the bromine, which leaves as Br⁻."
+              "lead": "3. Draw one alkene per neighbour",
+              "text": "Put the C=C between the C–X carbon and that neighbour."
             },
             {
-              "lead": "Products",
-              "text": "Water, bromide ions and an alkene form."
+              "lead": "4. Check for E/Z",
+              "text": "If each carbon of the new C=C has two different groups, you get an **E and a Z** isomer."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Worked example: 3-chlorohexane"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 3-chlorohexane: a six-carbon chain with chlorine on carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCC(Cl)CCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.22431864335456,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468364,
+                    16.999999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601273,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    88.33459118601272,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734182,
+                    16.999999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867091,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    16.999999999999996
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "3-chlorohexane"
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Three curly arrows are drawn: from the OH⁻ lone pair to H, from the C–H bond to form C=C, and from the C–Br bond to Br.",
-            "Hydroxide ions in ethanol are a stronger base, and the higher temperature favours the alkene.",
-            "A hydrogen must be present on the carbon next to the C–X carbon."
+            "The Cl is on carbon 3. Its neighbours are carbon 2 and carbon 4, and each has two H.",
+            "Lose H from carbon 2: the C=C is between carbons 2 and 3, giving **hex-2-ene**.",
+            "Lose H from carbon 4: the C=C is between carbons 3 and 4, giving **hex-3-ene**.",
+            "Both have two different groups on each C=C carbon, so each has **E and Z** forms.",
+            "In all, **4 alkenes** can form."
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of (E)-hex-2-ene: the chain continues on opposite sides of the double bond between carbons 2 and 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C/C=C/CCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "(E)-hex-2-ene"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of (Z)-hex-2-ene: the chain continues on the same side of the double bond between carbons 2 and 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C/C=C\\CCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468368,
+                    51
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "(Z)-hex-2-ene"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of (E)-hex-3-ene: the chain continues on opposite sides of the double bond between carbons 3 and 4.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC/C=C/CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "(E)-hex-3-ene"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of (Z)-hex-3-ene: the chain continues on the same side of the double bond between carbons 3 and 4.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC/C=C\\CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.7794549146837,
+                    -50.999999999999986
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601279,
+                    -34
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601276,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734184,
+                    17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "(Z)-hex-3-ene"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A C=C at the end of a chain has no E/Z isomers. In **hex-1-ene**, carbon 1 holds two H, so there is only one form."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hex-1-ene: a six-carbon chain with the double bond between carbons 1 and 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C=CCCCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hex-1-ene"
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Elimination removes H from one carbon and the halogen from the next, forming C=C.",
-            "Three curly arrows are needed to show it."
+            {
+              "wrong": "Moving the C=C to any position in the chain",
+              "right": "It forms only next to the C–X carbon"
+            },
+            {
+              "wrong": "Forgetting E/Z isomers",
+              "right": "Check each C=C carbon for two different groups"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In 1-bromo-2,2-dimethylpropane, (CH₃)₃CCH₂Br, why can't elimination happen?",
+          "options": [
+            "The C–Br bond is too strong",
+            "The carbon next to the C–Br carbon has no H",
+            "It has no lone pair"
+          ],
+          "answer": 1,
+          "right": "Right. The neighbouring carbon holds three CH₃ groups and no H.",
+          "wrong": "Not quite. Look for an H on the carbon next to the one holding Br."
+        }
+      ]
+    },
+    {
+      "heading": "Tipping the balance",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Steer the product"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Substitution and elimination happen **at the same time**: they are concurrent. The conditions only change which one gives most of the product."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "Water as solvent",
+              "text": "favours **substitution**, so mostly alcohol."
+            },
+            {
+              "emoji": "🍸",
+              "lead": "Ethanol as solvent",
+              "text": "favours **elimination**, so mostly alkene."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Higher temperature",
+              "text": "favours elimination."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "More concentrated KOH",
+              "text": "favours elimination."
+            },
+            {
+              "emoji": "🌳",
+              "lead": "Tertiary halogenoalkanes",
+              "text": "give more elimination; primary ones give more substitution."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How to get mostly alkene: dissolve the KOH in ethanol, heat strongly, and collect the alkene.",
+            "stops": [
+              {
+                "emoji": "🍸",
+                "label": "Solvent",
+                "word": "Ethanol, not water"
+              },
+              {
+                "emoji": "🔥",
+                "label": "Heat",
+                "word": "Under reflux"
+              },
+              {
+                "emoji": "🧲",
+                "label": "OH⁻",
+                "word": "Acts as base"
+              },
+              {
+                "emoji": "🫧",
+                "label": "Product",
+                "word": "Mostly alkene"
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Call it elimination, or base elimination. Mark schemes refuse \"nucleophilic elimination\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "You want mostly alcohol and little alkene. Which conditions?",
+          "options": [
+            "KOH in ethanol, strong heat",
+            "KOH in water, gentle heat under reflux",
+            "Concentrated KOH in ethanol"
+          ],
+          "answer": 1,
+          "right": "Right. Water and a lower temperature favour substitution.",
+          "wrong": "Not quite. Which solvent favours OH⁻ attacking the δ+ carbon?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the reagent and conditions that give an alkene from 2-bromopropane.",
-      "a": "Sodium (or potassium) hydroxide dissolved in ethanol, heated.",
-      "marks": 2
+      "q": "2-bromo-2-methylbutane is heated under reflux with KOH in ethanol. Name the two alkenes that form, and explain why neither has E/Z isomers.",
+      "a": "2-methylbut-1-ene and 2-methylbut-2-ene. In each, one carbon of the C=C carries two identical groups: two H in the first, two CH₃ in the second.",
+      "marks": 3,
+      "points": [
+        "**2-methylbut-1-ene**",
+        "**2-methylbut-2-ene**",
+        "One C=C carbon in each has **two identical groups** (two H; two CH₃), so no E/Z."
+      ]
     },
     {
-      "q": "Explain the role of the hydroxide ion in the formation of propene from 2-bromopropane.",
-      "a": "It acts as a base. It accepts a proton (removes H⁺) from a carbon next to the C–Br carbon.",
-      "marks": 2
+      "q": "Explain how the role of OH⁻ differs between substitution and elimination.",
+      "a": "In substitution it is a nucleophile: its lone pair bonds to the δ+ carbon. In elimination it is a base: its lone pair takes an H⁺ from the carbon next to the C–X carbon.",
+      "marks": 2,
+      "points": [
+        "Substitution: a **nucleophile**, donating its lone pair to the δ+ carbon.",
+        "Elimination: a **base**, accepting H⁺ from the neighbouring carbon."
+      ]
     },
     {
-      "q": "Give one product of the reaction of 1-bromobutane with aqueous sodium hydroxide, and one product when it reacts with ethanolic sodium hydroxide.",
-      "a": "Aqueous: butan-1-ol. Ethanolic: but-1-ene.",
-      "marks": 2
+      "q": "Write an equation for the elimination of HBr from 1-bromo-3-methylbutane, (CH₃)₂CHCH₂CH₂Br, using KOH.",
+      "a": "(CH₃)₂CHCH₂CH₂Br + KOH → (CH₃)₂CHCH=CH₂ + KBr + H₂O",
+      "marks": 2,
+      "points": [
+        "Organic product **(CH₃)₂CHCH=CH₂**",
+        "Balanced, with **KBr + H₂O**"
+      ]
+    },
+    {
+      "q": "0.250 mol of bromocyclohexane gives cyclohexene (Mᵣ 82.0) in 60% yield. Calculate the mass of cyclohexene.",
+      "a": "0.250 × 82.0 = 20.5 g in theory; 20.5 × 60 ÷ 100 = 12.3 g.",
+      "marks": 2,
+      "points": [
+        "Theoretical mass = 0.250 × 82.0 = **20.5 g**",
+        "Actual mass = 20.5 × 60 ÷ 100 = **12.3 g**"
+      ]
     }
   ],
   "boards": {
@@ -175,36 +1500,240 @@
       "spec_codes": [
         "AQA 3.3.3.2"
       ],
+      "worked_example": {
+        "exemplar_id": "546e72da-e6db-4656-b038-5f4ea2d20d07",
+        "source": "AQA jun 2022, Paper 3, Q03.1",
+        "question": "Under suitable conditions, 2-bromobutane reacts with sodium hydroxide to produce a mixture of five products, A, B, C, D and E.\n\nProducts A, B and C are alkenes. A is a structural isomer of B and C. A does not exhibit stereoisomerism. B and C are a pair of stereoisomers.\n\nProducts D and E are alcohols. D and E are a pair of enantiomers.\n\n**Give the names of the two concurrent mechanisms responsible for the formation of the alkenes and the alcohols.**",
+        "marks": 2,
+        "think": [
+          "Alkenes form when HBr is removed from the molecule.",
+          "Alcohols form when OH replaces the Br.",
+          "Name each mechanism by what happens and what OH⁻ does."
+        ],
+        "answer_points": [
+          "Alkenes: **elimination**.",
+          "Alcohols: **nucleophilic substitution**."
+        ],
+        "tip": "\"Base elimination\" is accepted; \"nucleophilic elimination\" is not."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Both mechanisms, arrow by arrow",
+          "stop": {
+            "emoji": "↪️",
+            "word": "Three arrows, two arrows"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Substitution and elimination happen concurrently with the same halogenoalkane and potassium hydroxide, for example 2-bromopropane.",
-                "Explain that the reagent hydroxide acts as both a nucleophile (substitution) and a base (elimination).",
-                "Outline the mechanism of each reaction with curly arrows."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 6D.32"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
+              "type": "paragraph",
+              "text": "The same reagent gives two mechanisms side by side. Each curly arrow starts at a **lone pair or a bond**. Here they are for bromocyclohexane."
+            },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of bromocyclohexane: a six-membered ring of carbons with one bromine.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "BrC1CCCCC1",
+                  "atoms": [
+                    {
+                      "symbol": "Br",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.852566450400625e-14,
+                        50.99999999999999
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Bromocyclohexane"
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Elimination: three arrows"
+            },
+            {
+              "type": "steps",
               "items": [
-                "Know the reaction with ethanolic potassium hydroxide to produce an alkene, where the hydroxide ion acts as a base.",
-                "Contrast it with aqueous potassium hydroxide, where hydroxide acts as a nucleophile to produce an alcohol."
+                {
+                  "lead": "1. Base takes H⁺",
+                  "text": "A curly arrow goes from a **lone pair on the O** of OH⁻ to an H on a carbon next to the C–Br carbon.",
+                  "why": "OH⁻ acts as a base."
+                },
+                {
+                  "lead": "2. The C=C forms",
+                  "text": "A curly arrow goes from that **C–H bond** to the bond between the two carbons.",
+                  "why": "Those electrons become the new π bond."
+                },
+                {
+                  "lead": "3. Br⁻ leaves",
+                  "text": "A curly arrow goes from the **C–Br bond** to the Br.",
+                  "why": "Both electrons go to bromine."
+                },
+                {
+                  "lead": "4. Products",
+                  "text": "Cyclohexene, H₂O and Br⁻."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Substitution: two arrows"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "1. Nucleophile attacks",
+                  "text": "A curly arrow goes from a lone pair on the O of OH⁻ to the **δ+ carbon**.",
+                  "why": "OH⁻ acts as a nucleophile."
+                },
+                {
+                  "lead": "2. Br⁻ leaves",
+                  "text": "A curly arrow goes from the C–Br bond to the Br. Cyclohexanol and Br⁻ form."
+                }
+              ]
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "In elimination, an arrow from OH⁻ to the carbon",
+                  "right": "The arrow goes to an H on the next carbon"
+                },
+                {
+                  "wrong": "C–H arrow drawn to a carbon atom",
+                  "right": "It ends between the two carbons, making the C=C"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the elimination mechanism, where does the second curly arrow start?",
+              "options": [
+                "At the C–Br bond",
+                "At the C–H bond next to the C–Br carbon",
+                "At the lone pair on OH⁻"
+              ],
+              "answer": 1,
+              "right": "Right. Those electrons become the π bond of the C=C.",
+              "wrong": "Not quite. Which electrons end up in the new double bond?"
             }
           ]
         }
@@ -214,32 +1743,210 @@
       "spec_codes": [
         "CAIE 15.1.4"
       ],
+      "worked_example": {
+        "exemplar_id": "48f80d7d-4739-44c6-990b-6b1cd745debb",
+        "source": "CAMBRIDGE mar 2025, Paper 22, Q1(c)(ii)",
+        "question": "1,2-dichloroethane, ClCH₂CH₂Cl, reacts with NaOH to produce an unsaturated compound, C₂H₃Cl, as shown in reaction 7.\n\nreaction 7: ClCH₂CH₂Cl + NaOH → C₂H₃Cl + H₂O + NaCl\n\n**State the conditions for reaction 7.**",
+        "marks": 1,
+        "think": [
+          "The product is unsaturated, and HCl has been lost: this is elimination.",
+          "Elimination needs OH⁻ to act as a base.",
+          "That means the solvent must be ethanol, and the mixture is heated."
+        ],
+        "answer_points": [
+          "**Ethanol** as the solvent **and heat**."
+        ],
+        "tip": "You need both parts, the ethanol solvent and the heat, for the mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Bromoethane to ethene",
+          "stop": {
+            "emoji": "🫧",
+            "word": "Ethanol and heat"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The standard example is bromoethane. Heat it with **NaOH dissolved in ethanol** and HBr is eliminated, giving ethene."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of bromoethane: two carbons with a bromine on one.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCBr",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Br",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Bromoethane"
+              }
+            },
+            {
+              "type": "equation",
+              "label": "Elimination from bromoethane",
+              "formula": "CH₃CH₂Br + NaOH → CH₂=CH₂ + NaBr + H₂O",
+              "arrows": [
+                {
+                  "point": "NaOH",
+                  "label": "Dissolved in ethanol"
+                },
+                {
+                  "point": "CH₂=CH₂",
+                  "label": "Ethene, a gas"
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of ethene: two carbons joined by a double bond.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C=C",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Ethene"
+              }
+            },
             {
               "type": "list",
               "items": [
-                "Describe the elimination of HBr from bromoethane using NaOH in ethanol and heat to give ethene.",
-                "The equation is CH₃CH₂Br + NaOH → CH₂=CH₂ + NaBr + H₂O."
+                "The H comes from the CH₃ carbon; the Br from the CH₂ carbon.",
+                "In water instead of ethanol, the main product would be ethanol by substitution."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Besides ethene, what are the other products of this elimination?",
+              "options": [
+                "NaBr and H₂O",
+                "HBr and Na",
+                "Ethanol and NaBr"
+              ],
+              "answer": 0,
+              "right": "Right. Na⁺ and Br⁻ make NaBr, and OH⁻ plus H⁺ make water.",
+              "wrong": "Not quite. Balance the equation: where do Na, Br, O and the extra H go?"
             }
           ]
         }
       ]
+    },
+    "edexcel_alevel": {
+      "spec_codes": [
+        "EDEX 6D.32"
+      ],
+      "worked_example": {
+        "exemplar_id": "ee32a935-f68a-4e66-ab48-b3a95a0210ad",
+        "source": "EDEXCEL jun 2024, Paper 2, Q5(d)(i)",
+        "question": "This question is about cyclic compounds.\n\nBromocyclopentane forms cyclopentene when heated under reflux with a concentrated solution of potassium hydroxide in ethanol.\n\n**Explain why the solvent ethanol is treated with anhydrous sodium sulfate before use in this reaction.**",
+        "marks": 2,
+        "think": [
+          "Anhydrous sodium sulfate is a drying agent, so it removes water.",
+          "Why would water matter? In water, OH⁻ acts as a nucleophile.",
+          "So water would let substitution compete, giving an alcohol."
+        ],
+        "answer_points": [
+          "To **dry** the ethanol (remove water from the solvent).",
+          "Water would lead to some **cyclopentanol**, by nucleophilic substitution."
+        ],
+        "tip": "\"It's a drying agent\" on its own scores nothing: say what is dried and what water would cause."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "fff98044-5e1c-4ca0-a204-7eb24b6b5eb6",
       "b3b945f2-e014-4d23-b2fb-4f5f49761497"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "546e72da-e6db-4656-b038-5f4ea2d20d07",
+      "48f80d7d-4739-44c6-990b-6b1cd745debb",
+      "ee32a935-f68a-4e66-ab48-b3a95a0210ad"
+    ]
   }
 }

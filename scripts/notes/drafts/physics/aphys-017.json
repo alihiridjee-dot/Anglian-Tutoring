@@ -3,96 +3,120 @@
   "concept_id": "aphys-017",
   "subject": "physics",
   "title": "Power and efficiency",
-  "key_idea": "Power is the rate of doing work, or the energy transferred each second. For a force moving an object at constant velocity, power = force × velocity. Efficiency is the useful output as a fraction of the total input.",
+  "key_idea": "Power is the rate of doing work: P = W/t, in watts. A force moving something at speed v delivers power P = Fv. Efficiency is useful output ÷ total input, for energy or for power, and is always less than 100%.",
   "sections": [
     {
-      "heading": "Power",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Power says how quickly energy is transferred or work is done."
+          "text": "Two people climb the same stairs. They do the same work, but the one who runs up is more **powerful**. Power is about how fast energy is transferred, and efficiency is about how much of it ends up doing the job you wanted."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Power",
-              "meaning": "Work done per unit time. It is also the rate of energy transfer."
-            },
-            {
-              "term": "Watt (W)",
-              "meaning": "The unit of power. One watt is one joule per second."
-            }
+            { "term": "Power", "meaning": "Work done per unit time. It is also the rate of energy transfer." },
+            { "term": "Watt (W)", "meaning": "The unit of power: one joule per second. 1 kW = 1000 W; 1 MW = 10⁶ W." },
+            { "term": "Efficiency", "meaning": "Useful energy output ÷ total energy input. A fraction, a decimal or a percentage, with no unit." }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☕", "lead": "A 2 kW kettle", "text": "transfers 2000 J to the water and its surroundings every second." },
+            { "emoji": "💡", "lead": "A 10 W bulb", "text": "transfers 10 J each second, so it takes 200 s to use what the kettle uses in one." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A motor transfers 600 J in 3.0 s. What is its power?",
+          "options": ["1800 W", "200 W", "600 W"],
+          "answer": 1,
+          "right": "Right. 600 ÷ 3.0 = 200 J each second, which is 200 W.",
+          "wrong": "Not quite. Power is energy per second. Divide or multiply?"
+        }
+      ]
+    },
+    {
+      "heading": "Power as a rate",
+      "stop": { "emoji": "⏱️", "word": "Work per second" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Find the work done, or the energy transferred, then divide by the time it took. Time must be in seconds."
         },
         {
           "type": "equation",
           "label": "Power",
-          "formula": "P = W / t = E / t = ΔW / Δt",
+          "formula": "P = W / t",
           "arrows": [
-            {
-              "point": "P",
-              "label": "Power (W)"
-            },
-            {
-              "point": "W",
-              "in": "W / t",
-              "label": "Work done (J)"
-            },
-            {
-              "point": "E",
-              "label": "Energy transferred (J)"
-            },
-            {
-              "point": "t",
-              "in": "E / t",
-              "label": "Time taken (s)"
-            }
+            { "point": "P", "label": "Power (W)" },
+            { "point": "W", "label": "Work done or energy transferred (J)" },
+            { "point": "t", "label": "Time taken (s)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A machine with a power of 500 W transfers 500 J every second.",
-            "The same work done in less time means a greater power.",
-            "A kilowatt (kW) is 1000 W. A megawatt (MW) is 10⁶ W."
+            "A crane lifts a **600 kg** load through **15 m** in **20 s**. Find its useful power.",
+            "Work done = mgΔh = 600 × 9.81 × 15 = 88 290 J",
+            "P = 88 290 ÷ 20 = **4400 W**, or 4.4 kW"
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Power = work done ÷ time = energy transferred ÷ time.",
-            "The watt is one joule per second."
+            "A **1.5 kW** heater runs for **3.0 minutes**. How much energy does it transfer?",
+            "Change the time to seconds: 3.0 × 60 = 180 s",
+            "E = Pt = 1500 × 180 = **2.7 × 10⁵ J**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the useful power of a motor that lifts a load.",
+            "question": "A motor lifts a {m} kg load through {h} m in {t} s at steady speed. Find its useful power output. Use g = 9.81 N kg⁻¹.",
+            "variables": [
+              { "id": "m", "min": 20, "max": 200, "step": 10 },
+              { "id": "h", "min": 2, "max": 20, "step": 1 },
+              { "id": "t", "min": 5, "max": 30, "step": 5 }
+            ],
+            "answer": { "formula": "m * 9.81 * h / t", "unit": "W", "decimals": 0 },
+            "working": ["Work done = mgΔh = {m} × 9.81 × {h}", "P = work done ÷ {t}", "P = {answer} W"]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "In base units,", "text": "a watt is J s⁻¹ = kg m² s⁻² ÷ s = **kg m² s⁻³**." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 2.0 kW kettle runs for 2 minutes. How much energy does it transfer?",
+          "options": ["4.0 kJ", "240 kJ", "1.0 kJ"],
+          "answer": 1,
+          "right": "Right. 2000 × 120 = 240 000 J. Minutes first become seconds.",
+          "wrong": "Not quite. Change 2 minutes to seconds, then multiply by the power."
         }
       ]
     },
     {
       "heading": "Power and velocity",
+      "stop": { "emoji": "🚗", "word": "Force times speed" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When a force moves an object at a steady speed, the power can be found from the force and the speed."
+          "text": "For something moving at steady speed, like a car or a lift, there is a quicker route. You need to derive it as well as use it."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Work",
-              "text": "A constant force F moves an object a distance s in the direction of the force. Work done W = Fs."
-            },
-            {
-              "lead": "Power",
-              "text": "P = W / t = Fs / t."
-            },
-            {
-              "lead": "Speed",
-              "text": "Distance ÷ time is the velocity, v = s / t."
-            },
-            {
-              "lead": "Result",
-              "text": "So P = Fv."
-            }
+            { "lead": "Work", "text": "A force F moves its point of application a distance s along its own direction: W = Fs." },
+            { "lead": "Power", "text": "P = W ÷ t = Fs ÷ t." },
+            { "lead": "Speed", "text": "At constant speed, s ÷ t = v, so P = Fv." }
           ]
         },
         {
@@ -100,167 +124,335 @@
           "label": "Power from force and velocity",
           "formula": "P = Fv",
           "arrows": [
-            {
-              "point": "P",
-              "label": "Power (W)"
-            },
-            {
-              "point": "F",
-              "label": "Force along the motion (N)"
-            },
-            {
-              "point": "v",
-              "label": "Velocity (m/s)"
-            }
+            { "point": "P", "label": "Power (W)" },
+            { "point": "F", "label": "Force along the motion (N)" },
+            { "point": "v", "label": "Velocity (m s⁻¹)" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Steady speed on the level:", "text": "the driving force **equals** the total resistive force." },
+            { "emoji": "⛰️", "lead": "Steady speed uphill:", "text": "the driving force must also balance the weight's component down the slope, **mg sin θ**." },
+            { "emoji": "🚀", "lead": "Driving force more than drag:", "text": "the extra force accelerates it. Driving force = P ÷ v, then a = (P ÷ v − drag) ÷ m." },
+            { "emoji": "🏁", "lead": "Top speed:", "text": "drag grows with speed until it uses all the power, so P = drag × v." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **1200 kg** car climbs a **5°** slope at a steady **25 m s⁻¹**. The resistive force is **1000 N**. Find the engine's output power.",
+            "Weight along the slope: 1200 × 9.81 × sin 5° = 1026 N",
+            "Driving force = 1000 + 1026 = 2026 N",
+            "P = Fv = 2026 × 25 = 50 650 W, about **51 kW**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "A practice calculation of the power needed to keep a car moving at a steady speed against a driving force.",
-            "question": "A car travels at a steady {v} m/s. The driving force is {F} N. Calculate the power delivered, in kW.",
-            "variables": [
-              {
-                "id": "F",
-                "min": 500,
-                "max": 3000,
-                "step": 100
-              },
-              {
-                "id": "v",
-                "min": 10,
-                "max": 40,
-                "step": 2
-              }
+            "kind": "slider",
+            "alt": "A slider for a car whose drag force is k v squared. As the speed rises, the drag rises with v squared and the power needed rises with v cubed.",
+            "inputs": [
+              { "id": "v", "label": "Speed", "unit": "m s⁻¹", "min": 5, "max": 40, "step": 1, "value": 20 },
+              { "id": "k", "label": "Drag constant, k", "unit": "N s² m⁻²", "min": 0.2, "max": 1, "step": 0.1, "value": 0.4 }
             ],
-            "answer": {
-              "formula": "F * v / 1000",
-              "unit": "kW",
-              "decimals": 1,
-              "tolerance_percent": 2
-            },
-            "working": ["P = Fv", "P = {F} × {v} = {answer} kW (after dividing by 1000)"]
+            "outputs": [
+              { "label": "Drag force, kv²", "unit": "N", "formula": "k * v ^ 2", "decimals": 0 },
+              { "label": "Power to keep going, kv² × v", "unit": "kW", "formula": "k * v ^ 3 / 1000", "decimals": 1 }
+            ]
           }
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the power a vehicle's engine delivers at a steady speed.",
+            "question": "A van moves at a steady {v} m s⁻¹ along a level road. The total resistive force is {F} N. Find the power the engine delivers to the wheels.",
+            "variables": [
+              { "id": "F", "min": 500, "max": 3000, "step": 100 },
+              { "id": "v", "min": 10, "max": 30, "step": 2 }
+            ],
+            "answer": { "formula": "F * v", "unit": "W", "decimals": 0 },
+            "working": ["Steady speed, so driving force = resistive force = {F} N", "P = Fv = {F} × {v}", "P = {answer} W"]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "At constant speed, the driving force equals the total resistive force.",
-            "The power needed to keep a vehicle moving therefore rises quickly with speed, because the resistive force also rises."
+            { "wrong": "Using the weight's component as the whole force on a slope", "right": "Add the resistive force to mg sin θ" },
+            { "wrong": "Dividing power by the drag to get the acceleration", "right": "Find the driving force P ÷ v, take away the drag, then divide by the mass" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "P = Fv for a force in the direction of motion.",
-            "At constant speed the driving force equals the resistive force."
-          ]
+          "type": "quick-check",
+          "q": "A cyclist's power stays the same and she speeds up. What happens to the driving force from the pedals?",
+          "options": ["It increases", "It decreases", "It stays the same"],
+          "answer": 1,
+          "right": "Right. F = P ÷ v, so at a higher speed the same power gives a smaller force.",
+          "wrong": "Not quite. Rearrange P = Fv for F."
         }
       ]
     },
     {
       "heading": "Efficiency",
+      "stop": { "emoji": "⚙️", "word": "Useful out of total" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "No machine transfers all its input energy usefully. Efficiency measures how much it does."
+          "text": "No machine turns all its input into useful output. Some is always dissipated, usually as thermal energy. Efficiency says what fraction is useful."
         },
         {
-          "type": "equation",
-          "label": "Efficiency",
-          "formula": "efficiency = useful energy output / total energy input = useful power output / total power input",
-          "where": [
-            "Use the same units on top and bottom.",
-            "Multiply by 100 to give a percentage."
+          "type": "fraction",
+          "lhs": "efficiency",
+          "top": "useful energy output",
+          "bottom": "total energy input",
+          "rhs": "× 100%"
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔌", "lead": "Power works too:", "text": "useful power output ÷ total power input gives the same efficiency." },
+            { "emoji": "🟰", "lead": "Energy is still conserved:", "text": "useful output + wasted output = total input." },
+            { "emoji": "🚫", "lead": "Always less than 100%,", "text": "because some energy is always dissipated." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Efficiency is a ratio, so it has no unit.",
-            "It can be written as a fraction, a decimal or a percentage.",
-            "It is always less than 1 (100%), because some energy is always wasted, usually as thermal energy.",
-            "Energy is still conserved. Useful output + wasted output = total input."
+            "A motor takes **500 W** and lifts a **30 kg** load at a steady **1.2 m s⁻¹**. Find its efficiency.",
+            "Useful power = Fv = 30 × 9.81 × 1.2 = 353 W",
+            "Efficiency = 353 ÷ 500 = 0.71, or **71%**"
           ]
         },
         {
-          "type": "steps",
+          "type": "subheading",
+          "text": "Working backwards"
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Example",
-              "text": "A motor draws 800 W and lifts a load, gaining 600 W of useful power."
-            },
-            {
-              "lead": "Divide",
-              "text": "Efficiency = 600 / 800 = 0.75."
-            },
-            {
-              "lead": "Percentage",
-              "text": "Efficiency = 75%. The wasted power is 200 W."
+            "A motor that is **60%** efficient must give **900 W** of useful power. What input power does it need?",
+            "Input = useful output ÷ efficiency = 900 ÷ 0.60 = **1500 W**",
+            "The other 1500 − 900 = 600 W is dissipated, mostly as thermal energy"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the motor's input power goes",
+            "alt": "A Sankey diagram drawn to scale: input power (1500 W) in from the left, splitting into useful power (900 W) straight on as the useful output, and dissipated (600 W) wasted, turning down.",
+            "brief": {
+              "kind": "sankey",
+              "unit": "W",
+              "input": {
+                "name": "input power",
+                "value": 1500
+              },
+              "useful": {
+                "name": "useful power",
+                "value": 900
+              },
+              "wasted": [
+                {
+                  "name": "dissipated",
+                  "value": 600
+                }
+              ],
+              "showValues": true
             }
-          ]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Efficiency = useful output ÷ total input, for energy or for power.",
-            "It has no unit and is always less than 100%."
-          ]
+          "type": "tip",
+          "text": "If a question asks for a **percentage** efficiency, give it as a percentage. One scheme gives only one of its two marks for 0.74 instead of 74%."
+        },
+        {
+          "type": "quick-check",
+          "q": "A motor is 80% efficient. Its input power is 2.0 kW. What is its useful output power?",
+          "options": ["2.5 kW", "1.6 kW", "0.40 kW"],
+          "answer": 1,
+          "right": "Right. 0.80 × 2.0 = 1.6 kW is useful; 0.40 kW is wasted.",
+          "wrong": "Not quite. The useful output must be less than the input."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A crane lifts a 600 kg load through 15 m in 20 s. Calculate the useful power output of the crane.",
-      "a": "Work done = mgΔh = 600 × 9.81 × 15 = 88 290 J. Power = 88 290 / 20 = 4400 W (4.4 kW).",
-      "marks": 3
+      "q": "Define power.",
+      "a": "Power is the work done per unit time (the rate of energy transfer).",
+      "marks": 1,
+      "points": ["**Work done per unit time**, or rate of energy transfer"]
     },
     {
-      "q": "A lorry travels at 22 m/s against a total resistive force of 5400 N. Calculate the power the engine delivers to the wheels.",
-      "a": "At constant speed the driving force equals the resistive force. P = Fv = 5400 × 22 = 119 000 W (about 120 kW).",
-      "marks": 2
+      "q": "A tug tows a barge at a constant speed v, pulling with a force F along the motion. Starting from P = W ÷ t, show that the tug delivers power Fv.",
+      "a": "P = W/t and W = Fs, so P = Fs/t. At constant speed s/t = v, so P = Fv.",
+      "marks": 2,
+      "points": ["P = W ÷ t with W = Fs", "s ÷ t = v, so **P = Fv**"]
     },
     {
-      "q": "A motor takes 2500 J of electrical energy and does 1800 J of useful work. Calculate its efficiency and state where the rest of the energy goes.",
-      "a": "Efficiency = 1800 / 2500 = 0.72 (72%). The remaining 700 J is wasted, mostly as thermal energy to the surroundings.",
-      "marks": 3
+      "q": "A pump lifts 200 kg of water through 8.0 m every minute. Find its useful power output.",
+      "a": "Work done each minute = 200 × 9.81 × 8.0 = 15 700 J. P = 15 700 ÷ 60 = 260 W.",
+      "marks": 2,
+      "points": ["mgΔh = 200 × 9.81 × 8.0 = 15 700 J in 60 s", "P = **260 W**"]
+    },
+    {
+      "q": "A car travels at a steady 30 m s⁻¹ on a level road. Its engine delivers 24 kW to the wheels. Find the total resistive force.",
+      "a": "At steady speed the driving force equals the resistive force. F = P ÷ v = 24 000 ÷ 30 = 800 N.",
+      "marks": 2,
+      "points": ["Driving force = resistive force at steady speed", "F = 24 000 ÷ 30 = **800 N**"]
+    },
+    {
+      "q": "A motor is 75% efficient and gives a useful output of 1.2 kW. Find its input power and the power wasted.",
+      "a": "Input = 1.2 ÷ 0.75 = 1.6 kW. Wasted = 1.6 − 1.2 = 0.40 kW.",
+      "marks": 2,
+      "points": ["Input = 1.2 ÷ 0.75 = **1.6 kW**", "Wasted = **0.40 kW**"]
+    },
+    {
+      "q": "A cyclist of total mass 80 kg pedals with a power of 300 W. At 8.0 m s⁻¹ the drag on her is 20 N. Find her acceleration at that moment.",
+      "a": "Driving force = 300 ÷ 8.0 = 37.5 N. Resultant = 37.5 − 20 = 17.5 N. a = 17.5 ÷ 80 = 0.22 m s⁻².",
+      "marks": 3,
+      "points": ["Driving force = P ÷ v = 37.5 N", "Resultant force = 37.5 − 20 = 17.5 N", "a = 17.5 ÷ 80 = **0.22 m s⁻²**"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.1.7"],
+      "worked_example": {
+        "exemplar_id": "c610bbeb-ab5c-4332-be45-cc5dcc6a0432",
+        "source": "AQA jun 2017, Paper 1, Q04.3",
+        "question": "An engineer wants to use solar cells to provide energy for a filament lamp in a road sign. To operate effectively the lamp needs a minimum current of 75 mA. At this current the resistance of the filament lamp is 6.0 Ω.\n\nSolar cells convert solar energy to useful electrical energy in the road sign with an efficiency of 4.0%. The solar-cell supply has a total surface area of 32 cm².\n\n**Calculate the minimum intensity, in W m⁻², of the sunlight needed to provide the minimum current of 75 mA to the road sign when it has a resistance of 6.0 Ω.**",
+        "marks": 3,
+        "think": [
+          "The useful output is the lamp's electrical power: P = I²R.",
+          "Only 4.0% of the sunlight is useful, so input power = useful power ÷ 0.040.",
+          "Intensity is power per square metre, so divide by the area in m²: 32 cm² = 32 × 10⁻⁴ m²."
+        ],
+        "answer_points": [
+          "Useful power = (75 × 10⁻³)² × 6.0 = 0.03375 W",
+          "Input power at the cells = 0.03375 ÷ 0.040 = 0.844 W",
+          "Intensity = 0.844 ÷ (32 × 10⁻⁴) = **260 W m⁻²**"
+        ],
+        "tip": "Divide by the efficiency to go from useful output to input. A slip in the percentage step isn't carried forward, so it costs the later marks too."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Work from a force–displacement graph",
+          "stop": { "emoji": "📊", "word": "Area is work" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "When a force changes as it moves, W = Fs doesn't work directly. The work done is the **area under the force–displacement graph**."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Force against extension for a stretched spring",
+                "alt": "A straight line rising from the origin to 12 N at an extension of 30 cm. The triangle under it is the work done.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "extension in cm", "min": 0, "max": 30, "step": 5 },
+                  "y": { "title": "force in N", "min": 0, "max": 12, "step": 2 },
+                  "series": [{ "name": "force", "points": [[0, 0], [30, 12]] }]
+                }
+              }
+            },
+            {
+              "type": "worked",
               "items": [
-                "Work done can be found for a **variable force**. It is the area under a force–displacement graph.",
-                "For a straight-line graph, use the area of a rectangle, triangle or trapezium. For a curve, count squares.",
-                "The energy transferred is W = Fs cos θ when the force is at an angle θ to the movement."
+                "The force rises steadily from **0** to **12 N** over **30 cm**, which is 0.30 m.",
+                "The area is a triangle: ½ × 0.30 × 12 = **1.8 J**"
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📐", "lead": "Straight lines:", "text": "split the area into rectangles, triangles or trapeziums. From 20 N to 50 N over 2.0 m: ½ × (20 + 50) × 2.0 = 70 J." },
+                { "emoji": "🔲", "lead": "A curve:", "text": "count the squares under it, then multiply by the work one square stands for." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A constant 40 N force acts over 3.0 m. What shape is the area under its force–displacement graph, and what work does it show?",
+              "options": ["A triangle, 60 J", "A rectangle, 120 J", "A rectangle, 13 J"],
+              "answer": 1,
+              "right": "Right. A constant force gives a flat line, so the area is 40 × 3.0 = 120 J.",
+              "wrong": "Not quite. What does a constant force look like on the graph?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 2.29", "EDEX 2.30"]
+      "spec_codes": ["EDEX 2.29", "EDEX 2.30"],
+      "worked_example": {
+        "exemplar_id": "4fc72ce0-fbca-4c90-bfe9-efa29fe1dbf5",
+        "source": "EDEXCEL jun 2019, Paper 3, Q8(a)",
+        "question": "In the sport of curling, players slide polished granite stones across an ice surface towards a target.\n\nA stone of mass 19.6 kg is accelerated uniformly for 1.25 s before being released by a curler. The stone then decelerates uniformly to rest, travelling 32.5 m in a time of 17.5 s.\n\n**Calculate the average useful power developed by the curler in accelerating the stone.**",
+        "marks": 4,
+        "think": [
+          "The slide gives the release speed: s = ½(u + v)t with v = 0.",
+          "The curler's useful work is the kinetic energy given to the stone.",
+          "Power = that energy ÷ the 1.25 s of pushing, not the 17.5 s of sliding."
+        ],
+        "answer_points": [
+          "Uses s = ½(u + v)t: u = 2 × 32.5 ÷ 17.5 = 3.714 m s⁻¹",
+          "Uses Eₖ = ½mv²: ½ × 19.6 × 3.714² = 135.2 J",
+          "Uses P = ΔW ÷ Δt: P = 135.2 ÷ 1.25 = 108 W",
+          "P = **110 W**"
+        ],
+        "tip": "The time in P = ΔW ÷ Δt is the time the curler was pushing, 1.25 s. That gives about 110 W."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 5.1.3", "CAIE 5.1.4", "CAIE 5.1.5", "CAIE 5.1.6", "CAIE 5.1.7"]
+      "spec_codes": ["CAIE 5.1.3", "CAIE 5.1.4", "CAIE 5.1.5", "CAIE 5.1.6", "CAIE 5.1.7"],
+      "worked_example": {
+        "exemplar_id": "0056bf4b-fc7c-4ee2-b429-a681e9917c51",
+        "source": "CAMBRIDGE mar 2023, Paper 22, Q2(b)",
+        "question": "A motor uses a wire to raise a block of weight 1.4 × 10⁴ N. The base of the block takes a time of 0.49 s to move vertically upwards from level X to level Y at a constant speed of 0.64 m s⁻¹.\n\nThe motor has an efficiency of 56%.\n\n**Calculate the input power to the motor as the base of the block moves from X to Y.**",
+        "marks": 3,
+        "think": [
+          "At constant speed the wire's pull equals the weight, so the useful power is P = Fv.",
+          "The motor is only 56% efficient, so the input is bigger than the output.",
+          "Input power = useful power ÷ 0.56."
+        ],
+        "answer_points": [
+          "Useful power: P = Fv = 1.4 × 10⁴ × 0.64 = 8960 W",
+          "Input power = 8960 ÷ 0.56",
+          "Input power = **1.6 × 10⁴ W**"
+        ],
+        "tip": "P = Fv or P = W ÷ t both earn the first mark. Then divide by 0.56: the input must come out bigger than the output."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 3.3.3a", "OCR 3.3.3b", "OCR 3.3.3c"]
+      "spec_codes": ["OCR 3.3.3a", "OCR 3.3.3b", "OCR 3.3.3c"],
+      "worked_example": {
+        "exemplar_id": "8e468c52-1189-44a7-b476-ac69b7da4459",
+        "source": "OCR sample null, Paper 1, Q17(a)(ii)",
+        "question": "A cyclist moves along a horizontal road. She pushes on the pedals with a constant power of 250 W. The mass of the cyclist and bicycle is 85 kg. The total drag force is 0.4v², where v is the speed of the cyclist.\n\n**Calculate the drag force and hence the instantaneous acceleration of the cyclist when the speed is 6.0 m s⁻¹.**",
+        "marks": 3,
+        "think": [
+          "Put v = 6.0 into 0.4v² for the drag.",
+          "The forward force comes from P = Fv: F = 250 ÷ 6.0.",
+          "Resultant force = forward force − drag. Then a = resultant ÷ mass."
+        ],
+        "answer_points": [
+          "Drag force = 0.4 × 6.0² = 14.4 N",
+          "Forward force = 250 ÷ 6.0 = 41.7 N",
+          "a = (41.7 − 14.4) ÷ 85 = **0.32 m s⁻²**"
+        ],
+        "tip": "Each force earns a mark, then the acceleration. The power alone is not a force: change it with F = P ÷ v first."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08",
     "spec_point_ids": [
       "7c77c599-d2f8-41df-a04d-cee63004ac4d",
       "6eca70a8-cba4-4aed-83d6-d02dbf255aeb",
@@ -274,8 +466,11 @@
       "d616f1d8-6e05-41c2-8f3f-ab7a564c7544",
       "5d33871c-8ae7-4196-af81-b01620a12469"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c610bbeb-ab5c-4332-be45-cc5dcc6a0432",
+      "4fc72ce0-fbca-4c90-bfe9-efa29fe1dbf5",
+      "0056bf4b-fc7c-4ee2-b429-a681e9917c51",
+      "8e468c52-1189-44a7-b476-ac69b7da4459"
+    ]
   }
 }

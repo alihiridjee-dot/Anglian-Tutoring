@@ -3,323 +3,486 @@
   "concept_id": "aphys-081",
   "subject": "physics",
   "title": "Redshift, Hubble's law and the Big Bang",
-  "key_idea": "Light from distant galaxies is shifted to longer wavelengths, so they are moving away. Hubble's law says the further away a galaxy is, the faster it recedes. This means the Universe is expanding, and it began in a hot, dense Big Bang.",
+  "key_idea": "Light from distant galaxies is redshifted, so they are moving away. Hubble's law, v = H₀d, says the further a galaxy, the faster it recedes. So the Universe is expanding, began in a hot, dense Big Bang, and is about 1 ÷ H₀ old.",
   "sections": [
     {
-      "heading": "The Doppler effect and redshift",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When a source of waves moves relative to an observer, the observed frequency changes. This is the Doppler effect, and it applies to light as well as sound."
+          "text": "Light from other galaxies arrives stretched. That one clue tells us the galaxies are rushing apart, that the Universe is expanding, and roughly how old it is."
         },
         {
-          "type": "list",
-          "items": [
-            "A source moving towards the observer has its waves bunched up: the wavelength is shorter and the frequency higher.",
-            "A source moving away has its waves stretched: the wavelength is longer and the frequency lower.",
-            "For light, a shift to longer wavelengths, towards the red end, is a redshift."
+          "type": "analogy",
+          "text": "Picture a loaf of raisin bread rising in the oven. The dough swells, so every raisin moves away from every other raisin. A raisin twice as far from you moves away twice as fast. No raisin is at the centre.",
+          "map": [
+            { "emoji": "🍞", "lead": "The dough", "text": "is **space** itself, which is stretching." },
+            { "emoji": "🍇", "lead": "The raisins", "text": "are **galaxies**, carried apart by the stretching." },
+            { "emoji": "📏", "lead": "Twice as far, twice as fast", "text": "is **Hubble's law**." }
           ]
         },
-        {
-          "type": "paragraph",
-          "text": "Spectra from distant objects show emission and absorption lines at the same patterns as on Earth. The lines are at longer wavelengths than their known values, so the objects are moving away from us."
-        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Redshift (z)",
-              "meaning": "The fractional change in wavelength of light from a receding source, Δλ ÷ λ."
-            }
+            { "term": "Doppler effect", "meaning": "The change in observed frequency and wavelength when a wave source and observer move relative to each other." },
+            { "term": "Redshift", "meaning": "Light from a receding source arrives at a longer wavelength, shifted towards the red." },
+            { "term": "Blueshift", "meaning": "Light from an approaching source arrives at a shorter wavelength." },
+            { "term": "Megaparsec (Mpc)", "meaning": "A million parsecs. 1 Mpc = 3.09 × 10²² m." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Every line in a galaxy's spectrum is at a longer wavelength than in the laboratory. What is the galaxy doing?",
+          "options": ["Moving away from us", "Moving towards us", "Getting hotter"],
+          "answer": 0,
+          "right": "Right. Longer wavelength means a redshift, so the galaxy is receding.",
+          "wrong": "Not quite. Think of the waves being stretched out behind a source."
+        }
+      ]
+    },
+    {
+      "heading": "The Doppler effect for light",
+      "stop": { "emoji": "🚑", "word": "Squashed or stretched" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how a moving source changes the light you receive, and how to turn that change into a speed."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬅️", "lead": "Source moving away:", "text": "each wave is stretched. Wavelength **longer**, frequency lower: a redshift." },
+            { "emoji": "➡️", "lead": "Source moving towards you:", "text": "each wave is squashed. Wavelength **shorter**, frequency higher: a blueshift." },
+            { "emoji": "🔎", "lead": "How we can tell:", "text": "each element makes the same pattern of **spectral lines** as on Earth. In light from distant objects the whole pattern sits at longer wavelengths." },
+            { "emoji": "📻", "lead": "All waves:", "text": "it works for radio and visible light alike, and for sound." }
           ]
         },
         {
           "type": "equation",
-          "label": "Redshift and the Doppler effect for light",
+          "label": "Doppler shift for light (v ≪ c)",
           "formula": "z = Δλ ÷ λ ≈ Δf ÷ f ≈ v ÷ c",
           "arrows": [
-            {
-              "point": "Δλ",
-              "label": "Change in wavelength (m)"
-            },
-            {
-              "point": "λ",
-              "in": "÷ λ",
-              "label": "Emitted wavelength (m)"
-            },
-            {
-              "point": "v",
-              "label": "Speed of source relative to observer (m/s)"
-            },
-            {
-              "point": "c",
-              "label": "Speed of light, 3.0 × 10⁸ m/s"
-            }
+            { "point": "z", "label": "Redshift (no unit)" },
+            { "point": "Δλ", "label": "Observed minus emitted wavelength (m)" },
+            { "point": "v", "label": "Speed of the source (m s⁻¹)" },
+            { "point": "c", "label": "Speed of light (m s⁻¹)" }
           ],
-          "where": ["Δf = change in frequency (Hz), f = emitted frequency (Hz)"]
+          "where": ["λ and f are the emitted values, as measured in the laboratory", "c = 3.00 × 10⁸ m s⁻¹"]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "This is valid only when v is much smaller than c.",
-            "The same relationship works for radio waves and visible light.",
-            "A larger redshift means a faster speed of recession."
+            "A calcium line is at **393.4 nm** in the laboratory. In a galaxy's light it is at **401.3 nm**.",
+            "Δλ = 401.3 − 393.4 = 7.9 nm",
+            "z = 7.9 ÷ 393.4 = 0.0201",
+            "v = 0.0201 × 3.00 × 10⁸ = **6.03 × 10⁶ m s⁻¹**, away from us"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📐", "lead": "Longer lines shift more:", "text": "z is the same for every line, so Δλ = zλ. A line of twice the wavelength shifts by **twice as much**." },
+            { "emoji": "➖", "lead": "Negative Δλ:", "text": "the observed line is shorter, so the source is **approaching**." },
+            { "emoji": "🚀", "lead": "Only for v ≪ c:", "text": "at very large redshifts z can exceed 1 and z ≈ v ÷ c no longer holds." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation of the speed of a galaxy from the redshift of a hydrogen line.",
-            "question": "A hydrogen line has a wavelength of 656 nm in the laboratory. In the light from a galaxy it is observed at {obs} nm. Calculate the speed at which the galaxy is receding, in km/s. (c = 3.00 × 10⁵ km/s)",
-            "variables": [
-              {
-                "id": "obs",
-                "min": 660,
-                "max": 700,
-                "step": 2
-              }
-            ],
-            "answer": {
-              "formula": "300000 * (obs - 656) / 656",
-              "unit": "km/s",
-              "decimals": 0,
-              "tolerance_percent": 2
-            },
-            "working": ["z = Δλ ÷ λ = ({obs} – 656) ÷ 656", "v = z × c", "v = {answer} km/s"]
+            "alt": "Calculate a galaxy's speed of recession from the shift of a sodium line.",
+            "question": "A sodium line is at 589.0 nm in the laboratory. In light from a galaxy it is observed at {obs} nm. Calculate the galaxy's speed of recession in km s⁻¹. (c = 3.00 × 10⁵ km s⁻¹)",
+            "variables": [{ "id": "obs", "min": 590, "max": 620, "step": 1 }],
+            "answer": { "formula": "300000 * (obs - 589) / 589", "unit": "km s⁻¹", "decimals": 0, "tolerance_percent": 1 },
+            "working": ["z = ({obs} − 589.0) ÷ 589.0", "v = z × 3.00 × 10⁵", "v = {answer}"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Light from a receding source is shifted to longer wavelengths: a redshift.",
-            "z = Δλ ÷ λ ≈ Δf ÷ f ≈ v ÷ c, for speeds much less than c.",
-            "Spectral lines from distant galaxies are at longer wavelengths than their known values."
+            { "wrong": "Dividing Δλ by the observed wavelength", "right": "Divide by the emitted (laboratory) wavelength" },
+            { "wrong": "Mixing nm and m in Δλ ÷ λ", "right": "Any unit works, as long as both are the same" },
+            { "wrong": "Redshift means the galaxy looks red", "right": "It means every line moved to a longer wavelength" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In one galaxy, a line at 300 nm is shifted by 1.5 nm. How far is a 600 nm line from the same galaxy shifted?",
+          "options": ["3.0 nm", "1.5 nm", "0.75 nm"],
+          "answer": 0,
+          "right": "Right. z is the same for both lines, so Δλ ∝ λ.",
+          "wrong": "Not quite. Δλ ÷ λ is fixed for one galaxy. What happens to Δλ if λ doubles?"
         }
       ]
     },
     {
-      "heading": "Hubble's law and the expanding Universe",
+      "heading": "Hubble's law",
+      "stop": { "emoji": "📈", "word": "Further means faster" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Almost all galaxies show a redshift. The further away they are, the bigger the redshift."
+          "text": "Hubble measured the speeds and distances of many galaxies. Almost all are redshifted, and the speed grows in step with the distance."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Speed against distance",
+            "alt": "A graph of recession speed in 10³ km s⁻¹ against distance in Mpc for six galaxies. The points lie close to a straight line through the origin, rising to 6.03 × 10³ km s⁻¹ at 90 Mpc, so the gradient is 67 km s⁻¹ Mpc⁻¹.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "distance in Mpc", "min": 0, "max": 90, "step": 15 },
+              "y": { "title": "speed in 10³ km s⁻¹", "min": 0, "max": 7, "step": 1 },
+              "series": [{ "name": "galaxies", "points": [[15, 1.1], [30, 1.9], [45, 3.1], [60, 3.9], [75, 5.1], [90, 6.0]] }],
+              "lines": [{ "from": [0, 0], "to": [90, 6.03] }]
+            }
+          }
         },
         {
           "type": "equation",
           "label": "Hubble's law",
           "formula": "v = H₀d",
           "arrows": [
-            {
-              "point": "v",
-              "label": "Speed of recession (km/s)"
-            },
-            {
-              "point": "H₀",
-              "label": "Hubble constant, about 70 km s⁻¹ Mpc⁻¹"
-            },
-            {
-              "point": "d",
-              "label": "Distance to the galaxy (Mpc)"
-            }
-          ]
+            { "point": "v", "label": "Recession speed (km s⁻¹ or m s⁻¹)" },
+            { "point": "H₀", "label": "Hubble constant" },
+            { "point": "d", "label": "Distance to the galaxy (Mpc or m)" }
+          ],
+          "where": ["H₀ is in km s⁻¹ Mpc⁻¹, or in s⁻¹ when v and d are in SI units"]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A galaxy twice as far away recedes twice as fast.",
-            "Every galaxy sees the others moving away from it. This is what happens when space itself expands.",
-            "So the redshift of galaxies shows that the Universe is expanding.",
-            "In SI units, H₀ is in s⁻¹ and d is in metres. 1 Mpc = 3.09 × 10²² m."
+            { "emoji": "📏", "lead": "H₀ is the gradient", "text": "of the speed–distance graph. The best-fit line above gives 6.03 × 10³ ÷ 90 = **67 km s⁻¹ Mpc⁻¹**." },
+            { "emoji": "🧮", "lead": "Meaning:", "text": "in km s⁻¹ Mpc⁻¹, H₀ is the extra speed for each megaparsec of distance." },
+            { "emoji": "🌌", "lead": "For far galaxies only:", "text": "nearby stars and galaxies have their own motions, so use Hubble's law at cosmological distances." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The age of the Universe"
+          "type": "worked",
+          "items": [
+            "A galaxy is **140 Mpc** away. Take H₀ = **67 km s⁻¹ Mpc⁻¹**.",
+            "v = 67 × 140 = **9380 km s⁻¹**, or 9.38 × 10⁶ m s⁻¹"
+          ]
+        },
+        { "type": "subheading", "text": "How H₀ is measured" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Speed", "text": "Measure a spectral line's wavelength, find z, then v = zc." },
+            { "lead": "Distance", "text": "Find d from a standard candle, such as a type 1a supernova, of known luminosity.", "why": "Its apparent brightness then gives its distance." },
+            { "lead": "Plot", "text": "Plot v (km s⁻¹) on the y-axis against d (Mpc) on the x-axis for many galaxies." },
+            { "lead": "Gradient", "text": "Draw the best-fit line through the origin. Its gradient is H₀." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚠️", "lead": "Limitations:", "text": "distances are uncertain, dust can dim a standard candle, and galaxies have their own local motions, so the points scatter." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a galaxy's distance from its redshift using Hubble's law.",
+            "question": "A galaxy has a redshift z = {z}. Calculate its distance in Mpc. Take c = 3.00 × 10⁵ km s⁻¹ and H₀ = 67 km s⁻¹ Mpc⁻¹.",
+            "variables": [{ "id": "z", "min": 0.01, "max": 0.038, "step": 0.002 }],
+            "answer": { "formula": "z * 300000 / 67", "unit": "Mpc", "decimals": 0, "tolerance_percent": 1 },
+            "working": ["v = zc = {z} × 3.00 × 10⁵ km s⁻¹", "d = v ÷ H₀ = v ÷ 67", "d = {answer}"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Galaxy B is three times as far away as galaxy A. How does B's recession speed compare with A's?",
+          "options": ["Three times as fast", "The same", "Nine times as fast"],
+          "answer": 0,
+          "right": "Right. v = H₀d, so v is proportional to d.",
+          "wrong": "Not quite. Look at the graph: it is a straight line through the origin."
+        }
+      ]
+    },
+    {
+      "heading": "An expanding Universe",
+      "stop": { "emoji": "🎈", "word": "Space stretches" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains why the redshifts lead to an expanding Universe, and then to the Big Bang."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔴", "lead": "Almost every distant galaxy is redshifted,", "text": "so almost every galaxy is **receding** from us." },
+            { "emoji": "📈", "lead": "Speed ∝ distance:", "text": "the further apart two galaxies are, the faster they separate. This is what a **uniform expansion** of space gives." },
+            { "emoji": "🧍", "lead": "No centre:", "text": "an observer in any galaxy sees the same thing, just like any raisin in the rising loaf." },
+            { "emoji": "〰️", "lead": "Light stretches too:", "text": "as space expands while light crosses it, the light's wavelength is stretched." }
+          ]
         },
         {
           "type": "paragraph",
-          "text": "Run the expansion backwards. If every galaxy has always moved at its present speed, the time since they were together is d ÷ v."
+          "text": "Now run the expansion backwards. The galaxies get closer and closer together. Everything was once packed into a tiny, extremely hot and dense region."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "From redshift to the Big Bang: galaxies are redshifted, so they recede, so the Universe expands, so in the past it was smaller, hotter and denser, so it began in a Big Bang.",
+            "stops": [
+              { "emoji": "🔴", "label": "Redshift", "word": "Lines stretched" },
+              { "emoji": "🏃", "label": "Receding", "word": "Galaxies move apart" },
+              { "emoji": "🎈", "label": "Expanding", "word": "Space stretches" },
+              { "emoji": "⏪", "label": "Run it back", "word": "Hotter, denser" },
+              { "emoji": "💥", "label": "Big Bang", "word": "A hot, dense start" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Every galaxy we see is moving away from us. Why does this not mean we are at the centre of the Universe?",
+          "options": ["Observers in every galaxy see the same thing", "Our galaxy is not moving", "Only nearby galaxies recede"],
+          "answer": 0,
+          "right": "Right. In a uniform expansion everything moves apart from everything else.",
+          "wrong": "Not quite. Think of a raisin in the rising loaf. What does any one raisin see?"
+        }
+      ]
+    },
+    {
+      "heading": "The age of the Universe",
+      "stop": { "emoji": "⏳", "word": "Run it backwards" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a galaxy has always moved at its present speed, the time since it left us is distance ÷ speed. Hubble's law turns that into one simple estimate."
         },
         {
           "type": "equation",
-          "label": "Estimated age of the Universe",
+          "label": "Age of the Universe",
           "formula": "t ≈ 1 ÷ H₀",
           "arrows": [
-            {
-              "point": "t",
-              "label": "Age of the Universe (s)"
-            },
-            {
-              "point": "H₀",
-              "label": "Hubble constant (s⁻¹)"
-            }
+            { "point": "t", "label": "Age of the Universe (s)" },
+            { "point": "H₀", "label": "Hubble constant (s⁻¹)" }
+          ],
+          "where": ["t = d ÷ v = d ÷ H₀d = 1 ÷ H₀, assuming H₀ has stayed constant"]
+        },
+        { "type": "subheading", "text": "Converting H₀ to s⁻¹" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "km to m", "text": "Multiply the speed part by 10³." },
+            { "lead": "Mpc to m", "text": "Divide by 3.09 × 10²², the metres in one megaparsec.", "why": "The length units cancel, leaving s⁻¹." },
+            { "lead": "Invert", "text": "t = 1 ÷ H₀ gives the age in seconds." },
+            { "lead": "To years", "text": "Divide by 3.15 × 10⁷, the seconds in a year." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "This assumes that H₀ has stayed constant.",
-            "Convert H₀ from km s⁻¹ Mpc⁻¹ to s⁻¹ by dividing by the number of km in a Mpc, 3.09 × 10¹⁹.",
-            "With H₀ = 70 km s⁻¹ Mpc⁻¹, t is about 4.4 × 10¹⁷ s, about 14 billion years."
+            "Take H₀ = **67 km s⁻¹ Mpc⁻¹** = 6.7 × 10⁴ m s⁻¹ Mpc⁻¹.",
+            "H₀ = 6.7 × 10⁴ ÷ (3.09 × 10²²) = 2.168 × 10⁻¹⁸ s⁻¹ (keep every figure)",
+            "t = 1 ÷ H₀ = 3.09 × 10²² ÷ (6.7 × 10⁴) = 4.61 × 10¹⁷ s",
+            "t = 4.61 × 10¹⁷ ÷ (3.15 × 10⁷) = **1.46 × 10¹⁰ years**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing the recession speed of a galaxy at a given distance, and the estimated age of the Universe, for different values of the Hubble constant.",
+            "alt": "Change the Hubble constant and a galaxy's distance, and watch the galaxy's recession speed and the estimated age of the Universe change.",
             "inputs": [
-              {
-                "id": "H",
-                "label": "Hubble constant",
-                "unit": "km s⁻¹ Mpc⁻¹",
-                "min": 60,
-                "max": 80,
-                "step": 1,
-                "value": 70
-              },
-              {
-                "id": "d",
-                "label": "Distance of galaxy",
-                "unit": "Mpc",
-                "min": 10,
-                "max": 1000,
-                "step": 10,
-                "value": 100
-              }
+              { "id": "H", "label": "Hubble constant", "unit": "km s⁻¹ Mpc⁻¹", "min": 50, "max": 90, "step": 1, "value": 60 },
+              { "id": "d", "label": "Distance of galaxy", "unit": "Mpc", "min": 10, "max": 1000, "step": 10, "value": 400 }
             ],
             "outputs": [
-              {
-                "label": "Recession speed",
-                "unit": "km/s",
-                "formula": "H * d",
-                "decimals": 0
-              },
-              {
-                "label": "Estimated age of the Universe",
-                "unit": "billion years",
-                "formula": "977.8 / H",
-                "decimals": 1
-              }
+              { "label": "Recession speed", "unit": "km s⁻¹", "formula": "H * d", "decimals": 0 },
+              { "label": "Estimated age of the Universe", "unit": "billion years", "formula": "980.95 / H", "decimals": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Estimate the age of the Universe in billions of years from a value of the Hubble constant.",
+            "question": "Take H₀ = {H} km s⁻¹ Mpc⁻¹. Estimate the age of the Universe in billions of years. 1 Mpc = 3.09 × 10²² m and 1 year = 3.15 × 10⁷ s.",
+            "variables": [{ "id": "H", "min": 62.5, "max": 77.5, "step": 3 }],
+            "answer": { "formula": "3.09e19 / H / 3.15e7 / 1e9", "unit": "billion years", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["H₀ = {H} × 10³ ÷ (3.09 × 10²²) s⁻¹", "t = 1 ÷ H₀, then ÷ 3.15 × 10⁷ for years", "t = {answer}"]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Hubble's law: v = H₀d, so more distant galaxies recede faster.",
-            "This is explained by the expansion of the Universe.",
-            "t ≈ 1 ÷ H₀ estimates the age, assuming H₀ is constant."
+            { "emoji": "⬆️", "lead": "Larger H₀, younger Universe:", "text": "t ∝ 1 ÷ H₀." },
+            { "emoji": "❓", "lead": "Only an estimate:", "text": "the expansion rate has not been constant, and H₀ itself is uncertain." }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing km s⁻¹ by Mpc in metres", "right": "Put the speed in m s⁻¹ first, or use 3.09 × 10¹⁹ km per Mpc" },
+            { "wrong": "Giving 1 ÷ H₀ in km s⁻¹ Mpc⁻¹ as the age", "right": "Convert H₀ to s⁻¹ before inverting" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which number do you divide by to turn H₀ in m s⁻¹ Mpc⁻¹ into s⁻¹?",
+          "options": ["3.09 × 10²²", "3.15 × 10⁷", "3.00 × 10⁸"],
+          "answer": 0,
+          "right": "Right. That is the number of metres in a megaparsec, so the lengths cancel.",
+          "wrong": "Not quite. You need the length units to cancel. Which number is a length?"
         }
       ]
     },
     {
-      "heading": "The Big Bang",
+      "heading": "Evidence for the Big Bang",
+      "stop": { "emoji": "💥", "word": "Clues from the start" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "If the Universe is expanding, it was once smaller, hotter and denser. The Big Bang theory says that all space, matter and energy began in a very small, extremely hot state and has been expanding and cooling ever since."
+          "text": "The **Big Bang theory** says the Universe began from an extremely hot, dense state and has been expanding and cooling ever since. It is our present scientific model for the origin of the Universe."
         },
         {
-          "type": "subheading",
-          "text": "Evidence for the Big Bang"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Redshift: the galaxies are receding from each other, as Hubble's law shows, so the Universe expands from a past start.",
-            "Cosmic microwave background radiation: microwaves arrive from every direction. They are radiation from the early hot Universe, stretched by expansion to a temperature of about 2.7 K.",
-            "Abundance of elements: the Universe is about three quarters hydrogen and one quarter helium by mass, which is what is expected from nuclear reactions in the hot early Universe."
+            { "emoji": "🔴", "lead": "Galactic redshift:", "text": "galaxies recede with v ∝ d, so the Universe is expanding from a smaller, denser past." },
+            { "emoji": "📡", "lead": "Microwave background:", "text": "microwave radiation arrives from **every direction**, almost equally. Its spectrum is a black-body curve for a temperature of **2.7 K**." }
+          ]
+        },
+        { "type": "subheading", "text": "Where the microwave background came from" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The origin of the microwave background: the early Universe was hot and opaque; it cooled until protons and electrons formed neutral atoms; radiation then travelled freely; expansion stretched it into microwaves at 2.7 K.",
+            "stops": [
+              { "emoji": "🔥", "label": "Hot and opaque", "word": "Light trapped" },
+              { "emoji": "⚛️", "label": "Atoms form", "word": "Cool enough" },
+              { "emoji": "💡", "label": "Light escapes", "word": "Travels freely" },
+              { "emoji": "📡", "label": "Stretched", "word": "Now microwaves" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎯", "lead": "A prediction that came true:", "text": "the theory predicted this leftover radiation before it was found. Rival models did not, so scientists accepted the Big Bang." },
+            { "emoji": "🕳️", "lead": "A separate puzzle, dark matter:", "text": "galaxies move as if they hold far more mass than we can see. This unseen mass, detected only by its gravity, is **dark matter**." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Age and fate, dark matter and dark energy"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The estimated age depends on the value of H₀, which is hard to measure, so the age is uncertain.",
-            "Visible matter has too little gravity to explain how galaxies move. Dark matter is unseen matter that supplies the extra gravity.",
-            "Dark energy is a name for whatever makes the expansion speed up.",
-            "The fate of the Universe depends on how much matter there is. Gravity may slow the expansion and stop it, or the Universe may expand forever."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The Big Bang theory says the Universe began hot and dense and has been expanding and cooling.",
-            "Evidence: galactic redshift, cosmic microwave background radiation and the abundance of hydrogen and helium.",
-            "Dark matter and dark energy affect how the Universe has expanded and how it will end."
-          ]
+          "type": "quick-check",
+          "q": "The background radiation was released at much shorter wavelengths. Why is it microwaves now?",
+          "options": ["Expansion has stretched its wavelength", "Dust has absorbed the short wavelengths", "It has slowed down"],
+          "answer": 0,
+          "right": "Right. As space expanded, the radiation was redshifted into the microwave region.",
+          "wrong": "Not quite. What does expanding space do to light crossing it?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A galaxy is receding at 1.5 × 10⁷ m/s. A spectral line has a wavelength of 486 nm in the laboratory. Calculate the wavelength observed from the galaxy.",
-      "a": "Δλ ÷ λ = v ÷ c = 1.5 × 10⁷ ÷ 3.0 × 10⁸ = 0.050. Δλ = 0.050 × 486 = 24 nm. The observed wavelength is 486 + 24 = 510 nm.",
-      "marks": 3
+      "q": "A spectral line from a nearby star is observed at a shorter wavelength than the same line in the laboratory. Name this shift and state what it shows about the star's motion.",
+      "a": "It is a blueshift. The star is moving towards the Earth.",
+      "marks": 2,
+      "points": ["Blueshift", "Star is approaching / moving towards the Earth"]
     },
     {
-      "q": "A galaxy is 250 Mpc away. Calculate its recession speed, taking H₀ = 70 km s⁻¹ Mpc⁻¹.",
-      "a": "v = H₀d = 70 × 250 = 1.75 × 10⁴ km/s.",
-      "marks": 2
+      "q": "A galaxy recedes at 9.0 × 10⁶ m s⁻¹. A line in its spectrum has a laboratory wavelength of 434.0 nm. Calculate the wavelength observed on Earth.",
+      "a": "Δλ ÷ λ = v ÷ c = 9.0 × 10⁶ ÷ (3.00 × 10⁸) = 0.030. Δλ = 0.030 × 434.0 = 13.0 nm. Observed wavelength = 434.0 + 13.0 = 447.0 nm.",
+      "marks": 3,
+      "points": ["v ÷ c = 0.030", "Δλ = 13.0 nm", "Observed λ = 447 nm"]
     },
     {
-      "q": "State two pieces of evidence for the Big Bang theory and explain how one of them supports it.",
-      "a": "Any two of: the redshift of galaxies, the cosmic microwave background radiation, the abundance of hydrogen and helium. For example, the redshift shows the galaxies are receding, so the Universe is expanding, so it must have been smaller, hotter and denser in the past.",
-      "marks": 3
+      "q": "A galaxy has a redshift of 0.0090. Taking H₀ = 2.2 × 10⁻¹⁸ s⁻¹, calculate its distance in metres.",
+      "a": "v = zc = 0.0090 × 3.00 × 10⁸ = 2.7 × 10⁶ m s⁻¹. d = v ÷ H₀ = 2.7 × 10⁶ ÷ (2.2 × 10⁻¹⁸) = 1.2 × 10²⁴ m.",
+      "marks": 2,
+      "points": ["v = 2.7 × 10⁶ m s⁻¹", "d = 1.2 × 10²⁴ m"]
+    },
+    {
+      "q": "A value of the Hubble constant is 2.0 × 10⁻¹⁸ s⁻¹. Express it in km s⁻¹ Mpc⁻¹ and estimate the age of the Universe in years. 1 Mpc = 3.09 × 10¹⁹ km; 1 year = 3.15 × 10⁷ s.",
+      "a": "H₀ = 2.0 × 10⁻¹⁸ × 3.09 × 10¹⁹ = 62 km s⁻¹ Mpc⁻¹. t = 1 ÷ (2.0 × 10⁻¹⁸) = 5.0 × 10¹⁷ s, and 5.0 × 10¹⁷ ÷ (3.15 × 10⁷) = 1.6 × 10¹⁰ years.",
+      "marks": 3,
+      "points": ["H₀ = 62 km s⁻¹ Mpc⁻¹", "t = 1 ÷ H₀ = 5.0 × 10¹⁷ s", "t = 1.6 × 10¹⁰ years"]
+    },
+    {
+      "q": "State the assumption made when the age of the Universe is estimated as 1 ÷ H₀, and give one reason the estimate is uncertain.",
+      "a": "It assumes the galaxies have receded at a constant speed (H₀ constant) since the Big Bang. It is uncertain because H₀ is hard to measure, as galaxy distances are uncertain.",
+      "marks": 2,
+      "points": ["Constant rate of expansion / H₀ constant", "H₀ uncertain, e.g. distance measurements are uncertain"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.9.3.1", "AQA 3.9.3.2"],
+      "worked_example": {
+        "exemplar_id": "f4ea252b-bb27-4a29-88b9-2fe3000186f3",
+        "source": "AQA jun 2021, Paper 3 (BA), Q04.2",
+        "question": "IC 2497 is a galaxy that contained a quasar. It is believed that the quasar stopped emitting radiation several thousand years ago.\n\nIC 2497 has a red shift of 0.0516\n\nTake the Hubble constant H = 65 km s⁻¹ Mpc⁻¹.\n\n**Determine the distance from the Earth to IC 2497. Give an appropriate unit for your answer.**",
+        "marks": 4,
+        "think": [
+          "Turn the redshift into a speed with v = zc.",
+          "Put v in km s⁻¹ so it matches H.",
+          "Rearrange Hubble's law: d = v ÷ H. The unit follows from H."
+        ],
+        "answer_points": [
+          "Use of **v = zc** = 0.0516 × 3.00 × 10⁸ = 1.55 × 10⁷ m s⁻¹ = 1.55 × 10⁴ km s⁻¹",
+          "Use of **d = v ÷ H** = 1.55 × 10⁴ ÷ 65",
+          "d = **238**",
+          "Unit: **Mpc**"
+        ],
+        "tip": "The unit mark needs a real attempt at the sum. Another unit, such as metres, is credited only with a correct conversion."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: binary stars, galaxies and quasars",
+          "heading": "Binary stars and light elements",
+          "stop": { "emoji": "🌗", "word": "Wobbling lines" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The Doppler shift applies to radio waves too. It is also written z = Δλ ÷ λ = –v ÷ c, where v is the velocity of the source towards the observer. A receding source has a negative v and a positive z."
+              "text": "Your course also writes the shift with a sign: z = Δλ ÷ λ = −v ÷ c, where v is the velocity **towards** you. A receding source has negative v and positive z."
             },
+            { "type": "subheading", "text": "Binary stars seen edge-on" },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "In a binary star the two stars orbit their common centre of mass.",
-                "Viewed in the plane of their orbit, one star approaches as the other recedes, so their spectral lines shift in opposite directions and swap back again.",
-                "The time for one complete cycle of the shift is the orbital period.",
-                "The greatest shift gives the speed of each star along the line of sight, using v = c × Δλ ÷ λ.",
-                "Galaxies and quasars show large redshifts. For very large redshifts v is close to c and the simple approximation no longer works."
+                { "emoji": "🔄", "lead": "Two stars orbit", "text": "their common centre of mass. Viewed in the plane of the orbit, one approaches while the other recedes." },
+                { "emoji": "↔️", "lead": "The lines shift back and forth.", "text": "The time for one full cycle of the shift is the **orbital period**." },
+                { "emoji": "📏", "lead": "Orbital speed:", "text": "Δλ is **half** the spread between the longest and shortest wavelengths; λ is their mean." }
               ]
             },
+            {
+              "type": "worked",
+              "items": [
+                "A line swings between **501.24 nm** and **500.76 nm**.",
+                "Δλ = (501.24 − 500.76) ÷ 2 = 0.24 nm; mean λ = 501.00 nm",
+                "v = c × Δλ ÷ λ = 3.00 × 10⁸ × 0.24 ÷ 501.00 = **1.44 × 10⁵ m s⁻¹**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌠", "lead": "Galaxies and quasars", "text": "show large redshifts. Quasars are the most distant objects we see." }
+              ]
+            },
+            { "type": "subheading", "text": "Hydrogen and helium" },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Question",
-                  "text": "A line of wavelength 500.000 nm is shifted by 0.020 nm as a star orbits. Calculate the speed of the star along the line of sight."
-                },
-                {
-                  "lead": "Substitute",
-                  "text": "v = c × Δλ ÷ λ = 3.0 × 10⁸ × 0.020 ÷ 500.000"
-                },
-                {
-                  "lead": "Answer",
-                  "text": "v = 1.2 × 10⁴ m/s"
-                }
+                { "lead": "Brief fusion", "text": "In the first few minutes the Universe was hot enough for hydrogen nuclei to fuse into helium." },
+                { "lead": "Cooling stops it", "text": "Expansion cooled it too fast for fusion to continue or to build heavier nuclei." },
+                { "lead": "The prediction", "text": "This leaves about three parts hydrogen to one part helium by mass, which is what we observe." }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "In a binary star the spectral lines shift back and forth once per orbit.",
-                "The size of the shift gives the speed along the line of sight."
-              ]
+              "type": "quick-check",
+              "q": "A binary star's line shifts between its longest and shortest wavelength and back every 4.0 days. What is the orbital period?",
+              "options": ["4.0 days", "2.0 days", "8.0 days"],
+              "answer": 0,
+              "right": "Right. One full cycle of the shift is one orbit.",
+              "wrong": "Not quite. How many orbits does one full back-and-forth cycle take?"
             }
           ]
         }
@@ -327,33 +490,72 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 10.161", "EDEX 10.162", "EDEX 10.163"],
+      "worked_example": {
+        "exemplar_id": "8332017f-73f4-4569-a22c-c6665a713575",
+        "source": "EDEXCEL jun 2023, Paper 2, Q15(a)(iii)",
+        "question": "A space telescope photographed a group of galaxies that formed shortly after the big bang, about 13 × 10⁹ years ago.\n\nThe parsec (pc) is a unit used for astronomical distances. 1 pc is 3.1 × 10¹⁶ m.\n\nThe accepted range for the Hubble constant H₀ is (60–80) km s⁻¹ Mpc⁻¹.\n\n1 year = 3.16 × 10⁷ s\n\n**Deduce whether this observation leads to a value of H₀ within the accepted range.**",
+        "marks": 3,
+        "think": [
+          "Treat 13 × 10⁹ years as the age of the Universe and convert it to seconds.",
+          "Use H₀ = 1 ÷ t to get H₀ in s⁻¹.",
+          "Convert to km s⁻¹ Mpc⁻¹, or convert the range to s⁻¹, and compare."
+        ],
+        "answer_points": [
+          "Converts to seconds: t = 13 × 10⁹ × 3.16 × 10⁷ = 4.11 × 10¹⁷ s",
+          "Use of **H₀ = 1 ÷ t** = 2.43 × 10⁻¹⁸ s⁻¹",
+          "× 3.1 × 10¹⁹ km per Mpc gives about **75 km s⁻¹ Mpc⁻¹**, so it **is within** the range"
+        ],
+        "tip": "Comparing in s⁻¹ also earns the marks: the range is 1.94 × 10⁻¹⁸ to 2.58 × 10⁻¹⁸ s⁻¹."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: the controversy over age and fate",
+          "heading": "Age and fate: the controversy",
+          "stop": { "emoji": "⚖️", "word": "Why we disagree" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks why the age and the fate of the Universe are still argued about. Two unknowns drive it: the value of H₀ and the amount of dark matter."
+            },
+            {
+              "type": "rows",
               "items": [
-                "A larger value of H₀ gives a younger Universe, as t ≈ 1 ÷ H₀. A smaller value gives an older one.",
-                "Different methods give slightly different values of H₀, so the age of the Universe is disputed.",
-                "The fate depends on how much mass there is. More mass, including dark matter, means gravity may stop the expansion and make the Universe collapse.",
-                "Less mass means the Universe expands for ever.",
-                "Dark matter is hard to detect, so we cannot be certain how much there is."
+                { "emoji": "⏳", "lead": "Age depends on H₀:", "text": "t ≈ 1 ÷ H₀, so a larger H₀ means a **younger** Universe. Different methods give different values of H₀." },
+                { "emoji": "📏", "lead": "Why H₀ is uncertain:", "text": "the distances to far galaxies are hard to measure accurately." },
+                { "emoji": "🕳️", "lead": "Fate depends on mass:", "text": "enough mass, including dark matter, could halt the expansion and pull it back. Too little, and it expands for ever." },
+                { "emoji": "🔍", "lead": "Why the mass is uncertain:", "text": "dark matter does not emit light, so we cannot easily measure how much there is." }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "The value of H₀ sets the estimated age of the Universe, and the amount of dark matter helps set its fate.",
-                "Uncertainty in both is the source of the controversy."
-              ]
+              "type": "quick-check",
+              "q": "A new method gives a larger value of H₀. What happens to the estimated age of the Universe?",
+              "options": ["It gets smaller", "It gets larger", "It stays the same"],
+              "answer": 0,
+              "right": "Right. t ≈ 1 ÷ H₀, so a larger H₀ gives a younger Universe.",
+              "wrong": "Not quite. Is the age proportional or inversely proportional to H₀?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 25.3.1", "CAIE 25.3.2", "CAIE 25.3.3", "CAIE 25.3.4"]
+      "spec_codes": ["CAIE 25.3.1", "CAIE 25.3.2", "CAIE 25.3.3", "CAIE 25.3.4"],
+      "worked_example": {
+        "exemplar_id": "7f223e9b-d8a4-4036-b0de-fc3c5c243b21",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q10(c)(ii)",
+        "question": "A star of luminosity 3.8 × 10³¹ W is a distance of 1.8 × 10²⁴ m from the Earth.\n\nThe star is in a distant galaxy. A spectral line in the light from this galaxy is known to have a wavelength of 486 nm. This spectral line in the light from the galaxy observed on the Earth has a wavelength of 492 nm.\n\n**Determine a value for the Hubble constant H₀.**",
+        "marks": 3,
+        "think": [
+          "Use Δλ ÷ λ = v ÷ c to find the galaxy's speed.",
+          "The luminosity is not needed here.",
+          "H₀ = v ÷ d, with both in SI units, gives H₀ in s⁻¹."
+        ],
+        "answer_points": [
+          "**Δλ ÷ λ = v ÷ c**: v = (492 − 486) × 3.00 × 10⁸ ÷ 486 = 3.7 × 10⁶ m s⁻¹",
+          "**H₀ = v ÷ d** = 3.7 × 10⁶ ÷ 1.8 × 10²⁴",
+          "H₀ = **2.1 × 10⁻¹⁸ s⁻¹**"
+        ],
+        "tip": "Divide by the emitted wavelength, 486 nm, and keep v and d in SI units so H₀ comes out in s⁻¹."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -370,75 +572,75 @@
         "OCR 5.5.3n",
         "OCR 5.5.3o"
       ],
+      "worked_example": {
+        "exemplar_id": "6a50e229-c0f8-46f2-880b-1f1b43775af1",
+        "source": "OCR sample null, Paper 1, Q23(b)(i)",
+        "question": "A table gives the wavelength of a hydrogen spectral line in light received from the Andromeda galaxy and the Virgo cluster of galaxies.\n\nAndromeda galaxy: 485.6 nm in its light; 486.1 nm from a laboratory source on Earth.\nVirgo cluster: 489.8 nm in its light; 486.1 nm from a laboratory source on Earth.\n\nThe Virgo cluster is 16.5 Mpc from the Earth.\n\n**Estimate the age of the Universe using these data.**",
+        "marks": 3,
+        "think": [
+          "Use the Virgo line: it is redshifted, so Virgo recedes.",
+          "v = c × Δλ ÷ λ, with λ = 486.1 nm.",
+          "Age = 1 ÷ H₀ = d ÷ v, with d in metres (1 pc = 3.1 × 10¹⁶ m)."
+        ],
+        "answer_points": [
+          "v = (489.8 − 486.1) × 3 × 10⁸ ÷ 486.1 = 2.28 × 10⁶ m s⁻¹",
+          "Age = **1 ÷ H₀ = d ÷ v** = (16.5 × 10⁶ × 3.1 × 10¹⁶) ÷ (2.28 × 10⁶)",
+          "Age = **2.2 × 10¹⁷ s**"
+        ],
+        "tip": "Convert the distance to metres before dividing by v in m s⁻¹, so the age comes out in seconds."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: the cosmological principle and the history of the Universe",
+          "heading": "The cosmological principle and the history of the Universe",
+          "stop": { "emoji": "🌌", "word": "From then to now" },
           "blocks": [
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Cosmological principle",
-                  "meaning": "On a large enough scale the Universe is homogeneous (the same everywhere) and isotropic (the same in every direction), and the laws of physics are universal."
-                }
+                { "term": "Cosmological principle", "meaning": "On a large scale the Universe is homogeneous and isotropic, and the laws of physics are universal." },
+                { "term": "Homogeneous", "meaning": "Matter is spread evenly: the same density everywhere." },
+                { "term": "Isotropic", "meaning": "It looks the same in every direction." }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The Big Bang gave rise to the expansion of space-time: space itself stretches, carrying the galaxies apart.",
-                "The cosmic microwave background has a temperature of 2.7 K.",
-                "Scientists accepted the Big Bang theory once the microwave background was found, as the theory predicted it and the rival ideas did not."
+                { "emoji": "🕸️", "lead": "Space-time expands:", "text": "the Big Bang was not an explosion into space. It began the expansion of **space-time** itself, which carries the galaxies apart." }
               ]
             },
+            { "type": "subheading", "text": "How the Universe evolved" },
             {
-              "type": "subheading",
-              "text": "Evolution of the Universe"
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the stages of the Universe's evolution in order, from the Big Bang to today.",
+                "prompt": "Put these stages in order, from the Big Bang to today.",
+                "steps": [
+                  "Extremely hot, dense state; rapid expansion (inflation)",
+                  "High-energy photons make quarks and leptons",
+                  "Quarks join to form protons and neutrons",
+                  "Protons and neutrons fuse into hydrogen and helium nuclei",
+                  "Neutral atoms form and radiation travels freely",
+                  "Gravity gathers gas into stars and galaxies"
+                ]
+              }
             },
+            { "type": "subheading", "text": "What the Universe is made of" },
             {
-              "type": "steps",
+              "type": "rows",
               "items": [
-                {
-                  "lead": "Start",
-                  "text": "The Universe is extremely hot and dense, and begins to expand."
-                },
-                {
-                  "lead": "Cool",
-                  "text": "As it expands it cools, and particles form, then nuclei of hydrogen and helium."
-                },
-                {
-                  "lead": "Atoms",
-                  "text": "It becomes cool enough for atoms to form, and radiation can travel freely. This is the microwave background we see today."
-                },
-                {
-                  "lead": "Structure",
-                  "text": "Gravity gathers the gas into stars and galaxies."
-                },
-                {
-                  "lead": "Now",
-                  "text": "Stars make heavier elements, and the Universe continues to expand."
-                }
+                { "emoji": "🌀", "lead": "Dark energy, about 68%:", "text": "an unknown energy that makes the expansion **speed up**." },
+                { "emoji": "🕳️", "lead": "Dark matter, about 27%:", "text": "unseen mass that shows itself only through gravity." },
+                { "emoji": "⭐", "lead": "Ordinary matter, about 5%:", "text": "everything made of atoms, including every star and planet." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "What the Universe is made of"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Dark energy makes up most of the Universe, about 68%.",
-                "Dark matter makes up about 27%.",
-                "Ordinary matter, which includes everything we can see, is only about 5%."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "The Universe is homogeneous and isotropic, and physics is the same everywhere.",
-                "The microwave background at 2.7 K is evidence for the Big Bang.",
-                "Only a small percentage of the Universe is ordinary matter."
-              ]
+              "type": "quick-check",
+              "q": "Which part of the Universe makes its expansion speed up?",
+              "options": ["Dark energy", "Dark matter", "Ordinary matter"],
+              "answer": 0,
+              "right": "Right. Dark energy drives the accelerating expansion.",
+              "wrong": "Not quite. Matter of any kind pulls things together by gravity."
             }
           ]
         }
@@ -447,8 +649,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "d1f4bc22-e542-4d71-b3ea-c08e0f979795",
       "1e5bf922-dab4-45b3-a84a-303f107ceec5",
@@ -472,8 +674,13 @@
       "b9657e5c-1da0-4ebb-b395-fba1ceddec05",
       "12358599-c024-43e1-9ce4-bfc69d3f4a92"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "f4ea252b-bb27-4a29-88b9-2fe3000186f3",
+      "8332017f-73f4-4569-a22c-c6665a713575",
+      "7f223e9b-d8a4-4036-b0de-fc3c5c243b21",
+      "6a50e229-c0f8-46f2-880b-1f1b43775af1"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

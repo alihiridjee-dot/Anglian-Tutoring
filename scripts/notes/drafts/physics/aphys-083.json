@@ -3,43 +3,107 @@
   "concept_id": "aphys-083",
   "subject": "physics",
   "title": "The eye and defects of vision",
-  "key_idea": "The cornea and lens refract light to form a real, inverted image on the retina. Rods and cones detect it, and cone spacing sets how fine a detail can be resolved. Short sight, long sight and astigmatism are corrected with lenses of the right power.",
+  "key_idea": "The cornea and lens focus a real, inverted image on the retina, where rods and cones detect it. Cone spacing sets the finest detail you can resolve. Short sight needs a diverging lens and long sight a converging one, with power P = 1 ÷ f in dioptres.",
   "sections": [
     {
-      "heading": "The eye as a lens system",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The eye is a refracting system that focuses light from an object onto the retina. The cornea and the lens together act as one converging lens."
+          "text": "Your eye is an optical instrument. It bends light to form an image, then turns that image into nerve signals. When the bending is slightly wrong, a lens in front of the eye puts it right."
         },
         {
-          "type": "list",
-          "items": [
-            "The **cornea** does most of the bending of light, because light slows down a lot as it passes from air into it.",
-            "The **lens** adjusts the focus so that objects at different distances form a sharp image.",
-            "The image on the retina is **real** and **inverted**. The brain turns it the right way up.",
-            "The distance from lens to retina is fixed at about 17 mm, so the eye must change its focal length to see near and far objects."
+          "type": "analogy",
+          "text": "A camera has a lens that focuses light onto a sensor, an aperture that lets in more or less light, and a way to refocus for near and far things. The eye has all three.",
+          "map": [
+            { "emoji": "🔍", "lead": "The camera lens", "text": "is the **cornea and lens** together, which refract the light." },
+            { "emoji": "⚫", "lead": "The aperture", "text": "is the **pupil**, set by the iris." },
+            { "emoji": "📷", "lead": "The sensor", "text": "is the **retina**, covered in rods and cones." }
           ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Principal focus",
-              "meaning": "The point where rays parallel to the principal axis meet after a converging lens."
-            },
-            {
-              "term": "Focal length, f",
-              "meaning": "The distance from the centre of the lens to the principal focus."
-            },
-            {
-              "term": "Power, P",
-              "meaning": "How strongly a lens bends light, measured in dioptres (D)."
-            },
-            {
-              "term": "Accommodation",
-              "meaning": "The eye changing the shape of its lens to focus on objects at different distances."
-            }
+            { "term": "Retina", "meaning": "The light-sensitive layer at the back of the eye, made of rods and cones." },
+            { "term": "Accommodation", "meaning": "The eye changing the shape of its lens to focus on near or far objects." },
+            { "term": "Power of a lens", "meaning": "1 ÷ focal length, measured in dioptres (D) when f is in metres." },
+            { "term": "Spatial resolution", "meaning": "The ability to see two close points as separate." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which part of the eye plays the role of a camera's sensor?",
+          "options": ["The retina", "The pupil", "The cornea"],
+          "answer": 0,
+          "right": "Right. The retina's rods and cones detect the image.",
+          "wrong": "Not quite. Which part turns light into signals?"
+        }
+      ]
+    },
+    {
+      "heading": "How the eye forms an image",
+      "stop": { "emoji": "👁️", "word": "Bending light inwards" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tap each part to learn its job. Then follow how the eye refocuses."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Tap each part of the eye to see its job: cornea, iris, pupil, lens, ciliary muscles, suspensory ligaments, retina, fovea, blind spot and optic nerve.",
+            "prompt": "Tap a part of the eye to see its job.",
+            "parts": [
+              { "name": "Cornea", "detail": "The clear curved front. Light slows most here, coming from air, so it does most of the refraction." },
+              { "name": "Iris", "detail": "The coloured ring of muscle. It changes the size of the pupil." },
+              { "name": "Pupil", "detail": "The hole in the iris. Wide in dim light to let more in, narrow in bright light." },
+              { "name": "Lens", "detail": "Flexible and converging. It fine-tunes the focus by changing shape." },
+              { "name": "Ciliary muscles", "detail": "A ring of muscle round the lens. Contracting lets the lens get fatter." },
+              { "name": "Suspensory ligaments", "detail": "Fibres joining the lens to the ciliary muscles. When taut they pull the lens thin." },
+              { "name": "Retina", "detail": "The layer of rods and cones where the image forms." },
+              { "name": "Fovea", "detail": "A small central patch of tightly packed cones, each with its own nerve fibre. Sharpest vision." },
+              { "name": "Blind spot", "detail": "Where the optic nerve leaves. It has no rods or cones." },
+              { "name": "Optic nerve", "detail": "Carries the signals from the retina to the brain." }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🙃", "lead": "The image is real, inverted and smaller.", "text": "The brain makes sense of it the right way up." },
+            { "emoji": "📏", "lead": "Fixed distance:", "text": "the lens-to-retina distance can't change, so the eye changes its **focal length** instead." },
+            { "emoji": "💪", "lead": "Near object:", "text": "ciliary muscles contract, ligaments slacken, the lens gets **fatter**, its power rises." },
+            { "emoji": "😌", "lead": "Distant object:", "text": "ciliary muscles relax, ligaments pull taut, the lens gets **thinner**, its power falls." },
+            { "emoji": "↔️", "lead": "Normal range:", "text": "near point about **25 cm**, far point at infinity." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You look up from a book to a distant hill. What happens to your eye's lens?",
+          "options": ["It gets thinner, so its power falls", "It gets fatter, so its power rises", "It moves closer to the retina"],
+          "answer": 0,
+          "right": "Right. The ciliary muscles relax and the taut ligaments pull the lens thin.",
+          "wrong": "Not quite. A distant object needs less bending than a near one."
+        }
+      ]
+    },
+    {
+      "heading": "Lenses and power",
+      "stop": { "emoji": "🔍", "word": "One over f" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To correct an eye you need the lens equations. This stop sets them out and shows how to draw the rays."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔆", "lead": "Converging lens:", "text": "thicker in the middle. Parallel rays meet at the **principal focus**. f and P are positive." },
+            { "emoji": "🔅", "lead": "Diverging lens:", "text": "thinner in the middle. Parallel rays spread out as if from a principal focus in front. f and P are negative." },
+            { "emoji": "📏", "lead": "Focal length, f:", "text": "the distance from the centre of the lens to the principal focus." }
           ]
         },
         {
@@ -47,14 +111,8 @@
           "label": "Power of a lens",
           "formula": "P = 1 ÷ f",
           "arrows": [
-            {
-              "point": "P",
-              "label": "Power (D, dioptres)"
-            },
-            {
-              "point": "f",
-              "label": "Focal length (m)"
-            }
+            { "point": "P", "label": "Power (D, dioptres)" },
+            { "point": "f", "label": "Focal length (m)" }
           ]
         },
         {
@@ -62,284 +120,357 @@
           "label": "Lens equation",
           "formula": "1 ÷ u + 1 ÷ v = 1 ÷ f",
           "arrows": [
-            {
-              "point": "u",
-              "label": "Distance from object to lens (m)"
-            },
-            {
-              "point": "v",
-              "label": "Distance from lens to image (m)"
-            }
-          ]
+            { "point": "u", "label": "Object distance from lens (m)" },
+            { "point": "v", "label": "Image distance from lens (m)" }
+          ],
+          "where": ["Real is positive: a virtual image has a negative v"]
         },
         {
           "type": "equation",
-          "label": "Linear magnification",
+          "label": "Magnification",
           "formula": "m = v ÷ u",
-          "arrows": [
-            {
-              "point": "m",
-              "label": "Magnification (no unit)"
-            }
-          ]
+          "arrows": [{ "point": "m", "label": "Magnification (no unit)" }],
+          "where": ["Give m as a size, without a sign"]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A converging lens has a positive focal length and positive power.",
-            "A diverging lens has a negative focal length and negative power.",
-            "Use real-is-positive: a real object or image has a positive distance, and a virtual image has a negative distance.",
-            "Powers of lenses placed close together add."
+            "A **+5.0 D** lens; an object **0.50 m** away.",
+            "1 ÷ v = 5.0 − 1 ÷ 0.50 = 3.0 m⁻¹, so v = 0.333 m",
+            "m = 0.333 ÷ 0.50 = **0.67**"
           ]
         },
-        {
-          "type": "list",
-          "items": [
-            "To see a **distant** object, the ciliary muscles relax and the lens is thin, so f is long.",
-            "To see a **near** object, the ciliary muscles contract and the lens is fat, so f is short.",
-            "The normal eye can focus from about 25 cm (the near point) to infinity (the far point).",
-            "The whole eye has a power of about 60 D."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The cornea and lens focus a real, inverted image on the retina.",
-            "Power in dioptres is 1 ÷ f, with f in metres.",
-            "The lens changes shape to focus on near and far objects."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Sensitivity and resolution",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The retina is the eye's photodetector. Its light-sensitive cells are rods and cones, and they decide how sensitive the eye is and how much detail it can resolve."
-        },
-        {
-          "type": "table",
-          "columns": ["Feature", "Rods", "Cones"],
-          "rows": [
-            ["Works best in", "Dim light", "Bright light"],
-            ["Colour", "No colour vision", "Three types give colour vision"],
-            ["Where", "Mostly away from the centre of the retina", "Packed densely at the fovea"],
-            [
-              "Connection to nerve fibres",
-              "Many rods share one nerve fibre",
-              "Each cone at the fovea has its own nerve fibre"
-            ],
-            ["Sensitivity", "Very sensitive", "Less sensitive"],
-            ["Resolution", "Poor", "Good"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The eye responds to wavelengths from about 400 nm (violet) to 700 nm (red).",
-            "Its sensitivity is not the same at every wavelength. The **spectral response** peaks near 555 nm in bright light, in the green-yellow.",
-            "The rods peak at a slightly shorter wavelength, near 500 nm.",
-            "The three types of cone respond most to red, green and blue light. The brain compares their signals to give colour."
-          ]
-        },
+        { "type": "subheading", "text": "Drawing a ray diagram" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Two points",
-              "text": "Two points of light make two small images on the retina."
-            },
-            {
-              "lead": "Different cones",
-              "text": "They can only be seen as separate if they fall on different cones."
-            },
-            {
-              "lead": "A gap between",
-              "text": "There must also be a cone between them that is not stimulated, or they blur into one."
-            },
-            {
-              "lead": "Closest pair",
-              "text": "The smallest angle that can be resolved is about 1 minute of arc, roughly 3 × 10⁻⁴ rad."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The fovea has the best resolution, because its cones are very small and close together and each has its own nerve fibre.",
-            "Away from the fovea, rods share nerve fibres, so the brain cannot tell which rod was stimulated and resolution is poor.",
-            "That is why you look straight at the thing you want to see in detail."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Rods are sensitive but give poor resolution and no colour.",
-            "Cones give colour and good resolution in bright light.",
-            "Two points are resolved only if their images fall on different cones with an unstimulated cone between."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Defects of vision and correcting them",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A defect of vision means the eye cannot form a sharp image on the retina. A lens placed in front of the eye changes the way light arrives so that the eye can focus it."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Myopia",
-              "meaning": "Short sight. Distant objects are blurred because the image forms in front of the retina."
-            },
-            {
-              "term": "Hypermetropia",
-              "meaning": "Long sight. Near objects are blurred because the image would form behind the retina."
-            },
-            {
-              "term": "Astigmatism",
-              "meaning": "Blurring in one direction, because the cornea or lens is not equally curved in all directions."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Short sight (myopia)"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The eyeball is too long, or the lens is too powerful, so the far point is closer than infinity.",
-            "A **diverging** lens spreads the rays slightly before they enter the eye.",
-            "The lens must make a distant object look as if it is at the far point of the eye.",
-            "So the image from the lens is virtual and at the far point. Its focal length is minus the far point distance."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Long sight (hypermetropia)"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The eyeball is too short, or the lens is too weak, so the near point is further than 25 cm.",
-            "A **converging** lens makes the rays converge slightly before they enter the eye.",
-            "The lens must make an object placed at 25 cm look as if it is at the near point of the eye.",
-            "So the image from the lens is virtual and at the near point."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Choose u and v",
-              "text": "For long sight, the object is at u = 0.25 m. The virtual image is at the near point, so v = −d."
-            },
-            {
-              "lead": "Use the lens equation",
-              "text": "1 ÷ f = 1 ÷ 0.25 + 1 ÷ (−d) = 4 − 1 ÷ d."
-            },
-            {
-              "lead": "Find the power",
-              "text": "P = 1 ÷ f, which is positive, so the lens is converging."
-            },
-            {
-              "lead": "For short sight",
-              "text": "Use u = ∞ and v = −(far point). Then P = −1 ÷ far point, which is negative, so the lens is diverging."
-            }
+            { "lead": "Through the centre", "text": "A ray through the centre of the lens goes straight on." },
+            { "lead": "Parallel ray", "text": "A ray parallel to the axis leaves through the principal focus (converging), or as if from it (diverging)." },
+            { "lead": "Where they meet", "text": "The image is where the rays cross. If they only seem to cross behind the lens, the image is virtual." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Work out the power of the converging lens that corrects a long-sighted eye with a given near point.",
-            "question": "A long-sighted eye has a near point of {d} m. Find the power of the lens that lets it see an object 0.25 m away clearly.",
+            "alt": "Calculate the image distance for an object in front of a converging lens of given power.",
+            "question": "An object is {u} cm from a converging lens of power +{P} D. Calculate the image distance in cm.",
             "variables": [
-              {
-                "id": "d",
-                "min": 0.5,
-                "max": 2.0,
-                "step": 0.1
-              }
+              { "id": "u", "min": 35, "max": 65, "step": 10 },
+              { "id": "P", "min": 4.5, "max": 6, "step": 0.5 }
             ],
-            "answer": {
-              "formula": "4 - 1 / d",
-              "unit": "D",
-              "decimals": 1,
-              "tolerance_percent": 3
-            },
-            "working": [
-              "The object is at u = 0.25 m and the virtual image is at v = −{d} m.",
-              "1 ÷ f = 1 ÷ 0.25 − 1 ÷ {d}",
-              "P = 1 ÷ f = {answer} D"
+            "answer": { "formula": "100 / (P - 100 / u)", "unit": "cm", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["1 ÷ v = P − 1 ÷ u, with u in metres", "1 ÷ v = {P} − 1 ÷ ({u} ÷ 100)", "v = {answer}"]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using f in cm in P = 1 ÷ f", "right": "f must be in metres for dioptres" },
+            { "wrong": "Giving a magnification of −0.67", "right": "Quote m without a sign: 0.67" },
+            { "wrong": "Positive f for a diverging lens", "right": "Diverging lenses have negative f and P" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A lens has a focal length of −0.40 m. What is its power?",
+          "options": ["−2.5 D", "+2.5 D", "−0.40 D"],
+          "answer": 0,
+          "right": "Right. P = 1 ÷ (−0.40) = −2.5 D, a diverging lens.",
+          "wrong": "Not quite. Power is 1 ÷ f, and the sign stays with it."
+        }
+      ]
+    },
+    {
+      "heading": "Rods, cones and colour",
+      "stop": { "emoji": "🌈", "word": "Detecting the light" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The retina is a **photodetector**. Its two kinds of cell trade sensitivity for detail."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Rods and cones compared: rods work in dim light, give no colour, are spread outside the fovea and share nerve fibres; cones work in bright light, give colour, are packed at the fovea and each has its own fibre there.",
+            "items": ["Rods", "Cones"],
+            "rows": [
+              { "feature": "Light level", "values": ["Dim light", "Bright light"] },
+              { "feature": "Colour", "values": ["None: black and white", "Three types give colour"] },
+              { "feature": "Where", "values": ["Away from the fovea", "Packed at the fovea"] },
+              { "feature": "Nerve fibres", "values": ["Many rods share one", "One each at the fovea"] },
+              { "feature": "Resolution", "values": ["Poor", "Good"] }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Astigmatism"
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Spectral response of the eye. Each curve is scaled to its own peak. Cones, in bright light, respond from about 400 to 700 nm and peak near 555 nm in the yellow-green. Rods, in dim light, peak near 505 nm and fall off sharply towards red.",
+            "x": { "label": "Wavelength", "min": 400, "max": 700, "ticks": [400, 450, 500, 550, 600, 650, 700], "unit": "nm" },
+            "y": { "label": "Relative sensitivity" },
+            "series": [
+              { "name": "Cones (bright light)", "points": [[400, 0], [450, 0.04], [500, 0.32], [530, 0.86], [555, 1], [580, 0.87], [600, 0.63], [650, 0.11], [700, 0] ] },
+              { "name": "Rods (dim light)", "points": [[400, 0.01], [450, 0.46], [480, 0.79], [505, 1], [530, 0.81], [550, 0.48], [600, 0.03], [650, 0], [700, 0]] }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The cornea is shaped more like a rugby ball than a football, so it has a different focal length in different directions.",
-            "Lines in one direction are in focus while lines at right angles are blurred.",
-            "It is corrected with a **cylindrical** lens, which is curved in one direction only.",
-            "A prescription gives the sphere power (D), the cylinder power (D) and the axis (an angle from 0° to 180°) of the cylinder."
+            { "emoji": "🎨", "lead": "Three cone types", "text": "respond most to red, green and blue light. The brain compares their signals to see colour." },
+            { "emoji": "🌙", "lead": "Rods are very sensitive", "text": "because many share one nerve fibre, so their small signals add up." },
+            { "emoji": "⏱️", "lead": "Dark adaptation:", "text": "after bright light, rods take many minutes to rebuild their light-sensitive pigment and work again." }
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "At what wavelength is the eye most sensitive in bright light?",
+          "options": ["About 555 nm, yellow-green", "About 400 nm, violet", "About 700 nm, red"],
+          "answer": 0,
+          "right": "Right. Cones peak near 555 nm.",
+          "wrong": "Not quite. Look where the cone curve peaks."
+        }
+      ]
+    },
+    {
+      "heading": "Spatial resolution",
+      "stop": { "emoji": "🔬", "word": "Two points or one" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "For example, −1.50 / −0.75 × 90 means a sphere power of −1.50 D, a cylinder power of −0.75 D and an axis of 90°."
+          "text": "Two close points make two tiny images on the retina. Whether you see them as two depends on the cells they land on."
         },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Short sight is corrected with a diverging lens, long sight with a converging lens.",
-            "Find the power with 1 ÷ u + 1 ÷ v = 1 ÷ f, putting the virtual image at the far or near point.",
-            "Astigmatism needs a cylindrical lens, written as sphere / cylinder × axis."
+            { "lead": "Different cones", "text": "Each image must fall on a different cone." },
+            { "lead": "A gap", "text": "There must be at least one **unstimulated cone** between them.", "why": "Otherwise the brain gets one continuous patch, not two points." },
+            { "lead": "So", "text": "The images must be more than **two cone diameters** apart." }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎯", "lead": "Best at the fovea:", "text": "its cones are small, tightly packed, and each has its own nerve fibre." },
+            { "emoji": "🌫️", "lead": "Poor with rods:", "text": "many rods share one fibre, so the brain can't tell which rod was lit. Resolution falls in dim light." }
+          ]
+        },
+        { "type": "subheading", "text": "Finding the image separation" },
+        {
+          "type": "paragraph",
+          "text": "Rays through the centre of the lens go straight on, so similar triangles link the object and the image: image separation ÷ lens-to-retina distance = object separation ÷ object distance."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Two dots **1.0 mm** apart are **4.0 m** away. Lens to retina is **20 mm**; cones are **2.0 μm** wide.",
+            "Image separation = 1.0 × 10⁻³ × 20 × 10⁻³ ÷ 4.0 = 5.0 × 10⁻⁶ m",
+            "Two cone widths = 2 × 2.0 = 4.0 μm",
+            "5.0 μm is more than 4.0 μm, so the dots are **resolved**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the furthest distance at which two marks can still be resolved.",
+            "question": "Two marks are {x} mm apart. The lens-to-retina distance is 20 mm and foveal cones are 2.0 μm wide. Find the furthest distance, in m, at which the marks can still be resolved.",
+            "variables": [{ "id": "x", "min": 0.5, "max": 3, "step": 0.5 }],
+            "answer": { "formula": "x * 0.001 * 0.02 / 0.000004", "unit": "m", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["Smallest image separation = 2 × 2.0 μm = 4.0 × 10⁻⁶ m", "D = {x} × 10⁻³ × 0.020 ÷ (4.0 × 10⁻⁶)", "D = {answer}"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do you see fine detail best when you look straight at it?",
+          "options": ["Its image lands on the fovea, where small cones each have their own nerve fibre", "Its image lands on the blind spot", "Its image lands where the rods are most packed"],
+          "answer": 0,
+          "right": "Right. Small, packed cones with a fibre each give the finest resolution.",
+          "wrong": "Not quite. Where on the retina are the cones packed most tightly?"
+        }
+      ]
+    },
+    {
+      "heading": "Correcting defects of vision",
+      "stop": { "emoji": "👓", "word": "Lenses that fix" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pick an eye to see where its problem lies and which lens fixes it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "A predictor. Pick a normal eye, a short-sighted eye or a long-sighted eye to see where the image of the problem object forms, what is blurred and which lens corrects it.",
+            "prompt": "Pick an eye.",
+            "result_labels": ["Cause", "Blurred", "Image forms", "Correcting lens"],
+            "options": [
+              { "label": "Normal eye", "results": ["Right power for its length", "Nothing from 25 cm to infinity", "On the retina", "None needed"] },
+              { "label": "Myopia (short sight)", "results": ["Eyeball too long or lens too strong", "Distant objects", "In front of the retina", "Diverging, negative power"], "explanation": "The far point is closer than infinity." },
+              { "label": "Hypermetropia (long sight)", "results": ["Eyeball too short or lens too weak", "Near objects", "Behind the retina", "Converging, positive power"], "explanation": "The near point is further than 25 cm." }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A short-sighted eye focusing a distant object",
+            "alt": "A side view of an eye, the retina labelled. Two parallel rays of light come from the left and are refracted by the eye's lens.",
+            "brief": {
+              "kind": "eye-optics",
+              "condition": "short sight",
+              "corrected": false,
+              "letters": {}
+            }
+          }
+        },
+        { "type": "subheading", "text": "Working out the lens" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Short sight", "text": "The lens takes an object at infinity and makes a virtual image at the eye's far point: u = ∞, v = −far point.", "why": "The eye can then focus on that image." },
+            { "lead": "Long sight", "text": "The lens takes an object at 25 cm and makes a virtual image at the eye's near point: u = 0.25 m, v = −near point." },
+            { "lead": "Power", "text": "P = 1 ÷ u + 1 ÷ v, with distances in metres." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Short sight, far point **0.60 m**: P = 0 + 1 ÷ (−0.60) = **−1.67 D**, diverging",
+            "Long sight, near point **0.40 m**: P = 1 ÷ 0.25 − 1 ÷ 0.40 = 4.0 − 2.5 = **+1.5 D**, converging"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A short-sighted eye corrected by a diverging lens",
+            "alt": "A side view of an eye, the retina labelled. Two parallel rays of light come from the left, pass through a spectacle lens in front of the eye, and are refracted by the eye's lens.",
+            "brief": {
+              "kind": "eye-optics",
+              "condition": "short sight",
+              "corrected": true,
+              "letters": {}
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the power of the converging lens that corrects a long-sighted eye with a given near point.",
+            "question": "A long-sighted eye has a near point of {d} m. Find the power of the lens that lets it see an object 0.25 m away clearly.",
+            "variables": [{ "id": "d", "min": 0.6, "max": 2, "step": 0.1 }],
+            "answer": { "formula": "4 - 1 / d", "unit": "D", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["u = 0.25 m and the virtual image is at v = −{d} m", "P = 1 ÷ 0.25 − 1 ÷ {d}", "P = {answer}"]
+          }
+        },
+        { "type": "subheading", "text": "Astigmatism" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏉", "lead": "Cause:", "text": "the cornea is curved more in one direction than another, like a rugby ball, so it has a different power in different planes." },
+            { "emoji": "📐", "lead": "Effect:", "text": "lines in one direction look sharp while lines at right angles are blurred." },
+            { "emoji": "🥫", "lead": "Fix:", "text": "a **cylindrical lens**, curved in one plane only, adds power in just that plane." }
+          ]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Prescription format", "meaning": "sphere / cylinder × axis, for example −2.50 / −1.00 × 160." },
+            { "term": "Sphere", "meaning": "The ordinary lens power in dioptres that corrects short or long sight." },
+            { "term": "Cylinder", "meaning": "The extra power in dioptres in one plane only, for the astigmatism." },
+            { "term": "Axis", "meaning": "The angle of the cylinder's axis, 0° to 180°, measured anticlockwise from the horizontal." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Putting the virtual image at a positive v", "right": "Virtual images have negative v" },
+            { "wrong": "Converging lens for short sight", "right": "Short sight needs a diverging lens" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A person's far point is 1.25 m. What lens corrects their sight?",
+          "options": ["−0.80 D, diverging", "+0.80 D, converging", "−1.25 D, diverging"],
+          "answer": 0,
+          "right": "Right. P = 1 ÷ (−1.25) = −0.80 D.",
+          "wrong": "Not quite. Put the virtual image at the far point: v = −1.25 m, u = ∞."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State two reasons why the fovea has better resolution than the rest of the retina.",
-      "a": "It contains only cones, which are small and packed closely together. Each cone has its own nerve fibre, so the brain can tell which cone was stimulated.",
-      "marks": 2
+      "q": "Name the part of the eye that does most of the refraction, and explain why it bends light the most.",
+      "a": "The cornea. Light passes from air into the cornea, where the change in speed (refractive index) is largest, so the light is refracted most there.",
+      "marks": 2,
+      "points": ["Cornea", "Largest change in speed / refractive index, from air to cornea"]
     },
     {
-      "q": "A short-sighted person has a far point of 2.0 m. Calculate the power of the lens that corrects their sight, and state its type.",
-      "a": "The lens must form a virtual image at 2.0 m of a distant object, so f = −2.0 m. P = 1 ÷ f = −0.50 D. It is a diverging lens.",
-      "marks": 3
+      "q": "A short-sighted person's distance vision is corrected by a lens of power −2.0 D. Calculate the far point of their unaided eye.",
+      "a": "For a distant object u = ∞, so 1 ÷ v = P = −2.0 D and v = −0.50 m. The lens puts the virtual image at the far point, so the far point is 0.50 m away.",
+      "marks": 2,
+      "points": ["u = ∞, so 1 ÷ v = P = −2.0", "Far point = 0.50 m"]
     },
     {
-      "q": "Explain, using a ray diagram idea, how a converging lens corrects hypermetropia.",
-      "a": "The eye cannot focus light from near objects because its lens is too weak or the eyeball too short. A converging lens makes the rays from a near object converge a little before entering the eye, so the eye can focus them on the retina. Rays appear to come from the near point.",
-      "marks": 3
+      "q": "Foveal cones are 2.5 μm wide and the lens-to-retina distance is 18 mm. Calculate the smallest separation of two marks on a sign 50 m away that the eye can resolve.",
+      "a": "The images must be at least two cone widths apart: 2 × 2.5 = 5.0 μm. By similar triangles, s ÷ 50 = 5.0 × 10⁻⁶ ÷ 0.018, so s = 5.0 × 10⁻⁶ × 50 ÷ 0.018 = 0.014 m.",
+      "marks": 3,
+      "points": ["Smallest image separation = 2 cone widths = 5.0 × 10⁻⁶ m", "Similar triangles: s ÷ 50 = 5.0 × 10⁻⁶ ÷ 0.018", "s = 0.014 m (14 mm)"]
+    },
+    {
+      "q": "At dusk, a red flower looks almost black while green leaves beside it can still be seen. Explain why.",
+      "a": "In dim light only the rods work. Rods are most sensitive near 505 nm and respond hardly at all to red light, so the red flower barely stimulates them. Green light is close to the rods' peak, so the leaves are still seen.",
+      "marks": 2,
+      "points": ["Only rods work in dim light", "Rods respond strongly near green (about 505 nm) but hardly at all to red"]
+    },
+    {
+      "q": "Explain how the eye focuses on a near object.",
+      "a": "The ciliary muscles contract, so the suspensory ligaments slacken. The lens becomes fatter, so its power increases and its focal length decreases, bringing the image onto the retina.",
+      "marks": 3,
+      "points": ["Ciliary muscles contract", "Suspensory ligaments slacken, lens fatter", "Greater power / shorter focal length"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.10.1.1", "AQA 3.10.1.2"]
+      "spec_codes": ["AQA 3.10.1.1", "AQA 3.10.1.2"],
+      "worked_example": {
+        "exemplar_id": "5a82f940-1b65-42db-b5ec-33b509e463d4",
+        "source": "AQA jun 2018, Paper 3 (BB), Q02.1",
+        "question": "The fovea in a typical human eye consists of cones which have an average diameter of 1.5 × 10⁻⁶ m.\n\nAn eye looks directly at two point sources of light which are 12 mm apart at a distance of 61 m from the centre of the eye lens. The fovea is at the centre of the retina a distance of 21 mm behind the centre of the eye lens.\n\n**Deduce whether the eye would be able to resolve the two images formed at the fovea.**",
+        "marks": 4,
+        "think": [
+          "Use similar triangles through the centre of the lens to find the image separation.",
+          "Compare it with the cone diameter.",
+          "Resolution needs at least one unstimulated cone between the images."
+        ],
+        "answer_points": [
+          "Similar triangles: **d ÷ 21 × 10⁻³ = 12 × 10⁻³ ÷ 61**",
+          "d = **4.1 × 10⁻⁶ m**",
+          "4.13 ÷ 1.5 = 2.75 cone diameters",
+          "More than two cone diameters apart, so at least **one unstimulated cone** lies between them: the images **are resolved**"
+        ],
+        "tip": "The last two marks carry forward from your own image separation, so finish the comparison even if you doubt your first answer."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "94acba6f-9fdb-4e2c-b8eb-fbf7eb677cbb",
       "c78d578a-02a2-48cc-9055-463ecb028d6a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["5a82f940-1b65-42db-b5ec-33b509e463d4"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08"
   }
 }

@@ -3,32 +3,94 @@
   "concept_id": "aphys-070",
   "subject": "physics",
   "title": "Capacitance",
-  "key_idea": "Capacitance is the charge stored per volt, C = Q/V, measured in farads. For parallel plates it depends on the area, the separation and the material between the plates. Capacitors add in parallel and combine as reciprocals in series.",
+  "key_idea": "Capacitance is the charge stored per volt, C = Q ÷ V, in farads. Parallel plates give C = ε₀εᵣA ÷ d, and an isolated sphere C = 4πε₀R. In parallel, capacitances add; in series, their reciprocals add.",
   "sections": [
     {
-      "heading": "What capacitance means",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A capacitor stores charge on two conducting plates separated by an insulator. Capacitance measures how much charge it stores for each volt across it."
+          "text": "A capacitor is two conducting plates with an insulator between them. Connect it to a supply and charge builds up on the plates. Capacitors store charge, and energy, in camera flashes, timers and power supplies."
+        },
+        {
+          "type": "analogy",
+          "text": "Pour water into a tank. The deeper the water, the more there is. A wide tank holds far more water for each centimetre of depth than a narrow one.",
+          "map": [
+            {
+              "emoji": "💧",
+              "lead": "The water",
+              "text": "is the **charge** stored."
+            },
+            {
+              "emoji": "📏",
+              "lead": "The depth",
+              "text": "is the **potential difference** across the capacitor."
+            },
+            {
+              "emoji": "🛢️",
+              "lead": "The tank's width",
+              "text": "is the **capacitance**: how much charge it holds for each volt."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Capacitance",
-              "meaning": "The charge stored on one plate per unit potential difference across the capacitor."
+              "term": "Capacitor",
+              "meaning": "Two conductors, the plates, separated by an insulator. It stores charge: +Q on one plate, −Q on the other."
             },
             {
-              "term": "Farad (F)",
-              "meaning": "The unit of capacitance. One farad stores one coulomb of charge per volt, 1 F = 1 C V⁻¹."
+              "term": "Dielectric",
+              "meaning": "The insulator between the plates."
+            },
+            {
+              "term": "Capacitance, C",
+              "meaning": "The charge stored on one plate per unit potential difference between the plates."
+            },
+            {
+              "term": "Farad, F",
+              "meaning": "The unit of capacitance: 1 F = 1 C V⁻¹. Real capacitors are in μF, nF and pF."
             }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "A charged capacitor has +Q on one plate. What is on the other plate?",
+          "options": [
+            "+Q",
+            "−Q",
+            "Nothing"
+          ],
+          "answer": 1,
+          "right": "Right. The plates carry equal and opposite charges, so Q means the charge on one plate.",
+          "wrong": "Not quite. Charge leaves one plate as the other gains it."
+        }
+      ]
+    },
+    {
+      "heading": "Charge per volt",
+      "stop": {
+        "emoji": "🔋",
+        "word": "Charge per volt"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop defines capacitance and uses it to find charge or p.d."
+        },
+        {
           "type": "equation",
           "label": "Capacitance",
-          "formula": "C = Q / V",
+          "formula": "C = Q ÷ V",
           "arrows": [
             {
               "point": "C",
@@ -36,97 +98,245 @@
             },
             {
               "point": "Q",
-              "label": "Magnitude of charge on one plate (C)"
+              "label": "Charge on one plate (C)"
             },
             {
               "point": "V",
-              "label": "P.d. across the capacitor (V)"
+              "label": "P.d. between the plates (V)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "One plate carries +Q and the other −Q, so the capacitor as a whole has no net charge.",
-            "For a given capacitor, C is fixed, so the charge stored is directly proportional to the p.d.",
-            "A graph of Q against V is a straight line through the origin. Its gradient is the capacitance.",
-            "The farad is very large. Real capacitors are measured in μF, nF and pF."
+            {
+              "emoji": "📈",
+              "lead": "Q ∝ V for a given capacitor.",
+              "text": "Double the p.d. and the charge doubles. C stays the same."
+            },
+            {
+              "emoji": "🔤",
+              "lead": "Say what a value means:",
+              "text": "a 47 μF capacitor stores **47 μC for every volt** across it."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Charge arrives as a current.",
+              "text": "A steady current I for a time t delivers Q = It."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Charge against p.d.",
+            "alt": "Charge Q against p.d. V for two capacitors. Both lines are straight and go through the origin. The 100 μF line rises to 1200 μC at 12 V; the 50 μF line rises to 600 μC at 12 V. The gradient of each line is its capacitance.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "p.d. V in V",
+                "min": 0,
+                "max": 12,
+                "step": 2
+              },
+              "y": {
+                "title": "charge Q in μC",
+                "min": 0,
+                "max": 1200,
+                "step": 200
+              },
+              "series": [
+                {
+                  "name": "100 μF",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      12,
+                      1200
+                    ]
+                  ]
+                },
+                {
+                  "name": "50 μF",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      12,
+                      600
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The gradient of a Q–V graph is the capacitance. The steeper line stores more charge for each volt."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Capacitance is charge stored per unit p.d., C = Q/V.",
-            "The unit is the farad, 1 F = 1 C V⁻¹.",
-            "Q is the charge on one plate, not the total on both."
+            "A **100 μF** capacitor is connected across **9.0 V**. Find the charge on one plate.",
+            "Q = CV = 100 × 10⁻⁶ × 9.0",
+            "Q = **9.0 × 10⁻⁴ C**, or 900 μC"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the charge stored by a capacitor from its capacitance and the p.d. across it.",
+            "question": "A {C} μF capacitor is charged to {V} V. Calculate the charge on one plate, in μC.",
+            "variables": [
+              {
+                "id": "C",
+                "min": 10,
+                "max": 100,
+                "step": 10
+              },
+              {
+                "id": "V",
+                "min": 1.5,
+                "max": 12,
+                "step": 1.5
+              }
+            ],
+            "answer": {
+              "formula": "C * V",
+              "unit": "μC",
+              "decimals": 0
+            },
+            "working": [
+              "Q = CV",
+              "Q = {C} μF × {V} V",
+              "Q = {answer} μC"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Adding the charges on both plates",
+              "right": "Q is the charge on one plate"
+            },
+            {
+              "wrong": "Treating μF as 10⁻³ F",
+              "right": "μ is 10⁻⁶; n is 10⁻⁹; p is 10⁻¹²"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To say what a capacitance means, use the units: **coulombs per volt**. One mark scheme gives only one of its two marks for \"units of charge per unit of p.d.\" in place of coulombs and volts."
+        },
+        {
+          "type": "quick-check",
+          "q": "A capacitor stores 60 μC at 3.0 V. What does it store at 12 V?",
+          "options": [
+            "60 μC",
+            "240 μC",
+            "15 μC"
+          ],
+          "answer": 1,
+          "right": "Right. C = 20 μF stays fixed, so four times the p.d. gives four times the charge.",
+          "wrong": "Not quite. Q ∝ V. How many times bigger is 12 V?"
         }
       ]
     },
     {
-      "heading": "Parallel plate capacitors",
+      "heading": "Parallel plates",
+      "stop": {
+        "emoji": "📏",
+        "word": "Area, gap, material"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The capacitance of two parallel plates depends on the plate area, the gap between them and the insulator in the gap."
+          "text": "This stop shows what sets the capacitance of two flat plates: how big they are, how close, and what is between them."
+        },
+        {
+          "type": "equation",
+          "label": "Parallel-plate capacitor",
+          "formula": "C = ε₀εᵣA ÷ d",
+          "arrows": [
+            {
+              "point": "ε₀",
+              "label": "8.85 × 10⁻¹² F m⁻¹"
+            },
+            {
+              "point": "εᵣ",
+              "label": "Relative permittivity (no unit)"
+            },
+            {
+              "point": "A",
+              "label": "Area where the plates overlap (m²)"
+            },
+            {
+              "point": "d",
+              "label": "Gap between the plates (m)"
+            }
+          ]
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Permittivity of free space, ε₀",
-              "meaning": "A constant, 8.85 × 10⁻¹² F/m, for a vacuum (air is almost the same)."
-            },
-            {
-              "term": "Permittivity, ε",
-              "meaning": "A property of the insulator. ε = εᵣε₀."
+              "meaning": "The constant for a vacuum. Air is so close to it that you can use ε₀ for air."
             },
             {
               "term": "Relative permittivity, εᵣ",
-              "meaning": "The ratio ε/ε₀. It is also called the dielectric constant and is never less than 1."
+              "meaning": "How many times the dielectric multiplies the capacitance, compared with a vacuum. Also called the **dielectric constant**."
+            },
+            {
+              "term": "Permittivity, ε",
+              "meaning": "ε = εᵣε₀, so C = εA ÷ d is the same equation."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Parallel plate capacitor",
-          "formula": "C = εA / d = ε₀εᵣA / d",
-          "arrows": [
+          "type": "rows",
+          "items": [
             {
-              "point": "C",
-              "label": "Capacitance (F)"
+              "emoji": "⬜",
+              "lead": "Bigger plates:",
+              "text": "C ∝ A."
             },
             {
-              "point": "ε",
-              "in": "εA",
-              "label": "Permittivity of the insulator (F/m)"
+              "emoji": "↔️",
+              "lead": "Smaller gap:",
+              "text": "C ∝ 1 ÷ d. Halve the gap and C doubles."
             },
             {
-              "point": "A",
-              "in": "εA",
-              "label": "Area of overlap of the plates (m²)"
-            },
-            {
-              "point": "d",
-              "in": "εA / d",
-              "label": "Separation of the plates (m)"
+              "emoji": "🧱",
+              "lead": "A dielectric:",
+              "text": "multiplies C by εᵣ."
             }
-          ],
-          "where": ["εᵣ = relative permittivity (no unit)"]
+          ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Capacitance is directly proportional to the plate area A.",
-            "Capacitance is inversely proportional to the separation d.",
-            "Replacing air by an insulator with relative permittivity εᵣ multiplies the capacitance by εᵣ."
+            "Plates 4.0 cm × 5.0 cm, **0.50 mm** apart in air. Find C.",
+            "A = 0.040 × 0.050 = 2.0 × 10⁻³ m², and d = 5.0 × 10⁻⁴ m",
+            "C = 8.85 × 10⁻¹² × 2.0 × 10⁻³ ÷ (5.0 × 10⁻⁴) = 3.54 × 10⁻¹¹ F",
+            "C = **35.4 pF**. Fill the gap with glass, εᵣ = 5, and it becomes 5 × 35.4 = 177 pF"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider activity. Change the plate area, the plate separation and the insulator between the plates of a parallel plate capacitor and watch the capacitance change.",
+            "alt": "Change the plate area, the plate separation and the material between the plates of a parallel-plate capacitor, and watch the capacitance change.",
             "inputs": [
               {
                 "id": "a",
@@ -155,12 +365,12 @@
                     "value": 1
                   },
                   {
-                    "label": "Polythene (εᵣ ≈ 2.3)",
-                    "value": 2.3
+                    "label": "Paper (εᵣ ≈ 3.5)",
+                    "value": 3.5
                   },
                   {
-                    "label": "Mica (εᵣ ≈ 6)",
-                    "value": 6
+                    "label": "Glass (εᵣ ≈ 5)",
+                    "value": 5
                   }
                 ]
               }
@@ -170,41 +380,82 @@
                 "label": "Capacitance",
                 "unit": "pF",
                 "formula": "0.885*er*a/d",
-                "decimals": 0
+                "decimals": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "What stays fixed when you change the plates"
+        },
+        {
+          "type": "rows",
           "items": [
-            "C = ε₀εᵣA/d for parallel plates.",
-            "Bigger plates, a smaller gap or a higher εᵣ all increase the capacitance."
+            {
+              "emoji": "🔌",
+              "lead": "Still connected to the supply:",
+              "text": "**V stays the same**. Raise C and more charge flows on, since Q = CV."
+            },
+            {
+              "emoji": "🏝️",
+              "lead": "Disconnected first:",
+              "text": "the charge has nowhere to go, so **Q stays the same**. Raise C and the p.d. falls, since V = Q ÷ C."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using the area in cm²",
+              "right": "1 cm² = 10⁻⁴ m²"
+            },
+            {
+              "wrong": "Using d in mm",
+              "right": "1 mm = 10⁻³ m"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The gap between the plates is halved and a dielectric with εᵣ = 2.5 fills it. By what factor does C change?",
+          "options": [
+            "1.25",
+            "2.5",
+            "5"
+          ],
+          "answer": 2,
+          "right": "Right. Halving d doubles C, and the dielectric multiplies it by 2.5: 2 × 2.5 = 5.",
+          "wrong": "Not quite. Do the two changes one at a time, then multiply."
         }
       ]
     },
     {
-      "heading": "Capacitance of an isolated sphere",
+      "heading": "An isolated sphere",
+      "stop": {
+        "emoji": "🔮",
+        "word": "One-plate capacitor"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A single conducting sphere also stores charge. Its capacitance is found from its potential, with the other 'plate' taken as far away at zero potential."
+          "text": "A metal sphere on its own also stores charge at a potential, so it has a capacitance. Its \"other plate\" is everything far away, at zero potential."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Potential",
-              "text": "At the surface of a sphere of radius R carrying charge Q, V = Q / (4πε₀R)."
+              "lead": "Potential of the sphere",
+              "text": "A sphere of radius R with charge Q acts like a point charge at its centre: V = Q ÷ (4πε₀R)."
             },
             {
-              "lead": "Definition",
-              "text": "Capacitance is C = Q / V."
+              "lead": "Use the definition",
+              "text": "C = Q ÷ V"
             },
             {
               "lead": "Substitute",
-              "text": "C = Q ÷ [Q / (4πε₀R)] = 4πε₀R."
+              "text": "C = Q ÷ (Q ÷ 4πε₀R), and Q cancels."
             }
           ]
         },
@@ -214,33 +465,62 @@
           "formula": "C = 4πε₀R",
           "arrows": [
             {
+              "point": "C",
+              "label": "Capacitance (F)"
+            },
+            {
               "point": "R",
               "label": "Radius of the sphere (m)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The capacitance depends only on the radius, not on the charge.",
-            "Even a sphere of radius 1 m has a capacitance of only about 1 × 10⁻¹⁰ F."
+            "A metal sphere of radius **0.25 m**. Find its capacitance.",
+            "C = 4π × 8.85 × 10⁻¹² × 0.25 = 2.78 × 10⁻¹¹ F, about 28 pF",
+            "Charged to 30 kV it holds Q = CV = 2.78 × 10⁻¹¹ × 3.0 × 10⁴ = **8.3 × 10⁻⁷ C**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "An isolated sphere has C = 4πε₀R.",
-            "It follows from V = Q/(4πε₀R) and C = Q/V."
+            {
+              "emoji": "📐",
+              "lead": "C depends only on R,",
+              "text": "not on the charge or the potential."
+            },
+            {
+              "emoji": "🐜",
+              "lead": "It is tiny:",
+              "text": "even a 1 m sphere is only about 1.1 × 10⁻¹⁰ F."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "One sphere has three times the radius of another. How do their capacitances compare?",
+          "options": [
+            "The same",
+            "Three times bigger",
+            "Nine times bigger"
+          ],
+          "answer": 1,
+          "right": "Right. C = 4πε₀R, so C ∝ R.",
+          "wrong": "Not quite. Is R squared in C = 4πε₀R?"
         }
       ]
     },
     {
-      "heading": "Capacitors in parallel and in series",
+      "heading": "Combining capacitors",
+      "stop": {
+        "emoji": "🔗",
+        "word": "Add or reciprocals"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Combining capacitors changes the total capacitance. Each rule follows from C = Q/V."
+          "text": "Capacitors are often joined together. Both rules come straight from C = Q ÷ V."
         },
         {
           "type": "subheading",
@@ -251,15 +531,16 @@
           "items": [
             {
               "lead": "Same p.d.",
-              "text": "Every capacitor is connected across the same supply, so each has the same p.d. V."
+              "text": "Each capacitor is across the same supply, so each has p.d. V.",
+              "why": "Parallel branches always share the same p.d."
             },
             {
               "lead": "Charges add",
-              "text": "The total charge is Q = Q₁ + Q₂ + … and each Q = CV."
+              "text": "Q = Q₁ + Q₂, and each charge is CV."
             },
             {
               "lead": "Divide by V",
-              "text": "CV = C₁V + C₂V + …, so the V cancels."
+              "text": "CV = C₁V + C₂V, so C = C₁ + C₂."
             }
           ]
         },
@@ -275,7 +556,7 @@
             },
             {
               "point": "C₁ + C₂",
-              "label": "Individual capacitances (F)"
+              "label": "The separate capacitances (F)"
             }
           ]
         },
@@ -288,36 +569,60 @@
           "items": [
             {
               "lead": "Same charge",
-              "text": "The joined plates between capacitors are isolated, so each capacitor stores the same charge Q."
+              "text": "Every capacitor stores the same charge Q.",
+              "why": "The plates joined between two capacitors are cut off from the supply, so they can only share charge equally and oppositely."
             },
             {
               "lead": "P.d.s add",
-              "text": "The supply p.d. is shared: V = V₁ + V₂ + …"
+              "text": "V = V₁ + V₂",
+              "why": "The supply p.d. is shared round the loop."
             },
             {
-              "lead": "Use V = Q/C",
-              "text": "Q/C = Q/C₁ + Q/C₂ + …, so the Q cancels."
+              "lead": "Use V = Q ÷ C",
+              "text": "Q ÷ C = Q ÷ C₁ + Q ÷ C₂, and Q cancels."
             }
           ]
         },
         {
           "type": "equation",
           "label": "Capacitors in series",
-          "formula": "1/C = 1/C₁ + 1/C₂ + …"
+          "formula": "1 ÷ C = 1 ÷ C₁ + 1 ÷ C₂ + …"
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "In parallel the total is larger than any one capacitor.",
-            "In series the total is smaller than the smallest capacitor.",
-            "In series the smaller capacitance has the larger p.d., because V = Q/C with the same Q."
+            "**10 μF** and **40 μF** in series across **12 V**.",
+            "1 ÷ 10 + 1 ÷ 40 = 0.125, so C = 1 ÷ 0.125 = 8.0 μF",
+            "Charge on each: Q = 8.0 × 10⁻⁶ × 12 = 9.6 × 10⁻⁵ C",
+            "P.d.s: 9.6 × 10⁻⁵ ÷ (10 × 10⁻⁶) = 9.6 V and 9.6 × 10⁻⁵ ÷ (40 × 10⁻⁶) = 2.4 V",
+            "Check: 9.6 + 2.4 = 12 V. In parallel they would give 10 + 40 = 50 μF"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Parallel:",
+              "text": "the total is bigger than any one capacitor."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Series:",
+              "text": "the total is smaller than the smallest one."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "In series, the smaller capacitor",
+              "text": "takes the bigger p.d., because V = Q ÷ C with the same Q."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation. Find the combined capacitance of two capacitors in series.",
+            "alt": "Calculate the combined capacitance of two capacitors in series.",
             "question": "Two capacitors of {c1} μF and {c2} μF are connected in series. Calculate their combined capacitance in μF.",
             "variables": [
               {
@@ -338,89 +643,240 @@
               "unit": "μF",
               "decimals": 2
             },
-            "working": ["1/C = 1/{c1} + 1/{c2}", "C = {answer} μF"]
+            "working": [
+              "1 ÷ C = 1 ÷ {c1} + 1 ÷ {c2}",
+              "C = {answer} μF"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Sharing charge"
+        },
+        {
+          "type": "paragraph",
+          "text": "Join a charged capacitor to an uncharged one and charge flows until both have the same p.d. No charge is lost, so the two act as one capacitor in parallel."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Parallel: capacitances add and the p.d. is the same.",
-            "Series: reciprocals add and the charge is the same.",
-            "Both rules come from C = Q/V."
+            "A **20 μF** capacitor at **12 V** is joined to an uncharged **30 μF** capacitor.",
+            "Charge: Q = 20 × 10⁻⁶ × 12 = 2.4 × 10⁻⁴ C",
+            "Final p.d. = 2.4 × 10⁻⁴ ÷ (50 × 10⁻⁶) = **4.8 V** across both",
+            "So the 20 μF keeps 96 μC and the 30 μF takes 144 μC"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "To derive the series rule, state both facts: the **charge is the same** on each capacitor and the **p.d.s add**. Mark schemes credit these facts, not just the algebra."
+        },
+        {
+          "type": "quick-check",
+          "q": "Three 12 μF capacitors are joined in series. What is the total capacitance?",
+          "options": [
+            "36 μF",
+            "4 μF",
+            "12 μF"
+          ],
+          "answer": 1,
+          "right": "Right. 1 ÷ C = 3 ÷ 12, so C = 4 μF: smaller than any one of them.",
+          "wrong": "Not quite. In series, add the reciprocals."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A 470 μF capacitor is connected across a 12 V supply. Calculate the charge stored on one plate.",
-      "a": "Q = CV = 470 × 10⁻⁶ × 12 = 5.6 × 10⁻³ C.",
-      "marks": 2
+      "q": "A 47 μF capacitor is charged to 15 V. Calculate the charge on one plate.",
+      "a": "Q = CV = 47 × 10⁻⁶ × 15 = 7.05 × 10⁻⁴ C",
+      "marks": 1,
+      "points": [
+        "Q = CV = 47 × 10⁻⁶ × 15 = **7.1 × 10⁻⁴ C**"
+      ]
     },
     {
-      "q": "The separation of the plates of a parallel plate capacitor is doubled and the air is replaced by an insulator with relative permittivity 3. State and explain the effect on the capacitance.",
-      "a": "C is proportional to εᵣ/d. Doubling d halves C and εᵣ = 3 triples it, so the capacitance increases by a factor of 1.5.",
-      "marks": 3
+      "q": "Two plates of overlapping area 1.5 × 10⁻² m² are 0.30 mm apart in air. Calculate the capacitance.",
+      "a": "C = ε₀A ÷ d = 8.85 × 10⁻¹² × 1.5 × 10⁻² ÷ (3.0 × 10⁻⁴) = 4.4 × 10⁻¹⁰ F",
+      "marks": 2,
+      "points": [
+        "C = 8.85 × 10⁻¹² × 1.5 × 10⁻² ÷ (3.0 × 10⁻⁴)",
+        "C = **4.4 × 10⁻¹⁰ F**"
+      ]
     },
     {
-      "q": "A 6.0 μF capacitor and a 3.0 μF capacitor are connected in series across a 12 V supply. Calculate the combined capacitance and the charge on the 6.0 μF capacitor.",
-      "a": "1/C = 1/6.0 + 1/3.0 = 1/2.0, so C = 2.0 μF. Q = CV = 2.0 × 10⁻⁶ × 12 = 2.4 × 10⁻⁵ C. The charge is the same on each capacitor in series.",
-      "marks": 4
+      "q": "Show that C = 4πε₀R for an isolated sphere of radius R.",
+      "a": "The sphere's potential is V = Q ÷ (4πε₀R). C = Q ÷ V = Q ÷ (Q ÷ 4πε₀R) = 4πε₀R.",
+      "marks": 2,
+      "points": [
+        "V = Q ÷ (4πε₀R) and **C = Q ÷ V**",
+        "Q cancels, so **C = 4πε₀R**"
+      ]
+    },
+    {
+      "q": "Three 12 μF capacitors are joined in parallel. What is their total capacitance, and how does it compare with one capacitor?",
+      "a": "C = 12 + 12 + 12 = 36 μF, three times one capacitor.",
+      "marks": 1,
+      "points": [
+        "In parallel C = C₁ + C₂ + C₃ = **36 μF**"
+      ]
+    },
+    {
+      "q": "A 5.0 μF capacitor and a 20 μF capacitor are in series across a 10 V supply. Calculate the p.d. across the 5.0 μF capacitor.",
+      "a": "1 ÷ C = 1 ÷ 5.0 + 1 ÷ 20, so C = 4.0 μF. Q = 4.0 × 10⁻⁶ × 10 = 4.0 × 10⁻⁵ C. V = 4.0 × 10⁻⁵ ÷ (5.0 × 10⁻⁶) = 8.0 V.",
+      "marks": 3,
+      "points": [
+        "Combined capacitance **4.0 μF**",
+        "Same charge on each: Q = 4.0 × 10⁻⁶ × 10 = **4.0 × 10⁻⁵ C**",
+        "V = Q ÷ C = 4.0 × 10⁻⁵ ÷ (5.0 × 10⁻⁶) = **8.0 V**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.4.1", "AQA 3.7.4.2"],
+      "spec_codes": [
+        "AQA 3.7.4.1",
+        "AQA 3.7.4.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "4532b5df-55d8-4703-9706-535da389540c",
+        "source": "AQA jun 2021, Paper 2, Q01.2",
+        "question": "A capacitor of capacitance 63 pF is made from two parallel metal plates separated by an air gap.\n\nThe capacitor is charged so that it stores a charge of 7.6 × 10⁻¹⁰ C; it is then isolated. A sheet of mica of dielectric constant 6.0 is inserted between the plates so that it completely fills the space between them. The mica does not discharge the capacitor and does not change the separation of the plates.\n\nMica is made up of polar molecules. As the mica is inserted, the capacitance of the capacitor changes.\n\n**Explain how the polar molecules cause this change in capacitance.**",
+        "marks": 3,
+        "think": [
+          "Each polar molecule has a positive end and a negative end. The field between the plates **turns** them.",
+          "Lined up, they make a field of their own that **opposes** the plates' field.",
+          "The capacitor is isolated, so Q is fixed. A weaker field means a smaller V, so C = Q ÷ V goes up."
+        ],
+        "answer_points": [
+          "The polar molecules **align** with the field: their positive ends face the negative plate.",
+          "This makes an opposing field, so the **field between the plates is reduced**.",
+          "So the **p.d. falls** while **Q stays the same**, and C = Q ÷ V **increases**."
+        ],
+        "tip": "The last mark needs the link to C = Q ÷ V: say that Q is unchanged and V falls."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How a dielectric works",
+          "stop": {
+            "emoji": "🧲",
+            "word": "Molecules line up"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "How a dielectric increases capacitance"
+              "type": "paragraph",
+              "text": "Your course also asks you to explain why a dielectric raises the capacitance, using **polar molecules**: molecules with one end slightly positive and the other slightly negative."
             },
             {
-              "type": "paragraph",
-              "text": "Many insulators are made of polar molecules. Each has one end slightly positive and the other slightly negative."
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "What a dielectric's polar molecules do: with no field they point every way; a field rotates them into line; their lined-up charges oppose the field; so the p.d. falls and the capacitance rises.",
+                "stops": [
+                  {
+                    "emoji": "🔀",
+                    "label": "No field",
+                    "word": "Random"
+                  },
+                  {
+                    "emoji": "🔄",
+                    "label": "Field on",
+                    "word": "Rotate"
+                  },
+                  {
+                    "emoji": "↩️",
+                    "label": "Lined up",
+                    "word": "Oppose field"
+                  },
+                  {
+                    "emoji": "📈",
+                    "label": "Result",
+                    "word": "C rises"
+                  }
+                ]
+              }
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "No field",
-                  "text": "The molecules point in random directions, so there is no overall effect."
+                  "text": "The molecules point every way, so their effects cancel."
                 },
                 {
-                  "lead": "Field applied",
-                  "text": "The field between the charged plates makes each molecule rotate, with its negative end towards the positive plate."
+                  "lead": "Field on",
+                  "text": "Each molecule rotates: its negative end turns towards the positive plate."
                 },
                 {
-                  "lead": "Surface charge",
-                  "text": "Opposite charge appears on the faces of the insulator, next to each plate. It partly cancels the field."
+                  "lead": "Opposing field",
+                  "text": "The lined-up molecules make a field of their own, opposite to the plates' field. The field between the plates is weaker."
                 },
                 {
                   "lead": "Result",
-                  "text": "The p.d. for the same charge on the plates is smaller, so C = Q/V is larger."
+                  "text": "Less p.d. for the same charge, so C = Q ÷ V is bigger. That factor is εᵣ."
                 }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "Polar molecules rotate to line up with the field.",
-                "The insulator's surface charges reduce the field, so more charge fits on the plates for each volt."
-              ]
+              "type": "quick-check",
+              "q": "A polar molecule sits between the plates. Which end turns towards the positive plate?",
+              "options": [
+                "Its positive end",
+                "Its negative end",
+                "Neither: it doesn't turn"
+              ],
+              "answer": 1,
+              "right": "Right. Opposite charges attract, so the negative end swings towards the positive plate.",
+              "wrong": "Not quite. Which charge does a positive plate attract?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.116"]
+      "spec_codes": [
+        "EDEX 7.116"
+      ],
+      "worked_example": {
+        "exemplar_id": "7fa84f60-83d1-4022-8d85-c663c91a2002",
+        "source": "EDEXCEL jun 2023, Paper 1, Q18(b)(i)",
+        "question": "A spreadsheet is used to model how the current I in the 1 mF capacitor varies with t. Its columns are: A, t / s; B, Δt / s; C, V / V; D, Q_initial / C; E, Q_final / C; F, ΔQ / C; G, I / A.\n\nRow 10 of the spreadsheet reads: t = 0.0080, Δt = 0.0010, V = 2.94, Q_initial = 0.00405, Q_final = 0.00294, ΔQ = −0.00111, I = −1.11.\n\n**Explain how cell E10 has been calculated.**",
+        "marks": 2,
+        "think": [
+          "E10 is the charge, Q_final, in row 10. Column C of the same row holds the p.d.",
+          "Charge and p.d. on a capacitor are linked by **Q = CV**.",
+          "Check: 0.001 × 2.94 = 0.00294. It works, with C = 0.001 F."
+        ],
+        "answer_points": [
+          "Using **Q = CV**: E10 is the p.d. in column C of row 10, multiplied by the capacitance.",
+          "Where the capacitance **C = 0.001 F** (1 mF)."
+        ],
+        "tip": "Give the value of C as well as the equation: the second mark needs C = 0.001 F."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 19.1.1", "CAIE 19.1.2", "CAIE 19.1.3", "CAIE 19.1.4"]
+      "spec_codes": [
+        "CAIE 19.1.1",
+        "CAIE 19.1.2",
+        "CAIE 19.1.3",
+        "CAIE 19.1.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "d228328f-1882-4f5b-ad25-c9e8207021e5",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q6(a)",
+        "question": "Two capacitors X and Y are connected in series to a power supply of voltage V.\n\nThe capacitance of X is C_X and the capacitance of Y is C_Y.\n\n**Derive an expression, in terms of C_X and C_Y, for the combined capacitance C_T of the capacitors in this circuit. Explain your reasoning.**",
+        "marks": 3,
+        "think": [
+          "In series, the plates between X and Y are isolated, so both capacitors carry the **same charge** Q.",
+          "The supply p.d. is shared: **V_X + V_Y = V**.",
+          "Write each p.d. as Q ÷ C, then cancel Q."
+        ],
+        "answer_points": [
+          "There is an **equal charge** Q on both capacitors.",
+          "The p.d.s add: **V_X + V_Y = V**.",
+          "Q ÷ C_X + Q ÷ C_Y = Q ÷ C_T, so **1 ÷ C_T = 1 ÷ C_X + 1 ÷ C_Y**."
+        ],
+        "tip": "\"Explain your reasoning\" means the two physics facts carry marks. Algebra alone gets at most one."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -431,42 +887,92 @@
         "OCR 6.2.3b",
         "OCR 6.2.4c"
       ],
+      "worked_example": {
+        "exemplar_id": "cab6b2ec-c71f-436a-951e-852968f672f1",
+        "source": "OCR jun 2025, Paper 2, Q22(c)(i)",
+        "question": "A teacher has built a model capacitor using sheets of aluminium and polythene. They use the model capacitor to measure the thickness of the polythene.\n\nThe foil sheets are rectangular, 30 cm wide and 50 cm long. The polythene sheet is larger to avoid the edges of the foil coming into contact with each other.\n\nThe power supply is switched on. The model capacitor is charged to 800 V in a time of 1.8 s. The average current from the power supply during this time is 2.6 μA. The polythene has relative permittivity 2.3.\n\n**Calculate the thickness, d, of the polythene in mm.**",
+        "marks": 3,
+        "think": [
+          "Find the charge from the current: **Q = It**.",
+          "Then the capacitance: **C = Q ÷ V**.",
+          "Rearrange **C = ε₀εᵣA ÷ d** for d, with A in m². Convert the answer to mm."
+        ],
+        "answer_points": [
+          "Q = It = 2.6 × 10⁻⁶ × 1.8 = **4.68 × 10⁻⁶ C**.",
+          "C = Q ÷ V = 4.68 × 10⁻⁶ ÷ 800 = **5.85 × 10⁻⁹ F**.",
+          "d = ε₀εᵣA ÷ C = 8.85 × 10⁻¹² × 2.3 × 0.30 × 0.50 ÷ (5.85 × 10⁻⁹) = 5.2 × 10⁻⁴ m = **0.52 mm**."
+        ],
+        "tip": "Working out C correctly earns the first two marks, so show it on its own line."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Capacitors in circuits",
+          "stop": {
+            "emoji": "🔌",
+            "word": "Blocks steady current"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Circuits with capacitors and resistors"
+              "type": "paragraph",
+              "text": "Your course also asks you to analyse circuits with capacitors and resistors, and to test the series and parallel rules with meters."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "In a steady d.c. circuit no current flows through a fully charged capacitor, so it acts like a break in the circuit.",
-                "A resistor in series with a fully charged capacitor has no current, so it has no p.d. across it.",
-                "While a capacitor is charging, a current flows and the resistor does have a p.d. (see charging and discharging).",
-                "A capacitor in parallel with a resistor has the same p.d. as that resistor."
+                {
+                  "emoji": "🚧",
+                  "lead": "Fully charged, a capacitor blocks steady current.",
+                  "text": "No charge crosses the insulator, so it acts like a gap in the circuit."
+                },
+                {
+                  "emoji": "0️⃣",
+                  "lead": "A resistor in series with it",
+                  "text": "then has no current, so no p.d. across it. The capacitor takes the whole supply p.d."
+                },
+                {
+                  "emoji": "🟰",
+                  "lead": "A capacitor in parallel with a resistor",
+                  "text": "has the same p.d. as that resistor."
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Investigating capacitors in series and parallel"
+              "text": "Testing the rules"
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Connect the capacitors to a d.c. supply, in series and then in parallel.",
-                "Use a voltmeter to measure the p.d. across each capacitor and across the combination.",
-                "Use an ammeter in the circuit to see the charging current fall to zero when the capacitors are fully charged.",
-                "Compare the measured p.d. values with those predicted by the combination formulae."
+                {
+                  "lead": "Build",
+                  "text": "Join two capacitors in series across a d.c. supply, with an ammeter in the circuit."
+                },
+                {
+                  "lead": "Charge",
+                  "text": "Close the switch. The ammeter reading falls to zero as they charge.",
+                  "why": "Zero current shows they are fully charged."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Read a voltmeter across each capacitor and across both. Check that the p.d.s add up to the total."
+                },
+                {
+                  "lead": "Repeat",
+                  "text": "Join them in parallel and check each has the full supply p.d."
+                }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "A charged capacitor blocks steady current.",
-                "Meters let you check the series and parallel rules."
-              ]
+              "type": "quick-check",
+              "q": "A resistor and a capacitor are in series with a 9.0 V cell. Long after switching on, what is the p.d. across the resistor?",
+              "options": [
+                "0 V",
+                "4.5 V",
+                "9.0 V"
+              ],
+              "answer": 0,
+              "right": "Right. The charged capacitor blocks the current, and with no current there is no p.d. across the resistor.",
+              "wrong": "Not quite. Once the capacitor is full, does any current flow?"
             }
           ]
         }
@@ -475,8 +981,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "e4bef7fd-dbe6-45a0-9c63-f608ce82457b",
       "1d4bb528-e6f4-463b-b76b-ad71aef380e7",
@@ -492,8 +1000,11 @@
       "39e2a949-31c2-4b56-9ee3-508910f7e685",
       "b4830fd7-faa2-4d5f-8b35-cbb597899878"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "4532b5df-55d8-4703-9706-535da389540c",
+      "7fa84f60-83d1-4022-8d85-c663c91a2002",
+      "d228328f-1882-4f5b-ad25-c9e8207021e5",
+      "cab6b2ec-c71f-436a-951e-852968f672f1"
+    ]
   }
 }

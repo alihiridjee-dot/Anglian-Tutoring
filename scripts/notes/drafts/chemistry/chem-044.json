@@ -3,201 +3,277 @@
   "concept_id": "chem-044",
   "subject": "chemistry",
   "title": "Redox in terms of electrons",
-  "key_idea": "(Higher tier) Oxidation is the loss of electrons and reduction is the gain of electrons. Displacement reactions are redox reactions, and ionic equations show only the particles that change.",
+  "key_idea": "(Higher tier) **Oxidation** is loss of electrons and **reduction** is gain of electrons: OIL RIG. A half equation shows one particle losing or gaining electrons. An ionic equation leaves out the **spectator ions** that don't change.",
   "sections": [
     {
-      "heading": "Oxidation and reduction as electron transfer",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "OIL RIG" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This section covers oxidation and reduction in terms of electrons and half equations."
+          "text": "You already know oxidation as gaining oxygen. Many reactions have no oxygen in them at all, yet electrons still move from one particle to another. Following the electrons explains them all."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On courses with tiers, this whole note is Higher tier. (Supplement) On one international course it is Supplement. On another, the terms are core for everyone."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📤", "lead": "OIL:", "text": "**Oxidation Is Loss** of electrons." },
+            { "emoji": "📥", "lead": "RIG:", "text": "**Reduction Is Gain** of electrons." },
+            { "emoji": "🔄", "lead": "Redox:", "text": "the electrons one particle loses, another gains, so both happen **at the same time**." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Oxidation",
-              "meaning": "The loss of electrons."
-            },
-            {
-              "term": "Reduction",
-              "meaning": "The gain of electrons."
-            },
-            {
-              "term": "Half equation",
-              "meaning": "An equation showing one particle losing or gaining electrons."
-            }
+            { "term": "Half equation", "meaning": "An equation for one particle losing or gaining electrons." },
+            { "term": "Species", "meaning": "The particle you are talking about: an atom, a molecule or an ion." },
+            { "term": "Spectator ion", "meaning": "An ion that is there but does not change in the reaction." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is oxidation, in terms of electrons?",
+          "options": ["Loss of electrons", "Gain of electrons", "Gain of protons"],
+          "answer": 0,
+          "right": "Yes. OIL: Oxidation Is Loss.",
+          "wrong": "Not quite. Say OIL RIG out loud. What does OIL stand for?"
+        }
+      ]
+    },
+    {
+      "heading": "Half equations",
+      "stop": { "emoji": "✍️", "word": "Count the electrons" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) A half equation shows the electrons as e⁻. Which side they are on tells you which change it is."
+        },
+        {
+          "type": "equation",
+          "label": "Oxidation: electrons on the right",
+          "formula": "Ca → Ca²⁺ + 2e⁻",
+          "arrows": [
+            { "point": "Ca²⁺", "label": "Positive ion formed" },
+            { "point": "2e⁻", "label": "Two electrons lost" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Reduction: electrons on the left",
+          "formula": "Cr³⁺ + 3e⁻ → Cr",
+          "arrows": [
+            { "point": "3e⁻", "label": "Three electrons gained" },
+            { "point": "Cr", "in": "→ Cr", "label": "Atom formed" }
           ]
         },
         {
           "type": "list",
           "items": [
-            "A metal atom is oxidised when it loses electrons to form a positive ion.",
-            "A positive ion is reduced when it gains electrons to form an atom.",
-            "A non-metal atom is reduced when it gains electrons to form a negative ion.",
-            "Oxidation and reduction always happen together, so the reaction is a **redox reaction**."
+            "Metal atoms **lose** electrons to form positive ions, so they are oxidised.",
+            "Non-metal atoms **gain** electrons to form negative ions, so they are reduced: O₂ + 4e⁻ → 2O²⁻",
+            "The charges must balance. In Cr³⁺ + 3e⁻ → Cr, the left side is 3+ and 3−, so 0, the same as the right."
           ]
-        },
-        {
-          "type": "equation",
-          "label": "Half equations",
-          "formula": "Na → Na⁺ + e⁻\nFe³⁺ + 3e⁻ → Fe\nCl₂ + 2e⁻ → 2Cl⁻\n2Br⁻ → Br₂ + 2e⁻",
-          "where": [
-            "Na → Na⁺ + e⁻: sodium is oxidised",
-            "Fe³⁺ + 3e⁻ → Fe: iron(III) ions are reduced",
-            "Cl₂ + 2e⁻ → 2Cl⁻: chlorine is reduced",
-            "2Br⁻ → Br₂ + 2e⁻: bromide ions are oxidised"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Electrons are on the right in oxidation and on the left in reduction."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
             "alt": "Sort each half equation into oxidation or reduction.",
-            "prompt": "Is each half equation oxidation or reduction?",
-            "groups": ["Oxidation (loses electrons)", "Reduction (gains electrons)"],
+            "prompt": "Oxidation or reduction?",
+            "groups": ["Oxidation (electrons lost)", "Reduction (electrons gained)"],
             "items": [
-              {
-                "text": "Mg → Mg²⁺ + 2e⁻",
-                "group": 0
-              },
-              {
-                "text": "Fe³⁺ + 3e⁻ → Fe",
-                "group": 1
-              },
-              {
-                "text": "Na → Na⁺ + e⁻",
-                "group": 0
-              },
-              {
-                "text": "2H⁺ + 2e⁻ → H₂",
-                "group": 1
-              },
-              {
-                "text": "2Cl⁻ → Cl₂ + 2e⁻",
-                "group": 0
-              },
-              {
-                "text": "Cu²⁺ + 2e⁻ → Cu",
-                "group": 1
-              }
+              { "text": "K → K⁺ + e⁻", "group": 0 },
+              { "text": "Li → Li⁺ + e⁻", "group": 0 },
+              { "text": "2O²⁻ → O₂ + 4e⁻", "group": 0 },
+              { "text": "Ca²⁺ + 2e⁻ → Ca", "group": 1 },
+              { "text": "Ni²⁺ + 2e⁻ → Ni", "group": 1 },
+              { "text": "S + 2e⁻ → S²⁻", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Oxidation is loss of electrons. Reduction is gain of electrons.",
-            "Name the particle: an atom or an ion, not the whole compound."
+            { "wrong": "Electrons on the wrong side", "right": "Lost electrons go on the **right**. Gained electrons go on the **left**." },
+            { "wrong": "\"Chlorine is oxidised\" when it is chloride ions", "right": "Name the exact **species**: an atom, a molecule or an ion." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Some mark schemes also accept lost electrons written as a minus on the left, such as Ca − 2e⁻ → Ca²⁺."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which half equation shows reduction?",
+          "options": ["Pb²⁺ + 2e⁻ → Pb", "Na → Na⁺ + e⁻", "Fe → Fe²⁺ + 2e⁻"],
+          "answer": 0,
+          "right": "Yes. The lead ion gains two electrons, and RIG: reduction is gain.",
+          "wrong": "Not quite. Look for the electrons on the left of the arrow."
         }
       ]
     },
     {
-      "heading": "Displacement reactions and ionic equations",
+      "heading": "Displacement and ionic equations",
+      "stop": { "emoji": "🔁", "word": "Spectators sit out" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) In a displacement reaction a more reactive metal transfers electrons to the ions of a less reactive metal."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Ionic equation",
-              "meaning": "An equation that shows only the particles that change in a reaction."
-            },
-            {
-              "term": "Spectator ion",
-              "meaning": "An ion that is present but does not change, so it is left out of the ionic equation."
-            }
-          ]
+          "text": "(Higher tier) In a displacement reaction, atoms of the more reactive metal give electrons to ions of the less reactive metal. An ionic equation shows just that."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Write the full equation.",
-              "text": "Zn + CuSO₄ → ZnSO₄ + Cu"
-            },
-            {
-              "lead": "Split the aqueous compounds into ions.",
-              "text": "Zn + Cu²⁺ + SO₄²⁻ → Zn²⁺ + SO₄²⁻ + Cu"
-            },
-            {
-              "lead": "Cross out the spectator ions.",
-              "text": "Sulfate ions, SO₄²⁻, are on both sides and do not change."
-            },
-            {
-              "lead": "Write what is left.",
-              "text": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)"
-            }
+            { "lead": "Write the full equation.", "text": "Fe(s) + 2AgNO₃(aq) → Fe(NO₃)₂(aq) + 2Ag(s)" },
+            { "lead": "Split the dissolved compounds into ions.", "text": "Fe + 2Ag⁺ + 2NO₃⁻ → Fe²⁺ + 2NO₃⁻ + 2Ag" },
+            { "lead": "Cross out the spectator ions.", "text": "Nitrate ions, NO₃⁻, are the same on both sides.", "why": "They don't gain or lose electrons, so they take no part." },
+            { "lead": "Write what is left.", "text": "Fe(s) + 2Ag⁺(aq) → Fe²⁺(aq) + 2Ag(s)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Zinc atoms lose two electrons: Zn → Zn²⁺ + 2e⁻. Zinc is **oxidised**.",
-            "Copper ions gain two electrons: Cu²⁺ + 2e⁻ → Cu. Copper ions are **reduced**.",
-            "The same pattern applies to magnesium displacing zinc: Mg(s) + Zn²⁺(aq) → Mg²⁺(aq) + Zn(s).",
-            "A displacement reaction is a redox reaction because one particle loses electrons and another gains them."
+            { "emoji": "📤", "lead": "Iron atoms are oxidised.", "text": "Fe → Fe²⁺ + 2e⁻: each loses two electrons." },
+            { "emoji": "📥", "lead": "Silver ions are reduced.", "text": "Ag⁺ + e⁻ → Ag: each gains one electron, so two silver ions take the two electrons." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "In a displacement reaction the more reactive metal is oxidised and the ions of the less reactive metal are reduced.",
-            "Leave spectator ions out of an ionic equation."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps for writing an ionic equation in order.",
+            "prompt": "Put the steps for writing an ionic equation in order",
+            "steps": [
+              "Write the balanced symbol equation with state symbols",
+              "Split every (aq) compound into its ions",
+              "Find the ions that are the same on both sides",
+              "Cross them out as spectator ions",
+              "Write the ions and atoms that are left"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Aluminium reacts with copper(II) chloride solution. Which ion is a spectator?",
+          "options": ["Cl⁻", "Cu²⁺", "Al³⁺"],
+          "answer": 0,
+          "right": "Yes. Chloride ions are in solution before and after, unchanged.",
+          "wrong": "Not quite. Which ion is the same on both sides of the equation?"
         }
       ]
     },
     {
-      "heading": "Other redox reactions",
+      "heading": "Metals with acids",
+      "stop": { "emoji": "⚗️", "word": "Acids are redox too" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) The same ideas apply to metals reacting with acids and to halogen displacement."
+          "text": "(Higher tier) When magnesium, zinc or iron reacts with hydrochloric or sulfuric acid, electrons pass from the metal to hydrogen ions."
+        },
+        {
+          "type": "equation",
+          "label": "Iron and hydrochloric acid, as ions",
+          "formula": "Fe(s) + 2H⁺(aq) → Fe²⁺(aq) + H₂(g)",
+          "arrows": [
+            { "point": "Fe(s)", "label": "Loses electrons: oxidised" },
+            { "point": "2H⁺(aq)", "label": "Gain electrons: reduced" },
+            { "point": "H₂(g)", "label": "The hydrogen gas" }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Acids react with some metals, such as magnesium, zinc and iron, to produce a salt and hydrogen.",
-            "In Mg + 2HCl → MgCl₂ + H₂ the magnesium atoms lose two electrons, so they are oxidised.",
-            "The hydrogen ions gain electrons, so they are reduced: 2H⁺ + 2e⁻ → H₂.",
-            "In Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂ chlorine gains electrons and is reduced. Bromide ions lose electrons and are oxidised.",
-            "A reaction in which no particle gains or loses electrons is not redox. When CuO reacts with sulfuric acid to form CuSO₄, copper is Cu²⁺ both times, so it is neither oxidised nor reduced."
+            "The chloride ions, Cl⁻, are spectators, so they are left out.",
+            "With sulfuric acid, the sulfate ions are the spectators instead.",
+            "The two half equations are Fe → Fe²⁺ + 2e⁻ and 2H⁺ + 2e⁻ → H₂."
+          ]
+        },
+        { "type": "subheading", "text": "Not every reaction is redox" },
+        {
+          "type": "paragraph",
+          "text": "If no species gains or loses electrons, it is not redox. In MgO + 2HCl → MgCl₂ + H₂O, magnesium is Mg²⁺ before and after, so nothing is oxidised or reduced."
+        },
+        {
+          "type": "quick-check",
+          "q": "In Mg + 2H⁺ → Mg²⁺ + H₂, what happens to the hydrogen ions?",
+          "options": ["They gain electrons and are reduced", "They lose electrons and are oxidised", "Nothing: they are spectators"],
+          "answer": 0,
+          "right": "Yes. Each H⁺ gains an electron, and two of them make one H₂ molecule.",
+          "wrong": "Not quite. The hydrogen ions turn into a molecule with no charge. Did they gain or lose electrons?"
+        }
+      ]
+    },
+    {
+      "heading": "Oxidising and reducing agents",
+      "stop": { "emoji": "🤝", "word": "Givers and takers" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Not every course asks for this stop. (Supplement) On one international course it is Supplement. These words name the substance that **causes** each change."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Reducing agent", "meaning": "Gives electrons to another species, so it is itself oxidised." },
+            { "term": "Oxidising agent", "meaning": "Takes electrons from another species, so it is itself reduced." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Check whether any particle gains or loses electrons. If so, it is a redox reaction.",
-            "Hydrogen ions are reduced when a metal reacts with an acid."
+            { "emoji": "🎁", "lead": "Iron is the reducing agent", "text": "in Fe + 2Ag⁺ → Fe²⁺ + 2Ag. It gives electrons to the silver ions." },
+            { "emoji": "🧲", "lead": "Silver ions are the oxidising agent.", "text": "They take electrons from iron, and are reduced to silver." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In Zn + Pb²⁺ → Zn²⁺ + Pb, which species is the oxidising agent?",
+          "options": ["Pb²⁺", "Zn", "Zn²⁺"],
+          "answer": 0,
+          "right": "Yes. Lead ions take electrons from zinc, and are themselves reduced.",
+          "wrong": "Not quite. The oxidising agent is the one that takes the electrons."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Magnesium displaces zinc from zinc sulfate solution. Write the ionic equation with state symbols.",
-      "a": "Mg(s) + Zn²⁺(aq) → Mg²⁺(aq) + Zn(s)",
-      "marks": 2
+      "q": "(Higher tier) Define oxidation and reduction in terms of electrons.",
+      "a": "Oxidation is the loss of electrons. Reduction is the gain of electrons.",
+      "marks": 2,
+      "points": ["Oxidation is **loss of electrons**", "Reduction is **gain of electrons**"]
     },
     {
-      "q": "In the equation in the previous question, which particles are oxidised and which are reduced? Give a reason for each.",
-      "a": "Magnesium atoms are oxidised because they lose electrons. Zinc ions are reduced because they gain electrons.",
-      "marks": 2
+      "q": "(Higher tier) Write a half equation for aluminium atoms forming aluminium ions. Is this oxidation or reduction?",
+      "a": "Al → Al³⁺ + 3e⁻. It is oxidation, because electrons are lost.",
+      "marks": 2,
+      "points": ["**Al → Al³⁺ + 3e⁻**", "**Oxidation**, because electrons are lost"]
     },
     {
-      "q": "Write a half equation to show that sodium is oxidised.",
-      "a": "Na → Na⁺ + e⁻",
-      "marks": 2
+      "q": "(Higher tier) Magnesium reacts with silver nitrate solution. Write the ionic equation, with state symbols, and name the spectator ion.",
+      "a": "Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s). The spectator ion is nitrate, NO₃⁻.",
+      "marks": 3,
+      "points": ["Mg²⁺ and Ag in the products", "Balanced with state symbols: **Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s)**", "Spectator: **nitrate ion** (NO₃⁻)"]
+    },
+    {
+      "q": "(Higher tier) Zinc reacts with dilute hydrochloric acid. Explain, in terms of electrons, which species is oxidised and which is reduced.",
+      "a": "Zinc atoms lose electrons, so they are oxidised. Hydrogen ions gain electrons, so they are reduced.",
+      "marks": 2,
+      "points": ["**Zinc atoms** lose electrons, so are oxidised", "**Hydrogen ions** (H⁺) gain electrons, so are reduced"]
+    },
+    {
+      "q": "(Supplement) In Zn + Ni²⁺ → Zn²⁺ + Ni, name the reducing agent and explain your choice.",
+      "a": "Zinc. It gives electrons to the nickel ions, and is itself oxidised.",
+      "marks": 2,
+      "points": ["**Zinc** (Zn)", "It **gives electrons** to Ni²⁺ (and is oxidised)"]
+    },
+    {
+      "q": "(Higher tier) Explain why NaOH + HCl → NaCl + H₂O is not a redox reaction.",
+      "a": "No species gains or loses electrons. Sodium stays as Na⁺ and chlorine stays as Cl⁻.",
+      "marks": 2,
+      "points": ["No species **gains or loses electrons**", "Na⁺ and Cl⁻ are **unchanged**"]
     }
   ],
   "boards": {
@@ -206,14 +282,19 @@
       "worked_example": {
         "exemplar_id": "f676baa6-af41-4b77-844a-81189445d9a9",
         "source": "AQA jun 2018, Paper 1 (H), Q08.4",
-        "question": "Magnesium reacts with iron chloride solution.\n\n3 Mg + 2 FeCl₃ → 2 Fe + 3 MgCl₂\n\nExplain which species is reduced in the reaction between magnesium and iron chloride.\n\nYour answer should include the half equation for the reduction.",
+        "question": "Magnesium reacts with iron chloride solution.\n\n3Mg + 2FeCl₃ → 2Fe + 3MgCl₂\n\n**Explain which species is reduced in the reaction between magnesium and iron chloride.**\n\nYour answer should include the half equation for the reduction.",
         "marks": 3,
-        "answer_points": [
-          "Fe³⁺ is reduced.",
-          "Because reduction is gain of electrons (or a change in oxidation state from +3 to 0).",
-          "Fe³⁺ + 3e⁻ → Fe"
+        "think": [
+          "Iron chloride contains iron ions. Work out their charge from FeCl₃: three Cl⁻, so Fe³⁺.",
+          "The iron ions become iron atoms, so they gain electrons.",
+          "Gaining electrons is reduction. Balance the charge with 3e⁻."
         ],
-        "tip": "One mark each. Name the ion, state the definition, then write the half equation."
+        "answer_points": [
+          "**Fe³⁺** (iron ions) are reduced",
+          "because reduction is gain of electrons",
+          "**Fe³⁺ + 3e⁻ → Fe**"
+        ],
+        "tip": "Saying the iron goes from +3 to 0 also earns the reason mark."
       }
     },
     "edexcel": {
@@ -221,88 +302,86 @@
       "worked_example": {
         "exemplar_id": "e11f64da-a35d-4404-a19a-9af47af882dc",
         "source": "EDEXCEL jun 2024, Paper 1 (H), Q5(b)(i)",
-        "question": "Small amounts of some metals are extracted using displacement reactions.\n\nIn one process, zinc dust is used to precipitate cadmium metal from a solution containing cadmium ions.\n\nCd²⁺(aq) + Zn(s) → Cd(s) + Zn²⁺(aq)\n\nExplain why this displacement reaction can be described as a redox reaction.",
+        "question": "Small amounts of some metals are extracted using displacement reactions.\n\nIn one process, zinc dust is used to precipitate cadmium metal from a solution containing cadmium ions.\n\nCd²⁺(aq) + Zn(s) → Cd(s) + Zn²⁺(aq)\n\n**Explain why this displacement reaction can be described as a redox reaction.**",
         "marks": 3,
-        "answer_points": [
-          "Reduction and oxidation occur.",
-          "Zinc (atoms) lose electrons and are oxidised.",
-          "Cadmium ions (Cd²⁺) gain electrons and are reduced."
+        "think": [
+          "Redox means oxidation and reduction together.",
+          "Zinc atoms become Zn²⁺: they lose electrons.",
+          "Cd²⁺ ions become cadmium atoms: they gain electrons."
         ],
-        "tip": "The first mark is given even if the species are wrong. Do not say zinc ions or cadmium atoms."
+        "answer_points": [
+          "Both **reduction and oxidation** happen",
+          "**Zinc atoms** lose electrons and are oxidised",
+          "**Cadmium ions** (Cd²⁺) gain electrons and are reduced"
+        ],
+        "tip": "Name the right species: \"zinc ions\" or \"cadmium atoms\" gaining or losing electrons is rejected."
       }
     },
     "ocr": {
       "spec_codes": ["OCR C3.3b"],
       "worked_example": {
-        "exemplar_id": "894caed8-91c1-4255-9101-c88028886603",
-        "source": "OCR jun 2024, Paper 3, Q19(b)(i)",
-        "question": "Atoms are either oxidised or reduced to form ions.\n\nComplete the sentences about how atoms form ions. Choose from: oxidised, reduced, lose, gain.\n\nAtoms are ______ to form positive ions. Atoms ______ electrons to form positive ions.\n\nAtoms are ______ to form negative ions. Atoms ______ electrons to form negative ions.",
+        "exemplar_id": "d2522d71-d861-45c9-a598-2ab19266dd47",
+        "source": "OCR jun 2023, Paper 4, Q22(b)(ii)",
+        "question": "Chlorine reacts with potassium bromide to form potassium chloride and bromine.\n\nCl₂(g) + 2KBr(aq) → 2KCl(aq) + Br₂(aq)\n\nThis is the half equation that shows what happens to chlorine.\n\nCl₂ + 2e⁻ → 2Cl⁻\n\n**Write the balanced half equation for the reaction of the bromide ions.**",
         "marks": 2,
-        "answer_points": [
-          "Atoms are oxidised to form positive ions. Atoms lose electrons to form positive ions.",
-          "Atoms are reduced to form negative ions. Atoms gain electrons to form negative ions."
+        "think": [
+          "Bromide ions, Br⁻, turn into bromine molecules, Br₂.",
+          "You need two Br⁻ to make one Br₂.",
+          "Each Br⁻ loses one electron, so two electrons go on the right."
         ],
-        "tip": "Oxidised and reduced together score 1 mark. Lose and gain together score 1 mark. They are marked independently."
+        "answer_points": [
+          "Correct formulae: Br⁻ and Br₂ with electrons",
+          "Balanced: **2Br⁻ → Br₂ + 2e⁻**"
+        ],
+        "tip": "2Br⁻ − 2e⁻ → Br₂ is accepted too. The balancing mark needs the right formulae first."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 6.4.6S",
-        "CAIE 6.4.7S",
-        "CAIE 6.4.8S",
-        "CAIE 6.4.2",
-        "CAIE 6.4.5",
-        "CAIE 6.4.13S",
-        "CAIE 9.4.4S"
-      ],
+      "spec_codes": ["CAIE 6.4.6S", "CAIE 6.4.7S", "CAIE 6.4.8S", "CAIE 6.4.2", "CAIE 6.4.5", "CAIE 6.4.13S", "CAIE 9.4.4S"],
       "worked_example": {
-        "exemplar_id": "217fa301-6a42-47e9-9857-9134c41b440d",
-        "source": "CAMBRIDGE mar 2025, Paper 42, Q3(g)(ii)",
-        "question": "Aqueous chlorine, Cl₂, reacts with aqueous potassium iodide, KI. One of the products formed is iodine, I₂. Explain why this reaction is defined as a redox reaction. Give your answer in terms of electron transfer.",
+        "exemplar_id": "6eb54769-8c81-4658-9120-023abf261d20",
+        "source": "CAMBRIDGE nov 2024, Paper 43, Q3(e)(ii)",
+        "question": "Part of the reactivity series is shown, most reactive first: magnesium, aluminium, tin, copper.\n\nAn aqueous solution of tin(II) sulfate contains Sn²⁺ ions.\n\nTwo experiments are carried out.\n\nExperiment 1: Copper is added to aqueous tin(II) sulfate.\n\nExperiment 2: Magnesium is added to aqueous tin(II) sulfate.\n\n**Write an ionic equation for any reaction that occurs in each experiment.**\n\nIf no reaction occurs, write \"no reaction\".",
         "marks": 2,
-        "answer_points": ["Iodide ions, I⁻, lose electrons", "Chlorine, Cl₂, gains electrons"],
-        "tip": "One mark for the particle that loses electrons and one for the particle that gains them."
+        "think": [
+          "Copper is below tin, so it can't displace it.",
+          "Magnesium is above tin, so it gives electrons to Sn²⁺.",
+          "Leave out the sulfate ions: they are spectators."
+        ],
+        "answer_points": [
+          "Experiment 1: **no reaction**",
+          "Experiment 2: **Mg + Sn²⁺ → Mg²⁺ + Sn**"
+        ]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Oxidation numbers",
+          "stop": { "emoji": "🔢", "word": "Up or down" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Oxidation and reduction can also be defined using oxidation numbers."
+              "text": "(Supplement) Oxidation and reduction can also be spotted from **oxidation numbers**. An oxidation number is the charge an atom has, or seems to have, in a substance."
             },
             {
-              "type": "definitions",
+              "type": "rows",
               "items": [
-                {
-                  "term": "Oxidation number",
-                  "meaning": "A number showing the charge an atom has, or seems to have, in a substance."
-                },
-                {
-                  "term": "Oxidation (oxidation number)",
-                  "meaning": "An increase in oxidation number."
-                },
-                {
-                  "term": "Reduction (oxidation number)",
-                  "meaning": "A decrease in oxidation number."
-                }
+                { "emoji": "0️⃣", "lead": "An uncombined element", "text": "has an oxidation number of 0, such as Fe or O₂." },
+                { "emoji": "➕", "lead": "A simple ion", "text": "has an oxidation number equal to its charge: +2 in Fe²⁺, −1 in Cl⁻." },
+                { "emoji": "⬆️", "lead": "Oxidation", "text": "is an **increase** in oxidation number." },
+                { "emoji": "⬇️", "lead": "Reduction", "text": "is a **decrease** in oxidation number." }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "An uncombined element has an oxidation number of 0.",
-                "A simple ion has an oxidation number equal to its charge, for example +2 for Zn²⁺.",
-                "In Mg + Zn²⁺ → Mg²⁺ + Zn, magnesium goes from 0 to +2. It is oxidised.",
-                "Zinc goes from +2 to 0. It is reduced."
-              ]
+              "type": "paragraph",
+              "text": "(Supplement) In Fe + 2Ag⁺ → Fe²⁺ + 2Ag, iron goes from 0 to +2, so it is oxidised. Silver goes from +1 to 0, so it is reduced."
             },
             {
-              "type": "list",
-              "items": [
-                "An oxidising agent gains electrons, so it is reduced.",
-                "A reducing agent loses electrons, so it is oxidised."
-              ]
+              "type": "quick-check",
+              "q": "(Supplement) Copper goes from +2 in Cu²⁺ to 0 in Cu. What has happened to it?",
+              "options": ["It is reduced", "It is oxidised", "Neither"],
+              "answer": 0,
+              "right": "Yes. The oxidation number goes down, which is reduction.",
+              "wrong": "Not quite. Has the oxidation number gone up or down?"
             }
           ]
         }
@@ -314,10 +393,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "6f9a5c6d-bb04-4e01-bb11-683b2401b162",
       "6f5476cc-5fd6-4242-8fe5-6f8fe26ab842",
@@ -331,8 +410,8 @@
     "exemplar_ids": [
       "f676baa6-af41-4b77-844a-81189445d9a9",
       "e11f64da-a35d-4404-a19a-9af47af882dc",
-      "894caed8-91c1-4255-9101-c88028886603",
-      "217fa301-6a42-47e9-9857-9134c41b440d"
+      "d2522d71-d861-45c9-a598-2ab19266dd47",
+      "6eb54769-8c81-4658-9120-023abf261d20"
     ]
   }
 }

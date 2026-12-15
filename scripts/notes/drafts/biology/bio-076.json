@@ -3,215 +3,334 @@
   "concept_id": "bio-076",
   "subject": "biology",
   "title": "Water and nitrogen balance",
-  "key_idea": "(Separate science) The body must balance the water and ions it gains and loses, because too much or too little water damages cells by osmosis. Excess amino acids are broken down in the liver to make urea. The kidneys remove urea and control urine.",
+  "key_idea": "Your body gains and loses water and ions every day. The lungs and skin lose them with no control, so the **kidneys** balance the rest by changing the urine. Excess amino acids become **urea** in the liver, and the kidneys excrete it.",
   "sections": [
     {
-      "heading": "Water balance",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "In and out" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Water and ions are gained and lost every day. This section covers where they go and what happens if the balance is wrong."
+          "text": "Cells only work properly when the water and ions around them stay at the right levels. This note covers how the body keeps water balanced and gets rid of waste nitrogen as **urea**."
         },
         {
-          "type": "table",
-          "columns": ["Water is gained from", "Water is lost through"],
-          "rows": [
-            ["Food and drink", "The skin, as sweat"],
-            ["Respiration in cells", "The lungs, when breathing out"],
-            ["No other source", "Faeces and urine"]
+          "type": "paragraph",
+          "text": "(Biology only) On some courses this whole topic is Biology only. On others it is core."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a bath with the tap running and the plug half out.",
+          "map": [
+            { "emoji": "🚰", "lead": "The tap:", "text": "water you gain from **food, drink and respiration**." },
+            { "emoji": "💨", "lead": "Splashes over the side:", "text": "water lost from the **lungs and skin**, which you can't control." },
+            { "emoji": "🕳️", "lead": "The plug:", "text": "the **kidneys**, which let out more or less to keep the level right." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Excretion", "meaning": "Removing waste products of metabolism, and substances the body has too much of." },
+            { "term": "Urea", "meaning": "A nitrogen waste made in the liver from excess amino acids." },
+            { "term": "Osmosis", "meaning": "Water moving across a partially permeable membrane, from a dilute solution to a more concentrated one." }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "In the bath analogy, which part does the body control?",
+          "options": ["The plug: the kidneys", "The splashes: lungs and skin", "Neither"],
+          "answer": 0,
+          "right": "Right. The kidneys change how much water leaves in urine.",
+          "wrong": "Not quite. Losses from the lungs and skin just happen. Which part can be adjusted?"
+        }
+      ]
+    },
+    {
+      "heading": "Gains and losses",
+      "stop": { "emoji": "💧", "word": "Where water goes" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows where water, ions and urea leave the body."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Sweat also carries away ions (salts) and a little urea.",
-            "During exercise more water is lost by sweating and by breathing. Sweating cools the body and breathing increases to supply oxygen for more respiration.",
-            "The kidneys balance the rest by changing the volume and concentration of the urine."
+            { "emoji": "🫁", "lead": "Lungs:", "text": "carbon dioxide and water vapour, in the air you breathe out." },
+            { "emoji": "💦", "lead": "Skin:", "text": "**sweat**, which contains water, ions and a little urea." },
+            { "emoji": "🫘", "lead": "Kidneys:", "text": "**urine**, which removes excess water, ions and urea." }
           ]
         },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "There is **no control** over what the lungs and skin lose. The kidneys make up the difference, so they control the balance."
+        },
+        { "type": "subheading", "text": "A day's water budget" },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Total gained.",
-              "text": "Food and drink 2.4 litres plus 0.3 litres from respiration = 2.7 litres."
-            },
-            {
-              "lead": "Other losses.",
-              "text": "Skin and lungs 1.0 litre plus faeces 0.1 litres = 1.1 litres."
-            },
-            {
-              "lead": "Urine.",
-              "text": "If the balance is steady, urine = 2.7 − 1.1 = 1.6 litres."
-            }
+            "Gained: drink 1.5 l, food 0.8 l, respiration 0.35 l. Total = 1.5 + 0.8 + 0.35 = 2.65 l",
+            "Lost without control: sweat 0.6 l, breath 0.35 l, faeces 0.15 l. Total = 0.6 + 0.35 + 0.15 = 1.1 l",
+            "For a steady balance, urine = 2.65 − 1.1 = 1.55 l"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise working out the volume of urine from the water gained and lost in a day.",
-            "question": "In one day a person gains **{fd} litres** of water in food and drink and 0.3 litres from respiration. They lose **{sk} litres** through the skin and lungs and 0.1 litres in faeces. Their water balance is steady. Calculate the volume of urine they produce, in litres.",
+            "alt": "Practise working out the volume of urine from a day's water gains and losses.",
+            "question": "In one day a person drinks **{d} l** of water, gains 0.8 l in food and 0.35 l from respiration. They lose **{s} l** in sweat, 0.35 l in breath and 0.15 l in faeces. Their water content stays the same. Calculate the volume of urine, in litres.",
             "variables": [
-              {
-                "id": "fd",
-                "min": 1.8,
-                "max": 2.6,
-                "step": 0.1
-              },
-              {
-                "id": "sk",
-                "min": 0.7,
-                "max": 1.2,
-                "step": 0.1
-              }
+              { "id": "d", "min": 1, "max": 1.9, "step": 0.1 },
+              { "id": "s", "min": 0.3, "max": 0.8, "step": 0.1 }
             ],
-            "answer": {
-              "formula": "fd + 0.3 - sk - 0.1",
-              "unit": "litres",
-              "decimals": 1
-            },
+            "answer": { "formula": "d + 0.8 + 0.35 - s - 0.35 - 0.15", "unit": "l", "decimals": 2, "tolerance_percent": 1 },
             "working": [
-              "Water gained = {fd} + 0.3 litres",
-              "Water lost, not counting urine = {sk} + 0.1 litres",
-              "Urine = gained − lost = **{answer}** litres"
+              "Gained = {d} + 0.8 + 0.35",
+              "Lost without control = {s} + 0.35 + 0.15",
+              "Urine = gained − lost = **{answer}** l"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Water is gained in food, drink and respiration, and lost in sweat, breath, faeces and urine.",
-            "More sweating means less urine, because the body keeps water."
-          ]
+          "type": "quick-check",
+          "q": "You drink an extra litre of water. Your sweat and breath losses stay the same. What must change to keep the balance?",
+          "options": ["About a litre more urine", "About a litre less urine", "Nothing"],
+          "answer": 0,
+          "right": "Right. The extra water has to leave somewhere, and the kidneys are the part that can change.",
+          "wrong": "Not quite. More water came in. Which way must the losses change?"
         }
       ]
     },
     {
-      "heading": "Water and ions in body cells",
+      "heading": "Water and your cells",
+      "stop": { "emoji": "🎈", "word": "Swell or shrink" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Animal cells have no cell wall, so water entering or leaving them by osmosis changes them."
+          "text": "Water moves into and out of body cells by **osmosis**. If the fluid around them changes, cells gain or lose too much water and stop working efficiently."
         },
         {
-          "type": "table",
-          "columns": ["Blood compared with the cells", "Water moves", "Effect on the cell"],
-          "rows": [
-            [
-              "More dilute, for example low sodium ion level",
-              "Into the cells by osmosis",
-              "The cell swells and may burst (lysis)"
-            ],
-            [
-              "More concentrated, for example high blood glucose or dehydration",
-              "Out of the cells by osmosis",
-              "The cell shrinks and shrivels"
+          "type": "rows",
+          "items": [
+            { "emoji": "🎈", "lead": "Fluid more dilute than the cell:", "text": "water moves **in**. The cell swells and may burst. Bursting is called **lysis**." },
+            { "emoji": "🥀", "lead": "Fluid more concentrated than the cell:", "text": "water moves **out**. The cell shrinks." },
+            { "emoji": "✅", "lead": "Fluid the same concentration:", "text": "no overall movement, so the cell stays the same size." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Salt or glucose moves by osmosis.", "right": "Osmosis is the movement of **water** only." },
+            { "wrong": "Animal cells are protected by a cell wall.", "right": "Animal cells have no cell wall, so they can burst." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Red blood cells are put in a very concentrated salt solution. What happens?",
+          "options": ["They lose water and shrink", "They gain water and burst", "Nothing changes"],
+          "answer": 0,
+          "right": "Right. Water leaves the cells towards the more concentrated solution.",
+          "wrong": "Not quite. Water moves towards the more concentrated side. Which side is that?"
+        }
+      ]
+    },
+    {
+      "heading": "Urea from amino acids",
+      "stop": { "emoji": "🧪", "word": "Liver makes urea" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Digesting protein gives amino acids. The body cannot store the ones it doesn't need, so they must be removed safely."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Five stops: protein is digested to amino acids, excess amino acids reach the liver, the liver makes urea, blood carries urea to the kidneys, and urea leaves in urine.",
+            "stops": [
+              { "emoji": "🥩", "label": "Protein", "word": "Digested" },
+              { "emoji": "🔗", "label": "Excess amino acids", "word": "To the liver" },
+              { "emoji": "🧪", "label": "Liver", "word": "Makes urea" },
+              { "emoji": "🩸", "label": "Blood", "word": "To kidneys" },
+              { "emoji": "🚽", "label": "Urine", "word": "Excreted" }
             ]
-          ]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Osmosis moves water between the blood and the cells through the cell membrane.",
-            "Ion and water levels in the blood must stay balanced so cells do not burst or shrivel."
-          ]
+          "type": "paragraph",
+          "text": "(Higher tier) (Supplement) In the liver, the nitrogen-containing part of each excess amino acid is removed. This is called **deamination**, and it forms urea. Urea is **toxic** if it builds up, so it must be excreted."
+        },
+        {
+          "type": "paragraph",
+          "text": "On some courses, urea being made in the liver from excess amino acids is Biology only, with no tier."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which organ makes urea?",
+          "options": ["The liver", "The kidneys", "The bladder"],
+          "answer": 0,
+          "right": "Right. The liver makes it; the kidneys only remove it.",
+          "wrong": "Not quite. The kidneys excrete urea, but where is it made?"
         }
       ]
     },
     {
-      "heading": "Making and removing urea (AQA: Higher tier)",
+      "heading": "How the kidneys make urine",
+      "stop": { "emoji": "🫘", "word": "Filter, take back" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Proteins are made of amino acids. The body cannot store excess amino acids, so it gets rid of them."
+          "text": "The kidneys make urine in two steps. On some courses this mechanism is Higher tier."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Urea",
-              "meaning": "A waste substance made when excess amino acids are broken down in the liver."
-            },
-            {
-              "term": "Filtration",
-              "meaning": "Small molecules such as urea, glucose and water are forced out of the blood in the kidney. Useful ones are reabsorbed later."
+            { "emoji": "🧹", "lead": "Filtration:", "text": "small molecules are filtered out of the blood: water, glucose, ions and urea. Blood cells and proteins stay in the blood." },
+            { "emoji": "↩️", "lead": "Selective reabsorption:", "text": "useful substances are taken back into the blood: all the glucose, and as much water and ions as the body needs." },
+            { "emoji": "🚽", "lead": "Left over:", "text": "urea, excess water and excess ions form **urine**." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How much of each filtered substance is reabsorbed",
+            "alt": "A bar chart of the percentage of each filtered substance taken back into the blood: glucose 100%, ions 99%, water 99% and urea 50%.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "substance", "categories": ["glucose", "ions", "water", "urea"] },
+              "y": { "title": "% reabsorbed", "min": 0, "max": 100, "step": 20 },
+              "series": [{ "name": "reabsorbed", "values": [100, 99, 99, 50] }]
             }
-          ]
+          }
         },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "Read the chart: all the glucose is taken back, so healthy urine has no glucose. Almost all the water is taken back but only half the urea, so urea ends up concentrated in urine."
+        },
+        { "type": "subheading", "text": "More water or less" },
+        {
+          "type": "rows",
           "items": [
-            {
-              "lead": "Breakdown.",
-              "text": "Excess amino acids are broken down in the liver. Urea is made."
-            },
-            {
-              "lead": "Transport.",
-              "text": "The urea is carried in the blood to the kidneys."
-            },
-            {
-              "lead": "Filtering.",
-              "text": "The kidneys filter the urea out of the blood. It is not reabsorbed."
-            },
-            {
-              "lead": "Excretion.",
-              "text": "The urea leaves the body in the urine."
-            }
+            { "emoji": "🏜️", "lead": "Too little water in the blood:", "text": "the kidneys reabsorb more water. You make a **small volume** of **concentrated** urine." },
+            { "emoji": "🌊", "lead": "Too much water in the blood:", "text": "the kidneys reabsorb less. You make a **large volume** of **dilute** urine." }
           ]
         },
+        { "type": "subheading", "text": "ADH (Higher tier)" },
         {
-          "type": "key-points",
-          "items": [
-            "Urea is made in the liver from excess amino acids.",
-            "The kidneys filter urea from the blood and it leaves in the urine."
-          ]
+          "type": "paragraph",
+          "text": "(Higher tier) The hormone **ADH** controls how much water is reabsorbed. The **pituitary gland** releases it when the blood is too concentrated. ADH makes the kidney tubules **more permeable** to water."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Five stops: the blood is too concentrated, the pituitary releases more ADH, the kidney tubules become more permeable, more water is reabsorbed, and the blood returns to normal.",
+            "stops": [
+              { "emoji": "🏜️", "label": "Blood too concentrated", "word": "Detected" },
+              { "emoji": "🧠", "label": "Pituitary", "word": "More ADH" },
+              { "emoji": "🚪", "label": "Tubules", "word": "More permeable" },
+              { "emoji": "↩️", "label": "Water", "word": "Reabsorbed" },
+              { "emoji": "⚖️", "label": "Blood", "word": "Back to normal" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) When the blood is too dilute, less ADH is released, so less water is reabsorbed. The response reverses the change: this is **negative feedback**."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the chart, which substance is taken back into the blood the least?",
+          "options": ["Urea", "Glucose", "Water"],
+          "answer": 0,
+          "right": "Right. Only half the urea is taken back. The rest leaves in urine.",
+          "wrong": "Not quite. Look for the shortest bar."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Where is urea made, and from what?",
-      "a": "In the liver, from the breakdown of excess amino acids.",
-      "marks": 2
+      "q": "Name two substances, other than water, that leave the body in sweat.",
+      "a": "Ions (salts) and urea.",
+      "marks": 2,
+      "points": ["**Ions** (salts).", "**Urea**."]
     },
     {
-      "q": "A person runs a marathon. Explain why they produce less urine.",
-      "a": "Water is lost in sweat, so the water concentration of the blood falls. The kidneys reabsorb more water into the blood, so less, more concentrated urine is produced.",
-      "marks": 3
+      "q": "Glucose is filtered out of the blood in the kidneys, but healthy urine has none. Explain why.",
+      "a": "Glucose molecules are small enough to be filtered, but all of the glucose is selectively reabsorbed back into the blood.",
+      "marks": 2,
+      "points": ["Glucose is **small** enough to be filtered.", "All of it is **reabsorbed** into the blood."]
     },
     {
-      "q": "A person drinks a large volume of water and the blood becomes more dilute than the body cells. What happens to the cells?",
-      "a": "Water enters the cells by osmosis. They swell and may burst (lysis).",
-      "marks": 2
+      "q": "(Higher tier) A person drinks two litres of water very quickly. Describe how their urine changes, and explain why.",
+      "a": "The blood becomes more dilute, so less ADH is released. The tubules reabsorb less water, so a large volume of dilute urine is made.",
+      "marks": 3,
+      "points": ["The blood becomes **more dilute**, so **less ADH** is released.", "The kidney tubules **reabsorb less water**.", "A **large volume** of **dilute** urine is made."]
+    },
+    {
+      "q": "Red blood cells are put into pure water. Describe and explain what happens to them.",
+      "a": "Water moves into the cells by osmosis, because the water outside is more dilute than the cell contents. The cells swell and burst, which is called lysis.",
+      "marks": 3,
+      "points": ["Water moves **into** the cells by **osmosis**.", "The water outside is **more dilute** than the cell contents.", "The cells swell and **burst** (lysis): they have no cell wall."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 5.10"],
       "worked_example": {
-        "exemplar_id": "7cebf4de-baa3-445d-8d89-33a5124f3283",
-        "source": "AQA jun 2018, Paper 2 (F), Q11.4",
-        "question": "The next day, the person ran a 10-kilometre race. The volume of water lost from the body through the skin and by breathing increased.\n\nExplain why more water was lost by breathing during the race.",
-        "marks": 3,
-        "answer_points": [
-          "More energy is needed (do not accept energy production or energy needed for respiration).",
-          "So more (aerobic) respiration.",
-          "So increased breathing (rate / depth), to supply oxygen or remove carbon dioxide / water."
+        "exemplar_id": "8718724b-b53f-4226-bcdb-0c175760b883",
+        "source": "AQA jun 2024, Paper 2 (H), Q08.3",
+        "question": "Conditions inside and outside of the human body often change. Homeostasis helps the human body to survive changing conditions. The kidneys have an important role in homeostasis.\n\n**Explain how ADH affects the production and concentration of urine by the kidneys.**",
+        "marks": 4,
+        "think": [
+          "What does ADH do to the kidney tubules?",
+          "Where does the extra water go?",
+          "So what happens to the urine's concentration and its volume?"
         ],
-        "tip": "Link exercise to energy, then respiration, then breathing. \"More\" need only be stated once."
+        "answer_points": [
+          "ADH makes the tubules **more permeable** to water, so more water is **reabsorbed**.",
+          "The water is reabsorbed from the **kidney tubules** into the blood.",
+          "So ADH **increases the concentration** of urine.",
+          "And ADH **decreases the volume** of urine."
+        ],
+        "tip": "Writing the same points the other way round, for low ADH, also scores."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Ammonia and kidney failure (Biology only)",
+          "stop": { "emoji": "🏥", "word": "When kidneys fail" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Higher tier) Deamination first forms **ammonia**. Ammonia is toxic, so the liver converts it to urea straight away for safe excretion."
+            },
+            { "type": "subheading", "text": "Treating kidney failure" },
+            {
+              "type": "paragraph",
+              "text": "(Biology only) If the kidneys fail, urea and excess ions build up in the blood. There are two treatments."
+            },
+            {
+              "type": "rows",
               "items": [
-                "(Separate science) There is no control over the loss of water, ions or urea through the lungs or skin. The kidneys remove the excess in the urine.",
-                "(Higher tier, Separate science) Excess amino acids are **deaminated** in the liver to form ammonia. **Ammonia** is toxic, so it is converted to urea straight away for safe excretion."
+                { "emoji": "🩸", "lead": "Dialysis:", "text": "blood flows past a **partially permeable membrane** in a machine. On the other side is dialysis fluid." },
+                { "emoji": "↔️", "lead": "How it works:", "text": "the fluid has the same concentration of useful substances as normal blood, but no urea. Urea and excess ions **diffuse** out of the blood." },
+                { "emoji": "🫘", "lead": "Transplant:", "text": "a healthy kidney from a donor is put into the patient." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "How the two treatments compare has its own note later."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Biology only) Why does dialysis fluid contain glucose at the same concentration as normal blood?",
+              "options": ["So glucose is not lost from the blood", "To feed the machine", "To remove urea faster"],
+              "answer": 0,
+              "right": "Right. No concentration difference means no glucose diffuses out.",
+              "wrong": "Not quite. Think about which way glucose would diffuse if the fluid had none."
             }
           ]
         }
@@ -222,18 +341,21 @@
       "worked_example": {
         "exemplar_id": "c4bb07c5-0cf7-4c05-ad6e-886c8b688f87",
         "source": "EDEXCEL jun 2022, Paper 2 (H), Q10(c)",
-        "question": "Explain how high levels of amino acids in the blood cause a high concentration of urea in urine.",
+        "question": "**Explain how high levels of amino acids in the blood cause a high concentration of urea in urine.**",
         "marks": 4,
-        "answer_points": [
-          "Excess amino acids are broken down into urea (accept deamination).",
-          "Amino acids are broken down in the liver.",
-          "The urea is transported in the blood to the kidney.",
-          "It enters the nephron during ultrafiltration.",
-          "It passes through the nephron and is not reabsorbed back into the blood.",
-          "Urine with a high concentration of urea forms in the collecting duct.",
-          "Any four of these points."
+        "think": [
+          "Where are excess amino acids broken down, and into what?",
+          "How does the urea reach the kidney?",
+          "What happens to urea in the kidney that doesn't happen to glucose?"
         ],
-        "tip": "Four marks from seven points. Follow the urea from the liver, in the blood, to the kidney and out."
+        "answer_points": [
+          "Excess amino acids are broken down into **urea** (deamination).",
+          "This happens in the **liver**.",
+          "Urea is carried in the **blood** to the kidney.",
+          "It is **filtered** into the nephron.",
+          "It is **not reabsorbed** back into the blood, so it stays in the urine."
+        ],
+        "tip": "Any four points score. Follow the urea from the liver, in the blood, to the kidney and out."
       }
     },
     "ocr": {
@@ -241,156 +363,104 @@
       "worked_example": {
         "exemplar_id": "0226b3ae-140c-416d-a2f5-cfc2540eed08",
         "source": "OCR jun 2023, Paper 1, Q18(b)(ii)",
-        "question": "A person runs a marathon race.\n\nExplain how the kidney will maintain the water balance within this person’s body during the race.",
+        "question": "A person runs a marathon race.\n\n**Explain how the kidney will maintain the water balance within this person's body during the race.**",
         "marks": 3,
-        "answer_points": [
-          "Water is lost in sweat (when running).",
-          "The water concentration in the blood falls (allow: water potential falls).",
-          "The kidney (tubules) will reabsorb more water into the blood (allow: the tubules become more permeable).",
-          "The urine is more concentrated, and there is a lower volume of urine.",
-          "ADH is secreted from the pituitary gland (one mark).",
-          "Any three of these points."
+        "think": [
+          "How is water lost while running?",
+          "What happens to the water concentration of the blood?",
+          "What does the kidney do, and how does the urine change?"
         ],
-        "tip": "Three marks from several points. Start with the sweat, then link the blood to the kidney and the urine."
+        "answer_points": [
+          "Water is lost in **sweat**.",
+          "The water concentration of the blood **falls**.",
+          "The kidney tubules **reabsorb more water** into the blood.",
+          "The urine is **more concentrated** and **lower in volume**.",
+          "ADH is released from the **pituitary** gland."
+        ],
+        "tip": "Any three points score. Saying the tubules become more permeable also scores."
       },
       "extra": [
         {
-          "heading": "Temperature and osmotic challenges (Higher tier)",
+          "heading": "Water potential and water challenges",
+          "stop": { "emoji": "🧂", "word": "Salt, sweat, drink" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "OCR links exercise, sweating and drinks to the water and salt balance of the body."
+              "text": "Your course may describe osmosis using **water potential**. Water moves from a higher water potential (more dilute) to a lower one (more concentrated)."
+            },
+            { "type": "subheading", "text": "Challenges (Higher tier)" },
+            {
+              "type": "paragraph",
+              "text": "(Higher tier) Your course asks how the body responds to different challenges. Each one changes the water concentration of the blood, and the kidneys and thirst put it right."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Exercise causes loss of water and salts through sweating, and uses up sugar.",
-                "A hypertonic drink has more solutes than body fluids and more sugar. It is absorbed slowly, so it suits the time before a race.",
-                "An isotonic drink has the same concentration as body fluids. After a race it will not dilute or concentrate the blood, and it replaces salts and sugar."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Water potential and body cells"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Water moves by osmosis from a higher **water potential** to a lower water potential.",
-                "Body fluid with a higher water potential than the cell: water enters, and the cell swells and bursts (**lysis**).",
-                "Body fluid with a lower water potential than the cell: water leaves, and the cell shrinks.",
-                "Equal water potentials: no net movement of water, so the cell stays the same size."
+                { "emoji": "🥵", "lead": "Heavy sweating or dehydration:", "text": "blood too concentrated. More ADH, more water reabsorbed, and you feel **thirsty**, so you drink." },
+                { "emoji": "🧂", "lead": "High salt intake:", "text": "blood too concentrated, the same as dehydration. More ADH and thirst." },
+                { "emoji": "🚰", "lead": "Drinking far too much water:", "text": "blood too dilute. Less ADH, so a large volume of dilute urine." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Urine and water balance"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Too little water in the body: the kidneys make a small volume of concentrated urine, so less water is excreted.",
-                "Too much water in the body: the kidneys make a large volume of dilute urine, so more water is excreted."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Higher tier) Salt intake and thirst",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A high salt intake makes the blood more concentrated, with a lower water potential. The response is the same as for dehydration: more **ADH**, so more water is reabsorbed and the urine is concentrated.",
-                "**Thirst** makes the person drink. The water they drink raises the water content of the blood."
-              ]
+              "type": "quick-check",
+              "q": "(Higher tier) A person eats a very salty meal. Which response helps?",
+              "options": ["Feeling thirsty and releasing more ADH", "Releasing less ADH", "Making more dilute urine"],
+              "answer": 0,
+              "right": "Right. The blood is too concentrated, so the body keeps and takes in water.",
+              "wrong": "Not quite. Salt makes the blood more concentrated. Does the body need to keep water or lose it?"
             }
           ]
         }
       ]
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 3.2.1",
-        "CAIE 13.1.2",
-        "CAIE 13.1.6S",
-        "CAIE 13.1.7S",
-        "CAIE 13.1.8S",
-        "CAIE 13.1.9S",
-        "CAIE 13.1.1"
-      ],
+      "spec_codes": ["CAIE 3.2.1", "CAIE 13.1.2", "CAIE 13.1.6S", "CAIE 13.1.7S", "CAIE 13.1.8S", "CAIE 13.1.9S", "CAIE 13.1.1"],
       "worked_example": {
         "exemplar_id": "0183964e-92c7-447b-9006-11ab645bc94d",
         "source": "CAMBRIDGE nov 2023, Paper 42, Q5(d)",
-        "question": "Describe the role of the liver in excretion.",
+        "question": "**Describe the role of the liver in excretion.**",
         "marks": 4,
-        "answer_points": [
-          "Deamination: removal of the nitrogen-containing part of amino acids.",
-          "Excess amino acids are removed from the blood, which regulates their concentration.",
-          "Urea is formed.",
-          "Urea passes into the blood to travel to the kidney.",
-          "Lactic acid is broken down (respired or oxidised)."
+        "think": [
+          "What does the liver do to excess amino acids?",
+          "What does that form, and where does it go next?"
         ],
-        "tip": "Any four points score one mark each. Use the word deamination and say that urea is formed."
+        "answer_points": [
+          "**Deamination**: removing the nitrogen-containing part of amino acids.",
+          "Removing **excess amino acids** from the blood.",
+          "Forming **urea**.",
+          "Urea passes into the **blood** to travel to the kidney.",
+          "Breaking down **lactic acid**."
+        ],
+        "tip": "Any four points score. Use the word deamination and say that urea is formed."
       },
       "extra": [
         {
-          "heading": "Excretion and urea",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Excretion",
-                  "meaning": "The removal of waste products of metabolism and of substances in excess of requirements."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "The lungs excrete carbon dioxide.",
-                "The kidneys excrete urea, excess water and excess ions.",
-                "(Supplement) Urea is toxic, so it must be removed before it builds up in the body."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "What the liver does with amino acids",
+          "heading": "Water and the liver",
+          "stop": { "emoji": "🫗", "word": "Solvent and liver" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) The liver processes amino acids in two ways."
+              "text": "Water is a **solvent**: many substances dissolve in it. That makes it vital in three ways."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Assimilation**: amino acids are built into proteins, such as plasma proteins.",
-                "**Deamination**: excess amino acids lose their nitrogen-containing part. This forms urea, which passes into the blood."
+                { "emoji": "🍽️", "lead": "Digestion:", "text": "enzymes work in solution, and the products dissolve to be absorbed." },
+                { "emoji": "🚽", "lead": "Excretion:", "text": "urea and excess ions leave dissolved in urine." },
+                { "emoji": "🩸", "lead": "Transport:", "text": "nutrients, ions and hormones are carried dissolved in plasma." }
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Water as a solvent",
-          "blocks": [
+            },
             {
               "type": "paragraph",
-              "text": "Water is a **solvent**. Many substances dissolve in it, so it is important in three ways."
+              "text": "(Supplement) The liver also uses amino acids to build proteins, such as plasma proteins. This is **assimilation**. Only the excess is deaminated."
             },
             {
-              "type": "list",
-              "items": [
-                "Digestion: the products of digestion dissolve in water.",
-                "Excretion: urea and excess ions are carried in urine.",
-                "Transport: dissolved ions and nutrients are carried in blood plasma."
-              ]
+              "type": "quick-check",
+              "q": "(Supplement) What happens to amino acids the body needs?",
+              "options": ["The liver builds them into proteins", "They are all turned into urea", "They are stored as glycogen"],
+              "answer": 0,
+              "right": "Right. Only the excess is deaminated.",
+              "wrong": "Not quite. Urea comes only from the excess. What is built from the rest?"
             }
           ]
         }
@@ -401,45 +471,25 @@
       "worked_example": {
         "exemplar_id": "2280173d-6468-4ece-81e2-1727d1f2c214",
         "source": "EDEXCEL jan 2021, Paper 2 (BR), Q7(b)",
-        "question": "The human kidney is an organ that is able to process excretory products from human metabolism.\n\nName another organ that carries out excretion in the human body.",
+        "question": "The human kidney is an organ that is able to process excretory products from human metabolism.\n\n**Name another organ that carries out excretion in the human body.**",
         "marks": 1,
-        "answer_points": [
-          "The lungs, or the skin."
+        "think": [
+          "Which waste products leave the body other than in urine?",
+          "Which organs do they leave through?"
         ],
-        "tip": "Give one organ only. A second, incorrect answer cancels the mark."
-      },
-      "extra": [
-        {
-          "heading": "Excretion and the organs that do it",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Excretion",
-                  "meaning": "The removal of waste products of metabolism and of substances in excess of requirements."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "**Lungs**: carbon dioxide and water.",
-                "**Kidneys**: urea, excess water and excess ions.",
-                "**Skin**: sweat, which contains water, ions and a little urea."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The **lungs** or the **skin**."
+        ],
+        "tip": "Give one organ only. A second, wrong answer cancels the mark."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "54150b15-fab5-4ca6-874e-57abd8434cee",
       "0dfddd94-f250-49c4-9e34-41bb6ebc890b",
@@ -455,21 +505,11 @@
       "bdad5444-fd49-4b81-a4bf-3232bcf8d57c"
     ],
     "exemplar_ids": [
-      "2280173d-6468-4ece-81e2-1727d1f2c214",
-      "7cebf4de-baa3-445d-8d89-33a5124f3283",
+      "8718724b-b53f-4226-bcdb-0c175760b883",
       "c4bb07c5-0cf7-4c05-ad6e-886c8b688f87",
       "0226b3ae-140c-416d-a2f5-cfc2540eed08",
-      "6f7e0c77-2738-4079-bf0e-2e54c4927b75",
-      "a247710a-7080-431f-be82-8545080e1999",
-      "1dd19a23-1ba3-4817-a048-e56977ac9339",
-      "f1798950-34a5-4bca-9687-221ae850da2e",
-      "b9de1ae7-1b66-4820-af19-98259220d220",
-      "ccad2d4c-2d52-434d-bc91-89ad460b5968",
-      "0cebda33-cebc-40f1-a173-ca3109451c64",
-      "6351c631-a512-4678-b0be-64cd812ba808",
-      "4f5b5291-aa96-46c0-a518-46f4e65cbd55",
-      "a4569d9d-4f1e-41c8-b2a3-33a6f93b9172",
-      "0183964e-92c7-447b-9006-11ab645bc94d"
+      "0183964e-92c7-447b-9006-11ab645bc94d",
+      "2280173d-6468-4ece-81e2-1727d1f2c214"
     ]
   }
 }

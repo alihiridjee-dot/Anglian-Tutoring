@@ -3,237 +3,569 @@
   "concept_id": "bio-044",
   "subject": "biology",
   "title": "Sexually transmitted infections",
-  "key_idea": "A sexually transmitted infection (STI) is passed on by sexual contact. Chlamydia and gonorrhoea are caused by bacteria and HIV by a virus. Spread is reduced by avoiding sexual contact, using a condom, not sharing needles, screening and treatment.",
+  "key_idea": "A **sexually transmitted infection** (STI) is passed on through sexual contact. Some are caused by bacteria and treated with antibiotics. HIV is a virus that can also spread in blood and from mother to baby. Condoms, testing and treatment reduce the spread.",
   "sections": [
     {
-      "heading": "Common STIs and how they spread",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Passed on by sex"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "STIs are communicable diseases passed on by sexual contact. This section compares chlamydia, gonorrhoea and HIV."
+          "text": "Some infections are passed from person to person through sexual contact. This topic covers what these infections are, HIV, and how their spread is controlled."
         },
         {
-          "type": "table",
-          "columns": ["STI", "Pathogen", "How it spreads", "Other facts"],
-          "rows": [
-            ["Chlamydia", "Bacterium", "Sexual intercourse", "Treated with antibiotics."],
-            [
-              "Gonorrhoea",
-              "Bacterium",
-              "Sexual contact",
-              "Thick yellow or green discharge and pain on urinating. Many strains are resistant to penicillin."
-            ],
-            [
-              "HIV",
-              "Virus",
-              "Sexual contact, or exchange of body fluids",
-              "Destroys white blood cells. Can lead to AIDS."
-            ]
-          ]
+          "type": "paragraph",
+          "text": "A **sexually transmitted infection** (STI) is an infection that is transmitted through sexual contact. The pathogen is carried in body fluids, such as semen, vaginal fluid and blood."
         },
         {
           "type": "subheading",
-          "text": "HIV and body fluids"
+          "text": "Key words"
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "HIV first causes a flu-like illness. It attacks the immune cells, and late-stage HIV infection is called AIDS.",
-            "In AIDS the immune system is so badly damaged that it cannot deal with other infections or cancers.",
-            "Drug users who share needles can pass on HIV in blood.",
-            "HIV can also pass in blood transfusions, and from a mother to the foetus in the uterus.",
-            "HIV is diagnosed by blood tests. Blood samples must be handled safely: wear gloves or goggles, cover cuts, clean up spills, store samples in sealed containers and dispose of them safely."
+            {
+              "term": "STI",
+              "meaning": "An infection transmitted through sexual contact."
+            },
+            {
+              "term": "Body fluids",
+              "meaning": "Liquids made by the body, such as blood, semen, vaginal fluid and breast milk."
+            },
+            {
+              "term": "Barrier method",
+              "meaning": "Contraception that stops body fluids passing between partners, such as a condom or femidom."
+            },
+            {
+              "term": "Screening",
+              "meaning": "Testing people, or donated blood, to find an infection."
+            }
           ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Chlamydia and gonorrhoea are caused by bacteria. HIV is caused by a virus.",
-            "All three spread by sexual contact. HIV also spreads in body fluids such as blood.",
-            "An STI is communicable because it is passed from person to person."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Reducing the spread of STIs",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Prevention works by stopping the pathogen passing between people, or by treating infected people."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Avoid sexual contact.",
-            "Use a barrier method of contraception, such as a condom.",
-            "Do not share needles.",
-            "Screen people for an infection, and screen blood used for transfusions.",
-            "Treat bacterial STIs with antibiotics, and HIV with antiretroviral drugs.",
-            "Better education about how to prevent the spread of HIV can reduce new cases."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Condoms and avoiding sexual contact stop the pathogen passing on.",
-            "Antibiotics treat bacterial STIs. Antiretroviral drugs control HIV.",
-            "Not sharing needles and screening blood stop HIV spreading in blood."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Using STI data",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Exam questions give the number of people diagnosed per 1000 of the population. Multiply by the population, then divide by 1000."
-        },
-        {
-          "type": "equation",
-          "label": "Number of people diagnosed",
-          "formula": "number diagnosed = (rate per 1000 ÷ 1000) × population"
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "A calculation practice: find the number of people diagnosed with an infection from a rate per 1000 and a population.",
-            "question": "In one year, {rate} people per 1000 of the population were diagnosed with chlamydia. The population was {pop} people. Calculate the number of people diagnosed.",
-            "variables": [
+            "kind": "compare",
+            "alt": "Bacterial STIs compared with HIV: the pathogen, the treatment, whether it can be cured, and other ways it spreads.",
+            "items": [
+              "Bacterial STIs",
+              "HIV"
+            ],
+            "rows": [
               {
-                "id": "rate",
-                "min": 0.5,
-                "max": 4,
-                "step": 0.5
+                "feature": "Pathogen",
+                "values": [
+                  "A bacterium",
+                  "A virus"
+                ]
               },
               {
-                "id": "pop",
-                "min": 10000,
-                "max": 200000,
-                "step": 10000
+                "feature": "Treatment",
+                "values": [
+                  "Antibiotics",
+                  "Antiretroviral drugs"
+                ]
+              },
+              {
+                "feature": "Cured?",
+                "values": [
+                  "Usually, unless the strain is resistant",
+                  "No, but it can be controlled"
+                ]
+              },
+              {
+                "feature": "Other routes",
+                "values": [
+                  "Mainly sexual contact",
+                  "Blood, shared needles, mother to baby"
+                ]
               }
-            ],
-            "answer": {
-              "formula": "rate * pop / 1000",
-              "unit": "people",
-              "decimals": 0
-            },
-            "working": [
-              "{pop} ÷ 1000 gives the population in thousands",
-              "Multiply by {rate}",
-              "Number diagnosed = {answer} people"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "What makes an infection an STI?",
+          "options": [
+            "It is transmitted through sexual contact",
+            "It is caused by a bacterium",
+            "It can only infect adults"
+          ],
+          "answer": 0,
+          "right": "Right. An STI is defined by how it spreads, not by its pathogen.",
+          "wrong": "Not quite. Look at the words in the name: sexually transmitted."
+        }
+      ]
+    },
+    {
+      "heading": "HIV",
+      "stop": {
+        "emoji": "🩸",
+        "word": "A viral STI"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The human immunodeficiency virus (HIV) is a pathogen that causes an STI. HIV infection may lead to **AIDS**. This stop shows how, and how HIV is passed on."
+        },
+        {
+          "type": "subheading",
+          "text": "From HIV to AIDS"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "HIV to AIDS: first a flu-like illness, then the virus attacks immune cells unless drugs control it, until the immune system is so damaged that other infections and cancers take hold.",
+            "stops": [
+              {
+                "emoji": "🤒",
+                "label": "Flu-like illness",
+                "word": "First weeks"
+              },
+              {
+                "emoji": "🦠",
+                "label": "Attacks immune cells",
+                "word": "Unless controlled"
+              },
+              {
+                "emoji": "⚠️",
+                "label": "AIDS",
+                "word": "Late stage"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A rate per 1000 lets countries or years of different size be compared.",
-            "Divide the population by 1000, then multiply by the rate."
+            {
+              "emoji": "🤒",
+              "lead": "At first:",
+              "text": "HIV causes a flu-like illness, which passes."
+            },
+            {
+              "emoji": "🦠",
+              "lead": "Then:",
+              "text": "unless it is controlled with **antiretroviral drugs**, the virus attacks the body's immune cells, a type of white blood cell."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "AIDS:",
+              "text": "the late stage of HIV infection. The immune system is so badly damaged it can no longer deal with other infections or cancers."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "How HIV is transmitted"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "❤️",
+              "lead": "Sexual intercourse:",
+              "text": "with an infected person, through semen or vaginal fluid."
+            },
+            {
+              "emoji": "💉",
+              "lead": "Shared needles:",
+              "text": "drug users who share needles pass on infected blood."
+            },
+            {
+              "emoji": "🩸",
+              "lead": "Blood transfusions:",
+              "text": "receiving blood that has not been screened."
+            },
+            {
+              "emoji": "🤱",
+              "lead": "Mother to baby:",
+              "text": "across the placenta to the fetus, during birth, or in breast milk."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "You can catch HIV from a hug or a shared cup.",
+              "right": "HIV passes only in certain body fluids, such as blood, semen and breast milk."
+            },
+            {
+              "wrong": "Antibiotics cure HIV.",
+              "right": "HIV is a virus. Antiretroviral drugs control it, but there is no cure."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Antiretroviral drugs lower the amount of HIV in a person's body fluids. How does this help other people?",
+          "options": [
+            "The person is much less likely to pass HIV on",
+            "Other people become immune to HIV",
+            "It turns HIV into a bacterial infection"
+          ],
+          "answer": 0,
+          "right": "Yes. Less virus in the body fluids means less chance of passing it on.",
+          "wrong": "Not quite. Where is the virus carried, and what happens if there is less of it?"
+        }
+      ]
+    },
+    {
+      "heading": "Stopping the spread",
+      "stop": {
+        "emoji": "🛡️",
+        "word": "Break the chain"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every method either stops the pathogen passing between people, or finds and treats infected people. This stop gives each method with its reason."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🛡️",
+              "lead": "Condoms or femidoms:",
+              "text": "a barrier, so body fluids don't pass between partners."
+            },
+            {
+              "emoji": "✋",
+              "lead": "Avoiding sexual contact:",
+              "text": "the pathogen has no route between people."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Testing and screening:",
+              "text": "infected people are found, so they can be treated before they pass it on."
+            },
+            {
+              "emoji": "📞",
+              "lead": "Contact tracing:",
+              "text": "the recent partners of an infected person are found, tested and treated."
+            },
+            {
+              "emoji": "💊",
+              "lead": "Treatment:",
+              "text": "antibiotics cure bacterial STIs; antiretroviral drugs control HIV."
+            },
+            {
+              "emoji": "💉",
+              "lead": "Needles and blood:",
+              "text": "never share needles, and use only screened blood for transfusions."
+            },
+            {
+              "emoji": "📚",
+              "lead": "Education and vaccination:",
+              "text": "people learn how STIs spread, and vaccines protect against some STIs."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Contact tracing: a person tests positive, their recent partners are contacted, the partners are tested, and anyone infected is treated before passing it on.",
+            "stops": [
+              {
+                "emoji": "🧪",
+                "label": "Positive test",
+                "word": "One person"
+              },
+              {
+                "emoji": "📞",
+                "label": "Partners",
+                "word": "Contacted"
+              },
+              {
+                "emoji": "🔬",
+                "label": "Partners",
+                "word": "Tested"
+              },
+              {
+                "emoji": "💊",
+                "label": "Treated",
+                "word": "Chain broken"
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Name the method. Mark schemes give no mark for \"use protection\" or \"use contraception\" on their own: write condom or barrier method."
+        },
+        {
+          "type": "quick-check",
+          "q": "Screening donated blood mainly protects patients from which STI?",
+          "options": [
+            "HIV",
+            "Gonorrhoea",
+            "Chlamydia"
+          ],
+          "answer": 0,
+          "right": "Right. HIV is carried in blood, so unscreened blood can pass it to a patient.",
+          "wrong": "Not quite. Which STI also spreads in blood and on shared needles?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give two ways to prevent the spread of HIV.",
-      "a": "Any two from: avoid sexual intercourse, use a condom, do not share needles, use antiretroviral drugs, screen blood used for transfusions.",
-      "marks": 2
+      "q": "Explain why a person who shares needles to inject drugs is at risk of catching HIV.",
+      "a": "A used needle can hold blood from an infected person. That blood, with the virus in it, goes straight into the next person's bloodstream.",
+      "marks": 2,
+      "points": [
+        "A shared needle can carry **infected blood**.",
+        "The virus enters the next person's **bloodstream**."
+      ]
     },
     {
-      "q": "State why chlamydia can be described as a communicable disease.",
-      "a": "It is passed (spread) from person to person, or it is caused by bacteria (a pathogen).",
-      "marks": 1
+      "q": "A clinic tests 2500 people for an STI and 75 test positive. What percentage of the people tested have the STI?",
+      "a": "75 ÷ 2500 × 100 = 3%",
+      "marks": 2,
+      "points": [
+        "75 ÷ 2500 × 100",
+        "= **3%**"
+      ]
     },
     {
-      "q": "Give one other way, apart from antibiotics, to control the spread of gonorrhoea.",
-      "a": "Use a condom (a barrier method of contraception), or avoid sexual intercourse.",
-      "marks": 1
+      "q": "Explain why a person can have HIV for years without knowing it.",
+      "a": "At first HIV only causes a flu-like illness, which passes. The virus then damages white blood cells slowly, so there may be no clear symptoms until the immune system is badly damaged.",
+      "marks": 2,
+      "points": [
+        "At first it only causes a **flu-like illness**.",
+        "Damage to the immune system is slow, so there may be **no symptoms** for years; only a test shows it."
+      ]
+    },
+    {
+      "q": "Describe two ways HIV can pass from a mother to her baby.",
+      "a": "Across the placenta to the fetus during pregnancy, during birth, or in breast milk.",
+      "marks": 2,
+      "points": [
+        "Across the **placenta** during pregnancy, or during birth.",
+        "In **breast milk**."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 3.2", "AQA T 4.3.1.2", "AQA T 4.3.1.3"],
+      "spec_codes": [
+        "AQA 3.2",
+        "AQA T 4.3.1.2",
+        "AQA T 4.3.1.3"
+      ],
       "worked_example": {
         "exemplar_id": "14665365-e25c-468c-85a5-e2d673bf4a93",
         "source": "AQA jun 2020, Paper 1 (F), Q04.5",
-        "question": "Give two ways to prevent the spread of HIV.",
+        "question": "**Give two ways to prevent the spread of HIV.**",
         "marks": 2,
-        "answer_points": [
-          "Avoid sexual intercourse.",
-          "Use a condom.",
-          "Do not share needles.",
-          "Use antiretroviral drugs.",
-          "Screen blood used for transfusions."
+        "think": [
+          "How does HIV get from one person to another? Think of sex and of blood.",
+          "Pick one way that blocks each route, and name it exactly."
         ],
-        "tip": "Any two score one mark each. If no other marks are awarded, \"do not exchange body fluids\" gets one mark."
-      }
-    },
-    "edexcel": {
-      "spec_codes": ["EDEX 5.8"],
-      "worked_example": {
-        "exemplar_id": "76ce9779-e2b0-4163-bd9f-c43a762b7ca3",
-        "source": "EDEXCEL jun 2022, Paper 1 (H), Q3(a)(iv)",
-        "question": "Chlamydia is a sexually transmitted infection (STI). Give one way the transmission of chlamydia can be prevented.",
-        "marks": 1,
         "answer_points": [
-          "Avoid sexual contact.",
-          "Use a condom or femidom (a barrier form of contraception is accepted).",
-          "Screen people for an infection.",
-          "Treat the infection or give antibiotics."
+          "Any two: avoid sexual intercourse; use a **condom**; do not share needles.",
+          "Or: use antiretroviral drugs; screen blood used for transfusions; have regular HIV tests."
         ],
-        "tip": "Any one of these scores the mark. Protection and contraception unqualified are ignored."
-      }
-    },
-    "ocr": {
-      "spec_codes": ["OCR 6.3f"],
-      "worked_example": {
-        "exemplar_id": "54125ddf-70ea-49fc-9f83-499c5742ff37",
-        "source": "OCR jun 2022, Paper 4, Q10",
-        "question": "Which statement is correct about HIV/AIDS? A: AIDS is a virus that weakens the immune system. B: HIV and AIDS are alternative names for the same disease. C: HIV is a pathogen and AIDS is a set of infections. D: HIV is a virus that produces toxins which kill an infected person.",
-        "marks": 1,
-        "answer_points": ["C: HIV is a pathogen and AIDS is a set of infections."],
-        "tip": "HIV is the virus. AIDS is the set of infections that follows when the immune system is badly damaged."
-      }
-    },
-    "cambridge_igcse": {
-      "spec_codes": ["CAIE 16.6.1", "CAIE 16.6.2", "CAIE 16.6.4", "CAIE 16.6.5", "CAIE 16.6.3"],
-      "worked_example": {
-        "exemplar_id": "50d4facd-718e-4f2d-ad19-d2a401e81a42",
-        "source": "CAMBRIDGE nov 2024, Paper 41, Q2(a)(ii)",
-        "question": "Describe how the spread of STIs, such as chlamydia, can be controlled.",
-        "marks": 4,
-        "answer_points": [
-          "Abstain from sexual contact.",
-          "Use condoms or femidoms.",
-          "Testing or screening.",
-          "Contact tracing.",
-          "Education about the risks, how STIs are transmitted and how to prevent them.",
-          "Use of antibiotics.",
-          "Do not share needles.",
-          "Use screened blood for transfusions.",
-          "Vaccination."
-        ],
-        "tip": "Any four score one mark each."
+        "tip": "One mark each. \"Use protection\", \"use contraception\" or \"use medication\" on their own earn nothing, and nor does handwashing."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Gonorrhoea",
+          "stop": {
+            "emoji": "🔬",
+            "word": "A bacterial STD"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "More detail on HIV and STIs."
+              "text": "Your course also asks for gonorrhoea, a sexually transmitted disease (STD) caused by a bacterium."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⚠️",
+                  "lead": "Symptoms:",
+                  "text": "a thick yellow or green discharge from the vagina or penis, and pain on urinating."
+                },
+                {
+                  "emoji": "❤️",
+                  "lead": "Spread:",
+                  "text": "by sexual contact."
+                },
+                {
+                  "emoji": "💊",
+                  "lead": "Treatment:",
+                  "text": "it was easily treated with the antibiotic **penicillin**, until many resistant strains appeared."
+                },
+                {
+                  "emoji": "🛡️",
+                  "lead": "Control:",
+                  "text": "treat infected people with antibiotics, and use a barrier method of contraception, such as a condom."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Gonorrhoea is caused by a bacterium. Which treatment can clear it?",
+              "options": [
+                "An antibiotic the strain is not resistant to",
+                "Antiretroviral drugs",
+                "A fungicide"
+              ],
+              "answer": 0,
+              "right": "Right. Antibiotics kill bacteria, as long as the strain is not resistant to that one.",
+              "wrong": "Not quite. Which medicines kill bacteria?"
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "spec_codes": [
+        "EDEX 5.8"
+      ],
+      "worked_example": {
+        "exemplar_id": "c5df7aec-9157-4e40-8eb5-a70c9da21705",
+        "source": "EDEXCEL jun 2022, Paper 1 (H), Q3(a)(ii)",
+        "question": "The table shows the number of people diagnosed with sexually transmitted infections (STIs) in the UK during 2017, per 1000 of the population: chlamydia 3.7; gonorrhoea 0.8; genital herpes 0.6; genital warts 1.1; syphilis 0.1.\n\nThe population of the UK in 2017 was 66 million people.\n\n**Calculate the total number of people diagnosed with chlamydia in the UK in 2017.**",
+        "marks": 2,
+        "think": [
+          "The rate is per 1000 people. How many lots of 1000 are there in 66 million?",
+          "Multiply that by the chlamydia rate."
+        ],
+        "answer_points": [
+          "66000000 ÷ 1000 = 66000",
+          "66000 × 3.7 = **244200** people"
+        ],
+        "tip": "The right answer alone scores both marks. The right digits with the wrong number of zeros still earns one."
+      },
+      "extra": [
+        {
+          "heading": "Chlamydia",
+          "stop": {
+            "emoji": "🧫",
+            "word": "A bacterial STI"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for chlamydia, an STI caused by a bacterium."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "❤️",
+                  "lead": "Spread:",
+                  "text": "by sexual contact with an infected person."
+                },
+                {
+                  "emoji": "🤫",
+                  "lead": "Often silent:",
+                  "text": "many people have no symptoms, so they can pass it on without knowing."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "Found by:",
+                  "text": "screening, a simple test."
+                },
+                {
+                  "emoji": "💊",
+                  "lead": "Treated with:",
+                  "text": "antibiotics."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is screening young adults for chlamydia useful?",
+              "options": [
+                "Many infected people have no symptoms",
+                "It makes people immune to chlamydia",
+                "It kills the bacteria in the test sample"
+              ],
+              "answer": 0,
+              "right": "Yes. A test finds infections people don't know they have, so they can be treated.",
+              "wrong": "Not quite. Would someone with no symptoms go to a doctor?"
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "spec_codes": [
+        "OCR 6.3f"
+      ],
+      "worked_example": {
+        "exemplar_id": "c61da3fc-84ca-42d6-acc0-8051a040bb6b",
+        "source": "OCR jun 2019, Paper 2, Q21(a)",
+        "question": "Animals and plants can get different types of diseases.\n\nLook at the list of four diseases: AIDS, type 2 diabetes, crown gall disease, barley powdery mildew.\n\nThe table has four columns. Three are communicable diseases: caused by a bacterium, caused by a fungus, and caused by a virus. The fourth is non-communicable disease.\n\n**Write each disease in the correct column of the table.**",
+        "marks": 3,
+        "think": [
+          "AIDS is the late stage of an infection with which pathogen? Is that a virus or a bacterium?",
+          "Find the one not caused by a pathogen, then place the two plant diseases."
+        ],
+        "answer_points": [
+          "Caused by a bacterium: **crown gall disease**.",
+          "Caused by a fungus: **barley powdery mildew**.",
+          "Caused by a virus: **AIDS**.",
+          "Non-communicable: **type 2 diabetes**."
+        ],
+        "tip": "All four right scores 3 marks; two or three right scores 2; one right scores 1."
+      }
+    },
+    "cambridge_igcse": {
+      "spec_codes": [
+        "CAIE 16.6.1",
+        "CAIE 16.6.2",
+        "CAIE 16.6.4",
+        "CAIE 16.6.5",
+        "CAIE 16.6.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "50d4facd-718e-4f2d-ad19-d2a401e81a42",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q2(a)(ii)",
+        "question": "**Describe how the spread of STIs, such as chlamydia, can be controlled.**",
+        "marks": 4,
+        "think": [
+          "How can people stop the pathogen passing during sex?",
+          "How are infected people found and treated?",
+          "What else helps: needles, blood, knowledge, vaccines?"
+        ],
+        "answer_points": [
+          "Abstain from sexual contact; use condoms or femidoms.",
+          "Testing or screening; contact tracing.",
+          "Education about the risks and how STIs spread; antibiotics.",
+          "No sharing of needles; screened blood for transfusions; vaccination."
+        ],
+        "tip": "Any four different methods, one mark each."
+      },
+      "extra": [
+        {
+          "heading": "Protecting a baby from HIV",
+          "stop": {
+            "emoji": "🤱",
+            "word": "Mother and baby"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks how the risk of a mother passing HIV to her baby is reduced."
             },
             {
               "type": "list",
               "items": [
-                "HIV can pass from a mother to her infant during pregnancy or in breast milk.",
-                "The risk is reduced if the mother takes HIV medication, the baby is delivered by caesarean section and the mother does not breastfeed.",
-                "Contact tracing finds the sexual partners of an infected person, so they can be tested and treated.",
-                "Vaccination is available against some STIs."
+                "Test pregnant women for HIV, so those who have it can be treated.",
+                "The mother takes HIV medication, so there is less virus in her body fluids.",
+                "The baby can be delivered by caesarean section.",
+                "The baby is fed formula milk instead of breast milk."
               ]
             }
           ]
@@ -243,8 +575,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "0868beb0-22bd-4bba-991c-8d308f420c51",
       "bde5f09a-6319-4d45-83b3-228dca9ff695",
@@ -255,11 +589,9 @@
     ],
     "exemplar_ids": [
       "14665365-e25c-468c-85a5-e2d673bf4a93",
-      "76ce9779-e2b0-4163-bd9f-c43a762b7ca3",
-      "54125ddf-70ea-49fc-9f83-499c5742ff37",
+      "c5df7aec-9157-4e40-8eb5-a70c9da21705",
+      "c61da3fc-84ca-42d6-acc0-8051a040bb6b",
       "50d4facd-718e-4f2d-ad19-d2a401e81a42"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    ]
   }
 }

@@ -3,26 +3,92 @@
   "concept_id": "chem-064",
   "subject": "chemistry",
   "title": "Hydrogen as a fuel for cars",
-  "key_idea": "Hydrogen reacts with oxygen to give only water, so it is cleaner than petrol at the point of use. But hydrogen is a gas that is hard to store, is flammable and is often made from fossil fuels. Evaluating means weighing both sides and reaching a conclusion.",
+  "key_idea": "Hydrogen reacts with oxygen to make only water, so a hydrogen car gives out no carbon dioxide. But hydrogen is a gas that is hard to store, it is flammable, and it is often made from fossil fuels. To evaluate it, weigh both sides and conclude.",
   "sections": [
     {
-      "heading": "Hydrogen and petrol compared",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "A cleaner fuel?" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the main differences between hydrogen and petrol as fuels for cars."
+          "text": "Most cars burn petrol, which makes carbon dioxide. Hydrogen could replace it. Exam questions ask you to **evaluate** this: give the good points, the bad points, and a judgement."
         },
         {
           "type": "equation",
           "label": "Hydrogen reacting with oxygen",
-          "formula": "hydrogen + oxygen → water",
+          "formula": "2H₂ + O₂ → 2H₂O",
           "arrows": [
-            {
-              "point": "water",
-              "label": "The only product"
-            }
-          ],
-          "where": ["in symbols: 2H₂ + O₂ → 2H₂O"]
+            { "point": "2H₂O", "label": "Water: the only product" },
+            { "point": "O₂", "label": "Oxygen from the air" }
+          ]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Fuel", "meaning": "A substance that reacts with oxygen to release useful energy." },
+            { "term": "Renewable", "meaning": "Made from something that won't run out." },
+            { "term": "Evaluate", "meaning": "Give points for and against, then a conclusion with a reason." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the only product when hydrogen reacts with oxygen?",
+          "options": ["Water", "Carbon dioxide and water", "Hydrogen oxide gas and carbon"],
+          "answer": 0,
+          "right": "Right. Hydrogen has no carbon in it, so no carbon dioxide can form.",
+          "wrong": "Not quite. Hydrogen contains no carbon. What can H and O make?"
+        }
+      ]
+    },
+    {
+      "heading": "Two ways to use hydrogen",
+      "stop": { "emoji": "🚗", "word": "Burn or fuel cell" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A car can use hydrogen in two ways. Most hydrogen cars use the second."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔥", "lead": "Burn it in an engine,", "text": "like petrol. The engine is so hot that nitrogen and oxygen from the air react, so it also makes some **nitrogen oxides**." },
+            { "emoji": "🔋", "lead": "React it in a fuel cell.", "text": "The cell turns the reaction's energy into **electricity**, which drives an electric motor. Water is the only product." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A fuel cell car: hydrogen from the tank reacts with oxygen in the fuel cell, which makes electricity to turn the motor, and water comes out of the exhaust.",
+            "stops": [
+              { "emoji": "🛢️", "label": "Tank", "word": "Hydrogen gas" },
+              { "emoji": "🔋", "label": "Fuel cell", "word": "Meets oxygen" },
+              { "emoji": "⚡", "label": "Motor", "word": "Electricity drives it" },
+              { "emoji": "💧", "label": "Exhaust", "word": "Water only" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A fuel cell turns more of the fuel's energy into useful energy than a petrol engine does. How a fuel cell works is in the fuel cells note."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can a car that burns hydrogen in an engine still pollute the air?",
+          "options": ["The hot engine makes nitrogen oxides from air", "Hydrogen makes carbon monoxide", "Water vapour is toxic"],
+          "answer": 0,
+          "right": "Yes. Nitrogen and oxygen in the air react at the engine's high temperature.",
+          "wrong": "Not quite. Air is mostly nitrogen. What happens to it in a very hot engine?"
+        }
+      ]
+    },
+    {
+      "heading": "Hydrogen against petrol",
+      "stop": { "emoji": "⚖️", "word": "Weigh both sides" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here are the points you need, side by side."
         },
         {
           "type": "diagram",
@@ -31,126 +97,106 @@
             "alt": "Petrol and hydrogen compared as car fuels.",
             "items": ["Petrol", "Hydrogen"],
             "rows": [
-              {
-                "feature": "Product of reacting with oxygen",
-                "values": ["Carbon dioxide and water", "Water only"]
-              },
-              {
-                "feature": "State at room temperature",
-                "values": ["Liquid", "Gas"]
-              },
-              {
-                "feature": "Storage",
-                "values": ["Easy to store in a tank", "Large volume, so difficult to store"]
-              },
-              {
-                "feature": "Source",
-                "values": [
-                  "Crude oil, which is not renewable",
-                  "Often made from fossil fuels; renewable if made using renewable energy"
-                ]
-              },
-              {
-                "feature": "Filling stations",
-                "values": ["Widely available", "Not many"]
-              },
-              {
-                "feature": "Hazard",
-                "values": ["Flammable", "Flammable and explosive"]
-              }
+              { "feature": "Products", "values": ["Carbon dioxide and water, and some carbon monoxide", "Water only"] },
+              { "feature": "State", "values": ["Liquid", "Gas"] },
+              { "feature": "Storage", "values": ["Easy, in a light tank", "Large volume, so kept at high pressure in heavy tanks"] },
+              { "feature": "Source", "values": ["Crude oil, which will run out", "Often from methane; renewable if made by electrolysis using renewable electricity"] },
+              { "feature": "Filling stations", "values": ["Everywhere", "Very few"] },
+              { "feature": "Hazard", "values": ["Flammable", "Flammable, and explosive mixed with air"] }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Hydrogen gives water as the only product when it reacts with oxygen.",
-            "Hydrogen is a gas, so it is harder to store and refuel than petrol."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Advantages and disadvantages",
-      "blocks": [
-        {
           "type": "paragraph",
-          "text": "An evaluation gives advantages and disadvantages, then a conclusion with a reason."
+          "text": "Watch the source. Hydrogen made from methane, or by electrolysis using electricity from fossil fuels, still releases **carbon dioxide** where it is made."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
             "alt": "Sort statements into advantages and disadvantages of hydrogen as a car fuel.",
-            "prompt": "Sort each statement into an advantage or a disadvantage of using hydrogen rather than petrol.",
-            "groups": ["Advantage of hydrogen", "Disadvantage of hydrogen"],
+            "prompt": "Advantage or disadvantage of hydrogen?",
+            "groups": ["Advantage", "Disadvantage"],
             "items": [
-              {
-                "text": "Its reaction with oxygen makes only water",
-                "group": 0
-              },
-              {
-                "text": "It can be renewable if made by electrolysis using renewable energy",
-                "group": 0
-              },
-              {
-                "text": "It is a gas, so a large volume is needed and it is difficult to store",
-                "group": 1
-              },
-              {
-                "text": "It is flammable and can be explosive",
-                "group": 1
-              },
-              {
-                "text": "It is often made from fossil fuels, which are not renewable",
-                "group": 1
-              },
-              {
-                "text": "There are not many hydrogen filling stations",
-                "group": 1
-              },
-              {
-                "text": "Fuel cells are expensive to manufacture",
-                "group": 1
-              }
+              { "text": "No carbon dioxide from the car", "group": 0 },
+              { "text": "Can be made from water using wind power", "group": 0 },
+              { "text": "A fuel cell wastes less energy than a petrol engine", "group": 0 },
+              { "text": "Needs strong, heavy, high-pressure tanks", "group": 1 },
+              { "text": "Explosive if it leaks into air", "group": 1 },
+              { "text": "Very few places to refuel", "group": 1 },
+              { "text": "Fuel cells cost a lot to make", "group": 1 }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Why does a hydrogen car need a heavy tank?",
+          "options": ["Hydrogen is a gas, so it is squeezed in at high pressure", "Hydrogen is a very dense liquid", "The tank must hold water too"],
+          "answer": 0,
+          "right": "Right. A gas takes up a lot of room, so it is packed in at high pressure, and the tank must be strong.",
+          "wrong": "Not quite. Think about the state of hydrogen at room temperature."
+        }
+      ]
+    },
+    {
+      "heading": "Writing an evaluation",
+      "stop": { "emoji": "✍️", "word": "Reach a verdict" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An evaluation has three parts. Leave out the last one and you lose marks."
+        },
+        {
+          "type": "steps",
           "items": [
-            "The volume of hydrogen can be reduced by storing it under high pressure, by cooling it so it condenses, or by absorbing it in a solid.",
-            "Hydrogen can be used in a fuel cell or burned in an engine. A fuel cell uses the reaction to produce electricity, and gives out only water.",
-            "An engine that burns hydrogen in air also makes some **nitrogen oxides**, because the high temperature makes nitrogen and oxygen from the air react.",
-            "Give a conclusion. Either fuel can be chosen as better, but you must give suitable reasons."
+            { "lead": "For", "text": "Give advantages of hydrogen, each with a reason: water is the only product, so no carbon dioxide comes from the car." },
+            { "lead": "Against", "text": "Give disadvantages, each with a reason: it is a gas, so it is hard to store." },
+            { "lead": "Conclude", "text": "Say which fuel is better and why. Either answer can score, if your reason fits.", "why": "The command word asks for a judgement, not just a list." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Advantages: its reaction with oxygen makes only water, and hydrogen can be renewable.",
-            "Disadvantages: storage, flammability, fossil fuel source, few filling stations and cost.",
-            "End with a conclusion that is backed by reasons."
+            { "wrong": "\"Hydrogen is better for the environment\"", "right": "Say why: water is the only product, no carbon dioxide" },
+            { "wrong": "\"Hydrogen is renewable\"", "right": "Only if it is made using renewable energy" },
+            { "wrong": "A list with no conclusion", "right": "End with a judgement and a reason" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which sentence is a conclusion?",
+          "options": ["Petrol is the better choice today, because hydrogen filling stations are so rare", "Hydrogen makes only water", "Petrol comes from crude oil"],
+          "answer": 0,
+          "right": "Yes. It makes a judgement and backs it with a reason.",
+          "wrong": "Not quite. A conclusion says which is better, and why."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give one advantage of using hydrogen rather than petrol as a car fuel.",
-      "a": "Water is the only product. Or hydrogen can be renewable if made using renewable energy.",
-      "marks": 1
+      "q": "Write a balanced symbol equation for hydrogen reacting with oxygen.",
+      "a": "2H₂ + O₂ → 2H₂O",
+      "marks": 2,
+      "points": ["Correct formulae: H₂, O₂ and H₂O", "Balanced: **2H₂ + O₂ → 2H₂O**"]
     },
     {
-      "q": "Give two disadvantages of using hydrogen as a car fuel.",
-      "a": "Any two from: storage is difficult because it is a gas; it is flammable or explosive; it is often made from fossil fuels; there are not many hydrogen filling stations; fuel cells are expensive to manufacture.",
-      "marks": 2
+      "q": "A hydrogen car's fuel is made by electrolysis of water, using electricity from a coal power station. Explain why using this car still adds carbon dioxide to the air.",
+      "a": "Burning coal to make the electricity releases carbon dioxide, even though the car itself gives out only water.",
+      "marks": 2,
+      "points": ["The **electricity** comes from burning coal (a fossil fuel)", "That releases **carbon dioxide** where the hydrogen is made, even though the car gives out only water"]
     },
     {
-      "q": "Suggest one way to reduce the volume of hydrogen that a car must carry.",
-      "a": "Store it under pressure, cool it so it condenses, or absorb it in a solid.",
-      "marks": 1
+      "q": "A hydrogen car burns hydrogen in an engine instead of using a fuel cell. Name one pollutant it still makes, and say where it comes from.",
+      "a": "Nitrogen oxides. Nitrogen and oxygen from the air react at the engine's high temperature.",
+      "marks": 2,
+      "points": ["**Nitrogen oxides**", "Nitrogen and oxygen from the **air react** at the high temperature"]
+    },
+    {
+      "q": "A taxi firm in a town with no hydrogen filling station is choosing between petrol and hydrogen cars. Evaluate the choice.",
+      "a": "For hydrogen: only water from the car, no carbon dioxide; can be renewable. Against: no filling station nearby, hard to store, flammable, expensive fuel cells. Conclusion: petrol for now, because the taxis could not refuel.",
+      "marks": 3,
+      "points": ["An advantage of hydrogen, e.g. **water is the only product**", "A disadvantage, e.g. **nowhere to refuel** or hard to store", "A conclusion with a reason, e.g. petrol for now, because the taxis could not refuel"]
     }
   ],
   "boards": {
@@ -158,35 +204,16 @@
       "spec_codes": ["EDEX 8.14"]
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 4.2.2S"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) A hydrogen–oxygen fuel cell is compared with a petrol engine."
-            },
-            {
-              "type": "list",
-              "items": [
-                "(Supplement) A fuel cell makes electricity to turn an electric motor. It gives out water only, with no carbon dioxide.",
-                "(Supplement) It converts a larger share of the fuel's energy into useful energy than a petrol engine does.",
-                "(Supplement) Fuel cells are expensive to make, and hydrogen is hard to store and refill."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 4.2.2S"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": ["30313bfc-b728-438f-97f4-80e6ba0644af"],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    "exemplar_ids": []
   }
 }

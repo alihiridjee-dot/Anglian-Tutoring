@@ -3,257 +3,281 @@
   "concept_id": "phys-083",
   "subject": "physics",
   "title": "The motor effect",
-  "key_idea": "(Higher tier) A wire carrying a current in a magnetic field experiences a force, and the magnet experiences an equal and opposite force. Fleming's left-hand rule gives the direction of the force. For a wire at right angles to the field, F = B × I × l.",
+  "key_idea": "A wire carrying a current across a magnetic field feels a force: the **motor effect**. The magnet feels an equal and opposite force. **Fleming's left-hand rule** gives the direction, and for a wire at right angles to the field **F = B × I × l**.",
   "sections": [
     {
-      "heading": "What the motor effect is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "A push from fields" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) A wire carrying a current in a magnetic field experiences a force. This is the motor effect."
+          "text": "Put a wire between the poles of a magnet and switch on a current. The wire jumps. That push is the motor effect, and it is what makes every electric motor and loudspeaker work."
         },
+        {
+          "type": "paragraph",
+          "text": "On a GCSE course, this whole note is Higher tier. On other courses, the force, why it happens and how to reverse it are for everyone."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Motor effect",
-              "meaning": "The force on a conductor carrying a current in a magnetic field. The magnet and the conductor exert forces on each other."
-            },
-            {
-              "term": "Magnetic flux density",
-              "meaning": "The strength of the magnetic field. Its unit is the tesla (T)."
-            }
+            { "term": "Motor effect", "meaning": "The **force** on a **current-carrying conductor** in a **magnetic field**." },
+            { "term": "Magnetic flux density (B)", "meaning": "How strong a magnetic field is. Measured in **tesla (T)**." },
+            { "term": "Conductor", "meaning": "A wire or metal rod that carries the current." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The magnet's field and the field around the wire interact. This produces a force on the wire.",
-            "An equal and opposite force acts on the magnet.",
-            "Reverse the current or reverse the magnetic field to reverse the direction of the force.",
-            "To increase the force, increase the current or use a stronger magnet. A longer length of wire in the field also helps."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The motor effect is the force on a current-carrying wire in a magnetic field.",
-            "The wire and the magnet exert equal and opposite forces on each other."
-          ]
+          "type": "quick-check",
+          "q": "A wire lies between the poles of a magnet. When does it feel a force?",
+          "options": ["All the time", "Only if it is made of iron", "Only when there is a current in it"],
+          "answer": 2,
+          "right": "Right. No current, no field round the wire, so nothing to interact with the magnet's field.",
+          "wrong": "Not quite. A copper wire isn't magnetic. What gives it a field of its own?"
         }
       ]
     },
     {
-      "heading": "Fleming's left-hand rule",
+      "heading": "Why there is a force",
+      "stop": { "emoji": "🤜", "word": "Fields interact" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Fleming's left-hand rule gives the direction of the force. Use your left hand."
+          "text": "The current makes a magnetic field round the wire. That field and the magnet's field interact, and the result is a force."
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔄", "lead": "Two fields,", "text": "one from the wire and one from the magnet, **interact**. Magnetic forces always come from fields interacting." },
+            { "emoji": "⚖️", "lead": "Equal and opposite:", "text": "the magnet pushes on the wire, and the wire pushes back on the magnet with a force of the **same size** in the **opposite direction**." },
+            { "emoji": "📐", "lead": "Across the field:", "text": "the force is biggest when the wire is at **right angles** to the field. A wire lying along the field lines feels **no force**." }
+          ]
+        },
+        { "type": "subheading", "text": "Seeing the force" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Hold up three digits.",
-              "text": "Hold the first finger, second finger and thumb at right angles to each other."
-            },
-            {
-              "lead": "First finger: Field.",
-              "text": "Point it in the direction of the magnetic field, north to south."
-            },
-            {
-              "lead": "Second finger: Current.",
-              "text": "Point it in the direction of the current."
-            },
-            {
-              "lead": "Thumb: Force.",
-              "text": "It points in the direction of the force, and so the motion."
-            }
+            { "lead": "Set up.", "text": "Hang a light metal rod, or a loose wire, between the poles of a U-shaped magnet. Connect it to a cell and a switch." },
+            { "lead": "Switch on.", "text": "The rod swings out of the gap.", "why": "A force acts on it only while there is a current." },
+            { "lead": "Reverse the current.", "text": "The rod swings the other way." },
+            { "lead": "Reverse the field.", "text": "Turn the magnet round. The rod swings the other way again." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "First finger is the field, second finger is the current, thumb is the force.",
-            "The three must be at right angles to each other."
-          ]
+          "type": "paragraph",
+          "text": "Pick a change and see what happens to the force on the wire."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a change to a current-carrying wire in a magnetic field and see the effect on the direction and size of the force.",
+            "prompt": "Change the set-up",
+            "result_labels": ["Direction of the force", "Size of the force"],
+            "options": [
+              { "label": "Reverse the current", "results": ["Reversed", "Unchanged"], "explanation": "The wire's field flips, so the push flips." },
+              { "label": "Swap the magnet's poles", "results": ["Reversed", "Unchanged"], "explanation": "The magnet's field flips, so the push flips." },
+              { "label": "Reverse both the current and the field", "results": ["Unchanged", "Unchanged"], "explanation": "Two flips cancel out." },
+              { "label": "Increase the current", "results": ["Unchanged", "Bigger"], "explanation": "A bigger current gives a stronger field round the wire." },
+              { "label": "Use a stronger magnet", "results": ["Unchanged", "Bigger"], "explanation": "A stronger field pushes harder." },
+              { "label": "Turn the wire to lie along the field", "results": ["No force", "Zero"], "explanation": "The wire must cross the field lines to feel a force." }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "The hanging rod swings out of the gap. You reverse the current and turn the magnet round. Which way does it swing now?",
+          "options": ["The opposite way", "The same way as before", "It doesn't move"],
+          "answer": 1,
+          "right": "Yes. Each change flips the force, so two flips put it back.",
+          "wrong": "Not quite. What does each change do on its own? Now do both."
         }
       ]
     },
     {
-      "heading": "Calculating the force",
+      "heading": "Which way it pushes",
+      "stop": { "emoji": "🤚", "word": "Left-hand rule" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) For a conductor at right angles to the magnetic field, the force depends on the field, the current and the length in the field."
+          "text": "On a tiered course this rule is Higher tier, and on a course with Supplement it is Supplement. On some courses every student needs it."
+        },
+        {
+          "type": "paragraph",
+          "text": "When the field, the current and the force are all at right angles, your **left hand** shows how they line up."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☝️", "lead": "First finger: Field,", "text": "pointing from N to S." },
+            { "emoji": "✌️", "lead": "Second finger: Current,", "text": "pointing from + to − round the circuit." },
+            { "emoji": "👍", "lead": "Thumb: Force,", "text": "which is the way the wire moves (the motion)." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A magnet's field points from left to right. The current in a wire goes into the page. Find the force.",
+            "First finger to the right (field).",
+            "Second finger into the page (current).",
+            "Thumb points **down the page**: the force is downwards."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the right hand", "right": "The motor effect uses the left hand" },
+            { "wrong": "Field pointed from S to N", "right": "The first finger points from N to S" },
+            { "wrong": "Fingers not at right angles", "right": "Hold all three at right angles to each other" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A current flows up the page. The field points into the page. Which way is the force?",
+          "options": ["To the right", "Out of the page", "To the left"],
+          "answer": 2,
+          "right": "Right. First finger into the page, second finger up: your thumb points left.",
+          "wrong": "Not quite. Line up the first finger with the field first, then turn your hand until the second finger points up."
+        }
+      ]
+    },
+    {
+      "heading": "Calculating the force (Higher tier)",
+      "stop": { "emoji": "🧮", "word": "F = BIl" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) This equation is for courses with tiers. Other courses only need to know that more current or a stronger field gives more force."
         },
         {
           "type": "equation",
           "label": "Force on a conductor",
           "formula": "F = B × I × l",
           "arrows": [
-            {
-              "point": "F",
-              "label": "Force (N)"
-            },
-            {
-              "point": "B",
-              "label": "Magnetic flux density (T)"
-            },
-            {
-              "point": "I",
-              "label": "Current (A)"
-            },
-            {
-              "point": "l",
-              "label": "Length in the field (m)"
-            }
-          ]
+            { "point": "F", "label": "Force (N)" },
+            { "point": "B", "label": "Magnetic flux density (T)" },
+            { "point": "I", "label": "Current (A)" },
+            { "point": "l", "label": "Length in the field (m)" }
+          ],
+          "where": ["Only for a conductor at right angles to the field."]
         },
+        { "type": "equation", "label": "Flux density", "formula": "B = F ÷ (I × l)" },
+        { "type": "equation", "label": "Current", "formula": "I = F ÷ (B × l)" },
         {
-          "type": "paragraph",
-          "text": "The equation is given on the equation sheet. You must convert units and rearrange it."
-        },
-        {
-          "type": "equation",
-          "label": "Magnetic flux density",
-          "formula": "B = F ÷ (I × l)"
-        },
-        {
-          "type": "equation",
-          "label": "Current",
-          "formula": "I = F ÷ (B × l)"
-        },
-        {
-          "type": "steps",
+          "type": "list",
           "items": [
-            {
-              "lead": "Convert units.",
-              "text": "A wire of 50 mm carries 3.0 A in a field of 0.20 T. 50 mm = 0.050 m."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "F = 0.20 × 3.0 × 0.050"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "F = 0.030 N."
-            }
+            "The force gets bigger with a **stronger field**, a **bigger current** and a **longer length** of wire in the field.",
+            "Change units first: mm to m, mA to A, mT to T."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Change the field, current and length to see the force."
+          "type": "worked",
+          "items": [
+            "A rod with **0.15 m** in a field of **0.40 T** carries **3.5 A**. Calculate the force on it.",
+            "F = B × I × l",
+            "F = 0.40 × 3.5 × 0.15",
+            "F = **0.21 N**"
+          ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "slider",
-            "alt": "Change the magnetic flux density, the current and the length of wire in the field to see the force.",
-            "inputs": [
-              {
-                "id": "B",
-                "label": "Magnetic flux density",
-                "unit": "T",
-                "min": 0.1,
-                "max": 1,
-                "step": 0.1,
-                "value": 0.3
-              },
-              {
-                "id": "I",
-                "label": "Current",
-                "unit": "A",
-                "min": 1,
-                "max": 10,
-                "step": 1,
-                "value": 4
-              },
-              {
-                "id": "l",
-                "label": "Length of wire in the field",
-                "unit": "m",
-                "min": 0.02,
-                "max": 0.2,
-                "step": 0.01,
-                "value": 0.05
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Force on the wire",
-                "unit": "N",
-                "formula": "B * I * l",
-                "decimals": 3
-              }
-            ]
-          }
+          "type": "worked",
+          "items": [
+            "A wire has **40 mm** in a field and carries **3.0 A**. The force on it is **0.066 N**. Calculate the flux density.",
+            "l = 40 mm = 0.040 m",
+            "B = F ÷ (I × l)",
+            "B = 0.066 ÷ (3.0 × 0.040) = 0.066 ÷ 0.12",
+            "B = **0.55 T**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A wire has **0.35 m** in a field of **80 mT**. The force on it is **0.084 N**. Calculate the current.",
+            "B = 80 mT = 0.080 T",
+            "I = F ÷ (B × l)",
+            "I = 0.084 ÷ (0.080 × 0.35) = 0.084 ÷ 0.028",
+            "I = **3.0 A**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write the unit change on its own line. Mark schemes often still give the later marks when the change goes wrong, so long as the working is shown."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the current in a wire from the force, the magnetic flux density and the length in the field.",
-            "question": "A wire carries a current in a uniform magnetic field of flux density {B} T. The length of wire in the field is {L} mm. The force on the wire is {F} N. Calculate the current in the wire.",
+            "alt": "Calculate the force on a wire at right angles to a magnetic field.",
+            "question": "A wire at right angles to a magnetic field of {B} T carries a current of {I} A. The length of wire in the field is {L} m. Calculate the force on the wire.",
             "variables": [
-              {
-                "id": "F",
-                "min": 0.04,
-                "max": 0.2,
-                "step": 0.04
-              },
-              {
-                "id": "B",
-                "min": 0.25,
-                "max": 1,
-                "step": 0.25
-              },
-              {
-                "id": "L",
-                "min": 60,
-                "max": 120,
-                "step": 20
-              }
+              { "id": "B", "min": 0.2, "max": 0.9, "step": 0.1 },
+              { "id": "I", "min": 2, "max": 8, "step": 2 },
+              { "id": "L", "min": 0.14, "max": 0.44, "step": 0.1 }
             ],
-            "answer": {
-              "formula": "F / (B * L / 1000)",
-              "unit": "A",
-              "decimals": 2
-            },
-            "working": [
-              "I = F ÷ (B × l)",
-              "l = {L} mm = {L} ÷ 1000 m",
-              "I = {F} ÷ ({B} × l)",
-              "I = {answer} A"
-            ]
+            "answer": { "formula": "B * I * L", "unit": "N", "decimals": 3 },
+            "working": ["F = B × I × l", "F = {B} × {I} × {L}", "F = {answer} N"]
           }
+        }
+      ]
+    },
+    {
+      "heading": "Beams of charged particles",
+      "stop": { "emoji": "☄️", "word": "Moving charges" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some courses also ask about beams of charged particles. On a course with Supplement, this stop is Supplement."
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "F = B × I × l, with the length in metres.",
-            "Convert mm to m, mA to A and mT to T before substituting.",
-            "Give the unit: N for force, T for flux density, A for current."
+            { "emoji": "⚡", "lead": "A moving charge is a current,", "text": "so a magnetic field pushes on it, just as on a wire." },
+            { "emoji": "↪️", "lead": "The force is at right angles", "text": "to the field and to the motion, so the beam **bends** sideways." },
+            { "emoji": "➕", "lead": "Positive particles:", "text": "point your second finger the way they move." },
+            { "emoji": "➖", "lead": "Negative particles (electrons):", "text": "point your second finger **opposite** to the way they move." },
+            { "emoji": "🚫", "lead": "Along the field:", "text": "a particle moving parallel to the field lines feels **no force**." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A beam of electrons moves to the right through a field pointing into the page. Which way is it pushed?",
+          "options": ["Up the page", "Down the page", "It is not pushed"],
+          "answer": 1,
+          "right": "Yes. Electrons moving right are a current to the left. First finger in, second finger left: thumb down.",
+          "wrong": "Not quite. For electrons, point your second finger the opposite way to their motion."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give two ways the direction of the force on a wire in a magnetic field could be reversed.",
-      "a": "Reverse the direction of the current. Reverse the direction of the magnetic field.",
-      "marks": 2
+      "q": "A wire carrying a current lies along the field lines of a magnet, parallel to them. What force acts on it? Explain.",
+      "a": "No force. The wire must cross the field lines; a current parallel to the field feels no force.",
+      "marks": 2,
+      "points": ["**No force**", "The current must be at an angle to (cross) the field lines"]
     },
     {
-      "q": "A wire of length 0.075 m carries a current of 4.0 A at right angles to a magnetic field of flux density 0.30 T. Calculate the force on the wire.",
-      "a": "F = B × I × l = 0.30 × 4.0 × 0.075 = 0.090 N.",
-      "marks": 2
+      "q": "(Higher tier) A wire at right angles to a field of 0.65 T carries a current of 2.4 A. The length of wire in the field is 0.20 m. Calculate the force on it.",
+      "a": "F = B × I × l = 0.65 × 2.4 × 0.20 = 0.312 N",
+      "marks": 2,
+      "points": ["F = 0.65 × 2.4 × 0.20", "**0.312 N**"]
     },
     {
-      "q": "Describe how Fleming's left-hand rule can be used to find the direction of the force on a current-carrying wire in a magnetic field.",
-      "a": "Hold the first finger, second finger and thumb of the left hand at right angles. The first finger is in the direction of the field and the second finger is in the direction of the current. The thumb shows the direction of the force.",
-      "marks": 3
+      "q": "(Higher tier) A wire has 60 mm in a field of 0.35 T. The force on it is 0.0504 N. Calculate the current in the wire.",
+      "a": "l = 0.060 m. I = F ÷ (B × l) = 0.0504 ÷ (0.35 × 0.060) = 0.0504 ÷ 0.021 = 2.4 A",
+      "marks": 3,
+      "points": ["60 mm = 0.060 m", "I = 0.0504 ÷ (0.35 × 0.060)", "**2.4 A**"]
+    },
+    {
+      "q": "A wire carries a current to the right, across a magnetic field that points down the page. Which way is the force on the wire? Show how you used your hand.",
+      "a": "Into the page. Left hand: first finger down the page (field), second finger to the right (current), and the thumb points into the page.",
+      "marks": 2,
+      "points": ["**Into the page**", "Left hand: first finger along the field, second finger along the current, thumb gives the force"]
+    },
+    {
+      "q": "A current-carrying wire is held still in a magnet's field. Explain why the magnet also feels a force.",
+      "a": "The current makes a field round the wire, which interacts with the magnet's field. The magnet feels a force equal in size and opposite in direction to the force on the wire.",
+      "marks": 2,
+      "points": ["The wire's field **interacts** with the magnet's field", "**Equal and opposite** force on the magnet"]
     }
   ],
   "boards": {
@@ -262,105 +286,127 @@
       "worked_example": {
         "exemplar_id": "a5db4218-4be2-4142-830f-dfb7c5332835",
         "source": "AQA jun 2019, Paper 2 (H), Q04.3",
-        "question": "The length of the wire in the magnetic field is 0.050 m.\nThe force on the wire is 0.072 N.\nThe magnetic flux density is 360 mT.\n\nCalculate the current in the wire.\nUse the Physics Equations Sheet.",
+        "question": "A wire carrying a current is at right angles to a magnetic field.\n\nThe length of the wire in the magnetic field is 0.050 m\n\nThe force on the wire is 0.072 N\n\nmagnetic flux density = 360 mT\n\n**Calculate the current in the wire.**",
         "marks": 4,
+        "think": [
+          "Change mT to T first.",
+          "Put the numbers into F = B × I × l.",
+          "Rearrange for I and work it out."
+        ],
         "answer_points": [
-          "B = 0.360 T",
+          "B = 360 mT = 0.360 T",
           "0.072 = 0.360 × I × 0.050",
           "I = 0.072 ÷ (0.360 × 0.050)",
           "I = 4.0 A"
         ],
-        "tip": "One mark each for the conversion, the substitution, the rearrangement and the answer. A correct answer of 4.0 A scores all 4 marks."
+        "tip": "If the mT isn't changed to T, the substitution, rearranging and calculating marks can still be earned."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 12.10", "EDEX 12.11", "EDEX 12.12", "EDEX 12.13"],
-      "extra": [
-        {
-          "heading": "Another unit for flux density",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Magnetic flux density can also be given in newtons per ampere metre (N/A m). 1 T = 1 N/A m, so the equation is used in the same way."
-            }
-          ]
-        }
-      ],
       "worked_example": {
         "exemplar_id": "0bb2b014-91f5-4a94-950e-847d92696c07",
         "source": "EDEXCEL jun 2019, Paper 2 (H), Q5(b)(iii)",
-        "question": "A wire is in a uniform magnetic field.\n\nThe magnetic flux density of the magnetic field is 0.72 N/A m.\nThe length of the wire inside the field is 30 mm.\nThe size of the force due to the magnetic field on the wire is 0.045 N.\n\nCalculate the size of the current in the wire.\n\nUse an equation selected from the list of equations at the end of this paper.",
+        "question": "A wire is inside a uniform magnetic field.\n\nThe magnetic flux density of the magnetic field is 0.72 N/A m.\n\nThe length of the wire inside the field is 30 mm.\n\nThe size of the force due to the magnetic field on the wire is 0.045 N.\n\n**Calculate the size of the current in the wire.**",
         "marks": 3,
-        "answer_points": [
-          "Substitution into F = B × I × l: 0.045 = 0.72 × I × 30 (× 10⁻³).",
-          "Rearrangement: I = F ÷ (B × l) = 0.045 ÷ (0.72 × 30 (× 10⁻³)).",
-          "Evaluation: I = 2.1 A."
+        "think": [
+          "N/A m is the same as tesla.",
+          "Change 30 mm to metres.",
+          "Use I = F ÷ (B × l)."
         ],
-        "tip": "One mark each for substitution, rearrangement and evaluation. Rearrangement and substitution can be in either order."
-      }
+        "answer_points": [
+          "0.045 = 0.72 × I × 0.030",
+          "I = 0.045 ÷ (0.72 × 0.030)",
+          "I = 2.1 A"
+        ],
+        "tip": "Rearranging and substituting can come in either order. An answer that rounds to 2.1 A, or 2 A, scores, and the correct answer alone gets full marks."
+      },
+      "extra": [
+        {
+          "heading": "Another unit for flux density",
+          "stop": { "emoji": "🔤", "word": "N/A m" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "(Higher tier) Your course also writes magnetic flux density in **newtons per ampere metre (N/A m)**. It is the same unit as the tesla: 1 T = 1 N/A m."
+            },
+            {
+              "type": "paragraph",
+              "text": "It comes straight from the equation: B = F ÷ (I × l), so its unit is N ÷ (A × m)."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) A field is 0.4 N/A m. What is that in tesla?",
+              "options": ["4 T", "0.4 T", "0.04 T"],
+              "answer": 1,
+              "right": "Yes. The two units are the same.",
+              "wrong": "Not quite. 1 N/A m is exactly 1 T."
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
       "spec_codes": ["OCR P4.2a", "OCR P4.2b", "OCR P4.2c"],
       "worked_example": {
         "exemplar_id": "93729033-66aa-4515-ab11-3ed449698b43",
         "source": "OCR nov 2021, Paper 3, Q20(b)",
-        "question": "A wire of length 0.25 m experiences a force of 0.15 N when a current of 5.0 A flows.\n\nCalculate the magnetic flux density of the field.\n\nUse an equation from the data sheet to help you.",
+        "question": "A wire of length 0.25 m experiences a force of 0.15 N when a current of 5.0 A flows.\n\n**Calculate the magnetic flux density of the field.**",
         "marks": 3,
-        "answer_points": ["F = BIL, so B = F ÷ (I × L)", "B = 0.15 ÷ (5.0 × 0.25)", "B = 0.12 T"],
-        "tip": "Check the answer line first: 0.12 T scores all 3 marks."
+        "think": [
+          "Start from F = B × I × l.",
+          "Rearrange for B.",
+          "Substitute and give the unit."
+        ],
+        "answer_points": [
+          "B = F ÷ (I × l)",
+          "B = 0.15 ÷ (5.0 × 0.25)",
+          "B = 0.12 T"
+        ],
+        "tip": "The correct answer on the answer line scores all three marks, but show the working in case of a slip."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 4.5.1.5S",
-        "CAIE 4.5.4.1",
-        "CAIE 4.5.4.2S",
-        "CAIE 4.5.4.3S",
-        "CAIE 5.2.2.3S"
-      ],
+      "spec_codes": ["CAIE 4.5.1.5S", "CAIE 4.5.4.1", "CAIE 4.5.4.2S", "CAIE 4.5.4.3S", "CAIE 5.2.2.3S"],
       "worked_example": {
         "exemplar_id": "29e46a7b-6d28-4f22-9c30-9c0c5f49c336",
         "source": "CAMBRIDGE mar 2025, Paper 42, Q8(b)",
-        "question": "A metal rod is suspended in the magnetic field produced by a pair of permanent magnets. The metal rod is connected to a cell and there is a current in the metal rod.\nThe connections to the cell are reversed. State how this change affects the force on the metal rod.",
+        "question": "A metal rod hangs in the magnetic field produced by a pair of permanent magnets. The metal rod is connected to a cell and there is a current in the metal rod.\n\nThe connections to the cell are reversed.\n\n**State how this change affects the force on the metal rod.**",
         "marks": 1,
-        "answer_points": ["The direction of the force reverses (it changes by 180°)."],
-        "tip": "Reversing the current or reversing the field reverses the force. Doing both leaves it unchanged."
+        "think": [
+          "Reversing the connections reverses the current.",
+          "What does that do to the force?"
+        ],
+        "answer_points": ["The direction of the force reverses."],
+        "tip": "The mark is for saying that the direction of the force reverses."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Force, field and induced current",
+          "stop": { "emoji": "🔁", "word": "The other rule" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Showing the force on a wire"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Hang a metal rod, or a flexible wire, between the poles of a permanent magnet and connect it to a cell or power supply.",
-                "When there is a current, the rod moves. This shows a force on a current-carrying conductor in a magnetic field.",
-                "Reverse the current and the force reverses direction.",
-                "Reverse the magnetic field, by turning the magnet round, and the force reverses direction."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Beams of charged particles"
+              "type": "paragraph",
+              "text": "(Supplement) The left-hand rule and beams of charged particles are Supplement for your course. The experiment with the hanging rod is core."
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) A beam of charged particles is a current, so a magnetic field deflects it."
+              "text": "(Supplement) You also need the directions when a wire is moved through a field and a current is induced in it. Induction itself is in the electromagnetic induction note."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Use the left-hand rule with the second finger along the direction of conventional current.",
-                "For positive particles this is the direction they move. For negative particles, such as electrons, it is the opposite direction.",
-                "The force is at right angles to both the field and the motion, so the beam is deflected sideways.",
-                "Alpha and beta particles are deflected in opposite directions, because their charges are opposite.",
-                "Gamma radiation has no charge, so magnetic and electric fields do not deflect it.",
-                "In an electric field, alpha particles move towards the negative plate and beta particles towards the positive plate. Beta particles are deflected more, because they have much less mass."
+                { "emoji": "🫱", "lead": "Use your right hand:", "text": "thumb along the motion (the force moving the wire), first finger along the field, second finger gives the induced current." },
+                { "emoji": "🔄", "lead": "Reverse the motion or the field,", "text": "and the induced current reverses." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) Which hand gives the direction of an induced current?",
+              "options": ["The left hand", "Either hand", "The right hand"],
+              "answer": 2,
+              "right": "Right. Left hand for the motor effect, right hand for induction.",
+              "wrong": "Not quite. The left hand is kept for the motor effect."
             }
           ]
         }
@@ -369,41 +415,29 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 6.11P", "IGCSE 6.13", "IGCSE 6.14", "IGCSE 6.12"],
       "worked_example": {
-        "exemplar_id": "d6a41f08-fe2d-424c-af3c-60d769133586",
-        "source": "EDEXCEL jan 2020, Paper 1 (PR), Q12(b)(iii)",
-        "question": "A wire carrying a current is placed in a magnetic field, and it experiences a magnetic force.\nExplain one method of increasing the magnitude of the magnetic force on the wire.",
-        "marks": 2,
-        "answer_points": [
-          "Either increase the current, by increasing the voltage of the power supply.",
-          "Or increase the magnetic field strength, by using stronger magnets or moving the poles closer together."
+        "exemplar_id": "f805d4d0-b919-4173-bdc4-a8ae799a80a6",
+        "source": "EDEXCEL jan 2023, Paper 2 (P), Q6(b)",
+        "question": "This question is about magnetic fields.\n\nA student sets up two long, straight wires side by side. The current in both wires is in the downward direction.\n\nThe student observes that the wires move towards each other.\n\n**Explain why the wires move towards each other.**",
+        "marks": 3,
+        "think": [
+          "Each wire has a current, so each makes a field.",
+          "So each wire is a current in the other's field.",
+          "What does that mean for the forces on the two wires?"
         ],
-        "tip": "Name the change and then say how it is done."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A moving charged particle is a current, so a magnetic field can exert a force on it."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A moving charged particle experiences a force in a magnetic field, unless it moves parallel to the field.",
-                "The force is at right angles to both the field and the direction the particle moves.",
-                "Use the left-hand rule, with the second finger along the direction a positive particle moves, or opposite to the motion of a negative particle."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Both wires have magnetic fields round them.",
+          "Each wire has a current in a magnetic field (the fields interact).",
+          "So each wire experiences a force.",
+          "The forces are the same size but in opposite directions."
+        ],
+        "tip": "Any three points score. Another route also works: use the right-hand grip rule for one wire's field, then the left-hand rule for the force on the other."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "bf11e214-f5a8-4bc3-81c4-98c3344dc2fc",
       "aaeb7e9f-f9c8-4828-b6bc-31989963a5ae",
@@ -420,9 +454,9 @@
       "0bb2b014-91f5-4a94-950e-847d92696c07",
       "93729033-66aa-4515-ab11-3ed449698b43",
       "29e46a7b-6d28-4f22-9c30-9c0c5f49c336",
-      "d6a41f08-fe2d-424c-af3c-60d769133586"
+      "f805d4d0-b919-4173-bdc4-a8ae799a80a6"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

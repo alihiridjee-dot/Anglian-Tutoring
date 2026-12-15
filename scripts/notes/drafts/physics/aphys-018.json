@@ -3,217 +3,253 @@
   "concept_id": "aphys-018",
   "subject": "physics",
   "title": "Density, pressure and upthrust",
-  "key_idea": "Density is mass per unit volume and pressure is force per unit area. Pressure in a fluid grows with depth as Δp = ρgΔh. An object in a fluid feels an upthrust equal to the weight of the fluid it displaces.",
+  "key_idea": "Density is mass per unit volume; pressure is normal force per unit area. Pressure in a fluid rises with depth: Δp = ρgΔh. That difference pushes up on anything in a fluid, giving an upthrust equal to the weight of fluid displaced.",
   "sections": [
     {
-      "heading": "Density and pressure",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section defines the two quantities and gives their equations."
+          "text": "Why does a steel ship float when a steel bolt sinks? Why do your ears hurt at the bottom of a pool? Three ideas answer both: **density**, **pressure** and **upthrust**. Each one builds on the one before."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Density",
-              "meaning": "Mass per unit volume of a substance."
-            },
-            {
-              "term": "Pressure",
-              "meaning": "The normal force acting per unit area."
-            },
-            {
-              "term": "Fluid",
-              "meaning": "A liquid or a gas. A fluid can flow."
-            }
+            { "term": "Density", "meaning": "Mass per unit volume, in kg m⁻³." },
+            { "term": "Pressure", "meaning": "Normal (perpendicular) force per unit area, in pascals: 1 Pa = 1 N m⁻²." },
+            { "term": "Fluid", "meaning": "A liquid or a gas: anything that can flow." },
+            { "term": "Displaced fluid", "meaning": "The fluid pushed out of the way by the part of an object below the surface." },
+            { "term": "Upthrust", "meaning": "The upward force a fluid exerts on an object partly or wholly in it." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How the ideas build: density, then pressure, then pressure growing with depth, then upthrust, then floating or sinking.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Density", "word": "Mass per volume" },
+              { "emoji": "👠", "label": "Pressure", "word": "Force per area" },
+              { "emoji": "🌊", "label": "Depth", "word": "Pressure grows" },
+              { "emoji": "🛟", "label": "Upthrust", "word": "Push from below" },
+              { "emoji": "🚢", "label": "Float or sink", "word": "Compare forces" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a fluid?",
+          "options": ["Ice", "Air", "Wood"],
+          "answer": 1,
+          "right": "Right. Air is a gas, and gases flow, so it is a fluid. It gives an upthrust too.",
+          "wrong": "Not quite. A fluid is anything that can flow."
+        }
+      ]
+    },
+    {
+      "heading": "Density",
+      "stop": { "emoji": "⚖️", "word": "Mass in a volume" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Density tells you how much mass is packed into each cubic metre. It belongs to the material, not to the size of the object."
         },
         {
           "type": "equation",
           "label": "Density",
           "formula": "ρ = m / V",
           "arrows": [
-            {
-              "point": "ρ",
-              "label": "Density (kg/m³)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "V",
-              "label": "Volume (m³)"
-            }
+            { "point": "ρ", "label": "Density (kg m⁻³)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "V", "label": "Volume (m³)" }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A block of mass **0.54 kg** measures **0.10 m × 0.050 m × 0.040 m**. Find its density.",
+            "V = 0.10 × 0.050 × 0.040 = 2.0 × 10⁻⁴ m³",
+            "ρ = 0.54 ÷ (2.0 × 10⁻⁴) = **2700 kg m⁻³**, which is aluminium"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📦", "lead": "1 cm³ = 10⁻⁶ m³,", "text": "because 1 cm = 10⁻² m and the volume uses it three times." },
+            { "emoji": "🔁", "lead": "1 g cm⁻³ = 1000 kg m⁻³.", "text": "Water is 1.0 g cm⁻³, or 1000 kg m⁻³; steel is about 7.9 g cm⁻³." },
+            { "emoji": "⚪", "lead": "A sphere's volume", "text": "is V = ⁴⁄₃πr³. Halve the measured diameter to get r." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Turning cm³ into m³ by dividing by 100", "right": "Divide by 10⁶, since 1 m³ = 100 × 100 × 100 cm³" },
+            { "wrong": "Using the diameter in ⁴⁄₃πr³", "right": "Use the radius, half the diameter" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 20 cm³ pebble has a mass of 54 g. What is its density in kg m⁻³?",
+          "options": ["2.7 kg m⁻³", "270 kg m⁻³", "2700 kg m⁻³"],
+          "answer": 2,
+          "right": "Right. 54 ÷ 20 = 2.7 g cm⁻³, which is 2700 kg m⁻³.",
+          "wrong": "Not quite. Find it in g cm⁻³ first, then multiply by 1000."
+        }
+      ]
+    },
+    {
+      "heading": "Pressure",
+      "stop": { "emoji": "👠", "word": "Force on an area" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pressure is how concentrated a force is. It works the same way for solids, liquids and gases. Only the part of the force at right angles to the surface counts."
         },
         {
           "type": "equation",
           "label": "Pressure",
           "formula": "p = F / A",
           "arrows": [
-            {
-              "point": "p",
-              "label": "Pressure (Pa or N/m²)"
-            },
-            {
-              "point": "F",
-              "label": "Force at right angles to surface (N)"
-            },
-            {
-              "point": "A",
-              "label": "Area (m²)"
-            }
+            { "point": "p", "label": "Pressure (Pa)" },
+            { "point": "F", "label": "Normal force (N)" },
+            { "point": "A", "label": "Area (m²)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The equation p = F/A applies to solids, liquids and gases.",
-            "For the same force, a smaller area gives a larger pressure.",
-            "1 g/cm³ = 1000 kg/m³."
+            "A **600 N** person stands on both feet, total area **0.040 m²**: p = 600 ÷ 0.040 = 1.5 × 10⁴ Pa",
+            "Balanced on one heel of area **1.0 × 10⁻⁴ m²**: p = 600 ÷ (1.0 × 10⁻⁴) = **6.0 × 10⁶ Pa**",
+            "Same force, 400 times smaller area, 400 times the pressure"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Density = mass ÷ volume. Pressure = force ÷ area.",
-            "Use kg/m³ for density and Pa for pressure."
+            { "emoji": "🔪", "lead": "Smaller area, bigger pressure:", "text": "knives, nails and drawing pins." },
+            { "emoji": "🎿", "lead": "Bigger area, smaller pressure:", "text": "skis, snowshoes and tractor tyres." },
+            { "emoji": "✖️", "lead": "Double the force on the same area,", "text": "and the pressure doubles." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 2400 N force acts on an area of 0.016 m². What is the pressure?",
+          "options": ["22 Pa", "1.5 × 10⁵ Pa", "6.7 × 10⁻⁶ Pa"],
+          "answer": 1,
+          "right": "Right. 2400 ÷ 0.016 = 1.5 × 10⁵ Pa.",
+          "wrong": "Not quite. Pressure is force divided by area."
         }
       ]
     },
     {
       "heading": "Pressure in a fluid",
+      "stop": { "emoji": "🌊", "word": "Deeper means more" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a fluid at rest the pressure increases with depth. It depends on the depth, the density and g."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Column",
-              "text": "Imagine a column of fluid of cross-sectional area A and height Δh."
-            },
-            {
-              "lead": "Mass",
-              "text": "Its volume is AΔh, so its mass is m = ρAΔh."
-            },
-            {
-              "lead": "Weight",
-              "text": "Its weight is mg = ρAΔhg. This is the extra force on the area A at the bottom."
-            },
-            {
-              "lead": "Pressure",
-              "text": "Δp = F / A = ρAΔhg / A = ρgΔh."
-            }
-          ]
+          "text": "The deeper you go in a fluid, the more fluid is above you, pressing down with its weight. So the pressure grows steadily with depth."
         },
         {
           "type": "equation",
           "label": "Hydrostatic pressure",
           "formula": "Δp = ρgΔh",
           "arrows": [
-            {
-              "point": "Δp",
-              "label": "Change in pressure (Pa)"
-            },
-            {
-              "point": "ρ",
-              "label": "Density of the fluid (kg/m³)"
-            },
-            {
-              "point": "g",
-              "label": "Field strength, 9.81 N/kg"
-            },
-            {
-              "point": "Δh",
-              "label": "Change in depth (m)"
+            { "point": "Δp", "label": "Change in pressure (Pa)" },
+            { "point": "ρ", "label": "Density of the fluid (kg m⁻³)" },
+            { "point": "g", "label": "9.81 N kg⁻¹ on Earth" },
+            { "point": "Δh", "label": "Change in depth (m)" }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Pressure due to fresh water against depth",
+            "alt": "A straight line through the origin. The pressure due to the water rises from 0 at the surface to about 196 kPa at a depth of 20 m.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "depth in m", "min": 0, "max": 20, "step": 5 },
+              "y": { "title": "pressure due to water in kPa", "min": 0, "max": 200, "step": 50 },
+              "series": [{ "name": "fresh water", "points": [[0, 0], [20, 196.2]] }]
             }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📈", "lead": "Proportional to depth:", "text": "twice as deep, twice the pressure due to the fluid." },
+            { "emoji": "↔️", "lead": "Same in every direction", "text": "at one depth, whatever the shape of the container." },
+            { "emoji": "🌬️", "lead": "Total pressure", "text": "= the pressure at the surface (often the atmosphere, about 1.01 × 10⁵ Pa) + ρgh." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A diver is **12 m** down in sea water of density **1030 kg m⁻³**. Find the total pressure on her.",
+            "Pressure due to the water: 1030 × 9.81 × 12 = 1.21 × 10⁵ Pa",
+            "Total = 1.01 × 10⁵ + 1.21 × 10⁵ = **2.22 × 10⁵ Pa**, more than twice the pressure at the surface"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing how the pressure due to the liquid increases with depth for different liquids.",
+            "alt": "A slider showing how the pressure due to a liquid increases with depth for different liquids.",
             "inputs": [
               {
                 "id": "rho",
                 "label": "Liquid",
                 "choices": [
-                  {
-                    "label": "Fresh water (1000 kg/m³)",
-                    "value": 1000
-                  },
-                  {
-                    "label": "Sea water (1030 kg/m³)",
-                    "value": 1030
-                  },
-                  {
-                    "label": "Mercury (13 600 kg/m³)",
-                    "value": 13600
-                  }
+                  { "label": "Fresh water (1000 kg m⁻³)", "value": 1000 },
+                  { "label": "Sea water (1030 kg m⁻³)", "value": 1030 },
+                  { "label": "Mercury (13 600 kg m⁻³)", "value": 13600 }
                 ]
               },
-              {
-                "id": "h",
-                "label": "Depth",
-                "unit": "m",
-                "min": 0,
-                "max": 20,
-                "step": 1,
-                "value": 5
-              }
+              { "id": "h", "label": "Depth", "unit": "m", "min": 0, "max": 20, "step": 1, "value": 5 }
             ],
             "outputs": [
-              {
-                "label": "Pressure due to the liquid",
-                "unit": "kPa",
-                "formula": "rho * 9.81 * h / 1000",
-                "decimals": 1
-              }
+              { "label": "Pressure due to the liquid", "unit": "kPa", "formula": "rho * 9.81 * h / 1000", "decimals": 1 },
+              { "label": "Total pressure, with the atmosphere", "unit": "kPa", "formula": "101 + rho * 9.81 * h / 1000", "decimals": 1 }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Pressure increases **linearly** with depth.",
-            "At the same depth in the same fluid, the pressure is the same in every direction.",
-            "The total pressure at depth is the pressure due to the fluid plus the pressure at the surface, for example atmospheric pressure."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the pressure due to a liquid at a given depth.",
+            "question": "A tank holds a liquid of density {rho} kg m⁻³. Find the pressure due to the liquid at a depth of {h} m. Use g = 9.81 N kg⁻¹.",
+            "variables": [
+              { "id": "rho", "min": 800, "max": 1200, "step": 50 },
+              { "id": "h", "min": 1, "max": 30, "step": 1 }
+            ],
+            "answer": { "formula": "rho * 9.81 * h", "unit": "Pa", "decimals": 0 },
+            "working": ["Δp = ρgΔh", "Δp = {rho} × 9.81 × {h}", "Δp = {answer} Pa"]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Δp = ρgΔh comes from the weight of a column of fluid.",
-            "Pressure rises in proportion to depth and to density."
-          ]
+          "type": "quick-check",
+          "q": "Two tanks of water are 2.0 m deep. One is wide, one is narrow. Where is the pressure on the bottom greater?",
+          "options": ["The wide tank", "The narrow tank", "Neither"],
+          "answer": 2,
+          "right": "Right. Δp = ρgΔh depends only on density and depth, not the width.",
+          "wrong": "Not quite. Which quantities appear in ρgΔh?"
         }
       ]
     },
     {
-      "heading": "Upthrust and Archimedes' principle",
+      "heading": "Upthrust",
+      "stop": { "emoji": "🛟", "word": "Push from below" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A fluid pushes up on any object placed in it. This force is called upthrust."
+          "text": "The bottom of a submerged object is deeper than its top, so the fluid pushes harder on the bottom. The difference is an upward resultant force: the **upthrust**."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Upthrust",
-              "meaning": "The upward force a fluid exerts on an object that is partly or wholly in it."
-            },
-            {
-              "term": "Archimedes' principle",
-              "meaning": "The upthrust on an object equals the weight of the fluid it displaces."
-            }
+            { "term": "Archimedes' principle", "meaning": "The upthrust on an object equals the weight of the fluid it displaces." }
           ]
         },
         {
@@ -221,102 +257,236 @@
           "label": "Upthrust",
           "formula": "F = ρgV",
           "arrows": [
-            {
-              "point": "F",
-              "label": "Upthrust (N)"
-            },
-            {
-              "point": "ρ",
-              "label": "Density of the fluid (kg/m³)"
-            },
-            {
-              "point": "g",
-              "label": "Field strength, 9.81 N/kg"
-            },
-            {
-              "point": "V",
-              "label": "Volume of fluid displaced (m³)"
-            }
+            { "point": "F", "label": "Upthrust (N)" },
+            { "point": "ρ", "label": "Density of the fluid (kg m⁻³)" },
+            { "point": "V", "label": "Volume below the surface (m³)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The mass of fluid displaced is ρV, so its weight is ρVg.",
-            "V is the volume of the object that is **under the surface** of the fluid.",
-            "If the upthrust equals the weight of the object, it floats.",
-            "If the weight is greater than the upthrust, it sinks.",
-            "An object floats in a fluid when its average density is less than the fluid density."
+            { "emoji": "💧", "lead": "ρV is the mass of fluid displaced,", "text": "so ρVg is its weight." },
+            { "emoji": "🧊", "lead": "Use the fluid's density,", "text": "never the object's. Only the volume under the surface counts." },
+            { "emoji": "🎈", "lead": "Gases give upthrust too.", "text": "Air of density 1.2 kg m⁻³ lifts balloons and makes a full canister weigh slightly less on a scale." },
+            { "emoji": "🪐", "lead": "On another planet,", "text": "use that planet's g in ρgV, not 9.81 N kg⁻¹." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Upthrust = weight of fluid displaced = ρgV.",
-            "A floating object has upthrust equal to its weight."
+            "An aluminium block of volume **3.0 × 10⁻³ m³** and mass **8.1 kg** hangs fully under water.",
+            "Upthrust = 1000 × 9.81 × 3.0 × 10⁻³ = 29.4 N",
+            "Weight = 8.1 × 9.81 = 79.5 N",
+            "A spring balance holding it reads 79.5 − 29.4 = **50 N**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the upthrust on a fully submerged object.",
+            "question": "An object of volume {V} cm³ is completely under water of density 1000 kg m⁻³. Find the upthrust on it. Use g = 9.81 N kg⁻¹.",
+            "variables": [{ "id": "V", "min": 50, "max": 900, "step": 50 }],
+            "answer": { "formula": "1000 * 9.81 * V / 1000000", "unit": "N", "decimals": 2 },
+            "working": ["Volume in m³ = {V} × 10⁻⁶", "Upthrust = ρgV = 1000 × 9.81 × {V} × 10⁻⁶", "Upthrust = {answer} N"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A sealed steel box is lowered from 2 m to 10 m under the sea. Its volume doesn't change. What happens to the upthrust on it?",
+          "options": ["It increases", "It decreases", "It stays the same"],
+          "answer": 2,
+          "right": "Right. The upthrust is the weight of water displaced. The box displaces the same volume at any depth.",
+          "wrong": "Not quite. What does the upthrust depend on: the depth or the volume displaced?"
+        }
+      ]
+    },
+    {
+      "heading": "Floating and sinking",
+      "stop": { "emoji": "🚢", "word": "Weight against upthrust" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Compare the weight with the biggest upthrust the fluid can give. That decides whether the object floats, sinks or shoots back up."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🟰", "lead": "Floating:", "text": "it sinks until upthrust **equals** weight, then stops. Only part of it is under." },
+            { "emoji": "⚓", "lead": "Sinking:", "text": "its weight is more than the upthrust even when fully under. Its average density is greater than the fluid's." },
+            { "emoji": "🏐", "lead": "Held under, then let go:", "text": "upthrust − weight = ma, so it accelerates upwards." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Floating means weight of object = weight of fluid displaced: ρₒVₒ = ρ_f V_under",
+            "So the fraction under the surface = ρₒ ÷ ρ_f",
+            "Ice of density **920 kg m⁻³** in sea water of **1030 kg m⁻³**: 920 ÷ 1030 = 0.89, so **89%** is under",
+            "A **0.20 m** tall wooden block of density **600 kg m⁻³** floats upright in water, **0.12 m** deep"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A plastic ball of density **500 kg m⁻³** is held under water and released.",
+            "Upthrust − weight = 1000Vg − 500Vg, and the mass is 500V",
+            "a = (1000 − 500) × 9.81 ÷ 500 = **9.81 m s⁻²** upwards"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find how deep a floating block sits in water.",
+            "question": "A wooden block {H} m tall, of density {rho} kg m⁻³, floats upright in water of density 1000 kg m⁻³. How deep is its base below the surface?",
+            "variables": [
+              { "id": "rho", "min": 300, "max": 900, "step": 100 },
+              { "id": "H", "min": 0.1, "max": 0.5, "step": 0.05 }
+            ],
+            "answer": { "formula": "rho * H / 1000", "unit": "m", "decimals": 3 },
+            "working": ["Weight = upthrust: {rho} × A × {H} × g = 1000 × A × d × g", "The area and g cancel: d = {rho} × {H} ÷ 1000", "d = {answer} m"]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "At the deepest point of a dive into water, the resultant force is **upwards**, not zero. A scheme gives no mark for saying the resultant force is zero there."
+        },
+        {
+          "type": "quick-check",
+          "q": "An ice cube of density 920 kg m⁻³ floats in fresh water. What fraction of it is under the surface?",
+          "options": ["8%", "92%", "100%"],
+          "answer": 1,
+          "right": "Right. Fraction under = 920 ÷ 1000 = 0.92.",
+          "wrong": "Not quite. Divide the object's density by the water's."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A block has a mass of 0.54 kg and dimensions 0.10 m × 0.050 m × 0.040 m. Calculate its density.",
-      "a": "Volume = 0.10 × 0.050 × 0.040 = 2.0 × 10⁻⁴ m³. Density = m / V = 0.54 / 2.0 × 10⁻⁴ = 2700 kg/m³.",
-      "marks": 3
+      "q": "Define density.",
+      "a": "Mass per unit volume.",
+      "marks": 1,
+      "points": ["**Mass per unit volume** (ρ = m/V)"]
     },
     {
-      "q": "Calculate the increase in pressure on a diver who goes 12 m deeper in sea water of density 1030 kg/m³.",
-      "a": "Δp = ρgΔh = 1030 × 9.81 × 12 = 1.2 × 10⁵ Pa.",
-      "marks": 2
+      "q": "Find the pressure due to oil of density 800 kg m⁻³ at a depth of 50 cm.",
+      "a": "Δp = ρgΔh = 800 × 9.81 × 0.50 = 3900 Pa.",
+      "marks": 2,
+      "points": ["Uses Δp = ρgΔh with Δh = 0.50 m", "Δp = **3900 Pa**"]
     },
     {
-      "q": "A solid of volume 3.0 × 10⁻³ m³ is fully submerged in water of density 1000 kg/m³. Calculate the upthrust on it.",
-      "a": "F = ρgV = 1000 × 9.81 × 3.0 × 10⁻³ = 29 N.",
-      "marks": 2
+      "q": "Explain why an object in a liquid feels an upthrust.",
+      "a": "Pressure increases with depth, so the pressure on the bottom of the object is greater than on its top. The upward force on the bottom is bigger than the downward force on the top, giving a resultant upward force.",
+      "marks": 2,
+      "points": ["Pressure on the bottom is **greater** than on the top (it is deeper)", "So the upward force is bigger: a **resultant upward force**"]
+    },
+    {
+      "q": "A steel ball of volume 2.0 × 10⁻⁵ m³ is completely under water. Find the upthrust on it.",
+      "a": "F = ρgV = 1000 × 9.81 × 2.0 × 10⁻⁵ = 0.20 N.",
+      "marks": 2,
+      "points": ["Uses the density of the water in ρgV", "F = **0.20 N**"]
+    },
+    {
+      "q": "A log of density 700 kg m⁻³ floats in fresh water. What fraction of its volume is under the surface? Explain.",
+      "a": "Floating, so weight = upthrust: 700Vg = 1000V_under g. Fraction under = 700 ÷ 1000 = 0.70.",
+      "marks": 2,
+      "points": ["Weight = upthrust (Archimedes' principle)", "Fraction = 700 ÷ 1000 = **0.70**"]
+    },
+    {
+      "q": "A weather balloon displaces 5.0 m³ of air of density 1.2 kg m⁻³. Its total weight is 40 N. Find the resultant force on it.",
+      "a": "Upthrust = 1.2 × 9.81 × 5.0 = 58.9 N. Resultant = 58.9 − 40 = 19 N upwards.",
+      "marks": 3,
+      "points": ["Upthrust = ρgV = 1.2 × 9.81 × 5.0 = 58.9 N", "Resultant = upthrust − weight", "**19 N upwards**"]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 4.49", "EDEX 4.50"]
+      "spec_codes": ["EDEX 4.49", "EDEX 4.50"],
+      "worked_example": {
+        "exemplar_id": "6d363175-bc8a-473a-974b-bdc759dc7ca0",
+        "source": "EDEXCEL jun 2024, Paper 3, Q4(b)",
+        "question": "Helium is available in small metal canisters. The helium can be used to fill party balloons.\n\nStudent X and Student Y discuss the weight of the canister and its contents after a number of balloons have been filled.\n\nStudent X suggests that the weight will have increased, because the upthrust exerted on the canister by the helium will be reduced.\n\nStudent Y suggests that the weight will have decreased, because helium has been released from the canister.\n\n**Assess which student's suggestion is correct.**",
+        "marks": 4,
+        "think": [
+          "Upthrust comes from the fluid outside, the air, and equals the weight of air displaced.",
+          "The canister's volume hasn't changed, so neither has the upthrust.",
+          "Weight is mg. Helium has left, so the mass and the weight have both fallen."
+        ],
+        "answer_points": [
+          "The upthrust on the canister equals the weight of air displaced.",
+          "The canister's volume stays the same, so the upthrust stays the same: student X is wrong.",
+          "The mass of helium in the canister decreases.",
+          "So the weight decreases, and student Y is correct."
+        ],
+        "tip": "Deal with each student in turn. There is a mark each for: upthrust equals the weight of air displaced, the volume and so the upthrust unchanged, less helium, and so less weight."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 4.3.1",
-        "CAIE 4.3.2",
-        "CAIE 4.3.3",
-        "CAIE 4.3.4",
-        "CAIE 4.3.5",
-        "CAIE 4.3.6"
-      ],
+      "spec_codes": ["CAIE 4.3.1", "CAIE 4.3.2", "CAIE 4.3.3", "CAIE 4.3.4", "CAIE 4.3.5", "CAIE 4.3.6"],
+      "worked_example": {
+        "exemplar_id": "3db27df3-74dc-4cbb-96bf-f940dc14fadc",
+        "source": "CAMBRIDGE nov 2023, Paper 21, Q2(a)(ii)",
+        "question": "A hot-air balloon floats just above the ground. The balloon is stationary and is held in place by a vertical rope.\n\nThe balloon has a weight W of 3.39 × 10⁴ N. The tension T in the rope is 4.00 × 10² N. Upthrust U acts on the balloon. The density of the surrounding air is 1.23 kg m⁻³.\n\n**Calculate the volume, to three significant figures, of the balloon.**",
+        "marks": 3,
+        "think": [
+          "The balloon is stationary, so the forces balance. Up: upthrust. Down: weight and the rope's tension.",
+          "So U = T + W.",
+          "Upthrust = ρVg, with the density of the air. Rearrange for V."
+        ],
+        "answer_points": [
+          "U = T + W",
+          "ρVg = T + W, so V = (4.00 × 10² + 3.39 × 10⁴) ÷ (1.23 × 9.81)",
+          "V = **2.84 × 10³ m³**"
+        ],
+        "tip": "The rope pulls down, so the upthrust must hold up the tension as well as the weight. Give the answer to three significant figures, as asked."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Deriving the fluid equations",
+          "stop": { "emoji": "📜", "word": "Derive them" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You must explain upthrust as the result of a pressure difference."
+              "text": "You need to derive Δp = ρgΔh from the definitions of pressure and density, and show why upthrust is ρgV."
+            },
+            {
+              "type": "subheading",
+              "text": "Pressure at a depth"
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Pressures",
-                  "text": "The pressure on the bottom of a submerged object is greater than on its top, because the bottom is deeper."
-                },
-                {
-                  "lead": "Forces",
-                  "text": "Force = pressure × area, so the upward force on the bottom is greater than the downward force on the top."
-                },
-                {
-                  "lead": "Difference",
-                  "text": "For a block of height Δh and area A: F = ρgΔh × A = ρgV."
-                },
-                {
-                  "lead": "Result",
-                  "text": "The resultant upward force is the upthrust. It equals the weight of the fluid displaced."
-                }
+                { "lead": "A column", "text": "Picture liquid of density ρ above an area A, to a depth h. Its volume is V = Ah." },
+                { "lead": "Its mass", "text": "From ρ = m ÷ V: m = ρAh, so its weight is W = ρAhg." },
+                { "lead": "The pressure", "text": "p = W ÷ A = ρAhg ÷ A, so **p = ρgh**." }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Upthrust from the pressure difference"
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Two faces", "text": "A block of top area A and height Δh is under water. Its bottom is Δh deeper than its top." },
+                { "lead": "Pressure difference", "text": "The bottom has ρgΔh more pressure than the top." },
+                { "lead": "Force difference", "text": "Force = pressure × area, so the extra upward force is ρgΔh × A = ρgV." },
+                { "lead": "Result", "text": "That resultant upward force is the upthrust, equal to the weight of the water displaced." }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "The derivation scores three marks: ρ = m ÷ V (or m ÷ Ah), p = F ÷ A (or W ÷ A), and the algebra that cancels A to leave p = ρgh."
+            },
+            {
+              "type": "quick-check",
+              "q": "In the derivation of p = ρgh, why does the area A disappear?",
+              "options": ["It is very small", "It is on the top and bottom of the fraction", "The liquid has no area"],
+              "answer": 1,
+              "right": "Right. The weight is ρAhg and you divide it by A, so A cancels.",
+              "wrong": "Not quite. Write p = W ÷ A with W = ρAhg."
             }
           ]
         }
@@ -324,26 +494,31 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 3.2.4a", "OCR 3.2.4b", "OCR 3.2.4c"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The pressure in a fluid is written p = hρg, where h is the depth below the surface.",
-                "Explain upthrust on an object in a fluid and state Archimedes' principle."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d464a84d-8898-448e-93b8-600542fef1aa",
+        "source": "OCR jun 2025, Paper 1, Q18(a)(ii)",
+        "question": "Part of a machine to generate electrical energy using waves is a cylindrical drum. The height of the drum is 2.0 m and its cross-sectional area is 0.79 m². The mass of the drum is 1200 kg. The density of water is 1000 kg m⁻³.\n\nThe drum floats in flat water with its long axis vertical. The base of the drum is a distance d below the surface, where d is measured in m.\n\n**Calculate d.**",
+        "marks": 3,
+        "think": [
+          "It floats, so the upthrust equals its weight: it displaces 1200 kg of water.",
+          "That mass of water has volume 1200 ÷ 1000.",
+          "The part under the surface is a cylinder of area 0.79 m², so d = volume ÷ area."
+        ],
+        "answer_points": [
+          "Volume of water displaced = 1200 ÷ 1000 = 1.2 m³",
+          "d = 1.2 ÷ 0.79",
+          "d = **1.5 m**"
+        ],
+        "tip": "The scheme accepts other routes too: hρg × area = weight, or the ratio of the drum's density to the water's times its height. Any one earns full marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "fd36b939-e5ec-4676-9870-d9449e0aa447",
       "d50eedf3-d136-4e51-b76a-6e58b37f7d5a",
@@ -357,8 +532,10 @@
       "54e5a3ab-ac1b-4c0a-ba2f-722944cd8169",
       "d84a91a8-5e2d-4ab4-afd0-0fb996a86175"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6d363175-bc8a-473a-974b-bdc759dc7ca0",
+      "3db27df3-74dc-4cbb-96bf-f940dc14fadc",
+      "d464a84d-8898-448e-93b8-600542fef1aa"
+    ]
   }
 }

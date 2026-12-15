@@ -3,77 +3,176 @@
   "concept_id": "bio-051",
   "subject": "biology",
   "title": "Producing monoclonal antibodies",
-  "key_idea": "(Higher tier) Monoclonal antibodies are identical antibodies that are all specific to one antigen. They are made by fusing a lymphocyte with a tumour cell to form a hybridoma. The hybridoma is cloned, and the cells make large amounts of the antibody.",
+  "key_idea": "(Biology only) **Monoclonal antibodies** are identical antibodies, all made by one clone of cells. A mouse lymphocyte is fused with a tumour cell to make a **hybridoma**. The hybridoma is cloned, and every cell makes the same antibody.",
   "sections": [
     {
-      "heading": "What monoclonal antibodies are",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Many identical antibodies"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This topic is for separate biology. Antibodies are made by lymphocytes, but a lymphocyte cannot divide many times in the laboratory. Scientists solve this by combining it with a tumour cell."
+          "text": "(Biology only) Scientists can make huge amounts of one antibody in a lab. These are **monoclonal antibodies**. This stop covers what they are, and why making them is hard."
+        },
+        {
+          "type": "paragraph",
+          "text": "This topic is Higher tier on most courses. Where it isn't, only the part marked \"(Higher tier)\" is."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a chef who knows one perfect recipe but can only work alone, and a business that opens new branches non-stop but has no recipe.",
+          "map": [
+            {
+              "emoji": "👩‍🍳",
+              "lead": "The chef:",
+              "text": "a **lymphocyte**. It makes the antibody you want, but it doesn't divide in the lab."
+            },
+            {
+              "emoji": "🏪",
+              "lead": "The business:",
+              "text": "a **tumour cell**. It divides again and again, but makes no useful antibody."
+            },
+            {
+              "emoji": "🍽️",
+              "lead": "The chain of identical restaurants:",
+              "text": "the **hybridoma** and its clone. Every branch serves the same one dish."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Monoclonal antibody",
-              "meaning": "An antibody made by a clone of identical cells, so every antibody is specific to the same antigen."
+              "term": "Antigen",
+              "meaning": "A molecule with its own shape, often a protein on a cell or pathogen, that an antibody binds to."
             },
             {
-              "term": "Lymphocyte",
-              "meaning": "A white blood cell that makes antibodies."
+              "term": "Antibody",
+              "meaning": "A protein made by lymphocytes that binds to one particular antigen."
             },
             {
-              "term": "Tumour cell",
-              "meaning": "A cancer cell that divides rapidly."
+              "term": "Clone",
+              "meaning": "A group of genetically identical cells, all made from one cell."
+            },
+            {
+              "term": "Monoclonal antibodies",
+              "meaning": "Identical antibodies made by a single clone of cells."
             },
             {
               "term": "Hybridoma",
-              "meaning": "A cell made by combining a lymphocyte with a tumour cell. It makes the antibody and divides rapidly."
+              "meaning": "A cell made by fusing a lymphocyte with a tumour cell."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "What does \"monoclonal\" tell you about the antibodies?",
+          "options": [
+            "They all come from one clone of identical cells",
+            "They come from many different kinds of cell",
+            "They are made without any cells"
+          ],
+          "answer": 0,
+          "right": "Yes. Mono means one: one clone, so one kind of antibody.",
+          "wrong": "Not quite. Split the word: mono (one) + clonal (from a clone)."
+        }
+      ]
+    },
+    {
+      "heading": "Why they are special",
+      "stop": {
+        "emoji": "🎯",
+        "word": "One target"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what makes monoclonal antibodies so useful: they all hit exactly the same target."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Monoclonal antibodies are all identical and specific to one antigen.",
-            "A hybridoma has the antibody-making ability of a lymphocyte and the rapid division of a tumour cell."
+            {
+              "emoji": "🎯",
+              "lead": "Specific:",
+              "text": "each antibody fits **one binding site on one protein antigen**, like a key in one lock."
+            },
+            {
+              "emoji": "🧬",
+              "lead": "All identical:",
+              "text": "every antibody comes from the same clone, so they all bind to that same site."
+            },
+            {
+              "emoji": "🔦",
+              "lead": "So they can find things:",
+              "text": "they can target one chemical, or one type of cell, in the body. The next note covers their uses."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A monoclonal antibody meets a cell whose surface antigen has a different shape from its target. What happens?",
+          "options": [
+            "The antibody does not bind to that cell",
+            "The antibody binds anyway",
+            "The antibody changes shape to fit"
+          ],
+          "answer": 0,
+          "right": "Right. It only fits its own binding site, so it passes other cells by.",
+          "wrong": "Not quite. Think of a key and a lock that it wasn't cut for."
         }
       ]
     },
     {
       "heading": "How they are made",
+      "stop": {
+        "emoji": "🐁",
+        "word": "Mouse, fuse, clone"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Monoclonal antibodies are usually made using mouse lymphocytes. The steps are in a fixed order."
+          "text": "This stop covers the steps, in order. Each step has a reason that earns marks."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "Put the stages of producing monoclonal antibodies in order, from injecting the antigen into a mouse to collecting the antibody.",
-            "prompt": "Put the stages of making monoclonal antibodies in the correct order.",
-            "steps": [
-              "The antigen (protein) is injected into a mouse",
-              "Lymphocytes that make the specific antibody are collected from the mouse",
-              "The lymphocytes are combined with tumour cells to make hybridoma cells",
-              "A hybridoma that makes the correct (specific) antibody is found",
-              "The hybridoma is cloned to produce many identical cells",
-              "The antibody is collected and purified"
-            ]
-          }
-        },
-        {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "The antigen is injected into a mouse. The mouse lymphocytes make antibodies against it.",
-            "Lymphocytes that make the specific antibody are collected.",
-            "These are fused with tumour cells to make **hybridoma** cells.",
-            "The hybridoma that makes the correct antibody is isolated.",
-            "It is **cloned**, so many identical cells are produced and all make the same antibody.",
-            "The antibody is collected and purified."
+            {
+              "lead": "Inject the antigen into a mouse",
+              "text": "the antigen is the protein you want the antibody to bind to.",
+              "why": "It **stimulates** the mouse's lymphocytes to make that particular antibody."
+            },
+            {
+              "lead": "Collect the lymphocytes",
+              "text": "take the lymphocytes that make the antibody from the mouse.",
+              "why": "They make the right antibody, but they don't divide in the lab."
+            },
+            {
+              "lead": "Fuse with a tumour cell",
+              "text": "combine each lymphocyte with a particular kind of tumour (cancer) cell. The new cell is a **hybridoma**.",
+              "why": "The hybridoma can **both** make the antibody **and** divide."
+            },
+            {
+              "lead": "Pick the right hybridoma",
+              "text": "find a single hybridoma cell that makes the antibody you want.",
+              "why": "Only that one gives the antibody specific to your antigen."
+            },
+            {
+              "lead": "Clone it",
+              "text": "let it divide many times, making many identical cells.",
+              "why": "Every cell in the clone makes the same antibody."
+            },
+            {
+              "lead": "Collect and purify",
+              "text": "collect the antibody the cells release, and purify it.",
+              "why": "This gives a large amount of one pure antibody."
+            }
           ]
         },
         {
@@ -85,11 +184,23 @@
             "brief": {
               "kind": "flow-diagram",
               "rows": [
-                ["mouse injected with antigen"],
-                ["lymphocytes collected", "tumour cells"],
-                ["fused to make hybridomas"],
-                ["right hybridoma chosen", "hybridoma cloned"],
-                ["antibody collected"]
+                [
+                  "mouse injected with antigen"
+                ],
+                [
+                  "lymphocytes collected",
+                  "tumour cells"
+                ],
+                [
+                  "fused to make hybridomas"
+                ],
+                [
+                  "right hybridoma chosen",
+                  "hybridoma cloned"
+                ],
+                [
+                  "antibody collected"
+                ]
               ],
               "arrows": [
                 {
@@ -127,98 +238,179 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Lymphocytes from an injected mouse are combined with tumour cells to make hybridomas.",
-            "The correct hybridoma is cloned, giving many cells that all make the same antibody."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Other ways of making them",
-      "blocks": [
-        {
           "type": "paragraph",
-          "text": "Mice are not the only source. Some people prefer methods that do not use animals."
+          "text": "(Higher tier) The hybridoma cells keep making the antibody as they divide. So the clone grows and makes antibody at the same time."
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Why cloning gives so much"
+        },
+        {
+          "type": "worked",
           "items": [
-            "Human lymphocytes made naturally after an infection can be used instead of mouse lymphocytes.",
-            "Genes for many different antibodies are put into viruses. When an antigen attaches to one, its gene is used to genetically engineer bacteria, which make large quantities of that antibody.",
-            "These methods do not use mice. Some people think using mice is cruel or unethical."
+            "Say one hybridoma cell divides once a day.",
+            "After 5 days: 2 × 2 × 2 × 2 × 2 = 32 cells.",
+            "Every one of those 32 cells makes the same antibody, and the number keeps doubling."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Using bacteria and viruses means mice are not needed.",
-            "People may object to the original method because it uses animals."
+            {
+              "wrong": "The lymphocyte is cloned",
+              "right": "The hybridoma is cloned. A lymphocyte on its own doesn't divide in the lab"
+            },
+            {
+              "wrong": "The tumour cell makes the antibody",
+              "right": "The ability to make the antibody comes from the lymphocyte"
+            },
+            {
+              "wrong": "The antibody is injected into the mouse",
+              "right": "The antigen is injected. The mouse then makes the antibody"
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the stages of making monoclonal antibodies in order, from injecting the antigen into a mouse to collecting the antibody.",
+            "prompt": "Put the stages of making monoclonal antibodies in order.",
+            "steps": [
+              "The antigen is injected into a mouse",
+              "Lymphocytes that make the antibody are collected",
+              "The lymphocytes are fused with tumour cells to make hybridomas",
+              "A hybridoma that makes the right antibody is picked out",
+              "The hybridoma is cloned to make many identical cells",
+              "The antibody is collected and purified"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A hybridoma gets one of its two useful features from the lymphocyte. Which one?",
+          "options": [
+            "Making the specific antibody",
+            "Dividing again and again",
+            "Living without a nucleus"
+          ],
+          "answer": 0,
+          "right": "Yes. The lymphocyte brings the antibody; the tumour cell brings the dividing.",
+          "wrong": "Not quite. Which cell in the mouse was making the antibody in the first place?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the cell made when a lymphocyte is combined with a tumour cell.",
-      "a": "A hybridoma.",
-      "marks": 1
+      "q": "Explain why scientists can't just grow the mouse's lymphocytes in a dish to get a large amount of antibody.",
+      "a": "Lymphocytes make the antibody but do not divide in the lab, so they can't make enough cells to give a large amount.",
+      "marks": 2,
+      "points": [
+        "Lymphocytes make the antibody but **do not divide** (in the lab).",
+        "So you can't get **enough cells** to make a large amount."
+      ]
     },
     {
-      "q": "Explain why a tumour cell is used to make monoclonal antibodies.",
-      "a": "The tumour cell divides rapidly, so the hybridoma can be cloned to make many cells that all produce the antibody.",
-      "marks": 2
+      "q": "A hybridoma cell is tested. It makes an antibody to a different antigen from the one the scientists want. What should they do? Give a reason.",
+      "a": "Discard it and pick a hybridoma that makes the antibody they want, because only that cell's clone will make the specific antibody.",
+      "marks": 2,
+      "points": [
+        "Discard it and **pick another** hybridoma that makes the wanted antibody.",
+        "Only that cell's clone makes the **specific** antibody."
+      ]
     },
     {
-      "q": "Describe what is done to a hybridoma cell to produce large amounts of antibody.",
-      "a": "It is cloned to produce many identical cells. All the cells make the same antibody, which is collected and purified.",
-      "marks": 3
+      "q": "A hybridoma cell divides once every 24 hours. Starting from one cell, how many cells will there be after 10 days?",
+      "a": "2¹⁰ = 1024 cells.",
+      "marks": 2,
+      "points": [
+        "10 days = 10 divisions, so 2¹⁰",
+        "= **1024** cells"
+      ]
+    },
+    {
+      "q": "Explain why all the antibodies made by one clone of hybridoma cells are identical.",
+      "a": "All the cells in the clone come from one cell by division, so they are genetically identical and make the same antibody.",
+      "marks": 2,
+      "points": [
+        "The cells all come from **one cell**, so they are genetically identical.",
+        "So they all make the **same antibody**."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 3.7"],
+      "spec_codes": [
+        "AQA 3.7"
+      ],
       "worked_example": {
         "exemplar_id": "a83505e3-72be-4c7f-8a8e-23735d2bd6fd",
         "source": "AQA jun 2022, Paper 1 (H), Q07.7",
-        "question": "Scientists have produced monoclonal antibodies for HIV. The monoclonal antibodies can prevent a person infected with HIV developing AIDS.\n\nDescribe how the monoclonal antibody for HIV can be produced.",
+        "question": "A person with late stage HIV infection has AIDS.\n\nScientists have produced monoclonal antibodies for HIV. The monoclonal antibodies can prevent a person infected with HIV developing AIDS.\n\n**Describe how the monoclonal antibody for HIV can be produced.**",
         "marks": 4,
-        "answer_points": [
-          "HIV (an antigen or protein from it) is injected into a mouse.",
-          "Lymphocytes that make a specific antibody to HIV are extracted or collected.",
-          "The lymphocytes are combined with a tumour cell to create a hybridoma.",
-          "The hybridoma is cloned to create many cells that produce the antibody."
+        "think": [
+          "Start with what goes into the mouse, and why.",
+          "Then the two cells that are fused, and the name of the new cell.",
+          "Finish with how you get lots of that one antibody."
         ],
-        "tip": "Another route also scores: the hybridoma that makes the correct antibody is isolated, and then cloned."
+        "answer_points": [
+          "HIV (or an antigen or protein from it) is **injected into a mouse**.",
+          "The mouse **lymphocytes** that make the antibody specific to HIV are collected.",
+          "The lymphocytes are combined with a **tumour cell** to make a **hybridoma**.",
+          "The hybridoma is **cloned** to make many cells that all produce the antibody."
+        ],
+        "tip": "The scheme also accepts another route: fuse the lymphocytes, then pick out the hybridoma that makes the right antibody before cloning it."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 5.21B"]
+      "spec_codes": [
+        "EDEX 5.21B"
+      ],
+      "worked_example": {
+        "exemplar_id": "c2fb98a0-a549-4e03-b196-5bca71507f8c",
+        "source": "EDEXCEL nov 2021, Paper 1 (H), Q10(b)(i)",
+        "question": "Monoclonal antibodies are proteins.\n\n**Which type of cell is added to the B lymphocytes to produce the hybridoma?**\n\nA phagocytic cell\nB red blood cell\nC cancer cell\nD epithelial cell",
+        "marks": 1,
+        "think": [
+          "The hybridoma must be able to divide again and again.",
+          "Which of these cells divides rapidly without stopping?"
+        ],
+        "answer_points": [
+          "**C**: a cancer (tumour) cell."
+        ],
+        "tip": "Red blood cells can't divide, and the others don't divide rapidly. Only a cancer cell gives the hybridoma its non-stop dividing."
+      }
     },
     "ocr": {
-      "spec_codes": ["OCR 6.3m"],
+      "spec_codes": [
+        "OCR 6.3m"
+      ],
       "worked_example": {
         "exemplar_id": "47244ade-2313-4020-82c4-f38ae56caa53",
         "source": "OCR jun 2018, Paper 4, Q22(b)",
-        "question": "Methamphetamine is a drug. Scientists are investigating the use of antibodies as a treatment to control the negative effects of the drug.\n\nAs the human body does not naturally make antibodies against methamphetamine, scientists are using mice to make antibodies.\n\nDescribe how large amounts of the antibodies can be made using monoclonal antibody techniques.",
+        "question": "Methamphetamine is a drug. Scientists are investigating the use of antibodies as a treatment to control the negative effects of the drug.\n\nAs the human body does not naturally make antibodies against methamphetamine, scientists are using mice to make antibodies.\n\n**Describe how large amounts of the antibodies can be made using monoclonal antibody techniques.**",
         "marks": 4,
-        "answer_points": [
-          "Inject methamphetamine (the drug) into mice.",
-          "Lymphocytes are made or collected.",
-          "The lymphocytes are fused with tumour cells.",
-          "Hybridoma cells are made.",
-          "The hybridoma cells make antibodies against methamphetamine (the drug)."
+        "think": [
+          "Here the drug is the antigen. Start by putting it into the mouse.",
+          "Name the cells you collect and what you fuse them with.",
+          "Name the new cell and say what it makes."
         ],
-        "tip": "Any four of these points score one mark each."
+        "answer_points": [
+          "Inject methamphetamine (the drug) into **mice**.",
+          "**Lymphocytes** are made and collected.",
+          "They are **fused with tumour cells**.",
+          "This makes **hybridoma** cells.",
+          "The hybridoma cells make antibodies against methamphetamine."
+        ],
+        "tip": "Any four of these points score, one mark each. Cancer or myeloma cells are accepted for tumour cells."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "84010b35-395b-455d-89bd-5e9c62144a9a",
       "b35ef88d-061c-4ae3-854d-28985b507f36",
@@ -226,9 +418,10 @@
     ],
     "exemplar_ids": [
       "a83505e3-72be-4c7f-8a8e-23735d2bd6fd",
+      "c2fb98a0-a549-4e03-b196-5bca71507f8c",
       "47244ade-2313-4020-82c4-f38ae56caa53"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

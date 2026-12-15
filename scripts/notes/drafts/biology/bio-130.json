@@ -2,188 +2,357 @@
   "format": 1,
   "concept_id": "bio-130",
   "subject": "biology",
-  "title": "Efficiency of biomass transfer (Separate science)",
-  "key_idea": "Only about 10% of the biomass at one trophic level is transferred to the next. The rest is lost, so less is available at each step. This is why food chains have only a few trophic levels.",
+  "title": "Efficiency of biomass transfer",
+  "key_idea": "Only about **10%** of the biomass at one trophic level becomes biomass at the next. The rest is lost through uneaten parts, egestion, excretion and respiration. You can calculate the **efficiency** of each transfer, and the losses explain why food chains are short.",
   "sections": [
     {
-      "heading": "Calculating efficiency",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Passing it on"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Efficiency compares what is passed on with what was available. This section covers how to calculate it."
+          "text": "When an animal eats, only a small part of its food becomes new body tissue. This note shows where the rest goes, how to put a number on what is passed on, and why that keeps food chains short."
         },
         {
-          "type": "equation",
-          "label": "Percentage efficiency of transfer",
-          "formula": "percentage efficiency = (energy or biomass in the next level ÷ energy or biomass in the previous level) × 100",
-          "arrows": [
-            {
-              "point": "energy or biomass in the next level",
-              "label": "Energy (kJ) or biomass (g/m² or kg)"
-            },
-            {
-              "point": "energy or biomass in the previous level",
-              "label": "In the same unit"
-            }
-          ]
+          "type": "paragraph",
+          "text": "The trophic levels and pyramids themselves are in the note before this one."
         },
         {
-          "type": "equation",
-          "label": "Percentage lost",
-          "formula": "percentage lost = ((previous level − next level) ÷ previous level) × 100"
+          "type": "subheading",
+          "text": "Key words"
         },
         {
-          "type": "steps",
+          "type": "definitions",
           "items": [
             {
-              "lead": "Data.",
-              "text": "In a river food chain the biomass is: algae 840, invertebrate animals 200, small fish 40, large fish 10 (all in g/m²)."
+              "term": "Ingested",
+              "meaning": "Taken into the gut: eaten."
             },
             {
-              "lead": "Efficiency.",
-              "text": "From invertebrate animals to small fish: 40 ÷ 200 × 100 = 20%."
+              "term": "Absorbed",
+              "meaning": "Passed from the gut into the blood, after digestion."
             },
             {
-              "lead": "Loss.",
-              "text": "From algae to large fish: (840 − 10) ÷ 840 × 100 = 98.8%. To 2 significant figures this is 99%."
+              "term": "Egestion",
+              "meaning": "Passing out food that was not digested or absorbed, as **faeces**."
+            },
+            {
+              "term": "Excretion",
+              "meaning": "Removing waste made by the body's cells, such as **urea** in urine and carbon dioxide."
+            },
+            {
+              "term": "Efficiency",
+              "meaning": "The percentage of the biomass (or energy) at one level that ends up in the next level."
             }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Where the energy comes from"
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "figure",
-            "title": "Biomass in a river food chain",
-            "alt": "A bar chart of the biomass at each trophic level of a river food chain: algae 840, invertebrate animals 200, small fish 40 and large fish 10 g/m².",
-            "brief": {
-              "kind": "bar-chart",
-              "x": {
-                "title": "trophic level",
-                "categories": ["1", "2", "3", "4"]
+            "kind": "trail",
+            "alt": "Four stops: light from the Sun, chemical energy made by producers in photosynthesis, chemical energy passed to consumers when they eat, and finally heat transferred to the environment.",
+            "stops": [
+              {
+                "emoji": "☀️",
+                "label": "Sun",
+                "word": "Light energy"
               },
-              "y": {
-                "title": "biomass in g/m²",
-                "min": 0,
-                "max": 900,
-                "step": 100
+              {
+                "emoji": "🌿",
+                "label": "Producers",
+                "word": "Chemical energy"
               },
-              "series": [
-                {
-                  "name": "biomass",
-                  "values": [840, 200, 40, 10]
-                }
-              ]
-            }
+              {
+                "emoji": "🐛",
+                "label": "Consumers",
+                "word": "Passed on by eating"
+              },
+              {
+                "emoji": "🌡️",
+                "label": "Environment",
+                "word": "Heat in the end"
+              }
+            ]
           }
         },
         {
+          "type": "quick-check",
+          "q": "A sheep chews and swallows some grass. Which word describes this?",
+          "options": [
+            "Absorbed",
+            "Egested",
+            "Ingested"
+          ],
+          "answer": 2,
+          "right": "Right. Ingested means taken into the gut.",
+          "wrong": "Not quite. Nothing has been digested yet: the grass has only just been eaten."
+        }
+      ]
+    },
+    {
+      "heading": "Where the biomass goes",
+      "stop": {
+        "emoji": "🕳️",
+        "word": "Lost at each step"
+      },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "Give your answer to the number of significant figures the question asks for."
+          "text": "This stop covers why most of the biomass at one level never reaches the next. (Supplement) Explaining why transfer is not efficient is Supplement if your course has a Supplement; otherwise it is core for you."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🦴",
+              "lead": "Not all eaten:",
+              "text": "roots, wood, bones and shells are often left, and some organisms die without being eaten. Decomposers break those down instead."
+            },
+            {
+              "emoji": "💩",
+              "lead": "Egestion:",
+              "text": "not all the ingested food is absorbed. Some is egested as **faeces**. Herbivores egest a lot, because plant cell walls are hard to digest."
+            },
+            {
+              "emoji": "🚽",
+              "lead": "Excretion:",
+              "text": "some absorbed material is lost as waste: **urea** and water in urine."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Respiration:",
+              "text": "large amounts of **glucose** are used in respiration. It leaves as **carbon dioxide and water**, and the energy released for movement and keeping warm ends up as **heat**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mammals and birds** keep their body at a constant temperature. They respire more glucose to stay warm and lose more heat, so even less of their food becomes new biomass."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each fate of a deer's food into becoming new biomass or being lost.",
+            "prompt": "What happens to the grass a deer eats: new biomass or lost?",
+            "groups": [
+              "Becomes new biomass",
+              "Lost"
+            ],
+            "items": [
+              {
+                "text": "Built into new muscle",
+                "group": 0
+              },
+              {
+                "text": "Stored as fat",
+                "group": 0
+              },
+              {
+                "text": "Used to make new cells",
+                "group": 0
+              },
+              {
+                "text": "Cell walls passed out in faeces",
+                "group": 1
+              },
+              {
+                "text": "Urea in urine",
+                "group": 1
+              },
+              {
+                "text": "Carbon dioxide breathed out",
+                "group": 1
+              },
+              {
+                "text": "Heat from running",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Write that respiration **releases** energy. Some mark schemes give no mark for saying respiration \"makes\" or \"produces\" energy."
+        },
+        {
+          "type": "quick-check",
+          "q": "A cow absorbs glucose from its food, then breathes out carbon dioxide. Which process lost that biomass?",
+          "options": [
+            "Egestion",
+            "Respiration",
+            "Not all eaten"
+          ],
+          "answer": 1,
+          "right": "Right. Respiration breaks glucose down to carbon dioxide and water, which leave the body.",
+          "wrong": "Not quite. The glucose was absorbed, so think about what the cells did with it."
+        }
+      ]
+    },
+    {
+      "heading": "Calculating efficiency",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Next ÷ before"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop puts a number on each transfer. Efficiency compares what reaches the next level with what was at the level below."
+        },
+        {
+          "type": "fraction",
+          "lhs": "Efficiency (%)",
+          "top": "biomass transferred to the next level",
+          "bottom": "biomass available at the level below",
+          "rhs": "× 100"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "Same units:",
+              "text": "both biomasses must be in the same unit, such as g per m². The same sum works for energy in kJ."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Round at the end:",
+              "text": "keep every digit until the last line, then round as the question asks."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A worked chain"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a meadow, grasses are eaten by grasshoppers, and grasshoppers by lizards. The biomass in g per m² is: grasses 1250, grasshoppers 115, lizards 7.8."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Grasses to grasshoppers: 115 ÷ 1250 × 100 = 9.2%.",
+            "Grasshoppers to lizards: 7.8 ÷ 115 × 100 = 6.7826…%.",
+            "Round only now: 6.8% to 2 significant figures.",
+            "Percentage lost from grasses to grasshoppers: (1250 − 115) ÷ 1250 × 100 = 90.8%."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the percentage efficiency of an energy transfer between two trophic levels. The numbers change each time.",
-            "question": "The producers in an ecosystem contain **{I} kJ** of energy. The primary consumers contain **{O} kJ**. Calculate the percentage efficiency of the energy transfer from the producers to the primary consumers.",
+            "alt": "Calculate the efficiency of a biomass transfer between two trophic levels, with new numbers each time.",
+            "question": "The producers in a hedgerow hold {a} g per m² of biomass. The primary consumers hold {b} g per m². Calculate the efficiency of this biomass transfer, to 1 decimal place.",
             "variables": [
               {
-                "id": "I",
-                "min": 10000,
-                "max": 20000,
-                "step": 2000
+                "id": "a",
+                "min": 1300,
+                "max": 1340,
+                "step": 10
               },
               {
-                "id": "O",
-                "min": 1000,
-                "max": 2000,
-                "step": 200
+                "id": "b",
+                "min": 128,
+                "max": 158,
+                "step": 6
               }
             ],
             "answer": {
-              "formula": "O / I * 100",
+              "formula": "b / a * 100",
               "unit": "%",
-              "decimals": 2
+              "decimals": 1
             },
             "working": [
-              "Percentage efficiency = (energy in the next level ÷ energy in the previous level) × 100",
-              "= {O} ÷ {I} × 100",
-              "= **{answer}**"
+              "Efficiency = transferred ÷ available × 100.",
+              "{b} ÷ {a} × 100 = {answer}%."
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Percentage efficiency = next level ÷ previous level × 100.",
-            "Use the same unit for both levels, and round as the question asks."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Why transfer is never 100% efficient",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Typically only about 10% of the biomass is passed on. This section covers why the rest is lost."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Not all of an organism is eaten, for example bones and shells.",
-            "Not all of what is eaten is digested and absorbed. Some is egested.",
-            "Respiration breaks down glucose to release energy for movement and keeping warm. The energy is lost as heat, and carbon is lost as carbon dioxide.",
-            "Excretion removes waste such as urea and carbon dioxide.",
-            "Dead material is broken down by decomposers."
+            {
+              "wrong": "Dividing the bigger level by the smaller one.",
+              "right": "Divide the **next level up** by the **level below**: the answer is under 100%."
+            },
+            {
+              "wrong": "Rounding the first division, then multiplying.",
+              "right": "Keep every digit and **round only at the end**."
+            }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Mammals and birds keep a constant body temperature, so they lose more heat. Their transfers are less efficient."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "About 90% of the biomass is lost at each transfer.",
-            "Losses are uneaten parts, egestion, excretion and respiration."
-          ]
+          "type": "quick-check",
+          "q": "Level 2 receives 8% of the biomass at level 1. What percentage of level 1's biomass is lost?",
+          "options": [
+            "92%",
+            "8%",
+            "108%"
+          ],
+          "answer": 0,
+          "right": "Right. 100 − 8 = 92%: most of it never reaches level 2.",
+          "wrong": "Not quite. What is passed on and what is lost must add up to 100%."
         }
       ]
     },
     {
       "heading": "Why food chains are short",
+      "stop": {
+        "emoji": "⛓️",
+        "word": "Too little left"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Biomass is lost at every step. This section covers what that means for the length of a food chain."
+          "text": "Only about **10%** of the biomass at each level is passed to the level above. This stop covers what that does to a whole food chain. (Supplement) The limit on chain length is Supplement if your course has a Supplement; otherwise it is core."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Each trophic level has only about 10% of the biomass of the level below.",
-            "After a few steps there is too little biomass left to support another level.",
-            "So food chains usually have only four or five trophic levels."
+            {
+              "emoji": "📉",
+              "lead": "Less at each level:",
+              "text": "each level has much less biomass and energy than the one below."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "Fewer organisms:",
+              "text": "so each higher level can usually support **fewer** organisms."
+            },
+            {
+              "emoji": "⛓️",
+              "lead": "Short chains:",
+              "text": "after four or five levels there is **too little energy** left to support another population, so most food chains have **fewer than five** trophic levels."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the biomass in the producers and the percentage transferred, and see how much biomass is left at trophic levels 2, 3 and 4.",
+            "alt": "Change the energy in the producers and the percentage passed on, and watch how little reaches levels 2 to 5.",
             "inputs": [
               {
-                "id": "B",
-                "label": "Biomass in the producers (level 1)",
-                "unit": "kg",
-                "min": 2000,
-                "max": 10000,
-                "step": 2000,
-                "value": 10000
+                "id": "E",
+                "label": "Energy in the producers (level 1)",
+                "unit": "kJ per m² per year",
+                "min": 10000,
+                "max": 40000,
+                "step": 10000,
+                "value": 20000
               },
               {
                 "id": "p",
-                "label": "Percentage transferred to the next level",
+                "label": "Percentage passed on at each step",
                 "unit": "%",
                 "min": 5,
                 "max": 20,
@@ -193,246 +362,312 @@
             ],
             "outputs": [
               {
-                "label": "Level 2 (primary consumers)",
-                "unit": "kg",
-                "formula": "B * p / 100",
+                "label": "Level 2",
+                "unit": "kJ per m² per year",
+                "formula": "E * p / 100",
                 "decimals": 0
               },
               {
-                "label": "Level 3 (secondary consumers)",
-                "unit": "kg",
-                "formula": "B * (p / 100) ^ 2",
+                "label": "Level 3",
+                "unit": "kJ per m² per year",
+                "formula": "E * (p / 100) ^ 2",
                 "decimals": 0
               },
               {
-                "label": "Level 4 (tertiary consumers)",
-                "unit": "kg",
-                "formula": "B * (p / 100) ^ 3",
+                "label": "Level 4",
+                "unit": "kJ per m² per year",
+                "formula": "E * (p / 100) ^ 3",
+                "decimals": 1
+              },
+              {
+                "label": "Level 5",
+                "unit": "kJ per m² per year",
+                "formula": "E * (p / 100) ^ 4",
                 "decimals": 2
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Biomass falls at each trophic level, so there is little left after a few steps.",
-            "This limits the number of trophic levels in a food chain."
-          ]
+          "type": "quick-check",
+          "q": "Why does a stoat population need a much larger area than the vole population it feeds on?",
+          "options": [
+            "Stoats need more space to run",
+            "Stoats get only a small share of the energy the voles took in",
+            "Stoats eat plants as well"
+          ],
+          "answer": 1,
+          "right": "Right. Each level up gets only about a tenth of the level below, so it needs food from a bigger area.",
+          "wrong": "Not quite. Think about how much energy reaches each level up."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A caterpillar-eating bird gets 8 kJ from the 100 kJ of energy in its food. Calculate the percentage efficiency of the transfer.",
-      "a": "8 ÷ 100 × 100 = 8%.",
-      "marks": 2
+      "q": "The producers in a lake hold 50 000 kJ per m² per year. About 10% is passed on at each step. How much reaches trophic level 5, and why would a sixth level struggle to survive?",
+      "a": "50 000 × 0.1 × 0.1 × 0.1 × 0.1 = 5 kJ per m² per year. A sixth level would get only about 0.5 kJ, too little to support a population.",
+      "marks": 3,
+      "points": [
+        "Four steps of 10%: 50 000 → 5000 → 500 → 50 → **5 kJ** per m² per year.",
+        "A sixth level would receive only about **0.5 kJ**.",
+        "That is **too little energy** to support a population."
+      ]
     },
     {
-      "q": "Give two reasons why only some of the biomass of an animal's food becomes the biomass of the animal.",
-      "a": "Any two from: not all of the food is eaten, not all is digested (egested), respiration, excretion.",
-      "marks": 2
+      "q": "Respiration uses up a large share of the glucose an animal absorbs. Explain how this reduces the biomass passed to the next trophic level.",
+      "a": "The glucose is broken down to carbon dioxide and water, which leave the body, and the energy released ends up as heat. So it is not built into new tissue for a predator to eat.",
+      "marks": 2,
+      "points": [
+        "Glucose is broken down to **carbon dioxide and water**, which are lost from the body.",
+        "So it is **not built into new tissue**; the energy released is lost as **heat**."
+      ]
     },
     {
-      "q": "Explain why food chains rarely have more than five trophic levels.",
-      "a": "Biomass is lost at each transfer, so only about 10% passes on. By the fifth level there is too little biomass left to support another level.",
-      "marks": 2
+      "q": "Name the process that removes urea from an animal's body, and explain why it counts as a loss of biomass.",
+      "a": "Excretion. Urea is made from material the animal absorbed, and it leaves in urine instead of becoming tissue.",
+      "marks": 2,
+      "points": [
+        "**Excretion**.",
+        "Urea is made from **absorbed** material, which leaves in urine and is **not built into biomass**."
+      ]
+    },
+    {
+      "q": "Producers transfer chemical energy to consumers. Where does nearly all of this energy end up?",
+      "a": "As heat in the environment.",
+      "marks": 1,
+      "points": [
+        "Transferred to the **environment** as **heat**."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 7.12"],
+      "spec_codes": [
+        "AQA 7.12"
+      ],
       "worked_example": {
-        "exemplar_id": "4f825a34-cc23-4ae9-aa40-37bfcd9ea09b",
-        "source": "AQA jun 2018, Paper 2 (H), Q07.2",
-        "question": "A food chain for organisms in a river has four trophic levels. The biomass at each level is: algae 840 g/m², invertebrate animals 200 g/m², small fish 40 g/m², large fish 10 g/m².\n\nCalculate the percentage of the biomass lost between the algae and the large fish.\n\nGive your answer to 2 significant figures.",
-        "marks": 3,
-        "answer_points": [
-          "Biomass lost = 840 − 10 = 830 g/m².",
-          "Percentage lost = (840 − 10) ÷ 840 × 100.",
-          "= 98.8095…%",
-          "= 99% to 2 significant figures."
+        "exemplar_id": "41f19920-a388-4930-a38e-d55e865a03ea",
+        "source": "AQA jun 2018, Paper 2 (F), Q01.2",
+        "question": "The table shows the biomass of the organisms at each stage in a food chain, in arbitrary units.\n\nAlgae: 840\nInvertebrate animals: 200\nSmall fish: 40\nLarge fish: 10\n\n**Calculate the percentage of the biomass of the invertebrate animals that is transferred to the large fish.**\n\nUse the equation: percentage = biomass of large fish ÷ biomass of invertebrate animals × 100",
+        "marks": 2,
+        "think": [
+          "Pick out the two numbers the equation names: large fish and invertebrate animals.",
+          "The small fish sit in between, but the equation doesn't use them.",
+          "Divide, then multiply by 100."
         ],
-        "tip": "One mark for the calculation, one for the unrounded value and one for rounding to 2 significant figures. An answer of 99 scores all 3 marks."
+        "answer_points": [
+          "10 ÷ 200 × 100",
+          "= **5%**"
+        ],
+        "tip": "An answer of 5 or 5.0 scores both marks."
       },
       "extra": [
         {
-          "heading": "Efficiency in farming",
+          "heading": "Light in, fractions out",
+          "stop": {
+            "emoji": "☀️",
+            "word": "One per cent"
+          },
           "blocks": [
             {
-              "type": "paragraph",
-              "text": "Farmers can raise efficiency by reducing the energy their animals lose."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Rearing cows indoors is more efficient because less energy is lost as heat and less is lost in movement.",
-                "Disadvantages of rearing indoors: disease spreads more easily, so more antibiotics are used, and heating, lighting, food and drugs cost more.",
-                "Aggressive behaviour and stress can reduce productivity."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Ratios of biomass",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A ratio compares two biomass values in their simplest form."
-            },
-            {
-              "type": "steps",
+              "type": "rows",
               "items": [
                 {
-                  "lead": "Data.",
-                  "text": "A farmer's maize seeds have a biomass of 4200 kg. The chickens fed on them have a total biomass of 2200 kg."
+                  "emoji": "☀️",
+                  "lead": "Light:",
+                  "text": "producers, mostly plants and algae, transfer only about **1%** of the light energy falling on them for photosynthesis."
                 },
                 {
-                  "lead": "Ratio.",
-                  "text": "Chicken biomass : maize biomass = 2200 : 4200."
-                },
-                {
-                  "lead": "Simplify.",
-                  "text": "Divide both by 200 to give 11 : 21."
+                  "emoji": "➗",
+                  "lead": "As a fraction:",
+                  "text": "you may give an efficiency as a fraction of the mass instead of a percentage. In the meadow, 115 ÷ 1250 = 0.092 of the grass biomass reaches the grasshoppers."
                 }
               ]
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
+            },
             {
-              "type": "list",
-              "items": [
-                "Producers, mostly plants and algae, transfer only about **1%** of the light energy that falls on them for photosynthesis.",
-                "Waste lost from the body includes carbon dioxide and **water** from respiration, and water and urea in urine.",
-                "Large amounts of **glucose** are used in respiration, so less is left to become new biomass.",
-                "Each level has less biomass than the one below, so it can usually support fewer organisms."
-              ]
+              "type": "quick-check",
+              "q": "Roughly what share of the light falling on a leaf is used for photosynthesis?",
+              "options": [
+                "About 50%",
+                "About 10%",
+                "About 1%"
+              ],
+              "answer": 2,
+              "right": "Right. Most light is reflected, passes through or is the wrong wavelength.",
+              "wrong": "Not quite. It is even smaller than the 10% passed between animals."
             }
           ]
         }
       ]
     },
     "edexcel": {
-      "spec_codes": ["EDEX 9.8B"],
+      "spec_codes": [
+        "EDEX 9.8B"
+      ],
       "worked_example": {
         "exemplar_id": "77dfe0f0-2b36-4269-a803-a6bcf2b263f1",
         "source": "EDEXCEL jun 2018, Paper 2 (H), Q4(a)(iii)",
-        "question": "Siberian chipmunks eat acorns, which are the seeds of oak trees.\n\nThe percentage of energy transferred from the acorns to the chipmunks is 9.5%.\nThe energy contained in the acorns is 97 500 kJ.\nCalculate the amount of energy transferred to the chipmunks.\nGive your answer to the nearest whole number.",
+        "question": "Siberian chipmunks eat acorns, which are the seeds of oak trees.\n\nThe percentage of energy transferred from the acorns to the chipmunks is 9.5%. The energy contained in the acorns is 97 500 kJ.\n\n**Calculate the amount of energy transferred to the chipmunks.**\n\nGive your answer to the nearest whole number.",
         "marks": 3,
+        "think": [
+          "You know the percentage and the total, so find that percentage of the total.",
+          "Find 1% first by dividing by 100, then multiply by 9.5.",
+          "Round to the nearest whole number only on the last line."
+        ],
         "answer_points": [
           "1% of the energy = 97 500 ÷ 100 = 975 kJ.",
-          "Energy transferred = 975 × 9.5 = 9 262.5 kJ.",
-          "To the nearest whole number: 9 263 kJ."
+          "975 × 9.5 = 9262.5 kJ.",
+          "To the nearest whole number: **9263 kJ**."
         ],
-        "tip": "Full marks for the correct answer with no working. Alternatively 97 500 × 0.095 = 9 262.5 kJ."
+        "tip": "The right answer scores all 3 marks with no working. 97 500 × 0.095 is just as good a method."
       },
       "extra": [
         {
-          "heading": "Working back from a percentage",
+          "heading": "Using a percentage both ways",
+          "stop": {
+            "emoji": "🔄",
+            "word": "Forwards and back"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Sometimes the percentage and the amount transferred are given, and you find the amount eaten."
+              "text": "Questions also give you the percentage and ask for a mass. Find the amount passed on, or work back to the amount eaten."
             },
             {
-              "type": "steps",
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Gain.",
-                  "text": "A caterpillar's mass rises from 6.0 g to 7.5 g, a gain of 1.5 g."
-                },
-                {
-                  "lead": "Scale up.",
-                  "text": "It converts 10% of its food into body mass, so it ate 1.5 × 10 = 15 g of nettles."
-                }
+                "Forwards: a slug eats 32 g of lettuce, and 18% becomes new biomass.",
+                "32 × 18 ÷ 100 = 5.76 g of new slug biomass.",
+                "Back: a lamb gains 2.4 kg, and 8% of the food it eats becomes body mass.",
+                "Food eaten = 2.4 ÷ 8 × 100 = 30 kg."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A vole gains 3 g. It turns 12% of its food into body mass. How much food did it eat?",
+              "options": [
+                "36 g",
+                "0.36 g",
+                "25 g"
+              ],
+              "answer": 2,
+              "right": "Right. 3 ÷ 12 × 100 = 25 g.",
+              "wrong": "Not quite. The gain is 12% of the food, so divide by 12 and multiply by 100."
             }
           ]
         }
       ]
     },
     "ocr": {
-      "spec_codes": ["OCR 4.1j"]
+      "spec_codes": [
+        "OCR 4.1j"
+      ]
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 19.2.17S", "CAIE 19.2.18S", "CAIE 19.2.19S", "CAIE 19.1.2"],
+      "spec_codes": [
+        "CAIE 19.2.17S",
+        "CAIE 19.2.18S",
+        "CAIE 19.2.19S",
+        "CAIE 19.1.2"
+      ],
       "worked_example": {
         "exemplar_id": "60f1d566-de8a-4d92-98af-bfbff6c1c98b",
         "source": "CAMBRIDGE jun 2023, Paper 42, Q4(c)",
-        "question": "Animals such as salmon can be farmed for meat.\n\nExplain why it is more energy efficient for humans to eat crop plants than to eat livestock that have been fed on crop plants.",
+        "question": "Animals such as salmon can be farmed for meat.\n\n**Explain why it is more energy efficient for humans to eat crop plants than to eat livestock that have been fed on crop plants.**",
         "marks": 4,
+        "think": [
+          "Draw both chains: crop → human, and crop → livestock → human.",
+          "Which chain has more trophic levels?",
+          "At each extra step, list the ways energy is lost."
+        ],
         "answer_points": [
-          "Plants are at a lower trophic level, so there are fewer trophic levels in the food chain.",
-          "Energy transfer along a food chain is inefficient.",
-          "Energy is lost in respiration, as heat and in movement.",
-          "More material is lost as faeces (egested) or is inedible in the longer food chain.",
-          "Energy is lost in excretion (urine)."
+          "Eating crops means **fewer trophic levels**: plants are at a lower level than livestock.",
+          "Energy transfer along a food chain is **inefficient**.",
+          "Energy is lost in **respiration**, as **heat** and in **movement**.",
+          "More material is lost as **faeces** (egested) or is inedible in the longer chain.",
+          "Energy is lost in **excretion** (urine)."
         ],
         "tip": "Any four points score the marks."
       },
       "extra": [
         {
-          "heading": "Crop plants or livestock? (Supplement)",
+          "heading": "Eating crops or eating livestock",
+          "stop": {
+            "emoji": "🌾",
+            "word": "Cut out a step"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Humans can eat crop plants directly, or eat livestock that were fed on crop plants."
+              "text": "(Supplement) Humans can eat crop plants, or eat livestock that were fed on those crops. The second way adds a trophic level."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Crop plants are at a lower trophic level, so the food chain is shorter.",
-                "Less energy is lost between trophic levels, so more of the energy in the crop reaches humans.",
-                "Feeding crops to livestock adds a step, where energy is lost in respiration, movement, egestion and excretion."
+                {
+                  "emoji": "🌾",
+                  "lead": "Crops → humans:",
+                  "text": "one transfer, so only one set of losses."
+                },
+                {
+                  "emoji": "🐄",
+                  "lead": "Crops → livestock → humans:",
+                  "text": "an extra transfer. The livestock lose energy in respiration, movement, heat, faeces and urine, so far less reaches humans."
+                },
+                {
+                  "emoji": "🔢",
+                  "lead": "In numbers:",
+                  "text": "with about 10% passed on at each step, the same field feeds roughly ten times as many people when they eat the crop."
+                }
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Energy flow through organisms",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Energy flows through living things and ends up in the environment."
             },
             {
-              "type": "list",
-              "items": [
-                "Light energy from the Sun is absorbed by producers and stored as chemical energy in the food they make.",
-                "Chemical energy passes along the food chain when organisms are eaten.",
-                "At each level, energy is transferred to the environment as heat."
-              ]
+              "type": "quick-check",
+              "q": "A crop holds 30 000 kJ of energy, and about 10% is passed on at each step. Roughly how much reaches people who eat beef from cattle fed on the crop?",
+              "options": [
+                "3000 kJ",
+                "300 kJ",
+                "30 kJ"
+              ],
+              "answer": 1,
+              "right": "Right. 30 000 kJ → 3000 kJ in the cattle → 300 kJ in the people: a tenth of what eating the crop would give.",
+              "wrong": "Not quite. Count the transfers: crop to cattle, then cattle to people."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 4.9", "IGCSE 4.8"],
+      "spec_codes": [
+        "IGCSE 4.9",
+        "IGCSE 4.8"
+      ],
       "worked_example": {
         "exemplar_id": "fc9d9c07-60a3-4cc1-8a5e-5b3190c8b9bf",
         "source": "EDEXCEL jun 2019, Paper 1 (BR), Q1(c)",
-        "question": "Explain why a large percentage of the energy in rabbits is not available for growth in owls.",
+        "question": "**Explain why a large percentage of the energy in rabbits is not available for growth in owls.**",
         "marks": 3,
-        "answer_points": [
-          "Energy is lost in respiration, movement and as heat.",
-          "Some material is egested (faeces), undigested or not absorbed.",
-          "Energy is lost in excretion (urine, urea).",
-          "Some of the rabbit is uneaten, for example bones, teeth and fur.",
-          "Rabbits die and decompose."
+        "think": [
+          "Follow a rabbit into an owl: is every part eaten?",
+          "Of what is eaten, how much is digested and absorbed?",
+          "Of what is absorbed, how much is respired or excreted?"
         ],
-        "tip": "Any three different ways energy is lost score the marks."
+        "answer_points": [
+          "Energy is used in **respiration**, for movement, and lost as **heat**.",
+          "Some is **egested** as faeces: undigested or not absorbed.",
+          "Some is **excreted** (urine, urea).",
+          "Some of the rabbit is **uneaten**: bones, teeth, fur.",
+          "Some rabbits **die and decompose** without being eaten."
+        ],
+        "tip": "Any three different ways score. Writing \"excreted as faeces\" still earns one mark here."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "2fa5b0a6-fc4c-4aad-a619-ba5ad74c0aa0",
       "af2fb38b-4635-4ccf-b21d-f7c9c3f44ad9",
@@ -443,12 +678,12 @@
       "036e379a-08a1-4cd2-8135-53d7659439aa"
     ],
     "exemplar_ids": [
-      "4f825a34-cc23-4ae9-aa40-37bfcd9ea09b",
+      "41f19920-a388-4930-a38e-d55e865a03ea",
       "77dfe0f0-2b36-4269-a803-a6bcf2b263f1",
       "60f1d566-de8a-4d92-98af-bfbff6c1c98b",
       "fc9d9c07-60a3-4cc1-8a5e-5b3190c8b9bf"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

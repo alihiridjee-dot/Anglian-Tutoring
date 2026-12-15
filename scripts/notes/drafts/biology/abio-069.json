@@ -3,298 +3,574 @@
   "concept_id": "abio-069",
   "subject": "biology",
   "title": "Synapses and drugs",
-  "key_idea": "A synapse passes a signal using a chemical, not an electrical impulse. At a cholinergic synapse, calcium ions trigger release of acetylcholine, which opens sodium channels in the next neurone. Drugs change this process at specific steps.",
+  "key_idea": "An impulse can't jump the gap between neurones. At a cholinergic synapse, calcium ions make vesicles release **acetylcholine**, which crosses the gap and opens sodium ion channels in the next cell. Small effects add up, some synapses inhibit, and drugs act at single steps.",
   "sections": [
     {
-      "heading": "The structure of a synapse",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A synapse is the junction between two neurones. The gap between them is the synaptic cleft, about 20 nm wide."
+          "text": "Neurones don't touch. Between one neurone and the next is a tiny gap, and an action potential can't cross it. A chemical carries the message across instead. That junction is a **synapse**."
         },
         {
-          "type": "definitions",
-          "items": [
+          "type": "analogy",
+          "text": "Two friends stand on opposite banks of a narrow river. One can't walk across, so she throws over a stack of notes. Her friend catches them, reads them, and runs on with the news. Then someone clears the notes away.",
+          "map": [
             {
-              "term": "Presynaptic neurone",
-              "meaning": "The neurone that sends the signal. Its end swells into a synaptic knob."
+              "emoji": "🏞️",
+              "lead": "The river",
+              "text": "is the **synaptic cleft**."
             },
             {
-              "term": "Postsynaptic neurone",
-              "meaning": "The neurone that receives the signal."
+              "emoji": "📨",
+              "lead": "The notes",
+              "text": "are molecules of **neurotransmitter**."
             },
             {
-              "term": "Neurotransmitter",
-              "meaning": "A chemical released at a synapse that carries the signal across the cleft."
+              "emoji": "🙌",
+              "lead": "Catching them",
+              "text": "is the neurotransmitter binding to **receptors** on the next cell."
             },
             {
-              "term": "Cholinergic synapse",
-              "meaning": "A synapse that uses the neurotransmitter acetylcholine."
+              "emoji": "🧹",
+              "lead": "Clearing them away",
+              "text": "is an **enzyme** breaking the neurotransmitter down, so the message doesn't repeat."
             }
           ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "The synaptic knob contains many mitochondria, to make ATP, and vesicles full of acetylcholine.",
-            "The presynaptic membrane has voltage-gated calcium ion channels.",
-            "The postsynaptic membrane has receptors for acetylcholine, which are linked to sodium ion channels.",
-            "The cleft contains the enzyme acetylcholinesterase, which breaks acetylcholine down."
+            { "term": "Synapse", "meaning": "The junction between two neurones, or a neurone and an effector." },
+            { "term": "Synaptic cleft", "meaning": "The gap across a synapse, about 20 nm wide." },
+            { "term": "Neurotransmitter", "meaning": "A chemical released by one neurone that crosses the cleft and acts on the next cell." },
+            { "term": "Acetylcholine (ACh)", "meaning": "The neurotransmitter at a **cholinergic** synapse." },
+            { "term": "Presynaptic / postsynaptic", "meaning": "Before the gap (sending) / after the gap (receiving)." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A synapse has a presynaptic knob, a cleft and a postsynaptic membrane.",
-            "Acetylcholine is stored in vesicles in the knob.",
-            "Acetylcholinesterase in the cleft breaks acetylcholine down."
-          ]
+          "type": "quick-check",
+          "q": "At a synapse, what carries the message across the gap?",
+          "options": ["A neurotransmitter", "An action potential", "Sodium ions"],
+          "answer": 0,
+          "right": "Right. The action potential stops at the gap; a chemical crosses it.",
+          "wrong": "Not quite. An action potential needs a membrane. Is there one in the gap?"
         }
       ]
     },
     {
-      "heading": "Transmission across a cholinergic synapse",
+      "heading": "Across a cholinergic synapse",
+      "stop": { "emoji": "🌉", "word": "Crossing the gap" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An action potential cannot cross the cleft. A chemical signal carries the message instead."
+          "text": "This stop covers the parts of a cholinergic synapse and what happens when an impulse arrives."
         },
+        { "type": "subheading", "text": "The parts" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎒",
+              "lead": "Presynaptic knob:",
+              "text": "the swollen end of the axon. It has many **mitochondria** to make ATP, and **synaptic vesicles** full of acetylcholine."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "Presynaptic membrane:",
+              "text": "has **voltage-gated calcium ion channels**."
+            },
+            {
+              "emoji": "🏞️",
+              "lead": "Synaptic cleft:",
+              "text": "holds the enzyme **acetylcholinesterase** (AChE)."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Postsynaptic membrane:",
+              "text": "has **ACh receptors**. Each is part of a sodium ion channel that opens when ACh binds."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "What happens" },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "A sequencing activity: put the events of transmission across a cholinergic synapse in order.",
-            "prompt": "Put the events at a cholinergic synapse in order",
-            "steps": [
-              "An action potential arrives at the presynaptic knob",
-              "Voltage-gated calcium ion channels open and Ca²⁺ diffuses in",
-              "Vesicles fuse with the presynaptic membrane and release acetylcholine",
-              "Acetylcholine diffuses across the cleft and binds to receptors",
-              "Sodium ion channels open and Na⁺ enters the postsynaptic neurone",
-              "The membrane depolarises and an action potential starts if the threshold is reached",
-              "Acetylcholinesterase breaks down acetylcholine and the products are reabsorbed"
+            "kind": "trail",
+            "alt": "Transmission at a cholinergic synapse: an action potential arrives, calcium ions enter the knob, vesicles release acetylcholine, it binds to receptors, sodium ions enter the postsynaptic cell, and acetylcholinesterase breaks the acetylcholine down.",
+            "stops": [
+              { "emoji": "⚡", "label": "Impulse", "word": "Arrives" },
+              { "emoji": "🚪", "label": "Ca²⁺ ions", "word": "Diffuse in" },
+              { "emoji": "📦", "label": "ACh", "word": "Released" },
+              { "emoji": "🎯", "label": "Receptors", "word": "ACh binds" },
+              { "emoji": "⬇️", "label": "Na⁺ ions", "word": "Diffuse in" },
+              { "emoji": "✂️", "label": "AChE", "word": "Breaks ACh down" }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "The breakdown of acetylcholine stops the signal continuing and allows the sodium channels to close.",
-            "The products are taken back into the presynaptic knob and acetylcholine is resynthesised using ATP from mitochondria."
+            {
+              "lead": "Arrive",
+              "text": "An action potential reaches the knob and depolarises the presynaptic membrane."
+            },
+            {
+              "lead": "Calcium",
+              "text": "**Voltage-gated calcium ion channels** open. Ca²⁺ ions diffuse into the knob."
+            },
+            {
+              "lead": "Release",
+              "text": "Ca²⁺ ions make vesicles move to the presynaptic membrane and **fuse** with it. ACh is released into the cleft by **exocytosis**."
+            },
+            {
+              "lead": "Cross",
+              "text": "ACh **diffuses** across the cleft and **binds to receptors** on the postsynaptic membrane."
+            },
+            {
+              "lead": "Sodium",
+              "text": "The sodium ion channels open. Na⁺ ions diffuse into the postsynaptic neurone and **depolarise** it. If this reaches threshold, an action potential starts."
+            },
+            {
+              "lead": "Clear",
+              "text": "**Acetylcholinesterase** hydrolyses ACh into choline and ethanoic acid. These diffuse back to the knob and are used to remake ACh, with ATP.",
+              "why": "Removing ACh lets the sodium channels close, so one impulse doesn't keep firing the next cell."
+            }
           ]
         },
-        {
-          "type": "key-points",
-          "items": [
-            "Calcium ions entering the knob cause vesicles to release acetylcholine.",
-            "Acetylcholine binding opens sodium channels in the postsynaptic membrane.",
-            "Acetylcholinesterase stops the signal by breaking acetylcholine down."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "What synapses allow",
-      "blocks": [
+        { "type": "subheading", "text": "One way only" },
         {
           "type": "paragraph",
-          "text": "The structure of the synapse explains several features of nerve transmission."
+          "text": "Only the presynaptic side has vesicles of ACh, and only the postsynaptic side has receptors. So transmission is **unidirectional**: it can only go from the presynaptic to the postsynaptic cell."
         },
         {
-          "type": "list",
-          "items": [
-            "Unidirectionality: only the presynaptic knob has vesicles of neurotransmitter, and only the postsynaptic membrane has receptors. So the impulse can pass in one direction only.",
-            "Spatial summation: several presynaptic neurones release neurotransmitter onto one postsynaptic neurone. Together they reach the threshold when one alone could not.",
-            "Temporal summation: one presynaptic neurone fires many times in quick succession. The neurotransmitter builds up and reaches the threshold.",
-            "Inhibition: at inhibitory synapses, the neurotransmitter opens chloride ion channels (and potassium ion channels). Cl⁻ enters and K⁺ leaves, so the membrane is hyperpolarised and an action potential is less likely.",
-            "Excitatory synapses make an action potential more likely. The effects of both types are added together."
-          ]
+          "type": "tip",
+          "text": "Write that vesicles **fuse with** the presynaptic membrane and release their contents. Saying the vesicles themselves are released into the cleft is wrong."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Synapses make transmission unidirectional.",
-            "Summation lets several small inputs add up to reach the threshold.",
-            "Inhibitory synapses hyperpolarise the postsynaptic membrane."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The neuromuscular junction",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A neuromuscular junction is a synapse between a motor neurone and a muscle fibre."
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Cholinergic synapse between neurones",
-            "Neuromuscular junction"
+          "type": "quick-check",
+          "q": "What does acetylcholinesterase do?",
+          "options": [
+            "Breaks down ACh in the cleft",
+            "Makes ACh in the knob",
+            "Carries ACh across the cleft"
           ],
-          "rows": [
-            [
-              "Neurotransmitter",
-              "Acetylcholine",
-              "Always acetylcholine"
-            ],
-            [
-              "Postsynaptic membrane",
-              "Smooth",
-              "Folded, giving a larger surface area, with more receptors"
-            ],
-            [
-              "Result",
-              "May be excitatory or inhibitory",
-              "Always excitatory"
-            ],
-            [
-              "Effect",
-              "A new action potential in a neurone",
-              "An action potential in the muscle fibre, causing contraction"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A neuromuscular junction is a cholinergic synapse onto a muscle fibre.",
-            "It is always excitatory and has a folded postsynaptic membrane."
-          ]
+          "answer": 0,
+          "right": "Right. It hydrolyses ACh so it stops acting on the receptors.",
+          "wrong": "Not quite. The name ends in -ase. What do enzymes like that do?"
         }
       ]
     },
     {
-      "heading": "Drugs and chemical imbalances",
+      "heading": "Summation",
+      "stop": { "emoji": "➕", "word": "Adding up" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Drugs affect synapses by changing how much neurotransmitter is released, bound or broken down."
+          "text": "This stop covers how small effects at a synapse add together to reach threshold."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "One small release of ACh may open only a few sodium channels. The postsynaptic membrane depolarises a little, but not to threshold, so nothing happens. Several releases close together can add up."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A drug may mimic a neurotransmitter, so it binds to the receptors and causes a response.",
-            "A drug may block the receptors, so the neurotransmitter cannot bind and there is no response.",
-            "A drug may inhibit the enzyme that breaks down the neurotransmitter, so it stays in the cleft and keeps the postsynaptic neurone stimulated.",
-            "A drug may stimulate or block release of the neurotransmitter, or block its reabsorption.",
-            "Use the information given to predict and explain the effect of a drug on the synapse."
+            {
+              "emoji": "🤝",
+              "lead": "Spatial summation:",
+              "text": "**several presynaptic neurones** release neurotransmitter onto the same postsynaptic neurone at the same time. Their effects add."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Temporal summation:",
+              "text": "**one presynaptic neurone** fires several times in quick succession. Neurotransmitter builds up faster than it is removed."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Drugs can mimic, block, increase or reduce the action of a neurotransmitter.",
-            "Say which step at the synapse the drug changes, then what happens to the postsynaptic membrane."
+            "A postsynaptic neurone rests at −70 mV. Its threshold is −55 mV.",
+            "It must depolarise by 70 − 55 = **15 mV**.",
+            "Each excitatory synapse that fires depolarises it by **4 mV**.",
+            "15 ÷ 4 = 3.75, so **4** synapses must fire together. Three give only 3 × 4 = 12 mV."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change how many excitatory and inhibitory synapses fire at once, and see the postsynaptic membrane potential and how far it is from threshold.",
+            "inputs": [
+              { "id": "e", "label": "Excitatory synapses firing (+4 mV each)", "min": 0, "max": 6, "step": 1, "value": 2 },
+              { "id": "i", "label": "Inhibitory synapses firing (−6 mV each)", "min": 0, "max": 3, "step": 1, "value": 0 }
+            ],
+            "outputs": [
+              { "label": "Membrane potential", "unit": "mV", "formula": "-70 + 4*e - 6*i", "decimals": 0 },
+              { "label": "Above (+) or below (−) threshold", "unit": "mV", "formula": "-70 + 4*e - 6*i + 55", "decimals": 0 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Inhibitory synapses" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Bind",
+              "text": "At an inhibitory synapse, the neurotransmitter opens **chloride ion channels** and potassium ion channels in the postsynaptic membrane."
+            },
+            {
+              "lead": "Ions move",
+              "text": "Cl⁻ ions diffuse in and K⁺ ions diffuse out."
+            },
+            {
+              "lead": "Hyperpolarise",
+              "text": "The inside becomes **more negative** than −70 mV.",
+              "why": "Now more sodium ions must enter to reach threshold, so an action potential is less likely."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Why synapses matter" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔇", "lead": "Filter:", "text": "a weak, one-off stimulus doesn't reach threshold, so it is ignored." },
+            { "emoji": "↗️", "lead": "One way:", "text": "impulses only go in one direction through the nervous system." },
+            { "emoji": "🌳", "lead": "Spread out:", "text": "one neurone can pass an impulse to many others." },
+            { "emoji": "🎛️", "lead": "Bring together:", "text": "many neurones, excitatory and inhibitory, act on one, which weighs them up." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Three different neurones release neurotransmitter onto one neurone at the same moment, and it fires. What is this?",
+          "options": ["Spatial summation", "Temporal summation", "Inhibition"],
+          "answer": 0,
+          "right": "Right. Several neurones, at the same time: that's spatial.",
+          "wrong": "Not quite. Is it one neurone firing again and again, or several at once?"
+        }
+      ]
+    },
+    {
+      "heading": "Drugs at synapses",
+      "stop": { "emoji": "💊", "word": "Which step?" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to work out what a drug does. You won't be asked to recall drug names; you'll be told what the drug does, and asked to predict the effect."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find the step",
+              "text": "Read what the drug does, and find that step in the trail: calcium entry, release, binding, breakdown or reuptake."
+            },
+            {
+              "lead": "More or less?",
+              "text": "Decide whether it means **more or less neurotransmitter** acting on the receptors."
+            },
+            {
+              "lead": "Follow it on",
+              "text": "Then follow it through: more or fewer sodium ions enter, more or less depolarisation, more or fewer action potentials."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick what a drug does at a cholinergic synapse and see what happens to the neurotransmitter and the postsynaptic neurone.",
+            "prompt": "Pick what the drug does",
+            "result_labels": ["At the receptors", "Postsynaptic neurone"],
+            "options": [
+              {
+                "label": "Same shape as ACh",
+                "results": ["The drug binds and opens the sodium channels", "Depolarised: more action potentials"],
+                "explanation": "A drug that mimics the neurotransmitter has the same effect as it."
+              },
+              {
+                "label": "Blocks the receptors",
+                "results": ["ACh can't bind", "No depolarisation: fewer or no action potentials"],
+                "explanation": "The sodium channels stay shut because ACh has nowhere to bind."
+              },
+              {
+                "label": "Inhibits AChE",
+                "results": ["ACh stays bound for longer", "Stays depolarised: more action potentials"],
+                "explanation": "ACh isn't broken down, so it keeps opening the sodium channels."
+              },
+              {
+                "label": "Opens Cl⁻ channels",
+                "results": ["ACh binds as normal", "Hyperpolarised: fewer action potentials"],
+                "explanation": "The drug acts like an inhibitory synapse, so threshold is harder to reach."
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A drug makes vesicles fuse with the presynaptic membrane more often. What happens to the postsynaptic neurone?",
+          "options": [
+            "More action potentials",
+            "Fewer action potentials",
+            "No change"
+          ],
+          "answer": 0,
+          "right": "Right. More ACh is released, more binds, more sodium ions enter, so threshold is reached more often.",
+          "wrong": "Not quite. Does more or less ACh reach the receptors?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the role of calcium ions in transmission across a cholinergic synapse.",
-      "a": "The action potential opens voltage-gated calcium ion channels in the presynaptic membrane. Ca²⁺ diffuses in. This causes vesicles to fuse with the membrane and release acetylcholine into the cleft.",
-      "marks": 3
+      "q": "Compare what happens at the postsynaptic membrane of an excitatory synapse and of an inhibitory synapse.",
+      "a": "At an excitatory synapse, sodium ion channels open, Na⁺ ions diffuse in and the membrane depolarises. At an inhibitory synapse, chloride ions diffuse in and potassium ions diffuse out, so the membrane hyperpolarises.",
+      "marks": 2,
+      "points": [
+        "Excitatory: **Na⁺ ions** diffuse in, so the membrane **depolarises**.",
+        "Inhibitory: **Cl⁻ ions** diffuse in and **K⁺ ions** out, so the membrane **hyperpolarises**."
+      ]
     },
     {
-      "q": "Explain why transmission across a synapse is unidirectional.",
-      "a": "Neurotransmitter is released only from the presynaptic knob, because only that side has vesicles. Receptors are only on the postsynaptic membrane. So the signal can only pass from the presynaptic to the postsynaptic neurone.",
-      "marks": 2
+      "q": "A postsynaptic neurone rests at −70 mV and has a threshold of −55 mV. One inhibitory synapse fires and hyperpolarises it by 10 mV. Each excitatory synapse firing at the same time depolarises it by 5 mV. How many excitatory synapses must fire to reach threshold?",
+      "a": "The inhibitory synapse takes it to −80 mV, so it needs 80 − 55 = 25 mV. 25 ÷ 5 = 5 excitatory synapses.",
+      "marks": 2,
+      "points": ["The inhibitory synapse takes it to −80 mV: 80 − 55 = **25 mV** needed.", "25 ÷ 5 = **5** excitatory synapses."]
     },
     {
-      "q": "A drug blocks acetylcholinesterase. Predict and explain the effect on the postsynaptic neurone.",
-      "a": "Acetylcholine is not broken down, so it stays in the cleft. It keeps binding to receptors and keeps sodium channels open. The postsynaptic neurone is repeatedly depolarised and fires continuously or more often.",
-      "marks": 3
+      "q": "Give the difference between spatial and temporal summation.",
+      "a": "Spatial: several presynaptic neurones release neurotransmitter at the same time. Temporal: one presynaptic neurone releases neurotransmitter several times in quick succession.",
+      "marks": 2,
+      "points": [
+        "Spatial: **several presynaptic neurones** at the same time.",
+        "Temporal: **one presynaptic neurone** firing repeatedly in quick succession."
+      ]
+    },
+    {
+      "q": "A drug stops choline being taken back into the presynaptic knob. Suggest the effect on transmission when many impulses arrive in a row.",
+      "a": "Less ACh can be remade, so the vesicles run low and less ACh is released. Less binds to the receptors, fewer sodium ions enter, and threshold is reached less often, so fewer action potentials pass on.",
+      "marks": 3,
+      "points": [
+        "**Less ACh** can be remade, so less is released.",
+        "Less ACh binds to receptors, so **fewer Na⁺ ions** enter the postsynaptic neurone.",
+        "Threshold reached less often: **fewer action potentials**."
+      ]
+    },
+    {
+      "q": "Why must acetylcholine be removed from the cleft soon after it is released?",
+      "a": "So the sodium channels close and the postsynaptic membrane can repolarise; otherwise it would stay depolarised and keep firing.",
+      "marks": 1,
+      "points": ["So the **sodium channels close** and the postsynaptic cell isn't **kept depolarised**."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.6.2.2a",
-        "AQA 3.6.2.2b",
-        "AQA 3.6.2.2c"
-      ],
+      "spec_codes": ["AQA 3.6.2.2a", "AQA 3.6.2.2b", "AQA 3.6.2.2c"],
+      "worked_example": {
+        "exemplar_id": "abb55207-5399-431a-b553-3316fd9f1027",
+        "source": "AQA jun 2023, Paper 2, Q02.1",
+        "question": "Glutamate is a neurotransmitter involved in the transmission of nerve impulses from pain receptors to the brain. Ziconotide is a drug that can reduce severe, constant pain. Ziconotide blocks the calcium ion channels at some of the synapses which use glutamate.\n\nThe transmission of glutamate at synapses is similar to that of acetylcholine.\n\n**Explain how ziconotide reduces severe, constant pain.**",
+        "marks": 5,
+        "think": [
+          "Find the step: the drug blocks **calcium ion channels** in the presynaptic knob.",
+          "Then walk the synapse in order, saying **less** or **no** at each step: calcium, vesicles, glutamate, receptors, sodium.",
+          "End with the brain: fewer impulses reach it, so less pain is felt."
+        ],
+        "answer_points": [
+          "**Fewer calcium ions** enter the synaptic knob.",
+          "Fewer vesicles fuse with the presynaptic membrane, so **less glutamate is released**.",
+          "Less glutamate **diffuses** across the cleft.",
+          "Less glutamate **binds to receptors** on the postsynaptic membrane.",
+          "**Fewer sodium ions** enter the postsynaptic neurone, so **fewer impulses** go to the brain."
+        ],
+        "tip": "Say less or fewer at every step. Describing normal transmission without saying what the drug reduces scores at most 4."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The neuromuscular junction",
+          "stop": { "emoji": "💪", "word": "Nerve meets muscle" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Compare a cholinergic synapse and a neuromuscular junction: the neuromuscular junction has more receptors, a folded postsynaptic membrane, and always leads to an action potential in the muscle. A synapse between neurones may be excitatory or inhibitory, and may not reach the threshold.",
-                "Be ready to use information given to predict and explain a drug's effects. You do not have to recall the names or modes of action of individual drugs."
-              ]
+              "type": "paragraph",
+              "text": "A neuromuscular junction is a cholinergic synapse between a **motor neurone** and a **muscle fibre**. It works the same way, with a few differences."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "compare",
+                "alt": "A cholinergic synapse between neurones compared with a neuromuscular junction.",
+                "items": ["Synapse between neurones", "Neuromuscular junction"],
+                "rows": [
+                  { "feature": "Links", "values": ["Neurone to neurone", "Motor neurone to muscle fibre"] },
+                  { "feature": "Postsynaptic membrane", "values": ["Membrane of a neurone", "Sarcolemma, deeply folded, with many more receptors"] },
+                  { "feature": "AChE", "values": ["In the cleft", "Held in the folds of the sarcolemma"] },
+                  { "feature": "Inputs", "values": ["Many neurones; summation may be needed", "One neurone per fibre"] },
+                  { "feature": "Effect", "values": ["May or may not reach threshold", "Always excitatory: each impulse gives an action potential"] },
+                  { "feature": "Leads to", "values": ["An impulse in the next neurone", "Muscle contraction"] }
+                ]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "At a neuromuscular junction, the action potential spreads across the sarcolemma and down into the fibre. There it makes the sarcoplasmic reticulum release Ca²⁺ ions, which start contraction."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is the sarcolemma at a neuromuscular junction folded?",
+              "options": [
+                "To hold more ACh receptors",
+                "To store more vesicles",
+                "To slow the impulse down"
+              ],
+              "answer": 0,
+              "right": "Right. More surface means more receptors, so every impulse reliably reaches threshold.",
+              "wrong": "Not quite. Which side has the folds, and what sits on that membrane?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 8.4",
-        "EDEX 8.14",
-        "EDEX 8.15"
-      ],
+      "spec_codes": ["EDEX 8.4", "EDEX 8.14", "EDEX 8.15"],
+      "worked_example": {
+        "exemplar_id": "c2f61bd9-e2e1-43c3-b0fb-9ab51c3ce138",
+        "source": "EDEXCEL nov 2021, Paper 2, Q10(b)(i)",
+        "question": "The transmission of an impulse between a neurone in the optic nerve and a cell in the brain involves ions and neurotransmitter molecules.\n\n**Describe how these ions and neurotransmitter molecules are involved in the transmission of an impulse.**",
+        "marks": 4,
+        "think": [
+          "Two kinds of ion are involved: **calcium** on the presynaptic side and **sodium** on the postsynaptic side.",
+          "Put them in order, with the neurotransmitter in between: calcium in, transmitter out, across, binds, sodium in.",
+          "End with the result in the brain cell: **depolarisation**."
+        ],
+        "answer_points": [
+          "**Calcium ions enter** the presynaptic neurone, so vesicles of neurotransmitter **fuse with** the presynaptic membrane.",
+          "Neurotransmitter molecules **diffuse across** the synapse.",
+          "They **bind to receptors** on the postsynaptic membrane.",
+          "**Sodium ions diffuse into** the brain cell, causing **depolarisation** or an action potential."
+        ],
+        "tip": "Name each ion and say which cell it enters. Calcium belongs to the presynaptic side, sodium to the postsynaptic side."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Brain chemicals and drugs",
+          "stop": { "emoji": "🧪", "word": "Too little, too much" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Acetylcholine isn't the only neurotransmitter. **Dopamine** and **serotonin** work at synapses in the brain, and too little of either can cause illness."
+            },
+            { "type": "subheading", "text": "Dopamine and Parkinson's disease" },
+            {
+              "type": "rows",
               "items": [
-                "Dopamine and Parkinson's disease: low dopamine in parts of the brain causes tremor and slow movement. L-Dopa is converted into dopamine in the brain, so it is used in treatment.",
-                "Serotonin and depression: low serotonin at synapses is linked to depression. Drugs that prevent its reabsorption keep more in the cleft. New drugs are developed by understanding such imbalances.",
-                "MDMA (Ecstasy): it causes release of serotonin and blocks its reabsorption, so there is a flood of serotonin in the synapse. This gives feelings of pleasure, but later the supply is depleted.",
-                "Acetylcholine is the neurotransmitter you must be able to describe, but other transmitters also work at synapses."
+                {
+                  "emoji": "📉",
+                  "lead": "The cause:",
+                  "text": "neurones in the brain that release dopamine die, so **less dopamine** reaches the synapses that control movement."
+                },
+                {
+                  "emoji": "🤲",
+                  "lead": "The symptoms:",
+                  "text": "tremor, stiff muscles, slow movement, and poor balance."
+                },
+                {
+                  "emoji": "💊",
+                  "lead": "L-Dopa:",
+                  "text": "dopamine itself can't cross from the blood into the brain, but **L-Dopa** can. An enzyme in the brain turns it into **dopamine**, so more is released at those synapses and symptoms ease."
+                }
               ]
+            },
+            { "type": "subheading", "text": "Serotonin, depression and MDMA" },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌧️",
+                  "lead": "Depression:",
+                  "text": "is linked to **too little serotonin** acting at synapses in parts of the brain."
+                },
+                {
+                  "emoji": "♻️",
+                  "lead": "Reuptake:",
+                  "text": "serotonin is normally taken back into the presynaptic knob by **transporter proteins** in the presynaptic membrane."
+                },
+                {
+                  "emoji": "🔄",
+                  "lead": "MDMA (ecstasy):",
+                  "text": "binds to those transporters. It stops serotonin being taken back, and can make the transporters run in reverse, so **more serotonin** stays in the cleft and binds to postsynaptic receptors. More action potentials result, which changes mood."
+                },
+                {
+                  "emoji": "🔬",
+                  "lead": "New drugs:",
+                  "text": "knowing which chemical is out of balance lets scientists design drugs for that step, such as antidepressants that block serotonin reuptake."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is a person with Parkinson's disease given L-Dopa rather than dopamine?",
+              "options": [
+                "Dopamine can't get from the blood into the brain; L-Dopa can",
+                "L-Dopa is a stronger neurotransmitter",
+                "Dopamine blocks serotonin"
+              ],
+              "answer": 0,
+              "right": "Right. L-Dopa gets into the brain and is turned into dopamine there.",
+              "wrong": "Not quite. The drug has to reach the brain first. Which one can?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 15.1.9"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Describe the structure of a cholinergic synapse and explain how it works, including the role of calcium ions in vesicle fusion, as in the shared note."
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 15.1.9"],
+      "worked_example": {
+        "exemplar_id": "ecca492e-83f0-4402-a7db-0906529be186",
+        "source": "CAMBRIDGE jun 2023, Paper 43, Q9(a)(i)",
+        "question": "Dopamine is a neurotransmitter released in some synapses in the brain. The release and action of dopamine is similar to that of acetylcholine.\n\n**Describe how the release of dopamine from the presynaptic neurone can lead to an action potential in the postsynaptic neurone.**",
+        "marks": 4,
+        "think": [
+          "Start after release: the dopamine has to **cross the cleft**.",
+          "Where does it act? On **receptors** on the postsynaptic membrane.",
+          "Then the ions: **sodium** channels open, sodium enters, depolarisation, and the action potential needs **threshold**."
+        ],
+        "answer_points": [
+          "Dopamine **diffuses across** the synaptic cleft.",
+          "It **binds to receptors** on the **postsynaptic membrane**.",
+          "Sodium ion channels open and **Na⁺ ions flow into** the postsynaptic neurone.",
+          "The postsynaptic membrane **depolarises**, and an action potential starts if **threshold** is reached."
+        ],
+        "tip": "The receptor is part of a channel that opens when the transmitter binds. Don't call it voltage-gated."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.1.3d"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know the structure of a cholinergic synapse and the action of neurotransmitters at it.",
-                "Know the importance of synapses in summation, and the difference between excitatory and inhibitory synapses."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["OCR 5.1.3d"],
+      "worked_example": {
+        "exemplar_id": "c151dd32-ae92-4a90-bf1f-add74024a704",
+        "source": "OCR jun 2017, Paper 3, Q5(b)(ii)",
+        "question": "Multiple sclerosis and Guillain–Barré syndrome are both autoimmune conditions that damage neurones and reduce the rate of nerve impulses. Both cause muscle weakness and loss of muscle function.\n\n**Suggest and describe how the function of neuromuscular junctions will be affected by multiple sclerosis and Guillain–Barré syndrome.**",
+        "marks": 2,
+        "think": [
+          "If impulses are fewer, what reaches the end of the motor neurone less often?",
+          "Follow it across the junction: less transmitter released, less binding, less depolarisation of the muscle."
+        ],
+        "answer_points": [
+          "**Fewer action potentials** reach the neuromuscular junction.",
+          "So **less acetylcholine is released** and binds to receptors, and there is **less depolarisation** of the sarcolemma."
+        ],
+        "tip": "Write action potentials or impulses. This scheme gives no mark for signals or messages, or for weaker action potentials."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "eb032ec1-23dc-4524-ac21-376eb57f254c",
       "69f8da21-85aa-41d9-b9f8-b9fd8122b652",
@@ -305,8 +581,11 @@
       "75e9e4ec-dba9-404d-ab4e-6867937bb279",
       "3b16916d-5c5d-41e7-b008-97bfb2551cde"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "abb55207-5399-431a-b553-3316fd9f1027",
+      "c2f61bd9-e2e1-43c3-b0fb-9ab51c3ce138",
+      "ecca492e-83f0-4402-a7db-0906529be186",
+      "c151dd32-ae92-4a90-bf1f-add74024a704"
+    ]
   }
 }

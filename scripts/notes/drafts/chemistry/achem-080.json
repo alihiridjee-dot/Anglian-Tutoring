@@ -3,150 +3,517 @@
   "concept_id": "achem-080",
   "subject": "chemistry",
   "title": "Acyl chlorides and acylation",
-  "key_idea": "Acyl chlorides are very reactive derivatives of carboxylic acids. They are made with SOCl₂, PCl₅ or PCl₃. Water, alcohols, ammonia and amines attack the carbonyl carbon by nucleophilic addition–elimination, replacing the chlorine.",
+  "key_idea": "An acyl chloride is a carboxylic acid with Cl in place of the OH. Its carbonyl carbon is very **δ+**, so water, alcohols, ammonia and amines attack it fast at room temperature. They swap the Cl for their own group by **addition–elimination**, and HCl is given off.",
   "sections": [
     {
-      "heading": "Acyl chlorides and how they are made",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An acyl chloride has a chlorine atom in place of the –OH of a carboxylic acid. This section covers the structures and how to make them."
+          "text": "Acyl chlorides are some of the most reactive organic compounds you meet. Chemists use them to make esters and amides quickly and in high yield. This note shows how to make them, what they react with, and the mechanism."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Acyl chloride",
-              "meaning": "R–COCl. The carbonyl carbon is joined to Cl, for example ethanoyl chloride, CH₃COCl."
+              "term": "Acyl group",
+              "meaning": "R–C=O: a carbonyl carbon joined to a carbon chain."
             },
             {
-              "term": "Acid anhydride",
-              "meaning": "(RCO)₂O. Two acyl groups joined through one oxygen, for example ethanoic anhydride."
+              "term": "Acyl chloride",
+              "meaning": "R–COCl. An acyl group joined to Cl. Names end in **-oyl chloride**."
+            },
+            {
+              "term": "Acylation",
+              "meaning": "Adding an acyl group to another molecule."
+            },
+            {
+              "term": "Nucleophile",
+              "meaning": "An **electron pair donor**. It uses a lone pair to make a new bond."
             },
             {
               "term": "Amide",
-              "meaning": "R–CONH₂, or with an alkyl group on the nitrogen, R–CONHR'. The carbonyl carbon is joined to N."
-            },
-            {
-              "term": "Ester",
-              "meaning": "R–COOR'. The carbonyl carbon is joined to an –OR' group."
+              "meaning": "R–CONH₂, or R–CONHR′ when the nitrogen carries an alkyl group."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Reagent",
-            "Conditions",
-            "Other products"
-          ],
-          "rows": [
-            [
-              "Thionyl chloride, SOCl₂",
-              "Warm",
-              "SO₂ and HCl, both gases"
-            ],
-            [
-              "Phosphorus(V) chloride, PCl₅",
-              "Room temperature",
-              "POCl₃ and HCl"
-            ],
-            [
-              "Phosphorus(III) chloride, PCl₃",
-              "Heat",
-              "H₃PO₃"
-            ]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of ethanoyl chloride: a two-carbon chain whose end carbon has a C=O and a Cl.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)Cl",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Ethanoyl chloride, CH₃COCl"
+          }
         },
         {
           "type": "equation",
-          "label": "Making an acyl chloride",
-          "formula": "CH₃COOH + SOCl₂ → CH₃COCl + SO₂ + HCl"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Thionyl chloride is convenient because both by-products are gases, which leave the mixture.",
-            "The acyl chloride is separated from the other products by distillation (for PCl₅ and PCl₃).",
-            "Acyl chlorides react with water, so the reaction mixture must be kept dry."
+          "label": "Spot the group",
+          "formula": "CH₃COCl",
+          "arrows": [
+            {
+              "point": "COCl",
+              "label": "Acyl chloride group"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Acyl chlorides are made from carboxylic acids with SOCl₂, PCl₅ or PCl₃.",
-            "SOCl₂ gives only gaseous by-products.",
-            "Amides contain C–N, esters contain C–O."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Reactions of acyl chlorides",
-      "blocks": [
+          "type": "subheading",
+          "text": "Tell the groups apart"
+        },
         {
-          "type": "paragraph",
-          "text": "Acyl chlorides react with nucleophiles that contain an –OH or –NH group. Pick a reagent to see what ethanoyl chloride gives."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟢",
+              "lead": "Acyl chloride, –COCl:",
+              "text": "Cl on the carbonyl carbon."
+            },
+            {
+              "emoji": "🍏",
+              "lead": "Ester, –COO–:",
+              "text": "an O on the carbonyl carbon, joined to another carbon."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Amide, –CON–:",
+              "text": "N on the carbonyl carbon."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "A predictor. Pick a nucleophile to see what it forms with ethanoyl chloride at room temperature.",
-            "prompt": "Pick a nucleophile to react with ethanoyl chloride.",
-            "result_labels": [
-              "Organic product",
-              "Other product",
-              "What you see"
+            "kind": "sort",
+            "alt": "Sort eight formulae into acyl chlorides, esters and amides.",
+            "prompt": "Acyl chloride, ester or amide?",
+            "groups": [
+              "Acyl chloride",
+              "Ester",
+              "Amide"
             ],
-            "options": [
+            "items": [
               {
-                "label": "Water",
-                "results": [
-                  "Ethanoic acid, CH₃COOH",
-                  "HCl",
-                  "Vigorous reaction, steamy fumes of HCl"
-                ],
-                "explanation": "CH₃COCl + H₂O → CH₃COOH + HCl"
+                "text": "C₆H₅COCl",
+                "group": 0
               },
               {
-                "label": "Ethanol",
-                "results": [
-                  "Ethyl ethanoate, CH₃COOCH₂CH₃",
-                  "HCl",
-                  "Vigorous reaction, steamy fumes, fruity smell"
-                ],
-                "explanation": "CH₃COCl + CH₃CH₂OH → CH₃COOCH₂CH₃ + HCl"
+                "text": "CH₃CH₂CH₂COCl",
+                "group": 0
               },
               {
-                "label": "Phenol",
-                "results": [
-                  "Phenyl ethanoate, CH₃COOC₆H₅",
-                  "HCl",
-                  "Reaction at room temperature"
-                ],
-                "explanation": "CH₃COCl + C₆H₅OH → CH₃COOC₆H₅ + HCl. Phenol is not readily esterified by a carboxylic acid."
+                "text": "(CH₃)₂CHCOCl",
+                "group": 0
               },
               {
-                "label": "Concentrated ammonia",
-                "results": [
-                  "Ethanamide, CH₃CONH₂",
-                  "HCl, which forms NH₄Cl with excess NH₃",
-                  "Vigorous reaction, white smoke of NH₄Cl"
-                ],
-                "explanation": "CH₃COCl + NH₃ → CH₃CONH₂ + HCl, then NH₃ + HCl → NH₄Cl"
+                "text": "HCOOCH₃",
+                "group": 1
               },
               {
-                "label": "A primary amine, CH₃NH₂",
-                "results": [
-                  "N-methylethanamide, CH₃CONHCH₃",
-                  "HCl, which forms a salt with excess amine",
-                  "Vigorous reaction"
-                ],
-                "explanation": "CH₃COCl + CH₃NH₂ → CH₃CONHCH₃ + HCl"
+                "text": "CH₃CH₂CH₂COOCH₃",
+                "group": 1
+              },
+              {
+                "text": "HCONH₂",
+                "group": 2
+              },
+              {
+                "text": "CH₃CONHC₆H₅",
+                "group": 2
+              },
+              {
+                "text": "CH₃CH₂CH₂CONH₂",
+                "group": 2
               }
             ]
           }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which group is in CH₃CH₂COOCH₂CH₂CH₃?",
+          "options": [
+            "Acyl chloride",
+            "Ester",
+            "Amide"
+          ],
+          "answer": 1,
+          "right": "Right. The carbonyl carbon carries an O that joins on to another carbon chain.",
+          "wrong": "Not quite. Look at what is joined to the carbonyl carbon: Cl, O or N?"
+        }
+      ]
+    },
+    {
+      "heading": "Making an acyl chloride",
+      "stop": {
+        "emoji": "⚗️",
+        "word": "Swap OH for Cl"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You make an acyl chloride from a carboxylic acid. **Thionyl chloride**, SOCl₂, swaps the OH group for a Cl atom."
+        },
+        {
+          "type": "equation",
+          "label": "Butanoic acid to butanoyl chloride",
+          "formula": "CH₃CH₂CH₂COOH + SOCl₂ → CH₃CH₂CH₂COCl + SO₂ + HCl",
+          "arrows": [
+            {
+              "point": "SOCl₂",
+              "label": "Thionyl chloride"
+            },
+            {
+              "point": "SO₂ + HCl",
+              "label": "Both gases"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of butanoic acid: a four-carbon chain ending in COOH.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC(=O)O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Butanoic acid"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of butanoyl chloride: a four-carbon chain ending in a carbon with C=O and Cl.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC(=O)Cl",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Butanoyl chloride"
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💨",
+              "lead": "Both by-products are gases,",
+              "text": "so they bubble out and leave the acyl chloride behind. That makes SOCl₂ a handy reagent."
+            },
+            {
+              "emoji": "🏜️",
+              "lead": "Keep everything dry.",
+              "text": "Water would hydrolyse the acyl chloride straight back to the acid."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "The carbon count stays the same.",
+              "text": "Butanoic acid (C₄) gives butanoyl chloride (C₄)."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "An equation mark needs every product. With SOCl₂ that means **SO₂ and HCl** as well as the acyl chloride."
+        },
+        {
+          "type": "quick-check",
+          "q": "Hexanoic acid is warmed with SOCl₂. What is the organic product?",
+          "options": [
+            "Hexanoyl chloride",
+            "1-chlorohexane",
+            "Hexanoic anhydride"
+          ],
+          "answer": 0,
+          "right": "Right. The OH of the COOH group is swapped for Cl, and the C=O stays.",
+          "wrong": "Not quite. SOCl₂ swaps only the OH. What happens to the C=O?"
+        }
+      ]
+    },
+    {
+      "heading": "Four nucleophiles, one pattern",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Cl out, HCl off"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every reaction here follows the same pattern. The nucleophile swaps its H for the acyl group, and the H leaves with the Cl as **HCl**. All of them are fast at **room temperature**."
         },
         {
           "type": "table",
@@ -162,7 +529,7 @@
               "HCl"
             ],
             [
-              "Alcohol, ROH",
+              "Alcohol, R′OH",
               "Ester",
               "HCl"
             ],
@@ -172,95 +539,1091 @@
               "HCl"
             ],
             [
-              "Ammonia, NH₃",
-              "Amide",
-              "HCl"
+              "Concentrated ammonia, NH₃",
+              "Amide (primary amide)",
+              "HCl, which meets more NH₃ as NH₄Cl"
             ],
             [
-              "Primary or secondary amine",
-              "N-substituted amide",
-              "HCl"
+              "Primary amine, R′NH₂",
+              "N-substituted amide (secondary amide)",
+              "HCl, which meets more amine as a salt"
             ]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "All the reactions occur at room temperature.",
-            "Acyl chlorides esterify phenol. A carboxylic acid does not react readily with phenol.",
-            "Acyl chlorides give a better yield of ester than a carboxylic acid, because the reaction is not reversible.",
-            "Acylation means adding an acyl group, R–CO, to a molecule."
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "A predictor. Pick a nucleophile to see what it forms with an acyl chloride at room temperature.",
+            "prompt": "Pick a nucleophile to add to an acyl chloride.",
+            "result_labels": [
+              "Organic product",
+              "Other product",
+              "What you see"
+            ],
+            "options": [
+              {
+                "label": "Water",
+                "results": [
+                  "A carboxylic acid",
+                  "HCl",
+                  "Fast, with steamy fumes of HCl"
+                ],
+                "explanation": "CH₃CH₂CH₂COCl + H₂O → CH₃CH₂CH₂COOH + HCl"
+              },
+              {
+                "label": "Ethanol",
+                "results": [
+                  "An ethyl ester",
+                  "HCl",
+                  "Fast, with steamy fumes of HCl"
+                ],
+                "explanation": "CH₃COCl + CH₃CH₂OH → CH₃COOCH₂CH₃ + HCl"
+              },
+              {
+                "label": "Phenol",
+                "results": [
+                  "A phenyl ester",
+                  "HCl",
+                  "Reacts at room temperature, giving off HCl"
+                ],
+                "explanation": "CH₃COCl + C₆H₅OH → CH₃COOC₆H₅ + HCl. A carboxylic acid would barely esterify phenol."
+              },
+              {
+                "label": "Concentrated ammonia",
+                "results": [
+                  "An amide",
+                  "NH₄Cl",
+                  "Violent, with white smoke of NH₄Cl"
+                ],
+                "explanation": "CH₃CH₂COCl + 2NH₃ → CH₃CH₂CONH₂ + NH₄Cl"
+              },
+              {
+                "label": "Methylamine",
+                "results": [
+                  "An N-methyl amide",
+                  "CH₃NH₃⁺Cl⁻",
+                  "Violent, with white smoke of the salt"
+                ],
+                "explanation": "CH₃COCl + 2CH₃NH₂ → CH₃CONHCH₃ + CH₃NH₃⁺Cl⁻"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Water and alcohols"
+        },
+        {
+          "type": "equation",
+          "label": "Hydrolysis",
+          "formula": "CH₃CH₂CH₂COCl + H₂O → CH₃CH₂CH₂COOH + HCl",
+          "arrows": [
+            {
+              "point": "CH₃CH₂CH₂COOH",
+              "label": "Butanoic acid"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Acyl chloride + water, alcohol, phenol, ammonia or amine: the Cl is replaced.",
-            "HCl is always the other product.",
-            "Reactions are fast at room temperature."
+          "type": "equation",
+          "label": "An ester",
+          "formula": "CH₃COCl + CH₃CH₂OH → CH₃COOCH₂CH₃ + HCl",
+          "arrows": [
+            {
+              "point": "CH₃COOCH₂CH₃",
+              "label": "Ethyl ethanoate"
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of ethyl ethanoate: CH₃ on a C=O, joined through an O to an ethyl group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)OCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    88.33459118601273,
+                    -34.00000000000001
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Ethyl ethanoate"
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "It goes one way.",
+              "text": "An acid and an alcohol reach an equilibrium. An acyl chloride reacts completely, so the **yield** of ester is higher."
+            },
+            {
+              "emoji": "🔵",
+              "lead": "Phenol needs an acyl chloride.",
+              "text": "A carboxylic acid barely esterifies phenol. An acyl chloride does it at room temperature."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of phenyl ethanoate: CH₃ on a C=O, joined through an O to a benzene ring.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)Oc1ccccc1",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601276,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734184,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.88972745734184,
+                    51.000000000000014
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    8,
+                    9
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    9
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              ]
+            },
+            "title": "Phenyl ethanoate"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Ammonia and amines"
+        },
+        {
+          "type": "equation",
+          "label": "An amide",
+          "formula": "CH₃CH₂COCl + 2NH₃ → CH₃CH₂CONH₂ + NH₄Cl",
+          "arrows": [
+            {
+              "point": "2NH₃",
+              "label": "One attacks, one takes the HCl"
+            },
+            {
+              "point": "CH₃CH₂CONH₂",
+              "label": "Propanamide"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of propanamide: a three-carbon chain ending in C=O with NH₂.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCC(N)=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Propanamide"
+          }
+        },
+        {
+          "type": "equation",
+          "label": "An N-substituted amide",
+          "formula": "CH₃COCl + 2CH₃NH₂ → CH₃CONHCH₃ + CH₃NH₃⁺Cl⁻",
+          "arrows": [
+            {
+              "point": "CH₃CONHCH₃",
+              "label": "N-methylethanamide"
+            },
+            {
+              "point": "CH₃NH₃⁺Cl⁻",
+              "label": "Methylammonium chloride"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of N-methylethanamide: CH₃ on a C=O joined to an NH that carries a methyl group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)NC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "N-methylethanamide"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Ammonia and amines are bases. The HCl made in the reaction reacts at once with a second molecule, so you need two of them. That is why the reaction uses concentrated ammonia, or an excess of the amine."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "CH₃CH₂COCl + NH₃ → CH₃CH₂CONH₂ + HCl, with excess NH₃",
+              "right": "With excess NH₃ the HCl becomes NH₄Cl: use 2NH₃"
+            },
+            {
+              "wrong": "The N-substituted amide is CH₃CONH₂CH₃",
+              "right": "N keeps one H: CH₃CONHCH₃"
+            },
+            {
+              "wrong": "An acyl chloride and an alcohol give an equilibrium",
+              "right": "It goes to completion, unlike an acid and an alcohol"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Pentanoyl chloride reacts with water. What are the two products?",
+          "options": [
+            "Pentanoic acid and HCl",
+            "Pentan-1-ol and HCl",
+            "Pentanoic acid and Cl₂"
+          ],
+          "answer": 0,
+          "right": "Right. Water swaps the Cl for OH, and the H and Cl leave as HCl.",
+          "wrong": "Not quite. The C=O stays. What does water put in place of the Cl?"
         }
       ]
     },
     {
       "heading": "The addition–elimination mechanism",
+      "stop": {
+        "emoji": "↪️",
+        "word": "Add, then eliminate"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The carbonyl carbon is δ+ because it is bonded to both oxygen and chlorine. A nucleophile attacks it in two stages: addition, then elimination."
+          "text": "The carbonyl carbon is joined to two electronegative atoms, O and Cl. Both pull electrons away from it, so it is strongly **δ+**. A nucleophile's lone pair is attracted to it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The mechanism in four moves: the nucleophile adds, an intermediate forms, chloride is eliminated, and H⁺ is lost to make HCl.",
+            "stops": [
+              {
+                "emoji": "➕",
+                "label": "Addition",
+                "word": "Lone pair attacks"
+              },
+              {
+                "emoji": "🔻",
+                "label": "Intermediate",
+                "word": "O⁻ and Cl on C"
+              },
+              {
+                "emoji": "🚪",
+                "label": "Elimination",
+                "word": "Cl⁻ leaves"
+              },
+              {
+                "emoji": "💨",
+                "label": "Lose H⁺",
+                "word": "Makes HCl"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Every curly arrow shows a pair of electrons moving. It starts at a **lone pair** or a **bond**, never at an atom on its own. Here is ethanoyl chloride with ethanol."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Addition.",
-              "text": "The nucleophile (H₂O, ROH, NH₃ or RNH₂) uses its lone pair to attack the δ+ carbon. The C=O π bond breaks and the electrons move onto oxygen. This gives an intermediate with O⁻ and a positive charge on the nucleophile atom."
+              "lead": "1. Lone pair attacks",
+              "text": "Draw the C=O and C–Cl dipoles. A curly arrow goes from a **lone pair on the O of ethanol** to the δ+ carbonyl carbon.",
+              "why": "The nucleophile donates the pair that makes the new C–O bond."
             },
             {
-              "lead": "Elimination.",
-              "text": "The lone pair on O⁻ reforms the C=O double bond. The C–Cl bond breaks and Cl⁻ leaves."
+              "lead": "2. The C=O opens",
+              "text": "A curly arrow goes from the **C=O double bond** to the oxygen. That oxygen now carries a negative charge.",
+              "why": "Carbon can't have five bonds, so one bond of the C=O must break as the new one forms."
             },
             {
-              "lead": "Loss of H⁺.",
-              "text": "The positively charged atom loses an H⁺. This combines with Cl⁻ to make HCl."
+              "lead": "3. The C=O re-forms and Cl⁻ leaves",
+              "text": "In the intermediate, a curly arrow goes from a **lone pair on O⁻** back to make the C=O again. A second arrow goes from the **C–Cl bond** to Cl, which leaves as Cl⁻."
+            },
+            {
+              "lead": "4. H⁺ is lost",
+              "text": "The O that attacked now has three bonds and a positive charge. A curly arrow goes from its **O–H bond** to the O⁺. The H⁺ and Cl⁻ make HCl."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of the intermediate: the old carbonyl carbon now carries CH₃, O⁻, Cl and an O⁺H joined to an ethyl group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC([O-])(Cl)[OH+]CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    71.33459118601274,
+                    -29.44486372867092
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    117.77945491468367,
+                    -16.999999999999993
+                  ],
+                  "h": 0,
+                  "charge": -1
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    105.33459118601274,
+                    29.444863728670917
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 1
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "The intermediate"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of ethyl ethanoate: CH₃ on a C=O, joined through an O to an ethyl group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)OCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    88.33459118601273,
+                    -34.00000000000001
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "The product, ethyl ethanoate"
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The reaction is called nucleophilic **addition–elimination**.",
-            "Addition: the nucleophile adds to the carbonyl carbon.",
-            "Elimination: chloride is lost, and the carbonyl group is reformed.",
-            "The mechanism is the same for water, alcohols, ammonia and amines. Only the nucleophile changes."
+            {
+              "emoji": "💧",
+              "lead": "Water:",
+              "text": "the arrow starts at a lone pair on the O of H₂O. You get a carboxylic acid."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Ammonia or an amine:",
+              "text": "the arrow starts at the **lone pair on N**. In step 4 the H⁺ leaves the N⁺, often taken by a second NH₃ or amine."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Nucleophile attacks the δ+ carbon, then Cl⁻ is eliminated.",
-            "The tetrahedral intermediate has an O⁻ and the nucleophile attached.",
-            "HCl forms as the second product."
+            {
+              "wrong": "Arrow starting at the H of the alcohol",
+              "right": "Start at a lone pair on the O"
+            },
+            {
+              "wrong": "Cl⁻ leaving in the first step",
+              "right": "Add first, then the C=O re-forms and pushes Cl⁻ out"
+            },
+            {
+              "wrong": "Calling it nucleophilic substitution",
+              "right": "Name it nucleophilic addition–elimination"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In step 3, where does the curly arrow that re-forms the C=O start?",
+          "options": [
+            "At the Cl atom",
+            "At a lone pair on the O⁻",
+            "At the C–Cl bond"
+          ],
+          "answer": 1,
+          "right": "Right. The O⁻ pushes a lone pair back down to remake the double bond.",
+          "wrong": "Not quite. Which atom has a spare pair after step 2?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Write an equation for the reaction of propanoyl chloride with ethanol, and name the organic product.",
-      "a": "CH₃CH₂COCl + CH₃CH₂OH → CH₃CH₂COOCH₂CH₃ + HCl. The product is ethyl propanoate.",
-      "marks": 2
+      "q": "Explain why the carbonyl carbon in an acyl chloride is attacked by nucleophiles.",
+      "a": "It is joined to two electronegative atoms, O and Cl, which pull electrons away, so it is strongly δ+. A nucleophile's lone pair is attracted to it.",
+      "marks": 2,
+      "points": [
+        "The carbon is bonded to **two electronegative atoms**, O and Cl, so it is strongly **δ+**.",
+        "A nucleophile donates a **lone pair** to that carbon."
+      ]
     },
     {
-      "q": "Outline the mechanism for the reaction of ethanoyl chloride with ammonia.",
-      "a": "The lone pair on nitrogen attacks the δ+ carbon of C=O. The C=O π bond breaks, giving an intermediate with O⁻ and N⁺. The lone pair on O⁻ reforms C=O and Cl⁻ is lost. H⁺ is lost from nitrogen, giving ethanamide and HCl.",
-      "marks": 4
+      "q": "Write an equation for the reaction of pentanoyl chloride, CH₃(CH₂)₃COCl, with methanol. Name the organic product.",
+      "a": "CH₃(CH₂)₃COCl + CH₃OH → CH₃(CH₂)₃COOCH₃ + HCl. The product is methyl pentanoate.",
+      "marks": 2,
+      "points": [
+        "CH₃(CH₂)₃COCl + CH₃OH → **CH₃(CH₂)₃COOCH₃ + HCl**",
+        "**Methyl pentanoate**"
+      ]
     },
     {
-      "q": "Suggest why thionyl chloride is a convenient reagent for making acyl chlorides.",
-      "a": "The other products, SO₂ and HCl, are both gases, so they leave the reaction mixture and the acyl chloride is easy to obtain.",
-      "marks": 2
+      "q": "Butanoyl chloride is added to an excess of methylamine. Give the two products, and explain why the amine is used in excess.",
+      "a": "N-methylbutanamide, CH₃CH₂CH₂CONHCH₃, and methylammonium chloride, CH₃NH₃⁺Cl⁻. The amine is a base, so it reacts with the HCl formed; extra amine is needed for that.",
+      "marks": 3,
+      "points": [
+        "**N-methylbutanamide**, CH₃CH₂CH₂CONHCH₃",
+        "**Methylammonium chloride**, CH₃NH₃⁺Cl⁻",
+        "The amine is a **base** and reacts with the HCl made, so a second molecule is needed."
+      ]
+    },
+    {
+      "q": "In the hydrolysis of an acyl chloride by water, describe the first two curly arrows.",
+      "a": "The first goes from a lone pair on the O of water to the δ+ carbonyl carbon. The second goes from the C=O double bond to the O.",
+      "marks": 2,
+      "points": [
+        "From a **lone pair on the O of H₂O** to the δ+ carbonyl carbon.",
+        "From the **C=O bond** to the O, which becomes O⁻."
+      ]
+    },
+    {
+      "q": "4.71 g of ethanoyl chloride (Mᵣ 78.5) reacts with excess ethanol. 3.96 g of ethyl ethanoate (Mᵣ 88.0) is collected. Calculate the percentage yield.",
+      "a": "4.71 ÷ 78.5 = 0.0600 mol. Theoretical mass = 0.0600 × 88.0 = 5.28 g. Yield = 3.96 ÷ 5.28 × 100 = 75.0%.",
+      "marks": 3,
+      "points": [
+        "Moles of ethanoyl chloride: 4.71 ÷ 78.5 = **0.0600 mol**",
+        "Theoretical mass of ester: 0.0600 × 88.0 = **5.28 g**",
+        "Yield: 3.96 ÷ 5.28 × 100 = **75.0%**"
+      ]
+    },
+    {
+      "q": "Give two reasons why a chemist making an ester of phenol uses an acyl chloride rather than a carboxylic acid.",
+      "a": "Phenol is not readily esterified by a carboxylic acid. The acyl chloride reaction goes to completion at room temperature, so the yield is high.",
+      "marks": 2,
+      "points": [
+        "Phenol is **not readily esterified** by a carboxylic acid.",
+        "The acyl chloride reaction is fast and **not reversible**, so the yield is higher."
+      ]
     }
   ],
   "boards": {
@@ -269,101 +1632,557 @@
         "OCR 6.1.3e",
         "OCR 6.1.3f"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This part covers the products this course names for acyl chlorides."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Acyl chlorides are used in synthesis to make esters, carboxylic acids, and primary and secondary amides.",
-                "Primary amide: from ammonia, RCONH₂. Secondary amide: from a primary amine, RCONHR'.",
-                "Phenol is esterified by an acyl chloride because it is not readily esterified by a carboxylic acid."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "31bf6aa4-6e52-423f-8da2-300d1ebca3b8",
+        "source": "OCR jun 2024, Paper 2, Q20(b)(ii)",
+        "question": "Ester F is ethyl 4-methylpentanoate, (CH₃)₂CHCH₂CH₂COOCH₂CH₃. It can be prepared from a carboxylic acid in two steps.\n\nStep 1: the carboxylic acid is converted into an acyl chloride.\n\nStep 2: the acyl chloride is converted into ester F.\n\n**Write equations for Step 1 and Step 2. Show organic compounds as structures.**",
+        "marks": 4,
+        "think": [
+          "Work backwards. The ester is an ethyl ester of a six-carbon acid with a methyl branch, so the alcohol is **ethanol**.",
+          "So the acid is **4-methylpentanoic acid**. SOCl₂ turns it into the acyl chloride, giving off SO₂ and HCl.",
+          "Then the acyl chloride reacts with ethanol, giving the ester and HCl."
+        ],
+        "answer_points": [
+          "Step 1 uses **SOCl₂**.",
+          "The acyl chloride is **(CH₃)₂CHCH₂CH₂COCl**.",
+          "Step 1: (CH₃)₂CHCH₂CH₂COOH + SOCl₂ → (CH₃)₂CHCH₂CH₂COCl + **SO₂ + HCl**",
+          "Step 2: (CH₃)₂CHCH₂CH₂COCl + C₂H₅OH → (CH₃)₂CHCH₂CH₂COOC₂H₅ + **HCl**"
+        ],
+        "tip": "Skeletal, structural or displayed formulae all score, as long as each is unambiguous. PCl₅ or PCl₃ is also accepted for Step 1."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 17C.13",
         "EDEX 17C.14"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This part covers the four reactions in the specification."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Identify the acyl chloride group, –COCl, and the ester group, –COO–.",
-                "Water gives a carboxylic acid, an alcohol gives an ester, concentrated ammonia gives an amide, and an amine gives an N-substituted amide.",
-                "Use concentrated ammonia and excess amine, so that the HCl formed is neutralised."
-              ]
-            }
-          ]
-        }
       ]
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.3.9.2"
       ],
+      "worked_example": {
+        "exemplar_id": "1901aaed-b56e-4d83-8f1a-c2d63da46c3a",
+        "source": "AQA jun 2020, Paper 2, Q04.5",
+        "question": "Aspirin is made by reacting salicylic acid with ethanoic anhydride. One mole of salicylic acid reacts with one mole of ethanoic anhydride to make one mole of aspirin.\n\nA 6.01 g sample of salicylic acid (Mᵣ = 138.0) is reacted with 10.5 cm³ of ethanoic anhydride (Mᵣ = 102.0). The density of ethanoic anhydride is 1.08 g cm⁻³. In the reaction the yield of aspirin is 84.1%.\n\n**Show by calculation which reagent is in excess. Calculate the mass, in g, of aspirin (Mᵣ = 180.0) produced.**",
+        "marks": 5,
+        "think": [
+          "Find the moles of salicylic acid from its mass.",
+          "The anhydride is a liquid, so use volume × density to get its mass, then its moles.",
+          "The ratio is 1 : 1, so the reagent with more moles is in excess.",
+          "Use the moles of the other one, the yield and the Mᵣ of aspirin to get the mass."
+        ],
+        "answer_points": [
+          "Salicylic acid: 6.01 ÷ 138.0 = **0.04355 mol**",
+          "Mass of anhydride: 10.5 × 1.08 = **11.34 g**",
+          "Anhydride: 11.34 ÷ 102.0 = **0.1112 mol**",
+          "So **ethanoic anhydride is in excess**.",
+          "Aspirin: 0.04355 × 0.841 × 180.0 = **6.59 g**"
+        ],
+        "tip": "You must both show the moles of each reagent and say which is in excess. Answers to 2 or more significant figures are accepted."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Acid anhydrides, aspirin and purifying",
+          "stop": {
+            "emoji": "💊",
+            "word": "Anhydrides and aspirin"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers acid anhydrides, aspirin and the preparation of a pure organic solid and liquid."
+              "text": "An **acid anhydride** is two acyl groups joined through one O. It reacts with water, alcohols, ammonia and primary amines just like an acyl chloride, by the same addition–elimination. The second product is a **carboxylic acid**, not HCl."
             },
             {
-              "type": "subheading",
-              "text": "Acid anhydrides and aspirin"
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of ethanoic anhydride: two CH₃C=O groups joined through one oxygen.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC(=O)OC(C)=O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        88.33459118601273,
+                        -34.00000000000001
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        6
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Ethanoic anhydride, (CH₃CO)₂O"
+              }
             },
             {
-              "type": "list",
-              "items": [
-                "Acid anhydrides react with water, alcohols, ammonia and primary amines like acyl chlorides. The second product is a carboxylic acid, not HCl.",
-                "Aspirin is made from 2-hydroxybenzoic acid. Ethanoic anhydride is preferred industrially to ethanoyl chloride.",
-                "Ethanoic anhydride is **cheaper**.",
-                "It is **less corrosive** and reacts **less vigorously** with water.",
-                "It does not produce HCl, which is corrosive and toxic."
+              "type": "equation",
+              "label": "An anhydride with an alcohol",
+              "formula": "(CH₃CO)₂O + CH₃CH₂CH₂OH → CH₃COOCH₂CH₂CH₃ + CH₃COOH",
+              "arrows": [
+                {
+                  "point": "CH₃COOH",
+                  "label": "Ethanoic acid, not HCl"
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Preparing a pure organic solid and a pure organic liquid"
+              "text": "Making aspirin"
+            },
+            {
+              "type": "paragraph",
+              "text": "Aspirin is made by acylating the OH group of 2-hydroxybenzoic acid. Industry uses ethanoic anhydride rather than ethanoyl chloride."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of aspirin: a benzene ring with a COOH group and, next to it, an O joined to CH₃C=O.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.88972745734187,
+                        -50.999999999999986
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670942,
+                        -34
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        3.852566450400627e-14,
+                        -51.000000000000014
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.774758283725533e-14,
+                        50.99999999999999
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670853,
+                        68.00000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.444863728670814,
+                        102.00000000000006
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.889727457341806,
+                        51.0000000000001
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        7,
+                        8
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        8,
+                        9
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        9
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        9,
+                        10
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        10,
+                        11
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        10,
+                        12
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      4,
+                      5,
+                      6,
+                      7,
+                      8,
+                      9
+                    ]
+                  ]
+                },
+                "title": "Aspirin"
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💷",
+                  "lead": "Cheaper",
+                  "text": "than ethanoyl chloride."
+                },
+                {
+                  "emoji": "🧯",
+                  "lead": "Less corrosive,",
+                  "text": "and it reacts less violently."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Less easily hydrolysed",
+                  "text": "by water in the air."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "No HCl fumes.",
+                  "text": "It gives off ethanoic acid, a weak acid, instead."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Purifying an organic solid"
             },
             {
               "type": "steps",
               "items": [
                 {
-                  "lead": "Solid: react.",
-                  "text": "Warm the reagents, then cool to crystallise the crude product."
+                  "lead": "Dissolve",
+                  "text": "Dissolve the crude solid in the **minimum** volume of hot solvent.",
+                  "why": "The solution is saturated, so crystals form as it cools."
                 },
                 {
-                  "lead": "Solid: purify.",
-                  "text": "Filter under reduced pressure, then recrystallise from a minimum of hot solvent and dry."
+                  "lead": "Filter hot",
+                  "text": "Filter the hot solution.",
+                  "why": "This removes insoluble impurities."
                 },
                 {
-                  "lead": "Solid: test.",
-                  "text": "Measure the melting point. A pure solid melts sharply at the data-book value. An impure solid melts lower and over a range."
+                  "lead": "Cool",
+                  "text": "Let it cool so the product crystallises.",
+                  "why": "Soluble impurities stay in the solution."
                 },
                 {
-                  "lead": "Liquid: separate.",
-                  "text": "Use a separating funnel to wash and separate the organic layer. Dry it with an anhydrous salt, then distil and collect the fraction at the known boiling point."
+                  "lead": "Filter and wash",
+                  "text": "Filter under reduced pressure with a Büchner funnel. Wash with a little **cold** solvent, then dry.",
+                  "why": "Cold solvent washes off impurities without dissolving much product."
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Test the purity with a **melting point**. Heat the sample slowly in a capillary tube. A pure solid melts sharply at the data-book value. An impure one melts lower, over a range."
+            },
+            {
+              "type": "subheading",
+              "text": "Purifying an organic liquid"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Wash",
+                  "text": "Shake with aqueous sodium carbonate in a separating funnel, opening the tap often.",
+                  "why": "It removes acid, and the CO₂ made builds up pressure."
+                },
+                {
+                  "lead": "Separate",
+                  "text": "Run off the layers and keep the organic one."
+                },
+                {
+                  "lead": "Dry",
+                  "text": "Add an anhydrous salt such as magnesium sulfate, then filter it off.",
+                  "why": "It removes water."
+                },
+                {
+                  "lead": "Distil",
+                  "text": "Collect the fraction that boils at the product's boiling point."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Ethanoic anhydride reacts with methanol. What is the second product?",
+              "options": [
+                "HCl",
+                "Ethanoic acid",
+                "Water"
+              ],
+              "answer": 1,
+              "right": "Right. An anhydride gives a carboxylic acid where an acyl chloride gives HCl.",
+              "wrong": "Not quite. There is no Cl in an anhydride. What is left of the second acyl group?"
             }
           ]
         }
@@ -379,54 +2198,415 @@
         "CAIE 33.3.3",
         "CAIE 33.3.4"
       ],
+      "worked_example": {
+        "exemplar_id": "4ef5d4f4-b404-45b4-b64c-a5430b607ff2",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q5(d)(ii)",
+        "question": "Acyl bromides, RCOBr, are made from a carboxylic acid and SOBr₂, just as acyl chlorides are made with SOCl₂.\n\n**Suggest the relative ease of hydrolysis of acyl bromides, RCOBr, acyl chlorides, RCOCl, and alkyl chlorides, RCl. Explain your answer.**",
+        "marks": 3,
+        "think": [
+          "Both acyl halides have a carbon joined to O and a halogen, so they beat the alkyl chloride.",
+          "Between the two acyl halides, compare the C–X bonds. Br is a bigger atom, so the C–Br bond is longer and weaker.",
+          "In the alkyl chloride the R group pushes electrons towards the carbon, strengthening the C–Cl bond."
+        ],
+        "answer_points": [
+          "Easiest to hardest: **acyl bromides > acyl chlorides > alkyl chlorides**.",
+          "Any two of: the **C–Br bond is weaker** than C–Cl, because Br is larger and overlaps less with carbon; in acyl halides the carbon is **more δ+**, being joined to O as well as the halogen; in alkyl chlorides the C–Cl bond is **strengthened by the positive inductive effect** of the R group."
+        ],
+        "tip": "The order is one mark on its own. Each explanation mark needs a reason tied to the bond strength or to how δ+ the carbon is."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Phosphorus chlorides and ease of hydrolysis",
+          "stop": {
+            "emoji": "⚖️",
+            "word": "Three chlorides compared"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers named examples and why acyl chlorides hydrolyse more easily than other chlorides."
+              "text": "Your course adds two more reagents for making acyl chlorides, and asks why some chlorides hydrolyse far more easily than others."
             },
             {
-              "type": "list",
-              "items": [
-                "Esters from acyl chlorides: ethyl ethanoate from ethanoyl chloride and ethanol, and phenyl benzoate from benzoyl chloride and phenol.",
-                "Making acyl chlorides: PCl₃ with heat, PCl₅, or SOCl₂.",
-                "Amides form with ammonia, and with primary or secondary amines, at room temperature."
+              "type": "table",
+              "columns": [
+                "Reagent",
+                "Conditions",
+                "Other products"
+              ],
+              "rows": [
+                [
+                  "SOCl₂",
+                  "Room temperature or warm",
+                  "SO₂ and HCl"
+                ],
+                [
+                  "PCl₅",
+                  "Room temperature",
+                  "POCl₃ and HCl"
+                ],
+                [
+                  "PCl₃",
+                  "Heat",
+                  "H₃PO₃"
+                ]
               ]
+            },
+            {
+              "type": "equation",
+              "label": "With PCl₅",
+              "formula": "CH₃CH₂CH₂COOH + PCl₅ → CH₃CH₂CH₂COCl + POCl₃ + HCl"
+            },
+            {
+              "type": "equation",
+              "label": "With PCl₃",
+              "formula": "3CH₃CH₂CH₂COOH + PCl₃ → 3CH₃CH₂CH₂COCl + H₃PO₃",
+              "arrows": [
+                {
+                  "point": "3CH₃CH₂CH₂COOH",
+                  "label": "Three acids per PCl₃"
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Two named esters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ethanoyl chloride and ethanol give **ethyl ethanoate**, as above. Benzoyl chloride and phenol give **phenyl benzoate**, at room temperature."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of phenyl benzoate: a benzene ring on a C=O, joined through an O to a second benzene ring.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "O=C(Oc1ccccc1)c1ccccc1",
+                  "atoms": [
+                    {
+                      "symbol": "O",
+                      "at": [
+                        88.33459118601276,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.88972745734184,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.852566450400625e-14,
+                        50.99999999999999
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.88972745734184,
+                        51.000000000000014
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867091,
+                        67.99999999999999
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.4448637286709,
+                        101.99999999999999
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.88972745734177,
+                        119.00000000000001
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601272,
+                        102.00000000000004
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601273,
+                        68.00000000000001
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        7,
+                        8
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        8
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        9
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        9,
+                        10
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        10,
+                        11
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        11,
+                        12
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        12,
+                        13
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        13,
+                        14
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        9,
+                        14
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      9,
+                      10,
+                      11,
+                      12,
+                      13,
+                      14
+                    ],
+                    [
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  ]
+                },
+                "title": "Phenyl benzoate"
+              }
             },
             {
               "type": "subheading",
               "text": "Ease of hydrolysis"
             },
             {
-              "type": "table",
-              "columns": [
-                "Chloride",
-                "Hydrolysis",
-                "Reason"
-              ],
-              "rows": [
-                [
-                  "Acyl chloride, RCOCl",
-                  "Very fast with cold water",
-                  "The carbonyl carbon is attached to two electronegative atoms, O and Cl. It is very δ+ and accepts a nucleophile easily."
-                ],
-                [
-                  "Alkyl chloride, RCl",
-                  "Slow, needs warming with aqueous alkali",
-                  "The carbon is only attached to one electronegative atom, so it is less δ+."
-                ],
-                [
-                  "Aryl chloride, C₆H₅Cl",
-                  "Practically none",
-                  "A lone pair on Cl overlaps with the ring π system. The C–Cl bond is stronger and has some double-bond character. The ring electrons repel the nucleophile."
-                ]
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⚡",
+                  "lead": "Acyl chloride, RCOCl: fastest.",
+                  "text": "Hydrolysed by cold water. Its carbon is joined to **two electronegative atoms**, O and Cl, so it is very δ+."
+                },
+                {
+                  "emoji": "🐢",
+                  "lead": "Alkyl chloride, RCl: slower.",
+                  "text": "Needs warming with aqueous alkali. The carbon has only one electronegative atom, and the R group's **positive inductive effect** strengthens the C–Cl bond."
+                },
+                {
+                  "emoji": "🧱",
+                  "lead": "Aryl chloride, e.g. C₆H₅Cl: hardly at all.",
+                  "text": "A lone pair on Cl **overlaps with the ring's delocalised π system**. The C–Cl bond gains partial double-bond character, so it is stronger."
+                }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Order of ease of hydrolysis: acyl chloride > alkyl chloride > aryl chloride."
+              "type": "quick-check",
+              "q": "Why is the C–Cl bond in chlorobenzene so hard to break?",
+              "options": [
+                "Chlorine is not electronegative enough",
+                "A lone pair on Cl joins the ring's π system, giving the bond partial double-bond character",
+                "The benzene ring is too heavy"
+              ],
+              "answer": 1,
+              "right": "Right. Sharing that lone pair with the ring makes the C–Cl bond stronger.",
+              "wrong": "Not quite. Think about what Cl's lone pairs can overlap with in a ring."
             }
           ]
         }
@@ -435,8 +2615,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "6c6ecb58-75d0-408d-8b7a-f2e64a2517b7",
       "8579b115-b00d-4fe5-8d77-102cb9bdf0f2",
@@ -451,8 +2633,10 @@
       "5ee6e0d4-5df2-40a2-b29d-591f477529d5",
       "83855a26-b228-40c3-a5ba-bf7c541331b7"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "31bf6aa4-6e52-423f-8da2-300d1ebca3b8",
+      "1901aaed-b56e-4d83-8f1a-c2d63da46c3a",
+      "4ef5d4f4-b404-45b4-b64c-a5430b607ff2"
+    ]
   }
 }

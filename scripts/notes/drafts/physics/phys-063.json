@@ -3,324 +3,278 @@
   "concept_id": "phys-063",
   "subject": "physics",
   "title": "Momentum and conservation of momentum",
-  "key_idea": "(Higher tier) **Momentum** is mass × velocity. It is a property of every moving object, and it has a direction. In a closed system, the total momentum before an event equals the total momentum after it. This is **conservation of momentum**.",
+  "key_idea": "**Momentum** = mass × velocity, so it has a size and a direction. In a closed system, the total momentum before a collision or explosion equals the total momentum after it. This is **conservation of momentum**.",
   "sections": [
     {
-      "heading": "Momentum",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Mass on the move" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section defines momentum and shows how to calculate it."
+          "text": "A lorry and a bike roll towards you at the same speed. The lorry is far harder to stop. Momentum is the quantity that captures this: how much mass is moving, and how fast."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On courses with tiers, this whole topic is Higher tier. (Supplement) On courses with Core and Supplement, it is Supplement. Other courses teach it to everyone."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Momentum",
-              "meaning": "A property of a moving object. It depends on the mass and the velocity of the object."
-            },
-            {
-              "term": "Velocity",
-              "meaning": "Speed in a given direction, so momentum has a direction too."
-            }
+            { "term": "Momentum", "meaning": "Mass × velocity. A property of every moving object." },
+            { "term": "Velocity", "meaning": "Speed in a given direction." },
+            { "term": "Closed system", "meaning": "A group of objects with no outside force acting on them." },
+            { "term": "Conservation of momentum", "meaning": "In a closed system, total momentum before an event = total momentum after it." }
           ]
         },
         {
           "type": "equation",
           "label": "Momentum",
-          "formula": "momentum = mass × velocity   (p = m v)",
+          "formula": "p = m × v",
           "arrows": [
-            {
-              "point": "p",
-              "label": "Momentum (kg m/s)"
-            },
-            {
-              "point": "m",
-              "in": "m v",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "v",
-              "in": "m v",
-              "label": "Velocity (m/s)"
-            }
+            { "point": "p", "label": "Momentum (kg m/s)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "v", "label": "Velocity (m/s)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A bigger mass at the same velocity has more momentum.",
-            "A greater velocity for the same mass gives more momentum.",
-            "Convert masses to kilograms first. For example, 180 g = 0.180 kg."
+            "A 170 g snooker ball rolls at 3.0 m/s. Find its momentum.",
+            "170 g = 170 ÷ 1000 = 0.17 kg",
+            "p = 0.17 × 3.0",
+            "p = **0.51 kg m/s**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which has more momentum: a 2 kg ball at 3 m/s, or a 1 kg ball at 5 m/s?",
+          "options": ["The 2 kg ball", "The 1 kg ball", "They are the same"],
+          "answer": 0,
+          "right": "Right. 2 × 3 = 6 kg m/s, and 1 × 5 = 5 kg m/s.",
+          "wrong": "Not quite. Work out mass × velocity for each one."
+        }
+      ]
+    },
+    {
+      "heading": "Momentum has a direction",
+      "stop": { "emoji": "↔️", "word": "Plus or minus" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Momentum points the same way as the velocity. When things move in opposite directions, give one direction a plus sign and the other a minus sign."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➡️", "lead": "Pick a positive direction,", "text": "say to the right. Anything moving right has **positive** momentum." },
+            { "emoji": "⬅️", "lead": "Moving the other way?", "text": "Its momentum is **negative**." },
+            { "emoji": "➕", "lead": "Add with the signs", "text": "to find the total momentum." },
+            { "emoji": "🟰", "lead": "Equal and opposite momenta", "text": "add up to zero." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 250 kg motorbike moves right at 12 m/s. A 1100 kg car moves left at 5 m/s. Find the total momentum.",
+            "Take right as positive.",
+            "Motorbike: 250 × 12 = +3000 kg m/s",
+            "Car: 1100 × (−5) = −5500 kg m/s",
+            "Total = 3000 − 5500 = **−2500 kg m/s**, so 2500 kg m/s to the left"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Adding all the momenta as positive numbers", "right": "Give anything moving the **opposite way** a minus sign" },
+            { "wrong": "Using a mass in grams", "right": "Change it to **kg** first: divide by 1000" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Ball X has a momentum of +12 kg m/s. Ball Y, moving the other way, has −8 kg m/s. What is the total?",
+          "options": ["+4 kg m/s", "+20 kg m/s", "0 kg m/s"],
+          "answer": 0,
+          "right": "Yes. 12 + (−8) = +4 kg m/s, in X's direction.",
+          "wrong": "Not quite. Y moves the other way, so its minus sign counts."
+        }
+      ]
+    },
+    {
+      "heading": "Conservation in collisions",
+      "stop": { "emoji": "💥", "word": "Before equals after" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows what happens to momentum when two objects collide."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A collision in three stages: before, add up the total momentum; during, momentum passes from one object to the other; after, the total is the same as before.",
+            "stops": [
+              { "emoji": "1️⃣", "label": "Before", "word": "Add up the total" },
+              { "emoji": "💥", "label": "Collide", "word": "Momentum is passed on" },
+              { "emoji": "2️⃣", "label": "After", "word": "Same total" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📉", "lead": "One object loses momentum.", "text": "Its mass stays the same, so its **velocity** falls." },
+            { "emoji": "📈", "lead": "The other gains the same amount,", "text": "so its velocity rises." },
+            { "emoji": "🟰", "lead": "The total stays the same,", "text": "as long as no outside force acts." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Physics only) On some courses that split physics from combined science, collision sums are physics only. Explaining collisions in words is for everyone."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Signs", "text": "Choose which direction is positive." },
+            { "lead": "Before", "text": "Add up the momentum of every object before." },
+            { "lead": "After", "text": "Write the total after, using the unknown." },
+            { "lead": "Equate", "text": "Total before = total after. Solve for the unknown.", "why": "A minus answer just means the opposite direction." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 1500 kg car at 12 m/s runs into the back of a stationary 900 kg car. They lock together. Find their velocity.",
+            "Before: 1500 × 12 + 900 × 0 = 18000 kg m/s",
+            "After: (1500 + 900) × v = 2400v",
+            "2400v = 18000, so v = 18000 ÷ 2400 = **7.5 m/s**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Head-on: a 90 kg rugby player runs right at 6.0 m/s. A 110 kg player runs left at 3.0 m/s. They hold on together. Find their velocity.",
+            "Take right as positive.",
+            "Before: 90 × 6.0 + 110 × (−3.0) = 540 − 330 = 210 kg m/s",
+            "After: (90 + 110) × v = 200v",
+            "v = 210 ÷ 200 = **1.05 m/s to the right**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the momentum of a moving skater.",
-            "question": "A skater of mass {m} kg moves at {v} m/s. Calculate the momentum of the skater.",
+            "alt": "Find the velocity of two cars that lock together after one runs into the other, with new numbers each time.",
+            "question": "A {m1} kg car moving at {u} m/s runs into a stationary {m2} kg car. They lock together. Calculate their velocity just after the collision.",
             "variables": [
-              {
-                "id": "m",
-                "min": 40,
-                "max": 80,
-                "step": 10
-              },
-              {
-                "id": "v",
-                "min": 2,
-                "max": 6,
-                "step": 1
-              }
+              { "id": "m1", "min": 1000, "max": 1600, "step": 200 },
+              { "id": "u", "min": 10, "max": 22, "step": 4 },
+              { "id": "m2", "min": 700, "max": 1300, "step": 200 }
             ],
-            "answer": {
-              "formula": "m * v",
-              "unit": "kg m/s",
-              "decimals": 0
-            },
+            "answer": { "formula": "m1 * u / (m1 + m2)", "unit": "m/s", "decimals": 2 },
             "working": [
-              "momentum = mass × velocity",
-              "momentum = {m} × {v}",
-              "momentum = {answer} kg m/s"
+              "Momentum before = {m1} × {u} + {m2} × 0",
+              "Momentum after = ({m1} + {m2}) × v",
+              "v = {m1} × {u} ÷ ({m1} + {m2}) = {answer} m/s"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Momentum = mass × velocity, in kg m/s.",
-            "Momentum has a direction, the same as the velocity.",
-            "Convert grams to kilograms before you calculate."
-          ]
+          "type": "tip",
+          "text": "When you explain a collision in words, mark schemes look for a chain: momentum is conserved, one object's momentum goes up, the other's goes down, so its velocity changes."
+        },
+        {
+          "type": "quick-check",
+          "q": "A 2 kg ball at 6 m/s hits a stationary 4 kg ball. They stick together. What is their velocity?",
+          "options": ["2 m/s", "3 m/s", "6 m/s"],
+          "answer": 0,
+          "right": "Right. 2 × 6 = 12 kg m/s, shared by 6 kg: 12 ÷ 6 = 2 m/s.",
+          "wrong": "Not quite. Find the momentum before, then divide by the total mass moving after."
         }
       ]
     },
     {
-      "heading": "Conservation of momentum",
+      "heading": "Explosions and pushing apart",
+      "stop": { "emoji": "🎆", "word": "Zero stays zero" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a closed system, no external forces act. The total momentum stays the same."
+          "text": "Some events start with everything at rest: a gun firing, a firework bursting, a spring pushing two things apart."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Closed system",
-              "meaning": "A group of objects with no forces acting from outside the group."
-            },
-            {
-              "term": "Conservation of momentum",
-              "meaning": "The total momentum before an event equals the total momentum after the event."
-            }
+            { "emoji": "0️⃣", "lead": "At rest,", "text": "the total momentum is **zero**." },
+            { "emoji": "↔️", "lead": "After the push,", "text": "the parts move in **opposite directions**." },
+            { "emoji": "🟰", "lead": "Their momenta are equal and opposite,", "text": "so the total is still zero." },
+            { "emoji": "🐢", "lead": "The heavier part", "text": "moves off more slowly." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Conservation of momentum",
-          "formula": "total momentum before = total momentum after",
-          "where": ["total momentum is in kilograms metre per second, kg m/s"]
-        },
-        {
-          "type": "subheading",
-          "text": "Collisions"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "When two objects collide, momentum is transferred from one object to the other.",
-            "The momentum of one object decreases and the momentum of the other increases.",
-            "The total momentum does not change.",
-            "The total momentum is shared between the objects after the collision.",
-            "Objects with equal and opposite momentum before a collision have a total momentum of zero. If they stop in the collision, the total after is still zero."
+            "A 750 kg cannon fires a 5.0 kg ball forwards at 150 m/s. Find the cannon's recoil velocity.",
+            "Before: total momentum = 0",
+            "Ball: 5.0 × 150 = +750 kg m/s",
+            "After: 750 + 750 × v = 0, so v = −750 ÷ 750",
+            "v = **−1.0 m/s**: 1.0 m/s backwards"
           ]
-        },
-        {
-          "type": "subheading",
-          "text": "Explosions and pushing apart"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Two objects at rest have a total momentum of zero.",
-            "When they push apart, one moves one way and the other moves the opposite way.",
-            "Their momenta are equal and opposite, so the total is still zero."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Explaining a collision in words"
-        },
-        {
-          "type": "list",
-          "items": [
-            "State that total momentum is conserved in the collision.",
-            "The momentum of one object increases and the momentum of the other decreases.",
-            "Use momentum = mass × velocity. If the mass is constant, a change in momentum means a change in velocity."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Investigating collisions"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Use trolleys on a runway, with light gates, data loggers or ticker timers to record the velocities.",
-            "Measure the mass of each trolley, and the velocities before and after the collision.",
-            "Calculate the total momentum before and after to check that they match."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The total momentum before an event equals the total momentum after.",
-            "In a collision, the momentum of one object decreases and the other increases by the same amount.",
-            "Equal and opposite momenta add up to zero."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Calculations with collisions (Separate science)",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "(Separate science) To find an unknown velocity, write total momentum before equals total momentum after."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Momentum before.",
-              "text": "Add the momentum of each object. Give a direction a sign: one way is positive, the opposite way is negative."
-            },
-            {
-              "lead": "Momentum after.",
-              "text": "Write the total after in the same way. Use the unknown velocity."
-            },
-            {
-              "lead": "Equate.",
-              "text": "Set total momentum before equal to total momentum after, then rearrange."
-            },
-            {
-              "lead": "Check.",
-              "text": "The direction of the answer matches its sign."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Worked example"
-        },
-        {
-          "type": "paragraph",
-          "text": "Skater A has a mass of 60 kg and moves at 3.0 m/s. She collides with skater B, mass 40 kg, who is at rest. They move off together."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Before.",
-              "text": "60 × 3.0 + 40 × 0 = 180 kg m/s."
-            },
-            {
-              "lead": "After.",
-              "text": "(60 + 40) × v = 100 v."
-            },
-            {
-              "lead": "Equate.",
-              "text": "100 v = 180, so v = 1.8 m/s."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Try the slider. Change the mass of each skater and the speed of skater A."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Skater A collides with a stationary skater B and they move off together. Change the masses and the speed to see the velocity after the collision.",
+            "alt": "An astronaut floating at rest in space throws a tool. Change the tool's mass and how fast it is thrown, and see how fast the 120 kg astronaut moves the other way.",
             "inputs": [
-              {
-                "id": "m1",
-                "label": "Mass of skater A",
-                "unit": "kg",
-                "min": 40,
-                "max": 80,
-                "step": 10,
-                "value": 60
-              },
-              {
-                "id": "v1",
-                "label": "Speed of skater A",
-                "unit": "m/s",
-                "min": 1,
-                "max": 6,
-                "step": 1,
-                "value": 3
-              },
-              {
-                "id": "m2",
-                "label": "Mass of skater B (at rest)",
-                "unit": "kg",
-                "min": 40,
-                "max": 80,
-                "step": 10,
-                "value": 40
-              }
+              { "id": "m", "label": "Mass of the tool", "unit": "kg", "min": 0.5, "max": 5, "step": 0.5, "value": 2 },
+              { "id": "v", "label": "Speed the tool is thrown", "unit": "m/s", "min": 1, "max": 10, "step": 1, "value": 6 }
             ],
             "outputs": [
-              {
-                "label": "Total momentum before and after",
-                "unit": "kg m/s",
-                "formula": "m1 * v1",
-                "decimals": 0
-              },
-              {
-                "label": "Mass moving after the collision",
-                "unit": "kg",
-                "formula": "m1 + m2",
-                "decimals": 0
-              },
-              {
-                "label": "Velocity after the collision",
-                "unit": "m/s",
-                "formula": "m1 * v1 / (m1 + m2)",
-                "decimals": 2
-              }
+              { "label": "Momentum of the tool", "unit": "kg m/s", "formula": "m * v", "decimals": 1 },
+              { "label": "Speed of the 120 kg astronaut, the other way", "unit": "m/s", "formula": "m * v / 120", "decimals": 3 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Add up the momentum of every object, with signs for direction.",
-            "Set the total before equal to the total after, then rearrange for the unknown.",
-            "A negative sign for a velocity only shows the opposite direction."
-          ]
+          "type": "quick-check",
+          "q": "A cannon fires a ball forwards. Which way does the cannon move?",
+          "options": ["Backwards", "Forwards", "It stays still"],
+          "answer": 0,
+          "right": "Yes. The total was zero, so the cannon's momentum must cancel the ball's.",
+          "wrong": "Not quite. What was the total momentum before it fired?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A trolley of mass 0.50 kg moves at 4.0 m/s. Calculate its momentum.",
-      "a": "momentum = 0.50 × 4.0 = 2.0 kg m/s.",
-      "marks": 2
+      "q": "Define momentum and give its unit.",
+      "a": "Momentum is mass × velocity. Its unit is kg m/s.",
+      "marks": 2,
+      "points": ["Momentum = **mass × velocity**", "Unit: **kg m/s**"]
     },
     {
-      "q": "State what is meant by conservation of momentum.",
-      "a": "In a closed system, the total momentum before an event is equal to the total momentum after the event.",
-      "marks": 1
+      "q": "A 450 g football leaves a player's boot at 20 m/s. Calculate its momentum.",
+      "a": "450 g = 0.45 kg. p = 0.45 × 20 = 9 kg m/s.",
+      "marks": 2,
+      "points": ["450 g = 0.45 kg", "p = 0.45 × 20 = **9 kg m/s**"]
     },
     {
-      "q": "A 2.0 kg trolley moving at 3.0 m/s hits a stationary 1.0 kg trolley. They stick together. Calculate their velocity.",
-      "a": "Momentum before = 2.0 × 3.0 = 6.0 kg m/s. 6.0 = (2.0 + 1.0) × v, so v = 2.0 m/s.",
-      "marks": 3
+      "q": "A 75 kg man stands in a 100 kg boat at rest. He jumps off the front at 2.0 m/s. Calculate the boat's velocity just after.",
+      "a": "Total before = 0. Man: 75 × 2.0 = 150 kg m/s. So the boat has −150 kg m/s: v = 150 ÷ 100 = 1.5 m/s backwards.",
+      "marks": 3,
+      "points": ["Total momentum before = 0", "Man: 75 × 2.0 = 150 kg m/s, so boat: 100 × v = −150", "v = **1.5 m/s** in the **opposite direction** to the man"]
+    },
+    {
+      "q": "What is meant by a closed system?",
+      "a": "A group of objects with no outside (external) force acting on them.",
+      "marks": 1,
+      "points": ["No **external force** acts on the objects"]
+    },
+    {
+      "q": "A 2000 kg van moving east at 10 m/s hits a 1000 kg car moving west at 14 m/s. They lock together. Calculate their velocity just after.",
+      "a": "Take east as positive. Before: 2000 × 10 − 1000 × 14 = 20000 − 14000 = 6000 kg m/s. After: 3000v = 6000, so v = 2.0 m/s east.",
+      "marks": 3,
+      "points": ["Before: 2000 × 10 − 1000 × 14 = 6000 kg m/s", "(2000 + 1000) × v = 6000", "v = **2.0 m/s east**"]
     }
   ],
   "boards": {
@@ -329,15 +283,20 @@
       "worked_example": {
         "exemplar_id": "8ac8e04f-fea5-4aac-963c-54f9bc304741",
         "source": "AQA jun 2022, Paper 2 (H), Q03.2",
-        "question": "A train collides with a stationary carriage on the track.\n\nExplain why the velocity of the train after the collision is less than it was before the collision.\n\nUse ideas about momentum in your answer.",
+        "question": "A toy train rolls along a track. The train collides with a stationary carriage on the track.\n\n**Explain why the velocity of the train after the collision is less than it was before the collision.**\n\nUse ideas about momentum in your answer.",
         "marks": 4,
+        "think": [
+          "Start with the rule: total momentum is conserved.",
+          "The carriage starts still and then moves. What happens to its momentum?",
+          "So what must happen to the train's momentum, and so to its velocity?"
+        ],
         "answer_points": [
           "Total momentum is conserved in the collision.",
           "During the collision the momentum of the carriage increases.",
           "So the momentum of the train decreases.",
-          "Since momentum = mass × velocity, the velocity of the train decreases."
+          "Since momentum = mass × velocity and the train's mass is constant, its velocity decreases."
         ],
-        "tip": "One mark for each linked step, ending with momentum = mass × velocity."
+        "tip": "The last mark needs the link to momentum = mass × velocity, or the train's mass staying constant."
       }
     },
     "edexcel": {
@@ -345,76 +304,54 @@
       "worked_example": {
         "exemplar_id": "82138629-88bb-4ada-9abd-690fd7c12616",
         "source": "EDEXCEL jun 2023, Paper 1 (H), Q9(a)",
-        "question": "An atom of mass 6.6 × 10⁻²⁶ kg is moving with a velocity of 480 m / s.\n\nCalculate the momentum of the atom.",
+        "question": "An atom of mass 6.6 × 10⁻²⁶ kg is moving with a velocity of 480 m/s.\n\n**Calculate the momentum of the atom.**",
         "marks": 3,
+        "think": [
+          "Momentum = mass × velocity.",
+          "Multiply 6.6 by 480, and keep the power of ten.",
+          "Write the answer in standard form, in kg m/s."
+        ],
         "answer_points": ["p = m × v", "p = 6.6 × 10⁻²⁶ × 480", "p = 3.2 × 10⁻²³ kg m/s"],
-        "tip": "One mark each for selecting the equation, substituting and evaluating. Any answer that rounds to 3.2 × 10⁻²³ scores the evaluation mark."
-      },
-      "extra": [
-        {
-          "heading": "Explaining conservation with Newton's laws (Higher tier)",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "(Higher tier) In a collision between two objects, the force of the first on the second is equal and opposite to the force of the second on the first (Newton's third law).",
-                "The time of the collision is the same for both objects."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Newton's second law",
-              "formula": "force = change in momentum ÷ time",
-              "arrows": [
-                {
-                  "point": "force",
-                  "label": "Newtons (N)"
-                },
-                {
-                  "point": "change in momentum",
-                  "label": "Kilograms metre per second (kg m/s)"
-                },
-                {
-                  "point": "time",
-                  "label": "Seconds (s)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Equal and opposite forces for the same time give equal and opposite changes in momentum.",
-                "So there is no overall change in momentum."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "A slip in the power of ten still scores 2 of the 3 marks, but loses the last."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P2.2k"],
       "worked_example": {
         "exemplar_id": "a2280052-3013-41c5-b9b6-f1f9f3b50c8f",
         "source": "OCR jun 2022, Paper 3, Q20(b)(iii)",
-        "question": "Two skaters are standing, at rest, opposite each other on an ice rink.\nSkater A has a mass of 40 kg and skater B has a mass of 50 kg.\n\nSkater A pushes against skater B with a force of 30 N.\n\nAfter pushing skater B, skater A has a velocity of 2 m / s.\n\nCalculate the velocity of skater B after being pushed by skater A.",
+        "question": "Two skaters are standing, at rest, opposite each other on an ice rink. Skater A has a mass of 40 kg and skater B has a mass of 50 kg.\n\nSkater A pushes against skater B with a force of 30 N.\n\nAfter pushing skater B, skater A has a velocity of 2 m/s.\n\n**Calculate the velocity of skater B after being pushed by skater A.**",
         "marks": 3,
-        "answer_points": [
-          "Momentum before = momentum after.",
-          "80 = 50 vB, using the momentum of skater A, 40 × 2 = 80 kg m/s.",
-          "vB = 1.6 m/s (the sign is ignored)."
+        "think": [
+          "Both start at rest, so the total momentum is zero before and after.",
+          "Skater A's momentum is 40 × 2.",
+          "Skater B's momentum must be equal and opposite. Divide by B's mass."
         ],
-        "tip": "A correct answer of 1.6 m/s scores 3 marks. Writing 0 = (40 × 2) + 50 vB is also allowed."
+        "answer_points": ["Momentum before = momentum after", "40 × 2 = 80, so 80 = 50 × vB", "vB = 1.6 m/s (in the opposite direction to A)"],
+        "tip": "The right answer alone scores all 3 marks, and the sign is ignored. The 30 N force isn't needed."
       },
       "extra": [
         {
           "heading": "Elastic collisions",
+          "stop": { "emoji": "🎱", "word": "Bounce with no loss" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Momentum is conserved in every collision. Kinetic energy usually isn't: some is transferred to heat and sound."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "In an elastic collision, both momentum and kinetic energy are conserved.",
-                "Momentum is conserved in every collision, whether or not kinetic energy is conserved."
+                { "term": "Elastic collision", "meaning": "A collision where both **momentum** and **kinetic energy** are conserved." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two lumps of clay collide and stick together. Is this collision elastic?",
+              "options": ["No: kinetic energy is lost", "Yes: momentum is conserved", "Yes: they move together"],
+              "answer": 0,
+              "right": "Right. Momentum is conserved, but some kinetic energy goes into heating and squashing the clay.",
+              "wrong": "Not quite. Momentum is conserved in every collision. What about kinetic energy?"
             }
           ]
         }
@@ -425,112 +362,48 @@
       "worked_example": {
         "exemplar_id": "e686b489-4282-4029-b113-ddc8883a6aab",
         "source": "CAMBRIDGE jun 2025, Paper 42, Q3(b)",
-        "question": "Two toy trains, A and B, are on a track. The mass of train A is 0.45 kg and the mass of train B is 0.21 kg. The trains do not have motors. Train A travels towards train B and they collide. Immediately before the collision, the velocity of train A is 0.34 m/s to the right and the velocity of train B is 0.12 m/s to the left. The trains stick together when they collide.\n\nCalculate the velocity of the trains immediately after the collision. Give the direction.",
+        "question": "Two toy trains, A and B, are on a track. The mass of train A is 0.45 kg and the mass of train B is 0.21 kg. The trains do not have motors.\n\nTrain A travels towards train B and they collide. Immediately before the collision, the velocity of train A is 0.34 m/s to the right and the velocity of train B is 0.12 m/s to the left. The trains stick together when they collide.\n\n**Calculate the velocity of the trains immediately after the collision. Give the direction.**",
         "marks": 4,
+        "think": [
+          "The trains move in opposite directions, so take right as positive.",
+          "Add the two momenta, with B's as negative.",
+          "After, the joined trains have a mass of 0.66 kg. Divide the total by it."
+        ],
         "answer_points": [
-          "Take right as positive. Momentum before = (0.45 × 0.34) − (0.21 × 0.12) = 0.153 − 0.0252 = 0.1278 kg m/s",
+          "Momentum before = (0.45 × 0.34) − (0.21 × 0.12) = 0.153 − 0.0252 = 0.1278 kg m/s",
           "Momentum after = (0.45 + 0.21) × v = 0.66 × v",
-          "Total momentum before = total momentum after, so 0.66 × v = 0.1278",
+          "Momentum before = momentum after, so 0.66 × v = 0.1278",
           "v = 0.19 m/s, to the right"
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) All of the momentum work in this note, including conservation of momentum, is Supplement content. Impulse is the extra idea."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Impulse",
-                  "meaning": "The force on an object multiplied by the time for which the force acts. It equals the change in momentum."
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Impulse",
-              "formula": "impulse = F × Δt = Δ(m v)",
-              "arrows": [
-                {
-                  "point": "impulse",
-                  "label": "Newton seconds (N s) or kg m/s"
-                },
-                {
-                  "point": "F",
-                  "label": "Force (N)"
-                },
-                {
-                  "point": "Δt",
-                  "label": "Time the force acts (s)"
-                },
-                {
-                  "point": "Δ(m v)",
-                  "label": "Change in momentum (kg m/s)"
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        ],
+        "tip": "The right speed and direction together score all 4 marks."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.25P", "IGCSE 1.27P", "IGCSE 1.26P", "IGCSE 1.28P"],
       "worked_example": {
-        "exemplar_id": "60778e96-d168-45b7-8aff-65cc16184de1",
-        "source": "EDEXCEL jun 2025, Paper 2 (PR), Q5(b)(i)",
-        "question": "A tennis ball is dropped from a height above the ground. Just before hitting the ground, the ball is moving downwards at a velocity of 2.5 m/s. Just after hitting the ground, the ball is moving upwards at a speed of 1.9 m/s. The mass of the ball is 0.057 kg.\n\nCalculate the change in momentum of the tennis ball when it hits the ground. Give the unit.",
+        "exemplar_id": "bee5f7cf-d0d6-4d6a-aca8-88636bae73cd",
+        "source": "EDEXCEL jan 2020, Paper 2 (P), Q3(b)(i)",
+        "question": "Curling is a sport played on ice. A player slides stone A across the ice, where there is negligible friction. Stone A leaves the player's hand with a velocity of 2.90 m/s. The mass of stone A is 17 kg.\n\nStone A collides with a stationary stone, B. After the collision, both stones move in the same direction as the initial direction of stone A. The velocity of stone A after the collision is 0.40 m/s.\n\n**Calculate the velocity of stone B after the collision.**\n\n[mass of stone B = 19 kg]",
         "marks": 4,
+        "think": [
+          "Total momentum before = stone A's momentum, as B is still.",
+          "Work out A's momentum after. B has the rest.",
+          "Divide B's momentum by B's mass."
+        ],
         "answer_points": [
-          "Momentum before = 0.057 × 2.5 = 0.14 kg m/s downwards",
-          "Momentum after = 0.057 × 1.9 = 0.11 kg m/s upwards",
-          "The directions are opposite, so the change in momentum = 0.14 + 0.11 = 0.25",
-          "unit: kg m/s"
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Force and change in momentum",
-          "blocks": [
-            {
-              "type": "equation",
-              "label": "Force",
-              "formula": "F = (m v − m u) ÷ t",
-              "arrows": [
-                {
-                  "point": "F",
-                  "label": "Force (N)"
-                },
-                {
-                  "point": "m v − m u",
-                  "label": "Change in momentum (kg m/s)"
-                },
-                {
-                  "point": "t",
-                  "label": "Time taken (s)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Safety features such as air bags and crumple zones make the stopping time longer.",
-                "The change in momentum is the same, so a longer time means a smaller force on the person."
-              ]
-            }
-          ]
-        }
-      ]
+          "Momentum before = momentum after; before = 17 × 2.90 = 49.3 kg m/s",
+          "Momentum of A after = 17 × 0.40 = 6.8 kg m/s",
+          "Momentum of B after = 49.3 − 6.8 = 42.5 kg m/s",
+          "vB = 42.5 ÷ 19 = 2.237… = 2.2 m/s"
+        ],
+        "tip": "Writing \"total momentum before = total momentum after\" scores a mark on its own, even if the sum goes wrong."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "a4885796-e2a3-4e92-843c-9c1478bcd399",
       "611026b2-8184-47be-8970-f3a7ce0124bc",
@@ -545,19 +418,13 @@
       "78f9cd44-437b-442e-8dfa-130dcd857ca4"
     ],
     "exemplar_ids": [
-      "4de4d1bf-b2c1-4f20-9bb9-c815f7de8f43",
-      "82138629-88bb-4ada-9abd-690fd7c12616",
       "8ac8e04f-fea5-4aac-963c-54f9bc304741",
+      "82138629-88bb-4ada-9abd-690fd7c12616",
       "a2280052-3013-41c5-b9b6-f1f9f3b50c8f",
-      "a639ac80-4e16-432d-899f-aecb377a2828",
-      "a84e8349-3881-4e57-9726-fa8a3225a0dd",
-      "d742749b-35f2-4452-a86c-4afd857b1bb8",
-      "e96bcaf8-063b-4c44-97f0-b867099cbefb",
-      "f562ae77-cda2-4aa3-995e-366cd05edf00",
       "e686b489-4282-4029-b113-ddc8883a6aab",
-      "60778e96-d168-45b7-8aff-65cc16184de1"
+      "bee5f7cf-d0d6-4d6a-aca8-88636bae73cd"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

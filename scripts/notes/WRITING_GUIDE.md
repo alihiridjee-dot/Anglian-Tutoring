@@ -127,7 +127,18 @@ missed the lesson could learn the topic from this note alone.
    chromatogram, wave, forces, ray diagram, field pattern, displayed formula,
    dot-and-cross, electron shells, particle diagram, periodic-table outline, EM
    spectrum, moments, scale, pyramid, family tree, flow diagram, timeline…).
-   Not circuits or food webs: a model draws those. Use a figure wherever an exam
+   Code also works out the science of these, so the brief picks what to show
+   and never types a value the code knows: a curve from its equation
+   (`math-curve`: decay, 1/x², enzyme rate, oxygen saturation, logistic growth,
+   molecular energies, SHM), `sankey`, `energy-levels`, `vector-diagram`,
+   `nuclear-decay`, `feynman`, `oscilloscope`, `hr-diagram`, `transformer`,
+   `orbit-diagram`, `vsepr`, `enthalpy-cycle`, `orbital-box`, `metal-lattice`,
+   `polymer-unit`, `stoichiometry-bar`, `fractionating-column`,
+   `apparatus-step`, `trophic-web`, `cell-division`, `metabolic-cycle`,
+   `vessel-pressure`, `eye-optics`, `feedback-loop`. In a note, show the values
+   and names; the letters that hide them are for questions.
+   Not circuits or the older `food-web`: a model draws those (a food web in a
+   note is a `trophic-web`). Use a figure wherever an exam
    paper or textbook would show that picture, with the note's own numbers and
    labels. Figures don't count toward the limit below; give a note at most two.
 

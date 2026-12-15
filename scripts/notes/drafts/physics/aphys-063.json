@@ -3,211 +3,628 @@
   "concept_id": "aphys-063",
   "subject": "physics",
   "title": "Required practicals: radiation and oscillations",
-  "key_idea": "Two practicals: gamma rays are absorbed by lead in a way that depends on its thickness, and an unknown mass can be found from the resonant frequencies of known masses on a spring.",
+  "key_idea": "Lead absorbs gamma rays exponentially, so ln of the corrected count rate against thickness is a straight line of gradient −μ. A mass on a spring has T² proportional to its mass, so known masses give a line that weighs an unknown one.",
   "sections": [
     {
-      "heading": "Absorption of gamma radiation by lead",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Two practicals"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This practical measures how the count rate from a gamma source falls as lead sheets of increasing thickness are placed in its path."
+          "text": "This note covers two practicals. One measures how lead absorbs gamma rays. The other finds an unknown mass from how fast it bounces on a spring."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both end the same way: you plot a graph that should be a straight line, and read a number from its gradient."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Count rate",
+              "meaning": "Counts recorded by a detector per second, in s⁻¹."
+            },
+            {
+              "term": "Background radiation",
+              "meaning": "Radiation from the surroundings, detected even with no source present."
+            },
+            {
+              "term": "Corrected count rate",
+              "meaning": "The count rate minus the background count rate."
+            },
+            {
+              "term": "Absorption coefficient, μ",
+              "meaning": "How strongly a material absorbs gamma rays, in m⁻¹."
+            },
+            {
+              "term": "Half-value thickness, x½",
+              "meaning": "The thickness of absorber that halves the corrected count rate."
+            },
+            {
+              "term": "Natural frequency",
+              "meaning": "The frequency a system oscillates at when left alone. Driving it there gives resonance."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A detector records 30.0 counts per second with a source, and 0.5 counts per second without it. What is the corrected count rate?",
+          "options": [
+            "30.5 s⁻¹",
+            "29.5 s⁻¹",
+            "60 s⁻¹"
+          ],
+          "answer": 1,
+          "right": "Right. Take the background away: 30.0 − 0.5 = 29.5 s⁻¹.",
+          "wrong": "Not quite. Background is added to the source's counts, so subtract it."
+        }
+      ]
+    },
+    {
+      "heading": "Counting gamma rays",
+      "stop": {
+        "emoji": "📟",
+        "word": "Count, then correct"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop sets up the gamma absorption practical and turns raw counts into a corrected count rate."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequence activity. The student puts the steps of the gamma absorption method in order.",
+            "alt": "Put the steps of the gamma absorption practical in order.",
             "prompt": "Put the steps of the method in order.",
             "steps": [
-              "Measure the background count rate with no source present.",
-              "Set up the source, lead sheets and detector in a line with a fixed distance between source and detector.",
-              "Measure the count rate over a fixed time with no lead.",
-              "Add lead sheets one at a time, measuring the thickness and the count over the same fixed time.",
-              "Subtract the background rate from each reading to get the corrected count rate."
+              "Before getting the source out, count for 5 minutes to find the background count rate.",
+              "Clamp the source and the GM tube a fixed distance apart, with thin aluminium in front of the source.",
+              "Count for a fixed time with no lead in between.",
+              "Add a lead sheet, measure the total lead thickness, and count again for the same time.",
+              "Keep adding sheets and counting.",
+              "Correct every count rate for background, then plot ln of the corrected rate against thickness."
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use a Geiger–Müller tube and counter as the detector.",
-            "Keep the source-to-detector distance the same throughout.",
-            "Count for a long enough time, or repeat the count, so the random nature of decay has less effect.",
-            "Measure the thickness of the lead with a micrometer or vernier callipers."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Analysis"
-        },
-        {
-          "type": "equation",
-          "label": "Absorption of gamma radiation",
-          "formula": "I = I₀e^(−μx)",
-          "arrows": [
             {
-              "point": "I",
-              "in": "I =",
-              "label": "Corrected count rate after x (counts/s)"
+              "emoji": "📏",
+              "lead": "Fixed distance:",
+              "text": "only the lead may change, or the spreading of the rays changes the count too."
             },
             {
-              "point": "I₀",
-              "label": "Corrected count rate, no lead (counts/s)"
+              "emoji": "🧻",
+              "lead": "Thin aluminium",
+              "text": "stops any α and β, so only γ reaches the tube."
             },
             {
-              "point": "μ",
-              "label": "Absorption coefficient of lead (m⁻¹)"
-            },
-            {
-              "point": "x",
-              "label": "Thickness of lead (m)"
+              "emoji": "🔩",
+              "lead": "Thickness:",
+              "text": "measure the lead with a micrometer, at several points."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "The corrected count rate"
+        },
+        {
+          "type": "worked",
           "items": [
-            "Take natural logs: ln I = ln I₀ − μx.",
-            "A graph of ln I against x is a straight line with gradient −μ.",
-            "Alternatively, find the thickness that halves the count rate, called the half-value thickness. It is related to μ by x½ = ln 2 / μ."
+            "Background: **60** counts in 120 s. With the source: **4860** counts in 120 s.",
+            "Count rate = 4860 ÷ 120 = 40.5 s⁻¹",
+            "Background rate = 60 ÷ 120 = 0.5 s⁻¹",
+            "Corrected count rate = 40.5 − 0.5 = **40.0 s⁻¹**"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Show two clear steps: subtract a count from a count, or a rate from a rate, and divide a count by its time. Mixing a count with a rate loses the mark."
         },
         {
           "type": "subheading",
           "text": "Safety"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Keep the source in a lead-lined box when not in use.",
-            "Handle the source with tongs, at arm's length, and never point it at anyone.",
-            "Keep the time of exposure short and stay as far away as is practical."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Correct every count for background radiation.",
-            "I = I₀e^(−μx), so ln I against x is a straight line with gradient −μ.",
-            "Use tongs and keep the source stored when not in use."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Unknown mass from resonant frequencies",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A mass on a spring has a natural frequency that depends on the mass. Finding it for known masses lets you find an unknown mass."
-        },
-        {
-          "type": "equation",
-          "label": "Natural frequency of a mass on a spring",
-          "formula": "f = (1 / 2π)√(k / m)",
-          "arrows": [
             {
-              "point": "f",
-              "label": "Natural frequency (Hz)"
+              "emoji": "🗜️",
+              "lead": "Tongs,",
+              "text": "held at arm's length, and never point the source at anyone."
             },
             {
-              "point": "k",
-              "label": "Spring constant (N/m)"
+              "emoji": "⏳",
+              "lead": "Short time:",
+              "text": "take the source out only while you count."
             },
             {
-              "point": "m",
-              "label": "Mass (kg)"
+              "emoji": "📦",
+              "lead": "Store it",
+              "text": "in its lead-lined box as soon as you finish."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Why does the source-to-tube distance stay fixed as lead is added?",
+          "options": [
+            "So the only thing changing the count is the lead",
+            "So the background stays the same",
+            "So the tube stays cool"
+          ],
+          "answer": 0,
+          "right": "Right. Moving the tube would change the count even with no lead.",
+          "wrong": "Not quite. What else would change the count if the tube moved?"
+        }
+      ]
+    },
+    {
+      "heading": "Better counts",
+      "stop": {
+        "emoji": "🎲",
+        "word": "Beat the randomness"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Decay is random, and a GM tube misses most gamma rays. This stop says how to get counts you can trust."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Rearranging gives 1 / f² = (4π² / k) m.",
-            "A graph of 1 / f² against m is a straight line. It passes close to the origin if the mass of the spring is small.",
-            "The frequency of the oscillation at resonance equals the natural frequency of the system."
+            {
+              "emoji": "🎲",
+              "lead": "Random decay:",
+              "text": "two counts over the same time differ. Count for longer, or repeat and take a mean, to shrink that random error."
+            },
+            {
+              "emoji": "🔎",
+              "lead": "GM tubes miss most γ:",
+              "text": "turning the tube side-on gives the rays more tube to pass through, so the count rate rises."
+            },
+            {
+              "emoji": "🌐",
+              "lead": "Rays spread out",
+              "text": "in all directions, so the tube catches only a small fraction of them."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "So a count rate is not the activity.",
+              "text": "The activity is every decay per second; the tube records far fewer."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Method"
+          "type": "quick-check",
+          "q": "A source emits α, β and γ. You want only the γ to reach the tube. What do you put in front of the source?",
+          "options": [
+            "Thin aluminium",
+            "Thick lead",
+            "Nothing"
+          ],
+          "answer": 0,
+          "right": "Right. A few mm of aluminium stops α and β but lets most γ through.",
+          "wrong": "Not quite. Which absorber stops α and β but not γ?"
+        }
+      ]
+    },
+    {
+      "heading": "Finding the absorption coefficient",
+      "stop": {
+        "emoji": "📉",
+        "word": "Log it, line it"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop turns the corrected count rates into a value of μ for lead."
+        },
+        {
+          "type": "equation",
+          "label": "Absorption of gamma rays",
+          "formula": "I = I₀e^(−μx)",
+          "arrows": [
+            {
+              "point": "I",
+              "in": "I =",
+              "label": "Corrected count rate behind x (s⁻¹)"
+            },
+            {
+              "point": "I₀",
+              "label": "Corrected count rate, no lead (s⁻¹)"
+            },
+            {
+              "point": "μ",
+              "label": "Absorption coefficient (m⁻¹)"
+            },
+            {
+              "point": "x",
+              "label": "Lead thickness (m)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🪵",
+              "lead": "Take logs:",
+              "text": "ln I = ln I₀ − μx."
+            },
+            {
+              "emoji": "📏",
+              "lead": "So plot ln I against x:",
+              "text": "a straight line with gradient **−μ** and intercept ln I₀."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "Half-value thickness:",
+              "text": "x½ = ln 2 ÷ μ. Every x½ of lead halves the rate, so I = I₀ × 0.5^(x ÷ x½)."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "A graph of ln of the corrected count rate against lead thickness from 0 to 4 cm. It is a straight line sloping down. Its gradient is minus mu.",
+            "x": {
+              "label": "Lead thickness x",
+              "unit": "cm",
+              "min": 0,
+              "max": 4,
+              "ticks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "y": {
+              "label": "ln (corrected count rate)"
+            },
+            "series": [
+              {
+                "name": "ln I",
+                "points": [
+                  [
+                    0,
+                    0.92
+                  ],
+                  [
+                    4,
+                    0.23
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The corrected count rate is **40.0 s⁻¹** with no lead and **10.0 s⁻¹** behind **2.0 cm** of lead. Find μ and x½.",
+            "ln(40.0 ÷ 10.0) = μ × 0.020",
+            "μ = 1.386 ÷ 0.020 = **69.3 m⁻¹**",
+            "x½ = 0.693 ÷ 69.3 = 0.0100 m = **1.0 cm**",
+            "Check: 2.0 cm is two half-value thicknesses, and 40.0 halved twice is 10.0."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a corrected count rate behind a thickness of lead from the half-value thickness.",
+            "question": "The half-value thickness of lead for some gamma rays is {h} cm. With no lead, the corrected count rate is {a} s⁻¹. Calculate the corrected count rate behind {x} cm of lead.",
+            "variables": [
+              {
+                "id": "h",
+                "min": 0.8,
+                "max": 1.6,
+                "step": 0.1
+              },
+              {
+                "id": "a",
+                "min": 40,
+                "max": 120,
+                "step": 5
+              },
+              {
+                "id": "x",
+                "min": 0.5,
+                "max": 4.0,
+                "step": 0.5
+              }
+            ],
+            "answer": {
+              "formula": "a * 0.5 ^ (x / h)",
+              "unit": "s⁻¹",
+              "decimals": 2,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "I = I₀ × 0.5^(x ÷ x½)",
+              "I = {a} × 0.5^({x} ÷ {h})",
+              "I = {answer} s⁻¹"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Plotting ln of the raw count rate",
+              "right": "Subtract background first, then take ln"
+            },
+            {
+              "wrong": "Giving μ as the gradient, a negative number",
+              "right": "μ = −gradient, a positive number"
+            },
+            {
+              "wrong": "Leaving x in cm and quoting μ in m⁻¹",
+              "right": "Use metres, or quote μ in cm⁻¹"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A graph of ln I against lead thickness has gradient −80 m⁻¹. What is μ?",
+          "options": [
+            "80 m⁻¹",
+            "−80 m⁻¹",
+            "0.0125 m⁻¹"
+          ],
+          "answer": 0,
+          "right": "Right. The gradient is −μ, so μ = 80 m⁻¹.",
+          "wrong": "Not quite. Compare ln I = ln I₀ − μx with y = c + mx."
+        }
+      ]
+    },
+    {
+      "heading": "Mass from its period",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Bounce to weigh"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop finds an unknown mass from how fast it oscillates on a spring."
+        },
+        {
+          "type": "equation",
+          "label": "Mass on a spring",
+          "formula": "T = 2π√(m ÷ k)",
+          "arrows": [
+            {
+              "point": "T",
+              "label": "Period (s)"
+            },
+            {
+              "point": "m",
+              "label": "Oscillating mass (kg)"
+            },
+            {
+              "point": "k",
+              "label": "Spring constant (N m⁻¹)"
+            }
+          ],
+          "where": [
+            "The natural frequency is f = 1 ÷ T."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔲",
+              "lead": "Square it:",
+              "text": "T² = (4π² ÷ k) × m. A graph of T² against m is a straight line with gradient 4π² ÷ k."
+            },
+            {
+              "emoji": "🪝",
+              "lead": "A hanger or trolley",
+              "text": "of mass M that is always there adds to every m, so T² = (4π² ÷ k)(m + M). The line cuts the T² axis at 4π²M ÷ k, not the origin, and meets the m axis at −M."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Unknown mass:",
+              "text": "put it on the same hanger, find its T², then read its mass from the line, or use m = (T² − intercept) ÷ gradient."
+            }
+          ]
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Set up",
-              "text": "Hang a known mass from a spring, with the top of the spring attached to a vibration generator driven by a signal generator."
+              "lead": "Known masses",
+              "text": "Hang a known mass on the spring."
             },
             {
-              "lead": "Drive",
-              "text": "Increase the driving frequency in small steps. The amplitude of the mass rises and then falls."
-            },
-            {
-              "lead": "Find resonance",
-              "text": "Find the frequency that gives the maximum amplitude. Use a fiducial marker or a ruler to judge the largest amplitude, and refine with smaller steps near the peak."
+              "lead": "Find f₀",
+              "text": "Either time 10 free oscillations from a fiducial marker at the centre, or drive the spring with a vibration generator and find the frequency of largest amplitude.",
+              "why": "Both give the natural frequency: resonance happens when the driving frequency equals it."
             },
             {
               "lead": "Repeat",
-              "text": "Repeat for several known masses."
+              "text": "Do this for at least five masses, checking each value twice."
             },
             {
-              "lead": "Unknown mass",
-              "text": "Hang the unknown mass, find its resonant frequency, and read its mass from the graph."
+              "lead": "Plot",
+              "text": "Plot T², or 1 ÷ f², against m and draw the best straight line."
+            },
+            {
+              "lead": "Unknown",
+              "text": "Hang the unknown mass, find its T², and read its mass from the line."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Keep the amplitude small so the spring obeys Hooke's law.",
-            "Check the resonant frequency more than once for each mass.",
-            "The spring has mass of its own, so the line may cut the 1 / f² axis slightly above the origin. The unknown mass is still read from the line."
+            "Known masses give a T² against m line through the origin with gradient **0.80 s² kg⁻¹**. The unknown mass oscillates with T = **0.52 s**.",
+            "k = 4π² ÷ 0.80 = 49.3 N m⁻¹",
+            "T² = 0.52² = 0.2704 s²",
+            "m = 0.2704 ÷ 0.80 = **0.338 kg**"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The resonant frequency equals the natural frequency of the mass-spring system.",
-            "1 / f² is proportional to m, so the graph gives the unknown mass.",
-            "Judge the peak amplitude carefully and refine the frequency steps near it."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a mass from its period of oscillation on a spring.",
+            "question": "A mass oscillates on a spring of spring constant {k} N m⁻¹ with a period of {T} s. Calculate the mass in grams.",
+            "variables": [
+              {
+                "id": "k",
+                "min": 10,
+                "max": 60,
+                "step": 5
+              },
+              {
+                "id": "T",
+                "min": 0.5,
+                "max": 0.9,
+                "step": 0.02
+              }
+            ],
+            "answer": {
+              "formula": "1000 * k * T * T / (4 * 3.14159265 * 3.14159265)",
+              "unit": "g",
+              "decimals": 0,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "m = kT² ÷ 4π²",
+              "m = {k} × {T}² ÷ 4π² kg",
+              "m = {answer} g"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A T² against m graph has gradient 0.50 s² kg⁻¹. What is the spring constant?",
+          "options": [
+            "79.0 N m⁻¹",
+            "0.50 N m⁻¹",
+            "19.7 N m⁻¹"
+          ],
+          "answer": 0,
+          "right": "Right. k = 4π² ÷ 0.50 = 79.0 N m⁻¹.",
+          "wrong": "Not quite. The gradient is 4π² ÷ k, so k = 4π² ÷ gradient."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the background count rate is measured in the gamma absorption experiment.",
-      "a": "Background radiation is always present and is detected as well as the radiation from the source. It must be subtracted from each reading to get the count rate due to the source alone.",
-      "marks": 2
+      "q": "A GM tube records 2400 counts in 200 s with a gamma source present. The background is 36 counts per minute. Calculate the corrected count rate.",
+      "a": "Count rate = 2400 ÷ 200 = 12.0 s⁻¹. Background = 36 ÷ 60 = 0.60 s⁻¹. Corrected = 12.0 − 0.60 = 11.4 s⁻¹.",
+      "marks": 3,
+      "points": [
+        "Count rate = 12.0 s⁻¹",
+        "Background rate = 0.60 s⁻¹",
+        "Corrected count rate = **11.4 s⁻¹**"
+      ]
     },
     {
-      "q": "Describe how the absorption coefficient of lead can be found from a graph.",
-      "a": "Plot ln (corrected count rate) against thickness of lead. The graph is a straight line, and the gradient is −μ, so μ is the negative of the gradient.",
-      "marks": 3
+      "q": "The corrected count rate is 64.0 s⁻¹ with no lead and 16.0 s⁻¹ behind 2.4 cm of lead. Calculate μ for lead.",
+      "a": "ln(64.0 ÷ 16.0) = μ × 0.024, so μ = 1.386 ÷ 0.024 = 57.8 m⁻¹.",
+      "marks": 3,
+      "points": [
+        "ln(I₀ ÷ I) = μx",
+        "μ = 1.386 ÷ 0.024",
+        "μ = **57.8 m⁻¹**"
+      ]
     },
     {
-      "q": "Describe how the resonant frequency of a mass on a spring is found, and how this is used to find an unknown mass.",
-      "a": "Drive the mass with a vibration generator and vary the frequency until the amplitude is a maximum; that frequency is the resonant frequency. Repeat for known masses, plot 1/f² against m (a straight line), then find the resonant frequency of the unknown mass and read its mass from the line.",
-      "marks": 4
+      "q": "Lead has μ = 50 m⁻¹ for some gamma rays. Calculate the half-value thickness.",
+      "a": "x½ = ln 2 ÷ μ = 0.693 ÷ 50 = 0.0139 m, about 1.4 cm.",
+      "marks": 2,
+      "points": [
+        "x½ = ln 2 ÷ μ",
+        "x½ = **0.014 m** (1.4 cm)"
+      ]
+    },
+    {
+      "q": "Explain why ln I, not I, is plotted against lead thickness x.",
+      "a": "I = I₀e^(−μx), so ln I = ln I₀ − μx. This has the form y = c + mx, so the graph is a straight line with gradient −μ, which gives μ.",
+      "marks": 2,
+      "points": [
+        "ln I = ln I₀ − μx",
+        "Straight line, **gradient −μ**"
+      ]
+    },
+    {
+      "q": "A T² against m line through the origin has gradient 1.6 s² kg⁻¹. Calculate the spring constant, and the mass that oscillates with a period of 0.70 s.",
+      "a": "k = 4π² ÷ 1.6 = 24.7 N m⁻¹. T² = 0.49 s², so m = 0.49 ÷ 1.6 = 0.306 kg.",
+      "marks": 3,
+      "points": [
+        "k = 4π² ÷ gradient = 24.7 N m⁻¹",
+        "T² = 0.49 s²",
+        "m = **0.306 kg**"
+      ]
+    },
+    {
+      "q": "Give two ways to reduce your radiation dose while doing the gamma absorption practical.",
+      "a": "Handle the source with tongs at arm's length; keep it out of its lead box for as short a time as possible.",
+      "marks": 2,
+      "points": [
+        "Tongs, at arm's length (distance)",
+        "Short time out of its **lead-lined box**"
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 11.171", "EDEX 13.187"]
+      "spec_codes": [
+        "EDEX 11.171",
+        "EDEX 13.187"
+      ],
+      "worked_example": {
+        "exemplar_id": "bae0af1c-066f-44a3-a3ec-134b25400941",
+        "source": "EDEXCEL jun 2024, Paper 3, Q5(b)",
+        "question": "A student used springs to attach a trolley between two fixed supports. When displaced horizontally, the trolley oscillated with simple harmonic motion.\n\nThe mass of the trolley was M. The student added a small mass m to the trolley and determined the new value of the period T. She repeated the procedure for a range of values of m.\n\nShe plotted a graph of T² against m.\n\n**Explain how she could use her graph to determine a value for M.**",
+        "marks": 4,
+        "think": [
+          "The oscillating mass is the trolley plus the added mass: M + m.",
+          "Square the period equation and compare it with y = mx + c.",
+          "The gradient gives k; the intercept then gives M."
+        ],
+        "answer_points": [
+          "T = 2π√((M + m) ÷ k)",
+          "T² = (4π² ÷ k)m + 4π²M ÷ k",
+          "The gradient is 4π² ÷ k, which gives k",
+          "The y-intercept is 4π²M ÷ k, which gives M"
+        ],
+        "tip": "Each step earns its own mark: write T with M + m, square it into y = mx + c form, then say what the gradient and the intercept are."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "db4419f1-46e5-496c-a368-6c50221e97bd",
       "52fde7ac-0b94-4020-ab32-e82e0487bf0d"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "bae0af1c-066f-44a3-a3ec-134b25400941"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

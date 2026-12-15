@@ -3,293 +3,458 @@
   "concept_id": "aphys-008",
   "subject": "physics",
   "title": "Displacement, velocity and acceleration graphs",
-  "key_idea": "Velocity is the rate of change of displacement, and acceleration is the rate of change of velocity. On motion graphs the gradient gives the rate of change, and the area under a velocity-time or acceleration-time graph gives the change in displacement or velocity.",
+  "key_idea": "Velocity is the rate of change of displacement. Acceleration is the rate of change of velocity. On a motion graph the gradient gives the rate of change, and the area under a v–t or a–t graph gives the change in displacement or velocity.",
   "sections": [
     {
-      "heading": "Defining the quantities",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Motion in a straight line is described by five quantities. This section covers their definitions and equations."
+          "text": "This topic is about describing how something moves in a straight line. You'll use five quantities, and three kinds of graph that show the same journey in different ways."
         },
+        {
+          "type": "paragraph",
+          "text": "Once you can read these graphs, most motion questions become a matter of finding a gradient or an area."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Distance",
-              "meaning": "The total length of path travelled. A scalar."
-            },
+            { "term": "Distance", "meaning": "The total length of path travelled. A scalar." },
             {
               "term": "Displacement",
-              "meaning": "The distance in a straight line from the start, in a stated direction. A vector."
+              "meaning": "The distance from a point in a straight line, in a stated direction. A vector."
             },
-            {
-              "term": "Speed",
-              "meaning": "The rate of change of distance. A scalar."
-            },
-            {
-              "term": "Velocity",
-              "meaning": "The rate of change of displacement. A vector."
-            },
-            {
-              "term": "Acceleration",
-              "meaning": "The rate of change of velocity. A vector."
-            }
+            { "term": "Speed", "meaning": "The rate of change of distance. A scalar." },
+            { "term": "Velocity", "meaning": "The rate of change of displacement. A vector." },
+            { "term": "Acceleration", "meaning": "The rate of change of velocity. A vector." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You run one full lap of a 400 m track and stop where you started. What is your displacement?",
+          "options": ["400 m", "0 m"],
+          "answer": 1,
+          "right": "Right. You end where you began, so the straight-line distance from the start is zero.",
+          "wrong": "Not quite. How far are you from the start, in a straight line?"
+        }
+      ]
+    },
+    {
+      "heading": "Rates of change",
+      "stop": { "emoji": "⏱️", "word": "Change over time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Velocity and acceleration both say how fast something changes. Velocity is how fast displacement changes. Acceleration is how fast velocity changes."
         },
         {
           "type": "equation",
           "label": "Velocity",
-          "formula": "v = Δs / Δt",
+          "formula": "v = Δs ÷ Δt",
           "arrows": [
-            {
-              "point": "v",
-              "label": "Velocity (m/s)"
-            },
-            {
-              "point": "Δs",
-              "label": "Change in displacement (m)"
-            },
-            {
-              "point": "Δt",
-              "label": "Time taken (s)"
-            }
+            { "point": "v", "label": "Velocity (m s⁻¹)" },
+            { "point": "Δs", "label": "Change in displacement (m)" },
+            { "point": "Δt", "label": "Time taken (s)" }
           ]
         },
         {
           "type": "equation",
           "label": "Acceleration",
-          "formula": "a = Δv / Δt",
+          "formula": "a = Δv ÷ Δt",
           "arrows": [
-            {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
-            },
-            {
-              "point": "Δv",
-              "label": "Change in velocity (m/s)"
-            }
+            { "point": "a", "label": "Acceleration (m s⁻²)" },
+            { "point": "Δv", "label": "Change in velocity (m s⁻¹)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "**Average speed** is total distance divided by total time.",
-            "**Instantaneous speed** is the speed at one moment. It is the average speed over a very short time.",
-            "Velocity changes if the speed changes or the direction changes.",
-            "A negative velocity means motion in the opposite direction to the one chosen as positive.",
-            "A negative acceleration is a deceleration only when the object is moving in the positive direction."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Displacement, velocity and acceleration are vectors. Distance and speed are scalars.",
-            "v = Δs / Δt and a = Δv / Δt.",
-            "Average values use a long time interval. Instantaneous values use a very short one."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Reading motion graphs",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Three graphs describe the same motion. Each gradient and area has a physical meaning."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "compare",
-            "alt": "A comparison of what the gradient and the area under each motion graph represent.",
-            "items": ["Displacement-time", "Velocity-time", "Acceleration-time"],
-            "rows": [
-              {
-                "feature": "Gradient gives",
-                "values": ["Velocity", "Acceleration", "Not needed at this level"]
-              },
-              {
-                "feature": "Area under graph gives",
-                "values": ["Nothing useful", "Change in displacement", "Change in velocity"]
-              },
-              {
-                "feature": "Straight sloping line means",
-                "values": ["Constant velocity", "Constant acceleration", "Not applicable"]
-              },
-              {
-                "feature": "Horizontal line means",
-                "values": ["At rest", "Constant velocity", "Constant acceleration"]
-              }
-            ]
-          }
-        },
-        {
-          "type": "subheading",
-          "text": "Displacement-time graphs"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The gradient is the velocity.",
-            "A straight line means constant velocity. A horizontal line means the object is at rest.",
-            "A curve means the velocity is changing, so the object is accelerating.",
-            "The gradient of a curve at a point is the instantaneous velocity. It is found by drawing a tangent to the curve at that point.",
-            "A steeper line means a greater velocity. A negative gradient means motion back towards the start.",
-            "On a distance-time graph the gradient is the speed, and it can never be negative. On a speed-time graph the gradient is the rate of change of speed."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Velocity-time graphs"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The gradient is the acceleration.",
-            "The area between the graph and the time axis is the change in displacement.",
-            "A horizontal line means constant velocity. A straight sloping line means constant acceleration.",
-            "A curve means the acceleration is changing (non-uniform acceleration).",
-            "Where the line crosses the time axis, the velocity is zero. The object is momentarily at rest and, if the line carries on below the axis, it reverses direction.",
-            "Areas above the axis count as positive displacement. Areas below count as negative."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Acceleration-time graphs"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The area between the graph and the time axis is the change in velocity.",
-            "A horizontal line means constant acceleration. The line on the axis means zero acceleration."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Gradient of s-t = velocity. Gradient of v-t = acceleration.",
-            "Area under v-t = displacement. Area under a-t = change in velocity.",
-            "For a curve, draw a tangent for the gradient at a point."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Uniform and non-uniform acceleration",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Uniform acceleration is constant. Non-uniform acceleration changes with time, so the graphs are curved."
-        },
-        {
-          "type": "list",
-          "items": [
-            "For uniform acceleration, the v-t graph is a straight sloping line. Its area is a triangle, a rectangle or a trapezium.",
-            "For non-uniform acceleration, the v-t graph is a curve. The gradient changes along it.",
-            "To find the area under a curve, count squares or divide it into strips and add their areas. This gives an estimate.",
-            "A bouncing ball has a v-t graph made of straight lines with sudden changes in sign at each bounce, because the velocity reverses direction."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Question",
-              "text": "A car's velocity rises from 4.0 m/s to 16 m/s in 6.0 s. Find its acceleration and the displacement."
-            },
-            {
-              "lead": "Acceleration",
-              "text": "a = Δv / Δt = (16 − 4.0) / 6.0 = 2.0 m/s²"
-            },
-            {
-              "lead": "Displacement",
-              "text": "Area of the trapezium = ½ × (4.0 + 16) × 6.0 = 60 m"
-            }
+            "A car speeds up from **4.0 m s⁻¹** to **16 m s⁻¹** in **6.0 s**.",
+            "Δv = 16 − 4.0 = 12 m s⁻¹",
+            "a = 12 ÷ 6.0 = **2.0 m s⁻²**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation. Find an acceleration from a change in velocity and a time.",
-            "question": "A cyclist increases speed in a straight line from {u} m/s to {v} m/s in {t} s. Calculate the acceleration.",
+            "alt": "Find an acceleration from a change in velocity and a time.",
+            "question": "A car speeds up in a straight line from {u} m s⁻¹ to {v} m s⁻¹ in {t} s. Calculate the acceleration.",
             "variables": [
-              {
-                "id": "u",
-                "min": 2,
-                "max": 8,
-                "step": 1
-              },
-              {
-                "id": "v",
-                "min": 10,
-                "max": 20,
-                "step": 1
-              },
-              {
-                "id": "t",
-                "min": 2,
-                "max": 10,
-                "step": 1
-              }
+              { "id": "u", "min": 2, "max": 8, "step": 1 },
+              { "id": "v", "min": 10, "max": 20, "step": 1 },
+              { "id": "t", "min": 4, "max": 10, "step": 1 }
             ],
-            "answer": {
-              "formula": "(v - u) / t",
-              "unit": "m/s²",
-              "decimals": 2
-            },
-            "working": ["a = (v − u) / t", "a = ({v} − {u}) / {t}", "a = {answer} m/s²"]
+            "answer": { "formula": "(v - u) / t", "unit": "m s⁻²", "decimals": 2 },
+            "working": ["a = (v − u) ÷ t", "a = ({v} − {u}) ÷ {t}", "a = {answer} m s⁻²"]
+          }
+        },
+        { "type": "subheading", "text": "Average and instantaneous" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🗺️", "lead": "Average speed", "text": "is total distance ÷ total time, for the whole journey." },
+            { "emoji": "📸", "lead": "Instantaneous speed", "text": "is the speed at one moment: the average over a very short time." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "You drive 30 km in 0.50 h, then another 30 km in 1.0 h.",
+            "Total distance = 30 + 30 = 60 km. Total time = 0.50 + 1.0 = 1.5 h.",
+            "Average speed = 60 ÷ 1.5 = **40 km h⁻¹**, not the average of 60 and 30."
+          ]
+        },
+        { "type": "subheading", "text": "Signs show direction" },
+        {
+          "type": "paragraph",
+          "text": "In a straight line, choose one direction as **positive**. Anything the other way is negative. A ball hits a wall at 8 m s⁻¹ to the right and bounces back at 3 m s⁻¹ to the left."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Take right as positive: u = +8 m s⁻¹ and v = −3 m s⁻¹.",
+            "Δv = v − u = −3 − 8 = −11 m s⁻¹",
+            "The change in velocity is **11 m s⁻¹ to the left**."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Average speed = (60 + 30) ÷ 2", "right": "Use total distance ÷ total time" },
+            { "wrong": "Change in velocity = 8 − 3 = 5 m s⁻¹", "right": "Give the rebound a minus sign: −3 − 8 = −11" },
+            { "wrong": "Negative acceleration always means slowing down", "right": "It means accelerating in the negative direction" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A car goes round a bend at a steady 20 m s⁻¹. Is it accelerating?",
+          "options": ["No, its speed is steady", "Yes, its direction is changing"],
+          "answer": 1,
+          "right": "Right. Velocity is a vector, so a change of direction is a change of velocity.",
+          "wrong": "Not quite. Velocity has a direction. Is that changing?"
+        }
+      ]
+    },
+    {
+      "heading": "Displacement–time graphs",
+      "stop": { "emoji": "📈", "word": "Gradient is velocity" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a displacement–time graph, the **gradient** is the velocity. A steeper line means a faster object."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➖", "lead": "Flat line:", "text": "the displacement isn't changing. The object is **at rest**." },
+            { "emoji": "📏", "lead": "Straight sloping line:", "text": "**constant velocity**." },
+            { "emoji": "↘️", "lead": "Sloping down:", "text": "negative velocity. The object is moving back towards the start." },
+            { "emoji": "〰️", "lead": "Curve:", "text": "the velocity is changing, so the object is **accelerating**." }
+          ]
+        },
+        { "type": "subheading", "text": "Velocity at one moment" },
+        {
+          "type": "paragraph",
+          "text": "On a curve, draw a **tangent**: a straight line that just touches the curve at that point. The tangent's gradient is the **instantaneous velocity**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A tangent on a displacement–time graph",
+            "alt": "A curve of displacement against time for an object speeding up from rest, rising from 0 m at 0 s to 25 m at 5 s. A straight tangent touches it at 3 s and 9 m, running from 1.5 s on the time axis to 21 m at 5 s.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in s", "min": 0, "max": 5, "step": 1 },
+              "y": { "title": "displacement in m", "min": 0, "max": 25, "step": 5 },
+              "series": [
+                {
+                  "name": "displacement",
+                  "curve": true,
+                  "points": [[0, 0], [1, 1], [2, 4], [3, 9], [4, 16], [5, 25]]
+                }
+              ],
+              "lines": [{ "from": [1.5, 0], "to": [5, 21] }]
+            }
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Uniform acceleration gives a straight v-t line. Non-uniform gives a curve.",
-            "Estimate areas under curves by counting squares or splitting into strips."
+            "Pick two points far apart on the tangent: (1.5 s, 0 m) and (5.0 s, 21 m).",
+            "Δs = 21 − 0 = 21 m and Δt = 5.0 − 1.5 = 3.5 s",
+            "v = 21 ÷ 3.5 = **6.0 m s⁻¹** at t = 3 s"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **distance–time** graph works the same way, but its gradient is speed. It can never slope down, because distance never decreases."
+        },
+        {
+          "type": "quick-check",
+          "q": "A displacement–time graph gets steeper as time goes on. What is the object doing?",
+          "options": ["Slowing down", "Speeding up", "Moving at constant velocity"],
+          "answer": 1,
+          "right": "Yes. A steeper gradient means a bigger velocity.",
+          "wrong": "Not quite. The gradient is the velocity. What is it doing?"
+        }
+      ]
+    },
+    {
+      "heading": "Velocity–time graphs",
+      "stop": { "emoji": "🚗", "word": "Slope and area" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A velocity–time graph tells you two things. Its **gradient** is the acceleration. The **area** between the line and the time axis is the displacement."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A car's journey",
+            "alt": "A velocity–time graph. The velocity rises in a straight line from 0 at 0 s to 12 m s⁻¹ at 4 s, stays at 12 m s⁻¹ until 10 s, then falls in a straight line to 0 at 16 s.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in s", "min": 0, "max": 16, "step": 2 },
+              "y": { "title": "velocity in m s⁻¹", "min": 0, "max": 14, "step": 2 },
+              "series": [{ "name": "car", "points": [[0, 0], [4, 12], [10, 12], [16, 0]] }],
+              "lines": [
+                { "from": [4, 0], "to": [4, 12] },
+                { "from": [10, 0], "to": [10, 12] }
+              ]
+            }
+          }
+        },
+        { "type": "subheading", "text": "Gradient: acceleration" },
+        {
+          "type": "worked",
+          "items": [
+            "0 to 4 s: a = 12 ÷ 4 = **3.0 m s⁻²**",
+            "4 to 10 s: the line is flat, so a = **0**",
+            "10 to 16 s: a = −12 ÷ 6 = **−2.0 m s⁻²**. It is slowing down."
+          ]
+        },
+        { "type": "subheading", "text": "Area: displacement" },
+        {
+          "type": "worked",
+          "items": [
+            "Triangle, 0 to 4 s: ½ × 4 × 12 = 24 m",
+            "Rectangle, 4 to 10 s: 6 × 12 = 72 m",
+            "Triangle, 10 to 16 s: ½ × 6 × 12 = 36 m",
+            "Displacement = 24 + 72 + 36 = **132 m**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "Area above the axis", "text": "is displacement in the positive direction." },
+            { "emoji": "⬇️", "lead": "Area below the axis", "text": "is displacement the other way. Subtract it to get the overall displacement." },
+            { "emoji": "↩️", "lead": "Where the line crosses the axis,", "text": "the object stops for an instant and turns round." }
+          ]
+        },
+        { "type": "subheading", "text": "Two equations straight from the graph" },
+        {
+          "type": "list",
+          "items": [
+            "A straight line from u to v in time t has gradient a = (v − u) ÷ t. Rearrange it: **v = u + at**.",
+            "The area under it is a trapezium: **s = ½(u + v)t**."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When two objects start together and you need when they meet, set the two areas equal. Mark schemes accept that as a method."
+        },
+        {
+          "type": "quick-check",
+          "q": "A velocity–time graph is a flat line at 5 m s⁻¹ for 8 s. What is the displacement?",
+          "options": ["5 m", "13 m", "40 m"],
+          "answer": 2,
+          "right": "Right. The area is a rectangle: 5 × 8 = 40 m.",
+          "wrong": "Not quite. Find the area of the rectangle under the line."
+        }
+      ]
+    },
+    {
+      "heading": "Curves, a–t graphs and bounces",
+      "stop": { "emoji": "🏀", "word": "Not straight lines" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When the acceleration changes, the v–t graph curves. The same rules still work, but you need two new skills."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📐", "lead": "Gradient of a curve:", "text": "draw a tangent at the point, then find its gradient." },
+            { "emoji": "🔲", "lead": "Area under a curve:", "text": "count the squares under it, or split it into thin strips and add them. This gives an **estimate**." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Each grid square on a v–t graph is 1 m s⁻¹ tall and 1 s wide, so it stands for 1 × 1 = 1 m.",
+            "You count 38 whole squares under the curve, and 8 part squares that you take as halves: 8 ÷ 2 = 4.",
+            "Displacement ≈ 38 + 4 = **42 m**"
+          ]
+        },
+        { "type": "subheading", "text": "Acceleration–time graphs" },
+        {
+          "type": "paragraph",
+          "text": "The **area** under an a–t graph is the **change in velocity**. A flat line means constant acceleration, and a line along the axis means none."
+        },
+        { "type": "subheading", "text": "A bouncing ball" },
+        {
+          "type": "paragraph",
+          "text": "Take up as positive. Between bounces, only gravity acts, so the v–t graph is a set of straight lines, all with the same gradient: −9.81 m s⁻²."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "One bounce of a dropped ball, in four stages: falling with growing downward velocity, the bounce where the velocity flips sign, rising as it slows, and stopping for an instant at the top.",
+            "stops": [
+              { "emoji": "⬇️", "label": "Falling", "word": "Velocity more negative" },
+              { "emoji": "💥", "label": "Bounce", "word": "Sign flips at once" },
+              { "emoji": "⬆️", "label": "Rising", "word": "Velocity shrinks" },
+              { "emoji": "⏸️", "label": "Top", "word": "v = 0, still accelerating" }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "At the bounce the line jumps almost straight up: the velocity reverses in a very short time.",
+            "Each bounce is a little lower, because some energy is lost each time.",
+            "At the top the velocity is zero, but the acceleration is still 9.81 m s⁻² downwards."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "What the gradient, the area and the line shapes mean on each of the three motion graphs.",
+            "items": ["Displacement–time", "Velocity–time", "Acceleration–time"],
+            "rows": [
+              { "feature": "Gradient gives", "values": ["Velocity", "Acceleration", "Rate of change of acceleration"] },
+              { "feature": "Area under it gives", "values": ["No meaning", "Displacement", "Change in velocity"] },
+              { "feature": "Flat line means", "values": ["At rest", "Constant velocity", "Constant acceleration"] },
+              { "feature": "Straight sloping line means", "values": ["Constant velocity", "Constant acceleration", "Acceleration changing steadily"] }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A ball is thrown straight up. At the very top, what is its acceleration?",
+          "options": ["Zero", "9.81 m s⁻² downwards"],
+          "answer": 1,
+          "right": "Yes. Gravity still acts. The velocity is zero only for an instant.",
+          "wrong": "Not quite. Its velocity is zero there, but is gravity still pulling?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what is given by (a) the gradient and (b) the area under a velocity-time graph.",
-      "a": "(a) The gradient is the acceleration. (b) The area is the change in displacement.",
-      "marks": 2
+      "q": "Define displacement and velocity.",
+      "a": "Displacement is the distance from a point in a straight line in a stated direction. Velocity is the rate of change of displacement.",
+      "marks": 2,
+      "points": [
+        "Displacement: distance in a **straight line** from a point, in a **stated direction**.",
+        "Velocity: **rate of change of displacement**."
+      ]
     },
     {
-      "q": "A displacement-time graph is a curve with a gradient that gets steeper. Describe the motion.",
-      "a": "The velocity is increasing, so the object is accelerating.",
-      "marks": 2
+      "q": "What do the gradient and the area under a velocity–time graph give?",
+      "a": "The gradient is the acceleration. The area is the displacement.",
+      "marks": 2,
+      "points": ["Gradient = **acceleration**.", "Area = **displacement** (change in displacement)."]
     },
     {
-      "q": "Explain how to find the instantaneous velocity at a point on a displacement-time curve.",
-      "a": "Draw a tangent to the curve at that point. The gradient of the tangent, change in displacement divided by change in time, is the instantaneous velocity.",
-      "marks": 3
+      "q": "A trolley moves at 6.0 m s⁻¹ to the right, hits a buffer and moves off at 4.0 m s⁻¹ to the left. Find the change in velocity.",
+      "a": "Taking right as positive: −4.0 − 6.0 = −10 m s⁻¹, so 10 m s⁻¹ to the left.",
+      "marks": 2,
+      "points": ["Uses a sign for direction: Δv = −4.0 − 6.0", "Δv = **10 m s⁻¹ to the left**"]
+    },
+    {
+      "q": "A car speeds up steadily from rest to 15 m s⁻¹ in 5.0 s, then keeps that speed for 10 s. How far does it travel?",
+      "a": "½ × 5.0 × 15 + 15 × 10 = 37.5 + 150 = 187.5 m, about 190 m.",
+      "marks": 2,
+      "points": ["Area of triangle + rectangle: ½ × 5.0 × 15 + 15 × 10", "Distance = **190 m** (187.5 m)"]
+    },
+    {
+      "q": "Explain how to find the velocity at one instant from a curved displacement–time graph.",
+      "a": "Draw a tangent to the curve at that instant. Its gradient is the instantaneous velocity.",
+      "marks": 2,
+      "points": ["Draw a **tangent** to the curve at that point.", "Its **gradient** (Δs ÷ Δt) is the velocity."]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.1.3"],
+      "worked_example": {
+        "exemplar_id": "2e02062a-9625-4084-a4c0-97242c6e82f4",
+        "source": "AQA sample null, Paper 2, Q01.1",
+        "question": "Crushed particles of two minerals leave a hopper and fall 4.5 metres between two parallel plates.\n\nAssume that a particle has zero velocity when it leaves the hopper and enters the region between the plates.\n\n**Calculate the time taken for this particle to fall between the plates.**",
+        "marks": 2,
+        "think": [
+          "It starts from rest and falls freely, so u = 0 and a = g = 9.81 m s⁻².",
+          "You know s, u and a, and want t: use **s = ut + ½at²**.",
+          "With u = 0 it becomes s = ½gt², so t = √(2s ÷ g)."
+        ],
+        "answer_points": ["4.5 = ½ × 9.81 × t², or t = √(2s ÷ g)", "t = **0.96 s**"],
+        "tip": "Show the equation with your numbers in it. That earns the first mark even if the final answer slips."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Equations for uniform acceleration",
+          "stop": { "emoji": "🧮", "word": "Suvat and g" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part of the course also lists the equations for uniform acceleration. They are developed in the next note."
+              "text": "When the acceleration is constant, four equations link five quantities. Each one leaves out one quantity, so pick the one without the thing you don't know and don't need."
             },
             {
-              "type": "list",
-              "items": [
-                "v = u + at",
-                "s = ((u + v) / 2) × t",
-                "s = ut + ½at²",
-                "v² = u² + 2as",
-                "Calculations may use average and instantaneous speeds and velocities.",
-                "Graphs may show the motion of a bouncing ball."
+              "type": "equation",
+              "label": "Final velocity",
+              "formula": "v = u + at",
+              "arrows": [
+                { "point": "v", "label": "Final velocity (m s⁻¹)" },
+                { "point": "u", "label": "Initial velocity (m s⁻¹)" },
+                { "point": "a", "label": "Acceleration (m s⁻²)" },
+                { "point": "t", "label": "Time (s)" }
               ]
+            },
+            { "type": "equation", "label": "Displacement from the average velocity", "formula": "s = ½(u + v)t" },
+            { "type": "equation", "label": "Displacement without v", "formula": "s = ut + ½at²" },
+            { "type": "equation", "label": "No time needed", "formula": "v² = u² + 2as" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌍", "lead": "Free fall:", "text": "with no air resistance, everything falls with acceleration **g = 9.81 m s⁻²**, downwards." },
+                { "emoji": "➕", "lead": "Signs:", "text": "pick up or down as positive and stick to it. Then g is +9.81 or −9.81." }
+              ]
+            },
+            { "type": "subheading", "text": "Measuring g" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Drop", "text": "An electromagnet holds a steel ball. Switching it off releases the ball and starts a timer." },
+                { "lead": "Time", "text": "The ball falls through a trapdoor or a light gate, which stops the timer.", "why": "Electronic timing avoids your reaction time." },
+                { "lead": "Repeat", "text": "Measure the time t for several heights s. Repeat each and take a mean." },
+                { "lead": "Plot", "text": "Plot s against t². It's a straight line through the origin, because s = ½gt².", "why": "The gradient is g ÷ 2, so g = 2 × gradient." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A graph of s against t² has a gradient of 4.9 m s⁻². What is g?",
+              "options": ["4.9 m s⁻²", "9.8 m s⁻²", "2.45 m s⁻²"],
+              "answer": 1,
+              "right": "Right. The gradient is g ÷ 2, so g = 2 × 4.9 = 9.8 m s⁻².",
+              "wrong": "Not quite. s = ½gt², so what is the gradient of s against t²?"
             }
           ]
         }
@@ -299,20 +464,64 @@
       "spec_codes": ["EDEX 2.10", "EDEX 2.11"]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 2.1.1", "CAIE 2.1.2", "CAIE 2.1.3", "CAIE 2.1.4", "CAIE 2.1.5"]
+      "spec_codes": ["CAIE 2.1.1", "CAIE 2.1.2", "CAIE 2.1.3", "CAIE 2.1.4", "CAIE 2.1.5"],
+      "worked_example": {
+        "exemplar_id": "fa1d6e6b-945d-4b7c-931c-285bcbf21125",
+        "source": "CAMBRIDGE jun 2024, Paper 23, Q2(b)(iv)",
+        "question": "An object is projected horizontally at a speed of 6.0 m s⁻¹ from a slope. Air resistance is negligible. The object lands on the slope 0.71 s later and stops without rolling or bouncing.\n\nIn this time it moves 4.3 m horizontally and falls 2.5 m vertically.\n\n**Determine the magnitude of the displacement of the object from its original position.**",
+        "marks": 2,
+        "think": [
+          "Displacement is a straight line from start to finish, not the curved path.",
+          "The horizontal and vertical movements are at right angles, so they form a right-angled triangle.",
+          "The displacement is its hypotenuse: use Pythagoras."
+        ],
+        "answer_points": ["Displacement = √(4.3² + 2.5²)", "Displacement = **5.0 m** (4.9 m also accepted)"],
+        "tip": "Adding 4.3 and 2.5 gives a distance along two sides, not the displacement. The straight line is shorter."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 3.1.1a", "OCR 3.1.1b", "OCR 3.1.1c", "OCR 3.1.1d"],
+      "worked_example": {
+        "exemplar_id": "8ac25803-1961-4d9e-ba7b-1f60a1c5a599",
+        "source": "OCR sample null, Paper 1, Q16(b)(ii)",
+        "question": "Cars A and B are on a straight road. Car A moves at a constant 22 m s⁻¹ and car B is at rest.\n\nAs car A passes car B, car B accelerates from rest in the same direction at 1.5 m s⁻² for 16 s. It then moves with constant velocity. Time t = 0 is when the cars are alongside.\n\n**Determine the time taken for car B to be alongside car A.**",
+        "marks": 3,
+        "think": [
+          "They're alongside again when they have the **same displacement**: the same area under each v–t graph.",
+          "Car B reaches 1.5 × 16 = 24 m s⁻¹, then stays at 24 m s⁻¹. Its area is a triangle, then a rectangle.",
+          "Car A's area is a rectangle: 22t. Set the two equal and solve for t."
+        ],
+        "answer_points": [
+          "Distance moved by B = ½ × 1.5 × 16² + 24(t − 16) = 192 + 24(t − 16)",
+          "Set equal to A's distance: 192 + 24(t − 16) = 22t",
+          "t = **96 s**"
+        ],
+        "tip": "You can use suvat or the areas under the graphs: both get full marks. Write the equation that sets the two distances equal."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Data-loggers",
+          "stop": { "emoji": "💻", "word": "Let the sensor measure" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A **data-logger** records readings from a sensor, such as a motion sensor or a light gate, and a computer plots the graphs for you."
+            },
             {
               "type": "list",
               "items": [
-                "Data-loggers can be used to analyse motion. A motion sensor records position against time, and the software plots displacement-time and velocity-time graphs.",
-                "Estimate the area under non-linear graphs by counting squares."
+                "A motion sensor measures position many times a second. The software plots displacement–time and velocity–time graphs from it.",
+                "It takes readings far faster than you could, and with no reaction time.",
+                "You still read the graphs yourself: gradients for velocity and acceleration, areas for displacement."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is a data-logger better than a stopwatch for timing a falling ball?",
+              "options": ["It removes human reaction time", "It makes the ball fall faster"],
+              "answer": 0,
+              "right": "Right. The sensor starts and stops the timing itself, so your reaction time doesn't matter.",
+              "wrong": "Not quite. What error does a person with a stopwatch add?"
             }
           ]
         }
@@ -321,8 +530,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "11dfd4ee-42e7-4a70-9be5-39431b055012",
       "56efe26a-fdb1-42e6-84ea-915f88c9ae77",
@@ -337,8 +548,10 @@
       "3561c415-de8b-4544-ae5d-33e7be432c07",
       "740f28c3-5b93-47d4-8b14-caf69277900f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2e02062a-9625-4084-a4c0-97242c6e82f4",
+      "fa1d6e6b-945d-4b7c-931c-285bcbf21125",
+      "8ac25803-1961-4d9e-ba7b-1f60a1c5a599"
+    ]
   }
 }

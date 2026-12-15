@@ -3,249 +3,331 @@
   "concept_id": "bio-057",
   "subject": "biology",
   "title": "Interacting limiting factors and the inverse square law",
-  "key_idea": "(Higher tier) Several limiting factors act together, and any one of them may be the one limiting photosynthesis. Light intensity falls with the square of the distance from the source. Greenhouse growers add heat, light or carbon dioxide only while the extra profit pays for the cost.",
+  "key_idea": "(Higher tier) Light, carbon dioxide and temperature act together, and any one of them can limit photosynthesis. Light intensity falls with the square of the distance from the lamp. Growers add heat, light or carbon dioxide only while the extra crop pays for it.",
   "sections": [
     {
-      "heading": "How limiting factors interact (Higher tier)",
+      "heading": "Start here (Higher tier)",
+      "stop": { "emoji": "🧭", "word": "Factors together" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Light, carbon dioxide and temperature all act at once. This section covers how to decide which one is limiting from a graph."
+          "text": "(Higher tier) You already know the single limiting factors. This topic puts them together: reading graphs with two or three factors, working out how light changes with distance, and deciding what is worth paying for in a greenhouse."
         },
         {
-          "type": "list",
-          "items": [
-            "Any one of the factors may be the factor that limits photosynthesis.",
-            "The factor in shortest supply limits the rate.",
-            "Increasing a factor that is not limiting makes no difference to the rate.",
-            "Once the limiting factor is increased, another factor may become the limiting one."
+          "type": "analogy",
+          "text": "Think of a queue at a café with one till and one coffee machine.",
+          "map": [
+            { "emoji": "☕", "lead": "Add a second till:", "text": "the queue still crawls if the coffee machine is the slow part." },
+            { "emoji": "⚙️", "lead": "Add a second machine:", "text": "now the queue speeds up, until the tills become the slow part." },
+            { "emoji": "🌿", "lead": "In a leaf:", "text": "light, carbon dioxide and temperature are the tills and machines. The slowest one sets the rate." }
           ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Limiting factor", "meaning": "The factor in shortest supply. Raising it raises the rate." },
+            { "term": "Interact", "meaning": "Act together, so the effect of one factor depends on the others." },
+            { "term": "Inversely proportional", "meaning": "As one quantity goes up, the other goes down by the same factor." },
+            { "term": "Inverse square law", "meaning": "Light intensity is inversely proportional to the distance squared." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A plant is in bright light at 25 °C, but the air has very little carbon dioxide. Which change would speed up its photosynthesis most?",
+          "options": [
+            "Adding carbon dioxide",
+            "Making the light brighter",
+            "Moving the lamp further away"
+          ],
+          "answer": 0,
+          "right": "Right. Carbon dioxide is in shortest supply, so it is the limiting factor.",
+          "wrong": "Not quite. Which factor is in shortest supply?"
+        }
+      ]
+    },
+    {
+      "heading": "Graphs with two or three factors (Higher tier)",
+      "stop": { "emoji": "📈", "word": "Read the plateaus" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) This stop shows how to decide which factor is limiting on a graph with more than one line."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "Three curves of rate of photosynthesis against light intensity. All rise together at low light intensity. Each then levels off at its own height: lowest with low carbon dioxide, higher with high carbon dioxide, and highest with high carbon dioxide and a higher temperature.",
-            "x": {
-              "label": "Light intensity",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10],
-              "unit": "arbitrary units"
-            },
-            "y": {
-              "label": "Rate of photosynthesis"
-            },
+            "alt": "Three curves of rate of photosynthesis against light intensity. All three rise together at low light intensity. The low carbon dioxide line levels off first and lowest. The high carbon dioxide line at 20 °C levels off higher. The high carbon dioxide line at 30 °C levels off highest.",
+            "x": { "label": "Light intensity", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "arbitrary units" },
+            "y": { "label": "Rate of photosynthesis" },
             "series": [
-              {
-                "name": "Low CO₂",
-                "points": [
-                  [0, 0.02],
-                  [1, 0.14],
-                  [2, 0.26],
-                  [3, 0.3],
-                  [10, 0.3]
-                ]
-              },
-              {
-                "name": "High CO₂",
-                "points": [
-                  [0, 0.02],
-                  [1, 0.14],
-                  [2, 0.26],
-                  [3, 0.38],
-                  [4, 0.48],
-                  [5, 0.55],
-                  [10, 0.55]
-                ]
-              },
-              {
-                "name": "High CO₂ and higher temperature",
-                "points": [
-                  [0, 0.02],
-                  [1, 0.14],
-                  [2, 0.26],
-                  [3, 0.38],
-                  [4, 0.5],
-                  [5, 0.62],
-                  [6, 0.72],
-                  [7, 0.8],
-                  [8, 0.85],
-                  [10, 0.85]
-                ]
-              }
+              { "name": "Low CO₂, 20 °C", "points": [[0, 0.02], [1, 0.14], [2, 0.26], [3, 0.3], [10, 0.3]] },
+              { "name": "High CO₂, 20 °C", "points": [[0, 0.02], [1, 0.14], [2, 0.26], [3, 0.38], [4, 0.48], [5, 0.55], [10, 0.55]] },
+              { "name": "High CO₂, 30 °C", "points": [[0, 0.02], [1, 0.14], [2, 0.26], [3, 0.38], [4, 0.5], [5, 0.62], [6, 0.72], [7, 0.8], [8, 0.85], [10, 0.85]] }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Reading a graph with more than one factor"
-        },
-        {
           "type": "steps",
           "items": [
-            {
-              "lead": "Rising part.",
-              "text": "The factor on the x axis (light intensity) is the limiting factor."
-            },
-            {
-              "lead": "Flat part.",
-              "text": "Light is no longer limiting. Another factor, shown by the label on the line, is limiting."
-            },
-            {
-              "lead": "Compare lines.",
-              "text": "A line that levels off higher has had the limiting factor increased, for example more carbon dioxide."
-            }
+            { "lead": "Rising part", "text": "All three lines sit together. More light gives a faster rate, so **light** is the limiting factor.", "why": "Extra carbon dioxide or warmth makes no difference while light is short." },
+            { "lead": "Compare two lines", "text": "Find two lines that differ in one factor only. If the one with more of that factor levels off higher, that factor was limiting the lower line.", "why": "Low CO₂ and high CO₂ at 20 °C differ only in carbon dioxide, so **carbon dioxide** limits the lowest plateau." },
+            { "lead": "Check the next plateau", "text": "High CO₂ at 20 °C and at 30 °C differ only in temperature. The warmer line levels off higher.", "why": "So **temperature** limits the middle plateau." }
+          ]
+        },
+        { "type": "subheading", "text": "Where temperature fits" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "Warmer, up to the optimum:", "text": "molecules have more kinetic energy, so enzymes and their substrates collide more often. The rate rises." },
+            { "emoji": "🔥", "lead": "Too hot:", "text": "the rate falls because the **enzymes denature**." },
+            { "emoji": "🌑", "lead": "In dim light:", "text": "warming the plant hardly helps, because light is still the limiting factor." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The factor in shortest supply is the limiting factor.",
-            "On a flat part of the graph, light is not limiting. Another factor is."
+            { "wrong": "The line is flat because the plant has had enough light.", "right": "It is flat because another factor, such as carbon dioxide or temperature, is now limiting." },
+            { "wrong": "A higher line means light is limiting there.", "right": "Light limits only the rising part. A higher plateau means a different factor was raised." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On the graph, a plant on the high CO₂, 30 °C line is at light intensity 2. What would raise its rate?",
+          "options": [
+            "More light",
+            "More carbon dioxide",
+            "A higher temperature"
+          ],
+          "answer": 0,
+          "right": "Right. At light intensity 2 all three lines are still rising, so light is limiting.",
+          "wrong": "Not quite. Is the line rising or flat at that point?"
         }
       ]
     },
     {
-      "heading": "The inverse square law for light (Higher tier)",
+      "heading": "The inverse square law (Higher tier)",
+      "stop": { "emoji": "💡", "word": "Further means dimmer" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Light spreads out as it travels, so a plant further from a lamp receives much less light."
+          "text": "(Higher tier) Light spreads out as it travels from a lamp. So a plant twice as far away gets much less than half the light."
         },
         {
           "type": "equation",
           "label": "Inverse square law",
-          "formula": "light intensity ∝ 1 ÷ d²",
+          "formula": "light intensity ∝ 1 ÷ distance²",
           "arrows": [
-            {
-              "point": "light intensity",
-              "label": "Arbitrary units"
-            },
-            {
-              "point": "∝",
-              "label": "Is proportional to"
-            },
-            {
-              "point": "d",
-              "label": "Distance from the light source (cm)"
-            }
+            { "point": "light intensity", "label": "Light intensity (arbitrary units)" },
+            { "point": "∝", "label": "Is proportional to" },
+            { "point": "distance²", "label": "Lamp to plant, squared" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Light intensity is **inversely proportional** to the **square** of the distance.",
-            "Double the distance and the light intensity is a quarter.",
-            "When light is the limiting factor, the rate of photosynthesis is directly proportional to light intensity."
+            { "emoji": "2️⃣", "lead": "Twice as far:", "text": "2² = 4, so the light intensity is a quarter." },
+            { "emoji": "3️⃣", "lead": "Three times as far:", "text": "3² = 9, so the light intensity is a ninth." },
+            { "emoji": "⬇️", "lead": "Half the distance:", "text": "the light intensity is 4 times greater." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Move the slider to see how quickly the light intensity falls."
+          "type": "worked",
+          "items": [
+            "A lamp is 8 cm from some algae.",
+            "Light intensity = 1 ÷ 8²",
+            "1 ÷ 64 = 0.015625, so about 0.016 arbitrary units.",
+            "The lamp moves to 24 cm: 24 ÷ 8 = 3 times as far.",
+            "3² = 9, so the light intensity is now a ninth: 0.015625 ÷ 9 = 0.0017 arbitrary units, to 2 significant figures."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Light intensity against distance from the lamp",
+            "alt": "A graph of Light intensity against Distance from lamp in cm with one curve.",
+            "brief": {
+              "kind": "math-curve",
+              "x": {
+                "title": "Distance from lamp in cm",
+                "min": 0,
+                "max": 24,
+                "step": 4
+              },
+              "y": {
+                "title": "Light intensity",
+                "min": 0,
+                "max": 0.02,
+                "step": 0.01
+              },
+              "curves": [
+                {
+                  "model": {
+                    "fn": "inverse",
+                    "k": 1,
+                    "power": 2
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the distance from the lamp. The light intensity, calculated as 1 divided by distance squared, falls quickly as the distance increases.",
+            "alt": "Change the distance from the lamp. The light intensity, worked out as 1 divided by the distance squared, falls quickly as the lamp moves away.",
             "inputs": [
-              {
-                "id": "d",
-                "label": "Distance from the lamp",
-                "unit": "cm",
-                "min": 5,
-                "max": 50,
-                "step": 5,
-                "value": 10
-              }
+              { "id": "d", "label": "Distance from the lamp", "unit": "cm", "min": 6, "max": 48, "step": 6, "value": 12 }
             ],
             "outputs": [
-              {
-                "label": "Light intensity",
-                "unit": "arbitrary units",
-                "formula": "1 / d^2",
-                "decimals": 4
-              },
-              {
-                "label": "Intensity compared with 10 cm",
-                "unit": "times",
-                "formula": "(10 / d)^2",
-                "decimals": 2
-              }
+              { "label": "Light intensity", "unit": "arbitrary units", "formula": "1 / (d * d)", "decimals": 4 },
+              { "label": "Light compared with 12 cm", "unit": "times", "formula": "(12 * 12) / (d * d)", "decimals": 2 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "What it does to the rate" },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) While light is the limiting factor, the rate of photosynthesis is **directly proportional** to light intensity. So the rate is inversely proportional to the distance from the lamp: the further away, the slower. It falls with the distance squared."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Pondweed 14 cm from a lamp gives 48 bubbles per minute. Light is limiting.",
+            "The lamp moves to 28 cm: 28 ÷ 14 = 2 times as far.",
+            "2² = 4, so the light intensity is a quarter.",
+            "The rate falls to a quarter too: 48 ÷ 4 = 12 bubbles per minute."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "(Higher tier) Use the inverse square law to work out the new rate of photosynthesis after a lamp is moved further away.",
+            "question": "(Higher tier) Pondweed gives {r} bubbles per minute. Light is the limiting factor. The lamp is moved {k} times further away. Estimate the new rate in bubbles per minute, to 1 decimal place.",
+            "variables": [
+              { "id": "r", "min": 48, "max": 144, "step": 16 },
+              { "id": "k", "min": 2, "max": 4, "step": 1 }
+            ],
+            "answer": { "formula": "r / (k * k)", "unit": "bubbles per minute", "decimals": 1, "tolerance_percent": 2 },
+            "working": [
+              "{k} times further away makes the light {k}² times weaker.",
+              "The rate falls by the same factor.",
+              "{r} ÷ {k}² = {answer} bubbles per minute"
             ]
           }
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Square the distances.",
-              "text": "5 cm gives 5² = 25. 10 cm gives 10² = 100."
-            },
-            {
-              "lead": "Calculate 1 ÷ d².",
-              "text": "1 ÷ 25 = 0.04. 1 ÷ 100 = 0.01."
-            },
-            {
-              "lead": "Compare.",
-              "text": "The distance doubled and the intensity fell to a quarter."
-            }
-          ]
+          "type": "tip",
+          "text": "Write the law as light intensity ∝ 1/distance². A written word equation is accepted too, but the distance must be squared."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Light intensity ∝ 1 ÷ d².",
-            "Doubling the distance quarters the light intensity.",
-            "Always square the distance before you divide."
-          ]
+          "type": "quick-check",
+          "q": "A lamp is moved from 30 cm to 15 cm from a plant. What happens to the light intensity?",
+          "options": [
+            "It becomes 4 times greater",
+            "It becomes 2 times greater",
+            "It becomes a quarter"
+          ],
+          "answer": 0,
+          "right": "Right. Half the distance, and 2² = 4, so the light is 4 times greater.",
+          "wrong": "Not quite. The lamp got closer. Square the change in distance."
         }
       ]
     },
     {
-      "heading": "Limiting factors in greenhouses (Higher tier)",
+      "heading": "Greenhouses and profit",
+      "stop": { "emoji": "🏡", "word": "Worth the cost" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Growers can control the conditions in a greenhouse, but each change costs money."
+          "text": "This stop shows how growers use limiting factors to raise their yield. The profit sums near the end are Higher tier."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "They can add heat, light or carbon dioxide to increase the rate of photosynthesis.",
-            "A faster rate makes more glucose, so plants grow faster and make more protein and cellulose.",
-            "Heating, lighting and extra carbon dioxide all cost money.",
-            "It is only worth adding one if the extra sales cover its cost.",
-            "Adding more of a factor that is not limiting wastes money."
+            { "emoji": "🏠", "lead": "Glasshouses and polythene tunnels", "text": "trap heat and shelter the crop from frost, bad weather and many pests." },
+            { "emoji": "🔥", "lead": "Heaters", "text": "raise the temperature. Burning fuel in them also adds **carbon dioxide**." },
+            { "emoji": "💡", "lead": "Lamps", "text": "add light on dull days and at night." },
+            { "emoji": "🍅", "lead": "Result:", "text": "faster photosynthesis, more glucose, faster growth and a bigger **yield**, until another factor limits." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "(Higher tier) Heat, light and carbon dioxide all cost money. Adding one is worth it only if the extra crop sells for more than it costs. Adding a factor that isn't limiting wastes money."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Increase the limiting factor to raise the rate.",
-            "Stop when the extra cost is more than the extra profit."
+            "Extra carbon dioxide costs £150 a week.",
+            "The extra crop it gives sells for £210 a week.",
+            "Extra profit: £210 − £150 = £60 a week, so it is worth adding.",
+            "Adding still more carbon dioxide gives no extra crop once light limits, so that would only cost money."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A grower's greenhouse is warm and well lit. Extra lamps would cost more than the extra crop sells for. What should the grower do?",
+          "options": [
+            "Not add the lamps",
+            "Add the lamps, because the rate would rise",
+            "Add the lamps and turn the heating off"
+          ],
+          "answer": 0,
+          "right": "Right. The grower aims for the most profit, not the fastest rate.",
+          "wrong": "Not quite. Compare what the lamps cost with what they earn."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A graph of rate of photosynthesis against light intensity levels off. Explain what this shows.",
-      "a": "Light intensity is no longer the limiting factor. Another factor, such as carbon dioxide concentration or temperature, is limiting the rate.",
-      "marks": 2
+      "q": "On a graph of rate of photosynthesis against light intensity, a line for 0.04% carbon dioxide and a line for 0.1% carbon dioxide are the same at low light. The 0.04% line levels off at a lower rate. Explain both observations.",
+      "a": "At low light, light is the limiting factor, so extra carbon dioxide makes no difference. The 0.04% line levels off lower because carbon dioxide then limits its rate.",
+      "marks": 2,
+      "points": [
+        "At low light intensity, **light** is the limiting factor, so the lines are the same.",
+        "On the lower plateau, **carbon dioxide** concentration is the limiting factor."
+      ]
     },
     {
-      "q": "A lamp is moved from 10 cm to 20 cm away from a plant. Explain what happens to the light intensity. Include a calculation.",
-      "a": "1 ÷ 10² = 0.01 and 1 ÷ 20² = 0.0025. The distance doubled, so the light intensity is a quarter.",
-      "marks": 3
+      "q": "A lamp is 36 cm from some algae. It is moved to 12 cm. How many times greater is the light intensity? Show your working.",
+      "a": "36 ÷ 12 = 3, so the lamp is 3 times closer. 3² = 9, so the light intensity is 9 times greater.",
+      "marks": 2,
+      "points": [
+        "36 ÷ 12 = 3 times closer.",
+        "3² = 9, so **9 times** greater."
+      ]
     },
     {
-      "q": "Why might a grower not heat a greenhouse as much as possible?",
-      "a": "Heating costs money. The extra cost might be more than the extra sale price of the crop, so profit would not increase.",
-      "marks": 2
+      "q": "A plant in very dim light is warmed from 10 °C to 20 °C. Its rate of photosynthesis hardly changes. Explain why.",
+      "a": "Light is the limiting factor. Raising the temperature, which is not limiting, cannot raise the rate.",
+      "marks": 2,
+      "points": [
+        "**Light** intensity is the limiting factor.",
+        "Increasing a factor that is **not limiting** does not increase the rate."
+      ]
+    },
+    {
+      "q": "Heating a greenhouse by 5 °C costs £80 a week. The extra crop sells for £65 a week. Should the grower heat it? Show your working.",
+      "a": "£65 − £80 = −£15. The heating costs £15 a week more than it earns, so the grower should not heat it.",
+      "marks": 2,
+      "points": [
+        "£65 − £80 = **−£15** a week.",
+        "No: the cost is more than the extra income, so profit falls."
+      ]
+    },
+    {
+      "q": "Give two ways a glasshouse can increase the yield of a crop.",
+      "a": "It keeps the crop warm, so temperature limits less. Extra carbon dioxide or light can be added, so photosynthesis is faster.",
+      "marks": 2,
+      "points": [
+        "Traps heat, so temperature limits less, or protects from frost and pests.",
+        "Carbon dioxide or light can be added, so the rate of **photosynthesis** is higher."
+      ]
     }
   ],
   "boards": {
@@ -254,10 +336,14 @@
       "worked_example": {
         "exemplar_id": "fa4f07c8-c0bf-4d9f-8d6c-a57e875bb1c8",
         "source": "AQA jun 2024, Paper 1 (H), Q07.9",
-        "question": "Photosynthesis investigations often use a light source. The spreading out of light from a source obeys the inverse square law. The inverse square law links light intensity to distance from the light source.\n\nWhich of the following shows the inverse square law?\n\nTick one box.\n\nlight intensity is proportional to 1/distance²\nlight intensity is proportional to distance²\n1/(light intensity)² is proportional to distance²\n1/(light intensity)² is proportional to 1/distance²",
+        "question": "Photosynthesis investigations often use a light source. The spreading out of light from a source obeys the inverse square law. The inverse square law links light intensity to distance from the light source.\n\n**Which of the following shows the inverse square law? Tick one box.**\n\nlight intensity ∝ 1/distance²\n\nlight intensity ∝ distance²\n\n1/(light intensity)² ∝ distance²\n\n1/(light intensity)² ∝ 1/distance²",
         "marks": 1,
-        "answer_points": ["Light intensity is proportional to 1/distance²."],
-        "tip": "Only this box scores the mark. Light intensity falls as the distance rises, so the distance squared goes on the bottom of the fraction. Doubling the distance makes the light intensity a quarter, because 1/2² = 1/4."
+        "think": [
+          "Further from the lamp means less light, so distance goes on the bottom of a fraction.",
+          "The law is about the square of the distance, not the square of the light intensity."
+        ],
+        "answer_points": ["Light intensity ∝ **1/distance²**."],
+        "tip": "The mark is for the first statement only: the distance is squared, and it sits on the bottom of the fraction."
       }
     },
     "edexcel": {
@@ -265,14 +351,19 @@
       "worked_example": {
         "exemplar_id": "4cc177eb-2181-4c40-bb72-442a8576a51b",
         "source": "EDEXCEL jun 2023, Paper 2 (H), Q5(b)(i)",
-        "question": "A student investigated the effect of light intensity on the photosynthesis of pondweed. A light source was placed at different distances from the pondweed. The light intensity was calculated using the inverse square law for photosynthesis.\n\nThe light intensity was 0.04 arbitrary units at 5 cm, 0.01 at 10 cm, 0.0044 at 15 cm and 0.0025 at 20 cm.\n\nCalculate the light intensity at a distance of 25 cm from the lamp.\n\nInclude the equation for the inverse square law in your answer.",
+        "question": "A student investigated the effect of light intensity on the photosynthesis of pondweed. A light source was placed at different distances from the pondweed. The bubbles produced were counted for 2 minutes.\n\nThe light intensity was 0.04 arbitrary units at 5 cm, 0.01 at 10 cm, 0.0044 at 15 cm and 0.0025 at 20 cm. At 25 cm the student counted 11 bubbles.\n\nThe light intensity was calculated using the inverse square law for photosynthesis.\n\n**Calculate the light intensity at a distance of 25 cm from the lamp.**\n\n**Include the equation for the inverse square law in your answer.**",
         "marks": 3,
-        "answer_points": [
-          "Equation: light intensity ∝ 1/d².",
-          "Substitution: 1 ÷ 25² (or 1 ÷ 625).",
-          "Answer: 0.0016 arbitrary units."
+        "think": [
+          "Write the law first: light intensity ∝ 1/d².",
+          "Square the distance: 25² = 625.",
+          "Divide 1 by it."
         ],
-        "tip": "A correct answer with no working gets full marks, but showing the equation and the square protects your marks."
+        "answer_points": [
+          "Light intensity ∝ **1/d²**.",
+          "1 ÷ 25² = 1 ÷ 625.",
+          "**0.0016** arbitrary units."
+        ],
+        "tip": "A correct answer with no working earns all 3 marks, and a written word equation is accepted. Showing the working still protects marks if the final number slips."
       }
     },
     "ocr": {
@@ -280,15 +371,20 @@
       "worked_example": {
         "exemplar_id": "800a95e2-0ae9-470f-bf27-942893a621a6",
         "source": "OCR nov 2021, Paper 3, Q17(c)",
-        "question": "Light is one environmental factor that affects plants.\n\nExplain how increasing the temperature from 15 °C to 40 °C can affect plants.",
+        "question": "Light is one environmental factor that affects plants.\n\n**Explain how increasing the temperature from 15 °C to 40 °C can affect plants.**",
         "marks": 3,
-        "answer_points": [
-          "Increased temperature will increase photosynthesis (or respiration, transpiration or water uptake).",
-          "Molecules move faster / have increased kinetic energy.",
-          "There is an increased rate of collisions between enzymes and substrates (more enzyme-substrate complexes form).",
-          "High temperatures (above 37 °C) will stop or reduce the rate of photosynthesis or respiration."
+        "think": [
+          "Start with the rise: warmer usually means faster photosynthesis or respiration.",
+          "Give the reason: more kinetic energy, so more collisions between enzymes and substrates.",
+          "Finish with the top of the range: 40 °C is past the optimum."
         ],
-        "tip": "Any three of these points score. Give the rise with its reason, and say what happens at the highest temperatures."
+        "answer_points": [
+          "The rate of **photosynthesis** (or respiration, or transpiration) increases.",
+          "Molecules move faster: they have more **kinetic energy**.",
+          "Enzymes and substrates **collide more often**.",
+          "At high temperatures, above about 37 °C, the rate falls or stops, as enzymes start to **denature**."
+        ],
+        "tip": "Any three points score. Saying enzymes may start to denature at high temperature is accepted for the last point."
       }
     },
     "edexcel_igcse": {
@@ -296,48 +392,32 @@
       "worked_example": {
         "exemplar_id": "4890eee8-918f-43d4-a8b5-12d8d476dd7d",
         "source": "EDEXCEL jun 2024, Paper 1 (BR), Q9(c)",
-        "question": "Transgenic varieties of tomato plants have been produced that can photosynthesise more efficiently than natural varieties.\n\nA sustainable glasshouse system is used in the United Kingdom to grow tomato plants throughout the year. The glasshouse has artificial lighting and heating powered by electricity from a wood-burning power station. Carbon dioxide is pumped from the power station into the glasshouse.\n\nDiscuss the advantages of growing tomato plants in this glasshouse system.\n\nIn your answer include the benefits for farmers and for the environment.",
+        "question": "Transgenic varieties of tomato plants have been produced that can photosynthesise more efficiently than natural varieties.\n\nA glasshouse system is used to grow tomato plants throughout the year. The glasshouse has artificial lighting and heating powered by electricity from a wood-burning power station. Carbon dioxide is pumped from the power station into the glasshouse.\n\n**Discuss the advantages of growing tomato plants in this glasshouse system.**\n\n**In your answer include the benefits for farmers and for the environment.**",
         "marks": 5,
-        "answer_points": [
-          "Light, carbon dioxide and warmth are all supplied (1 mark).",
-          "So no factor for photosynthesis is limiting, and there is more photosynthesis (1 mark).",
-          "So there is a high yield and fast production, which gives a high profit (1 mark).",
-          "The farmer does not need to buy carbon dioxide or electricity, because wood is cheaper than fossil fuel (1 mark).",
-          "The tomatoes are protected from pests, disease, frost and bad weather (1 mark).",
-          "Wood is a renewable energy source, so there is less use of fossil fuel (1 mark).",
-          "Carbon dioxide is not released into the atmosphere, so there is less greenhouse effect (1 mark)."
+        "think": [
+          "List what the glasshouse supplies: light, warmth, carbon dioxide.",
+          "Link it to limiting factors, then to yield and profit.",
+          "Then turn to the environment: where the energy and carbon dioxide come from."
         ],
-        "tip": "Any five of the points earn the five marks. Include at least one benefit for the farmer and one for the environment."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This section covers glasshouses and polythene tunnels, which let growers control the conditions around a crop."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A **glasshouse** and a **polythene tunnel** both shelter a crop from the weather.",
-                "Growers can control the light, the temperature and the carbon dioxide concentration inside them.",
-                "Controlling these factors stops them limiting photosynthesis, so the crop grows faster and the yield is higher.",
-                "The crop is also protected from pests, disease, frost and bad weather.",
-                "Extra carbon dioxide and extra warmth both increase the yield, up to the point where another factor limits."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Light, carbon dioxide and warmth are all supplied.",
+          "So no factor limits photosynthesis, and there is **more photosynthesis**.",
+          "So a high **yield** and fast production, giving more profit.",
+          "No need to buy carbon dioxide or electricity; wood is cheaper than fossil fuel.",
+          "The tomatoes are protected from pests, disease, frost and bad weather.",
+          "Wood is **renewable**, so less fossil fuel is used.",
+          "Carbon dioxide is not released into the atmosphere, so less greenhouse effect."
+        ],
+        "tip": "Any five points earn the marks. Give at least one benefit for the farmer and one for the environment."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08",
     "spec_point_ids": [
       "6d5b8f89-d9dc-419a-8890-30a6f5fefe9e",
       "f2cc1675-4cd0-4b8a-8f9e-38c2cce050be",

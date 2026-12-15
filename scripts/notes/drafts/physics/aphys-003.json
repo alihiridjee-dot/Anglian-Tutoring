@@ -3,54 +3,109 @@
   "concept_id": "aphys-003",
   "subject": "physics",
   "title": "Planning experiments and working safely",
-  "key_idea": "A good experiment changes one variable, measures another and controls the rest. You choose apparatus to suit the size and precision needed, follow the method exactly, and manage the hazards. The same approach works for familiar and unfamiliar practicals.",
+  "key_idea": "A good experiment changes one variable, measures another and controls the rest. Choose instruments whose resolution suits the readings, use techniques that cut uncertainty, plan a straight-line graph to test the physics, and manage the hazards of that experiment.",
   "sections": [
     {
-      "heading": "Designing an investigation",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Start from the question you want to answer. Then decide what to change, what to measure and what to keep the same."
+          "text": "Exam papers ask you to plan experiments, improve them and say how to do them safely, often for set-ups you have never seen. The physics is the same every time. This note gives you the method and the techniques that earn the marks."
         },
+        {
+          "type": "analogy",
+          "text": "You want to know if more sugar makes a cake taste sweeter. You bake several cakes with different amounts of sugar and taste each one. Everything else, the oven, the baking time, the flour, stays the same.",
+          "map": [
+            {
+              "emoji": "🍬",
+              "lead": "The sugar",
+              "text": "is the **independent variable**: the one you change on purpose."
+            },
+            {
+              "emoji": "😋",
+              "lead": "The sweetness",
+              "text": "is the **dependent variable**: the one you measure."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "The oven and the baking time",
+              "text": "are **control variables**: kept the same so they can't change the result."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Independent variable",
-              "meaning": "The quantity you deliberately change."
-            },
-            {
-              "term": "Dependent variable",
-              "meaning": "The quantity you measure as a result."
-            },
+            { "term": "Independent variable", "meaning": "The quantity you deliberately change." },
+            { "term": "Dependent variable", "meaning": "The quantity you measure each time you change it." },
             {
               "term": "Control variable",
-              "meaning": "A quantity you keep the same so it cannot affect the result."
+              "meaning": "Any other quantity that could affect the result, so you keep it the same."
             }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You investigate how the length of a wire affects its resistance. What is the dependent variable?",
+          "options": ["The length", "The resistance", "The temperature"],
+          "answer": 1,
+          "right": "Right. You change the length and measure the resistance each time.",
+          "wrong": "Not quite. Which one do you measure as a result?"
+        }
+      ]
+    },
+    {
+      "heading": "Planning an experiment",
+      "stop": { "emoji": "📋", "word": "Plan it out" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A plan answers six questions in order. Use them for any experiment, familiar or new."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Planning an experiment in six stages: aim, variables, apparatus, method, analysis and safety.",
+            "stops": [
+              { "emoji": "🎯", "label": "Aim", "word": "What equation?" },
+              { "emoji": "🔀", "label": "Variables", "word": "Change, measure, keep" },
+              { "emoji": "🧰", "label": "Apparatus", "word": "Right resolution" },
+              { "emoji": "📝", "label": "Method", "word": "Clear steps" },
+              { "emoji": "📈", "label": "Analysis", "word": "Which graph?" },
+              { "emoji": "🦺", "label": "Safety", "word": "This hazard" }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "State the aim",
-              "text": "Say what relationship or value you are investigating."
+              "lead": "Start from the physics",
+              "text": "Find the equation that links the quantities. In a new set-up, the question usually gives it.",
+              "why": "The equation tells you what to change, what to measure and what to keep the same."
             },
             {
-              "lead": "Identify the variables",
-              "text": "Name the independent, dependent and control variables, and how each will be measured or kept constant."
+              "lead": "Name the variables",
+              "text": "Say what you change, what you measure, and what you control, with how you keep each one fixed."
             },
             {
               "lead": "Choose apparatus",
-              "text": "Pick equipment with a suitable range and resolution for the size of the measurements."
+              "text": "Pick an instrument for each quantity, with a resolution that is small compared with the reading."
             },
             {
               "lead": "Write the method",
-              "text": "List clear steps so someone else could repeat it, including how many values to use and how many repeats."
+              "text": "Give clear steps someone else could follow: at least five or six values over a wide range, each repeated."
             },
             {
               "lead": "Plan the analysis",
-              "text": "Say what you will plot or calculate to reach a conclusion."
+              "text": "Say what graph you'll plot and what its gradient or intercept tells you."
+            },
+            {
+              "lead": "Manage the hazards",
+              "text": "Name a hazard of this experiment and how you'll reduce the risk."
             }
           ]
         },
@@ -60,191 +115,403 @@
             "kind": "sort",
             "alt": "A sorting activity. Sort the quantities in a pendulum investigation into independent, dependent and control variables.",
             "prompt": "A student investigates how the length of a pendulum affects its period. Sort each quantity.",
-            "groups": [
-              "Independent variable",
-              "Dependent variable",
-              "Control variable"
-            ],
+            "groups": ["Independent variable", "Dependent variable", "Control variable"],
             "items": [
-              {
-                "text": "length of the string",
-                "group": 0
-              },
-              {
-                "text": "time for 20 oscillations",
-                "group": 1
-              },
-              {
-                "text": "mass of the bob",
-                "group": 2
-              },
-              {
-                "text": "starting angle",
-                "group": 2
-              },
-              {
-                "text": "the same stopwatch and ruler",
-                "group": 2
-              }
+              { "text": "Length of the string", "group": 0 },
+              { "text": "Time for 20 swings", "group": 1 },
+              { "text": "Mass of the bob", "group": 2 },
+              { "text": "Starting angle of the swing", "group": 2 },
+              { "text": "Size and shape of the bob", "group": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Change one independent variable, measure the dependent variable and control the rest.",
-            "Choose apparatus with a suitable range and resolution."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is a control variable when you test how the load on a spring affects its extension?",
+          "options": ["The load", "The extension", "The spring used"],
+          "answer": 2,
+          "right": "Yes. Use the same spring throughout, so only the load changes.",
+          "wrong": "Not quite. You change the load and measure the extension. What else must stay the same?"
         }
       ]
     },
     {
-      "heading": "Choosing and evaluating a method",
+      "heading": "Choosing apparatus",
+      "stop": { "emoji": "🧰", "word": "The right tool" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A method is appropriate only if it can give the result you need. Compare the method with the expected outcome."
+          "text": "Each instrument has a resolution: the smallest step it can show. Pick one whose resolution is small compared with the size of what you measure."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Common lab instruments, each with its resolution and what it is best used for.",
+            "prompt": "Tap an instrument to see its resolution and when to use it.",
+            "parts": [
+              {
+                "name": "Metre rule",
+                "detail": "Reads to 1 mm. For lengths of tens of centimetres, such as a pendulum or a stretched spring."
+              },
+              {
+                "name": "Vernier calipers",
+                "detail": "Read to 0.1 mm, or 0.01 mm if digital. For a few centimetres, such as a ball's diameter or a block's sides."
+              },
+              {
+                "name": "Micrometer",
+                "detail": "Reads to 0.01 mm. For a wire's diameter or a thin sheet's thickness."
+              },
+              {
+                "name": "Top-pan balance",
+                "detail": "Reads to 0.01 g or 0.1 g. Set it to zero before you use it."
+              },
+              {
+                "name": "Stopwatch",
+                "detail": "Reads to 0.01 s, but your reaction time adds about 0.2 s. Time long intervals with it."
+              },
+              {
+                "name": "Light gate and data logger",
+                "detail": "Times to a fraction of a millisecond with no reaction time. For fast events and speeds."
+              },
+              {
+                "name": "Digital multimeter",
+                "detail": "Measures current, voltage or resistance. Choose the range that gives the most digits."
+              }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Why resolution matters" },
+        {
+          "type": "worked",
           "items": [
-            "Use enough values of the independent variable, spread over a wide range, to show a pattern.",
-            "Repeat readings and take a mean to reduce random error.",
-            "Make the measured quantity as large as practical so the percentage uncertainty is small.",
-            "Time many oscillations rather than one, or use a data logger for fast changes.",
-            "Control temperature, starting position and other variables that could change the result."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Is the method suitable?"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Does it give values over a large enough range to test the relationship?",
-            "Is the resolution of the instrument small compared with the readings?",
-            "Does it avoid the hazards and the main sources of error?",
-            "Can it be repeated by someone else to give the same results?"
+            "A sheet is about 2.0 mm thick.",
+            "With a ruler, ± 0.5 mm: 0.5 ÷ 2.0 × 100 = **25%** uncertainty",
+            "With a micrometer, ± 0.005 mm: 0.005 ÷ 2.0 × 100 = **0.25%**",
+            "So the micrometer is the right choice."
           ]
         },
         {
           "type": "paragraph",
-          "text": "In an unfamiliar practical, apply the physics from the course. Decide what the equation links, then choose what to measure."
+          "text": "If you only have a coarse instrument, measure a larger amount. The thickness of a stack of ten coins, divided by ten, has a tenth of the percentage uncertainty of one coin."
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Which instrument should you use to measure the diameter of a thin wire, about 0.3 mm across?",
+          "options": ["Metre rule", "Vernier calipers", "Micrometer"],
+          "answer": 2,
+          "right": "Right. At 0.01 mm, its resolution is small compared with 0.3 mm.",
+          "wrong": "Not quite. Which one has a resolution much smaller than 0.3 mm?"
+        }
+      ]
+    },
+    {
+      "heading": "Techniques that score",
+      "stop": { "emoji": "🎯", "word": "Measure it well" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some techniques come up again and again in exam questions. Each earns a mark for what you do and a mark for why."
+        },
+        { "type": "subheading", "text": "Timing an oscillation" },
+        {
+          "type": "rows",
           "items": [
-            "Check that the method can give the outcome you expect, over a wide enough range.",
-            "In an unfamiliar practical, use the relevant equation to decide what to measure."
+            {
+              "emoji": "🔢",
+              "lead": "Time many oscillations, then divide.",
+              "text": "The same reaction-time uncertainty is a much smaller **percentage** of a longer time."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Use a fiducial marker at the centre.",
+              "text": "The object moves fastest there, so it's easiest to judge when it passes."
+            },
+            {
+              "emoji": "⏳",
+              "lead": "Let it settle first,",
+              "text": "then start timing. Repeat the timing and take a mean."
+            },
+            {
+              "emoji": "📡",
+              "lead": "Or use a light gate and data logger,",
+              "text": "which removes reaction time altogether."
+            }
           ]
+        },
+        { "type": "subheading", "text": "Finding a wire's cross-sectional area" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put in order the steps for finding the cross-sectional area of a wire with a micrometer.",
+            "prompt": "Put these steps in order.",
+            "steps": [
+              "Close the micrometer with nothing in it and check for a zero error",
+              "Close it gently on the wire using the ratchet",
+              "Measure the diameter at several places along the wire, turning it each time",
+              "Correct for any zero error and take the mean diameter",
+              "Work out the area with A = πd²/4"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Measuring a spring's extension" },
+        {
+          "type": "list",
+          "items": [
+            "Fix a **pointer** to the bottom of the spring and put the rule close to it.",
+            "Check the rule is vertical with a **set square**.",
+            "Read at eye level, at right angles to the scale, to avoid **parallax error**.",
+            "Take readings as you add the masses and again as you remove them, then average."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The explaining mark only counts beside the right procedure. Write **time 20 oscillations and divide by 20**, then **this reduces the percentage uncertainty in T**."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do you time a pendulum from the centre of its swing, not the end?",
+          "options": [
+            "It's moving fastest there, so it's easiest to judge when it passes",
+            "It's moving slowest there",
+            "The period is shorter there"
+          ],
+          "answer": 0,
+          "right": "Right. At the ends it slows almost to a stop, so you can't tell exactly when it turns.",
+          "wrong": "Not quite. Where in its swing is the pendulum fastest?"
+        }
+      ]
+    },
+    {
+      "heading": "Testing a relationship",
+      "stop": { "emoji": "📈", "word": "The straight-line test" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most plans end with a graph. Rearrange the equation so it looks like y = mx + c. Then a straight line tests the relationship, and the gradient or intercept gives the constant."
+        },
+        {
+          "type": "equation",
+          "label": "A straight line",
+          "formula": "y = mx + c",
+          "arrows": [
+            { "point": "y", "label": "Plotted up the side" },
+            { "point": "m", "label": "Gradient" },
+            { "point": "x", "label": "Plotted along the bottom" },
+            { "point": "c", "label": "Intercept on the y-axis" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🕰️",
+              "lead": "A pendulum, T = 2π√(L/g):",
+              "text": "square it to get T² = (4π²/g)L. Plot **T² against L**: a straight line through the origin, gradient 4π²/g."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "A heated wire, R = R₀(1 + kθ):",
+              "text": "expand it to R = R₀kθ + R₀. Plot **R against θ**: the intercept is R₀ and the gradient is R₀k."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "T² against L",
+            "alt": "A graph of T squared in s² against length in m. Five points lie close to a straight line through the origin, rising to 4.0 s² at 1.0 m, a gradient of 4.0 s² m⁻¹.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "length L in m", "min": 0, "max": 1, "step": 0.2 },
+              "y": { "title": "T² in s²", "min": 0, "max": 5, "step": 1 },
+              "series": [
+                {
+                  "name": "results",
+                  "points": [
+                    [0.2, 0.82],
+                    [0.4, 1.58],
+                    [0.6, 2.43],
+                    [0.8, 3.18],
+                    [1.0, 4.01]
+                  ]
+                }
+              ],
+              "lines": [{ "from": [0, 0], "to": [1, 4] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Gradient from the line: 4.0 ÷ 1.0 = 4.0 s² m⁻¹",
+            "Gradient = 4π²/g, so g = 4π² ÷ gradient",
+            "g = 39.5 ÷ 4.0 = **9.9 m s⁻²**",
+            "The line is straight and passes through the origin, so the data supports T² ∝ L."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That is how you judge a method against what you expect. Ask whether it gives enough values, over a wide enough range, to show the line clearly."
+        },
+        {
+          "type": "quick-check",
+          "q": "To test R = R₀(1 + kθ), you plot R against θ. What does the intercept give you?",
+          "options": ["k", "R₀", "R₀k"],
+          "answer": 1,
+          "right": "Right. At θ = 0 the line is at R₀. Then k = gradient ÷ R₀.",
+          "wrong": "Not quite. What is R when θ is zero?"
         }
       ]
     },
     {
       "heading": "Working safely",
+      "stop": { "emoji": "🦺", "word": "Stay safe" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Before starting, identify what could cause harm and how to reduce the risk. Follow the written instructions exactly."
+          "text": "Before you start, spot what could cause harm and decide how to make it less likely. Then follow the written method in the order it is given."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Hazard",
-              "meaning": "Something that could cause harm."
-            },
+            { "term": "Hazard", "meaning": "Something that could cause harm, such as a hot wire." },
             {
               "term": "Risk",
-              "meaning": "How likely it is that the hazard causes harm, and how serious it would be."
+              "meaning": "How likely the hazard is to cause harm, and how bad the harm would be."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Hazard",
-            "Way to reduce the risk"
-          ],
-          "rows": [
-            [
-              "hot wires or components",
-              "use a low current and switch off between readings"
-            ],
-            [
-              "falling masses",
-              "use a sand tray and keep feet clear"
-            ],
-            [
-              "laser light",
-              "never look into the beam; remove reflective objects"
-            ],
-            [
-              "ionising radiation",
-              "keep sources in a box, handle with tongs, keep distance, minimise time"
-            ],
-            [
-              "mains electricity",
-              "keep wires and water apart; check leads for damage"
-            ]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🥽",
+              "lead": "A loaded wire can snap:",
+              "text": "wear goggles."
+            },
+            {
+              "emoji": "🏋️",
+              "lead": "Falling masses:",
+              "text": "put a sand tray or cushion underneath and keep feet clear."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Hot wires and resistors:",
+              "text": "use a small current and switch off between readings."
+            },
+            {
+              "emoji": "🔦",
+              "lead": "Lasers:",
+              "text": "never look into the beam, and keep shiny surfaces out of its path."
+            },
+            {
+              "emoji": "☢️",
+              "lead": "Radioactive sources:",
+              "text": "handle with tongs, keep your distance, and keep the time short."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "High-voltage supplies:",
+              "text": "don't touch the terminals or plates, and switch off before changing anything."
+            }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Read all the instructions before starting, then follow them in order.",
-            "Use equipment as it is intended, and set it up securely.",
-            "Tell the teacher straight away about any breakage or spill."
+            "Read the whole method before you start, then carry it out step by step, in order.",
+            "Set up apparatus securely, for example clamp a stand so it can't tip.",
+            "Take the measurements the method asks for, in the way it says."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Identify hazards and reduce the risk before you begin.",
-            "Follow written instructions in order and use equipment correctly."
-          ]
+          "type": "tip",
+          "text": "A safety point scores only when it fits the experiment: **goggles in case the loaded wire snaps**, not just \"be careful\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "A student hangs masses on a long wire to stretch it. Which precaution fits this hazard best?",
+          "options": [
+            "Wear goggles in case the wire snaps",
+            "Wear gloves to keep the wire clean",
+            "Switch off between readings"
+          ],
+          "answer": 0,
+          "right": "Yes. A wire under tension can snap and whip back towards your face.",
+          "wrong": "Not quite. What could happen to a wire that is stretched too far?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A student investigates how the extension of a spring depends on the force applied. State the independent variable, the dependent variable and one control variable.",
-      "a": "Independent: force (or load). Dependent: extension. Control: the same spring (or temperature, or the same ruler).",
-      "marks": 3
+      "q": "A student finds how the extension of a spring depends on the load. Name the independent variable, the dependent variable and one control variable.",
+      "a": "Independent: the load. Dependent: the extension. Control: the same spring, for example.",
+      "marks": 3,
+      "points": ["Independent: the **load**", "Dependent: the **extension**", "Control: the **same spring** (or the same temperature)"]
     },
     {
-      "q": "Give two ways to improve the reliability of the readings in an experiment.",
-      "a": "Repeat the readings and take a mean; use a wider range of values of the independent variable; control other variables.",
-      "marks": 2
+      "q": "Give two ways to measure the period of a pendulum more accurately with a stopwatch, and say why each helps.",
+      "a": "Time 20 swings and divide by 20, so reaction time is a smaller percentage of the time. Time from a marker at the centre, where the bob is fastest and easiest to judge.",
+      "marks": 2,
+      "points": [
+        "Time **many swings** and divide: smaller percentage uncertainty",
+        "Use a **fiducial marker at the centre**, where the bob moves fastest"
+      ]
     },
     {
-      "q": "A student uses a laser to investigate diffraction. State one hazard and one precaution.",
-      "a": "The beam can damage the eye. Never look directly into the beam, and remove reflective surfaces from the beam path.",
-      "marks": 2
+      "q": "Which instrument would you use for the thickness of a 0.5 mm sheet, and why?",
+      "a": "A micrometer. Its resolution of 0.01 mm is small compared with 0.5 mm, so the percentage uncertainty is small.",
+      "marks": 2,
+      "points": ["A **micrometer**", "Its **resolution** (0.01 mm) is small compared with the reading"]
+    },
+    {
+      "q": "A student uses a laser. State one hazard and one precaution.",
+      "a": "The beam can damage the eye. Never look into the beam and keep reflective surfaces out of its path.",
+      "marks": 2,
+      "points": ["The beam can **damage the eye**", "**Never look into the beam**; remove reflective surfaces"]
+    },
+    {
+      "q": "How would you use a graph to test T = 2π√(L/g) and find g?",
+      "a": "Plot T² against L. A straight line through the origin supports the equation. The gradient is 4π²/g, so g = 4π² ÷ gradient.",
+      "marks": 2,
+      "points": ["Plot **T² against L**: a straight line through the origin", "g = **4π² ÷ gradient**"]
+    },
+    {
+      "q": "A student measures a wire's diameter once, with a metre rule. Suggest two improvements.",
+      "a": "Use a micrometer instead, checking it for zero error. Measure the diameter at several places and orientations and take the mean.",
+      "marks": 2,
+      "points": [
+        "Use a **micrometer**, checked for zero error",
+        "Measure at **several places** and orientations, then take the **mean**"
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 1.2"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Show your practical skills in both familiar and unfamiliar experiments.",
-                "In a familiar practical, describe the method, the measurements and the analysis.",
-                "In an unfamiliar practical, work out the apparatus and method from the physics given in the question."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["EDEX 1.2"],
+      "worked_example": {
+        "exemplar_id": "848c200e-7faa-4dfc-9ba3-c568c30be0b5",
+        "source": "EDEXCEL jun 2025, Paper 3, Q5(a)",
+        "question": "Fuse wire is made of a metal that has a low melting point. The wire melts when the current exceeds a maximum value.\n\nA student investigated how the cross-sectional area affected the current at which a wire melted. She used wires of the same length and metal, but different diameters.\n\n**Describe how the student could determine an accurate value for the cross-sectional area of a wire.**",
+        "marks": 4,
+        "think": [
+          "Fuse wire is thin, so you need an instrument with a fine resolution: a **micrometer**.",
+          "Accurate means dealing with systematic error: check the **zero error**, and use the ratchet so you don't squash the wire.",
+          "A wire isn't perfectly round, so measure in several places and orientations and take a **mean**.",
+          "Finish with the area from the diameter: A = πd²/4."
+        ],
+        "answer_points": [
+          "Use a **micrometer** screw gauge.",
+          "Check and correct for **zero error**, or use the ratchet.",
+          "Measure the diameter at **different positions** along the wire, or in different orientations, and calculate a **mean**.",
+          "Calculate the area using **A = πd²/4**."
+        ],
+        "tip": "Digital calipers also earn the first mark, but vernier calipers don't."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -256,31 +523,34 @@
         "OCR 1.2.1c",
         "OCR 1.2.1j"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Apply your physics knowledge to a practical problem set in a new context.",
-                "Select suitable apparatus, equipment and techniques for the proposed experiment, and justify the choice.",
-                "Use investigative approaches: plan, carry out, record and evaluate, as a problem-solving process.",
-                "Use a wide range of experimental instruments and techniques, matched to the physics in the course.",
-                "Identify potential hazards and explain how to minimise the risks."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d8a22ef5-25ec-4ac0-a25b-06438273b10e",
+        "source": "OCR jun 2018, Paper 3, Q1(a)",
+        "question": "It is suggested that the resistance R of a length of nichrome wire varies with temperature θ in °C according to the equation\n\nR = R₀(1 + kθ)\n\nwhere R₀ is the resistance of the wire at 0 °C and k is a constant for the wire. The wire is coiled and placed in a water bath.\n\n**Describe how you would carry out the experiment, analyse the data to verify the relationship between R and θ and determine a value for k.** In your description, state any precautions that you would take to improve the accuracy and precision of the measurements.",
+        "marks": 6,
+        "think": [
+          "You change θ and measure R. R isn't read directly, so measure **V and I** and use R = V/I.",
+          "Think about what could spoil the readings: the current heating the wire, water conducting, the bath not being at a steady temperature.",
+          "Rearrange to y = mx + c: R = R₀kθ + R₀. So plot **R against θ**.",
+          "The intercept is R₀ and the gradient is R₀k, so **k = gradient ÷ R₀**."
+        ],
+        "answer_points": [
+          "Connect a voltmeter across the wire and an ammeter in series. Record V and I at a range of temperatures, read from a thermometer in the bath.",
+          "Stir the water and wait for the temperature to settle before each reading. Use ice and water for θ = 0 °C.",
+          "Use a **small current**, or switch on only to take readings, so the current doesn't heat the wire. Use insulated wire, and avoid parallax when reading scales.",
+          "Calculate R = V/I and plot **R against θ**. A straight line supports the equation.",
+          "The y-intercept is R₀, and **k = gradient ÷ R₀**."
+        ],
+        "tip": "This is marked as a whole. The top level needs both a clear description with precautions and a clear analysis that finds k."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "98a34e10-4d23-4190-b0a5-55c453de847c",
       "29afd456-4227-44d5-b041-e43f74ca4b00",
@@ -291,6 +561,9 @@
       "c12b4bce-61a2-4936-a719-6663f9288390",
       "4fd3d05e-5e15-4c0e-99c6-38e9dce99d04"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "848c200e-7faa-4dfc-9ba3-c568c30be0b5",
+      "d8a22ef5-25ec-4ac0-a25b-06438273b10e"
+    ]
   }
 }

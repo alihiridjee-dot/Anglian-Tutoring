@@ -3,14 +3,80 @@
   "concept_id": "aphys-074",
   "subject": "physics",
   "title": "Charged particles in magnetic fields",
-  "key_idea": "A charged particle moving across a magnetic field feels a force F = BQv sin θ at right angles to its velocity. The force does no work, so a particle moving at right angles to the field travels in a circle of radius mv/(BQ).",
+  "key_idea": "A charge moving across a magnetic field feels a force F = BQv sin θ, at right angles to its velocity. The force does no work, so the particle circles with radius r = mv ÷ BQ. Crossed electric and magnetic fields pass only speed v = E ÷ B.",
   "sections": [
     {
-      "heading": "Force on a moving charge",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A moving charge is a tiny current, so a magnetic field exerts a force on it. The force depends on the charge, its speed and the field."
+          "text": "A moving charge is a tiny current, so a magnetic field pushes it sideways. That push bends beams of electrons and ions into circles. Particle accelerators, mass spectrometers and Hall probes all use it."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Magnetic flux density, B",
+              "meaning": "The strength of a magnetic field, in tesla (T)."
+            },
+            {
+              "term": "Charged particle",
+              "meaning": "An electron, proton, ion or other particle carrying charge Q, in coulombs."
+            },
+            {
+              "term": "Centripetal force",
+              "meaning": "The resultant force towards the centre that keeps an object moving in a circle: mv² ÷ r."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚡",
+              "lead": "Moving charge:",
+              "text": "feels a magnetic force."
+            },
+            {
+              "emoji": "🪨",
+              "lead": "Charge at rest:",
+              "text": "feels **no** magnetic force at all."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "Moving along the field:",
+              "text": "no force either."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A proton sits at rest in a strong magnetic field. What magnetic force acts on it?",
+          "options": [
+            "None",
+            "A force along the field",
+            "A force across the field"
+          ],
+          "answer": 0,
+          "right": "Right. Only a moving charge feels a magnetic force.",
+          "wrong": "Not quite. A magnetic force needs the charge to move."
+        }
+      ]
+    },
+    {
+      "heading": "The force on a moving charge",
+      "stop": {
+        "emoji": "⚡",
+        "word": "F = BQv"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The force grows with the field, the charge and the speed. Only motion across the field counts."
         },
         {
           "type": "equation",
@@ -23,109 +89,202 @@
             },
             {
               "point": "Q",
-              "label": "Charge of the particle (C)"
+              "label": "Charge (C)"
             },
             {
               "point": "v",
-              "label": "Speed of the particle (m/s)"
+              "label": "Speed (m s⁻¹)"
             },
             {
               "point": "θ",
               "label": "Angle between velocity and field"
             }
           ],
-          "where": ["F = force (N)"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "When the velocity is at right angles to the field, F = BQv.",
-            "When the velocity is along the field, the force is zero.",
-            "The force is at right angles to both the velocity and the field."
+          "where": [
+            "F is the force on the particle (N)"
           ]
-        },
-        {
-          "type": "subheading",
-          "text": "Where it comes from"
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Start",
-              "text": "For a wire, F = BIL."
+              "lead": "Start from a wire",
+              "text": "The force on a wire at right angles to the field is F = BIL."
             },
             {
-              "lead": "Charge Q",
-              "text": "A charge Q takes time t = L/v to travel a length L, so the current is I = Q/t = Qv/L."
+              "lead": "One charge",
+              "text": "A charge Q crosses a length L in a time t = L ÷ v, so it carries a current I = Q ÷ t = Qv ÷ L."
             },
             {
               "lead": "Substitute",
-              "text": "F = B × (Qv/L) × L = BQv."
+              "text": "F = B × (Qv ÷ L) × L = BQv."
             }
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "A proton, Q = 1.60 × 10⁻¹⁹ C, moves at **3.0 × 10⁶ m s⁻¹** at right angles to a **0.20 T** field.",
+            "F = BQv = 0.20 × 1.60 × 10⁻¹⁹ × 3.0 × 10⁶",
+            "F = **9.6 × 10⁻¹⁴ N**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the magnetic force on an electron moving at right angles to a field.",
+            "question": "An electron moves at {v} × 10⁶ m s⁻¹ at right angles to a {B} mT field. Calculate the force on it, in units of 10⁻¹⁵ N. Take e = 1.60 × 10⁻¹⁹ C.",
+            "variables": [
+              {
+                "id": "v",
+                "min": 2,
+                "max": 20,
+                "step": 2
+              },
+              {
+                "id": "B",
+                "min": 1,
+                "max": 10,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "0.16*v*B",
+              "unit": "× 10⁻¹⁵ N",
+              "decimals": 2
+            },
+            "working": [
+              "F = BQv",
+              "F = {B} × 10⁻³ × 1.60 × 10⁻¹⁹ × {v} × 10⁶",
+              "F = {answer}"
+            ]
+          }
+        },
+        {
           "type": "subheading",
-          "text": "Direction"
+          "text": "Which way"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use Fleming's left-hand rule: first finger along the field, thumb gives the force.",
-            "The second finger points along the conventional current, which is the direction a positive charge moves.",
-            "For a negative charge such as an electron, the current is opposite to the velocity. The force is therefore in the opposite direction to that on a positive charge moving the same way."
+            {
+              "emoji": "🖐️",
+              "lead": "Fleming's left-hand rule:",
+              "text": "first finger along the field, second finger along the **conventional current**, thumb gives the force."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Positive charge:",
+              "text": "the current points the way it moves."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Negative charge, such as an electron:",
+              "text": "the current points **opposite** to its motion, so the force is reversed."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "F = BQv sin θ.",
-            "The force is perpendicular to the velocity, and reverses for a charge of opposite sign."
+            "An electron moves to the right. The field points **into the page**.",
+            "Its current points to the left. First finger into the page, second finger left.",
+            "Your thumb points **down the page**: that is the force on the electron."
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Pointing the second finger along an electron's motion",
+              "right": "Point it the opposite way, along the current"
+            },
+            {
+              "wrong": "Leaving B in mT",
+              "right": "1 mT = 10⁻³ T"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A proton moves up the page. The field points out of the page. Which way is the force?",
+          "options": [
+            "To the right",
+            "To the left",
+            "Into the page"
+          ],
+          "answer": 0,
+          "right": "Right. First finger out of the page, second finger up, and your thumb points right.",
+          "wrong": "Not quite. For a proton the current is along its motion. Set your fingers and read your thumb."
         }
       ]
     },
     {
-      "heading": "Circular motion in a magnetic field",
+      "heading": "Moving in a circle",
+      "stop": {
+        "emoji": "⭕",
+        "word": "Round and round"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A force always at right angles to the velocity changes the direction of motion but not the speed. The particle moves in a circle."
+          "text": "The magnetic force is always at right angles to the velocity. So it changes the direction of motion, never the speed."
         },
         {
-          "type": "list",
-          "items": [
-            "The magnetic force does no work on the particle, because it is always at right angles to the motion.",
-            "The kinetic energy and speed stay constant.",
-            "The circle lies in a plane at right angles to the field."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Why a charged particle circles in a magnetic field: the force is at right angles to the velocity; so it does no work and the speed stays the same; the force is constant in size and points to the centre; so the path is a circle.",
+            "stops": [
+              {
+                "emoji": "↪️",
+                "label": "Force at 90°",
+                "word": "To the velocity"
+              },
+              {
+                "emoji": "🟰",
+                "label": "No work done",
+                "word": "Speed constant"
+              },
+              {
+                "emoji": "🎯",
+                "label": "Towards centre",
+                "word": "Centripetal force"
+              },
+              {
+                "emoji": "⭕",
+                "label": "Result",
+                "word": "A circle"
+              }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Magnetic force",
-              "text": "The force on the particle is BQv."
+              "lead": "The magnetic force",
+              "text": "acts on the particle: F = BQv."
             },
             {
-              "lead": "Centripetal force",
-              "text": "Circular motion needs a centripetal force mv²/r, and the magnetic force provides it."
+              "lead": "It is the centripetal force",
+              "text": "so BQv = mv² ÷ r."
             },
             {
-              "lead": "Equate",
-              "text": "BQv = mv²/r, so r = mv/(BQ)."
+              "lead": "Cancel one v",
+              "text": "and rearrange: r = mv ÷ BQ."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Radius of the circular path",
-          "formula": "r = mv / (BQ)",
+          "label": "Radius of the circle",
+          "formula": "r = mv ÷ BQ",
           "arrows": [
             {
               "point": "r",
-              "label": "Radius (m)"
+              "label": "Radius of the path (m)"
             },
             {
               "point": "m",
@@ -134,19 +293,48 @@
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The time for one circuit is T = 2πr/v = 2πm/(BQ). It does not depend on the speed.",
-            "A faster particle moves in a larger circle but takes the same time.",
-            "A stronger field gives a smaller circle. A heavier particle gives a larger circle.",
-            "If the velocity is not at right angles to the field, only the component at right angles circles. The path becomes a helix."
+            "The proton above: m = 1.67 × 10⁻²⁷ kg, v = 3.0 × 10⁶ m s⁻¹, B = 0.20 T.",
+            "r = mv ÷ BQ = 1.67 × 10⁻²⁷ × 3.0 × 10⁶ ÷ (0.20 × 1.60 × 10⁻¹⁹)",
+            "r = 5.01 × 10⁻²¹ ÷ (3.20 × 10⁻²⁰) = **0.157 m**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏎️",
+              "lead": "Faster or heavier:",
+              "text": "a **bigger** circle, r ∝ mv."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Stronger field or more charge:",
+              "text": "a **smaller** circle."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Opposite charges",
+              "text": "curve opposite ways in the same field."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Time for one turn:",
+              "text": "T = 2πr ÷ v. Put in r = mv ÷ BQ and v cancels: **T = 2πm ÷ BQ**, the same at every speed."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "At an angle to the field:",
+              "text": "only the part of v across the field circles. The path becomes a helix."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider activity. Choose a particle, its speed and the magnetic flux density and see the radius of its circular path and the time for one circuit.",
+            "alt": "Choose a particle, its speed and the magnetic flux density, and see the radius of its circular path and the time for one circuit.",
             "inputs": [
               {
                 "id": "mq",
@@ -165,7 +353,7 @@
               {
                 "id": "v",
                 "label": "Speed",
-                "unit": "× 10⁶ m/s",
+                "unit": "× 10⁶ m s⁻¹",
                 "min": 1,
                 "max": 10,
                 "step": 1,
@@ -198,141 +386,360 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A magnetic force on a moving charge acts as the centripetal force.",
-            "r = mv/(BQ), and the time for one circuit is independent of speed."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the radius of a proton's circular path in a magnetic field.",
+            "question": "A proton moves at {v} × 10⁶ m s⁻¹ at right angles to a {B} T field. Calculate the radius of its path in cm. Take m = 1.67 × 10⁻²⁷ kg and Q = 1.60 × 10⁻¹⁹ C.",
+            "variables": [
+              {
+                "id": "v",
+                "min": 1,
+                "max": 9,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "min": 0.1,
+                "max": 0.9,
+                "step": 0.05
+              }
+            ],
+            "answer": {
+              "formula": "1.04375*v/B",
+              "unit": "cm",
+              "decimals": 1
+            },
+            "working": [
+              "r = mv ÷ BQ",
+              "r = 1.67 × 10⁻²⁷ × {v} × 10⁶ ÷ ({B} × 1.60 × 10⁻¹⁹)",
+              "r = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "To explain a circular path, say the force is **at right angles to the velocity** and so provides the **centripetal** force or acceleration. Both ideas earn marks."
+        },
+        {
+          "type": "quick-check",
+          "q": "A proton and an electron move the same way through the same field. How do their paths curve?",
+          "options": [
+            "Opposite ways",
+            "The same way",
+            "Neither curves"
+          ],
+          "answer": 0,
+          "right": "Right. Opposite charges feel opposite forces, so they curve opposite ways.",
+          "wrong": "Not quite. What does the sign of the charge do to the force?"
         }
       ]
     },
     {
-      "heading": "Velocity selection",
+      "heading": "Picking out one speed",
+      "stop": {
+        "emoji": "🚦",
+        "word": "Velocity selector"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electric and magnetic fields at right angles can select particles of one speed from a beam. The forces on a particle act in opposite directions."
+          "text": "Crossed electric and magnetic fields can pick particles of one speed out of a beam. The two fields are at right angles to each other and to the beam."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Electric force",
-              "text": "The electric field E exerts a force QE on the particle, in one direction."
+              "text": "The electric field between the plates pushes the particle one way with force QE."
             },
             {
               "lead": "Magnetic force",
-              "text": "The magnetic field B exerts a force BQv on the particle in the opposite direction."
+              "text": "The magnetic field pushes it the opposite way with force BQv."
             },
             {
               "lead": "Balance",
-              "text": "A particle with QE = BQv feels no resultant force and passes straight through."
+              "text": "If QE = BQv there is no resultant force, so the particle goes straight through the slit at the end."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Speed of the particles that pass straight through",
-          "formula": "v = E / B",
+          "label": "Speed that passes straight through",
+          "formula": "v = E ÷ B",
           "arrows": [
             {
               "point": "v",
-              "label": "Selected speed (m/s)"
+              "label": "Selected speed (m s⁻¹)"
             },
             {
               "point": "E",
-              "label": "Electric field strength (V/m)"
+              "label": "Electric field strength (V m⁻¹)"
+            },
+            {
+              "point": "B",
+              "label": "Magnetic flux density (T)"
+            }
+          ],
+          "where": [
+            "For plates a distance d apart with p.d. V, E = V ÷ d."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Plates **2.0 cm** apart have **600 V** across them. B = **0.050 T**.",
+            "E = V ÷ d = 600 ÷ 0.020 = 3.0 × 10⁴ V m⁻¹",
+            "v = E ÷ B = 3.0 × 10⁴ ÷ 0.050 = **6.0 × 10⁵ m s⁻¹**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the speed of the particles that pass straight through a velocity selector.",
+            "question": "A velocity selector has E = {E} × 10³ V m⁻¹ and B = {B} mT. Calculate the speed of the particles that pass straight through, in km s⁻¹.",
+            "variables": [
+              {
+                "id": "E",
+                "min": 2,
+                "max": 15,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "min": 20,
+                "max": 200,
+                "step": 10
+              }
+            ],
+            "answer": {
+              "formula": "1000*E/B",
+              "unit": "km s⁻¹",
+              "decimals": 0
+            },
+            "working": [
+              "v = E ÷ B",
+              "v = {E} × 10³ ÷ ({B} × 10⁻³)",
+              "v = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎭",
+              "lead": "Q cancels,",
+              "text": "so the selected speed is the same for any charge and any mass."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Slower particles:",
+              "text": "the electric force wins, and they are pushed one way."
+            },
+            {
+              "emoji": "🐇",
+              "lead": "Faster particles:",
+              "text": "the magnetic force wins, and they are pushed the other way."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The charge cancels, so the selected speed does not depend on the charge or the mass.",
-            "Slower particles feel a larger electric force than magnetic force and are deflected one way. Faster particles are deflected the other way.",
-            "A narrow slit at the exit lets only the undeflected particles through."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Particles pass undeflected when electric and magnetic forces are equal.",
-            "The selected speed is v = E/B."
-          ]
+          "type": "quick-check",
+          "q": "B is doubled in a velocity selector and E is kept the same. What happens to the selected speed?",
+          "options": [
+            "It halves",
+            "It doubles",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. v = E ÷ B, so doubling B halves the speed that gets through.",
+          "wrong": "Not quite. Look at where B sits in v = E ÷ B."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "An electron travels at 2.0 × 10⁷ m/s at right angles to a uniform magnetic field of flux density 0.50 mT. Calculate the radius of its path. (Electron mass 9.11 × 10⁻³¹ kg, charge 1.60 × 10⁻¹⁹ C.)",
-      "a": "r = mv/(BQ) = (9.11 × 10⁻³¹ × 2.0 × 10⁷) ÷ (0.50 × 10⁻³ × 1.60 × 10⁻¹⁹) = 0.23 m.",
-      "marks": 3
+      "q": "A sodium ion, Na⁺, moves at 4.0 × 10⁵ m s⁻¹ at right angles to a field of 0.25 T. Calculate the magnetic force on it. (e = 1.60 × 10⁻¹⁹ C)",
+      "a": "Q = +1.60 × 10⁻¹⁹ C, so F = BQv = 0.25 × 1.60 × 10⁻¹⁹ × 4.0 × 10⁵ = 1.6 × 10⁻¹⁴ N.",
+      "marks": 2,
+      "points": [
+        "F = BQv with Q = 1.60 × 10⁻¹⁹ C",
+        "F = 1.6 × 10⁻¹⁴ N"
+      ]
     },
     {
-      "q": "Explain why a magnetic field does not change the speed of a charged particle moving in it.",
-      "a": "The force is always at right angles to the velocity, so it does no work on the particle. Its kinetic energy and speed are constant and only its direction changes.",
-      "marks": 2
+      "q": "An alpha particle (mass 6.64 × 10⁻²⁷ kg, charge 3.20 × 10⁻¹⁹ C) moves at 2.0 × 10⁶ m s⁻¹ at right angles to a 0.40 T field. Calculate the radius of its path.",
+      "a": "BQv = mv² ÷ r, so r = mv ÷ BQ = 6.64 × 10⁻²⁷ × 2.0 × 10⁶ ÷ (0.40 × 3.20 × 10⁻¹⁹) = 0.10 m.",
+      "marks": 2,
+      "points": [
+        "r = mv ÷ BQ (from BQv = mv² ÷ r)",
+        "r = 0.10 m"
+      ]
     },
     {
-      "q": "Charged particles pass undeflected through crossed electric and magnetic fields. E = 2.0 × 10⁴ V/m and B = 0.040 T. Calculate their speed.",
-      "a": "QE = BQv, so v = E/B = 2.0 × 10⁴ ÷ 0.040 = 5.0 × 10⁵ m/s.",
-      "marks": 2
+      "q": "A charged particle enters a uniform magnetic field moving exactly along the field lines. Describe its path.",
+      "a": "A straight line at constant speed: θ = 0, so sin θ = 0 and there is no magnetic force.",
+      "marks": 1,
+      "points": [
+        "Straight line, because F = BQv sin θ = 0 when θ = 0"
+      ]
+    },
+    {
+      "q": "In a velocity selector, particles faster than E ÷ B are deflected. Which force is bigger on them, and why?",
+      "a": "The magnetic force. It is BQv, so it grows with speed, while the electric force QE does not depend on speed.",
+      "marks": 2,
+      "points": [
+        "The magnetic force is bigger",
+        "BQv increases with v; QE is the same at any speed"
+      ]
+    },
+    {
+      "q": "A positive ion moves vertically downwards. The magnetic field points due north. State the direction of the force on the ion.",
+      "a": "Due east.",
+      "marks": 1,
+      "points": [
+        "East (Fleming's left-hand rule)"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.5.2"],
+      "spec_codes": [
+        "AQA 3.7.5.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "42dec76f-102b-4849-b951-92d972ebdb6d",
+        "source": "AQA jun 2017, Paper 2, Q03.2",
+        "question": "A cyclotron has two D-shaped regions where the magnetic flux density is constant. The D-shaped regions are separated by a small gap.\n\nAn alternating electric field between the D-shaped regions accelerates charged particles. The magnetic field causes the charged particles to follow a circular path.\n\n**Derive an expression to show that the time taken by a proton to travel round one semi-circular path is independent of the radius of the path.**",
+        "marks": 3,
+        "think": [
+          "The magnetic force is the centripetal force: BQv = mv² ÷ r.",
+          "A semicircle is half the circumference, so the time is πr ÷ v.",
+          "Use the first equation to swap r ÷ v for m ÷ BQ."
+        ],
+        "answer_points": [
+          "**BQv = mv² ÷ r**",
+          "Time for a semicircle = distance ÷ speed = **πr ÷ v**",
+          "Combining: t = πm ÷ BQ, which **does not contain r**"
+        ],
+        "tip": "The first mark needs a centripetal force term. The second needs a circular-motion expression that lets you remove r."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The cyclotron",
+          "stop": {
+            "emoji": "🌀",
+            "word": "Spiral to speed"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "The cyclotron"
+              "type": "paragraph",
+              "text": "Your course also asks about the cyclotron. It speeds up protons and other ions in a spiral, inside a vacuum, using one magnetic field and an alternating p.d."
             },
             {
-              "type": "paragraph",
-              "text": "A cyclotron accelerates charged particles to high energies in a vacuum. It uses the fact that the time for a half-turn does not depend on speed."
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "One lap of a cyclotron: the particle is accelerated across the gap, circles half a turn inside a dee, crosses the gap again as the p.d. reverses, and spirals outwards until it leaves at the edge.",
+                "stops": [
+                  {
+                    "emoji": "⚡",
+                    "label": "Gap",
+                    "word": "Speeds up"
+                  },
+                  {
+                    "emoji": "↩️",
+                    "label": "Inside a dee",
+                    "word": "Half circle"
+                  },
+                  {
+                    "emoji": "🔁",
+                    "label": "P.d. reverses",
+                    "word": "Speeds up again"
+                  },
+                  {
+                    "emoji": "🚀",
+                    "label": "Edge",
+                    "word": "Leaves fast"
+                  }
+                ]
+              }
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Two dees",
-                  "text": "Two hollow D-shaped electrodes are placed in a uniform magnetic field at right angles to them."
+                  "text": "Two hollow D-shaped electrodes sit in a uniform magnetic field at right angles to them."
                 },
                 {
-                  "lead": "Gap",
-                  "text": "A particle crossing the gap between the dees is accelerated by an alternating p.d."
+                  "lead": "Across the gap",
+                  "text": "An alternating p.d. between the dees accelerates the particle each time it crosses the gap."
                 },
                 {
-                  "lead": "Semicircle",
-                  "text": "Inside a dee there is no electric field. The magnetic field makes the particle move in a semicircle."
+                  "lead": "Inside a dee",
+                  "text": "There is no electric field, so the particle moves at constant speed in a semicircle."
                 },
                 {
-                  "lead": "Timing",
-                  "text": "The half-turn takes πm/(BQ), which is the same at every speed. The p.d. alternates at the constant frequency f = BQ/(2πm)."
+                  "lead": "Steady timing",
+                  "text": "Each half-turn takes the same time, πm ÷ BQ, so the p.d. can alternate at one fixed frequency, f = BQ ÷ 2πm."
                 },
                 {
                   "lead": "Spiral out",
-                  "text": "Each crossing adds energy. The speed grows, so the radius grows and the path spirals outwards to the edge."
+                  "text": "Each crossing raises the speed, so the radius grows until the particle leaves at the edge."
                 }
               ]
             },
             {
-              "type": "key-points",
+              "type": "worked",
               "items": [
-                "The alternating p.d. has a fixed frequency because the half-turn time is constant.",
-                "The path is a spiral of increasing radius."
+                "Dees of radius **0.35 m** in a **0.60 T** field. Find the exit speed of a proton.",
+                "At the edge r = R, so v = BQR ÷ m = 0.60 × 1.60 × 10⁻¹⁹ × 0.35 ÷ (1.67 × 10⁻²⁷)",
+                "v = **2.0 × 10⁷ m s⁻¹**",
+                "The p.d. alternates at f = BQ ÷ 2πm = 0.60 × 1.60 × 10⁻¹⁹ ÷ (2π × 1.67 × 10⁻²⁷) = **9.1 MHz**"
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a proton's path in a cyclotron spiral outwards?",
+              "options": [
+                "Its speed rises at each gap, so its radius grows",
+                "The magnetic field gets weaker towards the edge",
+                "The magnetic force does work on it"
+              ],
+              "answer": 0,
+              "right": "Right. r = mv ÷ BQ, so a faster proton circles wider.",
+              "wrong": "Not quite. The field is uniform and does no work. What changes at each gap?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.122"]
+      "spec_codes": [
+        "EDEX 7.122"
+      ],
+      "worked_example": {
+        "exemplar_id": "8343cf6d-5e0e-462a-98a9-c474f7b5165f",
+        "source": "EDEXCEL jun 2017, Paper 3, Q13(c)(ii)",
+        "question": "In a mass spectrometer, ions are passed through a velocity selector to produce a beam of ions of a particular velocity. The velocity selector consists of a pair of parallel plates, across which a potential difference is applied to create an electric field.\n\nIn one mass spectrometer the plates are 2.5 cm apart and a p.d. of 135 V is applied. A magnetic field is also applied to produce a force on the ions in the opposite direction to the force from the electric field. For one particular speed the ions travel in a straight line and emerge from the selector.\n\nThe magnetic flux density applied to the velocity selector is 24.5 mT.\n\n**Deduce whether this magnetic flux density is suitable to produce a beam of chlorine-35 ions of speed 2.2 × 10⁵ m s⁻¹.**",
+        "marks": 4,
+        "think": [
+          "Find the electric field from the plates: E = V ÷ d.",
+          "Each ion carries a charge of 1.6 × 10⁻¹⁹ C. Work out the electric force QE and the magnetic force BQv.",
+          "If the two forces are equal at this speed, the ions go straight through."
+        ],
+        "answer_points": [
+          "E = V ÷ d = 135 ÷ 0.025 = **5400 V m⁻¹**",
+          "Electric force F = EQ = 5400 × 1.6 × 10⁻¹⁹ = 8.6 × 10⁻¹⁶ N",
+          "Magnetic force F = BQv = 24.5 × 10⁻³ × 1.6 × 10⁻¹⁹ × 2.2 × 10⁵ = 8.6 × 10⁻¹⁶ N",
+          "The forces are **equal**, so the flux density **is suitable**"
+        ],
+        "tip": "The last mark needs the right ion charge: one electron's worth, 1.6 × 10⁻¹⁹ C."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -343,68 +750,93 @@
         "CAIE 20.3.5",
         "CAIE 20.3.6"
       ],
+      "worked_example": {
+        "exemplar_id": "4fe72997-7334-456f-bdea-9b524017cef0",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q5(b)(i)",
+        "question": "A charged particle of mass m and with charge q enters a region of uniform magnetic field, perpendicular to the field lines. The magnetic flux density is B.\n\nThe particle travels in a circle with period T and radius r.\n\n**By considering the magnetic force acting on the particle, show that B = 2πm ÷ qT.**",
+        "marks": 3,
+        "think": [
+          "The magnetic force is the centripetal force: Bqv = mv² ÷ r.",
+          "One turn is 2πr in a time T, so v = 2πr ÷ T.",
+          "Cancel v, then substitute and simplify."
+        ],
+        "answer_points": [
+          "**Bqv = mv² ÷ r**",
+          "**v = 2πr ÷ T**",
+          "So Bq = mv ÷ r = 2πm ÷ T, giving **B = 2πm ÷ qT**"
+        ],
+        "tip": "Each equation earns its own mark; write both down before the algebra."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The Hall voltage",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Hall probe"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "The Hall voltage"
-            },
-            {
               "type": "paragraph",
-              "text": "When a current flows along a thin slice of conductor in a magnetic field at right angles to the slice, a small p.d. appears across its width."
+              "text": "Your course also asks about the Hall voltage. A current flows along a thin slice in a magnetic field at right angles to its face, and a small p.d. appears across the slice."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "How the Hall voltage builds up: the magnetic force pushes charge carriers to one edge; charge builds up there; an electric field grows across the slice; the electric and magnetic forces balance, and the p.d. across the slice is the Hall voltage.",
+                "stops": [
+                  {
+                    "emoji": "➡️",
+                    "label": "Carriers flow",
+                    "word": "Pushed sideways"
+                  },
+                  {
+                    "emoji": "🧱",
+                    "label": "One edge",
+                    "word": "Charge builds"
+                  },
+                  {
+                    "emoji": "⚡",
+                    "label": "Electric field",
+                    "word": "Grows across"
+                  },
+                  {
+                    "emoji": "⚖️",
+                    "label": "Balance",
+                    "word": "Steady Hall p.d."
+                  }
+                ]
+              }
             },
             {
               "type": "steps",
               "items": [
                 {
-                  "lead": "Deflection",
-                  "text": "The magnetic force pushes the moving charge carriers towards one edge of the slice."
+                  "lead": "Forces balance",
+                  "text": "The electric force on a carrier, qV_H ÷ d, equals the magnetic force Bqv. So V_H = Bvd, where d is the width."
                 },
                 {
-                  "lead": "Build-up",
-                  "text": "Charge builds up on that edge and an electric field develops across the slice."
-                },
-                {
-                  "lead": "Equilibrium",
-                  "text": "The sideways electric force on a carrier grows until it equals the magnetic force. Then the carriers go straight again."
-                },
-                {
-                  "lead": "Hall voltage",
-                  "text": "The p.d. across the slice at this stage is the Hall voltage Vₕ."
-                }
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Balance of forces",
-                  "text": "qVₕ / d = Bqv, where d is the width of the slice. So Vₕ = Bvd."
-                },
-                {
-                  "lead": "Current",
-                  "text": "I = nAvq with A = dt, so v = I / (ndtq)."
+                  "lead": "Drift speed",
+                  "text": "I = nAvq with A = dt, so v = I ÷ ndtq."
                 },
                 {
                   "lead": "Substitute",
-                  "text": "Vₕ = B × I / (ndtq) × d = BI / (ntq)."
+                  "text": "V_H = B × (I ÷ ndtq) × d = BI ÷ ntq."
                 }
               ]
             },
             {
               "type": "equation",
               "label": "Hall voltage",
-              "formula": "Vₕ = BI / (ntq)",
+              "formula": "V_H = BI ÷ ntq",
               "arrows": [
                 {
-                  "point": "Vₕ",
+                  "point": "V_H",
                   "label": "Hall voltage (V)"
                 },
                 {
                   "point": "n",
-                  "label": "Number density of charge carriers (m⁻³)"
+                  "label": "Charge carriers per m³"
                 },
                 {
                   "point": "t",
@@ -414,41 +846,83 @@
                   "point": "q",
                   "label": "Charge on each carrier (C)"
                 }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A semiconductor slice: n = 1.0 × 10²² m⁻³, t = 0.50 mm, I = 20 mA, B = 0.10 T.",
+                "V_H = 0.10 × 0.020 ÷ (1.0 × 10²² × 5.0 × 10⁻⁴ × 1.60 × 10⁻¹⁹)",
+                "V_H = 0.0020 ÷ 0.80 = **2.5 × 10⁻³ V**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📟",
+                  "lead": "A Hall probe",
+                  "text": "is a thin slice with a constant current. Then V_H ∝ B, so it is calibrated to read B."
+                },
+                {
+                  "emoji": "🔬",
+                  "lead": "Semiconductor, not metal:",
+                  "text": "far fewer carriers, a small n, so V_H is big enough to measure."
+                },
+                {
+                  "emoji": "📐",
+                  "lead": "Hold it right:",
+                  "text": "V_H is biggest with the face **at right angles** to the field, and zero with it parallel. Turn the probe to find the maximum."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The current through a Hall probe is doubled in the same field. What happens to the Hall voltage?",
+              "options": [
+                "It doubles",
+                "It halves",
+                "It stays the same"
               ],
-              "where": ["I = current (A)"]
-            },
-            {
-              "type": "subheading",
-              "text": "The Hall probe"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A Hall probe is a thin slice of semiconductor carrying a constant current.",
-                "For a constant current, Vₕ is proportional to B, so the probe is calibrated to read B.",
-                "A semiconductor has a small n, which gives a large Vₕ.",
-                "The flat face of the slice must be at right angles to the field."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Vₕ = BI/(ntq).",
-                "A Hall probe measures flux density from the Hall voltage."
-              ]
+              "answer": 0,
+              "right": "Right. V_H = BI ÷ ntq, so V_H ∝ I.",
+              "wrong": "Not quite. Where does I sit in V_H = BI ÷ ntq?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.3.2a", "OCR 6.3.2b", "OCR 6.3.2c"]
+      "spec_codes": [
+        "OCR 6.3.2a",
+        "OCR 6.3.2b",
+        "OCR 6.3.2c"
+      ],
+      "worked_example": {
+        "exemplar_id": "ef94e6e6-5772-446f-b0e2-8715e9c82151",
+        "source": "OCR sample null, Paper 2, Q22(b)",
+        "question": "A positron moves in a circular track in a uniform magnetic field. The magnetic field is perpendicular to the plane of the track.\n\nThe speed of the positron is 5.0 × 10⁷ m s⁻¹ and the radius of the track is 0.018 m.\n\n**Calculate the magnitude of the magnetic flux density of the magnetic field.**",
+        "marks": 3,
+        "think": [
+          "A positron has the electron's mass, 9.11 × 10⁻³¹ kg, and charge +1.6 × 10⁻¹⁹ C.",
+          "The magnetic force is the centripetal force: mv² ÷ r = BQv.",
+          "Rearrange for B, then substitute."
+        ],
+        "answer_points": [
+          "Centripetal force provided by BQv: **mv² ÷ r = BQv**",
+          "B = mv ÷ Qr = 9.11 × 10⁻³¹ × 5.0 × 10⁷ ÷ (1.6 × 10⁻¹⁹ × 0.018)",
+          "**B = 1.6 × 10⁻² T**"
+        ],
+        "tip": "Write the force equation first: it earns a mark even if a later number slips."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "addcacc5-c23c-4398-9a97-4911e532a25b",
       "a2dde051-a5e8-49fd-87e7-db4f3189df89",
@@ -462,8 +936,11 @@
       "814c1baf-8ff5-4bbe-844e-6eb0f249a25b",
       "2f3e2ccb-91fd-4396-a8d7-c2e7c6abd148"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "42dec76f-102b-4849-b951-92d972ebdb6d",
+      "8343cf6d-5e0e-462a-98a9-c474f7b5165f",
+      "4fe72997-7334-456f-bdea-9b524017cef0",
+      "ef94e6e6-5772-446f-b0e2-8715e9c82151"
+    ]
   }
 }

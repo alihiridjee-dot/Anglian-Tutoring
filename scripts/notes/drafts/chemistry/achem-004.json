@@ -3,21 +3,96 @@
   "concept_id": "achem-004",
   "subject": "chemistry",
   "title": "Ionisation energies",
-  "key_idea": "**Ionisation energy** measures how strongly an atom holds its outer electron. It depends on nuclear charge, distance, shielding and the sub-shell the electron is in. Patterns in ionisation energies are evidence for **shells** and **sub-shells**.",
+  "key_idea": "**Ionisation energy** is the energy needed to pull an outer electron off an atom. It is bigger when the nucleus attracts that electron more strongly. Its patterns across periods, down groups and electron by electron are evidence for **shells** and **sub-shells**.",
   "sections": [
     {
-      "heading": "Defining ionisation energy",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ionisation energy is the energy needed to remove electrons from atoms. This section covers the definitions, the equations and what controls the size of the energy."
+          "text": "Every electron in an atom is attracted to the positive nucleus. Ionisation energy measures how much energy it takes to pull one away. Those energies tell you how the electrons are arranged, so they are some of the best evidence for shells and sub-shells."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of pulling a paperclip off a magnet. A stronger magnet holds it harder. A paperclip further away is easier to pull off. Put sheets of card between them and the hold gets weaker still.",
+          "map": [
+            {
+              "emoji": "🧲",
+              "lead": "The magnet",
+              "text": "is the **nucleus**. More protons make a stronger magnet."
+            },
+            {
+              "emoji": "📎",
+              "lead": "The paperclip",
+              "text": "is the **outer electron**, the one you remove."
+            },
+            {
+              "emoji": "📏",
+              "lead": "The gap",
+              "text": "is the **distance** from the nucleus: the atomic radius."
+            },
+            {
+              "emoji": "🗂️",
+              "lead": "The card",
+              "text": "is the inner electrons. They **shield** the outer electron from the nucleus."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Shell",
+              "meaning": "A main energy level: 1, 2, 3 and so on. A higher number is further from the nucleus."
+            },
+            {
+              "term": "Sub-shell",
+              "meaning": "A part of a shell: s, p or d. In the same shell, p is higher in energy than s."
+            },
+            {
+              "term": "Orbital",
+              "meaning": "A region that holds up to two electrons. A p sub-shell has three orbitals."
+            },
+            {
+              "term": "Nuclear charge",
+              "meaning": "The positive charge of the nucleus: the number of protons."
+            },
+            {
+              "term": "Shielding",
+              "meaning": "Inner electrons repelling the outer electron, which weakens the nucleus's attraction for it."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does an ionisation energy measure?",
+          "options": [
+            "The energy given out when an atom gains an electron",
+            "The energy needed to remove an electron from an atom",
+            "The energy needed to split the nucleus"
+          ],
+          "answer": 1,
+          "right": "Right. It is the energy needed to pull an electron away from the nucleus's attraction.",
+          "wrong": "Not quite. Think of pulling the paperclip off the magnet."
+        }
+      ]
+    },
+    {
+      "heading": "Defining it and writing the equations",
+      "stop": { "emoji": "✍️", "word": "Define, then write" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives you the definition word for word and shows how to write an equation for any ionisation."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "First ionisation energy",
-              "meaning": "The energy needed to remove one electron from each atom in one mole of gaseous atoms, to form one mole of gaseous 1+ ions."
+              "meaning": "The energy needed to remove one electron from each atom in **one mole of gaseous atoms**, in the ground state, to form one mole of gaseous 1+ ions."
             },
             {
               "term": "Successive ionisation energies",
@@ -28,96 +103,181 @@
         {
           "type": "equation",
           "label": "First ionisation energy",
-          "formula": "X(g) → X⁺(g) + e⁻",
+          "formula": "Na(g) → Na⁺(g) + e⁻",
           "arrows": [
-            {
-              "point": "(g)",
-              "in": "X(g)",
-              "label": "Gaseous atoms: state symbols essential"
-            }
-          ],
-          "where": ["for magnesium: Mg(g) → Mg⁺(g) + e⁻", "measured in kJ mol⁻¹"]
-        },
-        {
-          "type": "equation",
-          "label": "Second ionisation energy",
-          "formula": "X⁺(g) → X²⁺(g) + e⁻",
-          "where": ["for magnesium: Mg⁺(g) → Mg²⁺(g) + e⁻", "for the third: X²⁺(g) → X³⁺(g) + e⁻"]
-        },
-        {
-          "type": "subheading",
-          "text": "What controls the size"
+            { "point": "(g)", "in": "Na(g)", "label": "Gaseous atoms: state symbols essential" },
+            { "point": "⁺", "label": "Each ion has lost one electron" },
+            { "point": "e⁻", "label": "One electron removed" }
+          ]
         },
         {
           "type": "paragraph",
-          "text": "The energy is needed to pull the outer electron away from the attraction of the nucleus. A stronger attraction gives a larger ionisation energy."
+          "text": "Each later ionisation starts from the ion the one before made. It removes exactly one more electron."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "2️⃣", "lead": "Second:", "text": "Mg⁺(g) → Mg²⁺(g) + e⁻" },
+            { "emoji": "3️⃣", "lead": "Third:", "text": "Ar²⁺(g) → Ar³⁺(g) + e⁻" },
+            { "emoji": "🔢", "lead": "Any one:", "text": "X⁽ⁿ⁻¹⁾⁺(g) → Xⁿ⁺(g) + e⁻" }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "**Nuclear charge:** more protons give a stronger attraction.",
-            "**Distance (atomic radius):** an electron further from the nucleus is held more weakly.",
-            "**Shielding:** inner electrons repel the outer electron and weaken the attraction. More inner shells mean more shielding.",
-            "**Sub-shell:** an electron in a higher energy sub-shell, such as p compared with s, is easier to remove.",
-            "**Spin-pair repulsion:** two electrons in the same orbital repel each other, so one is easier to remove."
+            "Ionisation energies are in **kJ mol⁻¹**.",
+            "Removing an electron always takes energy, so every ionisation is **endothermic** and every value is positive."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "First ionisation energy: X(g) → X⁺(g) + e⁻, per mole, in kJ mol⁻¹.",
-            "Ionisation energy is the attraction between the nucleus and the outer electron.",
-            "It rises with nuclear charge and falls with distance, shielding and repulsion between paired electrons."
+            { "wrong": "Mg(g) → Mg²⁺(g) + 2e⁻ for the second ionisation", "right": "Start from Mg⁺(g) and remove one electron" },
+            { "wrong": "Leaving out the (g)", "right": "State symbols are needed on every species except e⁻" },
+            { "wrong": "Energy released when an electron is lost", "right": "Energy is needed: ionisation is endothermic" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes credit **one mole** and **gaseous** atoms. A definition with \"released\" in it loses the mark, because energy has to be put in to overcome the attraction."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which equation shows the third ionisation energy of aluminium?",
+          "options": [
+            "Al(g) → Al³⁺(g) + 3e⁻",
+            "Al²⁺(g) → Al³⁺(g) + e⁻",
+            "Al³⁺(g) → Al⁴⁺(g) + e⁻"
+          ],
+          "answer": 1,
+          "right": "Yes. The third ionisation removes one electron from the 2+ ion.",
+          "wrong": "Not quite. Each ionisation removes one electron from the ion before it."
         }
       ]
     },
     {
-      "heading": "Trends across a period and down a group",
+      "heading": "What controls the size",
+      "stop": { "emoji": "🧲", "word": "The attraction" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "First ionisation energy follows clear patterns in the Periodic Table. Each can be explained using the factors above."
+          "text": "Ionisation energy comes from the **attraction between the nucleus and the outer electron**. Anything that makes that attraction stronger makes the energy bigger. These are the factors you'll use in every explanation."
         },
         {
-          "type": "subheading",
-          "text": "Down a group"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "First ionisation energy **decreases** down a group.",
-            "Each element has an extra shell, so the outer electron is further from the nucleus.",
-            "There are more inner electrons, so shielding is greater.",
-            "These effects outweigh the larger nuclear charge, so the attraction on the outer electron is weaker."
+            { "emoji": "➕", "lead": "Nuclear charge.", "text": "More protons attract the outer electron more strongly: **higher** IE." },
+            { "emoji": "📏", "lead": "Distance.", "text": "An electron in a shell further out, with a bigger atomic or ionic radius, is attracted less: **lower** IE." },
+            { "emoji": "🗂️", "lead": "Shielding.", "text": "More inner shells and sub-shells repel the outer electron: **lower** IE." },
+            { "emoji": "🪜", "lead": "Sub-shell.", "text": "An electron in a higher-energy sub-shell, such as p rather than s, is easier to remove: **lower** IE." },
+            { "emoji": "👯", "lead": "Spin-pair repulsion.", "text": "Two electrons in one orbital repel each other, so one is easier to remove: **lower** IE." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Across a period"
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort changes to an atom into those that raise its first ionisation energy and those that lower it.",
+            "prompt": "Does each change raise or lower the first ionisation energy?",
+            "groups": ["Raises it", "Lowers it"],
+            "items": [
+              { "text": "One more proton, same shell", "group": 0 },
+              { "text": "Smaller atomic radius", "group": 0 },
+              { "text": "Less shielding", "group": 0 },
+              { "text": "An extra inner shell", "group": 1 },
+              { "text": "Outer electron in p, not s", "group": 1 },
+              { "text": "Outer electron paired in an orbital", "group": 1 }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Neutrons play no part. Isotopes of an element have the same protons and the same electron configuration, so they have the **same ionisation energy**."
+        },
+        {
+          "type": "tip",
+          "text": "Write **attraction** between the nucleus and the outer electron. Some mark schemes ignore \"pull\" or \"held\" in place of it, and ignore \"effective nuclear charge\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Chlorine-35 and chlorine-37 are compared. How do their first ionisation energies compare?",
+          "options": ["Chlorine-37's is higher", "They are the same", "Chlorine-35's is higher"],
+          "answer": 1,
+          "right": "Right. Same protons, same electrons in the same places, so the same attraction.",
+          "wrong": "Not quite. Do neutrons change the nuclear charge?"
+        }
+      ]
+    },
+    {
+      "heading": "Down a group",
+      "stop": { "emoji": "⬇️", "word": "One more shell" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "First ionisation energy falls as you go down a group. Group 2 shows it clearly."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "First ionisation energies in Group 2",
+            "alt": "A bar chart of first ionisation energy in kJ mol⁻¹: beryllium 900, magnesium 738, calcium 590, strontium 550 and barium 503. The bars get shorter down the group.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "element", "categories": ["Be", "Mg", "Ca", "Sr", "Ba"] },
+              "y": { "title": "1st IE in kJ mol⁻¹", "min": 0, "max": 1000, "step": 200 },
+              "series": [{ "name": "Group 2", "values": [900, 738, 590, 550, 503] }]
+            }
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            "First ionisation energy **generally increases** across a period.",
-            "The nuclear charge increases and the electrons are added to the same shell, so shielding stays about the same.",
-            "The atomic radius gets smaller, so the outer electron is held more strongly."
+            { "lead": "More shells", "text": "Each element down the group has one more shell, so the outer electron is **further from the nucleus**." },
+            { "lead": "More shielding", "text": "There are more inner shells between the nucleus and the outer electron." },
+            { "lead": "Weaker attraction", "text": "The nucleus attracts the outer electron less, so less energy removes it.", "why": "The nuclear charge does go up, but the extra distance and shielding outweigh it. Say so: some schemes give a mark for it." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each drop means one more shell further out. So the Group 2 trend is evidence that electrons sit in **shells**."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The nuclear charge gets smaller down the group", "right": "It gets bigger, but distance and shielding win" },
+            { "wrong": "The ions get bigger", "right": "Talk about atoms and atomic radius, not ions" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the first ionisation energy of sodium greater than that of potassium?",
+          "options": [
+            "Sodium has more protons",
+            "Sodium's outer electron is closer to the nucleus and less shielded",
+            "Potassium's outer electron is paired"
+          ],
+          "answer": 1,
+          "right": "Yes. Sodium has one fewer shell, so its outer electron is attracted more strongly.",
+          "wrong": "Not quite. Potassium has more protons. What does it also have more of?"
+        }
+      ]
+    },
+    {
+      "heading": "Across a period",
+      "stop": { "emoji": "➡️", "word": "Up, with dips" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Across a period, first ionisation energy generally rises. Two small dips break the pattern, and they are the evidence for sub-shells."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
             "alt": "A graph of first ionisation energy against atomic number from sodium to argon. It rises generally, with small dips at aluminium and sulfur.",
-            "x": {
-              "label": "Atomic number",
-              "min": 11,
-              "max": 18,
-              "ticks": [11, 12, 13, 14, 15, 16, 17, 18]
-            },
-            "y": {
-              "label": "First ionisation energy"
-            },
+            "x": { "label": "Atomic number", "min": 11, "max": 18, "ticks": [11, 12, 13, 14, 15, 16, 17, 18] },
+            "y": { "label": "First ionisation energy" },
             "series": [
               {
                 "name": "Period 3",
@@ -134,75 +294,126 @@
               }
             ],
             "markers": [
-              {
-                "x": 13,
-                "label": "Al: 3p electron"
-              },
-              {
-                "x": 16,
-                "label": "S: paired 3p electrons"
-              }
+              { "x": 13, "label": "Al: 3p electron" },
+              { "x": 16, "label": "S: paired 3p electrons" }
             ]
           }
         },
+        { "type": "subheading", "text": "Why it rises" },
         {
-          "type": "subheading",
-          "text": "The small dips"
-        },
-        {
-          "type": "table",
-          "columns": ["Dip", "Reason"],
-          "rows": [
-            [
-              "Be to B, Mg to Al",
-              "The outer electron is in a p sub-shell, which has higher energy than the s sub-shell and is partly shielded by the s electrons. It is easier to remove."
-            ],
-            [
-              "N to O, P to S",
-              "The fourth p electron has to pair up in an orbital with another electron. Repulsion between the pair makes it easier to remove."
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Down a group: more shells and shielding, larger radius, so the energy falls.",
-            "Across a period: more protons and a smaller radius, so the energy generally rises.",
-            "Dips at the start of the p block and when electrons first pair up in p."
+            "Each element has **one more proton**, so the nuclear charge goes up.",
+            "The new electron goes into the **same shell**, so shielding stays about the same.",
+            "The atomic radius gets smaller, so the outer electron is attracted more strongly."
           ]
+        },
+        { "type": "subheading", "text": "Why it dips" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🪜",
+              "lead": "Mg 738 to Al 578 (and Be to B):",
+              "text": "Al's outer electron is in the **3p sub-shell**, which is higher in energy than 3s. It is also shielded by the 3s electrons, so it is easier to remove."
+            },
+            {
+              "emoji": "👯",
+              "lead": "P 1012 to S 1000 (and N to O):",
+              "text": "S has four 3p electrons, so two share an orbital. **Spin-pair repulsion** between them makes one easier to remove."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mg to Al is evidence that a shell is split into **sub-shells**. P to S is evidence that p electrons fill orbitals singly before they pair."
+        },
+        {
+          "type": "tip",
+          "text": "For Be to B, say the electron is in a **p sub-shell** or **p orbital** of higher energy. Mark schemes refuse \"shell\" here, and refuse \"an unpaired electron is easier to remove\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the first ionisation energy of oxygen lower than that of nitrogen?",
+          "options": [
+            "Oxygen's outer electron is in a new shell",
+            "Two of oxygen's 2p electrons share an orbital and repel",
+            "Oxygen has fewer protons"
+          ],
+          "answer": 1,
+          "right": "Right. Spin-pair repulsion makes one of the paired electrons easier to remove.",
+          "wrong": "Not quite. N and O are in the same shell, and O has more protons."
         }
       ]
     },
     {
       "heading": "Successive ionisation energies",
+      "stop": { "emoji": "🪜", "word": "Jumps show shells" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Removing electrons one after another from the same atom needs more and more energy. Big jumps show where one shell ends and the next begins."
+          "text": "Take electrons off one atom, one after another. Each one costs more energy than the last, and a big jump tells you a shell has run out."
         },
+        { "type": "subheading", "text": "Why each one is bigger" },
         {
           "type": "list",
           "items": [
-            "Each electron comes from a more positive ion, so the attraction is stronger and the energy rises.",
-            "There is a **big jump** when the next electron comes from a shell closer to the nucleus. It is less shielded and held much more tightly.",
-            "The number of electrons removed before a big jump is the number in the outer shell, so it gives the group of the element.",
-            "The number of electrons between jumps gives the number in each shell."
+            "Each electron comes from a **more positive ion**.",
+            "The same number of protons now attracts fewer electrons, and the ion is smaller, so the attraction is stronger."
           ]
         },
+        { "type": "subheading", "text": "Why there are big jumps" },
+        {
+          "type": "paragraph",
+          "text": "When the outer shell is empty, the next electron comes from a shell **closer to the nucleus**. It is far less shielded, so it is attracted much more strongly."
+        },
+        {
+          "type": "paragraph",
+          "text": "The chart's axis is in **MJ mol⁻¹**, where 1 MJ mol⁻¹ is 1000 kJ mol⁻¹. So its first three bars, 0.74, 1.45 and 7.73, are the 738, 1451 and 7733 kJ mol⁻¹ used in the sum below it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The first four ionisation energies of magnesium",
+            "alt": "A bar chart of magnesium's successive ionisation energies in MJ mol⁻¹ (1 MJ = 1000 kJ): first 0.74, second 1.45, third 7.73, fourth 10.54. There is a big jump between the second and third.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "ionisation", "categories": ["1st", "2nd", "3rd", "4th"] },
+              "y": { "title": "IE in MJ mol⁻¹", "min": 0, "max": 12, "step": 2 },
+              "series": [{ "name": "magnesium", "values": [0.74, 1.45, 7.73, 10.54] }]
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Reading successive ionisation energies: find the biggest jump, count the electrons before it, and that count is the group.",
+            "stops": [
+              { "emoji": "🔍", "label": "Find", "word": "The big jump" },
+              { "emoji": "🔢", "label": "Count", "word": "Electrons before it" },
+              { "emoji": "🏷️", "label": "Name", "word": "The group" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Compare neighbours: 1451 ÷ 738 = 1.97, so the second is about twice the first",
+            "Next: 7733 ÷ 1451 = 5.33, a much bigger rise",
+            "The big jump comes after **2 electrons**, so there are 2 outer electrons",
+            "Magnesium is in **Group 2**: the third electron comes from the full shell below"
+          ]
+        },
+        { "type": "subheading", "text": "The whole atom" },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
             "alt": "A graph of the logarithm of successive ionisation energy against the number of electrons removed for sodium. There is a big jump after the first electron and another after the ninth.",
-            "x": {
-              "label": "Number of electrons removed",
-              "min": 1,
-              "max": 11,
-              "ticks": [1, 3, 5, 7, 9, 11]
-            },
-            "y": {
-              "label": "log of ionisation energy"
-            },
+            "x": { "label": "Number of electrons removed", "min": 1, "max": 11, "ticks": [1, 3, 5, 7, 9, 11] },
+            "y": { "label": "log of ionisation energy" },
             "series": [
               {
                 "name": "Sodium",
@@ -222,41 +433,32 @@
               }
             ],
             "markers": [
-              {
-                "x": 2,
-                "label": "Now in shell 2"
-              },
-              {
-                "x": 10,
-                "label": "Now in shell 1"
-              }
+              { "x": 2, "label": "Now in shell 2" },
+              { "x": 10, "label": "Now in shell 1" }
             ]
           }
         },
         {
-          "type": "steps",
+          "type": "list",
           "items": [
-            {
-              "lead": "Find the big jumps.",
-              "text": "Sodium has a jump after 1 electron and another after 9."
-            },
-            {
-              "lead": "Count between them.",
-              "text": "The shells hold 2, 8 and 1 electrons, counting from the nucleus."
-            },
-            {
-              "lead": "Give the group.",
-              "text": "One electron in the outer shell means Group 1."
-            }
+            "Plotting the log makes all eleven values fit on one graph.",
+            "Sodium's jumps come after 1 and after 9 electrons, so its shells hold **2, 8, 1** from the nucleus out.",
+            "Inside shell 2 there is a smaller step after the six 2p electrons: the two 2s electrons are lower in energy. Small steps like this show **sub-shells**.",
+            "Count the electrons between jumps to get each shell, then match the steps to s, p and d to get the configuration: 1s² 2s² 2p⁶ 3s¹."
           ]
         },
+        { "type": "subheading", "text": "Comparing two elements" },
         {
-          "type": "key-points",
-          "items": [
-            "Successive ionisation energies always increase.",
-            "A big jump marks the move to an inner shell.",
-            "The jumps give the electrons in each shell, and the group of the element."
-          ]
+          "type": "paragraph",
+          "text": "To compare the same ionisation for two elements, find which electron each one loses. Potassium's second electron comes from the full 3p sub-shell, close in. Calcium's comes from 4s, further out and more shielded, so calcium's second ionisation energy is lower."
+        },
+        {
+          "type": "quick-check",
+          "q": "An element's first five ionisation energies are 578, 1817, 2745, 11 577 and 14 842 kJ mol⁻¹. Which group is it in?",
+          "options": ["Group 2", "Group 13", "Group 15"],
+          "answer": 1,
+          "right": "Yes. The big jump comes after the third electron, so it has 3 outer electrons. It is aluminium.",
+          "wrong": "Not quite. Find the biggest rise, then count the electrons before it."
         }
       ]
     }
@@ -265,64 +467,146 @@
     {
       "q": "Write an equation, with state symbols, for the second ionisation energy of calcium.",
       "a": "Ca⁺(g) → Ca²⁺(g) + e⁻",
-      "marks": 1
+      "marks": 1,
+      "points": ["Ca⁺(g) → Ca²⁺(g) + e⁻, with **(g)** on both ions."]
     },
     {
-      "q": "Explain why the first ionisation energy of magnesium is greater than that of calcium.",
-      "a": "Calcium has an extra shell, so its outer electron is further from the nucleus and there is more shielding. The attraction between the nucleus and the outer electron is weaker, so less energy is needed.",
-      "marks": 3
+      "q": "Give the definition of first ionisation energy.",
+      "a": "The energy needed to remove one electron from each atom in one mole of gaseous atoms, to form one mole of gaseous 1+ ions.",
+      "marks": 2,
+      "points": [
+        "Energy **needed** to remove one electron from each atom.",
+        "In **one mole of gaseous atoms**, forming one mole of gaseous 1+ ions."
+      ]
     },
     {
-      "q": "Explain why the first ionisation energy of oxygen is lower than that of nitrogen.",
-      "a": "In oxygen two electrons share one 2p orbital. They repel each other, so one electron is easier to remove than in nitrogen, where every 2p orbital has a single electron.",
-      "marks": 2
+      "q": "Barium is below calcium in Group 2. Explain why its first ionisation energy is lower.",
+      "a": "Barium's outer electron is in a shell further from the nucleus and is more shielded. This outweighs its greater nuclear charge, so the attraction for the outer electron is weaker.",
+      "marks": 3,
+      "points": [
+        "Barium's outer electron is **further from the nucleus**: more shells.",
+        "There is **more shielding** from inner shells.",
+        "This outweighs the greater nuclear charge, so there is **less attraction** for the outer electron."
+      ]
+    },
+    {
+      "q": "Explain why the first ionisation energy of aluminium is lower than that of magnesium.",
+      "a": "Aluminium's outer electron is in a 3p sub-shell, which is higher in energy than magnesium's 3s and is shielded by the 3s electrons.",
+      "marks": 2,
+      "points": [
+        "Al's outer electron is in the **3p** sub-shell; Mg's is in **3s**.",
+        "3p is **higher in energy** (and shielded by 3s), so it is easier to remove."
+      ]
+    },
+    {
+      "q": "An element's successive ionisation energies, in kJ mol⁻¹, are 1086, 2353, 4621, 6223, 37 831 and 47 277. Give its group and explain how you know.",
+      "a": "Group 14. The big jump comes between the fourth and fifth ionisations, so it has four outer electrons and the fifth comes from an inner shell.",
+      "marks": 2,
+      "points": [
+        "**Group 14** (it is carbon).",
+        "The big jump is between the 4th and 5th: four outer electrons, then an **inner shell**."
+      ]
+    },
+    {
+      "q": "Why is the second ionisation energy of an element always bigger than its first?",
+      "a": "The second electron is removed from a positive ion. The same number of protons attracts fewer electrons, so the attraction is stronger.",
+      "marks": 2,
+      "points": [
+        "The electron is removed from a **positive ion**.",
+        "Same protons, fewer electrons, smaller ion, so **greater attraction**."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 3.1.1c"],
+      "worked_example": {
+        "exemplar_id": "9a1a9336-2d7b-4e09-80bd-68be5d6a3aec",
+        "source": "OCR jun 2022, Paper 1, Q18(d)",
+        "question": "**Explain why the first ionisation energy of Be is higher than the first ionisation energy of B.**",
+        "marks": 2,
+        "think": [
+          "Be is 1s² 2s² and B is 1s² 2s² 2p¹. Which **sub-shell** does each lose its electron from?",
+          "Be loses a 2s electron. B loses a 2p electron.",
+          "2p is **higher in energy** than 2s, so B's electron needs less energy to remove."
+        ],
+        "answer_points": [
+          "Be's outer electron is in the **2s** sub-shell, and B's is in the **2p** sub-shell.",
+          "The 2p sub-shell is at a **higher energy level** than 2s, so B's electron is easier to remove."
+        ],
+        "tip": "Say sub-shell or orbital, never shell: \"shell\" gets no mark. Distance from the nucleus and 2s shielding earn nothing here."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Evidence for the Bohr model",
+          "stop": { "emoji": "⚛️", "word": "Fixed energy levels" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In the Bohr model, electrons move round the nucleus in **shells** with fixed energies. Ionisation energies back this up."
+            },
             {
               "type": "list",
               "items": [
-                "Learn the definition of first ionisation energy: the removal of 1 mole of electrons from 1 mole of gaseous atoms. A definition of successive ionisation energies is not required.",
-                "Explain the trend across Periods 2 and 3 and down a group in terms of attraction, nuclear charge and atomic radius.",
-                "Explain the small decreases between Be and B, from the s and p sub-shell energies, and between N and O, from p-orbital repulsion.",
-                "Trends in ionisation energy support the Bohr model of the atom."
+                "Successive ionisation energies come in groups with **big jumps** between them. Each group is one shell.",
+                "First ionisation energy drops down a group, as each new shell sits further out.",
+                "The small dips across a period show each shell is split again into sub-shells: a refinement of Bohr's simple picture."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which pattern is the clearest evidence that electrons are in shells?",
+              "options": [
+                "Big jumps in successive ionisation energies",
+                "Ionisation energies being in kJ mol⁻¹",
+                "Isotopes having the same ionisation energy"
+              ],
+              "answer": 0,
+              "right": "Right. Each jump marks the move to a new shell closer to the nucleus.",
+              "wrong": "Not quite. Which pattern shows electrons sitting at a few separate energies?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 1.11", "EDEX 1.12", "EDEX 1.13", "EDEX 1.14"]
+      "spec_codes": ["EDEX 1.11", "EDEX 1.12", "EDEX 1.13", "EDEX 1.14"],
+      "worked_example": {
+        "exemplar_id": "addba5f7-ece8-477c-b621-bc0ccc7a9ff2",
+        "source": "EDEXCEL nov 2021, Paper 1, Q4(c)",
+        "question": "Ionisation energies give information about the number and arrangement of the electrons in an atom.\n\nA sodium atom has 11 protons whereas a potassium atom has 19 protons.\n\n**Explain why the first ionisation energy of sodium is greater than that of potassium.**",
+        "marks": 3,
+        "think": [
+          "Potassium has more protons, so that factor alone would make its value higher. Something must outweigh it.",
+          "Sodium's outer electron is in shell 3, potassium's in shell 4, so sodium's is **closer** and **less shielded**.",
+          "Finish by saying these outweigh potassium's greater nuclear charge."
+        ],
+        "answer_points": [
+          "The outer electron in sodium is **closer to the nucleus** than in potassium.",
+          "There is **less shielding** from inner shells in sodium.",
+          "These outweigh the **greater nuclear charge** of potassium."
+        ],
+        "tip": "Talk about atoms. An answer about ionic radius, or that says both have the same nuclear charge, loses the mark."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.1.3"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Use ionisation energies as evidence for electron configuration in Period 3 (Na to Ar) and Group 2 (Be to Ba)."
-            },
-            {
-              "type": "list",
-              "items": [
-                "**Group 2:** the first ionisation energy falls from Be to Ba. This is evidence for electrons in shells, because each element has one more shell than the one above.",
-                "**Period 3, Mg to Al:** the energy drops. This is evidence for sub-shells, because the 3p electron is higher in energy than the 3s electrons.",
-                "**Period 3, P to S:** the energy drops. This is evidence that electrons pair up in p orbitals, and repel each other.",
-                "**Successive ionisation energies:** the big jumps are evidence for the number of shells and the electrons in each."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "e27c9c98-d267-4f23-93e7-ced8e387b2a0",
+        "source": "AQA jun 2018, Paper 1, Q04.2",
+        "question": "This question is about s-block metals.\n\n**Explain why the second ionisation energy of calcium is lower than the second ionisation energy of potassium.**",
+        "marks": 2,
+        "think": [
+          "Write which electron goes second. Ca⁺ is [Ar] 4s¹, so it loses a **4s** electron.",
+          "K⁺ is [Ar], so its second electron comes from the full **3p** sub-shell.",
+          "The 4s electron is further out and more shielded, so less energy removes it."
+        ],
+        "answer_points": [
+          "In Ca⁺ the electron is removed from **4s**, further from the nucleus; in K⁺ it comes from **3p**.",
+          "There is **more shielding** of the electron removed from Ca⁺."
+        ],
+        "tip": "Both marks need a comparison: say further and more shielded than in potassium."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -335,30 +619,30 @@
         "CAIE 1.4.7",
         "CAIE 1.4.8"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "State that ionisation energies are due to the attraction between the nucleus and the outer electron.",
-                "Factors to explain: nuclear charge, atomic or ionic radius, shielding by inner shells and sub-shells, and spin-pair repulsion.",
-                "Deduce the electronic configuration of an element from its successive ionisation energies.",
-                "Deduce the position of an element in the Periodic Table: the number of electrons removed before the first big jump is the number of outer electrons, which gives the group (1 for Group 1, 2 for Group 2, 3 for Group 13)."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "a04a8144-6edf-4d68-a96f-251a81d02433",
+        "source": "CAMBRIDGE mar 2025, Paper 22, Q2(b)(ii)",
+        "question": "The Group 2 elements form stable 2+ cations.\n\nThe first four ionisation energies of beryllium, Be, are 900, 1760, 14 800 and 21 000 kJ mol⁻¹.\n\n**Use these values to state and explain:**\n\n**• the general trend in these values**\n\n**• the significance of the large difference between the 2nd and 3rd ionisation energies.**",
+        "marks": 2,
+        "think": [
+          "The values rise each time. Each electron comes from a smaller, more positive ion, so it is **attracted more** to the nucleus.",
+          "The jump from 1760 to 14 800 is huge, so the third electron must come from a different shell.",
+          "Be is 1s² 2s². After the two 2s electrons, the next is from the **inner shell**, 1s."
+        ],
+        "answer_points": [
+          "The values **increase**, because each ion is smaller, with less shielding and greater attraction of the electron to the nucleus.",
+          "The large jump is because the third electron comes from an **inner shell**, at a lower energy level."
+        ],
+        "tip": "Each bullet needs its reason. Stating the trend alone, or that there is a jump, is not enough."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "7b3f660d-e99f-48e8-8593-01ca9bef60ee",
       "64546a28-fdc1-4cec-b82f-f9e478b21395",
@@ -374,6 +658,11 @@
       "bd79926f-f571-4343-bea3-82ae4b7d9b6d",
       "f2dded58-361b-47b8-9ad1-dc51aace3e82"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "9a1a9336-2d7b-4e09-80bd-68be5d6a3aec",
+      "addba5f7-ece8-477c-b621-bc0ccc7a9ff2",
+      "e27c9c98-d267-4f23-93e7-ced8e387b2a0",
+      "a04a8144-6edf-4d68-a96f-251a81d02433"
+    ]
   }
 }

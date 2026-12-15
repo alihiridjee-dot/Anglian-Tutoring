@@ -3,303 +3,340 @@
   "concept_id": "iphys-012",
   "subject": "physics",
   "title": "E.m.f. and potential dividers",
-  "key_idea": "The e.m.f. of a source is the electrical work it does moving a unit charge around a complete circuit. It is measured in volts. Two resistors in series share the e.m.f. in proportion to their resistances, which is how a potential divider works.",
+  "key_idea": "The e.m.f. of a source is the work it does moving one coulomb of charge round a complete circuit, measured in volts. Cells in series add their e.m.f.s. (Supplement) A potential divider shares the e.m.f. between components in proportion to their resistances.",
   "sections": [
     {
-      "heading": "Electromotive force",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A cell or battery gives energy to charge. This section covers how e.m.f. measures that energy."
+          "text": "A cell pushes charge round a circuit and gives it energy. The **e.m.f.** says how much energy each coulomb gets. A potential divider shares that energy between parts of the circuit."
+        },
+        {
+          "type": "analogy",
+          "text": "A ski lift carries each skier to the top of a mountain. Then the skiers ride down the slopes and lose that height again. Every skier gets the same lift, however many slopes they use on the way down.",
+          "map": [
+            { "emoji": "🚡", "lead": "The ski lift", "text": "is the cell. It gives energy to each coulomb of charge: its **e.m.f.**" },
+            { "emoji": "⛷️", "lead": "The skiers", "text": "are the charges flowing round the circuit." },
+            { "emoji": "🏔️", "lead": "The slopes", "text": "are the components. The energy each takes is the **p.d.** across it." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Electromotive force (e.m.f.)",
-              "meaning": "The electrical work done by a source in moving a unit charge around a complete circuit."
-            },
-            {
-              "term": "Volt (V)",
-              "meaning": "The unit of e.m.f. One volt is one joule per coulomb (J/C)."
-            }
+            { "term": "Charge (Q)", "meaning": "Measured in coulombs (C). A unit charge is one coulomb." },
+            { "term": "Work done (W)", "meaning": "The energy transferred, in joules (J)." },
+            { "term": "Potential difference (p.d.)", "meaning": "The energy transferred per coulomb by a component, in volts." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the ski-lift picture, what stands for the e.m.f.?",
+          "options": ["The energy the lift gives each skier", "The number of skiers", "The length of the slopes"],
+          "answer": 0,
+          "right": "Right. E.m.f. is the energy the source gives each coulomb of charge.",
+          "wrong": "Not quite. The e.m.f. belongs to the cell. Which part of the picture is the cell?"
+        }
+      ]
+    },
+    {
+      "heading": "Electromotive force",
+      "stop": { "emoji": "🔋", "word": "Energy per coulomb" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what e.m.f. means and how to calculate it."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Electromotive force (e.m.f.)", "meaning": "The electrical work done by a source in moving a unit charge around a complete circuit." },
+            { "term": "Volt (V)", "meaning": "The unit of e.m.f. One volt is one joule per coulomb." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) You also need to recall and use the equation."
         },
         {
           "type": "equation",
-          "label": "Electromotive force",
-          "formula": "E = W / Q",
+          "label": "E.m.f. (Supplement)",
+          "formula": "E = W ÷ Q",
           "arrows": [
-            {
-              "point": "E",
-              "label": "E.m.f. of the source (V)"
-            },
-            {
-              "point": "W",
-              "label": "Work done by the source (J)"
-            },
-            {
-              "point": "Q",
-              "label": "Charge moved around the circuit (C)"
-            }
+            { "point": "E", "label": "E.m.f. (V)" },
+            { "point": "W", "label": "Work done by the source (J)" },
+            { "point": "Q", "label": "Charge moved round the circuit (C)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The work done is the energy the source transfers to the charge.",
-            "(Supplement) Use E = W / Q in calculations.",
-            "A 9.0 V battery transfers 9.0 J to every coulomb that goes around a complete circuit.",
-            "Rearranged, W = E × Q."
+            "(Supplement) A 12 V battery moves **25 C** round a circuit. Find the work it does.",
+            "W = E × Q",
+            "W = 12 × 25 = **300 J**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "(Supplement) A cell does **54 J** of work moving **36 C**. Find its e.m.f.",
+            "E = W ÷ Q",
+            "E = 54 ÷ 36 = **1.5 V**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question on e.m.f. A battery has a given e.m.f. and moves a given charge around a circuit. The student calculates the work done.",
-            "question": "A battery has an e.m.f. of {E} V. Calculate the work done by the battery when it moves a charge of {Q} C around a complete circuit.",
+            "alt": "A practice calculation with new numbers each time: find the work done by a battery from its e.m.f. and the charge it moves.",
+            "question": "(Supplement) A battery has an e.m.f. of {E} V. Calculate the work done by the battery when it moves {Q} C of charge round a complete circuit.",
             "variables": [
-              {
-                "id": "E",
-                "min": 1.5,
-                "max": 12,
-                "step": 1.5
-              },
-              {
-                "id": "Q",
-                "min": 10,
-                "max": 60,
-                "step": 5
-              }
+              { "id": "E", "min": 2, "max": 12, "step": 2 },
+              { "id": "Q", "min": 12, "max": 60, "step": 8 }
             ],
-            "answer": {
-              "formula": "E * Q",
-              "unit": "J",
-              "decimals": 1
-            },
+            "answer": { "formula": "E * Q", "unit": "J", "decimals": 0 },
             "working": ["W = E × Q", "W = {E} × {Q}", "W = {answer} J"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "E.m.f. is work done per unit charge around a complete circuit, E = W / Q.",
-            "E.m.f. is measured in volts, and 1 V = 1 J/C."
+            { "wrong": "E.m.f. is a force, in newtons", "right": "E.m.f. is energy per coulomb, in volts" },
+            { "wrong": "E.m.f. is the total energy stored in the battery", "right": "It is the work done per **unit** charge, round a **complete** circuit" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A cell has an e.m.f. of 2.0 V. How much work does it do on each coulomb that goes round the circuit?",
+          "options": ["2.0 J", "0.5 J", "2.0 N"],
+          "answer": 0,
+          "right": "Yes. 2.0 V means 2.0 J for every coulomb.",
+          "wrong": "Not quite. One volt is one joule per coulomb."
         }
       ]
     },
     {
-      "heading": "Sources in series",
+      "heading": "Cells in series",
+      "stop": { "emoji": "🔗", "word": "Add them up" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cells can be joined end to end. This section covers the e.m.f. of the combination."
+          "text": "This stop covers the combined e.m.f. of cells joined end to end."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Cells connected in series, facing the same way, have a combined e.m.f. equal to the **sum** of their e.m.f.s.",
-            "Three 1.5 V cells in series give 1.5 + 1.5 + 1.5 = 4.5 V.",
-            "A cell connected the opposite way round subtracts from the total."
+            { "emoji": "➕", "lead": "All facing the same way:", "text": "**add** the e.m.f.s." },
+            { "emoji": "↩️", "lead": "One turned round:", "text": "its e.m.f. **subtracts** from the total." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Add the e.m.f.s of cells in series to find the combined e.m.f.",
-            "A cell connected the wrong way round reduces the total."
+            "Three 2.0 V cells in series, all the same way round.",
+            "E = 2.0 + 2.0 + 2.0 = **6.0 V**",
+            "Now turn one of them round.",
+            "E = 2.0 + 2.0 − 2.0 = **2.0 V**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Four 1.5 V cells are in series. One is the wrong way round. What is the combined e.m.f.?",
+          "options": ["3.0 V", "4.5 V", "6.0 V"],
+          "answer": 0,
+          "right": "Right. 1.5 + 1.5 + 1.5 − 1.5 = 3.0 V. The reversed cell cancels one of the others.",
+          "wrong": "Not quite. The reversed cell doesn't just drop out. It takes away its own 1.5 V."
         }
       ]
     },
     {
-      "heading": "Potential dividers",
+      "heading": "Potential dividers (Supplement)",
+      "stop": { "emoji": "➗", "word": "Share the e.m.f." },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A potential divider shares the e.m.f. of a supply between components in series. This section covers how the share is worked out. (Supplement) The equation and variable dividers are Supplement content."
+          "text": "(Supplement) This stop covers how two resistors in series share the e.m.f. of a supply."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Potential divider",
-              "meaning": "Two or more resistors or components in series that split the e.m.f. of a supply between them."
-            }
+            { "term": "Potential divider", "meaning": "Two resistors or components in series that **split the e.m.f.** of a supply between them." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The same current flows through both resistors.",
-            "The larger resistor gets the larger share of the e.m.f.",
-            "The two p.d.s add up to the e.m.f. of the supply."
+            { "emoji": "🔁", "lead": "Same current:", "text": "it flows through both resistors." },
+            { "emoji": "🏋️", "lead": "Bigger resistor, bigger share:", "text": "the e.m.f. is split **in proportion to the resistances**." },
+            { "emoji": "🟰", "lead": "They add up:", "text": "the two p.d.s add up to the e.m.f." }
           ]
         },
         {
           "type": "equation",
-          "label": "Potential divider (Supplement)",
+          "label": "Potential divider",
           "formula": "R₁ / R₂ = V₁ / V₂",
           "arrows": [
-            {
-              "point": "R₁",
-              "label": "First resistance (Ω)"
-            },
-            {
-              "point": "R₂",
-              "label": "Second resistance (Ω)"
-            },
-            {
-              "point": "V₁",
-              "label": "P.d. across R₁ (V)"
-            },
-            {
-              "point": "V₂",
-              "label": "P.d. across R₂ (V)"
-            }
+            { "point": "R₁", "label": "First resistance (Ω)" },
+            { "point": "R₂", "label": "Second resistance (Ω)" },
+            { "point": "V₁", "label": "P.d. across R₁ (V)" },
+            { "point": "V₂", "label": "P.d. across R₂ (V)" }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Example",
-              "text": "R₁ = 20 Ω and R₂ = 60 Ω are in series with a 12 V supply."
-            },
-            {
-              "lead": "Ratio",
-              "text": "V₁ / V₂ = 20 / 60 = 1 / 3, so the 12 V is shared in the ratio 1 : 3."
-            },
-            {
-              "lead": "Answer",
-              "text": "V₁ = 3.0 V and V₂ = 9.0 V."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Variable potential dividers"
-        },
-        {
-          "type": "list",
-          "items": [
-            "(Supplement) Replace one resistor with a variable resistor, an LDR or a thermistor, and the output p.d. changes.",
-            "If that component's resistance goes up, it takes a larger share of the e.m.f.",
-            "If its resistance goes down, its p.d. falls and the other component's p.d. rises.",
-            "An LDR has a lower resistance in bright light. A thermistor has a lower resistance when hot."
+            "R₁ = 20 Ω and R₂ = 60 Ω are in series with a **12 V** supply. Find each p.d.",
+            "R₁ / R₂ = 20 / 60, so V₁ : V₂ = 1 : 3",
+            "The 12 V splits into 4 equal parts: 12 ÷ 4 = 3.0 V each",
+            "V₁ = **3.0 V** and V₂ = 3 × 3.0 = **9.0 V**. Check: 3.0 + 9.0 = 12"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing a supply shared between two resistors in series. Changing the e.m.f. or either resistance changes the p.d. across each resistor.",
+            "alt": "A slider showing a supply shared between two resistors in series. Changing the e.m.f. or either resistance changes the p.d. across each resistor, and the two always add up to the e.m.f.",
             "inputs": [
-              {
-                "id": "E",
-                "label": "E.m.f. of supply",
-                "unit": "V",
-                "min": 3,
-                "max": 12,
-                "step": 1,
-                "value": 12
-              },
-              {
-                "id": "R1",
-                "label": "Resistor 1",
-                "unit": "Ω",
-                "min": 10,
-                "max": 100,
-                "step": 10,
-                "value": 20
-              },
-              {
-                "id": "R2",
-                "label": "Resistor 2",
-                "unit": "Ω",
-                "min": 10,
-                "max": 100,
-                "step": 10,
-                "value": 60
-              }
+              { "id": "E", "label": "E.m.f. of supply", "unit": "V", "min": 3, "max": 12, "step": 1, "value": 12 },
+              { "id": "R1", "label": "Resistor 1", "unit": "Ω", "min": 10, "max": 100, "step": 10, "value": 20 },
+              { "id": "R2", "label": "Resistor 2", "unit": "Ω", "min": 10, "max": 100, "step": 10, "value": 60 }
             ],
             "outputs": [
-              {
-                "label": "p.d. across resistor 1",
-                "unit": "V",
-                "formula": "E * R1 / (R1 + R2)",
-                "decimals": 1,
-                "bar": true
-              },
-              {
-                "label": "p.d. across resistor 2",
-                "unit": "V",
-                "formula": "E * R2 / (R1 + R2)",
-                "decimals": 1,
-                "bar": true
-              }
+              { "label": "p.d. across resistor 1", "unit": "V", "formula": "E * R1 / (R1 + R2)", "decimals": 1, "bar": true },
+              { "label": "p.d. across resistor 2", "unit": "V", "formula": "E * R2 / (R1 + R2)", "decimals": 1, "bar": true }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "To describe a potential divider, say it **splits the e.m.f.** between components **in series**, **in proportion to their resistances**. Each idea can earn a mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "(Supplement) A 10 Ω and a 40 Ω resistor are in series with a 10 V supply. What is the p.d. across the 40 Ω resistor?",
+          "options": ["8 V", "2 V", "5 V"],
+          "answer": 0,
+          "right": "Yes. The ratio is 1 : 4, so 10 V splits into 2 V and 8 V. The bigger resistor gets the bigger share.",
+          "wrong": "Not quite. Which resistor gets the bigger share? Split 10 V in the ratio 1 : 4."
+        }
+      ]
+    },
+    {
+      "heading": "Variable potential dividers (Supplement)",
+      "stop": { "emoji": "🎚️", "word": "Change one resistor" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Supplement) This stop covers dividers whose output changes, by hand or with light or temperature."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A potential divider splits the e.m.f. in proportion to the resistances: R₁ / R₂ = V₁ / V₂.",
-            "The p.d.s across the two resistors add up to the e.m.f.",
-            "(Supplement) A variable resistor in a divider gives a p.d. that can be changed."
+            { "emoji": "🎛️", "lead": "Variable resistor:", "text": "turn the knob to change its resistance, and so the p.d. across it." },
+            { "emoji": "☀️", "lead": "LDR:", "text": "its resistance **falls** as the light gets **brighter**." },
+            { "emoji": "🌡️", "lead": "Thermistor:", "text": "its resistance **falls** as it gets **hotter**." },
+            { "emoji": "📈", "lead": "The rule:", "text": "when one component's resistance rises, it takes a **bigger share** of the e.m.f. The other's p.d. falls." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "A predictor. An LDR is in series with a fixed resistor, with a voltmeter across the LDR. Pick a change in the light to see what happens to the LDR's resistance and the voltmeter reading.",
+            "prompt": "(Supplement) An LDR and a fixed resistor share a supply. A voltmeter is across the LDR. Pick a change.",
+            "result_labels": ["LDR resistance", "Voltmeter reading", "Why"],
+            "options": [
+              { "label": "The room gets brighter", "results": ["Falls", "Falls", "The LDR is now a smaller part of the total resistance, so it takes a smaller share of the e.m.f."] },
+              { "label": "The room gets darker", "results": ["Rises", "Rises", "The LDR is now a bigger part of the total resistance, so it takes a bigger share."] },
+              { "label": "The supply e.m.f. is doubled, light unchanged", "results": ["Unchanged", "Doubles", "The share stays the same fraction of a bigger e.m.f."] }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A divider like this can switch on a street lamp when it gets dark. With a thermistor in place of the LDR, it can sense heat for a fire alarm."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "An LDR's resistance goes up in bright light", "right": "It goes down in bright light" },
+            { "wrong": "Raising one resistance lowers its p.d.", "right": "Raising it gives it a bigger share, so its p.d. rises" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "(Supplement) An LDR and a fixed resistor share a supply. A voltmeter is across the fixed resistor. The room gets darker. What happens to the reading?",
+          "options": ["It falls", "It rises", "It stays the same"],
+          "answer": 0,
+          "right": "Right. The LDR's resistance rises, so it takes a bigger share. That leaves less for the fixed resistor.",
+          "wrong": "Not quite. First decide what the LDR's resistance does in the dark. Then which component gets the bigger share?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define electromotive force.",
-      "a": "The electrical work done by a source in moving a unit charge around a complete circuit.",
-      "marks": 2
+      "q": "A cell has an e.m.f. of 1.5 V. Explain what this means.",
+      "a": "The cell does 1.5 J of work on each coulomb of charge it moves round a complete circuit.",
+      "marks": 2,
+      "points": ["**1.5 J** of work done (energy given)", "per **coulomb** of charge moved round a **complete circuit**."]
     },
     {
-      "q": "A 6.0 V battery moves 20 C of charge around a complete circuit. Calculate the work done by the battery.",
-      "a": "W = E × Q = 6.0 × 20 = 120 J.",
-      "marks": 2
+      "q": "(Supplement) A 12 V battery does 840 J of work. Calculate the charge it moves round the circuit.",
+      "a": "Q = W ÷ E = 840 ÷ 12 = 70 C",
+      "marks": 2,
+      "points": ["Q = W ÷ E = 840 ÷ 12", "**70 C**"]
     },
     {
-      "q": "Two resistors of 30 Ω and 90 Ω are in series with a 12 V supply. Calculate the p.d. across the 30 Ω resistor.",
-      "a": "V₁ / V₂ = 30 / 90 = 1 / 3, so the 12 V is shared 1 : 3. The p.d. across the 30 Ω resistor is 3.0 V.",
-      "marks": 2
+      "q": "Five 1.2 V cells are connected in series, all the same way round. Calculate the combined e.m.f.",
+      "a": "E = 5 × 1.2 = 6.0 V",
+      "marks": 1,
+      "points": ["**6.0 V**"]
+    },
+    {
+      "q": "(Supplement) A 15 Ω and a 45 Ω resistor are in series with an 8.0 V supply. Calculate the p.d. across the 45 Ω resistor.",
+      "a": "The ratio of resistances is 1 : 3, so the 8.0 V splits into 2.0 V and 6.0 V. The p.d. across the 45 Ω resistor is 6.0 V.",
+      "marks": 2,
+      "points": ["V₁ / V₂ = 15 / 45 = 1 / 3, so a 1 : 3 split of 8.0 V", "**6.0 V**"]
+    },
+    {
+      "q": "(Supplement) A variable resistor and a fixed 50 Ω resistor share a 6.0 V supply. The variable resistor is turned up from 50 Ω to 100 Ω. Explain what happens to the p.d. across the fixed resistor, and calculate its new value.",
+      "a": "It falls. The variable resistor is now a bigger part of the total resistance, so it takes a bigger share of the e.m.f. The ratio is 50 : 100 = 1 : 2, so the fixed resistor gets 6.0 ÷ 3 = 2.0 V, down from 3.0 V.",
+      "marks": 3,
+      "points": ["The p.d. across the fixed resistor **falls**.", "The variable resistor takes a **bigger share** of the e.m.f., in proportion to resistance.", "New p.d. = 6.0 × 50 ÷ 150 = **2.0 V**"]
     }
   ],
   "boards": {
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 4.2.3.1",
-        "CAIE 4.2.3.2",
-        "CAIE 4.2.3.6S",
-        "CAIE 4.3.2.3",
-        "CAIE 4.3.3.2S",
-        "CAIE 4.3.3.3S"
-      ],
+      "spec_codes": ["CAIE 4.2.3.1", "CAIE 4.2.3.2", "CAIE 4.2.3.6S", "CAIE 4.3.2.3", "CAIE 4.3.3.2S", "CAIE 4.3.3.3S"],
       "worked_example": {
         "exemplar_id": "cce5b00e-9dc5-4e99-a83c-80f33dc12fde",
         "source": "CAMBRIDGE nov 2024, Paper 41, Q6(c)(ii)",
-        "question": "A potential divider is made by connecting a light-dependent resistor (LDR) and a thermistor in series to a direct current (d.c.) power supply. A voltmeter measures the potential difference (p.d.) across the LDR. The resistance of the LDR decreases and the resistance of the thermistor increases. Explain what happens to the reading on the voltmeter.",
+        "question": "A potential divider is made by connecting a light-dependent resistor (LDR) and a thermistor in series with a direct current (d.c.) power supply. A voltmeter measures the potential difference (p.d.) across the LDR.\n\nThe resistance of the LDR decreases and the resistance of the thermistor increases.\n\n**Explain what happens to the reading on the voltmeter.**",
         "marks": 3,
-        "answer_points": [
-          "The reading on the voltmeter decreases.",
-          "The e.m.f. is constant.",
-          "The resistance of the LDR is now a smaller proportion of the total resistance, so R(LDR) / R(thermistor) decreases.",
-          "So V(LDR) / V(thermistor) decreases: the LDR takes a smaller share of the e.m.f. (R₁ / R₂ = V₁ / V₂)."
+        "think": [
+          "The supply's e.m.f. doesn't change. It is just shared differently.",
+          "The LDR's resistance falls while the thermistor's rises. So what fraction of the total is the LDR now?",
+          "A smaller fraction of the resistance means a smaller share of the e.m.f."
         ],
-        "tip": "One mark for the decrease, then any two from the explanation points."
+        "answer_points": [
+          "The voltmeter reading **decreases**.",
+          "The **e.m.f. is constant**.",
+          "R(LDR) ÷ R(thermistor) decreases: the LDR is a **smaller proportion** of the total resistance.",
+          "V(LDR) ÷ V(thermistor) decreases: the LDR takes a smaller proportion of the e.m.f.",
+          "Using R₁ / R₂ = V₁ / V₂. Any two of these last four."
+        ],
+        "tip": "State the change first: \"decreases\" is a mark of its own. Then explain it with the share of resistance and the share of the e.m.f."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-06",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "4a6d2b2f-751b-49a1-93a7-99292e0ff97a",
       "4d3816d3-24e9-4342-af6e-ecb8e965428b",
@@ -308,8 +345,6 @@
       "48fe7186-3ab9-4c26-9bd5-06927c81e6dd",
       "9f19fd54-30da-4812-8085-57f4678f86ad"
     ],
-    "exemplar_ids": ["cce5b00e-9dc5-4e99-a83c-80f33dc12fde"],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    "exemplar_ids": ["cce5b00e-9dc5-4e99-a83c-80f33dc12fde"]
   }
 }

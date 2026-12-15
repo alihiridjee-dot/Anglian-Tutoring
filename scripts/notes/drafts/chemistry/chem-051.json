@@ -3,271 +3,267 @@
   "concept_id": "chem-051",
   "subject": "chemistry",
   "title": "Practical: pH change during neutralisation",
-  "key_idea": "You can follow neutralisation by measuring pH as a base is added to an acid. The pH starts low, rises as hydrogen ions react with hydroxide ions, and ends above 7 when the base is in excess.",
+  "key_idea": "Measure the pH with **universal indicator** or a **pH probe** each time you add a little base to an acid. The pH starts low, jumps up through 7 as the last H⁺ ions react, then levels off above 7 once the base is in excess.",
   "sections": [
     {
-      "heading": "Measuring pH",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Follow the pH" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The pH scale runs from 0 to 14 and measures how acidic or alkaline a solution is. This section covers how to measure it."
+          "text": "In this practical you add a base to an acid a little at a time. You measure the pH after each addition. The readings show neutralisation happening."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "pH scale",
-              "meaning": "A scale from 0 to 14 that measures acidity or alkalinity."
-            },
-            {
-              "term": "Universal indicator",
-              "meaning": "A mixture of dyes that gives a range of colours across the pH scale."
-            },
-            {
-              "term": "pH probe (pH meter)",
-              "meaning": "An electronic probe that gives the pH as a number."
-            }
+            { "term": "pH scale", "meaning": "A scale from 0 to 14 for how acidic or alkaline a solution is." },
+            { "term": "Neutral", "meaning": "pH 7. Below 7 is acidic; above 7 is alkaline." },
+            { "term": "Universal indicator", "meaning": "A mixture of dyes with a different colour for each part of the pH scale. Also called a **wide range indicator**." },
+            { "term": "pH probe", "meaning": "An electronic sensor, joined to a pH meter, that shows the pH as a number." },
+            { "term": "Neutralisation", "meaning": "H⁺ ions from the acid react with OH⁻ ions to make water." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Solution", "pH", "Universal indicator"],
-          "rows": [
-            ["Acidic (excess H⁺ ions)", "Less than 7", "Red, orange or yellow"],
-            ["Neutral", "7", "Green"],
-            ["Alkaline (excess OH⁻ ions)", "More than 7", "Blue, violet or purple"]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The pH starts low in the acid, passes through 7 at neutral, and ends high when the base is in excess.",
+            "stops": [
+              { "emoji": "🍋", "label": "Acid", "word": "pH low" },
+              { "emoji": "🥄", "label": "Add base", "word": "Bit by bit" },
+              { "emoji": "⚖️", "label": "Neutral", "word": "pH 7" },
+              { "emoji": "🧼", "label": "Excess base", "word": "pH high" }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "A solution has a pH of 4. What is it?",
+          "options": ["Acidic", "Neutral", "Alkaline"],
+          "answer": 0,
+          "right": "Yes. Anything below 7 is acidic.",
+          "wrong": "Not quite. Where does 4 sit compared with 7?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring pH",
+      "stop": { "emoji": "🌈", "word": "Colour or number" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There are two ways to measure pH. Universal indicator gives a colour you match to a chart. A pH probe gives a number."
+        },
+        {
+          "type": "rows",
           "items": [
-            "With universal indicator solution or paper, match the colour to a colour chart to find the approximate pH.",
-            "With a pH probe, wash the probe with water, put it in the solution and read the number.",
-            "Litmus only shows whether a solution is acidic or alkaline. It does not give the pH."
+            { "emoji": "🔴", "lead": "pH 0 to 2:", "text": "red. Strongly acidic." },
+            { "emoji": "🟠", "lead": "pH 3 to 6:", "text": "orange to yellow. Weakly acidic." },
+            { "emoji": "🟢", "lead": "pH 7:", "text": "green. **Neutral**." },
+            { "emoji": "🔵", "lead": "pH 8 to 11:", "text": "blue. Weakly alkaline." },
+            { "emoji": "🟣", "lead": "pH 12 to 14:", "text": "purple or violet. Strongly alkaline." }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Using universal indicator"
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Add the indicator.", "text": "Add a few drops to the solution, or touch a drop of the solution onto indicator paper with a glass rod." },
+            { "lead": "Match the colour.", "text": "Compare the colour with the **colour chart** and read off the pH.", "why": "The colour alone means nothing until you match it to a pH." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Using a pH probe"
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Rinse the probe.", "text": "Wash it with distilled water first.", "why": "Traces of the last solution would change the reading." },
+            { "lead": "Dip and read.", "text": "Put the probe in the solution and read the **number** on the meter." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎯", "lead": "A pH probe is more precise.", "text": "It gives a number, often to one decimal place, with no colour to judge by eye." },
+            { "emoji": "🚫", "lead": "Litmus only says acid or alkali.", "text": "It can't give a pH value." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Several mark schemes give no mark for litmus, or for just \"indicator\", when a question asks how to measure pH. Name universal indicator or a pH probe."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort pH values and indicator colours into acidic, neutral and alkaline.",
+            "alt": "Sort pH values and readings into acidic, neutral and alkaline.",
             "prompt": "Sort each reading into the right group",
             "groups": ["Acidic", "Neutral", "Alkaline"],
             "items": [
-              {
-                "text": "pH 2",
-                "group": 0
-              },
-              {
-                "text": "Universal indicator turns red",
-                "group": 0
-              },
-              {
-                "text": "Excess H⁺ ions",
-                "group": 0
-              },
-              {
-                "text": "pH 7",
-                "group": 1
-              },
-              {
-                "text": "Universal indicator turns green",
-                "group": 1
-              },
-              {
-                "text": "pH probe reads 7",
-                "group": 1
-              },
-              {
-                "text": "pH 9",
-                "group": 2
-              },
-              {
-                "text": "pH 14",
-                "group": 2
-              },
-              {
-                "text": "Universal indicator turns purple",
-                "group": 2
-              },
-              {
-                "text": "Excess OH⁻ ions",
-                "group": 2
-              }
+              { "text": "pH 2", "group": 0 },
+              { "text": "Universal indicator turns orange", "group": 0 },
+              { "text": "More H⁺ ions than OH⁻ ions", "group": 0 },
+              { "text": "pH 7", "group": 1 },
+              { "text": "Universal indicator turns green", "group": 1 },
+              { "text": "pH 10", "group": 2 },
+              { "text": "Universal indicator turns violet", "group": 2 },
+              { "text": "More OH⁻ ions than H⁺ ions", "group": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Acids have pH below 7, neutral is 7 and alkalis are above 7.",
-            "Universal indicator and a colour chart give an approximate pH. A pH probe gives a number."
-          ]
+          "type": "quick-check",
+          "q": "Why is a pH probe rinsed with distilled water before you use it?",
+          "options": ["So the last solution doesn't change the reading", "To switch the probe on", "To make the solution neutral"],
+          "answer": 0,
+          "right": "Right. Anything left on the probe would mix with the new solution.",
+          "wrong": "Not quite. What might still be on the probe from last time?"
         }
       ]
     },
     {
-      "heading": "The practical: adding a base to an acid",
+      "heading": "The practical",
+      "stop": { "emoji": "🧪", "word": "Add, stir, measure" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This practical records how the pH of dilute hydrochloric acid changes as powdered calcium hydroxide or calcium oxide is added."
+          "text": "You add powdered calcium oxide, or calcium hydroxide, to dilute hydrochloric acid. Here is one run with calcium oxide."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Measure the acid.",
-              "text": "Use a measuring cylinder to put a fixed volume of dilute hydrochloric acid into a beaker."
-            },
-            {
-              "lead": "Measure the starting pH.",
-              "text": "Place a drop on universal indicator paper with a glass rod, or use a pH probe."
-            },
-            {
-              "lead": "Add a portion of base.",
-              "text": "Add a measured portion of the powder, for example 0.1 g, and stir."
-            },
-            {
-              "lead": "Measure the pH again.",
-              "text": "Use a new piece of indicator paper each time."
-            },
-            {
-              "lead": "Repeat.",
-              "text": "Keep adding portions and measuring the pH until it stops changing."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Stir after each addition. This mixes the substances evenly and makes them react and dissolve.",
-            "Measure the mass of the base on a balance, rather than using a spatula measure each time.",
-            "A pH probe gives the pH as a number and does not need a colour chart."
+            { "lead": "Measure the acid.", "text": "Use a measuring cylinder to put 80 cm³ of dilute hydrochloric acid into a beaker.", "why": "A fixed volume makes runs comparable." },
+            { "lead": "Take the starting pH.", "text": "Use indicator paper and a glass rod, or a pH probe." },
+            { "lead": "Add a weighed portion.", "text": "Weigh 0.20 g of calcium oxide on a balance and add it.", "why": "Weighing gives the same amount each time. Spatula measures vary." },
+            { "lead": "Stir.", "text": "Stir the mixture well.", "why": "The base dissolves and reacts, and the pH becomes the same all through." },
+            { "lead": "Measure the pH.", "text": "Use a new piece of indicator paper, or rinse the probe, each time.", "why": "Old paper still shows the last reading." },
+            { "lead": "Repeat.", "text": "Keep adding portions until the pH stops changing.", "why": "That shows the base is now in excess." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A sketch (shape only, not real data) of a curve showing pH staying low at first as portions of base are added, then rising steeply through 7, then levelling off above 7.",
-            "x": {
-              "label": "Portions of base added",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10]
-            },
-            "y": {
-              "label": "pH"
-            },
-            "series": [
-              {
-                "name": "pH",
-                "points": [
-                  [0, 0.07],
-                  [2, 0.08],
-                  [4, 0.11],
-                  [5, 0.16],
-                  [5.4, 0.26],
-                  [5.6, 0.5],
-                  [5.8, 0.74],
-                  [6.2, 0.82],
-                  [8, 0.86],
-                  [10, 0.88]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 5.6,
-                "label": "Neutral: pH 7"
-              }
-            ],
-            "bands": [
-              {
-                "from": 0,
-                "to": 5.6,
-                "label": "Acidic"
-              },
-              {
-                "from": 5.6,
-                "to": 10,
-                "label": "Alkaline"
-              }
-            ]
+            "kind": "figure",
+            "title": "pH as calcium oxide is added",
+            "alt": "A line graph of pH against mass of calcium oxide added, from 0 to 1.6 g. The pH rises slowly from 0.3 to 1.3 by 1.0 g, jumps to 12.5 at 1.2 g, then levels off at 12.6.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "mass of calcium oxide in g", "min": 0, "max": 1.6, "step": 0.2 },
+              "y": { "title": "pH", "min": 0, "max": 14, "step": 2 },
+              "series": [
+                {
+                  "name": "pH",
+                  "points": [[0, 0.3], [0.2, 0.4], [0.4, 0.5], [0.6, 0.6], [0.8, 0.9], [1.0, 1.3], [1.2, 12.5], [1.4, 12.6], [1.6, 12.6]]
+                }
+              ]
+            }
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Add the base in measured portions and stir. Measure the pH after each one.",
-            "Stop when the pH stops changing."
+            "Up to 1.0 g the pH rises only a little, from 0.3 to 1.3. There is still plenty of acid",
+            "Between 1.0 g (pH 1.3) and 1.2 g (pH 12.5) it jumps. The line crosses **pH 7** at about **1.1 g**: the mixture is neutral there",
+            "After 1.2 g the pH stays at about 12.6. The base is in **excess**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In this run, why does the pH barely change between 0 g and 1.0 g?",
+          "options": ["There are still plenty of H⁺ ions left", "The calcium oxide doesn't react", "The probe needs rinsing"],
+          "answer": 0,
+          "right": "Yes. Each portion uses up some H⁺ ions, but lots are left, so the pH stays low.",
+          "wrong": "Not quite. The base is reacting. What is there still a lot of?"
         }
       ]
     },
     {
-      "heading": "Explaining the change in pH",
+      "heading": "Explaining the change",
+      "stop": { "emoji": "⚗️", "word": "H⁺ meets OH⁻" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The pH changes because hydrogen ions are used up. Explain it in three parts: start, reaction and end."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Start:** the solution is acidic. It has a high concentration of H⁺ ions, so the pH is low.",
-            "**Reaction:** the base (hydroxide ions) reacts with the acid. This is neutralisation.",
-            "**End:** the concentration of H⁺ ions has fallen and there are excess OH⁻ ions, so the pH is above 7."
-          ]
+          "text": "The pH changes because the base uses up the acid's hydrogen ions."
         },
         {
           "type": "equation",
           "label": "Neutralisation",
           "formula": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
           "arrows": [
-            {
-              "point": "H⁺",
-              "label": "From the acid"
-            },
-            {
-              "point": "OH⁻",
-              "label": "From the base"
-            }
+            { "point": "H⁺", "label": "From the acid" },
+            { "point": "OH⁻", "label": "From the base" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Adding acid to an alkali works the other way round. A strong alkali such as sodium hydroxide starts at about pH 12 to 14.",
-            "The pH falls as acid is added. With excess acid it ends at about pH 0 to 3."
+            { "emoji": "1️⃣", "lead": "At the start", "text": "the acid has lots of H⁺ ions, so the pH is **low**." },
+            { "emoji": "2️⃣", "lead": "As base is added,", "text": "it reacts with H⁺ ions. Their concentration falls, so the pH **rises**." },
+            { "emoji": "3️⃣", "lead": "At neutral,", "text": "all the H⁺ ions have reacted. pH 7." },
+            { "emoji": "4️⃣", "lead": "With excess base,", "text": "OH⁻ ions are left over, so the pH is **above 7**." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Calcium oxide reacts with water to make calcium hydroxide. The pH levels off at about 12 because calcium hydroxide is only slightly soluble. Adding more makes no more OH⁻ ions dissolve."
+        },
+        {
+          "type": "paragraph",
+          "text": "Add an acid to an alkali instead, and the curve runs the other way: high at the start, low at the end."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Hydrogen ions react with hydroxide ions, so the H⁺ concentration falls and the pH rises.",
-            "With excess base, OH⁻ ions are left over and the pH is above 7."
+            { "wrong": "Saying the pH falls as the base is added", "right": "H⁺ ions are used up, so the pH **rises**." },
+            { "wrong": "Saying the base \"cancels out\" the acid", "right": "Say **OH⁻ ions react with H⁺ ions** to make water." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Sodium hydroxide solution is added a little at a time to dilute nitric acid. Which ions are being used up?",
+          "options": ["H⁺ ions from the acid", "Na⁺ ions", "NO₃⁻ ions"],
+          "answer": 0,
+          "right": "Right. OH⁻ ions react with the acid's H⁺ ions; sodium and nitrate ions don't change.",
+          "wrong": "Not quite. Look at the neutralisation equation."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how to measure the pH of a solution when a pH meter is not available.",
-      "a": "Add universal indicator solution (or use pH paper), note the colour produced and match it to a colour chart to find the pH.",
-      "marks": 3
+      "q": "A solution turns universal indicator blue. Is it acidic, neutral or alkaline? Give its approximate pH.",
+      "a": "Alkaline, with a pH of about 8 to 11.",
+      "marks": 2,
+      "points": ["**Alkaline**", "pH about **8 to 11**"]
     },
     {
-      "q": "Why is the mixture stirred after adding each portion of powdered base?",
-      "a": "To mix the substances evenly, so the base reacts and dissolves and the reaction is complete.",
-      "marks": 2
+      "q": "Give one advantage of a pH probe over universal indicator.",
+      "a": "It gives the pH as a number, more precisely, with no colour to judge by eye.",
+      "marks": 1,
+      "points": ["Gives a **number** / more precise / no colour to judge"]
     },
     {
-      "q": "Explain, in terms of ions, why the pH of dilute hydrochloric acid rises when calcium hydroxide powder is added.",
-      "a": "The hydrogen ions react with the hydroxide ions (H⁺ + OH⁻ → H₂O). The concentration of H⁺ ions falls, and with excess hydroxide ions the pH is above 7.",
-      "marks": 3
+      "q": "A mixture has a pH of 3. A student adds more calcium oxide and the pH rises to 5. Has the concentration of H⁺ ions gone up or down? Explain why.",
+      "a": "Down. The base reacts with H⁺ ions to make water, so fewer H⁺ ions are left and the pH is higher.",
+      "marks": 2,
+      "points": ["H⁺ concentration has gone **down**", "The base / OH⁻ ions **react with** H⁺ ions to make water"]
+    },
+    {
+      "q": "A student adds calcium hydroxide to an acid. At 0.6 g the pH is 1.8. At 0.7 g it is 12.1. Between which masses was the mixture neutral?",
+      "a": "Between 0.6 g and 0.7 g, where the pH passed through 7.",
+      "marks": 1,
+      "points": ["Between **0.6 g and 0.7 g**"]
+    },
+    {
+      "q": "Near the end of the practical, more calcium hydroxide is added but the pH stays at about 12. Explain why.",
+      "a": "All the acid has already reacted, so the base is in excess. Calcium hydroxide is only slightly soluble, so no more OH⁻ ions dissolve and the pH stays the same.",
+      "marks": 2,
+      "points": ["The acid / H⁺ ions are **all used up**", "Calcium hydroxide is only **slightly soluble**, so the OH⁻ concentration stays the same"]
     }
   ],
   "boards": {
@@ -276,27 +272,39 @@
       "worked_example": {
         "exemplar_id": "efb26df8-c079-4ffd-b085-001b8814753c",
         "source": "AQA jun 2020, Paper 1 (H), Q04.6",
-        "question": "Sulfuric acid and sodium hydroxide react to produce sodium sulfate.\n\nSulfuric acid is gradually added to sodium hydroxide solution.\n\nThe pH of the mixture changes as the sulfuric acid is added until in excess.\n\nSuggest the pH at:\n• the start before sulfuric acid is added\n• the end when sulfuric acid is in excess.",
+        "question": "Sulfuric acid and sodium hydroxide react to produce sodium sulfate.\n\nSulfuric acid is gradually added to sodium hydroxide solution.\n\nThe pH of the mixture changes as the sulfuric acid is added until in excess.\n\n**Suggest the pH at:**\n\n• the start before sulfuric acid is added\n\n• the end when sulfuric acid is in excess.",
         "marks": 2,
-        "answer_points": [
-          "At the start: a value in the range 12–14.",
-          "At the end: a value in the range 0–3."
+        "think": [
+          "At the start there is only sodium hydroxide, a strong alkali.",
+          "At the end there is excess sulfuric acid, a strong acid.",
+          "Pick a number from each end of the scale."
         ],
-        "tip": "Give the start value first, then the end value. The start is the high value and the end is the low value."
+        "answer_points": [
+          "Start: a value from **12 to 14**",
+          "End: a value from **0 to 3**"
+        ],
+        "tip": "Give a number for each, not just \"high\" and \"low\"."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 3.6"],
       "worked_example": {
-        "exemplar_id": "317f35fe-30a3-436d-bdf2-9b2dc9428fca",
-        "source": "EDEXCEL jun 2024, Paper 1 (H), Q2(b)(ii)",
-        "question": "A student investigated how the pH of the mixture changed as barium hydroxide was added to dilute hydrochloric acid.\nThe student used this method.\nstep 1 measure out 50 cm³ of dilute hydrochloric acid into a beaker using a measuring cylinder\nstep 2 use a glass rod to place a drop of the acid onto a piece of universal indicator paper and record the pH\nstep 3 add one spatula measure of barium hydroxide to the acid in the beaker and stir\nstep 4 use the glass rod to place a drop of the mixture onto a new piece of universal indicator paper and record the pH again\nstep 5 repeat steps 3 and 4 until there is no further change in the pH.\n\nExplain why, in step 3, the mixture was stirred after adding the barium hydroxide.",
-        "marks": 2,
-        "answer_points": [
-          "To mix the reactants evenly, so that the pH is the same all through the mixture.",
-          "To make the barium hydroxide dissolve and react faster, so the reaction is complete before the pH is measured."
+        "exemplar_id": "d37091a8-c627-48fe-a183-791e0a184113",
+        "source": "EDEXCEL nov 2020, Paper 1 (H), Q9(c)(ii)",
+        "question": "In an experiment magnesium hydroxide powder is added in 0.1 g portions to 25 cm³ of dilute hydrochloric acid until the magnesium hydroxide is just in excess.\n\nUniversal indicator paper can be used to test the pH of the solution after each addition of magnesium hydroxide.\n\n**State and explain how the pH changes as the magnesium hydroxide is added to the dilute hydrochloric acid.**",
+        "marks": 4,
+        "think": [
+          "State: which way does the pH go, and where does it end?",
+          "Explain: what reacts with what?",
+          "Then say what that does to the H⁺ ions."
         ],
-        "tip": "One mark for even mixing and one for faster dissolving or reacting. Vague words such as \"more accurate\" or \"fair test\" score nothing."
+        "answer_points": [
+          "The pH **increases**",
+          "Until it is **above 7**",
+          "The hydroxide ions **react with** (neutralise) the H⁺ ions",
+          "So the **H⁺ concentration falls**, and at the end there is an excess of OH⁻ ions"
+        ],
+        "tip": "\"Until neutral\" alone gets no mark for the end point; give a pH. Mentioning excess magnesium hydroxide is not enough for the last mark: talk about the ions."
       }
     },
     "ocr": {
@@ -304,42 +312,50 @@
       "worked_example": {
         "exemplar_id": "f301fa42-72ee-4287-b743-a30cb50ce749",
         "source": "OCR sample null, Paper 1, Q19(c)",
-        "question": "Magnesium burns in oxygen to make magnesium oxide.\n\nMagnesium oxide reacts with water to make an alkaline solution.\nDescribe how you would measure the pH of the magnesium hydroxide solution.\nA pH meter is not available.",
+        "question": "Magnesium oxide reacts with water to make an alkaline solution.\n\n**Describe how you would measure the pH of the magnesium hydroxide solution.**\n\nA pH meter is not available.",
         "marks": 3,
-        "answer_points": [
-          "Add universal indicator solution (or use pH paper).",
-          "Identify the colour produced.",
-          "Match the colour to a colour chart to determine the pH."
+        "think": [
+          "No meter, so you need an indicator that gives a pH.",
+          "Three marks: what you add, what you look at, what you compare it with."
         ],
-        "tip": "Because a pH meter is not available, the answer must use universal indicator or pH paper."
+        "answer_points": [
+          "Add **universal indicator** solution, or use pH paper",
+          "Note the **colour** produced",
+          "Match it to a **colour chart** to find the pH"
+        ],
+        "tip": "Use universal indicator, not litmus: litmus can't give a pH."
       }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 2.30"]
+      "spec_codes": ["IGCSE 2.30"],
+      "worked_example": {
+        "exemplar_id": "aff3f51e-b6f0-4a56-a69c-2f1441135da5",
+        "source": "EDEXCEL jun 2022, Paper 2 (C), Q2(b)(ii)",
+        "question": "In a titration, a student adds 25.0 cm³ of barium hydroxide solution to a conical flask.\n\nThe student uses methyl orange indicator in the titration.\n\n**Give a reason why universal indicator is not suitable for use in a titration.**",
+        "marks": 1,
+        "think": [
+          "A titration needs one exact moment when the reaction is complete.",
+          "Universal indicator has many colours. Does it switch suddenly?"
+        ],
+        "answer_points": [
+          "Its colour changes **gradually** through a range of colours, so there is **no clear end point**"
+        ],
+        "tip": "\"It has a range of colours\" is accepted too."
+      }
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-diagram-audit, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "spec_point_ids": [
-      "ce284298-8594-43d5-8ace-3415ed022e7d",
-      "c6687288-67e5-4295-ae73-ed9243070328"
-    ],
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
+    "spec_point_ids": ["ce284298-8594-43d5-8ace-3415ed022e7d", "c6687288-67e5-4295-ae73-ed9243070328"],
     "exemplar_ids": [
       "efb26df8-c079-4ffd-b085-001b8814753c",
-      "4ead9494-1cf5-439f-a2c2-6bf2d1e331cd",
-      "ef77a145-8bc5-49b8-b3e3-d822cd318cc3",
-      "0193fd5c-d228-4885-9a99-9d7eff2f67fb",
-      "317f35fe-30a3-436d-bdf2-9b2dc9428fca",
-      "1bd9e83c-367d-4c95-b519-4a4ee73bf56f",
-      "bf4e7109-1ae8-4752-a6fd-2109c34b6100",
+      "d37091a8-c627-48fe-a183-791e0a184113",
       "f301fa42-72ee-4287-b743-a30cb50ce749",
-      "8e4cf49b-65ff-4da1-94d9-9b82ee844e01",
-      "b1f2761e-fa55-4962-a531-6196815d3226",
-      "c2460160-d90e-4c21-9387-9fa1ed10c0f6"
+      "aff3f51e-b6f0-4a56-a69c-2f1441135da5"
     ]
   }
 }

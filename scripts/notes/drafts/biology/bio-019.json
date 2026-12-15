@@ -3,14 +3,75 @@
   "concept_id": "bio-019",
   "subject": "biology",
   "title": "The human digestive system",
-  "key_idea": "The digestive system is an organ system in which several organs work together to digest and absorb food. Digestive enzymes convert food into small soluble molecules. These are absorbed into the blood, mostly in the small intestine.",
+  "key_idea": "The digestive system is an organ system. Its organs work together to break food into **small soluble molecules** and absorb them into the blood, mostly in the small intestine. Stomach acid and **bile** give each enzyme the right pH.",
   "sections": [
     {
-      "heading": "The organs and what they do",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Why we digest" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The digestive system is an example of an organ system. This section covers each organ and its job."
+          "text": "Most of the food you eat is made of big molecules, such as starch, protein and fat. They are too big to pass through the gut wall into your blood."
+        },
+        {
+          "type": "paragraph",
+          "text": "Digestion breaks them into **small soluble molecules**. Those can be absorbed into the blood and carried to every cell."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of posting a built model through a letterbox.",
+          "map": [
+            { "emoji": "🏰", "lead": "The built model:", "text": "a big food molecule, such as starch." },
+            { "emoji": "🧱", "lead": "Single bricks:", "text": "the small molecules, such as sugars." },
+            { "emoji": "📮", "lead": "The letterbox:", "text": "the gut wall, which only small molecules pass through into the blood." },
+            { "emoji": "🏗️", "lead": "Building again:", "text": "your cells use the small molecules to build new carbohydrates, lipids and proteins." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Digestion", "meaning": "Breaking large food molecules into small soluble molecules." },
+            { "term": "Absorption", "meaning": "Small food molecules moving from the intestines into the blood." },
+            { "term": "Alimentary canal", "meaning": "The tube food passes along, from the mouth to the anus." },
+            { "term": "Digestive enzyme", "meaning": "A protein that speeds up the breakdown of one kind of food molecule." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the letterbox picture, what does the letterbox stand for?",
+          "options": ["The gut wall", "An enzyme", "The stomach"],
+          "answer": 0,
+          "right": "Yes. Only small molecules fit through the gut wall into the blood.",
+          "wrong": "Not quite. The letterbox is the barrier the bricks must pass through. What lies between the gut and the blood?"
+        }
+      ]
+    },
+    {
+      "heading": "The organs, in order",
+      "stop": { "emoji": "🛣️", "word": "Mouth to anus" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop follows food along the alimentary canal, then meets the organs that add juices to it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Food's route along the alimentary canal: mouth, oesophagus, stomach, small intestine, large intestine, anus.",
+            "stops": [
+              { "emoji": "👄", "label": "Mouth", "word": "Chew, add saliva" },
+              { "emoji": "⬇️", "label": "Oesophagus", "word": "Down to stomach" },
+              { "emoji": "🫃", "label": "Stomach", "word": "Churn, acid" },
+              { "emoji": "🌀", "label": "Small intestine", "word": "Digest, absorb" },
+              { "emoji": "💧", "label": "Large intestine", "word": "Absorb water" },
+              { "emoji": "🚽", "label": "Anus", "word": "Faeces out" }
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -19,346 +80,318 @@
             "alt": "Tap an organ of the digestive system to learn its job, then test yourself.",
             "prompt": "Organs of the digestive system",
             "parts": [
-              {
-                "name": "Salivary glands",
-                "detail": "Make amylase, which starts to break down starch."
-              },
-              {
-                "name": "Stomach",
-                "detail": "Makes protease and hydrochloric acid. The acid gives the right pH for the protease and kills microorganisms."
-              },
-              {
-                "name": "Liver",
-                "detail": "Makes bile. Bile is alkaline, so it neutralises acid from the stomach. It also emulsifies fat into small droplets, giving a larger surface area for lipase."
-              },
-              {
-                "name": "Gall bladder",
-                "detail": "Stores bile until it is released into the small intestine."
-              },
-              {
-                "name": "Pancreas",
-                "detail": "Makes amylase, protease and lipase and releases them into the small intestine."
-              },
-              {
-                "name": "Small intestine",
-                "detail": "Makes enzymes and finishes digestion. Most digested food molecules are absorbed into the blood here."
-              }
+              { "name": "Mouth and salivary glands", "detail": "Teeth chew food into smaller pieces. The salivary glands add saliva, which contains amylase." },
+              { "name": "Oesophagus", "detail": "A muscular tube that carries food from the mouth to the stomach." },
+              { "name": "Stomach", "detail": "Its muscular wall churns food. It makes protease and hydrochloric acid." },
+              { "name": "Liver", "detail": "Makes bile." },
+              { "name": "Gall bladder", "detail": "Stores bile, then releases it into the small intestine." },
+              { "name": "Pancreas", "detail": "Makes amylase, protease and lipase, and releases them into the small intestine." },
+              { "name": "Duodenum", "detail": "The first part of the small intestine. Bile and pancreatic juice enter here." },
+              { "name": "Ileum", "detail": "The second part of the small intestine. Most food molecules are absorbed into the blood here." },
+              { "name": "Colon", "detail": "The first part of the large intestine. Water is absorbed here." },
+              { "name": "Rectum and anus", "detail": "The rectum stores faeces. They leave the body through the anus." }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Several organs work together, so the digestive system is an organ system.",
-            "Amylase comes from the salivary glands, pancreas and small intestine.",
-            "Bile is made in the liver and stored in the gall bladder."
-          ]
+          "type": "quick-check",
+          "q": "Which organ makes enzymes for the small intestine, but is not part of the tube food passes along?",
+          "options": ["Pancreas", "Stomach", "Oesophagus"],
+          "answer": 0,
+          "right": "Right. The pancreas sits beside the gut and pours its juice into the duodenum.",
+          "wrong": "Not quite. Food passes through the stomach and the oesophagus. Which organ does it never enter?"
         }
       ]
     },
     {
-      "heading": "Digestion and absorption",
+      "heading": "Breaking food down",
+      "stop": { "emoji": "🧩", "word": "Big to small" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Food molecules are too large to pass into the blood. Digestion breaks them into small soluble molecules that can be absorbed."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Digestion",
-              "meaning": "Breaking down large food molecules into small soluble molecules, using enzymes."
-            },
-            {
-              "term": "Absorption",
-              "meaning": "Small soluble molecules moving from the small intestine into the blood."
-            }
-          ]
+          "text": "This stop covers which enzyme breaks down which food, and where each is made. The digestive enzymes note goes into more detail."
         },
         {
           "type": "table",
-          "columns": [
-            "Food molecule",
-            "Broken down by",
-            "Into"
-          ],
+          "columns": ["Food", "Enzyme", "Broken into", "Made in"],
           "rows": [
-            [
-              "Carbohydrates, such as starch",
-              "Carbohydrases, such as amylase",
-              "Simple sugars"
-            ],
-            [
-              "Proteins",
-              "Proteases",
-              "Amino acids"
-            ],
-            [
-              "Lipids (fats)",
-              "Lipases",
-              "Glycerol and fatty acids"
-            ]
+            ["Starch", "Amylase (a carbohydrase)", "Simple sugars", "Salivary glands, pancreas, small intestine"],
+            ["Protein", "Protease", "Amino acids", "Stomach, pancreas, small intestine"],
+            ["Lipids (fats)", "Lipase", "Glycerol and fatty acids", "Pancreas, small intestine"]
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The next notes cover the enzymes in detail. The products of digestion are used to build new carbohydrates, lipids and proteins. Some glucose is used in respiration."
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Digestive enzymes convert food into small soluble molecules.",
-            "The small molecules are absorbed into the bloodstream.",
-            "Most food molecules are absorbed in the small intestine."
+            { "emoji": "🌀", "lead": "Absorbed:", "text": "most small molecules pass into the blood in the **small intestine**. Its villi give it a huge surface area." },
+            { "emoji": "🏗️", "lead": "Used:", "text": "cells build new carbohydrates, lipids and proteins from them. Some glucose is used in **respiration**." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: sort each event into the stomach or the small intestine.",
+            "prompt": "Where does it happen: stomach or small intestine?",
+            "groups": ["Stomach", "Small intestine"],
+            "items": [
+              { "text": "Hydrochloric acid is added", "group": 0 },
+              { "text": "The wall churns the food", "group": 0 },
+              { "text": "Harmful microbes in food are killed", "group": 0 },
+              { "text": "Bile is added", "group": 1 },
+              { "text": "Lipase breaks down fats", "group": 1 },
+              { "text": "Most food molecules are absorbed", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which food molecule is broken down into amino acids?",
+          "options": ["Protein", "Starch", "Lipid"],
+          "answer": 0,
+          "right": "Yes. Protease breaks proteins into amino acids.",
+          "wrong": "Not quite. Look along the table's rows: which food ends up as amino acids?"
         }
       ]
     },
     {
-      "heading": "The stomach and the small intestine",
+      "heading": "Acid and bile",
+      "stop": { "emoji": "⚗️", "word": "Acid, then alkali" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two organs are examined more than the rest. Know why each one is suited to its job."
+          "text": "Each enzyme works best at its own pH. This stop covers how the gut sets the pH, first acid, then alkaline."
         },
         {
           "type": "subheading",
-          "text": "The stomach"
+          "text": "Stomach acid"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The stomach is acidic because it produces hydrochloric acid.",
-            "This is the optimum pH for the protease made in the stomach.",
-            "The acid also kills microorganisms in the food."
+            { "emoji": "🧪", "lead": "Made:", "text": "the stomach makes **hydrochloric acid**, part of gastric juice." },
+            { "emoji": "🎯", "lead": "Right pH:", "text": "it gives the acidic pH the stomach protease works best at." },
+            { "emoji": "🛡️", "lead": "Protection:", "text": "it kills harmful microorganisms in food." }
           ]
         },
         {
           "type": "subheading",
-          "text": "The small intestine"
+          "text": "Bile"
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Bile's route and jobs: made in the liver, stored in the gall bladder, released into the small intestine, where it neutralises stomach acid and emulsifies fat into droplets.",
+            "stops": [
+              { "emoji": "🟤", "label": "Liver", "word": "Makes bile" },
+              { "emoji": "🫙", "label": "Gall bladder", "word": "Stores bile" },
+              { "emoji": "🌀", "label": "Small intestine", "word": "Bile released" },
+              { "emoji": "⚖️", "label": "Neutralise", "word": "Acid cancelled" },
+              { "emoji": "🫧", "label": "Emulsify", "word": "Fat into droplets" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) Bile neutralising the acid is Supplement if your course splits into Core and Supplement. If your course has no Supplement, it is **core** for you: learn it."
+        },
+        {
+          "type": "rows",
           "items": [
-            "The lining has many villi, which have microvilli. These give a large surface area for absorption.",
-            "The wall of a villus is one cell thick, so there is a short pathway for molecules.",
-            "A good blood supply carries the molecules away. This keeps a steep concentration gradient.",
-            "The cells have many mitochondria. They release the energy for active transport of sugar."
+            { "emoji": "⚖️", "lead": "Alkaline:", "text": "bile **neutralises** the acid arriving from the stomach. That gives the enzymes in the small intestine a suitable pH." },
+            { "emoji": "🫧", "lead": "Emulsifies:", "text": "bile breaks fat into small droplets. They have a much larger **surface area** for lipase to work on." },
+            { "emoji": "⚡", "lead": "Result:", "text": "the alkaline conditions and the larger surface area both speed up fat breakdown by lipase." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Stomach acid gives the right pH for protease.",
-            "Villi: large surface area, thin wall, good blood supply.",
-            "Many mitochondria provide energy for active transport."
+            { "wrong": "Bile is made in the gall bladder", "right": "Bile is made in the liver and only stored in the gall bladder" },
+            { "wrong": "Bile is an enzyme that digests fat", "right": "Bile has no enzymes. It splits fat into droplets; lipase digests them" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Emulsifying is not chemical digestion: no bonds are broken. One mark scheme refuses answers that call it that."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a job of the hydrochloric acid in the stomach?",
+          "options": ["Killing harmful microorganisms in food", "Emulsifying fat", "Absorbing sugars"],
+          "answer": 0,
+          "right": "Right. It also gives the stomach protease the acidic pH it works best at.",
+          "wrong": "Not quite. Emulsifying is bile's job, and absorption happens later. What does acid do to microbes?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Why is the digestive system called an organ system?",
-      "a": "Several organs work together to digest and absorb food.",
-      "marks": 1
+      "q": "Food never passes through the pancreas. Explain why it is still part of the digestive system.",
+      "a": "It makes digestive enzymes: amylase, protease and lipase. It releases them into the small intestine, where they break down food, so it works with the other organs to digest food.",
+      "marks": 2,
+      "points": ["It makes digestive **enzymes** (amylase, protease, lipase).", "It releases them into the **small intestine**, where they digest food."]
     },
     {
-      "q": "Where is most digested food absorbed into the blood?",
-      "a": "The small intestine.",
-      "marks": 1
+      "q": "Give two functions of the hydrochloric acid in the stomach.",
+      "a": "It kills harmful microorganisms in food. It gives the acidic pH that the stomach protease works best at.",
+      "marks": 2,
+      "points": ["Kills harmful **microorganisms** in food.", "Gives the **acidic pH** for the stomach protease to work best."]
     },
     {
-      "q": "Give one way that villi are adapted for efficient absorption of sugar molecules.",
-      "a": "Any one from: microvilli increase the surface area; the wall is one cell thick, giving a short pathway; a good blood supply maintains the diffusion gradient; many mitochondria release energy for active transport.",
-      "marks": 1
+      "q": "The stomach wall contains a lot of muscle. Explain how this helps digestion.",
+      "a": "The muscle contracts to churn the food. This breaks it into smaller pieces and mixes it with gastric juice, giving the enzymes a larger surface area to work on.",
+      "marks": 2,
+      "points": ["The muscle **churns** the food into smaller pieces and mixes it with gastric juice.", "This gives the enzymes a larger **surface area**."]
+    },
+    {
+      "q": "Put these organs in the order food passes through them: small intestine, oesophagus, large intestine, stomach.",
+      "a": "Oesophagus, stomach, small intestine, large intestine.",
+      "marks": 1,
+      "points": ["**Oesophagus**, stomach, small intestine, **large intestine**."]
+    },
+    {
+      "q": "What do body cells do with the amino acids absorbed from the gut?",
+      "a": "They use them to build new proteins.",
+      "marks": 1,
+      "points": ["Build new **proteins**."]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 2.2",
-        "AQA T 4.2.2.1"
-      ],
+      "spec_codes": ["AQA 2.2", "AQA T 4.2.2.1"],
       "worked_example": {
-        "exemplar_id": "f925ad12-fc55-4b31-8295-3b009f471c25",
-        "source": "AQA jun 2022, Paper 1 (F), Q01.3",
-        "question": "Foods are digested before they are absorbed into the blood.\n\nWhich term describes the pH in the stomach?\n\nGive one reason why the stomach is this pH.",
-        "marks": 2,
-        "answer_points": [
-          "Acidic.",
-          "Reason, any one from: it produces (hydrochloric) acid; it is the optimum or best condition for the enzyme (protease) to act.",
-          "Also accepted: it contains hydrochloric acid, or it kills microorganisms."
+        "exemplar_id": "4ccaec4c-fe80-4f55-86ff-6de99cdb0b6e",
+        "source": "AQA jun 2021, Paper 1 (H), Q07.7",
+        "question": "A person has a tumour blocking the tube leading from the gall bladder to the small intestine.\n\n**Explain why this person would have difficulty digesting fat.**",
+        "marks": 5,
+        "think": [
+          "What can't get from the gall bladder to the small intestine?",
+          "What does that substance normally do to fat?",
+          "What does it normally do to the acid, and why does lipase care?"
         ],
-        "tip": "One mark for the term and one mark for a reason. Name the acid or link the pH to the enzyme."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Bile neutralises the hydrochloric acid from the stomach. This gives the correct pH for the enzymes in the small intestine.",
-                "The alkaline conditions and the large surface area of the fat droplets both increase the rate of fat breakdown by **lipase**."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Less or no **bile** reaches the small intestine.",
+          "So less fat is **emulsified**.",
+          "So the fat has a smaller **surface area** for lipase to break down.",
+          "The acid from the stomach is not **neutralised**, so the small intestine stays acidic.",
+          "So lipase is not at its **optimum pH** to break down fat."
+        ],
+        "tip": "The liver still makes bile, so \"less bile produced\" is ignored. Say it can't reach the small intestine."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 7.2.1",
-        "CAIE 7.2.2",
-        "CAIE 7.4.5",
-        "CAIE 3.2.1",
-        "CAIE 7.3.6",
-        "CAIE 7.4.4",
-        "CAIE 7.4.8S",
-        "CAIE 7.5.1"
-      ],
+      "spec_codes": ["CAIE 7.2.1", "CAIE 7.2.2", "CAIE 7.4.5", "CAIE 3.2.1", "CAIE 7.3.6", "CAIE 7.4.4", "CAIE 7.4.8S", "CAIE 7.5.1"],
       "worked_example": {
-        "exemplar_id": "f891eec5-715a-4cdb-9873-58c620183e34",
-        "source": "CAMBRIDGE jun 2025, Paper 43, Q1(b)(iv)",
-        "question": "Explain why amylase digests starch in the small intestine but does not digest starch in the stomach.",
-        "marks": 6,
-        "answer_points": [
-          "The stomach produces gastric juice containing hydrochloric acid.",
-          "The stomach is acidic, with a low pH.",
-          "The acid denatures the amylase.",
-          "This changes the shape of the active site.",
-          "The active site is no longer complementary to the substrate (starch).",
-          "Enzyme-substrate complexes cannot form.",
-          "Bile is released into the small intestine (duodenum) and is an alkaline mixture.",
-          "It neutralises the acidic mixture, giving a suitable pH for amylase to work."
+        "exemplar_id": "9bbd168f-ce9c-43b5-be06-7c9d9085e6d7",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q1(c)(ii)",
+        "question": "Lipase is an enzyme found in the human digestive system.\n\nLipase acts in the duodenum.\n\n**Explain how the body provides a suitable pH for lipase activity.**",
+        "marks": 3,
+        "think": [
+          "Which liquid enters the duodenum to change the pH?",
+          "Where is it made, and where is it kept?",
+          "Is it acid or alkaline, and what does it do to the stomach acid?"
         ],
-        "tip": "Any six of these points score the marks."
+        "answer_points": [
+          "**Bile** is added to the duodenum.",
+          "Bile is made by the liver and released from the gall bladder.",
+          "Bile is an **alkaline** mixture.",
+          "It **neutralises** the stomach acid."
+        ],
+        "tip": "(Supplement) This question tests Supplement content. Any three of these points score the marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Five processes",
+          "stop": { "emoji": "🔄", "word": "In, through, out" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The alimentary canal is the tube food passes through, from mouth to anus. Five processes happen along it."
+              "text": "Your course names five processes, in the order food meets them."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "The five processes in order: ingestion, digestion, absorption, assimilation, egestion.",
+                "stops": [
+                  { "emoji": "🍎", "label": "Ingestion", "word": "Taking food in" },
+                  { "emoji": "🧩", "label": "Digestion", "word": "Breaking it down" },
+                  { "emoji": "🩸", "label": "Absorption", "word": "Into the blood" },
+                  { "emoji": "🏗️", "label": "Assimilation", "word": "Cells use it" },
+                  { "emoji": "🚽", "label": "Egestion", "word": "Faeces out" }
+                ]
+              }
             },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Ingestion",
-                  "meaning": "Taking food and drink into the body through the mouth."
-                },
-                {
-                  "term": "Digestion",
-                  "meaning": "Breaking down food into small soluble molecules."
-                },
-                {
-                  "term": "Absorption",
-                  "meaning": "Moving nutrients from the intestines into the blood."
-                },
-                {
-                  "term": "Assimilation",
-                  "meaning": "Uptake and use of nutrients by cells."
-                },
-                {
-                  "term": "Egestion",
-                  "meaning": "Removing undigested food from the body as faeces."
-                }
+                { "term": "Ingestion", "meaning": "Taking substances, such as food and drink, into the body." },
+                { "term": "Assimilation", "meaning": "Cells taking up and using nutrients." },
+                { "term": "Egestion", "meaning": "Removing undigested food from the body as faeces." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Organs along the canal"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Mouth: teeth chew food, and the salivary glands add amylase. This is ingestion and the start of digestion.",
-                "Oesophagus: carries food to the stomach.",
-                "Stomach: churns food and adds acid and protease.",
-                "Small intestine: the duodenum is the first part, where bile and pancreatic juice enter. The ileum is the second part, where nutrients are absorbed.",
-                "Large intestine: the colon absorbs water, and the rectum stores faeces. The anus is where faeces leave the body (egestion)."
+                { "emoji": "💪", "lead": "Physical digestion:", "text": "the stomach wall churns food into smaller pieces, giving enzymes a larger surface area." },
+                { "emoji": "💧", "lead": "Water as a solvent:", "text": "digested food dissolves in water to be absorbed and carried in the blood, and wastes dissolve in it to be excreted." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Where enzymes are made and where they act"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Amylase is made in the salivary glands, pancreas and small intestine. It acts in the mouth and the small intestine.",
-                "Protease is made in the stomach, pancreas and small intestine. It acts in the stomach and the small intestine.",
-                "Lipase is made in the pancreas and small intestine. It acts in the small intestine."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Other points"
-            },
-            {
-              "type": "list",
-              "items": [
-                "The stomach wall churns food. This is physical digestion.",
-                "Water is a solvent. Digested food dissolves in it for absorption and transport, and waste dissolves in it for excretion.",
-                "(Supplement) Bile is alkaline. It neutralises the acidic mixture from the stomach, giving a suitable pH for enzymes in the small intestine."
-              ]
+              "type": "quick-check",
+              "q": "Fibre that can't be digested leaves the body in faeces. Which process is this?",
+              "options": ["Egestion", "Excretion", "Ingestion"],
+              "answer": 0,
+              "right": "Yes. Egestion removes undigested food. Excretion removes waste made by cells, such as urea.",
+              "wrong": "Not quite. This food was never absorbed or used by cells. Which process is the last on the trail?"
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 2.27",
-        "IGCSE 2.28",
-        "IGCSE 2.30"
-      ],
+      "spec_codes": ["IGCSE 2.27", "IGCSE 2.28", "IGCSE 2.30"],
       "worked_example": {
         "exemplar_id": "5fb800e0-aa38-431b-9093-2cfb8df4c47f",
         "source": "EDEXCEL jun 2023, Paper 1 (BR), Q2(a)",
-        "question": "Lentils are a good source of protein and are often eaten as part of a balanced diet.\nDescribe how lentils are transported from the mouth to the stomach after being eaten.",
+        "question": "Lentils are a good source of protein and are often eaten as part of a balanced diet.\n\n**Describe how lentils are transported from the mouth to the stomach after being eaten.**",
         "marks": 2,
-        "answer_points": [
-          "Peristalsis.",
-          "Muscle contraction.",
-          "Along the oesophagus."
-        ],
+        "think": ["Which tube joins the mouth to the stomach?", "What does the wall of that tube do to move food?"],
+        "answer_points": ["By **peristalsis**.", "**Muscle contraction** in the gut wall.", "Along the **oesophagus**."],
         "tip": "Any two of these points score the marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Peristalsis",
+          "stop": { "emoji": "🌊", "word": "Squeeze and push" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The alimentary canal is the tube food passes through. Each part has its own job."
+              "text": "Your course asks how food is moved along the gut."
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "Mouth: teeth chew food, and saliva contains amylase.",
-                "Oesophagus: carries food from the mouth to the stomach.",
-                "Stomach: churns food and adds acid and protease.",
-                "Small intestine: the duodenum is the first part and the ileum is the second. Nutrients are absorbed here.",
-                "Pancreas: makes enzymes that act in the small intestine.",
-                "Large intestine: the colon absorbs water, and the rectum stores faeces."
+                { "term": "Peristalsis", "meaning": "Waves of muscle contraction in the gut wall that push food along." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Peristalsis"
+              "type": "rows",
+              "items": [
+                { "emoji": "🤏", "lead": "Behind the food:", "text": "circular muscles in the wall contract, squeezing the tube narrow." },
+                { "emoji": "🫸", "lead": "Ahead of the food:", "text": "the muscles relax, so the tube is wide and the food is pushed forward." },
+                { "emoji": "🛣️", "lead": "Everywhere:", "text": "peristalsis moves food along the whole gut, not just the oesophagus." }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                "**Peristalsis** is a wave of muscle contraction along the gut wall.",
-                "Muscles behind the food contract and push it along.",
-                "It moves food through the whole gut, not only the oesophagus."
-              ]
+              "type": "quick-check",
+              "q": "Where in the gut does peristalsis happen?",
+              "options": ["Along the whole alimentary canal", "Only in the oesophagus", "Only in the stomach"],
+              "answer": 0,
+              "right": "Right. Waves of contraction move food all the way from the oesophagus to the rectum.",
+              "wrong": "Not quite. Food has to be pushed through the intestines too."
             }
           ]
         }
@@ -367,8 +400,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "82cd7442-3455-4be9-87fc-894abcf02e5d",
       "c874b05f-5fb0-4430-b94e-f1edc32f9be2",
@@ -379,11 +414,9 @@
       "48307987-b92d-4961-beda-a457569024ce"
     ],
     "exemplar_ids": [
-      "f925ad12-fc55-4b31-8295-3b009f471c25",
-      "f891eec5-715a-4cdb-9873-58c620183e34",
+      "4ccaec4c-fe80-4f55-86ff-6de99cdb0b6e",
+      "9bbd168f-ce9c-43b5-be06-7c9d9085e6d7",
       "5fb800e0-aa38-431b-9093-2cfb8df4c47f"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

@@ -3,155 +3,190 @@
   "concept_id": "aphys-078",
   "subject": "physics",
   "title": "Luminosity, magnitude and astronomical distances",
-  "key_idea": "A star's luminosity is its total power output. The intensity we receive falls with the square of the distance. Knowing a star's luminosity, or measuring its parallax, lets us find how far away it is.",
+  "key_idea": "Luminosity is the total power a star radiates. The intensity reaching us falls with distance squared: I = L ÷ 4πd². Parallax measures nearby stars, p = 1 ÷ d; standard candles of known luminosity reach distant galaxies.",
   "sections": [
     {
-      "heading": "Luminosity and the inverse square law",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two numbers describe how bright a star is. One is how much it gives out. The other is how much reaches us."
+          "text": "A star can look bright because it gives out a lot of power, or because it is close. Separating those two is how astronomers measure the universe. This note shows how."
         },
+        {
+          "type": "analogy",
+          "text": "At night you see streetlights down a long road. A powerful lamp far away can look as bright as a weak lamp nearby. To know how far away a lamp is, you need to know its power.",
+          "map": [
+            { "emoji": "💡", "lead": "The lamp's power", "text": "is the star's **luminosity**." },
+            { "emoji": "👁️", "lead": "How bright it looks", "text": "is the **intensity** reaching you." },
+            { "emoji": "🛣️", "lead": "How far down the road", "text": "is the **distance**, found from the other two." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Luminosity (L)",
-              "meaning": "The total power of electromagnetic radiation emitted by a star, in watts."
-            },
-            {
-              "term": "Intensity (I)",
-              "meaning": "The power received per unit area, measured at right angles to the radiation. It is also called radiant flux intensity, and is sometimes written F."
-            }
+            { "term": "Luminosity, L", "meaning": "The total power of electromagnetic radiation a star emits, in watts." },
+            { "term": "Intensity, I", "meaning": "The power received per unit area at right angles to the radiation, in W m⁻². Also called radiant flux intensity, F." },
+            { "term": "Standard candle", "meaning": "An object whose luminosity is known." }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "Two stars look equally bright. Star A is further away. What can you say?",
+          "options": ["A has the greater luminosity", "B has the greater luminosity", "They have the same luminosity"],
+          "answer": 0,
+          "right": "Right. A must give out more power to look as bright from further away.",
+          "wrong": "Not quite. The further star loses more to distance, so what must make up for it?"
+        }
+      ]
+    },
+    {
+      "heading": "The inverse square law",
+      "stop": { "emoji": "💡", "word": "Spread over spheres" },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "A star radiates equally in all directions. By the time the radiation is a distance d away, it is spread over a sphere of area 4πd²."
+          "text": "A star radiates equally in all directions. At a distance d its power is spread over a sphere of area 4πd²."
         },
         {
           "type": "equation",
-          "label": "Inverse square law for intensity",
-          "formula": "I = L ÷ (4πd²)",
+          "label": "Intensity at a distance d",
+          "formula": "I = L ÷ 4πd²",
           "arrows": [
-            {
-              "point": "I",
-              "label": "Intensity at the observer (W/m²)"
-            },
-            {
-              "point": "L",
-              "label": "Luminosity of the source (W)"
-            },
-            {
-              "point": "d",
-              "label": "Distance from the source (m)"
-            }
+            { "point": "I", "label": "Intensity (W m⁻²)" },
+            { "point": "L", "label": "Luminosity (W)" },
+            { "point": "d", "label": "Distance from the star (m)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Intensity is proportional to 1 ÷ d², so doubling the distance gives one quarter of the intensity.",
-            "The law assumes the star radiates equally in all directions.",
-            "It also assumes no radiation is absorbed or scattered on the way, which is not quite true in dusty space."
+            { "emoji": "✌️", "lead": "Double the distance:", "text": "the intensity falls to **one quarter**." },
+            { "emoji": "🌐", "lead": "It assumes", "text": "the star radiates equally in all directions, and nothing on the way absorbs the radiation." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A star of luminosity **2.4 × 10²⁸ W** is **6.0 × 10¹⁷ m** away.",
+            "4πd² = 4π × (6.0 × 10¹⁷)² = 4.52 × 10³⁶ m²",
+            "I = 2.4 × 10²⁸ ÷ 4.52 × 10³⁶ = **5.3 × 10⁻⁹ W m⁻²**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing how luminosity and distance change the intensity received from a star.",
+            "alt": "Change a star's luminosity and distance and watch the intensity received change.",
             "inputs": [
-              {
-                "id": "L",
-                "label": "Luminosity",
-                "unit": "× 10²⁶ W",
-                "min": 1,
-                "max": 40,
-                "step": 1,
-                "value": 4
-              },
-              {
-                "id": "d",
-                "label": "Distance",
-                "unit": "× 10¹⁶ m",
-                "min": 1,
-                "max": 10,
-                "step": 0.5,
-                "value": 2
-              }
+              { "id": "L", "label": "Luminosity", "unit": "× 10²⁶ W", "min": 1, "max": 40, "step": 1, "value": 4 },
+              { "id": "d", "label": "Distance", "unit": "× 10¹⁶ m", "min": 1, "max": 10, "step": 0.5, "value": 2 }
             ],
             "outputs": [
-              {
-                "label": "Intensity received",
-                "unit": "nW/m²",
-                "formula": "L * 1000 / (4 * 3.14159 * d * d)",
-                "decimals": 2
-              }
+              { "label": "Intensity received", "unit": "nW m⁻²", "formula": "L * 1000 / (4 * 3.14159 * d * d)", "decimals": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the intensity received from a star from its luminosity and distance.",
+            "question": "A star of luminosity {L} × 10²⁸ W is {d} × 10¹⁸ m from the Earth. Calculate the intensity at the Earth, in units of 10⁻¹⁰ W m⁻².",
+            "variables": [
+              { "id": "L", "min": 1, "max": 9, "step": 0.5 },
+              { "id": "d", "min": 1, "max": 5, "step": 0.5 }
+            ],
+            "answer": { "formula": "100 * L / (4 * 3.14159265 * d * d)", "unit": "× 10⁻¹⁰ W m⁻²", "decimals": 2 },
+            "working": ["I = L ÷ 4πd²", "I = {L} × 10²⁸ ÷ (4π × ({d} × 10¹⁸)²)", "I = {answer}"]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Luminosity is the total power a star radiates. Intensity is the power arriving per square metre.",
-            "I = L ÷ (4πd²), so intensity falls with the square of the distance.",
-            "The law assumes equal radiation in all directions and no absorption."
+            { "wrong": "Using 4πd instead of 4πd²", "right": "The area of a sphere needs d squared" },
+            { "wrong": "Using the star's radius for d", "right": "d is the distance from the star to you" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A star is moved three times further away. What happens to the intensity you receive?",
+          "options": ["It falls to one ninth", "It falls to one third", "It falls to one sixth"],
+          "answer": 0,
+          "right": "Right. I ∝ 1 ÷ d², and 3² = 9.",
+          "wrong": "Not quite. Intensity depends on 1 ÷ d², so square the factor."
         }
       ]
     },
     {
-      "heading": "Units of distance and parallax",
+      "heading": "Units for huge distances",
+      "stop": { "emoji": "📏", "word": "AU, ly, parsec" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Astronomical distances are huge, so metres are not convenient. Astronomers use three larger units."
+          "text": "Metres are far too small for space. Astronomers use three bigger units."
         },
         {
-          "type": "table",
-          "columns": ["Unit", "Meaning", "Size"],
-          "rows": [
-            [
-              "Astronomical unit (AU)",
-              "The mean distance from the Earth to the Sun",
-              "1.50 × 10¹¹ m"
-            ],
-            [
-              "Light-year (ly)",
-              "The distance light travels in a vacuum in one year",
-              "9.46 × 10¹⁵ m"
-            ],
-            [
-              "Parsec (pc)",
-              "The distance at which 1 AU subtends an angle of 1 second of arc",
-              "3.09 × 10¹⁶ m, or 3.26 ly"
-            ]
+          "type": "rows",
+          "items": [
+            { "emoji": "☀️", "lead": "Astronomical unit (AU):", "text": "the mean distance from the Earth to the Sun, **1.50 × 10¹¹ m**." },
+            { "emoji": "⚡", "lead": "Light-year (ly):", "text": "the distance light travels in a vacuum in one year, **9.46 × 10¹⁵ m**." },
+            { "emoji": "📐", "lead": "Parsec (pc):", "text": "the distance at which **1 AU subtends an angle of 1 arcsecond**. 1 pc = **3.09 × 10¹⁶ m** = 3.26 ly." }
           ]
         },
         {
+          "type": "definitions",
+          "items": [
+            { "term": "Arcsecond (″)", "meaning": "One second of arc: 1/3600 of a degree." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Light travels 3.00 × 10⁸ m s⁻¹ for one year of 3.16 × 10⁷ s.",
+            "1 ly = 3.00 × 10⁸ × 3.16 × 10⁷ = **9.48 × 10¹⁵ m**, close to the accepted 9.46 × 10¹⁵ m.",
+            "1 pc in light-years: 3.09 × 10¹⁶ ÷ 9.46 × 10¹⁵ = **3.27**, so about 3.26 ly."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Put these in order, smallest first: 1 ly, 1 AU, 1 pc.",
+          "options": ["1 AU, 1 ly, 1 pc", "1 ly, 1 AU, 1 pc", "1 AU, 1 pc, 1 ly"],
+          "answer": 0,
+          "right": "Right. 1.50 × 10¹¹ m, then 9.46 × 10¹⁵ m, then 3.09 × 10¹⁶ m.",
+          "wrong": "Not quite. Compare the powers of ten for each unit in metres."
+        }
+      ]
+    },
+    {
+      "heading": "Stellar parallax",
+      "stop": { "emoji": "🌍", "word": "Shift against background" },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "Trigonometric parallax measures the distance to nearby stars. A nearby star seems to shift against the distant background stars as the Earth moves round its orbit."
+          "text": "Hold a finger up and close each eye in turn. Your finger jumps against the background. A nearby star does the same as the Earth moves round the Sun."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How trigonometric parallax finds a distance: photograph the star against distant stars, photograph it again six months later, measure the shift, halve it to get p, then d = 1 ÷ p.",
+            "stops": [
+              { "emoji": "📸", "label": "Photograph", "word": "Star and background" },
+              { "emoji": "🗓️", "label": "Six months on", "word": "Opposite side of orbit" },
+              { "emoji": "📐", "label": "Measure shift", "word": "Halve it: p" },
+              { "emoji": "🧮", "label": "d = 1 ÷ p", "word": "Distance in pc" }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Observe",
-              "text": "Measure the position of the star against distant stars. Do it again six months later, when the Earth is on the opposite side of its orbit."
-            },
-            {
-              "lead": "Measure",
-              "text": "Find the angle the star appears to move through, and halve it."
-            },
-            {
-              "lead": "Define",
-              "text": "This half-angle is the parallax, p. It is the angle at the star between the lines to the Earth and to the Sun."
-            },
-            {
-              "lead": "Calculate",
-              "text": "Use the small angle and the Earth–Sun distance of 1 AU to find the distance."
-            }
+            { "lead": "Why it shifts", "text": "The Earth orbits the Sun, so we view the star from different places. A **nearby** star seems to move against the **very distant** stars, which barely move at all." },
+            { "lead": "Measure", "text": "Record the star's position, then again six months later.", "why": "The Earth is then on the opposite side of its orbit, 2 AU away, giving the biggest shift." },
+            { "lead": "Parallax angle, p", "text": "Half the total shift. It is the angle the 1 AU radius of the Earth's orbit subtends at the star." },
+            { "lead": "Distance", "text": "Trigonometry with the 1 AU baseline gives d. With p in arcseconds, d in parsecs is simply 1 ÷ p." }
           ]
         },
         {
@@ -159,220 +194,322 @@
           "label": "Parallax and distance",
           "formula": "p = 1 ÷ d",
           "arrows": [
-            {
-              "point": "p",
-              "label": "Parallax (seconds of arc, or arcseconds)"
-            },
-            {
-              "point": "d",
-              "label": "Distance (parsec)"
-            }
+            { "point": "p", "label": "Parallax angle (arcseconds)" },
+            { "point": "d", "label": "Distance (pc)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "One second of arc is 1/3600 of a degree.",
-            "A star with a parallax of 0.25 seconds of arc is 1 ÷ 0.25 = 4 pc away.",
-            "The nearer the star, the larger its parallax.",
-            "Parallax angles become too small to measure for stars that are far away, so the method works only for nearby stars."
+            "A star shifts by **0.50″** in total over six months.",
+            "p = 0.50 ÷ 2 = 0.25″",
+            "d = 1 ÷ 0.25 = **4.0 pc**",
+            "In light-years: 4.0 × 3.26 = **13 ly**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a star's distance in parsecs from its parallax angle.",
+            "question": "A star has a parallax angle of {p} arcseconds. Calculate its distance in parsecs.",
+            "variables": [{ "id": "p", "min": 0.02, "max": 0.5, "step": 0.02 }],
+            "answer": { "formula": "1 / p", "unit": "pc", "decimals": 1 },
+            "working": ["d = 1 ÷ p", "d = 1 ÷ {p}", "d = {answer}"]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "1 pc is the distance at which 1 AU subtends 1 second of arc. 1 pc = 3.26 ly.",
-            "Parallax is half the apparent shift of a star over six months.",
-            "p = 1 ÷ d, with p in seconds of arc and d in parsec."
+            { "emoji": "🔬", "lead": "Far stars:", "text": "p becomes **tiny**, so its **percentage uncertainty** becomes huge. From the ground parallax works out to about 100 pc; space telescopes reach thousands of parsecs." },
+            { "emoji": "🌫️", "lead": "The atmosphere", "text": "blurs star images, which limits how small an angle can be measured." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme gives no mark for \"Pythagoras\": the distance comes from trigonometry, using the radius of the Earth's orbit as the baseline."
+        },
+        {
+          "type": "quick-check",
+          "q": "Star X has a bigger parallax angle than star Y. Which is closer?",
+          "options": ["X", "Y", "You can't tell from parallax"],
+          "answer": 0,
+          "right": "Right. d = 1 ÷ p, so a bigger p means a smaller d.",
+          "wrong": "Not quite. Think of your finger: is the jump bigger when it is near or far?"
         }
       ]
     },
     {
       "heading": "Standard candles",
+      "stop": { "emoji": "🕯️", "word": "Known luminosity" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Parallax fails for distant stars and galaxies. Another way uses objects whose luminosity we already know."
+          "text": "Galaxies are far too distant for parallax. Instead, find an object in them whose luminosity you already know."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Standard candle",
-              "meaning": "An object of known luminosity."
-            }
+            { "emoji": "💓", "lead": "Cepheid variables:", "text": "stars whose brightness pulses. The period of the pulse gives their luminosity. Seen in nearby galaxies." },
+            { "emoji": "💥", "lead": "Type Ia supernovae:", "text": "all reach about the **same peak luminosity**, and are so bright they are seen in very distant galaxies." }
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Recognise",
-              "text": "Identify the object as a standard candle, such as a type Ia supernova or a Cepheid variable star, so its luminosity L is known."
-            },
-            {
-              "lead": "Measure",
-              "text": "Measure the intensity I received from it at the Earth."
-            },
-            {
-              "lead": "Rearrange",
-              "text": "From I = L ÷ (4πd²), d = √(L ÷ 4πI)."
-            },
-            {
-              "lead": "Calculate",
-              "text": "Find d. This gives the distance to the galaxy that contains the standard candle."
-            }
+            { "lead": "Identify", "text": "Spot a standard candle in the galaxy, so its luminosity L is known." },
+            { "lead": "Measure", "text": "Measure the intensity I (radiant flux intensity F) arriving at the Earth." },
+            { "lead": "Calculate", "text": "Rearrange I = L ÷ 4πd² to d = √(L ÷ 4πI)." },
+            { "lead": "Conclude", "text": "The candle's distance is the distance to its galaxy." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Standard candles are bright enough to be seen in other galaxies, so they reach much further than parallax.",
-            "The dimmer a standard candle looks, the further away it is.",
-            "Dust between us and the object absorbs light, which makes the object seem further away than it is."
+            "A Cepheid of luminosity **3.0 × 10³⁰ W** gives an intensity of **2.0 × 10⁻¹³ W m⁻²** at the Earth.",
+            "4πI = 4π × 2.0 × 10⁻¹³ = 2.51 × 10⁻¹² W m⁻²",
+            "d² = L ÷ 4πI = 1.19 × 10⁴² m²",
+            "d = **1.1 × 10²¹ m**, about 35 000 pc"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A standard candle has a known luminosity.",
-            "Comparing the known L with the measured I gives the distance, using I = L ÷ (4πd²).",
-            "Standard candles measure distances to galaxies, far beyond the reach of parallax."
+            { "wrong": "Forgetting the square root", "right": "L ÷ 4πI gives d², not d" },
+            { "wrong": "Ignoring dust", "right": "Dust dims the candle, so d comes out too big" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can type Ia supernovae measure distances to galaxies too far away for Cepheids?",
+          "options": ["They are far more luminous, so still detectable", "Their light is not spread over a sphere", "Their parallax angle is bigger"],
+          "answer": 0,
+          "right": "Right. A brighter candle can still be seen, and its intensity measured, much further away.",
+          "wrong": "Not quite. Think about what lets a candle still be seen from very far away."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A star has a luminosity of 2.0 × 10²⁸ W. Calculate the intensity at the Earth, which is 3.0 × 10¹⁷ m away.",
-      "a": "I = L ÷ (4πd²) = 2.0 × 10²⁸ ÷ (4π × (3.0 × 10¹⁷)²) = 1.8 × 10⁻⁸ W/m².",
-      "marks": 3
+      "q": "A star of luminosity 6.0 × 10²⁷ W is 4.0 × 10¹⁷ m from the Earth. Calculate the intensity of its radiation at the Earth.",
+      "a": "I = L ÷ 4πd² = 6.0 × 10²⁷ ÷ (4π × (4.0 × 10¹⁷)²) = 3.0 × 10⁻⁹ W m⁻².",
+      "marks": 2,
+      "points": ["I = L ÷ 4πd² with values substituted", "I = 3.0 × 10⁻⁹ W m⁻²"]
     },
     {
-      "q": "A star has a parallax of 0.050 seconds of arc. Calculate its distance in parsec and in light-years.",
-      "a": "d = 1 ÷ p = 1 ÷ 0.050 = 20 pc. In light-years, 20 × 3.26 = 65 ly.",
-      "marks": 3
+      "q": "A star has a parallax angle of 0.020 arcseconds. Calculate its distance in parsecs and in light-years.",
+      "a": "d = 1 ÷ p = 1 ÷ 0.020 = 50 pc. 50 × 3.26 = 163 ly.",
+      "marks": 2,
+      "points": ["d = 50 pc", "d = 163 ly (160 ly)"]
     },
     {
-      "q": "Explain how a standard candle is used to find the distance to a galaxy.",
-      "a": "A standard candle has a known luminosity. Measure the intensity received at the Earth. Use I = L ÷ (4πd²) and rearrange to find d. The standard candle's distance is the distance to its galaxy.",
-      "marks": 3
+      "q": "One arcsecond is 4.85 × 10⁻⁶ rad. Use the definition of the parsec to show that 1 pc is about 2.1 × 10⁵ AU.",
+      "a": "At 1 pc, 1 AU subtends 1 arcsecond. For a small angle, distance = baseline ÷ angle in radians, so d = 1 AU ÷ (4.85 × 10⁻⁶) = 2.06 × 10⁵ AU.",
+      "marks": 2,
+      "points": ["1 AU subtends 1 arcsecond at 1 pc, so d = 1 AU ÷ angle in radians", "d = 2.06 × 10⁵ AU (about 2.1 × 10⁵ AU)"]
+    },
+    {
+      "q": "A standard candle of luminosity 4.0 × 10³¹ W gives an intensity of 5.0 × 10⁻¹⁴ W m⁻² at the Earth. Calculate its distance.",
+      "a": "d = √(L ÷ 4πI) = √(4.0 × 10³¹ ÷ (4π × 5.0 × 10⁻¹⁴)) = √(6.37 × 10⁴³) = 8.0 × 10²¹ m.",
+      "marks": 3,
+      "points": ["Rearranges to d = √(L ÷ 4πI)", "Correct substitution", "d = 8.0 × 10²¹ m"]
+    },
+    {
+      "q": "Star P has 4.0 times the luminosity of star Q and is 3.0 times as far from the Earth. Calculate the ratio of the intensity from P to the intensity from Q.",
+      "a": "I ∝ L ÷ d², so the ratio is 4.0 ÷ 3.0² = 0.44. P looks dimmer than Q.",
+      "marks": 2,
+      "points": ["I ∝ L ÷ d²", "Ratio = 0.44"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.9.2.1", "AQA 3.9.2.2"],
+      "worked_example": {
+        "exemplar_id": "300da8d5-17ef-4d11-be96-678488c07aa7",
+        "source": "AQA jun 2023, Paper 3 (BA), Q02.3",
+        "question": "V1031 and WASP-82 are two stars in the constellation Orion.\n\nV1031 appears 40 times brighter than WASP-82 when viewed from Earth. The apparent magnitude of V1031 is 6.0\n\n**Calculate the apparent magnitude of WASP-82.**",
+        "marks": 2,
+        "think": [
+          "Each step of 1 in magnitude is an intensity ratio of 2.51.",
+          "Find how many steps x give a ratio of 40: 2.51ˣ = 40.",
+          "WASP-82 is dimmer, so its magnitude is bigger: add x to 6.0."
+        ],
+        "answer_points": [
+          "2.51ˣ = 40, so x = log 40 ÷ log 2.51 = **4.0**",
+          "WASP-82 is fainter, so m = 6.0 + 4.0 = **10**"
+        ],
+        "tip": "Trying powers of 2.51 one by one is accepted. A bare answer with no working gets only one mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: apparent and absolute magnitude",
+          "heading": "The magnitude scale",
+          "stop": { "emoji": "✨", "word": "Runs backwards" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Magnitude is an older way to rank how bright stars look. It is a subjective scale, based on what the eye sees, and the numbers run backwards."
+              "text": "Your course also ranks stars by magnitude. It began with the Greek astronomer Hipparchus, who sorted stars by eye, so **brightness** is a subjective scale."
             },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Apparent magnitude (m)",
-                  "meaning": "How bright a star looks from the Earth, on the Hipparcos scale."
-                },
-                {
-                  "term": "Absolute magnitude (M)",
-                  "meaning": "The apparent magnitude a star would have if it were at a distance of 10 pc."
-                }
+                { "term": "Apparent magnitude, m", "meaning": "How bright a star looks from the Earth, on the Hipparcos scale: the old 1 to 6 ranking, now measured and extended both ways." },
+                { "term": "Absolute magnitude, M", "meaning": "The apparent magnitude the star would have if it were 10 pc away." }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The dimmest stars visible to the naked eye have a magnitude of 6.",
-                "A smaller magnitude means a brighter star.",
-                "A difference of 1 on the magnitude scale is an intensity ratio of 2.51.",
-                "Brightness is a subjective measure, as it depends on the observer. Intensity is an objective measure.",
-                "Absolute magnitude lets stars be compared fairly, as they are all placed at the same distance."
+                { "emoji": "🔙", "lead": "Smaller m, brighter star.", "text": "Very bright objects have negative magnitudes: Sirius is about −1.5, the Sun about −27." },
+                { "emoji": "6️⃣", "lead": "Magnitude 6:", "text": "the **dimmest stars** you can see with the naked eye." },
+                { "emoji": "✖️", "lead": "A step of 1", "text": "is an intensity ratio of **2.51**. A step of 5 is 2.51⁵, about **100**." }
               ]
             },
             {
-              "type": "equation",
-              "label": "Apparent and absolute magnitude",
-              "formula": "m – M = 5 log (d ÷ 10)",
-              "arrows": [
-                {
-                  "point": "m",
-                  "label": "Apparent magnitude"
-                },
-                {
-                  "point": "M",
-                  "label": "Absolute magnitude"
-                },
-                {
-                  "point": "d",
-                  "label": "Distance to the star (pc)"
-                }
+              "type": "worked",
+              "items": [
+                "Star A has m = **2.0** and star B has m = **5.0**.",
+                "B is fainter by 5.0 − 2.0 = 3 magnitudes.",
+                "Intensity ratio = 2.51³ = **15.8**: A looks about 16 times brighter."
               ]
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "practice",
-                "alt": "A practice calculation of a star's distance in parsec from its apparent and absolute magnitudes.",
-                "question": "A star has an apparent magnitude of {m} and an absolute magnitude of {M}. Calculate its distance in parsec.",
+                "alt": "Calculate how many times brighter one star looks than another from their apparent magnitudes.",
+                "question": "Star A has an apparent magnitude of {a}. Star B has an apparent magnitude of {b}. How many times brighter does A look than B?",
                 "variables": [
-                  {
-                    "id": "m",
-                    "min": 6,
-                    "max": 12,
-                    "step": 1
-                  },
-                  {
-                    "id": "M",
-                    "min": -2,
-                    "max": 4,
-                    "step": 1
-                  }
+                  { "id": "a", "min": -1, "max": 3, "step": 0.5 },
+                  { "id": "b", "min": 4, "max": 8, "step": 0.5 }
                 ],
-                "answer": {
-                  "formula": "10 * 10^((m - M) / 5)",
-                  "unit": "pc",
-                  "decimals": 0,
-                  "tolerance_percent": 2
-                },
-                "working": [
-                  "m – M = 5 log (d ÷ 10)",
-                  "log (d ÷ 10) = ({m} – ({M})) ÷ 5",
-                  "d = 10 × 10^((m – M) ÷ 5) = {answer} pc"
-                ]
+                "answer": { "formula": "2.51^(b - a)", "decimals": 1, "tolerance_percent": 2 },
+                "working": ["Intensity ratio = 2.51^(m_B − m_A)", "Ratio = 2.51^({b} − ({a}))", "Ratio = {answer}"]
+              }
+            },
+            { "type": "subheading", "text": "Absolute magnitude and distance" },
+            {
+              "type": "paragraph",
+              "text": "Apparent magnitude mixes up power and distance. Absolute magnitude puts every star at the same 10 pc, so it compares their **luminosities** fairly."
+            },
+            {
+              "type": "equation",
+              "label": "Magnitude and distance",
+              "formula": "m − M = 5 log (d ÷ 10)",
+              "arrows": [
+                { "point": "m", "label": "Apparent magnitude" },
+                { "point": "M", "label": "Absolute magnitude" },
+                { "point": "d", "label": "Distance (pc)" }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A star **250 pc** away has m = **8.0**. Find M.",
+                "M = m − 5 log (d ÷ 10) = 8.0 − 5 log 25 = 8.0 − 6.99 = **1.0**",
+                "Another star has m = **9.5** and M = **−0.5**. Find d.",
+                "log (d ÷ 10) = (9.5 + 0.5) ÷ 5 = 2, so d = 10 × 10² = **1000 pc**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate a star's distance in parsecs from its apparent and absolute magnitudes.",
+                "question": "A star has an apparent magnitude of {m} and an absolute magnitude of {M}. Calculate its distance in parsecs.",
+                "variables": [
+                  { "id": "m", "min": 6, "max": 12, "step": 1 },
+                  { "id": "M", "min": -2, "max": 4, "step": 1 }
+                ],
+                "answer": { "formula": "10 * 10^((m - M) / 5)", "unit": "pc", "decimals": 0, "tolerance_percent": 2 },
+                "working": ["m − M = 5 log (d ÷ 10)", "d = 10 × 10^((m − M) ÷ 5)", "d = 10 × 10^(({m} − ({M})) ÷ 5) = {answer}"]
               }
             },
             {
-              "type": "key-points",
+              "type": "mistakes",
               "items": [
-                "A smaller apparent magnitude means a brighter star. The dimmest naked-eye stars are magnitude 6.",
-                "A magnitude difference of 1 is an intensity ratio of 2.51.",
-                "m – M = 5 log (d ÷ 10), with d in parsec."
+                { "wrong": "A bigger magnitude means a brighter star", "right": "Bigger m means dimmer" },
+                { "wrong": "Putting d in light-years or metres", "right": "d must be in parsecs" },
+                { "wrong": "Subtracting magnitudes to get the intensity ratio", "right": "Raise 2.51 to the difference" }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A star is exactly 10 pc away. How do its m and M compare?",
+              "options": ["They are equal", "m is 5 bigger than M", "M is 5 bigger than m"],
+              "answer": 0,
+              "right": "Right. log (10 ÷ 10) = 0, so m − M = 0.",
+              "wrong": "Not quite. M is defined as m at 10 pc."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 10.156", "EDEX 10.157", "EDEX 10.158"]
+      "spec_codes": ["EDEX 10.156", "EDEX 10.157", "EDEX 10.158"],
+      "worked_example": {
+        "exemplar_id": "adcad9af-7e79-40c5-af3d-791622dc5fde",
+        "source": "EDEXCEL jun 2018, Paper 2, Q19(c)",
+        "question": "In 2016 the Breakthrough Starshot initiative was announced. This project intends to send a fleet of small probes to Proxima Centauri, the nearest star to the Sun. This journey would take about twenty years.\n\n**Describe how the distance to nearby stars like Proxima Centauri is determined.**",
+        "marks": 3,
+        "think": [
+          "Nearby stars are measured by trigonometric parallax.",
+          "Say when the two views are taken, and against what the shift is measured.",
+          "Finish with how the angle becomes a distance."
+        ],
+        "answer_points": [
+          "The star is viewed from **two positions six months apart**, from opposite sides of the Earth's orbit.",
+          "The **change in angle** of the star against the background of distant stars is measured.",
+          "**Trigonometry** with the known radius of the Earth's orbit gives the distance."
+        ],
+        "tip": "Pythagoras is not accepted for the last mark. Say trigonometry, or that the radius of the Earth's orbit must be known."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 25.1.1", "CAIE 25.1.2", "CAIE 25.1.3", "CAIE 25.1.4"]
+      "spec_codes": ["CAIE 25.1.1", "CAIE 25.1.2", "CAIE 25.1.3", "CAIE 25.1.4"],
+      "worked_example": {
+        "exemplar_id": "4ac3c11c-2bdf-41da-8788-5a9883097a88",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q10(a)(ii)",
+        "question": "**Explain how standard candles are used to determine the distance to a galaxy.**",
+        "marks": 3,
+        "think": [
+          "Start with what makes something a standard candle.",
+          "Say what is measured at the Earth.",
+          "Name the equation that links them to the distance."
+        ],
+        "answer_points": [
+          "A standard candle has a **known luminosity**.",
+          "Measure the **radiant flux intensity** F received at the Earth.",
+          "Use **F = L ÷ 4πd²** to calculate d."
+        ],
+        "tip": "Each mark is one idea. Give all three: known L, measured F, then the equation."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.5.3a", "OCR 5.5.3b", "OCR 5.5.3c"]
+      "spec_codes": ["OCR 5.5.3a", "OCR 5.5.3b", "OCR 5.5.3c"],
+      "worked_example": {
+        "exemplar_id": "ba89503a-07f9-4256-8f2a-f4e900998ee4",
+        "source": "OCR sample null, Paper 1, Q23(a)",
+        "question": "**State and explain how stellar parallax is used to measure distances in space.**",
+        "marks": 3,
+        "think": [
+          "Say what parallax looks like: what moves, against what.",
+          "Say what causes it.",
+          "Link the angle to the parsec."
+        ],
+        "answer_points": [
+          "Parallax is the **apparent shift** in position of a nearby star against **more distant stars**.",
+          "It is caused by the **Earth's orbit** around the Sun.",
+          "A parallax angle of **1 arcsecond** for a baseline of **1 AU** means a distance of **1 pc**, so d = 1 ÷ p."
+        ],
+        "tip": "The last mark needs the link between 1 AU, 1 arcsecond and 1 parsec, not just the equation."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "f66cd5b4-2837-427c-9fdf-dc7bba304f4e",
       "da05e751-4cbe-48ad-93cc-6cad0af5c8f0",
@@ -387,8 +524,13 @@
       "2e7d615f-00cb-44b0-942f-9a3969b68e26",
       "a4d55da1-337a-4269-bc85-dc7ab587b305"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "300da8d5-17ef-4d11-be96-678488c07aa7",
+      "adcad9af-7e79-40c5-af3d-791622dc5fde",
+      "4ac3c11c-2bdf-41da-8788-5a9883097a88",
+      "ba89503a-07f9-4256-8f2a-f4e900998ee4"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

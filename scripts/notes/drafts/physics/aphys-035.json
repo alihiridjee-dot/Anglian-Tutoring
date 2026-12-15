@@ -3,178 +3,716 @@
   "concept_id": "aphys-035",
   "subject": "physics",
   "title": "Superposition and interference",
-  "key_idea": "When waves meet, their displacements add. Waves from coherent sources interfere to give a stable pattern: constructive at path difference nλ and destructive at (n + ½)λ. Young's double slit gives light fringes with λ = ax / D.",
+  "key_idea": "When waves meet, their displacements add. Coherent sources give a steady pattern: a maximum where the path difference is nλ, a minimum where it is (n + ½)λ. Two slits lit by one laser give bright and dark fringes with λ = ax ÷ D.",
   "sections": [
     {
-      "heading": "The principle of superposition",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When two or more waves meet at a point, they pass through each other and carry on unchanged. Where they meet, their effects add."
+          "text": "When two waves arrive at the same place, they add together. Where they reinforce, the wave is bigger. Where they cancel, it is smaller, or gone."
         },
         {
-          "type": "definitions",
+          "type": "paragraph",
+          "text": "This is how noise-cancelling headphones work, and it is how Young proved that light is a wave. It also lets you measure the wavelength of light with a ruler."
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "term": "Principle of superposition",
-              "meaning": "When two or more waves meet at a point, the resultant displacement is the vector sum of the displacements of the separate waves at that point."
+              "emoji": "🎧",
+              "lead": "Noise-cancelling headphones",
+              "text": "play a copy of the outside noise turned upside down. The two add to almost nothing."
             },
             {
-              "term": "Wavefront",
-              "meaning": "A line or surface joining points of a wave that are at the same stage of their oscillation."
+              "emoji": "🌊",
+              "lead": "Two stones in a pond",
+              "text": "send out ripples that cross. Some places bob strongly, others hardly move."
             }
           ]
         },
         {
           "type": "subheading",
-          "text": "Adding waves graphically"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Draw",
-              "text": "Draw the two waves on the same axes, with the same x-axis."
-            },
-            {
-              "lead": "Choose points",
-              "text": "Pick positions along the axis, such as every crest, trough and zero crossing."
-            },
-            {
-              "lead": "Add",
-              "text": "At each position, add the two displacements with their signs."
-            },
-            {
-              "lead": "Join",
-              "text": "Plot each sum and join the points with a smooth curve."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Crest meeting crest gives a bigger crest. Trough meeting crest of equal size gives zero.",
-            "Displacements in opposite directions subtract."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Resultant displacement = sum of the separate displacements, with signs.",
-            "Waves pass through one another and are not changed afterwards."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Interference and coherence",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Interference is the effect of superposition when the waves come from sources that keep the same phase relationship."
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Superposition",
+              "meaning": "Where waves meet, the resultant displacement is the sum of the separate displacements."
+            },
+            {
+              "term": "Wavefront",
+              "meaning": "A line or surface joining points of a wave that are at the same stage of their cycle, such as one crest."
+            },
+            {
               "term": "Interference",
-              "meaning": "The formation of regions of increased and decreased amplitude where waves from coherent sources overlap."
+              "meaning": "The superposition of waves from two or more sources, giving bigger amplitudes in some places and smaller ones in others."
             },
             {
-              "term": "Coherent sources",
-              "meaning": "Sources that emit waves of the same frequency with a constant phase difference."
-            },
-            {
-              "term": "Path difference",
-              "meaning": "The difference in the distances from two sources to a point."
-            },
-            {
-              "term": "Phase difference",
-              "meaning": "How far one wave is ahead of the other at a point, as an angle or fraction of a cycle."
+              "term": "Coherent",
+              "meaning": "Sources with the same frequency and a constant phase difference."
             }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "Two pulses travel towards each other on a rope and meet. What happens after they have passed through each other?",
+          "options": [
+            "They carry on, each unchanged",
+            "They cancel out for good",
+            "They bounce back"
+          ],
+          "answer": 0,
+          "right": "Right. Waves only add while they overlap. Afterwards each carries on as if the other was never there.",
+          "wrong": "Not quite. Superposition only lasts while the waves are in the same place."
+        }
+      ]
+    },
+    {
+      "heading": "Adding waves",
+      "stop": {
+        "emoji": "➕",
+        "word": "Add the displacements"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to add two waves on a graph, point by point."
+        },
+        {
+          "type": "paragraph",
+          "text": "Displacement has a direction, so it has a sign. Up is positive and down is negative. Adding with signs is the whole trick."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two waves on one string",
+            "alt": "Two waves drawn on the same axes, displacement in cm against distance in m from 0 to 0.8 m. Wave A has amplitude 2.0 cm and wavelength 0.80 m. Wave B has amplitude 1.0 cm and wavelength 0.40 m. Both start at zero and rise.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance in m",
+                "min": 0,
+                "max": 0.8,
+                "step": 0.1
+              },
+              "y": {
+                "title": "displacement in cm",
+                "min": -4,
+                "max": 4,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "wave A",
+                  "curve": true,
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.05,
+                      0.77
+                    ],
+                    [
+                      0.1,
+                      1.41
+                    ],
+                    [
+                      0.15,
+                      1.85
+                    ],
+                    [
+                      0.2,
+                      2.0
+                    ],
+                    [
+                      0.25,
+                      1.85
+                    ],
+                    [
+                      0.3,
+                      1.41
+                    ],
+                    [
+                      0.35,
+                      0.77
+                    ],
+                    [
+                      0.4,
+                      0
+                    ],
+                    [
+                      0.45,
+                      -0.77
+                    ],
+                    [
+                      0.5,
+                      -1.41
+                    ],
+                    [
+                      0.55,
+                      -1.85
+                    ],
+                    [
+                      0.6,
+                      -2.0
+                    ],
+                    [
+                      0.65,
+                      -1.85
+                    ],
+                    [
+                      0.7,
+                      -1.41
+                    ],
+                    [
+                      0.75,
+                      -0.77
+                    ],
+                    [
+                      0.8,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "wave B",
+                  "curve": true,
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.05,
+                      0.71
+                    ],
+                    [
+                      0.1,
+                      1.0
+                    ],
+                    [
+                      0.15,
+                      0.71
+                    ],
+                    [
+                      0.2,
+                      0
+                    ],
+                    [
+                      0.25,
+                      -0.71
+                    ],
+                    [
+                      0.3,
+                      -1.0
+                    ],
+                    [
+                      0.35,
+                      -0.71
+                    ],
+                    [
+                      0.4,
+                      0
+                    ],
+                    [
+                      0.45,
+                      0.71
+                    ],
+                    [
+                      0.5,
+                      1.0
+                    ],
+                    [
+                      0.55,
+                      0.71
+                    ],
+                    [
+                      0.6,
+                      0
+                    ],
+                    [
+                      0.65,
+                      -0.71
+                    ],
+                    [
+                      0.7,
+                      -1.0
+                    ],
+                    [
+                      0.75,
+                      -0.71
+                    ],
+                    [
+                      0.8,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Pick points",
+              "text": "Choose positions along the x-axis, such as every 0.05 m."
+            },
+            {
+              "lead": "Read both",
+              "text": "At each position, read the displacement of each wave, with its sign."
+            },
+            {
+              "lead": "Add",
+              "text": "Add the two displacements and plot the sum."
+            },
+            {
+              "lead": "Join",
+              "text": "Join the plotted points with a smooth curve. That is the resultant wave."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "At **0.15 m**: A is +1.85 cm and B is +0.71 cm.",
+            "Resultant = 1.85 + 0.71 = **+2.56 cm**",
+            "At **0.35 m**: A is +0.77 cm and B is −0.71 cm.",
+            "Resultant = 0.77 − 0.71 = **+0.06 cm**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The resultant wave",
+            "alt": "The sum of waves A and B, displacement in cm against distance in m from 0 to 0.8 m. It rises to about 2.56 cm at 0.15 m, is almost zero from 0.35 m to 0.45 m, and dips to about −2.56 cm at 0.65 m.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance in m",
+                "min": 0,
+                "max": 0.8,
+                "step": 0.1
+              },
+              "y": {
+                "title": "displacement in cm",
+                "min": -3,
+                "max": 3,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "A + B",
+                  "curve": true,
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.05,
+                      1.47
+                    ],
+                    [
+                      0.1,
+                      2.41
+                    ],
+                    [
+                      0.15,
+                      2.56
+                    ],
+                    [
+                      0.2,
+                      2.0
+                    ],
+                    [
+                      0.25,
+                      1.14
+                    ],
+                    [
+                      0.3,
+                      0.41
+                    ],
+                    [
+                      0.35,
+                      0.06
+                    ],
+                    [
+                      0.4,
+                      0
+                    ],
+                    [
+                      0.45,
+                      -0.06
+                    ],
+                    [
+                      0.5,
+                      -0.41
+                    ],
+                    [
+                      0.55,
+                      -1.14
+                    ],
+                    [
+                      0.6,
+                      -2.0
+                    ],
+                    [
+                      0.65,
+                      -2.56
+                    ],
+                    [
+                      0.7,
+                      -2.41
+                    ],
+                    [
+                      0.75,
+                      -1.47
+                    ],
+                    [
+                      0.8,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Crest meets crest:",
+              "text": "the displacements add to a bigger crest."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "Crest meets trough:",
+              "text": "they subtract. Two equal amplitudes give zero."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "At one point, one wave has a displacement of +3 mm and another has −5 mm. What is the resultant displacement?",
+          "options": [
+            "+8 mm",
+            "−2 mm",
+            "+2 mm",
+            "−8 mm"
+          ],
+          "answer": 1,
+          "right": "Right. 3 + (−5) = −2 mm. The bigger, downward displacement wins.",
+          "wrong": "Not quite. Keep the signs and add."
+        }
+      ]
+    },
+    {
+      "heading": "In step or not",
+      "stop": {
+        "emoji": "🔗",
+        "word": "Path and phase"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains what decides whether two waves reinforce or cancel at a point: how much further one has travelled."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Path difference",
+              "meaning": "The difference between the distances from the two sources to a point."
+            },
+            {
+              "term": "Phase difference",
+              "meaning": "How far one wave is ahead of the other in its cycle, as an angle."
+            },
+            {
+              "term": "In phase",
+              "meaning": "Phase difference 0, 360° or 2π rad: crests arrive together."
+            },
+            {
+              "term": "Antiphase",
+              "meaning": "Phase difference 180° or π rad: a crest arrives with a trough."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Coherent sources start in step and stay in step. Then the phase difference at a point depends only on the path difference, so the pattern stays still."
+        },
+        {
           "type": "equation",
-          "label": "Phase and path difference",
-          "formula": "phase difference = 2π × (path difference / λ)",
+          "label": "Phase difference from path difference",
+          "formula": "φ = 2π × path difference ÷ λ",
           "arrows": [
             {
-              "point": "phase difference",
-              "label": "In radians"
+              "point": "φ",
+              "label": "Phase difference (rad)"
             },
             {
               "point": "path difference",
-              "label": "Difference in distance travelled (m)"
+              "label": "Extra distance travelled (m)"
             },
             {
               "point": "λ",
               "label": "Wavelength (m)"
             }
+          ],
+          "where": [
+            "In degrees, use 360° in place of 2π. This holds for sources that start in phase."
           ]
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Constructive interference", "Destructive interference"],
-          "rows": [
-            ["Path difference", "0, λ, 2λ, ... = nλ", "½λ, 1½λ, ... = (n + ½)λ"],
-            [
-              "Phase difference",
-              "0, 2π, 4π, ... (waves in phase)",
-              "π, 3π, 5π, ... (waves in antiphase)"
+          "type": "worked",
+          "items": [
+            "Waves of wavelength **0.40 m** reach a point with a path difference of **0.10 m**. Find the phase difference.",
+            "Fraction of a cycle = 0.10 ÷ 0.40 = 0.25",
+            "φ = 0.25 × 360° = **90°**, or **π ÷ 2 rad**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔆",
+              "lead": "Constructive, a maximum:",
+              "text": "path difference **nλ** (0, λ, 2λ …). The waves arrive in phase."
+            },
+            {
+              "emoji": "🌑",
+              "lead": "Destructive, a minimum:",
+              "text": "path difference **(n + ½)λ** (½λ, 1½λ …). The waves arrive in antiphase."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort conditions into those that give a maximum and those that give a minimum, for two sources in phase.",
+            "prompt": "Two coherent sources start in phase. Sort each condition at a point.",
+            "groups": [
+              "Maximum",
+              "Minimum"
             ],
-            ["Result", "Maximum amplitude: loud, bright", "Minimum amplitude: quiet, dark"]
-          ]
+            "items": [
+              {
+                "text": "Path difference 0",
+                "group": 0
+              },
+              {
+                "text": "Path difference 2λ",
+                "group": 0
+              },
+              {
+                "text": "Phase difference 360°",
+                "group": 0
+              },
+              {
+                "text": "Crest arrives with crest",
+                "group": 0
+              },
+              {
+                "text": "Path difference ½λ",
+                "group": 1
+              },
+              {
+                "text": "Path difference 2½λ",
+                "group": 1
+              },
+              {
+                "text": "Phase difference π rad",
+                "group": 1
+              },
+              {
+                "text": "Crest arrives with trough",
+                "group": 1
+              }
+            ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "Two independent light sources are not coherent, because their phase relationship changes randomly many times a second.",
-            "Coherent light can come from one source split in two, or from a laser."
-          ]
+          "type": "tip",
+          "text": "For a minimum, write \"antiphase\" or \"180°\". Several mark schemes in this topic give no mark for plain \"out of phase\" at a minimum, because waves can be out of phase by any amount."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Constructive: path difference nλ. Destructive: path difference (n + ½)λ.",
-            "Interference needs coherent sources."
-          ]
+          "type": "quick-check",
+          "q": "Two coherent waves that start in phase arrive at a point with a path difference of 2λ. How do they arrive?",
+          "options": [
+            "In phase",
+            "In antiphase",
+            "A quarter of a cycle apart"
+          ],
+          "answer": 0,
+          "right": "Right. A whole number of wavelengths means the crests line up again: a maximum.",
+          "wrong": "Not quite. How many whole cycles is 2λ?"
         }
       ]
     },
     {
-      "heading": "Two-source experiments and Young's double slit",
+      "heading": "Two-source experiments",
+      "stop": {
+        "emoji": "🔊",
+        "word": "Ripples, sound, microwaves"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two-source interference can be shown with any type of wave. You look for a pattern of maxima and minima that stays still."
+          "text": "This stop shows the same pattern with different waves. Each set-up needs two coherent sources, and a way to find the maxima and minima."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Water waves: two dippers in a ripple tank give lines of large and small ripples.",
-            "Sound: two loudspeakers on the same signal generator. Walking across in front of them, the sound rises and falls in loudness.",
-            "Microwaves: two slits in a metal plate in front of one transmitter. A probe moved along a line finds alternating maxima and minima.",
-            "Light: a laser shone through two slits, or a single source passing through a single slit and then two slits, gives bright and dark fringes."
+            {
+              "emoji": "🌊",
+              "lead": "Ripple tank:",
+              "text": "two dippers on one bar make coherent ripples. Lines of still water (minima) spread out between lines of big ripples (maxima)."
+            },
+            {
+              "emoji": "🔊",
+              "lead": "Sound:",
+              "text": "two loudspeakers driven by one signal generator are coherent. Walk or move a microphone across in front of them and the sound gets louder and quieter in turn."
+            },
+            {
+              "emoji": "📡",
+              "lead": "Microwaves:",
+              "text": "one transmitter shines on two gaps in a metal sheet, so the gaps act as coherent sources. Move a receiver probe along a line beyond them and its reading rises and falls."
+            },
+            {
+              "emoji": "💡",
+              "lead": "Light:",
+              "text": "a laser shone on two narrow slits gives bright and dark fringes on a screen. The next stop covers it."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Two dippers make ripples of wavelength **1.2 cm**. Point P is **24.0 cm** from one dipper and **27.0 cm** from the other. Is P a maximum or a minimum?",
+            "Path difference = 27.0 − 24.0 = 3.0 cm",
+            "In wavelengths: 3.0 ÷ 1.2 = 2.5",
+            "2.5λ is 5 half wavelengths, an odd number, so the ripples arrive in **antiphase**: P is a **minimum**, and the water there hardly moves."
           ]
         },
         {
           "type": "paragraph",
-          "text": "For light, the two slits act as coherent sources, because both are lit by the same wavefront."
+          "text": "In a real set-up you are often given where the detector sits, not the two distances. Then find each source-to-detector distance with **Pythagoras** and subtract."
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Light from the slits overlaps and meets on a screen at a distance D.",
-            "Where the path difference is a whole number of wavelengths, the waves add and there is a bright fringe.",
-            "Where it is an odd number of half wavelengths, they cancel and there is a dark fringe.",
-            "The fringes are equally spaced when a ≪ D."
+            {
+              "wrong": "Saying the sound is silent at a minimum",
+              "right": "It is quieter. Reflections and unequal amplitudes stop it cancelling fully"
+            },
+            {
+              "wrong": "Using two separate signal generators",
+              "right": "Their phase difference drifts. One generator keeps the sources coherent"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the microwave experiment, how do you find the pattern of maxima and minima?",
+          "options": [
+            "Move the transmitter closer",
+            "Move the receiver probe along a line",
+            "Change the frequency"
+          ],
+          "answer": 1,
+          "right": "Right. The pattern stays still in space, so you move the receiver through it.",
+          "wrong": "Not quite. The pattern is fixed in space. What do you move to explore it?"
+        }
+      ]
+    },
+    {
+      "heading": "Young's double slit",
+      "stop": {
+        "emoji": "🔦",
+        "word": "Two slits, one laser"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains the fringes light makes through two slits, and how they give you its wavelength."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A laser lights a double slit. Each slit diffracts the light, the two beams overlap, and bright and dark fringes appear on a screen.",
+            "stops": [
+              {
+                "emoji": "🔦",
+                "label": "Laser",
+                "word": "Coherent light"
+              },
+              {
+                "emoji": "🚪",
+                "label": "Double slit",
+                "word": "Two sources"
+              },
+              {
+                "emoji": "🌈",
+                "label": "Diffraction",
+                "word": "Beams spread out"
+              },
+              {
+                "emoji": "➕",
+                "label": "Overlap",
+                "word": "Waves superpose"
+              },
+              {
+                "emoji": "🖥️",
+                "label": "Screen",
+                "word": "Fringes"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Coherent",
+              "text": "Both slits are lit by the same wavefront, so they act as two coherent sources."
+            },
+            {
+              "lead": "Diffract",
+              "text": "Each narrow slit diffracts the light, so the two beams spread out and overlap.",
+              "why": "Without the spreading, the beams would never meet."
+            },
+            {
+              "lead": "Bright fringe",
+              "text": "Where the path difference is nλ, the waves arrive in phase: constructive interference."
+            },
+            {
+              "lead": "Dark fringe",
+              "text": "Where it is (n + ½)λ, they arrive in antiphase: destructive interference."
+            }
           ]
         },
         {
           "type": "equation",
           "label": "Double-slit equation",
-          "formula": "λ = ax / D",
+          "formula": "λ = ax ÷ D",
           "arrows": [
             {
               "point": "λ",
@@ -190,8 +728,20 @@
             },
             {
               "point": "D",
-              "label": "Distance from slits to screen (m)"
+              "label": "Slits to screen (m)"
             }
+          ],
+          "where": [
+            "It only works when a is much smaller than D. It holds for any wave, not just light."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Slits **0.40 mm** apart, screen **2.5 m** away. From the 1st bright fringe to the 6th is **17.0 mm**. Find λ.",
+            "6 fringes have 5 gaps, so x = 17.0 ÷ 5 = 3.4 mm",
+            "λ = ax ÷ D = (0.40 × 10⁻³ × 3.4 × 10⁻³) ÷ 2.5",
+            "λ = 5.44 × 10⁻⁷ m, about **540 nm**"
           ]
         },
         {
@@ -225,85 +775,328 @@
               "unit": "mm",
               "decimals": 2
             },
-            "working": ["x = λD / a", "x = ({lam} × 10⁻⁹ × {D}) / ({a} × 10⁻³)", "x = {answer} mm"]
+            "working": [
+              "x = λD ÷ a",
+              "x = ({lam} × 10⁻⁹ × {D}) ÷ ({a} × 10⁻³)",
+              "x = {answer} mm"
+            ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "White light gives a white central fringe with coloured fringes on each side. Each colour has its own fringe spacing, with blue closer in than red.",
-            "Young's experiment showed light interfering, which gave a classical confirmation of its wave nature."
+            {
+              "emoji": "📏",
+              "lead": "Measure many fringes:",
+              "text": "measure across several gaps and divide. It cuts the percentage uncertainty in x."
+            },
+            {
+              "emoji": "🔴",
+              "lead": "Longer wavelength,",
+              "text": "wider fringes: red light spreads them further apart than blue."
+            },
+            {
+              "emoji": "⚪",
+              "lead": "White light",
+              "text": "through a single slit, then the double slit, gives a white central fringe. Either side are coloured fringes, blue nearest the centre and red furthest out, which soon blur."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Fringes need coherent sources: one wavefront through two slits.",
-            "λ = ax / D, with fringe spacing x measured between neighbouring bright fringes."
+            {
+              "wrong": "Dividing a centre-to-centre distance by the fringes counted",
+              "right": "Divide by the gaps, one fewer. But \"the width of 10 fringes\" already means 10 spacings"
+            },
+            {
+              "wrong": "Leaving mm and nm as they are",
+              "right": "Change to metres: 1 mm = 10⁻³ m, 1 nm = 10⁻⁹ m"
+            },
+            {
+              "wrong": "A filament lamp straight onto the double slit",
+              "right": "Two parts of the filament are not coherent. Put a single slit first"
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "What the fringes proved"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🍎",
+              "lead": "Newton",
+              "text": "thought light was a stream of tiny particles."
+            },
+            {
+              "emoji": "〰️",
+              "lead": "Huygens",
+              "text": "thought light was a wave, each point on a wavefront sending out new wavelets."
+            },
+            {
+              "emoji": "🔬",
+              "lead": "Young's fringes",
+              "text": "could only be explained by waves interfering. They gave a **classical confirmation** that light is a wave."
+            },
+            {
+              "emoji": "⚛️",
+              "lead": "Later,",
+              "text": "the photoelectric effect showed light also arrives as photons. Our model has changed as new evidence came in."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To explain the fringes, start with the light diffracting at each slit. One mark scheme gives a mark for that step before the superposing."
+        },
+        {
+          "type": "quick-check",
+          "q": "The screen is moved twice as far from the slits. What happens to the fringe spacing?",
+          "options": [
+            "It halves",
+            "It stays the same",
+            "It doubles"
+          ],
+          "answer": 2,
+          "right": "Right. x = λD ÷ a, so x is proportional to D.",
+          "wrong": "Not quite. Rearrange λ = ax ÷ D for x."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the condition for destructive interference between two coherent waves in terms of path difference.",
-      "a": "The path difference is an odd number of half wavelengths: (n + ½)λ.",
-      "marks": 1
+      "q": "State the principle of superposition.",
+      "a": "When two or more waves meet at a point, the resultant displacement is the sum of the displacements of the separate waves there.",
+      "marks": 2,
+      "points": [
+        "Waves **meet** at a point.",
+        "Resultant displacement = **sum** of the separate displacements, taking direction into account."
+      ]
     },
     {
-      "q": "Explain why two filament lamps cannot be used as the sources in a double-slit experiment.",
-      "a": "They are not coherent: the phase difference between their waves changes randomly, so no stable interference pattern forms.",
-      "marks": 2
+      "q": "Explain why two separate filament lamps cannot produce a steady interference pattern.",
+      "a": "They are not coherent: the phase difference between their waves changes randomly, so the maxima and minima move about too fast to see.",
+      "marks": 2,
+      "points": [
+        "The lamps are not **coherent**.",
+        "Their **phase difference is not constant**, so no steady pattern forms."
+      ]
     },
     {
-      "q": "Light of wavelength 600 nm is used with slits 0.50 mm apart and a screen 2.0 m away. Calculate the fringe spacing.",
-      "a": "x = λD / a = (600 × 10⁻⁹ × 2.0) / (0.50 × 10⁻³) = 2.4 × 10⁻³ m = 2.4 mm.",
-      "marks": 3
+      "q": "Two coherent sources in phase emit waves of wavelength 2.0 cm. A point is 31.0 cm from one source and 37.0 cm from the other. Is it a maximum or a minimum? Explain.",
+      "a": "Path difference = 6.0 cm = 3λ, a whole number of wavelengths, so the waves arrive in phase: a maximum.",
+      "marks": 2,
+      "points": [
+        "Path difference = 6.0 cm = **3λ**",
+        "Whole number of wavelengths, so in phase: a **maximum**."
+      ]
+    },
+    {
+      "q": "Light of wavelength 600 nm falls on two slits 0.50 mm apart. The screen is 2.0 m away. Calculate the fringe spacing.",
+      "a": "x = λD ÷ a = (600 × 10⁻⁹ × 2.0) ÷ (0.50 × 10⁻³) = 2.4 × 10⁻³ m = 2.4 mm.",
+      "marks": 2,
+      "points": [
+        "x = (600 × 10⁻⁹ × 2.0) ÷ (0.50 × 10⁻³)",
+        "x = **2.4 mm**"
+      ]
+    },
+    {
+      "q": "In a double-slit experiment, the slit separation is halved and nothing else changes. State and explain what happens to the fringe spacing.",
+      "a": "It doubles, because x = λD ÷ a, so x is inversely proportional to a.",
+      "marks": 2,
+      "points": [
+        "The fringe spacing **doubles**.",
+        "x = λD ÷ a, so x ∝ 1 ÷ a."
+      ]
+    },
+    {
+      "q": "Two coherent waves of wavelength 0.60 m start in phase and reach a point with a path difference of 0.45 m. Calculate the phase difference in radians.",
+      "a": "0.45 ÷ 0.60 = 0.75 of a cycle, so φ = 0.75 × 2π = 3π ÷ 2 rad (4.7 rad).",
+      "marks": 2,
+      "points": [
+        "Fraction of a cycle = 0.45 ÷ 0.60 = 0.75",
+        "φ = **3π ÷ 2 rad** (4.7 rad)"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.2.1"],
+      "spec_codes": [
+        "AQA 3.3.2.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "147ba9b1-0c2b-473a-8593-107b4324b53f",
+        "source": "AQA jun 2020, Paper 1, Q03.2",
+        "question": "A student investigates the interference of sound waves using two loudspeakers, P and Q, connected to a signal generator. Each loudspeaker acts as a point source of sound. Point O is the midpoint between P and Q.\n\nThe student faces the two loudspeakers at point A. Point A is at equal distances from P and Q. He then moves to point B, at right angles to the line OA, still facing the two loudspeakers.\n\nAs his head moves from A to B the amplitude of the sound wave he hears decreases and then increases. The amplitude starts to decrease again as he moves beyond B.\n\n**Explain why the variation in amplitude occurs as he moves from A to B.**",
+        "marks": 3,
+        "think": [
+          "What do the two sound waves do where they meet?",
+          "A is the same distance from both speakers. What is the phase difference there?",
+          "Moving away from A changes the path difference. What happens to the phase difference, and so to the amplitude?"
+        ],
+        "answer_points": [
+          "The sound waves from the two speakers **superpose** at his ear.",
+          "At A (and at B) the waves arrive **in phase**, with zero phase difference, so the amplitude is a maximum.",
+          "Moving away from A introduces a **path difference**, so the waves are no longer in phase and the amplitude falls; it is least at a path difference of half a wavelength (antiphase)."
+        ],
+        "tip": "This mark scheme gives no mark for \"interfere\" or \"superimpose\" in place of \"superpose\", and none for a diagram on its own."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Working with lasers",
+          "stop": {
+            "emoji": "🥽",
+            "word": "Safe and measured"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "The fringe spacing is written w = λD / s, where s is the slit separation. It is the same relationship as λ = ax / D.",
-                "Laser safety: never look into a laser beam or its direct reflections. Use a low-power laser and keep the beam below eye level.",
-                "White light gives a central white fringe with coloured fringes either side, because each colour has a different wavelength.",
-                "Understanding of the nature of electromagnetic radiation has changed over time: Newton's particle model, Young's wave evidence, and later the photon model.",
-                "Describe and explain interference with sound and with electromagnetic waves, using path difference."
+              "type": "paragraph",
+              "text": "Your course writes the fringe equation with its own letters, and expects you to use a laser safely."
+            },
+            {
+              "type": "equation",
+              "label": "Fringe spacing",
+              "formula": "w = λD ÷ s",
+              "arrows": [
+                {
+                  "point": "w",
+                  "label": "Fringe spacing (m)"
+                },
+                {
+                  "point": "s",
+                  "label": "Slit separation (m)"
+                }
+              ],
+              "where": [
+                "It is the same equation as λ = ax ÷ D, with w for x and s for a."
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "👁️",
+                  "lead": "Never look into the beam",
+                  "text": "or its reflection off a shiny surface. Even a low-power laser can damage the retina."
+                },
+                {
+                  "emoji": "🪞",
+                  "lead": "Remove reflective surfaces",
+                  "text": "such as watches and rings from the bench."
+                },
+                {
+                  "emoji": "⚠️",
+                  "lead": "Use a low-power laser",
+                  "text": "with a warning sign, and keep the beam below eye level."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The same required practical also uses a diffraction grating, which has its own note."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why should the laser beam be kept below eye level?",
+              "options": [
+                "So the fringes are brighter",
+                "So no one looks along the beam by accident",
+                "So the slits stay cool"
+              ],
+              "answer": 1,
+              "right": "Right. Light straight from a laser is concentrated enough to damage the eye.",
+              "wrong": "Not quite. Think about who else is in the room."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.65", "EDEX 5.66"]
+      "spec_codes": [
+        "EDEX 5.65",
+        "EDEX 5.66"
+      ],
+      "worked_example": {
+        "exemplar_id": "001bce9d-c991-44c4-8c76-0502dc9fe543",
+        "source": "EDEXCEL jun 2017, Paper 2, Q20(b)(ii)",
+        "question": "A gravitational-wave detector has two arms, at 90° to each other, each 4 km long. As a gravitational wave passes, the arms change length by a very small amount.\n\nA laser beam is split into two at B. One beam travels to a mirror at the end of one arm, the other to a mirror at the end of the other arm. After reflection, the beams are recombined at B and reach a photodetector, which measures the intensity of the light.\n\nWhen no gravitational waves are present, the beams have a path difference of half a wavelength at the photodetector.\n\n**Explain how the photodetector detects very small changes in the length of one arm, when the other arm stays the same length.**",
+        "marks": 4,
+        "think": [
+          "Half a wavelength of path difference: what phase difference is that?",
+          "What kind of interference does that give, and what does the detector read?",
+          "If one arm changes length, what happens to the path difference?"
+        ],
+        "answer_points": [
+          "A path difference of half a wavelength means the waves are in **antiphase**.",
+          "So **destructive interference** takes place.",
+          "This gives zero amplitude, so no signal is detected.",
+          "A change in length changes the **path difference** (or phase difference), so a signal is detected."
+        ],
+        "tip": "This mark scheme gives no mark for \"out of phase\" in place of \"antiphase\"."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 8.1.1", "CAIE 8.3.1", "CAIE 8.3.2", "CAIE 8.3.3", "CAIE 8.3.4"],
+      "spec_codes": [
+        "CAIE 8.1.1",
+        "CAIE 8.3.1",
+        "CAIE 8.3.2",
+        "CAIE 8.3.3",
+        "CAIE 8.3.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "83735b9e-a217-4280-b9ba-89e24b820019",
+        "source": "CAMBRIDGE jun 2025, Paper 21, Q4(b)(i)",
+        "question": "Light of wavelength 7.2 × 10⁻⁷ m is incident normally on a double slit. A screen is at a distance D from the double slit. The double slit and the screen are parallel.\n\nThe separation of the slits is 0.16 mm. The interference pattern on the screen contains nine dark fringes. The distance between the centres of the first and ninth dark fringes is 3.2 cm.\n\n**Calculate D.**",
+        "marks": 3,
+        "think": [
+          "Nine dark fringes have eight gaps between them. Find x.",
+          "Rearrange λ = ax ÷ D for D.",
+          "Put every length in metres."
+        ],
+        "answer_points": [
+          "x = 3.2 × 10⁻² ÷ 8 = 4.0 × 10⁻³ m",
+          "D = ax ÷ λ = (0.16 × 10⁻³ × 4.0 × 10⁻³) ÷ (7.2 × 10⁻⁷)",
+          "D = **0.89 m**"
+        ],
+        "tip": "Count the gaps, not the fringes: dividing 3.2 cm by 9 loses the first mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Seeing clear fringes",
+          "stop": {
+            "emoji": "✅",
+            "word": "The conditions"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "To see two-source fringes, these conditions must be met."
+              "text": "You may be asked what is needed before two-source fringes can be seen at all."
             },
             {
               "type": "list",
               "items": [
-                "The sources must be coherent.",
-                "The waves must overlap, and must have similar amplitudes for clear fringes.",
-                "The waves must be unpolarised or polarised in the same plane.",
-                "The slit separation must be very small compared with D."
+                "The sources must be **coherent**: same frequency, constant phase difference.",
+                "The waves must **overlap**, so the slits must be narrow enough to diffract the light.",
+                "The amplitudes should be about **equal**, so the minima are dark.",
+                "The waves must be unpolarised, or polarised in the **same plane**.",
+                "The slit separation must be much smaller than D, so the fringes are wide enough to see."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "One slit is made wider, so much more light comes through it than the other. What happens to the dark fringes?",
+              "options": [
+                "They become darker",
+                "They are no longer fully dark",
+                "They disappear and only bright fringes stay"
+              ],
+              "answer": 1,
+              "right": "Right. Unequal amplitudes cannot cancel completely, so the dark fringes are only dimmer.",
+              "wrong": "Not quite. Can a big crest and a small trough add to zero?"
             }
           ]
         }
@@ -319,17 +1112,72 @@
         "OCR 4.4.3f",
         "OCR 4.4.3g"
       ],
+      "worked_example": {
+        "exemplar_id": "2fc7faf0-5f68-4b87-a84d-15b80c94e029",
+        "source": "OCR jun 2025, Paper 2, Q20(b)(i)",
+        "question": "In an experiment to determine the wavelength λ of red light, a laser is placed in front of a double slit. The red light from the laser is incident normally at the double slits. Equally spaced light and dark fringes are visible on a distant screen.\n\nThe distance between the double slits is d and the distance between the slits and the screen is D.\n\n**Show that the fringe spacing, x, is approximately x ≈ Dλ/d. State clearly any approximations you make.**",
+        "marks": 3,
+        "think": [
+          "At the first bright fringe away from the centre, what is the path difference?",
+          "Write the path difference in terms of d and the angle θ.",
+          "Link θ to x and D, and say which small-angle approximation you use."
+        ],
+        "answer_points": [
+          "At the first bright fringe the path difference is λ, so **d sin θ = λ**.",
+          "tan θ = x ÷ D, which leads to x ÷ D = λ ÷ d, giving **x ≈ Dλ ÷ d**.",
+          "Approximation: for small angles, **sin θ ≈ tan θ** (≈ θ)."
+        ],
+        "tip": "Write the approximation with a ≈ sign, on the answer line or clearly marked. The scheme gives a mark for it on its own."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Where the equation comes from",
+          "stop": {
+            "emoji": "📐",
+            "word": "Small angles"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "You need to show why λ = ax ÷ D works, and when it fails."
+            },
+            {
+              "type": "steps",
               "items": [
-                "λ = ax / D applies to all waves, provided a ≪ D.",
-                "Use the principle of superposition to explain experiments with sound, light and microwaves.",
-                "Use research on the ideas of Newton and Huygens about the nature of light: Newton favoured a stream of particles, Huygens a wave."
+                {
+                  "lead": "Path difference",
+                  "text": "Light leaving the two slits at angle θ has a path difference of a sin θ, when the screen is far away."
+                },
+                {
+                  "lead": "First bright fringe",
+                  "text": "The first bright fringe from the centre has path difference λ, so a sin θ = λ."
+                },
+                {
+                  "lead": "On the screen",
+                  "text": "That fringe is a distance x from the centre, so tan θ = x ÷ D."
+                },
+                {
+                  "lead": "Small angles",
+                  "text": "When a ≪ D, θ is tiny and sin θ ≈ tan θ, so λ ÷ a = x ÷ D, giving λ = ax ÷ D.",
+                  "why": "The approximation is what the condition a ≪ D is for."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For microwaves or sound with sources close to the detector, a is not much smaller than D. Then work out each path length with Pythagoras instead."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does λ = ax ÷ D need the slit separation to be much smaller than D?",
+              "options": [
+                "So the light is coherent",
+                "So the angles are small and sin θ ≈ tan θ",
+                "So the fringes are brighter"
+              ],
+              "answer": 1,
+              "right": "Right. The derivation swaps sin θ for tan θ, which only works for small angles.",
+              "wrong": "Not quite. Look at which step uses an approximation."
             }
           ]
         }
@@ -338,8 +1186,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "e7d34a70-0f64-4a1b-ad3c-d2d606f36c54",
       "ba632c0b-1255-4031-b439-9d8801276a1e",
@@ -357,8 +1207,11 @@
       "a327f72a-fe65-430a-841b-0f5895bc523b",
       "a75bb139-deb2-4ce7-bc96-ac0a899d7a69"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "147ba9b1-0c2b-473a-8593-107b4324b53f",
+      "001bce9d-c991-44c4-8c76-0502dc9fe543",
+      "83735b9e-a217-4280-b9ba-89e24b820019",
+      "2fc7faf0-5f68-4b87-a84d-15b80c94e029"
+    ]
   }
 }

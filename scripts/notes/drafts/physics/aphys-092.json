@@ -3,83 +3,371 @@
   "concept_id": "aphys-092",
   "subject": "physics",
   "title": "Heat engines and the second law",
-  "key_idea": "A heat engine turns some of the heat from a hot source into work and must reject the rest to a cold sink. Indicator diagrams let us find an engine's power and efficiency. The second law sets a maximum efficiency that depends only on the two temperatures.",
+  "key_idea": "A heat engine takes heat from a hot source, turns some into work and must reject the rest to a cold sink. Its best possible efficiency is (T_H − T_C) ÷ T_H, in kelvin. Run backwards, it uses work to move heat from cold to hot.",
   "sections": [
     {
-      "heading": "Petrol and diesel engine cycles",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both engines run a four-stroke cycle in each cylinder. This section covers the strokes and the diagrams that describe them."
+          "text": "Car engines, power stations and jet engines all turn heat into work. None of them can turn all of it into work. This note shows how engines run, how efficient they are, and why there is a hard limit."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "A sequencing activity. Put the four strokes of a four-stroke engine cycle in the correct order.",
-            "prompt": "Put the four strokes in order.",
-            "steps": [
-              "Induction: the piston moves down and draws the mixture or air in.",
-              "Compression: the piston moves up and compresses the gas.",
-              "Power: the burning gas expands and pushes the piston down.",
-              "Exhaust: the piston moves up and pushes the burnt gas out."
-            ]
-          }
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Petrol engine:** a mixture of air and fuel is compressed, then a spark ignites it.",
-            "**Diesel engine:** only air is compressed, to a much higher pressure. Fuel is injected into the hot air and ignites without a spark."
+          "type": "analogy",
+          "text": "A water wheel only turns when water falls from a high pond to a low one. The bigger the drop, the more work each litre can do. With no lower pond, the water can't flow and the wheel stops.",
+          "map": [
+            {
+              "emoji": "⛰️",
+              "lead": "The high pond",
+              "text": "is the hot **source**, at T_H."
+            },
+            {
+              "emoji": "🎡",
+              "lead": "The wheel",
+              "text": "is the **engine**, doing work W."
+            },
+            {
+              "emoji": "🏞️",
+              "lead": "The low pond",
+              "text": "is the cold **sink**, at T_C, which must take the rest."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Theoretical cycle",
-              "meaning": "An idealised cycle made of adiabatic, constant-volume and constant-pressure lines with sharp corners."
+              "term": "Heat engine",
+              "meaning": "A device that takes in heat and gives out work, running in a cycle."
             },
             {
-              "term": "Indicator diagram",
-              "meaning": "A p–V graph measured on a real engine. It is a rounded loop."
+              "term": "Source",
+              "meaning": "The hot reservoir the engine takes heat Q_H from."
+            },
+            {
+              "term": "Sink",
+              "meaning": "The cold reservoir the engine rejects heat Q_C to."
+            },
+            {
+              "term": "Efficiency",
+              "meaning": "Useful work out ÷ energy in."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Stage", "Theoretical petrol cycle", "Theoretical diesel cycle"],
-          "rows": [
-            ["Compression", "adiabatic", "adiabatic"],
-            ["Heating (burning)", "constant volume", "constant pressure"],
-            ["Expansion (power)", "adiabatic", "adiabatic"],
-            ["Cooling (exhaust)", "constant volume", "constant volume"]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Energy through a heat engine: heat Q_H leaves the hot source, the engine turns part of it into work W, and the rest, Q_C, goes to the cold sink.",
+            "stops": [
+              {
+                "emoji": "🔥",
+                "label": "Hot source",
+                "word": "Gives Q_H"
+              },
+              {
+                "emoji": "⚙️",
+                "label": "Engine",
+                "word": "Does work W"
+              },
+              {
+                "emoji": "❄️",
+                "label": "Cold sink",
+                "word": "Takes Q_C"
+              }
+            ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "The real indicator diagram has rounded corners and a smaller loop than the theoretical one.",
-            "The reasons include heat lost to the cylinder walls, the valves opening and closing over a period of time, and burning that is not instant.",
-            "The area of the loop is the work done by the gas in one cycle."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Induction, compression, power, exhaust.",
-            "A diesel engine ignites by compression, a petrol engine by a spark.",
-            "The indicator diagram of a real engine is smaller and rounder than the theoretical one."
-          ]
+          "type": "quick-check",
+          "q": "An engine takes in 500 J of heat and rejects 350 J to its sink. How much work does it do?",
+          "options": [
+            "150 J",
+            "850 J",
+            "350 J"
+          ],
+          "answer": 0,
+          "right": "Right. W = Q_H − Q_C = 500 − 350 = 150 J.",
+          "wrong": "Not quite. What goes in either comes out as work or goes to the sink."
         }
       ]
     },
     {
-      "heading": "Power and efficiency of an engine",
+      "heading": "Engine cycles",
+      "stop": {
+        "emoji": "🚗",
+        "word": "Four strokes"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The indicator diagram gives the power the gas produces. The shaft gives the power delivered. Their difference is lost to friction."
+          "text": "Petrol and diesel engines both repeat a four-stroke cycle in each cylinder. Put the strokes in order."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the four strokes of a four-stroke engine cycle in order.",
+            "prompt": "Put the four strokes in order.",
+            "steps": [
+              "Induction: the piston moves down and draws in the mixture or air.",
+              "Compression: the piston moves up and compresses the gas.",
+              "Power: the hot gas expands and pushes the piston down.",
+              "Exhaust: the piston moves up and pushes the burnt gas out."
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚡",
+              "lead": "Petrol:",
+              "text": "a fuel and air mixture is compressed, then a **spark** ignites it."
+            },
+            {
+              "emoji": "🛢️",
+              "lead": "Diesel:",
+              "text": "only air is compressed, much harder. Fuel is sprayed into the hot air and **ignites by itself**."
+            },
+            {
+              "emoji": "🗜️",
+              "lead": "Why diesel squeezes harder:",
+              "text": "a high compression ratio makes the air hot enough to ignite the fuel. A petrol mixture is lit by the spark at a lower pressure and temperature."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Two turns per cycle:",
+              "text": "the crankshaft turns twice in one four-stroke cycle."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "The ideal cycles"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Petrol",
+            "Diesel"
+          ],
+          "rows": [
+            [
+              "Compression",
+              "adiabatic",
+              "adiabatic"
+            ],
+            [
+              "Heat in (burning)",
+              "constant volume",
+              "constant pressure"
+            ],
+            [
+              "Expansion",
+              "adiabatic",
+              "adiabatic"
+            ],
+            [
+              "Heat out",
+              "constant volume",
+              "constant volume"
+            ]
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the ideal diesel cycle, how is the heat put in?",
+          "options": [
+            "At constant pressure",
+            "At constant volume",
+            "At constant temperature"
+          ],
+          "answer": 0,
+          "right": "Right. The fuel burns as it is sprayed in, while the piston is already moving out.",
+          "wrong": "Not quite. Look at the heat-in row of the table."
+        }
+      ]
+    },
+    {
+      "heading": "Indicator diagrams",
+      "stop": {
+        "emoji": "📊",
+        "word": "Ideal versus real"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **indicator diagram** is the p–V loop measured inside a real cylinder. The theoretical diagram is the ideal version with sharp corners. The area of the loop is the work done by the gas in one cycle."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The ideal petrol cycle",
+            "alt": "Pressure in 10⁵ Pa against volume in 10⁻⁴ m³, a closed loop. Adiabatic compression from 4 and 1.0 up to 1 and 7.0; heating at constant volume up to 14; adiabatic expansion back down to 4 and 2.0; cooling at constant volume back to 1.0.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "volume in 10⁻⁴ m³",
+                "min": 0,
+                "max": 5,
+                "step": 1
+              },
+              "y": {
+                "title": "pressure in 10⁵ Pa",
+                "min": 0,
+                "max": 16,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "ideal cycle",
+                  "points": [
+                    [
+                      4,
+                      1
+                    ],
+                    [
+                      3,
+                      1.5
+                    ],
+                    [
+                      2,
+                      2.64
+                    ],
+                    [
+                      1.5,
+                      3.95
+                    ],
+                    [
+                      1,
+                      6.96
+                    ],
+                    [
+                      1,
+                      14
+                    ],
+                    [
+                      1.5,
+                      7.94
+                    ],
+                    [
+                      2,
+                      5.3
+                    ],
+                    [
+                      3,
+                      3.01
+                    ],
+                    [
+                      4,
+                      2.01
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Read it clockwise from the bottom right: compression up the lower curve, heating up the left edge, expansion down the upper curve, cooling down the right edge."
+        },
+        {
+          "type": "subheading",
+          "text": "How a real loop differs"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⭕",
+              "lead": "Rounded corners:",
+              "text": "valves take time to open and close, and the piston never stops for a true constant-volume step."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Not adiabatic:",
+              "text": "heat leaks through the cylinder walls during compression and expansion."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Lower peak, smaller area:",
+              "text": "burning is not instant or complete, so not all the fuel's energy is released."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "A pumping loop:",
+              "text": "a small extra loop, traced the other way, is the work needed to draw air in and push exhaust out."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Friction doesn't shrink the indicator loop. It acts outside the gas, so it lowers the brake power, not the indicated power."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the ideal petrol cycle above, which part is the power stroke?",
+          "options": [
+            "The upper curve, as the volume grows",
+            "The left-hand edge",
+            "The lower curve, as the volume shrinks"
+          ],
+          "answer": 0,
+          "right": "Right. The hot gas expands and pushes the piston out, so the volume grows at high pressure.",
+          "wrong": "Not quite. In the power stroke, the gas pushes the piston out."
+        }
+      ]
+    },
+    {
+      "heading": "Engine power and efficiency",
+      "stop": {
+        "emoji": "⚙️",
+        "word": "Fuel, gas, shaft"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Energy is lost at each step from fuel to shaft. Three powers track it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Power through an engine: input power from burning fuel; indicated power done by the gas; brake power at the shaft.",
+            "stops": [
+              {
+                "emoji": "⛽",
+                "label": "Input power",
+                "word": "Fuel burnt"
+              },
+              {
+                "emoji": "💨",
+                "label": "Indicated power",
+                "word": "Work by gas"
+              },
+              {
+                "emoji": "🔩",
+                "label": "Brake power",
+                "word": "Shaft output"
+              }
+            ]
+          }
         },
         {
           "type": "equation",
@@ -88,111 +376,177 @@
           "arrows": [
             {
               "point": "calorific value",
-              "label": "Energy released per kg of fuel (J/kg)"
+              "label": "Energy per kg or m³ of fuel"
             },
             {
               "point": "fuel flow rate",
-              "label": "Mass of fuel used per second (kg/s)"
+              "label": "kg s⁻¹ or m³ s⁻¹"
             }
           ]
         },
         {
           "type": "equation",
           "label": "Indicated power",
-          "formula": "indicated power = (area of p–V loop) × (cycles per second) × (number of cylinders)",
+          "formula": "indicated power = loop area × cycles per second × cylinders",
           "arrows": [
             {
-              "point": "area of p–V loop",
+              "point": "loop area",
               "label": "Work per cycle (J)"
             }
           ],
           "where": [
-            "A four-stroke cycle takes two turns of the crankshaft, so cycles per second = shaft turns per second ÷ 2."
+            "Four-stroke: cycles per second = revolutions per second ÷ 2"
           ]
         },
         {
           "type": "equation",
-          "label": "Output or brake power",
+          "label": "Brake power",
           "formula": "P = Tω",
           "arrows": [
             {
-              "point": "P",
-              "label": "Brake power (W)"
-            },
-            {
               "point": "T",
-              "label": "Torque at the output shaft (N m)"
+              "label": "Torque at the shaft (N m)"
             },
             {
               "point": "ω",
-              "label": "Angular speed of the shaft (rad/s)"
+              "label": "Angular speed (rad s⁻¹)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Friction power",
+              "text": "= indicated power − brake power."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Thermal efficiency",
+              "text": "= indicated power ÷ input power. How well the fuel's energy becomes work in the gas."
+            },
+            {
+              "emoji": "🛠️",
+              "lead": "Mechanical efficiency",
+              "text": "= brake power ÷ indicated power. How much survives friction."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "Overall efficiency",
+              "text": "= brake power ÷ input power = thermal × mechanical."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A four-cylinder engine burns fuel of calorific value **4.6 × 10⁷ J kg⁻¹** at **2.6 × 10⁻³ kg s⁻¹**. Each loop has area **420 J**. It runs at **50 rev s⁻¹** with a shaft torque of **110 N m**.",
+            "Input = 4.6 × 10⁷ × 2.6 × 10⁻³ = 1.196 × 10⁵ W, about **120 kW**",
+            "Indicated = 420 × (50 ÷ 2) × 4 = 42 000 W = **42 kW**",
+            "Brake = 110 × (50 × 2π) = **34.6 kW**, so friction power = 42 − 34.6 = **7.4 kW**",
+            "Thermal = 42 ÷ 119.6 = 0.35; mechanical = 34.6 ÷ 42 = 0.82; overall = 34.6 ÷ 119.6 = **0.29**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the indicated power of a four-stroke engine from its loop area, speed and number of cylinders.",
+            "question": "A four-stroke engine with {c} cylinders runs at {n} rev s⁻¹. Each indicator loop has an area of {A} J. Calculate the indicated power, in kW.",
+            "variables": [
+              {
+                "id": "A",
+                "min": 310,
+                "max": 550,
+                "step": 40
+              },
+              {
+                "id": "n",
+                "min": 31,
+                "max": 59,
+                "step": 4
+              },
+              {
+                "id": "c",
+                "min": 4,
+                "max": 6,
+                "step": 2
+              }
+            ],
+            "answer": {
+              "formula": "A * n / 2 * c / 1000",
+              "unit": "kW",
+              "decimals": 2,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "Cycles per second = {n} ÷ 2",
+              "Indicated power = {A} × ({n} ÷ 2) × {c}",
+              "Indicated power = {answer} kW"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using rev s⁻¹ as cycles per second in a four-stroke",
+              "right": "Halve it: one cycle takes two turns"
+            },
+            {
+              "wrong": "Putting rev s⁻¹ into P = Tω",
+              "right": "Multiply by 2π to get rad s⁻¹"
+            },
+            {
+              "wrong": "Forgetting the number of cylinders",
+              "right": "Each cylinder makes its own loop"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An engine's indicated power is 30 kW and its brake power is 24 kW. What is its friction power?",
+          "options": [
+            "6 kW",
+            "54 kW",
+            "0.8 kW"
+          ],
+          "answer": 0,
+          "right": "Right. Friction power = indicated − brake = 30 − 24 = 6 kW.",
+          "wrong": "Not quite. Friction takes away part of the power the gas produces."
+        }
+      ]
+    },
+    {
+      "heading": "The second law",
+      "stop": {
+        "emoji": "🌡️",
+        "word": "Source and sink"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The first law would allow an engine that turned all its heat into work. No such engine can exist. The second law says why."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🚫",
+              "lead": "First law alone isn't enough:",
+              "text": "an engine taking heat from one reservoir and turning it all into work breaks no energy rule, but it is **impossible**."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "Second law:",
+              "text": "a heat engine must work **between a hot source and a cold sink**, so some heat Q_C must always be rejected."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Friction power",
-          "formula": "friction power = indicated power − brake power"
-        },
-        {
-          "type": "subheading",
-          "text": "Three efficiencies"
-        },
-        {
-          "type": "equation",
-          "label": "Overall efficiency",
-          "formula": "overall efficiency = brake power ÷ input power"
-        },
-        {
-          "type": "equation",
-          "label": "Thermal efficiency",
-          "formula": "thermal efficiency = indicated power ÷ input power"
-        },
-        {
-          "type": "equation",
-          "label": "Mechanical efficiency",
-          "formula": "mechanical efficiency = brake power ÷ indicated power"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Thermal efficiency tells you how well the **fuel energy** becomes work in the gas.",
-            "Mechanical efficiency tells you how much of that work survives friction in the engine.",
-            "Overall efficiency = thermal efficiency × mechanical efficiency."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Questions can use other cycles. They are interpretative and give all the information needed."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Indicated power comes from the loop area, the cycle rate and the cylinders.",
-            "Brake power is Tω. Friction power is the difference.",
-            "Overall = brake ÷ input. Thermal = indicated ÷ input. Mechanical = brake ÷ indicated."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The second law and the limit on efficiency",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The first law alone would allow an engine that turns all its heat into work. In practice no such engine exists."
-        },
-        {
-          "type": "list",
-          "items": [
-            "An engine that took heat from one reservoir and turned all of it into work obeys the first law, but it is **impossible**.",
-            "The **second law** says a heat engine must work between a hot source and a cold sink.",
-            "It takes heat Q_H from the source, does work W and rejects heat Q_C to the sink."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Efficiency of a heat engine",
+          "label": "Efficiency",
           "formula": "efficiency = W ÷ Q_H = (Q_H − Q_C) ÷ Q_H",
           "arrows": [
             {
@@ -218,19 +572,27 @@
             {
               "point": "T_H",
               "in": "(T_H",
-              "label": "Temperature of the source (K)"
+              "label": "Source temperature (K)"
             },
             {
               "point": "T_C",
-              "label": "Temperature of the sink (K)"
+              "label": "Sink temperature (K)"
             }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A gas turbine burns at **547 °C** and exhausts at **27 °C**.",
+            "T_H = 547 + 273 = 820 K; T_C = 27 + 273 = 300 K",
+            "Maximum efficiency = (820 − 300) ÷ 820 = **0.63**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider activity. Change the source and sink temperatures and read the maximum theoretical efficiency of an engine.",
+            "alt": "Change the source and sink temperatures and read the maximum theoretical efficiency of an engine.",
             "inputs": [
               {
                 "id": "TH",
@@ -262,117 +624,289 @@
           }
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the maximum theoretical efficiency of an engine from its temperatures in degrees Celsius.",
+            "question": "An engine works between a source at {h} °C and a sink at {c} °C. Calculate its maximum theoretical efficiency, as a percentage.",
+            "variables": [
+              {
+                "id": "h",
+                "min": 600,
+                "max": 800,
+                "step": 25
+              },
+              {
+                "id": "c",
+                "min": 10,
+                "max": 40,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "(h - c) / (h + 273) * 100",
+              "unit": "%",
+              "decimals": 1,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "T_H = {h} + 273 K, T_C = {c} + 273 K",
+              "Efficiency = (T_H − T_C) ÷ T_H × 100",
+              "Efficiency = {answer}%"
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Temperatures must be in **kelvin**.",
-            "A hotter source or a colder sink raises the maximum efficiency.",
-            "The maximum can never reach 100%, because T_C cannot be zero."
+            {
+              "emoji": "🧊",
+              "lead": "Never 100%:",
+              "text": "that would need T_C = 0 K, which can't be reached."
+            },
+            {
+              "emoji": "🔧",
+              "lead": "Real engines do worse:",
+              "text": "friction, heat lost through walls and exhaust, burning that is not complete, and gas that doesn't follow the ideal cycle."
+            },
+            {
+              "emoji": "🏘️",
+              "lead": "Combined heat and power:",
+              "text": "the heat rejected, Q_C, warms buildings or greenhouses instead of being wasted. So more of Q_H is put to use."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Why real engines do worse"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Friction between moving parts wastes work.",
-            "Heat is lost through the cylinder walls and in the hot exhaust.",
-            "Real processes are not perfectly reversible, and combustion may be incomplete.",
-            "The gas does not follow the ideal cycle exactly."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Combined heat and power schemes use the heat rejected to the sink, for example to heat buildings. This makes use of both W and Q_H."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A heat engine needs a source and a sink, and must reject heat.",
-            "Maximum efficiency = (T_H − T_C) ÷ T_H, in kelvin.",
-            "Real engines fall short because of friction and heat losses."
-          ]
+          "type": "quick-check",
+          "q": "Which change raises an engine's maximum theoretical efficiency?",
+          "options": [
+            "A colder sink",
+            "A larger engine",
+            "A warmer sink"
+          ],
+          "answer": 0,
+          "right": "Right. A lower T_C makes (T_H − T_C) ÷ T_H larger.",
+          "wrong": "Not quite. Only the two temperatures appear in the formula."
         }
       ]
     },
     {
       "heading": "Heat pumps and refrigerators",
+      "stop": {
+        "emoji": "🧊",
+        "word": "Work moves heat"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A reversed heat engine uses work to move heat from cold to hot. The same principle drives refrigerators and heat pumps."
+          "text": "Run a heat engine backwards and work W moves heat Q_C out of a cold space and puts Q_H into a hot one. Q_H = Q_C + W."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A **refrigerator** takes heat Q_C from a cold space and rejects Q_H to the warmer room. Its purpose is to cool the cold space.",
-            "A **heat pump** moves heat from the cold outside to the warm inside. Its purpose is to heat the warm space.",
-            "Work W is put in, so Q_H = Q_C + W."
+            {
+              "emoji": "🥶",
+              "lead": "Refrigerator:",
+              "text": "its job is to take heat **out of the cold space**. What counts is Q_C."
+            },
+            {
+              "emoji": "🏠",
+              "lead": "Heat pump:",
+              "text": "its job is to put heat **into the warm space**, taking it from outside. What counts is Q_H."
+            }
           ]
         },
         {
           "type": "equation",
-          "label": "Coefficient of performance of a refrigerator",
-          "formula": "COP_ref = Q_C ÷ W = Q_C ÷ (Q_H − Q_C) = T_C ÷ (T_H − T_C)"
+          "label": "Refrigerator",
+          "formula": "COP_ref = Q_C ÷ W = T_C ÷ (T_H − T_C)",
+          "arrows": [
+            {
+              "point": "Q_C",
+              "label": "Heat taken from the cold space (J)"
+            },
+            {
+              "point": "W",
+              "label": "Work put in (J)"
+            }
+          ],
+          "where": [
+            "Also Q_C ÷ (Q_H − Q_C). The temperature form, in kelvin, gives the maximum."
+          ]
         },
         {
           "type": "equation",
-          "label": "Coefficient of performance of a heat pump",
-          "formula": "COPₕₚ = Q_H ÷ W = Q_H ÷ (Q_H − Q_C) = T_H ÷ (T_H − T_C)"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The temperature forms of the COP give the **maximum** values.",
-            "COP is not limited to 1: a good heat pump delivers several joules of heat for each joule of work.",
-            "The smaller the temperature difference, the larger the COP."
+          "label": "Heat pump",
+          "formula": "COPₕₚ = Q_H ÷ W = T_H ÷ (T_H − T_C)",
+          "arrows": [
+            {
+              "point": "Q_H",
+              "in": "Q_H ÷ W",
+              "label": "Heat given to the warm space (J)"
+            }
+          ],
+          "where": [
+            "Also Q_H ÷ (Q_H − Q_C). For the same two spaces, COPₕₚ = COP_ref + 1."
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Reversed engines move heat from cold to hot using work.",
-            "COP of a refrigerator is Q_C ÷ W. COP of a heat pump is Q_H ÷ W.",
-            "A smaller temperature difference gives a higher COP."
+            "A fridge keeps food at **4 °C** in a kitchen; its back panel is at **30 °C**.",
+            "Maximum COP_ref = 277 ÷ (303 − 277) = 277 ÷ 26 = **10.7**",
+            "A real one removes **60 W** from the food using **20 W** of electrical power: COP_ref = 60 ÷ 20 = **3.0**",
+            "It gives out Q_H = 60 + 20 = **80 W** to the kitchen."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the maximum coefficient of performance of a heat pump from the two temperatures in degrees Celsius.",
+            "question": "A heat pump keeps a swimming pool hall at {h} °C, taking heat from a river at {c} °C. Calculate its maximum coefficient of performance.",
+            "variables": [
+              {
+                "id": "h",
+                "min": 24,
+                "max": 32,
+                "step": 4
+              },
+              {
+                "id": "c",
+                "min": 2,
+                "max": 10,
+                "step": 2
+              }
+            ],
+            "answer": {
+              "formula": "(h + 273) / (h - c)",
+              "decimals": 2,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "T_H = {h} + 273 K; T_H − T_C = {h} − ({c}) K",
+              "COPₕₚ = T_H ÷ (T_H − T_C)",
+              "COPₕₚ = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📈",
+              "lead": "COP above 1 is normal:",
+              "text": "a heat pump gives out more heat than the work it uses, because it also moves heat from outside."
+            },
+            {
+              "emoji": "↘️",
+              "lead": "Smaller gap, bigger COP:",
+              "text": "the closer T_H and T_C are, the less work each joule of heat needs."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Working between the same two spaces, a refrigerator has a COP of 3.5. What is the COP of the same machine used as a heat pump?",
+          "options": [
+            "4.5",
+            "2.5",
+            "3.5"
+          ],
+          "answer": 0,
+          "right": "Right. Q_H = Q_C + W, so COPₕₚ = COP_ref + 1 = 4.5.",
+          "wrong": "Not quite. Q_H is bigger than Q_C by W."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "An engine uses fuel of calorific value 4.4 × 10⁷ J/kg at 2.0 × 10⁻³ kg/s. Its indicated power is 30 kW and its brake power is 24 kW. Calculate its thermal, mechanical and overall efficiencies.",
-      "a": "Input power = 4.4 × 10⁷ × 2.0 × 10⁻³ = 8.8 × 10⁴ W. Thermal = 30 ÷ 88 = 0.34. Mechanical = 24 ÷ 30 = 0.80. Overall = 24 ÷ 88 = 0.27.",
-      "marks": 4
+      "q": "An engine has an input power of 200 kW, an indicated power of 68 kW and a brake power of 56 kW. Calculate its thermal, mechanical and overall efficiencies.",
+      "a": "Thermal = 68 ÷ 200 = 0.34. Mechanical = 56 ÷ 68 = 0.82. Overall = 56 ÷ 200 = 0.28.",
+      "marks": 3,
+      "points": [
+        "Thermal = 68 ÷ 200 = 0.34",
+        "Mechanical = 56 ÷ 68 = 0.82",
+        "Overall = 56 ÷ 200 = 0.28"
+      ]
     },
     {
-      "q": "A heat engine takes in heat from a source at 900 K and rejects heat to a sink at 300 K. Calculate its maximum theoretical efficiency.",
-      "a": "(T_H − T_C) ÷ T_H = (900 − 300) ÷ 900 = 0.67 (67%).",
-      "marks": 2
+      "q": "The burning gas in an engine cylinder reaches 1300 °C, and the exhaust leaves at 450 °C. Calculate the engine's maximum theoretical efficiency, and give one reason its real efficiency is lower.",
+      "a": "T_H = 1573 K, T_C = 723 K. Maximum = (1573 − 723) ÷ 1573 = 0.54. Real losses: friction, heat lost through the cylinder walls, or burning that is not complete.",
+      "marks": 2,
+      "points": [
+        "(1573 − 723) ÷ 1573 = 0.54, temperatures in kelvin",
+        "Any real loss: friction, heat lost through the walls, incomplete burning"
+      ]
     },
     {
-      "q": "A heat pump delivers 3.0 kJ of heat to a room for every 1.0 kJ of work supplied. Calculate its coefficient of performance and the heat it takes from outside.",
-      "a": "COP = Q_H ÷ W = 3.0 ÷ 1.0 = 3.0. Q_C = Q_H − W = 3.0 − 1.0 = 2.0 kJ.",
-      "marks": 3
+      "q": "A ground-source heat pump takes 6.0 kW of heat from the ground using 2.0 kW of electrical power. Calculate the heat it delivers to the house and its coefficient of performance.",
+      "a": "Q_H = Q_C + W = 6.0 + 2.0 = 8.0 kW. COPₕₚ = Q_H ÷ W = 8.0 ÷ 2.0 = 4.0.",
+      "marks": 2,
+      "points": [
+        "Q_H = 8.0 kW",
+        "COPₕₚ = 4.0"
+      ]
+    },
+    {
+      "q": "A freezer has a coefficient of performance of 2.4. It removes heat from its inside at a rate of 72 W. Calculate the electrical power it uses and the rate at which it gives out heat to the room.",
+      "a": "COP_ref = Q_C ÷ W, so W = 72 ÷ 2.4 = 30 W. Q_H = Q_C + W = 72 + 30 = 102 W.",
+      "marks": 2,
+      "points": [
+        "W = 72 ÷ 2.4 = 30 W",
+        "Q_H = 72 + 30 = 102 W"
+      ]
+    },
+    {
+      "q": "Explain how a combined heat and power scheme makes better use of the energy from its fuel than a power station alone.",
+      "a": "Every heat engine must reject heat Q_C to a sink. In combined heat and power, that rejected heat is used to warm buildings instead of being wasted, so more of Q_H is put to use.",
+      "marks": 2,
+      "points": [
+        "The engine must reject heat to a sink",
+        "That heat is used for heating, so more of Q_H is useful"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.11.2.4", "AQA 3.11.2.5", "AQA 3.11.2.6"]
+      "spec_codes": [
+        "AQA 3.11.2.4",
+        "AQA 3.11.2.5",
+        "AQA 3.11.2.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "5fd1c30b-1aef-4199-9d88-1d5a78bf4433",
+        "source": "AQA jun 2017, Paper 3 (BC), Q05.2",
+        "question": "An ideal refrigerator operates between a cold space at a temperature of −1 °C and a hot space at a temperature of 70 °C.\n\n**Calculate the input power to the refrigerator if the rate of transfer of energy to the hot space is 100 W.**",
+        "marks": 3,
+        "think": [
+          "Ideal, so use the temperature form of COP_ref, in kelvin.",
+          "Q_H = Q_C + W, and Q_H is 100 W.",
+          "Combine the two to find W."
+        ],
+        "answer_points": [
+          "**COP_ref** = 272 ÷ (343 − 272) = **3.8**",
+          "3.8 = Q_C ÷ (100 − Q_C), so Q_C = **79 W**",
+          "Input power W = 79 ÷ 3.8 = **21 W**"
+        ],
+        "tip": "A quicker route also scores: COPₕₚ = COP_ref + 1 = 4.8, so W = 100 ÷ 4.8 = 21 W."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "7b6fc2ee-4e20-4ced-8c12-c86970c15c7c",
       "4b56ea9f-f3e4-46e1-93c2-350f3e1ed06d",
       "7777edab-050c-482c-b7d7-2e2edfe1eb47"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "5fd1c30b-1aef-4199-9d88-1d5a78bf4433"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

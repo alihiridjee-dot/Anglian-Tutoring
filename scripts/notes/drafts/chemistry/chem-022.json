@@ -3,39 +3,162 @@
   "concept_id": "chem-022",
   "subject": "chemistry",
   "title": "Polymer structure",
-  "key_idea": "Polymers are made of very large molecules: long chains of atoms joined by strong covalent bonds. The intermolecular forces between the chains are relatively strong, so polymers are solids at room temperature. Cross-links between chains make a polymer more rigid.",
+  "key_idea": "A **polymer** is a very large molecule: a long chain of repeating units joined by strong covalent bonds. The forces between chains are weaker than those bonds, but stronger than between small molecules, so polymers are solids at room temperature.",
   "sections": [
     {
-      "heading": "Long chains",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Long chains"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A polymer is built from many small units joined in a chain. This section covers what a polymer is made of and how it is written."
+          "text": "Plastic bags, bottles and the coating on a wire are all made of **polymers**. A polymer molecule is a very long chain, built when thousands of small molecules join end to end."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a bowl of cooked spaghetti. Each strand is long and hard to pull apart along its length. The strands only cling to each other, so they can slide apart. Tie some strands together with knots and the whole bowl turns into one stiff lump.",
+          "map": [
+            {
+              "emoji": "🍝",
+              "lead": "Each strand",
+              "text": "is one polymer chain."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "The strand holding together",
+              "text": "is the strong **covalent bonds** along the chain."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "Strands clinging to each other",
+              "text": "are the weaker **intermolecular forces** between chains."
+            },
+            {
+              "emoji": "🪢",
+              "lead": "The knots",
+              "text": "are **cross-links**: covalent bonds that join one chain to another."
+            }
+          ]
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Monomer",
+              "meaning": "A small molecule that joins with many others to make a polymer."
+            },
+            {
               "term": "Polymer",
-              "meaning": "A substance with very large molecules, made of many small repeating units."
+              "meaning": "A very large molecule built from many monomers joined together."
             },
             {
               "term": "Repeating unit",
-              "meaning": "The small group of atoms that repeats along the chain."
-            },
-            {
-              "term": "Monomer",
-              "meaning": "A small molecule that joins with many others to make a polymer."
+              "meaning": "The small group of atoms that repeats all along the chain."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Thousands of ethene molecules, the monomer, join end to end to make one long molecule of poly(ethene), the polymer.",
+            "stops": [
+              {
+                "emoji": "🔹",
+                "label": "Ethene",
+                "word": "Monomer"
+              },
+              {
+                "emoji": "➡️",
+                "label": "Thousands join",
+                "word": "End to end"
+              },
+              {
+                "emoji": "⛓️",
+                "label": "Poly(ethene)",
+                "word": "Polymer"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Ethene is the monomer for poly(ethene). Its double bond opens up so each molecule can join to the next. A polymer can also be made from two different monomers."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Ethene, the monomer: two carbon atoms joined by a double bond, each carbon with two hydrogen atoms.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C=C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [29.444863728670917, 0],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [0, 17],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [0, 1],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Poly(styrene) is made from styrene. Which one is the monomer?",
+          "options": ["Styrene", "Poly(styrene)", "The chain"],
+          "answer": 0,
+          "right": "Yes. The monomer is the small molecule. The \"poly\" name is the polymer.",
+          "wrong": "Not quite. The monomer is the small molecule you start with."
+        }
+      ]
+    },
+    {
+      "heading": "Inside a chain",
+      "stop": {
+        "emoji": "🔗",
+        "word": "Strong bonds inside"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how the atoms in one chain are held together, and how chemists write a polymer."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A polymer molecule is a long chain, such as a chain of carbon atoms in poly(ethene).",
-            "The atoms in the chain are joined to other atoms by strong **covalent bonds**.",
-            "A polymer has a high average relative molecular mass.",
-            "Many molecules of the small compound combine to make one substance."
+            {
+              "emoji": "⛓️",
+              "lead": "A backbone of carbon.",
+              "text": "Simple polymers such as poly(ethene) have a long chain of **carbon atoms**."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Covalent bonds.",
+              "text": "Every atom in the chain is joined to other atoms by strong **covalent bonds**: carbon to carbon, and carbon to hydrogen."
+            },
+            {
+              "emoji": "🔌",
+              "lead": "No charges free to move.",
+              "text": "All the electrons are held in covalent bonds. There are no ions or free electrons, so polymers do not conduct electricity."
+            }
           ]
         },
         {
@@ -49,7 +172,7 @@
             },
             {
               "point": "ₙ",
-              "label": "A very large number of repeating units"
+              "label": "A very large number"
             }
           ]
         },
@@ -62,191 +185,273 @@
             "brief": {
               "kind": "displayed-formula",
               "atoms": [
-                {
-                  "symbol": "C",
-                  "cell": [0, 1]
-                },
-                {
-                  "symbol": "C",
-                  "cell": [1, 1]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [0, 0]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [0, 2]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [1, 0]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [1, 2]
-                }
+                { "symbol": "C", "cell": [0, 1] },
+                { "symbol": "C", "cell": [1, 1] },
+                { "symbol": "H", "cell": [0, 0] },
+                { "symbol": "H", "cell": [0, 2] },
+                { "symbol": "H", "cell": [1, 0] },
+                { "symbol": "H", "cell": [1, 2] }
               ],
               "bonds": [
-                {
-                  "atoms": [0, 1],
-                  "order": 1
-                },
-                {
-                  "atoms": [0, 2],
-                  "order": 1
-                },
-                {
-                  "atoms": [0, 3],
-                  "order": 1
-                },
-                {
-                  "atoms": [1, 4],
-                  "order": 1
-                },
-                {
-                  "atoms": [1, 5],
-                  "order": 1
-                }
+                { "atoms": [0, 1], "order": 1 },
+                { "atoms": [0, 2], "order": 1 },
+                { "atoms": [0, 3], "order": 1 },
+                { "atoms": [1, 4], "order": 1 },
+                { "atoms": [1, 5], "order": 1 }
               ],
               "polymer": [0, 1]
             }
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A polymer is a very large molecule made of a repeating unit.",
-            "The atoms in each chain are joined by strong covalent bonds.",
-            "The repeating unit is written in brackets with n outside."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Why polymers are solids",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Polymers differ from small molecules because their chains are so long. This section covers the forces within and between the chains."
-        },
-        {
-          "type": "table",
-          "rows": [
-            ["What holds it", "Covalent bonds between atoms", "Intermolecular forces"],
-            [
-              "Strength",
-              "Strong",
-              "Weaker than covalent bonds, but relatively strong compared with small molecules"
-            ]
-          ],
-          "columns": ["Feature", "Within a chain", "Between chains"]
+          "type": "subheading",
+          "text": "Spotting a polymer in a diagram"
         },
         {
           "type": "list",
           "items": [
-            "The intermolecular forces grow with the size of the molecules.",
-            "Polymer molecules are very large, so the forces between them are relatively strong.",
-            "So polymers are solids at room temperature."
+            "A unit drawn in **brackets** with a small **n** after them.",
+            "A bond running out through each bracket, to join the next unit.",
+            "Or a long chain of the same group of atoms, over and over."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "How heavy a chain is (Chemistry only)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A polymer has a very high **relative molecular mass**. Each repeating unit has the same atoms as one monomer, so multiply the monomer's mass by the number of units."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A poly(ethene) chain is made from 5000 ethene molecules, C₂H₄.",
+            "Mr of ethene: 2 × 12 + 4 × 1 = 28",
+            "Mr of the chain: 5000 × 28 = 140000"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Chains in a sample are not all the same length, so a polymer's relative molecular mass is an **average**."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the formula –(CH₂–CH₂)ₙ–, what does n stand for?",
+          "options": [
+            "The number of repeating units in the chain",
+            "The number of carbon atoms in one unit",
+            "The number of chains in the sample"
+          ],
+          "answer": 0,
+          "right": "Right. n is a very large number of repeating units.",
+          "wrong": "Not quite. Look at what sits inside the brackets."
+        }
+      ]
+    },
+    {
+      "heading": "Between the chains",
+      "stop": {
+        "emoji": "🧲",
+        "word": "Forces between chains"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chains are separate molecules. This stop covers what holds them next to each other, and why that makes polymers solid."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Intermolecular forces",
+              "meaning": "Forces of attraction between separate molecules, such as two polymer chains."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚖️",
+              "lead": "Weaker than covalent bonds.",
+              "text": "The forces between chains are much **weaker** than the covalent bonds inside each chain."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Bigger molecules, stronger forces.",
+              "text": "Intermolecular forces grow with the size of the molecules. Polymer chains are huge, so the forces between them are **relatively strong**."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "So polymers are solid.",
+              "text": "A lot of energy is needed to overcome these forces, so polymers are **solids** at room temperature."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "A table comparing methane, a polymer without cross-links and a polymer with cross-links.",
             "kind": "compare",
+            "alt": "A table comparing a small molecule, a polymer without cross-links and a polymer with cross-links.",
+            "items": ["Small molecule", "Polymer, no cross-links", "Polymer with cross-links"],
             "rows": [
               {
-                "values": ["Small", "Very large", "Very large"],
-                "feature": "Size of molecule"
+                "feature": "Size of molecule",
+                "values": ["Small", "Very large", "Very large"]
               },
               {
-                "values": ["Covalent", "Covalent", "Covalent"],
-                "feature": "Bonds in the molecule"
+                "feature": "Bonds inside",
+                "values": ["Covalent", "Covalent", "Covalent"]
               },
               {
+                "feature": "Between molecules",
                 "values": [
-                  "Very weak intermolecular forces",
+                  "Weak intermolecular forces",
                   "Relatively strong intermolecular forces",
                   "Covalent cross-links as well"
-                ],
-                "feature": "Between molecules or chains"
+                ]
               },
               {
+                "feature": "Often",
                 "values": [
-                  "Gas",
-                  "Flexible solid that melts when heated",
-                  "Rigid solid that may not melt"
-                ],
-                "feature": "At room temperature"
+                  "Gas or liquid",
+                  "Solid that softens and melts",
+                  "Rigid solid that does not melt"
+                ]
               }
-            ],
-            "items": ["Methane", "Polymer without cross-links", "Polymer with cross-links"]
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Between chains: intermolecular forces. Within chains: strong covalent bonds.",
-            "Long chains mean stronger intermolecular forces than in small molecules, so polymers are solid."
+            {
+              "wrong": "\"Melting a polymer breaks its covalent bonds.\"",
+              "right": "Melting overcomes the forces **between** chains. The chains stay whole."
+            },
+            {
+              "wrong": "\"Polymers are solid because covalent bonds are strong.\"",
+              "right": "The state depends on the forces **between** molecules, not the bonds inside them."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "When you explain why a polymer without cross-links melts, write about intermolecular forces. One mark scheme gives no mark for saying the covalent bonds in the chains break or are weaker."
+        },
+        {
+          "type": "quick-check",
+          "q": "Sample P has poly(ethene) chains about 2000 units long. Sample Q has chains about 20000 units long. Which has the higher melting point?",
+          "options": ["Q", "P", "They are the same"],
+          "answer": 0,
+          "right": "Yes. Longer chains have stronger forces between them, which take more energy to overcome.",
+          "wrong": "Not quite. Think about how the size of a molecule affects the forces between molecules."
         }
       ]
     },
     {
-      "heading": "Cross-links and flexibility",
+      "heading": "Cross-links",
+      "stop": {
+        "emoji": "🪢",
+        "word": "Tie the chains"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some polymers have covalent bonds between their chains, called cross-links. This section covers what that does to the properties."
+          "text": "Some polymers have **cross-links**: covalent bonds that join one chain to the next. This stop covers what they do to a polymer's properties."
         },
         {
           "type": "table",
+          "columns": ["Without cross-links", "With cross-links"],
           "rows": [
-            ["Chains can slide over each other", "Chains are held in place"],
-            ["Flexible and can stretch", "Rigid and hard"],
-            ["Lower melting point", "Higher melting point; may not melt at all"],
-            ["Held by weak intermolecular forces", "Held by strong covalent bonds"]
-          ],
-          "columns": ["Without cross-links", "With cross-links"]
+            ["Chains are held by intermolecular forces", "Chains are joined by covalent bonds too"],
+            ["Chains can slide past each other", "Chains are locked in place"],
+            ["Bends or stretches", "Rigid and hard"],
+            ["Softens and melts when heated", "Does not melt; it chars if heated strongly"]
+          ]
         },
         {
           "type": "paragraph",
-          "text": "A polymer with cross-links, such as melamine, does not melt when heated. Too much energy is needed to overcome the cross-links."
+          "text": "A cross-linked polymer does not melt because the covalent cross-links would need far too much energy to break. Heat it strongly and it decomposes instead."
         },
         {
-          "type": "list",
-          "items": [
-            "A plastic bag polymer stretches because it has weak intermolecular forces.",
-            "A plastic bottle polymer is more rigid, stronger and has a higher melting point.",
-            "Polymers are poor conductors of electricity, so they are used to coat wires."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each property into polymer with cross-links or polymer without cross-links.",
+            "prompt": "Which polymer is this?",
+            "groups": ["No cross-links", "With cross-links"],
+            "items": [
+              { "text": "Chains slide past each other", "group": 0 },
+              { "text": "Can be melted and reshaped", "group": 0 },
+              { "text": "Bends easily", "group": 0 },
+              { "text": "Chains locked by covalent bonds", "group": 1 },
+              { "text": "Stays hard when hot", "group": 1 },
+              { "text": "Chars instead of melting", "group": 1 }
+            ]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Cross-links are covalent bonds between chains.",
-            "More cross-links make a polymer more rigid, with a higher melting point."
-          ]
+          "type": "quick-check",
+          "q": "A saucepan handle must stay hard when the pan is hot. Which polymer suits it best?",
+          "options": [
+            "One with many cross-links",
+            "One with no cross-links",
+            "One with very short chains"
+          ],
+          "answer": 0,
+          "right": "Right. Cross-links hold the chains in place, so it will not soften.",
+          "wrong": "Not quite. Which polymer keeps its chains locked when heated?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What type of bond joins the atoms in a polymer chain?",
-      "a": "Covalent bonds.",
-      "marks": 1
+      "q": "Define the terms monomer and polymer.",
+      "a": "A monomer is a small molecule. A polymer is a very large molecule made when many monomer molecules join together.",
+      "marks": 2,
+      "points": [
+        "Monomer: a **small molecule** that can join to others.",
+        "Polymer: a **very large molecule** made of many monomers joined together."
+      ]
     },
     {
-      "q": "Explain why poly(ethene) is a solid at room temperature but methane is a gas.",
-      "a": "Poly(ethene) has much larger molecules, so stronger intermolecular forces. More energy is needed to overcome them, so its melting point is higher.",
-      "marks": 3
+      "q": "Describe the structure of a poly(ethene) molecule and the bonding in it.",
+      "a": "It is a very long chain of carbon atoms, made of the same repeating unit many times. The atoms are joined by strong covalent bonds.",
+      "marks": 2,
+      "points": [
+        "A very long **chain of carbon atoms** / many repeating units.",
+        "Atoms joined by strong **covalent bonds**."
+      ]
     },
     {
-      "q": "Explain why polymers without cross-links can stretch more than polymers with cross-links.",
-      "a": "The chains can slide over each other, because the intermolecular forces holding them are weaker than cross-links.",
-      "marks": 2
+      "q": "A student says that when poly(ethene) melts, its covalent bonds break. Explain why the student is wrong.",
+      "a": "Melting only overcomes the intermolecular forces between the chains. The covalent bonds inside each chain stay whole, because they are much stronger.",
+      "marks": 2,
+      "points": [
+        "Melting overcomes the **intermolecular forces** between chains.",
+        "The **covalent bonds** in the chains do not break (they are much stronger)."
+      ]
+    },
+    {
+      "q": "Explain why a polymer does not conduct electricity.",
+      "a": "All its electrons are held in covalent bonds. It has no ions and no delocalised electrons, so there are no charged particles free to move.",
+      "marks": 2,
+      "points": [
+        "No **ions** or **delocalised electrons**.",
+        "So no charged particles **free to move** (electrons held in covalent bonds)."
+      ]
+    },
+    {
+      "q": "Give two features of a diagram that tell you it shows a polymer.",
+      "a": "A unit in brackets with n after them, and bonds running out through the brackets. Or a long chain of the same group repeated.",
+      "marks": 2,
+      "points": [
+        "A repeating unit in **brackets with n**.",
+        "Bonds running out through the brackets / a **long repeating chain**."
+      ]
     }
   ],
   "boards": {
@@ -255,61 +460,106 @@
       "worked_example": {
         "exemplar_id": "15641ba3-29ff-481b-8a89-4f72a24f0af2",
         "source": "AQA jun 2023, Paper 1 (H), Q04.5",
-        "question": "Methane is a gas at room temperature but poly(ethene) is a solid at room temperature. Explain why methane and poly(ethene) exist in different states at room temperature.",
+        "question": "Methane is a gas at room temperature but poly(ethene) is a solid at room temperature.\n\n**Explain why methane and poly(ethene) exist in different states at room temperature.**",
         "marks": 4,
-        "answer_points": [
-          "Methane has much smaller molecules, so it has weaker intermolecular forces.",
-          "The intermolecular forces need less energy to overcome.",
-          "So the boiling and melting point is lower and methane is a gas.",
-          "Or: poly(ethene) has much larger molecules, so stronger intermolecular forces that need more energy to break, so its melting and boiling point is higher and it is a solid."
+        "think": [
+          "Pick one substance and follow it through.",
+          "Size of molecule decides the strength of the intermolecular forces.",
+          "The forces decide how much energy is needed, which decides the melting point and the state."
         ],
-        "tip": "Write about either methane or poly(ethene), in four linked steps. Do not refer to weaker covalent bonds or to breaking covalent bonds."
+        "answer_points": [
+          "Poly(ethene) has much **larger molecules** (or: methane has much smaller molecules).",
+          "So it has **stronger intermolecular forces** (or: methane's are weaker).",
+          "So **more energy** is needed to overcome them (or: less for methane).",
+          "So its melting point is **higher** and it is a solid (or: methane's is lower and it is a gas)."
+        ],
+        "tip": "Four linked steps about one substance. No mark for weaker covalent bonds or for breaking covalent bonds."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 1.39", "EDEX 9.17C"]
+      "spec_codes": ["EDEX 1.39", "EDEX 9.17C"],
+      "worked_example": {
+        "exemplar_id": "e65ba021-491b-4d6c-ba31-bc1582227e4d",
+        "source": "EDEXCEL nov 2021, Paper 2 (H), Q4(b)(iv)",
+        "question": "Poly(chloroethene) is a polymer made from chloroethene.\n\n**Calculate the relative formula mass of a poly(chloroethene) molecule made from 2850 chloroethene molecules, C₂H₃Cl.**\n\n(relative atomic masses: H = 1.00, C = 12.0, Cl = 35.5)\n\nGive your answer to three significant figures. Show your working.",
+        "marks": 3,
+        "think": [
+          "Find the relative formula mass of one monomer.",
+          "One repeating unit has the same atoms as one monomer, so multiply by 2850.",
+          "Round to three significant figures."
+        ],
+        "answer_points": [
+          "Mr of C₂H₃Cl: (2 × 12.0) + (3 × 1.00) + 35.5 = 62.5",
+          "2850 × 62.5 = 178125",
+          "**178000** to three significant figures."
+        ],
+        "tip": "The rounding mark stands alone: you still get it for rounding your own answer correctly if an earlier step went wrong."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C2.2d", "OCR C2.3f"],
       "worked_example": {
         "exemplar_id": "5c7b1662-1c3f-4014-8628-6aa470c6706b",
         "source": "OCR jun 2023, Paper 3, Q21(a)",
-        "question": "Four different substances are described. Substance 1: melting point 1085 °C, shiny solid, conducts electricity. Substance 2: melting point 770 °C, white crystals, conducts electricity when dissolved in water. Substance 3: melting point 120 °C, flexible solid, does not conduct electricity. Substance 4: melting point 78 °C, white crystals, does not conduct electricity. Which of the substances is a polymer? Explain your answer.",
+        "question": "The table shows information about four different substances.\n\nSubstance 1: melting point 1085 °C, shiny solid, conducts electricity.\n\nSubstance 2: melting point 770 °C, white crystals, conducts electricity when dissolved in water.\n\nSubstance 3: melting point 120 °C, flexible solid, does not conduct electricity.\n\nSubstance 4: melting point 78 °C, white crystals, does not conduct electricity.\n\n**Which of the substances is a polymer? Explain your answer.**",
         "marks": 3,
-        "answer_points": [
-          "Substance 3.",
-          "Polymers have low melting points, and substance 3 has a low melting point.",
-          "Polymers do not conduct electricity, and substance 3 does not conduct electricity.",
-          "Polymers can be flexible, and substance 3 is flexible."
+        "think": [
+          "Rule out anything that conducts: polymers have no charges free to move.",
+          "Of the two left, which one bends?",
+          "Give two reasons, each matching a polymer property to the data."
         ],
-        "tip": "One mark for substance 3, then any two reasons. Choosing substance 1 or 2 scores zero, and substance 4 earns at most one mark."
+        "answer_points": [
+          "**Substance 3**.",
+          "Any two: polymers have fairly **low melting points** and substance 3 does; polymers **do not conduct** and substance 3 does not; polymers can be **flexible** and substance 3 is."
+        ],
+        "tip": "Choosing substance 1 or 2 scores nothing. Choosing substance 4 earns at most one mark, for a correct reason."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 11.8.1", "CAIE 11.8.4"],
       "extra": [
         {
-          "heading": "Disposing of plastics",
+          "heading": "Throwing plastics away",
+          "stop": {
+            "emoji": "🗑️",
+            "word": "Hard to remove"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The properties of plastics cause problems when they are thrown away."
+              "text": "The same strong chains that make plastics useful make them a problem when they are thrown away."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Most plastics are not biodegradable. The strong covalent bonds in the chains are not broken down by bacteria, so plastic waste in landfill lasts for a very long time.",
-                "Plastic waste in rivers and oceans pollutes the water and harms wildlife.",
-                "Burning plastics makes carbon dioxide, which adds to global warming, and can make toxic gases such as carbon monoxide.",
-                "Plastics that contain chlorine, such as PVC, make toxic hydrogen chloride gas when they burn."
+                {
+                  "emoji": "⏳",
+                  "lead": "Landfill.",
+                  "text": "Most plastics are **not biodegradable**: microorganisms cannot break them down. So they stay in landfill sites for hundreds of years, and space runs out."
+                },
+                {
+                  "emoji": "🌊",
+                  "lead": "Litter.",
+                  "text": "Plastic waste builds up in rivers and oceans. Animals get trapped in it or swallow it."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Burning.",
+                  "text": "Burning plastics releases **carbon dioxide**, a greenhouse gas. It can also make toxic gases, such as carbon monoxide, and hydrogen chloride from plastics that contain chlorine."
+                }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "Plastics are not biodegradable, so they build up as waste.",
-                "Burning plastics releases carbon dioxide and toxic gases."
-              ]
+              "type": "quick-check",
+              "q": "Why does a plastic bottle buried in landfill last for hundreds of years?",
+              "options": [
+                "It is not biodegradable",
+                "It dissolves slowly in rainwater",
+                "It is buried too deep to burn"
+              ],
+              "answer": 0,
+              "right": "Yes. Microorganisms cannot break plastic down.",
+              "wrong": "Not quite. Think about what normally breaks waste down in the ground."
             }
           ]
         }
@@ -318,8 +568,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "c8db2b2e-2e0e-4bc6-ba80-6c9f692d2f66",
       "e4d22474-ae8e-47eb-b1ab-cb51a8a435fe",
@@ -330,9 +582,8 @@
     ],
     "exemplar_ids": [
       "15641ba3-29ff-481b-8a89-4f72a24f0af2",
+      "e65ba021-491b-4d6c-ba31-bc1582227e4d",
       "5c7b1662-1c3f-4014-8628-6aa470c6706b"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

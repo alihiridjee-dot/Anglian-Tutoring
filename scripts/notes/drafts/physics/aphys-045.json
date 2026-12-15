@@ -3,83 +3,146 @@
   "concept_id": "aphys-045",
   "subject": "physics",
   "title": "Fundamental interactions and exchange particles",
-  "key_idea": "There are four fundamental interactions: gravity, electromagnetic, weak and strong. Forces between particles are explained by exchange particles that carry the interaction. Diagrams show incoming and outgoing particles joined by the exchange particle, with charge conserved at every vertex.",
+  "key_idea": "Four fundamental interactions act between particles: gravity, electromagnetic, weak and strong. A force comes from swapping an exchange particle that carries momentum: virtual photons for electromagnetism, W⁺ and W⁻ for the weak interaction.",
   "sections": [
     {
-      "heading": "The four fundamental interactions",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "All forces between particles come from four fundamental interactions. This section covers what each one acts on."
+          "text": "Every push or pull between particles comes from one of four **fundamental interactions**. In particle physics, a force happens because the two particles swap a third particle, called an **exchange particle**."
+        },
+        {
+          "type": "analogy",
+          "text": "Two skaters stand on ice. One throws a heavy ball to the other. The thrower slides back, and the catcher is pushed away. Neither touched the other, yet both moved apart.",
+          "map": [
+            {
+              "emoji": "⛸️",
+              "lead": "The skaters",
+              "text": "are the two **interacting particles**."
+            },
+            {
+              "emoji": "🏐",
+              "lead": "The ball",
+              "text": "is the **exchange particle**, carrying momentum across."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Sliding apart",
+              "text": "is the **force**: each one's momentum changes."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Fundamental interaction",
+              "meaning": "One of the four basic forces: gravity, electromagnetic, weak and strong."
+            },
+            {
+              "term": "Exchange particle",
+              "meaning": "A particle passed between two particles that carries the interaction."
+            },
+            {
+              "term": "Virtual particle",
+              "meaning": "An exchange particle that exists only for a very short time and cannot be detected directly."
+            },
+            {
+              "term": "Boson",
+              "meaning": "The family exchange particles belong to, such as the W⁺ and W⁻ bosons."
+            },
+            {
+              "term": "Vertex",
+              "meaning": "A point on an interaction diagram where lines meet."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the skater picture, what does throwing the ball do to the thrower?",
+          "options": [
+            "Nothing",
+            "Changes the thrower's momentum",
+            "Gives the thrower more mass"
+          ],
+          "answer": 1,
+          "right": "Right. The ball carries momentum away, so the thrower recoils.",
+          "wrong": "Not quite. What happens to you if you throw something heavy on ice?"
+        }
+      ]
+    },
+    {
+      "heading": "The four interactions",
+      "stop": {
+        "emoji": "🌌",
+        "word": "Four ways to push"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each interaction acts on certain particles and has its own exchange particle."
         },
         {
           "type": "table",
           "columns": [
             "Interaction",
             "Acts on",
+            "Exchange particle",
             "Range"
           ],
           "rows": [
             [
               "Gravity",
-              "All particles with mass",
-              "Infinite, but very weak"
+              "Everything with mass",
+              "Graviton, not tested",
+              "Infinite, very weak"
             ],
             [
               "Electromagnetic",
               "Charged particles",
+              "Virtual photon",
               "Infinite"
             ],
             [
-              "Weak nuclear",
-              "All quarks and leptons",
-              "Very short range, about 10⁻¹⁸ m"
+              "Weak",
+              "Quarks and leptons",
+              "W⁺ and W⁻",
+              "About 10⁻¹⁸ m"
             ],
             [
-              "Strong nuclear",
-              "Quarks and so hadrons",
-              "Short range, a few fm"
+              "Strong",
+              "Quarks, so hadrons",
+              "Pion, between nucleons",
+              "A few fm"
             ]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The strong nuclear force is also called the **strong interaction**.",
-            "The weak interaction causes β decay. It is the only one of the four that can change one type of quark into another.",
-            "Gravity is far weaker than the others, so it can be ignored between individual particles."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Four interactions: gravity, electromagnetic, weak and strong.",
-            "The weak interaction is responsible for β decay."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Exchange particles",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "In this model, a force between two particles is caused by the exchange of a third particle between them."
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Exchange particle",
-              "meaning": "A particle that is emitted by one particle and absorbed by another, carrying the interaction between them."
+              "emoji": "🏋️",
+              "lead": "Gravity",
+              "text": "is so weak between single particles that you can ignore it."
             },
             {
-              "term": "Virtual photon",
-              "meaning": "The exchange particle of the electromagnetic force. It exists only for a very short time."
+              "emoji": "🔄",
+              "lead": "The weak interaction",
+              "text": "is the only one that can change one type of quark into another."
             },
             {
-              "term": "W boson",
-              "meaning": "The W⁺ and W⁻ are the exchange particles of the weak interaction."
+              "emoji": "🧲",
+              "lead": "The strong interaction",
+              "text": "is the strong nuclear force. It does not act on leptons."
             }
           ]
         },
@@ -131,50 +194,174 @@
           }
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each event by the interaction that causes it.",
+            "prompt": "Which interaction causes this?",
+            "groups": [
+              "Electromagnetic",
+              "Weak",
+              "Strong"
+            ],
+            "items": [
+              {
+                "text": "Two electrons push each other apart",
+                "group": 0
+              },
+              {
+                "text": "A proton attracts an electron",
+                "group": 0
+              },
+              {
+                "text": "A neutron decays to a proton",
+                "group": 1
+              },
+              {
+                "text": "A proton captures an orbital electron",
+                "group": 1
+              },
+              {
+                "text": "A down quark becomes an up quark",
+                "group": 1
+              },
+              {
+                "text": "Protons and neutrons hold together in a nucleus",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Electromagnetic force: **virtual photons** are exchanged between charged particles.",
-            "Weak interaction: **W⁺** and **W⁻** bosons are exchanged, in β⁻ and β⁺ decay, electron capture and electron–proton collisions.",
-            "The W boson carries charge, so the particle that emits it changes charge.",
-            "The gluon, the Z⁰ and the graviton are not needed here."
+            {
+              "wrong": "The strong force acts on electrons",
+              "right": "Electrons are leptons: the strong force acts only on hadrons"
+            },
+            {
+              "wrong": "Beta decay is caused by the strong force",
+              "right": "Beta decay changes a quark's type, so it is weak"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Forces are explained by the exchange of particles.",
-            "Virtual photons carry the electromagnetic force. W⁺ and W⁻ carry the weak interaction."
-          ]
+          "type": "quick-check",
+          "q": "Which interaction can act on a neutrino?",
+          "options": [
+            "Electromagnetic",
+            "Strong",
+            "Weak"
+          ],
+          "answer": 2,
+          "right": "Right. A neutrino has no charge and is a lepton, so only the weak interaction (and gravity) act on it.",
+          "wrong": "Not quite. A neutrino has no charge and is not a hadron."
         }
       ]
     },
     {
-      "heading": "Diagrams of interactions",
+      "heading": "How exchange makes a force",
+      "stop": {
+        "emoji": "🏐",
+        "word": "Pass the momentum"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A simple diagram shows the incoming particles, the exchange particle and the outgoing particles. Time runs in one direction, up the page."
+          "text": "Here is how swapping a virtual photon makes two electrons repel."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Incoming",
-              "text": "Draw the incoming particles at the start, with arrows showing particles travelling forward in time."
+              "lead": "Emit",
+              "text": "The first electron gives out a virtual photon and recoils, so its momentum changes."
             },
             {
-              "lead": "Exchange",
-              "text": "Draw the exchange particle as a wavy or dashed line joining the two particle lines."
+              "lead": "Carry",
+              "text": "The virtual photon carries momentum across the gap."
             },
             {
-              "lead": "Outgoing",
-              "text": "Draw the outgoing particles. Label every line."
+              "lead": "Absorb",
+              "text": "The second electron absorbs it, and its momentum changes too.",
+              "why": "Momentum is conserved, so each change of momentum is a change of path."
             },
             {
-              "lead": "Check",
-              "text": "At each point where lines meet, the charge on each side must be the same."
+              "lead": "Result",
+              "text": "Both paths bend away from each other: a repulsion."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two electrons repel by swapping a virtual photon",
+            "alt": "A Feynman diagram with time running up the page. e⁻ and e⁻ come in at the bottom; e⁻ and e⁻ leave at the top. A wavy line labelled γ joins the two vertices.",
+            "brief": {
+              "kind": "feynman",
+              "interaction": "em-repulsion",
+              "hide": null
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💡",
+              "lead": "Virtual photons",
+              "text": "have no mass, so they can be exchanged over any distance: the electromagnetic force has infinite range."
+            },
+            {
+              "emoji": "🏋️",
+              "lead": "W bosons",
+              "text": "are very heavy, about 85 times a proton's mass, so they can only exist over tiny distances: the weak interaction is very short range."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Not needed here:",
+              "text": "the gluon, the Z⁰ boson and the graviton."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Exchange particles are real photons you can detect",
+              "right": "They are virtual: they exist too briefly to be detected"
+            },
+            {
+              "wrong": "A photon only carries energy",
+              "right": "It also carries momentum, which is what changes the paths"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the range of the weak interaction so short?",
+          "options": [
+            "The W bosons are very heavy",
+            "The W bosons have no charge",
+            "The weak force only acts inside atoms"
+          ],
+          "answer": 0,
+          "right": "Right. A heavy exchange particle can only exist for an instant, so it cannot travel far.",
+          "wrong": "Not quite. Compare the mass of a W boson with a photon's."
+        }
+      ]
+    },
+    {
+      "heading": "The weak interaction",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Quarks change type"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your course uses the weak interaction in four reactions. In each one, a W boson carries charge from one particle to another."
         },
         {
           "type": "table",
@@ -186,82 +373,333 @@
           "rows": [
             [
               "β⁻ decay",
-              "n → p + e⁻ + ν̄",
+              "n → p + e⁻ + ν̄ₑ",
               "W⁻"
             ],
             [
               "β⁺ decay",
-              "p → n + e⁺ + ν",
+              "p → n + e⁺ + νₑ",
               "W⁺"
             ],
             [
               "Electron capture",
-              "p + e⁻ → n + ν",
-              "W⁺ (from the proton)"
+              "p + e⁻ → n + νₑ",
+              "W⁺, from proton to electron"
             ],
             [
               "Electron–proton collision",
-              "e⁻ + p → n + ν",
-              "W⁻ (from the electron)"
-            ],
-            [
-              "Two electrons repel",
-              "e⁻ + e⁻ → e⁻ + e⁻",
-              "Virtual photon"
+              "e⁻ + p → n + νₑ",
+              "W⁻, from electron to proton"
             ]
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In β⁻ decay the neutron emits a W⁻ and becomes a proton. The W⁻ then becomes an electron and an antineutrino.",
-            "Electron capture and the electron–proton collision give the same particles, but the diagram shows the exchange from different directions.",
-            "Check each vertex: for β⁻ decay, 0 → +1 + (−1) is balanced."
+            {
+              "emoji": "🔍",
+              "lead": "Inside β⁻ decay:",
+              "text": "a down quark becomes an up quark: d → u + W⁻. Then W⁻ → e⁻ + ν̄ₑ."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Inside β⁺ decay:",
+              "text": "an up quark becomes a down quark: u → d + W⁺. Then W⁺ → e⁺ + νₑ."
+            },
+            {
+              "emoji": "🧭",
+              "lead": "Spotting the weak interaction:",
+              "text": "a quark changes type, strangeness changes, or a neutrino is made or absorbed. An electron alone is not enough: it also feels the electromagnetic force."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Electron capture in a nucleus"
+        },
+        {
+          "type": "worked",
           "items": [
-            "A diagram shows incoming particles, the exchange particle and outgoing particles.",
-            "Charge is conserved at every vertex."
+            "A ²²₁₁Na nucleus captures one of its own electrons. What does it become?",
+            "A proton becomes a neutron: Z falls by 1 and A stays the same",
+            "²²₁₁Na + ⁰₋₁e → **²²₁₀Ne + νₑ**"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Name the interaction, then give the reason: a change of quark type or strangeness, or leptons taking part. The second mark is for the reason, not the name."
+        },
+        {
+          "type": "quick-check",
+          "q": "In β⁺ decay, which quark change happens?",
+          "options": [
+            "d → u",
+            "u → d",
+            "u → s"
+          ],
+          "answer": 1,
+          "right": "Right. A proton (uud) becomes a neutron (udd), so an up quark becomes a down.",
+          "wrong": "Not quite. Write the quarks of a proton and a neutron."
+        }
+      ]
+    },
+    {
+      "heading": "Drawing interaction diagrams",
+      "stop": {
+        "emoji": "✏️",
+        "word": "Lines in, lines out"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A simple diagram shows the particles going in, the exchange particle, and the particles coming out. Read it from the bottom up."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Incoming",
+              "text": "Draw a straight line for each particle going in, at the bottom."
+            },
+            {
+              "lead": "Exchange",
+              "text": "Join the two particle lines with a wavy line for the exchange particle. Label it, with its charge."
+            },
+            {
+              "lead": "Outgoing",
+              "text": "Draw a straight line for each particle coming out, at the top. Label every line."
+            },
+            {
+              "lead": "Check",
+              "text": "At every vertex, the charge in equals the charge out.",
+              "why": "This check is how you choose W⁺ or W⁻."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "β⁻ decay"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Diagram of beta-minus decay read from the bottom up: a neutron comes in, it leaves as a proton and gives out a W minus boson, which becomes an electron and an electron antineutrino.",
+            "stops": [
+              {
+                "emoji": "⚪",
+                "label": "Neutron in",
+                "word": "Charge 0"
+              },
+              {
+                "emoji": "🔴",
+                "label": "Proton out",
+                "word": "Charge +1"
+              },
+              {
+                "emoji": "〰️",
+                "label": "W⁻ boson",
+                "word": "Charge −1"
+              },
+              {
+                "emoji": "➖",
+                "label": "Electron",
+                "word": "Charge −1"
+              },
+              {
+                "emoji": "👻",
+                "label": "Antineutrino",
+                "word": "Charge 0"
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Feynman diagram of β⁻ decay",
+            "alt": "A Feynman diagram with time running up the page. n comes in at the bottom; p and e⁻ and ν̄ₑ leave at the top. A wavy line labelled W⁻ joins the two vertices.",
+            "brief": {
+              "kind": "feynman",
+              "interaction": "beta-minus",
+              "hide": null
+            }
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Electron capture"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Diagram of electron capture read from the bottom up: a proton and an electron come in. The proton becomes a neutron and gives out a W plus boson, which joins the electron line, where the electron becomes an electron neutrino.",
+            "stops": [
+              {
+                "emoji": "🔴",
+                "label": "Proton in",
+                "word": "Charge +1"
+              },
+              {
+                "emoji": "➖",
+                "label": "Electron in",
+                "word": "Charge −1"
+              },
+              {
+                "emoji": "〰️",
+                "label": "W⁺ boson",
+                "word": "Proton to electron"
+              },
+              {
+                "emoji": "⚪",
+                "label": "Neutron out",
+                "word": "Charge 0"
+              },
+              {
+                "emoji": "👻",
+                "label": "Neutrino out",
+                "word": "Charge 0"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✅",
+              "lead": "β⁻ vertex:",
+              "text": "n → p + W⁻ gives 0 = +1 + (−1)."
+            },
+            {
+              "emoji": "✅",
+              "lead": "Electron capture vertices:",
+              "text": "p → n + W⁺ gives +1 = 0 + (+1), and e⁻ + W⁺ → νₑ gives −1 + 1 = 0."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Electron–proton collision:",
+              "text": "the same particles as electron capture, but the W⁻ goes from the electron to the proton."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Drawing a W⁺ leaving a neutron in β⁻ decay",
+              "right": "The neutron becomes a more positive proton, so it must give out a negative W⁻"
+            },
+            {
+              "wrong": "Writing νₑ in β⁻ decay",
+              "right": "β⁻ gives an electron antineutrino, ν̄ₑ"
+            },
+            {
+              "wrong": "Leaving the exchange line unlabelled",
+              "right": "Label it W⁺, W⁻ or γ"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In electron capture, the proton changes into a neutron. Which boson leaves the proton?",
+          "options": [
+            "W⁻",
+            "W⁺",
+            "A virtual photon"
+          ],
+          "answer": 1,
+          "right": "Right. Charge +1 in, 0 out, so +1 must leave with the boson.",
+          "wrong": "Not quite. Check the charge at the proton's vertex."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the four fundamental interactions.",
-      "a": "Gravity, electromagnetic, weak nuclear and strong nuclear.",
-      "marks": 2
+      "q": "In β⁺ decay a proton becomes a neutron. Name the interaction and the exchange particle.",
+      "a": "The weak interaction, with a W⁺ boson as the exchange particle.",
+      "marks": 2,
+      "points": [
+        "**Weak** interaction",
+        "Exchange particle **W⁺**"
+      ]
     },
     {
-      "q": "State the exchange particle in (a) the electromagnetic interaction and (b) β⁻ decay.",
-      "a": "(a) A virtual photon. (b) A W⁻ boson.",
-      "marks": 2
+      "q": "Explain why the electromagnetic force has an infinite range but the weak interaction does not.",
+      "a": "The virtual photon has no mass, so it can be exchanged over any distance. The W bosons are very massive, so they exist only briefly and travel a tiny distance.",
+      "marks": 2,
+      "points": [
+        "Virtual photon has **no mass**: any range",
+        "W bosons are **very massive**: very short range"
+      ]
     },
     {
-      "q": "Describe β⁻ decay in terms of an exchange particle, and show that charge is conserved.",
-      "a": "A neutron emits a W⁻ and becomes a proton. The W⁻ becomes an electron and an electron antineutrino. Charge: 0 before; +1 + (−1) + 0 = 0 after.",
-      "marks": 4
+      "q": "Write the equation for electron capture by a proton, and show that charge is conserved at the proton's vertex.",
+      "a": "p + e⁻ → n + νₑ. At the proton's vertex, p → n + W⁺: +1 = 0 + 1.",
+      "marks": 3,
+      "points": [
+        "p + e⁻ → n + νₑ",
+        "Exchange particle W⁺ from the proton",
+        "+1 = 0 + (+1)"
+      ]
+    },
+    {
+      "q": "Two protons in a nucleus are close together. Name three interactions that act between them and say which can be ignored.",
+      "a": "Strong (attractive at this range), electromagnetic (repulsive) and gravity. Gravity is far too weak to matter.",
+      "marks": 2,
+      "points": [
+        "Strong, electromagnetic and gravity",
+        "**Gravity** can be ignored"
+      ]
+    },
+    {
+      "q": "An electron and a proton collide and give a neutron and a neutrino. State the exchange particle and which way it travels.",
+      "a": "A W⁻ boson, from the electron to the proton.",
+      "marks": 2,
+      "points": [
+        "**W⁻**",
+        "From the **electron to the proton**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.2.1.4"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "c5099ad8-6e83-4b01-9cbe-8270b352e6ba",
+        "source": "AQA jun 2024, Paper 1, Q01.4",
+        "question": "The forces between two moving electrons cause their paths to change.\n\n**Explain, using the concept of exchange particles, why the electron paths change.**",
+        "marks": 3,
+        "think": [
+          "Name the exchange particle for a force between charges.",
+          "Say what that particle carries.",
+          "Link the momentum change to the change of path."
+        ],
+        "answer_points": [
+          "The exchange particle is a **virtual photon**",
+          "The virtual photons carry **momentum**",
+          "Momentum is conserved, so each electron's momentum, and so its path, changes"
+        ],
+        "tip": "Say the virtual photon carries momentum. Naming the photon alone earns only one of the three marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "741443fb-ad9f-446d-b7e6-b23de66ce2ed"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c5099ad8-6e83-4b01-9cbe-8270b352e6ba"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08"
   }
 }

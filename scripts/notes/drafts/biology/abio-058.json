@@ -3,195 +3,430 @@
   "concept_id": "abio-058",
   "subject": "biology",
   "title": "Glycolysis, the link reaction and the Krebs cycle",
-  "key_idea": "Aerobic respiration oxidises glucose in four stages. Glycolysis in the cytoplasm makes pyruvate. The link reaction and Krebs cycle in the mitochondrial matrix remove carbon dioxide and load coenzymes with hydrogen. The coenzymes then pass the hydrogen to the electron transport chain.",
+  "key_idea": "Respiration takes glucose apart in small, enzyme-controlled steps. Glycolysis in the cytoplasm splits it into pyruvate. In the mitochondrial matrix, the link reaction and Krebs cycle strip off carbon dioxide and load **NAD and FAD** with hydrogen, which they carry to the inner membrane.",
   "sections": [
     {
-      "heading": "Why organisms need energy",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every living cell respires to make ATP. Plants, animals and microorganisms all need energy, because living processes cannot happen without it."
+          "text": "Every living cell, in plants, animals and microorganisms, needs a steady supply of ATP. Respiration makes it by taking glucose apart a little at a time. This note covers the first three of its four stages."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The four stages of aerobic respiration and where they happen: glycolysis in the cytoplasm, the link reaction and Krebs cycle in the mitochondrial matrix, and oxidative phosphorylation on the inner mitochondrial membrane.",
+            "stops": [
+              {
+                "emoji": "🍬",
+                "label": "Glycolysis",
+                "word": "Cytoplasm"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Link reaction",
+                "word": "Matrix"
+              },
+              {
+                "emoji": "🔄",
+                "label": "Krebs cycle",
+                "word": "Matrix"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Oxidative phosphorylation",
+                "word": "Inner membrane"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Why cells need ATP"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Active transport uses ATP to move substances against their concentration gradient, for example mineral ions into root hair cells.",
-            "Movement uses ATP, for example in muscle contraction and in cilia and flagella.",
-            "Anabolic (building) reactions use ATP, for example in DNA replication and protein synthesis.",
-            "Maintaining body temperature in mammals and birds uses energy released by respiration."
+            {
+              "emoji": "🚚",
+              "lead": "Active transport:",
+              "text": "pumping ions against their gradient, such as mineral ions into root hair cells or sodium ions out of neurones."
+            },
+            {
+              "emoji": "💪",
+              "lead": "Movement:",
+              "text": "muscle contraction, and the beating of cilia and flagella in animals and microorganisms."
+            },
+            {
+              "emoji": "🏗️",
+              "lead": "Anabolic reactions:",
+              "text": "building large molecules, such as **DNA replication** and **protein synthesis**. Plants also use ATP to make starch and cellulose."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "Respiration makes ATP, which supplies energy for cell processes.",
-            "Active transport, movement and anabolic reactions all need ATP.",
-            "Plants respire as well as photosynthesise."
+            {
+              "term": "Respiratory substrate",
+              "meaning": "A molecule respired to release energy: usually glucose, but also fats and amino acids."
+            },
+            {
+              "term": "Coenzyme",
+              "meaning": "A small molecule that helps an enzyme by carrying a group from one reaction to another."
+            },
+            {
+              "term": "NAD and FAD",
+              "meaning": "Coenzymes that accept hydrogen, becoming **reduced NAD** and **reduced FAD**."
+            },
+            {
+              "term": "Decarboxylation",
+              "meaning": "Removing carbon dioxide from a molecule."
+            },
+            {
+              "term": "Dehydrogenation",
+              "meaning": "Removing hydrogen from a molecule. This oxidises it."
+            },
+            {
+              "term": "Substrate-level phosphorylation",
+              "meaning": "Making ATP by moving a phosphate group straight from a substrate molecule onto ADP."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these needs ATP?",
+          "options": [
+            "Copying DNA before a cell divides",
+            "Oxygen diffusing into a cell",
+            "Water entering a cell by osmosis"
+          ],
+          "answer": 0,
+          "right": "Right. Building DNA is an anabolic reaction, so it needs energy from ATP.",
+          "wrong": "Not quite. Diffusion and osmosis are passive. Which one builds a large molecule?"
         }
       ]
     },
     {
-      "heading": "Mitochondrial structure",
+      "heading": "The mitochondrion",
+      "stop": {
+        "emoji": "🔋",
+        "word": "Built for the job"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The mitochondrion is the site of the link reaction, the Krebs cycle and oxidative phosphorylation. Its structure suits these jobs."
+          "text": "This stop covers the organelle where the last three stages happen. Each part has a job."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "explorer",
             "alt": "An explorer of the parts of a mitochondrion. Tap each part to read its job.",
-            "prompt": "Tap a part of the mitochondrion to see what it does",
+            "prompt": "Tap a part of the mitochondrion",
             "parts": [
               {
                 "name": "Outer membrane",
-                "detail": "A smooth, partially permeable membrane around the organelle. It separates the mitochondrion from the cytoplasm."
+                "detail": "A smooth membrane round the organelle. It lets pyruvate, oxygen and carbon dioxide pass in and out."
               },
               {
                 "name": "Intermembrane space",
-                "detail": "The narrow gap between the two membranes. Protons are pumped into it, so a proton gradient builds up."
+                "detail": "The narrow gap between the two membranes. Protons build up here during oxidative phosphorylation."
               },
               {
                 "name": "Inner membrane",
-                "detail": "Folded and impermeable to protons. It holds the electron transport chain and ATP synthase, and it is the site of oxidative phosphorylation."
+                "detail": "Holds the electron transport chain and ATP synthase. It is almost impermeable to protons, so a gradient can build up across it."
               },
               {
                 "name": "Cristae",
-                "detail": "Folds of the inner membrane. They give a large surface area for electron carriers and ATP synthase."
+                "detail": "Folds of the inner membrane. They give a large surface area for many electron transport chains and ATP synthases."
               },
               {
                 "name": "Matrix",
-                "detail": "The fluid inside the inner membrane. It holds the enzymes of the link reaction and Krebs cycle, and it is the site of both."
+                "detail": "The fluid inside the inner membrane. It holds the enzymes and coenzymes of the link reaction and Krebs cycle."
               },
               {
                 "name": "Mitochondrial DNA",
-                "detail": "A loop of DNA in the matrix, with ribosomes, so the mitochondrion can make some of its own proteins."
+                "detail": "A small loop of DNA in the matrix, with ribosomes, so the mitochondrion can make some of its own proteins."
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Matrix: link reaction and Krebs cycle.",
-            "Inner membrane and cristae: electron transport chain and ATP synthase.",
-            "Cristae give a large surface area for ATP production."
-          ]
+          "type": "quick-check",
+          "q": "Which cell would you expect to have mitochondria with the most cristae?",
+          "options": [
+            "A heart muscle cell",
+            "A fat storage cell",
+            "A red blood cell"
+          ],
+          "answer": 0,
+          "right": "Right. Heart muscle needs a lot of ATP, and more cristae means more surface for making it.",
+          "wrong": "Not quite. Which cell uses the most energy, nonstop?"
         }
       ]
     },
     {
       "heading": "Glycolysis",
+      "stop": {
+        "emoji": "🍬",
+        "word": "Split the sugar"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Glycolysis happens in the cytoplasm. It does not need oxygen, so it is the first stage of both aerobic and anaerobic respiration."
+          "text": "This stop covers the first stage. It happens in the **cytoplasm** and needs no oxygen, so it is the first stage of both aerobic and anaerobic respiration."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Phosphorylation.",
-              "text": "Glucose (6C) is phosphorylated using 2 ATP, making hexose bisphosphate (fructose 1,6-bisphosphate, 6C). This makes it more reactive and traps it in the cell."
+              "lead": "Phosphorylate",
+              "text": "Glucose (6C) gains two phosphate groups from **2 ATP**. It becomes **hexose bisphosphate** (fructose 1,6-bisphosphate, 6C). The first step makes glucose phosphate.",
+              "why": "The phosphates make the sugar more reactive, so it can be split. Phosphorylated glucose also can't leave the cell."
             },
             {
-              "lead": "Splitting.",
-              "text": "The hexose bisphosphate splits into two molecules of triose phosphate (3C)."
+              "lead": "Split",
+              "text": "Hexose bisphosphate splits into **two triose phosphate** (TP) molecules, 3C each."
             },
             {
-              "lead": "Oxidation.",
-              "text": "Each triose phosphate is oxidised by removing hydrogen, which is accepted by NAD to make reduced NAD."
+              "lead": "Oxidise",
+              "text": "Hydrogen is removed from each TP. **NAD** accepts it and becomes **reduced NAD**."
             },
             {
-              "lead": "ATP and pyruvate.",
-              "text": "Each triose phosphate is converted to pyruvate (3C), making 2 ATP by substrate-level phosphorylation."
+              "lead": "Make pyruvate",
+              "text": "Each TP becomes **pyruvate** (3C), making **2 ATP** by substrate-level phosphorylation."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Net yield per glucose: 2 ATP (4 made, 2 used), 2 reduced NAD and 2 pyruvate.",
-            "Glycolysis occurs whether or not oxygen is present."
+            "ATP made: 2 TP each make 2 ATP, so 2 × 2 = 4.",
+            "ATP used at the start: 2.",
+            "Net gain: 4 − 2 = **2 ATP** per glucose.",
+            "Also made: **2 reduced NAD** and **2 pyruvate**."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Glycolysis is in the cytoplasm and is anaerobic.",
-            "Glucose is phosphorylated, split into two triose phosphates, then oxidised to pyruvate.",
-            "Net: 2 ATP, 2 reduced NAD and 2 pyruvate per glucose."
-          ]
+          "type": "tip",
+          "text": "Show the ATP is a **net** gain: \"4 made, 2 used\" is credited. One mark scheme also accepts \"hydrogen removed\" for oxidising triose phosphate."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does glycolysis still run when a muscle is short of oxygen?",
+          "options": [
+            "None of its steps use oxygen",
+            "It happens inside the mitochondria",
+            "It makes its own oxygen"
+          ],
+          "answer": 0,
+          "right": "Right. Glycolysis is an anaerobic process in the cytoplasm.",
+          "wrong": "Not quite. Look at the four steps: does any of them need oxygen?"
         }
       ]
     },
     {
       "heading": "The link reaction",
+      "stop": {
+        "emoji": "🔗",
+        "word": "Into the matrix"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When oxygen is available, pyruvate enters the mitochondrial matrix by active transport. The link reaction then converts it to acetyl coenzyme A."
+          "text": "This stop covers what happens to pyruvate when oxygen is available. It moves into the **mitochondrial matrix** and is turned into acetyl coenzyme A, ready for the Krebs cycle."
         },
         {
-          "type": "list",
-          "items": [
-            "Pyruvate (3C) is decarboxylated: carbon dioxide is removed.",
-            "Pyruvate is also dehydrogenated (oxidised): hydrogen is removed and NAD is reduced to reduced NAD.",
-            "The remaining acetate (2C) combines with coenzyme A to make acetyl coenzyme A (acetyl CoA).",
-            "Coenzyme A carries the acetyl group to the Krebs cycle.",
-            "It happens twice per glucose, once for each pyruvate."
+          "type": "equation",
+          "label": "The link reaction",
+          "formula": "pyruvate + NAD + CoA → acetyl CoA + CO₂ + reduced NAD",
+          "arrows": [
+            {
+              "point": "pyruvate",
+              "label": "3 carbons"
+            },
+            {
+              "point": "acetyl CoA",
+              "label": "Acetyl group, 2 carbons, on coenzyme A"
+            },
+            {
+              "point": "CO₂",
+              "label": "Removed: decarboxylation"
+            },
+            {
+              "point": "reduced NAD",
+              "label": "Hydrogen removed: dehydrogenation"
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Pyruvate → acetyl CoA + CO₂ + reduced NAD.",
-            "Coenzyme A transfers acetyl (2C) groups to the Krebs cycle.",
-            "Occurs in the matrix, and no ATP is made."
+            {
+              "emoji": "💨",
+              "lead": "Decarboxylation:",
+              "text": "pyruvate loses a carbon dioxide."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Dehydrogenation:",
+              "text": "it loses hydrogen to NAD, so it is **oxidised** to acetate."
+            },
+            {
+              "emoji": "🚚",
+              "lead": "Coenzyme A",
+              "text": "joins the acetate, making **acetyl CoA**. It carries the 2C acetyl group into the Krebs cycle."
+            },
+            {
+              "emoji": "✌️",
+              "lead": "Twice per glucose,",
+              "text": "because glycolysis makes two pyruvate. No ATP is made here."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Is any ATP made in the link reaction?",
+          "options": [
+            "No",
+            "Yes, one per pyruvate",
+            "Yes, two per pyruvate"
+          ],
+          "answer": 0,
+          "right": "Right. It makes acetyl CoA, carbon dioxide and reduced NAD, but no ATP.",
+          "wrong": "Not quite. Look at the products in the equation."
         }
       ]
     },
     {
       "heading": "The Krebs cycle",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Round and round"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The Krebs cycle takes place in the matrix. It is a cycle of reactions, each catalysed by a specific enzyme."
+          "text": "This stop covers the cycle in the matrix that finishes taking the carbon skeleton apart. It is a series of small oxidation–reduction steps, each catalysed by its own enzyme."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "flow",
+            "alt": "The Krebs cycle as a loop. The acetyl group from acetyl CoA joins oxaloacetate to make citrate. Citrate loses carbon dioxide and hydrogen to become a 5C compound, which loses more carbon dioxide and hydrogen to become a 4C compound. The 4C compound makes ATP, reduced FAD and reduced NAD as it is turned back into oxaloacetate.",
+            "steps": [
+              "Acetyl (2C) + oxaloacetate (4C) → citrate (6C)",
+              "Citrate → 5C: CO₂ and reduced NAD",
+              "5C → 4C: CO₂ and reduced NAD",
+              "4C → oxaloacetate: ATP, reduced FAD, reduced NAD"
+            ],
+            "loop": true
+          }
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "lead": "Citrate forms.",
-              "text": "The acetyl group (2C) from acetyl CoA combines with oxaloacetate (4C) to make citrate (6C). Coenzyme A is released and used again."
+              "emoji": "🎣",
+              "lead": "Oxaloacetate (4C)",
+              "text": "accepts the 2C acetyl group from acetyl CoA, forming **citrate** (6C). Coenzyme A is released, to be used again."
             },
             {
-              "lead": "Decarboxylation.",
-              "text": "Citrate loses two carbon atoms as CO₂ in a series of steps."
+              "emoji": "💨",
+              "lead": "Decarboxylation",
+              "text": "removes 2 carbon dioxide each turn: the waste carbon of the glucose."
             },
             {
-              "lead": "Dehydrogenation.",
-              "text": "Hydrogen is removed from intermediates and accepted by NAD and FAD, making reduced NAD and reduced FAD."
+              "emoji": "🧲",
+              "lead": "Dehydrogenation",
+              "text": "removes hydrogen, reducing **3 NAD and 1 FAD** each turn."
             },
             {
-              "lead": "ATP.",
-              "text": "One ATP is made by substrate-level phosphorylation."
+              "emoji": "🔋",
+              "lead": "Substrate-level phosphorylation",
+              "text": "makes **1 ATP** each turn, in one of the steps between the 4C compounds."
             },
             {
-              "lead": "Oxaloacetate regenerates.",
-              "text": "The 4C molecule is regenerated so the cycle can continue."
+              "emoji": "🔁",
+              "lead": "Oxaloacetate is regenerated,",
+              "text": "so it can accept the next acetyl group. The cycle turns twice per glucose."
             }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which coenzyme is reduced in the Krebs cycle, but not in glycolysis or the link reaction?",
+          "options": [
+            "FAD",
+            "NAD",
+            "Coenzyme A"
+          ],
+          "answer": 0,
+          "right": "Right. NAD is reduced in all three stages, but FAD only in the Krebs cycle.",
+          "wrong": "Not quite. NAD is reduced in every stage. Which other one appears only in the cycle?"
+        }
+      ]
+    },
+    {
+      "heading": "Where the hydrogen goes",
+      "stop": {
+        "emoji": "🚚",
+        "word": "Carrying hydrogen"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why the coenzymes matter. Most of the energy from glucose is now held in the hydrogen they carry, not in ATP."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧲",
+              "lead": "NAD and FAD",
+              "text": "accept hydrogen atoms in **dehydrogenation** reactions, which are catalysed by dehydrogenase enzymes."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "They carry it",
+              "text": "to the carriers of the electron transport chain on the **inner membrane** (the cristae). Most of the cell's ATP is made there, in oxidative phosphorylation."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "They come back as NAD and FAD,",
+              "text": "free to accept more hydrogen. Without this, the dehydrogenation steps would stop."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Coenzyme A",
+              "text": "carries acetyl groups, linking the link reaction to the Krebs cycle."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say NAD and FAD carry **hydrogen** (hydrogen atoms, or protons and electrons) to the inner mitochondrial membrane. Mark schemes credit any of these."
+        },
+        {
+          "type": "subheading",
+          "text": "The tally for one glucose"
         },
         {
           "type": "table",
           "columns": [
             "Stage",
-            "Site",
-            "Products per glucose"
+            "Where",
+            "Per glucose"
           ],
           "rows": [
             [
@@ -200,82 +435,56 @@
               "2 pyruvate, net 2 ATP, 2 reduced NAD"
             ],
             [
-              "Link reaction",
+              "Link reaction (×2)",
               "Matrix",
               "2 acetyl CoA, 2 CO₂, 2 reduced NAD"
             ],
             [
-              "Krebs cycle",
+              "Krebs cycle (×2)",
               "Matrix",
               "4 CO₂, 6 reduced NAD, 2 reduced FAD, 2 ATP"
-            ],
-            [
-              "Oxidative phosphorylation",
-              "Inner membrane and cristae",
-              "About 26 to 28 ATP, and water"
             ]
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Acetyl (2C) + oxaloacetate (4C) → citrate (6C).",
-            "Each turn: 2 CO₂, 3 reduced NAD, 1 reduced FAD and 1 ATP.",
-            "The cycle runs twice per glucose."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The role of the coenzymes",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Coenzymes are small molecules that carry groups between enzymes. Three are needed in respiration."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "NAD",
-              "meaning": "Accepts hydrogen from glycolysis, the link reaction and the Krebs cycle, becoming reduced NAD."
-            },
-            {
-              "term": "FAD",
-              "meaning": "Accepts hydrogen in the Krebs cycle, becoming reduced FAD."
-            },
-            {
-              "term": "Coenzyme A",
-              "meaning": "Carries acetyl (2C) groups from the link reaction into the Krebs cycle."
-            },
-            {
-              "term": "Decarboxylation",
-              "meaning": "Removal of a carbon dioxide molecule from a compound."
-            },
-            {
-              "term": "Dehydrogenation",
-              "meaning": "Removal of hydrogen from a compound, which oxidises it."
-            },
-            {
-              "term": "Substrate-level phosphorylation",
-              "meaning": "Making ATP by transferring a phosphate group directly from another molecule to ADP."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Reduced NAD and reduced FAD take hydrogen to the inner mitochondrial membrane.",
-            "There they pass hydrogen to carriers in the electron transport chain, which makes most of the ATP.",
-            "This also regenerates NAD and FAD, so glycolysis and the Krebs cycle can continue."
+            "Glycolysis: **2** reduced NAD.",
+            "Link reaction: 1 per pyruvate, 2 pyruvate, so 1 × 2 = **2**.",
+            "Krebs cycle: 3 per turn, 2 turns, so 3 × 2 = **6**.",
+            "Total: 2 + 2 + 6 = **10 reduced NAD** per glucose."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "practice",
+            "alt": "Work out how many reduced NAD are made when a given number of glucose molecules go through glycolysis, the link reaction and the Krebs cycle.",
+            "question": "A cell takes {n} molecules of glucose through glycolysis, the link reaction and the Krebs cycle. How many molecules of reduced NAD are made?",
+            "variables": [
+              {
+                "id": "n",
+                "min": 2,
+                "max": 15,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "n * 10",
+              "decimals": 0
+            },
+            "working": [
+              "Reduced NAD per glucose = 2 + 2 + 6 = 10",
+              "Total = {n} × 10 = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Sort events into the site where they occur in aerobic respiration.",
-            "prompt": "Sort each event into the place where it happens",
+            "alt": "Sort seven events into the place in the cell where they happen.",
+            "prompt": "Where does each event happen?",
             "groups": [
               "Cytoplasm",
               "Mitochondrial matrix",
@@ -287,58 +496,92 @@
                 "group": 0
               },
               {
-                "text": "Triose phosphate is oxidised to pyruvate",
+                "text": "Hexose bisphosphate splits in two",
                 "group": 0
               },
               {
-                "text": "Pyruvate is decarboxylated to acetate",
+                "text": "Pyruvate loses carbon dioxide",
                 "group": 1
               },
               {
-                "text": "Acetyl CoA combines with oxaloacetate",
+                "text": "Citrate is formed",
                 "group": 1
               },
               {
-                "text": "Citrate is converted back to oxaloacetate",
+                "text": "FAD is reduced",
                 "group": 1
               },
               {
-                "text": "ATP synthase makes ATP",
+                "text": "ATP synthase makes most of the ATP",
                 "group": 2
               },
               {
-                "text": "Reduced NAD passes hydrogen to the electron carriers",
+                "text": "Reduced NAD hands hydrogen to electron carriers",
                 "group": 2
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "NAD and FAD carry hydrogen to the electron transport chain.",
-            "Coenzyme A carries acetyl groups.",
-            "Decarboxylation removes CO₂; dehydrogenation removes hydrogen."
-          ]
+          "type": "quick-check",
+          "q": "Where do reduced NAD and reduced FAD take their hydrogen?",
+          "options": [
+            "To the inner mitochondrial membrane",
+            "To the cytoplasm",
+            "To the outer mitochondrial membrane"
+          ],
+          "answer": 0,
+          "right": "Right. The electron transport chain sits there, on the cristae.",
+          "wrong": "Not quite. Where is the electron transport chain?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State where glycolysis, the link reaction and the Krebs cycle occur in a eukaryotic cell.",
-      "a": "Glycolysis occurs in the cytoplasm. The link reaction and the Krebs cycle occur in the mitochondrial matrix.",
-      "marks": 3
+      "q": "How many molecules of reduced NAD are made from one glucose in the link reaction and the Krebs cycle together?",
+      "a": "Link reaction: 1 × 2 = 2. Krebs cycle: 3 × 2 = 6. Total 2 + 6 = 8.",
+      "marks": 2,
+      "points": [
+        "Link reaction 1 × 2 = 2; Krebs cycle 3 × 2 = 6.",
+        "Total 2 + 6 = **8**."
+      ]
     },
     {
-      "q": "Describe what happens to pyruvate in the link reaction.",
-      "a": "Pyruvate is decarboxylated (CO₂ removed) and dehydrogenated (NAD reduced to reduced NAD). The 2C acetate combines with coenzyme A to make acetyl coenzyme A.",
-      "marks": 3
+      "q": "Explain why the Krebs cycle is described as a cycle.",
+      "a": "Oxaloacetate, which accepts the acetyl group at the start, is regenerated at the end. So it can accept the next acetyl group and the reactions repeat.",
+      "marks": 2,
+      "points": [
+        "**Oxaloacetate** accepts the acetyl group at the start.",
+        "It is **regenerated** at the end, so it can accept the next one."
+      ]
     },
     {
-      "q": "Explain the importance of decarboxylation, dehydrogenation and reduced coenzymes in the Krebs cycle.",
-      "a": "Decarboxylation removes carbon from the substrate as CO₂, so citrate (6C) is converted back to oxaloacetate (4C). Dehydrogenation removes hydrogen, which is accepted by NAD and FAD to make reduced NAD and reduced FAD. These carry hydrogen to the electron transport chain, where most ATP is made.",
-      "marks": 4
+      "q": "Name the 6-carbon compound formed at the start of the Krebs cycle, and the two things that combine to form it.",
+      "a": "Citrate, formed from the acetyl group of acetyl CoA and oxaloacetate.",
+      "marks": 2,
+      "points": [
+        "**Citrate**.",
+        "From the **acetyl group** (of acetyl CoA) and **oxaloacetate**."
+      ]
+    },
+    {
+      "q": "Give one difference between substrate-level phosphorylation and the way most ATP is made in a mitochondrion.",
+      "a": "In substrate-level phosphorylation, a phosphate is moved straight from a substrate molecule onto ADP. Most ATP is made by ATP synthase on the inner membrane, using energy carried by reduced NAD and FAD (oxidative phosphorylation).",
+      "marks": 2,
+      "points": [
+        "Substrate-level: a phosphate moves **directly from a substrate** to ADP.",
+        "Most ATP: made by **ATP synthase** on the inner membrane, using hydrogen from reduced coenzymes."
+      ]
+    },
+    {
+      "q": "The mitochondria of a cell make 12 molecules of reduced FAD. How many molecules of glucose were respired?",
+      "a": "1 reduced FAD per turn and 2 turns per glucose, so 2 per glucose. 12 ÷ 2 = 6 glucose.",
+      "marks": 2,
+      "points": [
+        "**2** reduced FAD per glucose (1 per turn, 2 turns).",
+        "12 ÷ 2 = **6** glucose."
+      ]
     }
   ],
   "boards": {
@@ -351,19 +594,116 @@
         "AQA 3.5.2f",
         "AQA 3.5.2 RP9"
       ],
+      "worked_example": {
+        "exemplar_id": "22e422f0-7f06-432a-9098-77ae78823bff",
+        "source": "AQA jun 2021, Paper 2, Q01.1",
+        "question": "**Describe the process of glycolysis.**",
+        "marks": 4,
+        "think": [
+          "What happens to glucose first, and what does it use?",
+          "What happens to triose phosphate?",
+          "What two useful things are gained overall?"
+        ],
+        "answer_points": [
+          "**Phosphorylation** of glucose, using ATP.",
+          "**Oxidation** of triose phosphate to pyruvate.",
+          "A **net gain** of ATP.",
+          "**NAD is reduced**."
+        ],
+        "tip": "A labelled diagram is accepted. For the ATP mark, show it is a net gain, such as 4 made and 2 used."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Chemiosmosis, other fuels and your practical",
+          "stop": {
+            "emoji": "⚙️",
+            "word": "More for your course"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers three things your course adds: how pyruvate gets in, how the inner membrane makes ATP, and how you measure the rate of respiration."
+            },
+            {
+              "type": "paragraph",
+              "text": "In aerobic respiration, pyruvate enters the mitochondrial matrix by **active transport**."
+            },
+            {
+              "type": "subheading",
+              "text": "Oxidative phosphorylation"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Hand over",
+                  "text": "Reduced NAD and reduced FAD give their hydrogen to the chain. It splits into protons (H⁺) and electrons."
+                },
+                {
+                  "lead": "Pump",
+                  "text": "Electrons pass down the **electron transfer chain**, releasing energy. The energy pumps protons from the matrix into the intermembrane space."
+                },
+                {
+                  "lead": "Flow",
+                  "text": "Protons diffuse back into the matrix through **ATP synthase**, embedded in the inner membrane. Their flow gives the energy to make ATP: the **chemiosmotic theory**."
+                },
+                {
+                  "lead": "Finish",
+                  "text": "At the end of the chain, **oxygen** accepts the electrons and protons, forming water.",
+                  "why": "Oxygen is the final electron acceptor. Without it the chain stops."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Other respiratory substrates"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧈",
+                  "lead": "Lipids:",
+                  "text": "glycerol joins glycolysis; fatty acids are broken into 2C pieces that become acetyl CoA and enter the **Krebs cycle**."
+                },
+                {
+                  "emoji": "🥩",
+                  "lead": "Amino acids:",
+                  "text": "their amine group is removed, and the rest enters the **Krebs cycle**."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Required practical 9"
+            },
             {
               "type": "list",
               "items": [
-                "Pyruvate enters the mitochondrial matrix by active transport.",
-                "Acetyl coenzyme A reacts with a four-carbon molecule, releasing coenzyme A and producing a six-carbon molecule that enters the Krebs cycle.",
-                "In a series of oxidation-reduction reactions the Krebs cycle generates reduced coenzymes and ATP by substrate-level phosphorylation, and carbon dioxide is lost.",
-                "Other respiratory substrates include the breakdown products of lipids and amino acids, which enter the Krebs cycle.",
-                "Required practical 9: investigate the effect of a named variable on the rate of respiration of cultures of single-celled organisms, such as yeast."
+                "Use a culture of a single-celled organism, such as **yeast**, in a glucose solution.",
+                "Change one variable, such as temperature or the type of sugar. Keep the rest the same.",
+                "Measure the carbon dioxide given off over time with a gas syringe, or the oxygen taken in with a respirometer.",
+                "Give the culture time to reach each new temperature before you start timing."
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A yeast culture gives off **4.5 cm³** of carbon dioxide in **10 minutes**.",
+                "Rate = 4.5 ÷ 10 = **0.45 cm³ min⁻¹**."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Where are protons pumped to during oxidative phosphorylation?",
+              "options": [
+                "The intermembrane space",
+                "The matrix",
+                "The cytoplasm"
+              ],
+              "answer": 0,
+              "right": "Right. They build up between the membranes, then flow back through ATP synthase.",
+              "wrong": "Not quite. They are pumped out of the matrix. Where to?"
             }
           ]
         }
@@ -375,18 +715,85 @@
         "EDEX 7.4",
         "EDEX 7.5"
       ],
+      "worked_example": {
+        "exemplar_id": "c2970608-ba0f-4de5-bb72-ee207ea72ff1",
+        "source": "EDEXCEL jun 2025, Paper 2, Q7(b)",
+        "question": "Aerobic respiration in eukaryotic cells occurs in mitochondria.\n\nThe matrix of a mitochondrion contains a range of enzymes.\n\n**Describe the role of enzymes in the link reaction.**",
+        "marks": 4,
+        "think": [
+          "What does any enzyme do to a reaction?",
+          "What two things are removed from pyruvate?",
+          "What is added, and what does that make?"
+        ],
+        "answer_points": [
+          "They **catalyse** the reactions, lowering the activation energy.",
+          "To remove **carbon dioxide** from pyruvate (decarboxylation).",
+          "To remove **hydrogen**, reducing NAD.",
+          "To add **coenzyme A**, making **acetyl CoA**."
+        ],
+        "tip": "This scheme ignores \"carbon dioxide is produced\". Say the enzyme removes carbon dioxide from pyruvate."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The whole of respiration",
+          "stop": {
+            "emoji": "🌍",
+            "word": "Split and reunite"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Overall reaction of aerobic respiration: the respiratory substrate is split to release carbon dioxide as a waste product, and hydrogen is joined with atmospheric oxygen to release a large amount of energy.",
-                "Respiration is a many-stepped process. Each step is controlled and catalysed by a specific intracellular enzyme, so energy is released in small amounts.",
-                "Glycolysis: phosphorylation of hexoses, and the production of ATP, reduced coenzyme and pyruvate. Pyruvate becomes lactate in anaerobic conditions. Details of intermediate stages and compounds are not required.",
-                "Explain why the link reaction and Krebs cycle take place in the mitochondria, unlike glycolysis in the cytoplasm: the enzymes and coenzymes are in the matrix, and oxidative phosphorylation is on the inner membrane. Names of other compounds are not required."
+              "type": "paragraph",
+              "text": "This stop covers how your course sums respiration up, why it takes so many steps, and why it moves into the mitochondria."
+            },
+            {
+              "type": "equation",
+              "label": "Aerobic respiration overall",
+              "formula": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+              "arrows": [
+                {
+                  "point": "6CO₂",
+                  "label": "Waste: from splitting the substrate"
+                },
+                {
+                  "point": "6H₂O",
+                  "label": "Hydrogen reunited with oxygen"
+                }
+              ],
+              "where": [
+                "Releases a large amount of energy, much of it captured as ATP."
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🪜",
+                  "lead": "Many steps:",
+                  "text": "each is controlled and catalysed by a specific **intracellular enzyme**, so energy is released in small amounts the cell can capture."
+                },
+                {
+                  "emoji": "🏠",
+                  "lead": "Why the mitochondria:",
+                  "text": "the enzymes of the link reaction and Krebs cycle are in the matrix, and the electron carriers and ATP synthase are on the inner membrane. Glycolysis's enzymes are in the cytoplasm."
+                },
+                {
+                  "emoji": "🥛",
+                  "lead": "Without oxygen,",
+                  "text": "pyruvate is reduced to **lactate** in animals. This turns reduced NAD back into NAD, so glycolysis can keep making a little ATP."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the overall equation, where does the hydrogen in the water come from?",
+              "options": [
+                "The glucose",
+                "The oxygen",
+                "The carbon dioxide"
+              ],
+              "answer": 0,
+              "right": "Right. Hydrogen is stripped from the glucose, carried by NAD and FAD, and reunited with oxygen.",
+              "wrong": "Not quite. Which reactant contains hydrogen?"
             }
           ]
         }
@@ -404,20 +811,74 @@
         "CAIE 12.2.7",
         "CAIE 12.2.9"
       ],
+      "worked_example": {
+        "exemplar_id": "4cbddc25-9b3f-474c-8a69-677e9bd01490",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q9(b)",
+        "question": "Many factors affect the rate of cellular respiration.\n\nCoenzymes are important in aerobic respiration.\n\n**Outline the roles of named coenzymes in aerobic respiration.**",
+        "marks": 5,
+        "think": [
+          "Name all three: coenzyme A, NAD and FAD.",
+          "Coenzyme A: what does it carry, and where does it take it?",
+          "NAD and FAD: what do they accept, in which reactions, and where do they take it?"
+        ],
+        "answer_points": [
+          "**Coenzyme A** accepts and transfers the **acetyl group**.",
+          "The acetyl (2C) group joins **oxaloacetate** to form **citrate**.",
+          "So coenzyme A links the link reaction to the Krebs cycle.",
+          "**NAD and FAD** accept **hydrogen** (protons and electrons) in dehydrogenation reactions.",
+          "They carry it to the **inner mitochondrial membrane** (the electron transport chain) for oxidative phosphorylation.",
+          "NAD accepts hydrogen in glycolysis, the link reaction and the Krebs cycle."
+        ],
+        "tip": "Name each coenzyme before giving its role. Five marks: cover coenzyme A as well as NAD and FAD."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Mitochondria in micrographs",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Spot the parts"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers how to recognise a mitochondrion in an electron micrograph, and link what you see to what it does."
+            },
+            {
+              "type": "rows",
               "items": [
-                "State where each of the four stages occurs: glycolysis in the cytoplasm, the link reaction and Krebs cycle in the matrix, and oxidative phosphorylation on the inner membrane.",
-                "Outline glycolysis using fructose 1,6-bisphosphate (6C) splitting into two triose phosphate (3C), which are oxidised to pyruvate, with ATP and reduced NAD produced.",
-                "When oxygen is available, pyruvate enters the mitochondria for the link reaction.",
-                "Oxaloacetate (4C) is the acceptor of the 2C fragment from acetyl CoA to form citrate (6C), which is converted back to oxaloacetate in a series of small steps.",
-                "Describe the role of NAD and FAD in transferring hydrogen to carriers in the inner mitochondrial membrane.",
-                "Use diagrams and electron micrographs to relate the structure of a mitochondrion to its function. The cristae and matrix are visible."
+                {
+                  "emoji": "⭕",
+                  "lead": "Two membranes round the edge:",
+                  "text": "the smooth outer membrane, with the inner one just inside it."
+                },
+                {
+                  "emoji": "〰️",
+                  "lead": "Shelves running inwards:",
+                  "text": "the **cristae**. Many cristae mean a large surface area for the electron transport chain, so a lot of ATP."
+                },
+                {
+                  "emoji": "🟤",
+                  "lead": "Grainy fluid between them:",
+                  "text": "the **matrix**. Small dark dots in it are ribosomes."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Size:",
+                  "text": "typically about 1 μm wide and a few μm long. A chloroplast is usually larger."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In a micrograph, which feature tells you an organelle is a mitochondrion rather than a chloroplast?",
+              "options": [
+                "Folded inner membrane forming cristae",
+                "A double membrane",
+                "Ribosomes inside it"
+              ],
+              "answer": 0,
+              "right": "Right. Both have two membranes and ribosomes, but only a mitochondrion has cristae.",
+              "wrong": "Not quite. Chloroplasts share two of these. Which one is unique?"
             }
           ]
         }
@@ -432,29 +893,32 @@
         "OCR 5.2.2e",
         "OCR 5.2.2f"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Give examples of why plants, animals and microorganisms respire, such as active transport and named metabolic reactions.",
-                "Name the components of a mitochondrion: outer membrane, inner membrane, cristae, matrix and mitochondrial DNA.",
-                "Describe glycolysis as phosphorylation of glucose to hexose bisphosphate, splitting into two triose phosphates, and oxidation to pyruvate, with a small yield of ATP and reduced NAD.",
-                "Describe the importance of decarboxylation, dehydrogenation, reduction of NAD and FAD, and substrate-level phosphorylation in the Krebs cycle. Names of intermediate compounds are not required.",
-                "Explain the importance of the coenzymes NAD, FAD and coenzyme A."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "c480d552-e1a7-4347-86b7-ecdff5fbd6db",
+        "source": "OCR jun 2018, Paper 3, Q2(a)",
+        "question": "ATP can be produced in various ways. Each stage of respiration contributes to the production of ATP.\n\n**Describe the production of ATP by substrate-level phosphorylation in different stages of respiration with reference to the number of ATP molecules produced.**",
+        "marks": 4,
+        "think": [
+          "Which stages make ATP by substrate-level phosphorylation? Glycolysis and the Krebs cycle.",
+          "Glycolysis: at which step, how many are made, and how many were used?",
+          "Krebs cycle: how many per turn, and roughly where in the cycle?"
+        ],
+        "answer_points": [
+          "Glycolysis gives a **net 2 ATP** per glucose: 4 made, 2 used.",
+          "Made when **triose phosphate is converted to pyruvate**.",
+          "The Krebs cycle makes **1 ATP per turn** (2 per glucose).",
+          "Made as the **5-carbon compound** is converted to the 4-carbon compounds that lead back to oxaloacetate."
+        ],
+        "tip": "Give numbers for both stages: the question asks for them. Saying \"4 made, 2 used\" in glycolysis covers the net yield."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "57844198-c184-484a-8dc1-dfa0a2163b8f",
       "9644e78d-0c08-4528-a72e-2a2d2403ccb1",
@@ -481,8 +945,11 @@
       "e10f14f7-8c38-4112-8d93-4182cb6be9c6",
       "81d33927-90b2-43fe-a150-79f09d7539b9"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "22e422f0-7f06-432a-9098-77ae78823bff",
+      "c2970608-ba0f-4de5-bb72-ee207ea72ff1",
+      "4cbddc25-9b3f-474c-8a69-677e9bd01490",
+      "c480d552-e1a7-4347-86b7-ecdff5fbd6db"
+    ]
   }
 }

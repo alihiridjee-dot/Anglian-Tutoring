@@ -3,484 +3,822 @@
   "concept_id": "chem-030",
   "subject": "chemistry",
   "title": "Empirical and molecular formulae",
-  "key_idea": "The empirical formula is the simplest whole-number ratio of atoms in a compound. The molecular formula shows the actual number of atoms in one molecule. Divide each mass by Ar to get moles, find the simplest ratio, then write the formula.",
+  "key_idea": "The **empirical formula** is the simplest whole-number ratio of atoms in a compound. The **molecular formula** is the real number of atoms in one molecule. Turn each mass into moles, find the simplest ratio, then scale up if you need to.",
   "sections": [
     {
-      "heading": "Empirical and molecular formulae",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Two kinds of formula"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two kinds of formula describe the same compound. This section covers what each shows."
+          "text": "A formula tells you which atoms are in a compound and how many. There are two ways to write it. One gives the real count, the other only the ratio."
+        },
+        {
+          "type": "analogy",
+          "text": "A pancake recipe says 2 eggs for every 1 cup of milk. A café might use 6 eggs and 3 cups. The ratio is the same, only the batch is bigger.",
+          "map": [
+            {
+              "emoji": "📜",
+              "lead": "The recipe ratio",
+              "text": "is the **empirical formula**: the simplest ratio."
+            },
+            {
+              "emoji": "🥞",
+              "lead": "The real batch",
+              "text": "is the **molecular formula**: the actual numbers."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "Making more batches",
+              "text": "is multiplying the ratio by a whole number."
+            }
+          ]
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Empirical formula",
-              "meaning": "The simplest whole-number ratio of the atoms of each element in a compound."
+              "term": "Molecular formula",
+              "meaning": "The number and type of each atom in one molecule."
             },
             {
-              "term": "Molecular formula",
-              "meaning": "The actual number of atoms of each element in one molecule."
+              "term": "Empirical formula",
+              "meaning": "The simplest whole-number ratio of the atoms or ions in a compound."
             }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "On one course, the empirical formula and every calculation in this note are Supplement content. On every other course they are core, so learn them."
+        },
+        {
           "type": "table",
-          "columns": ["Compound", "Molecular formula", "Empirical formula"],
+          "columns": [
+            "Compound",
+            "Molecular formula",
+            "Empirical formula"
+          ],
           "rows": [
-            ["Ethene", "C₂H₄", "CH₂"],
-            ["Butane", "C₄H₁₀", "C₂H₅"],
-            ["Hydrogen peroxide", "H₂O₂", "HO"]
+            [
+              "Ethane",
+              "C₂H₆",
+              "CH₃"
+            ],
+            [
+              "Dinitrogen tetroxide",
+              "N₂O₄",
+              "NO₂"
+            ],
+            [
+              "Water",
+              "H₂O",
+              "H₂O"
+            ]
           ]
         },
         {
           "type": "list",
           "items": [
-            "To get the empirical formula from a molecular formula, divide all the numbers by the largest number that goes into all of them.",
-            "Some compounds have the same empirical and molecular formula, such as water, H₂O.",
-            "From a diagram or model of a molecule, count the atoms of each element, then write the simplest ratio.",
-            "From a model of an ionic lattice, count the ions of each type. A lattice with 1 Mg²⁺ ion for every 2 Cl⁻ ions has the empirical formula MgCl₂."
+            "To get the empirical formula, divide every number by the **largest number that goes into all of them**.",
+            "If nothing divides into all of them, the two formulae are the **same**, as for water.",
+            "An ionic compound has no molecules, so its formula is always an empirical formula."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Diborane has the molecular formula B₂H₆. What is its empirical formula?",
+          "options": [
+            "BH₃",
+            "B₂H₆",
+            "BH₆"
+          ],
+          "answer": 0,
+          "right": "Yes. 2 goes into both 2 and 6, giving BH₃.",
+          "wrong": "Not quite. Find a number that divides into both 2 and 6."
+        }
+      ]
+    },
+    {
+      "heading": "Reading a model",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Count the atoms"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions often show a molecule or a lattice and ask for its formula. You just count."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Butane, C₄H₁₀",
-            "alt": "The displayed formula of butane: a chain of 4 carbon atoms with 10 hydrogen atoms, so the molecular formula is C₄H₁₀ and the simplest ratio, the empirical formula, is C₂H₅.",
+            "alt": "A dot-and-cross diagram of ethane. Two carbon atoms share a pair of electrons. Each carbon also shares a pair with three hydrogen atoms, so there are 2 carbon and 6 hydrogen atoms.",
             "brief": {
-              "kind": "displayed-formula",
+              "kind": "dot-and-cross",
+              "smiles": "CC",
               "atoms": [
-                {
-                  "symbol": "H",
-                  "cell": [0, 1]
-                },
-                {
-                  "symbol": "C",
-                  "cell": [1, 1]
-                },
-                {
-                  "symbol": "C",
-                  "cell": [2, 1]
-                },
-                {
-                  "symbol": "C",
-                  "cell": [3, 1]
-                },
-                {
-                  "symbol": "C",
-                  "cell": [4, 1]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [5, 1]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [1, 0]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [1, 2]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [2, 0]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [2, 2]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [3, 0]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [3, 2]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [4, 0]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [4, 2]
-                }
+                "C",
+                "C",
+                "H",
+                "H",
+                "H",
+                "H",
+                "H",
+                "H"
               ],
               "bonds": [
                 {
-                  "atoms": [0, 1],
+                  "atoms": [
+                    0,
+                    1
+                  ],
                   "order": 1
                 },
                 {
-                  "atoms": [1, 2],
+                  "atoms": [
+                    0,
+                    2
+                  ],
                   "order": 1
                 },
                 {
-                  "atoms": [2, 3],
+                  "atoms": [
+                    0,
+                    3
+                  ],
                   "order": 1
                 },
                 {
-                  "atoms": [3, 4],
+                  "atoms": [
+                    0,
+                    4
+                  ],
                   "order": 1
                 },
                 {
-                  "atoms": [4, 5],
+                  "atoms": [
+                    1,
+                    5
+                  ],
                   "order": 1
                 },
                 {
-                  "atoms": [1, 6],
+                  "atoms": [
+                    1,
+                    6
+                  ],
                   "order": 1
                 },
                 {
-                  "atoms": [1, 7],
-                  "order": 1
-                },
-                {
-                  "atoms": [2, 8],
-                  "order": 1
-                },
-                {
-                  "atoms": [2, 9],
-                  "order": 1
-                },
-                {
-                  "atoms": [3, 10],
-                  "order": 1
-                },
-                {
-                  "atoms": [3, 11],
-                  "order": 1
-                },
-                {
-                  "atoms": [4, 12],
-                  "order": 1
-                },
-                {
-                  "atoms": [4, 13],
+                  "atoms": [
+                    1,
+                    7
+                  ],
                   "order": 1
                 }
               ],
-              "polymer": null
+              "letter": null
             }
           }
         },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Empirical formula = simplest whole-number ratio of atoms.",
-            "Molecular formula = the real number of atoms in a molecule.",
-            "A molecular formula is a whole-number multiple of the empirical formula."
+            {
+              "lead": "Count each element.",
+              "text": "In the ethane diagram there are 2 carbon atoms and 6 hydrogen atoms."
+            },
+            {
+              "lead": "Write the molecular formula.",
+              "text": "C₂H₆. The small numbers come after each symbol."
+            },
+            {
+              "lead": "Simplify for the empirical formula.",
+              "text": "Divide 2 and 6 by 2 to get CH₃."
+            }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧊",
+              "lead": "A lattice model.",
+              "text": "Count the ions of each kind in the model. If there is one Ca²⁺ for every two F⁻, the formula is **CaF₂**."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "The other way round.",
+              "text": "From a formula you can say how many atoms there are. C₂H₆ means 2 carbon and 6 hydrogen in each molecule."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A model of a hydrazine molecule shows 2 nitrogen atoms and 4 hydrogen atoms. What is its empirical formula?",
+          "options": [
+            "NH₂",
+            "N₂H₄",
+            "N₄H₂"
+          ],
+          "answer": 0,
+          "right": "Right. N₂H₄ is the molecular formula, and halving gives NH₂.",
+          "wrong": "Not quite. Write the molecular formula first, then simplify it."
         }
       ]
     },
     {
-      "heading": "Working out an empirical formula",
+      "heading": "From masses to a formula",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Divide by Aᵣ"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You are given the mass of each element in a sample. Turn the masses into moles to find the ratio of atoms. Always show your working."
+          "text": "(Supplement) This stop finds the empirical formula from the mass of each element. Masses can't be compared directly, because atoms of different elements weigh different amounts. So turn each mass into moles first."
         },
         {
           "type": "equation",
-          "label": "Moles of an element",
-          "formula": "moles = mass ÷ Ar",
+          "label": "Moles of atoms of an element",
+          "formula": "moles = mass ÷ Aᵣ",
           "arrows": [
             {
               "point": "mass",
-              "label": "Mass (g)"
+              "label": "Mass of the element (g)"
             },
             {
-              "point": "Ar",
-              "label": "Relative atomic mass of the element"
+              "point": "Aᵣ",
+              "label": "Relative atomic mass"
             }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Divide each mass by its Ar.",
-              "text": "Tin chloride: 1.19 g of Sn and 1.42 g of Cl. Ar: Sn = 119.0, Cl = 35.5. Sn: 1.19 ÷ 119 = 0.01. Cl: 1.42 ÷ 35.5 = 0.04."
-            },
-            {
-              "lead": "Find the simplest ratio.",
-              "text": "Divide both by the smaller number, 0.01. Sn : Cl = 1 : 4."
-            },
-            {
-              "lead": "Write the formula.",
-              "text": "The empirical formula is SnCl₄."
-            }
+            "0.54 g of aluminium combines with 0.48 g of oxygen. Aᵣ: Al = 27, O = 16",
+            "Al: 0.54 ÷ 27 = 0.02 mol. O: 0.48 ÷ 16 = 0.03 mol",
+            "Divide both by the smaller, 0.02. Al : O = 1 : 1.5",
+            "1.5 is not whole, so double both: 2 : 3",
+            "Empirical formula: **Al₂O₃**"
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "If the ratio is not whole numbers, such as 1 : 1.5, multiply both by 2 to get 2 : 3.",
-            "Do not divide Ar by mass. That inverts the ratio and gives the wrong formula.",
-            "If you are given percentages, treat them as masses in 100 g. For 85.7% C and 14.3% H: C is 85.7 ÷ 12 = 7.14 and H is 14.3 ÷ 1 = 14.3. The ratio is 1 : 2, so the formula is CH₂."
+          "type": "table",
+          "columns": [
+            "Ratio ends in",
+            "Multiply every number by",
+            "Example"
+          ],
+          "rows": [
+            [
+              ".5",
+              "2",
+              "1 : 1.5 becomes 2 : 3"
+            ],
+            [
+              ".33 or .67",
+              "3",
+              "1 : 1.33 becomes 3 : 4"
+            ],
+            [
+              ".25 or .75",
+              "4",
+              "1 : 1.25 becomes 4 : 5"
+            ]
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Mass ÷ Ar gives moles. Compare the moles.",
-            "Divide by the smallest number to get the ratio.",
-            "Turn the ratio into a formula with whole numbers."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "From empirical to molecular formula",
-      "blocks": [
+          "type": "subheading",
+          "text": "Starting from percentages"
+        },
         {
           "type": "paragraph",
-          "text": "If you know the empirical formula and the Mr of the compound, you can find the molecular formula."
+          "text": "Pretend you have 100 g of the compound. Then each percentage is a mass in grams."
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Find the Mr of the empirical formula.",
-              "text": "A hydrocarbon has empirical formula CH₂ and Mr = 84. Mr of CH₂ = 12 + (2 × 1) = 14."
-            },
-            {
-              "lead": "Divide.",
-              "text": "84 ÷ 14 = 6, so there are six CH₂ units."
-            },
-            {
-              "lead": "Multiply the formula.",
-              "text": "The molecular formula is C₆H₁₂."
-            }
+            "An oxide of sulfur is 40.0% sulfur and 60.0% oxygen. Aᵣ: S = 32, O = 16",
+            "S: 40.0 ÷ 32 = 1.25 mol. O: 60.0 ÷ 16 = 3.75 mol",
+            "Divide by the smaller: 3.75 ÷ 1.25 = 3, so S : O = 1 : 3",
+            "Empirical formula: **SO₃**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Practise finding the number of carbon atoms in a hydrocarbon from its empirical formula and Mr.",
             "kind": "practice",
-            "answer": {
-              "formula": "M / 14",
-              "decimals": 0
-            },
-            "working": [
-              "Mr of CH₂ = 12 + (2 × 1) = 14",
-              "Number of CH₂ units = {M} ÷ 14 = **{answer}**",
-              "There are {answer} carbon atoms and twice as many hydrogen atoms in each molecule."
-            ],
-            "question": "A hydrocarbon has the empirical formula CH₂ and a relative formula mass of **{M}**. How many carbon atoms are in one molecule? (Ar: C = 12, H = 1)",
+            "alt": "Practise the first step: turn a mass of oxygen into moles of oxygen atoms.",
+            "question": "A sample of a metal oxide contains {m} g of oxygen. How many moles of oxygen atoms is that? (Aᵣ: O = 16)",
             "variables": [
               {
-                "id": "M",
-                "max": 140,
-                "min": 28,
-                "step": 14
+                "id": "m",
+                "min": 0.32,
+                "max": 4.8,
+                "step": 0.16
               }
+            ],
+            "answer": {
+              "formula": "m / 16",
+              "decimals": 2,
+              "unit": "mol"
+            },
+            "working": [
+              "moles = mass ÷ Aᵣ",
+              "moles = {m} ÷ 16 = {answer} mol"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Divide the Mr of the compound by the Mr of the empirical formula.",
-            "Multiply every number in the empirical formula by the answer.",
-            "Show both steps in your working."
+            {
+              "wrong": "Dividing Aᵣ by the mass",
+              "right": "Always **mass ÷ Aᵣ**. Upside down gives the ratio back to front."
+            },
+            {
+              "wrong": "Using the atomic number",
+              "right": "Use the **Aᵣ**, the larger number on the Periodic Table."
+            },
+            {
+              "wrong": "Rounding 1 : 1.5 to 1 : 2",
+              "right": "Only round a number that is very close to whole, like 1.98. Otherwise **multiply** to clear it."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Some mark schemes give no marks for a correct formula with no working. Always write each mass ÷ Aᵣ, then the ratio."
+        },
+        {
+          "type": "quick-check",
+          "q": "After dividing by the smallest, a ratio comes out as 1 : 1.33. What whole-number ratio is it?",
+          "options": [
+            "3 : 4",
+            "1 : 1",
+            "2 : 3"
+          ],
+          "answer": 0,
+          "right": "Yes. Multiply both by 3: 3 : 3.99, which is 3 : 4.",
+          "wrong": "Not quite. Which whole number turns 0.33 into about 1?"
         }
       ]
     },
     {
-      "heading": "An experiment: the formula of magnesium oxide",
+      "heading": "From empirical to molecular",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Scale it up"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You can find the empirical formula of magnesium oxide by measuring the masses of magnesium and oxygen that combine."
+          "text": "(Supplement) The molecular formula is a whole number of empirical units. The Mᵣ of the compound tells you how many."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find the Mᵣ of the empirical formula.",
+              "text": "Empirical formula C₃H₅. Mᵣ = (3 × 12) + (5 × 1) = 41."
+            },
+            {
+              "lead": "Divide.",
+              "text": "The compound has Mᵣ = 82. 82 ÷ 41 = 2, so there are two C₃H₅ units.",
+              "why": "The answer must be a whole number. If it isn't, check your Mᵣ."
+            },
+            {
+              "lead": "Multiply every number.",
+              "text": "Molecular formula: **C₆H₁₀**."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Multiplying only the first element: C₆H₅",
+              "right": "Multiply **every** number in the formula."
+            },
+            {
+              "wrong": "Writing (C₃H₅)₂",
+              "right": "Write it out in full: C₆H₁₀."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A compound has the empirical formula SN and Mᵣ = 184. What is its molecular formula? (Aᵣ: S = 32, N = 14)",
+          "options": [
+            "S₄N₄",
+            "S₂N₂",
+            "SN₄"
+          ],
+          "answer": 0,
+          "right": "Right. SN has Mᵣ 46, and 184 ÷ 46 = 4.",
+          "wrong": "Not quite. Find the Mᵣ of SN first, then divide 184 by it."
+        }
+      ]
+    },
+    {
+      "heading": "Formulae from burning",
+      "stop": {
+        "emoji": "🕯️",
+        "word": "Count the products"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Supplement) A hydrocarbon burns completely to carbon dioxide and water. Every carbon atom ends up in CO₂ and every hydrogen atom in H₂O."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚫",
+              "lead": "Carbon.",
+              "text": "Moles of C = moles of CO₂."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Hydrogen.",
+              "text": "Moles of H = **2 ×** moles of H₂O, because each water holds two H atoms."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A hydrocarbon burns to give 4.4 g of CO₂ and 2.7 g of H₂O. Mᵣ: CO₂ = 44, H₂O = 18",
+            "C: 4.4 ÷ 44 = 0.1 mol",
+            "H₂O: 2.7 ÷ 18 = 0.15 mol, so H = 2 × 0.15 = 0.3 mol",
+            "C : H = 0.1 : 0.3 = 1 : 3, so the empirical formula is CH₃",
+            "If its Mᵣ is 30: CH₃ has Mᵣ 15, and 30 ÷ 15 = 2, so it is **C₂H₆**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A hydrocarbon burns to give 0.4 mol of H₂O. How many moles of hydrogen atoms did it contain?",
+          "options": [
+            "0.8",
+            "0.4",
+            "0.2"
+          ],
+          "answer": 0,
+          "right": "Yes. Each water molecule carries two hydrogen atoms.",
+          "wrong": "Not quite. How many H atoms are in one H₂O?"
+        }
+      ]
+    },
+    {
+      "heading": "The magnesium oxide experiment",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Burn and weigh"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can find a formula by experiment. Burn a known mass of magnesium and weigh what forms. The extra mass is oxygen."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Weigh the crucible, lid and magnesium. Heat strongly, lifting the lid now and then. Cool and weigh. Reheat until the mass stays the same. Work out the moles of magnesium and oxygen.",
+            "stops": [
+              {
+                "emoji": "⚖️",
+                "label": "Weigh",
+                "word": "Crucible and Mg"
+              },
+              {
+                "emoji": "🔥",
+                "label": "Heat",
+                "word": "Lid on"
+              },
+              {
+                "emoji": "🌬️",
+                "label": "Lift lid",
+                "word": "Let air in"
+              },
+              {
+                "emoji": "🔁",
+                "label": "Reweigh",
+                "word": "Constant mass"
+              },
+              {
+                "emoji": "🧮",
+                "label": "Calculate",
+                "word": "Moles and ratio"
+              }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Weigh.",
-              "text": "Find the mass of a crucible and lid. Add magnesium ribbon and weigh again."
+              "text": "Weigh an empty crucible and lid. Add a coil of clean magnesium ribbon and weigh again."
             },
             {
               "lead": "Heat.",
-              "text": "Heat the crucible strongly. Lift the lid briefly so oxygen can get in."
+              "text": "Heat strongly with the lid on. Lift the lid a little now and then, then put it back.",
+              "why": "Lifting lets oxygen in. Closing it stops white magnesium oxide smoke escaping."
             },
             {
-              "lead": "Reheat to constant mass.",
-              "text": "Cool and weigh. Reheat and reweigh until the mass stops changing, which shows the magnesium has reacted completely."
+              "lead": "Heat to constant mass.",
+              "text": "Cool and weigh. Heat, cool and weigh again until the mass stops changing.",
+              "why": "A steady mass shows all the magnesium has reacted."
             },
             {
-              "lead": "Calculate.",
-              "text": "The mass gained is the mass of oxygen. Find the moles of Mg and O and the simplest ratio."
+              "lead": "Find the oxygen.",
+              "text": "Mass of oxygen = mass of oxide − mass of magnesium."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Example: 0.24 g of Mg gains 0.16 g of oxygen. Mg: 0.24 ÷ 24 = 0.01. O: 0.16 ÷ 16 = 0.01.",
-            "The ratio is 1 : 1, so the empirical formula is MgO."
+            "0.36 g of magnesium forms 0.60 g of magnesium oxide. Aᵣ: Mg = 24, O = 16",
+            "Oxygen: 0.60 − 0.36 = 0.24 g",
+            "Mg: 0.36 ÷ 24 = 0.015 mol. O: 0.24 ÷ 16 = 0.015 mol",
+            "Mg : O = 1 : 1, so the empirical formula is **MgO**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "The gain in mass is the mass of oxygen.",
-            "Reheat until the mass is constant.",
-            "Then use moles to find the ratio."
+            {
+              "emoji": "💨",
+              "lead": "Smoke escapes.",
+              "text": "Some oxide is lost, so the oxygen mass comes out too low."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Not heated long enough.",
+              "text": "Some magnesium is left unreacted, so the oxygen mass is too low again."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A student leaves the lid off the whole time and white smoke drifts away. What happens to the mass of oxygen they work out?",
+          "options": [
+            "It is too low",
+            "It is too high",
+            "It is not affected"
+          ],
+          "answer": 0,
+          "right": "Yes. Lost oxide means a smaller final mass, so less oxygen seems to have joined.",
+          "wrong": "Not quite. The smoke is magnesium oxide. What does losing it do to the final mass?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give the empirical formula of a compound with the molecular formula C₆H₁₂O₆.",
-      "a": "CH₂O",
-      "marks": 1
+      "q": "What is meant by the empirical formula of a compound?",
+      "a": "The simplest whole-number ratio of the atoms of each element in the compound.",
+      "marks": 1,
+      "points": [
+        "The **simplest whole-number ratio** of the atoms (or ions) in the compound."
+      ]
     },
     {
-      "q": "1.20 g of magnesium reacts completely with 3.55 g of chlorine. Calculate the empirical formula. (Ar: Mg = 24.0, Cl = 35.5)",
-      "a": "Mg: 1.20 ÷ 24.0 = 0.05. Cl: 3.55 ÷ 35.5 = 0.1. The ratio is 1 : 2. The formula is MgCl₂.",
-      "marks": 3
+      "q": "Octane has the molecular formula C₈H₁₈. Give its empirical formula.",
+      "a": "C₄H₉",
+      "marks": 1,
+      "points": [
+        "**C₄H₉** (both numbers divided by 2)."
+      ]
     },
     {
-      "q": "In the magnesium oxide experiment, how do you check that all the magnesium has reacted?",
-      "a": "Reheat and weigh again, and repeat until the mass stays constant.",
-      "marks": 2
+      "q": "1.40 g of nitrogen combines with 3.20 g of oxygen. Calculate the empirical formula of the compound. (Aᵣ: N = 14, O = 16)",
+      "a": "N: 1.40 ÷ 14 = 0.1. O: 3.20 ÷ 16 = 0.2. The ratio is 1 : 2, so the formula is NO₂.",
+      "marks": 3,
+      "points": [
+        "1.40 ÷ 14 = **0.1** and 3.20 ÷ 16 = **0.2**",
+        "Ratio **1 : 2**",
+        "Empirical formula **NO₂**"
+      ]
+    },
+    {
+      "q": "A compound is 75% carbon and 25% hydrogen by mass. Find its empirical formula. (Aᵣ: C = 12, H = 1)",
+      "a": "C: 75 ÷ 12 = 6.25. H: 25 ÷ 1 = 25. 25 ÷ 6.25 = 4, so the ratio is 1 : 4 and the formula is CH₄.",
+      "marks": 2,
+      "points": [
+        "75 ÷ 12 = **6.25** and 25 ÷ 1 = **25**",
+        "Ratio 1 : 4, so **CH₄**"
+      ]
+    },
+    {
+      "q": "A compound has the empirical formula CH₂Cl and Mᵣ = 99. Find its molecular formula. (Aᵣ: C = 12, H = 1, Cl = 35.5)",
+      "a": "Mᵣ of CH₂Cl = 12 + 2 + 35.5 = 49.5. 99 ÷ 49.5 = 2, so the molecular formula is C₂H₄Cl₂.",
+      "marks": 2,
+      "points": [
+        "Mᵣ of CH₂Cl = **49.5**, and 99 ÷ 49.5 = **2**",
+        "Molecular formula **C₂H₄Cl₂**"
+      ]
+    },
+    {
+      "q": "When burning magnesium in a crucible, why is the lid lifted only now and then, not left off?",
+      "a": "Lifting it lets oxygen from the air reach the magnesium. Keeping it on the rest of the time stops magnesium oxide escaping as smoke.",
+      "marks": 2,
+      "points": [
+        "Lifting lets **oxygen (air) in**.",
+        "Keeping it on stops **magnesium oxide smoke escaping**."
+      ]
     }
   ],
   "boards": {
     "edexcel": {
-      "spec_codes": ["EDEX 1.44", "EDEX 1.45", "EDEX 1.46"],
+      "spec_codes": [
+        "EDEX 1.44",
+        "EDEX 1.45",
+        "EDEX 1.46"
+      ],
       "worked_example": {
-        "exemplar_id": "5ef9d86e-e689-4203-835d-3e2aa2ab2c2d",
-        "source": "EDEXCEL nov 2021, Paper 2 (F), Q5(b)",
-        "question": "Tin reacts with chlorine to form tin chloride.\n\nA sample of tin chloride contains 1.19 g of tin and 1.42 g of chlorine.\n\nCalculate the empirical formula of this tin chloride.\n\n(relative atomic masses: Cl = 35.5, Sn = 119.0)\n\nYou must show your working.",
-        "marks": 3,
-        "answer_points": ["1.19 ÷ 119 and 1.42 ÷ 35.5 (1)", "0.01 : 0.04 (1)", "SnCl₄ (1)"],
-        "tip": "One mark each for the moles, the ratio and the formula."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A hydrocarbon that burns completely turns all its carbon into carbon dioxide and all its hydrogen into water.",
-                "Moles of C = moles of CO₂. Moles of H = **2 ×** moles of H₂O, because each water molecule holds two hydrogen atoms.",
-                "Example: 26.4 g of CO₂ is 26.4 ÷ 44 = 0.6 mol of C. 5.4 g of H₂O is 5.4 ÷ 18 = 0.3 mol, which is 0.6 mol of H. The ratio C : H is 1 : 1, so the empirical formula is CH."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "ocr": {
-      "spec_codes": ["OCR C2.1d"],
-      "worked_example": {
-        "exemplar_id": "aebbf1ca-0a9c-4259-afa2-6fbd9d99de79",
-        "source": "OCR jun 2023, Paper 3, Q12",
-        "question": "The empirical formula of a compound is CH₂O.\n\nThe relative formula mass of the compound is 180.0.\n\nWhat is the molecular formula of the compound?\n\nRelative atomic mass (Ar): C = 12.0, H = 1.0, O = 16.0",
-        "marks": 1,
-        "answer_points": [
-          "Mr of CH₂O = 12.0 + (2 × 1.0) + 16.0 = 30.0",
-          "180.0 ÷ 30.0 = 6, so the compound is 6 × CH₂O",
-          "The molecular formula is C₆H₁₂O₆"
+        "exemplar_id": "2c26915d-fff2-4345-bd91-4f477623fc06",
+        "source": "EDEXCEL jun 2022, Paper 2 (H), Q7(c)",
+        "question": "In an experiment, it was found that 1.24 g of phosphorus reacted completely with 1.60 g of oxygen to form phosphorus oxide.\n\nThe relative formula mass of this phosphorus oxide is 284.\n\n**Deduce the molecular formula of this phosphorus oxide.**\n\nYou must show your working.\n\n(relative atomic masses: O = 16, P = 31)",
+        "marks": 4,
+        "think": [
+          "Turn each mass into moles: mass ÷ Aᵣ.",
+          "Find the simplest whole-number ratio: that is the empirical formula.",
+          "Find its Mᵣ, then see how many times it goes into 284."
         ],
-        "tip": "This is a one-mark multiple-choice question, so the working is not marked. Do the calculation to pick the right option."
+        "answer_points": [
+          "P: 1.24 ÷ 31 = 0.04 and O: 1.60 ÷ 16 = 0.1",
+          "Ratio 2 : 5, so the empirical formula is **P₂O₅**",
+          "Mᵣ of P₂O₅ = (2 × 31) + (5 × 16) = 142",
+          "284 ÷ 142 = 2, so the molecular formula is **P₄O₁₀**"
+        ],
+        "tip": "Full marks need the working. A ratio written as 1 : 2.5 still earns the ratio mark."
       }
     },
+    "ocr": {
+      "spec_codes": [
+        "OCR C2.1d"
+      ]
+    },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 3.1.2", "CAIE 3.1.5S", "CAIE 3.3.7S", "CAIE 3.1.3"],
+      "spec_codes": [
+        "CAIE 3.1.2",
+        "CAIE 3.1.5S",
+        "CAIE 3.3.7S",
+        "CAIE 3.1.3"
+      ],
       "worked_example": {
         "exemplar_id": "88756516-a648-4b63-8e53-61b25a145e62",
         "source": "CAMBRIDGE jun 2025, Paper 43, Q5(e)",
-        "question": "An organic compound has the following composition by mass: C, 58.82%; H, 9.80%; O, 31.38%.\n\nCalculate the empirical formula of the compound.",
+        "question": "An organic compound has the following composition by mass:\n\nC, 58.82%; H, 9.80%; O, 31.38%.\n\n**Calculate the empirical formula of the compound.**",
         "marks": 3,
-        "answer_points": [
-          "Divide each percentage by its Ar: C 58.82 ÷ 12 = 4.90, H 9.80 ÷ 1 = 9.80, O 31.38 ÷ 16 = 1.96",
-          "Divide each by the smallest: C 4.90 ÷ 1.96 = 2.5, H 9.80 ÷ 1.96 = 5, O 1.96 ÷ 1.96 = 1",
-          "Ratio 2.5 : 5 : 1, so multiply by 2 to get 5 : 10 : 2",
-          "Empirical formula = C₅H₁₀O₂"
+        "think": [
+          "Treat each percentage as grams and divide by its Aᵣ (C = 12, H = 1, O = 16).",
+          "Divide every answer by the smallest.",
+          "If a number ends in .5, double them all."
         ],
-        "tip": "One mark for each stage: moles, the ratio, then the formula."
+        "answer_points": [
+          "C: 58.82 ÷ 12 = 4.90. H: 9.80 ÷ 1 = 9.80. O: 31.38 ÷ 16 = 1.96",
+          "Divide by 1.96: C 2.5, H 5, O 1",
+          "Double to clear the .5: 5 : 10 : 2, so the empirical formula is **C₅H₁₀O₂**"
+        ],
+        "tip": "The ratio 2.5 : 5 : 1 earns its own mark, so write it down before you double it."
       }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 1.31", "IGCSE 1.32", "IGCSE 1.33", "IGCSE 1.36", "IGCSE 4.2"],
+      "spec_codes": [
+        "IGCSE 1.31",
+        "IGCSE 1.32",
+        "IGCSE 1.33",
+        "IGCSE 1.36",
+        "IGCSE 4.2"
+      ],
       "worked_example": {
         "exemplar_id": "c39fb763-ed77-404a-a421-d60a8973b4b2",
         "source": "EDEXCEL jun 2024, Paper 1 (C), Q6(c)(ii)",
-        "question": "Potassium aluminium sulfate is normally found as a hydrated salt, with the formula KAl(SO₄)₂.xH₂O\n\nWhen 23.7 g of the hydrated salt is heated to remove all the water, 12.9 g of the anhydrous salt is formed.\n\nCalculate the value of x.\n\n[for KAl(SO₄)₂, Mr = 258; for H₂O, Mr = 18]",
+        "question": "Anhydrous potassium aluminium sulfate has the formula KAl(SO₄)₂. It is normally found as a hydrated salt, with the formula KAl(SO₄)₂.xH₂O\n\nWhen 23.7 g of the hydrated salt is heated to remove all the water, 12.9 g of the anhydrous salt is formed.\n\n**Calculate the value of x.**\n\n[for KAl(SO₄)₂, Mᵣ = 258; for H₂O, Mᵣ = 18]",
         "marks": 4,
+        "think": [
+          "The mass lost on heating is the water.",
+          "Turn the anhydrous salt and the water into moles.",
+          "x is moles of water ÷ moles of salt."
+        ],
         "answer_points": [
           "Mass of water = 23.7 − 12.9 = 10.8 g",
-          "Moles of KAl(SO₄)₂ = 12.9 ÷ 258 = 0.0500",
-          "Moles of water = 10.8 ÷ 18 = 0.600",
-          "x = 0.600 ÷ 0.0500 = 12"
+          "Moles of KAl(SO₄)₂ = 12.9 ÷ 258 = 0.05",
+          "Moles of water = 10.8 ÷ 18 = 0.6",
+          "x = 0.6 ÷ 0.05 = **12**"
         ],
-        "tip": "The value of x must be a whole number."
+        "tip": "A correct 12 with no working still scores all four marks, but x must be given as a whole number."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Water in crystals",
+          "stop": {
+            "emoji": "💎",
+            "word": "Heat off water"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Formula of a hydrated salt"
+              "type": "paragraph",
+              "text": "Some salts have water locked inside their crystals: **water of crystallisation**. Heating drives it off and leaves the anhydrous salt."
             },
             {
-              "type": "paragraph",
-              "text": "Water of crystallisation is water that is part of a crystal. Heating drives it off and leaves the anhydrous salt."
+              "type": "equation",
+              "label": "A hydrated salt",
+              "formula": "MgSO₄.xH₂O",
+              "arrows": [
+                {
+                  "point": "MgSO₄",
+                  "label": "The anhydrous salt"
+                },
+                {
+                  "point": "x",
+                  "label": "Waters per unit of salt"
+                }
+              ]
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Weigh.",
-                  "text": "Find the mass of the hydrated salt in a tube."
+                  "text": "Weigh an empty tube, then the tube with the hydrated salt."
                 },
                 {
-                  "lead": "Heat and reweigh.",
-                  "text": "Heat, cool and reweigh. Repeat until the mass stops changing (constant mass)."
+                  "lead": "Heat to constant mass.",
+                  "text": "Heat, cool and reweigh until the mass stops changing.",
+                  "why": "Then all the water has gone."
                 },
                 {
-                  "lead": "Find the masses.",
-                  "text": "Mass of water lost = mass before − mass after. The mass left is the anhydrous salt."
+                  "lead": "Find both masses.",
+                  "text": "Water = mass before − mass after. What is left is the anhydrous salt."
                 },
                 {
-                  "lead": "Find the moles.",
-                  "text": "Divide each mass by its Mr."
-                },
-                {
-                  "lead": "Find the ratio.",
-                  "text": "x = moles of water ÷ moles of anhydrous salt, as a whole number."
+                  "lead": "Find x.",
+                  "text": "Turn both masses into moles. x = moles of water ÷ moles of salt."
                 }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Formula of a metal oxide by reduction"
-            },
+              "type": "worked",
+              "items": [
+                "4.92 g of hydrated magnesium sulfate leaves 2.40 g of MgSO₄. Mᵣ: MgSO₄ = 120, H₂O = 18",
+                "Water: 4.92 − 2.40 = 2.52 g",
+                "MgSO₄: 2.40 ÷ 120 = 0.02 mol. Water: 2.52 ÷ 18 = 0.14 mol",
+                "x = 0.14 ÷ 0.02 = 7, so the formula is **MgSO₄.7H₂O**"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Reducing a metal oxide",
+          "stop": {
+            "emoji": "🟤",
+            "word": "Strip the oxygen"
+          },
+          "blocks": [
             {
               "type": "paragraph",
-              "text": "A metal oxide such as copper(II) oxide can be reduced by passing hydrogen or methane over the heated oxide."
+              "text": "Some oxides, such as copper oxides, are found by taking the oxygen away. Pass hydrogen or methane over the hot oxide until only the metal is left."
             },
             {
               "type": "list",
               "items": [
-                "Weigh the oxide, heat it in the gas until it is all reduced, then weigh the metal left.",
-                "Mass of oxygen lost = mass of oxide − mass of metal.",
-                "Divide each mass by its Ar and find the simplest ratio to get the formula."
+                "Weigh the oxide. Heat it in the gas stream until the mass stops changing, then weigh the metal.",
+                "Mass of oxygen = mass of oxide − mass of metal.",
+                "Let the metal cool in the gas, so it does not react with air again.",
+                "With hydrogen, the oxygen leaves as **water**. Collect and weigh that water too: water minus oxygen gives the hydrogen, so you can show water is H₂O."
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "2.86 g of a copper oxide leaves 2.54 g of copper. Aᵣ: Cu = 63.5, O = 16",
+                "Oxygen: 2.86 − 2.54 = 0.32 g",
+                "Cu: 2.54 ÷ 63.5 = 0.04 mol. O: 0.32 ÷ 16 = 0.02 mol",
+                "Cu : O = 2 : 1, so the formula is **Cu₂O**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why must the copper cool in the gas stream, not in the air?",
+              "options": [
+                "Hot copper would react with oxygen in the air again",
+                "Copper melts in air",
+                "The gas makes the copper heavier"
+              ],
+              "answer": 0,
+              "right": "Right. Re-forming oxide would make the copper mass too high.",
+              "wrong": "Not quite. What is in air that hot copper reacts with?"
             }
           ]
         }
@@ -489,8 +827,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "f59f8a0b-501e-46e7-bbb8-8361831c6231",
       "44d67354-e267-44ee-81eb-91d589990745",
@@ -505,12 +843,11 @@
       "59d317dd-998b-482a-b694-cc44f7084319"
     ],
     "exemplar_ids": [
-      "5ef9d86e-e689-4203-835d-3e2aa2ab2c2d",
-      "aebbf1ca-0a9c-4259-afa2-6fbd9d99de79",
+      "2c26915d-fff2-4345-bd91-4f477623fc06",
       "88756516-a648-4b63-8e53-61b25a145e62",
       "c39fb763-ed77-404a-a421-d60a8973b4b2"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

@@ -3,196 +3,272 @@
   "concept_id": "bio-082",
   "subject": "biology",
   "title": "Contraception",
-  "key_idea": "Contraception lowers the chance of pregnancy. Hormonal methods inhibit FSH so no egg matures. They also inhibit LH so no egg is released. Non-hormonal methods block or kill sperm, or stop an embryo implanting.",
+  "key_idea": "Contraception lowers the chance of pregnancy. Hormonal methods inhibit FSH and LH, so no egg matures or is released. Non-hormonal methods stop sperm reaching an egg, or stop an embryo implanting. Each method has its own pros and cons.",
   "sections": [
     {
-      "heading": "Hormonal contraception",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Three ways to stop" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hormonal methods use oestrogen and progesterone, or progesterone alone, to stop eggs maturing or being released."
+          "text": "Pregnancy needs three things: an egg, a sperm that reaches it, and an embryo that settles in the uterus. **Contraception** blocks at least one of them. People choose a method by weighing up how well it works against its downsides."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The oral contraceptive (the pill) contains hormones that inhibit FSH production, so no eggs mature.",
-            "An injection, implant or skin patch releases progesterone slowly into the blood. It inhibits the maturation and release of eggs for weeks, months or years.",
-            "Some intrauterine devices (IUDs or IUSs) release a hormone."
+            { "emoji": "🥚", "lead": "No egg:", "text": "**hormonal** methods stop an egg maturing or being released." },
+            { "emoji": "🚧", "lead": "No sperm reaching the egg:", "text": "barriers, spermicides, sterilisation and abstinence." },
+            { "emoji": "🏠", "lead": "No implanting:", "text": "an IUD stops an embryo settling in the uterus lining." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Contraception", "meaning": "Any method that lowers the chance of pregnancy." },
+            { "term": "Hormonal method", "meaning": "One that uses oestrogen, progesterone or both to change the menstrual cycle." },
+            { "term": "Barrier method", "meaning": "One that physically stops sperm reaching the egg." },
+            { "term": "Cervix", "meaning": "The narrow opening at the bottom of the uterus." },
+            { "term": "Oviduct", "meaning": "The tube that carries the egg from the ovary to the uterus. Fertilisation happens here." },
+            { "term": "Implantation", "meaning": "An embryo settling into the lining of the uterus." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "How the hormones work"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Oestrogen inhibits FSH. With no FSH, the follicle cannot mature, so there is no egg to fertilise.",
-            "Progesterone inhibits LH. With no LH, ovulation does not happen.",
-            "Progesterone also thickens the mucus at the cervix, so sperm find it harder to reach the egg.",
-            "The thickness of the uterus lining changes, so implantation is less likely."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Hormonal contraception inhibits FSH, so eggs do not mature.",
-            "Inhibiting LH prevents ovulation.",
-            "Injection, implant and patch release hormone slowly."
-          ]
+          "type": "quick-check",
+          "q": "A method stops sperm ever reaching the egg. Which kind of method is it?",
+          "options": ["A barrier method", "A hormonal method", "An IUD"],
+          "answer": 0,
+          "right": "Right. A barrier keeps sperm and egg apart.",
+          "wrong": "Not quite. Which kind physically blocks the way?"
         }
       ]
     },
     {
-      "heading": "Non-hormonal contraception",
+      "heading": "Hormonal methods",
+      "stop": { "emoji": "💊", "word": "No egg released" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Non-hormonal methods stop sperm meeting an egg, or stop an embryo implanting. Sort each method by how it works."
+          "text": "This stop covers the methods that use hormones, and how those hormones change the cycle."
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💊", "lead": "The pill:", "text": "an **oral contraceptive**, taken by mouth each day. The **combined pill** has oestrogen and progesterone; another pill has progesterone only." },
+            { "emoji": "🪡", "lead": "Implant:", "text": "a small rod under the skin of the arm. It slowly releases **progesterone** for up to three years." },
+            { "emoji": "💉", "lead": "Injection:", "text": "a dose of progesterone that is released slowly over a few months." },
+            { "emoji": "🩹", "lead": "Skin patch:", "text": "a sticky patch, changed each week. Hormones pass through the skin into the blood." },
+            { "emoji": "🔩", "lead": "Hormonal IUD:", "text": "a small device in the uterus that slowly releases progesterone for several years." }
+          ]
+        },
+        { "type": "subheading", "text": "How the hormones work" },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sort",
-            "alt": "Sort contraceptive methods by how they work.",
-            "prompt": "How does each method prevent pregnancy?",
-            "groups": ["Hormones inhibit eggs", "Barrier stops sperm reaching egg", "Other"],
-            "items": [
-              {
-                "text": "Contraceptive pill",
-                "group": 0
-              },
-              {
-                "text": "Implant or skin patch",
-                "group": 0
-              },
-              {
-                "text": "Condom",
-                "group": 1
-              },
-              {
-                "text": "Diaphragm",
-                "group": 1
-              },
-              {
-                "text": "Spermicidal cream (kills sperm)",
-                "group": 2
-              },
-              {
-                "text": "Surgical sterilisation",
-                "group": 2
-              },
-              {
-                "text": "Abstaining when an egg may be in the oviduct",
-                "group": 2
-              }
+            "kind": "trail",
+            "alt": "Five stops: hormones enter the blood, FSH is inhibited so no egg matures, LH is inhibited so there is no ovulation, the mucus thickens, and there is no egg to fertilise.",
+            "stops": [
+              { "emoji": "🩸", "label": "Hormones", "word": "Into the blood" },
+              { "emoji": "🥚", "label": "FSH inhibited", "word": "No egg matures" },
+              { "emoji": "🚫", "label": "LH inhibited", "word": "No ovulation" },
+              { "emoji": "🧱", "label": "Mucus", "word": "Thickens" },
+              { "emoji": "✅", "label": "No egg", "word": "Nothing to fertilise" }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Barrier methods**, such as condoms and diaphragms, stop sperm reaching an egg.",
-            "A **spermicide** kills or disables sperm.",
-            "An intrauterine device (IUD) prevents an embryo implanting. A copper IUD releases copper ions, which also kill or disable sperm. A hormonal IUD releases progesterone, which thickens the mucus at the cervix and can stop ovulation.",
-            "Abstaining from intercourse when an egg may be in the oviduct means no egg is available to fertilise.",
-            "Surgical sterilisation (vasectomy for men, tubal ligation for women) stops sperm or eggs passing."
+            { "emoji": "⬇️", "lead": "Oestrogen inhibits FSH.", "text": "FSH matures eggs, so with little FSH **no egg matures**." },
+            { "emoji": "⬇️", "lead": "Progesterone inhibits LH.", "text": "LH triggers ovulation, so with little LH **no egg is released**. Progesterone inhibits FSH too, so progesterone-only methods also stop eggs maturing." },
+            { "emoji": "🧱", "lead": "Thicker mucus.", "text": "Progesterone makes the mucus at the cervix thick, so sperm struggle to swim into the uterus." },
+            { "emoji": "🛏️", "lead": "Thinner lining.", "text": "The lining of the uterus stays thinner, so an embryo is less likely to implant." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Link each hormone to what it inhibits and what that stops: \"oestrogen inhibits FSH, so no egg matures\". A hormone joined to its effect can earn two marks at once."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Barrier methods and spermicides work on the sperm.",
-            "An IUD prevents implantation.",
-            "Sterilisation is surgical and not easily reversed."
+            { "wrong": "The pill stops the man making sperm.", "right": "It works on the **woman's cycle**: no egg matures or is released." },
+            { "wrong": "Hormonal methods protect against infections.", "right": "Only a **condom** (a barrier) protects against sexually transmitted infections." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which hormone do the implant, the injection and the hormonal IUD all release?",
+          "options": ["Progesterone", "Oestrogen", "FSH"],
+          "answer": 0,
+          "right": "Right. They release progesterone slowly into the blood.",
+          "wrong": "Not quite. Only one hormone is in all the slow-release methods."
         }
       ]
     },
     {
-      "heading": "Evaluating contraceptive methods",
+      "heading": "Non-hormonal methods",
+      "stop": { "emoji": "🚧", "word": "Block the sperm" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions ask you to compare methods. Use points for and against, then give a judgement."
+          "text": "These methods leave the menstrual cycle alone. Most of them stop sperm reaching an egg."
         },
         {
-          "type": "table",
-          "columns": ["Method", "Advantages", "Disadvantages"],
-          "rows": [
-            [
-              "Pill",
-              "Very reliable, easy to take, no need to rely on a partner",
-              "Side effects, must be taken every day, no protection from STIs"
-            ],
-            [
-              "Implant",
-              "Lasts about 3 years so no need to remember each day, reversible",
-              "Needs a doctor or nurse to fit it, needs replacing after about 3 years, no protection from STIs"
-            ],
-            [
-              "Condom",
-              "Protects from STIs, easy to use, does not affect fertility",
-              "Can split, not as effective if past its use-by date, latex allergy, reduced sensitivity"
-            ],
-            [
-              "Sterilisation",
-              "Long lasting",
-              "Surgery has risks, such as infection, and it is not easily reversed"
-            ]
+          "type": "rows",
+          "items": [
+            { "emoji": "🎈", "lead": "Condom:", "text": "a thin sheath over the penis, or inside the vagina. It stops sperm entering the woman's body." },
+            { "emoji": "🥏", "lead": "Diaphragm:", "text": "a soft dome that fits over the cervix, so sperm cannot get into the uterus." },
+            { "emoji": "🧴", "lead": "Spermicide:", "text": "a cream or gel that **kills or disables sperm**. It is often used with a diaphragm." },
+            { "emoji": "🔩", "lead": "Copper IUD:", "text": "a small T-shaped device in the uterus. It **stops an embryo implanting**." },
+            { "emoji": "📅", "lead": "Abstinence:", "text": "no sex around ovulation, when an egg may be in the oviduct. With no sperm there, the egg is not fertilised." },
+            { "emoji": "✂️", "lead": "Sterilisation:", "text": "surgery. In men the sperm ducts are cut; in women the oviducts are cut or tied. Sperm and egg can no longer meet." }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "Which non-hormonal method works after an egg has been fertilised?",
+          "options": ["Copper IUD", "Condom", "Spermicide"],
+          "answer": 0,
+          "right": "Right. It stops the embryo implanting in the uterus lining.",
+          "wrong": "Not quite. Two of these stop sperm. Which one acts on the embryo?"
+        }
+      ]
+    },
+    {
+      "heading": "How well they work",
+      "stop": { "emoji": "📊", "word": "Count the failures" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No method is perfect. To compare them, scientists count how many women in every 100 using a method become pregnant in a year. The fewer pregnancies, the more **effective** the method."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Pregnancies per 100 women in a year, as people really use each method",
+            "alt": "A bar chart. Implant 0.1, too small to see; injection 4; pill 7; condom 13 pregnancies per 100 women in a year.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "method", "categories": ["implant", "injection", "pill", "condom"] },
+              "y": { "title": "pregnancies per 100 women", "min": 0, "max": 14, "step": 2 },
+              "series": [{ "name": "pregnancies", "values": [0.1, 4, 7, 13] }]
+            }
+          }
+        },
+        { "type": "subheading", "text": "From pregnancies to a percentage" },
+        {
+          "type": "worked",
+          "items": [
+            "In the chart, 4 women in every 100 using the injection become pregnant in a year.",
+            "So 100 − 4 = 96 women in every 100 do not.",
+            "The injection is 96% effective as people really use it."
+          ]
+        },
+        { "type": "subheading", "text": "Why some fail more often" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧠", "lead": "Nothing to remember:", "text": "an implant works without the user doing anything, so it almost never fails." },
+            { "emoji": "⏰", "lead": "Easy to forget:", "text": "the pill works very well if taken every day. Most pill failures come from missed pills." },
+            { "emoji": "💥", "lead": "Barriers slip:", "text": "a condom can split or come off, and a diaphragm may not fit well. They must be used correctly every time." },
+            { "emoji": "✂️", "lead": "Sterilisation:", "text": "almost never fails, because sperm and egg cannot meet." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the chart, which method had the most pregnancies?",
+          "options": ["Condom", "Pill", "Implant"],
+          "answer": 0,
+          "right": "Right. 13 in every 100, so it is the least effective of the four.",
+          "wrong": "Not quite. Look for the tallest bar."
+        }
+      ]
+    },
+    {
+      "heading": "Pros and cons",
+      "stop": { "emoji": "⚖️", "word": "Weigh them up" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions ask you to evaluate methods. Pick a method below to see its main points for and against."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Choose a method of contraception to see whether it uses hormones, how long it lasts, whether it protects against infections, a plus and a minus.",
+            "prompt": "Pick a method",
+            "result_labels": ["Uses hormones?", "Lasts", "Protects against infections?", "For", "Against"],
+            "options": [
+              { "label": "Pill", "results": ["Yes", "One day", "No", "Very effective if taken every day; easy to stop", "Must be remembered daily; side effects such as headaches or mood changes"] },
+              { "label": "Implant", "results": ["Yes", "Up to 3 years", "No", "Nothing to remember; can be removed", "A nurse or doctor must fit and remove it; side effects such as irregular bleeding"] },
+              { "label": "Injection", "results": ["Yes", "A few months", "No", "Nothing to remember for months", "Cannot be removed once given; fertility can take time to return"] },
+              { "label": "Skin patch", "results": ["Yes", "One week", "No", "Still works if you are sick, as it does not go through the gut", "Can come off; must be changed each week"] },
+              { "label": "Condom", "results": ["No", "One use", "**Yes**", "Easy to get; no side effects for most people", "Can split or slip off; some people are allergic to latex"] },
+              { "label": "Diaphragm with spermicide", "results": ["No", "One use", "No", "No hormones", "Must be put in before sex; less effective than hormonal methods"] },
+              { "label": "Copper IUD", "results": ["No", "Several years", "No", "Long lasting with no hormones", "Must be fitted by a doctor; periods may be heavier"] },
+              { "label": "Sterilisation", "results": ["No", "For life", "No", "Almost never fails", "Surgery has risks such as infection; very hard to reverse"] },
+              { "label": "Abstinence", "results": ["No", "Every cycle", "No", "No side effects or cost", "Unreliable, because the day of ovulation varies"] }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Writing an evaluation" },
+        {
           "type": "steps",
           "items": [
-            {
-              "lead": "Advantages.",
-              "text": "Give specific points, such as very reliable or protects against STIs."
-            },
-            {
-              "lead": "Disadvantages.",
-              "text": "Give specific points, such as side effects or no STI protection."
-            },
-            {
-              "lead": "Compare.",
-              "text": "Compare named methods, using any data given."
-            },
-            {
-              "lead": "Judge.",
-              "text": "Finish with a clear judgement linked to your reasons."
-            }
+            { "lead": "For.", "text": "Give specific advantages, such as \"lasts three years, so nothing to remember\"." },
+            { "lead": "Against.", "text": "Give specific disadvantages, such as \"no protection against infections\"." },
+            { "lead": "Compare.", "text": "Compare with named methods, and use any data you are given." },
+            { "lead": "Judge.", "text": "End with a clear judgement and the reason for it.", "why": "Top marks need a judgement backed by reasons." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Science can show how well a method works. It cannot decide whether it is right to use it, because personal, social and ethical views also matter."
+          "text": "Science can measure how well a method works. It cannot decide whether a person should use it. Personal, religious and ethical views matter too."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Compare reliability, side effects, STI protection and convenience.",
-            "Use data and named methods in an evaluation.",
-            "Science alone cannot answer the ethical issues."
-          ]
+          "type": "quick-check",
+          "q": "A couple want a method with no hormones that still lasts for years. Which fits best?",
+          "options": ["Copper IUD", "Implant", "Condom"],
+          "answer": 0,
+          "right": "Right. It has no hormones and lasts several years.",
+          "wrong": "Not quite. One of these uses hormones, and one lasts a single use."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how the contraceptive pill prevents pregnancy.",
-      "a": "It contains hormones that inhibit FSH, so eggs do not mature. Progesterone also inhibits LH, so ovulation does not happen.",
-      "marks": 2
+      "q": "Explain how thick mucus at the cervix lowers the chance of pregnancy.",
+      "a": "Sperm cannot easily swim through it, so they do not reach the egg and it is not fertilised.",
+      "marks": 2,
+      "points": ["Sperm **cannot pass** through the mucus into the uterus.", "So sperm do not reach the egg: **no fertilisation**."]
     },
     {
-      "q": "Give one advantage and one disadvantage of a condom compared with the contraceptive pill.",
-      "a": "Advantage: it protects against STIs. Disadvantage: it can split, or it can cause a latex allergy.",
-      "marks": 2
+      "q": "A copper IUD contains no hormones. How does it prevent pregnancy?",
+      "a": "It stops an embryo implanting in the lining of the uterus.",
+      "marks": 1,
+      "points": ["Stops an embryo **implanting** in the uterus lining."]
     },
     {
-      "q": "Name two methods of contraception that use hormones.",
-      "a": "Any two from: the pill (oral contraceptive), injection, implant, skin patch, some IUDs.",
-      "marks": 2
+      "q": "As people really use it, a diaphragm has 17 pregnancies in every 100 women in a year. How effective is it, as a percentage?",
+      "a": "100 − 17 = 83%.",
+      "marks": 1,
+      "points": ["**83%**"]
+    },
+    {
+      "q": "Explain why spermicide is often used together with a diaphragm, rather than a diaphragm on its own.",
+      "a": "The diaphragm blocks most sperm from entering the uterus. The spermicide kills or disables any sperm that get past its edge, so fewer sperm can reach an egg.",
+      "marks": 2,
+      "points": ["The diaphragm **blocks** sperm at the cervix, but some may get round its edge.", "Spermicide **kills or disables** those sperm, so the pair is more effective."]
+    },
+    {
+      "q": "Give one advantage and one disadvantage of a copper IUD compared with the pill.",
+      "a": "Advantage: it lasts for years with nothing to remember, and it has no hormones. Disadvantage: a doctor must fit it, and periods may be heavier.",
+      "marks": 2,
+      "points": ["Advantage: lasts **several years** with nothing to remember, or **no hormones** so no hormonal side effects.", "Disadvantage: must be **fitted by a doctor**, or periods may be heavier."]
     }
   ],
   "boards": {
@@ -201,130 +277,74 @@
       "worked_example": {
         "exemplar_id": "83f1e189-d4fd-4260-9a50-5ec09a0a53a0",
         "source": "AQA jun 2022, Paper 2 (F), Q05.4",
-        "question": "If a man and a woman have sexual intercourse and do not want to produce a baby, they may use contraception. Explain how different methods of contraception prevent pregnancy.",
+        "question": "In the human female, an egg is released from one of the ovaries about once every four weeks. During the four weeks, the lining of the uterus thickens and then breaks down. This is called the menstrual cycle.\n\nIf a man and a woman have sexual intercourse and do not want to produce a baby, they may use contraception.\n\n**Explain how different methods of contraception prevent pregnancy.**",
         "marks": 6,
-        "answer_points": [
-          "The pill, injection, implant or skin patch contain hormones (oestrogen or progesterone) to prevent an egg or follicle maturing, or to prevent ovulation.",
-          "A condom prevents sperm reaching the egg, or entering the woman's body.",
-          "A diaphragm prevents sperm reaching the egg, womb or oviduct.",
-          "An IUD prevents implantation, or releases a hormone (progesterone) to prevent ovulation or thicken mucus so sperm cannot pass.",
-          "A spermicide kills sperm.",
-          "Sterilisation prevents the passage of sperm or egg. With the rhythm method, there is no egg available for fertilisation."
+        "think": [
+          "Sort the methods by what they stop: the egg, the sperm or implantation.",
+          "Name a method from each group.",
+          "Join every method to how it prevents pregnancy."
         ],
-        "tip": "Name each method and say how it prevents pregnancy. Link every method to its reason."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A further advantage of the pill is that it can help to treat acne or period pain.",
-                "A skin patch lasts longer than the pill, so there is no need to remember it every day. The hormone passes straight into the blood, so vomiting does not stop it working.",
-                "A condom works immediately, is easier to get and has fewer side effects than hormonal methods.",
-                "A new method still in trials has unknown side effects and an unknown effectiveness. This makes it difficult to judge against existing methods."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The **pill** contains hormones (oestrogen or progesterone) that stop an egg maturing or stop ovulation.",
+          "An **injection, implant or skin patch** contains hormones that stop an egg maturing or stop ovulation.",
+          "A **condom** stops sperm reaching the egg, or entering the woman's body.",
+          "A **diaphragm** stops sperm reaching the egg, uterus or oviduct.",
+          "An **IUD** stops implantation, or releases progesterone to stop ovulation.",
+          "A **spermicide** kills sperm.",
+          "**Sterilisation** stops sperm or eggs passing along their tubes.",
+          "The **rhythm method** (abstinence around ovulation) means no egg is there to fertilise."
+        ],
+        "tip": "This is marked on the quality of the whole answer. For top marks, link each method you name to how it works."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 7.6", "EDEX 7.7"],
       "worked_example": {
         "exemplar_id": "072b8f39-6232-404e-89b3-70bfdcf81c5f",
         "source": "EDEXCEL nov 2021, Paper 2 (H), Q6(b)(ii)",
-        "question": "The combined contraceptive pill contains the hormones oestrogen and progesterone. Explain how high levels of oestrogen and progesterone in the combined contraceptive pill work together to prevent pregnancy.",
+        "question": "The combined contraceptive pill contains the hormones oestrogen and progesterone.\n\n**Explain how high levels of oestrogen and progesterone in the combined contraceptive pill work together to prevent pregnancy.**",
         "marks": 4,
-        "answer_points": [
-          "Oestrogen inhibits the production of FSH (1).",
-          "FSH causes eggs to mature in the follicle, so with no FSH no eggs are matured (1).",
-          "High levels of progesterone inhibit the production of LH (1).",
-          "LH causes ovulation, so with no LH ovulation is prevented. If eggs are not matured and released they cannot be fertilised (1)."
+        "think": [
+          "What does each hormone inhibit?",
+          "What does that inhibited hormone normally do?",
+          "So why can no egg be fertilised?"
         ],
-        "tip": "Four linked points score four marks. Thicker cervical mucus preventing sperm reaching the egg can score two."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The **combined pill** contains both oestrogen and progesterone, as artificial versions of the natural hormones.",
-                "Hormonal contraception also thins the lining of the uterus, so an embryo is less likely to implant.",
-                "A barrier method can be used as well as a hormonal method. It protects against STIs and gives extra protection against pregnancy."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Oestrogen **inhibits** the production of **FSH**.",
+          "FSH matures eggs in the follicle, so **no egg matures**.",
+          "High progesterone **inhibits** the production of **LH**.",
+          "LH causes ovulation, so **ovulation is prevented**.",
+          "If no egg matures or is released, it **cannot be fertilised**."
+        ],
+        "tip": "Any four linked points score. Thicker cervical mucus stopping sperm reaching the egg can also earn two marks."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR 3.2e"],
       "worked_example": {
         "exemplar_id": "a3befdca-b968-4d12-87c9-7dd94f809984",
         "source": "OCR jun 2019, Paper 3, Q19(b)",
-        "question": "Explain how hormones can be used by women for contraception.",
+        "question": "**Explain how hormones can be used by women for contraception.**",
         "marks": 4,
-        "answer_points": [
-          "The treatment contains oestrogen, progesterone, or both (1).",
-          "It inhibits LH, which controls ovulation, so ovulation is prevented (up to 2 marks).",
-          "It inhibits FSH, which matures eggs, so the egg does not mature (up to 2 marks).",
-          "It thickens (or produces) mucus (1)."
+        "think": [
+          "Name the hormones used.",
+          "Say which pituitary hormones they inhibit, and what that stops.",
+          "Add one more effect, on the cervix."
         ],
-        "tip": "Any four points score. Naming the hormone and its effect together can score two marks."
-      },
-      "extra": [
-        {
-          "heading": "Relative effectiveness of contraceptives",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Effectiveness is compared using the number of pregnancies per 100 women using the method for a year. The fewer the pregnancies, the more **effective** the method.",
-                "Hormonal methods are generally more reliable than barrier methods. Barrier methods are more awkward to use correctly, so they vary more in how reliable they are.",
-                "A method that needs no daily action, such as an implant, fails less often than the pill. Pill failures are mostly due to incorrect use, such as forgetting to take it.",
-                "The pill is popular because it is reliable, easy to use and easy to stop. **Sterilisation** is permanent, so couples without children rarely choose it."
-              ]
-            },
-            {
-              "type": "diagram",
-              "diagram": {
-                "kind": "figure",
-                "title": "Pregnancies per 100 women a year, as usually used",
-                "alt": "A bar chart of pregnancies in a year for every 100 women using each method as people really use it: implant 0.05, too few to see, pill 9 and condom 18.",
-                "brief": {
-                  "kind": "bar-chart",
-                  "x": {
-                    "title": "method",
-                    "categories": ["implant", "pill", "condom"]
-                  },
-                  "y": {
-                    "title": "pregnancies per 100 women",
-                    "min": 0,
-                    "max": 20,
-                    "step": 2
-                  },
-                  "series": [
-                    {
-                      "name": "pregnancies",
-                      "values": [0.05, 9, 18]
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The treatment contains **oestrogen**, **progesterone** or both.",
+          "It **inhibits LH**, so **ovulation** is prevented.",
+          "It **inhibits FSH**, so **eggs do not mature**.",
+          "It **thickens the mucus** at the cervix."
+        ],
+        "tip": "Any four points score. \"Inhibits LH, which controls ovulation\" earns two marks on its own, and so does the same link for FSH."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "6c567f79-6945-433d-aeaa-c6ed18998917",
       "df50ad2c-da23-4cb7-b833-20dffca35f73",
@@ -335,21 +355,9 @@
     "exemplar_ids": [
       "83f1e189-d4fd-4260-9a50-5ec09a0a53a0",
       "072b8f39-6232-404e-89b3-70bfdcf81c5f",
-      "a3befdca-b968-4d12-87c9-7dd94f809984",
-      "1f9aa6be-12c9-4f45-b93a-b7977b7afa7e",
-      "eb548829-10ed-4b46-a3ba-2f73de3e0e90",
-      "dfd43f15-b448-4cbf-b344-875a98bd6544",
-      "5a69a062-d3a8-40ce-9349-81b13182739b",
-      "c0f011fa-ebab-40fc-b09e-fb822f8b1107",
-      "3a199e89-e6de-4880-8a43-894214a26f10",
-      "a6c448bb-09ac-418f-8f06-3238096f076a",
-      "0b0ea9aa-ea16-41d8-b760-2e87cbd5c70a",
-      "ad23ef11-549c-4c9d-b0a5-2690845ec7ac",
-      "eb64b69c-0a4f-45a5-aaeb-13cdfe773939",
-      "a79a407b-fb32-4874-a762-1656cef0d29b",
-      "09f68c60-5355-4e2f-a803-ede5bd750059"
+      "a3befdca-b968-4d12-87c9-7dd94f809984"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

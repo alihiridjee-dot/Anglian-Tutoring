@@ -3,14 +3,43 @@
   "concept_id": "chem-020",
   "subject": "chemistry",
   "title": "Covalent bonding and dot-and-cross diagrams",
-  "key_idea": "A covalent bond is a shared pair of electrons between two atoms. It forms between non-metal atoms and the bond is strong. Atoms joined by covalent bonds make molecules, and dot and cross diagrams show the shared electrons.",
+  "key_idea": "A **covalent bond** is a shared pair of electrons between two non-metal atoms. Sharing gives each atom a full outer shell. A dot-and-cross diagram shows the outer electrons, with each shared pair where the shells overlap.",
   "sections": [
     {
-      "heading": "Sharing electrons",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Non-metal atoms share electrons to fill their outer shells. This section covers what a covalent bond and a molecule are."
+          "text": "A metal gives electrons to a non-metal to make ions. Two non-metals can't do that: both want to gain electrons. So they **share** them instead."
+        },
+        {
+          "type": "analogy",
+          "text": "Two friends each have one sticker and each need two for a full card. They stick both stickers in the gap between their cards, and both count them.",
+          "map": [
+            {
+              "emoji": "🧑‍🤝‍🧑",
+              "lead": "The two friends",
+              "text": "are two non-metal atoms."
+            },
+            {
+              "emoji": "⭐",
+              "lead": "The two stickers",
+              "text": "are the shared pair of electrons."
+            },
+            {
+              "emoji": "🃏",
+              "lead": "Both full cards",
+              "text": "are both atoms with a full outer shell."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
@@ -21,7 +50,11 @@
             },
             {
               "term": "Molecule",
-              "meaning": "Two or more atoms joined together by covalent bonds."
+              "meaning": "Two or more atoms joined by covalent bonds."
+            },
+            {
+              "term": "Lone pair",
+              "meaning": "A pair of outer electrons that is not shared."
             },
             {
               "term": "Single, double, triple bond",
@@ -30,20 +63,553 @@
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which pair of elements would join by covalent bonds?",
+          "options": [
+            "Sulfur and oxygen",
+            "Sodium and oxygen",
+            "Calcium and chlorine"
+          ],
+          "answer": 0,
+          "right": "Yes. Both are non-metals, so they share electrons.",
+          "wrong": "Not quite. Covalent bonds form between two non-metals."
+        }
+      ]
+    },
+    {
+      "heading": "Sharing a pair",
+      "stop": {
+        "emoji": "🤝",
+        "word": "Share a pair"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how one covalent bond forms. Each atom puts in one electron, and the pair sits between the two atoms."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Covalent bonding occurs in most non-metal elements and in compounds of non-metals.",
-            "The bonds between atoms are strong.",
-            "Covalent bonding is sharing. Ionic bonding is transfer.",
-            "Some covalent substances are small molecules. Others are polymers or giant structures."
+            {
+              "emoji": "1️⃣",
+              "lead": "Hydrogen",
+              "text": "has 1 electron. Its shell is full with 2."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Two hydrogen atoms",
+              "text": "share their electrons as one pair. Each now counts 2, like helium."
+            },
+            {
+              "emoji": "🏅",
+              "lead": "Every atom",
+              "text": "ends with a full outer shell: a **noble gas electronic configuration**."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Pick a molecule to see its bonds, the number of shared pairs of electrons and the pairs that are not shared.",
+            "kind": "figure",
+            "title": "Hydrogen, H₂",
+            "alt": "A hydrogen molecule as a dot-and-cross diagram: two overlapping shells with one dot and one cross shared in the overlap.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "[H][H]",
+              "atoms": [
+                "H",
+                "H"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Chlorine, Cl₂",
+            "alt": "Chlorine as a dot-and-cross diagram: one shared pair in the overlap, and three lone pairs on each chlorine.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "ClCl",
+              "atoms": [
+                "Cl",
+                "Cl"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Hydrogen chloride, HCl",
+            "alt": "Hydrogen chloride as a dot-and-cross diagram: one shared pair between H and Cl, and three lone pairs on the chlorine.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "Cl",
+              "atoms": [
+                "Cl",
+                "H"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "What holds the atoms together"
+        },
+        {
+          "type": "paragraph",
+          "text": "The shared pair is negative. Both nuclei are positive. The bond is the **electrostatic attraction** between the shared pair and the **nuclei** of both atoms."
+        },
+        {
+          "type": "equation",
+          "label": "A single bond",
+          "formula": "H–Cl",
+          "arrows": [
+            {
+              "point": "–",
+              "label": "One shared pair of electrons"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Covalent bonds are **strong**.",
+            "Covalent bonding makes **molecules**, not ions."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Some mark schemes want \"nuclei\", plural: the shared pair is attracted to the nuclei of both atoms. \"Nucleus\" loses the mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "A fluorine atom has 7 outer electrons. How many does each atom count in its outer shell in F₂?",
+          "options": [
+            "8",
+            "7",
+            "14"
+          ],
+          "answer": 0,
+          "right": "Yes. Each atom counts its own 6 unshared electrons plus the shared pair: 8.",
+          "wrong": "Not quite. Both atoms count the shared pair as their own."
+        }
+      ]
+    },
+    {
+      "heading": "Drawing dot and cross",
+      "stop": {
+        "emoji": "✏️",
+        "word": "Dots and crosses"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to draw a molecule. You draw only the outer shell of each atom."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Count outer electrons.",
+              "text": "Use the group number: C has 4, N has 5, O has 6, Cl has 7, H has 1."
+            },
+            {
+              "lead": "Overlap the shells.",
+              "text": "Draw the central atom's shell, with each other atom's shell overlapping it."
+            },
+            {
+              "lead": "Put the shared pairs in.",
+              "text": "One dot and one cross in each overlap.",
+              "why": "Dots and crosses show which atom each electron came from."
+            },
+            {
+              "lead": "Add the rest.",
+              "text": "Put the remaining outer electrons round each atom, in pairs."
+            },
+            {
+              "lead": "Check.",
+              "text": "Every atom has 8 (hydrogen 2), and the total matches what you counted."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Water, H₂O",
+            "alt": "Water as a dot-and-cross diagram: oxygen shares one pair with each hydrogen and keeps two lone pairs.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "O",
+              "atoms": [
+                "O",
+                "H",
+                "H"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    2
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ammonia, NH₃",
+            "alt": "Ammonia as a dot-and-cross diagram: nitrogen shares one pair with each of three hydrogens and keeps one lone pair.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "N",
+              "atoms": [
+                "N",
+                "H",
+                "H",
+                "H"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    3
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Methane, CH₄",
+            "alt": "Methane as a dot-and-cross diagram: carbon shares one pair with each of four hydrogens and has no lone pairs.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "C",
+              "atoms": [
+                "C",
+                "H",
+                "H",
+                "H",
+                "H"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    3
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    4
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "Water:",
+              "text": "2 shared pairs, 2 lone pairs on O."
+            },
+            {
+              "emoji": "🌫️",
+              "lead": "Ammonia:",
+              "text": "3 shared pairs, 1 lone pair on N."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Methane:",
+              "text": "4 shared pairs, no lone pairs."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Drawing the inner shells",
+              "right": "Draw **outer shells only**, unless asked for all of them."
+            },
+            {
+              "wrong": "Putting both dots of a pair in one atom",
+              "right": "Each shared pair is **one dot and one cross**, in the overlap."
+            },
+            {
+              "wrong": "Forgetting the lone pairs on O, N or Cl",
+              "right": "Count to **8** round every atom except hydrogen."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Hydrogen sulfide, H₂S, is drawn like water. How many lone pairs are on the sulfur?",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "4"
+          ],
+          "answer": 0,
+          "right": "Yes. Sulfur has 6 outer electrons: 2 go into shared pairs and 4 stay as 2 lone pairs.",
+          "wrong": "Not quite. Sulfur is in the same group as oxygen."
+        }
+      ]
+    },
+    {
+      "heading": "Double and triple bonds",
+      "stop": {
+        "emoji": "🔗",
+        "word": "Two or three pairs"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some atoms need to share two or three pairs with the same partner to fill their shells."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Oxygen, O₂",
+            "alt": "Oxygen as a dot-and-cross diagram: two shared pairs in the overlap, a double bond, and two lone pairs on each oxygen.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "O=O",
+              "atoms": [
+                "O",
+                "O"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Carbon dioxide, CO₂",
+            "alt": "Carbon dioxide as a dot-and-cross diagram: carbon shares two pairs with each oxygen, and each oxygen keeps two lone pairs.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "O=C=O",
+              "atoms": [
+                "O",
+                "C",
+                "O"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Nitrogen, N₂",
+            "alt": "Nitrogen as a dot-and-cross diagram: three shared pairs in the overlap, a triple bond, and one lone pair on each nitrogen.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "N#N",
+              "atoms": [
+                "N",
+                "N"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 3
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ethene, C₂H₄",
+            "alt": "Ethene as a dot-and-cross diagram: two shared pairs between the carbons and one shared pair with each of four hydrogens.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "C=C",
+              "atoms": [
+                "C",
+                "C",
+                "H",
+                "H",
+                "H",
+                "H"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2
+                },
+                {
+                  "atoms": [
+                    0,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    3
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    4
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    5
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "predictor",
+            "alt": "Pick a molecule to see its bonds, its shared pairs and its lone pairs.",
             "prompt": "Pick a molecule",
+            "result_labels": [
+              "Bonds",
+              "Shared pairs",
+              "Lone pairs"
+            ],
             "options": [
               {
                 "label": "Hydrogen, H₂",
@@ -59,22 +625,6 @@
                   "**1 single bond**: Cl–Cl",
                   "1",
                   "3 on each Cl"
-                ]
-              },
-              {
-                "label": "Oxygen, O₂",
-                "results": [
-                  "**1 double bond**: O=O",
-                  "2",
-                  "2 on each O"
-                ]
-              },
-              {
-                "label": "Nitrogen, N₂",
-                "results": [
-                  "**1 triple bond**: N≡N",
-                  "3",
-                  "1 on each N"
                 ]
               },
               {
@@ -96,7 +646,7 @@
               {
                 "label": "Ammonia, NH₃",
                 "results": [
-                  "**3 single bonds**: N bonded to 3 H",
+                  "**3 single bonds**: N to 3 H",
                   "3",
                   "1 on N"
                 ]
@@ -104,9 +654,17 @@
               {
                 "label": "Methane, CH₄",
                 "results": [
-                  "**4 single bonds**: C bonded to 4 H",
+                  "**4 single bonds**: C to 4 H",
                   "4",
                   "None"
+                ]
+              },
+              {
+                "label": "Oxygen, O₂",
+                "results": [
+                  "**1 double bond**: O=O",
+                  "2",
+                  "2 on each O"
                 ]
               },
               {
@@ -116,193 +674,145 @@
                   "4",
                   "2 on each O"
                 ]
+              },
+              {
+                "label": "Nitrogen, N₂",
+                "results": [
+                  "**1 triple bond**: N≡N",
+                  "3",
+                  "1 on each N"
+                ]
+              },
+              {
+                "label": "Ethene, C₂H₄",
+                "results": [
+                  "**1 double bond** (C=C) and 4 single C–H",
+                  "6",
+                  "None"
+                ]
               }
-            ],
-            "result_labels": [
-              "Bonds",
-              "Shared pairs",
-              "Pairs not shared"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A covalent bond is a shared pair of electrons between non-metal atoms.",
-            "A molecule is two or more atoms joined by covalent bonds.",
-            "Double and triple bonds are two or three shared pairs."
-          ]
+          "type": "quick-check",
+          "q": "Why does an oxygen atom form a double bond in O₂?",
+          "options": [
+            "It needs 2 more electrons, so it shares 2 pairs",
+            "It has 2 electrons in its outer shell",
+            "It loses 2 electrons to the other oxygen"
+          ],
+          "answer": 0,
+          "right": "Yes. Oxygen has 6 outer electrons. Sharing 2 pairs takes each atom to 8.",
+          "wrong": "Not quite. How many outer electrons does oxygen have, and how many does it need?"
         }
       ]
     },
     {
-      "heading": "Dot and cross diagrams",
+      "heading": "Models and their limits",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Pick a model"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A dot and cross diagram shows only the outer-shell electrons. The dots and crosses represent the electrons of the different atoms."
+          "text": "A molecule can be shown in several ways. Each one shows something the others hide."
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Outer shells",
-              "text": "Draw the outer shell of each atom, overlapping where they join."
-            },
-            {
-              "lead": "Electrons",
-              "text": "Use dots for one atom's electrons and crosses for the other's."
-            },
-            {
-              "lead": "Shared pairs",
-              "text": "Put one dot and one cross in the overlap for each shared pair. Each pair is one covalent bond, so a double bond has two pairs."
-            },
-            {
-              "lead": "Complete the outer shells",
-              "text": "Add the other electrons until every atom has a full outer shell."
-            }
+          "type": "table",
+          "columns": [
+            "Model",
+            "Shows",
+            "Does not show"
+          ],
+          "rows": [
+            [
+              "Dot and cross",
+              "Which atom each electron came from; lone pairs; single or double bonds",
+              "The 3D shape or the sizes of the atoms"
+            ],
+            [
+              "Displayed formula (H–N–H with a line per bond)",
+              "Which atoms are bonded, and single or double bonds",
+              "Electrons, lone pairs or the 3D shape"
+            ],
+            [
+              "Ball and stick",
+              "The 3D shape and the bond angles",
+              "Electrons; the atoms are not to scale and are too far apart"
+            ],
+            [
+              "Space-filling",
+              "The 3D shape and the relative sizes of the atoms",
+              "Electrons or how many bonds there are"
+            ]
           ]
         },
         {
           "type": "paragraph",
-          "text": "Hydrogen needs two electrons to fill its shell. In water, each hydrogen shares one pair with oxygen, and oxygen has two shared pairs."
+          "text": "A dot-and-cross diagram is flat. So ammonia looks flat, but the real molecule is a pyramid with nitrogen at the top."
         },
         {
-          "type": "subheading",
-          "text": "Other ways to show a molecule"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A line between symbols shows a single bond, as in H–Cl.",
-            "A molecular formula, such as NH₃, can be worked out by counting the atoms in a diagram or model.",
-            "A polymer is drawn as its repeating unit in brackets, with n outside to show that n is a large number.",
-            "A small molecule has a few atoms. A polymer has very long molecules. A giant structure continues in all directions.",
-            "Phosphorus is in the same group as nitrogen, so with hydrogen it makes PH₃, like NH₃."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Ammonia, NH₃: dot and cross",
-            "alt": "A dot and cross diagram of ammonia, NH₃: nitrogen shares one pair of electrons with each of three hydrogen atoms and keeps one pair of its own that is not shared.",
-            "brief": {
-              "kind": "dot-and-cross",
-              "centre": "N",
-              "around": [
-                {
-                  "symbol": "H",
-                  "bonds": 1
-                },
-                {
-                  "symbol": "H",
-                  "bonds": 1
-                },
-                {
-                  "symbol": "H",
-                  "bonds": 1
-                }
-              ],
-              "letter": null
-            }
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Ammonia, NH₃: displayed formula",
-            "alt": "The displayed formula of ammonia, NH₃: a nitrogen atom joined to three hydrogen atoms, each by a single bond drawn as a line.",
-            "brief": {
-              "kind": "displayed-formula",
-              "atoms": [
-                {
-                  "symbol": "H",
-                  "cell": [0, 1]
-                },
-                {
-                  "symbol": "N",
-                  "cell": [1, 1]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [2, 1]
-                },
-                {
-                  "symbol": "H",
-                  "cell": [1, 2]
-                }
-              ],
-              "bonds": [
-                {
-                  "atoms": [0, 1],
-                  "order": 1
-                },
-                {
-                  "atoms": [1, 2],
-                  "order": 1
-                },
-                {
-                  "atoms": [1, 3],
-                  "order": 1
-                }
-              ],
-              "polymer": null
-            }
-          }
-        },
-        {
-          "type": "subheading",
-          "text": "Limitations of the models"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "Dot and cross diagram",
-              "Does not show the shape of the molecule, and is only two-dimensional"
-            ],
-            [
-              "Ball and stick model",
-              "Not to scale, so the size of atoms is wrong, and the atoms are shown separated"
-            ],
-            [
-              "Ball and stick model",
-              "Does not show the electrons or shells"
-            ]
+          "type": "quick-check",
+          "q": "Which model best shows that a chlorine atom is bigger than a hydrogen atom?",
+          "options": [
+            "Space-filling model",
+            "Dot-and-cross diagram",
+            "Displayed formula"
           ],
-          "columns": [
-            "Model",
-            "Limitation"
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Dots and crosses are electrons, drawn only for the outer shell.",
-            "The overlap of two shells holds the shared pairs between those two atoms.",
-            "Dot and cross diagrams do not show shape. Ball and stick models do not show electrons."
-          ]
+          "answer": 0,
+          "right": "Yes. A space-filling model draws atoms at their relative sizes.",
+          "wrong": "Not quite. Which model is drawn to scale?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is a covalent bond?",
-      "a": "A shared pair of electrons between two atoms.",
-      "marks": 2
+      "q": "Describe how two fluorine atoms join to form a fluorine molecule, F₂.",
+      "a": "Each fluorine atom has 7 outer electrons. The two atoms share one pair of electrons, one from each atom. Each atom then has 8 outer electrons, a full outer shell.",
+      "marks": 3,
+      "points": [
+        "Each F atom has **7** outer electrons.",
+        "The atoms **share one pair** of electrons (one from each).",
+        "Each atom now has a **full outer shell** of 8."
+      ]
     },
     {
-      "q": "How many shared pairs of electrons are in a molecule of oxygen, O₂?",
-      "a": "Two, which is a double bond.",
-      "marks": 1
+      "q": "Why does a hydrogen atom form only one covalent bond?",
+      "a": "Hydrogen has one electron and its shell holds two. Sharing one pair fills it.",
+      "marks": 2,
+      "points": [
+        "Hydrogen has **1 electron**; its shell is full with **2**.",
+        "So it needs to share only **one pair**."
+      ]
     },
     {
-      "q": "Give one limitation of a dot and cross diagram of ammonia.",
-      "a": "It does not show the shape of the molecule, or it is only two-dimensional.",
-      "marks": 1
+      "q": "How many lone pairs are there in one molecule of carbon dioxide, O=C=O? Explain your answer.",
+      "a": "Four. Each oxygen has 6 outer electrons and uses 2 in its double bond, so 4 are left: 2 lone pairs on each oxygen. Carbon uses all 4 of its electrons in bonds.",
+      "marks": 2,
+      "points": [
+        "Each O has **2 lone pairs**; carbon has none.",
+        "2 × 2 = **4 lone pairs**."
+      ]
+    },
+    {
+      "q": "In a molecule of hydrogen bromide, HBr, how many shared pairs and how many lone pairs are there?",
+      "a": "One shared pair, between H and Br. Three lone pairs, all on the bromine.",
+      "marks": 2,
+      "points": [
+        "**1** shared pair.",
+        "**3** lone pairs, on Br."
+      ]
+    },
+    {
+      "q": "Give one thing a dot-and-cross diagram of methane shows that a displayed formula does not.",
+      "a": "The outer electrons, and which atom each shared electron came from.",
+      "marks": 1,
+      "points": [
+        "It shows the **electrons** (which atom each came from)."
+      ]
     }
   ],
   "boards": {
@@ -312,17 +822,147 @@
         "AQA T 5.2.1.4"
       ],
       "worked_example": {
-        "exemplar_id": "6a524f1b-4198-4b8d-b4c9-a53fcb752f9a",
-        "source": "AQA jun 2023, Paper 1 (H), Q07.4",
-        "question": "Explain why water (H₂O) has a low melting point.",
-        "marks": 3,
-        "answer_points": [
-          "Water is made of small molecules, or simple molecules.",
-          "With weak forces between the molecules, the intermolecular forces.",
-          "So little energy is needed to overcome the intermolecular forces and separate the molecules."
+        "exemplar_id": "c1d0de3e-8c13-43c5-8282-2e469bb437f3",
+        "source": "AQA jun 2024, Paper 1 (F), Q08",
+        "question": "**Compare the structure and bonding of sodium chloride and oxygen.**",
+        "marks": 6,
+        "think": [
+          "Sodium chloride: a giant lattice of ions, electrons transferred.",
+          "Oxygen: small O₂ molecules, electrons shared in a double bond.",
+          "Give similarities too: strong bonds, full outer shells.",
+          "Say how strong or weak each force is: that is the magnitude."
         ],
-        "tip": "Do not write about breaking covalent bonds. The covalent bonds inside each molecule stay in place."
-      }
+        "answer_points": [
+          "Both have **strong bonds**, and the particles in both have **full outer shells**.",
+          "Sodium chloride is a compound of two elements; oxygen is an element.",
+          "Sodium chloride is a **giant structure of ions**; oxygen is made of **small molecules**.",
+          "Sodium chloride has **ionic bonds**: electrons are **transferred** from sodium to chlorine, giving oppositely charged ions.",
+          "Oxygen is **covalent**: its atoms **share** electrons in a **double covalent bond**.",
+          "There are only **weak forces between** oxygen molecules."
+        ],
+        "tip": "The top level needs a comparison of both substances and how strong the forces are. List each point for both, side by side."
+      },
+      "extra": [
+        {
+          "heading": "Small, long and giant",
+          "stop": {
+            "emoji": "🏗️",
+            "word": "Three sizes"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks you to sort covalent substances by size, and to read formulae from models."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🫧",
+                  "lead": "Small molecules:",
+                  "text": "a few atoms each, like H₂O, CO₂, NH₃, CH₄ and Cl₂. A short formula is a clue."
+                },
+                {
+                  "emoji": "🧵",
+                  "lead": "Polymers:",
+                  "text": "very long molecules, made of a unit repeated many times."
+                },
+                {
+                  "emoji": "💎",
+                  "lead": "Giant covalent structures:",
+                  "text": "atoms bonded in all directions with no end, like diamond and silicon dioxide."
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Poly(ethene)",
+              "formula": "–(CH₂–CH₂)ₙ–",
+              "arrows": [
+                {
+                  "point": "(CH₂–CH₂)",
+                  "label": "The repeating unit"
+                },
+                {
+                  "point": "ₙ",
+                  "label": "A large number"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "In a displayed formula or a repeating unit, each line is a single bond: one shared pair."
+            },
+            {
+              "type": "subheading",
+              "text": "Formula from a model"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A ball-and-stick model shows 2 carbon atoms, 6 hydrogen atoms and 1 oxygen atom.",
+                "Write each element with its count: C, then H, then O.",
+                "The molecular formula is C₂H₆O."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort covalent substances into small molecules, polymers and giant covalent structures.",
+                "prompt": "What kind of covalent substance is each?",
+                "groups": [
+                  "Small molecule",
+                  "Polymer",
+                  "Giant covalent"
+                ],
+                "items": [
+                  {
+                    "text": "Ammonia, NH₃",
+                    "group": 0
+                  },
+                  {
+                    "text": "Methane, CH₄",
+                    "group": 0
+                  },
+                  {
+                    "text": "Chlorine, Cl₂",
+                    "group": 0
+                  },
+                  {
+                    "text": "Poly(ethene)",
+                    "group": 1
+                  },
+                  {
+                    "text": "Poly(propene)",
+                    "group": 1
+                  },
+                  {
+                    "text": "Diamond",
+                    "group": 2
+                  },
+                  {
+                    "text": "Silicon dioxide, SiO₂",
+                    "group": 2
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "A model shows 4 carbon atoms and 10 hydrogen atoms in one molecule. What is its molecular formula?",
+              "options": [
+                "C₄H₁₀",
+                "C₁₀H₄",
+                "C₂H₅"
+              ],
+              "answer": 0,
+              "right": "Yes. Count each element and write the numbers small and low.",
+              "wrong": "Not quite. Carbon comes first, with its own count."
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "spec_codes": [
@@ -333,13 +973,17 @@
       "worked_example": {
         "exemplar_id": "1f4e4343-c847-4b51-ae05-b378852ea240",
         "source": "EDEXCEL jun 2018, Paper 2 (F), Q8(c)(i)",
-        "question": "Chlorine exists as diatomic molecules. In a molecule, two chlorine atoms are joined by a covalent bond. Describe what is meant by a covalent bond.",
+        "question": "Chlorine exists as diatomic molecules. In a molecule, two chlorine atoms are joined by a covalent bond.\n\n**Describe what is meant by a covalent bond.**",
         "marks": 2,
-        "answer_points": [
-          "Shared electrons.",
-          "A pair of electrons, two electrons."
+        "think": [
+          "What happens to the electrons: they are shared.",
+          "How many: a pair, two electrons."
         ],
-        "tip": "A diagram can earn both marks. Any reference to ionic bonding or ions scores zero."
+        "answer_points": [
+          "Electrons are **shared** (between the two atoms).",
+          "A **pair** of electrons (two electrons)."
+        ],
+        "tip": "This scheme gives zero for any mention of ions or gaining electrons. A labelled diagram can earn both marks."
       }
     },
     "ocr": {
@@ -348,25 +992,91 @@
         "OCR C2.2e"
       ],
       "worked_example": {
-        "exemplar_id": "79ec2392-aeb3-4ead-bc1a-464e566e2343",
-        "source": "OCR jun 2024, Paper 1, Q18(b)(i)",
-        "question": "Plastics are polymers. Polymers have covalent bonds between the atoms. Explain what a covalent bond is in terms of electrons.",
-        "marks": 1,
-        "answer_points": [
-          "A covalent bond is a shared pair of electrons between atoms."
+        "exemplar_id": "305967ad-e5c3-4e68-a4d0-5332436045e0",
+        "source": "OCR nov 2021, Paper 1, Q21(a)",
+        "question": "Molecules can be shown using different diagrams or models. A table shows two ways of showing a molecule of ammonia, NH₃: a dot-and-cross diagram and a 3D space-filling model.\n\n**Describe the advantages and limitations of these two different ways of showing a molecule of ammonia.**",
+        "marks": 6,
+        "think": [
+          "Dot and cross: what can you see? Electrons, the lone pair, the bonds.",
+          "Dot and cross: what is missing? Shape: it looks flat.",
+          "Space-filling: what can you see? 3D shape, nitrogen bigger than hydrogen.",
+          "Space-filling: what is missing? Electrons and bonds."
         ],
-        "tip": "One mark for the idea of a shared pair."
+        "answer_points": [
+          "The dot-and-cross diagram shows the **electron arrangement**, including the **lone pair** on nitrogen.",
+          "It shows each bond is a **single** bond (one shared pair).",
+          "But it does **not show the 3D shape**: ammonia looks flat.",
+          "The space-filling model shows the **3D shape** of ammonia.",
+          "It shows the **relative sizes**: nitrogen is larger than hydrogen.",
+          "But it does **not show the electrons**, the lone pair or the bonds."
+        ],
+        "tip": "The top level needs advantages and limitations of both models, each linked to ammonia."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Dot and cross for ionic compounds",
+          "stop": {
+            "emoji": "🔀",
+            "word": "Ionic too"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks for dot-and-cross diagrams of ionic compounds made of two elements. Here electrons are **transferred**, not shared."
+            },
+            {
+              "type": "rows",
               "items": [
-                "A covalent bond is held together by **electrostatic attraction** between the shared pair of electrons and the nuclei of the two atoms.",
-                "Ionic bonding is also electrostatic attraction, between oppositely charged ions formed by transferring electrons."
+                {
+                  "emoji": "📦",
+                  "lead": "Separate ions:",
+                  "text": "draw each ion on its own, in square brackets, with its charge outside."
+                },
+                {
+                  "emoji": "✖️",
+                  "lead": "Crosses on the non-metal:",
+                  "text": "the electrons it gained show where they came from."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Magnesium oxide, MgO",
+                "alt": "Magnesium oxide as a dot-and-cross diagram: a Mg²⁺ ion and an O²⁻ ion side by side in square brackets; the oxide ion's outer shell holds six dots and two crosses.",
+                "brief": {
+                  "kind": "ionic-bonding",
+                  "smiles": "[Mg+2].[O-2]",
+                  "ions": [
+                    {
+                      "element": "Mg",
+                      "charge": 2
+                    },
+                    {
+                      "element": "O",
+                      "charge": -2
+                    }
+                  ],
+                  "shells": "outer"
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "Both kinds of bond are electrostatic. Ionic: between oppositely charged ions. Covalent: between a shared pair and two nuclei."
+            },
+            {
+              "type": "quick-check",
+              "q": "In a dot-and-cross diagram of magnesium oxide, why are there two crosses in the oxide ion?",
+              "options": [
+                "Magnesium gave oxygen two electrons",
+                "Oxygen shares two electrons with magnesium",
+                "Oxygen started with two outer electrons"
+              ],
+              "answer": 0,
+              "right": "Yes. The crosses are magnesium's electrons, transferred to oxygen.",
+              "wrong": "Not quite. In ionic bonding, are electrons shared or transferred?"
             }
           ]
         }
@@ -381,51 +1091,113 @@
       "worked_example": {
         "exemplar_id": "89e262f2-9370-49d8-a8ac-9a483d3de909",
         "source": "CAMBRIDGE jun 2025, Paper 42, Q2(a)",
-        "question": "This question is about covalent compounds. State what is meant by a covalent bond.",
+        "question": "This question is about covalent compounds.\n\n**State what is meant by a covalent bond.**",
         "marks": 2,
-        "answer_points": [
-          "A pair of electrons.",
-          "Shared between two atoms."
+        "think": [
+          "What is in the bond: a pair of electrons.",
+          "Where: shared between two atoms."
         ],
-        "tip": "One mark for the pair of electrons and one for sharing between two atoms."
+        "answer_points": [
+          "A **pair of electrons**.",
+          "**Shared** between two atoms."
+        ]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Methanol",
+          "stop": {
+            "emoji": "🧪",
+            "word": "One more molecule"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "In a covalent bond each atom ends up with a noble gas electronic structure.",
-                "Hydrogen has two electrons in its shell, like helium."
-              ]
-            },
-            {
               "type": "paragraph",
-              "text": "(Supplement) Dot-and-cross diagrams also cover methanol and ethene, as well as oxygen, nitrogen and carbon dioxide."
+              "text": "(Supplement) Your course also asks for the dot-and-cross diagram of methanol, CH₃OH. Every bond in it is single."
             },
             {
-              "type": "table",
-              "columns": [
-                "Molecule",
-                "Bonds",
-                "Shared pairs",
-                "Pairs not shared"
-              ],
-              "rows": [
-                [
-                  "Methanol, CH₃OH",
-                  "3 C–H, 1 C–O and 1 O–H, all single",
-                  "5",
-                  "2 on O"
-                ],
-                [
-                  "Ethene, C₂H₄",
-                  "1 C=C double bond and 4 C–H single bonds",
-                  "6",
-                  "None"
-                ]
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Methanol, CH₃OH",
+                "alt": "Methanol as a dot-and-cross diagram: carbon shares one pair with each of three hydrogens and one with oxygen; oxygen shares one pair with a hydrogen and keeps two lone pairs.",
+                "brief": {
+                  "kind": "dot-and-cross",
+                  "smiles": "CO",
+                  "atoms": [
+                    "C",
+                    "O",
+                    "H",
+                    "H",
+                    "H",
+                    "H"
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        0,
+                        2
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        0,
+                        3
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        0,
+                        4
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        5
+                      ],
+                      "order": 1
+                    }
+                  ],
+                  "letter": null
+                }
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔗",
+                  "lead": "Shared pairs:",
+                  "text": "3 C–H, 1 C–O and 1 O–H."
+                },
+                {
+                  "emoji": "💤",
+                  "lead": "Lone pairs:",
+                  "text": "2, both on the oxygen."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "How many shared pairs does the oxygen atom in methanol take part in?",
+              "options": [
+                "2",
+                "1",
+                "3"
+              ],
+              "answer": 0,
+              "right": "Yes. One with carbon and one with hydrogen, plus two lone pairs: 8 in all.",
+              "wrong": "Not quite. Oxygen has 6 outer electrons and needs 2 more."
             }
           ]
         }
@@ -441,17 +1213,25 @@
       "worked_example": {
         "exemplar_id": "a03ab108-838e-44b6-9fa2-539c787971ed",
         "source": "EDEXCEL jun 2024, Paper 2 (C), Q7(a)",
-        "question": "Hydrogen chloride is a covalent compound. State, in terms of electrostatic attraction, what is meant by a covalent bond.",
+        "question": "This question is about hydrogen chloride (HCl). Hydrogen chloride is a covalent compound.\n\n**State, in terms of electrostatic attraction, what is meant by a covalent bond.**",
         "marks": 2,
-        "answer_points": [
-          "Electrostatic attraction between the nuclei of both atoms.",
-          "And a shared (bonding) pair of electrons."
+        "think": [
+          "Name the two things that attract each other.",
+          "The negative shared pair, and the positive nuclei of both atoms."
         ],
-        "tip": "Write nuclei, in the plural. The attraction is between the shared pair and the nuclei of both atoms."
+        "answer_points": [
+          "**Electrostatic attraction** between the **nuclei** of both atoms.",
+          "And a **shared (bonding) pair** of electrons."
+        ],
+        "tip": "This scheme needs \"nuclei\", plural: the pair is attracted to both."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Atoms, molecules and more to draw",
+          "stop": {
+            "emoji": "🧬",
+            "word": "More molecules"
+          },
           "blocks": [
             {
               "type": "definitions",
@@ -459,55 +1239,53 @@
                 {
                   "term": "Atom",
                   "meaning": "The smallest part of an element that can take part in a chemical reaction."
+                },
+                {
+                  "term": "Molecule",
+                  "meaning": "Two or more atoms chemically bonded together."
                 }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Covalent bonds and electrostatic attraction"
-            },
-            {
               "type": "paragraph",
-              "text": "A covalent bond is the electrostatic attraction between the nuclei of both atoms and the shared pair of electrons between them."
+              "text": "Your course also asks for ethane, molecules with halogen atoms, and every hydrogen halide. All their bonds are single."
             },
             {
-              "type": "subheading",
-              "text": "More molecules to draw"
-            },
-            {
-              "type": "table",
-              "columns": [
-                "Molecule",
-                "Bonds",
-                "Shared pairs",
-                "Pairs not shared"
-              ],
-              "rows": [
-                [
-                  "Ethane, C₂H₆",
-                  "1 C–C and 6 C–H, all single",
-                  "7",
-                  "None"
-                ],
-                [
-                  "Ethene, C₂H₄",
-                  "1 C=C double bond and 4 C–H single bonds",
-                  "6",
-                  "None"
-                ],
-                [
-                  "Chloromethane, CH₃Cl",
-                  "3 C–H and 1 C–Cl, all single",
-                  "4",
-                  "3 on Cl"
-                ],
-                [
-                  "Hydrogen halides, HF, HCl, HBr and HI",
-                  "1 H–halogen single bond",
-                  "1",
-                  "3 on the halogen"
-                ]
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔥",
+                  "lead": "Ethane, C₂H₆:",
+                  "text": "draw it like two methanes joined: one C–C shared pair, and three C–H pairs on each carbon."
+                },
+                {
+                  "emoji": "🧴",
+                  "lead": "Chloromethane, CH₃Cl:",
+                  "text": "methane with one H swapped for Cl. The Cl keeps **three lone pairs**, as in HCl."
+                },
+                {
+                  "emoji": "🧂",
+                  "lead": "Hydrogen halides:",
+                  "text": "HF, HCl, HBr and HI are all drawn like HCl: one shared pair, three lone pairs on the halogen."
+                },
+                {
+                  "emoji": "🟢",
+                  "lead": "Halogens:",
+                  "text": "F₂, Cl₂, Br₂ and I₂: one shared pair, three lone pairs on each atom."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "How many shared pairs are in one molecule of ethane, C₂H₆?",
+              "options": [
+                "7",
+                "6",
+                "8"
+              ],
+              "answer": 0,
+              "right": "Yes. One C–C and six C–H: 7 single bonds.",
+              "wrong": "Not quite. Don't forget the bond between the two carbons."
             }
           ]
         }
@@ -516,10 +1294,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "2f570ffe-7536-49ab-8895-532817bd2b6d",
       "42fdb98c-30c7-4284-a6a0-cc83c5b858c8",
@@ -536,9 +1314,9 @@
       "10a9a84e-0006-495a-bf31-ab5b50851804"
     ],
     "exemplar_ids": [
-      "6a524f1b-4198-4b8d-b4c9-a53fcb752f9a",
+      "c1d0de3e-8c13-43c5-8282-2e469bb437f3",
       "1f4e4343-c847-4b51-ae05-b378852ea240",
-      "79ec2392-aeb3-4ead-bc1a-464e566e2343",
+      "305967ad-e5c3-4e68-a4d0-5332436045e0",
       "89e262f2-9370-49d8-a8ac-9a483d3de909",
       "a03ab108-838e-44b6-9fa2-539c787971ed"
     ]

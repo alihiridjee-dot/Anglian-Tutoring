@@ -2,275 +2,538 @@
   "format": 1,
   "concept_id": "abio-048",
   "subject": "biology",
-  "title": "Population genetics and the Hardy-Weinberg principle",
-  "key_idea": "A population's gene pool is all its alleles, and allele frequency is how common each allele is. The Hardy-Weinberg principle predicts that frequencies stay constant if no evolutionary force acts. Selection, drift, the bottleneck effect and the founder effect change allele frequencies.",
+  "title": "Populations, Hardy–Weinberg and genetic drift",
+  "key_idea": "A population's **gene pool** is all its alleles. The **Hardy–Weinberg principle** predicts that allele frequencies stay the same from one generation to the next, if nothing acts on them. Selection, **genetic drift**, the bottleneck effect and the founder effect all change them.",
   "sections": [
     {
-      "heading": "Populations, gene pools and allele frequency",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Species exist as one or more populations. Populations are the units in which allele frequencies change."
+          "text": "Evolution is a change in allele frequency, so to see it you need to measure allele frequencies. This note shows how to work them out, what keeps them steady, and what changes them."
         },
+        {
+          "type": "analogy",
+          "text": "Picture a bag of marbles, some red and some white. Each generation you pick a few out and use them to fill a new bag. Pick hundreds, and the mix barely changes. Pick only six, and by luck the new bag may have no white at all.",
+          "map": [
+            { "emoji": "👜", "lead": "The bag", "text": "is the **gene pool**." },
+            { "emoji": "🔴", "lead": "The share of red marbles", "text": "is an **allele frequency**." },
+            { "emoji": "🎲", "lead": "Luck in the picking", "text": "is **genetic drift**, which matters most when only a few are picked." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Population",
-              "meaning": "A group of organisms of the same species, living in a particular place at a particular time, that can potentially interbreed."
-            },
-            {
-              "term": "Gene pool",
-              "meaning": "All the alleles of all the genes in a population at a given time."
-            },
-            {
-              "term": "Allele frequency",
-              "meaning": "How often an allele occurs in the gene pool, as a proportion of all the alleles of that gene."
-            }
+            { "term": "Population", "meaning": "A group of organisms of the same species, in a particular place at a particular time, that can potentially interbreed." },
+            { "term": "Gene pool", "meaning": "All the alleles of all the genes in a population." },
+            { "term": "Allele frequency", "meaning": "The proportion of all the copies of a gene in the gene pool that are one particular allele. It runs from 0 to 1." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Allele frequency is the proportion of all the alleles of a gene that are one particular allele.",
-            "Evolution is a change in allele frequency in the gene pool."
-          ]
+          "type": "quick-check",
+          "q": "A gene has two alleles. One has a frequency of 0.35. What is the frequency of the other?",
+          "options": ["0.65", "0.35", "0.1225", "1.35"],
+          "answer": 0,
+          "right": "Right. The two frequencies are shares of the same whole, so they add up to 1.",
+          "wrong": "Not quite. Two alleles share all the copies of the gene between them."
         }
       ]
     },
     {
-      "heading": "The Hardy-Weinberg principle",
+      "heading": "The Hardy–Weinberg principle",
+      "stop": { "emoji": "⚖️", "word": "When nothing changes" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The Hardy-Weinberg principle is a mathematical model. It predicts that allele frequencies will not change from generation to generation, so it can show when a population is changing."
+          "text": "This stop covers a mathematical model. The **Hardy–Weinberg principle** predicts that allele frequencies will not change from generation to generation. It holds only under these conditions."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The population is large, so chance has little effect.",
-            "Mating is random.",
-            "There is no selection: all genotypes survive and reproduce equally well.",
-            "There is no mutation.",
-            "There is no migration (no gene flow) into or out of the population."
+            { "emoji": "🐘", "lead": "A large population,", "text": "so chance has little effect." },
+            { "emoji": "💞", "lead": "Random mating:", "text": "any individual is equally likely to mate with any other, whatever its genotype." },
+            { "emoji": "🚫", "lead": "No selection:", "text": "every genotype survives and reproduces equally well." },
+            { "emoji": "🧬", "lead": "No mutation", "text": "making new alleles of the gene." },
+            { "emoji": "🚪", "lead": "No migration:", "text": "no individuals, and so no alleles, move in or out. This is no **gene flow**." },
+            { "emoji": "👫", "lead": "One gene, two alleles,", "text": "in a diploid species that reproduces sexually, with genotype alone setting the phenotype." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a gene with two alleles, call the frequency of the dominant allele **p** and of the recessive allele **q**. Every copy of the gene is one or the other, so they add up to 1."
         },
         {
           "type": "equation",
           "label": "Allele frequencies",
           "formula": "p + q = 1",
           "arrows": [
-            {
-              "point": "p",
-              "label": "Frequency of the dominant allele"
-            },
-            {
-              "point": "q",
-              "label": "Frequency of the recessive allele"
-            }
+            { "point": "p", "label": "Frequency of the dominant allele" },
+            { "point": "q", "label": "Frequency of the recessive allele" }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With random mating, the chance an individual gets two dominant alleles is p × p. The chance of two recessive alleles is q × q. A heterozygote can get them either way round, so its chance is 2pq."
         },
         {
           "type": "equation",
           "label": "Genotype frequencies",
           "formula": "p² + 2pq + q² = 1",
           "arrows": [
-            {
-              "point": "p²",
-              "label": "Homozygous dominant"
-            },
-            {
-              "point": "2pq",
-              "label": "Heterozygous"
-            },
-            {
-              "point": "q²",
-              "label": "Homozygous recessive"
-            }
+            { "point": "p²", "label": "Homozygous dominant (AA)" },
+            { "point": "2pq", "label": "Heterozygous (Aa)" },
+            { "point": "q²", "label": "Homozygous recessive (aa)" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is heterozygote frequency 2pq and not pq?",
+          "options": [
+            "The dominant allele can come from either parent",
+            "Heterozygotes have twice as many alleles",
+            "Heterozygotes are twice as likely to survive"
+          ],
+          "answer": 0,
+          "right": "Right. A from the mother and a from the father, or the other way round: two routes.",
+          "wrong": "Not quite. How many ways can an offspring end up as Aa?"
+        }
+      ]
+    },
+    {
+      "heading": "Calculating frequencies",
+      "stop": { "emoji": "🧮", "word": "Start from q²" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the calculation. You can't tell AA from Aa by looking, because both show the dominant phenotype. Only the homozygous recessive genotype is certain from its phenotype, so always start from **q²**."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Find q².",
-              "text": "The only genotype you can see for certain is the homozygous recessive. Its frequency is q²."
-            },
-            {
-              "lead": "Find q.",
-              "text": "Take the square root of q²."
-            },
-            {
-              "lead": "Find p.",
-              "text": "p = 1 − q."
-            },
-            {
-              "lead": "Find 2pq.",
-              "text": "This is the frequency of heterozygotes, the carriers."
-            }
+            { "lead": "Find q²", "text": "The proportion with the recessive phenotype. If you are given the dominant phenotype, take it from 1." },
+            { "lead": "Find q", "text": "Take the square root of q²." },
+            { "lead": "Find p", "text": "p = 1 − q." },
+            { "lead": "Find what's asked", "text": "p² for homozygous dominant, 2pq for heterozygotes (carriers)." },
+            { "lead": "Numbers", "text": "If asked how many individuals, multiply the frequency by the population size.", "why": "Keep every figure unrounded until this last step." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Example: 4 in 100 people have a recessive condition, so q² = 0.04 and q = 0.2. Then p = 0.8 and 2pq = 2 × 0.8 × 0.2 = 0.32."
+          "type": "worked",
+          "items": [
+            "A population has 2000 snails. 20 have plain shells, the recessive phenotype.",
+            "q² = 20 ÷ 2000 = 0.01, so q = 0.1.",
+            "p = 1 − 0.1 = 0.9.",
+            "Heterozygotes: 2pq = 2 × 0.9 × 0.1 = 0.18, so 0.18 × 2000 = 360 snails.",
+            "Homozygous dominant: p² = 0.9 × 0.9 = 0.81, so 0.81 × 2000 = 1620 snails.",
+            "Check: 1620 + 360 + 20 = 2000."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Genotypes in the snails",
+            "alt": "A bar chart of genotype frequencies when q is 0.1: homozygous dominant 0.81, heterozygous 0.18 and homozygous recessive 0.01.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "genotype", "categories": ["AA", "Aa", "aa"] },
+              "y": { "title": "frequency", "min": 0, "max": 1, "step": 0.2 },
+              "series": [{ "name": "frequency", "values": [0.81, 0.18, 0.01] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Starting from the dominant phenotype: 96% of a population show it.",
+            "q² = 1 − 0.96 = 0.04, so q = 0.2.",
+            "p = 1 − 0.2 = 0.8, and 2pq = 2 × 0.8 × 0.2 = 0.32, so 32% are heterozygous."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A Hardy-Weinberg practice question with new numbers each time: find the carrier frequency from the frequency of the recessive condition.",
-            "question": "A recessive condition affects {a} people in every 10 000. Assuming the population is in Hardy-Weinberg equilibrium, calculate the frequency of carriers (2pq) to 3 decimal places.",
+            "alt": "A Hardy–Weinberg practice: find the number of heterozygotes from a count of recessive individuals, with new numbers each time.",
+            "question": "In a population of {n} plants, {r} have the recessive phenotype. Assuming Hardy–Weinberg equilibrium, calculate the number of heterozygous plants, to the nearest whole number.",
             "variables": [
-              {
-                "id": "a",
-                "min": 25,
-                "max": 400,
-                "step": 25
-              }
+              { "id": "n", "min": 1000, "max": 3000, "step": 500 },
+              { "id": "r", "min": 50, "max": 450, "step": 10 }
             ],
-            "answer": {
-              "formula": "2 * sqrt(a / 10000) * (1 - sqrt(a / 10000))",
-              "decimals": 3,
-              "tolerance_percent": 2
-            },
+            "answer": { "formula": "2 * sqrt(r / n) * (1 - sqrt(r / n)) * n", "decimals": 0, "tolerance_percent": 1 },
             "working": [
-              "q² = {a} ÷ 10 000, so q is the square root of that value.",
+              "q² = {r} ÷ {n}, so q = √({r} ÷ {n}).",
               "p = 1 − q.",
-              "2pq = 2 × p × q = {answer}."
+              "Heterozygotes = 2pq × {n} = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Start from q², the homozygous recessive, and work out q, then p, then 2pq.",
-            "The principle only holds when there is no selection, mutation or migration, mating is random and the population is large.",
-            "If allele frequencies change over generations, one of these conditions is not met."
+            { "wrong": "Taking the square root of the dominant phenotype to get p", "right": "The dominant phenotype is p² + 2pq. Find q² first" },
+            { "wrong": "Using q² as the allele frequency", "right": "q² is a genotype frequency. Square-root it to get q" },
+            { "wrong": "Rounding q early", "right": "Keep the full value until the end" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write down q², q, p and 2pq on separate lines. If the final answer is wrong, most schemes still credit a correct step, such as showing 2pq is the heterozygotes."
+        },
+        {
+          "type": "quick-check",
+          "q": "In a population, 81% show the dominant phenotype. What is p?",
+          "options": ["0.56", "0.9", "0.19", "0.44"],
+          "answer": 0,
+          "right": "Right. q² = 0.19, so q = 0.436 and p = 1 − 0.436 = 0.564, about 0.56.",
+          "wrong": "Not quite. Start from the recessive phenotype: 1 − 0.81 is q², not p²."
         }
       ]
     },
     {
-      "heading": "Selection, genetic drift and the founder effect",
+      "heading": "Spotting change",
+      "stop": { "emoji": "⏳", "word": "Measure, wait, measure" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Selection is not the only force that changes allele frequencies. Chance can also change them."
+          "text": "This stop covers how the principle shows that a population is evolving. Hardy–Weinberg says what to expect if nothing is acting. A real difference from that tells you something is."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "**Selection** changes allele frequencies when some genotypes survive and reproduce better. Stabilising selection keeps the mean, and directional selection moves the mean to one extreme.",
-            "**Genetic drift** is a random change in allele frequencies from one generation to the next, as some alleles are passed on by chance and others are not.",
-            "Drift matters only in small populations. In a large population, random events average out.",
-            "In a small population, an allele can be lost completely or become fixed (the only allele) by chance."
+            { "lead": "Sample", "text": "Count the phenotypes in a large, random sample and work out the allele frequencies." },
+            { "lead": "Repeat", "text": "Sample the same population again over several generations." },
+            { "lead": "Compare", "text": "If the frequencies change, one of the conditions is not being met.", "why": "The model predicts no change, so a change means a force is acting." },
+            { "lead": "Explain", "text": "Ask which force fits: selection, migration, mutation, non-random mating or chance in a small population." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Effect", "How it happens", "Result"],
-          "rows": [
-            [
-              "Bottleneck effect",
-              "A large population is cut to a few survivors by a disaster, such as disease or hunting.",
-              "The survivors carry only some of the alleles, so genetic diversity is low and frequencies differ from before."
-            ],
-            [
-              "Founder effect",
-              "A few individuals leave to start a new population in a new place.",
-              "The new population has only the alleles of its founders, so frequencies differ from the original population."
+          "type": "worked",
+          "items": [
+            "Generation 1: 16% of a moth sample are pale, the recessive phenotype. q = √0.16 = 0.4.",
+            "Generation 12: 9% are pale. q = √0.09 = 0.3.",
+            "q fell by 0.4 − 0.3 = 0.1, so the pale allele is getting rarer. Perhaps birds take pale moths more often: selection."
+          ]
+        },
+        { "type": "subheading", "text": "Counting alleles directly" },
+        {
+          "type": "paragraph",
+          "text": "With **codominant** alleles each genotype has its own phenotype, so you can count alleles without the equation. Each homozygote carries two copies of its allele and each heterozygote one."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A sample of 400 flowers: 196 red (CᴿCᴿ), 168 pink (CᴿCᵂ), 36 white (CᵂCᵂ).",
+            "Copies of the gene = 2 × 400 = 800.",
+            "Copies of Cᵂ = 2 × 36 + 168 = 240.",
+            "Frequency of Cᵂ = 240 ÷ 800 = 0.3, so the frequency of Cᴿ = 0.7."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Over 20 years, a population's allele frequencies stay steady. What is the most likely conclusion?",
+          "options": [
+            "The population is not evolving at this gene",
+            "The population must be small",
+            "Mutation must be happening fast"
+          ],
+          "answer": 0,
+          "right": "Right. No change in allele frequency means no evolution at that gene.",
+          "wrong": "Not quite. What is evolution a change in?"
+        }
+      ]
+    },
+    {
+      "heading": "Selection and chance",
+      "stop": { "emoji": "🎲", "word": "Drift, bottlenecks, founders" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the forces that change allele frequencies. Some act because an allele helps; others are pure chance."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➡️", "lead": "Directional selection", "text": "favours one extreme phenotype, so its alleles rise in frequency and the mean shifts." },
+            { "emoji": "🎯", "lead": "Stabilising selection", "text": "favours the middle, so alleles for the extremes fall and the range narrows." },
+            { "emoji": "🎲", "lead": "Genetic drift", "text": "is a random change in allele frequency. By chance some individuals die young, mate more, or pass on one allele rather than the other. It has nothing to do with advantage." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Drift in two populations",
+            "alt": "Allele frequency over 10 generations in a small and a large population, both starting at 0.5. In the small population it jumps about, falls and reaches 0 at generation 9. In the large population it stays between 0.49 and 0.52.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "generation", "min": 0, "max": 10, "step": 1 },
+              "y": { "title": "allele frequency", "min": 0, "max": 1, "step": 0.2 },
+              "series": [
+                {
+                  "name": "small population",
+                  "points": [[0, 0.5], [1, 0.6], [2, 0.45], [3, 0.55], [4, 0.35], [5, 0.25], [6, 0.3], [7, 0.15], [8, 0.05], [9, 0], [10, 0]]
+                },
+                {
+                  "name": "large population",
+                  "points": [[0, 0.5], [1, 0.51], [2, 0.49], [3, 0.5], [4, 0.52], [5, 0.5], [6, 0.49], [7, 0.51], [8, 0.5], [9, 0.5], [10, 0.51]]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "In a small population, one lucky or unlucky individual is a big share of the gene pool. An allele can be **lost** completely, or become **fixed** as the only one. In a large population the chance events largely cancel out."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "The bottleneck effect and the founder effect compared. In a bottleneck a population crashes to a few survivors; in the founder effect a few individuals leave to start a new population. Both leave a small gene pool with alleles lost and frequencies changed by chance.",
+            "items": ["Bottleneck effect", "Founder effect"],
+            "rows": [
+              { "feature": "What happens", "values": ["A population crashes to a few survivors", "A few individuals leave to start a new, isolated population"] },
+              { "feature": "Typical cause", "values": ["Disease, a natural disaster or hunting", "Migration to an island or a new area"] },
+              { "feature": "The gene pool", "values": ["Only the survivors' alleles remain", "Only the founders' alleles, not a fair sample"] },
+              { "feature": "Original population", "values": ["Is the one that shrinks", "Carries on unchanged"] }
             ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📉", "lead": "Both cut diversity:", "text": "alleles are lost, so **genetic diversity** falls and more individuals are homozygous." },
+            { "emoji": "🎲", "lead": "Both are chance:", "text": "a rare allele can become common just because the few survivors or founders happened to carry it." },
+            { "emoji": "⚡", "lead": "Drift then acts fast:", "text": "the new population is small, so drift keeps changing its frequencies." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Genetic drift is a change in allele frequency by chance, important only in small populations.",
-            "Both the bottleneck effect and the founder effect reduce genetic diversity.",
-            "The new allele frequencies after either event are due to chance, not to the alleles being advantageous."
+            { "wrong": "The founders' alleles were advantageous", "right": "They were there by chance, not because of selection" },
+            { "wrong": "Drift happens only in small populations", "right": "It acts in all populations, but its effect is much larger in small ones" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A recessive allele that causes extra fingers is common in a small community descended from a few settlers. What best explains this?",
+          "options": [
+            "The founder effect: one of the settlers happened to carry it",
+            "Directional selection for extra fingers",
+            "A high mutation rate in the community"
+          ],
+          "answer": 0,
+          "right": "Right. A small founding group can carry a rare allele by chance, and it stays common in their descendants.",
+          "wrong": "Not quite. Think about how the community began."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State three conditions needed for the Hardy-Weinberg principle to apply.",
-      "a": "Any three from: a large population; random mating; no selection; no mutation; no migration.",
-      "marks": 3
+      "q": "1 in 400 people in a population has a recessive condition. Calculate the percentage of people who are carriers.",
+      "a": "q² = 1 ÷ 400 = 0.0025, so q = 0.05 and p = 0.95. 2pq = 2 × 0.95 × 0.05 = 0.095, so 9.5% are carriers.",
+      "marks": 2,
+      "points": ["q = **0.05** and p = 0.95.", "2pq = 0.095, so **9.5%**."]
     },
     {
-      "q": "In a population, 1 in 2 500 babies is born with a recessive condition. Calculate the frequency of carriers.",
-      "a": "q² = 1 ÷ 2500 = 0.0004, so q = 0.02. p = 1 − 0.02 = 0.98. 2pq = 2 × 0.98 × 0.02 = 0.039 (3.9%, accept 0.04).",
-      "marks": 4
+      "q": "In a population, 91% of the plants show the dominant phenotype. Calculate the frequency of the dominant allele.",
+      "a": "q² = 1 − 0.91 = 0.09, so q = 0.3. p = 1 − 0.3 = 0.7.",
+      "marks": 2,
+      "points": ["q² = **0.09**, so q = 0.3.", "p = **0.7**."]
     },
     {
-      "q": "Explain why genetic drift has a greater effect on allele frequencies in a small population than in a large one.",
-      "a": "In a small population, chance events change the proportion of alleles passed on by a larger amount, so an allele can be lost or become fixed. In a large population, random changes average out and have little effect on allele frequency.",
-      "marks": 2
+      "q": "Coat colour in a breed of horse is codominant. A sample of 500 horses has 180 CᴬCᴬ, 240 CᴬCᴮ and 80 CᴮCᴮ. Calculate the frequency of the Cᴮ allele.",
+      "a": "Copies of the gene = 2 × 500 = 1000. Copies of Cᴮ = 2 × 80 + 240 = 400. Frequency = 400 ÷ 1000 = 0.4.",
+      "marks": 2,
+      "points": ["**400** Cᴮ alleles out of **1000**.", "Frequency = **0.4**."]
+    },
+    {
+      "q": "Explain why the calculation of allele frequencies starts from the number of individuals with the recessive phenotype.",
+      "a": "Individuals with the dominant phenotype could be homozygous or heterozygous, so you can't tell their genotype. The recessive phenotype is only shown by homozygous recessive individuals, so its frequency is q².",
+      "marks": 2,
+      "points": ["Dominant phenotype could be **AA or Aa**.", "Recessive phenotype is only **aa**, so it gives **q²**."]
+    },
+    {
+      "q": "Explain how genetic drift differs from natural selection.",
+      "a": "In genetic drift, allele frequencies change by chance, whether or not the allele helps. In natural selection, an allele rises in frequency because it gives an advantage in survival or reproduction.",
+      "marks": 2,
+      "points": ["Drift: **random**, not linked to advantage.", "Selection: allele rises because it gives a **selective advantage**."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.2a", "AQA 3.7.2b", "AQA 3.7.2c", "AQA 3.7.2d", "AQA 3.7.2e"]
+      "spec_codes": ["AQA 3.7.2a", "AQA 3.7.2b", "AQA 3.7.2c", "AQA 3.7.2d", "AQA 3.7.2e"],
+      "extra": [
+        {
+          "heading": "Species and populations",
+          "stop": { "emoji": "🗺️", "word": "One species, many groups" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks how species and populations relate. A species exists as **one or more populations**, each in its own place."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🏝️", "lead": "Separate gene pools:", "text": "frogs in two ponds far apart are one species but two populations. They rarely meet, so each pond has its own gene pool." },
+                { "emoji": "📊", "lead": "Different frequencies:", "text": "each population's allele frequencies can differ, because each faces its own selection and chance." },
+                { "emoji": "🧪", "lead": "Hardy–Weinberg applies to one population:", "text": "mixing samples from separate populations breaks the random-mating condition." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which group is a population?",
+              "options": [
+                "All the blue tits in one wood this spring",
+                "All the birds in one wood this spring",
+                "Every blue tit in the world, alive or dead"
+              ],
+              "answer": 0,
+              "right": "Right. One species, one place, one time, and they can interbreed.",
+              "wrong": "Not quite. A population is one species, in one place, at one time."
+            }
+          ]
+        }
+      ],
+      "worked_example": {
+        "exemplar_id": "5457be8d-c4be-4ed3-b71b-4aefe7d8cba7",
+        "source": "AQA jun 2019, Paper 2, Q06.5",
+        "question": "In fruit flies, a gene for body colour has a dominant allele for grey body, G, and a recessive allele for black body, g.\n\nA population of fruit flies contained 64% grey-bodied flies.\n\n**Use the Hardy–Weinberg equation to calculate the percentage of flies heterozygous for gene G.**",
+        "marks": 2,
+        "think": [
+          "Grey is dominant, so the black flies give q².",
+          "Find q, then p.",
+          "Heterozygotes are 2pq; turn it into a percentage."
+        ],
+        "answer_points": [
+          "q² = 1 − 0.64 = 0.36, so q = 0.6 and p = 0.4.",
+          "2pq = 2 × 0.4 × 0.6 = 0.48, so **48%**."
+        ],
+        "tip": "0.48 alone earns only one mark, as a percentage was asked for. A wrong answer that shows heterozygotes are 2pq still earns one mark."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 4.5"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Reproductive isolation",
+          "stop": { "emoji": "🧱", "word": "Apart, then different" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks what happens when two populations of a species stop interbreeding. Their gene pools no longer mix, so over time they become different."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Reproductive isolation leading to a new species: populations are isolated, gene flow stops, each gains different mutations and faces different selection and drift, allele frequencies diverge, and eventually they can no longer interbreed to give fertile offspring.",
+                "stops": [
+                  { "emoji": "🧱", "label": "Isolated", "word": "The populations stop interbreeding" },
+                  { "emoji": "🚫", "label": "No gene flow", "word": "Alleles can't pass between them" },
+                  { "emoji": "🔀", "label": "Different changes", "word": "New mutations, selection, drift" },
+                  { "emoji": "📊", "label": "Gene pools diverge", "word": "Different allele frequencies" },
+                  { "emoji": "🐣", "label": "New species", "word": "No fertile offspring together" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Use the Hardy-Weinberg equation to see whether allele frequency is changing: calculate the frequencies in one generation, compare them with the next, and a difference shows that a factor such as selection is acting.",
-                "Reproductive isolation lets populations accumulate different genetic information over time, which can lead to new species (see Speciation)."
+                { "emoji": "🏔️", "lead": "How isolation starts:", "text": "a physical barrier such as a mountain range, or a change in breeding season, courtship or anatomy that stops mating." },
+                { "emoji": "🧬", "lead": "Different genetic information builds up:", "text": "each population collects its own mutations and its own allele frequencies." },
+                { "emoji": "🐣", "lead": "Speciation:", "text": "once the two can no longer interbreed to produce fertile offspring, they are separate species." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why must the populations be reproductively isolated for differences to build up?",
+              "options": [
+                "Interbreeding would mix their alleles and undo the differences",
+                "Isolation causes mutations to happen",
+                "Isolated populations stop reproducing"
+              ],
+              "answer": 0,
+              "right": "Right. Gene flow keeps two gene pools alike; without it they diverge.",
+              "wrong": "Not quite. What does interbreeding do to the alleles of two populations?"
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "008e0053-9537-49c0-acef-573b91bb4b62",
+        "source": "EDEXCEL jun 2024, Paper 1, Q7(b)(i)",
+        "question": "In one species of deer, a mutation has led to the occurrence of white deer. The results of a study of one reserve are shown in the table.\n\nBrown: 550 deer\nWhite: 250 deer\n\nThe colour of the coats of deer is controlled by a single gene. The allele for brown coats is dominant and the allele for white coats is recessive.\n\n**Calculate the number of heterozygotes in this population using the Hardy–Weinberg equation.**",
+        "marks": 3,
+        "think": [
+          "White is recessive, so the white deer give q². What is the total?",
+          "Find q and p without rounding.",
+          "Work out 2pq and multiply by the total."
+        ],
+        "answer_points": [
+          "q² = 250 ÷ 800 = 0.3125, so q = 0.559 and p = 0.441.",
+          "2pq = 0.493.",
+          "0.493 × 800 = **394** heterozygotes."
+        ],
+        "tip": "392 is also accepted, and a correct answer with no working gets full marks. Keep q unrounded until the end."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 17.2.3", "CAIE 17.2.5"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You must be able to explain how selection, the founder effect and genetic drift, including the bottleneck effect, affect allele frequencies.",
-                "Both Hardy-Weinberg equations are provided in the exam, but you must state the conditions under which the principle applies.",
-                "Use the principle to calculate allele and genotype frequencies."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "fbf98c7a-34e8-4355-95a2-ad97ffb88a59",
+        "source": "CAMBRIDGE jun 2025, Paper 42, Q2",
+        "question": "When organisms reproduce, they pass on their alleles to the next generation. There are many factors that can affect how allele frequencies change over time in a population.\n\n**Explain how genetic drift and the founder effect may affect allele frequencies in populations.**",
+        "marks": 6,
+        "think": [
+          "What do drift and the founder effect have in common: chance or selection?",
+          "What happens to alleles, homozygosity and the gene pool?",
+          "What makes drift happen, and when is its effect biggest?",
+          "How does a founder population begin?"
+        ],
+        "answer_points": [
+          "Both are **random**, chance events, not natural selection.",
+          "Some alleles are **lost**, so one or a few alleles rise in frequency and homozygosity increases.",
+          "The gene pool gets smaller, with less genetic variation.",
+          "Drift: random fusion of gametes, mating or death changes frequencies.",
+          "Drift has a **larger effect in small populations**.",
+          "Founder effect: a **small number of individuals** become isolated and start a new population.",
+          "Their alleles are **not representative** of the original population."
+        ],
+        "tip": "Any six points score. \"Loss of gene\" is ignored: say alleles are lost. A mention of the bottleneck effect also counts."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 6.1.2e", "OCR 6.1.2f"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Factors that affect the evolution of a species: stabilising selection, directional selection, genetic drift, genetic bottleneck and the founder effect.",
-                "The equations p² + 2pq + q² = 1 and p + q = 1 are provided where needed, so you do not need to recall them."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "9a08f9de-3453-4a11-9956-3a3142fd8852",
+        "source": "OCR jun 2025, Paper 2, Q20(b)(i)",
+        "question": "In pea plants, flower colour is controlled by two alleles: purple (dominant) and white (recessive).\n\n600 pea plants are growing in a large greenhouse. 564 of the plants have purple flowers.\n\n**Use the Hardy–Weinberg principle to calculate the number of heterozygous individuals in the greenhouse.**\n\nUse the equations:\n\np + q = 1\n\np² + 2pq + q² = 1",
+        "marks": 3,
+        "think": [
+          "How many plants are white? That gives q².",
+          "Find q and p, keeping all the figures.",
+          "Work out 2pq, then multiply by 600."
+        ],
+        "answer_points": [
+          "q² = 36 ÷ 600 = 0.06.",
+          "q = 0.245, p = 0.755, so 2pq = 0.370.",
+          "0.370 × 600 = **222** (221 or 220 also accepted)."
+        ],
+        "tip": "Rounding q to 0.24 first gives 218 or 219, which earns only two marks. Keep the full value of q."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "a99d2b0d-90db-4456-8ac4-7792ec1abd22",
       "75938dc9-ec7d-49f7-93de-bac15ae30ac6",
@@ -283,8 +546,11 @@
       "f5b5f86c-ecd9-4445-83a8-9887c9c370bf",
       "0ca5fffa-01e4-4037-86d5-79dd394ab195"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "5457be8d-c4be-4ed3-b71b-4aefe7d8cba7",
+      "008e0053-9537-49c0-acef-573b91bb4b62",
+      "fbf98c7a-34e8-4355-95a2-ad97ffb88a59",
+      "9a08f9de-3453-4a11-9956-3a3142fd8852"
+    ]
   }
 }

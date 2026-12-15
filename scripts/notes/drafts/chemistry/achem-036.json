@@ -3,14 +3,90 @@
   "concept_id": "achem-036",
   "subject": "chemistry",
   "title": "What changes an equilibrium constant",
-  "key_idea": "Only a change in temperature changes the value of an equilibrium constant. Changes in concentration, pressure or a catalyst do not. The constant controls the position: any change moves the system until the ratio of products to reactants matches the constant again.",
+  "key_idea": "Only **temperature** changes the value of an equilibrium constant. Concentration, pressure and a catalyst don't. A change of concentration or pressure upsets the ratio, and the mixture shifts until it equals the same K again.",
   "sections": [
     {
-      "heading": "Which changes affect K",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The value of Kc or Kp is fixed at a given temperature. Of everything you can change, only temperature alters it."
+          "text": "You already know how to predict which way an equilibrium shifts. At A-level you explain it with K. The rule is short: K is fixed at one temperature, and the mixture always moves to match it."
+        },
+        {
+          "type": "analogy",
+          "text": "A thermostat is set to 20 °C. Open a window and the room cools, so the heating comes on until it is back at 20 °C. Only turning the dial changes the setting itself.",
+          "map": [
+            { "emoji": "🎛️", "lead": "The setting on the dial", "text": "is **K**, fixed at one temperature." },
+            { "emoji": "🌡️", "lead": "The room's temperature right now", "text": "is the **ratio** of the mixture right now." },
+            { "emoji": "🪟", "lead": "Opening a window", "text": "is changing a **concentration or pressure**." },
+            { "emoji": "🔧", "lead": "Turning the dial", "text": "is changing the **temperature**: it changes K itself." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Position of equilibrium",
+              "meaning": "How much product there is compared with reactant. Shifting right means more product."
+            },
+            {
+              "term": "The ratio",
+              "meaning": "What you get by putting the concentrations, or partial pressures, of the mixture **right now** into the K expression."
+            },
+            {
+              "term": "Equilibrium constant, K",
+              "meaning": "The value the ratio has **at equilibrium**. Kc and Kp are both equilibrium constants."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A mixture is at equilibrium. How does its ratio compare with K?",
+          "options": ["It is bigger", "It is equal", "It is smaller"],
+          "answer": 1,
+          "right": "Right. At equilibrium the ratio is K.",
+          "wrong": "Not quite. K is defined as the value of the ratio at equilibrium."
+        }
+      ]
+    },
+    {
+      "heading": "Which changes affect K",
+      "stop": { "emoji": "🎛️", "word": "Only temperature" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Of everything you can change, only one thing changes the value of K."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌡️",
+              "lead": "Temperature:",
+              "text": "**changes K**. Which way depends on whether the forward reaction is exothermic or endothermic."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Concentration:",
+              "text": "K stays the same. The position moves instead."
+            },
+            {
+              "emoji": "🗜️",
+              "lead": "Pressure or volume:",
+              "text": "K stays the same. The position may move."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "A catalyst:",
+              "text": "K stays the same. It speeds up the forward and reverse reactions **equally**, so equilibrium is reached sooner but the position doesn't move."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does K stay put? Diluting the mixture, or squeezing it into a smaller flask, changes the ratio, not K. The mixture then shifts until its ratio equals the **same K** again."
         },
         {
           "type": "diagram",
@@ -18,188 +94,382 @@
             "kind": "sort",
             "alt": "Sort changes into those that alter the value of the equilibrium constant and those that do not.",
             "prompt": "Does the change alter the value of K?",
-            "groups": [
-              "Changes K",
-              "Does not change K"
-            ],
+            "groups": ["Changes K", "Does not change K"],
             "items": [
-              {
-                "text": "Increase the temperature",
-                "group": 0
-              },
-              {
-                "text": "Decrease the temperature",
-                "group": 0
-              },
-              {
-                "text": "Increase the concentration of a reactant",
-                "group": 1
-              },
-              {
-                "text": "Remove a product",
-                "group": 1
-              },
-              {
-                "text": "Increase the pressure",
-                "group": 1
-              },
-              {
-                "text": "Add a catalyst",
-                "group": 1
-              }
+              { "text": "Raise the temperature", "group": 0 },
+              { "text": "Lower the temperature", "group": 0 },
+              { "text": "Add more of a reactant", "group": 1 },
+              { "text": "Remove a product", "group": 1 },
+              { "text": "Raise the pressure", "group": 1 },
+              { "text": "Add a catalyst", "group": 1 },
+              { "text": "Use a smaller flask", "group": 1 }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Effect of temperature"
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Reaction",
-            "Temperature rises",
-            "Temperature falls"
-          ],
-          "rows": [
-            [
-              "Exothermic (forward)",
-              "K decreases",
-              "K increases"
-            ],
-            [
-              "Endothermic (forward)",
-              "K increases",
-              "K decreases"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "A catalyst speeds up both directions equally, so K is unchanged.",
-            "A change in concentration or pressure shifts the position, but K stays the same once equilibrium is re-established."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Only temperature changes K.",
-            "Higher temperature increases K for an endothermic reaction and decreases it for an exothermic reaction."
-          ]
+          "type": "quick-check",
+          "q": "A catalyst is added to an equilibrium mixture. What happens to K?",
+          "options": ["It goes up", "It goes down", "It stays the same"],
+          "answer": 2,
+          "right": "Yes. Both directions speed up by the same factor, so nothing about the balance changes.",
+          "wrong": "Not quite. A catalyst speeds up both directions. Does that favour either side?"
         }
       ]
     },
     {
-      "heading": "How K controls the position of equilibrium",
+      "heading": "Concentration changes",
+      "stop": { "emoji": "🧪", "word": "Upset, then restore" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "At equilibrium the ratio of product to reactant terms equals K. Any change that disturbs this ratio makes the system move until the ratio equals K again."
+          "text": "Changing a concentration moves the ratio away from K. The reaction then runs one way until the ratio is back at the same K."
         },
         {
-          "type": "subheading",
-          "text": "Concentration"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four stages: a change is made, the ratio no longer equals K, the reaction runs one way, and the ratio equals K again.",
+            "stops": [
+              { "emoji": "👆", "label": "Change", "word": "Add or remove" },
+              { "emoji": "↔️", "label": "Ratio ≠ K", "word": "Out of balance" },
+              { "emoji": "🏃", "label": "Shift", "word": "Reaction runs" },
+              { "emoji": "✅", "label": "Ratio = K", "word": "Same K again" }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Take 2CrO₄²⁻(aq) + 2H⁺(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l). Chromate is yellow and dichromate is orange. Kc = [Cr₂O₇²⁻] ÷ ([CrO₄²⁻]²[H⁺]²)."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Adding a reactant makes the ratio of products to reactants smaller than K.",
-            "The reaction moves to the right, making more product, until the ratio is equal to K again.",
-            "Removing a product also makes the ratio smaller, so the position moves right."
+            {
+              "lead": "Add acid.",
+              "text": "[H⁺] goes up, so the bottom of the ratio gets bigger."
+            },
+            {
+              "lead": "The ratio falls below Kc.",
+              "text": "The mixture is no longer at equilibrium."
+            },
+            {
+              "lead": "It shifts right.",
+              "text": "More dichromate forms and chromate is used up, so the solution turns more orange.",
+              "why": "Making more product raises the top and lowers the bottom, until the ratio equals Kc again."
+            },
+            {
+              "lead": "Kc is unchanged.",
+              "text": "The temperature hasn't changed, so the new mixture has the same Kc."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Pressure"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "For N₂O₄ ⇌ 2NO₂, doubling the pressure doubles every partial pressure.",
-            "The Kp expression has p(NO₂)² on top, so the ratio becomes larger than Kp.",
-            "The position moves left, towards fewer moles of gas, until the ratio equals Kp again."
+            { "emoji": "➕", "lead": "Add a reactant or remove a product:", "text": "the ratio falls below K, so it shifts **right**." },
+            { "emoji": "➖", "lead": "Remove a reactant or add a product:", "text": "the ratio rises above K, so it shifts **left**." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Temperature"
+          "type": "quick-check",
+          "q": "Some of the dichromate is removed from the mixture above. Which way does the position shift?",
+          "options": ["Right", "Left", "It doesn't move"],
+          "answer": 0,
+          "right": "Right. Removing product makes the ratio smaller than Kc, so more dichromate forms.",
+          "wrong": "Not quite. Dichromate is on top of the ratio. What happens to the ratio when it is removed?"
+        }
+      ]
+    },
+    {
+      "heading": "Pressure changes",
+      "stop": { "emoji": "🗜️", "word": "Squeeze the gases" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Raising the total pressure raises every partial pressure by the same factor. The side with more moles of gas has more powers, so it is affected more."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Take PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), with Kp = p(PCl₃) p(Cl₂) ÷ p(PCl₅)."
+        },
+        {
+          "type": "worked",
           "items": [
-            "A change of temperature changes the value of K itself.",
-            "For an exothermic reaction, raising the temperature lowers K. The ratio is now above the new K, so the position moves left.",
-            "For an endothermic reaction, raising the temperature raises K, so the position moves right.",
-            "This explains the effect of temperature on the position in terms of the constant."
+            "At equilibrium: p(PCl₅) = 100 kPa and p(PCl₃) = p(Cl₂) = 50 kPa",
+            "Kp = 50 × 50 ÷ 100 = 25 kPa",
+            "Halve the volume: every partial pressure doubles",
+            "Ratio now = 100 × 100 ÷ 200 = 50 kPa, which is bigger than Kp",
+            "To bring the ratio back down to 25 kPa, PCl₃ and Cl₂ react to make PCl₅: the position shifts **left**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Left is the side with fewer moles of gas, which matches Le Chatelier's principle. Kp is still 25 kPa."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Choose the change in moles of gas from left to right and the factor the pressure is multiplied by, and see how many times K the ratio becomes straight after the change.",
+            "inputs": [
+              {
+                "id": "dn",
+                "label": "Moles of gas on the right minus on the left",
+                "choices": [
+                  { "label": "−2", "value": -2 },
+                  { "label": "−1", "value": -1 },
+                  { "label": "0", "value": 0 },
+                  { "label": "+1", "value": 1 },
+                  { "label": "+2", "value": 2 }
+                ]
+              },
+              { "id": "factor", "label": "Pressure is multiplied by", "min": 1, "max": 4, "step": 0.5, "value": 2 }
+            ],
+            "outputs": [{ "label": "Ratio straight after, as a multiple of Kp", "formula": "factor ^ dn", "decimals": 3 }]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A change in concentration or pressure moves the position until the ratio again equals the unchanged K.",
-            "A change in temperature changes K, so the position moves to match the new value."
+            { "emoji": "⬆️", "lead": "Ratio above Kp:", "text": "the position shifts **left**." },
+            { "emoji": "⬇️", "lead": "Ratio below Kp:", "text": "the position shifts **right**." },
+            { "emoji": "⚖️", "lead": "Same moles of gas on each side:", "text": "the ratio doesn't change, so neither does the position." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "When a question says \"in terms of Kp\", moles of gas alone won't do. The marks need which part of the expression grows more, which way the position moves, and that this restores Kp."
+        },
+        {
+          "type": "quick-check",
+          "q": "For 4NH₃(g) + 5O₂(g) ⇌ 4NO(g) + 6H₂O(g), the pressure is raised. Straight after, how does the ratio compare with Kp?",
+          "options": ["Above Kp", "Below Kp", "Equal to Kp"],
+          "answer": 0,
+          "right": "Yes. Ten powers on top and nine below, so the top grows more. The position then shifts left.",
+          "wrong": "Not quite. Count the powers on top and below. Which grows more?"
+        }
+      ]
+    },
+    {
+      "heading": "Temperature changes",
+      "stop": { "emoji": "🌡️", "word": "K itself moves" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Temperature is different. It changes the value of K, and then the mixture shifts to match the new K."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Forward reaction endothermic:",
+              "text": "raising the temperature makes K **bigger**. Lowering it makes K smaller."
+            },
+            {
+              "emoji": "❄️",
+              "lead": "Forward reaction exothermic:",
+              "text": "raising the temperature makes K **smaller**. Lowering it makes K bigger."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "K changes first.",
+              "text": "Say whether the forward reaction is exothermic or endothermic, then whether K goes up or down."
+            },
+            {
+              "lead": "The ratio no longer equals K.",
+              "text": "The old mixture's ratio is now too big or too small."
+            },
+            {
+              "lead": "The position moves to match.",
+              "text": "A bigger K needs more products, so it shifts right. A smaller K shifts it left."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Take [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O. The forward reaction is endothermic. Pink [Co(H₂O)₆]²⁺ is on the left and blue [CoCl₄]²⁻ on the right. Warm it and Kc goes up, so the position moves right and the solution turns blue."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a change to an equilibrium with an exothermic forward reaction and see what happens to K and to the position.",
+            "prompt": "The forward reaction is exothermic and makes fewer moles of gas. Pick a change.",
+            "result_labels": ["Value of K", "Position"],
+            "options": [
+              { "label": "Raise the temperature", "results": ["Smaller", "Shifts left"], "explanation": "K falls for an exothermic reaction, so the mixture has too much product and shifts left." },
+              { "label": "Lower the temperature", "results": ["Bigger", "Shifts right"], "explanation": "K rises, so more product must form to match it." },
+              { "label": "Raise the pressure", "results": ["Same", "Shifts right"], "explanation": "The ratio falls below K, and shifting to fewer moles of gas restores it." },
+              { "label": "Add more reactant", "results": ["Same", "Shifts right"], "explanation": "The bottom of the ratio grows, so more product forms until it equals K again." },
+              { "label": "Add a catalyst", "results": ["Same", "No change"], "explanation": "Both directions speed up equally. Equilibrium is reached sooner." }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "K changes because the position shifts", "right": "K changes, so the position shifts" },
+            { "wrong": "Raising the pressure increases K", "right": "Only temperature changes K" },
+            { "wrong": "A catalyst gives more product", "right": "It only gets there sooner" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A reaction's K gets smaller as the temperature rises. What is the forward reaction?",
+          "options": ["Exothermic", "Endothermic"],
+          "answer": 0,
+          "right": "Right. Heating favours the endothermic direction, which here is the reverse one.",
+          "wrong": "Not quite. A smaller K means less product when hot. Which direction does heating favour?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State which of temperature, pressure, concentration and a catalyst change the value of Kc.",
-      "a": "Only temperature changes the value of Kc.",
-      "marks": 1
+      "q": "Name the one condition that changes the value of an equilibrium constant, and two conditions that don't.",
+      "a": "Temperature changes K. Any two of concentration, pressure and a catalyst don't.",
+      "marks": 2,
+      "points": ["**Temperature** changes K.", "Any two of **concentration**, **pressure** and a **catalyst** do not."]
     },
     {
-      "q": "The forward reaction is exothermic. State and explain what happens to Kp when the temperature is increased.",
-      "a": "Kp decreases. Increasing temperature moves the position in the endothermic (reverse) direction, so the proportion of products falls and Kp is smaller.",
-      "marks": 2
+      "q": "N₂(g) + O₂(g) ⇌ 2NO(g) has ΔH = +181 kJ mol⁻¹. The temperature is raised. State and explain what happens to Kc and to the amount of NO.",
+      "a": "Kc gets bigger, because the forward reaction is endothermic. The position then shifts right to match the new Kc, so there is more NO.",
+      "marks": 2,
+      "points": [
+        "Kc **increases** because the forward reaction is **endothermic**.",
+        "The position shifts **right**, so the amount of NO **increases**."
+      ]
     },
     {
-      "q": "The pressure on a gaseous equilibrium is increased and the position moves to the right. Explain why Kp does not change.",
-      "a": "Kp depends only on temperature. The partial pressures change until the ratio of terms in the Kp expression is equal to the same value of Kp again.",
-      "marks": 2
+      "q": "CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g). More steam is added at constant temperature. Explain, in terms of Kc, what happens.",
+      "a": "[H₂O] is on the bottom, so the ratio falls below Kc. The position shifts right, making more CO and H₂, until the ratio equals Kc again. Kc itself is unchanged.",
+      "marks": 3,
+      "points": [
+        "The ratio becomes **smaller than Kc**.",
+        "The position shifts **right**: more CO and H₂ form.",
+        "Until the ratio equals Kc again; **Kc is unchanged**."
+      ]
+    },
+    {
+      "q": "For the same reaction, the total pressure is raised at constant temperature. What happens to Kp, and which way does the position move?",
+      "a": "Kp stays the same. The right has 4 moles of gas and the left 2, so the ratio rises above Kp and the position shifts left.",
+      "marks": 2,
+      "points": ["Kp is **unchanged**.", "The position shifts **left**, towards fewer moles of gas."]
+    },
+    {
+      "q": "Explain why adding a catalyst does not change the value of Kc.",
+      "a": "It increases the rates of the forward and reverse reactions equally, so the equilibrium mixture is the same.",
+      "marks": 1,
+      "points": ["It speeds up the **forward and reverse reactions equally**."]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.1.2f",
-        "OCR 5.1.2g",
-        "OCR 5.1.2h"
-      ],
+      "spec_codes": ["OCR 5.1.2f", "OCR 5.1.2g", "OCR 5.1.2h"],
+      "worked_example": {
+        "exemplar_id": "20427443-02fa-473a-a72e-5f4b1b9cc482",
+        "source": "OCR jun 2018, Paper 1, Q18(c)(ii)",
+        "question": "Nitrogen monoxide, NO, and oxygen, O₂, react to form nitrogen dioxide, NO₂, in a reversible reaction.\n\n2NO(g) + O₂(g) ⇌ 2NO₂(g)\n\nKp is 2.19 × 10¹² atm⁻¹ at 298 K and 2.03 × 10⁻¹ atm⁻¹ at 1000 K.\n\nThe chemist increases the pressure of the equilibrium mixture at the same temperature.\n\n**State, and explain in terms of Kp, how you would expect the equilibrium position to change.**",
+        "marks": 3,
+        "think": [
+          "Write Kp = p(NO₂)² ÷ (p(NO)² p(O₂)): two powers on top, three below.",
+          "Raising the pressure makes the bottom grow more, so the ratio falls below Kp.",
+          "More NO₂ must form to bring the ratio back up to Kp."
+        ],
+        "answer_points": [
+          "The position shifts to the **right**, towards NO₂.",
+          "The **bottom of the Kp expression increases more** than the top, so the ratio falls.",
+          "The top increases (more NO₂ forms) until the ratio **equals Kp again**."
+        ],
+        "tip": "You can explain it with Kc instead of Kp. Saying Kp first falls is allowed only if you then say it is restored."
+      },
       "extra": [
         {
           "heading": "Other equilibrium constants",
+          "stop": { "emoji": "💧", "word": "Same rules apply" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Everything here works for any equilibrium constant, including **Ka** for a weak acid and **Kw** for water."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The same principles apply to other equilibrium constants, where appropriate, for example Ka, Kw and Ksp.",
-                "Each is constant at a given temperature and changes only when the temperature changes."
+                {
+                  "emoji": "🌡️",
+                  "lead": "Kw rises with temperature.",
+                  "text": "The ionisation of water is endothermic, so warmer water has more H⁺ and OH⁻."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "Ka is fixed at one temperature.",
+                  "text": "Diluting a weak acid shifts its position, but Ka stays the same."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A weak acid is diluted at constant temperature. What happens to Ka?",
+              "options": ["It goes up", "It goes down", "It stays the same"],
+              "answer": 2,
+              "right": "Right. Only temperature changes an equilibrium constant.",
+              "wrong": "Not quite. Dilution changes concentrations. What is the only thing that changes K?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 11.3",
-        "EDEX 11.4",
-        "EDEX 11.5"
-      ]
+      "spec_codes": ["EDEX 11.3", "EDEX 11.4", "EDEX 11.5"],
+      "worked_example": {
+        "exemplar_id": "f64232a8-6061-4a09-92f8-7d97fb30ed54",
+        "source": "EDEXCEL jun 2017, Paper 1, Q10(a)(iii)",
+        "question": "One process for producing hydrogen involves reacting white-hot carbon with steam.\n\nC(s) + H₂O(g) ⇌ H₂(g) + CO(g)   ΔH = +131 kJ mol⁻¹\n\nKp = p(H₂) p(CO) ÷ p(H₂O)\n\n**Explain, by reference to any change in the value of Kp, the effect of an increase in temperature on the equilibrium position of this reaction.**",
+        "marks": 2,
+        "think": [
+          "ΔH is positive, so the forward reaction is endothermic.",
+          "An endothermic reaction's K goes up when it is heated.",
+          "A bigger Kp needs more products, so the position moves right."
+        ],
+        "answer_points": [
+          "The forward reaction is **endothermic**, so **Kp increases** as the temperature rises.",
+          "So the position shifts to the **right**, towards the products."
+        ],
+        "tip": "The second mark depends on the first: say what happens to Kp before you say which way the position moves."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 7.1.9"
-      ]
+      "spec_codes": ["CAIE 7.1.9"],
+      "worked_example": {
+        "exemplar_id": "3370534e-17bf-4dda-ab48-eec4652f8c8f",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q3(b)(i)",
+        "question": "Yellow Fe³⁺(aq) reacts reversibly with colourless SCN⁻(aq) to produce red FeSCN²⁺(aq).\n\nFe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)\n\nAn equilibrium mixture contains Fe³⁺(aq), SCN⁻(aq) and FeSCN²⁺(aq). A few colourless crystals of soluble KSCN(s) are added. The mixture is then left until it reaches equilibrium again. The temperature of both equilibrium mixtures is the same.\n\n**Deduce the changes that occur, if any, in the equilibrium mixture after KSCN(s) is added compared to the original equilibrium mixture:**\n\n• change in appearance\n\n• change in relative concentration of Fe³⁺(aq)\n\n• change in value of the equilibrium constant, Kc",
+        "marks": 3,
+        "think": [
+          "KSCN adds SCN⁻, a reactant, so the ratio falls below Kc.",
+          "The position shifts right: more red FeSCN²⁺, and Fe³⁺ is used up.",
+          "The temperature is the same, so Kc is the same."
+        ],
+        "answer_points": [
+          "The mixture turns **darker red**.",
+          "The concentration of Fe³⁺ **decreases**.",
+          "Kc **stays the same**."
+        ],
+        "tip": "Each bullet is a mark of its own, so answer all three even if you are unsure of one."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "f015d49a-7d29-4657-84c3-ccff40c801cb",
       "16043c23-8ea0-4647-906a-e4f5e1f8d206",
@@ -209,8 +479,10 @@
       "feed6ada-6ac5-4aaf-ba01-9cbf1d1dd600",
       "1a502d1d-4069-4082-8812-2be00f872433"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "20427443-02fa-473a-a72e-5f4b1b9cc482",
+      "f64232a8-6061-4a09-92f8-7d97fb30ed54",
+      "3370534e-17bf-4dda-ab48-eec4652f8c8f"
+    ]
   }
 }
