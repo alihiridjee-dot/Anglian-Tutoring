@@ -9,6 +9,8 @@ export interface NewStudent {
   id: string;
   name: string | null;
   email: string | null;
+  /** As typed on the setup Phone step or the profile page; null if they gave none. */
+  phone: string | null;
   level: string | null;
   examYear: number | null;
   school: string | null;
@@ -89,6 +91,9 @@ export function buildNewStudentEmail(student: NewStudent, appUrl: string): Email
 
   const rows: [string, string][] = [];
   if (student.email) rows.push(["Email", oneLine(student.email, 320)]);
+  // Always shown, unlike the rows below: "Not given" tells the team to email
+  // rather than ring.
+  rows.push(["Phone", (student.phone && oneLine(student.phone, 40)) || "Not given"]);
   if (course) rows.push(["Course", course]);
   if (student.subjects.length)
     rows.push(["Subjects", student.subjects.map(subjectLine).join("; ")]);

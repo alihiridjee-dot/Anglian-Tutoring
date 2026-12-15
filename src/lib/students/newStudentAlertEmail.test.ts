@@ -12,6 +12,7 @@ const bea: NewStudent = {
   id: "0f8e5b1c-1111-4222-8333-444455556666",
   name: "Bea Jones",
   email: "bea@example.com",
+  phone: "07700 900123",
   level: "gcse",
   examYear: 2027,
   school: "Long Road Sixth Form",
@@ -32,6 +33,7 @@ describe("buildNewStudentEmail", () => {
   test("lists course, subjects, school and how they signed up", () => {
     const { text } = buildNewStudentEmail(bea, "https://angliaeducate.co.uk");
     expect(text).toContain("Email: bea@example.com");
+    expect(text).toContain("Phone: 07700 900123");
     expect(text).toContain("Course: GCSE, exams in summer 2027");
     expect(text).toContain("Subjects: Biology (AQA), aiming for 8; Chemistry (AQA)");
     expect(text).toContain("School: Long Road Sixth Form");
@@ -54,6 +56,13 @@ describe("buildNewStudentEmail", () => {
     expect(text).not.toContain("School:");
     expect(text).not.toContain("Subjects:");
     expect(text).not.toContain("Signed up with:");
+  });
+
+  test("says when no phone number was given, so the team emails instead", () => {
+    for (const phone of [null, "  "]) {
+      const { text } = buildNewStudentEmail({ ...bea, phone }, "https://angliaeducate.co.uk");
+      expect(text).toContain("Phone: Not given");
+    }
   });
 
   test("a missing name still reads", () => {

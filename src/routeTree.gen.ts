@@ -50,6 +50,7 @@ import { Route as OnboardingIndexRouteImport } from './routes/onboarding/index'
 import { Route as OnboardingBoardRouteImport } from './routes/onboarding/board'
 import { Route as OnboardingConfidenceRouteImport } from './routes/onboarding/confidence'
 import { Route as OnboardingLearningRouteImport } from './routes/onboarding/learning'
+import { Route as OnboardingPhoneRouteImport } from './routes/onboarding/phone'
 import { Route as OnboardingPlanRouteImport } from './routes/onboarding/plan'
 import { Route as OnboardingQuestionsRouteImport } from './routes/onboarding/questions'
 import { Route as OnboardingSchoolRouteImport } from './routes/onboarding/school'
@@ -279,6 +280,11 @@ const OnboardingLearningRoute = OnboardingLearningRouteImport.update({
   path: '/learning',
   getParentRoute: () => OnboardingRouteRoute,
 } as any)
+const OnboardingPhoneRoute = OnboardingPhoneRouteImport.update({
+  id: '/phone',
+  path: '/phone',
+  getParentRoute: () => OnboardingRouteRoute,
+} as any)
 const OnboardingPlanRoute = OnboardingPlanRouteImport.update({
   id: '/plan',
   path: '/plan',
@@ -429,6 +435,7 @@ export interface FileRoutesByFullPath {
   '/onboarding/board': typeof OnboardingBoardRoute
   '/onboarding/confidence': typeof OnboardingConfidenceRoute
   '/onboarding/learning': typeof OnboardingLearningRoute
+  '/onboarding/phone': typeof OnboardingPhoneRoute
   '/onboarding/plan': typeof OnboardingPlanRoute
   '/onboarding/questions': typeof OnboardingQuestionsRoute
   '/onboarding/school': typeof OnboardingSchoolRoute
@@ -491,6 +498,7 @@ export interface FileRoutesByTo {
   '/onboarding/board': typeof OnboardingBoardRoute
   '/onboarding/confidence': typeof OnboardingConfidenceRoute
   '/onboarding/learning': typeof OnboardingLearningRoute
+  '/onboarding/phone': typeof OnboardingPhoneRoute
   '/onboarding/plan': typeof OnboardingPlanRoute
   '/onboarding/questions': typeof OnboardingQuestionsRoute
   '/onboarding/school': typeof OnboardingSchoolRoute
@@ -556,6 +564,7 @@ export interface FileRoutesById {
   '/onboarding/board': typeof OnboardingBoardRoute
   '/onboarding/confidence': typeof OnboardingConfidenceRoute
   '/onboarding/learning': typeof OnboardingLearningRoute
+  '/onboarding/phone': typeof OnboardingPhoneRoute
   '/onboarding/plan': typeof OnboardingPlanRoute
   '/onboarding/questions': typeof OnboardingQuestionsRoute
   '/onboarding/school': typeof OnboardingSchoolRoute
@@ -621,6 +630,7 @@ export interface FileRouteTypes {
     | '/onboarding/board'
     | '/onboarding/confidence'
     | '/onboarding/learning'
+    | '/onboarding/phone'
     | '/onboarding/plan'
     | '/onboarding/questions'
     | '/onboarding/school'
@@ -683,6 +693,7 @@ export interface FileRouteTypes {
     | '/onboarding/board'
     | '/onboarding/confidence'
     | '/onboarding/learning'
+    | '/onboarding/phone'
     | '/onboarding/plan'
     | '/onboarding/questions'
     | '/onboarding/school'
@@ -747,6 +758,7 @@ export interface FileRouteTypes {
     | '/onboarding/board'
     | '/onboarding/confidence'
     | '/onboarding/learning'
+    | '/onboarding/phone'
     | '/onboarding/plan'
     | '/onboarding/questions'
     | '/onboarding/school'
@@ -1086,6 +1098,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OnboardingLearningRouteImport
       parentRoute: typeof OnboardingRouteRoute
     }
+    '/onboarding/phone': {
+      id: '/onboarding/phone'
+      path: '/phone'
+      fullPath: '/onboarding/phone'
+      preLoaderRoute: typeof OnboardingPhoneRouteImport
+      parentRoute: typeof OnboardingRouteRoute
+    }
     '/onboarding/plan': {
       id: '/onboarding/plan'
       path: '/plan'
@@ -1291,6 +1310,7 @@ interface OnboardingRouteRouteChildren {
   OnboardingBoardRoute: typeof OnboardingBoardRoute
   OnboardingConfidenceRoute: typeof OnboardingConfidenceRoute
   OnboardingLearningRoute: typeof OnboardingLearningRoute
+  OnboardingPhoneRoute: typeof OnboardingPhoneRoute
   OnboardingPlanRoute: typeof OnboardingPlanRoute
   OnboardingQuestionsRoute: typeof OnboardingQuestionsRoute
   OnboardingSchoolRoute: typeof OnboardingSchoolRoute
@@ -1302,6 +1322,7 @@ const OnboardingRouteRouteChildren: OnboardingRouteRouteChildren = {
   OnboardingBoardRoute: OnboardingBoardRoute,
   OnboardingConfidenceRoute: OnboardingConfidenceRoute,
   OnboardingLearningRoute: OnboardingLearningRoute,
+  OnboardingPhoneRoute: OnboardingPhoneRoute,
   OnboardingPlanRoute: OnboardingPlanRoute,
   OnboardingQuestionsRoute: OnboardingQuestionsRoute,
   OnboardingSchoolRoute: OnboardingSchoolRoute,
