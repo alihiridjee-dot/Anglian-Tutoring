@@ -59,7 +59,7 @@ async function loadStudent(db: Db, id: string): Promise<NewStudent | null> {
     await Promise.all([
       db
         .from("profiles")
-        .select("display_name, level, exam_year, school, role")
+        .select("display_name, phone, level, exam_year, school, role")
         .eq("id", id)
         .maybeSingle(),
       db
@@ -78,6 +78,7 @@ async function loadStudent(db: Db, id: string): Promise<NewStudent | null> {
     id,
     name: profile.display_name,
     email: user?.email ?? null,
+    phone: profile.phone,
     level: profile.level,
     examYear: profile.exam_year,
     school: profile.school,
