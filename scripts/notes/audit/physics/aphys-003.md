@@ -1,0 +1,44 @@
+# aphys-003 Planning experiments and working safely
+
+## Audit
+
+- [accuracy] s0.b0: said the physics is the same every time. The physics changes from one experiment to the next; it is the skills that carry over, which is what the spec point asks for. Now "The skills are the same every time."
+- [readability] s0.b3 "Dependent variable": "each time you change it" read as changing the dependent variable itself. Now "each time you change the independent variable".
+- [readability] s1.b2 "Choose apparatus": used "resolution" a stop before it is explained. Added "(its smallest step)".
+- [precision] s2.b1 "Vernier calipers": "0.01 mm if digital" made digital calipers a kind of vernier calipers. Schemes in the edexcel_alevel pack treat them as two instruments, and that layer's tip credits one and not the other. Now "Read to 0.1 mm; digital calipers read to 0.01 mm."
+- [accuracy] s2.b1 "Stopwatch": reaction time "adds about 0.2 s", which describes a fixed shift one way. Now "gives an uncertainty of about 0.2 s", as the next stop treats it.
+- [coverage] s2.b1 "Light gate and data logger": three questions in the edexcel_alevel full pack ask why a data logger suits an experiment, and the credited reasons are a very short event (many readings a second) or a very long one. The note gave only "no reaction time". The part's second sentence now says both; "for fast events and speeds" is kept in the first.
+- [readability] s2.b3 lines 2 and 3: ± 0.5 mm and ± 0.005 mm appeared with no reason, straight after the explorer gave 1 mm and 0.01 mm. Each line now says the instrument is read to the nearest 1 mm or 0.01 mm. Sums reworked: 0.5 ÷ 2.0 × 100 = 25 and 0.005 ÷ 2.0 × 100 = 0.25.
+- [accuracy] s3.b0: "Each earns a mark for what you do and a mark for why." Several schemes in the pack give marks for the procedure alone (the wire's area, the spring's extension). Now "Often there is".
+- [readability] s3.b2: two leads were whole sentences and two ran on into their text. All four leads are now sentences with a sentence under them. "Oscillation" and "fiducial marker" were not explained: now "one complete swing, there and back" and "a fixed pointer".
+- [precision] s3.b2 second row: the reason stopped at "easiest to judge when it passes". Two schemes in the edexcel_alevel pack give the mark only when the fastest point is tied to a smaller timing uncertainty or a smaller effect of reaction time, and three name the equilibrium position. The row now names the equilibrium position and ends "so the uncertainty in judging when it passes is smallest".
+- [readability] s3.b4 step 1: "zero error" was not explained, and step 4 depends on it. Added "(a reading that isn't zero)".
+- [readability] s3.b7 tip: T was used before the note says what it is. Now "the period T".
+- [readability] s3.b8: the right option was more than twice as long as the other two and carried its own reason, which gave it away. Now "It's moving fastest there", and the reason has moved into the `right` line. That line also said the pendulum "slows almost to a stop" at the ends; it does stop for an instant. Now "slows to a stop".
+- [readability] s4.b2: neither row said what its symbols stand for (T, L, g; R, θ, R₀, k), and "square it" and "expand it" had nothing clear to point at. Each row now names its symbols, then says "Square both sides" or "Expand the bracket".
+- [coverage] s4.b2 (new third row): the stop showed a square and a bracket but no exponential. One ocr_alevel planning question in the pack and one question in the edexcel_alevel full pack give an exponential relationship and need a graph of the natural log against the other variable. Added one row with radioactive decay: ln N = −λt + ln N₀, gradient −λ, intercept ln N₀. Worked through by taking logs of both sides.
+- [readability] s4.b5: "That is how you judge a method against what you expect" had nothing clear for "That" to point at. Now "A method is appropriate if it can show the result you expect", which uses the spec point's own words.
+- [readability] s4.b6: the quick check used the equation, the constant's letter and the graph of the question the ocr_alevel worked example quotes, and asked for part of its answer. The road brief does not allow a quick check to restage a past question. Now v = u + at plotted as v against t: the intercept is u, the gradient is a, and the third option (distance travelled) is the area under the line, not the intercept. `answer` still 1.
+- [accuracy] the `ocr_alevel` worked example, think line 1: "R isn't read directly" is not so (the explorer in s2 says a multimeter measures resistance). The scheme's points are V and I with R = V/I, so the line now says only that.
+- [left] s3.b4 step 5 and s4.b2 hold short formulas inside a step and inside rows, not in equation boxes. They are the lines of a method and of three examples; boxing them would mean rebuilding the stop.
+- [left] s4.b2 second row teaches with the same equation as the ocr_alevel worked example, so a student on that course meets its analysis before the exam stop. It is teaching, not a check, so left.
+- [left] s4.b3: the graph of T² against L sits after all the rows, not straight after the pendulum row. Its title says which row it belongs to; reordering the rows is more than this pass does.
+- [left] s5.b4 tip: no scheme in either full pack refuses a general safety remark in so many words. Every safety point they credit names the experiment's own hazard (a snapping wire, falling masses, high-voltage terminals), so the tip stands.
+- [left] the `edexcel_alevel` worked example, tip: true of its own scheme. One scheme in the ocr_alevel full pack does accept vernier calipers for a wire's diameter; the tip sits in the edexcel_alevel layer only, so left.
+- [left] checks, question 1 asks for the variables in the same spring experiment as the quick check s1.b4. Neither comes from a past paper, so left.
+- [left] several questions in the edexcel_alevel full pack are about recording results in a table (raw readings, decimal places). That belongs to the note on recording data, so nothing added here.
+
+## Check
+
+All 18 changes confirmed (30 values), each worked through. Nothing put back or altered.
+
+- s4.b6, worked from scratch. Set v = u + at beside y = mx + c with v up the side and t along the bottom: the gradient is a and the intercept is u, the value of v at t = 0. "The acceleration, a" is the gradient. "The distance travelled, s" is the area under the line and is not in the equation at all. Only "The starting velocity, u" is right, `answer` 1 points at it, the right line is true and the wrong line nudges without telling. The three options are alike in length and form. The old one did take its equation, its letters and its graph from the question the ocr_alevel worked example quotes. No question in either full pack uses v = u + at or a velocity against time graph.
+- s2.b1 "Vernier calipers": one scheme in the edexcel_alevel full pack gives these two resolutions, 0.1 mm for vernier calipers and 0.01 mm for digital calipers, as two instruments, and the scheme behind that layer's worked example credits the digital ones and refuses the vernier ones. So the old "if digital" was against the layer's own tip, and the new line agrees with it. The quick check after it still has one answer: 0.1 mm is a third of a 0.3 mm wire.
+- s2.b1 "Light gate and data logger": the three questions are in the edexcel_alevel full pack. Two are credited for a short time or many readings a second, one for a long period, which is what the new sentence says.
+- s2.b3: 0.5 ÷ 2.0 × 100 = 25 and 0.005 ÷ 2.0 × 100 = 0.25. Half the resolution is what the edexcel_alevel schemes use.
+- s4.b2: T² = 4π²L/g; R₀(1 + kθ) = R₀kθ + R₀; ln(N₀e^(−λt)) = ln N₀ − λt, so the gradient is −λ and the intercept ln N₀. One question in each course's full pack needs a natural-log graph, so the new row belongs in the shared stop and not in an extra. The graph after the rows is still named by its title.
+- s3.b2 and s3.b8: two edexcel_alevel schemes tie "fastest" to the smallest timing uncertainty or the least effect of reaction time, and three accept the equilibrium position, as the audit says. A pendulum is at rest for an instant at each end, so "slows to a stop" is the true one. The period is the same wherever you time from, so the third option stays wrong.
+- s3.b0, s3.b7 and the `ocr_alevel` think line: the spring and the wire's area are marked on procedure alone; the timing schemes make the reason depend on the procedure; the scheme's points are V, I and R = V/I, and it does not say R cannot be read.
+- [left] s2.b1: in "Test yourself" the page shows a detail and asks which instrument it is. The two changed details now say "calipers" and "data logger", so those two questions of the seven are easy. Left as it is: these are the names the schemes credit, and a wording without them would bring back the fault the audit fixed.
+
+Signed 2026-12-10 (5cbf8bb0af).

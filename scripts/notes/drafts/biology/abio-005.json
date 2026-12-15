@@ -158,7 +158,7 @@
               {
                 "label": "Sucrose solution",
                 "results": [
-                  "Stays blue: non-reducing sugar",
+                  "Stays blue: no reducing sugar",
                   "Stays orange-brown: no starch",
                   "Stays blue: no protein",
                   "Stays clear: no lipid"
@@ -362,7 +362,7 @@
             {
               "lead": "Test first",
               "text": "Heat a sample with Benedict's solution. It **stays blue**, so there is no reducing sugar.",
-              "why": "Otherwise a red result later could come from sugar that was already there."
+              "why": "Otherwise a red result later could come from reducing sugar that was already there."
             },
             {
               "lead": "Hydrolyse",
@@ -376,13 +376,13 @@
             },
             {
               "lead": "Test again",
-              "text": "**Heat** with Benedict's solution again. Brick-red means a non-reducing sugar was present."
+              "text": "**Heat** with Benedict's solution again. Brick-red means a non-reducing sugar was present. If the first test had already changed colour, a colour further towards red this time shows there is a non-reducing sugar as well."
             }
           ]
         },
         {
           "type": "tip",
-          "text": "Benedict's reacts only with reducing sugars. A sample that is mostly sucrose stays blue until you hydrolyse it."
+          "text": "Benedict's reacts only with reducing sugars. A sample whose only sugar is sucrose stays blue until you hydrolyse it."
         },
         {
           "type": "quick-check",
@@ -437,7 +437,7 @@
         },
         {
           "type": "paragraph",
-          "text": "In a **proportional dilution**, you mix stock and water to the same total volume each time. The fraction of the volume that is stock is the fraction of the stock's concentration you get."
+          "text": "In a **proportional dilution**, you mix stock and water to the same total volume each time. A standard that is half stock has half the stock's concentration, and the same goes for any fraction."
         },
         {
           "type": "worked",
@@ -476,15 +476,15 @@
         },
         {
           "type": "quick-check",
-          "q": "How would you make 20 cm³ of 0.5% glucose from a 2.0% stock?",
+          "q": "How would you make 10 cm³ of 1.0% glucose from a 5.0% stock?",
           "options": [
-            "5 cm³ stock + 15 cm³ water",
-            "10 cm³ stock + 10 cm³ water",
-            "15 cm³ stock + 5 cm³ water"
+            "2 cm³ stock + 8 cm³ water",
+            "5 cm³ stock + 5 cm³ water",
+            "8 cm³ stock + 2 cm³ water"
           ],
           "answer": 0,
-          "right": "Yes. 0.5 is a quarter of 2.0, so a quarter of the 20 cm³ is stock.",
-          "wrong": "Not quite. What fraction of 2.0% is 0.5%?"
+          "right": "Yes. 1.0 is a fifth of 5.0, so a fifth of the 10 cm³ is stock.",
+          "wrong": "Not quite. What fraction of 5.0% is 1.0%?"
         }
       ]
     }
@@ -518,12 +518,12 @@
       ]
     },
     {
-      "q": "How much 2.0% stock and how much water make 20 cm³ of a 0.8% standard?",
-      "a": "8 cm³ of stock and 12 cm³ of water, since 0.8 ÷ 2.0 × 20 = 8.",
+      "q": "How much 10% stock and how much water make 50 cm³ of a 4% standard?",
+      "a": "20 cm³ of stock and 30 cm³ of water, since 4 ÷ 10 × 50 = 20.",
       "marks": 2,
       "points": [
-        "**8 cm³** of stock.",
-        "**12 cm³** of water."
+        "**20 cm³** of stock.",
+        "**30 cm³** of water."
       ]
     },
     {
@@ -568,7 +568,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks for two ways to estimate a reducing sugar's concentration with Benedict's alone."
+              "text": "Your course asks for two ways to estimate a reducing sugar's concentration with Benedict's alone. This is **semi-quantitative**: it gives an estimate, not an exact value."
             },
             {
               "type": "rows",
@@ -589,8 +589,8 @@
               "type": "list",
               "items": [
                 "Use **excess** Benedict's solution, so the sugar, not the copper, limits the colour.",
-                "Keep the volumes, the water-bath temperature and the heating time the same for every tube.",
-                "The estimate is a range: the unknown lies between the two standards it falls between."
+                "Keep the volumes of sample and Benedict's, and the water-bath temperature, the same for every tube.",
+                "The estimate is a range: the unknown's concentration lies between those of the two standards its result falls between."
               ]
             },
             {
@@ -651,14 +651,14 @@
             },
             {
               "type": "paragraph",
-              "text": "A **colorimeter** shines light of one colour through a solution and measures how much is absorbed. The deeper the colour, the higher the **absorbance**."
+              "text": "A **colorimeter** shines light of one colour through a solution and measures how much is absorbed. The deeper the colour, the higher the **absorbance**. The colorimeter gives a number, so the result is quantitative, not a subjective judgement of colour by eye."
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Filter",
-                  "text": "Choose a filter the solution absorbs strongly: **red** for Benedict's, green or yellow for biuret."
+                  "text": "Choose a filter of a colour the solution absorbs strongly: **red** for Benedict's, green or yellow for biuret."
                 },
                 {
                   "lead": "Zero",
@@ -739,7 +739,7 @@
             },
             {
               "type": "subheading",
-              "text": "Paper and thin layer chromatography"
+              "text": "Paper and thin layer chromatography (TLC)"
             },
             {
               "type": "definitions",
@@ -751,6 +751,10 @@
                 {
                   "term": "Mobile phase",
                   "meaning": "The solvent that moves up and carries the substances."
+                },
+                {
+                  "term": "Baseline",
+                  "meaning": "The pencil line near the bottom, where the samples are spotted. The solvent starts below it."
                 },
                 {
                   "term": "Solvent front",
@@ -823,13 +827,13 @@
                 }
               ],
               "where": [
-                "Rf has no unit and is always less than 1."
+                "Rf has no unit and is never more than 1."
               ]
             },
             {
               "type": "worked",
               "items": [
-                "The mixture's top spot is 5.6 cm up. The solvent front is 8.0 cm up.",
+                "The mixture's top spot is 5.6 cm above the baseline. The solvent front is 8.0 cm above it.",
                 "Rf = 5.6 ÷ 8.0 = 0.70.",
                 "Standard A has the same Rf in the same solvent, so the spot is A."
               ]
@@ -856,8 +860,7 @@
                 ],
                 "answer": {
                   "formula": "solute / solvent",
-                  "decimals": 2,
-                  "tolerance_percent": 2
+                  "decimals": 2
                 },
                 "working": [
                   "Rf = distance moved by solute ÷ distance moved by solvent.",
@@ -887,7 +890,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-10",
     "spec_point_ids": [
       "b39f25bf-9797-42ea-a7c1-579164e3f6c9",
       "56aef77c-1540-4277-a8ac-b7b689875800",

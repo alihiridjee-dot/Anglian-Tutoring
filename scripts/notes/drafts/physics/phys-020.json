@@ -20,8 +20,12 @@
           "type": "definitions",
           "items": [
             {
+              "term": "Alternating current (a.c.)",
+              "meaning": "A current that keeps changing direction. Mains electricity is a.c."
+            },
+            {
               "term": "Transformer",
-              "meaning": "A device that changes the size of an alternating potential difference (p.d.)."
+              "meaning": "A device that changes the size of an alternating potential difference (p.d., also called voltage)."
             },
             {
               "term": "Step-up transformer",
@@ -96,7 +100,7 @@
       "heading": "Why such a high p.d.",
       "stop": {
         "emoji": "🔥",
-        "word": "Less heat lost"
+        "word": "Less energy wasted"
       },
       "blocks": [
         {
@@ -108,7 +112,7 @@
           "items": [
             {
               "lead": "Cables have resistance.",
-              "text": "So a current heats them, and energy is wasted to the surroundings."
+              "text": "A current heats the cables, so energy is wasted to the surroundings."
             },
             {
               "lead": "Raise the p.d.",
@@ -116,7 +120,7 @@
             },
             {
               "lead": "The current falls.",
-              "text": "For the same power, P = I × V: a bigger V means a smaller I.",
+              "text": "Power is current × p.d. (P = I × V). So for the same power, a bigger p.d. means a smaller current.",
               "why": "This is the key link."
             },
             {
@@ -272,17 +276,17 @@
           "items": [
             {
               "emoji": "🦺",
-              "lead": "Safer",
+              "lead": "Safer.",
               "text": "A very high p.d. would be deadly in a home. A **much lower** p.d. is used: 230 V in the UK."
             },
             {
               "emoji": "🔌",
-              "lead": "Right for appliances",
+              "lead": "Right for appliances.",
               "text": "Household appliances are designed to work at 230 V."
             },
             {
               "emoji": "📏",
-              "lead": "Short local cables",
+              "lead": "Short local cables.",
               "text": "The cables after the step-down are short, so the energy wasted in them matters much less."
             }
           ]
@@ -334,7 +338,7 @@
             "To make the current in the long cables bigger"
           ],
           "answer": 0,
-          "right": "Right. Keeping the p.d. high until the end keeps the current, and the waste, small on the long run.",
+          "right": "Right. Keeping the p.d. high until the end keeps the current, and the waste, small in the long cables.",
           "wrong": "Not quite. Think about what a low p.d. would do to the current in the long cables."
         }
       ]
@@ -353,22 +357,22 @@
         {
           "type": "equation",
           "label": "p.d. across primary × current in primary = p.d. across secondary × current in secondary",
-          "formula": "Vp × Ip = Vs × Is",
+          "formula": "Vₚ × Iₚ = Vₛ × Iₛ",
           "arrows": [
             {
-              "point": "Vp",
+              "point": "Vₚ",
               "label": "Primary coil p.d. (V)"
             },
             {
-              "point": "Ip",
+              "point": "Iₚ",
               "label": "Primary coil current (A)"
             },
             {
-              "point": "Vs",
+              "point": "Vₛ",
               "label": "Secondary coil p.d. (V)"
             },
             {
-              "point": "Is",
+              "point": "Iₛ",
               "label": "Secondary coil current (A)"
             }
           ]
@@ -384,16 +388,16 @@
         {
           "type": "worked",
           "items": [
-            "A step-up transformer has Vp = **20 000 V** and Ip = **150 A**. Its output is Vs = **120 000 V**.",
-            "20 000 × 150 = 120 000 × Is",
-            "Is = 3 000 000 ÷ 120 000 = **25 A**"
+            "A step-up transformer has Vₚ = **20 000 V** and Iₚ = **150 A**. Its output is Vₛ = **120 000 V**.",
+            "20 000 × 150 = 120 000 × Iₛ",
+            "Iₛ = 3 000 000 ÷ 120 000 = **25 A**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Use Vp × Ip = Vs × Is to find the current in the secondary coil of a step-up transformer, with new numbers each time.",
+            "alt": "Use Vₚ × Iₚ = Vₛ × Iₛ to find the current in the secondary coil of a step-up transformer, with new numbers each time.",
             "question": "(Higher tier) A step-up transformer has a primary p.d. of {Vp} V and a primary current of {Ip} A. Its secondary p.d. is {Vs} V. Calculate the current in the secondary coil.",
             "variables": [
               {
@@ -421,15 +425,15 @@
               "decimals": 1
             },
             "working": [
-              "Vp × Ip = Vs × Is",
-              "Is = ({Vp} × {Ip}) ÷ {Vs}",
-              "Is = {answer} A"
+              "Vₚ × Iₚ = Vₛ × Iₛ",
+              "Iₛ = ({Vp} × {Ip}) ÷ {Vs}",
+              "Iₛ = {answer} A"
             ]
           }
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) A transformer has Vp = 1000 V, Ip = 2.0 A and Vs = 4000 V. What is Is?",
+          "q": "(Higher tier) A transformer has Vₚ = 1000 V, Iₚ = 2.0 A and Vₛ = 4000 V. What is Iₛ?",
           "options": [
             "0.50 A",
             "8.0 A",
@@ -437,7 +441,7 @@
           ],
           "answer": 0,
           "right": "Right. 1000 × 2.0 = 2000 W, and 2000 ÷ 4000 = 0.50 A.",
-          "wrong": "Not quite. Work out the power in, then divide by Vs."
+          "wrong": "Not quite. Work out the power in, then divide by Vₛ."
         }
       ]
     }
@@ -474,11 +478,11 @@
     },
     {
       "q": "(Higher tier) A transformer has a primary p.d. of 50 000 V and a primary current of 40 A. Its secondary p.d. is 10 000 V. Calculate the secondary current, and say whether it is step-up or step-down.",
-      "a": "Vp × Ip = Vs × Is, so Is = 50 000 × 40 ÷ 10 000 = 200 A. The p.d. goes down, so it is a step-down transformer.",
+      "a": "Vₚ × Iₚ = Vₛ × Iₛ, so Iₛ = 50 000 × 40 ÷ 10 000 = 200 A. The p.d. goes down, so it is a step-down transformer.",
       "marks": 3,
       "points": [
-        "50 000 × 40 = 10 000 × Is",
-        "Is = **200 A**",
+        "50 000 × 40 = 10 000 × Iₛ",
+        "Iₛ = **200 A**",
         "**Step-down** (p.d. decreases)"
       ]
     },
@@ -525,11 +529,11 @@
       "worked_example": {
         "exemplar_id": "cdeaaf2a-96e5-419b-83b9-a46ad6b965d7",
         "source": "EDEXCEL jun 2018, Paper 2 (H), Q9(c)",
-        "question": "High voltage transmission cables and transformers are used in the national grid.\n\n**Explain how using high voltage transmission cables and transformers allows the distribution of electrical power around the United Kingdom to be as efficient as possible.**\n\nRefer to the following equations in your answer.\n\nP = I² × R\n\nVp × Ip = Vs × Is",
+        "question": "High voltage transmission cables and transformers are used in the national grid.\n\n**Explain how using high voltage transmission cables and transformers allows the distribution of electrical power around the United Kingdom to be as efficient as possible.**\n\nRefer to the following equations in your answer.\n\nP = I² × R\n\nVₚ × Iₚ = Vₛ × Iₛ",
         "marks": 6,
         "think": [
           "Start with the problem: long cables have resistance, so energy is wasted as heat (P = I² × R).",
-          "Then the fix: step up the p.d. With Vp × Ip = Vs × Is, a high p.d. means a low current.",
+          "Then the fix: step up the p.d. With Vₚ × Iₚ = Vₛ × Iₛ, a high p.d. means a low current.",
           "So the power wasted is much smaller.",
           "Finish with the step-down: a safer p.d. for consumers, on short cables."
         ],
@@ -537,7 +541,7 @@
           "Long transmission cables have resistance, so thermal energy is dissipated in them.",
           "This is a power loss, given by P = I² × R; it also lowers the p.d. reaching the destination.",
           "Transformers step the p.d. up to a high value for transmission.",
-          "From Vp × Ip = Vs × Is, a high p.d. means a low current.",
+          "From Vₚ × Iₚ = Vₛ × Iₛ, a high p.d. means a low current.",
           "So the power loss, which depends on the current squared, is much smaller.",
           "Transformers then step the p.d. down to a safer value for consumers, whose cables are shorter, so the loss there matters less."
         ],
@@ -560,11 +564,11 @@
               "items": [
                 {
                   "lead": "Turns.",
-                  "text": "Vp ÷ Vs = Np ÷ Ns: more turns on the secondary coil gives a higher p.d."
+                  "text": "Vₚ ÷ Vₛ = Nₚ ÷ Nₛ, where N is the number of turns on a coil. More turns on the secondary coil gives a higher p.d."
                 },
                 {
                   "lead": "Power in = out.",
-                  "text": "Vp × Ip = Vs × Is: a higher p.d. means a lower current."
+                  "text": "Vₚ × Iₚ = Vₛ × Iₛ: a higher p.d. means a lower current."
                 },
                 {
                   "lead": "Heating.",
@@ -659,22 +663,22 @@
               "items": [
                 {
                   "emoji": "🔥",
-                  "lead": "Less power lost",
+                  "lead": "Less power lost.",
                   "text": "A small current means less heating in the cables."
                 },
                 {
                   "emoji": "🧵",
-                  "lead": "Thinner cables",
+                  "lead": "Thinner cables.",
                   "text": "A small current can use thinner cables, which are lighter and cheaper."
                 },
                 {
                   "emoji": "🗼",
-                  "lead": "Fewer pylons",
+                  "lead": "Fewer pylons.",
                   "text": "Lighter cables mean the pylons can be further apart."
                 },
                 {
                   "emoji": "🛣️",
-                  "lead": "Longer distances",
+                  "lead": "Longer distances.",
                   "text": "Energy can be sent much further before too much is lost."
                 }
               ]
@@ -717,7 +721,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-09",
     "spec_point_ids": [
       "bac89603-adb4-493d-afa7-3891eab71e00",
       "0e6ba1a4-54d2-44aa-aadb-823b6d927f13",

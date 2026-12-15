@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { answerReadings, flipSign } from "./practiceAnswer";
+import { answerReadings, flipSign, roundAnswer } from "./practiceAnswer";
 
 describe("answerReadings", () => {
   test.each([
@@ -39,5 +39,32 @@ describe("flipSign", () => {
     expect(flipSign("-180")).toBe("180");
     expect(flipSign("−180")).toBe("180");
     expect(flipSign("")).toBe("-");
+  });
+});
+
+describe("roundAnswer", () => {
+  // Each of these is an exact half that toFixed prints rounded down.
+  test.each([
+    [7 / 40, 2, 0.18],
+    [0.555, 2, 0.56],
+    [1.005, 2, 1.01],
+    [1.45, 1, 1.5],
+    [-0.175, 2, -0.18],
+    [2.5, 0, 3],
+  ])("%p to %p places is %p", (n, decimals, rounded) => {
+    expect(roundAnswer(n, decimals)).toBe(rounded);
+  });
+
+  test.each([
+    [0.1 + 0.2, 1, 0.3],
+    [0.174, 2, 0.17],
+    [1234.5678, 2, 1234.57],
+    [3e8, 0, 300000000],
+    [6.02e23, 2, 6.02e23],
+    [1.6e-19, 2, 0],
+    [-0.001, 2, 0],
+    [12, 1, 12],
+  ])("%p to %p places is %p", (n, decimals, rounded) => {
+    expect(roundAnswer(n, decimals)).toBe(rounded);
   });
 });

@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A thick rope stretches less than a thin one, and a short wire less than a long one. So force and extension tell you about one sample, not about the material."
+          "text": "For the same force, a thick rope stretches less than a thin one, and a short wire less than a long one. So force and extension tell you about one sample, not about the material."
         },
         {
           "type": "paragraph",
@@ -78,7 +78,7 @@
           "items": [
             "A steel wire **2.5 m** long and **0.50 mm** in diameter holds a **40 N** load. It stretches by **2.5 mm**.",
             "r = 0.25 mm, so A = π × (0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m²",
-            "σ = F ÷ A = 40 ÷ 1.96 × 10⁻⁷ = **2.04 × 10⁸ Pa**",
+            "σ = F ÷ A = 40 ÷ 1.96 × 10⁻⁷ = **2.0 × 10⁸ Pa**",
             "ε = ΔL ÷ L = 2.5 × 10⁻³ ÷ 2.5 = **1.0 × 10⁻³**, or 0.10%"
           ]
         },
@@ -123,8 +123,8 @@
           "type": "worked",
           "items": [
             "Carry on with the steel wire from the last stop.",
-            "E = σ ÷ ε = 2.04 × 10⁸ ÷ 1.0 × 10⁻³ = **2.04 × 10¹¹ Pa**",
-            "That is about 200 GPa, a typical value for steel."
+            "E = σ ÷ ε = 2.0 × 10⁸ ÷ 1.0 × 10⁻³ = **2.0 × 10¹¹ Pa**",
+            "That is 200 GPa, a typical value for steel."
           ]
         },
         {
@@ -132,7 +132,7 @@
           "items": [
             { "emoji": "🏗️", "lead": "A large E", "text": "means a stiff material: a big stress gives only a small strain." },
             { "emoji": "✂️", "lead": "Cut a wire in half", "text": "and E does not change. It belongs to the **material**, not the sample." },
-            { "emoji": "📏", "lead": "Extension, ΔL = FL ÷ AE:", "text": "it goes up with force and length, and down with area and Young modulus." }
+            { "emoji": "📏", "lead": "Extension, ΔL = FL ÷ AE:", "text": "it is **proportional** to force and length, and **inversely proportional** to area and Young modulus." }
           ]
         },
         {
@@ -245,9 +245,9 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🥉", "lead": "Ductile metal (copper):", "text": "straight, then a long plastic region. The stress peaks at the UTS, and the wire **necks** and breaks." },
+            { "emoji": "🥉", "lead": "Ductile metal (copper):", "text": "straight, then a long plastic region. The stress peaks at the UTS, and the wire **necks** (narrows at one point) and breaks." },
             { "emoji": "🍷", "lead": "Brittle (glass, cast iron):", "text": "a straight line that stops suddenly at fracture. UTS and breaking stress are the same." },
-            { "emoji": "🎈", "lead": "Rubber:", "text": "a low Young modulus and a curved line. It stretches a very long way and still returns to its length." },
+            { "emoji": "🎈", "lead": "Rubber:", "text": "a low Young modulus and a curved line. It stretches a very long way and still returns to its original length." },
             { "emoji": "🛍️", "lead": "Polythene:", "text": "a short elastic part, then it stretches plastically a long way at nearly constant stress." }
           ]
         },
@@ -273,11 +273,11 @@
           "type": "steps",
           "items": [
             { "lead": "Set up", "text": "Clamp a long wire at one end. Run it over a pulley to a mass hanger, with a marker on the wire beside a fixed ruler." },
-            { "lead": "Length", "text": "Measure the original length L from the clamp to the marker with a metre rule or tape." },
+            { "lead": "Length", "text": "With the hanger on to pull the wire straight, measure the original length L from the clamp to the marker with a metre rule or tape." },
             {
               "lead": "Diameter",
               "text": "Measure d with a micrometer at several places and in different directions. Take the mean.",
-              "why": "A depends on d², so d gives the biggest uncertainty in E."
+              "why": "A depends on d², so the percentage uncertainty in d counts twice in E."
             },
             { "lead": "Load", "text": "Add equal masses and record the extension each time. Repeat the readings while unloading." },
             { "lead": "Plot", "text": "Plot force against extension. Take the gradient of the straight part." },
@@ -290,7 +290,7 @@
             "A wire is **2.00 m** long with diameter **0.40 mm**. The straight part of its graph rises **25 N** for **2.0 mm**.",
             "Gradient = 25 ÷ 2.0 × 10⁻³ = 1.25 × 10⁴ N m⁻¹",
             "A = π × (0.20 × 10⁻³)² = 1.257 × 10⁻⁷ m²",
-            "E = 1.25 × 10⁴ × 2.00 ÷ 1.257 × 10⁻⁷ = **1.99 × 10¹¹ Pa**"
+            "E = 1.25 × 10⁴ × 2.00 ÷ 1.257 × 10⁻⁷ = **2.0 × 10¹¹ Pa**"
           ]
         },
         {
@@ -311,7 +311,7 @@
           "options": ["It gives a bigger extension to measure", "It makes the Young modulus bigger", "It stops the wire breaking"],
           "answer": 0,
           "right": "Right. A bigger extension has a smaller percentage uncertainty.",
-          "wrong": "Not quite. E doesn't depend on the sample. What does length and thinness do to ΔL?"
+          "wrong": "Not quite. E doesn't depend on the sample. What do length and thinness do to ΔL?"
         }
       ]
     }
@@ -343,9 +343,9 @@
     },
     {
       "q": "In finding the Young modulus of a wire, explain why the diameter is measured at several places with a micrometer.",
-      "a": "The wire may not be uniform, so a mean is more accurate. The area depends on d², so the diameter has the biggest effect on the uncertainty in E.",
+      "a": "The wire may not be uniform, so a mean is more accurate. The area depends on d², so the percentage uncertainty in the diameter counts twice in E.",
       "marks": 2,
-      "points": ["The wire may not be uniform, so take a **mean**.", "A ∝ d², so d gives the **largest percentage uncertainty**."]
+      "points": ["The wire may not be uniform, so take a **mean**.", "A ∝ d², so the percentage uncertainty in d **counts twice** in E."]
     }
   ],
   "boards": {
@@ -354,7 +354,7 @@
       "worked_example": {
         "exemplar_id": "2b6c49d7-aba7-4eee-8db3-3a48e45efad1",
         "source": "AQA jun 2023, Paper 1, Q05.3",
-        "question": "A uniform rigid lighting beam AB hangs from a fixed horizontal support by two identical vertical steel wires. A lamp is attached to the midpoint of AB, and AB is horizontal. The unloaded length of each wire was 1.20 m before it was attached to AB.\n\nmass of AB = 4.4 kg\nmass of lamp = 16.0 kg\ndistance between wires = 2.00 m\ndiameter of each wire = 0.800 mm\nYoung modulus of steel = 2.10 × 10¹¹ Pa\n\n**Calculate the extension of each wire.**",
+        "question": "A uniform rigid lighting beam AB hangs from a fixed horizontal support by two identical vertical steel wires, which are equal distances from the midpoint of AB. A lamp is attached to the midpoint of AB, and AB is horizontal. The unloaded length of each wire was 1.20 m before it was attached to AB.\n\nmass of AB = 4.4 kg\nmass of lamp = 16.0 kg\ndistance between wires = 2.00 m\ndiameter of each wire = 0.800 mm\nYoung modulus of steel = 2.10 × 10¹¹ Pa\n\n**Calculate the extension of each wire.**",
         "marks": 3,
         "think": [
           "The load is at the middle, so each wire holds half the total weight.",
@@ -410,6 +410,7 @@
               "label": "Energy per unit volume (straight part)",
               "formula": "E ÷ V = ½σε",
               "arrows": [
+                { "point": "E", "label": "Energy stored (J), not the Young modulus" },
                 { "point": "V", "label": "Volume of the sample (m³)" },
                 { "point": "σ", "label": "Stress (Pa)" },
                 { "point": "ε", "label": "Strain (no unit)" }
@@ -480,7 +481,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-09",
     "spec_point_ids": [
       "d8d2b2b4-08d6-40c1-91e3-5e39990e3fc4",
       "81518750-1bce-49f0-897c-0741332e04e8",
