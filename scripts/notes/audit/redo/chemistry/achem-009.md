@@ -1,5 +1,7 @@
 # achem-009 Percentage yield and atom economy
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 Every sum reworked (four worked blocks, the two sums in s2.b3, five checks, three worked examples), the practice at both ends of its ranges, every item of the sort, and each tip against every scheme in the pack. All the numbers stand.

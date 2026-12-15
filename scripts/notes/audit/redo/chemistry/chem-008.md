@@ -1,5 +1,7 @@
 # chem-008 Development of the periodic table
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 - [readability] s0.b3 definitions: "isotopes" carries the whole of the last stop and is used from s0.b5 on, but it was never explained, and nor was a name such as "argon-40". Added to the key words: atoms of the same element with different numbers of neutrons, so different masses.

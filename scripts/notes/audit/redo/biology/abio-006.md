@@ -1,5 +1,7 @@
 # abio-006 How enzymes work
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 - [precision] s0.b3 "Complementary": "matching in shape and charge" reads as the same shape and the same charge, the slip the note itself warns against in s3. Now shapes and charges that fit each other, like a hand and a glove, not the same shape.

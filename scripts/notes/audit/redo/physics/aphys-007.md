@@ -1,5 +1,7 @@
 # aphys-007 Scalars, vectors and resolving
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 - [accuracy] s4.b1, first row: said friction or a pull up the slope "must balance" the W sin θ part, with no condition. That is only so when the object stays at rest. Condition added.

@@ -1,5 +1,7 @@
 # aphys-009 Equations of uniform acceleration and free fall
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 - [coverage] s4.b5, first line: the light-gate method (OCR 3.1.2b) stopped at "which gives a velocity" and never reached g, and it timed "a card" though the stop drops a ball from an electromagnet. Now the gate times how long the ball blocks the beam, v = diameter ÷ time, and v² = 2gs gives g.

@@ -1,5 +1,7 @@
 # achem-008 The ideal gas equation
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 Every sum reworked (three worked blocks, five checks, three worked examples), the slider and both practices at each end of their ranges, and each tip against every scheme in the pack.

@@ -1,5 +1,7 @@
 # abio-007 Factors affecting enzyme activity
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 - [accuracy] s5.b5 practice: its 3% tolerance refused the correctly rounded answer for 12 of its 75 pairs (2 cm³ in 60 s: the working shows 0.03 cm³/s, and 0.03 was marked wrong). `tolerance_percent` taken out, so the usual half a unit in the last place applies and every rounded answer is accepted. Ends worked through: 2 ÷ 60 = 0.03, 9 ÷ 20 = 0.45.

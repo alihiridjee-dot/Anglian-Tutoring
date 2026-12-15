@@ -1,5 +1,7 @@
 # aphys-006 Physics and society
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 - [precision] s2.b2 sort, last item: a cost ("costly to build and to decommission") was filed under "Risk", though the note itself keeps cost apart from risk (s2.b1 and the whole of s4). Replaced with a real risk: workers exposed to ionising radiation.

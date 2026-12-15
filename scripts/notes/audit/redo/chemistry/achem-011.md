@@ -1,5 +1,7 @@
 # achem-011 Ionic bonding
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 Addresses are the note's as it now stands: the tip in s5 moved up from b6 to b3, so the subheading, its paragraph and its list each moved down one.

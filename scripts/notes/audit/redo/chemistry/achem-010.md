@@ -1,5 +1,7 @@
 # achem-010 Acids, neutralisation and titrations
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 Addresses are the note's as it now stands: s4 gained a subheading and a worked block at b8 and b9, so its practice, mistakes and quick check each moved down two.

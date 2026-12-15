@@ -1,5 +1,7 @@
 # aphys-008 Displacement, velocity and acceleration graphs
 
+**Not applied.** The changes below were made on 10 Dec 2026 but never checked, so the note was put back as it is live. To redo it, move this file back to `scripts/notes/audit/<subject>/`, make the changes again with the tool, then check and sign.
+
 ## Audit
 
 - [accuracy] s2.b1, "Sloping down": said the object "is moving back towards the start". That is only so while the displacement is positive; a line that slopes down below the axis is moving away. Now "moving in the negative direction, such as back towards the start".

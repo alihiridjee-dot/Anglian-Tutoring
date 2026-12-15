@@ -11,20 +11,25 @@ must not move.
   part-way through the road rebuild and are not what is live.
 - Nothing here is live until it is loaded:
   `bun scripts/notes/audit/gate.ts --signed --load` prints the commands.
+- The 12 awaiting check (`abio-006`, `abio-007`, `bio-009`, `achem-008` to
+  `achem-011`, `chem-008`, `aphys-006` to `aphys-009`) were put back as they are
+  live: their changes were never checked. Their audit files, in `redo/`, list
+  what to make again. The work on `achem-012`, `achem-013`, `phys-005`,
+  `phys-006` and `abio-009` was never pushed and is lost.
 
 `bun scripts/notes/audit/audit-note.ts progress --write` refreshes the table.
 
 <!-- table -->
 
-As of 2026-12-10 15:33 UTC:
+As of 2026-12-15 09:54 UTC:
 
 | Family | Notes | Checked | Changed | Awaiting check | Not started |
 | --- | --: | --: | --: | --: | --: |
-| abio | 90 | 8 | 8 | 2 | 80 |
+| abio | 90 | 8 | 8 | 0 | 82 |
 | bio | 128 | 12 | 12 | 0 | 116 |
-| achem | 100 | 9 | 9 | 3 | 88 |
+| achem | 100 | 9 | 9 | 0 | 91 |
 | chem | 105 | 11 | 11 | 0 | 94 |
-| aphys | 99 | 8 | 8 | 3 | 88 |
+| aphys | 99 | 8 | 8 | 0 | 91 |
 | iphys | 16 | 1 | 1 | 0 | 15 |
 | phys | 88 | 7 | 7 | 0 | 81 |
 | **All** | 626 | 56 | 56 | | |
