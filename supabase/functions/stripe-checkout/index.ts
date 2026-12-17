@@ -636,14 +636,18 @@ async function handleAddSubjects(req: Request, payload: AddSubjectsPayload) {
       throw new HttpError(409, "This plan can't be upgraded automatically — contact us.");
 
     // Only genuinely new subjects count. Dedupe against what they already study so
-    // a double-submit can't double-charge or push the count past the max.
+    // a double-submit can't double-charge or push the count past the max. A
+    // subject named twice in one request counts once, with its first board.
     const { data: existingRows, error: existingError } = await db
       .from("student_enrolments")
       .select("subject")
       .eq("student_id", payload.student_id);
     if (existingError) throw new Error(`student_enrolments: ${existingError.message}`);
     const existing = new Set((existingRows ?? []).map((r) => r.subject));
-    const toAdd = requested.filter((r) => !existing.has(r.subject));
+    const toAdd = requested.filter(
+      (r, i) =>
+        !existing.has(r.subject) && requested.findIndex((o) => o.subject === r.subject) === i,
+    );
     if (toAdd.length === 0) throw new HttpError(409, "Those subjects are already on the plan.");
 
     const newCount = existing.size + toAdd.length;
