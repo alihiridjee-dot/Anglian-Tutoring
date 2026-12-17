@@ -50,6 +50,37 @@ describe("a student is offered only notes written for their course", () => {
   });
 });
 
+describe("a combined-science student is offered only notes their own points link to", () => {
+  const trilogy: SearchContext = {
+    ...student,
+    entitledSubjects: ["biology"],
+    boardBySubject: { biology: "aqa" },
+    level: "gcse_trilogy",
+  };
+  const separate: SearchContext = { ...trilogy, level: "gcse" };
+  const aqaLayer = { aqa: ["4.3.1.4"] };
+  const trilogyPoint = { subject: "biology", board: "aqa", level: "gcse_trilogy" };
+  const separatePoint = { subject: "biology", board: "aqa", level: "gcse" };
+
+  test("the AQA layer alone is not enough", () => {
+    expect(noteOnCourse(trilogy, "biology", aqaLayer)).toBe(false);
+    expect(noteOnCourse(trilogy, "biology", aqaLayer, [separatePoint, null])).toBe(false);
+  });
+
+  test("a link from a spec point on their own course is", () => {
+    expect(noteOnCourse(trilogy, "biology", aqaLayer, [separatePoint, trilogyPoint])).toBe(true);
+  });
+
+  test("separate science, IGCSE and A-level still go by the layer", () => {
+    expect(noteOnCourse(separate, "biology", aqaLayer)).toBe(true);
+    expect(noteOnCourse(separate, "biology", {})).toBe(false);
+    expect(noteOnCourse(student, "chemistry", { edexcel_igcse: ["1.29"] })).toBe(true);
+    const alevel: SearchContext = { ...separate, level: "alevel" };
+    expect(noteOnCourse(alevel, "biology", { aqa_alevel: ["3.1"] })).toBe(true);
+    expect(noteOnCourse(alevel, "biology", aqaLayer)).toBe(false);
+  });
+});
+
 describe("a page opened from a link holds the student to their own course", () => {
   test("another board or level is turned away", () => {
     expect(onOwnCourse(student, { subject: "chemistry", board: "edexcel", level: "igcse" })).toBe(

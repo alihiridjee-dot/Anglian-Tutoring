@@ -5,6 +5,7 @@ import {
   fillTemplate,
   fillWorking,
   headingIds,
+  layerProvesCourse,
   noteLayerFor,
   pickNoteLayer,
   resultDecimals,
@@ -205,6 +206,16 @@ describe("a student reads the layer for their own course", () => {
     expect(noteLayerFor("ocr", "alevel")).toBe("ocr_alevel");
     expect(noteLayerFor("cambridge", "alevel")).toBe("cambridge_alevel");
     expect(noteLayerFor("oxford_aqa", "alevel")).toBeUndefined();
+  });
+
+  test("the own layer puts a note on course, except for combined science", () => {
+    // Separate-only AQA notes have the AQA layer too, so a trilogy student's
+    // note page always asks whether a point on their course links to it.
+    expect(layerProvesCourse("gcse_trilogy")).toBe(false);
+    expect(layerProvesCourse("gcse")).toBe(true);
+    expect(layerProvesCourse("igcse")).toBe(true);
+    expect(layerProvesCourse("alevel")).toBe(true);
+    expect(layerProvesCourse(null)).toBe(true);
   });
 
   test("a student reads their own layer or none, never another board's", () => {
