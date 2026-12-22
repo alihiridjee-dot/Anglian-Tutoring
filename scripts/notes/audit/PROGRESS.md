@@ -9,6 +9,8 @@ must not move.
 - Left alone (`HOLD`, 46 notes): every `ibio-` and `ichem-` note, `bio-129` to
   `bio-134`, `chem-106` to `chem-111`, `phys-089` to `phys-093`. Their files are
   part-way through the road rebuild and are not what is live.
+- The first 56 were loaded on 22 Dec 2026, with the figures pass's 45 notes.
+  The rest are read under `REREAD_BRIEF.md`, run as `RUN.md` says.
 - Nothing here is live until it is loaded:
   `bun scripts/notes/audit/gate.ts --signed --load` prints the commands.
 - The 12 awaiting check (`abio-006`, `abio-007`, `bio-009`, `achem-008` to
