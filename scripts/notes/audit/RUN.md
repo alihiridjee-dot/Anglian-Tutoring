@@ -11,6 +11,10 @@ repository: `next` always knows what is left.
 
 ## Start, and after every wake-up
 
+0. Be on the run's own branch, `claude/notes-reread`. A new machine may start on
+   another one: `git fetch origin claude/notes-reread`, and if it exists, check it
+   out, so finished batches are not done twice. If the commit in `BASE` is
+   missing, `git fetch --deepen=300 origin claude/notes-reread`.
 1. `git status`. If a batch was cut off, leave its files as they are: `next` puts
    notes that are written and not yet checked first. If a draft changed and has
    no audit file, put it back with `audit-note.ts restore <id>`.
