@@ -25,13 +25,21 @@ export type DraftQuestion = {
 
 /** The shared framework validates the whole set before these drafts are exposed. */
 function toDrafts(raw: WrittenQuestion[], specPointId: string): DraftQuestion[] {
-  return raw.map((q) => ({
-    prompt: q.prompt.trim(),
-    marks: q.marks,
-    answer_type: q.answer_type,
-    mark_scheme: q.mark_scheme.trim(),
-    spec_point_id: specPointId,
-  }));
+  return raw.flatMap((q, i) => {
+    if (q.answerProblem) {
+      console.warn(`[homework-builder] question ${i + 1} ${q.answerProblem}, so it is left out`);
+      return [];
+    }
+    return [
+      {
+        prompt: q.prompt.trim(),
+        marks: q.marks,
+        answer_type: q.answer_type,
+        mark_scheme: q.mark_scheme.trim(),
+        spec_point_id: specPointId,
+      },
+    ];
+  });
 }
 
 type GenInput = {

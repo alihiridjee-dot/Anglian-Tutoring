@@ -11,8 +11,9 @@ import {
   OPTION_FIGURES_GUIDE,
   readBrief,
 } from "@/lib/figures/figureBrief";
+import { writerSlip } from "./writerSlips";
 
-export const FRAMEWORK_VERSION = "exam-generation-v6";
+export const FRAMEWORK_VERSION = "exam-generation-v7";
 export type GenerationFormat = "written" | "mcq";
 export type Grounding = "exact" | "topic" | "style";
 
@@ -253,6 +254,15 @@ In the examples, ⟦skeletal: …⟧ or ⟦displayed: …⟧ stands for a struct
 export const OPTION_CHECKS_GUIDE = `Before the key, work every option out in option_checks: one entry per option, in the options' order, each saying whether that option correctly answers the question as written (correct) and the working or reason in a few words (why). Judge each option on its own, by working it out, not by which one you meant to be right. Exactly one entry is correct, and correct_index is its position.`;
 
 /**
+ * The writer's check of its own written question, asked for last. The model
+ * writes the question before the mark scheme and can't go back, so a slip it
+ * met while working out the marks used to be written around, or confessed in
+ * the mark scheme, and went live (Nov and Dec 2026). This gives it somewhere
+ * to say so, and `validateQuestions` marks the question to be left out.
+ */
+export const SELF_CHECK_GUIDE = `Last of all for each question, check it in self_check. Answer it yourself from what the student is given alone (the prompt, and its figure if it has one), then hold your answer against the mark_scheme. working is that answer in brief, with every calculation worked through, and anything you find wrong. sound is true only when every value, formula and word in the prompt is right and makes sense, the student is given all they need, the data agree with each other, the mark_scheme credits your answer, and its credits agree with marks. Otherwise sound is false, however small the slip and even if the mark_scheme allows for it. A question that is not sound is simply left out, so say so plainly. Never correct yourself, restart a sentence or comment on the question inside prompt or mark_scheme: a student reads both.`;
+
+/**
  * A shared set is cut to a student's level, always from the start
  * (src/lib/practice/questionLoad.ts): a Reduced student is set its first
  * `reduced` questions, a Normal one its first `normal`, an Enhanced one all of
@@ -324,7 +334,7 @@ export function buildGenerationPrompt(
         ? `Write exactly ${count} written questions. answer_type is short, long or numeric. marks is an integer from 1 to 30, justified by the rubric. mark_scheme must contain the answer and all credit rules.`
         : `Write exactly ${count} MCQs. Each has exactly four distinct, plausible options and one correct answer. ${OPTION_CHECKS_GUIDE} correct_index is a zero-based integer from 0 to 3. Vary its position across the set. explanation must identify why the keyed answer is correct.`,
       ...(order ? [order] : []),
-      ...(format === "written" ? [MARK_SCHEME_LAYOUT] : []),
+      ...(format === "written" ? [MARK_SCHEME_LAYOUT, SELF_CHECK_GUIDE] : []),
       ...(figures ? [FIGURE_GUIDE] : []),
       ...(figures && format === "mcq" ? [OPTION_FIGURES_GUIDE] : []),
       ...(examples.some(carriesStructure) ? [STRUCTURES_GUIDE] : []),
@@ -379,13 +389,25 @@ export function generationSchema(
           explanation: { type: "string" },
           ...assessmentProperties,
         };
-  const properties = figures
-    ? {
-        ...own,
-        figure: FIGURE_FIELD,
-        ...(format === "mcq" ? { option_figures: OPTION_FIGURES_FIELD } : {}),
-      }
-    : own;
+  const properties = {
+    ...own,
+    ...(figures ? { figure: FIGURE_FIELD } : {}),
+    ...(figures && format === "mcq" ? { option_figures: OPTION_FIGURES_FIELD } : {}),
+    // Last on purpose: fields are written in this order, so the question, its
+    // mark scheme and its figure are all there to be checked.
+    ...(format === "written"
+      ? {
+          self_check: {
+            type: "object",
+            description:
+              "The question answered from what the student is given, and whether it holds.",
+            properties: { working: { type: "string" }, sound: { type: "boolean" } },
+            required: ["working", "sound"],
+            additionalProperties: false,
+          },
+        }
+      : {}),
+  };
   return {
     type: "object",
     properties: {
@@ -415,12 +437,20 @@ type Assessment = {
    * set had more figures than it may. The question is left out of the set.
    */
   figureProblem?: string;
+  /**
+   * Why the question or its answer can't be trusted: its own words show a slip
+   * (`writerSlip`), or its writer's working doesn't back it (`keyProblem`,
+   * `soundProblem`). The question is left out of the set.
+   */
+  answerProblem?: string;
 };
 export type WrittenQuestion = Assessment & {
   prompt: string;
   marks: number;
   answer_type: "short" | "long" | "numeric";
   mark_scheme: string;
+  /** The writer's own answer to its question, and whether the question holds. */
+  self_check: { working: string; sound: boolean };
 };
 export type McqQuestion = Assessment & {
   question: string;
@@ -429,11 +459,6 @@ export type McqQuestion = Assessment & {
   option_checks: { correct: boolean; why: string }[];
   correct_index: number;
   explanation: string;
-  /**
-   * Why the key can't be trusted: the writer's own verdicts don't single out
-   * the keyed option. The question is left out of the set.
-   */
-  answerProblem?: string;
   /** The four answer pictures, in the options' order, when its answers are pictures. */
   optionFigures?: KnownBrief[] | null;
 };
@@ -524,6 +549,9 @@ export function validateQuestions(
       if (!["short", "long", "numeric"].includes(q.answer_type))
         throw new Error(`Question ${n}'s answer type is not short, long or numeric`);
       if (!nonempty(q.mark_scheme)) throw new Error(`Question ${n} has no mark scheme`);
+      // Costs its own question, not the set, as for an MCQ's key below.
+      const problem = slipProblem([q.prompt], [q.mark_scheme]) ?? soundProblem(q);
+      if (problem) q.answerProblem = problem;
     } else {
       if (!Array.isArray(q.options) || q.options.length !== 4)
         throw new Error(`Question ${n} does not have four options`);
@@ -536,7 +564,7 @@ export function validateQuestions(
         throw new Error(`Question ${n}'s answer key is not one of its four options`);
       if (!nonempty(q.explanation)) throw new Error(`Question ${n} has no explanation`);
       // Costs its own question, not the set: the rest were worked out soundly.
-      const problem = keyProblem(q);
+      const problem = keyProblem(q) ?? slipProblem([q.question, ...q.options], [q.explanation]);
       if (problem) q.answerProblem = problem;
     }
     // A repeat is the same question asked again. Case is kept, as for options
@@ -637,6 +665,23 @@ function keyProblem(q: McqQuestion): string | undefined {
   if (right.length > 1) return "has more than one option its writer judged correct";
   if (right[0] !== q.correct_index) return "is keyed to an option its writer judged wrong";
   return undefined;
+}
+
+/** Whether a question's own words show that its writer slipped, and where. */
+function slipProblem(asked: string[], answer: string[]): string | undefined {
+  const slip = writerSlip(asked, answer);
+  return slip && `reads as a slip its writer noticed ("${slip}")`;
+}
+
+/** How much of the writer's working a log line keeps. */
+const WORKING_CHARS = 300;
+
+/** Whether a written question passed its writer's own check. Says why not, if it didn't. */
+function soundProblem(q: WrittenQuestion): string | undefined {
+  const check = q.self_check as { working?: unknown; sound?: unknown } | null | undefined;
+  if (typeof check?.sound !== "boolean") return "has no check by its writer";
+  if (check.sound) return undefined;
+  return `failed its writer's own check (${spacing(String(check.working ?? "")).slice(0, WORKING_CHARS)})`;
 }
 
 /** Text compared as written, extra spacing aside. */

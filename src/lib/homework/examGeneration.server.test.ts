@@ -48,6 +48,7 @@ const question = {
   assessment_objectives: ["AO1"],
   mathematical_demand: false,
   practical_demand: false,
+  self_check: { working: "It holds the genetic material.", sound: true },
 };
 function caller(allowed: boolean) {
   return {

@@ -914,6 +914,7 @@ function writtenSet(count: number, tag: string): Question[] {
         ? ` Award a mark for each different allele combination (reply ${tag}). `
         : `Award a mark for naming the ${ORDINALS[i]} source (reply ${tag}).`,
     ...LABELS,
+    self_check: { working: "worked out", sound: true },
   }));
 }
 

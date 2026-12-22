@@ -269,11 +269,25 @@ notation, the prompt spells the notation out, and every field of the reply is
 normalised before it is checked (see Science notation above).
 
 The call returns schema-constrained JSON. Code rejects incomplete sets, empty
-rubrics, invalid marks, duplicate prompts and malformed MCQ answer keys. For
-written questions this checks structure, not scientific correctness, and there is
-no second AI review or publishing gate. Questions retain their generated mark
-schemes for marking.
+rubrics, invalid marks, duplicate prompts and malformed MCQ answer keys. Questions
+retain their generated mark schemes for marking.
 Keep curriculum descriptions complete; a title alone provides much less guidance.
+
+A written question is checked two ways, and left out when it fails either. A model
+can't go back over a question once it has started the mark scheme, so a mistake it
+noticed there used to be left in the text ("hmm: ...", "this question should not be
+used") and went live.
+
+- **The writer checks its own question** (`self_check`), last of all: it answers
+  from what the student is given, figure included, and says whether the question
+  holds. One it calls unsound, or gives no verdict on, is left out.
+- **Its words are read for slips** (`src/lib/homework/writerSlips.ts`): the writer
+  correcting itself, calling the question faulty, or a word inside a number. Quiz
+  questions are read the same way.
+
+A task with fewer than four questions left is not saved, and its job tries again.
+There is no blind solve for written questions, and no person reviews a set before
+students see it. Sets written before `exam-generation-v7` had neither check.
 
 A multiple-choice question's key is checked, three ways
 (`src/lib/mcq/answerCheck.server.ts`). A quiz once went live with no correct

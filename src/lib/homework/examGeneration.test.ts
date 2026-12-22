@@ -63,6 +63,7 @@ const written = {
   assessment_objectives: ["AO1"],
   mathematical_demand: false,
   practical_demand: false,
+  self_check: { working: "More energy, so more successful collisions: 2 marks.", sound: true },
 };
 
 /** The writer's verdicts on four options when only `key` is right. */
@@ -545,6 +546,61 @@ describe("the writer's own working backs the key", () => {
     expect(fields.indexOf("option_checks")).toBeLessThan(fields.indexOf("correct_index"));
     expect(buildGenerationPrompt(context, 8, "mcq").user).toContain("option_checks");
     expect(buildGenerationPrompt(context, 5, "written").user).not.toContain("option_checks");
+  });
+});
+
+describe("a written question is checked by its writer, and its words for slips", () => {
+  const problem = (q: object) =>
+    validateQuestions({ questions: [{ ...written, ...q }] }, 1, "written")[0].answerProblem;
+  const fields = (format: "written" | "mcq", figures: boolean) =>
+    Object.keys(
+      (
+        generationSchema(format, figures) as {
+          properties: { questions: { items: { properties: Record<string, unknown> } } };
+        }
+      ).properties.questions.items.properties,
+    );
+
+  test("one its writer found sound has no problem", () => {
+    expect(problem({})).toBeUndefined();
+  });
+  test("one its writer found unsound says why", () => {
+    const working = "The table can't be fitted:\nQ + R should give magnesium carbonate.";
+    expect(problem({ self_check: { working, sound: false } })).toBe(
+      "failed its writer's own check (The table can't be fitted: Q + R should give magnesium carbonate.)",
+    );
+  });
+  test("no verdict is not a pass", () => {
+    for (const self_check of [undefined, null, "sound", {}, { working: "2 marks", sound: "true" }])
+      expect(problem({ self_check })).toBe("has no check by its writer");
+  });
+  test("a slip in the question or its mark scheme counts even when its writer called it sound", () => {
+    expect(problem({ prompt: "A force of 1.federal 8 × 10³ N is applied. Find the stress." })).toBe(
+      'reads as a slip its writer noticed ("A force of 1.federal 8 × 10³ N is applied. Find the stress.")',
+    );
+    expect(
+      problem({ mark_scheme: "- This item is replaced by the corrected version below" }),
+    ).toMatch(/^reads as a slip its writer noticed/);
+  });
+  test("a slip in a quiz question's explanation counts too, though its key is backed", () => {
+    const [q] = validateQuestions(
+      { questions: [{ ...genetics, explanation: "So it is Tt. Re-check: tt is recessive." }] },
+      1,
+      "mcq",
+    );
+    expect(q.answerProblem).toMatch(/^reads as a slip its writer noticed/);
+  });
+  test("a question with a problem stays in the set, marked, so its own set is not lost", () => {
+    const bad = { ...written, prompt: "Name... hmm: State it.", self_check: written.self_check };
+    const set = validateQuestions({ questions: [bad, written] }, 2, "written");
+    expect(set.map((q) => q.answerProblem !== undefined)).toEqual([true, false]);
+  });
+  test("the schema asks for the check last, after any figure, and the prompt says how", () => {
+    expect(fields("written", false).at(-1)).toBe("self_check");
+    expect(fields("written", true).slice(-2)).toEqual(["figure", "self_check"]);
+    expect(fields("mcq", true)).not.toContain("self_check");
+    expect(buildGenerationPrompt(context, 5, "written").user).toContain("self_check");
+    expect(buildGenerationPrompt(context, 8, "mcq").user).not.toContain("self_check");
   });
 });
 

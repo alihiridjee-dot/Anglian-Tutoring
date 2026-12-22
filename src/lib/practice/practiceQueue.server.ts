@@ -234,14 +234,21 @@ async function writeQuestions(
   const figures = await drawFigures(
     job,
     context.point.subject,
+    // A question that failed its writer's check isn't saved, so its figure isn't drawn.
     questions.map((q) => ({
       question: q.prompt,
-      figure: q.figure,
-      figureProblem: q.figureProblem,
+      figure: q.answerProblem ? null : q.figure,
+      figureProblem: q.answerProblem ? undefined : q.figureProblem,
     })),
     deadline,
   );
   const payload = questions.flatMap((q, i) => {
+    if (q.answerProblem) {
+      console.warn(
+        `[practice-queue] job ${job.job_id} question ${i + 1} ${q.answerProblem}, so it is left out`,
+      );
+      return [];
+    }
     const f = figures[i];
     if (f === "dropped") return [];
     return [

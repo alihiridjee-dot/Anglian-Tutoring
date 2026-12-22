@@ -92,6 +92,7 @@ const tasks = (count = 5) =>
     answer_type: "short",
     mark_scheme: ` Credit any clear point about ${w}. `,
     ...assessment,
+    self_check: { working: "worked out", sound: true },
   }));
 /** Each written question's key by its text, for the stand-in solver to agree with. */
 const keys = new Map<string, number>();
@@ -902,6 +903,57 @@ test("a task with one question left out still saves the other four", async () =>
       .map((q) => q.prompt.trim()),
   );
   expect(calls["rpc/fail_practice_job"]).toBeUndefined();
+});
+
+test("a written question its writer found unsound, or slipped on, is left out", async () => {
+  const warn = spyOn(console, "warn").mockImplementation(() => {});
+  restore.push(warn);
+  const set = (bad: Record<number, object>) => tasks().map((q, i) => ({ ...q, ...bad[i] }));
+  const unsound = { self_check: { working: "No table fits these results.", sound: false } };
+  const calls = stub({
+    "rpc/claim_practice_jobs": claims(job({ kind: "task" })),
+    "/v1/messages": () => message(set({ 1: unsound })),
+    "rpc/complete_practice_job": saved("written", "sheet-1"),
+  });
+  const [outcome] = await drainPracticeQueue();
+  expect(outcome).toMatchObject({ kind: "task", result: "written", result_id: "sheet-1" });
+  const kept = calls["rpc/complete_practice_job"][0]._questions as Record<string, unknown>[];
+  expect(kept.map((q) => q.prompt)).toEqual(
+    tasks()
+      .filter((_, i) => i !== 1)
+      .map((q) => q.prompt.trim()),
+  );
+  // The writer's working is for the log and the run row, never the saved question.
+  expect(kept.some((q) => "self_check" in q || "answerProblem" in q)).toBe(false);
+  expect(warn.mock.calls.flat().join("\n")).toContain(
+    "question 2 failed its writer's own check (No table fits these results.), so it is left out",
+  );
+});
+
+test("a task with two questions that fail their checks is a retry, and nothing is saved", async () => {
+  restore.push(spyOn(console, "warn").mockImplementation(() => {}));
+  restore.push(spyOn(console, "error").mockImplementation(() => {}));
+  const calls = stub({
+    "rpc/claim_practice_jobs": claims(job({ kind: "task" })),
+    "/v1/messages": () =>
+      message(
+        tasks().map((q, i) =>
+          i === 0
+            ? { ...q, self_check: { working: "Data clash.", sound: false } }
+            : i === 3
+              ? { ...q, mark_scheme: "- This question contains a typographical fault." }
+              : q,
+        ),
+      ),
+    "rpc/fail_practice_job": () => Response.json("queued"),
+  });
+  const [outcome] = await drainPracticeQueue();
+  expect(outcome).toMatchObject({
+    result: "failed",
+    failure: "retry",
+    error: "Only 3 of 5 questions passed their checks",
+  });
+  expect(calls["rpc/complete_practice_job"]).toBeUndefined();
 });
 
 // ── The answer check ──────────────────────────────────────────────────────
