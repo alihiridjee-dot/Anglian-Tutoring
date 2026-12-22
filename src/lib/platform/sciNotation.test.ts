@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import {
+  concentrationFractions,
   insertSymbol,
   sciRuns,
   scriptTyped,
@@ -308,10 +309,40 @@ describe("sciRuns", () => {
       { text: "Z", kind: "sub" },
       { text: "Y", kind: "text" },
     ]);
-    // An underscore anywhere else is left as typed.
+    // A word's underscore, and a lone ^ letter, are left as typed.
     expect(sciRuns("E_k and file_name and x^A")).toEqual([
-      { text: "E_k and file_name and x^A", kind: "text" },
+      { text: "E", kind: "text" },
+      { text: "k", kind: "sub" },
+      { text: " and file_name and x^A", kind: "text" },
     ]);
+  });
+
+  test("a label written with _ after a symbol is drawn low: K_c, M_r, pK_a, ∆_rH", () => {
+    const low = (text: string) =>
+      sciRuns(text)
+        .map((r) => (r.kind === "sub" ? `{${r.text}}` : r.text))
+        .join("");
+    expect(low("The equilibrium constant is K_c = [C] / [A].")).toBe(
+      "The equilibrium constant is K{c} = [C] / [A].",
+    );
+    expect(low("(M_r): 58.5, (A_r): 12, pK_a, K_sp, R_f, K_{c}")).toBe(
+      "(M{r}): 58.5, (A{r}): 12, pK{a}, K{sp}, R{f}, K{c}",
+    );
+    expect(low("∆_rH, Σ∆_fH(reactants), ΔH_lattᶿ, ΔS_system, ∆_vapH")).toBe(
+      "∆{r}H, Σ∆{f}H(reactants), ΔH{latt}ᶿ, ΔS{system}, ∆{vap}H",
+    );
+    expect(low("E_cell, E_k(max), L_Sun, E_Cu, I_DSS, S_N1, TeF_x, t_½, V_∞")).toBe(
+      "E{cell}, E{k}(max), L{Sun}, E{Cu}, I{DSS}, S{N}1, TeF{x}, t{½}, V{∞}",
+    );
+    expect(low("r_s and c_rms (θ_R)")).toBe("r{s} and c{rms} (θ{R})");
+    // Blanks, words and addresses keep every underscore.
+    for (const kept of [
+      "H2O(___) and ______ and C9H___",
+      "my_file, file_name, snake_case, README_FILE",
+      "j_smith@school.org and a_b.txt",
+    ])
+      expect(low(kept).replace(/[^_]/g, "")).toBe(kept.replace(/[^_]/g, ""));
+    expect(low("my_file, README_FILE")).toBe("my_file, README_FILE");
   });
 
   test("plain text is one run", () => {
@@ -327,6 +358,55 @@ describe("sciRuns", () => {
     ]);
     // Only drawn small where it is stored small: an ordinary r is left alone.
     expect(sciRuns("Ar = 12")).toEqual([{ text: "Ar = 12", kind: "text" }]);
+  });
+});
+
+describe("concentrationFractions", () => {
+  /** Each fraction as {top|bottom}, so a case reads as one line. */
+  const stacked = (text: string) =>
+    concentrationFractions(toSciNotation(text))
+      .map((p) => (p.kind === "text" ? p.text : `{${p.top}|${p.bottom}}`))
+      .join("");
+
+  test("a K expression is stacked, as exam papers print it", () => {
+    expect(stacked("is K_c = [[Fe(SCN)]²⁺] / ([Fe³⁺][SCN⁻]).")).toBe(
+      "is K_c = {[[Fe(SCN)]²⁺]|[Fe³⁺][SCN⁻]}.",
+    );
+    expect(stacked("Kc = [NH₃]² ÷ ([N₂][H₂]³). The units")).toBe(
+      "Kc = {[NH₃]²|[N₂][H₂]³}. The units",
+    );
+    expect(stacked("K_c = [FeSCN²⁺(aq)] / ([Fe³⁺(aq)] × [SCN⁻(aq)])")).toBe(
+      "K_c = {[FeSCN²⁺(aq)]|[Fe³⁺(aq)] × [SCN⁻(aq)]}",
+    );
+    expect(stacked("K_a = [CH₃COO⁻ ][H⁺ ] / [CH₃COOH]")).toBe("K_a = {[CH₃COO⁻ ][H⁺ ]|[CH₃COOH]}");
+    expect(stacked("Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)")).toBe("Kc = {[C]ᶜ[D]ᵈ|[A]ᵃ[B]ᵇ}");
+    // Typed powers are tidied first.
+    expect(stacked("Kc = [NH3]^2/([N2][H2]^3)")).toBe("Kc = {[NH₃]²|[N₂][H₂]³}");
+    // The sum after it is left as written.
+    expect(stacked("The ratio = [HI]² / ([H₂][I₂]) = 0.64 / 0.010 = 64.")).toBe(
+      "The ratio = {[HI]²|[H₂][I₂]} = 0.64 / 0.010 = 64.",
+    );
+  });
+
+  test("keeps what was written between and after the halves", () => {
+    expect(concentrationFractions("[A] / ([B][C]) and [D]÷[E]")).toEqual([
+      { kind: "fraction", top: "[A]", bottom: "[B][C]", over: " / (", close: ")" },
+      { kind: "text", text: " and " },
+      { kind: "fraction", top: "[D]", bottom: "[E]", over: "÷", close: "" },
+    ]);
+  });
+
+  test("anything that is not concentrations over concentrations is left as written", () => {
+    for (const kept of [
+      "0.64 / 0.010 = 64",
+      "Award [1] / [2] marks",
+      "pH = −log[H⁺] / 2",
+      "([A][B])² / [C]",
+      "[A] / ([B][C])²",
+      "rate = k[A] and mol / dm³",
+      "x[A] / [B]",
+    ])
+      expect(concentrationFractions(kept)).toEqual([{ kind: "text", text: kept }]);
   });
 });
 
