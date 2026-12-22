@@ -55,6 +55,10 @@
       {
        "term": "Atomic number",
        "meaning": "The number of protons in an atom."
+      },
+      {
+       "term": "Isotopes",
+       "meaning": "Atoms of the same element with different numbers of neutrons, so different masses."
       }
      ]
     },
@@ -89,14 +93,14 @@
     },
     {
      "type": "quick-check",
-     "q": "Which discovery explained why Mendeleev's swaps were right?",
+     "q": "Which discovery gave the modern table its order?",
      "options": [
-      "Protons and isotopes",
+      "Protons",
       "The noble gases",
       "Gallium and germanium"
      ],
      "answer": 0,
-     "right": "Yes. Protons gave the true order, and isotopes explained the odd weights.",
+     "right": "Yes. Atomic number is the number of protons, and the modern table follows it.",
      "wrong": "Not quite. Look at the last stage of the trail: what is the modern order based on?"
     }
    ]
@@ -110,7 +114,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "Protons, neutrons and electrons had not been discovered. So scientists sorted the elements by the one thing they could measure: atomic weight."
+     "text": "Protons, neutrons and electrons had not been discovered. So scientists sorted the elements by something they could measure: atomic weight."
     },
     {
      "type": "rows",
@@ -123,7 +127,7 @@
       {
        "emoji": "🕳️",
        "lead": "Incomplete:",
-       "text": "many elements had not been discovered yet, so the tables were **incomplete**."
+       "text": "many elements had not been discovered yet, and no gaps were left for them. So the tables were **incomplete**."
       },
       {
        "emoji": "❌",
@@ -165,14 +169,18 @@
        "text": "He put elements in the same group if they, and their **compounds**, behaved alike."
       },
       {
-       "lead": "Swapped some pairs.",
-       "text": "Where the weight order put an element in the wrong group, he **changed the order** so it sat with similar elements."
-      },
-      {
        "lead": "Left gaps.",
        "text": "Where no known element fitted, he left a **gap** for one not yet discovered."
+      },
+      {
+       "lead": "Swapped some pairs.",
+       "text": "Where the weight order put an element in the wrong group, he **changed the order** so it sat with similar elements."
       }
      ]
+    },
+    {
+     "type": "subheading",
+     "text": "Example: tellurium and iodine"
     },
     {
      "type": "worked",
@@ -201,13 +209,48 @@
      "items": [
       {
        "lead": "Look around the gap.",
-       "text": "Find the elements above and below it in the group, and either side in the period."
+       "text": "Find the elements above and below it in its group, and on either side in its period (its row)."
       },
       {
        "lead": "Follow the trend.",
-       "text": "A property changes steadily down a group, so the missing value lies **between** its neighbours."
+       "text": "Properties often change steadily down a group or along a period, so the missing value should lie **between** its neighbours."
       }
      ]
+    },
+    {
+      "type": "diagram",
+      "diagram": {
+        "kind": "figure",
+        "title": "The gap X and its neighbours A to D, on today's table",
+        "alt": "An outline of the first five periods of the periodic table, every cell empty, with the group numbers 1 to 7 and 0 above the main groups. The letters A, B, C, D and X are written in five of its cells.",
+        "brief": {
+          "kind": "periodic-table",
+          "periods": 5,
+          "groupNumbers": true,
+          "letters": [
+            {
+              "element": "Ge",
+              "letter": "X"
+            },
+            {
+              "element": "Si",
+              "letter": "A"
+            },
+            {
+              "element": "Sn",
+              "letter": "B"
+            },
+            {
+              "element": "Ga",
+              "letter": "C"
+            },
+            {
+              "element": "As",
+              "letter": "D"
+            }
+          ]
+        }
+      }
     },
     {
      "type": "worked",
@@ -296,12 +339,12 @@
       {
        "emoji": "🧪",
        "lead": "Properties follow protons:",
-       "text": "the protons fix the electrons, and the electrons decide how an element reacts."
+       "text": "the number of protons sets the number of electrons, and the electrons decide how an element reacts."
       },
       {
        "emoji": "⚖️",
        "lead": "Weight can mislead:",
-       "text": "atomic weight is an average over **isotopes**, so it depends on how common each isotope is."
+       "text": "atomic weight is an average over **isotopes**, so it depends on how common each isotope is (its **abundance**)."
       }
      ]
     },
@@ -309,7 +352,7 @@
      "type": "worked",
      "items": [
       "Argon has atomic number 18. Potassium has atomic number 19.",
-      "Most argon atoms are argon-40, so argon's atomic weight is 39.9.",
+      "Most argon atoms are argon-40 (mass number 40), so argon's atomic weight is 39.9.",
       "Most potassium atoms are potassium-39, so its atomic weight is 39.1.",
       "By weight argon would come after potassium. By atomic number it comes first, in the right group."
      ]
@@ -328,6 +371,37 @@
        "text": "none had been discovered when Mendeleev made his table, so it had no group for them. The modern table does."
       }
      ]
+    },
+    {
+      "type": "diagram",
+      "diagram": {
+        "kind": "figure",
+        "title": "Today's order: argon A, potassium B, tellurium C, iodine D",
+        "alt": "An outline of the first five periods of the periodic table, every cell empty, with the group numbers 1 to 7 and 0 above the main groups. The letters A, B, C and D are written in four of its cells.",
+        "brief": {
+          "kind": "periodic-table",
+          "periods": 5,
+          "groupNumbers": true,
+          "letters": [
+            {
+              "element": "Ar",
+              "letter": "A"
+            },
+            {
+              "element": "K",
+              "letter": "B"
+            },
+            {
+              "element": "Te",
+              "letter": "C"
+            },
+            {
+              "element": "I",
+              "letter": "D"
+            }
+          ]
+        }
+      }
     },
     {
      "type": "diagram",
@@ -376,7 +450,7 @@
        "right": "Protons were not yet known. He used **atomic weights**."
       },
       {
-       "wrong": "Saying the swaps kept the weight order",
+       "wrong": "The swaps kept the weight order",
        "right": "The swaps broke the weight order on purpose, so each element matched its group's **properties**."
       }
      ]
@@ -528,6 +602,6 @@
    "fbda4060-be64-44e8-8f49-e64714bb924c"
   ],
   "checked_by": "opus-5-5-road-check",
-  "checked_at": "2026-11-30"
+  "checked_at": "2026-12-22"
  }
 }

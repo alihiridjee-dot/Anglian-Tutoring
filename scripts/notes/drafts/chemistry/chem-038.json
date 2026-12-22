@@ -19,7 +19,7 @@
         },
         {
           "type": "analogy",
-          "text": "A recipe says your mix makes 24 cookies. You get 20. Some dough stayed stuck in the bowl, a few were left half-baked, and two burnt into something else.",
+          "text": "A recipe says your mix makes 24 cookies. You get 20. The dough for one stayed stuck in the bowl, one was left half-baked, and two burnt into something else.",
           "map": [
             { "emoji": "📜", "lead": "24 cookies", "text": "is the **theoretical yield**, worked out from the recipe." },
             { "emoji": "🍪", "lead": "20 cookies", "text": "is the **actual yield**, what you really got." },
@@ -30,7 +30,7 @@
           "type": "definitions",
           "items": [
             { "term": "Yield (actual yield)", "meaning": "The mass of product actually made in the experiment." },
-            { "term": "Theoretical yield", "meaning": "The most product that could form, worked out from the balanced equation." },
+            { "term": "Theoretical yield (theoretical mass)", "meaning": "The maximum mass of product that could form, worked out from the balanced equation." },
             { "term": "Percentage yield", "meaning": "The actual yield as a percentage of the theoretical yield." }
           ]
         },
@@ -55,8 +55,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⏳", "lead": "Incomplete reaction.", "text": "The reaction does not finish, so some **reactant is left over**. It may be reversible, or not left long enough." },
-            { "emoji": "🫗", "lead": "Losses when separating.", "text": "Some product stays on the filter paper or in the beaker, or a gas escapes from the apparatus." },
+            { "emoji": "⏳", "lead": "Incomplete reaction.", "text": "The reaction does not finish, so some **reactant is left over**. It may be reversible (some product turns back into reactants), or not left long enough." },
+            { "emoji": "🫗", "lead": "Product lost.", "text": "Some product stays on the filter paper or in the beaker when you separate it, or a gas escapes from the apparatus." },
             { "emoji": "🔀", "lead": "Side reactions.", "text": "Some reactant reacts in an **unexpected way**, making a different product." }
           ]
         },
@@ -64,9 +64,9 @@
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each event into the reason it lowers the yield: incomplete reaction, losses when separating, or a side reaction.",
+            "alt": "Sort each event into the reason it lowers the yield: incomplete reaction, product lost, or a side reaction.",
             "prompt": "Why does each one lower the yield?",
-            "groups": ["Incomplete reaction", "Lost when separating", "Side reaction"],
+            "groups": ["Incomplete reaction", "Product lost", "Side reaction"],
             "items": [
               { "text": "Unreacted solid is left at the end", "group": 0 },
               { "text": "The reaction reaches equilibrium", "group": 0 },
@@ -81,12 +81,12 @@
         },
         {
           "type": "tip",
-          "text": "Some mark schemes give no mark for \"human error\" or \"spillages\". Name the real cause: reactant left over, product left behind, or a side reaction."
+          "text": "Some mark schemes give no mark for \"human error\" or \"spillages\". Name the real cause: reactant left over, product left on the filter paper, or a side reaction. An impure reactant lowers the yield too, but not every scheme accepts it."
         },
         {
           "type": "quick-check",
           "q": "Some of the product sticks to the inside of the flask and is never weighed. Which reason is this?",
-          "options": ["Lost when separating", "Incomplete reaction", "Side reaction"],
+          "options": ["Product lost", "Incomplete reaction", "Side reaction"],
           "answer": 0,
           "right": "Yes. The product formed, but you didn't collect all of it.",
           "wrong": "Not quite. Did the product form? If it did, where did it go?"
@@ -99,11 +99,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Divide the mass you made by the most you could make, then multiply by 100. Both masses must be in the same unit."
+          "text": "Divide the mass you made by the most you could make, then multiply by 100. Both masses must be in the same unit. If a question gives the mass someone predicted, that is the theoretical mass."
         },
         {
           "type": "fraction",
-          "lhs": "percentage yield",
+          "lhs": "percentage yield =",
           "top": "mass of product actually made",
           "bottom": "maximum theoretical mass of product",
           "rhs": "× 100"
@@ -136,14 +136,14 @@
         },
         {
           "type": "paragraph",
-          "text": "If you know the percentage yield, you can find the mass actually made. Turn the percentage into a decimal and multiply."
+          "text": "If you know the percentage yield, you can find the mass actually made. Turn the percentage into a decimal and multiply. To get from the mass made back to the theoretical mass, divide by the decimal instead."
         },
         {
           "type": "worked",
           "items": [
-            "A plant could make 2.5 t of product. The yield is 72%. What mass does it make?",
+            "A factory could make 2.5 tonnes of product. The yield is 72%. What mass does it make?",
             "Mass made = 72 ÷ 100 × 2.5",
-            "= 0.72 × 2.5 = **1.8 t**"
+            "= 0.72 × 2.5 = **1.8 tonnes**"
           ]
         },
         {
@@ -170,18 +170,18 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Sometimes you must work out the theoretical mass yourself. On one course this is Higher tier only; on the others everyone learns it. Use the mole steps from reacting masses."
+          "text": "(Higher tier) Sometimes you must work out the theoretical mass yourself. Only one course keeps this for Higher tier. Use the mole steps from reacting masses."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Mass of reactant divided by its Mr gives moles, the equation's ratio gives moles of product, times its Mr gives the theoretical mass, then compare with the mass made.",
+            "alt": "Divide the mass of reactant by its Mᵣ to get moles, use the equation's ratio to get moles of product, multiply by its Mᵣ to get the theoretical mass, then divide the mass made by it and multiply by 100.",
             "stops": [
-              { "emoji": "⚖️", "label": "Mass of reactant", "word": "÷ Mᵣ" },
-              { "emoji": "🔀", "label": "Moles of product", "word": "× ratio" },
-              { "emoji": "🎯", "label": "Theoretical mass", "word": "× Mᵣ" },
-              { "emoji": "📊", "label": "Percentage yield", "word": "÷, × 100" }
+              { "emoji": "⚖️", "label": "Moles of reactant", "word": "Mass ÷ Mᵣ" },
+              { "emoji": "🔀", "label": "Moles of product", "word": "Use the ratio" },
+              { "emoji": "🎯", "label": "Theoretical mass", "word": "Moles × Mᵣ" },
+              { "emoji": "📊", "label": "Percentage yield", "word": "Divide, times 100" }
             ]
           }
         },
@@ -320,7 +320,7 @@
             },
             {
               "type": "quick-check",
-              "q": "A student's percentage yield of a dried salt is 106%. What is the most likely reason?",
+              "q": "A student makes a salt and works out a percentage yield of 106%. What is the most likely reason?",
               "options": ["The salt was still damp", "Some salt stuck to the filter paper", "A side reaction happened"],
               "answer": 0,
               "right": "Yes. Water still in the salt adds mass that isn't product.",
@@ -381,7 +381,7 @@
             },
             {
               "type": "fraction",
-              "lhs": "percentage by mass of an element",
+              "lhs": "percentage by mass of an element =",
               "top": "Aᵣ × number of atoms of the element",
               "bottom": "Mᵣ of the compound",
               "rhs": "× 100"
@@ -396,7 +396,7 @@
             },
             {
               "type": "fraction",
-              "lhs": "percentage purity",
+              "lhs": "percentage purity =",
               "top": "mass of pure substance",
               "bottom": "mass of the whole sample",
               "rhs": "× 100"
@@ -460,7 +460,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-22",
     "spec_point_ids": [
       "01670f53-fa96-481a-b63a-aa7ae4be1b6a",
       "9a059639-d749-40a6-88e1-00935f0a63ff",

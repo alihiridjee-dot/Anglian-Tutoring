@@ -27,7 +27,7 @@
           "type": "definitions",
           "items": [
             { "term": "Nanometre (nm)", "meaning": "One billionth of a metre: 1 nm = 1 × 10⁻⁹ m." },
-            { "term": "Nanoparticle", "meaning": "A particle 1 to 100 nm across, of the order of a few hundred atoms." },
+            { "term": "Nanoparticle", "meaning": "A particle 1 to 100 nm across, made of roughly a few hundred atoms." },
             { "term": "Nanoscience", "meaning": "The study of structures 1 to 100 nm in size." },
             { "term": "Bulk material", "meaning": "The same substance in ordinary-sized pieces." }
           ]
@@ -75,10 +75,11 @@
           "type": "steps",
           "items": [
             { "lead": "Same units", "text": "Put both sizes in nm, or both in m.", "why": "You can only divide like with like." },
-            { "lead": "Divide", "text": "Big size ÷ small size." },
+            { "lead": "Divide", "text": "Big size ÷ small size. If the question says **estimate**, round each size to 1 significant figure first." },
             { "lead": "Say it", "text": "The answer is how many times larger the big one is." }
           ]
         },
+        { "type": "subheading", "text": "Example: 45 nm and 0.3 nm" },
         {
           "type": "worked",
           "items": [
@@ -135,6 +136,30 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A cube-shaped nanoparticle: each side, s, is 12 nm",
+            "alt": "A cuboid drawn in 3D, in proportion to its sizes, with each size marked beside its edge: its width s, its height s and its depth s.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "mm",
+              "decimals": 0,
+              "sizes": {
+                "width": 12,
+                "height": 12,
+                "depth": 12
+              },
+              "letters": {
+                "width": "s",
+                "height": "s",
+                "depth": "s"
+              }
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "🧊", "lead": "Side 12 nm:", "text": "ratio 0.5" },
@@ -186,7 +211,7 @@
         },
         {
           "type": "tip",
-          "text": "Some mark schemes give no mark for a ratio written the wrong way round, such as 1 : 0.5 for this cube. Always put surface area first."
+          "text": "Some mark schemes give no mark for a ratio the wrong way round. For the 12 nm cube that would be 1 : 0.5. Always put surface area first."
         },
         {
           "type": "quick-check",
@@ -218,7 +243,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🧴", "lead": "Sun creams:", "text": "titanium dioxide or zinc oxide nanoparticles block UV light. They are too small to see, so they look clear on the skin and cover it well." },
-            { "emoji": "⚗️", "lead": "Catalysts:", "text": "more surface for reactions, so a smaller mass speeds up a reaction." },
+            { "emoji": "⚗️", "lead": "Catalysts:", "text": "there is more surface for the reaction to happen on, so a smaller mass has the same effect." },
             { "emoji": "👓", "lead": "Coatings on glasses:", "text": "a thinner scratch-resistant layer, so more light gets through." },
             { "emoji": "🧦", "lead": "Silver in fabrics:", "text": "silver kills bacteria, which stops smells and infections." },
             { "emoji": "💊", "lead": "Medicine:", "text": "nanoparticles can carry drugs into the body." },
@@ -248,7 +273,7 @@
           "items": [
             { "emoji": "❓", "lead": "Unknown long term:", "text": "they are a **new technology**, so there has not been time to study their long-term effects." },
             { "emoji": "🫁", "lead": "Getting in:", "text": "they can be breathed in, absorbed through the skin, or swallowed in food and drink." },
-            { "emoji": "🧫", "lead": "Inside the body:", "text": "they may pass through cell membranes into the blood, and could catalyse harmful reactions." },
+            { "emoji": "🧫", "lead": "Inside the body:", "text": "they may get into the blood and pass through cell membranes into cells. There they could catalyse harmful reactions." },
             { "emoji": "🌍", "lead": "In the environment:", "text": "some break down slowly and could **build up** in water, soil and living things." }
           ]
         },
@@ -313,7 +338,7 @@
     },
     {
       "q": "A nanoparticle is 1.5 × 10⁻⁸ m across. An atom is 3 × 10⁻¹⁰ m across. How many times wider is the nanoparticle?",
-      "a": "1.5 × 10⁻⁸ ÷ 3 × 10⁻¹⁰ = 50 times wider.",
+      "a": "(1.5 × 10⁻⁸) ÷ (3 × 10⁻¹⁰) = 50, so it is 50 times wider.",
       "marks": 2,
       "points": [
         "Divide the big size by the small size, in the same units.",
@@ -430,7 +455,7 @@
           "Reactions take place on the **surface** of a catalyst (more places for the reaction to happen).",
           "So there are **more frequent collisions** and the reaction is **faster**."
         ],
-        "tip": "This scheme gives no mark for saying there is more catalyst to react with. A catalyst is not used up."
+        "tip": "This scheme gives no mark for saying there is a bigger area of catalyst to react with. The reaction happens **on** the catalyst, not with it."
       },
       "extra": [
         {
@@ -482,6 +507,6 @@
       "25ee20b7-e022-43c7-9800-76f002797a45"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-22"
   }
 }
