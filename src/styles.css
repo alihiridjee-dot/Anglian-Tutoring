@@ -7324,6 +7324,13 @@ html[data-tour="dock"] [data-guide="page-content"] {
   .nr-sec {
     gap: 0.7rem;
   }
+  /* The ring is as much smaller as its stop, so it stays off the heading. */
+  .nr-dot {
+    outline-offset: 2px;
+  }
+  .nr-sec.is-here .nr-dot {
+    outline-width: 3px;
+  }
   .nr-body {
     padding-top: 0.2rem;
   }
