@@ -23,17 +23,17 @@
             {
               "emoji": "🥄",
               "lead": "The squash",
-              "text": "is the **solute**: the substance that dissolves."
+              "text": "is the **solute**."
             },
             {
               "emoji": "💧",
               "lead": "The water",
-              "text": "is the **solvent**: it does the dissolving."
+              "text": "is the **solvent**."
             },
             {
               "emoji": "🥤",
               "lead": "The drink",
-              "text": "is the **solution**: solute and solvent together."
+              "text": "is the **solution**."
             },
             {
               "emoji": "👅",
@@ -51,11 +51,11 @@
             },
             {
               "term": "Solvent",
-              "meaning": "The liquid it dissolves in, often water."
+              "meaning": "The liquid that dissolves the solute, often water."
             },
             {
               "term": "Solution",
-              "meaning": "A solute dissolved in a solvent."
+              "meaning": "A mixture of a solute dissolved in a solvent."
             },
             {
               "term": "Concentration",
@@ -69,14 +69,18 @@
             {
               "emoji": "⚖️",
               "lead": "g/dm³",
-              "text": "grams of solute in each dm³ of solution. This note uses it."
+              "text": "means grams of solute in each dm³ (litre) of solution. Some papers write it g dm⁻³."
             },
             {
               "emoji": "🔢",
               "lead": "mol/dm³",
-              "text": "moles of solute in each dm³. The next note covers it."
+              "text": "means moles of solute in each dm³. The next note covers it."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are two solutions with the same volume. Black circles are solute and white ones are solvent. A has little solute, so it is **dilute**. B has a lot, so it is **concentrated**."
         },
         {
           "type": "diagram",
@@ -131,6 +135,29 @@
           "text": "Lab volumes are measured in cm³, but concentration uses dm³. So change the volume first, every time."
         },
         {
+          "type": "paragraph",
+          "text": "1 dm³ is the same as 1 litre. It is the volume of a cube 10 cm along each edge: 10 × 10 × 10 = 1000 cm³."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "1 dm³: a cube 10 cm along each edge",
+            "alt": "A cuboid drawn in 3D, in proportion to its sizes, with each size marked beside its edge: its width 10 cm, its height 10 cm and its depth 10 cm.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "cm",
+              "decimals": 0,
+              "sizes": {
+                "width": 10,
+                "height": 10,
+                "depth": 10
+              }
+            }
+          }
+        },
+        {
           "type": "equation",
           "label": "Changing the unit",
           "formula": "volume in dm³ = volume in cm³ ÷ 1000",
@@ -144,15 +171,15 @@
         {
           "type": "table",
           "columns": [
-            "Volume in cm³",
-            "÷ 1000",
-            "Volume in dm³"
+            "Volume",
+            "Working",
+            "In dm³"
           ],
           "rows": [
-            ["1000", "1000 ÷ 1000", "1"],
-            ["400", "400 ÷ 1000", "0.400"],
-            ["80", "80 ÷ 1000", "0.080"],
-            ["5", "5 ÷ 1000", "0.005"]
+            ["1000 cm³", "1000 ÷ 1000", "1 dm³"],
+            ["400 cm³", "400 ÷ 1000", "0.400 dm³"],
+            ["80 cm³", "80 ÷ 1000", "0.080 dm³"],
+            ["5 cm³", "5 ÷ 1000", "0.005 dm³"]
           ]
         },
         {
@@ -191,7 +218,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Divide the mass of solute by the volume of solution in dm³. This calculation is core on most courses. (Supplement) On one course it is Supplement content."
+          "text": "Divide the mass of solute by the volume of solution in dm³. (Supplement) On one course this calculation is Supplement content."
         },
         {
           "type": "equation",
@@ -215,9 +242,9 @@
         {
           "type": "worked",
           "items": [
-            "6.0 g of potassium nitrate is dissolved to make 80 cm³ of solution",
+            "6.0 g of potassium nitrate is dissolved to make 80 cm³ of solution. What is its concentration?",
             "Volume: 80 ÷ 1000 = 0.080 dm³",
-            "Concentration: 6.0 ÷ 0.080 = **75 g/dm³**"
+            "6.0 ÷ 0.080 = **75 g/dm³**"
           ]
         },
         {
@@ -226,7 +253,7 @@
             {
               "emoji": "🔀",
               "lead": "Another route.",
-              "text": "Find grams per cm³, then times by 1000. 6.0 ÷ 80 = 0.075 g/cm³, and 0.075 × 1000 = 75 g/dm³."
+              "text": "Divide by the volume in cm³, then multiply by 1000: 6.0 ÷ 80 = 0.075 g/cm³, which is 75 g/dm³."
             }
           ]
         },
@@ -253,7 +280,7 @@
         },
         {
           "type": "tip",
-          "text": "If a question asks for significant figures, give exactly that many. One mark scheme holds back the last mark for an answer left unrounded."
+          "text": "If a question asks for significant figures, give exactly that many. Mark schemes hold back the last mark for an answer left unrounded."
         },
         {
           "type": "quick-check",
@@ -286,17 +313,17 @@
           "formula": "mass = concentration × volume"
         },
         {
-          "type": "equation",
-          "label": "Volume of solution",
-          "formula": "volume = mass ÷ concentration"
-        },
-        {
           "type": "worked",
           "items": [
             "What mass of glucose is in 60 cm³ of a 50 g/dm³ solution?",
             "Volume: 60 ÷ 1000 = 0.060 dm³",
             "Mass: 50 × 0.060 = **3.0 g**"
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Volume of solution",
+          "formula": "volume = mass ÷ concentration"
         },
         {
           "type": "worked",
@@ -562,18 +589,18 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A solvent can only hold so much solute. Keep adding solid and some stays undissolved. Filtering then splits the mixture in two."
+              "text": "A solvent can only hold so much solute. Keep adding solid and some stays undissolved. Filtering (pouring it through paper in a funnel) then splits the mixture in two."
             },
             {
               "type": "definitions",
               "items": [
                 {
                   "term": "Saturated solution",
-                  "meaning": "Holds the most solute that can dissolve at that temperature."
+                  "meaning": "A solution with the maximum amount of solute dissolved in it, at a given temperature."
                 },
                 {
                   "term": "Residue",
-                  "meaning": "The solid left behind after filtering, evaporating or distilling."
+                  "meaning": "The substance left behind after filtering, evaporating or distilling."
                 },
                 {
                   "term": "Filtrate",
@@ -584,16 +611,60 @@
             {
               "type": "diagram",
               "diagram": {
-                "kind": "trail",
-                "alt": "Add solid to water and stir until no more dissolves. Filter: the undissolved solid stays on the paper as the residue. The solution that passes through is the filtrate.",
-                "stops": [
-                  { "emoji": "🥄", "label": "Add solid", "word": "Stir in" },
-                  { "emoji": "🫗", "label": "Saturated", "word": "No more dissolves" },
-                  { "emoji": "🧻", "label": "Filter", "word": "Paper and funnel" },
-                  { "emoji": "🪨", "label": "Residue", "word": "Left on paper" },
-                  { "emoji": "💧", "label": "Filtrate", "word": "Passes through" }
-                ]
+                "kind": "figure",
+                "title": "Filtering a saturated solution",
+                "alt": "A flow diagram of 6 boxes in 4 rows joined by arrows. Top row: solid stirred into water. Next row: no more dissolves. Next row: undissolved solid and saturated solution. Bottom row: residue: stays on the paper and filtrate: passes through. Arrows: from solid stirred into water to no more dissolves; from no more dissolves to undissolved solid; from no more dissolves to saturated solution; from undissolved solid to residue: stays on the paper; from saturated solution to filtrate: passes through.",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "solid stirred into water"
+                    ],
+                    [
+                      "no more dissolves"
+                    ],
+                    [
+                      "undissolved solid",
+                      "saturated solution"
+                    ],
+                    [
+                      "residue: stays on the paper",
+                      "filtrate: passes through"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "solid stirred into water",
+                      "to": "no more dissolves",
+                      "letter": ""
+                    },
+                    {
+                      "from": "no more dissolves",
+                      "to": "undissolved solid",
+                      "letter": ""
+                    },
+                    {
+                      "from": "no more dissolves",
+                      "to": "saturated solution",
+                      "letter": ""
+                    },
+                    {
+                      "from": "undissolved solid",
+                      "to": "residue: stays on the paper",
+                      "letter": ""
+                    },
+                    {
+                      "from": "saturated solution",
+                      "to": "filtrate: passes through",
+                      "letter": ""
+                    }
+                  ]
+                }
               }
+            },
+            {
+              "type": "paragraph",
+              "text": "Cool a saturated solution and crystals form. For most solids, less can dissolve at a lower temperature: their **solubility** goes down."
             },
             {
               "type": "quick-check",
@@ -620,7 +691,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "801450c1-c607-4de7-a09b-7337a91475c1",
       "82d9f92f-3dcb-449e-a9be-0c7a2856d1c7",

@@ -14,11 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Chemistry only) A titration lets you find the concentration of a solution you don't know. You react it with a solution you do know, and measure exactly how much is needed."
+          "text": "(Chemistry only) A titration can find the concentration of a solution. You react it with a second solution whose concentration you know, and measure exactly how much is needed."
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) The method is for everyone. On one course the calculations are Supplement content. On a course with tiers, they are Higher tier."
+          "text": "The method is for everyone. (Supplement) On one course the calculations are Supplement content. (Higher tier) On a course with tiers, they are Higher tier."
         },
         {
           "type": "definitions",
@@ -41,7 +41,7 @@
             },
             {
               "term": "Concordant",
-              "meaning": "Titres within 0.10 cm³ of each other."
+              "meaning": "Titres that agree closely: within 0.10 cm³ of each other. One course allows 0.20 cm³."
             }
           ]
         },
@@ -88,13 +88,13 @@
           "items": [
             {
               "lead": "Fill the burette.",
-              "text": "Fill it with one solution, often the acid. Read the start volume at the bottom of the meniscus, at eye level.",
-              "why": "The titre is the final reading minus this start reading."
+              "text": "Fill it with one solution, often the acid. Read the start volume at eye level, at the bottom of the **meniscus** (the curved surface of the liquid).",
+              "why": "A burette can add **any volume**, drop by drop. A pipette can't."
             },
             {
               "lead": "Pipette the other solution.",
               "text": "Use a pipette to put a fixed volume, such as 25.0 cm³, into a conical flask.",
-              "why": "A pipette gives an **exact volume**, more precisely than a measuring cylinder."
+              "why": "A pipette measures one **fixed volume**, more accurately than a measuring cylinder does."
             },
             {
               "lead": "Add a few drops of indicator.",
@@ -139,6 +139,10 @@
           "text": "Reading the titre"
         },
         {
+          "type": "paragraph",
+          "text": "The scale has 0 at the top, so it runs downwards. The small lines are 0.10 cm³ apart, and you read to the nearest 0.05 cm³. Here the bottom of the meniscus is halfway between 12.8 and 12.9: 12.85 cm³."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
@@ -159,8 +163,8 @@
         {
           "type": "worked",
           "items": [
-            "Read the bottom of the meniscus, at eye level. A burette is read to the nearest 0.05 cm³",
-            "Start reading 0.40 cm³. Final reading 12.85 cm³",
+            "Start reading: 0.40 cm³",
+            "Final reading, from the burette above: 12.85 cm³",
             "Titre = 12.85 − 0.40 = **12.45 cm³**"
           ]
         },
@@ -197,19 +201,25 @@
             "Use it?"
           ],
           "rows": [
-            ["Rough", "13.20", "No: a first guess"],
-            ["1", "12.50", "Yes"],
-            ["2", "12.85", "No: too far from the rest"],
-            ["3", "12.45", "Yes"],
-            ["4", "12.55", "Yes"]
+            ["Rough run", "13.20", "No: a first guess"],
+            ["Run 1", "12.50", "Yes"],
+            ["Run 2", "12.85", "No: too far from the rest"],
+            ["Run 3", "12.45", "Yes"],
+            ["Run 4", "12.55", "Yes"]
           ]
         },
         {
           "type": "list",
           "items": [
             "The rough run finds roughly where the end point is. It usually overshoots.",
-            "Runs 1, 3 and 4 are all within 0.10 cm³ of each other, so they are **concordant**.",
-            "Mean titre = (12.50 + 12.45 + 12.55) ÷ 3 = **12.50 cm³**"
+            "Runs 1, 3 and 4 are all within 0.10 cm³ of each other, so they are **concordant**. Find their mean."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "12.50 + 12.45 + 12.55 = 37.50",
+            "Mean titre: 37.50 ÷ 3 = **12.50 cm³**"
           ]
         },
         {
@@ -248,7 +258,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) The sum always runs the same way. You know one solution fully, so start there."
+          "text": "(Higher tier) The sum always runs the same way. Start with the solution whose concentration **and** volume you know."
         },
         {
           "type": "equation",
@@ -270,31 +280,49 @@
           "items": [
             {
               "lead": "Moles of the known solution.",
-              "text": "Its concentration × its volume in dm³."
+              "text": "Multiply the known concentration by the known volume in dm³."
             },
             {
               "lead": "Use the ratio.",
               "text": "Read the big numbers in the balanced equation to get the moles of the other solution.",
-              "why": "Skipping the ratio is the commonest lost mark."
+              "why": "Two moles of one may react with only one mole of the other."
             },
             {
               "lead": "Divide.",
-              "text": "Concentration = moles ÷ the other volume in dm³."
+              "text": "Divide those moles by the other solution's volume in dm³. That gives its concentration."
             },
             {
-              "lead": "For g/dm³,",
-              "text": "multiply the mol/dm³ by the Mᵣ of the solute."
+              "lead": "Change the unit if asked.",
+              "text": "For g/dm³, multiply the answer by the relative formula mass (Mᵣ) of the solute."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Acid and lithium hydroxide",
+          "formula": "H₂SO₄ + 2LiOH → Li₂SO₄ + 2H₂O",
+          "arrows": [
+            {
+              "point": "H₂SO₄",
+              "label": "1 mole"
+            },
+            {
+              "point": "2LiOH",
+              "label": "2 moles"
             }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "H₂SO₄ + 2LiOH → Li₂SO₄ + 2H₂O. 20.0 cm³ of lithium hydroxide needs a mean titre of 12.50 cm³ of 0.120 mol/dm³ sulfuric acid",
+            "20.0 cm³ of lithium hydroxide needs a mean titre of 12.50 cm³ of 0.120 mol/dm³ sulfuric acid. What is the concentration of the lithium hydroxide?",
+            "Volume of acid: 12.50 ÷ 1000 = 0.01250 dm³",
             "Moles of H₂SO₄: 0.120 × 0.01250 = 0.00150 mol",
-            "Ratio H₂SO₄ : LiOH = 1 : 2, so moles of LiOH = 2 × 0.00150 = 0.00300 mol",
+            "Ratio 1 : 2, so moles of LiOH: 2 × 0.00150 = 0.00300 mol",
+            "Volume of LiOH: 20.0 ÷ 1000 = 0.0200 dm³",
             "Concentration of LiOH: 0.00300 ÷ 0.0200 = **0.150 mol/dm³**",
-            "In g/dm³: Mᵣ of LiOH = 7 + 16 + 1 = 24, and 0.150 × 24 = **3.6 g/dm³**"
+            "Mᵣ of LiOH: 7 + 16 + 1 = 24",
+            "In g/dm³: 0.150 × 24 = **3.6 g/dm³**"
           ]
         },
         {
@@ -322,12 +350,12 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "Leaving volumes in cm³",
-              "right": "Divide every volume by **1000**, or the answer is 1000 times out."
+              "wrong": "Leaving one volume in cm³",
+              "right": "Divide **every** volume by 1000. Change only one, and the answer is 1000 times out."
             },
             {
               "wrong": "Halving when you should double",
-              "right": "Check which side of the equation has the **2**."
+              "right": "The reactant with the **2** in front has twice as many moles."
             },
             {
               "wrong": "Dividing by the known solution's volume",
@@ -358,30 +386,62 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) If you know both concentrations, you can work out the volume needed before you start."
+          "text": "(Higher tier) If you know both concentrations and the volume in the flask, you can work out the titre before you start."
+        },
+        {
+          "type": "equation",
+          "label": "Volume of a solution",
+          "formula": "volume = moles ÷ concentration",
+          "arrows": [
+            {
+              "point": "volume",
+              "label": "dm³: times 1000 for cm³"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Acid and potassium hydroxide",
+          "formula": "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O",
+          "arrows": [
+            {
+              "point": "H₂SO₄",
+              "label": "1 mole"
+            },
+            {
+              "point": "2KOH",
+              "label": "2 moles"
+            }
+          ]
         },
         {
           "type": "worked",
           "items": [
-            "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O. What volume of 0.0500 mol/dm³ sulfuric acid reacts with 10.0 cm³ of 0.300 mol/dm³ KOH?",
+            "10.0 cm³ of 0.300 mol/dm³ potassium hydroxide is titrated with 0.0500 mol/dm³ sulfuric acid. What volume of acid is needed?",
+            "Volume of KOH: 10.0 ÷ 1000 = 0.0100 dm³",
             "Moles of KOH: 0.300 × 0.0100 = 0.00300 mol",
             "Ratio 1 : 2, so moles of H₂SO₄ = 0.00300 ÷ 2 = 0.00150 mol",
-            "Volume = moles ÷ concentration = 0.00150 ÷ 0.0500 = 0.0300 dm³",
-            "In cm³: 0.0300 × 1000 = **30.0 cm³**"
+            "Volume of acid: 0.00150 ÷ 0.0500 = 0.0300 dm³",
+            "0.0300 × 1000 = **30.0 cm³**"
           ]
         },
         {
           "type": "rows",
           "items": [
             {
-              "emoji": "⬆️",
-              "lead": "A stronger burette solution",
+              "emoji": "⬇️",
+              "lead": "A more concentrated burette solution",
               "text": "means fewer cm³ are needed. Twice the concentration gives **half the titre**."
             },
             {
-              "emoji": "⬇️",
-              "lead": "More solution in the flask",
-              "text": "means more moles to react, so the titre goes **up** in proportion."
+              "emoji": "⬆️",
+              "lead": "More moles in the flask",
+              "text": "means a **bigger titre**. A larger volume does this, and so does a more concentrated solution."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Two solutions that react 1 : 1",
+              "text": "can be compared by volume. The one you need **more** of is less concentrated."
             }
           ]
         },
@@ -570,7 +630,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "19496611-84af-48ef-b817-792c74c97d0c",
       "be26760a-35b6-42e8-89aa-b9bab69676dd",

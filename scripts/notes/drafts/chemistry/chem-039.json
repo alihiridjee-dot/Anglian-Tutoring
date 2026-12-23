@@ -31,7 +31,8 @@
           "items": [
             { "term": "Atom economy", "meaning": "A measure of how much of the starting materials end up as useful products." },
             { "term": "Desired product", "meaning": "The product you are trying to make." },
-            { "term": "Waste product", "meaning": "Any other product, which is not wanted." }
+            { "term": "By-product", "meaning": "Any other product of the reaction." },
+            { "term": "Waste product", "meaning": "A by-product that has no use." }
           ]
         },
         {
@@ -56,20 +57,33 @@
           "type": "rows",
           "items": [
             { "emoji": "♻️", "lead": "Sustainable development.", "text": "Fewer **raw materials** are used up for each tonne of product, and there is less waste to get rid of." },
-            { "emoji": "💷", "lead": "Economic reasons.", "text": "Less money is spent on reactants that end up as waste, and on disposing of that waste." },
-            { "emoji": "🏷️", "lead": "Useful by-products.", "text": "If a by-product can be sold or used, it is no longer waste. That makes the process **less wasteful**." }
+            { "emoji": "💷", "lead": "Economic reasons.", "text": "Less money is spent on reactants that end up as waste, and on disposing of that waste." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "When the desired product is the **only** product, every atom ends up in it. The atom economy is then 100%, as in 2Mg + O₂ → 2MgO."
+          "text": "When the desired product is the **only** product, every atom ends up in it. The atom economy is then 100%."
+        },
+        {
+          "type": "equation",
+          "label": "An atom economy of 100%",
+          "formula": "2Mg + O₂ → 2MgO",
+          "arrows": [{ "point": "2MgO", "label": "The only product" }]
+        },
+        {
+          "type": "paragraph",
+          "text": "If there is a by-product, find a use for it. It then counts as a desired product, so the atom economy **goes up**. For example, carbon dioxide from making ethanol can go into fizzy drinks."
+        },
+        {
+          "type": "tip",
+          "text": "Asked how an equation shows an atom economy of 100%? Say there is only one product. Some mark schemes give nothing for \"nothing is wasted\"."
         },
         {
           "type": "quick-check",
           "q": "Which reaction must have an atom economy of 100%?",
           "options": ["One with a single product", "One with a high yield", "One that is very fast"],
           "answer": 0,
-          "right": "Yes. If there is only one product, nothing is wasted.",
+          "right": "Yes. If there is only one product, every atom ends up in it.",
           "wrong": "Not quite. Think about where the atoms can go if there is nothing else made."
         }
       ]
@@ -80,43 +94,53 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Use the balanced equation. Multiply each Mᵣ by its big number before you add them up."
+          "text": "Use the balanced equation. Multiply each relative formula mass (Mᵣ) by its big number before you add them up."
         },
         {
           "type": "fraction",
-          "lhs": "atom economy",
+          "lhs": "atom economy =",
           "top": "Mᵣ of the desired product",
           "bottom": "total Mᵣ of all the reactants",
           "rhs": "× 100"
         },
         {
+          "type": "equation",
+          "label": "Making iron in a blast furnace",
+          "formula": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+          "arrows": [
+            { "point": "3CO", "label": "Three CO, so 3 × 28", "in": "3CO →" },
+            { "point": "2Fe", "label": "Two Fe, so 2 × 56" }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "Iron is made in a blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Find the atom economy for iron. Mᵣ: Fe₂O₃ = 160, CO = 28; Aᵣ: Fe = 56",
-            "Total Mᵣ of reactants = 160 + (3 × 28) = 244",
-            "Mᵣ of the desired product = 2 × 56 = 112",
-            "112 ÷ 244 × 100 = 45.90… = **45.9%**"
+            "Find the atom economy for iron. Mᵣ: Fe₂O₃ = 160, CO = 28. Relative atomic mass (Aᵣ): Fe = 56",
+            "Reactants: 160 + (3 × 28) = 244",
+            "Desired product: 2 × 56 = 112",
+            "112 ÷ 244 × 100 = 45.901…",
+            "To 3 significant figures: **45.9%**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mass is conserved, so the products add up to 244 as well: 112 for the iron and 3 × 44 = 132 for the carbon dioxide, which is waste. The chart shows how the mass is shared."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "Where the reactant mass goes",
-            "alt": "A pie chart for Fe₂O₃ + 3CO → 2Fe + 3CO₂: of a total reactant mass of 244, iron is 112 (45.9%) and carbon dioxide is 132 (54.1%), so the atom economy is 45.9%.",
+            "alt": "A pie chart for Fe₂O₃ + 3CO → 2Fe + 3CO₂: of a total reactant mass of 244, iron is 112 (45.9%) and the waste, carbon dioxide, is 132 (54.1%), so the atom economy is 45.9%.",
             "brief": {
               "kind": "pie-chart",
               "slices": [
                 { "name": "iron", "percent": 45.9 },
-                { "name": "CO₂", "percent": 54.1 }
+                { "name": "waste", "percent": 54.1 }
               ],
               "showValues": true
             }
           }
-        },
-        {
-          "type": "paragraph",
-          "text": "Mass is conserved, so the total Mᵣ of the products equals the total Mᵣ of the reactants. Here 112 + (3 × 44) = 244 as well."
         },
         {
           "type": "diagram",
@@ -148,6 +172,23 @@
           "text": "Mark schemes accept the total Mᵣ of the products on the bottom, because it is the same number as the reactants."
         },
         {
+          "type": "subheading",
+          "text": "(Higher tier) Working backwards"
+        },
+        {
+          "type": "paragraph",
+          "text": "Some questions give the atom economy and ask for the Mᵣ or Aᵣ of the desired product. Start with the waste, which is the rest of the 100%."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The atom economy is 82%. The total Mᵣ of the waste products is 36. What is the Mᵣ of the desired product?",
+            "Waste: 100 − 82 = 18% of the total",
+            "Total: 36 ÷ 18 × 100 = 200",
+            "Desired product: 200 − 36 = **164**"
+          ]
+        },
+        {
           "type": "quick-check",
           "q": "In A + B → C + D, the total Mᵣ of the reactants is 200 and C, the product you want, has Mᵣ = 150. What is the atom economy?",
           "options": ["75%", "133%", "25%"],
@@ -163,7 +204,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) A factory often has more than one route to the same product. Atom economy is only one thing it compares."
+          "text": "(Higher tier) A factory often has more than one route (**reaction pathway**) to the same product. Atom economy is only one thing it compares."
         },
         {
           "type": "rows",
@@ -172,8 +213,13 @@
             { "emoji": "📊", "lead": "Percentage yield.", "text": "Higher means more product from the same reactants." },
             { "emoji": "⏱️", "lead": "Rate.", "text": "Faster means more product each hour." },
             { "emoji": "⚖️", "lead": "Equilibrium position.", "text": "For a reversible reaction, it sets how much product can form." },
-            { "emoji": "🏷️", "lead": "By-products.", "text": "A useful by-product can be sold instead of thrown away." }
+            { "emoji": "🏷️", "lead": "By-products.", "text": "A useful by-product can be sold instead of thrown away." },
+            { "emoji": "💷", "lead": "Cost.", "text": "Raw materials cost money, and so does the energy for a high temperature or pressure." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is how two routes to one product might compare."
         },
         {
           "type": "table",
@@ -187,7 +233,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Route A wastes no atoms, but it is slow and only about a third of the reactants become product. Route B is fast, its yield is high and its by-product can be sold. So Route B is the better choice here."
+          "text": "Route A wastes no atoms, but it is slow and gives only about a third of the product it could. Route B is fast, its yield is high and its by-product can be sold. So Route B is the better choice here."
         },
         {
           "type": "quick-check",
@@ -301,7 +347,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "fbd4227b-c310-4ca1-84ce-fa2709728ede",
       "d036b900-3e9f-40cb-b03e-100410f3a409",
