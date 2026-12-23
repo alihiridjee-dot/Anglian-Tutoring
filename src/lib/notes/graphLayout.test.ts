@@ -2,6 +2,7 @@ import { describe, expect, test } from "bun:test";
 import {
   fitSize,
   labelBox,
+  narrowestClear,
   placeLabels,
   sampleCurve,
   textWidth,
@@ -99,6 +100,27 @@ describe("line labels", () => {
     );
     const placed = placeLabels([a, a], ["First", "Second"], { bounds, avoid: [], size: 13 });
     expect(placed).toEqual([null, null]);
+  });
+});
+
+describe("a phone's canvas", () => {
+  const row = (gap: number) => (w: number) => [
+    [
+      labelBox(w / 2 - (gap * w) / 2, 0, "Half left", 12),
+      labelBox(w / 2 + (gap * w) / 2, 0, "Quarter left", 12),
+    ],
+  ];
+
+  test("is as narrow as the words allow, so they are as large as they can be", () => {
+    expect(narrowestClear(row(0.4), 640)).toBe(360);
+    const w = narrowestClear(row(0.18), 640);
+    expect(w).toBeGreaterThan(360);
+    const [[a, b]] = row(0.18)(w);
+    expect(a.x1).toBeLessThanOrEqual(b.x0);
+  });
+
+  test("is the full one when the words never fit side by side", () => {
+    expect(narrowestClear(row(0.01), 640)).toBe(640);
   });
 });
 

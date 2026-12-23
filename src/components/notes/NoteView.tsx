@@ -2,6 +2,7 @@ import {
   Fragment,
   useMemo,
   useState,
+  useSyncExternalStore,
   type MouseEvent as ReactMouseEvent,
   type ReactNode,
 } from "react";
@@ -49,6 +50,7 @@ import {
   fitSize,
   labelBox,
   monotonePath,
+  narrowestClear,
   placeLabels,
   sampleCurve,
   textWidth,
@@ -112,15 +114,47 @@ export function Reveal({ q, a, marks }: { q: string; a: ReactNode; marks?: numbe
 
 const SERIES_TINTS = ["tint-primary", "tint-rose", "tint-amber", "tint-chem", "tint-emerald"];
 
+/** A phone, as the notes' styles have it. */
+const PHONE = "(max-width: 599px)";
+
+/** Whether the screen is a phone's; false until the page has hydrated. */
+function usePhone() {
+  return useSyncExternalStore(
+    (onChange) => {
+      const query = window.matchMedia(PHONE);
+      query.addEventListener("change", onChange);
+      return () => query.removeEventListener("change", onChange);
+    },
+    () => window.matchMedia(PHONE).matches,
+    () => false,
+  );
+}
+
 function LineGraph({ d }: { d: LineGraphDiagram }) {
   const [active, setActive] = useState<string | null>(null);
-  const W = 640,
+  const FULL = 640,
     X0 = 44,
-    X1 = 600,
     TOP = 30,
     Y0 = 200,
     H = Y0 - TOP;
-  const sx = (x: number) => X0 + ((x - d.x.min) / (d.x.max - d.x.min)) * (X1 - X0);
+  const across = (x: number, w: number) =>
+    X0 + ((x - d.x.min) / (d.x.max - d.x.min)) * (w - 40 - X0);
+  // Marker labels stay inside the drawing.
+  const markersOn = (w: number) =>
+    (d.markers ?? []).map((m) => {
+      const half = textWidth(m.label, 12) / 2;
+      const lx = Math.min(Math.max(across(m.x, w), half + 4), w - 4 - half);
+      return { ...m, lx, box: labelBox(lx, TOP - 12, m.label, 12) };
+    });
+  const bandsOn = (w: number) =>
+    (d.bands ?? []).map((b) => labelBox((across(b.from, w) + across(b.to, w)) / 2, 0, b.label, 12));
+  // At 640 wide the words came out at 6 px on a phone.
+  const phone = usePhone();
+  const W = phone
+    ? narrowestClear((w) => [markersOn(w).map((m) => m.box), bandsOn(w)], FULL)
+    : FULL;
+  const X1 = W - 40;
+  const sx = (x: number) => across(x, W);
   const sy = (y: number) => Y0 - y * H;
   // When x runs through zero (an I–V graph) the axes cross at the origin, as on exam papers.
   const quadrant = d.x.min < 0 && d.x.max > 0;
@@ -130,12 +164,7 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
   const ticks = d.x.ticks.filter((t) => !(quadrant && t === 0));
   const pixels = d.series.map((s) => s.points.map(([x, y]) => [sx(x), sy(y)] as Pt));
 
-  // Marker labels stay inside the drawing.
-  const markers = (d.markers ?? []).map((m) => {
-    const half = textWidth(m.label, 12) / 2;
-    const lx = Math.min(Math.max(sx(m.x), half + 4), W - 4 - half);
-    return { ...m, lx, box: labelBox(lx, TOP - 12, m.label, 12) };
-  });
+  const markers = markersOn(W);
   // Each line is named where its name fits clearly; the key below names every line.
   const avoid: Box[] = [
     ...markers.map((m) => m.box),
@@ -159,7 +188,7 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
 
   return (
     <figure className="space-y-3">
-      <ZoomableFigure label={d.alt} naturalWidth={W}>
+      <ZoomableFigure label={d.alt} naturalWidth={FULL}>
         <svg viewBox={`0 0 ${W} ${height}`} className="w-full" role="img" aria-label={d.alt}>
           <line
             x1={X0}
