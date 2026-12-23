@@ -3,7 +3,7 @@
   "concept_id": "chem-073",
   "subject": "chemistry",
   "title": "Le Chatelier's principle",
-  "key_idea": "If you change the conditions of a system at equilibrium, it shifts to **oppose the change**. That is **Le Chatelier's principle**. It predicts what concentration, temperature and pressure do. A catalyst doesn't move the position.",
+  "key_idea": "If you change the conditions of a system at equilibrium, it shifts to **oppose the change**. That is **Le Chatelier's principle**. It predicts what concentration, temperature and pressure do. A catalyst doesn't move the position of equilibrium.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "At equilibrium the amounts of reactants and products stay constant. Change a condition, and the amounts change until a new equilibrium is reached. This topic lets you predict which way they go."
+          "text": "At equilibrium, the forward and reverse reactions go at the same rate, so the amounts of reactants and products stay constant. Change a condition, and the amounts change until a new equilibrium is reached. This topic lets you predict which way they go."
         },
         {
           "type": "analogy",
@@ -42,21 +42,17 @@
           "items": [
             {
               "term": "Le Chatelier's principle",
-              "meaning": "If a system at equilibrium is changed, it responds to counteract the change."
+              "meaning": "If a system at equilibrium is changed, it responds to counteract (oppose) the change."
             },
             {
               "term": "Position of equilibrium",
-              "meaning": "How much reactant and product there is at equilibrium."
+              "meaning": "How much reactant there is compared with product, at equilibrium."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) On GCSE courses this whole topic is Higher tier."
-        },
-        {
-          "type": "paragraph",
-          "text": "(Supplement) On one course it is Supplement. On another it is core, for every student."
+          "text": "(Higher tier) On courses with tiers, this whole note is Higher tier. (Supplement) On a course with Supplement content, it is Supplement. On any other course, it is for everyone."
         },
         {
           "type": "quick-check",
@@ -81,7 +77,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows what happens when you add or take away one substance."
+          "text": "This stop shows what happens when you add or take away one substance. Not every course asks for it."
         },
         {
           "type": "equation",
@@ -128,6 +124,11 @@
               "emoji": "↩️",
               "lead": "Add more C:",
               "text": "the system uses some of it up. The position **shifts left**."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Remove some A:",
+              "text": "the system makes more to replace it. The position **shifts left**, so there is less product."
             }
           ]
         },
@@ -158,19 +159,19 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "For temperature, first find which direction is exothermic and which is endothermic."
+          "text": "For temperature, first find which direction is **exothermic** (gives out heat) and which is **endothermic** (takes in heat). The question tells you in words, or gives **ΔH**, the energy change of the reaction."
         },
         {
           "type": "rows",
           "items": [
             {
               "emoji": "➖",
-              "lead": "ΔH negative:",
+              "lead": "Forward gives out heat, ΔH negative:",
               "text": "the forward reaction is **exothermic**, so the reverse is endothermic."
             },
             {
               "emoji": "➕",
-              "lead": "ΔH positive:",
+              "lead": "Forward takes in heat, ΔH positive:",
               "text": "the forward reaction is **endothermic**, so the reverse is exothermic."
             }
           ]
@@ -193,22 +194,122 @@
         {
           "type": "table",
           "columns": [
-            "Forward reaction",
+            "Reaction",
             "Raise the temperature",
             "Lower the temperature"
           ],
           "rows": [
             [
-              "Exothermic",
+              "Exothermic forward reaction",
               "Shifts left: less product",
               "Shifts right: more product"
             ],
             [
-              "Endothermic",
+              "Endothermic forward reaction",
               "Shifts right: more product",
               "Shifts left: less product"
             ]
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can see a shift when the two sides have different colours."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "2NO₂(g) ⇌ N₂O₄(g): NO₂ is **brown**, N₂O₄ is colourless, and the forward reaction is exothermic",
+            "Put a sealed tube of the mixture in hot water: the position shifts in the endothermic direction, the **left**",
+            "More NO₂ forms, so the brown gets **darker**. In iced water the position shifts right, so the brown gets **paler**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also work backwards from the **yield**, the amount of product at equilibrium. If heating lowers it, the forward reaction is exothermic. If heating raises it, the forward reaction is endothermic. The graph shows one of each."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Yield against temperature for two reactions",
+            "alt": "A line graph of yield of product in % from 0 to 100 against temperature in °C from 0 to 100. Points, joined by a smooth curve: forward: exothermic: (0, 62), (20, 47), (40, 35), (60, 25), (80, 18), (100, 13); forward: endothermic: (0, 3), (20, 7), (40, 14), (60, 24), (80, 37), (100, 50).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "y": {
+                "title": "yield of product in %",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "forward: exothermic",
+                  "points": [
+                    [
+                      0,
+                      62
+                    ],
+                    [
+                      20,
+                      47
+                    ],
+                    [
+                      40,
+                      35
+                    ],
+                    [
+                      60,
+                      25
+                    ],
+                    [
+                      80,
+                      18
+                    ],
+                    [
+                      100,
+                      13
+                    ]
+                  ]
+                },
+                {
+                  "name": "forward: endothermic",
+                  "points": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      20,
+                      7
+                    ],
+                    [
+                      40,
+                      14
+                    ],
+                    [
+                      60,
+                      24
+                    ],
+                    [
+                      80,
+                      37
+                    ],
+                    [
+                      100,
+                      50
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -219,13 +320,9 @@
             },
             {
               "wrong": "Saying the system shifts \"to oppose the change\" and stopping there.",
-              "right": "Name the direction: **exothermic** or **endothermic**, left or right."
+              "right": "Name the direction: **exothermic** or **endothermic**, left or right. Some mark schemes give nothing for \"to oppose the change\" on its own."
             }
           ]
-        },
-        {
-          "type": "tip",
-          "text": "Name the direction that is favoured. Some mark schemes give nothing for \"to oppose the change\" on its own."
         },
         {
           "type": "quick-check",
@@ -261,14 +358,63 @@
             },
             {
               "lead": "Count with the big numbers.",
-              "text": "Use the balancing numbers: 3O₂ counts as 3 molecules."
+              "text": "Use the balancing numbers: 3O₂ is 3 molecules. Count molecules (or moles), never atoms."
             },
             {
               "lead": "Compare the two sides.",
-              "text": "Raise the pressure: shift to the side with **fewer** gas molecules. Lower it: shift to the side with **more**.",
+              "text": "If the pressure rises, the position shifts to the side with **fewer** gas molecules. If it falls, to the side with **more**.",
               "why": "Fewer molecules take up less space, which lowers the pressure: the system opposes the rise."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The picture shows 2NO(g) + O₂(g) ⇌ 2NO₂(g), with nitrogen atoms coloured and oxygen atoms black. Box A is the left side: **3 molecules**. Box B is the right side: **2 molecules**, with the same atoms. So a higher pressure shifts the position **right**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two NO and one O₂ (A), and two NO₂ (B)",
+            "alt": "2 boxes of particles, lettered A and B, their atoms drawn as black and shaded circles. Box A holds 2 particles of a shaded and a black atom joined in a row and 1 particle of two black atoms joined, spread far apart. Box B holds 2 particles of a shaded atom between two black atoms, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded",
+                        "black"
+                      ],
+                      "count": 2
+                    },
+                    {
+                      "atoms": [
+                        "black",
+                        "black"
+                      ],
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black",
+                        "shaded",
+                        "black"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "equation",
@@ -295,7 +441,11 @@
         },
         {
           "type": "paragraph",
-          "text": "If both sides have the same number of gas molecules, changing the pressure has **no effect** on the position."
+          "text": "If both sides have the same number of gas molecules, or there are no gases, changing the pressure has **no effect** on the position. This works backwards too: if a higher pressure raises the yield, the product side has fewer gas molecules."
+        },
+        {
+          "type": "tip",
+          "text": "Squeeze a coloured gas and it looks darker at once, even if the position doesn't shift. The same number of molecules are now in a smaller volume."
         },
         {
           "type": "quick-check",
@@ -320,7 +470,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A catalyst is the one change that doesn't move the position. Then you can try every change on one reaction."
+          "text": "A catalyst never moves the position of equilibrium. Once you know why, you can try every change on one reaction."
         },
         {
           "type": "rows",
@@ -354,7 +504,7 @@
                 "results": [
                   "Shifts **left**",
                   "Some of the added Cl₂ is used up",
-                  "The system uses up the added product"
+                  "The shift opposes the rise in Cl₂"
                 ]
               },
               {
@@ -362,7 +512,7 @@
                 "results": [
                   "Shifts **right**",
                   "More is made to replace it",
-                  "The system replaces the product removed"
+                  "The shift opposes the fall in Cl₂"
                 ]
               },
               {
@@ -417,7 +567,7 @@
               {
                 "emoji": "🔎",
                 "label": "The change",
-                "word": "Concentration, heat or pressure?"
+                "word": "Concentration, temperature or pressure?"
               },
               {
                 "emoji": "🧩",
@@ -542,24 +692,45 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) Your course also asks you to use given data to make predictions."
+              "text": "(Higher tier) Your course also asks you to use data, such as this table of the yield of a gas. Look at one condition at a time."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Pressure",
+                "Yield at 300 °C",
+                "Yield at 500 °C"
+              ],
+              "rows": [
+                [
+                  "100 atmospheres",
+                  "50%",
+                  "20%"
+                ],
+                [
+                  "200 atmospheres",
+                  "62%",
+                  "31%"
+                ],
+                [
+                  "300 atmospheres",
+                  "68%",
+                  "39%"
+                ]
+              ]
             },
             {
               "type": "rows",
               "items": [
                 {
                   "emoji": "📉",
-                  "lead": "Yield falls as temperature rises:",
+                  "lead": "Yield falls as temperature rises, as here:",
                   "text": "the forward reaction is **exothermic**."
                 },
-                {
-                  "emoji": "📈",
-                  "lead": "Yield rises as temperature rises:",
-                  "text": "the forward reaction is **endothermic**."
-                },
+
                 {
                   "emoji": "🎈",
-                  "lead": "Yield rises as pressure rises:",
+                  "lead": "Yield rises as pressure rises, as here:",
                   "text": "the product side has **fewer gas molecules**."
                 },
                 {
@@ -648,11 +819,11 @@
                 },
                 {
                   "lead": "Temperature.",
-                  "text": "Exothermic forward reaction: use a **lower** temperature. Endothermic: a **higher** one."
+                  "text": "If the forward reaction is exothermic, use a **lower** temperature. If it is endothermic, use a **higher** one."
                 },
                 {
                   "lead": "Pressure.",
-                  "text": "Fewer gas molecules on the product side: a **higher** pressure. More: a **lower** one."
+                  "text": "If the product side has fewer gas molecules, use a **higher** pressure. If it has more, use a **lower** one."
                 }
               ]
             },
@@ -722,7 +893,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "152551ee-4727-4ade-8f6b-9f122ddeed9d",
       "9dcfa9f6-003f-4d26-a2e6-a13a7a3f5225",
