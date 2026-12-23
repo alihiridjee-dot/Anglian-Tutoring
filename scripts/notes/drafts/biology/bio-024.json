@@ -19,10 +19,11 @@
           "items": [
             { "term": "Reagent", "meaning": "A chemical you add to cause a reaction you can see." },
             { "term": "Positive result", "meaning": "The colour change that shows the nutrient is there." },
-            { "term": "Reducing sugar", "meaning": "A sugar, such as glucose, that Benedict's can detect." },
+            { "term": "Reducing sugar", "meaning": "A sugar, such as glucose, that Benedict's can detect. Table sugar (sucrose) is not one." },
             { "term": "Emulsion", "meaning": "Tiny droplets of fat spread through water. It looks white and cloudy." }
           ]
         },
+        { "type": "subheading", "text": "The four tests" },
         {
           "type": "table",
           "columns": ["Nutrient", "Reagent", "Positive result", "Negative result"],
@@ -36,7 +37,7 @@
         {
           "type": "quick-check",
           "q": "Which test needs heating?",
-          "options": ["Benedict's, for reducing sugars", "Biuret, for protein", "Iodine, for starch"],
+          "options": ["Benedict's, for sugars", "Biuret, for protein", "Iodine, for starch"],
           "answer": 0,
           "right": "Yes. Benedict's only changes colour when it is hot.",
           "wrong": "Not quite. Only one reagent in the table says 'heated'."
@@ -105,7 +106,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Benedict's tells you roughly how much reducing sugar there is, not just whether it is there."
+          "text": "Benedict's tells you roughly how much reducing sugar there is, not just whether it is there. The more there is, the further the colour moves from blue towards **brick-red**."
         },
         {
           "type": "diagram",
@@ -121,7 +122,8 @@
           "items": [
             { "emoji": "🎨", "lead": "Colour chart:", "text": "test solutions of known sugar concentration, then match your sample's colour to them." },
             { "emoji": "📟", "lead": "Colorimeter:", "text": "measures the colour as a number, so it is not down to anyone's judgement." },
-            { "emoji": "⚖️", "lead": "Keep it fair:", "text": "the same volumes of sample and Benedict's, the same temperature and the same heating time." }
+            { "emoji": "⚖️", "lead": "Keep it fair:", "text": "the same volumes of sample and Benedict's, the same temperature and the same heating time." },
+            { "emoji": "🟣", "lead": "Protein too:", "text": "a deeper purple with Biuret means more protein." }
           ]
         },
         {
@@ -147,6 +149,7 @@
           "items": [
             { "emoji": "♨️", "lead": "Hot Benedict's:", "text": "it can spit, and it is an irritant. Heat it in a water bath, point the tube away from people and wear eye protection." },
             { "emoji": "🧤", "lead": "Biuret:", "text": "it contains sodium hydroxide, which is corrosive. Wear eye protection and wash any spills off skin at once." },
+            { "emoji": "🟠", "lead": "Iodine solution:", "text": "it is an irritant. Wear eye protection and wipe up spills at once." },
             { "emoji": "🔥", "lead": "Ethanol:", "text": "it is **flammable**. Keep it away from naked flames: turn off any Bunsen burner first." },
             { "emoji": "🫕", "lead": "Hot water bath:", "text": "it can scald. Use tongs or a test-tube holder." }
           ]
@@ -290,13 +293,14 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "💧", "lead": "Fewer drops needed:", "text": "more vitamin C in the sample." },
-                { "emoji": "🔵", "lead": "Stays blue:", "text": "no vitamin C." }
+                { "emoji": "💧", "lead": "Fewer drops of juice needed:", "text": "more vitamin C in the juice." },
+                { "emoji": "🔵", "lead": "Stays blue:", "text": "no vitamin C." },
+                { "emoji": "🔄", "lead": "The other way round:", "text": "if you drip DCPIP into the juice instead, count the drops that lose their blue. The more drops, the more vitamin C." }
               ]
             },
             {
               "type": "quick-check",
-              "q": "Juice P decolourises the DCPIP after 4 drops. Juice Q takes 12 drops. Which has more vitamin C?",
+              "q": "Juice P turns the DCPIP colourless after 4 drops. Juice Q takes 12 drops. Which has more vitamin C?",
               "options": ["Juice P", "Juice Q", "They have the same"],
               "answer": 0,
               "right": "Yes. Juice P needed fewer drops, so each drop holds more vitamin C.",
@@ -351,7 +355,7 @@
   "meta": {
     "status": "draft",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "spec_point_ids": [
