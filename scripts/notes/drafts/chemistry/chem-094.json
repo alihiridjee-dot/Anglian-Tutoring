@@ -43,7 +43,7 @@
         },
         {
           "type": "paragraph",
-          "text": "For about 200 million years the proportions of gases in the air have been much the same as now."
+          "text": "For about 200 million years the proportions of gases in the air have been much the same as now. The chart shows **clean, dry air**: no pollution and no water vapour."
         },
         {
           "type": "diagram",
@@ -98,12 +98,12 @@
             {
               "emoji": "🎈",
               "lead": "Argon, Ar:",
-              "text": "about 0.9%, close to 1%. It is a **noble gas**."
+              "text": "about 0.9%, close to 1%. It is a **noble gas**, and the air holds traces of others, such as helium."
             },
             {
               "emoji": "🌫️",
               "lead": "Carbon dioxide, CO₂:",
-              "text": "about **0.04%**."
+              "text": "about **0.04%**, too little to show on the chart."
             },
             {
               "emoji": "💧",
@@ -142,53 +142,100 @@
           "items": [
             "In the Earth's first billion years there was intense **volcanic activity**.",
             "Volcanoes released the gases that formed the early atmosphere, and lots of **water vapour**.",
-            "The early atmosphere was mainly **carbon dioxide**, with little or no oxygen.",
+            "The early atmosphere was mainly **carbon dioxide**, perhaps 95% of it, with little or no oxygen.",
             "Volcanoes also released **nitrogen**, which gradually built up.",
             "There may have been small amounts of methane and ammonia."
           ]
         },
         {
           "type": "paragraph",
-          "text": "It may have been like the atmospheres of Mars and Venus today. Both are mainly carbon dioxide with almost no oxygen."
+          "text": "It may have been like the atmospheres of Mars and Venus today. Both are mainly carbon dioxide with almost no oxygen. The air on Venus is 96.5% carbon dioxide and 3.5% nitrogen. The chart puts it beside ours."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Air today on Earth and on Venus",
+            "alt": "A bar chart of percentage by volume for each gas. Earth: CO₂: 0.04, N₂: 78, O₂: 21; Venus: CO₂: 96.5, N₂: 3.5, O₂: 0.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "gas",
+                "categories": [
+                  "CO₂",
+                  "N₂",
+                  "O₂"
+                ]
+              },
+              "y": {
+                "title": "percentage by volume",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "Earth",
+                  "values": [
+                    0.04,
+                    78,
+                    21
+                  ]
+                },
+                {
+                  "name": "Venus",
+                  "values": [
+                    96.5,
+                    3.5,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "So the Earth's air has changed a lot. This timeline shows when, and the next stops say how."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "4.6 billion years of air",
-            "alt": "A timeline in millions of years ago, from 5000 on the left to 0 on the right. The Earth forms at 4600. Intense volcanic activity runs from 4600 to 3600. Algae first make oxygen at 2700, and oxygen slowly rises from 2700 to 1700. The air is close to today's from 200.",
+            "alt": "A timeline in billions of years ago, from 5 on the left to 0 on the right. The Earth forms at 4.6. Intense volcanic activity runs from 4.6 to 3.6. Algae first make oxygen at 2.7, and oxygen slowly rises from 2.7 to 1.7. The air is close to today's from 0.2.",
             "brief": {
               "kind": "timeline",
               "scale": {
-                "title": "millions of years ago",
+                "title": "billions of years ago",
                 "min": 0,
-                "max": 5000,
-                "step": 1000,
+                "max": 5,
+                "step": 1,
                 "ago": true
               },
               "events": [
                 {
-                  "at": 4600,
+                  "at": 4.6,
                   "name": "Earth forms"
                 },
                 {
-                  "at": 2700,
+                  "at": 2.7,
                   "name": "algae first make oxygen"
                 },
                 {
-                  "at": 200,
+                  "at": 0.2,
                   "name": "air close to today's"
                 }
               ],
               "periods": [
                 {
-                  "from": 4600,
-                  "to": 3600,
+                  "from": 4.6,
+                  "to": 3.6,
                   "name": "intense volcanoes"
                 },
                 {
-                  "from": 2700,
-                  "to": 1700,
+                  "from": 2.7,
+                  "to": 1.7,
                   "name": "oxygen slowly rises"
                 }
               ]
@@ -210,7 +257,7 @@
       ]
     },
     {
-      "heading": "Oceans take in carbon dioxide",
+      "heading": "Oceans take in CO₂",
       "stop": {
         "emoji": "🌊",
         "word": "Oceans form"
@@ -218,7 +265,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how water vapour left the air and took lots of carbon dioxide with it."
+          "text": "This stop covers how the oceans formed and took in lots of carbon dioxide."
         },
         {
           "type": "diagram",
@@ -264,8 +311,8 @@
             },
             {
               "emoji": "🪨",
-              "lead": "Carbonates were precipitated",
-              "text": "and settled as **sediments**. Sea creatures also used carbonate to build shells."
+              "lead": "Carbonates formed",
+              "text": "from the dissolved gas and were **precipitated**, which means they came out of the water as solids. They settled as **sediments**. Sea creatures also used carbonate to build shells."
             }
           ]
         },
@@ -358,6 +405,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The graph counts up from when the Earth formed. Algae first make oxygen at 4.6 − 2.7 = 1.9 billion years."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
@@ -436,7 +487,7 @@
               {
                 "from": 0,
                 "to": 1,
-                "label": "Intense volcanic activity"
+                "label": "Volcanoes"
               }
             ]
           }
@@ -463,6 +514,10 @@
           ]
         },
         {
+          "type": "tip",
+          "text": "If a question gives dates, use them. Before algae (2.7 billion years ago), only the oceans and carbonate sediments count for the fall in carbon dioxide. After that, the main reason to give is photosynthesis."
+        },
+        {
           "type": "quick-check",
           "q": "About how long ago did algae first produce oxygen?",
           "options": [
@@ -472,7 +527,7 @@
           ],
           "answer": 2,
           "right": "Yes. Oxygen then built up slowly over the next billion years.",
-          "wrong": "Not quite. 4.6 billion years is the Earth's age. Look at the timeline."
+          "wrong": "Not quite. 4.6 billion years is the Earth's age. Find the algae on the timeline, two stops back."
         }
       ]
     },
@@ -485,7 +540,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "No one was there to measure the first air, so this is a theory. Theories about the early atmosphere have changed and developed as new evidence turned up."
+          "text": "This stop covers how sure scientists can be of that story. It is one theory. Theories about the early atmosphere have changed and developed as new evidence turned up."
         },
         {
           "type": "rows",
@@ -503,9 +558,13 @@
             {
               "emoji": "🧱",
               "lead": "Old rocks",
-              "text": "show when oxygen appeared. Red iron oxide only forms in rocks once there is oxygen in the air."
+              "text": "show when oxygen appeared. Iron reacts with oxygen to form red iron oxide, so red layers in a rock are a sign of oxygen."
             }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked why scientists can't be certain? Write that the **evidence is limited**, or that it was **billions of years ago**. \"Nobody was there\" earns nothing."
         },
         {
           "type": "paragraph",
@@ -520,6 +579,7 @@
             "steps": [
               "The Earth forms, about 4.6 billion years ago",
               "A billion years of intense volcanic activity fills the air with gases",
+              "The Earth cools, and water vapour condenses into oceans",
               "Algae first make oxygen, about 2.7 billion years ago",
               "Plants evolve and oxygen gradually builds up",
               "Animals evolve once there is enough oxygen",
@@ -532,7 +592,7 @@
           "q": "Why do scientists compare the early Earth with Mars and Venus today?",
           "options": [
             "They are covered in oceans",
-            "Their air is mainly carbon dioxide with almost no oxygen",
+            "Their air is mainly carbon dioxide",
             "They have plants on them"
           ],
           "answer": 1,
@@ -544,17 +604,17 @@
   ],
   "checks": [
     {
-      "q": "Dry air is about 78% nitrogen and 21% oxygen. About how many times more nitrogen than oxygen is there? Give your answer to 1 decimal place.",
-      "a": "78 ÷ 21 = 3.71…, so about 3.7 times more nitrogen.",
+      "q": "A bottle holds 2.0 dm³ of dry air. Air is 21% oxygen. Calculate the volume of oxygen in the bottle.",
+      "a": "21 ÷ 100 × 2.0 = 0.42 dm³ of oxygen.",
       "marks": 2,
       "points": [
-        "78 ÷ 21",
-        "= **3.7** times (to 1 decimal place)"
+        "21 ÷ 100 × 2.0",
+        "= **0.42 dm³**"
       ]
     },
     {
       "q": "Explain why scientists cannot be certain what the Earth's early atmosphere contained.",
-      "a": "It formed about 4.6 billion years ago, so there was no one to measure it, and very little evidence from that time survives.",
+      "a": "It formed about 4.6 billion years ago, and very little evidence from that time survives.",
       "marks": 2,
       "points": [
         "The time scale is huge: about **4.6 billion years**",
@@ -622,7 +682,7 @@
       },
       "extra": [
         {
-          "heading": "How the carbon stores formed",
+          "heading": "Where the carbon went",
           "stop": {
             "emoji": "⛏️",
             "word": "Rocks and fuels"
@@ -648,9 +708,13 @@
                 {
                   "emoji": "🛢️",
                   "lead": "Crude oil and natural gas:",
-                  "text": "tiny sea organisms called **plankton** died and were buried in mud. They were compressed over millions of years."
+                  "text": "tiny sea organisms called **plankton** died and were buried in mud. They were **compressed** at high pressure and high temperature, over millions of years."
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Here is how coal formed, step by step."
             },
             {
               "type": "diagram",
@@ -771,7 +835,7 @@
       },
       "extra": [
         {
-          "heading": "Photosynthesis in more detail",
+          "heading": "Photosynthesis in detail",
           "stop": {
             "emoji": "🍃",
             "word": "Light and chlorophyll"
@@ -798,7 +862,7 @@
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) You also need the symbol equation, 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, from the stop on oxygen."
+              "text": "(Supplement) You also need the symbol equation from the stop \"Oxygen arrives\"."
             },
             {
               "type": "quick-check",
@@ -841,7 +905,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "a52e1ec1-9101-4b03-8f54-77ede20d5ec4",
       "933528f7-1e7b-4851-b0c1-49279481cf77",
