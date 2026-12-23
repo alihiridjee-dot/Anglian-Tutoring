@@ -432,7 +432,7 @@ export function TlcFigure({ d }: { d: TlcDiagram }) {
           <Plate d={d} t={t} guides={t >= 1 && !running} />
           <div className="flex flex-wrap gap-2">
             <button type="button" className="btn-solid nr-btn" onClick={run} disabled={running}>
-              {t >= 1 && !running ? "↺ Run it again" : "▶ Run the plate"}
+              {t >= 1 && !running ? "↺ Run it again" : "▶ Run it"}
             </button>
           </div>
           {t >= 1 && !running ? (
