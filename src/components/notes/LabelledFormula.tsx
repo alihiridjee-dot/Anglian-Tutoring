@@ -67,14 +67,14 @@ function rangeOver(root: Node, start: number, end: number): Range | null {
 }
 
 /**
- * A formula's text, each side of its = or arrow in a block. One too long for its
+ * A formula's text, each side of its =, arrow or ‖ in a block. One too long for its
  * line then breaks before the sign, as a book prints it, not after a ÷ or inside
  * a name. Two formulas written well apart, or with a comma between them, are kept
  * apart and part there instead.
  */
 function FormulaText({ text }: { text: string }) {
   const apart = /\S {2,}\S/.test(text);
-  const gap = apart || text.includes(", ") ? /( {2,}|(?<=,) )/ : /( )(?=[=≈∝→⇌] )/;
+  const gap = apart || text.includes(", ") ? /( {2,}|(?<=,) )/ : /( )(?=[=≈∝→⇌‖] )/;
   return text.split(gap).map((piece, i) =>
     i % 2 ? (
       piece
