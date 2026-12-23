@@ -248,7 +248,7 @@ export function EnergyProfileView({ s }: { s: EnergyProfileScene }) {
   return (
     <svg
       viewBox={`0 0 460 ${H}`}
-      className="mx-auto w-full max-w-[540px]"
+      className="nr-profile mx-auto w-full max-w-[540px]"
       role="img"
       aria-label={`${exo ? "Exothermic" : "Endothermic"} reaction profile. The products have ${exo ? "less" : "more"} energy than the reactants. Activation energy is the arrow from the reactants up to the peak${s.catalyst ? "; a catalyst gives a lower peak, so a smaller activation energy" : ""}.`}
     >
@@ -432,7 +432,7 @@ export function GasSyringeView({
   return (
     <svg
       viewBox="0 0 500 170"
-      className="mx-auto w-full max-w-[560px]"
+      className="nr-syringe mx-auto w-full max-w-[560px]"
       role="img"
       aria-label={`${fmtNum(volume)} cm³ of gas collected, out of ${max} cm³`}
     >
@@ -886,7 +886,7 @@ export function PhScaleView({ ph }: { ph: number }) {
   return (
     <svg
       viewBox="0 0 460 120"
-      className="mx-auto w-full max-w-[560px]"
+      className="nr-ph mx-auto w-full max-w-[560px]"
       role="img"
       aria-label={`pH ${fmtNum(p)}, ${word}`}
     >
@@ -911,7 +911,7 @@ export function PhScaleView({ ph }: { ph: number }) {
         <rect x="18.5" y="38" width="3" height="34" fill="var(--foreground)" />
       </g>
       <text
-        x={Math.min(Math.max(x, 80), 380)}
+        x={Math.min(Math.max(x, 104), 356)}
         y="15"
         textAnchor="middle"
         fontSize="13"

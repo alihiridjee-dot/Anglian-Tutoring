@@ -68,14 +68,14 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
     >
       <svg
         viewBox="0 0 520 300"
-        className="w-full"
+        className="nr-cell w-full"
         role="img"
         aria-label={`Electrolysis: ${s.negative.product} at the negative electrode, ${s.positive.product} at the positive electrode`}
       >
         <rect
-          x="215"
+          x="204"
           y="8"
-          width="90"
+          width="112"
           height="34"
           rx="10"
           fill="var(--card)"
@@ -93,7 +93,7 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
           d.c. supply
         </text>
         <path
-          d="M215 25 H150 V90 M305 25 H370 V90"
+          d="M204 25 H150 V90 M316 25 H370 V90"
           fill="none"
           stroke="var(--foreground)"
           strokeOpacity=".5"
@@ -379,7 +379,7 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
         <svg
           // Room above the tallest wave for the word "wavelength".
           viewBox={`0 -24 ${W} 214`}
-          className="w-full"
+          className="nr-wave w-full"
           role="img"
           aria-label={`A transverse wave with ${cycles.toFixed(1)} wavelengths across the screen, its wavelength and amplitude marked`}
         >
