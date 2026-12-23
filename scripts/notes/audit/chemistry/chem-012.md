@@ -21,7 +21,7 @@
 - [readability] s1.b2: the Colour row repeated the table's last column, so that half is gone.
 - [readability] cambridge_igcse.e0.b2: step 2 began "It", with nothing to point at. It names the halogen molecule now.
 - [precision] cambridge_igcse.e0.b0: that course writes Group VII, and the stop now says so.
-- [site] equations: the page writes a raised minus as "−", and a browser may start a new line after it, so an ion can lose its state symbol. The order of the terms gets round it in this note.
+- [site] equations: the page writes a raised minus as "−", and a browser may start a new line after it, so an ion can lose its state symbol. The order of the terms gets round it in this note. (Fixed 2026-12-23.)
 
 ## Check
 

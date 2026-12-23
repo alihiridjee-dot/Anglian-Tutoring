@@ -17,7 +17,7 @@
 - [readability] `cambridge_igcse` worked example, tip: it said the two think lines again. Now what the word "excess" tells you in that course's calculations.
 - [left] s0.b5: the note says molecules of H₂ and Cl₂ react 1 : 1 and shows 3 with 5. Counted: 6 H and 10 Cl before, 6 HCl and 2 Cl₂ after. Right as it was.
 - [left] Moles from a volume and a concentration, which some questions here need first, are taught in chem-036.
-- [site] A value still splits from its unit on a phone ("1.21" then "kg" in the `aqa` question, "Aᵣ" then "= 32" in the practice). Only the page can hold them together.
+- [site] A value still splits from its unit on a phone ("1.21" then "kg" in the `aqa` question, "Aᵣ" then "= 32" in the practice). Only the page can hold them together. (Fixed 2026-12-23.)
 
 ## Check
 

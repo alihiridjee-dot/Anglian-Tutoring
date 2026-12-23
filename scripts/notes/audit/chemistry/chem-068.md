@@ -6,7 +6,7 @@
 - [wanted] s1.b7: a conical flask of marble chips and acid on a balance, with cotton wool in its neck, labelled. All four `edexcel_igcse` questions on this method come with it. No kind draws it.
 - [wanted] s2.b2: a conical flask standing on a paper cross with an eye looking down through it, then the same view once the mixture has gone cloudy. No kind draws it.
 - [pictures] The flask joined to a gas syringe is already drawn, in the slider at s1.b2.
-- [site] s1.b2: the words under the syringe always give two decimal places (24.13 cm³), while the box below, which is set to none, gives 24. A gas syringe can't be read that closely.
+- [site] s1.b2: the words under the syringe always give two decimal places (24.13 cm³), while the box below, which is set to none, gives 24. A gas syringe can't be read that closely. (Fixed 2026-12-23.)
 - [readability] s4.b1: three of the five leads ran straight into a new sentence ("Lost gas gas made before…"). All five now end in a colon.
 - [coverage] s1.b5: the pack asks for a mean rate from a volume and a time, and the `ocr` worked example starts from that formula, but the note never gave it. It is now in a box, with the time in seconds.
 - [coverage] s1.b1: `aqa` gives marks for the headings and units of a results table, and `cambridge_igcse` asks why the exact end of a reaction can be missed. Both are now in the step that records the gas.

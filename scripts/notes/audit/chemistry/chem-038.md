@@ -5,7 +5,7 @@
 - [pictures] None needed that can be drawn: this is a calculation topic. The analogy shows made against possible, the formula boxes show the sums, and the trail in s3 shows the route. Papers print tables of masses here, not diagrams.
 - [wanted] s1.b1: a filter funnel over a beaker, with crystals left on the paper and liquid left in the beaker, to show where product is lost. No kind draws filtration.
 - [accuracy] s2.b1, cambridge_igcse.e0.b1 and cambridge_igcse.e0.b3: the page prints a formula box exactly as written, and these three had no equals sign. Added.
-- [site] The formula box does not add an equals sign when a note leaves it out. 27 other notes leave it out, among them chem-029, chem-039, chem-106 and chem-109. If the page added it when missing, all of them would be right at once.
+- [site] The formula box does not add an equals sign when a note leaves it out. 27 other notes leave it out, among them chem-029, chem-039, chem-106 and chem-109. If the page added it when missing, all of them would be right at once. (Fixed 2026-12-23.)
 - [accuracy] s0.b2 analogy: 24 less 20 is four cookies, but some dough, "a few" and two came to more. Now one, one and two.
 - [accuracy] s3.b0: said everyone learns this on the other courses. On one of them the whole topic is Supplement, as s0.b1 says. Now only says that one course keeps it for Higher tier.
 - [precision] s1.b1, s1.b2 and s1.b4: the second reason was called "losses when separating", yet one of its examples, a gas leaking out, has nothing to do with separating. Now "Product lost" in the row, the sorting task and the quick check. The row still says where separating comes in.

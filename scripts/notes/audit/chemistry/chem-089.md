@@ -4,7 +4,7 @@
 
 - [wanted] s1.b1: a Bunsen burner with its air hole open and a loop of wire at the tip of the blue cone, beside the yellow safety flame that spoils the test. Textbooks print it and the method depends on it. No figure kind draws a burner; the flame in s2's predictor comes a stop too late and shows colours, not the method.
 - [pictures] None added. The flame colours are already pictured, ion by ion, in s2.b1 and in the `cambridge_igcse` extra; mixtures and masking have nothing to draw.
-- [site] s2.b1 and cambridge_igcse.e0.b1, the flame scene (`FlameView` in `SceneLibrary.tsx`): the words "wire loop" run over the edge of the coloured flame and are very small on a phone. The wire has no loop, and it ends low in the blue cone, where the note and one course's papers want it at the tip.
+- [site] s2.b1 and cambridge_igcse.e0.b1, the flame scene (`FlameView` in `SceneLibrary.tsx`): the words "wire loop" run over the edge of the coloured flame and are very small on a phone. The wire has no loop, and it ends low in the blue cone, where the note and one course's papers want it at the tip. (Fixed 2026-12-23.)
 - [accuracy] s0.b0 "Each metal ion turns a flame its own colour": s3 says some give none. Now "some metal ions".
 - [accuracy] checks, question 3: called sodium's flame partly orange, which the note never teaches, and which clashed with the hint in s2.b4. Now says the two flames are easy to mix up.
 - [precision] s2.b3 tip: said every scheme takes "crimson" for lithium. Only two courses' schemes show it; the others say red. The tip now gives a wording that fits both.

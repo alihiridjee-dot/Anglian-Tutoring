@@ -22,7 +22,7 @@
 - [readability] edexcel_igcse.e0.b0: named no reaction, so the equation came from nowhere. It now says in words what happens to the hydrogen peroxide.
 - [readability] s2.b7 tip: the sentence was built so that the mark schemes, not the student, were asked the question. Reworded.
 - [page] edexcel_igcse.e0.b1: the equation's label took two lines on a phone. Shortened.
-- [site] s2.b5: the words on the predictor's profile are about 7 px on a phone, and this picture has no button to open it larger. The figure above it, at s2.b2, can be read.
+- [site] s2.b5: the words on the predictor's profile are about 7 px on a phone, and this picture has no button to open it larger. The figure above it, at s2.b2, can be read. (Fixed 2026-12-23.)
 
 ## Check
 

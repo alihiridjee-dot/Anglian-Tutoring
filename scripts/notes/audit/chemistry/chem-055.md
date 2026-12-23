@@ -17,7 +17,7 @@
 - [readability] cambridge_igcse.e0.b2: spoke of "the metal-or-hydrogen and non-metal rules" and never gave them, though one of the course's points asks for exactly that. It now states the rule.
 - [left] s1.b3: the line on dilute halide solutions is marked Supplement in a stop every course reads. It is the condition on the anode rule, so it stays beside the rule.
 - [left] No mass of copper against time here: chem-058, the practical note, has that graph and the weighing.
-- [site] s1.b4: as in chem-053, the words inside the cell are about 7 px on a phone.
+- [site] s1.b4: as in chem-053, the words inside the cell are about 7 px on a phone. (Fixed 2026-12-23.)
 
 ## Check
 

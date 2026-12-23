@@ -22,7 +22,7 @@
 - [page] s4.b1: volume = moles ÷ concentration was only inside a worked line. Now in its own box.
 - [page] s4.b2 and b3: this equation too ran into its worked example. It has its own box with the moles marked, and the change from cm³ to dm³ that the example skipped is shown.
 - [left] The colours of the indicators, and rinsing the burette and the pipette, are taught in chem-052.
-- [site] Long decimals still split from their unit on a phone ("0.150" then "mol/dm³" in s3.b4). Only the page can hold them together.
+- [site] Long decimals still split from their unit on a phone ("0.150" then "mol/dm³" in s3.b4). Only the page can hold them together. (Fixed 2026-12-23.)
 
 ## Check
 

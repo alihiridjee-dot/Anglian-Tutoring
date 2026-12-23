@@ -31,6 +31,6 @@ All 14 changes confirmed, nothing put back. Looked at on the phone, the whole pa
 - s2.b1: "most are chains" holds. An `edexcel` scheme says the same of the molecules in crude oil.
 - s4.b6 to b11: the steps and all four pictures are still there, and the steps now come first.
 - Both [wanted] lines are right: no kind draws layers of rock, and the kind for displayed formulas joins atoms only across and down, so it can't draw a ring of six.
-- [site] s3.b5: on a desktop the arrow for "Hydrogens: double the carbons, add 2" stops short of its label. On a phone it reaches it.
+- [site] s3.b5: on a desktop the arrow for "Hydrogens: double the carbons, add 2" stops short of its label. On a phone it reaches it. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (8b2ebc67c9).

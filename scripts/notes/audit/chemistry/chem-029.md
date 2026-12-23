@@ -16,7 +16,7 @@
 - [readability] s1.b0: the stop opened on a bracket. One plain case, SO₃, now comes first.
 - [page] s1.b2, s2.b3, s2.b5, s3.b2, s3.b5, s3.b8 and the `cambridge_igcse` and `edexcel_igcse` worked examples: values such as "K = 39" or "(3 × 1)" were split over two lines on the phone. The Aᵣ values have their own line, or the line is shorter.
 - [precision] s3: the "(Supplement)" line under the first sentence told every course about another one. `aqa` and `edexcel` ask for percentage by mass as core, so the mark now stands in the `cambridge_igcse` exam tip.
-- [site] in a question or a check, "S = 32" can still break after the equals sign on a phone. Only the page can hold a value and its symbol together.
+- [site] in a question or a check, "S = 32" can still break after the equals sign on a phone. Only the page can hold a value and its symbol together. (Fixed 2026-12-23.)
 
 ## Check
 
@@ -31,6 +31,6 @@ All 12 changes confirmed, and two more made. Looked at on the phone, the whole p
 - The `cambridge_igcse` tip: the two marks are as its scheme gives them.
 - The line on "(Supplement)" was tagged as a picture taken out. No picture went, so it is now [precision].
 - The [wanted] and [pictures] lines are right: no kind draws one box of the Periodic Table, and the bracket equation already shows what is counted.
-- The [site] line is right. One more for the page: it could draw the equals sign of a fraction itself, because other notes leave it out too.
+- The [site] line is right. One more for the page: it could draw the equals sign of a fraction itself, because other notes leave it out too. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (7079f12a01).

@@ -7,7 +7,7 @@
 - [wanted] s2.b1: one large labelled drawing of the set-up (beaker, lid, paper, pencil start line, spots, solvent below the line). Papers print it, or ask for it to be drawn; the small step pictures carry no labels. No kind draws it.
 - [pictures] Two swapped, one wanted. The run, the measuring picture and the gas chromatogram were checked and stay.
 - [site] The two-pulls animation would suit this note if its key could be set by the note: "the paper", "more soluble in the solvent", "more attracted to the paper". It is in `TwoPulls` in `NoteRoad.tsx`.
-- [site] s3.b1: the button under the paper chromatogram says "Run the plate", a thin-layer word. For paper it should say "Run the paper".
+- [site] s3.b1: the button under the paper chromatogram says "Run the plate", a thin-layer word. For paper it should say "Run the paper". (Fixed 2026-12-23.)
 - [accuracy] s2.b1, step 4: its small picture was a lamp shining on a green plate, the way colourless spots are shown on a thin-layer plate, beside words about drying and measuring paper. The picture is gone.
 - [precision] checks, question 1: its two marking points were solubility and attraction, which the scheme counts as one mark. Now "distributed differently between the phases" and "move at different rates", one mark each.
 - [precision] s2.b6 and s4.b1: Supplement content without the "(Supplement)" mark the other notes carry. Added.

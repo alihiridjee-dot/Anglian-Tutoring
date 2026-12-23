@@ -20,7 +20,7 @@
 - [precision] s0: the paragraph on Supplement content, and the "(Supplement)" that opened s2, s3 and s4. They told every course about another one, and `edexcel` and `edexcel_igcse` ask for all of it as core. The mark now stands in the `cambridge_igcse` exam tip.
 - [left] s5.b1: the trail says much the same as the steps under it. It stays while the crucible can't be drawn.
 - [left] `ocr` has no worked example, because the questions in its pack are multiple choice without their options.
-- [site] in a question or a check, "H = 1" can still break after the equals sign on a phone. Only the page can hold a value and its symbol together.
+- [site] in a question or a check, "H = 1" can still break after the equals sign on a phone. Only the page can hold a value and its symbol together. (Fixed 2026-12-23.)
 
 ## Check
 

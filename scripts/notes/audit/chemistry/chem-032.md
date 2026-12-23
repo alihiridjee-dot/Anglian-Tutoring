@@ -18,7 +18,7 @@
 - [page] `cambridge_igcse` worked example, third think line: 24 000 broke inside the number on a phone. Reworded.
 - [left] s3 has no tier mark, though two courses give the whole topic as Higher tier only. `ocr` still asks foundation students to scale two given masses, and `cambridge_igcse` core needs it, so it stays open to everyone.
 - [left] cambridge_igcse.e0: gas volumes have a note of their own (chem-040), so no picture is added here.
-- [site] A value still splits from its unit on a phone ("720" then "cm³" in cambridge_igcse.e0.b3, "0.1" then "mol" in its worked example). Only the page can hold them together.
+- [site] A value still splits from its unit on a phone ("720" then "cm³" in cambridge_igcse.e0.b3, "0.1" then "mol" in its worked example). Only the page can hold them together. (Fixed 2026-12-23.)
 
 ## Check
 

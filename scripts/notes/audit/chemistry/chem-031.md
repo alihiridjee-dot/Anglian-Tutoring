@@ -22,7 +22,7 @@
 - [precision] `cambridge_igcse` worked example, tip: said that forgetting the 8 hydrogens "loses the last two" marks. The scheme does not say so. Now only says to count them.
 - [page] `cambridge_igcse` worked example, first think line: "2 O" was split over two lines on a phone. Now C₄H₈O₂.
 - [left] s3.b4: the last line comes to 6.02 × 10²³ atoms, the same figure as the constant. It is right (0.2 mol of molecules with five atoms each is 1 mol of atoms), so it stays.
-- [site] A number in standard form breaks after its × on a phone ("6.02 ×" then "10²³"), in worked lines, checks and answers alike. Only the page can hold it together, as with a value and its unit.
+- [site] A number in standard form breaks after its × on a phone ("6.02 ×" then "10²³"), in worked lines, checks and answers alike. Only the page can hold it together, as with a value and its unit. (Fixed 2026-12-23.)
 
 ## Check
 

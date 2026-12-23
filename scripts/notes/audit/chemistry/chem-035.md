@@ -20,7 +20,7 @@
 - [coverage] cambridge_igcse.e0.b3: that course asks why crystals form as a saturated solution cools. One line added.
 - [left] `ocr` marks its points Higher tier only, though its foundation students are given this sum too. The stops carry no Higher mark for it, which is the safer way round.
 - [left] The one `edexcel_igcse` point here is about mol/dm³, which chem-036 teaches.
-- [site] A value still splits from its unit on a phone ("60" then "cm³" in s3.b2, "50" then "g/dm³" in s3.b4). Only the page can hold them together.
+- [site] A value still splits from its unit on a phone ("60" then "cm³" in s3.b2, "50" then "g/dm³" in s3.b4). Only the page can hold them together. (Fixed 2026-12-23.)
 
 ## Check
 

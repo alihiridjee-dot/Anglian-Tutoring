@@ -14,7 +14,7 @@
 - [page] s2.b2: the first line held the experiment, two sums and two Aᵣ values, five lines on a phone. The two sums are now a line each.
 - [page] s3.b1: both equations ran together in one line and broke in the middle on a phone. One line each.
 - [precision] ocr.e0.b5 trail, first stage: "3 H₂ + 2 O₂" had no unit and looked like a wrongly balanced equation. Now "3 mol H₂, 2 mol O₂".
-- [site] On a phone a ratio can split over two lines ("1" then ": 1.5" in s1.b3, "2" then ": 3" in the `ocr` think lines), and so can a number and its unit. The page could keep them together.
+- [site] On a phone a ratio can split over two lines ("1" then ": 1.5" in s1.b3, "2" then ": 3" in the `ocr` think lines), and so can a number and its unit. The page could keep them together. (Fixed 2026-12-23.)
 - [left] Limiting reactants stay in the `ocr` layer only: no other course's spec point here asks for them, and chem-034 teaches them.
 
 ## Check

@@ -4,7 +4,7 @@
 
 - [wanted] s1.b1: a simple cell. Strips of two different metals stand in a beaker of salt solution, joined by wires to a voltmeter, with the electrodes and the electrolyte labelled. Two of the courses print it with most of their questions on cells. No kind draws a cell.
 - [pictures] s2.b1 stays. It shows only a shape, the stop gives no values for a real curve, and its labels give the reason for each part. A bar chart of the `aqa` voltages would help, but the kind can't draw copper's negative bar, and a chart without copper would leave out the point of the table.
-- [site] s2.b1: the words on the page's own line graph are about 6 px on a phone, too small to read until the picture is opened. 63 notes use this graph.
+- [site] s2.b1: the words on the page's own line graph are about 6 px on a phone, too small to read until the picture is opened. 63 notes use this graph. (Fixed 2026-12-23.)
 - [accuracy] s0.b1: the flow of water stood for the voltage, but flow is what current is like. The push of the water now stands for the voltage, which is what the key words below say voltage is.
 - [accuracy] checks 4: the magnesium had "almost gone" while the answer said it was used up and the voltage was zero. It has now all gone.
 - [precision] s0.b3: a chemical cell was defined as the chemicals. It is now the container of them.

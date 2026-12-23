@@ -23,6 +23,6 @@ All 15 changes confirmed. Looked at on the phone and the desktop: the spaced num
 
 - Both [wanted] lines are right. The sheet was tried as a net of seven hexagons with the skeletal-formula kind. It comes out as one small molecule with bare corners and an outline that ends, and the code describes it to a screen reader as a molecule: a stand-in, so left out.
 - The tip is right: two `edexcel_igcse` schemes give nothing for C₆₀ if its covalent bonds are said to break.
-- [site] s0.b2, desktop only: the key-word column is too narrow for "Buckminsterfullerene", which is cut to "Buckminsterfullere" with "ne" on the next line. It is whole on a phone.
+- [site] s0.b2, desktop only: the key-word column is too narrow for "Buckminsterfullerene", which is cut to "Buckminsterfullere" with "ne" on the next line. It is whole on a phone. (Fixed 2026-12-23.)
 
 Signed 2026-12-22 (3a3a6bae8f).

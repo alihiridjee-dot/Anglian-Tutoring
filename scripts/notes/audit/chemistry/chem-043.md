@@ -7,7 +7,7 @@
 - [wanted] cambridge_igcse.e0.b0: a cross-section of the blast furnace, with what goes in at the top, hot air at the side, and slag floating on molten iron at the bottom. The papers print one. No kind draws it, and the trail gives the reactions but not where they happen.
 - [wanted] s2.b0: a test tube of metal oxide and carbon being heated. No kind draws it.
 - [page] s2.b1 equation: on a phone the arrow from the carbon label ran through the words of the iron oxide label. The labels are now one short line: "Reduced", "Oxidised", "The metal". What they lost is just below: the names in the new sentence, and losing and gaining oxygen in the list.
-- [site] The page packs the labels of an equation by width, but does not check that the arrow of a far label misses the words of a near one. It happens when three or more labels point at the first line of a formula that wraps on a phone.
+- [site] The page packs the labels of an equation by width, but does not check that the arrow of a far label misses the words of a near one. It happens when three or more labels point at the first line of a formula that wraps on a phone. (Fixed 2026-12-23.)
 - [accuracy] s0.b0: said getting a metal out of rock "takes" a chemical reaction. Gold needs none, as the next stop says. Now "usually takes".
 - [coverage] s3.b0: one course asks how the ease of getting a metal relates to its place in the series, and the note never said it. Now: the more reactive the metal, the harder it is to get out of its ore.
 - [readability] s4.b2 last step: its "Why?" was exam advice, not a reason for the step. It now gives the reason (making waste safe adds to the cost), and the advice, to link every point to the facts given, is in the stop's first paragraph.

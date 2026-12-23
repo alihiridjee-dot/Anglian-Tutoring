@@ -17,7 +17,7 @@
 - [precision] `ocr` worked example: how the marks are shared was ticked as if it were part of the answer. Moved to the tip.
 - [page] `edexcel` worked example: the results were two lines with colons. They are now the small table the question has.
 - [left] The international course that has this topic for separate chemistry only gets no "(Chemistry only)" mark. The mark would sit in stops every course shares, and be wrong there.
-- [site] s3.b2: on a phone the words inside the cell (the ions, "d.c. supply") are about 7 px, too small to read until the picture is opened. The cell also always draws a metal as a solid coat on the rod, though lead and sodium are liquid in a molten salt. The words below it are right.
+- [site] s3.b2: on a phone the words inside the cell (the ions, "d.c. supply") are about 7 px, too small to read until the picture is opened. The cell also always draws a metal as a solid coat on the rod, though lead and sodium are liquid in a molten salt. The words below it are right. (The words: fixed 2026-12-23. The solid coat is not.)
 
 ## Check
 

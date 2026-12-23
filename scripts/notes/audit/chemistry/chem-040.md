@@ -16,7 +16,7 @@
 - [readability] s0.b3: papers also write RTP as rtp or r.t.p., so the note says so.
 - [readability] s1.b2 and s3.b7: Mᵣ and Aᵣ are named in full the first time.
 - [left] A few questions in the pack join a gas volume to a concentration, a percentage yield or an energy change. Those are taught in chem-036, chem-038 and the energy notes.
-- [site] A long number can still split at its space on a phone ("24" then "000"). Only the page can hold it together.
+- [site] A long number can still split at its space on a phone ("24" then "000"). Only the page can hold it together. (Fixed 2026-12-23.)
 
 ## Check
 

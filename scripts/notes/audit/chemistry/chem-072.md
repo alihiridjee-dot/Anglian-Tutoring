@@ -23,7 +23,7 @@
 - [readability] aqa.e0.b2 and the practice after it: one line did two sums at once. It now finds the energy for 1 g first.
 - [page] edexcel_igcse.e0: five steps mixed the method with the sum, two sums to a line, and never said what x is. The method is now three steps, the sum is a worked example with one line for each part, and the stop ends with a quick check. Its emoji was the same as the stop before.
 - [page] s1.b1 and s2.b3: a label and a title broke over two lines on a phone. Shortened.
-- [site] s2.b3 and cambridge_igcse.e0.b1: on a phone the formula breaks after its +, which leaves the water alone on a second line. A break at the ⇌ sign would read better.
+- [site] s2.b3 and cambridge_igcse.e0.b1: on a phone the formula breaks after its +, which leaves the water alone on a second line. A break at the ⇌ sign would read better. (Fixed 2026-12-23.)
 
 ## Check
 
