@@ -31,6 +31,70 @@
           ]
         },
         {
+          "type": "tip",
+          "text": "Define pure as “a single **element or compound**”. On their own, “only one substance” and “nothing mixed in” do not always score."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the picture, white and black circles are atoms of two elements. Box A is a pure element and box B is a pure compound: in each, every molecule is the same. Box C holds two kinds of molecule, so it is a mixture."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two pure substances and a mixture",
+            "alt": "3 boxes of particles, lettered A, B and C, their atoms drawn as black and white circles. Box A holds 5 particles of two white atoms joined, spread far apart. Box B holds 5 particles of a white and a black atom joined in a row, spread far apart. Box C holds 3 particles of two white atoms joined and 3 particles of a white and a black atom joined in a row, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 5
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black"
+                      ],
+                      "count": 5
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 3
+                    },
+                    {
+                      "atoms": [
+                        "white",
+                        "black"
+                      ],
+                      "count": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "quick-check",
           "q": "Sodium chloride is made of two elements. Can a sample of it be pure?",
           "options": [
@@ -57,26 +121,84 @@
             { "emoji": "📍", "lead": "Pure substance:", "text": "melts and boils at **fixed, specific temperatures**. Its melting point is sharp." },
             { "emoji": "↔️", "lead": "Mixture:", "text": "melts and boils **over a range** of temperatures." },
             { "emoji": "⬇️", "lead": "Impurities in a solid:", "text": "**lower** its melting point and spread it out." },
-            { "emoji": "⬆️", "lead": "Impurities in a liquid:", "text": "**raise** its boiling point." }
+            { "emoji": "⬆️", "lead": "Impurities in a liquid:", "text": "**raise** its boiling point." },
+            { "emoji": "🖍️", "lead": "In chromatography:", "text": "a pure substance gives just **one spot**. This is another way to test purity." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here two samples of benzoic acid are heated. The pure one stays at 122 °C while it melts, so its line goes flat. The impure one melts from 116 °C to 119 °C, so its line keeps rising."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Temperature of two solids as they are heated. The pure substance warms, stays flat at its melting point while it melts, then warms again. The impure sample has no flat part: it melts slowly over a range of temperatures that ends below the pure melting point.",
-            "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "min" },
-            "y": { "label": "Temperature" },
-            "series": [
-              { "name": "Pure substance", "points": [[0, 0.15], [3, 0.5], [6, 0.5], [10, 0.9]] },
-              { "name": "Impure sample", "points": [[0, 0.15], [2, 0.34], [6, 0.44], [10, 0.86]] }
-            ],
-            "bands": [{ "from": 3, "to": 6, "label": "Pure one melting" }]
+            "kind": "figure",
+            "title": "Heating a pure and an impure sample",
+            "alt": "A line graph of temperature in °C from 110 to 130 against time in minutes from 0 to 10. Points: pure sample: (0, 110), (3, 122), (7, 122), (9, 130); impure sample: (0, 110), (1.5, 116), (5.5, 119), (8.25, 130).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in minutes",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 110,
+                "max": 130,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "pure sample",
+                  "points": [
+                    [
+                      0,
+                      110
+                    ],
+                    [
+                      3,
+                      122
+                    ],
+                    [
+                      7,
+                      122
+                    ],
+                    [
+                      9,
+                      130
+                    ]
+                  ]
+                },
+                {
+                  "name": "impure sample",
+                  "points": [
+                    [
+                      0,
+                      110
+                    ],
+                    [
+                      1.5,
+                      116
+                    ],
+                    [
+                      5.5,
+                      119
+                    ],
+                    [
+                      8.25,
+                      130
+                    ]
+                  ]
+                }
+              ]
+            }
           }
         },
         {
           "type": "tip",
-          "text": "Words such as **sharp**, **fixed** or **specific** melting point all earn the mark for a pure substance. For a mixture, say it melts **over a range** of temperatures."
+          "text": "Words such as **sharp**, **fixed** or **specific** melting point all earn the mark for a pure substance. “Accurate” and “precise” do not. For a mixture, say it melts **over a range** of temperatures."
         },
         {
           "type": "quick-check",
@@ -100,9 +222,9 @@
           "type": "table",
           "columns": ["Sample", "Melting point in °C"],
           "rows": [
-            ["1", "116 to 119"],
-            ["2", "122"],
-            ["3", "120 to 121"]
+            ["Sample 1", "116 to 119"],
+            ["Sample 2", "122"],
+            ["Sample 3", "120 to 121"]
           ]
         },
         {
@@ -110,7 +232,7 @@
           "items": [
             { "lead": "Sharp or a range?", "text": "A single value is sharp. A range means the sample is impure." },
             { "lead": "Compare", "text": "Check it against the pure value. A pure sample melts **at** that value." },
-            { "lead": "Never above", "text": "Impurities only lower a melting point. A sample melting above the pure value is not that substance in a pure state.", "why": "Exam tables often hide a sample like this to catch you out." },
+            { "lead": "Never above", "text": "Impurities only lower a melting point. So a sample that melts above the pure value is not the pure substance." },
             { "lead": "Rank", "text": "The further below the pure value, and the wider the range, the more impure the sample." }
           ]
         },
@@ -126,7 +248,7 @@
           "type": "mistakes",
           "items": [
             { "wrong": "The highest melting point is the purest", "right": "The purest matches the pure value, sharply" },
-            { "wrong": "A sharp value always means pure", "right": "It must also match the pure substance's value" },
+            { "wrong": "Any sharp melting point means pure benzoic acid", "right": "It must be sharp and match the pure value, 122 °C" },
             { "wrong": "Just copying the numbers from the table", "right": "Say what they show: sharp or a range, and why" }
           ]
         },
@@ -142,7 +264,7 @@
               { "text": "Melts from 71 to 75 °C", "group": 1 },
               { "text": "Melts from 76 to 77 °C", "group": 1 },
               { "text": "Melts slowly over 5 °C", "group": 1 },
-              { "text": "Turns liquid all at once at 78 °C", "group": 0 }
+              { "text": "Stays at 78 °C until it has all melted", "group": 0 }
             ]
           }
         },
@@ -169,7 +291,8 @@
           "items": [
             { "emoji": "♨️", "lead": "Boiling point:", "text": "pure water boils at exactly **100 °C**." },
             { "emoji": "🧊", "lead": "Melting or freezing point:", "text": "pure water melts and freezes at exactly **0 °C**." },
-            { "emoji": "🧂", "lead": "Water with something dissolved in it:", "text": "boils **above** 100 °C and freezes **below** 0 °C." }
+            { "emoji": "🧂", "lead": "Water with something dissolved in it:", "text": "boils **above** 100 °C and freezes **below** 0 °C. If all the water is evaporated, any dissolved solid is left behind." },
+            { "emoji": "🚰", "lead": "Drinking water:", "text": "holds dissolved ions, such as calcium and sodium ions, as well as water molecules. It is safe to drink, but it is **not pure**." }
           ]
         },
         {
@@ -245,7 +368,43 @@
         ],
         "answer_points": ["Substance **B**", "B has a **specific** (single) melting point; the others melt over a range"],
         "tip": "The reason only scores if you picked B."
-      }
+      },
+      "extra": [
+        {
+          "heading": "How much impurity?",
+          "stop": {
+            "emoji": "🧮",
+            "word": "From the boiling point"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course can also ask for the mass of impurity in a sample. The question gives you a rule, such as how much each 1% of impurity raises the boiling point."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Pure ethanol boils at 78.0 °C, and each 1% of impurity raises this by 0.25 °C. An 80 g sample boils at 79.0 °C. Find the mass of impurity in it.",
+                "Rise: 79.0 − 78.0 = 1.0 °C",
+                "Impurity: 1.0 ÷ 0.25 = 4%",
+                "Mass: 4 ÷ 100 × 80 = **3.2 g**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "By the same rule, another sample of ethanol boils at 78.5 °C. What percentage of it is impurity?",
+              "options": [
+                "2%",
+                "0.5%",
+                "0.25%"
+              ],
+              "answer": 0,
+              "right": "Right. The rise is 0.5 °C, and 0.5 ÷ 0.25 = 2, so 2% is impurity.",
+              "wrong": "Not quite. Divide the rise in boiling point by the rise for each 1%."
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "spec_codes": ["EDEX 2.5", "EDEX 2.6"],
@@ -363,7 +522,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "c8c0507c-1f56-4854-be8e-7b6fdfd875db",
       "c0898c20-533c-441d-8d61-d4e42bab4473",

@@ -33,17 +33,29 @@
             },
             {
               "term": "Halide ion",
-              "meaning": "A negative ion of a Group 7 element: chloride, bromide or iodide."
+              "meaning": "A negative ion of a Group 7 element, such as chloride, bromide or iodide."
             },
             {
               "term": "Acidify",
               "meaning": "Add a little dilute acid to the solution before the test."
             },
             {
+              "term": "Reagent",
+              "meaning": "A chemical you add to carry out a test."
+            },
+            {
+              "term": "Precipitate",
+              "meaning": "An insoluble solid that forms when two solutions are mixed."
+            },
+            {
               "term": "Effervescence",
               "meaning": "Fizzing: bubbles of gas coming out of a liquid."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The halide test and the sulfate test share the same three steps."
         },
         {
           "type": "diagram",
@@ -157,16 +169,16 @@
           "items": [
             {
               "lead": "Acidify",
-              "text": "Add dilute **nitric acid** to the solution.",
+              "text": "If the sample is a solid, shake it with distilled water until it dissolves. Then add dilute **nitric acid**.",
               "why": "It removes any carbonate ions, which would also give a precipitate with silver ions."
             },
             {
               "lead": "Add silver nitrate",
-              "text": "Add a few drops of **silver nitrate** solution."
+              "text": "Use a dropping pipette to add a few drops of **silver nitrate** solution."
             },
             {
               "lead": "Look",
-              "text": "Note the colour of the precipitate."
+              "text": "Note the colour of the precipitate. No precipitate means no chloride, bromide or iodide ions."
             }
           ]
         },
@@ -187,8 +199,83 @@
               "emoji": "🟡",
               "lead": "Iodide, I⁻:",
               "text": "a **yellow** precipitate of silver iodide."
+            },
+            {
+              "emoji": "👀",
+              "lead": "Cream and yellow:",
+              "text": "these can look alike, and then you can't be certain whether the ion is bromide or iodide."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You may meet this test as a flow chart. Follow the colour of the precipitate down to the ion."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The halide test as a flow chart",
+            "alt": "A flow diagram of 8 boxes in 4 rows joined by arrows. Top row: add dilute nitric acid. Next row: add silver nitrate solution. Next row: white, cream and yellow. Bottom row: chloride ions, bromide ions and iodide ions. Arrows: from add dilute nitric acid to add silver nitrate solution; from add silver nitrate solution to white; from add silver nitrate solution to cream; from add silver nitrate solution to yellow; from white to chloride ions; from cream to bromide ions; from yellow to iodide ions.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "add dilute nitric acid"
+                ],
+                [
+                  "add silver nitrate solution"
+                ],
+                [
+                  "white",
+                  "cream",
+                  "yellow"
+                ],
+                [
+                  "chloride ions",
+                  "bromide ions",
+                  "iodide ions"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "add dilute nitric acid",
+                  "to": "add silver nitrate solution",
+                  "letter": ""
+                },
+                {
+                  "from": "add silver nitrate solution",
+                  "to": "white",
+                  "letter": ""
+                },
+                {
+                  "from": "add silver nitrate solution",
+                  "to": "cream",
+                  "letter": ""
+                },
+                {
+                  "from": "add silver nitrate solution",
+                  "to": "yellow",
+                  "letter": ""
+                },
+                {
+                  "from": "white",
+                  "to": "chloride ions",
+                  "letter": ""
+                },
+                {
+                  "from": "cream",
+                  "to": "bromide ions",
+                  "letter": ""
+                },
+                {
+                  "from": "yellow",
+                  "to": "iodide ions",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "subheading",
@@ -241,7 +328,7 @@
             },
             {
               "lead": "Result",
-              "text": "A **white precipitate** shows sulfate ions."
+              "text": "A **white precipitate** shows sulfate ions. If nothing changes, there are none."
             }
           ]
         },
@@ -252,6 +339,14 @@
         {
           "type": "paragraph",
           "text": "Dilute nitric acid followed by **barium nitrate** solution works the same way and gives the same white precipitate."
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes often give the white precipitate mark only when a barium compound was added."
+        },
+        {
+          "type": "subheading",
+          "text": "All five ions together"
         },
         {
           "type": "diagram",
@@ -366,12 +461,12 @@
             {
               "wrong": "Leaving out the acid",
               "right": "Acidify first, or carbonate gives a false white precipitate"
+            },
+            {
+              "wrong": "Naming the ion as bromine or silver bromide",
+              "right": "The ion is bromide, Br⁻: not the element, not the precipitate"
             }
           ]
-        },
-        {
-          "type": "tip",
-          "text": "Mark schemes often give the white precipitate mark only when a barium compound was added."
         },
         {
           "type": "quick-check",
@@ -414,6 +509,14 @@
       "points": [
         "Gas: **carbon dioxide**",
         "Anion: **carbonate**, CO₃²⁻"
+      ]
+    },
+    {
+      "q": "A solution is acidified with dilute hydrochloric acid, then barium chloride solution is added. Nothing changes. What does this tell you?",
+      "a": "There are no sulfate ions in the solution.",
+      "marks": 1,
+      "points": [
+        "The solution contains **no sulfate ions**"
       ]
     },
     {
@@ -538,7 +641,7 @@
               "arrows": [
                 {
                   "point": "Ag⁺",
-                  "label": "From the silver nitrate"
+                  "label": "From silver nitrate"
                 },
                 {
                   "point": "Br⁻",
@@ -657,6 +760,30 @@
                   "emoji": "🟣",
                   "lead": "Add acidified aqueous potassium manganate(VII):",
                   "text": "the purple solution turns **colourless**."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Do your sulfate test on it:",
+                  "text": "no precipitate forms, because barium sulfite dissolves in the acid."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Reading the results"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "😐",
+                  "lead": "No change:",
+                  "text": "write this when a test does nothing. It shows that the ion is not there."
+                },
+                {
+                  "emoji": "⚪",
+                  "lead": "Barium ions:",
+                  "text": "dilute sulfuric acid gives a **white precipitate** with them. It is the sulfate test the other way round."
                 }
               ]
             },
@@ -703,7 +830,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "979c1a78-3995-4925-8c34-bfd7adf3a131",
       "abe572b9-b743-4406-92b1-11665d0773d6",
