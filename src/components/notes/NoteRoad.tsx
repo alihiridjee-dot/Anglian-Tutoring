@@ -1038,7 +1038,7 @@ export function RoadBlock({
       return (
         <div className="nr-eq" role="math">
           <span>
-            <SciText text={b.lhs} />
+            <SciText text={/=\s*$/.test(b.lhs) ? b.lhs : `${b.lhs} =`} />
           </span>
           <span className="nr-frac">
             <span>
