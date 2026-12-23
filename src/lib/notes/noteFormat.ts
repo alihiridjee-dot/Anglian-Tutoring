@@ -1380,9 +1380,42 @@ export function validateNote(n: unknown): string[] {
   return errs;
 }
 
-/** Splits text on **bold** markers into plain and bold runs. */
+/**
+ * One unit, as a note writes it: cm³, kJ, m/s, °C. The rest of a longer one
+ * follows with no space. \u00b5 is the keyboard's own micro sign.
+ */
+const UNIT =
+  "(?:[GMTkcdmnpfμ\u00b5]?(?:mol|eV|Pa|Hz|Sv|Bq|Wb|pc|[gmsJWVANCFTΩ])|min|h|yr|°C|K|%|u|atm|rad|dB|ppm|AU|ly)";
+
+/** The gaps inside one value, each with what holds it together. */
+const HELD: [RegExp, string][] = [
+  // A number and its unit: 720 cm³, 3.0 × 10⁸ m/s, **12** g.
+  [new RegExp(`(?<=[\\d⁰¹²³⁴-⁹]\\**) (?=\\**${UNIT}(?![A-Za-z₀-₉]))`, "g"), "\u00a0"],
+  // The rest of a unit written with powers: J mol⁻¹ K⁻¹.
+  [/(?<=[A-Za-zΩ¹²³⁴-⁹]) (?=(?:[A-Za-zμΩ]{1,4}|°C)⁻[¹²³⁴-⁹])/g, "\u00a0"],
+  // Standard form, a ratio and a long number: 6.02 × 10²³, 1 : 1.5, 24 000.
+  [/(?<=\d) × (?=10[⁰¹²³⁴-⁹⁻])/g, "\u00a0×\u00a0"],
+  [/(?<=\d) : (?=\d)/g, "\u00a0:\u00a0"],
+  [/(?<=\d) (?=\d{3}(?!\d))/g, "\u00a0"],
+  // A symbol and its plain value: S = 32, Mᵣ = 44.
+  [
+    /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?) = (?=[−+]?\d[\d.,]*(?![\d.,]|[ \u00a0][×:]))/gu,
+    "\u00a0=\u00a0",
+  ],
+  // An ion and its state symbol: a browser may end a line after a raised + or −.
+  [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
+];
+
+/**
+ * A value is read as one thing, so a line never ends inside it: "720" is not
+ * left at the end of a line with "cm³" on the next, as it was on a phone.
+ */
+export const holdTogether = (text: string) =>
+  HELD.reduce((t, [gap, held]) => t.replace(gap, held), text);
+
+/** Splits text on **bold** markers into plain and bold runs, each value held on one line. */
 export function inlineRuns(text: string): { text: string; bold: boolean }[] {
-  return text
+  return holdTogether(text)
     .split(/(\*\*[^*]+\*\*)/g)
     .filter(Boolean)
     .map((t) =>

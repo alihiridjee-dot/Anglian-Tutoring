@@ -5,6 +5,8 @@ import {
   fillTemplate,
   fillWorking,
   headingIds,
+  holdTogether,
+  inlineRuns,
   noteLayerFor,
   pickNoteLayer,
   resultDecimals,
@@ -190,6 +192,40 @@ describe("helpers", () => {
   });
   test("stepsOf avoids float drift", () => {
     expect(stepsOf({ min: 0.1, max: 0.5, step: 0.1 })).toEqual([0.1, 0.2, 0.3, 0.4, 0.5]);
+  });
+});
+
+describe("a value stays on one line", () => {
+  /** Where a line can end, once the value is held. */
+  const parts = (text: string) => holdTogether(text).split(" ");
+
+  test("a number keeps its unit, however the unit is written", () => {
+    expect(parts("Use 720 cm³ of gas")).toEqual(["Use", "720\u00a0cm³", "of", "gas"]);
+    expect(parts("at 0.150 mol/dm³ now")[1]).toBe("0.150\u00a0mol/dm³");
+    expect(parts("is 8.31 J mol⁻¹ K⁻¹ here")[1]).toBe("8.31\u00a0J\u00a0mol⁻¹\u00a0K⁻¹");
+    expect(parts("a mass of **12** g")[3]).toBe("**12**\u00a0g");
+    expect(parts("a 30 \u00b5m cell")[1]).toBe("30\u00a0\u00b5m");
+  });
+
+  test("so do standard form, a ratio, a long number and a symbol with its value", () => {
+    expect(parts("6.02 × 10²³ atoms")[0]).toBe("6.02\u00a0×\u00a010²³");
+    expect(parts("a 1 : 1.5 ratio")[1]).toBe("1\u00a0:\u00a01.5");
+    expect(parts("24 000 cm³")).toEqual(["24\u00a0000\u00a0cm³"]);
+    expect(parts("(Aᵣ = 32)")).toEqual(["(Aᵣ\u00a0=\u00a032)"]);
+    expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
+  });
+
+  test("a line can still end between words, and in a sum", () => {
+    for (const s of ["8 atoms of 3 kinds", "2 metals", "moles = 4 ÷ 2", "3 × 24 = 72", "2 C₆H₆"])
+      expect(holdTogether(s)).toBe(s);
+  });
+
+  test("bold runs are still found", () => {
+    expect(inlineRuns("Add **25 cm³** of acid")).toEqual([
+      { text: "Add ", bold: false },
+      { text: "25\u00a0cm³", bold: true },
+      { text: " of acid", bold: false },
+    ]);
   });
 });
 
