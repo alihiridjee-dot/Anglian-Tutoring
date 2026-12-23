@@ -191,17 +191,16 @@ export function FlameView({ colour }: { colour: SceneColour }) {
       />
       <rect x="86" y="150" width="28" height="42" rx="4" fill="var(--foreground)" opacity=".7" />
       <rect x="66" y="192" width="68" height="12" rx="4" fill="var(--foreground)" opacity=".7" />
-      <line
-        x1="34"
-        y1="118"
-        x2="92"
-        y2="128"
+      {/* The loop is held at the tip of the blue cone, where the flame is hottest. */}
+      <path
+        d="M8 74 L93 84 A6 6 0 1 1 93 86"
+        fill="none"
         stroke="var(--foreground)"
         strokeOpacity=".6"
         strokeWidth="3"
         strokeLinecap="round"
       />
-      <text x="34" y="110" fontSize="10" fontWeight="800" fill="var(--foreground)">
+      <text x="6" y="64" fontSize="12" fontWeight="800" fill="var(--foreground)">
         wire loop
       </text>
     </svg>
