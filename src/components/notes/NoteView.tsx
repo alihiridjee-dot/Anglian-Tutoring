@@ -801,9 +801,10 @@ function Block({ b }: { b: NoteBlock }) {
               />
             </div>
           ) : (
-            <p className="font-display mt-1 text-xl font-extrabold sm:text-2xl">
-              <SciText text={b.formula} />
-            </p>
+            <LabelledFormula
+              formula={b.formula}
+              className="font-display mt-1 text-xl font-extrabold sm:text-2xl"
+            />
           )}
           {b.where?.length ? (
             <ul className="mx-auto mt-3 max-w-md space-y-1 text-left text-base">

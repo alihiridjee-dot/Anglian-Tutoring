@@ -8,6 +8,8 @@
  * round it. Where no arrow can reach a part without crossing text (a long
  * formula wrapped onto three lines), or the page's text doesn't match the
  * formula, the labels become a short list under it instead.
+ *
+ * With no arrows it is only the formula, broken over lines in the same way.
  */
 import { useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { SciText } from "@/components/Shared";
@@ -17,6 +19,7 @@ import {
   arrowPath,
   arrowSides,
   arrowStartX,
+  isClear,
   packLabels,
   type PartScript,
 } from "@/lib/notes/arrowLayout";
@@ -30,6 +33,8 @@ const PAD = 2;
 const MIN_FONT_PX = 17;
 
 const INK = "text-[color-mix(in_oklab,var(--tint)_75%,var(--foreground))]";
+
+const NO_ARROWS: EquationArrow[] = [];
 
 type Box = { x: number; y: number; w: number; h: number };
 type Drawn = {
@@ -61,6 +66,26 @@ function rangeOver(root: Node, start: number, end: number): Range | null {
   return null;
 }
 
+/**
+ * A formula's text, each side of its = or arrow in a block. One too long for its
+ * line then breaks before the sign, as a book prints it, not after a ÷ or inside
+ * a name. Two formulas written well apart, or with a comma between them, are kept
+ * apart and part there instead.
+ */
+function FormulaText({ text }: { text: string }) {
+  const apart = /\S {2,}\S/.test(text);
+  const gap = apart || text.includes(", ") ? /( {2,}|(?<=,) )/ : /( )(?=[=≈∝→⇌] )/;
+  return text.split(gap).map((piece, i) =>
+    i % 2 ? (
+      piece
+    ) : (
+      <span key={i} className={apart ? "mx-3 inline-block" : "inline-block"}>
+        <SciText text={piece} context={text} />
+      </span>
+    ),
+  );
+}
+
 /** The labels as a plain list under the formula: the same words, no arrows. */
 function LabelList({ arrows }: { arrows: EquationArrow[] }) {
   return (
@@ -80,11 +105,11 @@ function LabelList({ arrows }: { arrows: EquationArrow[] }) {
 
 export function LabelledFormula({
   formula,
-  arrows,
+  arrows = NO_ARROWS,
   className,
 }: {
   formula: string;
-  arrows: EquationArrow[];
+  arrows?: EquationArrow[];
   className?: string;
 }) {
   const box = useRef<HTMLDivElement>(null);
@@ -93,7 +118,9 @@ export function LabelledFormula({
   const [drawn, setDrawn] = useState<Drawn | "list" | null>(null);
   // Set while a long formula is drawn smaller to fit (a word equation on a phone).
   const [fontPx, setFontPx] = useState<number | null>(null);
-  const fittedAt = useRef(0);
+  // Unset where a side is too long for a line of its own: the formula runs on instead.
+  const [inBlocks, setInBlocks] = useState(true);
+  const fittedAt = useRef("");
   const head = `arrowhead${useId().replace(/:/g, "")}`;
 
   // Each arrow's characters, and whether they are small and low, small and high, or
@@ -139,12 +166,22 @@ export function LabelledFormula({
     const measure = () => {
       if (f.textContent !== expected) return show("list");
       const width = el.clientWidth;
-      // A new width (a phone turned round): start again at full size.
-      if (fontPx != null && width !== fittedAt.current) return setFontPx(null);
+      // A new width (a phone turned round), or the web font come in: start again,
+      // in blocks and at full size.
+      const at = `${width} ${document.fonts?.status}`;
+      if ((fontPx != null || !inBlocks) && at !== fittedAt.current) {
+        setInBlocks(true);
+        return setFontPx(null);
+      }
       const fr = f.getBoundingClientRect();
       const style = getComputedStyle(f);
       const lh = parseFloat(style.lineHeight) || parseFloat(style.fontSize) * 1.2;
       const lines = Math.max(1, Math.round(fr.height / lh));
+      const runOn = () => {
+        fittedAt.current = at;
+        setInBlocks(false);
+      };
+      if (inBlocks && [...f.children].some((side) => side.clientHeight > lh * 1.5)) return runOn();
       const marks: Box[] = [];
       const onLine: number[] = [];
       for (const p of parts) {
@@ -170,9 +207,11 @@ export function LabelledFormula({
       );
       if (!sides) {
         // No arrow can reach a part on a middle line: try the formula smaller first.
+        if (inBlocks && lines > 2) return runOn();
         const size = parseFloat(style.fontSize);
         if (size > MIN_FONT_PX) {
-          fittedAt.current = width;
+          fittedAt.current = at;
+          setInBlocks(true);
           return setFontPx(Math.max(MIN_FONT_PX, Math.floor(size * 0.85)));
         }
         return show("list");
@@ -198,10 +237,9 @@ export function LabelledFormula({
       for (const side of ["above", "below"] as const) {
         const mine = parts.map((_, i) => i).filter((i) => sides[i] === side);
         if (!mine.length) continue;
-        const packed = packLabels(
-          width,
-          mine.map((i) => ({ cx: marks[i].x + marks[i].w / 2, w: sizes[i].w })),
-        );
+        const row = mine.map((i) => ({ cx: marks[i].x + marks[i].w / 2, w: sizes[i].w }));
+        const packed = packLabels(width, row);
+        if (inBlocks && lines > 1 && !isClear(row, packed)) return runOn();
         const lineH: number[] = [];
         packed.forEach((p, k) => (lineH[p.line] = Math.max(lineH[p.line] ?? 0, sizes[mine[k]].h)));
         const near: number[] = [];
@@ -247,11 +285,11 @@ export function LabelledFormula({
       live = false;
       watch.disconnect();
     };
-  }, [drawnText, parts, fontPx]);
+  }, [drawnText, parts, fontPx, inBlocks]);
 
   const formulaText = (
     <p ref={text} className={className} style={fontPx ? { fontSize: fontPx } : undefined}>
-      <SciText text={drawnText} />
+      {inBlocks ? <FormulaText text={drawnText} /> : <SciText text={drawnText} />}
     </p>
   );
 

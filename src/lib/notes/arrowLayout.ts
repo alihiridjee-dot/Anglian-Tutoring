@@ -48,6 +48,19 @@ function reach(label: Label, x: number): [number, number] {
   return [Math.min(from, label.cx), Math.max(from, label.cx)];
 }
 
+/** Whether every label's arrow keeps off the words of the labels nearer in. */
+export function isClear(labels: Label[], placed: Placed[]): boolean {
+  return labels.every((label, i) => {
+    const [from, to] = reach(label, placed[i].x);
+    return labels.every(
+      (near, j) =>
+        placed[j].line >= placed[i].line ||
+        placed[j].x >= to + CLEAR ||
+        placed[j].x + near.w <= from - CLEAR,
+    );
+  });
+}
+
 /**
  * Labels placed so that no arrow coming in from a line further out runs over
  * the words of a nearer one: each nearer label sits beside the arrows that
@@ -118,14 +131,7 @@ export function packLabels(width: number, labels: Label[], gap = 12): Placed[] {
       }
     }
   }
-  const crossed = labels.some((label, i) => {
-    const [from, to] = reach(label, out[i].x);
-    return labels.some(
-      (near, j) =>
-        out[j].line < out[i].line && out[j].x < to + CLEAR && out[j].x + near.w > from - CLEAR,
-    );
-  });
-  return (crossed && packClear(width, labels, gap)) || out;
+  return (!isClear(labels, out) && packClear(width, labels, gap)) || out;
 }
 
 /**
