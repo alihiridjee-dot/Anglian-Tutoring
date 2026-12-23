@@ -21,6 +21,15 @@ const SOLUTION = {
   green: "oklch(0.8 0.14 125)",
 };
 
+/** A metal made from a molten salt is a liquid: drops down both sides of the electrode. */
+const DROPS = [
+  [138, 156, 6],
+  [162, 172, 8],
+  [137, 192, 8],
+  [163, 212, 9],
+  [138, 234, 10],
+];
+
 function Bubbles({ x, dir, still }: { x: number; dir: 1 | -1; still: boolean }) {
   return (
     <>
@@ -137,6 +146,17 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
           </text>
           {s.negative.form === "gas" ? (
             <Bubbles x={168} dir={1} still={still} />
+          ) : s.molten ? (
+            DROPS.map(([cx, cy, r]) => (
+              <circle
+                key={cy}
+                cx={cx}
+                cy={cy}
+                r={r}
+                fill={METAL[s.negative.metal ?? "grey"]}
+                opacity=".9"
+              />
+            ))
           ) : (
             <rect
               x="136"
