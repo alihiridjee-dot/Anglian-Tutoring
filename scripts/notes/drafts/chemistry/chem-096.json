@@ -17,6 +17,7 @@
         {
           "type": "definitions",
           "items": [
+            { "term": "Greenhouse gas", "meaning": "A gas in the air that absorbs infrared radiation given out by the Earth, so the Earth stays warmer." },
             { "term": "Global warming", "meaning": "A rise in the mean temperature of the atmosphere at the Earth's surface." },
             { "term": "Climate change", "meaning": "Long-term change in weather patterns across the world." },
             { "term": "Anthropogenic", "meaning": "Caused by human activity." },
@@ -27,7 +28,7 @@
         {
           "type": "quick-check",
           "q": "What does \"anthropogenic\" mean?",
-          "options": ["Caused by volcanoes", "Caused by human activity", "Caused by the Sun"],
+          "options": ["Caused by volcanic eruptions", "Caused by human activity", "Caused by changes in the Sun"],
           "answer": 1,
           "right": "Right. Anthropogenic causes are the ones people add on top of natural ones.",
           "wrong": "Not quite. Look at the key words."
@@ -40,15 +41,78 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the human activities that raise the two greenhouse gases you need to know. Learn two for each gas."
+          "text": "This stop covers the human activities that add two greenhouse gases to the air, carbon dioxide and methane. Learn two activities for each gas."
         },
         { "type": "subheading", "text": "Carbon dioxide" },
         {
           "type": "rows",
           "items": [
-            { "emoji": "⛽", "lead": "Burning fossil fuels", "text": "in power stations, vehicles, homes and factories. Their carbon becomes **carbon dioxide**." },
-            { "emoji": "🪓", "lead": "Deforestation.", "text": "Fewer trees means less **photosynthesis** to take carbon dioxide in. Burning or rotting the cut trees releases more." }
+            { "emoji": "⛽", "lead": "Burning fossil fuels.", "text": "Power stations, vehicles, homes and factories all do this. The carbon in the fuel becomes **carbon dioxide**." },
+            { "emoji": "🪓", "lead": "Deforestation.", "text": "Fewer trees means less **photosynthesis** to take carbon dioxide in. Burning the cut trees, or leaving them to rot, releases more." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The world's population is growing too. More people need more energy and more farmland, and each need leads to one of these activities."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "More people, more carbon dioxide",
+            "alt": "A flow diagram of 6 boxes in 4 rows joined by arrows. Top row: More people. Next row: More energy needed and More farmland needed. Next row: More fossil fuels burned and More deforestation. Bottom row: More carbon dioxide. Arrows: from More people to More energy needed; from More people to More farmland needed; from More energy needed to More fossil fuels burned; from More farmland needed to More deforestation; from More fossil fuels burned to More carbon dioxide; from More deforestation to More carbon dioxide.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "More people"
+                ],
+                [
+                  "More energy needed",
+                  "More farmland needed"
+                ],
+                [
+                  "More fossil fuels burned",
+                  "More deforestation"
+                ],
+                [
+                  "More carbon dioxide"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "More people",
+                  "to": "More energy needed",
+                  "letter": ""
+                },
+                {
+                  "from": "More people",
+                  "to": "More farmland needed",
+                  "letter": ""
+                },
+                {
+                  "from": "More energy needed",
+                  "to": "More fossil fuels burned",
+                  "letter": ""
+                },
+                {
+                  "from": "More farmland needed",
+                  "to": "More deforestation",
+                  "letter": ""
+                },
+                {
+                  "from": "More fossil fuels burned",
+                  "to": "More carbon dioxide",
+                  "letter": ""
+                },
+                {
+                  "from": "More deforestation",
+                  "to": "More carbon dioxide",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         { "type": "subheading", "text": "Methane" },
         {
@@ -58,6 +122,10 @@
             { "emoji": "🌾", "lead": "Rice paddy fields.", "text": "Plant matter rotting in the flooded fields gives off methane." },
             { "emoji": "🗑️", "lead": "Landfill.", "text": "Waste **decomposing** in rubbish tips gives off methane." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Methane goes up in the same way. More people need more food, so more cattle and rice are farmed. They make more waste, so more of it decomposes in landfill."
         },
         {
           "type": "paragraph",
@@ -96,7 +164,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the main evidence: three measurements that have risen together since about 1900."
+          "text": "This stop covers the main evidence: three measurements that have risen together since about 1900. The sketch shows the shape of each one, on its own scale."
         },
         {
           "type": "diagram",
@@ -106,23 +174,23 @@
             "x": { "label": "Year", "min": 1900, "max": 2020, "ticks": [1900, 1940, 1980, 2020] },
             "y": { "label": "Relative amount" },
             "series": [
-              { "name": "Fossil fuel burned", "points": [[1900, 0.08], [1940, 0.18], [1960, 0.35], [1980, 0.6], [2000, 0.78], [2020, 0.98]] },
-              { "name": "Carbon dioxide in the air", "points": [[1900, 0.15], [1940, 0.22], [1960, 0.32], [1980, 0.5], [2000, 0.7], [2020, 0.92]] },
-              { "name": "Mean temperature", "points": [[1900, 0.12], [1920, 0.1], [1940, 0.25], [1960, 0.22], [1980, 0.38], [2000, 0.6], [2010, 0.68], [2020, 0.85]] }
+              { "name": "Fossil fuel burned", "points": [[1900, 0.5], [1940, 0.54], [1960, 0.61], [1980, 0.74], [2000, 0.84], [2020, 0.98]] },
+              { "name": "Carbon dioxide in the air", "points": [[1900, 0.27], [1940, 0.3], [1960, 0.35], [1980, 0.44], [2000, 0.57], [2020, 0.74]] },
+              { "name": "Mean temperature", "points": [[1900, 0.06], [1920, 0.05], [1940, 0.13], [1960, 0.11], [1980, 0.2], [2000, 0.32], [2010, 0.37], [2020, 0.48]] }
             ]
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔗", "lead": "A correlation:", "text": "as fossil fuel use went up, so did carbon dioxide in the air, and so did the mean temperature." },
-            { "emoji": "🧪", "lead": "A reason for it:", "text": "the greenhouse effect explains how more carbon dioxide can **cause** warming. That makes the link stronger than a coincidence." },
+            { "emoji": "🔗", "lead": "There is a correlation.", "text": "As fossil fuel use went up, so did carbon dioxide in the air, and so did the mean temperature." },
+            { "emoji": "🧪", "lead": "There is a reason for it.", "text": "Carbon dioxide is a greenhouse gas, so more of it can **cause** warming. That makes the link stronger than a coincidence." },
             { "emoji": "⚠️", "lead": "But a correlation alone is not proof.", "text": "Something else could change at the same time. You weigh it with the uncertainties in the next stop." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Based on peer-reviewed evidence, many scientists believe human activities will raise the Earth's surface temperature and cause **global climate change**."
+          "text": "Many scientists believe human activities will raise the Earth's surface temperature and cause **global climate change**. They base this on **peer-reviewed** evidence, which means other scientists have checked it."
         },
         {
           "type": "quick-check",
@@ -144,14 +212,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers why the evidence has uncertainties. When you evaluate a piece of evidence, look for these."
+          "text": "This stop covers the uncertainties in the evidence: the reasons we can't be completely sure of it. When you evaluate a piece of evidence, look for these."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "📍", "lead": "Where it was measured.", "text": "Data from one city or one country is not a **global** figure. A reading near a factory or a city may be higher than elsewhere." },
             { "emoji": "📜", "lead": "How old it is.", "text": "Long ago there were fewer measuring stations, and instruments were less accurate. Older values are less certain." },
-            { "emoji": "🌋", "lead": "Other sources.", "text": "Volcanoes, respiration and other gases also change the air, not just burning fossil fuels." },
+            { "emoji": "🌋", "lead": "What it leaves out.", "text": "Carbon dioxide also comes from volcanoes and respiration, not just fossil fuels. And data with no temperatures in it can't show a link to warming." },
             { "emoji": "⏳", "lead": "Time lag.", "text": "Effects such as melting ice may show up years after the emissions." },
             { "emoji": "🔄", "lead": "Natural change.", "text": "The Earth's temperature has always gone up and down in natural cycles." }
           ]
@@ -170,7 +238,7 @@
           "options": [
             "The climate did not change back then",
             "Nobody wrote temperatures down at all",
-            "There were fewer stations and less accurate instruments"
+            "There were few accurate instruments"
           ],
           "answer": 2,
           "right": "Yes. Historical accuracy is one of the uncertainties you should name.",
@@ -219,10 +287,11 @@
           "Link them: the need, then the activity."
         ],
         "answer_points": [
-          "More energy (or transport) is needed, so more fossil fuels are burned.",
-          "Or: more farmland is needed, so there is more deforestation."
+          "More people need more energy (or transport).",
+          "So more fossil fuels are burned.",
+          "Or, for the same two marks: more farmland is needed, so there is more deforestation."
         ],
-        "tip": "Each mark needs a link: what more people need, then the activity it causes. A named fossil fuel is accepted."
+        "tip": "One mark is for what more people need, and the other is for the activity it leads to. A named fossil fuel is accepted."
       },
       "extra": [
         {
@@ -247,7 +316,7 @@
               "type": "quick-check",
               "q": "Why is a peer-reviewed report more trustworthy than a newspaper opinion piece?",
               "options": [
-                "It is longer",
+                "It is longer and more detailed",
                 "Other scientists have checked it",
                 "It was written more recently"
               ],
@@ -287,8 +356,9 @@
               "type": "worked",
               "items": [
                 "A station measures 338.62 ppm one year and 352.98 ppm some years later.",
-                "Increase = later − earlier: 352.98 − 338.62 = 14.36",
-                "Round at the end: increase = **14 ppm**"
+                "Increase = later − earlier",
+                "352.98 − 338.62 = 14.36 ppm",
+                "Nearest whole number: **14 ppm**"
               ]
             },
             {
@@ -298,8 +368,8 @@
                 "alt": "Calculate the increase in carbon dioxide concentration between two readings, to the nearest whole number.",
                 "question": "Carbon dioxide was {a} ppm in an earlier year and {b} ppm in a later year. Calculate the increase in ppm, to the nearest whole number.",
                 "variables": [
-                  { "id": "a", "min": 320.25, "max": 330.25, "step": 1 },
-                  { "id": "b", "min": 380.7, "max": 390.7, "step": 1 }
+                  { "id": "a", "min": 320.25, "max": 329.85, "step": 1.2 },
+                  { "id": "b", "min": 380.71, "max": 389.81, "step": 1.3 }
                 ],
                 "answer": { "formula": "b - a", "unit": "ppm", "decimals": 0 },
                 "working": ["Increase = later − earlier = {b} − {a}", "Increase = {answer} ppm to the nearest whole number"]
@@ -346,12 +416,16 @@
               ]
             },
             {
+              "type": "tip",
+              "text": "Deforestation scores as an activity that adds to the greenhouse effect. It may not score when a question asks how carbon dioxide is **released**. For that, write \"burning fossil fuels\"."
+            },
+            {
               "type": "quick-check",
               "q": "Why does making cement add carbon dioxide to the air?",
-              "options": ["Cement soaks up oxygen as it sets", "Limestone is heated, and fuel is burned to heat it", "Cement is made from plants"],
+              "options": ["Cement soaks up oxygen as it sets", "Limestone gives it off when heated", "Cement is made from chopped plants"],
               "answer": 1,
-              "right": "Right. Heating limestone gives off carbon dioxide, and so does burning the fuel.",
-              "wrong": "Not quite. Look at what goes into the kiln."
+              "right": "Right. Heating limestone gives off carbon dioxide, and so does burning the fuel to heat it.",
+              "wrong": "Not quite. Look at what is heated to make cement."
             }
           ]
         }
@@ -366,7 +440,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "845d2dbd-3050-4317-a549-9f8f3d2a1c8a",
       "48aa8d21-0525-411f-b6e4-24d0b0393ee0",
