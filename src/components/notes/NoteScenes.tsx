@@ -377,7 +377,8 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
         naturalWidth={W}
       >
         <svg
-          viewBox={`0 0 ${W} 200`}
+          // Room above the tallest wave for the word "wavelength".
+          viewBox={`0 -24 ${W} 214`}
           className="w-full"
           role="img"
           aria-label={`A transverse wave with ${cycles.toFixed(1)} wavelengths across the screen, its wavelength and amplitude marked`}
@@ -426,7 +427,7 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
             />
             <text
               x={x0 + lambda / 2}
-              y={mid - A - 20}
+              y={mid - A - 25}
               textAnchor="middle"
               fontSize="13"
               fontWeight="800"
@@ -440,7 +441,7 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
             <line x1={xt} y1={mid} x2={xt} y2={mid + A} stroke="var(--tint)" strokeWidth="2.5" />
             <text
               x={xt}
-              y={mid + A + 18}
+              y={mid + A + 22}
               textAnchor="middle"
               fontSize="13"
               fontWeight="800"
