@@ -148,9 +148,19 @@ export function LabelledFormula({
       const marks: Box[] = [];
       const onLine: number[] = [];
       for (const p of parts) {
-        const r = rangeOver(f, onPage(p.start), onPage(p.end))?.getClientRects()[0];
-        if (!r) return show("list");
-        const m = { x: r.left - fr.left, y: r.top - fr.top, w: r.width, h: r.height };
+        // The small 2 of O₂ is a box of its own, so every box on the first one's line is joined.
+        const all = [...(rangeOver(f, onPage(p.start), onPage(p.end))?.getClientRects() ?? [])];
+        if (!all.length) return show("list");
+        const mid = (r: DOMRect) => (r.top + r.bottom) / 2;
+        const on = all.filter((r) => Math.abs(mid(r) - mid(all[0])) < lh / 2);
+        const left = Math.min(...on.map((r) => r.left));
+        const top = Math.min(...on.map((r) => r.top));
+        const m = {
+          x: left - fr.left,
+          y: top - fr.top,
+          w: Math.max(...on.map((r) => r.right)) - left,
+          h: Math.max(...on.map((r) => r.bottom)) - top,
+        };
         marks.push(m);
         onLine.push(Math.min(lines - 1, Math.max(0, Math.floor((m.y + m.h / 2) / lh))));
       }
