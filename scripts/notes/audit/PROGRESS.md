@@ -23,15 +23,15 @@ must not move.
 
 <!-- table -->
 
-As of 2026-12-23 18:58 UTC:
+As of 2026-12-23 19:59 UTC:
 
 | Family | Notes | Checked | Changed | Awaiting check | Not started |
 | --- | --: | --: | --: | --: | --: |
 | abio | 90 | 8 | 8 | 0 | 82 |
 | bio | 128 | 12 | 12 | 0 | 116 |
 | achem | 100 | 9 | 9 | 0 | 91 |
-| chem | 105 | 83 | 83 | 0 | 22 |
+| chem | 105 | 91 | 91 | 0 | 14 |
 | aphys | 99 | 8 | 8 | 0 | 91 |
 | iphys | 16 | 1 | 1 | 0 | 15 |
 | phys | 88 | 7 | 7 | 0 | 81 |
-| **All** | 626 | 128 | 128 | | |
+| **All** | 626 | 136 | 136 | | |

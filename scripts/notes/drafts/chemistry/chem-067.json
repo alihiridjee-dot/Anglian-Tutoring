@@ -34,7 +34,7 @@
         {
           "type": "quick-check",
           "q": "Which of these could you measure to follow the rate of a reaction that makes a gas?",
-          "options": ["The volume of gas made each minute", "The colour of the flask", "The size of the flask"],
+          "options": ["The volume of gas made each minute", "The volume of the flask you use", "The volume of liquid at the start"],
           "answer": 0,
           "right": "Yes. The gas is a product, so measuring how much forms over time tracks the rate.",
           "wrong": "Not quite. You need a quantity that changes as the reaction goes."
@@ -64,7 +64,7 @@
           "type": "worked",
           "items": [
             "A reaction makes 54 cm³ of gas in 2 minutes. Find the mean rate in cm³/s.",
-            "Change the time to seconds: 2 × 60 = 120 s",
+            "Time in seconds: 2 × 60 = 120 s",
             "Divide the volume by the time: 54 ÷ 120 = 0.45",
             "Mean rate = **0.45 cm³/s**"
           ]
@@ -73,7 +73,7 @@
         {
           "type": "worked",
           "items": [
-            "A flask gives off a gas and loses 0.42 g in 60 s.",
+            "A flask gives off a gas and loses 0.42 g in 60 s. Find the mean rate in g/s.",
             "Divide the mass by the time: 0.42 ÷ 60 = 0.007",
             "Mean rate = **0.007 g/s**"
           ]
@@ -102,7 +102,7 @@
         },
         {
           "type": "quick-check",
-          "q": "A reaction's mass falls by 3.6 g in 90 s. What is the unit of its mean rate?",
+          "q": "A flask loses 3.6 g of gas in 90 s. What is the unit of the mean rate?",
           "options": ["g/s", "cm³/s", "s/g"],
           "answer": 0,
           "right": "Right. Grams divided by seconds gives g/s.",
@@ -116,43 +116,141 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop reads graphs of a quantity against time. A product's line goes up; a reactant's line goes down. Either way, the steeper the line, the faster the reaction."
+          "text": "This stop reads graphs of a mass, volume or concentration against time. A product's line goes up; a reactant's line goes down. Either way, the steeper the line, the faster the reaction."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Two curves against time. The amount of product rises steeply at first, then levels off. The amount of reactant left falls steeply at first, then levels off. Both go flat at the same time, when the reaction stops.",
-            "x": { "label": "Time", "min": 0, "max": 120, "ticks": [0, 20, 40, 60, 80, 100, 120], "unit": "s" },
-            "y": { "label": "Amount" },
-            "series": [
-              { "name": "Product formed", "points": [[0, 0], [10, 0.35], [20, 0.58], [40, 0.8], [60, 0.92], [80, 0.98], [100, 1], [120, 1]] },
-              { "name": "Reactant left", "points": [[0, 1], [10, 0.65], [20, 0.42], [40, 0.2], [60, 0.08], [80, 0.02], [100, 0], [120, 0]] }
-            ],
-            "bands": [
-              { "from": 0, "to": 30, "label": "Fast" },
-              { "from": 100, "to": 120, "label": "Finished" }
-            ]
+            "kind": "figure",
+            "title": "10 g of a reactant turning into a product",
+            "alt": "A line graph of mass in g from 0 to 10 against time in s from 0 to 120. Points, joined by a smooth curve: reactant: (0, 10), (10, 6.5), (20, 4.2), (40, 2), (60, 0.8), (80, 0.2), (100, 0), (120, 0); product: (0, 0), (10, 3.5), (20, 5.8), (40, 8), (60, 9.2), (80, 9.8), (100, 10), (120, 10).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 120,
+                "step": 20
+              },
+              "y": {
+                "title": "mass in g",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "reactant",
+                  "points": [
+                    [
+                      0,
+                      10
+                    ],
+                    [
+                      10,
+                      6.5
+                    ],
+                    [
+                      20,
+                      4.2
+                    ],
+                    [
+                      40,
+                      2
+                    ],
+                    [
+                      60,
+                      0.8
+                    ],
+                    [
+                      80,
+                      0.2
+                    ],
+                    [
+                      100,
+                      0
+                    ],
+                    [
+                      120,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "product",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      10,
+                      3.5
+                    ],
+                    [
+                      20,
+                      5.8
+                    ],
+                    [
+                      40,
+                      8
+                    ],
+                    [
+                      60,
+                      9.2
+                    ],
+                    [
+                      80,
+                      9.8
+                    ],
+                    [
+                      100,
+                      10
+                    ],
+                    [
+                      120,
+                      10
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🚀", "lead": "Steepest at the start:", "text": "there is most reactant, so the rate is **fastest**." },
-            { "emoji": "🐢", "lead": "Less steep later:", "text": "reactants are being used up, so the rate **slows down**." },
-            { "emoji": "🛑", "lead": "Flat:", "text": "one reactant has run out. The reaction has **stopped**." },
-            { "emoji": "⚔️", "lead": "Two lines on one graph:", "text": "the steeper one is the faster reaction." }
+            { "emoji": "🚀", "lead": "Steepest at the start:", "text": "there is most reactant, so the rate is **highest**." },
+            { "emoji": "🐢", "lead": "Less steep later:", "text": "the reactants are being used up. Their particles collide less often, so the rate **decreases**." },
+            { "emoji": "🛑", "lead": "Flat:", "text": "one reactant has run out. The reaction has **stopped** and the rate is zero. Here that is from 100 s." },
+            { "emoji": "⚔️", "lead": "Two reactions on one graph:", "text": "the one that starts steeper is faster." }
           ]
         },
         { "type": "subheading", "text": "Rate from a table" },
         {
           "type": "table",
-          "columns": ["Time in s", "0", "20", "40", "60", "80"],
-          "rows": [["Volume of gas in cm³", "0", "34", "51", "60", "64"]]
+          "columns": ["Time", "Volume of gas"],
+          "rows": [
+            ["At 0 s", "0 cm³"],
+            ["At 20 s", "34 cm³"],
+            ["At 40 s", "51 cm³"],
+            ["At 60 s", "60 cm³"],
+            ["At 80 s", "64 cm³"]
+          ]
         },
         {
           "type": "paragraph",
-          "text": "To find the rate in one interval, divide the gas made in it by its length. From 20 to 40 s: (51 − 34) ÷ 20 = 0.85 cm³/s."
+          "text": "To find the mean rate in one interval, divide the gas made in that interval by the time it took."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What is the mean rate from 20 s to 40 s?",
+            "Gas made: 51 − 34 = 17 cm³",
+            "Time taken: 40 − 20 = 20 s",
+            "Mean rate: 17 ÷ 20 = **0.85 cm³/s**"
+          ]
         },
         {
           "type": "quick-check",
@@ -181,7 +279,7 @@
           "items": [
             { "lead": "Touch", "text": "Lay a ruler so it just touches the curve at your time, without cutting across it. Draw the line long.", "why": "A long line is easier to read accurately." },
             { "lead": "Pick two points", "text": "Choose two points far apart on the tangent, where it crosses grid lines." },
-            { "lead": "Rise ÷ run", "text": "Divide the change up the y-axis by the change along the x-axis." },
+            { "lead": "Rise ÷ run", "text": "Divide the change up the y-axis by the change along the x-axis. If the line falls, leave out the minus sign.", "why": "The minus only shows that the line goes down. A rate is given as a positive number." },
             { "lead": "Unit", "text": "Give the unit from the axes, such as cm³/s." }
           ]
         },
@@ -206,9 +304,9 @@
         {
           "type": "worked",
           "items": [
-            "Two points on the tangent: (0 s, 18 cm³) and (40 s, 74 cm³)",
-            "Change in volume: 74 − 18 = 56 cm³",
-            "Change in time: 40 − 0 = 40 s",
+            "The tangent goes from 18 cm³ at 0 s to 74 cm³ at 40 s. What is the rate at 20 s?",
+            "Rise: 74 − 18 = 56 cm³",
+            "Run: 40 − 0 = 40 s",
             "Gradient: 56 ÷ 40 = 1.4, so the rate at 20 s is **1.4 cm³/s**"
           ]
         },
@@ -218,8 +316,8 @@
         },
         {
           "type": "quick-check",
-          "q": "A tangent at 50 s is less steep than a tangent at 10 s on the same curve. What does that tell you?",
-          "options": ["The reaction is slower at 50 s", "The reaction is faster at 50 s", "The reaction has stopped at 50 s"],
+          "q": "A tangent at 50 s is less steep than a tangent at 10 s on the same curve. What does that tell you about the reaction?",
+          "options": ["It is slower at 50 s", "It is faster at 50 s", "It has stopped at 50 s"],
           "answer": 0,
           "right": "Right. A shallower tangent means a smaller gradient, so a lower rate.",
           "wrong": "Not quite. Steeper means faster. Which tangent is steeper?"
@@ -273,8 +371,8 @@
           "Rearrange the equation: time = volume ÷ rate."
         ],
         "answer_points": [
-          "Mean rate = (0.78 + 0.81 + 0.81) ÷ 3",
-          "= 0.80 cm³/s",
+          "(0.78 + 0.81 + 0.81) ÷ 3",
+          "= 0.80 cm³/s, the mean rate",
           "0.80 = 20 ÷ mean time taken",
           "Mean time taken = 20 ÷ 0.80",
           "= **25 s**"
@@ -288,13 +386,22 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) The quantity can also be in moles. Then the rate is in **mol/s**. Change a mass to moles first, using moles = mass ÷ Aᵣ (or Mᵣ)."
+              "text": "(Higher tier) The quantity can also be in moles. Then the rate is in **mol/s**. Change a mass to moles first."
+            },
+            {
+              "type": "equation",
+              "label": "Moles from a mass",
+              "formula": "moles = mass ÷ Mᵣ",
+              "arrows": [
+                { "point": "mass", "label": "Mass (g)" },
+                { "point": "Mᵣ", "label": "Relative formula mass (Aᵣ for a metal)" }
+              ]
             },
             {
               "type": "worked",
               "items": [
-                "0.21 g of lithium (Aᵣ = 7) reacts in 30 s.",
-                "Moles of lithium: 0.21 ÷ 7 = 0.03 mol",
+                "0.21 g of lithium (Aᵣ = 7) reacts in 30 s. Find the mean rate in mol/s.",
+                "Moles: 0.21 ÷ 7 = 0.03 mol",
                 "Mean rate: 0.03 ÷ 30 = 0.001",
                 "Mean rate = **0.001 mol/s**"
               ]
@@ -316,7 +423,7 @@
       "worked_example": {
         "exemplar_id": "639a1a16-ef50-4b3a-b902-ef588a252c94",
         "source": "EDEXCEL jun 2023, Paper 2 (F), Q8(b)(ii)",
-        "question": "A student investigated the reaction between marble chips and dilute hydrochloric acid. The student recorded the volume of gas every minute.\n\ntime in minutes: 0, 1, 2, 3, 4, 5, 6\nvolume of gas in cm³: 0, 52, 78, 91, 97, 100, 100\n\nThe rates of reaction for each minute were: 0 to 1 minute, 52 cm³ min⁻¹; 1 to 2 minutes, 26 cm³ min⁻¹; 3 to 4 minutes, 6 cm³ min⁻¹; 4 to 5 minutes, 3 cm³ min⁻¹.\n\n**State and explain what happens to the rate of reaction as the acid reacts with the marble chips in this experiment.**",
+        "question": "A student investigated the reaction between marble chips and dilute hydrochloric acid. The student recorded the volume of gas every minute.\n\ntime in minutes: 0, 1, 2, 3, 4, 5, 6\nvolume of gas in cm³: 0, 52, 78, 91, 97, 100, 100\n\nThe rates of reaction in cm³ min⁻¹ were:\n0 to 1 minute: 52\n1 to 2 minutes: 26\n2 to 3 minutes: missing\n3 to 4 minutes: 6\n4 to 5 minutes: 3\n\n**State and explain what happens to the rate of reaction as the acid reacts with the marble chips in this experiment.**",
         "marks": 3,
         "think": [
           "Look at the rates: each one is smaller than the last.",
@@ -340,7 +447,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Some experiments time how long a reaction takes to reach a set point, such as a cross vanishing. A shorter time means a faster reaction, so 1 ÷ time is a measure of rate."
+              "text": "Some experiments time how long a reaction takes to reach a set point, such as a cross vanishing. A shorter time means a faster reaction, so 1 divided by the time is a measure of the rate."
             },
             {
               "type": "equation",
@@ -354,7 +461,7 @@
             {
               "type": "worked",
               "items": [
-                "Run A takes 40 s and run B takes 20 s.",
+                "Run A takes 40 s and run B takes 20 s. How do their rates compare?",
                 "1/t for A: 1 ÷ 40 = 0.025 s⁻¹",
                 "1/t for B: 1 ÷ 20 = 0.05 s⁻¹",
                 "Half the time, so B's rate is **double** A's"
@@ -381,7 +488,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "68d3360b-69d0-442e-bd0e-fb919f7dcf15",
       "5e7ffb62-ac35-467a-a73a-02f82f1dc7a9",

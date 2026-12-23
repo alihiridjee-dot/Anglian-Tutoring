@@ -3,7 +3,7 @@
   "concept_id": "chem-072",
   "subject": "chemistry",
   "title": "Reversible reactions and dynamic equilibrium",
-  "key_idea": "In a **reversible reaction** the products can react to make the reactants again, shown by ⇌. In a closed system it reaches **dynamic equilibrium**: both reactions keep going at the same rate, so the amounts stay constant.",
+  "key_idea": "In a **reversible reaction** the products can react to make the reactants again, shown by ⇌. In a closed system it reaches **dynamic equilibrium**: both reactions keep going at the same rate, so the concentrations stay constant.",
   "sections": [
     {
       "heading": "Start here",
@@ -86,7 +86,7 @@
           "arrows": [
             {
               "point": "⇌",
-              "label": "Two-way arrow: reversible"
+              "label": "Reversible arrow"
             },
             {
               "point": "A + B",
@@ -141,7 +141,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop gives the two examples you need. In both, heating pushes the reaction one way."
+          "text": "This stop gives two examples. In both, heating pushes the reaction one way."
         },
         {
           "type": "definitions",
@@ -162,7 +162,7 @@
         },
         {
           "type": "equation",
-          "label": "Hydrated and anhydrous copper sulfate",
+          "label": "Heating copper sulfate",
           "formula": "CuSO₄·5H₂O ⇌ CuSO₄ + 5H₂O",
           "arrows": [
             {
@@ -191,84 +191,10 @@
             },
             {
               "emoji": "🧪",
-              "lead": "A test for water:",
-              "text": "anhydrous copper sulfate turns from **white to blue** when water is added."
+              "lead": "This is a test for water.",
+              "text": "A liquid that contains water turns anhydrous copper sulfate from **white to blue**."
             }
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "predictor",
-            "alt": "Pick what you do to copper sulfate or ammonium chloride to see the change.",
-            "prompt": "Pick what you do",
-            "result_labels": [
-              "What you see",
-              "Which way the reaction goes"
-            ],
-            "options": [
-              {
-                "label": "Heat blue hydrated copper sulfate",
-                "results": [
-                  "Turns white; steam given off",
-                  "Forwards: water is driven off"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Before",
-                      "colour": "blue"
-                    },
-                    {
-                      "label": "After heating",
-                      "colour": "white"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Add water to white anhydrous copper sulfate",
-                "results": [
-                  "Turns blue; it gets hot",
-                  "Backwards: water rejoins"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Before",
-                      "colour": "white"
-                    },
-                    {
-                      "label": "After water",
-                      "colour": "blue"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Heat white ammonium chloride",
-                "results": [
-                  "Solid vanishes at the bottom, white solid forms near the cool top",
-                  "Forwards when hot, backwards when cool"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Hot bottom",
-                      "colour": "colourless"
-                    },
-                    {
-                      "label": "Cool top",
-                      "colour": "white"
-                    }
-                  ]
-                }
-              }
-            ]
-          }
         },
         {
           "type": "subheading",
@@ -300,9 +226,83 @@
             {
               "emoji": "❄️",
               "lead": "Cool the gases:",
-              "text": "they react to make white ammonium chloride again."
+              "text": "they react to make white ammonium chloride again, near the cool top of the tube."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick what you do to copper sulfate or ammonium chloride to see the change.",
+            "prompt": "Pick what you do",
+            "result_labels": [
+              "What you see",
+              "Which way the reaction goes"
+            ],
+            "options": [
+              {
+                "label": "Heat blue hydrated copper sulfate",
+                "results": [
+                  "Turns white; steam given off",
+                  "Forwards: water is driven off"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Blue crystals",
+                      "colour": "blue"
+                    },
+                    {
+                      "label": "White powder",
+                      "colour": "white"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Add water to white anhydrous copper sulfate",
+                "results": [
+                  "Turns blue; it gets hot",
+                  "Backwards: water rejoins"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "White powder",
+                      "colour": "white"
+                    },
+                    {
+                      "label": "Blue solid",
+                      "colour": "blue"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Heat white ammonium chloride",
+                "results": [
+                  "Solid vanishes at the bottom, white solid forms near the cool top",
+                  "Forwards when hot, backwards when cool"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Hot bottom: gases",
+                      "colour": "colourless"
+                    },
+                    {
+                      "label": "Cool top: white solid",
+                      "colour": "white"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         },
         {
           "type": "quick-check",
@@ -330,131 +330,88 @@
           "text": "This stop explains the balance a reversible reaction reaches when nothing can escape."
         },
         {
+          "type": "paragraph",
+          "text": "(Supplement) On one course, everything in this stop is Supplement content."
+        },
+        {
           "type": "definitions",
           "items": [
             {
               "term": "Closed system",
-              "meaning": "Apparatus that stops reactants and products escaping, such as a sealed flask."
+              "meaning": "Apparatus where no reactants or products can get in or out, such as a sealed flask."
             },
             {
               "term": "Dynamic equilibrium",
-              "meaning": "Forward and reverse reactions run at the same rate, so amounts don't change."
+              "meaning": "The forward and reverse reactions keep going at the same rate, so the concentrations don't change."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📉",
+              "lead": "The forward rate (F) starts high.",
+              "text": "It **falls** as the reactants are used up."
+            },
+            {
+              "emoji": "📈",
+              "lead": "The reverse rate (R) starts at zero.",
+              "text": "It **rises** as the products build up."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "The two rates meet at E.",
+              "text": "From then on the reaction is at **equilibrium**."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps by which a reversible reaction reaches equilibrium in order.",
-            "prompt": "Put the steps to equilibrium in order",
-            "steps": [
-              "The reactants are mixed in a closed system",
-              "The forward reaction is fastest and there is no reverse reaction yet",
-              "Products form and the reverse reaction starts",
-              "The forward rate falls and the reverse rate rises",
-              "The forward and reverse rates become equal",
-              "The concentrations stay constant: dynamic equilibrium"
-            ]
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "line-graph",
-            "alt": "A graph of the rate of the forward and reverse reactions against time. The forward rate starts high and falls. The reverse rate starts at zero and rises. They meet and stay level at equilibrium.",
-            "x": {
-              "label": "Time",
-              "unit": "min",
-              "min": 0,
-              "max": 10,
-              "ticks": [
-                0,
-                2,
-                4,
-                6,
-                8,
-                10
-              ]
-            },
-            "y": {
-              "label": "Rate of reaction"
-            },
-            "series": [
-              {
-                "name": "Forward reaction",
-                "points": [
-                  [
-                    0,
-                    0.9
-                  ],
-                  [
-                    1,
-                    0.7
-                  ],
-                  [
-                    2,
-                    0.6
-                  ],
-                  [
-                    3,
-                    0.52
-                  ],
-                  [
-                    4,
-                    0.47
-                  ],
-                  [
-                    5,
-                    0.45
-                  ],
-                  [
-                    10,
-                    0.45
-                  ]
-                ]
+            "kind": "figure",
+            "title": "Rates become equal at equilibrium",
+            "alt": "A sketch graph of rate of reaction against time, with no numbers. The forward rate, curve F, starts high and falls. The reverse rate, curve R, starts at zero and rises. They meet at a vertical line marked E and stay level after it.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "time",
+                "min": 0,
+                "max": 10,
+                "step": 2
               },
-              {
-                "name": "Reverse reaction",
-                "points": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    1,
-                    0.2
-                  ],
-                  [
-                    2,
-                    0.3
-                  ],
-                  [
-                    3,
-                    0.38
-                  ],
-                  [
-                    4,
-                    0.43
-                  ],
-                  [
-                    5,
-                    0.45
-                  ],
-                  [
-                    10,
-                    0.45
-                  ]
-                ]
+              "y": {
+                "title": "rate of reaction",
+                "min": 0,
+                "max": 1,
+                "step": 0.2
+              },
+              "curves": [
+                {
+                  "name": "F",
+                  "model": {
+                    "fn": "exponential",
+                    "a": 0.45,
+                    "k": -1,
+                    "c": 0.45
+                  }
+                },
+                {
+                  "name": "R",
+                  "model": {
+                    "fn": "exponential",
+                    "a": -0.45,
+                    "k": -1,
+                    "c": 0.45
+                  }
+                }
+              ],
+              "marker": {
+                "at": 5,
+                "label": "E"
               }
-            ],
-            "bands": [
-              {
-                "from": 5,
-                "to": 10,
-                "label": "Equilibrium: rates equal"
-              }
-            ]
+            }
           }
         },
         {
@@ -481,6 +438,26 @@
               "text": "Both reactions are **still happening**. Nothing has stopped."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps by which a reversible reaction reaches equilibrium in order.",
+            "prompt": "Put the steps to equilibrium in order",
+            "steps": [
+              "The reactants are mixed in a closed system",
+              "The forward rate is at its highest, with no reverse reaction yet",
+              "Products form and the reverse reaction starts",
+              "The forward rate falls and the reverse rate rises",
+              "The forward and reverse rates become equal",
+              "The concentrations stay constant: dynamic equilibrium"
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The next graph shows the concentrations of a reactant, A, and a product, C. Both change for 5 minutes. Then the reaction is at equilibrium."
         },
         {
           "type": "diagram",
@@ -592,10 +569,6 @@
           }
         },
         {
-          "type": "paragraph",
-          "text": "(Supplement) On one course, the two features of equilibrium are Supplement. Everyone else needs them too."
-        },
-        {
           "type": "mistakes",
           "items": [
             {
@@ -616,7 +589,7 @@
           "type": "quick-check",
           "q": "On the concentration graph, what is true from 5 minutes onwards?",
           "options": [
-            "Both concentrations stay constant, at different values",
+            "Both concentrations are constant",
             "Both reactions have stopped",
             "The two concentrations are equal"
           ],
@@ -725,8 +698,9 @@
             {
               "type": "worked",
               "items": [
-                "Heating 40.0 g of a hydrated salt takes in 10.0 kJ. How much energy for 6.00 g?",
-                "Energy = 6.00 × 10.0 ÷ 40.0 = **1.50 kJ** taken in",
+                "Heating 40.0 g of a hydrated salt takes in 10.0 kJ. How much does 6.00 g take in?",
+                "1 g: 10.0 ÷ 40.0 = 0.250 kJ",
+                "6.00 g: 6.00 × 0.250 = **1.50 kJ**",
                 "Add water back to the anhydrous salt made: **1.50 kJ** is given out"
               ]
             },
@@ -750,8 +724,8 @@
                   "decimals": 2
                 },
                 "working": [
-                  "Energy = mass heated × 10.0 ÷ 40.0",
-                  "= {m} × 10.0 ÷ 40.0 = **{answer} kJ**"
+                  "1 g: 10.0 ÷ 40.0 = 0.250 kJ",
+                  "{m} g: {m} × 0.250 = **{answer} kJ**"
                 ]
               }
             },
@@ -890,7 +864,7 @@
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) The water in hydrated crystals is called **water of crystallisation**. It is the 5H₂O in CuSO₄·5H₂O and the 6H₂O in CoCl₂·6H₂O."
+              "text": "(Supplement) The **water molecules** in hydrated crystals are called **water of crystallisation**. They are the 5H₂O in CuSO₄·5H₂O and the 6H₂O in CoCl₂·6H₂O. To drive all of it off, heat and weigh again until the mass stays constant."
             },
             {
               "type": "quick-check",
@@ -936,38 +910,55 @@
         {
           "heading": "Finding the water in a hydrated salt",
           "stop": {
-            "emoji": "⚖️",
+            "emoji": "🔥",
             "word": "Heat and weigh"
           },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The formula of a hydrated salt, such as CuSO₄·xH₂O, can be found by heating it and weighing it."
+              "text": "In CuSO₄·xH₂O, x is the number of water molecules for each CuSO₄. You find it by heating the hydrated salt and weighing what is left."
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Weigh.",
-                  "text": "Find the mass of the hydrated salt, for example 2.495 g."
+                  "text": "Find the mass of the hydrated salt."
                 },
                 {
                   "lead": "Heat.",
-                  "text": "Heat gently, let it cool and weigh it again. Repeat until the mass stops changing, so all the water has gone."
+                  "text": "Heat it gently, let it cool and weigh it again."
                 },
                 {
-                  "lead": "Find the mass of water.",
-                  "text": "Mass lost = mass of water. If 1.595 g of CuSO₄ is left, the water is 2.495 − 1.595 = 0.900 g."
-                },
-                {
-                  "lead": "Convert to moles.",
-                  "text": "CuSO₄: 1.595 ÷ 159.5 = 0.0100 mol. H₂O: 0.900 ÷ 18 = 0.0500 mol."
-                },
-                {
-                  "lead": "Find the ratio.",
-                  "text": "0.0500 ÷ 0.0100 = 5, so x = 5 and the formula is CuSO₄·5H₂O."
+                  "lead": "Repeat.",
+                  "text": "Heat and weigh it again until the mass stops changing.",
+                  "why": "Then all the water has gone. If some is left, your value of x comes out too low."
                 }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "2.495 g of CuSO₄·xH₂O leaves 1.595 g of CuSO₄. Find x. (Mᵣ of CuSO₄ = 159.5, H₂O = 18)",
+                "Water: 2.495 − 1.595 = 0.900 g",
+                "Divide each mass by its Mᵣ to get moles",
+                "CuSO₄: 1.595 ÷ 159.5 = 0.0100",
+                "H₂O: 0.900 ÷ 18 = 0.0500",
+                "Ratio: 0.0500 ÷ 0.0100 = 5",
+                "There are 5 H₂O for each CuSO₄, so **x = 5**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "You stop heating while some water is still in the solid. What happens to your value of x?",
+              "options": [
+                "It is too low",
+                "It is too high",
+                "It is not changed"
+              ],
+              "answer": 0,
+              "right": "Right. The mass of water you find is too small, so x is too small.",
+              "wrong": "Not quite. Is the mass you lose more or less than it should be?"
             }
           ]
         }
@@ -979,7 +970,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "383bb202-3f92-4e57-8ba9-5c8a08b48734",
       "c238a2f4-c8b0-41f5-afc7-5ff3461fa4f4",
