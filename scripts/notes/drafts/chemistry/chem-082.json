@@ -53,7 +53,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows the simplest addition polymer, poly(ethene), forming from ethene. Ethene is an alkene: it has a **C=C double bond**."
+          "text": "This stop shows the simplest addition polymer, poly(ethene), forming from ethene. Ethene is an alkene: it has a **C=C double bond**. We get it by **cracking** large alkanes from crude oil."
         },
         {
           "type": "diagram",
@@ -98,7 +98,7 @@
           "type": "list",
           "items": [
             "One of the two bonds in each **C=C opens up**.",
-            "Each carbon now has a spare bond, so the monomers **link together**.",
+            "Each carbon now has a spare bond, so the monomers **link together** with covalent bonds.",
             "Thousands of them join to make one **long chain**: poly(ethene).",
             "No other molecule is made. Every atom of every monomer ends up in the chain."
           ]
@@ -135,7 +135,8 @@
           "type": "rows",
           "items": [
             { "emoji": "✅", "lead": "An alkene has a C=C,", "text": "so it can be a monomer for an addition polymer." },
-            { "emoji": "🚫", "lead": "An alkane has only single bonds,", "text": "so there is no bond to open and it cannot join up this way." }
+            { "emoji": "🚫", "lead": "An alkane has only single bonds,", "text": "so there is no bond to open and it cannot join up this way." },
+            { "emoji": "🧪", "lead": "The polymer has no C=C left,", "text": "so bromine water stays **orange** with it. With ethene it turns **colourless**." }
           ]
         },
         {
@@ -153,12 +154,30 @@
       ]
     },
     {
-      "heading": "Other monomers, other polymers",
+      "heading": "Other addition polymers",
       "stop": { "emoji": "🎨", "word": "Swap the atoms" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows that any monomer with a C=C can make an addition polymer. Swap one or more hydrogens in ethene for other atoms and you get a new polymer."
+          "text": "This stop shows that any monomer with a C=C can make an addition polymer. Swap one or more hydrogens in ethene for other atoms and you get a new polymer. In the picture, one H is now Cl. The polymer is poly(chloroethene), or PVC."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Chloroethene forming PVC",
+            "alt": "An addition polymerisation. On the left, n molecules of an alkene: two carbons joined by a C=C double bond, with H and H on the left carbon and H and Cl on the right. An arrow. On the right, the repeat unit in square brackets with n: the same two carbons joined by a single bond, with the same groups, and a bond out through each bracket.",
+            "brief": {
+              "kind": "polymer-unit",
+              "groups": [
+                "H",
+                "H",
+                "H",
+                "Cl"
+              ],
+              "show": "both"
+            }
+          }
         },
         {
           "type": "rows",
@@ -250,7 +269,7 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Draw the two C=C carbons", "text": "side by side, with the other atoms above and below them. Keep every side atom or group exactly where it was." },
+            { "lead": "Draw the two C=C carbons", "text": "Put them side by side, with the other atoms above and below them. Keep every side atom or group exactly where it was." },
             { "lead": "Open the double bond", "text": "Change C=C to a single C–C bond." },
             { "lead": "Add the open bonds", "text": "Draw a bond out from each of the two carbons, one to the left and one to the right.", "why": "These are the bonds that join this unit to the next one along the chain." },
             { "lead": "Add brackets and n", "text": "Draw a bracket across each open bond and write a small **n** after the brackets.", "why": "n shows the unit repeats a very large number of times." }
@@ -287,14 +306,27 @@
           "type": "rows",
           "items": [
             { "emoji": "🟰", "lead": "Same atoms:", "text": "propene is C₃H₆, and so is each repeat unit. Only the bonds have changed." },
-            { "emoji": "🧾", "lead": "Two ways to write it:", "text": "–(CH₂–CH(CH₃))ₙ– and [CH₂–CH(CH₃)]ₙ mean the same. Some courses write the repeat unit in square brackets with n." }
+            { "emoji": "⚖️", "lead": "So the mass multiplies:", "text": "a chain of 1000 units has 1000 times the **relative formula mass** of one propene molecule." },
+            { "emoji": "🧾", "lead": "Two ways to write it:", "text": "the brackets can be round or square, with the **n** after them. Both mean the same." }
           ]
         },
         { "type": "subheading", "text": "Back to the monomer" },
         {
+          "type": "paragraph",
+          "text": "Sometimes you are given a length of the chain, with no brackets. The repeat unit is two carbons long, so look for the pair that keeps coming back:"
+        },
+        {
+          "type": "equation",
+          "label": "Part of a chain of PVC",
+          "formula": "–CH₂–CHCl–CH₂–CHCl–",
+          "arrows": [
+            { "point": "CH₂–CHCl", "in": "CHCl–CH₂–CHCl", "label": "One repeat unit" }
+          ]
+        },
+        {
           "type": "steps",
           "items": [
-            { "lead": "Find one repeat unit", "text": "Take the two carbons inside the brackets, with everything attached to them." },
+            { "lead": "Find one repeat unit", "text": "Take the two carbons inside the brackets, or one pair from a chain, with everything attached to them." },
             { "lead": "Remove the open bonds", "text": "Rub out the bonds through the brackets, the brackets and the n." },
             { "lead": "Put the C=C back", "text": "Make the C–C between the two carbons a double bond again." }
           ]
@@ -309,7 +341,7 @@
         },
         {
           "type": "quick-check",
-          "q": "A polymer's repeat unit is –(CF₂–CH₂)ₙ–. What is its monomer?",
+          "q": "What is the monomer of the polymer –(CF₂–CH₂)ₙ–?",
           "options": ["CF₂=CH₂", "CF₂–CH₂", "CF₃–CH₃"],
           "answer": 0,
           "right": "Yes. Take the brackets and n away and put the double bond back.",
@@ -326,10 +358,10 @@
       "points": ["**Poly(fluoroethene)**", "Repeat unit **–(CH₂–CHF)ₙ–**, with single bonds only and n after the brackets"]
     },
     {
-      "q": "A polymer has the repeat unit –(CH(CH₃)–CH(CH₃))ₙ–. Give the formula of its monomer.",
-      "a": "CH(CH₃)=CH(CH₃), also written CH₃CH=CHCH₃.",
+      "q": "What monomer makes the polymer –(CF₂–CHF)ₙ–? Give its formula.",
+      "a": "CF₂=CHF. The atoms stay the same, and the single bond becomes a double bond again.",
       "marks": 1,
-      "points": ["**CH₃CH=CHCH₃**: the same atoms, with the C=C put back"]
+      "points": ["**CF₂=CHF**: the same atoms, with the C=C put back"]
     },
     {
       "q": "Explain why the repeat unit of an addition polymer has the same atoms as its monomer.",
@@ -387,7 +419,7 @@
       },
       "extra": [
         {
-          "heading": "Matching a polymer to its use",
+          "heading": "Uses and properties",
           "stop": { "emoji": "🛠️", "word": "Use, property, reason" },
           "blocks": [
             {
@@ -396,30 +428,30 @@
             },
             {
               "type": "table",
-              "columns": ["Polymer", "A use", "Property that suits it"],
+              "columns": ["Polymer", "A use", "Useful properties"],
               "rows": [
-                ["Poly(ethene)", "Carrier bags and washing-up bowls", "Flexible, light, waterproof"],
+                ["Poly(ethene)", "Carrier bags and bottles", "Flexible, light, waterproof, unreactive"],
                 ["Poly(propene)", "Crates and ropes", "Tough, flexible, waterproof"],
-                ["PVC", "Garden hoses and raincoats", "Flexible, hard-wearing, waterproof"],
+                ["PVC", "Cable covers, window frames", "Tough, flexible, waterproof, doesn't conduct electricity"],
                 ["PTFE", "Non-stick coatings", "Slippery, unreactive, high melting point"]
               ]
             },
             {
               "type": "steps",
               "items": [
-                { "lead": "Use", "text": "Say what the polymer is used for." },
-                { "lead": "Property", "text": "Name one property that fits that use." },
-                { "lead": "Reason", "text": "Say what that property does for the user." }
+                { "lead": "Use", "text": "Say what the polymer is used for: PTFE coats frying pans." },
+                { "lead": "Property", "text": "Name one property that fits that use: PTFE is slippery." },
+                { "lead": "Reason", "text": "Say what that property does for the user: food doesn't stick to the pan." }
               ]
             },
             {
               "type": "tip",
-              "text": "Mark schemes give the property and reason marks only if they fit the use you named. Vague words such as **strong** or **cheap** earn nothing on their own."
+              "text": "Mark schemes give the property and reason marks only if they fit the use you named. Vague words such as **strong** or **cheap** usually earn nothing."
             },
             { "type": "subheading", "text": "And the other way round" },
             {
               "type": "paragraph",
-              "text": "Your course can also give a property and ask for a use. A polymer that is waterproof and unreactive suits a container. One that does not conduct electricity suits a cable coating."
+              "text": "Your course can also give a property and ask for a use. A polymer that is waterproof and unreactive suits a container. One that does not conduct electricity suits a cable cover, because it stops people getting a shock."
             },
             {
               "type": "quick-check",
@@ -485,7 +517,7 @@
       },
       "extra": [
         {
-          "heading": "Getting rid of addition polymers",
+          "heading": "Getting rid of polymers",
           "stop": { "emoji": "🗑️", "word": "Hard to dispose" },
           "blocks": [
             {
@@ -518,7 +550,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "62d81e20-9a8f-4c53-abc1-36387fc00afa",
       "3299dbb5-56d7-4fe9-8f6b-2e7754f93c91",
