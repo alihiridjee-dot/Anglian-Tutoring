@@ -28,6 +28,9 @@ repository: `next` always knows what is left.
    unchanged, with the Supabase connector (`execute_sql`, project
    `peohauhwquuvghrpmotf`). The answer is large and is saved to a file. Don't
    read it: `bun scripts/notes/audit/pack.ts save <that file> <ids>`.
+   Skip this for ids whose `<id>.road.json` is already in `scripts/notes/.sources/`:
+   all 562 left were fetched on 23 Dec 2026. If a new machine has lost them, ask
+   for many batches in one query (134 ids work), as each may wait for approval.
 3. **The writer.** One new general-purpose helper, in the foreground, at max
    effort: "Read scripts/notes/audit/REREAD_BRIEF.md and AUDIT_BRIEF.md, and what
    they tell you to read. You are the writer for <subject> notes <ids>. Finish

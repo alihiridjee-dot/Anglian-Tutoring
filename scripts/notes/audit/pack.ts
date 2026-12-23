@@ -93,12 +93,14 @@ from (select distinct note from n) i`);
         ...{ title: p.title, description: p.description },
       });
     }
+    // The map says what a note covers; a point only the database links to it is left out, and said so.
+    const links = (got.links ?? []).filter((l) => courseOf.has(l.s));
+    for (const p of got.points ?? [])
+      if (!courseOf.has(p.id)) console.log(`${id}: left out "${p.title}", which the map lacks`);
     const byMarks = [...(got.questions ?? [])].sort((a, b) => b.marks - a.marks);
     for (const q of byMarks) {
       // A question belongs to the course of the spec point it is tagged to, not to its own board.
-      const courses = new Set(
-        (got.links ?? []).filter((l) => l.e === q.id).map((l) => courseOf.get(l.s)!),
-      );
+      const courses = new Set(links.filter((l) => l.e === q.id).map((l) => courseOf.get(l.s)!));
       for (const b of courses)
         boards[b].questions.push({
           exemplar_id: q.id,
