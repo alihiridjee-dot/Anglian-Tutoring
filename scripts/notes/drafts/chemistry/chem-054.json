@@ -3,7 +3,7 @@
   "concept_id": "chem-054",
   "subject": "chemistry",
   "title": "Electrolysis of molten ionic compounds",
-  "key_idea": "Melt a binary ionic compound and pass a current through it. The **metal** forms at the cathode (negative electrode) and the **non-metal** forms at the anode (positive electrode). There is no water, so those are the only two products.",
+  "key_idea": "Melt a binary (two-element) ionic compound and pass a current through it. The **metal** forms at the cathode (negative electrode) and the **non-metal** forms at the anode (positive electrode). There is no water, so those are the only two products.",
   "sections": [
     {
       "heading": "Start here",
@@ -25,7 +25,7 @@
             "stops": [
               { "emoji": "🔥", "label": "Melt", "word": "Ions set free" },
               { "emoji": "🧲", "label": "Move", "word": "To opposite charge" },
-              { "emoji": "⚡", "label": "Discharge", "word": "Electrons swap" },
+              { "emoji": "⚡", "label": "Discharge", "word": "Electrons gained or lost" },
               { "emoji": "🧱", "label": "Elements", "word": "One at each electrode" }
             ]
           }
@@ -68,7 +68,7 @@
         },
         {
           "type": "equation",
-          "label": "The spec's example: molten lead bromide",
+          "label": "Example: molten lead bromide",
           "formula": "PbBr₂(l) → Pb(l) + Br₂(g)",
           "arrows": [
             { "point": "Pb(l)", "label": "Metal: forms at the cathode" },
@@ -78,9 +78,8 @@
         {
           "type": "list",
           "items": [
-            "A halide gives a **halogen** at the anode: chlorine, bromine or iodine. Halogens are molecules: Cl₂, Br₂, I₂.",
-            "An oxide gives **oxygen** at the anode, from the oxide ions, O²⁻.",
-            "Name the element, not the ion. Bromide ions become bromine."
+            "A halide (a chloride, bromide or iodide) gives a **halogen** at the anode: chlorine, bromine or iodine. Halogens are molecules: Cl₂, Br₂, I₂.",
+            "An oxide gives **oxygen** at the anode, from the oxide ions, O²⁻."
           ]
         },
         {
@@ -172,8 +171,65 @@
           "items": [
             { "emoji": "🚫", "lead": "No hydrogen:", "text": "hydrogen comes from H⁺ ions in water. A molten compound has no water." },
             { "emoji": "🚫", "lead": "No oxygen from a halide:", "text": "a molten chloride, bromide or iodide has no oxide or hydroxide ions." },
-            { "emoji": "💧", "lead": "In solution it changes:", "text": "water adds H⁺ and OH⁻ ions, so hydrogen or oxygen can form. That is the next note." }
+            { "emoji": "💧", "lead": "In solution it changes:", "text": "water adds H⁺ and OH⁻ ions, so hydrogen can form at the cathode, or oxygen at the anode. That is the next note." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the picture, black circles are sodium ions, white are chloride ions and coloured are water. Molten sodium chloride (A) has no water. Its solution (B) is mostly water. The H⁺ and OH⁻ ions are too few to draw."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Sodium chloride: molten (A) and in solution (B)",
+            "alt": "2 boxes of particles, lettered A and B, their atoms drawn as black, shaded and white circles. Box A holds 11 particles of a single black atom and 11 particles of a single white atom, touching but arranged irregularly at the bottom. Box B holds 2 particles of a single black atom, 18 particles of a single shaded atom and 2 particles of a single white atom, touching but arranged irregularly at the bottom.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 11
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 11
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 2
+                    },
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 18
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -210,14 +266,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Molten lead bromide is the standard lab example. You need to know how it is set up and what you see at each electrode."
+          "text": "Molten lead bromide is the standard lab example. Some exam papers call it lead(II) bromide. You need to know how the experiment is set up and what you see at each electrode."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Set up",
-              "text": "Put solid lead bromide in a heat-proof dish. Dip two **graphite** electrodes into it and connect them to a d.c. supply and a bulb.",
+              "text": "Put solid lead bromide in a heat-proof dish (a crucible). Dip two **graphite** electrodes into it and connect them to a direct current (d.c.) supply and a bulb.",
               "why": "Graphite is inert and has a very high melting point, so it doesn't react or melt in the hot salt. Platinum works too."
             },
             {
@@ -227,8 +283,8 @@
             },
             {
               "lead": "Heat",
-              "text": "Heat the dish strongly until the solid melts.",
-              "why": "The bulb stays off while the salt is solid. It lights once the salt is molten."
+              "text": "Heat the dish strongly until the solid melts. The bulb is off at first and lights once the salt is molten.",
+              "why": "The ions can only move, and carry the current, once the salt has melted."
             },
             {
               "lead": "Watch",
@@ -239,13 +295,13 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🩶", "lead": "At the cathode:", "text": "a **shiny grey metal** forms: lead. It is molten at this temperature and collects under the electrode." },
+            { "emoji": "🩶", "lead": "At the cathode:", "text": "a **shiny grey metal** forms: lead. It is molten at this temperature and collects under the electrode. It cools to a grey **solid**." },
             { "emoji": "🟤", "lead": "At the anode:", "text": "**brown vapour** bubbles off: bromine." }
           ]
         },
         {
           "type": "tip",
-          "text": "Describe bromine as **brown**. Orange on its own can cost you the mark."
+          "text": "Describe bromine as **brown**. Orange on its own can cost you the mark. For lead, one mark scheme wants both words: grey and solid."
         },
         {
           "type": "quick-check",
@@ -321,7 +377,7 @@
       "worked_example": {
         "exemplar_id": "c19a2ddd-ee6e-4112-8dc4-3e12a23c7cdd",
         "source": "OCR jun 2018, Paper 1, Q20(d)",
-        "question": "A student investigates the electrolysis of some molten (liquid) salts.\n\n**Complete the table.**\n\nPotassium chloride, KCl: product at cathode is potassium; product at anode is ______\n\nLead iodide, PbI₂: product at cathode is ______; product at anode is iodine",
+        "question": "A student investigates the electrolysis of some molten (liquid) salts.\n\n**Complete the table.**\n\nMolten salt | Formula | Product at cathode | Product at anode\nPotassium chloride | KCl | Potassium | ______\nLead iodide | PbI₂ | ______ | Iodine",
         "marks": 2,
         "think": [
           "Each salt is a metal with a non-metal, so the metal goes at the cathode and the non-metal at the anode.",
@@ -361,17 +417,17 @@
         ],
         "answer_points": [
           "In the solid, the ions are in **fixed positions** in a lattice",
-          "so no ions are **free to move**",
+          "So no ions are **free to move**",
           "When molten, the ions are free to move, so it can **conduct electricity**"
         ],
-        "tip": "Say ions. Moving electrons gets no mark, and so does saying it is a solution."
+        "tip": "Say ions. Moving electrons get no mark, and neither does calling it a solution."
       }
     }
   },
   "meta": {
     "status": "draft",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-23",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "spec_point_ids": [

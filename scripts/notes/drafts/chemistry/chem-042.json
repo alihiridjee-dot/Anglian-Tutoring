@@ -32,30 +32,29 @@
         },
         { "type": "subheading", "text": "The order" },
         {
-          "type": "table",
-          "columns": ["Place", "Element", "Symbol"],
-          "rows": [
-            ["1 (most reactive)", "potassium", "K"],
-            ["2", "sodium", "Na"],
-            ["3", "lithium", "Li"],
-            ["4", "calcium", "Ca"],
-            ["5", "magnesium", "Mg"],
-            ["6", "aluminium", "Al"],
-            ["–", "(carbon)", "C"],
-            ["7", "zinc", "Zn"],
-            ["8", "iron", "Fe"],
-            ["–", "(hydrogen)", "H"],
-            ["9", "copper", "Cu"],
-            ["10", "silver", "Ag"],
-            ["11 (least reactive)", "gold", "Au"]
+          "type": "list",
+          "items": [
+            "Potassium, K (**most reactive**)",
+            "Sodium, Na",
+            "Lithium, Li",
+            "Calcium, Ca",
+            "Magnesium, Mg",
+            "Aluminium, Al",
+            "(Carbon, C)",
+            "Zinc, Zn",
+            "Iron, Fe",
+            "(Hydrogen, H)",
+            "Copper, Cu",
+            "Silver, Ag",
+            "Gold, Au (**least reactive**)"
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Carbon** and **hydrogen** are non-metals. They are slotted in, in brackets, so you can compare metals with them.",
-            "Metals above hydrogen react with dilute acids. Metals below it do not.",
-            "Learn the metals your course lists. Some lists leave out lithium or aluminium."
+            { "emoji": "↔️", "lead": "Carbon and hydrogen", "text": "are non-metals. They are slotted in, in brackets, so you can compare metals with them." },
+            { "emoji": "🧪", "lead": "Metals above hydrogen", "text": "react with dilute acids. Metals below it do not." },
+            { "emoji": "📋", "lead": "Your course's list", "text": "may leave out lithium or aluminium. Learn the metals it names." }
           ]
         },
         {
@@ -138,7 +137,7 @@
           "items": [
             { "emoji": "🫧", "lead": "Bubbles faster", "text": "means hydrogen is made faster, so the metal is **more reactive**." },
             { "emoji": "🌡️", "lead": "Bigger temperature rise", "text": "also means a more reactive metal, because these reactions give out heat." },
-            { "emoji": "🚫", "lead": "No bubbles at all", "text": "means the metal is below hydrogen: copper, silver and gold." }
+            { "emoji": "🚫", "lead": "No bubbles in acid", "text": "means the metal is below hydrogen: copper, silver and gold." }
           ]
         },
         {
@@ -180,6 +179,25 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A magnesium atom, before it loses its two outer electrons",
+            "alt": "A diagram of an atom: a nucleus labelled Mg, with 3 shells around it holding 2, 8 and 2 electrons, from the inside out.",
+            "brief": {
+              "kind": "electron-shells",
+              "element": "Mg",
+              "charge": 0,
+              "shells": [
+                2,
+                8,
+                2
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "⬆️", "lead": "High in the series", "text": "the metal loses electrons **easily**, so it forms positive ions readily and reacts fast." },
@@ -190,14 +208,14 @@
         { "type": "subheading", "text": "Metals and oxygen" },
         {
           "type": "paragraph",
-          "text": "Oxygen in the air reacts with metals to form metal oxides. The higher the metal, the faster it is **oxidised**. The lower it is, the more it **resists oxidation**."
+          "text": "Oxygen in the air reacts with most metals to form metal oxides. The higher the metal, the faster it is **oxidised**. The lower it is, the more it **resists oxidation**."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "🛢️", "lead": "Potassium and sodium", "text": "go dull within seconds of being cut, so they are kept under oil." },
             { "emoji": "✨", "lead": "Magnesium", "text": "burns with a bright white flame to make white magnesium oxide." },
-            { "emoji": "⚫", "lead": "Copper", "text": "only reacts when heated, slowly forming a black coat of copper oxide." },
+            { "emoji": "⚫", "lead": "Copper", "text": "hardly reacts until it is heated. Then it slowly forms a black coat of copper oxide." },
             { "emoji": "💍", "lead": "Gold", "text": "never reacts with oxygen, so it stays shiny for centuries." }
           ]
         },
@@ -242,11 +260,24 @@
         },
         { "type": "subheading", "text": "Ranking from a grid" },
         {
+          "type": "paragraph",
+          "text": "Exams often give the results as a grid like this one. Metals X, Y and Z were each put into the nitrate solutions of the other two."
+        },
+        {
+          "type": "table",
+          "columns": ["Metal", "In X nitrate", "In Y nitrate", "In Z nitrate"],
+          "rows": [
+            ["X", "not tried", "reaction", "reaction"],
+            ["Y", "no reaction", "not tried", "reaction"],
+            ["Z", "no reaction", "no reaction", "not tried"]
+          ]
+        },
+        {
           "type": "steps",
           "items": [
-            { "lead": "Count the reactions.", "text": "For each metal, count how many of the other metals' solutions it reacts with." },
-            { "lead": "Most reactions goes top.", "text": "The metal that displaces the most others is the most reactive." },
-            { "lead": "No reactions goes bottom.", "text": "A metal that displaces none is the least reactive.", "why": "A reason that names what each metal does or doesn't displace earns the marks." }
+            { "lead": "Count the reactions.", "text": "For each metal, count how many of the other metals' solutions it reacts with. Here X has two, Y has one and Z has none." },
+            { "lead": "Most reactions goes top.", "text": "The metal that displaces the most others is the most reactive. Here that is X." },
+            { "lead": "No reactions goes bottom.", "text": "A metal that displaces none is the least reactive. Here that is Z, so the order is X, Y, Z.", "why": "Z can't push out X or Y, so both must be more reactive than Z." }
           ]
         },
         {
@@ -258,7 +289,7 @@
             "groups": ["Reacts", "No reaction"],
             "items": [
               { "text": "Magnesium in silver nitrate", "group": 0 },
-              { "text": "Aluminium in iron(II) sulfate", "group": 0 },
+              { "text": "Zinc in copper(II) nitrate", "group": 0 },
               { "text": "Iron in silver nitrate", "group": 0 },
               { "text": "Silver in copper(II) sulfate", "group": 1 },
               { "text": "Gold in silver nitrate", "group": 1 },
@@ -269,14 +300,14 @@
         },
         {
           "type": "tip",
-          "text": "Saying a metal is higher in the reactivity series earns the same mark as saying it is more reactive."
+          "text": "To explain an order, say what each metal does or doesn't displace. Saying a metal is higher in the reactivity series earns the same mark as saying it is more reactive."
         },
         {
           "type": "quick-check",
           "q": "Silver wire is put into zinc nitrate solution. What happens?",
-          "options": ["Nothing: silver is less reactive than zinc", "Zinc coats the silver", "Silver ions form in the solution"],
+          "options": ["Nothing happens", "Zinc coats the silver", "Silver ions form in the solution"],
           "answer": 0,
-          "right": "Yes. Only a more reactive metal can push another one out.",
+          "right": "Yes. Silver is less reactive than zinc, so it can't push the zinc out.",
           "wrong": "Not quite. Is silver above or below zinc in the series?"
         }
       ]
@@ -309,8 +340,49 @@
             { "lead": "Measure the acid.", "text": "Put the same volume of the same acid into an insulated cup and take its starting temperature.", "why": "The same volume and concentration keep the test fair." },
             { "lead": "Add the metal.", "text": "Add the same mass of metal, in the same form (all powder or all ribbon), and stir.", "why": "Powder reacts faster than a lump, so the form must match." },
             { "lead": "Record the highest temperature.", "text": "Work out the rise: highest minus starting temperature." },
-            { "lead": "Repeat.", "text": "Do each metal more than once, then rank them. The biggest rise is the most reactive." }
+            { "lead": "Repeat.", "text": "Do each metal more than once, then rank them. The metal with the biggest rise is the most reactive." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Say the rises are 18 °C for magnesium, 8 °C for zinc, 4 °C for iron and 0 °C for copper. The taller the bar, the more reactive the metal."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Temperature rise when each metal is added to acid",
+            "alt": "A bar chart of temperature rise in °C for each metal. Mg: 18, Zn: 8, Fe: 4, Cu: 0.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "metal",
+                "categories": [
+                  "Mg",
+                  "Zn",
+                  "Fe",
+                  "Cu"
+                ]
+              },
+              "y": {
+                "title": "temperature rise in °C",
+                "min": 0,
+                "max": 20,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "temperature rise",
+                  "values": [
+                    18,
+                    8,
+                    4,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -367,7 +439,7 @@
       "worked_example": {
         "exemplar_id": "68ebb496-c5eb-444c-871e-ee556f69e32e",
         "source": "AQA jun 2024, Paper 1 (F), Q05.4",
-        "question": "A student investigated the reactivity of three metals: copper, magnesium and iron.\n\nThe student mixed each metal with each metal chloride solution. The results were:\n\nCopper: no reaction with copper chloride, magnesium chloride or iron chloride solution.\nMagnesium: reaction with copper chloride solution, no reaction with magnesium chloride solution, reaction with iron chloride solution.\nIron: reaction with copper chloride solution, no reaction with magnesium chloride solution, no reaction with iron chloride solution.\n\n**What is the order of reactivity for copper, magnesium and iron?**\n\nGive two reasons for your answer.",
+        "question": "A student investigated the reactivity of three metals: copper, magnesium and iron.\n\nThe student mixed each metal with each metal chloride solution. The table shows the results.\n\nMetal | Copper chloride | Magnesium chloride | Iron chloride\nCopper | No reaction | No reaction | No reaction\nMagnesium | Reaction | No reaction | Reaction\nIron | Reaction | No reaction | No reaction\n\n**What is the order of reactivity for copper, magnesium and iron?**\n\nGive two reasons for your answer. Use the table.",
         "marks": 3,
         "think": [
           "Count the reactions each metal has with the other metals' solutions.",
@@ -428,7 +500,7 @@
         "marks": 3,
         "think": [
           "The alkali is sodium hydroxide, NaOH, and the gas is H₂.",
-          "Hydrogen comes as H₂, so you need two of each sodium particle.",
+          "Hydrogen comes as H₂, so balance with 2Na, 2H₂O and 2NaOH.",
           "Sodium is solid, water liquid, the hydroxide dissolved, hydrogen a gas."
         ],
         "answer_points": [
@@ -463,7 +535,7 @@
             {
               "type": "quick-check",
               "q": "(Supplement) A student scrapes all the oxide off some aluminium and drops it straight into dilute acid. What would you expect?",
-              "options": ["Fast fizzing, as its place above zinc predicts", "No reaction at all", "Slower fizzing than iron"],
+              "options": ["Faster fizzing than zinc", "No reaction at all", "Slower fizzing than iron"],
               "answer": 0,
               "right": "Yes. With the coat gone, the acid reaches the metal, and aluminium reacts as a metal above zinc should.",
               "wrong": "Not quite. What was stopping the acid reaching the metal, and is it still there?"
@@ -477,7 +549,7 @@
       "worked_example": {
         "exemplar_id": "a4462c2f-8c50-4791-8c36-0c9dafd5ccb7",
         "source": "EDEXCEL nov 2021, Paper 1 (C), Q11(b)",
-        "question": "This table shows the colours of four metals and the colours of their metal sulfate solutions.\n\nCopper: brown metal, blue solution.\nIron: dark grey metal, green solution.\nMagnesium: silvery metal, colourless solution.\nZinc: light grey metal, colourless solution.\n\nWhen a metal is added to a metal sulfate solution there may be a colour change on the surface of the metal and in the solution.\n\n**Use this information and your knowledge of the reactivity series to explain any colour changes in these two experiments.**\n\nCopper added to magnesium sulfate solution.\n\nZinc added to iron sulfate solution.",
+        "question": "This table shows the colours of four metals and the colours of their metal sulfate solutions.\n\nMetal | Colour of metal | Colour of solution\nCopper | brown | blue\nIron | dark grey | green\nMagnesium | silvery | colourless\nZinc | light grey | colourless\n\nWhen a metal is added to a metal sulfate solution there may be a colour change on the surface of the metal and in the solution.\n\n**Use this information and your knowledge of the reactivity series to explain any colour changes in these two experiments.**\n\nCopper added to magnesium sulfate solution.\n\nZinc added to iron sulfate solution.",
         "marks": 5,
         "think": [
           "Decide, for each pair, whether the added metal is more reactive.",
@@ -536,7 +608,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "64bb97a5-d18e-41f9-9805-f89e1ce66bbe",
       "a03ed155-a7a4-4514-89d1-e8acb13d47b0",
