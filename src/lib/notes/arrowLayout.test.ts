@@ -94,6 +94,41 @@ describe("packLabels", () => {
           expect(out[i].x + 70 <= out[j].x || out[j].x + 70 <= out[i].x).toBe(true);
     for (const p of out) expect(p.x + 70).toBeLessThanOrEqual(320);
   });
+
+  it("keeps an arrow from further out off a nearer label's words", () => {
+    // rate = k[A]ᵐ on a phone: the arrow to [A] ran up through "Rate constant".
+    const [k, a] = packLabels(276, [
+      { cx: 100, w: 150 },
+      { cx: 128, w: 160 },
+    ]);
+    // [A]'s label takes the near line, just right of the arrow going out to k's.
+    expect(k).toEqual({ x: 25, line: 1 });
+    expect(a).toEqual({ x: 106, line: 0 });
+  });
+
+  it("moves two labels apart to share a line before it uses another", () => {
+    // F = BQv on a phone: v's arrow ran down through "Magnetic flux density (T)".
+    const [b, v] = packLabels(276, [
+      { cx: 112, w: 166 },
+      { cx: 144, w: 90 },
+    ]);
+    expect([b.line, v.line]).toEqual([0, 0]);
+    expect(b.x).toBeGreaterThanOrEqual(0);
+    expect(v.x).toBeGreaterThanOrEqual(b.x + 166 + 12);
+    expect(v.x + 90).toBeLessThanOrEqual(276);
+  });
+
+  it("leaves labels alone when no arrow crosses one", () => {
+    expect(
+      packLabels(276, [
+        { cx: 40, w: 80 },
+        { cx: 200, w: 166 },
+      ]),
+    ).toEqual([
+      { x: 0, line: 0 },
+      { x: 110, line: 0 },
+    ]);
+  });
 });
 
 describe("arrowPath", () => {

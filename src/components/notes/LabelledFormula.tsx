@@ -182,7 +182,17 @@ export function LabelledFormula({
       // the labels are measured from the highest and lowest highlight.
       const lift = Math.max(0, ...marks.map((m) => PAD - m.y));
       const sink = Math.max(0, ...marks.map((m) => m.y + m.h + PAD - fr.height));
-      const sizes = tags.current.map((t) => ({ w: t?.offsetWidth ?? 0, h: t?.offsetHeight ?? 0 }));
+      // A label that wraps is given a box wider than its words, so its box is drawn
+      // in to them (after the first child, which only a screen reader hears).
+      const sizes = tags.current.map((t) => {
+        if (!t?.firstChild) return { w: 0, h: 0 };
+        t.style.width = "";
+        const words = document.createRange();
+        words.selectNodeContents(t);
+        words.setStartAfter(t.firstChild);
+        t.style.width = `${Math.ceil(words.getBoundingClientRect().width)}px`;
+        return { w: t.offsetWidth, h: t.offsetHeight };
+      });
       const zone = { above: lift, below: sink };
       const placed: { x: number; near: number }[] = [];
       for (const side of ["above", "below"] as const) {
