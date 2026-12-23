@@ -11,13 +11,13 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In this practical you add a base to an acid a little at a time. You measure the pH after each addition. The readings show neutralisation happening."
+          "text": "In this practical you add a **base** (a substance that neutralises an acid) to an acid, a little at a time. You measure the pH after each addition. The readings show neutralisation happening."
         },
         {
           "type": "definitions",
           "items": [
             { "term": "pH scale", "meaning": "A scale from 0 to 14 for how acidic or alkaline a solution is." },
-            { "term": "Neutral", "meaning": "pH 7. Below 7 is acidic; above 7 is alkaline." },
+            { "term": "Neutral", "meaning": "pH 7. Below 7 is acidic: there are more hydrogen ions (H⁺) than hydroxide ions (OH⁻). Above 7 is alkaline: there are more OH⁻ ions." },
             { "term": "Universal indicator", "meaning": "A mixture of dyes with a different colour for each part of the pH scale. Also called a **wide range indicator**." },
             { "term": "pH probe", "meaning": "An electronic sensor, joined to a pH meter, that shows the pH as a number." },
             { "term": "Neutralisation", "meaning": "H⁺ ions from the acid react with OH⁻ ions to make water." }
@@ -57,11 +57,11 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔴", "lead": "pH 0 to 2:", "text": "red. Strongly acidic." },
-            { "emoji": "🟠", "lead": "pH 3 to 6:", "text": "orange to yellow. Weakly acidic." },
+            { "emoji": "🔴", "lead": "pH 0 to 2:", "text": "red. Very acidic." },
+            { "emoji": "🟠", "lead": "pH 3 to 6:", "text": "orange to yellow. Acidic." },
             { "emoji": "🟢", "lead": "pH 7:", "text": "green. **Neutral**." },
-            { "emoji": "🔵", "lead": "pH 8 to 11:", "text": "blue. Weakly alkaline." },
-            { "emoji": "🟣", "lead": "pH 12 to 14:", "text": "purple or violet. Strongly alkaline." }
+            { "emoji": "🔵", "lead": "pH 8 to 11:", "text": "blue. Alkaline." },
+            { "emoji": "🟣", "lead": "pH 12 to 14:", "text": "purple or violet. Very alkaline." }
           ]
         },
         {
@@ -90,6 +90,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🎯", "lead": "A pH probe is more precise.", "text": "It gives a number, often to one decimal place, with no colour to judge by eye." },
+            { "emoji": "🌈", "lead": "Universal indicator changes gradually.", "text": "It gives no sudden change to stop at. So it isn't used in a **titration**, which finds the exact volumes of acid and alkali that react." },
             { "emoji": "🚫", "lead": "Litmus only says acid or alkali.", "text": "It can't give a pH value." }
           ]
         },
@@ -119,7 +120,7 @@
         {
           "type": "quick-check",
           "q": "Why is a pH probe rinsed with distilled water before you use it?",
-          "options": ["So the last solution doesn't change the reading", "To switch the probe on", "To make the solution neutral"],
+          "options": ["So the last solution doesn't change the reading", "So the probe switches on before the reading", "So the solution is neutral before the reading"],
           "answer": 0,
           "right": "Right. Anything left on the probe would mix with the new solution.",
           "wrong": "Not quite. What might still be on the probe from last time?"
@@ -137,12 +138,12 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Measure the acid.", "text": "Use a measuring cylinder to put 80 cm³ of dilute hydrochloric acid into a beaker.", "why": "A fixed volume makes runs comparable." },
+            { "lead": "Measure the acid.", "text": "Pour 80 cm³ of dilute hydrochloric acid into a beaker, using a measuring cylinder.", "why": "A fixed volume makes runs comparable." },
             { "lead": "Take the starting pH.", "text": "Use indicator paper and a glass rod, or a pH probe." },
             { "lead": "Add a weighed portion.", "text": "Weigh 0.20 g of calcium oxide on a balance and add it.", "why": "Weighing gives the same amount each time. Spatula measures vary." },
-            { "lead": "Stir.", "text": "Stir the mixture well.", "why": "The base dissolves and reacts, and the pH becomes the same all through." },
+            { "lead": "Stir.", "text": "Stir the mixture well.", "why": "The base dissolves and reacts fully, and the pH becomes the same all through." },
             { "lead": "Measure the pH.", "text": "Use a new piece of indicator paper, or rinse the probe, each time.", "why": "Old paper still shows the last reading." },
-            { "lead": "Repeat.", "text": "Keep adding portions until the pH stops changing.", "why": "That shows the base is now in excess." }
+            { "lead": "Repeat.", "text": "Keep adding portions until the pH stops changing.", "why": "That shows the base is now in **excess**: there is more than the acid can react with." }
           ]
         },
         {
@@ -167,6 +168,7 @@
         {
           "type": "worked",
           "items": [
+            "What does each part of the graph show? Read it from left to right",
             "Up to 1.0 g the pH rises only a little, from 0.3 to 1.3. There is still plenty of acid",
             "Between 1.0 g (pH 1.3) and 1.2 g (pH 12.5) it jumps. The line crosses **pH 7** at about **1.1 g**: the mixture is neutral there",
             "After 1.2 g the pH stays at about 12.6. The base is in **excess**"
@@ -200,21 +202,101 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "In the picture, white is hydrogen and black is oxygen. A white circle alone is an H⁺ ion, and a black and white pair is an OH⁻ ion. Three joined circles are a water molecule made by the reaction. Everything else is left out."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The ions as a base is added to an acid",
+            "alt": "Four boxes of particles. A, acid only: 3 H⁺ ions. B, some base added: 1 H⁺ ion left and 2 water molecules made. C, neutral: 3 water molecules and no H⁺ ions. D, excess base: 3 water molecules and 2 OH⁻ ions.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 3
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 1
+                    },
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 3
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 3
+                    },
+                    {
+                      "atoms": [
+                        "black",
+                        "white"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
-            { "emoji": "1️⃣", "lead": "At the start", "text": "the acid has lots of H⁺ ions, so the pH is **low**." },
-            { "emoji": "2️⃣", "lead": "As base is added,", "text": "it reacts with H⁺ ions. Their concentration falls, so the pH **rises**." },
-            { "emoji": "3️⃣", "lead": "At neutral,", "text": "all the H⁺ ions have reacted. pH 7." },
-            { "emoji": "4️⃣", "lead": "With excess base,", "text": "OH⁻ ions are left over, so the pH is **above 7**." }
+            { "emoji": "1️⃣", "lead": "At the start (A),", "text": "the acid has lots of H⁺ ions, so the pH is **low**." },
+            { "emoji": "2️⃣", "lead": "As base is added (B),", "text": "it reacts with H⁺ ions. Their concentration falls, so the pH **rises**." },
+            { "emoji": "3️⃣", "lead": "At neutral (C),", "text": "all the H⁺ ions from the acid have reacted, so the pH is **7**." },
+            { "emoji": "4️⃣", "lead": "With excess base (D),", "text": "there are OH⁻ ions left over, so the pH is **above 7**." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Calcium oxide reacts with water to make calcium hydroxide. The pH levels off at about 12 because calcium hydroxide is only slightly soluble. Adding more makes no more OH⁻ ions dissolve."
+          "text": "Calcium oxide reacts with water to make calcium hydroxide, which is only slightly soluble. Once no more can dissolve, adding more doesn't raise the concentration of OH⁻ ions. So the pH levels off, here at about 12.6."
         },
         {
           "type": "paragraph",
-          "text": "Add an acid to an alkali instead, and the curve runs the other way: high at the start, low at the end."
+          "text": "Add an acid to an **alkali** (a base that dissolves in water) instead, and the curve runs the other way. A strong alkali starts at pH 12 to 14. With a strong acid in excess, the pH ends at 0 to 3."
         },
         {
           "type": "mistakes",
@@ -226,7 +308,7 @@
         {
           "type": "quick-check",
           "q": "Sodium hydroxide solution is added a little at a time to dilute nitric acid. Which ions are being used up?",
-          "options": ["H⁺ ions from the acid", "Na⁺ ions", "NO₃⁻ ions"],
+          "options": ["H⁺ ions from the acid", "Na⁺ ions from the alkali", "NO₃⁻ ions from the acid"],
           "answer": 0,
           "right": "Right. OH⁻ ions react with the acid's H⁺ ions; sodium and nitrate ions don't change.",
           "wrong": "Not quite. Look at the neutralisation equation."
@@ -349,7 +431,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": ["ce284298-8594-43d5-8ace-3415ed022e7d", "c6687288-67e5-4295-ae73-ed9243070328"],
     "exemplar_ids": [
       "efb26df8-c079-4ffd-b085-001b8814753c",

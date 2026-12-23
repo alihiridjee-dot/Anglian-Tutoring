@@ -20,11 +20,11 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Burette", "meaning": "A long tube with a tap and a scale. It adds a solution and measures how much you added." },
+            { "term": "Burette", "meaning": "A long tube with a tap and a scale. It can add any volume, even one drop at a time, and measure it." },
             { "term": "Volumetric pipette", "meaning": "Measures one fixed volume, such as 25.0 cm³, very accurately." },
             { "term": "End point", "meaning": "The moment the indicator first changes colour for good." },
             { "term": "Titre", "meaning": "The volume added from the burette to reach the end point." },
-            { "term": "Concordant", "meaning": "Titres within 0.10 cm³ of each other." }
+            { "term": "Concordant", "meaning": "Titres within 0.10 cm³ of each other. Some questions allow 0.20 cm³, so use the limit you are given." }
           ]
         },
         {
@@ -62,10 +62,11 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Rinse the burette with the acid.", "text": "Run a little acid through it and throw it away.", "why": "Water left inside would **dilute** the acid, so you would need more of it." },
+            { "lead": "Rinse the burette with the acid.", "text": "Run a little acid through it and throw it away.", "why": "Water left inside would **dilute** the acid. You would need more of it, so the titre would be too big." },
             { "lead": "Fill the burette.", "text": "Use a small funnel, then take the funnel out. Run some acid through the tap.", "why": "Drips from the funnel would change the reading. Running acid through clears the **air bubble** below the tap." },
-            { "lead": "Rinse the pipette with the alkali.", "text": "Draw a little alkali up and let it run out.", "why": "Water inside would dilute the alkali, so the flask would hold less of it." },
-            { "lead": "Pipette the alkali.", "text": "Use a **pipette filler** to draw up exactly 25.0 cm³ and run it into a conical flask.", "why": "Never pipette by mouth: alkalis can burn." },
+            { "lead": "Rinse the pipette with the alkali.", "text": "Draw a little alkali up and let it run out.", "why": "Water left inside would dilute the alkali. The flask would hold less alkali, so the titre would be too small." },
+            { "lead": "Rinse the conical flask with distilled water.", "text": "You don't need to dry it.", "why": "Water in the flask doesn't change the **amount** of alkali you put in, so the titre stays the same." },
+            { "lead": "Pipette the alkali.", "text": "Use a **pipette filler** to draw alkali up to the 25.0 cm³ line. Then run it into the flask.", "why": "Never pipette by mouth: alkalis can burn." },
             { "lead": "Add the indicator.", "text": "Add a few drops, and stand the flask on a **white tile**.", "why": "The tile makes the colour change easy to see." }
           ]
         },
@@ -78,16 +79,17 @@
           "columns": ["Indicator", "In the alkali", "In the acid"],
           "rows": [
             ["Methyl orange", "Yellow", "Red"],
-            ["Phenolphthalein", "Pink", "Colourless"]
+            ["Phenolphthalein", "Pink", "Colourless"],
+            ["Thymolphthalein", "Blue", "Colourless"]
           ]
         },
         {
           "type": "paragraph",
-          "text": "With acid running into alkali, methyl orange turns from yellow to red, and phenolphthalein from pink to colourless."
+          "text": "With acid running into alkali, methyl orange goes from yellow to **orange** at the end point, then red if you add more. Phenolphthalein goes from pink to colourless. Only one international course uses thymolphthalein."
         },
         {
           "type": "tip",
-          "text": "Mark schemes give no mark for universal indicator in a titration. Name methyl orange or phenolphthalein."
+          "text": "Mark schemes give no mark for universal indicator. It changes gradually through many colours, so it has **no sharp end point**. Name one from the table."
         },
         {
           "type": "quick-check",
@@ -110,12 +112,16 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Read the start volume.", "text": "Read it at **eye level**, at the **bottom of the meniscus**.", "why": "Looking from above or below gives a wrong reading." },
+            { "lead": "Read the start volume.", "text": "Read it at **eye level**, at the bottom of the **meniscus** (the curved surface of the liquid).", "why": "Looking from above or below gives a wrong reading. This error is called **parallax**." },
             { "lead": "Add acid and swirl.", "text": "Open the tap with one hand and **swirl** the flask with the other.", "why": "Swirling mixes the acid and alkali so they react." },
             { "lead": "Go drop by drop near the end.", "text": "When the colour starts to change where the acid lands, slow down to single drops.", "why": "One drop too many **overshoots** the end point." },
             { "lead": "Stop at the end point.", "text": "Close the tap when the colour changes for good after swirling." },
             { "lead": "Read the final volume.", "text": "Read it the same way as the start volume." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The numbers run **down** the tube, with a small mark every 0.1 cm³. Here the bottom of the meniscus is halfway between 18.3 and 18.4, so the reading is 18.35 cm³."
         },
         {
           "type": "diagram",
@@ -138,9 +144,9 @@
         {
           "type": "worked",
           "items": [
-            "Start reading: 0.60 cm³. Final reading, from the burette above: 18.35 cm³",
-            "A burette is read to the nearest 0.05 cm³, so write both to 2 decimal places",
-            "Titre = 18.35 − 0.60 = **17.75 cm³**"
+            "What is the titre, if the start reading was 0.60 cm³?",
+            "The final reading, from the burette above, is 18.35 cm³. A burette is read to the nearest 0.05 cm³, so write both to 2 decimal places",
+            "Titre = final − start = 18.35 − 0.60 = **17.75 cm³**"
           ]
         },
         {
@@ -188,32 +194,40 @@
         },
         {
           "type": "table",
-          "columns": ["Run", "Titre in cm³", "Use it?"],
+          "columns": ["Run", "Titre in cm³", "Used"],
           "rows": [
-            ["Rough", "18.40", "No: a quick first try"],
-            ["1", "17.75", "Yes"],
-            ["2", "17.95", "No: too far from the rest"],
-            ["3", "17.80", "Yes"],
-            ["4", "17.70", "Yes"]
+            ["Rough run", "18.40", "No, it is a quick first try"],
+            ["Run 1", "17.75", "Yes"],
+            ["Run 2", "18.10", "No, it is too far from the rest"],
+            ["Run 3", "17.80", "Yes"],
+            ["Run 4", "17.70", "Yes"]
           ]
         },
         {
           "type": "paragraph",
-          "text": "Runs 1, 3 and 4 are concordant: all three lie within 0.10 cm³ of each other. Run 2 and the rough run are left out. Finding the mean is in the titration calculations note."
+          "text": "Runs 1, 3 and 4 are concordant: all three lie within 0.10 cm³ of each other. Run 2 and the rough run are left out."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What is the mean titre? Use only the concordant runs: 1, 3 and 4",
+            "Mean = (17.75 + 17.80 + 17.70) ÷ 3 = 53.25 ÷ 3",
+            "Mean titre = **17.75 cm³**, to 2 decimal places like the titres"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
             "alt": "Put the steps of an accurate titration in order.",
-            "prompt": "Put the titration in order",
+            "prompt": "Put the titration in order, starting with the burette",
             "steps": [
               "Rinse the burette with acid, then fill it",
-              "Rinse the pipette with alkali, then pipette 25.0 cm³ into a conical flask",
+              "Rinse the pipette with alkali, then add 25.0 cm³ to a conical flask",
               "Add a few drops of indicator and stand the flask on a white tile",
-              "Read the burette at eye level",
-              "Add acid while swirling, then drop by drop near the end point",
-              "Read the burette again and repeat until titres are concordant"
+              "Read the burette, then add acid while swirling",
+              "Go drop by drop near the end point, and stop when the colour changes",
+              "Read the burette again, then repeat until titres are concordant"
             ]
           }
         },
@@ -222,13 +236,18 @@
           "text": "Using the result to make a salt"
         },
         {
-          "type": "paragraph",
-          "text": "To make a pure salt, mix the same two volumes again **without the indicator**. Then crystallise the salt from the solution, as in the soluble salts practical."
+          "type": "steps",
+          "items": [
+            { "lead": "Mix the same volumes again.", "text": "Add the mean titre of acid to 25.0 cm³ of alkali, **without the indicator**.", "why": "Indicator would stay in the salt and make it impure." },
+            { "lead": "Heat the solution.", "text": "Warm it in an evaporating basin until crystals **start** to form.", "why": "If all the water boils off, you get a powder, not crystals." },
+            { "lead": "Leave it to cool.", "text": "More crystals form as the solution cools." },
+            { "lead": "Filter and dry.", "text": "Filter off the crystals, then pat them dry with filter paper." }
+          ]
         },
         {
           "type": "quick-check",
-          "q": "Titres: 21.30 (rough), 20.85, 20.60, 20.65 cm³. Which are concordant?",
-          "options": ["20.60 and 20.65", "21.30 and 20.85", "All four"],
+          "q": "Titres: 21.30 (rough), 20.95, 20.60, 20.65 cm³. Which are concordant?",
+          "options": ["20.60 and 20.65", "21.30 and 20.95", "All four"],
           "answer": 0,
           "right": "Right. They are within 0.10 cm³ of each other.",
           "wrong": "Not quite. Leave out the rough run, then find two within 0.10 cm³."
@@ -379,7 +398,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "324d052b-e81e-400b-bee3-e0be1dd3c57e",
       "c9ea421c-a5bd-4f57-8e01-7e24ff51f9bc",

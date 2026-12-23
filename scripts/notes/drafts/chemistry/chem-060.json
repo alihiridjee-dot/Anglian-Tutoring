@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In this practical you mix two reactants and watch a thermometer. A rise means exothermic, a fall means endothermic. The size of the change tells you how much energy moved."
+          "text": "In this practical you mix two reactants and watch a thermometer. A rise means exothermic, a fall means endothermic. In the same volume, a bigger change means more energy moved."
         },
         {
           "type": "definitions",
@@ -56,11 +56,11 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Measure the alkali into a cup.", "text": "Use a measuring cylinder to put 25 cm³ of sodium hydroxide solution into a **polystyrene cup**. Stand the cup in a beaker.", "why": "Polystyrene is an **insulator**, so less heat escapes. The beaker stops the cup tipping over." },
+            { "lead": "Measure the alkali into a cup.", "text": "Measure 25 cm³ of sodium hydroxide solution with a measuring cylinder. Pour it into a **polystyrene cup**, and stand the cup in a beaker.", "why": "Polystyrene is an **insulator**, so less heat escapes. The beaker stops the cup tipping over." },
             { "lead": "Take the starting temperature.", "text": "Read the thermometer once the reading is steady.", "why": "You need it to work out the change." },
             { "lead": "Add the acid.", "text": "Add 25 cm³ of hydrochloric acid, put on a **lid** and stir.", "why": "The lid cuts heat lost from the top. Stirring mixes the reactants, so they all react and the temperature is the same throughout." },
             { "lead": "Record the highest temperature.", "text": "Keep the thermometer in the mixture and watch it.", "why": "Once the reaction ends, the mixture starts to lose heat. The highest reading is closest to the true change." },
-            { "lead": "Work out the change.", "text": "Temperature change = highest temperature − starting temperature." },
+            { "lead": "Work out the change.", "text": "Take the starting temperature away from the highest one." },
             { "lead": "Repeat.", "text": "Do each run at least three times and find the mean.", "why": "Repeats show up an odd result, and the mean is more reliable." }
           ]
         },
@@ -73,7 +73,7 @@
           "columns": ["Type of change", "Example", "Temperature"],
           "rows": [
             ["A salt dissolving", "Ammonium chloride in water", "Falls"],
-            ["A salt dissolving", "Sodium hydroxide pellets in water", "Rises"],
+            ["A salt dissolving", "Calcium chloride in water", "Rises"],
             ["Neutralisation", "Sulfuric acid with potassium hydroxide", "Rises"],
             ["Displacement", "Magnesium powder with iron(II) sulfate", "Rises"],
             ["Precipitation", "Two salt solutions forming a solid", "Small change, either way"]
@@ -81,7 +81,7 @@
         },
         {
           "type": "paragraph",
-          "text": "For an endothermic change, record the **lowest** temperature instead of the highest."
+          "text": "For an endothermic change, record the **lowest** temperature instead of the highest. The cup now keeps heat **out**, so write that less heat is gained, not that less heat is lost."
         },
         {
           "type": "quick-check",
@@ -194,8 +194,9 @@
         {
           "type": "worked",
           "items": [
-            "Starting temperature: 20.0 °C. Peak from the graph: 26.8 °C",
-            "Maximum temperature change = 26.8 − 20.0 = **+6.8 °C**"
+            "What is the maximum temperature change on this graph?",
+            "Starting temperature 20.0 °C, peak 26.8 °C",
+            "Change = 26.8 − 20.0 = **+6.8 °C**"
           ]
         },
         {
@@ -222,6 +223,119 @@
           "answer": 0,
           "right": "Yes. The peak is at 1.5 minutes: after that, the mixture only cools.",
           "wrong": "Not quite. Find the highest point on the line."
+        },
+        {
+          "type": "subheading",
+          "text": "Adding the acid in portions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Another way is to add the acid to the alkali 5 cm³ at a time. Stir and record the highest temperature after each portion. Then plot temperature against the volume of acid, and draw two straight lines of best fit."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Acid added to 25 cm³ of alkali",
+            "alt": "Temperature in °C against volume of acid added in cm³. One line of best fit rises from 20.0 °C. The other falls to 24.6 °C at 40 cm³. They cross at about 22.5 cm³ and 26.3 °C, between two readings.",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "volume of acid added in cm³",
+                "min": 0,
+                "max": 40,
+                "step": 5
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 19,
+                "max": 28,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "temperature",
+                  "points": [
+                    [
+                      0,
+                      20
+                    ],
+                    [
+                      5,
+                      21.5
+                    ],
+                    [
+                      10,
+                      22.7
+                    ],
+                    [
+                      15,
+                      24.3
+                    ],
+                    [
+                      20,
+                      25.6
+                    ],
+                    [
+                      25,
+                      26
+                    ],
+                    [
+                      30,
+                      25.6
+                    ],
+                    [
+                      35,
+                      25
+                    ],
+                    [
+                      40,
+                      24.6
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    20
+                  ],
+                  "to": [
+                    25,
+                    27
+                  ]
+                },
+                {
+                  "from": [
+                    19,
+                    26.65
+                  ],
+                  "to": [
+                    40,
+                    24.55
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "Rising line:", "text": "each portion of acid reacts and gives out energy." },
+            { "emoji": "✖️", "lead": "Where they cross:", "text": "the acid has just neutralised the alkali. Read off its **volume** and the **maximum temperature**, even between two readings." },
+            { "emoji": "⬇️", "lead": "Falling line:", "text": "no alkali is left to react, so the cooler acid only cools the mixture." },
+            { "emoji": "🧂", "lead": "Portions of a solid?", "text": "The reaction is complete when the temperature stops changing." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The two lines cross at 22.5 cm³ of acid. What does this volume tell you?",
+          "options": ["The acid that neutralises the alkali", "The alkali that was put in the cup", "The acid that was added altogether"],
+          "answer": 0,
+          "right": "Yes. Up to there, acid reacts. After it, no alkali is left.",
+          "wrong": "Not quite. What has just run out when the temperature stops rising?"
         }
       ]
     },
@@ -239,7 +353,8 @@
             { "wrong": "Using a glass beaker with no lid: heat escapes, so the change is too small.", "right": "Use a **polystyrene cup with a lid**, or wrap the beaker in cotton wool." },
             { "wrong": "Not stirring: the reactants don't all react, and the thermometer reads one spot.", "right": "**Stir** the whole time." },
             { "wrong": "Reading too early or too late, so you miss the peak.", "right": "**Watch** the thermometer and record the highest reading." },
-            { "wrong": "Using a thermometer that reads to 1 °C.", "right": "Use one that reads to **0.1 °C**, such as a digital thermometer." }
+            { "wrong": "Using a thermometer that reads to 1 °C.", "right": "Use one that reads to **0.1 °C**, such as a digital thermometer." },
+            { "wrong": "Measuring volumes with the marks on a beaker.", "right": "Use a **measuring cylinder**, or a **pipette** to be more accurate." }
           ]
         },
         {
@@ -248,14 +363,16 @@
         },
         {
           "type": "paragraph",
-          "text": "Repeats never agree exactly: that is **random error**, from things like small differences in stirring. A result far from the rest is **anomalous**. Leave it out of the mean."
+          "text": "Repeats never agree exactly: that is **random error**, from things like small differences in stirring. A result far from the rest is **anomalous**. Perhaps that run wasn't stirred, or the mass was wrong. Leave it out of the mean."
         },
         {
           "type": "worked",
           "items": [
-            "Four repeats: 9.1, 9.3, 12.0 and 9.2 °C. The 12.0 °C is anomalous",
-            "Mean of the rest = (9.1 + 9.3 + 9.2) ÷ 3",
-            "= 27.6 ÷ 3 = **9.2 °C**"
+            "Four repeats give 9.1, 9.3, 12.0 and 9.2 °C. What is the mean?",
+            "12.0 °C is far from the rest, so leave it out",
+            "9.1 + 9.3 + 9.2 = 27.6",
+            "Mean = 27.6 ÷ 3 = **9.2 °C**",
+            "All three are within 0.1 °C of the mean, an uncertainty of **±0.1 °C**"
           ]
         },
         {
@@ -352,15 +469,54 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also uses temperature changes to put metals in order of reactivity."
+              "text": "Your course also uses temperature changes to put metals in order of reactivity. You add each metal to the same acid, or to the same salt solution, such as copper sulfate."
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "⚖️", "lead": "Keep it fair:", "text": "the **same mass** of each metal, in the same form (all powder), and the same volume and concentration of acid." },
+                { "emoji": "⚖️", "lead": "Keep it fair:", "text": "the **same mass** of each metal, in the same form (all powder), and the same volume and concentration of solution." },
                 { "emoji": "🔥", "lead": "Read the result:", "text": "the more reactive the metal, the **bigger** the temperature rise." },
-                { "emoji": "🚫", "lead": "No change?", "text": "Then the metal didn't react with that acid at all." }
+                { "emoji": "🚫", "lead": "No change?", "text": "Then the metal didn't react with that solution at all." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The chart shows three metals in the same copper sulfate solution. Magnesium gives the biggest rise, so it is the most reactive."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Metal powders in copper sulfate solution",
+                "alt": "A bar chart of temperature rise. Magnesium 23 °C, zinc 9 °C, iron 6 °C.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": {
+                    "title": "metal",
+                    "categories": [
+                      "magnesium",
+                      "zinc",
+                      "iron"
+                    ]
+                  },
+                  "y": {
+                    "title": "temperature rise in °C",
+                    "min": 0,
+                    "max": 25,
+                    "step": 5
+                  },
+                  "series": [
+                    {
+                      "name": "rise",
+                      "values": [
+                        23,
+                        9,
+                        6
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "quick-check",
@@ -379,7 +535,7 @@
       "worked_example": {
         "exemplar_id": "264de51c-7b47-40bf-82a8-6fe329655b3f",
         "source": "EDEXCEL jun 2022, Paper 2 (F), Q4(b)(iv)",
-        "question": "In an experiment, a solid is mixed with a liquid. The temperature change of the mixture is measured.\n\nTemperature of liquid at start: 18.6 °C\n\nTemperature of products at end: 16.1 °C\n\n**Calculate the change in temperature.**\n\n**Give a sign and a unit in your answer.**",
+        "question": "In an experiment, a solid is mixed with a liquid. The temperature change of the mixture is measured.\n\nTemperature of liquid at start in °C: 18.6\n\nTemperature of products at end in °C: 16.1\n\n**Calculate the change in temperature.**\n\n**Give a sign and a unit in your answer.**",
         "marks": 3,
         "think": [
           "Change = final − start, in that order.",
@@ -409,7 +565,8 @@
         "answer_points": [
           "Pour a measured volume of copper sulfate solution into an **insulated cup**",
           "Record the **start temperature**",
-          "Add the magnesium powder and **stir**, then put on a **lid**",
+          "Add the magnesium powder and **stir**",
+          "Put on a **lid**",
           "Record the **maximum temperature**",
           "**Repeat** the experiment",
           "Calculate the **temperature change**"
@@ -436,7 +593,7 @@
       },
       "extra": [
         {
-          "heading": "Burning fuels and Q = mcΔT",
+          "heading": "Q = mcΔT and burning fuels",
           "stop": { "emoji": "🕯️", "word": "Fuel heats water" },
           "blocks": [
             {
@@ -447,8 +604,8 @@
               "type": "steps",
               "items": [
                 { "lead": "Weigh the burner.", "text": "Weigh the spirit burner with its fuel.", "why": "You need the mass of fuel burned." },
-                { "lead": "Heat the water.", "text": "Put a measured volume of water in a copper can and take its temperature. Then light the burner under it and stir.", "why": "A metal can conducts heat into the water well." },
-                { "lead": "Stop and reweigh.", "text": "Put out the flame after a set temperature rise, then reweigh the burner." }
+                { "lead": "Heat the water.", "text": "Put a measured volume of water in a copper can and take its temperature. Then light the burner under it and stir.", "why": "Metal conducts heat into the water well. Stirring spreads the heat evenly." },
+                { "lead": "Stop and reweigh.", "text": "Put out the flame after a set temperature rise, then reweigh the burner **straight away**.", "why": "The loss in mass is the fuel burned. If you wait, more fuel evaporates." }
               ]
             },
             {
@@ -470,10 +627,22 @@
             {
               "type": "worked",
               "items": [
-                "25 cm³ of solution has a mass of 25 g. The temperature rises by 7.0 °C",
-                "Q = 25 × 4.2 × 7.0",
-                "= **735 J**"
+                "25 cm³ of solution gets 7.0 °C hotter. How much heat energy did it take in?",
+                "m = 25 g, because 1 cm³ has a mass of 1 g",
+                "Q = 25 × 4.2 × 7.0 = **735 J**"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "With a burning fuel, the answer comes out too small. Heat is lost to the air, the can takes in some, and some fuel burns incompletely."
+            },
+            {
+              "type": "quick-check",
+              "q": "A burning fuel warms 100 cm³ of water by 10 °C. How much heat energy did the water take in?",
+              "options": ["4200 J", "420 J", "1000 J"],
+              "answer": 0,
+              "right": "Yes. Q = 100 × 4.2 × 10 = 4200 J.",
+              "wrong": "Not quite. Use Q = mcΔT, with m = 100 g and c = 4.2."
             }
           ]
         }
@@ -485,7 +654,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "a77f540b-93d3-446c-8381-522171c2c53e",
       "b7d1e919-98ea-4827-a7d3-fe7d3198aa19",
