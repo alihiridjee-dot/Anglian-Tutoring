@@ -488,7 +488,8 @@ function SliderSceneView({
     case "gas-syringe":
       return (
         <GasSyringeView
-          volume={results[s.volume]}
+          // Read to as many decimal places as the box under it.
+          volume={+results[s.volume].toFixed(d.outputs[s.volume].decimals ?? 1)}
           max={s.max}
           rate={s.rate != null ? results[s.rate] : undefined}
         />
