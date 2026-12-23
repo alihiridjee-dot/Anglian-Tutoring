@@ -19,7 +19,7 @@
 - [readability] `edexcel_igcse` worked example: the tip's last sentence said the opposite of what it meant ("and so does"). Reworded.
 - [left] No half equations here. They have a stop in chem-053 and a note of their own (chem-056).
 - [left] The international course that has this topic for separate chemistry only gets no "(Chemistry only)" mark, for the reason given in chem-053.
-- [site] s1.b4: as in chem-053, the words inside the cell are about 7 px on a phone, and a metal that would be liquid is drawn as a solid coat on the rod. (The words: fixed 2026-12-23. The solid coat is not.)
+- [site] s1.b4: as in chem-053, the words inside the cell are about 7 px on a phone, and a metal that would be liquid is drawn as a solid coat on the rod. (Fixed 2026-12-23.)
 
 ## Check
 
