@@ -92,7 +92,12 @@ async function draw(name: string, width: number, height: number) {
     },
   );
   await page.goto(`${SITE}/demo/student/notes/${slot.id}`, { timeout: 60000 });
-  await page.getByRole("heading", { name: note.title }).first().waitFor({ timeout: 45000 });
+  // The page draws the ³ of dm³ as a raised 3, so its heading reads "dm3".
+  const heading = (name: string) => page.getByRole("heading", { name });
+  await heading(note.title)
+    .or(heading(note.title.normalize("NFKC")))
+    .first()
+    .waitFor({ timeout: 45000 });
   if (!served) throw new Error("the page did not ask for the note: it shows the showcase's own");
   // Off the side menu, which opens under the mouse and covers the note.
   await page.mouse.move(width / 2, height / 2);

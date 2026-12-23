@@ -20,7 +20,7 @@
 - [readability] s3.b2 "Carbon is the reducing agent.": "so it reduces it" had two meanings of "it".
 - [coverage] edexcel_igcse.e0.b1: the magnesium row had no equation, hydrogen had no flame, and sulfur dioxide was never named. The three rows now each give flame, product and equation.
 - [left] s2.b1: the third arrow says again that carbon gained oxygen. It points at the proof (CO), so it stays.
-- [site] s1.b1: the highlight on O₂ covers the O and leaves the small 2 outside. The page measures only the first piece of what an arrow points at, so it happens wherever that part holds a small raised or lowered figure: 545 arrows in 186 notes.
+- [site] s1.b1: the highlight on O₂ covers the O and leaves the small 2 outside. The page measures only the first piece of what an arrow points at, so it happens wherever that part holds a small raised or lowered figure: 545 arrows in 186 notes. (Fixed 2026-12-23.)
 
 ## Check
 
@@ -32,6 +32,6 @@ All 19 changes confirmed, and one more made. Looked at on the phone in the defau
 - s2.b5 tip and the first line of s2.b4 were held against every scheme in the pack. Two schemes ignore "reacts with oxygen", two ignore naming the product, and none credits either.
 - s1.b6: both halves match their `aqa` schemes. The [left] point, heating until the mass stops changing, is taught in chem-030, and this note is close to its limit for growth, so leaving it out is right.
 - Both [wanted] lines are right: no kind draws a crucible or a heated tube.
-- [site] The highlight fault was seen on the page. Counting every arrow whose part holds a raised or lowered character gives 619 arrows in 208 notes.
+- [site] The highlight fault was seen on the page. Counting every arrow whose part holds a raised or lowered character gives 619 arrows in 208 notes. (Fixed 2026-12-23.)
 
 Signed 2026-12-22 (ec351d98c9).
