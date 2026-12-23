@@ -141,6 +141,7 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
     ...markers.map((m) => m.box),
     ...ticks.map((t) => labelBox(sx(t), tickY, String(t), 12)),
     { x0: axisX - 2, y0: TOP - 10, x1: axisX + 2, y1: Y0 },
+    { x0: X0, y0: axisY - 2, x1: X1, y1: axisY + 2 },
   ];
   const labels =
     d.series.length > 1
