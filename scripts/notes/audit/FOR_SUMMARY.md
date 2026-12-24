@@ -55,5 +55,14 @@ made. Each is tested, alone and with the others, and the full test run passes.
   compared with.
 - What didn't match is in `redo/`, one file a note: for notes not yet re-read,
   the writer gets it (abio-006, abio-025, abio-073, achem-018, achem-019,
-  achem-038, aphys-020, aphys-025, aphys-033, aphys-037). For a note already
-  signed, it is still to be corrected: chem-062.
+  achem-038, aphys-025, aphys-033, aphys-037). For a note already signed, it is
+  still to be corrected: chem-062 and aphys-020.
+
+## The 56 notes finished before this run
+
+They were read under the older brief, which didn't add pictures or list the ones
+missing. 133 of their 381 stops have a picture (35%), about where the GCSE notes
+stood before the re-read (33%). They are live. About seven batches would give
+them the same pass, if Ali wants it. Signed notes don't come up in `next`, so it
+needs a list of its own: the 56 are the notes whose audit file was added before
+22 December.
