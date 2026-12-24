@@ -6479,6 +6479,15 @@ html[data-tour="dock"] [data-guide="page-content"] {
     background 0.2s,
     outline-width 0.2s;
 }
+/* An icon can be the colour of its badge (a leaf on green), so a light edge
+   keeps it in sight. */
+.nr-dot,
+.nr-trail .point-stop-dot {
+  text-shadow:
+    0 0 1px white,
+    0 0 1px white,
+    0 0 2px white;
+}
 .nr-sec.is-past .nr-dot,
 .nr-sec.is-here .nr-dot {
   background: var(--tint);
