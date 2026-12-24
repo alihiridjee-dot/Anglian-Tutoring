@@ -3,7 +3,7 @@
   "concept_id": "phys-057",
   "subject": "physics",
   "title": "Newton's second law and inertia",
-  "key_idea": "A resultant force makes an object accelerate. **F = m × a**: double the force and the acceleration doubles; double the mass and it halves. (Higher tier) Inertial mass, force ÷ acceleration, measures how hard it is to change an object's velocity.",
+  "key_idea": "A resultant force makes an object accelerate. **F = m × a**: double the force and the acceleration doubles; double the mass and it halves. (Higher tier) **Inertial mass** is force over acceleration. It measures how hard it is to change an object's velocity.",
   "sections": [
     {
       "heading": "Start here",
@@ -58,6 +58,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Keep the mass at 2 kg and change the force. The graph is a **straight line through the origin**, which shows direct proportion."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
@@ -72,6 +76,10 @@
               ]
             }
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Now keep the force at 6 N and change the mass. The graph is a **curve that falls**. From 2 kg to 4 kg, the acceleration halves: 3 m/s² to 1.5 m/s²."
         },
         {
           "type": "diagram",
@@ -102,7 +110,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) On one course, F = m × a and the rule that force and acceleration point the same way are Supplement content. They are core on every other course."
+          "text": "(Supplement) On one course, this equation and the direction rule above are Supplement content. On every other course, everyone needs them."
         },
         {
           "type": "diagram",
@@ -177,7 +185,7 @@
         { "type": "subheading", "text": "Find the resultant force first" },
         {
           "type": "paragraph",
-          "text": "F in the equation is the **resultant** force. If two forces act in opposite directions, take the smaller from the bigger first."
+          "text": "F in the equation is the **resultant** force. If two forces act in opposite directions, take the smaller from the bigger first. This rocket has a thrust of 7.0 N upwards and a weight of 3.9 N downwards."
         },
         {
           "type": "diagram",
@@ -200,15 +208,25 @@
           "type": "worked",
           "items": [
             "The model rocket has a mass of **0.40 kg**. Find its acceleration.",
-            "Resultant force = 7.0 − 3.9 = 3.1 N, upwards",
+            "The resultant force is upwards: 7.0 − 3.9 = 3.1 N",
             "a = F ÷ m = 3.1 ÷ 0.40 = 7.75",
-            "a = **7.8 m/s²** upwards (2 significant figures)"
+            "Rounded to 2 significant figures, a = **7.8 m/s²** upwards"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "As a rocket burns its fuel, its mass and weight fall. With the same thrust, and ignoring air resistance, the resultant force gets bigger. The mass is smaller too, so the acceleration **increases**."
         },
         { "type": "subheading", "text": "Find the acceleration first" },
         {
           "type": "paragraph",
-          "text": "Sometimes you get a change in velocity and a time, not an acceleration. Work out a = Δv ÷ t first, then use F = m × a."
+          "text": "Sometimes you get a change in velocity and a time, not an acceleration. Find the acceleration first, then use F = m × a."
+        },
+        {
+          "type": "equation",
+          "label": "Acceleration",
+          "formula": "a = Δv ÷ t",
+          "where": ["Δv means the change in velocity."]
         },
         {
           "type": "worked",
@@ -216,21 +234,21 @@
             "A bus of mass **11 000 kg** speeds up from **4.0 m/s** to **10 m/s** in **8.0 s**. Find the resultant force.",
             "Δv = 10 − 4.0 = 6.0 m/s",
             "a = Δv ÷ t = 6.0 ÷ 8.0 = 0.75 m/s²",
-            "F = m × a = 11000 × 0.75 = 8250",
+            "F = m × a = 11 000 × 0.75",
             "F = **8250 N**"
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Putting a mass in grams into F = m × a", "right": "Divide by 1000 to get kg first" },
+            { "wrong": "Putting in a mass in grams", "right": "Divide by 1000 to get kg first" },
             { "wrong": "Using one of the forces instead of the resultant", "right": "Combine the forces first, then use F = m × a" },
-            { "wrong": "Putting a change in velocity in as a", "right": "Divide it by the time first: a = Δv ÷ t" }
+            { "wrong": "Using Δv as the acceleration", "right": "Divide it by the time first: a = Δv ÷ t" }
           ]
         },
         {
           "type": "quick-check",
-          "q": "A toy has a mass of 500 g. What number do you put in for m in F = m × a?",
+          "q": "A toy has a mass of 500 g. What do you use for m in F = m × a?",
           "options": ["500", "0.5", "5000"],
           "answer": 1,
           "right": "Right. 500 g ÷ 1000 = 0.5 kg.",
@@ -247,14 +265,10 @@
           "text": "(Higher tier) This stop uses the second law to measure how hard an object is to speed up, slow down or turn."
         },
         {
-          "type": "paragraph",
-          "text": "(Higher tier) **Inertia** is an object's tendency to keep its velocity, as the first law says. It is a measure of how difficult it is to change that velocity."
-        },
-        {
           "type": "definitions",
           "items": [
-            { "term": "Inertial mass", "meaning": "A measure of how difficult it is to change an object's velocity, **including starting it from rest**." },
-            { "term": "Its definition", "meaning": "The ratio of **force over acceleration**." }
+            { "term": "Inertia", "meaning": "An object's tendency to **stay at rest, or keep moving at the same velocity**. It is a measure of how difficult it is to change that velocity." },
+            { "term": "Inertial mass", "meaning": "A measure of how difficult it is to change an object's velocity, **including starting it from rest**. It is defined as the ratio of **force over acceleration**." }
           ]
         },
         {
@@ -273,7 +287,7 @@
           "type": "worked",
           "items": [
             "A force of **84 N** gives a rowing boat an acceleration of **0.21 m/s²**. Find its inertial mass.",
-            "inertial mass = force ÷ acceleration = 84 ÷ 0.21 = 400",
+            "Divide the force by the acceleration: 84 ÷ 0.21 = 400",
             "inertial mass = **400 kg**"
           ]
         },
@@ -311,13 +325,13 @@
       "q": "A crate of mass 40 kg is pushed with a force of 130 N. A friction force of 46 N acts against it. Calculate the acceleration of the crate.",
       "a": "Resultant force = 130 − 46 = 84 N. a = 84 ÷ 40 = 2.1 m/s².",
       "marks": 3,
-      "points": ["Resultant force = 130 − 46 = **84 N**", "a = 84 ÷ 40", "a = **2.1 m/s²**"]
+      "points": ["Resultant: 130 − 46 = **84 N**", "a = 84 ÷ 40", "a = **2.1 m/s²**"]
     },
     {
       "q": "(Higher tier) Explain what is meant by the inertial mass of an object.",
       "a": "It is a measure of how difficult it is to change the object's velocity. It is defined as the ratio of force over acceleration.",
       "marks": 2,
-      "points": ["How **difficult** it is to change the velocity", "Defined as **force ÷ acceleration**"]
+      "points": ["How **difficult** it is to change the velocity", "Defined as **force over acceleration**"]
     }
   ],
   "boards": {
@@ -331,7 +345,7 @@
         "think": [
           "You aren't given the acceleration, so find it first from the change in velocity.",
           "a = (v − u) ÷ t. It comes out negative because the aeroplane slows down.",
-          "Put the force and acceleration into F = m × a and rearrange for m."
+          "Put a and the force into F = m × a, then rearrange for m."
         ],
         "answer_points": [
           "a = (10 − 80) ÷ 28",
@@ -349,14 +363,19 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You may be asked to estimate the force on a vehicle when it speeds up or brakes hard. Pick a sensible mass and acceleration, then use F = m × a."
+              "text": "You may be asked to estimate the force on a vehicle when it speeds up or brakes hard. Pick a sensible mass and acceleration, then multiply them."
             },
             {
-              "type": "rows",
-              "items": [
-                { "emoji": "〰️", "lead": "The symbol ~", "text": "means **approximately**. ~10 m/s² means about 10 m/s²." },
-                { "emoji": "🚌", "lead": "A bus:", "text": "mass ~10 000 kg, pulling away at ~1 m/s², so F ~ 10 000 × 1 = 10 000 N." },
-                { "emoji": "🚲", "lead": "A cyclist and bike:", "text": "mass ~80 kg, pulling away at ~1.5 m/s², so F ~ 80 × 1.5 = 120 N." }
+              "type": "paragraph",
+              "text": "The symbol **~** means **approximately**, so ~10 m/s² means about 10 m/s²."
+            },
+            {
+              "type": "table",
+              "columns": ["Vehicle", "Mass", "Acceleration", "Force"],
+              "rows": [
+                ["Cyclist and bike, pulling away", "~80 kg", "~1.5 m/s²", "~120 N"],
+                ["Bus, pulling away", "~10 000 kg", "~1 m/s²", "~10 000 N"],
+                ["Family car, braking hard", "~1000 kg", "~5 m/s² (slowing)", "~5000 N"]
               ]
             },
             {
@@ -451,7 +470,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "a0c0a6be-3c0c-431f-872d-4d1704df0105",
       "7f954f62-01ba-410b-9b5a-a147ee0e303a",

@@ -19,7 +19,7 @@
           "items": [
             { "term": "Distance", "meaning": "How far an object moves along its path. It has **no direction**." },
             { "term": "Displacement", "meaning": "How far an object ends up from its start, in a straight line, **with the direction**." },
-            { "term": "Speed", "meaning": "The distance travelled per unit time. It has **no direction**." },
+            { "term": "Speed", "meaning": "The distance travelled per unit time (in each second). It has **no direction**." },
             { "term": "Velocity", "meaning": "Speed in a **given direction**." }
           ]
         },
@@ -81,6 +81,7 @@
           ]
         },
         { "type": "equation", "label": "Speed", "formula": "v = s ÷ t" },
+        { "type": "equation", "label": "Time", "formula": "t = s ÷ v" },
         {
           "type": "worked",
           "items": [
@@ -102,15 +103,17 @@
         { "type": "subheading", "text": "Average speed" },
         {
           "type": "paragraph",
-          "text": "Real speeds keep changing. For a whole trip, use **average speed** = total distance ÷ total time. Stops count in the total time."
+          "text": "Real speeds keep changing. For a whole trip, work out the **average speed**. Stops count in the total time."
         },
+        { "type": "equation", "label": "For a whole trip", "formula": "average speed = total distance ÷ total time" },
         {
           "type": "worked",
           "items": [
-            "A bus goes **2000 m** in **250 s**, waits at a stop for **50 s**, then goes **1600 m** in **150 s**.",
-            "Total distance = 2000 + 1600 = 3600 m",
-            "Total time = 250 + 50 + 150 = 450 s",
-            "Average speed = 3600 ÷ 450 = **8 m/s**"
+            "A bus goes **2000 m** in **250 s**, waits at a stop for **50 s**, then goes **1600 m** in **150 s**. Find its average speed.",
+            "Total distance for both parts: 2000 + 1600 = 3600 m",
+            "Total time, counting the wait: 250 + 50 + 150 = 450 s",
+            "Average speed = 3600 ÷ 450",
+            "Average speed = **8 m/s**"
           ]
         },
         { "type": "subheading", "text": "Units first" },
@@ -180,7 +183,8 @@
             { "emoji": "📏", "lead": "Short distances:", "text": "a metre rule or a ruler." },
             { "emoji": "🛞", "lead": "Long distances outside:", "text": "a **tape measure** or a **trundle wheel**." },
             { "emoji": "⏱️", "lead": "Time by hand:", "text": "a stopwatch or stop clock." },
-            { "emoji": "🔦", "lead": "Time electronically:", "text": "**light gates** and a timer or data logger. The object breaks a beam of light, and the timer records when." }
+            { "emoji": "🔦", "lead": "Time electronically:", "text": "a timer or data logger with **light gates**. The object breaks a beam of light, and the timer records when." },
+            { "emoji": "↔️", "lead": "With one light gate:", "text": "measure the length of the object and the time it blocks the beam. The speed is that length ÷ that time." }
           ]
         },
         {
@@ -197,6 +201,15 @@
         {
           "type": "tip",
           "text": "Mark schemes for these questions give marks for a distance measured, a time measured, and speed = distance ÷ time. Name the instrument for each one."
+        },
+        { "type": "subheading", "text": "Testing what changes the speed" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎚️", "lead": "Change:", "text": "one thing, such as the height of the ramp a toy car rolls down. This is the **independent variable**." },
+            { "emoji": "⏱️", "lead": "Measure:", "text": "the distance and the time, then work out the speed. Speed is the **dependent variable**." },
+            { "emoji": "🔒", "lead": "Keep the same:", "text": "everything else, such as the car and the distance. These are the **control variables**." }
+          ]
         },
         {
           "type": "quick-check",
@@ -226,6 +239,99 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "One train leaves a station and speeds up, covering 50 m in 10 s. Another slows down to a stop, covering 25 m in 10 s. Look at how each line curves."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Speeding up and slowing down",
+            "alt": "A line graph of distance in m from 0 to 50 against time in s from 0 to 10. Points, joined by a smooth curve: speeding up: (0, 0), (2, 2), (4, 8), (6, 18), (8, 32), (10, 50); slowing down: (0, 0), (2, 9), (4, 16), (6, 21), (8, 24), (10, 25).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "distance in m",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "speeding up",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      4,
+                      8
+                    ],
+                    [
+                      6,
+                      18
+                    ],
+                    [
+                      8,
+                      32
+                    ],
+                    [
+                      10,
+                      50
+                    ]
+                  ]
+                },
+                {
+                  "name": "slowing down",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      9
+                    ],
+                    [
+                      4,
+                      16
+                    ],
+                    [
+                      6,
+                      21
+                    ],
+                    [
+                      8,
+                      24
+                    ],
+                    [
+                      10,
+                      25
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
+          }
+        },
+        { "type": "subheading", "text": "Finding the gradient" },
+        {
+          "type": "paragraph",
+          "text": "A cyclist rides 200 m in 50 s, stops until 80 s, then rides on and reaches 550 m at 130 s. The gradient of each part is the speed for that part."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
@@ -245,11 +351,10 @@
             }
           }
         },
-        { "type": "subheading", "text": "Finding the gradient" },
         {
           "type": "steps",
           "items": [
-            { "lead": "Pick two points on the line.", "text": "Choose points far apart where the line crosses clear grid values." },
+            { "lead": "Pick two points on the line.", "text": "Choose points far apart, where the line crosses clear grid values. Draw a triangle between them, as on the graph." },
             { "lead": "Find the change in distance.", "text": "Read it up the side: the height of the triangle." },
             { "lead": "Find the change in time.", "text": "Read it along the bottom: the width of the triangle." },
             { "lead": "Divide.", "text": "Speed = change in distance ÷ change in time." }
@@ -258,9 +363,9 @@
         {
           "type": "worked",
           "items": [
-            "Last part of the ride: from (80 s, 200 m) to (130 s, 550 m).",
-            "Change in distance = 550 − 200 = 350 m",
-            "Change in time = 130 − 80 = 50 s",
+            "Find the speed in the last part of the ride, from (80 s, 200 m) to (130 s, 550 m).",
+            "Change in distance, read up the side: 550 − 200 = 350 m",
+            "Change in time, read along the bottom: 130 − 80 = 50 s",
             "Speed = 350 ÷ 50 = **7 m/s**"
           ]
         },
@@ -284,7 +389,7 @@
         {
           "type": "quick-check",
           "q": "Line P on a distance–time graph is steeper than line Q. Both are straight. What does that tell you?",
-          "options": ["P is moving faster than Q", "P has travelled further than Q", "P is speeding up"],
+          "options": ["P is moving faster than Q", "P has gone further than Q", "P is speeding up"],
           "answer": 0,
           "right": "Yes. A steeper gradient means a bigger speed.",
           "wrong": "Not quite. The gradient is the speed. Is a straight line speeding up?"
@@ -374,7 +479,7 @@
             {
               "type": "steps",
               "items": [
-                { "lead": "Draw the tangent.", "text": "A straight line that just touches the curve at that time, with the same slope as the curve there." },
+                { "lead": "Draw the tangent.", "text": "This is a straight line that just touches the curve at that time, with the same slope as the curve there." },
                 { "lead": "Make it long.", "text": "Extend it well either side, so its gradient is easy to read." },
                 { "lead": "Find its gradient.", "text": "Pick two points on the tangent and divide the change in distance by the change in time." }
               ]
@@ -382,9 +487,9 @@
             {
               "type": "worked",
               "items": [
-                "The tangent at 4 s passes through (2 s, 0 m) and (6 s, 16 m).",
-                "Change in distance = 16 − 0 = 16 m",
-                "Change in time = 6 − 2 = 4 s",
+                "The tangent at 4 s passes through (2 s, 0 m) and (6 s, 16 m). Find the speed at 4 s.",
+                "Change in distance: 16 − 0 = 16 m",
+                "Change in time: 6 − 2 = 4 s",
                 "Speed at 4 s = 16 ÷ 4 = **4 m/s**"
               ]
             },
@@ -438,13 +543,14 @@
               "items": [
                 { "emoji": "🚦", "lead": "Two light gates:", "text": "measure the distance between them. The timer records how long the trolley takes from one to the other." },
                 { "emoji": "🪪", "lead": "One light gate:", "text": "fix a card of known length to the trolley. The timer records how long the card blocks the beam." },
-                { "emoji": "🎞️", "lead": "Ticker tape:", "text": "a timer prints dots on a paper tape at equal time intervals. Wider gaps mean a faster speed." }
+                { "emoji": "🎞️", "lead": "Ticker tape:", "text": "fix a paper tape to the trolley. A timer prints dots on it at equal time intervals. Measure the gaps: a wider gap means a faster speed." },
+                { "emoji": "📍", "lead": "Checking for a constant speed:", "text": "mark equal distances and time each one. Equal times mean the speed is constant." }
               ]
             },
             {
               "type": "worked",
               "items": [
-                "A card **4.0 cm** long blocks a light gate for **0.025 s**.",
+                "A card **4.0 cm** long blocks a light gate for **0.025 s**. Find the trolley's speed.",
                 "4.0 cm = 0.040 m",
                 "v = 0.040 ÷ 0.025",
                 "v = **1.6 m/s**"
@@ -453,10 +559,10 @@
             {
               "type": "quick-check",
               "q": "With one light gate, what two measurements give the speed?",
-              "options": ["The card's length and the time the beam is blocked", "The trolley's mass and the time", "The gate's height and the card's length"],
+              "options": ["The card's length and the time the beam is blocked", "The trolley's mass and the time the beam is blocked", "The gate's height and the time the beam is blocked"],
               "answer": 0,
               "right": "Yes. Length ÷ time blocked gives the speed.",
-              "wrong": "Not quite. Speed is always a distance divided by a time."
+              "wrong": "Not quite. How far does the trolley move while the beam is blocked?"
             }
           ]
         }
@@ -521,6 +627,60 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "A tram waits for 5 s, then speeds up to 10 m/s by 15 s. It stays at 10 m/s until 30 s, then slows to a stop at 40 s."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "How a tram's speed changes",
+                "alt": "A line graph of speed in m/s from 0 to 12 against time in s from 0 to 40. Points: (0, 0), (5, 0), (15, 10), (30, 10), (40, 0).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "time in s",
+                    "min": 0,
+                    "max": 40,
+                    "step": 5
+                  },
+                  "y": {
+                    "title": "speed in m/s",
+                    "min": 0,
+                    "max": 12,
+                    "step": 2
+                  },
+                  "series": [
+                    {
+                      "name": "tram",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          5,
+                          0
+                        ],
+                        [
+                          15,
+                          10
+                        ],
+                        [
+                          30,
+                          10
+                        ],
+                        [
+                          40,
+                          0
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "mistakes",
               "items": [
                 { "wrong": "A flat speed–time line means stopped", "right": "Only a flat line at zero speed means stopped" }
@@ -561,7 +721,7 @@
         ],
         "answer_points": [
           "speed = distance ÷ time",
-          "Distance doubled: 2 × 2.35 = 4.70 m",
+          "The distance is doubled, there and back: 2 × 2.35 = 4.70 m",
           "345 = 4.70 ÷ time",
           "time = 0.0136 s"
         ],
@@ -574,7 +734,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "e168775c-87b7-4c03-a4be-2430ba23030b",
       "d4a9de4a-a77e-4ee9-b0b9-999936a1910a",

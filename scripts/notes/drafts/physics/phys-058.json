@@ -63,7 +63,7 @@
               { "name": "Runway", "detail": "A smooth, straight track. One end is raised a little to cancel out friction." },
               { "name": "Pulley", "detail": "Clamped to the bench edge. It turns the string downwards and stops it rubbing on the bench." },
               { "name": "Hanger and slotted masses", "detail": "Their weight pulls the trolley. This weight is the accelerating force, found with W = m × g." },
-              { "name": "Card on the trolley", "detail": "Blocks the light gate as it passes. The time it blocks the beam gives the trolley's speed." },
+              { "name": "Card on the trolley", "detail": "Blocks the light gate as it passes. Divide the card's length by the time it blocks the beam to get the speed." },
               { "name": "Light gates and data logger", "detail": "Two gates time the card. The data logger works out the velocity at each gate and the acceleration." }
             ]
           }
@@ -77,16 +77,16 @@
           "type": "steps",
           "items": [
             { "lead": "Unhook the hanger.", "text": "Leave the trolley free on the runway." },
-            { "lead": "Raise one end.", "text": "Put a block under the far end of the runway.", "why": "Part of the trolley's weight now acts down the slope and balances friction." },
+            { "lead": "Raise one end.", "text": "Put a block under the end furthest from the pulley.", "why": "Part of the trolley's weight now acts down the slope and balances friction." },
             { "lead": "Give it a nudge.", "text": "Adjust the slope until the trolley rolls at a **constant speed**.", "why": "Constant speed means the forces are balanced, so friction is cancelled." }
           ]
         },
         {
           "type": "quick-check",
           "q": "What does the card on the trolley do?",
-          "options": ["It cancels out friction", "It blocks the light gate's beam so the trolley can be timed", "It adds to the accelerating force"],
+          "options": ["It cancels out friction", "It blocks the light beam", "It adds to the accelerating force"],
           "answer": 1,
-          "right": "Right. The time the card blocks each beam gives the trolley's speed at that gate.",
+          "right": "Right. The card's length divided by the time it blocks the beam gives the speed at that gate.",
           "wrong": "Not quite. Think about what a light gate needs in order to time something."
         }
       ]
@@ -97,7 +97,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers experiment 1, and why masses go onto the trolley rather than off the bench."
+          "text": "This stop covers experiment 1, and why the masses come from the trolley and not from the bench."
         },
         {
           "type": "paragraph",
@@ -109,7 +109,7 @@
             { "emoji": "🛒", "lead": "Start:", "text": "put all the slotted masses on the trolley." },
             { "emoji": "↪️", "lead": "Each run:", "text": "move one mass from the trolley to the hanger. The force goes up." },
             { "emoji": "⚖️", "lead": "Why it's fair:", "text": "mass taken off the trolley equals mass added to the hanger, so the **total mass stays the same**." },
-            { "emoji": "⛰️", "lead": "Another way:", "text": "tilt the runway more steeply. More of the trolley's weight acts down the slope, so the force goes up." }
+            { "emoji": "⛰️", "lead": "Another way:", "text": "use a slope and no hanger. Raise one end of the runway on blocks and measure its height with a metre rule. More of the trolley's weight acts down a steeper slope, so the force goes up." }
           ]
         },
         {
@@ -120,7 +120,7 @@
             "prompt": "Put the steps of experiment 1 in order.",
             "steps": [
               "Set up the trolley on the runway, joined by a string over a pulley to a hanger.",
-              "Raise one end of the runway until the trolley rolls at a constant speed.",
+              "With the hanger unhooked, raise one end of the runway until the trolley rolls at a constant speed.",
               "Put all the slotted masses on the trolley.",
               "Release the trolley and use the light gates to measure its acceleration.",
               "Move one mass from the trolley to the hanger, then repeat.",
@@ -134,13 +134,14 @@
           "items": [
             { "wrong": "Adding new masses to the hanger from the bench", "right": "Move them from the trolley, so the total mass stays fixed" },
             { "wrong": "Letting the hanger hit the floor before the card passes the second gate", "right": "Move the second gate closer, or shorten the string. Once the hanger lands, the force and the acceleration drop to zero." },
-            { "wrong": "Doing each run once", "right": "Repeat each run and take a mean, to cut the effect of random errors" }
+            { "wrong": "Pushing the trolley to start it", "right": "Let go of it from rest, at the same place each time" },
+            { "wrong": "Doing each run once", "right": "Repeat each run and take a mean. This cuts the effect of random errors, the chance changes from run to run." }
           ]
         },
         {
           "type": "quick-check",
-          "q": "What provides the force that accelerates the trolley?",
-          "options": ["The weight of the hanger and its masses", "The tension in the runway", "The trolley's own weight"],
+          "q": "With the string and pulley, what provides the force that accelerates the trolley?",
+          "options": ["The loaded hanger's weight", "The friction on the runway", "The trolley's own weight"],
           "answer": 0,
           "right": "Right. The hanger's weight pulls the string, and the string pulls the trolley.",
           "wrong": "Not quite. What falls and pulls the string?"
@@ -159,7 +160,7 @@
           "type": "steps",
           "items": [
             { "lead": "Fix the force.", "text": "Leave the same masses on the hanger every run.", "why": "The force is the control variable here." },
-            { "lead": "Change the mass.", "text": "Add masses to the trolley, one at a time. Weigh the trolley each time to know the total mass." },
+            { "lead": "Change the mass.", "text": "Add masses to the trolley, one at a time. Weigh the trolley each time and add the mass of the loaded hanger, to get the total mass." },
             { "lead": "Measure.", "text": "Release the trolley and record the acceleration each time." }
           ]
         },
@@ -169,6 +170,69 @@
             { "emoji": "📉", "lead": "What you find:", "text": "as the mass goes up, the acceleration goes **down**." },
             { "emoji": "➗", "lead": "The pattern:", "text": "acceleration is **inversely proportional** to mass. Double the total mass and the acceleration halves." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are example results for a pull of **0.60 N**. At 0.50 kg the acceleration is 1.2 m/s². At 1.0 kg it is 0.60 m/s², which is half."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Acceleration against total mass",
+            "alt": "A line graph of acceleration in m/s² from 0 to 1.2 against total mass in kg from 0 to 2. Points, joined by a smooth curve: (0.5, 1.2), (0.6, 1), (0.75, 0.8), (1, 0.6), (1.2, 0.5), (1.5, 0.4), (2, 0.3).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "total mass in kg",
+                "min": 0,
+                "max": 2,
+                "step": 0.5
+              },
+              "y": {
+                "title": "acceleration in m/s²",
+                "min": 0,
+                "max": 1.2,
+                "step": 0.2
+              },
+              "series": [
+                {
+                  "name": "trolley",
+                  "points": [
+                    [
+                      0.5,
+                      1.2
+                    ],
+                    [
+                      0.6,
+                      1
+                    ],
+                    [
+                      0.75,
+                      0.8
+                    ],
+                    [
+                      1,
+                      0.6
+                    ],
+                    [
+                      1.2,
+                      0.5
+                    ],
+                    [
+                      1.5,
+                      0.4
+                    ],
+                    [
+                      2,
+                      0.3
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -200,29 +264,47 @@
         },
         {
           "type": "paragraph",
-          "text": "Here, each slotted mass on the hanger adds a force of 0.20 N. The data logger records how much the velocity rises in 0.50 s."
+          "text": "In this example the empty hanger weighs 0.20 N, and each slotted mass you move onto it adds another 0.20 N. The data logger records how much the velocity rises in 0.50 s."
         },
         {
           "type": "table",
-          "columns": ["Force (N)", "Δv in 0.50 s (m/s)", "Acceleration (m/s²)"],
+          "columns": ["Force", "Δv in 0.50 s (m/s)", "Acceleration (m/s²)"],
           "rows": [
-            ["0.20", "0.12", "0.24"],
-            ["0.40", "0.26", "0.52"],
-            ["0.60", "0.37", "0.74"],
-            ["0.80", "0.51", "1.02"],
-            ["1.00", "0.62", "1.24"]
+            ["0.20 N", "0.12", "0.24"],
+            ["0.40 N", "0.26", "0.52"],
+            ["0.60 N", "0.37", "0.74"],
+            ["0.80 N", "0.51", "1.02"],
+            ["1.00 N", "0.62", "1.24"]
           ]
         },
         {
           "type": "worked",
           "items": [
-            "Each acceleration is Δv ÷ 0.50:",
+            "Find each acceleration. Divide Δv by the time, 0.50 s.",
             "0.12 ÷ 0.50 = 0.24 m/s²",
             "0.26 ÷ 0.50 = 0.52 m/s²",
             "0.37 ÷ 0.50 = 0.74 m/s²",
             "0.51 ÷ 0.50 = 1.02 m/s²",
             "0.62 ÷ 0.50 = 1.24 m/s²"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the trolley's acceleration from its change in velocity and the time taken.",
+            "question": "A trolley's velocity rises by {dv} m/s in {t} s. Calculate its acceleration.",
+            "variables": [
+              { "id": "dv", "min": 0.17, "max": 0.47, "step": 0.06 },
+              { "id": "t", "min": 0.5, "max": 1.1, "step": 0.3 }
+            ],
+            "answer": { "formula": "dv / t", "unit": "m/s²", "decimals": 3, "tolerance_percent": 2 },
+            "working": ["a = Δv ÷ t", "a = {dv} ÷ {t}", "a = {answer} m/s²"]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Next, plot acceleration up the side against force along the bottom. Draw a straight line of best fit."
         },
         {
           "type": "diagram",
@@ -245,44 +327,36 @@
           "type": "rows",
           "items": [
             { "emoji": "📏", "lead": "Straight line through the origin:", "text": "acceleration is **directly proportional** to the resultant force." },
-            { "emoji": "🎯", "lead": "Points close to the line:", "text": "there is little random error. A point far from the line is an **anomaly**: check it and repeat it." }
+            { "emoji": "🎯", "lead": "Points close to the line:", "text": "there is little random error. A point far from the line, or a run far from its repeats, is an **anomaly**. Repeat it, and leave it out of the mean and the best-fit line." },
+            { "emoji": "↔️", "lead": "Uncertainty:", "text": "half the range of your repeats. Runs of 0.50, 0.52 and 0.54 m/s² have a range of 0.04 m/s², so it is ±0.02 m/s²." }
           ]
         },
         { "type": "subheading", "text": "Using the gradient" },
         {
           "type": "worked",
           "items": [
-            "Pick two points on the best-fit line, far apart: (0, 0) and (1.00 N, 1.25 m/s²).",
-            "Gradient = change in a ÷ change in F = 1.25 ÷ 1.00 = 1.25",
-            "Since a = F ÷ m, the gradient is 1 ÷ m.",
-            "m = 1 ÷ 1.25 = 0.80 kg: the mass of the whole moving system"
+            "Use the best-fit line to find the mass of the moving system.",
+            "Pick two points far apart on the line: (0, 0) and (1.00, 1.25).",
+            "To find the gradient, divide the change in a by the change in F: 1.25 ÷ 1.00 = 1.25",
+            "Because a = F ÷ m, the gradient is 1 ÷ m.",
+            "m = 1 ÷ 1.25 = **0.80 kg**"
           ]
         },
         { "type": "subheading", "text": "No light gates?" },
         {
-          "type": "paragraph",
-          "text": "Release the trolley from rest and time it over a measured distance. Distance ÷ time gives the mean speed. Double it to get the final speed. Then a = final speed ÷ time."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "practice",
-            "alt": "Calculate the trolley's acceleration from its change in velocity and the time taken.",
-            "question": "A trolley's velocity rises by {dv} m/s in {t} s. Calculate its acceleration.",
-            "variables": [
-              { "id": "dv", "min": 0.17, "max": 0.47, "step": 0.06 },
-              { "id": "t", "min": 0.5, "max": 1.1, "step": 0.3 }
-            ],
-            "answer": { "formula": "dv / t", "unit": "m/s²", "decimals": 3, "tolerance_percent": 2 },
-            "working": ["a = Δv ÷ t", "a = {dv} ÷ {t}", "a = {answer} m/s²"]
-          }
+          "type": "steps",
+          "items": [
+            { "lead": "Find the mean velocity.", "text": "Let the trolley go from rest. Divide the distance it travels by the time it takes." },
+            { "lead": "Double it.", "text": "This is the final velocity.", "why": "The trolley starts from rest and speeds up evenly, so its final velocity is twice its mean velocity." },
+            { "lead": "Find the acceleration.", "text": "Divide the final velocity by the same time." }
+          ]
         },
         {
           "type": "quick-check",
           "q": "One point on your graph sits well below the best-fit line. What should you do?",
-          "options": ["Move the line to go through it", "Treat it as an anomaly and repeat that run", "Delete all the results"],
+          "options": ["Redraw the line through it", "Check it and repeat that run", "Delete all the results"],
           "answer": 1,
-          "right": "Right. Check and repeat it, and leave it out of the best-fit line.",
+          "right": "Right. It is an anomaly. Check and repeat it, and leave it out of the best-fit line.",
           "wrong": "Not quite. One odd point shouldn't change the line. What would you check?"
         }
       ]
@@ -341,10 +415,10 @@
           "Hang a weight hanger on a string over a pulley at the end of the bench, so its weight provides the force",
           "Change the force by changing the weights on the hanger",
           "Keep the mass constant by moving weights between the hanger and the trolley",
-          "Slope the runway so the trolley rolls at a constant speed with no force, to cancel friction",
+          "Slope the runway so the trolley rolls at a constant speed with no pull on it, to cancel friction",
           "Use light gates with a card on the trolley and a data logger (or a ticker timer) to measure velocity and time",
-          "Work out the acceleration with a = (v − u) ÷ t",
-          "Plot a graph of force against acceleration"
+          "Work out the acceleration with the equation a = (v − u) ÷ t",
+          "Plot a graph of acceleration against force"
         ],
         "tip": "This is marked by level. The top level needs a full, logical method: making and changing the force, keeping the mass fixed, measuring, and working out the acceleration."
       }
@@ -355,7 +429,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": ["7659b8f0-e9fb-4c2e-9587-3f3ea541d9eb"],
     "exemplar_ids": ["9418d047-5929-4a25-99be-5f4675589262"]
   }
