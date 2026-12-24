@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Viruses are the smallest pathogens. This topic covers how viruses make you ill, and two viral diseases in detail: HIV in people and tobacco mosaic virus in plants."
+          "text": "Viruses are the smallest pathogens. You need an electron microscope to see one. This topic covers how viruses make you ill, and two viral diseases in detail: HIV in people and tobacco mosaic virus in plants."
         },
         {
           "type": "analogy",
@@ -68,6 +68,10 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "How a virus harms a cell"
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
@@ -95,6 +99,10 @@
               }
             ]
           }
+        },
+        {
+          "type": "subheading",
+          "text": "Medicines and viruses"
         },
         {
           "type": "rows",
@@ -176,7 +184,7 @@
             {
               "emoji": "🩸",
               "lead": "Then:",
-              "text": "unless it is controlled, the virus attacks the body's **immune cells**, the white blood cells."
+              "text": "unless it is controlled, the virus attacks the body's **immune cells** and destroys white blood cells. The immune system gets weaker."
             },
             {
               "emoji": "⚠️",
@@ -186,9 +194,97 @@
             {
               "emoji": "💊",
               "lead": "Treatment:",
-              "text": "**antiretroviral drugs** control the virus, so it stops destroying white blood cells. Many people taking them never develop AIDS."
+              "text": "taking **antiretroviral drugs** controls the virus, so it stops destroying white blood cells. Many people who take them never develop AIDS."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph shows a typical pattern for the white blood cells HIV attacks, as a percentage of a healthy number. With no drugs they keep falling, and AIDS develops after about 8 years. If antiretroviral drugs start after 2 years, the number recovers."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "White blood cells after HIV infection",
+            "alt": "A line graph of white blood cells in % from 0 to 100 against time in years from 0 to 10. Points, joined by a smooth curve: no drugs: (0, 100), (1, 72), (2, 62), (4, 48), (6, 34), (8, 20), (10, 8); with drugs: (2, 62), (4, 76), (6, 84), (8, 87), (10, 88).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in years",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "white blood cells in %",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "no drugs",
+                  "points": [
+                    [
+                      0,
+                      100
+                    ],
+                    [
+                      1,
+                      72
+                    ],
+                    [
+                      2,
+                      62
+                    ],
+                    [
+                      4,
+                      48
+                    ],
+                    [
+                      6,
+                      34
+                    ],
+                    [
+                      8,
+                      20
+                    ],
+                    [
+                      10,
+                      8
+                    ]
+                  ]
+                },
+                {
+                  "name": "with drugs",
+                  "points": [
+                    [
+                      2,
+                      62
+                    ],
+                    [
+                      4,
+                      76
+                    ],
+                    [
+                      6,
+                      84
+                    ],
+                    [
+                      8,
+                      87
+                    ],
+                    [
+                      10,
+                      88
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -207,7 +303,7 @@
           "type": "quick-check",
           "q": "Which stage of an HIV infection is called AIDS?",
           "options": [
-            "The late stage, when the immune system is badly damaged",
+            "The late stage, with a failing immune system",
             "The first few weeks, with a flu-like illness",
             "The moment the virus first enters the body"
           ],
@@ -263,7 +359,8 @@
             "Use a **condom** during sex, or avoid sexual intercourse.",
             "Never share needles.",
             "Screen donated blood for HIV before it is used.",
-            "Treat infected people with antiretroviral drugs, so less virus is passed on."
+            "Treat infected people with antiretroviral drugs, so less virus is passed on.",
+            "Teach people how HIV spreads, and offer tests so that people know if they have it."
           ]
         },
         {
@@ -274,7 +371,7 @@
           "type": "quick-check",
           "q": "Why does using a condom reduce the spread of HIV?",
           "options": [
-            "It stops body fluids passing between partners",
+            "It blocks body fluids",
             "It kills the virus",
             "It makes the body produce antibodies"
           ],
@@ -316,6 +413,10 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "Why the plant grows slowly"
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
@@ -342,6 +443,47 @@
                 "word": "Slows down"
               }
             ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Four tobacco plants had different levels of TMV. The worse the infection, the slower the photosynthesis."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Photosynthesis in plants with TMV",
+            "alt": "A bar chart of rate in arbitrary units for each level of TMV in the plant. none: 18, mild: 15, medium: 9, high: 4.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "level of TMV in the plant",
+                "categories": [
+                  "none",
+                  "mild",
+                  "medium",
+                  "high"
+                ]
+              },
+              "y": {
+                "title": "rate in arbitrary units",
+                "min": 0,
+                "max": 20,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "rate",
+                  "values": [
+                    18,
+                    15,
+                    9,
+                    4
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -398,7 +540,7 @@
           "type": "quick-check",
           "q": "One tomato plant in a row has TMV. How is the virus most likely to reach the next plant?",
           "options": [
-            "On a gardener's hands or tools, or by touching leaves",
+            "On hands or garden tools",
             "In droplets that the plant breathes in",
             "Carried by its own roots through the soil"
           ],
@@ -532,7 +674,7 @@
               "type": "quick-check",
               "q": "Why are most young children vaccinated against measles?",
               "options": [
-                "It is a serious illness that can kill",
+                "It can be a fatal illness",
                 "It only affects plants",
                 "Antibiotics cure it easily"
               ],
@@ -741,7 +883,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "d3f3d97c-c0c8-4d9c-b488-2adce13af8a2",
       "67c7ee95-6f13-4c17-9599-5a7b65318841",

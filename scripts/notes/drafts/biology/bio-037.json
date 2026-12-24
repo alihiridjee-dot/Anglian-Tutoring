@@ -42,6 +42,10 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "The route water takes"
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
@@ -83,28 +87,12 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌱", "lead": "Into the root:", "text": "water enters the **root hair cells** by **osmosis**. The soil water is dilute and the cell contents are more concentrated." },
+            { "emoji": "🌱", "lead": "Into the root:", "text": "water enters the **root hair cells** by **osmosis**. Their long hairs give a large surface area. The soil water is dilute and the cell contents are more concentrated." },
             { "emoji": "➡️", "lead": "Across the root:", "text": "water passes from cell to cell until it reaches the xylem in the middle of the root." },
             { "emoji": "🪵", "lead": "Up the stem:", "text": "water moves up the **xylem**. These are hollow tubes of dead cells, with walls strengthened by lignin." },
             { "emoji": "🧂", "lead": "Mineral ions ride along:", "text": "they are dissolved in the water, so the xylem carries them from the roots to the leaves." },
             { "emoji": "⬆️", "lead": "One way only:", "text": "water is lost at the top and taken in at the bottom, so the flow in the xylem is always upwards." }
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "Put the journey of water through a plant in order, from the soil to the air.",
-            "prompt": "Put the journey of water in order, from the soil to the air",
-            "steps": [
-              "Water enters a root hair cell by osmosis",
-              "Water passes across the root to the xylem",
-              "Water is pulled up the xylem in the stem",
-              "Water moves into the cells inside the leaf",
-              "Water evaporates into the air spaces of the leaf",
-              "Water vapour diffuses out through a stoma"
-            ]
-          }
         },
         {
           "type": "quick-check",
@@ -127,9 +115,9 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Into the leaf cells", "text": "Water moves out of the xylem in the leaf and into the **mesophyll cells** by osmosis." },
+            { "lead": "Into the leaf cells", "text": "Water moves out of the xylem in the leaf and into the **spongy mesophyll cells** by osmosis.", "why": "The contents of these cells are more concentrated than the water in the xylem." },
             { "lead": "Evaporate", "text": "Water **evaporates** from the surfaces of the mesophyll cells into the air spaces inside the leaf.", "why": "The air spaces fill with water vapour." },
-            { "lead": "Diffuse", "text": "Water vapour **diffuses** out of the leaf through the open stomata.", "why": "There is more water vapour inside the leaf than in the air outside." },
+            { "lead": "Diffuse", "text": "Water vapour **diffuses** out of the leaf through the open stomata.", "why": "The concentration of water vapour is higher inside the leaf than in the air outside." },
             { "lead": "Pull", "text": "Water molecules stick together, so losing water at the top pulls the whole column up the xylem.", "why": "This is what keeps water flowing up from the roots." }
           ]
         },
@@ -144,6 +132,22 @@
         {
           "type": "tip",
           "text": "Mark schemes give no mark for water moving up the phloem. Name the xylem every time."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the journey of water through a plant in order, from the soil to the air.",
+            "prompt": "Put the journey of water in order, from the soil to the air",
+            "steps": [
+              "Water enters a root hair cell by osmosis",
+              "Water passes across the root to the xylem",
+              "Water is pulled up the xylem in the stem",
+              "Water moves into the cells inside the leaf",
+              "Water evaporates into the air spaces of the leaf",
+              "Water vapour diffuses out through a stoma"
+            ]
+          }
         },
         {
           "type": "quick-check",
@@ -175,15 +179,15 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "How a stoma opens"
+        },
+        {
           "type": "definitions",
           "items": [
             { "term": "Turgid", "meaning": "Swollen and firm, because the cell is full of water." },
             { "term": "Flaccid", "meaning": "Soft and limp, because the cell has lost water." }
           ]
-        },
-        {
-          "type": "subheading",
-          "text": "How a stoma opens"
         },
         {
           "type": "diagram",
@@ -241,8 +245,57 @@
             { "emoji": "☀️", "lead": "In the light:", "text": "stomata open so carbon dioxide can get in for photosynthesis. The plant loses water as the price." },
             { "emoji": "🌙", "lead": "In the dark:", "text": "there is no photosynthesis, so the stomata close and little water is lost." },
             { "emoji": "🥀", "lead": "Short of water:", "text": "guard cells become flaccid and close the stomata. This saves water but slows photosynthesis." },
-            { "emoji": "⬇️", "lead": "Most stomata underneath:", "text": "the lower surface is shaded and cooler, so less water evaporates there." }
+            { "emoji": "⬇️", "lead": "Most stomata underneath:", "text": "the lower surface is cooler, shaded and out of the wind. Stomata there lose less water than they would on top." }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Testing it with grease"
+        },
+        {
+          "type": "paragraph",
+          "text": "Grease blocks stomata, so you can test which side loses more water. Four similar leaves were greased on neither side, the top, the bottom or both. Each was weighed before and after a day hanging up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Mass lost by four leaves in a day",
+            "alt": "A bar chart of mass lost in g for each side greased. neither: 0.42, top: 0.36, bottom: 0.11, both: 0.04.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "side greased",
+                "categories": [
+                  "neither",
+                  "top",
+                  "bottom",
+                  "both"
+                ]
+              },
+              "y": {
+                "title": "mass lost in g",
+                "min": 0,
+                "max": 0.5,
+                "step": 0.1
+              },
+              "series": [
+                {
+                  "name": "leaf",
+                  "values": [
+                    0.42,
+                    0.36,
+                    0.11,
+                    0.04
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The leaf greased on the bottom lost far less than the one greased on the top. So most water leaves through the lower surface, where most stomata are. The top has few, and a waxy, waterproof cuticle."
         },
         {
           "type": "subheading",
@@ -254,7 +307,7 @@
             "It brings water up to the leaves for photosynthesis.",
             "It carries mineral ions up from the roots.",
             "It keeps cells full of water, so they are turgid and the plant stays upright.",
-            "Evaporating water cools the leaf on a hot day."
+            "Evaporating water takes energy from the leaf, which cools it on a hot day."
           ]
         },
         {
@@ -372,9 +425,20 @@
               ]
             },
             {
+              "type": "subheading",
+              "text": "What you may find"
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌳", "lead": "Most leaves:", "text": "few or no stomata on top, which cuts water loss. Those underneath still let in carbon dioxide for photosynthesis." },
+                { "emoji": "🐸", "lead": "Floating leaves:", "text": "a water lily has its stomata on top. Its lower surface is in water, so gases could not be exchanged with the air there." }
+              ]
+            },
+            {
               "type": "quick-check",
               "q": "Why is the nail varnish peeled off rather than looking at the leaf itself?",
-              "options": ["A thin, clear peel lets light through, so the cells can be seen", "The varnish kills the guard cells", "The varnish makes the stomata bigger"],
+              "options": ["The thin peel lets light through", "The varnish kills the guard cells", "The varnish makes stomata bigger"],
               "answer": 0,
               "right": "Yes. A whole leaf is too thick for light to pass through.",
               "wrong": "Not quite. A light microscope needs light to pass through the sample."
@@ -429,7 +493,7 @@
             {
               "type": "quick-check",
               "q": "Guard cells are kept in the dark for a day. Why do their stomata stay closed?",
-              "options": ["They make no sugar, so water does not move into them", "Their walls become thinner", "Phloem takes their water away"],
+              "options": ["They make no sugar", "Their walls become thinner", "Phloem takes their water away"],
               "answer": 0,
               "right": "Right. No light, no photosynthesis, no extra sugar to draw water in.",
               "wrong": "Not quite. What do guard cells need light to make?"
@@ -527,16 +591,17 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🫧", "lead": "Oxygen:", "text": "a waste product of photosynthesis, made only in the light." },
+                { "emoji": "🌿", "lead": "Oxygen:", "text": "a waste product of photosynthesis, made only in the light." },
                 { "emoji": "🌫️", "lead": "Carbon dioxide:", "text": "a waste product of respiration, made all the time, day and night." },
                 { "emoji": "☀️", "lead": "In bright light:", "text": "photosynthesis is faster than respiration, so oxygen leaves through the stomata and carbon dioxide comes in." },
-                { "emoji": "🌙", "lead": "In the dark:", "text": "only respiration happens, so carbon dioxide leaves through the stomata and oxygen comes in." }
+                { "emoji": "🌙", "lead": "In the dark:", "text": "only respiration happens, so carbon dioxide leaves and oxygen comes in. The stomata are nearly closed, so only a little moves." },
+                { "emoji": "🌵", "lead": "Desert plants:", "text": "some do the opposite. Their stomata open at night, when it is cooler, and close by day. They lose less water this way." }
               ]
             },
             {
               "type": "quick-check",
               "q": "A leaf's cells respire in bright light too. Why does no carbon dioxide leave its stomata overall?",
-              "options": ["Photosynthesis uses carbon dioxide faster than respiration makes it", "Respiration stops in the light", "The stomata are closed in the light"],
+              "options": ["Photosynthesis is faster", "Respiration stops in the light", "The stomata close in the light"],
               "answer": 0,
               "right": "Right. The chloroplasts use up the carbon dioxide from respiration, and take in more from the air.",
               "wrong": "Not quite. Respiration never stops. Which process uses carbon dioxide?"
@@ -551,7 +616,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "e9e292ae-1520-4bcf-8606-3e38f778b656",
       "1f7d302e-b3cc-43fd-8495-c769867d0044",
