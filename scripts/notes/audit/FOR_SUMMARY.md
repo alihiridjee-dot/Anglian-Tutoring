@@ -61,8 +61,11 @@ made. Each is tested, alone and with the others, and the full test run passes.
 ## The 56 notes finished before this run
 
 They were read under the older brief, which didn't add pictures or list the ones
-missing. 133 of their 381 stops have a picture (35%), about where the GCSE notes
-stood before the re-read (33%). They are live. About seven batches would give
+missing. The figures pass of 8 December had given eight of them a picture
+(achem-003, achem-007, aphys-004, aphys-041,
+chem-002, chem-076, phys-002, phys-076). 133 of their 381 stops have a
+picture (35%), about where the GCSE notes stood before the re-read (33%). They
+are live. About seven batches would give
 them the same pass, if Ali wants it. Signed notes don't come up in `next`, so it
 needs a list of its own: the 56 are the notes whose audit file was added before
 22 December.
