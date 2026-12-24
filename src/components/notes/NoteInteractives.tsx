@@ -367,7 +367,8 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
 
 // ── Calculation practice ────────────────────────────────────────────────────
 
-const show = (n: number, dp = 4) => (Number.isFinite(n) ? String(+n.toFixed(dp)) : "–");
+const show = (n: number, dp = 4) =>
+  Number.isFinite(n) ? String(+n.toFixed(dp)).replace("-", "−") : "–";
 
 export function Practice({ d }: { d: PracticeDiagram }) {
   const tree = useMemo(() => parseFormula(d.answer.formula), [d.answer.formula]);

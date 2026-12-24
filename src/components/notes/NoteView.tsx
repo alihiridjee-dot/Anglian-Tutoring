@@ -471,10 +471,12 @@ function Predictor({ d }: { d: PredictorDiagram }) {
 
 function fmt(n: number, decimals = 1) {
   return Number.isFinite(n)
-    ? n.toLocaleString("en-GB", {
-        maximumFractionDigits: decimals,
-        minimumFractionDigits: decimals,
-      })
+    ? n
+        .toLocaleString("en-GB", {
+          maximumFractionDigits: decimals,
+          minimumFractionDigits: decimals,
+        })
+        .replace("-", "−")
     : "–";
 }
 

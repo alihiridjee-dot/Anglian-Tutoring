@@ -545,6 +545,9 @@ const GAS = GRID.map(({ c, r }, i) => [
   41 + r * 36 + ((i * 7) % 13) - 6,
 ]);
 
+/** A number with a minus sign, not a hyphen: mercury melts at −39 °C. */
+const signed = (n: number) => String(n).replace("-", "−");
+
 export function ParticlesScene({
   temperature,
   melting,
@@ -619,7 +622,7 @@ export function ParticlesScene({
         <p className="font-display text-2xl font-extrabold">{state}</p>
         <p className="mt-1">{words}</p>
         <p className="mt-2 font-bold">
-          Melts at {melting} {unit} · boils at {boiling} {unit}
+          Melts at {signed(melting)} {unit} · boils at {signed(boiling)} {unit}
         </p>
       </div>
     </div>
