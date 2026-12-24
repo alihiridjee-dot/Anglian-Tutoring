@@ -23,22 +23,26 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Here are the three main ways."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
             "alt": "Three ways to reduce unwanted energy transfers compared: lubrication, streamlining and thermal insulation, with what each reduces, how it works and an example.",
-            "items": ["Lubrication", "Streamlining", "Thermal insulation"],
+            "items": ["Reduces", "How", "Example"],
             "rows": [
-              { "feature": "Reduces", "values": ["Friction between moving parts", "Air resistance (drag)", "Energy transfer by conduction"] },
-              { "feature": "How", "values": ["Oil keeps the surfaces apart", "A smooth shape lets air flow past", "A poor conductor slows the transfer"] },
-              { "feature": "Example", "values": ["Oil on a door hinge", "A cyclist's smooth helmet", "Loft insulation"] }
+              { "feature": "Lubrication", "values": ["Friction between moving parts", "Oil keeps the surfaces apart", "Oil on a door hinge"] },
+              { "feature": "Streamlining", "values": ["Air resistance (drag)", "A smooth shape lets air flow past", "A cyclist's smooth helmet"] },
+              { "feature": "Thermal insulation", "values": ["Energy transfer by conduction", "A poor conductor slows the transfer", "Loft insulation"] }
             ]
           }
         },
         {
           "type": "quick-check",
           "q": "What do all three methods have in common?",
-          "options": ["Less energy is dissipated to the surroundings", "They create extra energy", "They make devices more powerful"],
+          "options": ["Less energy is dissipated", "They create extra energy", "They make devices more powerful"],
           "answer": 0,
           "right": "Right. Each one cuts the energy wasted by heating the surroundings.",
           "wrong": "Not quite. Energy can't be created. What do they cut down?"
@@ -51,7 +55,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how to waste less energy in anything that moves."
+          "text": "This stop covers how to waste less energy in anything that moves. Here is what oil does in a machine."
         },
         {
           "type": "diagram",
@@ -74,6 +78,50 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Say a machine is given 100 J before its gearbox is oiled, and 100 J after. The input is the same, but less is wasted, so more is useful. The machine is more **efficient**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the 100 J goes",
+            "alt": "A bar chart of the energy a machine uses well and wastes, in J, before and after it is oiled. Before oiling: 60 J is useful and 40 J is wasted. After oiling: 80 J is useful and 20 J is wasted.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "the machine",
+                "categories": [
+                  "before oiling",
+                  "after oiling"
+                ]
+              },
+              "y": {
+                "title": "energy in J",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "useful",
+                  "values": [
+                    60,
+                    80
+                  ]
+                },
+                {
+                  "name": "wasted",
+                  "values": [
+                    40,
+                    20
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "mistakes",
           "items": [
             { "wrong": "Oil gives the machine extra energy", "right": "Oil only cuts the energy wasted by friction" },
@@ -82,12 +130,12 @@
         },
         {
           "type": "tip",
-          "text": "Say the oil reduces friction **between the moving parts**, such as in a bearing or a gearbox. Then say less energy is wasted heating them: mark schemes give the second mark for that."
+          "text": "Say the oil reduces friction **between the moving parts**, such as in a bearing or a gearbox. Then say less energy is wasted heating them, so the efficiency goes up. Each step can earn a mark."
         },
         {
           "type": "quick-check",
           "q": "A squeaky door hinge is oiled. Why is it then easier to open the door?",
-          "options": ["Less work is done against friction in the hinge", "The oil pushes the door open", "The door becomes lighter"],
+          "options": ["Less work is done against friction", "The oil pushes the door open", "The door becomes lighter"],
           "answer": 0,
           "right": "Yes. Less friction means less of your push is wasted heating the hinge.",
           "wrong": "Not quite. What does oil reduce between two moving surfaces?"
@@ -105,6 +153,7 @@
         {
           "type": "definitions",
           "items": [
+            { "term": "Conduction", "meaning": "Energy passing through a material from its hotter side to its cooler side." },
             { "term": "Thermal conductivity", "meaning": "How well a material transfers energy by conduction. Higher conductivity means a higher rate of transfer." },
             { "term": "Thermal insulator", "meaning": "A material with a low thermal conductivity, such as foam, wool or trapped air." },
             { "term": "Rate of cooling", "meaning": "How quickly something loses energy and its temperature falls." }
@@ -118,13 +167,14 @@
             { "emoji": "🫧", "lead": "Trapped air:", "text": "air is a poor conductor, so many insulators work by trapping it in tiny pockets." }
           ]
         },
+        { "type": "subheading", "text": "Insulating a house" },
         {
           "type": "list",
           "items": [
-            "**Loft insulation**: a thick layer of fibre on top of the ceiling.",
-            "**Cavity wall insulation**: foam that fills the gap between two layers of brick.",
-            "**Double glazing**: two panes of glass with a gap between them.",
-            "**Draught excluders**: strips that block gaps round doors and windows."
+            "**Loft insulation**: a thick layer of fibre on top of the ceiling. It traps air.",
+            "**Cavity wall insulation**: foam that fills the gap between two layers of brick. It traps air too.",
+            "**Double glazing**: two panes of glass with air or another gas trapped between them.",
+            "**Draught excluders**: strips that block gaps round doors and windows, so warm air can't escape."
           ]
         },
         {
@@ -160,16 +210,21 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how to compare insulators in the lab by timing how fast hot water cools."
+          "text": "This stop covers how to compare insulators in the lab by timing how fast hot water cools. On one GCSE course it is a required practical, for Physics only."
         },
         {
           "type": "steps",
           "items": [
-            { "lead": "Wrap.", "text": "Wrap a can or beaker in the material. Change only one thing: the material, or how thick it is." },
-            { "lead": "Fill.", "text": "Pour in hot water. Use the **same volume** and the **same starting temperature** each time.", "why": "Then only the insulation affects how fast it cools." },
-            { "lead": "Measure.", "text": "Read a thermometer at regular times, using a stopwatch." },
-            { "lead": "Compare.", "text": "Work out the rate of cooling. Repeat and take a mean." }
+            { "lead": "Wrap.", "text": "Wrap a can or beaker in the material. Leave another one bare, to compare." },
+            { "lead": "Fill.", "text": "Measure the hot water with a **measuring cylinder**, pour it in and put on a lid. Use the **same volume** and the **same starting temperature** each time.", "why": "Then only the insulation affects how fast it cools." },
+            { "lead": "Measure.", "text": "Read a **thermometer** at regular times, using a **stopwatch**." },
+            { "lead": "Change one thing.", "text": "Do it again with a new material, or with a thicker layer of the same one. Never change both at once." },
+            { "lead": "Compare.", "text": "Work out each rate of cooling. Repeat and take a mean." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are example results for two cans of hot water, one bare and one wrapped."
         },
         {
           "type": "diagram",
@@ -196,9 +251,12 @@
         {
           "type": "worked",
           "items": [
-            "rate of cooling = temperature drop ÷ time",
-            "Bare can: (70 − 43) ÷ 20 = **1.35 °C per minute**",
-            "Wrapped can: (70 − 57) ÷ 20 = **0.65 °C per minute**",
+            "Use the graph to find how fast each can cools over the **20 minutes**.",
+            "Rate of cooling = temperature drop ÷ time",
+            "Bare can: drop = 70 − 43 = 27 °C",
+            "Wrapped can: drop = 70 − 57 = 13 °C",
+            "Bare can: 27 ÷ 20 = **1.35 °C per minute**",
+            "Wrapped can: 13 ÷ 20 = **0.65 °C per minute**",
             "The wrapped can cools more slowly, so the wrap is a good insulator."
           ]
         },
@@ -237,6 +295,18 @@
       "a": "rate = (78 − 57) ÷ 14 = 21 ÷ 14 = 1.5 °C per minute",
       "marks": 2,
       "points": ["(78 − 57) ÷ 14", "**1.5 °C per minute**"]
+    },
+    {
+      "q": "A factory oils the gears of a conveyor belt. Explain why the belt now needs less energy to move the same boxes.",
+      "a": "The oil reduces friction between the gears, so less energy is wasted heating them. The useful output is the same, so less input is needed: the efficiency has gone up.",
+      "marks": 3,
+      "points": ["**Less friction** between the gears.", "**Less energy wasted** by heating.", "Less input for the same useful output, so the **efficiency increases**."]
+    },
+    {
+      "q": "Describe how to find out which of three materials is the best thermal insulator.",
+      "a": "Wrap a beaker in one material, add hot water and measure how far its temperature falls in 10 minutes. Repeat with the other two, keeping the volume, the starting temperature and the thickness the same. The smallest fall is the best insulator.",
+      "marks": 4,
+      "points": ["Wrap a beaker of hot water in **each material** in turn.", "Same **volume** and **starting temperature** each time.", "Measure the temperature with a thermometer and the time with a stopwatch.", "The **slowest cooling** is the best insulator."]
     }
   ],
   "boards": {
@@ -286,18 +356,18 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) Your course also asks how wires can waste less energy."
+              "text": "Your course also asks how wires can waste less energy."
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔥", "lead": "A current heats a wire.", "text": "The higher the resistance, the more energy is wasted heating it." },
+                { "emoji": "🔥", "lead": "A current heats a wire.", "text": "For the same current, the higher the resistance, the more energy is wasted heating the wire." },
                 { "emoji": "➖", "lead": "Thicker wires", "text": "have a **lower resistance**, so less energy heats them and they stay cooler." }
               ]
             },
             {
               "type": "quick-check",
-              "q": "(Higher tier) A cable is swapped for a thinner one of the same metal. What happens to the energy wasted in it?",
+              "q": "A cable is swapped for a thinner one of the same metal. What happens to the energy wasted in it?",
               "options": ["More is wasted, because its resistance is higher", "Less is wasted, because it is smaller", "No change"],
               "answer": 0,
               "right": "Right. A thinner wire has a higher resistance, so the current heats it more.",
@@ -342,7 +412,8 @@
         "answer_points": [
           "Energy is transferred from the hotter water to the cooler dish.",
           "By **conduction**: aluminium is a good thermal conductor.",
-          "The water's temperature falls and the dish's rises until they are equal; then there is no net transfer."
+          "The water's temperature falls and the dish's rises.",
+          "When they are equal, there is no net transfer."
         ],
         "tip": "Any three of these four ideas score. Name conduction, or say aluminium is a good conductor."
       },
@@ -362,14 +433,16 @@
                 { "emoji": "🪵", "lead": "Insulators,", "text": "such as wood, plastic and air, transfer it slowly." }
               ]
             },
+            { "type": "subheading", "text": "Comparing conductors" },
             {
               "type": "steps",
               "items": [
-                { "lead": "Same size.", "text": "Take rods of different materials, all the same length and thickness." },
+                { "lead": "Same size.", "text": "Take rods of different materials, all the same length and thickness.", "why": "Then only the material makes a difference." },
                 { "lead": "Heat.", "text": "Heat one end of each rod in the same way." },
-                { "lead": "Time.", "text": "Time how long the far end takes to warm up, for example until a dab of wax melts.", "why": "The quickest rod is the best conductor." }
+                { "lead": "Time.", "text": "Time how long the far end takes to warm up, for example until a dab of wax melts. The quickest rod is the **best conductor**." }
               ]
             },
+            { "type": "subheading", "text": "In the kitchen and the living room" },
             {
               "type": "list",
               "items": [
@@ -380,7 +453,7 @@
             {
               "type": "quick-check",
               "q": "Why is a radiator usually fitted low down on a wall?",
-              "options": ["Warm air rises from it, so a convection current carries energy round the whole room", "Cold air rises, so it must be low", "Conduction only works near the floor"],
+              "options": ["Warm air rises and convection starts", "Cold air rises, so it must be low", "Conduction only works near the floor"],
               "answer": 0,
               "right": "Yes. The warm air rises, cooler air sinks and flows back to the radiator, and the whole room warms.",
               "wrong": "Not quite. Does warm air rise or sink?"
@@ -416,19 +489,20 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also asks how covers and trapped air cut energy transfer."
+              "text": "Your course also asks how covers, trapped air and shiny surfaces cut energy transfer."
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "🫧", "lead": "Trapped air", "text": "is a poor conductor, and it can't move, so **convection** is stopped as well as conduction." },
-                { "emoji": "🍲", "lead": "A lid on a liquid", "text": "cuts **evaporation**, which carries energy away from the surface." }
+                { "emoji": "🫧", "lead": "Trapped air", "text": "is a poor conductor, so it cuts **conduction**. It can't circulate, so it cuts **convection** too." },
+                { "emoji": "🍲", "lead": "A lid on a liquid", "text": "cuts **evaporation**, which carries energy away from the surface." },
+                { "emoji": "🪞", "lead": "A shiny outer surface", "text": "gives out little infrared radiation, so it cuts energy transfer by **radiation**." }
               ]
             },
             {
               "type": "quick-check",
               "q": "Why does a duvet keep you warm?",
-              "options": ["It traps air, which is a poor conductor and can't circulate", "It makes its own heat", "It reflects all your energy back"],
+              "options": ["It traps air, a poor conductor", "It makes its own heat", "It reflects all your energy back"],
               "answer": 0,
               "right": "Right. The trapped air cuts conduction and convection.",
               "wrong": "Not quite. What is held between the fibres of a duvet?"
@@ -443,7 +517,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "b3bc72c6-bcd9-4f1e-a18f-109082974b26",
       "6ca793d2-dbf0-42ce-ab73-78f3da5c1f1e",

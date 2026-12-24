@@ -46,22 +46,22 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the rule behind every energy question: energy can be transferred usefully, stored or dissipated, but **never created or destroyed**."
+          "text": "This stop covers the rule behind every energy question: energy can be transferred usefully, stored or dissipated, but **never created or destroyed**. This is the **principle of conservation of energy**."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "📦", "lead": "Closed system:", "text": "no energy gets in or out of the system." },
-            { "emoji": "🟰", "lead": "No net change:", "text": "the total energy in a closed system stays the **same**. It only moves between stores." }
+            { "emoji": "🟰", "lead": "No net change:", "text": "the total energy in a closed system stays the **same**. It only moves between stores." },
+            { "emoji": "📱", "lead": "Not closed:", "text": "a phone on its own. It heats the air around it, so energy leaves it. Count the phone and its surroundings **together**, and the total stays the same." }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "A phone's battery store goes down by **20 J** while it plays music.",
-            "5 J goes to the speaker as sound, which is useful.",
-            "The rest heats the phone and the air: 20 − 5 = **15 J**.",
-            "Check: 5 + 15 = 20 J. The total has not changed."
+            "The chemical store of a phone's battery goes down by **20 J** while it plays a film. **2 J** is given out as light and sound. How much is wasted?",
+            "Wasted = 20 − 2 = **18 J**. It heats the phone and the air.",
+            "Check: 2 + 18 = 20 J. The total has not changed."
           ]
         },
         {
@@ -73,7 +73,7 @@
         },
         {
           "type": "quick-check",
-          "q": "A heater's chemical store goes down by 900 J. 700 J heats the room usefully. How much energy is dissipated?",
+          "q": "The chemical store of a gas heater's fuel goes down by 900 J. 700 J heats the room usefully. How much energy is dissipated?",
           "options": ["200 J", "1600 J", "0 J"],
           "answer": 0,
           "right": "Yes. 900 − 700 = 200 J. The useful and wasted parts add up to the 900 J.",
@@ -101,6 +101,10 @@
         {
           "type": "paragraph",
           "text": "A mechanical process becomes **wasteful** when it causes a rise in temperature. That energy heats the surroundings instead of doing the job."
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow the energy when someone cuts a plank with a saw."
         },
         {
           "type": "diagram",
@@ -170,7 +174,52 @@
           "type": "rows",
           "items": [
             { "emoji": "🧸", "lead": "Wind-up toy:", "text": "elastic store decreases; kinetic store increases; friction in its gears heats the toy and the air." },
-            { "emoji": "🕯️", "lead": "Candle:", "text": "chemical store of the wax decreases; the thermal store of the air increases, and light is given out." }
+            { "emoji": "🕯️", "lead": "Candle:", "text": "chemical store of the wax decreases; the thermal store of the air increases, and light is given out." },
+            { "emoji": "🚲", "lead": "Braking bike:", "text": "kinetic store decreases; friction in the brakes increases the thermal store of the brakes and the air." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the wind-up toy as a diagram. The store at the top goes down, and both stores below it go up. The one on the left is useful. The one on the right is wasted."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the wind-up toy's energy goes",
+            "alt": "A flow diagram of 3 boxes in 2 rows joined by arrows. Top row: elastic store of the spring. Bottom row: kinetic store of the toy and thermal store of toy and air. Arrows: from elastic store of the spring to kinetic store of the toy; from elastic store of the spring to thermal store of toy and air.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "elastic store of the spring"
+                ],
+                [
+                  "kinetic store of the toy",
+                  "thermal store of toy and air"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "elastic store of the spring",
+                  "to": "kinetic store of the toy",
+                  "letter": ""
+                },
+                {
+                  "from": "elastic store of the spring",
+                  "to": "thermal store of toy and air",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        { "type": "subheading", "text": "Why bounces and swings get lower" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏀", "lead": "Bouncing ball:", "text": "each bounce heats the ball and the ground. Less energy is left to lift the ball, so every bounce is **lower**." },
+            { "emoji": "🕰️", "lead": "Pendulum:", "text": "it does work against air resistance, which heats the air. So each swing is a little **lower**, until it stops." }
           ]
         },
         {
@@ -193,7 +242,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the diagram that shows where a device's input energy goes. If your course splits into core and Supplement, Sankey diagrams are Supplement. On other courses every student needs them."
+          "text": "This stop covers the diagram that shows where a device's input energy goes. If your course splits into core and Supplement, it is Supplement. On other courses, it is for everyone."
         },
         {
           "type": "rows",
@@ -207,7 +256,7 @@
         {
           "type": "worked",
           "items": [
-            "An electric toothbrush is supplied with 400 J. 280 J goes to the kinetic store of its moving head.",
+            "An electric toothbrush is supplied with **400 J**. **280 J** goes to the kinetic store of its moving head. How much is wasted?",
             "Wasted = 400 − 280 = **120 J**, heating the toothbrush and the air.",
             "On the diagram, the wasted arrow is 120 ÷ 400 = 0.3 of the input arrow's width."
           ]
@@ -216,7 +265,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Where the electric toothbrush's energy goes",
+            "title": "Where the toothbrush's energy goes",
             "alt": "A Sankey diagram drawn to scale: electrical (400 J) in from the left, splitting into kinetic (280 J) straight on as the useful output, and thermal (120 J) wasted, turning down.",
             "brief": {
               "kind": "sankey",
@@ -245,7 +294,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) In a process with several stages, the useful output of one stage is the input to the next. Each stage branches off some waste."
+          "text": "In a process with several stages, the useful output of one stage is the input to the next. Each stage branches off some waste. Here a solar panel runs a water pump."
         },
         {
           "type": "diagram",
@@ -263,8 +312,9 @@
         {
           "type": "worked",
           "items": [
-            "(Supplement) Panel: 500 J in, 100 J out as electrical energy, so 500 − 100 = **400 J** wasted heating the panel.",
-            "Motor: 100 J in, 70 J out to the water, so 100 − 70 = **30 J** wasted.",
+            "The panel takes in 500 J and gives out 100 J. The motor takes in that 100 J and gives 70 J to the water. How much does each stage waste?",
+            "Panel: 500 − 100 = **400 J**, heating the panel",
+            "Motor: 100 − 70 = **30 J**, heating the motor",
             "Check: 70 + 400 + 30 = 500 J, the same as the input."
           ]
         },
@@ -300,15 +350,21 @@
     },
     {
       "q": "Explain why the total energy of a closed system stays the same when some energy is wasted.",
-      "a": "Energy cannot be created or destroyed. The wasted energy is still in the system, spread out in less useful stores such as the thermal store of the surroundings.",
+      "a": "Energy cannot be created or destroyed, and none leaves a closed system. The wasted energy is still inside it, spread out in less useful stores, such as the thermal stores of its parts.",
       "marks": 2,
-      "points": ["Energy is **never created or destroyed**.", "Wasted energy is still there, in **less useful** stores."]
+      "points": ["Energy is **never created or destroyed**.", "Wasted energy is still in the system, in **less useful** stores."]
     },
     {
       "q": "A lamp's Sankey diagram has an input arrow 60 mm wide and a light arrow 12 mm wide. Calculate the width of the wasted arrow and say what it shows.",
       "a": "60 − 12 = 48 mm. It shows energy dissipated by heating the surroundings.",
       "marks": 2,
       "points": ["**48 mm**", "Energy **heating the surroundings** (wasted)."]
+    },
+    {
+      "q": "A marble rolls across a carpet, slows down and stops. Explain where its energy has gone.",
+      "a": "The marble does work against friction, so its energy is dissipated. It is now in the thermal stores of the marble, the carpet and the air.",
+      "marks": 2,
+      "points": ["The energy is **dissipated**, because of friction.", "It goes to the **thermal stores** of the marble and its surroundings."]
     }
   ],
   "boards": {
@@ -423,7 +479,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "840f4495-3f0d-4aed-a3a6-97234bbbc0de",
       "49c59b9a-ff34-4c34-a20a-c3a566a42880",

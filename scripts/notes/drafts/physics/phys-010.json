@@ -37,7 +37,8 @@
           "items": [
             "Draw wires as **straight lines**, with no gaps except at an open switch.",
             "A current flows only if there is a **complete loop** from one terminal to the other.",
-            "Show the + and − terminals of each cell the right way round."
+            "Show the + and − terminals of each cell the right way round.",
+            "Current is shown flowing round the loop from **+** to **−**."
           ]
         },
         {
@@ -56,7 +57,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers each symbol you need to draw and recognise. Tap each one to learn what it looks like and what it does."
+          "text": "This stop covers each symbol you need to draw and recognise. Tap each one to learn what it looks like and what it does. Sketch it on paper as you go."
         },
         {
           "type": "subheading",
@@ -70,13 +71,14 @@
             "prompt": "Tap a component to see its symbol and job.",
             "parts": [
               { "name": "Cell", "detail": "A long thin line (+) beside a short thick line (−). It pushes current round the circuit." },
-              { "name": "Battery", "detail": "Two or more cell symbols joined + to −. Their potential differences add up." },
+              { "name": "Battery", "detail": "Two or more cell symbols joined + to −. Their potential differences add up, so three 1.5 V cells give 4.5 V." },
               { "name": "d.c. power supply", "detail": "Drawn as a battery, or as two small circles marked + and −. It gives a p.d. that pushes current one way." },
               { "name": "Switch", "detail": "Open: a line tilted up, leaving a gap, so no current flows. Closed: the line lies across the gap, so the loop is complete." },
-              { "name": "Filament lamp", "detail": "A circle with a cross inside. It lights up when a current flows." },
-              { "name": "Motor", "detail": "A circle with an M inside. It spins when a current flows." },
-              { "name": "Ammeter", "detail": "A circle with an A inside. It measures current, in amperes." },
-              { "name": "Voltmeter", "detail": "A circle with a V inside. It measures potential difference, in volts." }
+              { "name": "Filament lamp", "detail": "A circle with a cross inside: ⊗. It lights up when a current flows." },
+              { "name": "Motor", "detail": "A circle with an M inside: Ⓜ︎. It spins when a current flows." },
+              { "name": "Ammeter", "detail": "A circle with an A inside: Ⓐ. It measures current, in amperes." },
+              { "name": "Voltmeter", "detail": "A circle with a V inside: Ⓥ. It measures potential difference, in volts." },
+              { "name": "Fuse", "detail": "A rectangle with a line running straight through it. Its thin wire melts and breaks the circuit if the current gets too large." }
             ]
           }
         },
@@ -91,25 +93,25 @@
             "alt": "Tap each resistor or diode to learn its symbol and how it behaves.",
             "prompt": "Tap a component to see its symbol and how it behaves.",
             "parts": [
-              { "name": "Fixed resistor", "detail": "A small rectangle. Its resistance stays the same." },
+              { "name": "Fixed resistor", "detail": "A small rectangle: ▭. Its resistance stays the same." },
               { "name": "Variable resistor", "detail": "A rectangle with a diagonal arrow through it. You can turn or slide it to change its resistance, and so the current." },
               { "name": "Thermistor", "detail": "A rectangle with a line through it, bent flat at one end. In an NTC thermistor the resistance falls as the temperature rises." },
-              { "name": "LDR", "detail": "A light-dependent resistor: a rectangle in a circle, with two arrows pointing in. Its resistance falls as the light gets brighter." },
-              { "name": "Diode", "detail": "A triangle pointing at a short bar. It lets current through only in the direction the triangle points." },
+              { "name": "LDR", "detail": "A light-dependent resistor: a rectangle, often in a circle, with two arrows pointing in. Its resistance falls as the light gets brighter." },
+              { "name": "Diode", "detail": "A triangle pointing at a short bar: ▷|. It lets current through only in the direction the triangle points." },
               { "name": "LED", "detail": "A light-emitting diode: a diode symbol with two arrows pointing out. It gives out light when current flows the right way through it." }
             ]
           }
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Diodes and LEDs are Supplement content on one course and core on the others."
+          "text": "If your course splits into core and Supplement, diodes and LEDs are Supplement. On other courses, they are for everyone."
         },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "Mixing up the LDR and LED arrows", "right": "LDR: arrows point **in** (light falls on it). LED: arrows point **out** (it gives light)" },
             { "wrong": "Mixing up the thermistor and LDR", "right": "Thermistor: temperature. LDR: light" },
-            { "wrong": "Drawing a lamp as a plain circle", "right": "A lamp has a cross inside; a plain circle with a letter is a meter or motor" }
+            { "wrong": "Drawing a lamp as a plain circle", "right": "A lamp has a cross inside. A letter inside means a meter (A or V) or a motor (M)" }
           ]
         },
         {
@@ -128,7 +130,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the two meters and where each one goes. Each is connected in a different way."
+          "text": "This stop covers the two meters: where each one goes, and how to read it. Each is connected in a different way."
         },
         {
           "type": "rows",
@@ -159,9 +161,38 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "Reading a meter"
+        },
+        {
+          "type": "paragraph",
+          "text": "First work out what one small division is worth. On this dial the numbers go up in 1 V, with 5 small divisions between them, so each is 0.2 V. The pointer is 2 divisions past the 3, so it reads **3.4 V**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A voltmeter reading 3.4 V",
+            "alt": "A voltmeter dial from 0 to 5 V, numbered every 1 V, with 5 small divisions between the numbers, so each small division is 0.2 V. The pointer is 2 small divisions past 3 V, so it reads 3.4 V.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "voltmeter",
+              "min": 0,
+              "max": 5,
+              "step": 1,
+              "minor": 5,
+              "readings": [
+                3.4
+              ],
+              "unit": "V"
+            }
+          }
+        },
+        {
           "type": "mistakes",
           "items": [
-            { "wrong": "Saying \"voltage meter\" or \"current meter\"", "right": "Use the names: **voltmeter** and **ammeter**" },
+            { "wrong": "Counting every small division as 0.1", "right": "Work out what one is worth on that meter" },
+            { "wrong": "Saying \"voltage meter\", \"current meter\" or \"ampmeter\"", "right": "Use the names: **voltmeter** and **ammeter**" },
             { "wrong": "Putting the voltmeter in the main loop", "right": "Add it last, across the component only" }
           ]
         },
@@ -181,7 +212,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the circuit you use to test any component, such as a lamp, a resistor or a diode. You measure the current through it for different potential differences."
+          "text": "This stop covers the circuit you use to test any component, such as a lamp, a resistor or a diode. You measure the current through it for different potential differences. Build it in this order."
         },
         {
           "type": "diagram",
@@ -189,7 +220,7 @@
             "kind": "trail",
             "alt": "Building a test circuit: a series loop of supply, switch, variable resistor, ammeter and the component, then a voltmeter across the component, then readings at several settings.",
             "stops": [
-              { "emoji": "🔋", "label": "Supply", "word": "Start the loop" },
+              { "emoji": "🔋", "label": "Supply", "word": "With a switch" },
               { "emoji": "🎚️", "label": "Variable resistor", "word": "In series" },
               { "emoji": "🅰️", "label": "Ammeter", "word": "In series" },
               { "emoji": "💡", "label": "Component", "word": "Close the loop" },
@@ -212,8 +243,9 @@
           "type": "list",
           "items": [
             "To test a different component, swap it in and repeat the same readings.",
-            "A supply with fixed settings only gives whole volts. A variable resistor in series, or a **potential divider** across the supply, gives a p.d. that changes smoothly.",
-            "Switch off between readings so the component does not heat up."
+            "A supply with fixed settings jumps from one p.d. to the next. A variable resistor in series, or a **potential divider** across the supply, gives a p.d. that changes smoothly.",
+            "Switch off between readings so the component does not heat up.",
+            "No reading? Look for a gap in the loop, or a part connected the wrong way round."
           ]
         },
         {
@@ -234,7 +266,7 @@
   "checks": [
     {
       "q": "Describe how the circuit symbol for an LED differs from the symbol for an LDR.",
-      "a": "An LED is a diode symbol (a triangle pointing at a bar) with arrows pointing out. An LDR is a resistor rectangle in a circle with arrows pointing in.",
+      "a": "An LED is a diode symbol (a triangle pointing at a bar) with arrows pointing out. An LDR is a resistor rectangle, often in a circle, with arrows pointing in.",
       "marks": 2,
       "points": ["LED: a **diode** symbol with arrows pointing **out**.", "LDR: a **resistor** rectangle with arrows pointing **in**."]
     },
@@ -261,6 +293,18 @@
       "a": "Both let current through in one direction only. An LED also gives out light.",
       "marks": 2,
       "points": ["Same: current flows in **one direction** only.", "Different: an LED **gives out light**."]
+    },
+    {
+      "q": "A voltmeter is numbered every 2 V, with 4 small divisions between the numbers. The pointer is 3 small divisions past 6 V. What does it read?",
+      "a": "Each small division is 2 ÷ 4 = 0.5 V. The reading is 6 + 1.5 = 7.5 V.",
+      "marks": 2,
+      "points": ["2 ÷ 4 = 0.5 V for each small division", "**7.5 V**"]
+    },
+    {
+      "q": "A toy has a new battery, a switch and an LED in one loop. No part is broken, but the LED stays off when the switch is closed. Suggest two possible reasons.",
+      "a": "The LED may be the wrong way round, so it lets no current through. Or there may be a gap in the loop, such as a loose wire.",
+      "marks": 2,
+      "points": ["The LED, or the battery, is the **wrong way round**.", "There is a **gap** in the loop, such as a loose wire."]
     }
   ],
   "boards": {
@@ -330,33 +374,36 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also uses these components. Tap each one to learn how it behaves in a circuit."
+              "text": "Your course also uses these components. Tap each one to learn its symbol and how it behaves in a circuit."
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "explorer",
-                "alt": "Tap each component to learn how it behaves in a circuit.",
-                "prompt": "Tap a component to see how it behaves.",
+                "alt": "Tap each component to learn its symbol and how it behaves in a circuit.",
+                "prompt": "Tap a component to see its symbol and how it behaves.",
                 "parts": [
-                  { "name": "Generator", "detail": "Produces a p.d. when it is turned, transferring energy from a kinetic store." },
-                  { "name": "Heater", "detail": "Transfers energy to the thermal store of its surroundings when current flows." },
-                  { "name": "Bell", "detail": "Rings when a current flows through it." },
-                  { "name": "Fuse", "detail": "A thin wire that melts and breaks the circuit if the current gets too large." },
-                  { "name": "Magnetising coil", "detail": "A coil of wire that becomes a magnet while current flows in it." },
-                  { "name": "Relay", "detail": "A switch worked by a coil: a small current in the coil switches on a separate circuit." },
-                  { "name": "Transformer", "detail": "Two coils on an iron core. It changes the size of an alternating p.d." },
-                  { "name": "Potential divider", "detail": "Two resistors in series across a supply, or one resistor with a sliding contact. It gives out part of the supply's p.d." }
+                  { "name": "Generator", "detail": "A circle with a G inside: Ⓖ. It produces a p.d. when it is turned, transferring energy from a kinetic store." },
+                  { "name": "Heater", "detail": "A rectangle split into boxes by short lines. It transfers energy to the thermal store of its surroundings when current flows." },
+                  { "name": "Bell", "detail": "A half circle with both wires joined to its flat side. It rings when a current flows through it." },
+                  { "name": "Magnetising coil", "detail": "A row of loops. The coil becomes a magnet while current flows in it." },
+                  { "name": "Relay", "detail": "A coil, often drawn as a plain box, beside the switch it works. A small current in the coil switches on a separate circuit." },
+                  { "name": "Transformer", "detail": "Two coils side by side, with lines between them for the iron core. It changes the size of an alternating p.d." },
+                  { "name": "Potential divider", "detail": "Two resistors in series across a supply, or one resistor with a sliding contact, drawn as an arrow pointing at its side. It gives out part of the supply's p.d." }
                 ]
               }
             },
             {
+              "type": "paragraph",
+              "text": "(Supplement) A diode lets current through one way only. So it can turn alternating current (a.c.), which keeps changing direction, into direct current (d.c.)."
+            },
+            {
               "type": "quick-check",
-              "q": "Which component protects a circuit by melting when the current is too large?",
-              "options": ["A fuse", "A relay", "A bell"],
+              "q": "Which component uses a small current to switch on a separate circuit?",
+              "options": ["A relay", "A generator", "A bell"],
               "answer": 0,
-              "right": "Right. Its thin wire melts and breaks the circuit.",
-              "wrong": "Not quite. Look for the one that breaks on purpose."
+              "right": "Right. The small current flows in its coil, and the coil works the switch.",
+              "wrong": "Not quite. Look for the one with a switch in it."
             }
           ]
         },
@@ -366,7 +413,16 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Ammeters and voltmeters are **analogue** (a pointer on a scale) or **digital** (a number on a screen). Many have several ranges."
+              "text": "Your course also asks how to use meters that have several ranges. Ammeters and voltmeters are **analogue** (a pointer on a scale) or **digital** (a number on a screen)."
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Check zero.", "text": "Before you connect it, an analogue pointer should sit on zero. If it doesn't, reset it first." },
+                { "lead": "Start high.", "text": "Begin on the largest range if you don't know how big the reading will be.", "why": "Too small a range can overload the meter." },
+                { "lead": "Step down.", "text": "Choose the smallest range that is still bigger than the reading.", "why": "The pointer moves further, or the screen shows more figures, so the reading is more precise." },
+                { "lead": "Read it.", "text": "Use the scale that matches the range, and work out what one small division is worth." }
+              ]
             },
             {
               "type": "diagram",
@@ -387,20 +443,12 @@
               }
             },
             {
-              "type": "steps",
-              "items": [
-                { "lead": "Start high.", "text": "Begin on the largest range if you don't know the size.", "why": "Too small a range can overload the meter." },
-                { "lead": "Step down.", "text": "Choose the smallest range that is still bigger than the reading.", "why": "The pointer moves further, so the reading is more precise." },
-                { "lead": "Read it.", "text": "Use the scale that matches the range, and work out what one small division is worth." },
-                { "lead": "Check zero.", "text": "With no current, an analogue pointer should sit on zero." }
-              ]
-            },
-            {
               "type": "worked",
               "items": [
-                "The dial is numbered every 0.2 A with 4 small divisions between numbers.",
-                "One small division = 0.2 ÷ 4 = 0.05 A",
-                "The pointer is 1 division past 0.6, so the reading is 0.6 + 0.05 = **0.65 A**"
+                "What does this ammeter read? It is numbered every 0.2 A, with 4 small divisions between the numbers.",
+                "One division: 0.2 ÷ 4 = 0.05 A",
+                "The pointer is 1 division past 0.6.",
+                "Reading: 0.6 + 0.05 = **0.65 A**"
               ]
             },
             {
@@ -419,23 +467,26 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Two resistors in series across a supply share its p.d. The bigger resistor gets the bigger share, in proportion to its resistance."
+              "text": "This stop covers how two resistors in series share the p.d. of a supply. The bigger resistor gets the bigger share, in proportion to its resistance."
             },
             {
               "type": "worked",
               "items": [
-                "A 9.0 V supply is across a 30 Ω and a 60 Ω resistor in series. Total resistance = 30 + 60 = 90 Ω",
-                "p.d. across 30 Ω = 9.0 × 30 ÷ 90 = **3.0 V**",
-                "p.d. across 60 Ω = 9.0 × 60 ÷ 90 = **6.0 V**",
+                "A 9.0 V supply is across a 30 Ω and a 60 Ω resistor in series. What is the p.d. across each?",
+                "Total: 30 + 60 = 90 Ω",
+                "30 Ω: 9.0 × 30 ÷ 90 = **3.0 V**",
+                "60 Ω: 9.0 × 60 ÷ 90 = **6.0 V**",
                 "Check: 3.0 + 6.0 = 9.0 V"
               ]
             },
             {
               "type": "list",
               "items": [
-                "(Supplement) A **variable potential divider** gives an output p.d. you can change.",
-                "Swap one resistor for a variable resistor, an LDR or a thermistor.",
-                "If that resistor's resistance rises, it takes a bigger share of the p.d., and the other takes less."
+                "The two shares add up to the supply's p.d. Subtract one from it to find the other.",
+                "A **variable potential divider** gives an output p.d. you can change.",
+                "To make one, swap one resistor for a variable resistor, an LDR or a thermistor.",
+                "If that resistor's resistance rises, it takes a bigger share of the p.d., and the other takes less.",
+                "A thermistor that warms up has less resistance. Its share falls, and the fixed resistor's share rises."
               ]
             },
             {
@@ -473,13 +524,13 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A lamp or an LED can show whether a current is flowing in a circuit."
+              "text": "Your course also asks how a lamp or an LED can show whether a current is flowing in a circuit."
             },
             {
               "type": "rows",
               "items": [
                 { "emoji": "💡", "lead": "Lit:", "text": "a current is flowing in that part of the circuit." },
-                { "emoji": "⚫", "lead": "Off:", "text": "no current, so the loop is broken somewhere." },
+                { "emoji": "⚫", "lead": "Off:", "text": "no current, perhaps because the loop is broken somewhere." },
                 { "emoji": "↔️", "lead": "LED:", "text": "lights only when current flows the right way through it." }
               ]
             },
@@ -522,6 +573,6 @@
       "57f1294d-eb6e-4402-a55d-01ffa1be8dcd"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-24"
   }
 }
