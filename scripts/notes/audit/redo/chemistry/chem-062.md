@@ -1,4 +1,4 @@
-# chem-062: a correction to a signed note, still to make
+# chem-062: a correction to a signed note, made and signed on 2026-12-24
 
 - The `ocr` worked example (June 2019, Paper 3, Q18(c)(i)) prints the equation
   just as the exam paper did, and it doesn't balance: CH₃OH + 2O₂ → CO₂ + 2H₂O

@@ -11,6 +11,7 @@
 - [readability] s3.b3: lowering and raising the rods were numbered 1 and 2, as if one came after the other. They are two choices, so now two rows under a small heading.
 - [readability] edexcel_igcse.e0.b2: the stop went from shielding to waste with nothing to say so. A small heading now does.
 - [site] cambridge_igcse.e0.b1 on a phone: the equation breaks before its arrow, as it should, but the two rows sit so close that uranium's 92 is nearly level with rubidium's 90, and the two coloured boxes touch. A little more room between rows would do it. (Fixed 2026-12-24.)
+- [accuracy] checks, question 5 (2026-12-24, after signing): the turned card gave three points for two marks without saying that any two will do, so a full answer could look like 2 out of 3. Only `a` said it, and the card doesn't show that. The first point now starts "Any two of these:".
 
 Worked through and found right: the mousetrap picture; what goes in and what comes out of one fission, against the `aqa`, `ocr` and `edexcel_igcse` schemes; moderator and control rods, and the predictor's four answers; E = N × e, 2400 MJ ÷ 3.0 × 10⁻¹¹ J = 8.0 × 10¹⁹; the practice sums for each number it can pick; 1.4 × 10⁹ ÷ (4.0 × 10¹⁹) = 3.5 × 10⁻¹¹ J; both nuclide equations, top and bottom; for and against; every quick check; the five checks; the five worked examples against their questions and schemes.
 
@@ -25,5 +26,6 @@ Worked through and found right: the mousetrap picture; what goes in and what com
 - s3.b3: every word of the two steps is in the two rows, and the order no longer suggests that one follows the other.
 - edexcel.e0.b1: the turbine does turn the generator. True, and the quick check under it says the same.
 - The two `[wanted]` lines stand. The `[site]` line is still so on a phone: the two rows of the equation sit very close.
+- checks, question 5 (2026-12-24, after signing): confirmed. The student's sentence has three mistakes, the question asks for two, and each point on the card puts one of them right, as s1.b4 teaches. Nothing else in the note moved. The card was turned over and read on the phone.
 
-Signed 2026-12-24 (37b246af45).
+Signed 2026-12-24 (43e03f644c).
