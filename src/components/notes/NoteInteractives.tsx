@@ -367,8 +367,9 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
 
 // ── Calculation practice ────────────────────────────────────────────────────
 
-const show = (n: number, dp = 4) =>
-  Number.isFinite(n) ? String(+n.toFixed(dp)).replace("-", "−") : "–";
+/** A number as the page prints it. With `all`, every decimal place shows: 29 to one place is 29.0. */
+const show = (n: number, dp = 4, all = false) =>
+  Number.isFinite(n) ? (all ? n.toFixed(dp) : String(+n.toFixed(dp))).replace("-", "−") : "–";
 
 export function Practice({ d }: { d: PracticeDiagram }) {
   const tree = useMemo(() => parseFormula(d.answer.formula), [d.answer.formula]);
@@ -386,9 +387,11 @@ export function Practice({ d }: { d: PracticeDiagram }) {
 
   const answer = evaluate(tree, vars);
   const rounded = roundAnswer(answer, d.answer.decimals);
+  // A question that asks for decimal places is answered with all of them.
+  const bare = show(rounded, d.answer.decimals, d.question.includes("decimal place"));
   const values = {
     ...Object.fromEntries(Object.entries(vars).map(([k, v]) => [k, show(v)])),
-    answer: `${show(rounded, d.answer.decimals)}${d.answer.unit ? ` ${d.answer.unit}` : ""}`,
+    answer: `${bare}${d.answer.unit ? ` ${d.answer.unit}` : ""}`,
   };
   const check = () => {
     const tol =
@@ -463,9 +466,7 @@ export function Practice({ d }: { d: PracticeDiagram }) {
         <ol className="list-decimal space-y-1 pl-6">
           {d.working.map((w, i) => (
             <li key={i}>
-              <Inline
-                text={fillWorking(w, values, show(rounded, d.answer.decimals), d.answer.unit)}
-              />
+              <Inline text={fillWorking(w, values, bare, d.answer.unit)} />
             </li>
           ))}
         </ol>
