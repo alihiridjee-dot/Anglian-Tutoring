@@ -6941,13 +6941,15 @@ html[data-tour="dock"] [data-guide="page-content"] {
 .nr-exam-q > * {
   max-width: 100%;
 }
+/* A card is as wide as its column at most, so a long formula in it wraps. */
 .nr-cards {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 @media (min-width: 720px) {
   .nr-cards {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 .nr-flip {
@@ -6962,6 +6964,7 @@ html[data-tour="dock"] [data-guide="page-content"] {
 }
 .nr-flip-in {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   height: 100%;
   transform-style: preserve-3d;
   transition: transform 0.55s cubic-bezier(0.3, 1.25, 0.5, 1);

@@ -228,7 +228,7 @@ export function Sort({ d }: { d: SortDiagram }) {
             className={`rounded-xl border-[1.5px] p-3 ${checked && placed[i] != null ? (placed[i] === it.group ? "tint-emerald" : "tint-rose") : ""} border-[color-mix(in_oklab,var(--tint)_35%,transparent)] bg-[color-mix(in_oklab,var(--tint)_6%,var(--card))]`}
           >
             <p className="flex justify-between gap-2">
-              <span>
+              <span className="min-w-0">
                 <Inline text={it.text} />
               </span>
               {checked && placed[i] != null ? <Mark ok={placed[i] === it.group} /> : null}
