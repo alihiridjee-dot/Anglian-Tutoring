@@ -8,6 +8,7 @@ import {
   fillWorking,
   holdTogether,
   inlineRuns,
+  partClue,
   sequencePlaces,
   stepsOf,
   type ExplorerDiagram,
@@ -592,7 +593,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
             Question {q + 1} of {queue.length} · score {score}
           </p>
           <div className="rounded-xl bg-[color-mix(in_oklab,var(--tint)_7%,var(--card))] p-4">
-            <Inline text={d.parts[target].detail} />
+            <Inline text={partClue(d.parts[target])} />
           </div>
           <div className="flex flex-wrap gap-2">
             {choices.map((c) => (
@@ -612,7 +613,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
           {picked != null ? (
             <div className="flex flex-wrap items-center gap-3">
               <Verdict ok={picked === target}>
-                {picked === target ? "Correct." : `It's the ${d.parts[target].name}.`}
+                {picked === target ? "Correct." : `Answer: ${d.parts[target].name}.`}
               </Verdict>
               <button
                 className={btn}

@@ -9,6 +9,7 @@ import {
   holdTogether,
   inlineRuns,
   noteLayerFor,
+  partClue,
   pickNoteLayer,
   resultDecimals,
   sequencePlaces,
@@ -218,6 +219,31 @@ describe("a heading set in capitals", () => {
   test("words are still in capitals", () => {
     for (const s of ["Born–Haber cycle", "Copper(II) and a base", "E.m.f. of a coil", "Fick's law"])
       expect(drawn(s)).toBe(s.toUpperCase());
+  });
+});
+
+describe("partClue", () => {
+  test("a clue never prints its own answer", () => {
+    const clue = (name: string, detail: string) => partClue({ name, detail });
+    expect(clue("Starch", "Glucose is stored as insoluble starch.")).toBe(
+      "Glucose is stored as insoluble ______.",
+    );
+    expect(clue("Base", "A, T, C or G. Pairs of bases hold the strands.")).toBe(
+      "A, T, C or G. Pairs of ______ hold the strands.",
+    );
+    expect(clue("Rectum and anus", "The rectum stores faeces, which leave by the anus.")).toBe(
+      "The ______ stores faeces, which leave by the ______.",
+    );
+  });
+
+  test("any other clue is as the note wrote it", () => {
+    for (const [name, detail] of [
+      ["Central carbon", "The carbon atom the four other groups are bonded to."],
+      ["Amine group (–NH₂)", "Loses H when a peptide bond forms."],
+      ["Cell", "It stores the cellulose."],
+      ["Ca²⁺ calcium", "Two Ca²⁺ ions bind to troponin."],
+    ])
+      expect(partClue({ name, detail })).toBe(detail);
   });
 });
 

@@ -612,6 +612,31 @@ export function fillWorking(
   return fillTemplate(filled, values);
 }
 
+/**
+ * An explorer part's clue for its self-test, with the part's own name left
+ * blank: "Spare glucose is converted into insoluble ______ and stored". A name
+ * in two halves, "Rectum and anus", is looked for as two.
+ */
+export const partClue = ({ name, detail }: ExplorerDiagram["parts"][number]): string =>
+  name
+    .replace(/\s*\([^)]*\)/g, "")
+    .split(/\s+(?:and|or)\s+|[,:/]\s*/)
+    .map((n) =>
+      n
+        .trim()
+        .replace(/s$/, "")
+        .replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+    )
+    .filter(Boolean)
+    .reduce(
+      (clue, n) =>
+        clue.replace(
+          new RegExp(`(?<![\\p{L}\\d])${n}s?(?![\\p{L}\\d⁰¹²³⁴-⁹⁺⁻₀-₉])`, "giu"),
+          "______",
+        ),
+      detail,
+    );
+
 /** The values a practice variable can take: min, min+step, … ≤ max. */
 export function stepsOf(v: { min: number; max: number; step: number }): number[] {
   const out: number[] = [];
