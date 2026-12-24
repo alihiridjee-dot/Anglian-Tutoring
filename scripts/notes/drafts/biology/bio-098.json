@@ -3,7 +3,7 @@
   "concept_id": "bio-098",
   "subject": "biology",
   "title": "Sex determination",
-  "key_idea": "One of your 23 pairs of chromosomes decides your sex. Females are **XX** and males are **XY**. Every egg carries an X, and each sperm carries an X or a Y. So the sperm decides the sex, and each child has a 0.5 chance of being either sex.",
+  "key_idea": "One of your 23 pairs of chromosomes decides your sex. Females are **XX** and males are **XY**. Every egg carries an X, and each sperm carries an X or a Y. So the sperm decides the sex, and each child has a 0.5 chance of being male.",
   "sections": [
     {
       "heading": "Start here",
@@ -47,7 +47,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers which sex chromosome each gamete carries. Gametes are made by meiosis, so each one gets just one chromosome from each pair."
+          "text": "This stop covers which sex chromosome each gamete carries. Gametes are made by meiosis, so each one gets just one chromosome from each pair. That makes 23 chromosomes: 22 others and one sex chromosome."
         },
         {
           "type": "diagram",
@@ -99,11 +99,15 @@
         },
         {
           "type": "table",
-          "columns": ["Gametes", "Sperm X", "Sperm Y"],
+          "columns": ["Gametes", "Egg X", "Egg X"],
           "rows": [
-            ["Egg X", "XX girl", "XY boy"],
-            ["Egg X", "XX girl", "XY boy"]
+            ["Sperm X", "XX female", "XX female"],
+            ["Sperm Y", "XY male", "XY male"]
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the same square with its chances. It writes YX for XY: they mean the same."
         },
         {
           "type": "diagram",
@@ -137,7 +141,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔢", "lead": "Probability:", "text": "0.5, 50%, ½ or 1 in 2. These all mean the same." },
+            { "emoji": "🔢", "lead": "Probability:", "text": "1 in 2, ½, 0.5 or 50%. These all mean the same." },
             { "emoji": "⚖️", "lead": "Ratio:", "text": "the expected ratio of males to females is **1 : 1**. A ratio compares two groups; it is not a probability." },
             { "emoji": "🎲", "lead": "Each child:", "text": "which sperm reaches the egg is **random**, so the chance starts again at 0.5 for every fertilisation." }
           ]
@@ -145,7 +149,7 @@
         { "type": "subheading", "text": "Expected numbers" },
         {
           "type": "paragraph",
-          "text": "Use direct proportion. Multiply the number of offspring by 0.5 to get the number of each sex you expect. Real numbers are close to this, rarely exact."
+          "text": "Use direct proportion. Multiply the number of offspring by 0.5 to get the number of each sex you expect."
         },
         {
           "type": "worked",
@@ -167,11 +171,56 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "Expected is not exact"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each child is a separate chance, so a small family can be all boys. Count more and more births, and the share of boys gets closer to 50%. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The more births, the closer to half",
+            "alt": "A bar chart of boys in % for each number of births. 3: 100, 20: 60, 100: 47, 1000: 51.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "number of births",
+                "categories": [
+                  "3",
+                  "20",
+                  "100",
+                  "1000"
+                ]
+              },
+              "y": {
+                "title": "boys in %",
+                "min": 0,
+                "max": 100,
+                "step": 25
+              },
+              "series": [
+                {
+                  "name": "boys",
+                  "values": [
+                    100,
+                    60,
+                    47,
+                    51
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "mistakes",
           "items": [
             { "wrong": "Writing the probability as 50 : 50.", "right": "That is a **ratio**. Write the probability as 0.5, 50% or ½." },
             { "wrong": "The egg decides the sex.", "right": "Every egg is X. The **sperm** decides." },
-            { "wrong": "Males are YY.", "right": "Males are **XY**. No one has two Y chromosomes." }
+            { "wrong": "Males are YY.", "right": "Males are **XY**: an X from the mother and a Y from the father." }
           ]
         },
         {
@@ -305,6 +354,10 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "The same works for several children, because each child is a separate chance. The chance that two children are both girls is 0.5 × 0.5 = 0.25."
+            },
+            {
               "type": "quick-check",
               "q": "Why can you multiply the chance of a boy by the chance of a genotype for another gene?",
               "options": ["The two are inherited separately", "Genes for sex are dominant", "Every chance in genetics is 0.5"],
@@ -337,6 +390,6 @@
       "d155da84-4b7c-4365-89ec-4d733cfc9c53"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

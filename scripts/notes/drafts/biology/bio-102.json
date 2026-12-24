@@ -27,7 +27,7 @@
           "type": "definitions",
           "items": [
             { "term": "Genome", "meaning": "All the genetic material of an organism." },
-            { "term": "Base", "meaning": "One of the four letters of DNA: **A, C, G and T**." },
+            { "term": "Base", "meaning": "One of four chemicals in DNA, written as the letters **A, C, G and T**." },
             { "term": "Sequencing", "meaning": "Reading the **order of the bases** in a piece of DNA." },
             { "term": "Allele", "meaning": "A different version of the same gene." },
             { "term": "Genomic medicine", "meaning": "Diagnosis and treatment matched to a person's own genome. Also called **personalised medicine**." }
@@ -35,7 +35,7 @@
         },
         {
           "type": "paragraph",
-          "text": "What DNA, genes and chromosomes are is taught in the note on DNA and the genome."
+          "text": "The note on DNA and the genome explains DNA, genes and chromosomes."
         },
         {
           "type": "quick-check",
@@ -75,7 +75,12 @@
             { "emoji": "📍", "lead": "Genes mapped:", "text": "the **location** of each gene on the chromosomes, about 20 000 genes in all." },
             { "emoji": "⚙️", "lead": "Jobs found:", "text": "the **role of genes** and the proteins they make." },
             { "emoji": "🔎", "lead": "Alleles found:", "text": "the **alleles and mutations** that are linked to diseases." },
-            { "emoji": "🌍", "lead": "Our past:", "text": "comparing genomes from around the world helps trace how humans **migrated** long ago." }
+            { "emoji": "🌍", "lead": "Our past:", "text": "comparing genomes from around the world helps trace how humans **migrated** long ago." },
+            {
+              "emoji": "🌱",
+              "lead": "Other living things:",
+              "text": "scientists now read the genomes of plants and animals too. This shows how closely species are related, and can find useful genes and new medicines."
+            }
           ]
         },
         {
@@ -143,8 +148,52 @@
             { "emoji": "🧪", "lead": "Genetic testing:", "text": "a person's DNA is checked for alleles linked to a disease." },
             { "emoji": "🎲", "lead": "A risk, not a certainty:", "text": "an allele can make a disease **more likely**. Other genes and lifestyle also play a part." },
             { "emoji": "🥗", "lead": "Act early:", "text": "a person at risk can **change their lifestyle**, have regular check-ups, or take medicine to prevent the disease." },
-            { "emoji": "👪", "lead": "Inherited disorders:", "text": "tests show who has or carries a faulty allele, which helps understand and treat the disorder." }
+            { "emoji": "👪", "lead": "Inherited disorders:", "text": "tests show who has a disorder, and who **carries** the allele but is well. This helps doctors understand and treat the disorder. It also helps couples who plan to have children." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The chart shows the risk of heart disease with and without one allele. The allele raises the risk, but a healthy lifestyle lowers it. No bar is at 100%, so the disease is never certain. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Genes and lifestyle both change the risk",
+            "alt": "A bar chart of risk of heart disease in % for each lifestyle. without allele: unhealthy: 20, healthy: 10; with allele: unhealthy: 40, healthy: 22.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "lifestyle",
+                "categories": [
+                  "unhealthy",
+                  "healthy"
+                ]
+              },
+              "y": {
+                "title": "risk of heart disease in %",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "without allele",
+                  "values": [
+                    20,
+                    10
+                  ]
+                },
+                {
+                  "name": "with allele",
+                  "values": [
+                    40,
+                    22
+                  ]
+                }
+              ]
+            }
+          }
         },
         { "type": "subheading", "text": "Drugs matched to a genome" },
         {
@@ -155,6 +204,70 @@
             { "emoji": "✅", "lead": "Why it helps:", "text": "treatment works better, with **fewer side effects** and less time wasted on drugs that don't work." },
             { "emoji": "🔬", "lead": "New medicines:", "text": "knowing which gene causes a disease helps scientists design **new drugs** for it." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are two patients with the same disease. The doctor reads each genome first, and then chooses the drug."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Choosing a drug by reading the genome",
+            "alt": "A flow diagram of 7 boxes in 4 rows joined by arrows. Top row: two patients, one disease. Next row: genome has allele M and genome has allele N. Next row: drug A will work well and drug A will work badly. Bottom row: given drug A and given drug B. Arrows: from two patients, one disease to genome has allele M; from two patients, one disease to genome has allele N; from genome has allele M to drug A will work well; from genome has allele N to drug A will work badly; from drug A will work well to given drug A; from drug A will work badly to given drug B.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "two patients, one disease"
+                ],
+                [
+                  "genome has allele M",
+                  "genome has allele N"
+                ],
+                [
+                  "drug A will work well",
+                  "drug A will work badly"
+                ],
+                [
+                  "given drug A",
+                  "given drug B"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "two patients, one disease",
+                  "to": "genome has allele M",
+                  "letter": ""
+                },
+                {
+                  "from": "two patients, one disease",
+                  "to": "genome has allele N",
+                  "letter": ""
+                },
+                {
+                  "from": "genome has allele M",
+                  "to": "drug A will work well",
+                  "letter": ""
+                },
+                {
+                  "from": "genome has allele N",
+                  "to": "drug A will work badly",
+                  "letter": ""
+                },
+                {
+                  "from": "drug A will work well",
+                  "to": "given drug A",
+                  "letter": ""
+                },
+                {
+                  "from": "drug A will work badly",
+                  "to": "given drug B",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -305,6 +418,6 @@
       "b14b4f53-9ef7-41a8-93b4-991d076460f0"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }
