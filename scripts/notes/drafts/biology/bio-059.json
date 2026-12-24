@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Photosynthesis makes glucose. That glucose is the raw material for almost everything a plant needs. This topic is where it goes."
+          "text": "Photosynthesis makes glucose. That glucose is the raw material for almost everything a plant makes. This topic shows where it goes."
         },
         {
           "type": "analogy",
@@ -127,12 +127,12 @@
             {
               "emoji": "🥔",
               "lead": "Why store starch, not glucose?",
-              "text": "Starch is **insoluble**, so it stays put in the storage cells instead of dissolving away."
+              "text": "Glucose dissolves, so a lot of it in a cell would draw in water by **osmosis**. Starch is **insoluble**, so it doesn't, and it stays in the cell."
             },
             {
               "emoji": "🌻",
-              "lead": "Fats and oils",
-              "text": "pack a lot of stored energy into a small space, which suits seeds."
+              "lead": "Why do seeds store fats and oils?",
+              "text": "They pack a lot of stored energy into a small space."
             }
           ]
         },
@@ -151,7 +151,7 @@
         },
         {
           "type": "tip",
-          "text": "Write \"releases energy\". Some mark schemes give no mark for energy that is \"produced\" or \"made\"."
+          "text": "Asked for a use of glucose? Name what the plant makes from it, such as starch or cellulose, or say \"used in respiration\". \"Used for growth\" scores in one mark scheme but not in another."
         },
         {
           "type": "quick-check",
@@ -176,7 +176,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Glucose contains only carbon, hydrogen and oxygen. Some things a plant makes need other elements, which the roots take in from the soil as ions."
+          "text": "Glucose contains only carbon, hydrogen and oxygen. Some things a plant makes need other elements. The roots take these in from the soil as ions, by **active transport**."
         },
         {
           "type": "diagram",
@@ -186,23 +186,23 @@
             "stops": [
               {
                 "emoji": "🍬",
-                "label": "Glucose",
-                "word": "From photosynthesis"
-              },
-              {
-                "emoji": "🧂",
-                "label": "Nitrate ions",
-                "word": "From the soil"
+                "label": "Glucose + nitrate",
+                "word": "Used together"
               },
               {
                 "emoji": "🔗",
                 "label": "Amino acids",
-                "word": "Made"
+                "word": "Small molecules"
               },
               {
                 "emoji": "🧬",
                 "label": "Proteins",
-                "word": "For growth"
+                "word": "Long chains"
+              },
+              {
+                "emoji": "🌻",
+                "label": "Growth",
+                "word": "New cells"
               }
             ]
           }
@@ -213,12 +213,12 @@
             {
               "emoji": "🧂",
               "lead": "Nitrate ions:",
-              "text": "supply the nitrogen to make **amino acids**, then proteins. Without them, growth is stunted."
+              "text": "supply nitrogen. The plant uses them with glucose to make **amino acids**, then proteins for growth. Without them, growth is stunted."
             },
             {
               "emoji": "🟢",
               "lead": "Magnesium ions:",
-              "text": "are needed to make **chlorophyll**, which absorbs the light for photosynthesis. Without them, leaves turn yellow."
+              "text": "are needed to make **chlorophyll**, which absorbs the light for photosynthesis. Without them, leaves turn yellow and the plant makes less glucose."
             }
           ]
         },
@@ -252,20 +252,115 @@
           "items": [
             {
               "emoji": "☀️",
-              "lead": "In the light:",
+              "lead": "In bright light:",
               "text": "photosynthesis makes glucose faster than the leaf uses it. The spare glucose is converted into starch."
             },
             {
               "emoji": "🌙",
               "lead": "In the dark:",
-              "text": "no photosynthesis, so no new glucose. Stored starch is converted back into glucose, which is used in respiration."
+              "text": "no photosynthesis, so no new glucose. Stored starch is converted back into glucose, which is used in respiration. After two days in the dark, a leaf has no starch left."
             }
           ]
         },
         {
+          "type": "subheading",
+          "text": "Starch through a day"
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows the starch in one leaf from midnight to midnight. It falls while the leaf is in the dark, and builds up while it is in the light."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Starch in a leaf over 24 hours. In the dark, from midnight to 6 am, the starch falls to almost none. In the light, from 6 am to 6 pm, it rises to its highest. In the dark after 6 pm, it falls again.",
+            "x": {
+              "label": "Time of day",
+              "min": 0,
+              "max": 24,
+              "ticks": [
+                0,
+                6,
+                12,
+                18,
+                24
+              ],
+              "unit": "hours"
+            },
+            "y": {
+              "label": "Starch in the leaf"
+            },
+            "series": [
+              {
+                "name": "Starch",
+                "points": [
+                  [
+                    0,
+                    0.5
+                  ],
+                  [
+                    3,
+                    0.28
+                  ],
+                  [
+                    6,
+                    0.06
+                  ],
+                  [
+                    9,
+                    0.28
+                  ],
+                  [
+                    12,
+                    0.5
+                  ],
+                  [
+                    15,
+                    0.72
+                  ],
+                  [
+                    18,
+                    0.94
+                  ],
+                  [
+                    21,
+                    0.72
+                  ],
+                  [
+                    24,
+                    0.5
+                  ]
+                ]
+              }
+            ],
+            "bands": [
+              {
+                "from": 0,
+                "to": 6,
+                "label": "Dark"
+              },
+              {
+                "from": 6,
+                "to": 18,
+                "label": "Light"
+              },
+              {
+                "from": 18,
+                "to": 24,
+                "label": "Dark"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "How much is left to store?"
+        },
+        {
           "type": "worked",
           "items": [
-            "A leaf makes 2.4 g of glucose in a day.",
+            "A small plant makes 2.4 g of glucose in a day.",
             "35% of it is used in respiration.",
             "2.4 × 35 ÷ 100 = 0.84 g respired.",
             "2.4 − 0.84 = 1.56 g is left to store or build with."
@@ -307,7 +402,7 @@
     },
     {
       "q": "Why do plants store carbohydrate as starch rather than as glucose?",
-      "a": "Starch is insoluble, so it stays in the storage cells.",
+      "a": "Starch is insoluble, so it stays in the storage cells and does not draw in water by osmosis.",
       "marks": 1,
       "points": [
         "Starch is **insoluble**."
@@ -431,7 +526,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "ede48bc7-9830-43c5-950d-b9119f54207b",
       "b8dee717-7e62-4e86-939f-4e3726cd34c7",

@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Picking the right one matters. The wrong medicine does nothing to the pathogen, and overusing antibiotics helps resistant bacteria spread."
+          "text": "Picking the right one matters. The wrong medicine does nothing to the pathogen. Overusing antibiotics also helps **resistant** bacteria (ones that an antibiotic can't kill) to spread."
         },
         {
           "type": "subheading",
@@ -34,11 +34,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Which of these medicines gets rid of the pathogen itself?",
+          "q": "You have an infection caused by bacteria. Which medicine gets rid of the pathogen itself?",
           "options": [
-            "An antibiotic, for an infection caused by bacteria",
-            "A painkiller, for a headache",
-            "A soothing syrup, for a sore throat"
+            "An antibiotic",
+            "A painkiller",
+            "A cough syrup"
           ],
           "answer": 0,
           "right": "Yes. The antibiotic kills the bacteria. The other two only make you feel better.",
@@ -58,11 +58,20 @@
           "type": "rows",
           "items": [
             { "emoji": "🎯", "lead": "They kill bacteria inside the body:", "text": "so they help to **cure** a bacterial disease. **Penicillin** was the first antibiotic." },
-            { "emoji": "⚙️", "lead": "They stop processes in the bacteria:", "text": "for example, some stop bacteria building their **cell wall**. The bacteria die, or stop growing and reproducing." },
-            { "emoji": "🛡️", "lead": "Your cells are safe:", "text": "they block a process or part that bacteria have and human cells don't. Human cells have no cell wall, so they are not harmed." },
+            { "emoji": "⚙️", "lead": "They inhibit (stop) processes in the bacteria:", "text": "for example, some stop bacteria making proteins, so the bacteria can't grow or reproduce." },
+            {
+              "emoji": "💥",
+              "lead": "Some weaken the cell wall:",
+              "text": "bacteria can't build their **cell wall** properly. Water enters by **osmosis**, the weak wall can't withstand the pressure, and the bacterium bursts."
+            },
+            { "emoji": "🛡️", "lead": "Your cells are safe:", "text": "antibiotics act on parts that human cells don't have, such as a cell wall, or have in a different form. So human cells are not harmed." },
             { "emoji": "🔑", "lead": "Specific:", "text": "each antibiotic works on certain bacteria. A doctor must pick the right one for the bacterium causing the infection." },
             { "emoji": "📉", "lead": "Lives saved:", "text": "since antibiotics came into use, far fewer people die of bacterial diseases." }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "An antibiotic at work"
         },
         {
           "type": "diagram",
@@ -130,8 +139,8 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Painkillers cure the infection", "right": "They only ease symptoms. Your immune system, or an antibiotic, gets rid of the pathogen" },
-            { "wrong": "Antibiotics kill all pathogens", "right": "They kill bacteria only, not viruses" }
+            { "wrong": "Painkillers cure the infection.", "right": "They only ease symptoms. Your immune system, or an antibiotic, gets rid of the pathogen." },
+            { "wrong": "Antibiotics kill all pathogens.", "right": "They kill bacteria only, not viruses." }
           ]
         },
         {
@@ -157,7 +166,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some strains of bacteria are no longer killed by an antibiotic. They are **resistant**. This stop shows how that happens and why doctors worry about it."
+          "text": "Some strains of bacteria are no longer killed by an antibiotic. They are **resistant**. This stop shows how that happens, how it is tested for, and why doctors worry about it."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) If your course splits into Core and Supplement, the core is that some bacteria are resistant, which makes antibiotics less effective. How resistance spreads is Supplement. If your course has no Supplement, learn it all."
         },
         {
           "type": "diagram",
@@ -183,6 +196,43 @@
         },
         {
           "type": "subheading",
+          "text": "Which antibiotic still works?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bacteria from a patient are spread over **agar**, a jelly they grow on. Each paper disc (black dot) holds a different antibiotic at the same concentration. Where an antibiotic kills the bacteria, a **clear zone** appears round its disc. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Three antibiotics on one plate",
+            "alt": "An agar plate covered in bacteria, with three paper discs. Disc A has a clear zone 30 mm across, disc C has one 14 mm across, and disc B has no clear zone.",
+            "brief": {
+              "kind": "agar-plate",
+              "discs": [
+                {
+                  "label": "A",
+                  "zone": 30
+                },
+                {
+                  "label": "B",
+                  "zone": 0
+                },
+                {
+                  "label": "C",
+                  "zone": 14
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A has the widest clear zone, so it kills these bacteria best. B has no clear zone, so the bacteria are **resistant** to B. The doctor should choose A."
+        },
+        {
+          "type": "subheading",
           "text": "Why it is a worry"
         },
         {
@@ -196,8 +246,8 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "The bacteria get used to the antibiotic", "right": "A random mutation made some resistant already. The antibiotic kills the rest, so the resistant ones take over" },
-            { "wrong": "The person becomes resistant", "right": "The bacteria are resistant, not the person" }
+            { "wrong": "The bacteria get used to the antibiotic.", "right": "A random mutation made some resistant already. The antibiotic kills the rest, so the resistant ones take over." },
+            { "wrong": "The person becomes resistant.", "right": "The bacteria are resistant, not the person." }
           ]
         },
         {
@@ -208,12 +258,12 @@
           "type": "quick-check",
           "q": "Why does a resistant strain become more common when an antibiotic is used a lot?",
           "options": [
-            "The antibiotic kills the others, so the resistant bacteria survive and reproduce",
+            "Only the resistant bacteria survive to reproduce",
             "The bacteria slowly get used to the antibiotic",
             "The patient becomes immune to the antibiotic"
           ],
           "answer": 0,
-          "right": "Right. The antibiotic does the selecting; it does not change the bacteria.",
+          "right": "Right. The antibiotic kills the others. It does the selecting; it does not change the bacteria.",
           "wrong": "Not quite. Was the resistance already there before the antibiotic was used?"
         }
       ]
@@ -340,7 +390,7 @@
               "type": "rows",
               "items": [
                 { "emoji": "🧴", "lead": "Antiseptic:", "text": "a chemical that kills microbes on the outside of the body, such as on skin or in a wound." },
-                { "emoji": "💊", "lead": "Antibiotic:", "text": "a medicine taken into the body, to kill bacteria inside it." },
+                { "emoji": "💊", "lead": "Antibiotic:", "text": "a chemical, usually made by fungi or other microbes, that is taken into the body to kill bacteria inside it." },
                 { "emoji": "🚫", "lead": "Prevention, not cure:", "text": "antiseptics stop pathogens getting in. They don't cure an infection already inside you." }
               ]
             },
@@ -402,11 +452,11 @@
               "type": "quick-check",
               "q": "Caffeine in coffee speeds up some reactions in your body. Is caffeine a drug?",
               "options": [
-                "Yes: it is taken into the body and affects its reactions",
+                "Yes: it affects the body's reactions",
                 "No: only medicines are drugs"
               ],
               "answer": 0,
-              "right": "Right. Any substance that changes the body's reactions counts, medicine or not.",
+              "right": "Right. Any substance taken into the body that affects its reactions counts, medicine or not.",
               "wrong": "Not quite. Look at the definition: does it say a drug must be a medicine?"
             }
           ]
@@ -434,6 +484,6 @@
       "03f38c6b-d66b-4c67-9d1c-afb781ecf81d"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-24"
   }
 }
