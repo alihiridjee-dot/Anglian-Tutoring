@@ -1029,6 +1029,21 @@ button.trail-step:active .trail-dot {
 .sci-sup {
   bottom: 0.5em;
 }
+/* The standard sign of ΔH⦵, which few of a phone's fonts have: an o with a bar
+   through its middle, a little wider than the o. */
+.sci-standard {
+  margin-left: 0.08em;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-underline-offset: -0.3em;
+}
+.sci-standard::before {
+  content: "\200a";
+}
+.sci-standard::after {
+  content: "\200a\2060";
+}
 /* A nuclide's mass number over its atomic number (²³⁸₉₂U), right-aligned
    against the symbol that follows. */
 .sci-nuclide {

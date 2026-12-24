@@ -16,6 +16,10 @@ export function SciText({ text, context }: { text: string; context?: string }) {
           <span key={i} hidden>
             {r.text}
           </span>
+        ) : r.kind === "standard" ? (
+          <sup key={i} className="sci-sup sci-standard">
+            {r.text}
+          </sup>
         ) : r.kind === "sub" ? (
           <sub key={i} className="sci-sub">
             {r.text}

@@ -253,7 +253,12 @@ describe("small letters typed with _ or ^", () => {
   // What a student sees: ⌄ before a low run and ⌃ before a high one.
   const seen = (text: string) =>
     smallRuns(text)
-      .map((r) => ({ text: r.text, sub: `⌄${r.text}|`, sup: `⌃${r.text}|`, typed: "" })[r.kind])
+      .map(
+        (r) =>
+          ({ text: r.text, sub: `⌄${r.text}|`, sup: `⌃${r.text}|`, typed: "", standard: "⦵" })[
+            r.kind
+          ],
+      )
       .join("");
 
   test("a label is drawn low, and stops at its own end", () => {
@@ -276,6 +281,14 @@ describe("small letters typed with _ or ^", () => {
     expect(seen("pVᵞ and vᵧ")).toBe("pV⌃γ| and v⌄y|");
     expect(seen("CₙH₂ₙ₊₂ and Mᵣ")).toBe("CₙH₂ₙ₊₂ and Mᵣ");
     expect(plainLetters("−Eₐ/RT")).toBe("−Ea/RT");
+  });
+
+  test("an energy change's letters are drawn low, and its standard sign as one", () => {
+    expect(seen("ΔfH⦵(CO₂) and ΔLEH")).toBe("Δ⌄f|H⦵(CO₂) and Δ⌄LE|H");
+    expect(seen("ΔSsystem + ΔSsurroundings")).toBe("ΔS⌄system| + ΔS⌄surroundings|");
+    expect(seen("ΔG = −nEᶿcellF")).toBe("ΔG = −nE⦵⌄cell|F");
+    for (const text of ["ΔH is negative", "TΔS", "ΔE = hf", "ΔpH = 0.5"])
+      expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
   });
 
   test("a gap to fill in, and what SciText draws, are left alone", () => {

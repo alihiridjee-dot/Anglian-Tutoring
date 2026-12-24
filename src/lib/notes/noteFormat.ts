@@ -1456,10 +1456,11 @@ export const holdTogether = (text: string) =>
 
 /**
  * The small letters SciText leaves to whatever font the phone has, each with its
- * ordinary one. There is no low y, so notes use the low gamma for it: vᵧ.
+ * ordinary one. There is no low y, so notes use the low gamma for it: vᵧ. The
+ * standard sign is an o with a bar through it.
  */
-const LETTERS = "ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪᵝᵞᵟ";
-const ORDINARY = "aehijklmnoprstuvxβyρφχβγδ";
+const LETTERS = "ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪᵝᵞᵟᶿ⦵";
+const ORDINARY = "aehijklmnoprstuvxβyρφχβγδoo";
 export const plainLetters = (text: string) =>
   text.replace(new RegExp(`[${LETTERS}]`, "g"), (c) => ORDINARY[LETTERS.indexOf(c)]);
 
@@ -1472,23 +1473,29 @@ const SMALL = new RegExp(
     /\^(?:\(((?:[^()]|\([^()]*\))+)\)|(\d+\.\d+|[¼-¾⅐-⅞]))/u,
     // Low letters, and high Greek ones: Eₖ, vₘₐₓ, Rᵢₙ, pVᵞ. A formula's ₙ, ₓ and ᵣ are SciText's.
     /([ₙₓᵣ]*[ₐₑₕᵢⱼₖₗₘₒₚₛₜᵤᵥᵦᵧᵨᵩᵪ][ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪ]*)|([ᵝᵞᵟ])/u,
+    // Which energy change it is: ΔfH, ΔLEH, ΔSsystem, Eᶿcell. Then the standard sign itself.
+    /((?<=Δ)(?!pH)(?:[a-z]{1,4}|LE|Ldiss)(?=[GHS](?![a-z]))|(?<=Δ[GHS][ᶿ⦵]?)[a-z]+(?!\p{L})|(?<=E[ᶿ⦵]?)cell)|([ᶿ⦵])/u,
   ]
     .map((r) => r.source)
     .join("|"),
   "gu",
 );
 
-type SmallRun = { text: string; kind: "text" | "sub" | "sup" | "typed" };
+type SmallRun = { text: string; kind: "text" | "sub" | "sup" | "typed" | "standard" };
 
-/** Text split at its small letters. "typed" is what typed one: the _, or the ^ and its brackets. */
+/**
+ * Text split at its small letters. "typed" is what typed one: the _, or the ^
+ * and its brackets. "standard" is the standard sign of ΔH⦵ and Eᶿ.
+ */
 export function smallRuns(text: string): SmallRun[] {
   const runs: SmallRun[] = [];
   const push = (kind: SmallRun["kind"], t: string) => t && runs.push({ text: t, kind });
   let at = 0;
   for (const m of text.matchAll(SMALL)) {
-    const [whole, label, power, plain, low, high] = m;
+    const [whole, label, power, plain, low, high, energy, standard] = m;
     push("text", text.slice(at, m.index));
-    if (low || high) push(low ? "sub" : "sup", plainLetters(whole));
+    if (low || high || energy || standard)
+      push(standard ? "standard" : high ? "sup" : "sub", plainLetters(whole));
     else {
       push("typed", power ? "^(" : whole[0]);
       push(label ? "sub" : "sup", label ?? power ?? plain);
