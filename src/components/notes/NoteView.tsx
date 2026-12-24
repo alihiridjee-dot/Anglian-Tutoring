@@ -25,7 +25,7 @@ import {
   PredictorSceneView,
 } from "@/components/notes/SceneLibrary";
 import { BookOpen, Eye, EyeOff, ArrowRight, RotateCcw } from "lucide-react";
-import { DataTable, PageHeader, SciBlock, SciText } from "@/components/Shared";
+import { DataTable, Meter, PageHeader, SciBlock, SciText } from "@/components/Shared";
 import { SUBJECT_LABEL, SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
 import {
   enzymeFactor,
@@ -678,7 +678,7 @@ function Slider({ d }: { d: SliderDiagram }) {
         ),
       )}
       {d.scene ? <SliderSceneView d={d} vals={vals} results={results} /> : null}
-      {barIdx.length && d.scene?.kind !== "road" ? (
+      {barIdx.length > 1 && d.scene?.kind !== "road" ? (
         <div
           className="flex h-6 overflow-hidden rounded-full bg-[color-mix(in_oklab,var(--foreground)_8%,transparent)]"
           aria-hidden
@@ -715,6 +715,12 @@ function Slider({ d }: { d: SliderDiagram }) {
                 </span>
               ) : null}
             </dd>
+            {/* A bar on its own belongs to one result, so it stands with that result. */}
+            {o.bar && barIdx.length === 1 && d.scene?.kind !== "road" ? (
+              <dd className="mt-2" aria-hidden>
+                <Meter value={(Math.max(0, results[n]) / scale) * 100} size="lg" />
+              </dd>
+            ) : null}
           </div>
         ))}
       </dl>
