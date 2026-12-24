@@ -400,7 +400,9 @@ export function Practice({ d }: { d: PracticeDiagram }) {
         ? Math.abs(answer) * (d.answer.tolerance_percent / 100)
         : 0.5 * 10 ** -d.answer.decimals;
     // "1,250" may be 1250 or 1.250, so any fair reading of it can be right.
-    setVerdict(answerReadings(guess).some((g) => Math.abs(g - answer) <= tol + 1e-12));
+    setVerdict(
+      answerReadings(guess, d.answer.unit).some((g) => Math.abs(g - answer) <= tol + 1e-12),
+    );
   };
   const next = () => {
     setVars(draw(Math.random));
