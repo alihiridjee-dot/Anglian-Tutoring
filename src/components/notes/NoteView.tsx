@@ -184,7 +184,15 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
   const yLines = wrapLabel(d.y.label, 12, H + 24);
   const ySize = fitSize(yLines, 12, H + 24);
   const bandsY = Y0 + 44;
-  const height = d.bands?.length ? bandsY + 14 : Y0 + 30;
+  // The bottom axis is named in the picture, so it keeps its name at full size. A crowded
+  // graph keeps a wide canvas on a phone: there the name is drawn larger, to stay readable.
+  const xName =
+    d.x.unit && !d.x.label.includes(d.x.unit) ? `${d.x.label} (${d.x.unit})` : d.x.label;
+  const xBig = phone ? 12 * Math.max(1, W / 400) : 12;
+  const xLines = wrapLabel(xName, xBig, W - 12);
+  const xSize = fitSize(xLines, xBig, W - 12);
+  const xNameY = (d.bands?.length ? bandsY : Math.max(tickY, Y0)) + 8 + xBig;
+  const height = xNameY + (xLines.length - 1) * xBig * 1.25 + 8;
 
   return (
     <figure className="space-y-3">
@@ -328,36 +336,38 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
                   {b.label}
                 </text>
               ))}
+          {xLines.map((line, k) => (
+            <text
+              key={k}
+              x={(X0 + X1) / 2}
+              y={xNameY + k * xBig * 1.25}
+              textAnchor="middle"
+              fontSize={xSize}
+              fontWeight="700"
+              fill="var(--foreground)"
+            >
+              {line}
+            </text>
+          ))}
         </svg>
       </ZoomableFigure>
-      <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-bold">
-        <span>
-          <SciText text={d.x.label} />
-          {d.x.unit && !d.x.label.includes(d.x.unit) ? (
-            <>
-              {" ("}
-              <SciText text={d.x.unit} />)
-            </>
-          ) : (
-            ""
-          )}
-        </span>
-        {d.series.length > 1
-          ? d.series.map((s, i) => (
-              <button
-                key={s.name}
-                onClick={() => setActive(active === s.name ? null : s.name)}
-                aria-pressed={active === s.name}
-                className={`${SERIES_TINTS[i]} inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
-              >
-                <span className="h-1 w-4 rounded-full bg-[var(--tint)]" aria-hidden />
-                <span>
-                  <SciText text={s.name} />
-                </span>
-              </button>
-            ))
-          : null}
-      </figcaption>
+      {d.series.length > 1 ? (
+        <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-bold">
+          {d.series.map((s, i) => (
+            <button
+              key={s.name}
+              onClick={() => setActive(active === s.name ? null : s.name)}
+              aria-pressed={active === s.name}
+              className={`${SERIES_TINTS[i]} inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
+            >
+              <span className="h-1 w-4 rounded-full bg-[var(--tint)]" aria-hidden />
+              <span>
+                <SciText text={s.name} />
+              </span>
+            </button>
+          ))}
+        </figcaption>
+      ) : null}
     </figure>
   );
 }
