@@ -516,29 +516,33 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
 // ── Particles ───────────────────────────────────────────────────────────────
 
 const GRID = Array.from({ length: 16 }, (_, i) => ({ c: i % 4, r: Math.floor(i / 4) }));
-// Fixed scatter positions, so server and browser draw the same picture.
+// Fixed positions, so server and browser draw the same picture. A particle is 24
+// across, so a solid's and a liquid's touch: rows on the floor of the box, or an
+// uneven layer from wall to wall with the rest lying in its hollows.
+const SOLID = GRID.map(({ c, r }) => [99 + c * 24, 93 + r * 24]);
 const LIQUID = [
-  [70, 150],
-  [100, 160],
-  [132, 152],
-  [162, 158],
-  [86, 128],
-  [118, 132],
-  [150, 126],
-  [178, 136],
-  [66, 110],
-  [98, 104],
-  [130, 108],
-  [160, 102],
-  [190, 112],
-  [76, 84],
-  [140, 82],
-  [184, 88],
+  [25, 165],
+  [51, 165],
+  [86, 165],
+  [115, 165],
+  [152, 165],
+  [179, 165],
+  [213, 165],
+  [245, 165],
+  [38, 145],
+  [68, 149],
+  [100, 146],
+  [134, 150],
+  [166, 145],
+  [196, 148],
+  [229, 147],
+  [147, 130],
 ];
-// Gas: spread over the whole box on a jittered 4 × 4 grid, so no two overlap.
+// Gas: spread over the whole box on a jittered 4 × 4 grid, so no two overlap,
+// and far enough from its walls that none leaves it on its way round.
 const GAS = GRID.map(({ c, r }, i) => [
-  42 + c * 60 + ((i * 13) % 17) - 8,
-  34 + r * 40 + ((i * 7) % 13) - 6,
+  43 + c * 60 + ((i * 13) % 17) - 8,
+  41 + r * 36 + ((i * 7) % 13) - 6,
 ]);
 
 export function ParticlesScene({
@@ -554,17 +558,12 @@ export function ParticlesScene({
 }) {
   const still = !!useReducedMotion();
   const state = temperature < melting ? "Solid" : temperature < boiling ? "Liquid" : "Gas";
-  const jiggle = state === "Solid" ? 2 : state === "Liquid" ? 7 : 16;
+  const jiggle = state === "Solid" ? 1.5 : state === "Liquid" ? 3 : 12;
   const speed = Math.max(
     0.25,
     1.6 - Math.min(1.3, Math.abs(temperature - melting) / Math.max(1, boiling - melting)),
   );
-  const pos = (i: number) =>
-    state === "Solid"
-      ? [80 + GRID[i].c * 34, 70 + GRID[i].r * 30]
-      : state === "Liquid"
-        ? LIQUID[i]
-        : GAS[i];
+  const pos = (i: number) => (state === "Solid" ? SOLID : state === "Liquid" ? LIQUID : GAS)[i];
   const words = {
     Solid: "Particles are in fixed positions in a regular pattern. They vibrate.",
     Liquid: "Particles touch but move around each other, randomly.",
@@ -599,6 +598,7 @@ export function ParticlesScene({
               cy={y}
               r="12"
               fill="var(--tint)"
+              stroke="var(--card)"
               opacity=".85"
               style={{ transition: "cx .6s, cy .6s" }}
             >
