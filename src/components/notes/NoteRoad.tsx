@@ -468,7 +468,8 @@ export function TlcFigure({ d }: { d: TlcDiagram }) {
             ))}
           </div>
           <p className="nr-readout" aria-live="polite">
-            Rf = {f1(mix.spots[sel])} ÷ {f1(d.front)} = <b>{rfOf(mix.spots[sel], d.front)}</b>
+            <SciText text="Rf" /> = {f1(mix.spots[sel])} ÷ {f1(d.front)} ={" "}
+            <b>{rfOf(mix.spots[sel], d.front)}</b>
           </p>
         </>
       )}
