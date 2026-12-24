@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { KINDS } from "../figures/kinds";
-import { drawNoteFigure, noteFigureProblems } from "./noteFigures";
+import { drawNoteFigure, noteFigureProblems, trimmed } from "./noteFigures";
 import { validateNote, type Note } from "./noteFormat";
 
 const graph = {
@@ -95,5 +95,36 @@ describe("a note's figure is drawn and checked as a question's is", () => {
 
   test("a figure with no brief fails the note's shape check", () => {
     expect(validateNote(noteWith(undefined)).join()).toContain("figure needs a brief");
+  });
+});
+
+describe("a drawing is shown without the empty bands above and below it", () => {
+  const canvas = (body: string, H = 200) =>
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 ${H}" class="qf" role="img">${body}</svg>`;
+  const box = (svg: string) => / viewBox="([^"]*)"/.exec(svg)?.[1];
+
+  test("the window closes to 12 units past what is drawn, and the drawing is untouched", () => {
+    const body = '<line class="qf-line" x1="150" y1="90" x2="210" y2="110"/>';
+    expect(box(trimmed(canvas(body)))).toBe("0 78 360 44");
+    expect(trimmed(canvas(body))).toContain(body);
+  });
+
+  test("every line of a label is counted, with room for its letters", () => {
+    const text = '<text class="qf-text" x="180" y="80" text-anchor="middle">a';
+    expect(box(trimmed(canvas(`${text}</text>`)))).toBe("0 52 360 44");
+    expect(box(trimmed(canvas(`${text}<tspan x="180" dy="18">b</tspan></text>`)))).toBe(
+      "0 52 360 62",
+    );
+  });
+
+  test("a drawing that fills its canvas, or that can't be measured, keeps all of it", () => {
+    const r = drawNoteFigure(graph);
+    expect("svg" in r && box(r.svg)).toBe("0 0 360 280");
+    for (const body of [
+      '<path class="qf-line" d="M10 90 V110"/>',
+      '<g transform="translate(180 100)"><circle class="qf-ink" cx="0" cy="0" r="4"/></g>',
+      "",
+    ])
+      expect(trimmed(canvas(body))).toBe(canvas(body));
   });
 });
