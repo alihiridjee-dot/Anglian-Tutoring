@@ -14,6 +14,7 @@
 - [site] `ocr` worked example, on a phone: the paper leaves the first cell of one row blank to be filled in. The page heads that block with the bare blank and never shows the first column's name, so a student can't see that an acid is asked for. The page could write the column's name when a row's first cell is a blank. (Not fixed: the table, `DataTable` in `src/components/Shared.tsx`, is shared with the quizzes, so it is for Ali to decide. Tested fix, 2026-12-24: on a phone, print the first column's name before a first cell that is a number or a blank, as in "pH: 5". The same fault is in bio-020 and bio-021, and in 27 tables of 24 notes whose first column is numbers.)
 - [site] s4.b2: an atom with one shell is drawn in the space made for three, so there is a gap above and below it. (Fixed 2026-12-24.)
 - [left] s0.b2 and s1.b3: quick checks with two options. A third would be padding.
+- [readability] sections 2, block 0 (2026-12-24, after signing): "They come in the next note, along with metals." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "They are in the note on acids with metals and carbonates."
 
 ## Check
 
@@ -24,5 +25,6 @@ All 5 changes confirmed, one of them reworded, and one picture added. Looked at 
 - The hydrogen picture passes the five questions: one electron, on one shell, round one nucleus, under the row that says the same. It is in the stop only the international courses need.
 - s2.b0: the carbonate products agree with the main point that asks for them. Metals with acids are rightly no longer called neutralisation.
 - The other two [wanted] lines are right: no kind draws one set inside another, or a test tube being warmed.
+- s2.b0 (2026-12-24, after signing): reworded. "Their own note, along with metals" said two things at once: a note that carbonates share is not their own. The line now gives most of chem-048's title, and the search finds the note by it. All six courses have that note, and it has a stop on acids with carbonates. Nothing else in the note moved.
 
-Signed 2026-12-23 (8bbc63bce0).
+Signed 2026-12-24 (f72c0ca5a9).

@@ -13,6 +13,7 @@
 - [readability] `cambridge_igcse` worked example: "Any two of" had its own tick, as if it were an answer. The tip already says it, so the line is gone.
 - [readability] `edexcel_igcse` worked example: how the marks are shared had a tick as if it were an answer. It is now in the tip.
 - [left] s1.b2: words and symbols of the same reaction one under the other. Short enough on a phone, and the pairs are easy to see.
+- [readability] sections 0, block 3 (2026-12-24, after signing): "Metal oxides and hydroxides were in the last note." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "Metal oxides and hydroxides are in the note on neutralisation."
 
 ## Check
 
@@ -25,5 +26,6 @@ All 7 changes confirmed, one of them reworded, and two more made. Looked at on t
 - s0.b0: confirmed. One course leaves nitric acid with metals out, so "whichever acid you use" was wrong.
 - The `edexcel_igcse` tip and the shorter `cambridge_igcse` answer agree with their schemes.
 - Both [wanted] lines are right: no kind draws a splint, a tube of limewater or fizzing of different sizes.
+- s0.b3 (2026-12-24, after signing): confirmed. The note it names, chem-047, is on all six courses, and it teaches acids with metal oxides and hydroxides. The two reactions that fizz are the two that this note goes on to teach. Nothing else in the note moved.
 
-Signed 2026-12-23 (34f96d1897).
+Signed 2026-12-24 (f9bc8b99c5).

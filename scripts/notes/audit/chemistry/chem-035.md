@@ -21,6 +21,7 @@
 - [left] `ocr` marks its points Higher tier only, though its foundation students are given this sum too. The stops carry no Higher mark for it, which is the safer way round.
 - [left] The one `edexcel_igcse` point here is about mol/dm³, which chem-036 teaches.
 - [site] A value still splits from its unit on a phone ("60" then "cm³" in s3.b2, "50" then "g/dm³" in s3.b4). Only the page can hold them together. (Fixed 2026-12-23.)
+- [readability] sections 0, block 3, item 2 (2026-12-24, after signing): "The next note covers it." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "(Chemistry only) It has its own note."
 
 ## Check
 
@@ -33,5 +34,6 @@ All 15 changes confirmed, two of them altered. Looked at on the phone, the whole
 - s0.b5, counted on the page: 3 black and 22 white in A, 8 black and 17 white in B, so the same number in each. The new line above it is its key.
 - s2.b5 tip: held against the schemes of three courses. All three keep the last mark for the rounded answer.
 - The [wanted] line is right: no kind draws a filter funnel. Both [left] lines are right.
+- s0.b3 item 2 (2026-12-24, after signing): altered. Combined science reads this stop, but it uses only g/dm³ and does not have chem-036, the note on mol/dm³. So the pointer now starts "(Chemistry only)". The five other courses have that note, and "it" is the unit the row is about. Nothing else in the note moved.
 
-Signed 2026-12-23 (99ea32c4f3).
+Signed 2026-12-24 (c9d61a4741).

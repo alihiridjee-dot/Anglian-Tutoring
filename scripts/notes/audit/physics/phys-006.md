@@ -20,6 +20,7 @@
 - [left] The `edexcel_igcse` layer has no worked example, and its pack holds no question to use.
 
 Worked through and found right: the ink and the bath; 18 J and its check; 200 J and its wrong options; the four causes of waste; the saw's five steps; every item of the sort; the toy, the candle and the bike; the toothbrush (120 J, 0.3) against its picture; 400 J, 30 J and the 500 J total; 32 mm and its wrong options; all six cards and their marks; efficiency in words; the four worked examples against their questions and schemes.
+- [readability] sections 2, block 6 (2026-12-24, after signing): "The next note covers how." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "The note on reducing unwanted energy transfers covers how."
 
 ## Check
 
@@ -33,5 +34,6 @@ Worked through and found right: the ink and the bath; 18 J and its check; 200 J 
 - checks 4 and 6: two points for two marks each, and nothing in them leaves a closed system any more.
 - s4.b5 to b7: the "(Supplement)" in the subheading sits over the whole part, so taking the other three out loses nothing.
 - The two `[wanted]` lines stand. The Sankey kind needs every branch to be at least a tenth of the input, so it can't draw the 30 J one, and no kind draws a ball's bounces.
+- s2.b6 (2026-12-24, after signing): confirmed. The name is phys-007's title, all six courses have that note, and it has a stop on what oil does and one on insulation. Nothing else in the note moved.
 
-Signed 2026-12-24 (72727ab993).
+Signed 2026-12-24 (55165cbeb3).

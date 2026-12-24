@@ -24,6 +24,7 @@
 - [left] The longest `edexcel` question here compares how radio waves and gamma rays are made. This note has the gamma half; phys-074 teaches the radio half, so it is not repeated.
 
 Worked through and found right: 2 × 10⁴; 3.0 × 10⁻¹⁰ m and 3.6 × 10⁻⁹ m; the practice at both ends (3.6 nm and 18.0 nm), and that every answer it can give has one decimal place; 14 neutrons and 10 electrons; +26; the checks (6.0 × 10⁻¹⁵ m; 17, 20 and 17) and their marks; both tables; the comparison and the trail; every quick check; the size of the pea in the stadium; the carbon picture (2 and 4 electrons); and the five worked examples against their questions and schemes (10⁵ and 4.0 × 10⁻⁹ m).
+- [readability] sections 4, block 7 (2026-12-24, after signing): "and the next note covers them." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "and they have their own note."
 
 ## Check
 
@@ -38,5 +39,6 @@ Worked through and found right: 2 × 10⁴; 3.0 × 10⁻¹⁰ m and 3.6 × 10⁻
 - s4.b2: the second names are in the spec points of `edexcel`, `cambridge_igcse` and `edexcel_igcse`.
 - The three `[wanted]` lines are right: the shell picture has no arrows and writes only the symbol in the nucleus, the energy-level picture writes every energy in eV, and no kind draws a row of circles.
 - Worked again: 2 × 10⁴; 3.0 × 10⁻¹⁰ m and 3.6 × 10⁻⁹ m; every answer the practice can give, 3.6 nm to 18.0 nm, all with one decimal place; 14 neutrons and 10 electrons; +26; 6.0 × 10⁻¹⁵ m; 17, 20 and 17; 10⁵; 4.0 × 10⁻⁹ m; and every quick check.
+- s4.b7 (2026-12-24, after signing): confirmed. A search for "isotopes" finds phys-033 alone, all six courses have that note, and it has a stop on them. Nothing else in the note moved.
 
-Signed 2026-12-24 (b093c1a162).
+Signed 2026-12-24 (3c5369ae9a).

@@ -20,6 +20,7 @@
 - [precision] ocr.e0.b2 (new tip): one scheme refuses deforestation as a way carbon dioxide is released, though it counts as an activity that adds to the greenhouse effect.
 - [readability] ocr.e0.b3: the nudge said "kiln", a word the note never uses.
 - [left] aqa.e0.b1 "Other reasons" says again what s3.b1 "Natural change" says. One course asks for exactly this, so it stays.
+- [readability] sections 1, block 8 (2026-12-24, after signing): "are in a later note. So are the ways to cut these emissions." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "have their own note. The ways to cut carbon dioxide and methane emissions are in the note on the effects of climate change."
 
 ## Check
 
@@ -33,5 +34,6 @@ All 15 changes confirmed, two of them reworded. Looked at on the phone in the `a
 - `aqa` worked example: held against its scheme. The need and the activity are a mark each, on either route.
 - ocr.e0.b2: held against both schemes it rests on. One credits deforestation as an activity, the other refuses it as a release.
 - No second picture is needed. How the greenhouse effect works is shown in chem-095.
+- s1.b8 (2026-12-24, after signing): the first sentence confirmed, the second reworded. The first points to chem-098, on carbon monoxide and soot. After it, "these emissions" read as those two, but the second points to chem-097, whose stop on cutting emissions is about carbon dioxide and methane, the gases of this stop. So it now names the gases. It also calls that note "the effects of climate change", the start of its title, because only the `aqa` courses are taught the carbon footprint. All five courses here have both notes. Nothing else in the note moved.
 
-Signed 2026-12-23 (63ed9d0869).
+Signed 2026-12-24 (79c42596a5).

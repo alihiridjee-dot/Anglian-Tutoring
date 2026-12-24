@@ -18,6 +18,7 @@
 - [left] s3.b13 practice: it can ask for ions that do not form (atomic number 11 with a 3+ charge). The arithmetic is right at both ends (11 and 1 give 10, 30 and 3 give 27) and no choice of ranges avoids it.
 - [left] aqa_alevel.e0.b2: the two ionisation equations sit inside the text of their steps, not in equation boxes. Each belongs to its step, and lifting them out would break the method up, so they stay.
 - [left] The `ocr_alevel` and `aqa_alevel` worked examples reword a few words of their questions; every number and all the context match the pack, so they stand.
+- [readability] sections 2, block 7 (2026-12-24, after signing): "Sub-shells and orbitals, in a later note, explain the finer detail." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "Sub-shells and orbitals, in the note on electron configuration, explain the finer detail."
 
 ## Check
 
@@ -26,5 +27,6 @@ All 13 changes confirmed.
 - Every number on a changed line worked again: the `aqa_alevel` worked example from its question to its answer (1003 m s⁻¹, 1.396 × 10⁻²⁵ kg, 84.07 g, mass number 84), the ⁷⁹Br⁺ sum (1.312 × 10⁻²⁵ kg, 1.235 × 10⁶ m s⁻¹, 9.72 × 10⁻⁷ s), the practice at both ends (0.61 μs at 20, 1.93 μs at 200; its answer prints with the unit), magnesium (2432, 24.32, 24.3) and D₂O (20).
 - The mass of a mole, 84.1 g: carrying the unrounded mass of the ion gives 84.0 g. Both give the mass number 84, and 84.1 is what the numbers printed on the line give, so it stands.
 - "To 1 decimal place" for a relative atomic mass: confirmed in the full pack, where these questions ask for it.
+- s2.b7 (2026-12-24, after signing): reworded. "Sub-shells" is not in the title of achem-003, the note that teaches them, so the search finds nothing by the words the line gave. It now says "in the note on electron configuration", which is what that title starts with. All four courses have that note. Nothing else in the note moved.
 
-Signed 2026-12-10 (0e77521d34).
+Signed 2026-12-24 (2dbb4e453e).

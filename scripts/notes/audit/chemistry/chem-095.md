@@ -18,6 +18,7 @@
 - [page] `cambridge_igcse` worked example: four points were packed into one tick nine lines long on a phone. One point to a tick now, and the tip says which one must be there.
 - [coverage] cambridge_igcse.e0.b0: this course asks for the three processes by name. The stop described them and never listed them. Now it does.
 - [left] s2.b1 and s2.b2 tell the same five stages, first short, then in full. Kept: the trail is the order to remember, the steps are the words to write.
+- [readability] sections 3, block 7 (2026-12-24, after signing): "A later note covers these effects." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "These effects have their own note."
 
 ## Check
 
@@ -30,5 +31,6 @@ All 15 changes confirmed, two of them reworded. Looked at on the phone in the `a
 - s3.b7: checked that the note on effects has a layer for all five courses.
 - The worked answers for `aqa`, `ocr` and `edexcel_igcse` were held against their schemes, and each tick is one marking point. "Absorbs" for "traps" is taken in all three.
 - No other picture is missing: the strip shows the two wavelengths and the equation box names the products.
+- s3.b7 (2026-12-24, after signing): confirmed. The three effects in the line are the ones chem-097 starts with, that note is on all six courses, and a search for "effects" finds it alone. Nothing else in the note moved.
 
-Signed 2026-12-23 (2a223a6964).
+Signed 2026-12-24 (b69b39825a).

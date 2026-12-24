@@ -20,6 +20,7 @@
 - [left] No half equations here. They have a stop in chem-053 and a note of their own (chem-056).
 - [left] The international course that has this topic for separate chemistry only gets no "(Chemistry only)" mark, for the reason given in chem-053.
 - [site] s1.b4: as in chem-053, the words inside the cell are about 7 px on a phone, and a metal that would be liquid is drawn as a solid coat on the rod. (Fixed 2026-12-23.)
+- [readability] sections 2, block 1, item 3 (2026-12-24, after signing): "That is the next note." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "That has its own note."
 
 ## Check
 
@@ -32,5 +33,6 @@ All 13 changes confirmed, two of them reworded, and one more made. Looked at on 
 - The bullet that was removed is still said twice in its stop, in the mistakes and in the tip.
 - The lead wording holds: lead melts at a lower temperature than lead bromide, so it is liquid in the cell, and the scheme that wants "grey" and "solid" is for a molten lead salt.
 - The [wanted] line is right: no kind draws a crucible, a flame or a cell. Leaving s1 without a second picture is right too.
+- s2.b1 item 3 (2026-12-24, after signing): confirmed. "That" is what happens in solution, which the row is about, and a search for "solution" puts chem-055 first. All six courses have that note, and it teaches when hydrogen or oxygen forms. Nothing else in the note moved.
 
-Signed 2026-12-23 (28a38d11f8).
+Signed 2026-12-24 (237c202df5).

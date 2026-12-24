@@ -24,6 +24,8 @@
 - [page] `ocr` worked example: six points were packed into two ticks. One to a tick now, and the tip says any two score.
 - [page] s2: the heading left one word alone on a second line on a phone, and its opening had three bold phrases that the rows below repeat. Both put right.
 - [page] aqa.e0.b7: 30 000 lost its space in the middle of the sum. Put back.
+- [readability] sections 0, block 1 (2026-12-24, after signing): "How greenhouse gases warm the Earth, and which activities add them, are in earlier notes." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "The note on greenhouse gases shows how they warm the Earth, and which activities add them."
+- [readability] `cambridge_igcse` extra 0, block 1, item 2 (2026-12-24, after signing): "The next note covers it in full." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "The note on carbon monoxide covers it in full."
 
 ## Check
 
@@ -40,5 +42,6 @@ All 20 changes confirmed, four of the new lines reworded and one signed line put
 - edexcel.e0.b3 to b7: the method, why to stop, why to cool, and the iron wool agree with every scheme on them. 80.0 − 63.2 = 16.8, and 16.8 ÷ 80.0 × 100 = 21%.
 - `ocr` worked example: each of the six ticks is a point the scheme takes by itself.
 - No other picture is missing. The two syringes are rightly [wanted], since no kind draws them.
+- s0.b1 and cambridge_igcse.e0.b1 item 2 (2026-12-24, after signing): the first reworded, the second confirmed. The `edexcel_igcse` course has no note of its own on the activities (chem-096), so "their own notes" was not true there. chem-095 is on all six courses and teaches both things the line promises, so the line now names that note. The second names chem-098, which the `cambridge_igcse` course has. Nothing else in the note moved.
 
-Signed 2026-12-23 (2bf058a700).
+Signed 2026-12-24 (4d7ff0ed45).

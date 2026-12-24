@@ -22,6 +22,7 @@
 - [page] key idea, s1.b2 item 3, s1.b7 item 1, s2.b3 and s4.b4 item 2: an equation broke after "P" or after a sign on a phone. Reworded, shortened, or split into two lines of working.
 
 Worked through and found right: 1800 W, 10 W, 2.4 W, 0.50 A, 6.0 W, 4.5 W, 50 Ω, 7.0 A and 1.5 A; the new 3.0 A; the slider (30.0 V and 75.0 W as it opens, both powers equal throughout); the practice (always a whole number, 2 W to 1500 W); the sort and the trail; the tip on atoms or ions against its schemes; the Higher tier mark, which only `edexcel` asks for; the five worked examples (0.604 Ω, 2.083 A, 5.5 kW h and 0.11 A among them) and the five checks.
+- [readability] sections 0, block 5 (2026-12-24, after signing): "The next note uses this equation with everyday appliances." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "The note on energy transfers in everyday appliances uses this equation."
 
 ## Check
 
@@ -34,5 +35,6 @@ All 17 changes confirmed. Seen on the phone from top to bottom in `aqa`, in the 
 - s2.b12, s3.b8 and s4.b5: one right answer each, and no option stands out by its length.
 - s0.b5: the next note does use this equation for every course, and the kilowatt-hour for one.
 - The `[wanted]` line is right: no kind draws an electron's path between ions.
+- s0.b5 (2026-12-24, after signing): confirmed. The name is phys-019's title, all six courses have that note, and its stop on power and time is built on E = P × t, the equation just above this line. Nothing else in the note moved.
 
-Signed 2026-12-24 (1fd67c8f16).
+Signed 2026-12-24 (64380790ac).

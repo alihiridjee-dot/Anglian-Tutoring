@@ -18,6 +18,8 @@
 - [left] Two points listed for this note, making a uniform field (`edexcel_igcse`) and forces as fields interacting (`cambridge_igcse`), are taught in those courses' extra stops in the next note, on magnetic fields.
 
 Worked through and found right: every item in the sort; all five choices in the predictor; the trail's order; every cell of the comparison; the five quick checks and the one in the `ocr` stop; the five checks and their marks; the tips against the schemes; the five worked examples against their questions and schemes.
+- [readability] sections 1, block 2 (2026-12-24, after signing): "The next note shows the magnetic field patterns around magnets." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "The note on magnetic fields shows the patterns around magnets."
+- [readability] `ocr` extra 0, block 2 (2026-12-24, after signing): "The next note shows how to draw and plot these patterns." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "The note on magnetic fields shows how to draw and plot these patterns."
 
 ## Check
 
@@ -31,5 +33,6 @@ Worked through and found right: every item in the sort; all five choices in the 
 - s4.b3: soft iron lets go and steel stays magnetised, so both new sentences are true. A fridge seal is not steel, so "many are" is right.
 - Checked again: the sort, the predictor, the comparison, the quick checks, the cards, the five worked examples. All right.
 - The three `[wanted]` lines stand: no kind draws two magnets. The `[left]` line is right: both points are taught in the next note.
+- s1.b2 and ocr.e0.b2 (2026-12-24, after signing): both confirmed. The name is phys-081's title and all six courses have that note. It draws the field round one magnet, says what two magnets do with unlike and like poles facing, and has a stop on plotting with a compass, so "these patterns" in the `ocr` stop are there too. Nothing else in the note moved.
 
-Signed 2026-12-24 (b23ceaef0d).
+Signed 2026-12-24 (d94ae4e08b).
