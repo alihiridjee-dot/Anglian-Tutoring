@@ -240,8 +240,17 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
 
 // ── Road ────────────────────────────────────────────────────────────────────
 
-export function RoadScene({ thinking, braking }: { thinking: number; braking: number }) {
-  const W = 600;
+export function RoadScene({
+  thinking,
+  braking,
+  phone,
+}: {
+  thinking: number;
+  braking: number;
+  phone: boolean;
+}) {
+  // A shorter road on a phone, so its words keep their size.
+  const W = phone ? 280 : 600;
   const t = Math.max(0, thinking),
     b = Math.max(0, braking);
   const scale = Math.max(120, (t + b) * 1.08);
@@ -324,10 +333,10 @@ export function RoadScene({ thinking, braking }: { thinking: number; braking: nu
           strokeWidth="3"
           style={{ transition: "all .35s" }}
         />
+        {/* On the empty road past its line, clear of "Sees hazard" at low speed. */}
         <text
-          x={bx}
-          y="140"
-          textAnchor="middle"
+          x={bx + 8}
+          y="81"
           fontSize="12"
           fontWeight="800"
           fill="var(--foreground)"

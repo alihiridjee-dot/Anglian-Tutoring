@@ -504,10 +504,13 @@ function SliderSceneView({
   vals: Record<string, number>;
   results: number[];
 }) {
+  const phone = usePhone();
   const s = d.scene!;
   switch (s.kind) {
     case "road":
-      return <RoadScene thinking={results[s.thinking]} braking={results[s.braking]} />;
+      return (
+        <RoadScene thinking={results[s.thinking]} braking={results[s.braking]} phone={phone} />
+      );
     case "wave":
       return (
         <WaveScene
