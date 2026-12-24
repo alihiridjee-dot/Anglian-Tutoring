@@ -233,6 +233,10 @@ describe("a value stays on one line", () => {
     expect(parts("a 30 \u00b5m cell")[1]).toBe("30\u00a0\u00b5m");
     expect(parts("4200 J/kg °C")).toEqual(["4200\u00a0J/kg\u00a0°C"]);
     expect(parts("in J/(kg °C)")[1]).toBe("J/(kg\u00a0°C)");
+    expect(parts("18.0 counts/s")).toEqual(["18.0\u00a0counts/s"]);
+    expect(parts("12 kg m/s east")).toEqual(["12\u00a0kg\u00a0m/s", "east"]);
+    expect(parts("in kg m² s⁻²")[1]).toBe("kg\u00a0m²\u00a0s⁻²");
+    expect(parts("6.63 × 10⁻³⁴ J s")).toEqual(["6.63\u00a0×\u00a010⁻³⁴\u00a0J\u00a0s"]);
   });
 
   test("so do standard form, a ratio, a long number and a symbol with its value", () => {
@@ -242,6 +246,7 @@ describe("a value stays on one line", () => {
     expect(parts("(Aᵣ = 32)")).toEqual(["(Aᵣ\u00a0=\u00a032)"]);
     expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
     expect(holdTogether("carbon-14")).toBe("carbon-\u206014");
+    expect(holdTogether("S-waves and β-glucose")).toBe("S-\u2060waves and β-\u2060glucose");
   });
 
   test("a line can still end between words, and in a sum", () => {
@@ -252,6 +257,9 @@ describe("a value stays on one line", () => {
       "3 × 24 = 72",
       "2 C₆H₆",
       "propan-1-ol",
+      "N-ethylbutanamide",
+      "the mass in kg must be known",
+      "a C–C bond",
       "heat in °C",
     ])
       expect(holdTogether(s)).toBe(s);

@@ -1385,7 +1385,7 @@ export function validateNote(n: unknown): string[] {
  * follows with no space. \u00b5 is the keyboard's own micro sign.
  */
 const UNIT =
-  "(?:[GMTkcdmnpfμ\u00b5]?(?:mol|eV|Pa|Hz|Sv|Bq|Wb|pc|[gmsJWVANCFTΩ])|min|h|yr|°C|K|%|u|atm|rad|dB|ppm|AU|ly)";
+  "(?:[GMTkcdmnpfμ\u00b5]?(?:mol|eV|Pa|Hz|Sv|Bq|Wb|pc|[gmsJWVANCFTΩ])|min|h|yr|°C|K|%|u|atm|rad|dB|ppm|AU|ly|counts)";
 
 /** The gaps inside one value, each with what holds it together. */
 const HELD: [RegExp, string][] = [
@@ -1393,6 +1393,11 @@ const HELD: [RegExp, string][] = [
   [new RegExp(`(?<=[\\d⁰¹²³⁴-⁹]\\**) (?=\\**${UNIT}(?![A-Za-z₀-₉]))`, "g"), "\u00a0"],
   // The rest of a unit written with powers: J mol⁻¹ K⁻¹.
   [/(?<=[A-Za-zΩ¹²³⁴-⁹]) (?=(?:[A-Za-zμΩ]{1,4}|°C)⁻[¹²³⁴-⁹])/g, "\u00a0"],
+  // The two parts of a unit: kg m/s, N m, J s, kg m² s⁻².
+  [
+    /(?<=(?<!\p{L})(?:kg|[km]?[NWAV]|J|Ω|Pa|T)) (?=(?:m|s|h)(?:\/s)?[²³]?(?![\p{L}⁻⁰¹]))/gu,
+    "\u00a0",
+  ],
   // The °C at the end of a unit: J/kg °C, J/(kg °C).
   [/(?<=\/\(?kg) (?=°C)/g, "\u00a0"],
   // Standard form, a ratio and a long number: 6.02 × 10²³, 1 : 1.5, 24 000.
@@ -1408,6 +1413,8 @@ const HELD: [RegExp, string][] = [
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
   // An isotope and its number: carbon-14. A longer name, propan-1-ol, can still part.
   [/(?<=\p{L}{2}-)(?=\d{1,3}(?![\d,-]))/gu, "\u2060"],
+  // A letter and the short word it goes with: S-waves, X-ray, β-glucose, y-axis.
+  [/(?<=(?<![\p{L}\d-])\p{L}-)(?=\p{L}{1,9}(?!\p{L}))/gu, "\u2060"],
 ];
 
 /**
