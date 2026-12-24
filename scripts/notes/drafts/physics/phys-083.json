@@ -11,11 +11,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Put a wire between the poles of a magnet and switch on a current. The wire jumps. That push is the motor effect, and it is what makes every electric motor and loudspeaker work."
+          "text": "Put a wire between the poles of a magnet and switch on a current. The wire jumps. That push is the motor effect, and it is what makes electric motors and loudspeakers work."
         },
         {
           "type": "paragraph",
-          "text": "On a GCSE course, this whole note is Higher tier. On other courses, the force, why it happens and how to reverse it are for everyone."
+          "text": "On a GCSE course, this whole note is Higher tier. On other courses, seeing the force and how to reverse it are for everyone."
         },
         { "type": "subheading", "text": "Key words" },
         {
@@ -28,11 +28,11 @@
         },
         {
           "type": "quick-check",
-          "q": "A wire lies between the poles of a magnet. When does it feel a force?",
-          "options": ["All the time", "Only if it is made of iron", "Only when there is a current in it"],
+          "q": "A copper wire lies across the field between the poles of a magnet. When does it feel a force?",
+          "options": ["All the time", "Never, as copper isn't magnetic", "Only when there is a current in it"],
           "answer": 2,
           "right": "Right. No current, no field round the wire, so nothing to interact with the magnet's field.",
-          "wrong": "Not quite. A copper wire isn't magnetic. What gives it a field of its own?"
+          "wrong": "Not quite. Copper isn't magnetic, but something can give the wire a field of its own. What?"
         }
       ]
     },
@@ -42,13 +42,28 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The current makes a magnetic field round the wire. That field and the magnet's field interact, and the result is a force."
+          "text": "This stop shows where the force comes from. A current makes a magnetic field round the wire. Here is the wire seen end-on. The cross means that the current goes into the page."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The field round the wire",
+            "alt": "A straight wire seen end-on, drawn as a small circle with a cross in it, with 3 circular field lines round it, their arrows going clockwise.",
+            "brief": {
+              "kind": "field-pattern",
+              "field": "wire",
+              "current": "into the page",
+              "labelled": true,
+              "points": []
+            }
+          }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔄", "lead": "Two fields,", "text": "one from the wire and one from the magnet, **interact**. Magnetic forces always come from fields interacting." },
-            { "emoji": "⚖️", "lead": "Equal and opposite:", "text": "the magnet pushes on the wire, and the wire pushes back on the magnet with a force of the **same size** in the **opposite direction**." },
+            { "emoji": "🔄", "lead": "Two fields,", "text": "one from the wire and one from the magnet, **interact**. That gives the force. Magnetic forces always come from fields interacting." },
+            { "emoji": "⚖️", "lead": "Equal and opposite:", "text": "the magnet pushes on the wire, and the wire pushes back on the magnet with a force of the **same size** in the **opposite direction**. Stand the magnet on a balance, and the reading changes when you switch on." },
             { "emoji": "📐", "lead": "Across the field:", "text": "the force is biggest when the wire is at **right angles** to the field. A wire lying along the field lines feels **no force**." }
           ]
         },
@@ -56,7 +71,7 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Set up.", "text": "Hang a light metal rod, or a loose wire, between the poles of a U-shaped magnet. Connect it to a cell and a switch." },
+            { "lead": "Set up.", "text": "Hang a light copper rod, or a loose copper wire, between the poles of a U-shaped magnet. Connect it to a cell and a switch.", "why": "Copper isn't magnetic, so the magnet does nothing to it until there is a current." },
             { "lead": "Switch on.", "text": "The rod swings out of the gap.", "why": "A force acts on it only while there is a current." },
             { "lead": "Reverse the current.", "text": "The rod swings the other way." },
             { "lead": "Reverse the field.", "text": "Turn the magnet round. The rod swings the other way again." }
@@ -99,7 +114,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "On a tiered course this rule is Higher tier, and on a course with Supplement it is Supplement. On some courses every student needs it."
+          "text": "This stop shows which way the force acts. The rule is Higher tier on a GCSE course, and Supplement on a course that has Supplement. On other courses, everyone needs it."
         },
         {
           "type": "paragraph",
@@ -116,7 +131,7 @@
         {
           "type": "worked",
           "items": [
-            "A magnet's field points from left to right. The current in a wire goes into the page. Find the force.",
+            "A magnet's field points from left to right. The current in a wire goes into the page. Find the direction of the force.",
             "First finger to the right (field).",
             "Second finger into the page (current).",
             "Thumb points **down the page**: the force is downwards."
@@ -146,7 +161,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This equation is for courses with tiers. Other courses only need to know that more current or a stronger field gives more force."
+          "text": "This stop works out the size of the force. The equation is for GCSE courses. On other courses, you only need to know that a bigger current or a stronger field gives a bigger force."
         },
         {
           "type": "equation",
@@ -158,43 +173,103 @@
             { "point": "I", "label": "Current (A)" },
             { "point": "l", "label": "Length in the field (m)" }
           ],
-          "where": ["Only for a conductor at right angles to the field."]
+          "where": ["Only for a conductor at right angles to the field.", "Capital I is the current. Small l is the length."]
         },
         { "type": "equation", "label": "Flux density", "formula": "B = F ÷ (I × l)" },
         { "type": "equation", "label": "Current", "formula": "I = F ÷ (B × l)" },
+        { "type": "equation", "label": "Length", "formula": "l = F ÷ (B × I)" },
         {
           "type": "list",
           "items": [
             "The force gets bigger with a **stronger field**, a **bigger current** and a **longer length** of wire in the field.",
-            "Change units first: mm to m, mA to A, mT to T."
+            "Change units first: mm to m, mA to A, mT to T and mN to N. Each time, divide by 1000."
           ]
         },
+        { "type": "subheading", "text": "Finding the force" },
         {
           "type": "worked",
           "items": [
-            "A rod with **0.15 m** in a field of **0.40 T** carries **3.5 A**. Calculate the force on it.",
+            "A rod is at right angles to a field of **0.40 T** and carries **3.5 A**. Its length in the field is **0.15 m**. Calculate the force.",
             "F = B × I × l",
             "F = 0.40 × 3.5 × 0.15",
             "F = **0.21 N**"
           ]
         },
         {
-          "type": "worked",
-          "items": [
-            "A wire has **40 mm** in a field and carries **3.0 A**. The force on it is **0.066 N**. Calculate the flux density.",
-            "l = 40 mm = 0.040 m",
-            "B = F ÷ (I × l)",
-            "B = 0.066 ÷ (3.0 × 0.040) = 0.066 ÷ 0.12",
-            "B = **0.55 T**"
-          ]
+          "type": "paragraph",
+          "text": "Keep the same rod in the same field, and double the current: the force doubles. The force is **directly proportional** to the current, so the graph is a straight line through the origin."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Force on the rod against current",
+            "alt": "A line graph of force in N from 0 to 0.25 against current in A from 0 to 4. Points: (0, 0), (1, 0.06), (2, 0.12), (3, 0.18), (4, 0.24).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "current in A",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "force in N",
+                "min": 0,
+                "max": 0.25,
+                "step": 0.05
+              },
+              "series": [
+                {
+                  "name": "force",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0.06
+                    ],
+                    [
+                      2,
+                      0.12
+                    ],
+                    [
+                      3,
+                      0.18
+                    ],
+                    [
+                      4,
+                      0.24
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        { "type": "subheading", "text": "Finding the flux density" },
         {
           "type": "worked",
           "items": [
-            "A wire has **0.35 m** in a field of **80 mT**. The force on it is **0.084 N**. Calculate the current.",
+            "A wire at right angles to a field carries **3.0 A**. Its length in the field is **40 mm**, and the force on it is **0.066 N**. Calculate the flux density.",
+            "l = 40 mm = 0.040 m",
+            "B = F ÷ (I × l)",
+            "B = 0.066 ÷ (3.0 × 0.040)",
+            "B = 0.066 ÷ 0.12",
+            "B = **0.55 T**"
+          ]
+        },
+        { "type": "subheading", "text": "Finding the current" },
+        {
+          "type": "worked",
+          "items": [
+            "A wire at right angles to a field of **80 mT** feels a force of **0.084 N**. Its length in the field is **0.35 m**. Calculate the current.",
             "B = 80 mT = 0.080 T",
             "I = F ÷ (B × l)",
-            "I = 0.084 ÷ (0.080 × 0.35) = 0.084 ÷ 0.028",
+            "I = 0.084 ÷ (0.080 × 0.35)",
+            "I = 0.084 ÷ 0.028",
             "I = **3.0 A**"
           ]
         },
@@ -202,6 +277,7 @@
           "type": "tip",
           "text": "Write the unit change on its own line. Mark schemes often still give the later marks when the change goes wrong, so long as the working is shown."
         },
+
         {
           "type": "diagram",
           "diagram": {
@@ -216,6 +292,10 @@
             "answer": { "formula": "B * I * L", "unit": "N", "decimals": 3 },
             "working": ["F = B × I × l", "F = {B} × {I} × {L}", "F = {answer} N"]
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Some questions go on to ask for the **acceleration** of a rod. Find the force first, then divide it by the rod's mass in kilograms."
         }
       ]
     },
@@ -232,9 +312,10 @@
           "items": [
             { "emoji": "⚡", "lead": "A moving charge is a current,", "text": "so a magnetic field pushes on it, just as on a wire." },
             { "emoji": "↪️", "lead": "The force is at right angles", "text": "to the field and to the motion, so the beam **bends** sideways." },
-            { "emoji": "➕", "lead": "Positive particles:", "text": "point your second finger the way they move." },
-            { "emoji": "➖", "lead": "Negative particles (electrons):", "text": "point your second finger **opposite** to the way they move." },
-            { "emoji": "🚫", "lead": "Along the field:", "text": "a particle moving parallel to the field lines feels **no force**." }
+            { "emoji": "➕", "lead": "Positive particles (alpha):", "text": "point your second finger the way they move." },
+            { "emoji": "➖", "lead": "Negative particles (electrons, beta):", "text": "point your second finger **opposite** to the way they move." },
+            { "emoji": "🚫", "lead": "Along the field:", "text": "a particle moving parallel to the field lines feels **no force**." },
+            { "emoji": "☢️", "lead": "Gamma rays:", "text": "they have no charge, so they feel **no force** and go straight on." }
           ]
         },
         {
@@ -256,13 +337,13 @@
       "points": ["**No force**", "The current must be at an angle to (cross) the field lines"]
     },
     {
-      "q": "(Higher tier) A wire at right angles to a field of 0.65 T carries a current of 2.4 A. The length of wire in the field is 0.20 m. Calculate the force on it.",
-      "a": "F = B × I × l = 0.65 × 2.4 × 0.20 = 0.312 N",
+      "q": "(Higher tier) A wire at right angles to a field of 0.65 T carries a current of 2.0 A. The length of wire in the field is 0.20 m. Calculate the force on it.",
+      "a": "F = B × I × l = 0.65 × 2.0 × 0.20 = 0.26 N",
       "marks": 2,
-      "points": ["F = 0.65 × 2.4 × 0.20", "**0.312 N**"]
+      "points": ["F = 0.65 × 2.0 × 0.20", "**0.26 N**"]
     },
     {
-      "q": "(Higher tier) A wire has 60 mm in a field of 0.35 T. The force on it is 0.0504 N. Calculate the current in the wire.",
+      "q": "(Higher tier) A wire is at right angles to a field of 0.35 T. Its length in the field is 60 mm, and the force on it is 0.0504 N. Calculate the current in the wire.",
       "a": "l = 0.060 m. I = F ÷ (B × l) = 0.0504 ÷ (0.35 × 0.060) = 0.0504 ÷ 0.021 = 2.4 A",
       "marks": 3,
       "points": ["60 mm = 0.060 m", "I = 0.0504 ÷ (0.35 × 0.060)", "**2.4 A**"]
@@ -332,7 +413,7 @@
             },
             {
               "type": "paragraph",
-              "text": "It comes straight from the equation: B = F ÷ (I × l), so its unit is N ÷ (A × m)."
+              "text": "It comes straight from the equation. Flux density is force ÷ (current × length), so its unit is N ÷ (A × m)."
             },
             {
               "type": "quick-check",
@@ -387,7 +468,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) The left-hand rule and beams of charged particles are Supplement for your course. The experiment with the hanging rod is core."
+              "text": "The experiment with the hanging rod is core. Why the force happens, the left-hand rule and beams of charged particles are Supplement for your course."
             },
             {
               "type": "paragraph",
@@ -457,6 +538,6 @@
       "f805d4d0-b919-4173-bdc4-a8ae799a80a6"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

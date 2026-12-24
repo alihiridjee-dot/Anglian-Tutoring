@@ -3,7 +3,7 @@
   "concept_id": "phys-067",
   "subject": "physics",
   "title": "Practical: measuring wave speed",
-  "key_idea": "To measure a wave's speed, time it over a measured distance, or find its frequency and wavelength and use v = f × λ. Long distances, repeats and electronic timing make the result more accurate.",
+  "key_idea": "To measure a wave's speed, time it over a measured distance. Or find its frequency and wavelength, then use v = f × λ. Long distances, repeats and electronic timing make the result more accurate.",
   "sections": [
     {
       "heading": "Start here",
@@ -17,7 +17,7 @@
           "type": "rows",
           "items": [
             { "emoji": "⏱️", "lead": "Route 1: distance and time.", "text": "Time the wave over a measured distance. Wave speed = distance ÷ time." },
-            { "emoji": "🧮", "lead": "Route 2: frequency and wavelength.", "text": "Measure both, then use wave speed = frequency × wavelength (v = f × λ)." }
+            { "emoji": "🧮", "lead": "Route 2: frequency and wavelength.", "text": "Measure both, then multiply. Wave speed = frequency × wavelength. In symbols, v = f × λ." }
           ]
         },
         { "type": "subheading", "text": "Key words" },
@@ -32,7 +32,7 @@
         },
         {
           "type": "quick-check",
-          "q": "You know a wave's frequency and its wavelength. Which do you do to find its speed?",
+          "q": "You know a wave's frequency and its wavelength. What do you do with them to find its speed?",
           "options": ["Multiply them", "Divide frequency by wavelength", "Add them"],
           "answer": 0,
           "right": "Right. v = f × λ.",
@@ -64,19 +64,19 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Wavelength.", "text": "Take a photo of the shadow, or use a strobe light, so the waves look still. Put a metre rule beside them. Measure across 10 waves and divide by 10.", "why": "One wavelength is tiny. Measuring across many makes the reading error a smaller part of it." },
-            { "lead": "Frequency.", "text": "Count how many waves pass a mark on the screen in a measured time, such as 10 s, using a stop clock. Frequency = number of waves ÷ time." },
-            { "lead": "Speed.", "text": "Use v = f × λ. Or time one ripple as it crosses a measured length of the tank, and divide the distance by the time." }
+            { "lead": "Wavelength", "text": "Take a photo of the shadow, or use a strobe light, so the waves look still. Put a metre rule beside them. Measure across 10 waves and divide by 10.", "why": "One wavelength is short. Measuring across many makes the reading error a smaller part of it." },
+            { "lead": "Frequency", "text": "Count how many waves pass a mark on the screen in a measured time, such as 10 s, using a stop clock. Frequency = number of waves ÷ time." },
+            { "lead": "Speed", "text": "Use v = f × λ. Or time one ripple as it crosses a measured length of the tank, and divide the distance by the time." }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "10 waves on the screen span **16 cm**. In **10 s**, **35** waves pass a mark.",
-            "λ = 16 ÷ 10 = 1.6 cm = 0.016 m",
+            "10 waves on the screen span **60 cm**. In **10 s**, **35** waves pass a mark.",
+            "λ = 60 ÷ 10 = 6.0 cm = 0.060 m",
             "f = 35 ÷ 10 = 3.5 Hz",
-            "v = f × λ = 3.5 × 0.016",
-            "v = **0.056 m/s**"
+            "v = f × λ = 3.5 × 0.060",
+            "v = **0.21 m/s**"
           ]
         },
         {
@@ -99,7 +99,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sound travels at about 330 to 350 m/s in air. It crosses a classroom in a hundredth of a second, so a hand-timed method needs a long distance outdoors."
+          "text": "Sound travels at about 330 to 350 m/s in air. It crosses a classroom in a few hundredths of a second, so a hand-timed method needs a long distance outdoors."
         },
         {
           "type": "rows",
@@ -166,7 +166,7 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Standing 10 m apart for the see-then-hear method", "right": "Stand 100 m or more apart, so reaction time is a small part of the time" },
+            { "wrong": "Standing 10 m apart for the see-then-hear method", "right": "Stand at least 100 m apart, and further if you can, so reaction time is a smaller part of the time" },
             { "wrong": "Timing a single ripple or echo once", "right": "Time many, repeat, and take a mean" },
             { "wrong": "Measuring one wavelength with a ruler", "right": "Measure across 10 or more and divide" },
             { "wrong": "Measuring 100 m with a metre rule", "right": "Use a tape measure or trundle wheel" }
@@ -184,6 +184,53 @@
             { "emoji": "🔨", "lead": "A metal rod:", "text": "tap one end with a hammer. A microphone connected to an oscilloscope or a frequency app measures f. The wavelength is twice the length of the rod." },
             { "emoji": "🧮", "lead": "Then", "text": "v = f × λ, as for ripples." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This string is 1.5 m long and has settled into 3 loops. It swings between shape A and shape B. Each loop is 0.5 m, which is half a wavelength. So the wavelength is **1.0 m**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Three loops on a stretched string",
+            "alt": "A graph of displacement in cm against distance along string in m with two curves, A and B.",
+            "brief": {
+              "kind": "math-curve",
+              "x": {
+                "title": "distance along string in m",
+                "min": 0,
+                "max": 1.5,
+                "step": 0.5
+              },
+              "y": {
+                "title": "displacement in cm",
+                "min": -2,
+                "max": 2,
+                "step": 1
+              },
+              "curves": [
+                {
+                  "name": "A",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1.5,
+                    "period": 1,
+                    "start": "centre-up"
+                  }
+                },
+                {
+                  "name": "B",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1.5,
+                    "period": 1,
+                    "start": "centre-down"
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -215,16 +262,16 @@
   ],
   "checks": [
     {
-      "q": "In a ripple tank, 12 waves pass a mark in 8.0 s. On the screen, 6 wavelengths span 9.0 cm. Calculate the speed of the ripples.",
-      "a": "f = 12 ÷ 8.0 = 1.5 Hz. λ = 9.0 ÷ 6 = 1.5 cm = 0.015 m. v = 1.5 × 0.015 = 0.0225 m/s.",
+      "q": "In a ripple tank, 12 waves pass a mark in 8.0 s. On the screen, 4 wavelengths span 48 cm. Calculate the speed of the ripples.",
+      "a": "f = 12 ÷ 8.0 = 1.5 Hz. λ = 48 ÷ 4 = 12 cm = 0.12 m. v = 1.5 × 0.12 = 0.18 m/s.",
       "marks": 3,
-      "points": ["f = 1.5 Hz", "λ = 0.015 m", "**v = 0.0225 m/s** (0.023 m/s)"]
+      "points": ["f = 1.5 Hz", "λ = 0.12 m", "**v = 0.18 m/s**"]
     },
     {
       "q": "A student sees a firework burst 820 m away and hears the bang 2.4 s later. Calculate the speed of sound from these results.",
-      "a": "Speed = distance ÷ time = 820 ÷ 2.4 = 342 m/s (340 m/s to 2 significant figures).",
+      "a": "Speed = distance ÷ time = 820 ÷ 2.4 = 342, so 340 m/s to 2 significant figures.",
       "marks": 2,
-      "points": ["Speed = 820 ÷ 2.4", "**342 m/s**"]
+      "points": ["Speed = 820 ÷ 2.4", "**340 m/s** (342 before rounding)"]
     },
     {
       "q": "A vibration generator makes a steady pattern of 4 loops along 1.2 m of string. The signal generator reads 50 Hz. Calculate the speed of the waves on the string.",
@@ -275,7 +322,7 @@
             {
               "type": "worked",
               "items": [
-                "Sound crosses **300 m** at **340 m/s**. A timer's reaction time is **0.15 s**.",
+                "Sound crosses **300 m** at **340 m/s**. The person timing it has a reaction time of **0.15 s**.",
                 "Time for the sound = 300 ÷ 340 = 0.88 s",
                 "Reaction time as a percentage = 0.15 ÷ 0.88 × 100",
                 "= **17%**, a big share, so the distance should be longer"
@@ -365,16 +412,37 @@
             {
               "type": "steps",
               "items": [
-                { "lead": "Display.", "text": "Connect a microphone to the oscilloscope. The sound appears as a wave trace. Its height shows the amplitude." },
-                { "lead": "Steady the trace.", "text": "Adjust the oscilloscope until the trace stands still. Set the **time-base** (the time each square across represents) so at least one whole wave fits." },
-                { "lead": "Read the period.", "text": "Count the squares across one whole wave, or several and divide. Multiply by the time-base to get the period, T." },
-                { "lead": "Find the frequency.", "text": "f = 1 ÷ T." }
+                { "lead": "Display", "text": "Connect a microphone to the oscilloscope. The sound appears as a wave trace. Its height from the middle line shows the amplitude." },
+                { "lead": "Steady the trace", "text": "Adjust the oscilloscope until the trace stands still. Set the **time-base** (the time each square across represents) so at least one whole wave fits." },
+                { "lead": "Read the period", "text": "Count the squares across one whole wave, or several and divide. Multiply by the time-base to get the period, T." },
+                { "lead": "Find the frequency", "text": "Use f = 1 ÷ T, with T in seconds." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Here is a sound on the screen. **0.2 ms/div** is the time-base: each square, or division, across is 0.2 ms. The other setting, 1 V/div, is for the height."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "A sound on an oscilloscope screen",
+                "alt": "An oscilloscope screen, 10 divisions across and 8 up, showing a sine wave centred on the middle line. Settings: 1 V/div and 0.2 ms/div.",
+                "brief": {
+                  "kind": "oscilloscope",
+                  "mode": "ac",
+                  "amplitudeV": 3,
+                  "frequencyHz": 1000,
+                  "voltsPerDiv": 1,
+                  "msPerDiv": 0.2
+                }
+              }
             },
             {
               "type": "worked",
               "items": [
-                "One whole wave spans **5 squares**. The time-base is **0.2 ms per square**.",
+                "Find the frequency of this sound.",
+                "One whole wave spans **5 squares**, at **0.2 ms** a square.",
                 "T = 5 × 0.2 = 1.0 ms = 0.0010 s",
                 "f = 1 ÷ 0.0010",
                 "f = **1000 Hz**"
@@ -398,7 +466,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "7cbb0d71-e891-45e9-ae6e-76fc113a6f6f",
       "6ffa8c0b-01a7-4ea9-9244-aa5e465e00d5",

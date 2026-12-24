@@ -11,13 +11,13 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You use EM waves all day: to see, to cook, to text and to scan. Each part of the spectrum suits different jobs. This note matches each wave to its uses, then says why it suits them."
+          "text": "You use electromagnetic (EM) waves all day: to see, to cook, to text and to scan. Each part of the spectrum suits different jobs. This note matches each wave to its uses, then says why it suits them."
         },
         { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            { "term": "Transmit", "meaning": "Let a wave pass through. Glass transmits light." },
+            { "term": "Transmit", "meaning": "Let a wave pass through: glass transmits light. For a signal, it means send out." },
             { "term": "Absorb", "meaning": "Take in a wave and its energy. The wave stops there." },
             { "term": "Penetrate", "meaning": "Get through a material, such as skin, walls or a bag." },
             { "term": "Data", "meaning": "Information carried by a signal: speech, pictures, text." }
@@ -25,15 +25,44 @@
         },
         { "type": "subheading", "text": "Uses, from radio to gamma" },
         {
+          "type": "paragraph",
+          "text": "This is the spectrum in order. Radio waves have the longest wavelength, and gamma rays have the highest frequency. The uses below go in the same order."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The electromagnetic spectrum in order",
+            "alt": "The electromagnetic spectrum as a row of seven boxes, left to right: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. Under the boxes, an arrow pointing right is labelled increasing frequency.",
+            "brief": {
+              "kind": "em-spectrum",
+              "regions": [
+                "radio waves",
+                "microwaves",
+                "infrared",
+                "visible light",
+                "ultraviolet",
+                "X-rays",
+                "gamma rays"
+              ],
+              "blanks": [],
+              "arrow": {
+                "label": "increasing frequency",
+                "points": "right"
+              }
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "📻", "lead": "Radio waves:", "text": "radio and TV **broadcasting**, communications, satellite transmissions, Bluetooth." },
-            { "emoji": "📡", "lead": "Microwaves:", "text": "**satellite communications**, mobile phones, Wi-Fi, **cooking** food." },
+            { "emoji": "📡", "lead": "Microwaves:", "text": "mobile phones, Wi-Fi, **satellite communications**, **cooking** food." },
             { "emoji": "🔥", "lead": "Infrared:", "text": "electric **heaters**, grills and toasters, **thermal imaging cameras**, TV remote controls, intruder alarms, optical fibres." },
             { "emoji": "💡", "lead": "Visible light:", "text": "vision, photography, lighting, **fibre optic** communications." },
-            { "emoji": "🟣", "lead": "Ultraviolet:", "text": "**energy-efficient (fluorescent) lamps**, security marking, spotting forged bank notes, disinfecting water." },
-            { "emoji": "🩻", "lead": "X-rays:", "text": "**medical images** of bones, airport bag scanners, seeing inside objects." },
-            { "emoji": "☢️", "lead": "Gamma rays:", "text": "**sterilising** food and medical equipment, finding and **treating cancer**." }
+            { "emoji": "🟣", "lead": "Ultraviolet:", "text": "security marking, spotting forged bank notes, disinfecting water, **energy-efficient (fluorescent) lamps**." },
+            { "emoji": "🩻", "lead": "X-rays:", "text": "airport bag scanners, seeing inside objects, **medical images** of bones, **treating cancer**." },
+            { "emoji": "☢️", "lead": "Gamma rays:", "text": "finding and **treating cancer**, **sterilising** food and medical equipment." }
           ]
         },
         {
@@ -58,14 +87,14 @@
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a type of electromagnetic wave to see a use and why it suits that use.",
+            "alt": "Pick a type of electromagnetic wave to see its uses and why it suits them.",
             "prompt": "Pick a type of electromagnetic wave",
-            "result_labels": ["A use", "Why it suits the job"],
+            "result_labels": ["Uses", "Why it suits the job"],
             "options": [
               { "label": "Radio waves", "results": ["Radio and TV broadcasting.", "They travel long distances through air and buildings, and circuits can make and detect them."] },
               { "label": "Microwaves", "results": ["Satellite communications; cooking.", "Some microwaves pass through the atmosphere to satellites. Water in food absorbs others, so the food heats up."] },
               { "label": "Infrared", "results": ["Heaters; thermal imaging cameras.", "Food or skin absorbs infrared and warms up. Hotter objects give out more infrared, so a camera can show temperature."] },
-              { "label": "Visible light", "results": ["Fibre optic communications; photography.", "Glass transmits light, so it carries data a long way down a thin glass fibre."] },
+              { "label": "Visible light", "results": ["Fibre optic communications; photography.", "Glass transmits light, so light can carry data a long way down a glass fibre. A camera's sensor absorbs light to make a picture."] },
               { "label": "Ultraviolet", "results": ["Fluorescent lamps; security marking.", "Some substances absorb ultraviolet and give out visible light, so they glow."] },
               { "label": "X-rays", "results": ["Images of bones; airport bag scanners.", "They pass through soft materials but are absorbed by dense ones like bone and metal."] },
               { "label": "Gamma rays", "results": ["Sterilising equipment; treating cancer.", "They penetrate packaging and kill bacteria and cancer cells."] }
@@ -80,10 +109,10 @@
             { "emoji": "🧳", "lead": "Bag scanners:", "text": "X-rays go through the bag. Dense objects inside absorb more, so they show up." },
             { "emoji": "🌡️", "lead": "Thermal cameras:", "text": "warmer parts give out **more infrared**. The camera shows each temperature as a different colour." },
             { "emoji": "🛰️", "lead": "Satellites:", "text": "some microwave frequencies are **not absorbed** by the atmosphere, so they reach satellites in space." },
-            { "emoji": "💡", "lead": "Fluorescent lamps:", "text": "the tube makes ultraviolet. A coating absorbs it and gives out **visible light**, so less energy is wasted." },
+            { "emoji": "💡", "lead": "Fluorescent lamps:", "text": "the tube makes ultraviolet. A coating absorbs it and gives out **visible light**. Less energy is wasted by heating than in a filament lamp." },
             { "emoji": "💧", "lead": "Clean water:", "text": "ultraviolet kills microorganisms in water." },
             { "emoji": "🧪", "lead": "Sterilising:", "text": "gamma rays kill bacteria even through sealed packs, so equipment stays sterile." },
-            { "emoji": "🎯", "lead": "Cancer:", "text": "a beam of gamma rays aimed at a tumour **kills cancer cells**. Gamma sources can also help find cancer." }
+            { "emoji": "🎯", "lead": "Cancer:", "text": "a beam of gamma rays or X-rays aimed at a tumour **kills cancer cells**. A gamma source put into the body, called a **tracer**, shows where a cancer is." }
           ]
         },
         {
@@ -100,8 +129,8 @@
         },
         {
           "type": "quick-check",
-          "q": "Why can a thermal camera pick out a warm pipe behind a cold wall?",
-          "options": ["The pipe gives out more infrared", "The pipe reflects ultraviolet", "The camera sends out X-rays"],
+          "q": "Why can a thermal camera pick out a warm pipe on a cold wall?",
+          "options": ["The pipe gives out more infrared", "The pipe reflects ultraviolet", "The camera uses X-rays"],
           "answer": 0,
           "right": "Yes. Warmer objects give out more infrared, and the camera shows that as a different colour.",
           "wrong": "Not quite. What do all warm objects give out more of?"
@@ -114,7 +143,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This stop shows how radio waves are made and picked up by electric circuits."
+          "text": "This stop shows how radio waves are made and picked up by electric circuits."
         },
         {
           "type": "definitions",
@@ -128,7 +157,7 @@
           "type": "rows",
           "items": [
             { "emoji": "📤", "lead": "Making them:", "text": "an **alternating current** in a transmitter aerial makes its electrons oscillate. This gives out **radio waves**." },
-            { "emoji": "📥", "lead": "Picking them up:", "text": "a receiving aerial **absorbs** the radio waves. They make its electrons oscillate, an alternating current." },
+            { "emoji": "📥", "lead": "Picking them up:", "text": "a receiving aerial **absorbs** the radio waves. They **induce** (cause) an alternating current: its electrons oscillate." },
             { "emoji": "🔁", "lead": "Same frequency:", "text": "the waves have the **same frequency** as the current that made them, and induce a current of that frequency too." }
           ]
         },
@@ -265,7 +294,7 @@
       "worked_example": {
         "exemplar_id": "b6dae34e-7b75-4997-874d-d0b589ebdba3",
         "source": "OCR jun 2019, Paper 4, Q20(a)",
-        "question": "Energy is transferred at high voltages in the national grid.\n\nThis house is near to a transmission line.\n\n**Explain why radio waves may be produced by the transmission line.**",
+        "question": "Energy is transferred at high voltages in the national grid.\n\nA house is near to a transmission line.\n\n**Explain why radio waves may be produced by the transmission line.**",
         "marks": 2,
         "think": [
           "What kind of current does the national grid carry?",
@@ -323,9 +352,9 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "📱", "lead": "Mobile phones and wireless internet:", "text": "(Supplement) **microwaves**, because they penetrate some walls and need only a short aerial." },
-                { "emoji": "🎧", "lead": "Bluetooth:", "text": "(Supplement) **radio waves**, because they pass through walls, though the signal is weakened." },
-                { "emoji": "🧵", "lead": "Optical fibres:", "text": "(Supplement) **visible light** or short-wavelength **infrared**, for cable TV and fast broadband. Glass is transparent to them, and they carry high rates of data." }
+                { "emoji": "📱", "lead": "Mobile phones and wireless internet:", "text": "they use **microwaves**, which penetrate some walls and need only a short aerial." },
+                { "emoji": "🎧", "lead": "Bluetooth:", "text": "it uses **radio waves**, which pass through walls, though the signal is weakened." },
+                { "emoji": "🧵", "lead": "Optical fibres:", "text": "they carry **visible light** or short-wavelength **infrared**, for cable TV and fast broadband. Glass is transparent to these waves, so little signal is lost, and they carry high rates of data." }
               ]
             },
             {
@@ -387,7 +416,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "e2dd1fd5-b83c-4e80-8992-6121cdcc68bc",
       "96461c29-d3f0-4363-9927-44786efe67e8",

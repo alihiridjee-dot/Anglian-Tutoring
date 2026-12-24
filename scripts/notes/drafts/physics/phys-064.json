@@ -30,7 +30,7 @@
           "type": "definitions",
           "items": [
             { "term": "Change in momentum", "meaning": "Momentum after − momentum before, in kg m/s." },
-            { "term": "Rate of change of momentum", "meaning": "How much the momentum changes each second." }
+            { "term": "Rate of change of momentum", "meaning": "How much the momentum changes each second, or **per unit time**." }
           ]
         },
         {
@@ -56,8 +56,9 @@
           "items": [
             "Newton's second law: F = m × a.",
             "Acceleration: a = (v − u) ÷ t.",
-            "Put the second into the first: F = m × (v − u) ÷ t = (mv − mu) ÷ t.",
-            "mv is the momentum after and mu is the momentum before. So the force is the **change in momentum ÷ time**."
+            "Put the second into the first. That gives F = m × (v − u) ÷ t.",
+            "Multiply out: F = (mv − mu) ÷ t.",
+            "mv is the momentum after and mu is the momentum before. So force is **change in momentum ÷ time**."
           ]
         },
         {
@@ -70,15 +71,20 @@
             { "point": "mu", "label": "Momentum before (kg m/s)" },
             { "point": "t", "label": "Time taken (s)" }
           ],
-          "where": ["Also written F = Δp ÷ Δt or F = m Δv ÷ Δt."]
+          "where": [
+            "Δ means \"change in\" and p is momentum. So F = Δp ÷ Δt says the same, and so does F = mΔv ÷ Δt."
+          ]
         },
         {
           "type": "worked",
           "items": [
             "A 0.80 kg drone flying at 6.0 m/s hits a safety net and stops in 40 ms. Find the average force.",
             "40 ms = 40 ÷ 1000 = 0.04 s",
-            "Change in momentum = 0.80 × 6.0 − 0 = 4.8 kg m/s",
-            "F = 4.8 ÷ 0.04 = **120 N**"
+            "mu = 0.80 × 6.0 = 4.8 kg m/s",
+            "mv = 0, because it stops",
+            "mv − mu = 0 − 4.8 = −4.8 kg m/s",
+            "F = −4.8 ÷ 0.04 = −120 N",
+            "So the force is **120 N**. The minus sign means it acts backwards."
           ]
         },
         { "type": "subheading", "text": "When it bounces back" },
@@ -91,7 +97,9 @@
           "items": [
             "A 0.42 kg football hits a goalpost at 12 m/s and bounces straight back at 8 m/s. Contact lasts 0.02 s. Find the average force.",
             "Take the bounce direction as positive: u = −12 m/s, v = +8 m/s",
-            "Change in momentum = 0.42 × 8 − 0.42 × (−12) = 0.42 × 20 = 8.4 kg m/s",
+            "mu = 0.42 × (−12) = −5.04 kg m/s",
+            "mv = 0.42 × 8 = 3.36 kg m/s",
+            "mv − mu = 3.36 − (−5.04), which is 3.36 + 5.04 = 8.4 kg m/s",
             "F = 8.4 ÷ 0.02 = **420 N**, in the bounce direction"
           ]
         },
@@ -100,7 +108,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Find the force that stops a sliding box from its mass, speed and stopping time, with new numbers each time.",
-            "question": "A {m} kg box slides at {v} m/s into a buffer and stops in {t} s. Calculate the average force on the box.",
+            "question": "A {m} kg box slides at {v} m/s into a buffer and stops in {t} s. Calculate the size of the average force on the box.",
             "variables": [
               { "id": "m", "min": 2.5, "max": 6.5, "step": 1 },
               { "id": "v", "min": 1.4, "max": 4.4, "step": 1 },
@@ -108,7 +116,7 @@
             ],
             "answer": { "formula": "m * v / t", "unit": "N", "decimals": 1 },
             "working": [
-              "Change in momentum = {m} × {v} − 0",
+              "Size of the change in momentum = {m} × {v}",
               "F = change in momentum ÷ time = {m} × {v} ÷ {t}",
               "F = {answer} N"
             ]
@@ -157,7 +165,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🎈", "lead": "Air bags", "text": "inflate in front of you, so your head and chest slow down over a longer time." },
-            { "emoji": "🪢", "lead": "Seat belts", "text": "stretch a little, so you stop over a longer time than hitting the dashboard." },
+            { "emoji": "🪢", "lead": "Seat belts", "text": "stretch a little, so you stop over a longer time than if you hit the dashboard." },
             { "emoji": "🚗", "lead": "Crumple zones", "text": "at the front and back of a car squash in a crash, so the car takes longer to stop." },
             { "emoji": "🚴", "lead": "Cycle helmets", "text": "have a foam lining that crushes, so your head stops over a longer time." },
             { "emoji": "🤸", "lead": "Crash mats and soft playground surfaces", "text": "squash as you land, so you stop over a longer time." }
@@ -167,10 +175,70 @@
           "type": "worked",
           "items": [
             "A 70 kg passenger stops from 15 m/s. Compare hitting the dashboard in 0.01 s with a stretchy seat belt that takes 0.15 s.",
-            "Change in momentum = 70 × 15 = 1050 kg m/s either way",
-            "Dashboard: F = 1050 ÷ 0.01 = 105000 N",
-            "Seat belt: F = 1050 ÷ 0.15 = **7000 N**, fifteen times smaller"
+            "Size of the change = 70 × 15 = 1050 kg m/s either way",
+            "Dashboard: 1050 ÷ 0.01 = 105000 N",
+            "Seat belt: 1050 ÷ 0.15 = **7000 N**",
+            "That is 15 times smaller."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph shows both stops, with the time in ms. Each line drops by the same 1050 kg m/s. The seat belt's line is **less steep**. That is a smaller rate of change of momentum, so a smaller force."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How a passenger's momentum drops",
+            "alt": "A line graph of momentum in kg m/s from 0 to 1200 against time in ms from 0 to 150. Points: dashboard: (0, 1050), (10, 0); seat belt: (0, 1050), (150, 0).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 150,
+                "step": 50
+              },
+              "y": {
+                "title": "momentum in kg m/s",
+                "min": 0,
+                "max": 1200,
+                "step": 200
+              },
+              "series": [
+                {
+                  "name": "dashboard",
+                  "points": [
+                    [
+                      0,
+                      1050
+                    ],
+                    [
+                      10,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "seat belt",
+                  "points": [
+                    [
+                      0,
+                      1050
+                    ],
+                    [
+                      150,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Mass and speed matter too. A heavier or faster object has more momentum to lose in the same time, so the force is bigger. Try it with the head of a cyclist who falls off. Its mass is 4.5 kg."
         },
         {
           "type": "diagram",
@@ -207,7 +275,7 @@
         },
         {
           "type": "quick-check",
-          "q": "A car with a crumple zone crashes. Compared with a car without one, what stays the same?",
+          "q": "A car with a crumple zone crashes. Compared with the same car without one, what stays the same?",
           "options": ["The change in momentum", "The time to stop", "The force on the car"],
           "answer": 0,
           "right": "Right. The car still goes from moving to stopped. Only the time, and so the force, changes.",
@@ -224,10 +292,10 @@
       "points": ["Increases the **time** taken for the head to stop", "Same change in momentum, so the **rate of change of momentum** is smaller", "So the **force** on the head is smaller"]
     },
     {
-      "q": "A 900 kg car slows from 20 m/s to 8 m/s in 3.0 s. Calculate the resultant force on it.",
-      "a": "Change in momentum = 900 × 20 − 900 × 8 = 18000 − 7200 = 10800 kg m/s. F = 10800 ÷ 3.0 = 3600 N.",
+      "q": "A 900 kg car slows from 20 m/s to 8 m/s in 3.0 s. Calculate the size of the resultant force on it.",
+      "a": "Size of the change in momentum = 900 × 20 − 900 × 8 = 18000 − 7200 = 10800 kg m/s. F = 10800 ÷ 3.0 = 3600 N.",
       "marks": 3,
-      "points": ["Change in momentum = 900 × (20 − 8)", "= 10800 kg m/s", "F = 10800 ÷ 3.0 = **3600 N**"]
+      "points": ["Change = 900 × (20 − 8)", "= 10800 kg m/s", "F = 10800 ÷ 3.0 = **3600 N**"]
     },
     {
       "q": "A 0.25 kg puck hits the side of an air-hockey table at 9 m/s and rebounds straight back at 6 m/s. Calculate the size of its change in momentum.",
@@ -259,7 +327,7 @@
         "think": [
           "Change the time to seconds first.",
           "Use F = m × Δv ÷ t, with the final velocity zero.",
-          "Rearrange for the velocity: v = F × t ÷ m."
+          "Rearrange: v = F × t ÷ m."
         ],
         "answer_points": ["180 ms = 0.18 s", "800 = 32 × v ÷ 0.18", "v = 800 × 0.18 ÷ 32", "v = 4.5 m/s"],
         "tip": "Forgetting to change ms to s costs only the conversion mark: the method marks still count."
@@ -273,7 +341,7 @@
         "question": "A gymnast lands on a mat and comes to rest.\n\nThe gymnast has a mass of 53 kg.\n\nThe gymnast lands on the mat with a velocity of 4.0 m/s.\n\nThe average force exerted by the mat on the gymnast is 3500 N.\n\n**Calculate the time taken for the gymnast to come to rest.**\n\nGive your answer to an appropriate number of significant figures.\n\nUse the equation\nforce = change in momentum ÷ time",
         "marks": 3,
         "think": [
-          "Change in momentum = 53 × 4.0, as she ends at rest.",
+          "The gymnast ends at rest, so the change in momentum = 53 × 4.0.",
           "Rearrange: time = change in momentum ÷ force.",
           "Round only at the end, to 2 significant figures to match the data."
         ],
@@ -305,6 +373,17 @@
               "answer": 0,
               "right": "Right. Equal and opposite forces for the same time give equal and opposite changes.",
               "wrong": "Not quite. Think about the force B feels from A, and which way it points."
+            },
+            { "type": "subheading", "text": "Testing a crumple zone" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Set up", "text": "Fix a crumple zone of folded card to the front of a trolley." },
+                { "lead": "Crash", "text": "Let the trolley roll down a ramp into a wall, from the same place each time." },
+                { "lead": "Measure", "text": "Find its mass, its velocity just before and just after, and the contact time." },
+                { "lead": "Work out", "text": "Force = change in momentum ÷ time. Repeat, and take a mean." },
+                { "lead": "Compare", "text": "Do it again without the card. With the card, the contact lasts longer and the force is smaller." }
+              ]
             }
           ]
         }
@@ -354,7 +433,7 @@
               "items": [
                 "A force of 36 N acts on a 2.5 kg cart at rest for 0.5 s. Find the impulse, and the cart's speed after.",
                 "Impulse = 36 × 0.5 = 18 N s",
-                "Change in momentum = 18 kg m/s, so 2.5 × v = 18",
+                "That is the change in momentum, so 2.5 × v = 18",
                 "v = 18 ÷ 2.5 = **7.2 m/s**"
               ]
             },
@@ -379,7 +458,7 @@
         "marks": 3,
         "think": [
           "The ball reverses, so take right as positive: before is −4.2, after is +6.7.",
-          "Change in momentum = 6.7 − (−4.2).",
+          "The change is 6.7 − (−4.2).",
           "Divide by the contact time. The force points the way the momentum changed."
         ],
         "answer_points": [
@@ -410,6 +489,6 @@
       "5593b657-e983-4c0d-ad6b-0a8792614234"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }
