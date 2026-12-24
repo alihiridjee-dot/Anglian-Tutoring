@@ -48,7 +48,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how to calculate the ratio. You write it as a number to 1, such as 1.2 : 1."
+          "text": "This stop covers how to calculate the ratio. You usually write it as a number to 1, such as 1.5 : 1. That is the same as 3 : 2."
         },
         {
           "type": "equation",
@@ -77,19 +77,9 @@
             "Ratio = 150 ÷ 125 = 1.2, so 1.2 : 1."
           ]
         },
-        { "type": "subheading", "text": "A block that is not a cube" },
         {
           "type": "paragraph",
-          "text": "Find the area of each pair of faces and add them. Then divide by the volume."
-        },
-        {
-          "type": "worked",
-          "items": [
-            "A block is 4 cm by 2 cm by 1 cm.",
-            "Surface area = 2 × 4 × 2 + 2 × 4 × 1 + 2 × 2 × 1 = 28 cm².",
-            "Volume = 4 × 2 × 1 = 8 cm³.",
-            "Ratio = 28 ÷ 8 = 3.5, so 3.5 : 1."
-          ]
+          "text": "Do the same sum for cubes of other sizes and you get this graph. The bigger the cube, the smaller the ratio."
         },
         {
           "type": "diagram",
@@ -107,6 +97,42 @@
               ]
             }
           }
+        },
+        { "type": "subheading", "text": "A block that is not a cube" },
+        {
+          "type": "paragraph",
+          "text": "The faces come in pairs. Find the area of each pair and add them up. Then divide by the volume."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A block with its three sizes marked",
+            "alt": "A block drawn in 3D, in proportion: 10 cm wide, 4 cm high and 5 cm deep. Each size is marked beside its edge.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "cm",
+              "decimals": 0,
+              "sizes": {
+                "width": 10,
+                "height": 4,
+                "depth": 5
+              },
+              "letters": {}
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The top and bottom are each 10 cm by 5 cm: 2 × 10 × 5 = 100 cm².",
+            "The front and back: 2 × 10 × 4 = 80 cm².",
+            "The two ends: 2 × 5 × 4 = 40 cm².",
+            "Surface area = 100 + 80 + 40 = 220 cm².",
+            "Volume = 10 × 5 × 4 = 200 cm³.",
+            "Ratio = 220 ÷ 200 = 1.1, so 1.1 : 1."
+          ]
         },
         {
           "type": "diagram",
@@ -127,12 +153,23 @@
             ]
           }
         },
+        { "type": "subheading", "text": "Sizes in standard form" },
+        {
+          "type": "worked",
+          "items": [
+            "A cell has a surface area of 5.4 × 10⁻³ mm² and a volume of 2.7 × 10⁻⁵ mm³.",
+            "Put each number in brackets on your calculator.",
+            "Ratio = (5.4 × 10⁻³) ÷ (2.7 × 10⁻⁵) = 200, so 200 : 1."
+          ]
+        },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "Forgetting that a cube has six faces", "right": "Surface area = 6 × side × side" },
             { "wrong": "Dividing volume by surface area", "right": "Surface area goes on top" },
-            { "wrong": "Mixing cm and mm", "right": "Use one length unit throughout" }
+            { "wrong": "Mixing cm and mm", "right": "Use one length unit throughout" },
+            { "wrong": "Writing a unit after the ratio", "right": "A ratio has no unit" },
+            { "wrong": "Thinking 1 : 4 is larger than 1 : 1", "right": "1 ÷ 4 = 0.25, so it is smaller" }
           ]
         },
         {
@@ -166,15 +203,19 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Larger ratio", "text": "A small warm-blooded animal, such as a shrew, has a large surface area for its volume." },
+            { "lead": "Larger ratio", "text": "A small warm-blooded animal, such as a shrew, has a larger surface area to volume ratio than an elephant." },
             { "lead": "More heat lost", "text": "It loses heat faster for each unit of its volume." },
-            { "lead": "More respiration", "text": "It must respire faster to release more heat and stay warm.", "why": "So its metabolic rate is higher than an elephant's." }
+            { "lead": "More respiration", "text": "It must respire faster to release more heat and stay warm. So it uses more oxygen for each gram of its body.", "why": "Respiration is a large part of metabolism, which is all the body's reactions. So its metabolic rate is higher too." }
           ]
         },
         { "type": "subheading", "text": "Modelling it with jelly cubes" },
         {
           "type": "paragraph",
-          "text": "Cubes of jelly holding an indicator are put in acid. The colour changes as acid diffuses in. Small cubes change all the way through first."
+          "text": "Cubes of jelly holding an indicator are put in acid. The colour changes as acid diffuses in. Small cubes change all the way through first. So the larger the surface area to volume ratio, the faster the rate of diffusion."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cubes are easy to cut to size. Most animal cells are rounder, so spheres would be a better model."
         },
         {
           "type": "equation",
@@ -196,7 +237,7 @@
         {
           "type": "quick-check",
           "q": "Why would a large animal die without a transport system?",
-          "options": ["Diffusion alone would be too slow to reach its inner cells", "Its cells would have no membranes", "Its surface area would be too large"],
+          "options": ["Diffusion alone would be too slow", "Its cells would have no membranes", "Its surface area would be too large"],
           "answer": 0,
           "right": "Right. The distance is too long and the ratio too small for diffusion alone.",
           "wrong": "Not quite. Think about the long walk from the doors to the middle of the hall."
@@ -215,11 +256,11 @@
           "type": "table",
           "columns": ["Substance", "Moves", "Why"],
           "rows": [
-            ["Oxygen", "In", "Needed for aerobic respiration"],
+            ["Oxygen", "In", "Needed for aerobic respiration; leaves in light give some out"],
             ["Dissolved food, such as glucose", "In", "Used for respiration and growth"],
-            ["Water", "In", "Needed by every cell; plants take it from the soil"],
+            ["Water", "In", "Needed by every cell; plants take it from the soil, for photosynthesis and support"],
             ["Mineral ions, such as nitrate", "In", "Needed for healthy growth; plants take them from the soil"],
-            ["Carbon dioxide", "Out", "A waste product of respiration"],
+            ["Carbon dioxide", "Out", "A waste product of respiration; leaves in light take it in for photosynthesis"],
             ["Urea", "Out", "Made in the liver from excess amino acids; removed by the kidneys in urine"]
           ]
         },
@@ -263,9 +304,10 @@
           "type": "list",
           "items": [
             "Millions of tiny air sacs, the **alveoli**, give a huge surface area.",
-            "Alveolus and capillary walls are one cell thick and pressed close together.",
+            "Each **alveolus** (one air sac) is wrapped in capillaries. The walls of both are one cell thick, so the diffusion distance is short.",
             "The alveoli are moist, so gases dissolve before they diffuse.",
-            "Oxygen diffuses into the blood; carbon dioxide diffuses out into the air."
+            "Oxygen diffuses into the blood, which carries it away and keeps the gradient steep. Carbon dioxide diffuses into the air, and is breathed out.",
+            "In the disease emphysema, walls between air sacs break down, leaving fewer, larger sacs. The surface area falls, so less oxygen diffuses into the blood."
           ]
         },
         { "type": "subheading", "text": "The small intestine" },
@@ -273,9 +315,10 @@
           "type": "list",
           "items": [
             "The wall is covered in **villi**, finger-like projections. The cells on them have **microvilli**. Both increase the surface area.",
-            "Villi have thin walls and a network of capillaries close to the surface.",
+            "Villi have walls one cell thick and capillaries close to the surface, so the diffusion distance is short.",
             "The blood carries digested food away, keeping the gradient steep.",
-            "The lining cells have many mitochondria, for the active transport of sugar."
+            "The lining cells have many mitochondria. Respiration there releases the energy for the active transport of sugar.",
+            "The small intestine is very long, so there is more time for absorption."
           ]
         },
         {
@@ -357,15 +400,15 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🐟", "lead": "Gills:", "text": "many thin filaments give a large surface area. Water flows over them, close to the blood in their capillaries." },
-                { "emoji": "🌱", "lead": "Roots:", "text": "root hair cells give a large surface area for taking in water and mineral ions." },
-                { "emoji": "🍃", "lead": "Leaves:", "text": "flat and thin, with air spaces inside. Gases move through **stomata**, which guard cells open and close." }
+                { "emoji": "🐟", "lead": "Gills:", "text": "many thin filaments give a large surface area. Their walls are one cell thick and water flows over them, close to the blood, so the diffusion distance is short. A good blood supply keeps the gradient steep." },
+                { "emoji": "🌱", "lead": "Roots:", "text": "the long hairs on **root hair cells** give a large surface area for taking in water and mineral ions. Their walls are thin, so the distance is short." },
+                { "emoji": "🍃", "lead": "Leaves:", "text": "flat, for a large surface area, and thin, for a short diffusion distance. Gases pass through **stomata**, which guard cells open and close, and spread through the air spaces inside." }
               ]
             },
             {
               "type": "quick-check",
               "q": "Why are most leaves flat and thin?",
-              "options": ["A large surface area and a short distance for gases", "So they hold more water", "So guard cells can't close"],
+              "options": ["So gases can diffuse in quickly", "So they can hold more water", "So the guard cells can't close"],
               "answer": 0,
               "right": "Right. Carbon dioxide has a large area to enter and only a short way to go.",
               "wrong": "Not quite. Think about the two features that speed up diffusion."
@@ -401,7 +444,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course links the rate of diffusion to three factors with one rule."
+              "text": "(Biology only) Your course links the rate of diffusion to three factors with one rule."
             },
             {
               "type": "equation",
@@ -495,15 +538,15 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks for four factors that change how fast substances move into and out of cells."
+              "text": "Your course asks for four factors that change how fast substances move into and out of cells. Each of these makes it faster."
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "🌐", "lead": "Larger surface area to volume ratio:", "text": "faster." },
-                { "emoji": "📏", "lead": "Shorter distance:", "text": "faster." },
-                { "emoji": "🌡️", "lead": "Higher temperature:", "text": "faster, because particles have more energy and move faster." },
-                { "emoji": "⛰️", "lead": "Steeper concentration gradient:", "text": "faster." }
+                { "emoji": "🌐", "lead": "Larger surface area to volume ratio:", "text": "there is more surface to cross for the same volume." },
+                { "emoji": "📏", "lead": "Shorter distance:", "text": "the particles have less far to go." },
+                { "emoji": "🌡️", "lead": "Higher temperature:", "text": "the particles have more **kinetic energy**, so they move faster." },
+                { "emoji": "⛰️", "lead": "Steeper concentration gradient:", "text": "the bigger the difference in concentration, the greater the net movement." }
               ]
             },
             {
@@ -524,7 +567,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": ["979cae12-1b47-4466-a056-3f32560f414d", "5b20b2fb-6b7d-4a34-80b5-c0e9d3f7d61f", "dd4fa697-a501-46f9-8902-2c2949f499d8", "7277d655-ac69-4187-86a3-e203de2f690c", "a93cee80-af5b-46ed-b2b4-a29383473029", "a2be5d4d-feee-4e41-9e53-6ceaa2dc6e36", "419cf44c-8041-480e-8ec5-8b7857090a5c", "54a09bd1-f7f8-44ce-b883-e010dbe57b89"],
     "exemplar_ids": [
       "b92b3d1b-4a11-4b5b-886d-1868794fad6b",

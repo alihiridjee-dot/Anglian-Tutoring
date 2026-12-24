@@ -3,7 +3,7 @@
   "concept_id": "bio-021",
   "subject": "biology",
   "title": "Factors affecting enzyme activity",
-  "key_idea": "Temperature, pH and the amount of substrate or enzyme change how fast an enzyme works. Each enzyme has an **optimum**. Too hot, or too far from its pH, and the active site changes shape: the enzyme is **denatured**.",
+  "key_idea": "Temperature, pH and the amount of substrate or enzyme change how fast an enzyme works. Each enzyme has an **optimum** temperature and pH. Too hot, or too far from that pH, and the active site changes shape: the enzyme is **denatured**.",
   "sections": [
     {
       "heading": "Start here",
@@ -30,6 +30,8 @@
         {
           "type": "definitions",
           "items": [
+            { "term": "Substrate", "meaning": "The molecule an enzyme acts on." },
+            { "term": "Active site", "meaning": "The part of the enzyme the substrate binds to. Enzyme and substrate joined make an **enzyme-substrate complex**." },
             { "term": "Rate of reaction", "meaning": "How fast substrate is used up or product is made." },
             { "term": "Optimum", "meaning": "The temperature or pH at which an enzyme works fastest." },
             { "term": "Denatured", "meaning": "The active site has changed shape, so the substrate no longer fits. The enzyme stops working." },
@@ -77,10 +79,81 @@
           "type": "rows",
           "items": [
             { "emoji": "🥶", "lead": "Cold:", "text": "molecules have little kinetic energy. Enzyme and substrate collide rarely, so few enzyme-substrate complexes form. The reaction is slow, but the enzyme is **not denatured**." },
-            { "emoji": "⬆️", "lead": "Warmer, up to the optimum:", "text": "molecules move faster. They collide more often, so the rate rises." },
+            { "emoji": "⬆️", "lead": "Warmer, up to the optimum:", "text": "molecules have more **kinetic energy**, so they move faster and collide more often. More enzyme-substrate complexes form each second, so the rate rises." },
             { "emoji": "🎯", "lead": "At the optimum:", "text": "the rate is highest. For most human enzymes this is about 37 °C." },
             { "emoji": "💥", "lead": "Above the optimum:", "text": "vibrations break the bonds that hold the enzyme's shape. The active site changes shape, the substrate no longer fits, and the rate falls fast. The enzyme is **denatured**." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Rate against temperature",
+            "alt": "A line graph of relative rate in % against temperature from 0 to 60 °C. The rate is 8 at 0 °C and climbs slowly, then faster, to a peak of 100 at 37 °C. It falls steeply to 52 at 45 °C and 22 at 50 °C, and is 0 from 55 °C.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 60,
+                "step": 10
+              },
+              "y": {
+                "title": "relative rate in %",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "enzyme",
+                  "points": [
+                    [
+                      0,
+                      8
+                    ],
+                    [
+                      10,
+                      15
+                    ],
+                    [
+                      20,
+                      31
+                    ],
+                    [
+                      30,
+                      62
+                    ],
+                    [
+                      37,
+                      100
+                    ],
+                    [
+                      45,
+                      52
+                    ],
+                    [
+                      50,
+                      22
+                    ],
+                    [
+                      55,
+                      0
+                    ],
+                    [
+                      60,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The rate climbs up to the optimum, then drops quickly to zero as the enzyme is denatured."
         },
         {
           "type": "paragraph",
@@ -100,7 +173,7 @@
         {
           "type": "quick-check",
           "q": "An enzyme's optimum is 40 °C. Why is it slower at 15 °C?",
-          "options": ["Molecules move slowly, so they collide less often", "The active site has changed shape", "The substrate has been used up"],
+          "options": ["The molecules collide less often", "The active site has changed shape", "The substrate has been used up"],
           "answer": 0,
           "right": "Right. Low kinetic energy means fewer collisions, but the enzyme is not denatured.",
           "wrong": "Not quite. Cold does not change the shape. What happens to how fast molecules move?"
@@ -116,12 +189,16 @@
           "text": "This stop covers why every enzyme has its own best pH. pH changes the shape, not the collisions."
         },
         {
+          "type": "paragraph",
+          "text": "(Supplement) Explaining pH with shape and fit is Supplement. If your course has no Supplement, it is core for you."
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "🎯", "lead": "At the optimum pH:", "text": "the active site has its proper shape, so the rate is highest." },
             { "emoji": "↔️", "lead": "A little away from it:", "text": "the active site changes shape in some molecules. Fewer substrates fit, so the rate drops." },
             { "emoji": "💥", "lead": "Far away from it:", "text": "the bonds holding the shape break. The active site is no longer **complementary** to the substrate. The enzyme is denatured." },
-            { "emoji": "🧭", "lead": "Different enzymes, different optimums:", "text": "the protease in the stomach works best in acid, near pH 2. Amylase works best near pH 7." }
+            { "emoji": "🧭", "lead": "Different enzymes, different optimums:", "text": "pepsin, the protease in the stomach, works best in acid, near pH 2. Amylase works best near pH 7, so stomach acid denatures it." }
           ]
         },
         {
@@ -162,14 +239,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers what happens when you add more substrate or more enzyme."
+          "text": "This stop covers what happens when you raise the concentration of the substrate or the enzyme. A higher concentration means more of it in the same volume."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "📈", "lead": "More substrate:", "text": "more collisions with active sites, so more enzyme-substrate complexes and a faster rate." },
-            { "emoji": "🧱", "lead": "Then it levels off:", "text": "every active site is in use. Extra substrate has to wait, so the rate stops rising." },
-            { "emoji": "🔑", "lead": "More enzyme:", "text": "more active sites, so a faster rate, as long as there is plenty of substrate." }
+            { "emoji": "🧱", "lead": "Then it levels off:", "text": "every active site is in use. Extra substrate has to wait, so the rate stops rising. The amount of enzyme is now the **limiting factor**." },
+            { "emoji": "🔑", "lead": "More enzyme:", "text": "more active sites, so a faster rate. Once substrate runs short, adding enzyme makes no difference." }
           ]
         },
         {
@@ -236,16 +313,16 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🟫", "lead": "Iodine test:", "text": "blue-black means starch is still there. Orange-brown means it has all been broken down." },
-            { "emoji": "🛁", "lead": "Water bath:", "text": "keeps the temperature steady. Warm both solutions before mixing so they start at the right temperature." },
+            { "emoji": "🟫", "lead": "Iodine test:", "text": "blue-black means starch is still there. Orange-brown (some papers say yellow-brown) means it has all been broken down." },
+            { "emoji": "🛁", "lead": "Water bath:", "text": "keeps the temperature steady. Leave both solutions in it for about five minutes before you mix them, so both reach its temperature." },
             { "emoji": "🌡️", "lead": "Testing temperature instead:", "text": "use water baths at several temperatures and keep the pH the same." },
-            { "emoji": "🔁", "lead": "Repeat:", "text": "do each value at least twice and find the mean time." }
+            { "emoji": "🔁", "lead": "Repeat:", "text": "do each value at least three times. Leave out any odd (**anomalous**) result, then find the mean time." }
           ]
         },
         {
           "type": "quick-check",
           "q": "Why do you test a drop every 30 seconds, not just once at the end?",
-          "options": ["To find when the starch is all gone", "To keep the pH the same", "To cool the mixture down"],
+          "options": ["To see when the starch runs out", "To keep the pH at one value", "To stop the mixture cooling down"],
           "answer": 0,
           "right": "Yes. Sampling again and again pins down the time the starch runs out.",
           "wrong": "Not quite. The buffer and the water bath do those jobs. What are you timing?"
@@ -259,6 +336,65 @@
         {
           "type": "paragraph",
           "text": "This stop covers turning your results into a rate. A shorter time means a faster rate."
+        },
+        {
+          "type": "paragraph",
+          "text": "These made-up results are the times amylase took to break down all the starch."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Time taken against temperature",
+            "alt": "A line graph of time in minutes against temperature in °C. The time is 12 minutes at 10 °C, 6 at 20 °C, 3 at 30 °C, 2 at 40 °C and 9 at 50 °C, so the line falls to its lowest point at 40 °C and then rises steeply.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 60,
+                "step": 10
+              },
+              "y": {
+                "title": "time in minutes",
+                "min": 0,
+                "max": 12,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "amylase",
+                  "points": [
+                    [
+                      10,
+                      12
+                    ],
+                    [
+                      20,
+                      6
+                    ],
+                    [
+                      30,
+                      3
+                    ],
+                    [
+                      40,
+                      2
+                    ],
+                    [
+                      50,
+                      9
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The lowest point is the shortest time, so amylase was fastest at 40 °C. The true optimum could lie a little to either side. To find it, test more temperatures between 30 °C and 50 °C."
         },
         {
           "type": "equation",
@@ -399,7 +535,7 @@
         "think": [
           "Rate = amount ÷ time.",
           "Read the time for pH 1 from the table: 42 minutes.",
-          "Divide, then round only at the end."
+          "Divide, then round only at the end. The first digit that isn't 0 is the first significant figure."
         ],
         "answer_points": [
           "Substitution: 1.5 ÷ 42 = 0.0357…",
@@ -480,7 +616,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "de188d30-d767-4c9b-b53d-b5d546469476",
       "0162eebf-2203-4888-ad39-dcf62aec3b66",

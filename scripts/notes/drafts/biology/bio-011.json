@@ -63,7 +63,7 @@
           "type": "quick-check",
           "q": "A tea bag sits in a cup of still hot water. Which way do the dissolved tea particles move overall?",
           "options": [
-            "From near the bag out into the rest of the water",
+            "From the bag out into the water",
             "From the water into the bag",
             "They don't move until you stir"
           ],
@@ -82,7 +82,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers why particles spread out, and what diffuses in living things."
+          "text": "This stop covers why particles spread out, what diffuses in living things, and how diffusion differs from osmosis and active transport."
         },
         {
           "type": "rows",
@@ -90,7 +90,7 @@
             {
               "emoji": "🎲",
               "lead": "Random movement:",
-              "text": "particles move about at random. The energy comes from their own **kinetic energy**."
+              "text": "particles move about at random. The energy for diffusion comes from their own **kinetic energy**."
             },
             {
               "emoji": "⬇️",
@@ -105,7 +105,7 @@
             {
               "emoji": "🚪",
               "lead": "Across membranes:",
-              "text": "small molecules such as oxygen can diffuse through the **cell membrane**."
+              "text": "the **cell membrane** is **partially permeable**. It lets small molecules such as oxygen diffuse through, but not large ones."
             }
           ]
         },
@@ -166,7 +166,7 @@
             ],
             [
               "Carbon dioxide",
-              "Out of cells into the blood, then into the air in the lungs"
+              "Out of cells into the blood, then into the air in the lungs. In plants, from the air into leaves for photosynthesis"
             ],
             [
               "Urea",
@@ -188,7 +188,7 @@
             "Process",
             "What moves",
             "Which way",
-            "Energy from respiration?"
+            "Needs energy from respiration"
           ],
           "rows": [
             [
@@ -242,7 +242,7 @@
             {
               "emoji": "📉",
               "lead": "Steeper concentration gradient:",
-              "text": "a bigger difference means more particles move down it than back up, so the net rate is faster."
+              "text": "a bigger difference means far more particles move down it than back up, so the net rate is faster."
             },
             {
               "emoji": "🌡️",
@@ -364,7 +364,8 @@
             }
           ],
           "where": [
-            "For a cube of side s: surface area = 6 × s², volume = s³."
+            "Cube: surface area = 6 × side²",
+            "Cube: volume = side³"
           ]
         },
         {
@@ -463,13 +464,13 @@
             {
               "emoji": "🌬️",
               "lead": "Ventilated (for gas exchange):",
-              "text": "breathing brings in fresh air, so oxygen stays high in the alveoli."
+              "text": "breathing brings in fresh air, so the oxygen concentration in the alveoli stays high."
             }
           ]
         },
         {
           "type": "quick-check",
-          "q": "Why does a large animal need lungs, while an amoeba does not?",
+          "q": "Why does a large animal need lungs, while a single-celled amoeba does not?",
           "options": [
             "Its surface area to volume ratio is too small",
             "Its cells don't need oxygen",
@@ -497,16 +498,16 @@
           "items": [
             {
               "lead": "Change one thing",
-              "text": "Cut agar cubes of three sizes, for example 1.5 cm, 2 cm and 3 cm sides."
+              "text": "Cut agar cubes of five sizes, with sides from 1 cm to 3 cm. The size is the **independent variable**."
             },
             {
               "lead": "Keep the rest the same",
-              "text": "Use the same acid, at the same concentration, volume and temperature.",
+              "text": "Cover each cube with the same acid, at the same concentration, volume and temperature.",
               "why": "Then only the cube size can affect the result."
             },
             {
               "lead": "Measure",
-              "text": "Time how long each cube takes to go completely colourless."
+              "text": "Time how long each cube takes to go completely colourless. This time is the **dependent variable**."
             },
             {
               "lead": "Repeat",
@@ -516,7 +517,86 @@
         },
         {
           "type": "paragraph",
-          "text": "The smallest cube goes clear first. It has the largest surface area to volume ratio, and the acid has less far to go to reach its centre."
+          "text": "The smallest cube goes colourless first. It has the largest surface area to volume ratio, and the acid has less far to go to reach its centre."
+        },
+        {
+          "type": "paragraph",
+          "text": "These made-up results show it. The 3 cm cube takes nine times as long as the 1 cm cube."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Bigger cubes take much longer",
+            "alt": "A line graph of time to go colourless in min from 0 to 50 against side of cube in cm from 0 to 3. Points, joined by a smooth curve: (1, 5), (1.5, 11), (2, 20), (2.5, 31), (3, 45).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "side of cube in cm",
+                "min": 0,
+                "max": 3,
+                "step": 0.5
+              },
+              "y": {
+                "title": "time to go colourless in min",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "cubes",
+                  "points": [
+                    [
+                      1,
+                      5
+                    ],
+                    [
+                      1.5,
+                      11
+                    ],
+                    [
+                      2,
+                      20
+                    ],
+                    [
+                      2.5,
+                      31
+                    ],
+                    [
+                      3,
+                      45
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌡️",
+              "lead": "To test temperature:",
+              "text": "use cubes of one size, with acid at different temperatures. A water bath keeps each one steady."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "To test the concentration gradient:",
+              "text": "use cubes of one size, in acid of different concentrations."
+            },
+            {
+              "emoji": "🥽",
+              "lead": "To stay safe:",
+              "text": "wear goggles, because acid can harm your eyes, and cut away from your fingers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also measure a distance. Take every cube out after the same time, cut it open and measure how deep the colourless edge is. That distance gives a rate."
         },
         {
           "type": "equation",
@@ -617,17 +697,93 @@
         "think": [
           "Low oxygen in the water: what happens to the concentration gradient?",
           "So what happens to the diffusion of oxygen into the gills and blood?",
-          "Which process needs that oxygen?",
-          "What does the axolotl then run short of?"
+          "Which process needs that oxygen, and what does it release?",
+          "What can the axolotl's cells then do less of?"
         ],
         "answer_points": [
           "The oxygen **concentration gradient** is shallower.",
           "So **less oxygen diffuses** into the blood or cells.",
-          "So less **aerobic respiration** happens.",
-          "So **less energy is released** for the animal's needs."
+          "So less aerobic **respiration** happens, and **less energy is released**.",
+          "So there is less **metabolism** (reactions in cells), such as building larger molecules."
         ],
         "tip": "Don't write \"no respiration\" or \"energy is produced\": neither scores."
-      }
+      },
+      "extra": [
+        {
+          "heading": "How five surfaces are adapted",
+          "stop": {
+            "emoji": "🫁",
+            "word": "Lungs to leaves"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks how each of these surfaces is adapted. For every feature, say how it speeds up the exchange."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Surface",
+                "Large surface area",
+                "Short path",
+                "Steep gradient"
+              ],
+              "rows": [
+                [
+                  "Lungs",
+                  "Millions of **alveoli**",
+                  "Alveolus and capillary walls one cell thick",
+                  "Breathing, and a good blood supply"
+                ],
+                [
+                  "Small intestine",
+                  "**Villi**, covered in **microvilli**",
+                  "Villus walls one cell thick, capillaries just inside",
+                  "A good blood supply carries the sugar away"
+                ],
+                [
+                  "Fish gills",
+                  "Many thin filaments",
+                  "Thin walls, capillaries close to the water",
+                  "A good blood supply"
+                ],
+                [
+                  "Roots",
+                  "Many long **root hairs**",
+                  "Thin root hair walls",
+                  "Water moves away, up the xylem"
+                ],
+                [
+                  "Leaves",
+                  "Flat, with many **stomata** and air spaces",
+                  "Thin",
+                  "Photosynthesis uses up the carbon dioxide"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Sugar is also absorbed by active transport. So the cells on a villus have many **mitochondria**, where respiration releases the energy it needs."
+            },
+            {
+              "type": "tip",
+              "text": "Say that the **wall of the alveolus** is one cell thick. \"Thin cell walls\" gets no mark, because animal cells have none."
+            },
+            {
+              "type": "quick-check",
+              "q": "How do microvilli help a villus to absorb sugar faster?",
+              "options": [
+                "They give it a larger surface area",
+                "They make its wall much thinner",
+                "They pump the blood past it faster"
+              ],
+              "answer": 0,
+              "right": "Yes. With more surface, more sugar molecules can cross at the same time.",
+              "wrong": "Not quite. Microvilli are tiny folds on the surface of the cells. What does folding add?"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "spec_codes": [
@@ -650,7 +806,7 @@
           "A larger **concentration difference** between inside and outside the cell gives a faster rate.",
           "A thicker **membrane** gives a slower rate, because the diffusion distance is greater."
         ],
-        "tip": "Marks rise with each factor you explain, so give all three and link each to the rate."
+        "tip": "Explain all three factors and link each to the rate. The top marks also need the word \"proportional\"."
       },
       "extra": [
         {
@@ -662,7 +818,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks you to combine three factors into one law. The rate slider in the stop on what speeds diffusion up uses it."
+              "text": "(Biology only) Your course asks you to combine three factors into one law. The rate slider in the stop on what speeds diffusion up uses it."
             },
             {
               "type": "equation",
@@ -674,8 +830,12 @@
                   "label": "Is proportional to"
                 },
                 {
-                  "point": "surface area × concentration difference",
-                  "label": "Double either: the rate doubles"
+                  "point": "surface area",
+                  "label": "Double it: the rate doubles"
+                },
+                {
+                  "point": "concentration difference",
+                  "label": "Double it: the rate doubles"
                 },
                 {
                   "point": "thickness of membrane",
@@ -779,6 +939,51 @@
               ]
             },
             {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "What crosses the placenta",
+                "alt": "A flow diagram of 4 boxes in 3 rows joined by arrows. Top row: mother's blood. Next row: oxygen and nutrients and carbon dioxide and urea. Bottom row: fetus's blood. Arrows: from mother's blood to oxygen and nutrients; from oxygen and nutrients to fetus's blood; from fetus's blood to carbon dioxide and urea; from carbon dioxide and urea to mother's blood.",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "mother's blood"
+                    ],
+                    [
+                      "oxygen and nutrients",
+                      "carbon dioxide and urea"
+                    ],
+                    [
+                      "fetus's blood"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "mother's blood",
+                      "to": "oxygen and nutrients",
+                      "letter": ""
+                    },
+                    {
+                      "from": "oxygen and nutrients",
+                      "to": "fetus's blood",
+                      "letter": ""
+                    },
+                    {
+                      "from": "fetus's blood",
+                      "to": "carbon dioxide and urea",
+                      "letter": ""
+                    },
+                    {
+                      "from": "carbon dioxide and urea",
+                      "to": "mother's blood",
+                      "letter": ""
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "quick-check",
               "q": "Why does carbon dioxide diffuse from the fetus's blood into the mother's?",
               "options": [
@@ -845,6 +1050,6 @@
       "8a5175a0-5ef5-4ace-a49e-9d2db13d429f"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-24"
   }
 }

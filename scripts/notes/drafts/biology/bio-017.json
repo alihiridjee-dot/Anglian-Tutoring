@@ -14,7 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You test which chemical is best at killing bacteria. You grow bacteria all over a plate of agar, add discs of each chemical, and see where the bacteria cannot grow."
+          "text": "You test which chemical is best at killing bacteria. You grow bacteria all over a plate of agar, a nutrient jelly. You add discs of each chemical, and see where the bacteria cannot grow."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Biology only) On some courses this whole topic is for Biology, not combined science."
         },
         {
           "type": "subheading",
@@ -25,7 +29,7 @@
           "items": [
             {
               "term": "Antiseptic",
-              "meaning": "A chemical that kills microorganisms on skin or living tissue."
+              "meaning": "A chemical that kills microorganisms (microbes) on skin or living tissue."
             },
             {
               "term": "Disinfectant",
@@ -57,12 +61,12 @@
           "type": "quick-check",
           "q": "After a few days, one disc has a wide clear ring round it. What does the ring show?",
           "options": [
-            "Bacteria were killed or could not grow there",
+            "No bacteria could grow there",
             "The disc soaked up the bacteria",
             "The agar dried out round the disc"
           ],
           "answer": 0,
-          "right": "Yes. The chemical spread out of the disc and stopped the bacteria growing there.",
+          "right": "Yes. The chemical spread out of the disc. It killed the bacteria there, or stopped them growing.",
           "wrong": "Not quite. The rest of the plate is cloudy with bacteria. Why would one patch stay clear?"
         }
       ]
@@ -117,7 +121,7 @@
           "items": [
             {
               "lead": "Sterilise",
-              "text": "Use a sterile Petri dish and sterile agar. Pass the **inoculating loop** through a Bunsen flame, then let it cool.",
+              "text": "Disinfect the bench. Use a sterile Petri dish and sterile agar. Pass the **inoculating loop**, a wire for moving bacteria, through a Bunsen flame. Then let it cool.",
               "why": "This kills microorganisms already on them, so only your bacteria grow."
             },
             {
@@ -132,23 +136,43 @@
             {
               "lead": "Place",
               "text": "Put the discs on the agar with sterile forceps, well spaced apart.",
-              "why": "Spaced discs keep their clear zones apart, so each can be measured."
+              "why": "Sterile forceps bring no other microbes. Spaced discs keep their clear zones apart, so each can be measured."
             },
             {
               "lead": "Tape",
               "text": "Tape the lid on with a few strips, not all the way round. Label the dish.",
-              "why": "Tape stops microbes from the air getting in. Gaps let oxygen in, so harmful bacteria that grow without oxygen don't thrive."
+              "why": "Tape stops microbes getting in or out. Gaps let **oxygen** in, so harmful **anaerobic** bacteria, which grow without it, can't thrive."
             },
             {
               "lead": "Incubate",
-              "text": "Incubate at 25 °C for a set time, often 48 hours.",
-              "why": "In school, 25 °C is too cool for most bacteria that cause disease in humans."
+              "text": "In school, incubate at 25 °C for a set time, often 48 hours. Trained scientists may use 37 °C.",
+              "why": "25 °C is too cool for most human **pathogens**, the microbes that cause disease. Many of them grow fastest at 37 °C. Any hotter, and their enzymes may denature."
             },
             {
               "lead": "Measure",
               "text": "Measure the diameter of each clear zone, then work out its area."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of the practical in order.",
+            "prompt": "Put the practical in order",
+            "steps": [
+              "Pass the inoculating loop through a flame and let it cool",
+              "Spread bacteria over the agar, lifting the lid only a little",
+              "Place the soaked discs on the agar with sterile forceps",
+              "Tape the lid on in a few places and label the dish",
+              "Incubate for a set time at 25 °C",
+              "Measure the diameter of each clear zone"
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Write **sterilise**, not \"clean\". Mark schemes give no mark for \"clean\" on its own."
         },
         {
           "type": "subheading",
@@ -180,30 +204,10 @@
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps of the practical in order.",
-            "prompt": "Put the practical in order",
-            "steps": [
-              "Pass the inoculating loop through a flame and let it cool",
-              "Spread bacteria over the agar, lifting the lid only a little",
-              "Place the soaked discs on the agar with sterile forceps",
-              "Tape the lid on in a few places and label the dish",
-              "Incubate for a set time at 25 °C",
-              "Measure the diameter of each clear zone"
-            ]
-          }
-        },
-        {
-          "type": "tip",
-          "text": "Write **sterilise**, not \"clean\". Mark schemes give no mark for \"clean\" on its own."
-        },
-        {
           "type": "quick-check",
           "q": "Why do you let the loop cool after flaming it, before you pick up the bacteria?",
           "options": [
-            "A hot loop would kill the bacteria you want to grow",
+            "A hot loop would kill your bacteria",
             "A hot loop would melt the Petri dish lid",
             "Cooling the loop sterilises it"
           ],
@@ -400,7 +404,7 @@
             {
               "emoji": "🔁",
               "lead": "Repeat:",
-              "text": "set up several plates and find the **mean** zone for each chemical. One odd plate then matters less."
+              "text": "set up several plates. If the zones are similar, the results are **repeatable**. Leave out any odd one, then find the **mean**."
             },
             {
               "emoji": "⚖️",
@@ -410,20 +414,92 @@
             {
               "emoji": "🧪",
               "lead": "Concentration:",
-              "text": "to compare two chemicals fairly, test each at the same concentration. You can also test a range of concentrations."
+              "text": "compare two chemicals at the same concentration. If they look equal, test weaker solutions of both. One may stop working first."
             },
             {
               "emoji": "🌍",
               "lead": "Limits:",
               "text": "one plate tells you about one type of bacteria on agar. It can't show how the chemical works on skin or in the body."
+            },
+            {
+              "emoji": "🧴",
+              "lead": "Choosing one to use:",
+              "text": "the biggest zone isn't everything. Is it safe for people, easy to use, and good against other bacteria?"
             }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Changing the concentration"
+        },
+        {
+          "type": "paragraph",
+          "text": "These made-up results are for discs soaked in garlic extract, a plant extract. The disc at 0% held only water, so it is the control."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Stronger garlic extract, wider zone",
+            "alt": "A line graph of the width of the clear zone in mm against garlic concentration in %. The width is 0 at 0%, 8 at 20%, 12 at 40%, 15 at 60%, 17 at 80% and 18 at 100%. It rises steeply at first, then more slowly.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "garlic concentration in %",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "y": {
+                "title": "width of clear zone in mm",
+                "min": 0,
+                "max": 20,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "garlic extract",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      20,
+                      8
+                    ],
+                    [
+                      40,
+                      12
+                    ],
+                    [
+                      60,
+                      15
+                    ],
+                    [
+                      80,
+                      17
+                    ],
+                    [
+                      100,
+                      18
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The stronger the extract, the wider the zone. But each step up adds less than the step before."
         },
         {
           "type": "quick-check",
           "q": "A student tests two antiseptics, but soaks one disc for 1 minute and the other for 10 minutes. Why is this a problem?",
           "options": [
-            "One disc may hold more chemical, so it isn't a fair test",
+            "One disc may hold more chemical",
             "The bacteria will grow faster",
             "The control disc will now have a zone"
           ],
@@ -533,9 +609,9 @@
               "type": "quick-check",
               "q": "Why is the dish stored with the lid at the bottom?",
               "options": [
-                "So condensation doesn't drip onto the agar",
-                "So the discs fall off",
-                "So oxygen can't get in"
+                "So water can't drip on the agar",
+                "So the discs can't slip about",
+                "So no oxygen can get in"
               ],
               "answer": 0,
               "right": "Yes. Water collects on the lid. With the lid underneath, it can't drip onto the culture.",
@@ -601,7 +677,7 @@
               "type": "quick-check",
               "q": "A disc soaked in a known antibiotic gives a clear zone. What does that tell you?",
               "options": [
-                "The method works, so a missing zone elsewhere is a real result",
+                "The method can make a clear zone",
                 "The water disc was contaminated",
                 "The plate was too warm"
               ],
@@ -648,6 +724,6 @@
       "1ee97618-99fb-4eb7-b8ae-af940707c264"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-24"
   }
 }
