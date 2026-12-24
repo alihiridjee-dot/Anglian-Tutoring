@@ -26,11 +26,12 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Rate of photosynthesis", "meaning": "How much photosynthesis happens in a set time, such as oxygen made per minute." },
+            { "term": "Rate of photosynthesis", "meaning": "How much photosynthesis happens in a set time, such as the volume of oxygen made per minute." },
             { "term": "Limiting factor", "meaning": "The factor in shortest supply. Increasing it would increase the rate." },
             { "term": "Light intensity", "meaning": "How bright the light is." }
           ]
         },
+        { "type": "subheading", "text": "The four factors" },
         {
           "type": "rows",
           "items": [
@@ -107,7 +108,7 @@
         {
           "type": "quick-check",
           "q": "A plant is on the flat part of the light graph. The light is made brighter. What happens to the rate?",
-          "options": ["It stays the same", "It doubles", "It falls"],
+          "options": ["It stays the same", "It rises steadily", "It falls steadily"],
           "answer": 0,
           "right": "Right. Light isn't limiting there, so more of it changes nothing.",
           "wrong": "Not quite. Is light the limiting factor on the flat part?"
@@ -141,8 +142,9 @@
           "type": "rows",
           "items": [
             { "emoji": "🥶", "lead": "Cool:", "text": "enzymes and reactant molecules have less kinetic energy, so they collide less often. The rate is slow." },
+            { "emoji": "📈", "lead": "Warming up:", "text": "the enzymes and reactants gain kinetic energy and collide more often, so the rate rises." },
             { "emoji": "🎯", "lead": "Optimum:", "text": "the temperature where the rate is fastest. Here it is about 30 °C." },
-            { "emoji": "🥵", "lead": "Too hot:", "text": "the enzymes' active sites change shape, so they **denature**. The rate falls quickly." }
+            { "emoji": "🥵", "lead": "Too hot:", "text": "the enzymes **denature**: their active sites change shape, so the substrate (the reactant) no longer fits. The rate falls quickly." }
           ]
         },
         { "type": "subheading", "text": "Chlorophyll" },
@@ -150,8 +152,9 @@
           "type": "list",
           "items": [
             "Less chlorophyll means less light absorbed, so a slower rate, even in bright light.",
-            "A leaf may have less chlorophyll if it is short of magnesium ions, or diseased, or in long shade.",
-            "On a variegated leaf, only the green parts can photosynthesise."
+            "A leaf may have less chlorophyll if it is short of magnesium ions, diseased, or kept in the shade for a long time.",
+            "On a variegated leaf (green and white), only the green parts can photosynthesise.",
+            "A slower rate means less glucose, so less protein and cellulose is made and the plant grows slowly."
           ]
         },
         {
@@ -170,7 +173,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each factor sets its own top speed. The real rate is the lowest of them. Try it: change one factor and see which one is holding the rate back."
+          "text": "Each factor sets its own top rate. The real rate is the lowest of them. Try it: change one factor and see which one is holding the rate back."
         },
         {
           "type": "diagram",
@@ -223,7 +226,7 @@
         {
           "type": "fraction",
           "lhs": "Rate",
-          "top": "amount of oxygen (or bubbles)",
+          "top": "volume of oxygen (or number of bubbles)",
           "bottom": "time"
         },
         {
@@ -231,9 +234,11 @@
           "items": [
             "Pondweed gives off 7.5 cm³ of oxygen in 5 minutes.",
             "Rate = 7.5 ÷ 5",
-            "Rate = 1.5 cm³ per minute"
+            "Rate = 1.5 cm³ per minute",
+            "Rate per hour = 1.5 × 60 = 90 cm³ per hour"
           ]
         },
+        { "type": "subheading", "text": "Counting bubbles" },
         {
           "type": "worked",
           "items": [
@@ -252,7 +257,7 @@
               { "id": "t", "min": 2, "max": 6, "step": 1 }
             ],
             "answer": { "formula": "v / t", "unit": "cm³ per minute", "decimals": 2, "tolerance_percent": 2 },
-            "working": ["Rate = amount ÷ time", "Rate = {v} ÷ {t} = {answer} cm³ per minute"]
+            "working": ["Rate = volume ÷ time", "Rate = {v} ÷ {t} = {answer} cm³ per minute"]
           }
         },
         {
@@ -286,6 +291,12 @@
       "a": "Increase = 26 − 15 = 11 units. 11 ÷ 15 × 100 = 73.3%",
       "marks": 2,
       "points": ["Increase = 26 − 15 = **11** units", "11 ÷ 15 × 100 = **73.3%** (round only at the end)"]
+    },
+    {
+      "q": "A houseplant is moved from a sunny window to a dark corner. Explain why it grows more slowly.",
+      "a": "Less light means less photosynthesis, so less glucose is made. So less protein and cellulose is made for growth.",
+      "marks": 3,
+      "points": ["Less light, so less **photosynthesis**.", "So less **glucose** is made.", "So less protein or cellulose is made for growth."]
     }
   ],
   "boards": {
@@ -319,10 +330,123 @@
               "text": "(Higher tier) Your course asks you to read graphs with two or three factors, use the inverse square law, and weigh up greenhouse costs."
             },
             {
+              "type": "paragraph",
+              "text": "This made-up graph shows one plant at two carbon dioxide (CO₂) levels. The temperature is the same for both lines."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "One plant at two carbon dioxide levels",
+                "alt": "A line graph of rate of photosynthesis against light intensity. Both lines rise together to 17 at a light intensity of 2. The 0.04% CO₂ line goes flat at 20. The 0.10% CO₂ line rises on and goes flat at 40.",
+                "brief": {
+                  "kind": "line-graph",
+                  "curve": true,
+                  "x": {
+                    "title": "light intensity (arb. units)",
+                    "min": 0,
+                    "max": 10,
+                    "step": 2
+                  },
+                  "y": {
+                    "title": "rate (arb. units)",
+                    "min": 0,
+                    "max": 60,
+                    "step": 10
+                  },
+                  "series": [
+                    {
+                      "name": "0.10% CO₂",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          1,
+                          9
+                        ],
+                        [
+                          2,
+                          17
+                        ],
+                        [
+                          3,
+                          25
+                        ],
+                        [
+                          4,
+                          32
+                        ],
+                        [
+                          5,
+                          37
+                        ],
+                        [
+                          6,
+                          39
+                        ],
+                        [
+                          7,
+                          40
+                        ],
+                        [
+                          8,
+                          40
+                        ],
+                        [
+                          10,
+                          40
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "0.04% CO₂",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          1,
+                          9
+                        ],
+                        [
+                          2,
+                          17
+                        ],
+                        [
+                          3,
+                          20
+                        ],
+                        [
+                          4,
+                          20
+                        ],
+                        [
+                          6,
+                          20
+                        ],
+                        [
+                          8,
+                          20
+                        ],
+                        [
+                          10,
+                          20
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "list",
               "items": [
-                "On a graph with lines for two carbon dioxide levels, the higher line levels off higher: on the lower line, carbon dioxide was limiting.",
-                "Raising a factor that isn't limiting has no effect on the rate."
+                "At low light the two lines run together. **Light** limits both, so extra carbon dioxide makes no difference.",
+                "The 0.04% line goes flat first, at 20 units. With more carbon dioxide the rate climbs to 40, so **carbon dioxide** was limiting the lower line.",
+                "The 0.10% line goes flat too. Light isn't limiting there, so something else is, such as temperature."
               ]
             },
             {
@@ -362,8 +486,8 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "💡", "lead": "Growers can add", "text": "heat, light or carbon dioxide to raise the rate and the yield." },
-                { "emoji": "💷", "lead": "Each costs money:", "text": "extra heat, light or carbon dioxide is worth it only if the extra crop sells for more than it costs. The best conditions give the most profit, not always the fastest rate." }
+                { "emoji": "💡", "lead": "What growers add:", "text": "heat, light or carbon dioxide, to raise the rate and the yield (how much crop they get)." },
+                { "emoji": "💷", "lead": "What it costs:", "text": "each one costs money, so it is worth adding only if the extra crop sells for more than it costs. The best conditions give the most profit, not always the fastest rate." }
               ]
             },
             {
@@ -450,16 +574,16 @@
             {
               "type": "steps",
               "items": [
-                { "lead": "Change one factor", "text": "light: move a lamp to different distances. Carbon dioxide: change the concentration of sodium hydrogencarbonate. Temperature: use water baths.", "why": "That factor is the independent variable." },
-                { "lead": "Measure the rate", "text": "collect the oxygen in a set time, count bubbles, or time leaf discs to float.", "why": "More oxygen in the same time means a faster rate." },
-                { "lead": "Keep the rest the same", "text": "same plant, same size, and the other two factors fixed. Put a beaker of water or use an LED so the lamp doesn't heat the plant.", "why": "Then only your chosen factor can change the rate." },
-                { "lead": "Repeat", "text": "take each reading three times and find a mean.", "why": "Repeats show up anomalies." }
+                { "lead": "Change one factor", "text": "For light, move a lamp to different distances. For carbon dioxide, change the concentration of sodium hydrogencarbonate, which supplies it. For temperature, use water baths at different temperatures.", "why": "That factor is the independent variable." },
+                { "lead": "Measure the rate", "text": "Measure the volume of oxygen given off in a set time, count bubbles, or time how long leaf discs take to float.", "why": "More oxygen in the same time means a faster rate." },
+                { "lead": "Keep the rest the same", "text": "Use the same plant, cut to the same size, and keep the other two factors steady. Put a beaker of water in front of the lamp, or use an LED, so the lamp doesn't heat the plant.", "why": "Then only your chosen factor can change the rate. When that is light or temperature, carbon dioxide is given in excess, so that it isn't limiting." },
+                { "lead": "Repeat", "text": "Take each reading three times and find a mean.", "why": "Repeats show up anomalies." }
               ]
             },
             {
               "type": "quick-check",
               "q": "You test light intensity. Why put a beaker of water between the lamp and the pondweed?",
-              "options": ["It absorbs heat, so temperature stays the same", "It adds carbon dioxide", "It makes the light brighter"],
+              "options": ["It absorbs the lamp's heat", "It adds more carbon dioxide", "It makes the light brighter"],
               "answer": 0,
               "right": "Right. It stops the lamp warming the plant, so only light changes.",
               "wrong": "Not quite. Lamps give off heat as well as light."
@@ -491,12 +615,12 @@
       },
       "extra": [
         {
-          "heading": "Glasshouses and tunnels",
-          "stop": { "emoji": "🏠", "word": "Grow it inside" },
+          "heading": "Glasshouses and mineral ions",
+          "stop": { "emoji": "🏠", "word": "Bigger yields" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks how glasshouses and polythene tunnels raise crop yields, and why two ions matter for rate."
+              "text": "Your course asks how glasshouses and polythene tunnels raise the yield (how much crop you get), and what two mineral ions do for a plant's growth."
             },
             {
               "type": "rows",
@@ -512,19 +636,77 @@
               "text": "More carbon dioxide and warmth mean faster photosynthesis, so more glucose and a bigger yield. This works only until another factor limits, and too much heat denatures enzymes."
             },
             {
-              "type": "list",
-              "items": [
-                "Magnesium ions are needed to make chlorophyll, so a shortage slows photosynthesis.",
-                "Nitrate ions are needed to make amino acids, then proteins for growth."
-              ]
-            },
-            {
               "type": "quick-check",
               "q": "A glasshouse is already warm and bright. What could the grower add to raise the rate further?",
               "options": ["Carbon dioxide", "More oxygen", "Colder air"],
               "answer": 0,
               "right": "Right. With light and warmth plentiful, carbon dioxide is likely to be limiting.",
               "wrong": "Not quite. Which reactant might be running short?"
+            },
+            { "type": "subheading", "text": "Two mineral ions" },
+            {
+              "type": "list",
+              "items": [
+                "Magnesium ions are needed to make chlorophyll. Without enough, the leaves turn yellow and photosynthesis slows.",
+                "Nitrate ions are needed to make amino acids, then proteins for growth. Without enough, the plant stays small."
+              ]
+            },
+            { "type": "subheading", "text": "Testing what each ion does" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Set up the solutions", "text": "Give one group of seedlings a **complete** solution, with every mineral ion. Give each other group a solution with one ion missing.", "why": "The complete solution is the control: it shows normal growth. Distilled water wouldn't do, because it has no ions at all." },
+                { "lead": "Keep the rest the same", "text": "Use the same species and size of seedling, the same volume of solution and the same light. Rinse the measuring cylinder between solutions.", "why": "Then only the missing ion can cause a difference." },
+                { "lead": "Cover the tubes", "text": "Wrap each tube in black paper, so that no light gets to the roots or the solution.", "why": "Algae in the solution can't photosynthesise in the dark, so they don't grow and use up the ions." },
+                { "lead": "Measure the growth", "text": "After four weeks, measure the height or mass of each plant, count its leaves and note their colour.", "why": "Several seedlings in each solution give a mean you can trust." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "This made-up bar chart shows what you might find. Both groups with an ion missing are shorter than the control."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Height of seedlings after four weeks",
+                "alt": "A bar chart of mean height in cm for each ion missing. none: 24, nitrate: 10, magnesium: 15.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": {
+                    "title": "ion missing",
+                    "categories": [
+                      "none",
+                      "nitrate",
+                      "magnesium"
+                    ]
+                  },
+                  "y": {
+                    "title": "mean height in cm",
+                    "min": 0,
+                    "max": 30,
+                    "step": 5
+                  },
+                  "series": [
+                    {
+                      "name": "seedlings",
+                      "values": [
+                        24,
+                        10,
+                        15
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "In this test, what is the complete solution for?",
+              "options": ["To show normal growth", "To turn the leaves yellow", "To keep light off the roots"],
+              "answer": 0,
+              "right": "Right. It is the control.",
+              "wrong": "Not quite. What do you compare the other seedlings with?"
             }
           ]
         }
@@ -553,6 +735,6 @@
       "d549fd98-b688-4dbf-866b-9ee31bb278ba"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-24"
   }
 }

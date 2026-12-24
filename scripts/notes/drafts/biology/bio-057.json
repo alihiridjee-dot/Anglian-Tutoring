@@ -52,7 +52,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This stop shows how to decide which factor is limiting on a graph with more than one line."
+          "text": "(Higher tier) This stop shows how to decide which factor is limiting on a graph with more than one line. The flat part of a line is called a **plateau**."
         },
         {
           "type": "diagram",
@@ -80,7 +80,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌡️", "lead": "Warmer, up to the optimum:", "text": "molecules have more kinetic energy, so enzymes and their substrates collide more often. The rate rises." },
+            { "emoji": "🌡️", "lead": "Warmer:", "text": "up to the **optimum** (the best temperature), molecules have more kinetic energy, so enzymes and their substrates collide more often. The rate rises." },
             { "emoji": "🔥", "lead": "Too hot:", "text": "the rate falls because the **enzymes denature**." },
             { "emoji": "🌑", "lead": "In dim light:", "text": "warming the plant hardly helps, because light is still the limiting factor." }
           ]
@@ -112,7 +112,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Light spreads out as it travels from a lamp. So a plant twice as far away gets much less than half the light."
+          "text": "(Higher tier) Light spreads out as it travels from a lamp. At twice the distance, the same light covers 4 times the area. So a plant there gets only a quarter of the light."
         },
         {
           "type": "equation",
@@ -132,6 +132,7 @@
             { "emoji": "⬇️", "lead": "Half the distance:", "text": "the light intensity is 4 times greater." }
           ]
         },
+        { "type": "subheading", "text": "Working out the light intensity" },
         {
           "type": "worked",
           "items": [
@@ -143,11 +144,15 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The graph shows the same law. Close to the lamp the light drops steeply, then more and more gently. At 8 cm it is about 0.016 units. At 16 cm, twice as far, it is only about 0.004."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "Light intensity against distance from the lamp",
-            "alt": "A graph of Light intensity against Distance from lamp in cm with one curve.",
+            "alt": "A graph of light intensity against distance from the lamp. The curve drops steeply at first, then more and more gently: about 0.016 at 8 cm, 0.004 at 16 cm and 0.002 at 24 cm.",
             "brief": {
               "kind": "math-curve",
               "x": {
@@ -191,7 +196,11 @@
         { "type": "subheading", "text": "What it does to the rate" },
         {
           "type": "paragraph",
-          "text": "(Higher tier) While light is the limiting factor, the rate of photosynthesis is **directly proportional** to light intensity. So the rate is inversely proportional to the distance from the lamp: the further away, the slower. It falls with the distance squared."
+          "text": "(Higher tier) While light is the limiting factor, the rate of photosynthesis is **directly proportional** to light intensity. So the rate falls with the distance squared too: twice as far gives a quarter of the rate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some questions put it more simply: the rate is **inversely proportional** to the distance from the lamp. The further away, the slower."
         },
         {
           "type": "worked",
@@ -244,7 +253,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows how growers use limiting factors to raise their yield. The profit sums near the end are Higher tier."
+          "text": "This stop shows how growers use limiting factors in a greenhouse (or glasshouse) to raise their **yield**, which is how much crop they get. The profit sums near the end are Higher tier."
         },
         {
           "type": "rows",
@@ -252,9 +261,10 @@
             { "emoji": "🏠", "lead": "Glasshouses and polythene tunnels", "text": "trap heat and shelter the crop from frost, bad weather and many pests." },
             { "emoji": "🔥", "lead": "Heaters", "text": "raise the temperature. Burning fuel in them also adds **carbon dioxide**." },
             { "emoji": "💡", "lead": "Lamps", "text": "add light on dull days and at night." },
-            { "emoji": "🍅", "lead": "Result:", "text": "faster photosynthesis, more glucose, faster growth and a bigger **yield**, until another factor limits." }
+            { "emoji": "🍅", "lead": "The result", "text": "is faster photosynthesis, more glucose, faster growth and a bigger yield, until another factor becomes the limiting one." }
           ]
         },
+        { "type": "subheading", "text": "Is it worth the cost?" },
         {
           "type": "paragraph",
           "text": "(Higher tier) Heat, light and carbon dioxide all cost money. Adding one is worth it only if the extra crop sells for more than it costs. Adding a factor that isn't limiting wastes money."
@@ -262,19 +272,98 @@
         {
           "type": "worked",
           "items": [
-            "Extra carbon dioxide costs £150 a week.",
+            "Adding 40 kg of carbon dioxide a day costs £150 a week.",
             "The extra crop it gives sells for £210 a week.",
             "Extra profit: £210 − £150 = £60 a week, so it is worth adding.",
             "Adding still more carbon dioxide gives no extra crop once light limits, so that would only cost money."
           ]
         },
         {
+          "type": "paragraph",
+          "text": "This made-up graph shows the same greenhouse. Where the crop line is above the cost line, the gap is extra profit. It is biggest at 40 kg a day. After that, light is limiting: the cost keeps rising, but the crop doesn't."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Cost of carbon dioxide and value of the extra crop",
+            "alt": "A line graph of pounds a week against kg of carbon dioxide added each day. The extra crop line rises to £210 at 40 kg, then stays flat. The cost line rises steadily, from £150 at 40 kg to £300 at 80 kg. The lines cross at about 56 kg.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "kg of CO₂ added each day",
+                "min": 0,
+                "max": 80,
+                "step": 20
+              },
+              "y": {
+                "title": "£ a week",
+                "min": 0,
+                "max": 300,
+                "step": 50
+              },
+              "series": [
+                {
+                  "name": "extra crop",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      20,
+                      105
+                    ],
+                    [
+                      40,
+                      210
+                    ],
+                    [
+                      60,
+                      210
+                    ],
+                    [
+                      80,
+                      210
+                    ]
+                  ]
+                },
+                {
+                  "name": "cost",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      20,
+                      75
+                    ],
+                    [
+                      40,
+                      150
+                    ],
+                    [
+                      60,
+                      225
+                    ],
+                    [
+                      80,
+                      300
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "quick-check",
           "q": "A grower's greenhouse is warm and well lit. Extra lamps would cost more than the extra crop sells for. What should the grower do?",
           "options": [
-            "Not add the lamps",
-            "Add the lamps, because the rate would rise",
-            "Add the lamps and turn the heating off"
+            "Do without the extra lamps",
+            "Add them for a faster rate",
+            "Add them and heat it less"
           ],
           "answer": 0,
           "right": "Right. The grower aims for the most profit, not the fastest rate.",
@@ -409,7 +498,41 @@
           "Carbon dioxide is not released into the atmosphere, so less greenhouse effect."
         ],
         "tip": "Any five points earn the marks. Give at least one benefit for the farmer and one for the environment."
-      }
+      },
+      "extra": [
+        {
+          "heading": "Testing what raises yield",
+          "stop": { "emoji": "⚖️", "word": "Plan the test" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course can ask you to plan a test of crop yield. This plan finds the best temperature for strawberries. The same five steps work for carbon dioxide, fertiliser or ways to remove weeds."
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Change one factor", "text": "Use at least three glasshouses, each at a different temperature, such as 15 °C, 20 °C and 25 °C.", "why": "With only two temperatures, you can't tell where the yield is highest." },
+                { "lead": "Use the same plants", "text": "Grow the same variety of strawberry, with the same number of plants in each glasshouse." },
+                { "lead": "Measure the yield", "text": "After the same time, such as one growing season, pick the strawberries from each glasshouse and weigh them.", "why": "\"Measure the yield\" is too vague. Say what you would weigh or count." },
+                { "lead": "Keep the rest the same", "text": "Give every glasshouse the same light and carbon dioxide, and the same soil, water and mineral ions.", "why": "Then only the temperature can change the yield." },
+                { "lead": "Repeat", "text": "Repeat the test at each temperature and find a mean." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "You plan a test on the yield of lettuces. What should you measure?",
+              "options": [
+                "The mass of the lettuces",
+                "The height of the plants",
+                "The colour of the leaves"
+              ],
+              "answer": 0,
+              "right": "Right. Mass shows how much crop you get.",
+              "wrong": "Not quite. Yield is how much crop you get."
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
@@ -417,7 +540,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "6d5b8f89-d9dc-419a-8890-30a6f5fefe9e",
       "f2cc1675-4cd0-4b8a-8f9e-38c2cce050be",
