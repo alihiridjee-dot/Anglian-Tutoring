@@ -14,7 +14,7 @@
 import { useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { SciText } from "@/components/notes/NoteText";
 import { sciRuns, toSciNotation } from "@/lib/platform/sciNotation";
-import { arrowSpan, type EquationArrow } from "@/lib/notes/noteFormat";
+import { arrowSpan, plainLetters, type EquationArrow } from "@/lib/notes/noteFormat";
 import {
   arrowPath,
   arrowSides,
@@ -155,10 +155,11 @@ export function LabelledFormula({
     // A line break is drawn as <br>, which adds nothing to the page's text, so
     // it is left out here and each arrow's place moves back past the breaks before it.
     const BREAK = /\r?\n/g;
-    const expected = sciRuns(drawnText)
-      .map((r) => r.text)
-      .join("")
-      .replace(BREAK, "");
+    const expected = plainLetters(
+      sciRuns(drawnText)
+        .map((r) => r.text)
+        .join(""),
+    ).replace(BREAK, "");
     const onPage = (at: number) => at - (drawnText.slice(0, at).match(BREAK)?.join("").length ?? 0);
     const show = (next: Drawn | "list") =>
       setDrawn((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));

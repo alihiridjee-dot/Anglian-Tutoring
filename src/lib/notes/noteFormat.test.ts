@@ -10,6 +10,7 @@ import {
   inlineRuns,
   noteLayerFor,
   partClue,
+  plainLetters,
   smallRuns,
   pickNoteLayer,
   resultDecimals,
@@ -267,6 +268,14 @@ describe("small letters typed with _ or ^", () => {
     expect(seen("k = Ae^(−Eₐ/RT)")).toBe("k = Ae⌃−Eₐ/RT|");
     expect(seen("10^((8 − 3 + 5) ÷ 5) pc")).toBe("10⌃(8 − 3 + 5) ÷ 5| pc");
     expect(seen("R = r₀A^⅓, and 5^1.4 = 9.5")).toBe("R = r₀A⌃⅓|, and 5⌃1.4| = 9.5");
+  });
+
+  test("a small letter with a character is drawn small as well, not left to another font", () => {
+    expect(seen("Eₖ = ½mv²")).toBe("E⌄k| = ½mv²");
+    expect(seen("vₘₐₓ and Rᵢₙ")).toBe("v⌄max| and R⌄in|");
+    expect(seen("pVᵞ and vᵧ")).toBe("pV⌃γ| and v⌄y|");
+    expect(seen("CₙH₂ₙ₊₂ and Mᵣ")).toBe("CₙH₂ₙ₊₂ and Mᵣ");
+    expect(plainLetters("−Eₐ/RT")).toBe("−Ea/RT");
   });
 
   test("a gap to fill in, and what SciText draws, are left alone", () => {

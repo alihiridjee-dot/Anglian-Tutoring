@@ -1454,13 +1454,24 @@ const HELD: [RegExp, string][] = [
 export const holdTogether = (text: string) =>
   HELD.reduce((t, [gap, held]) => t.replace(gap, held), text);
 
-/** What a note types for a small letter that has no character of its own. */
+/**
+ * The small letters SciText leaves to whatever font the phone has, each with its
+ * ordinary one. There is no low y, so notes use the low gamma for it: vᵧ.
+ */
+const LETTERS = "ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪᵝᵞᵟ";
+const ORDINARY = "aehijklmnoprstuvxβyρφχβγδ";
+export const plainLetters = (text: string) =>
+  text.replace(new RegExp(`[${LETTERS}]`, "g"), (c) => ORDINARY[LETTERS.indexOf(c)]);
+
+/** A small letter as a note types it. */
 const SMALL = new RegExp(
   [
     // A label: R_f, c_rms, A_OL, ν_μ. SciText has its own for one after a raised letter, ᴬ_ZY.
     /(?<=[\p{Lu}\p{Ll}\p{Mn}\d)])_([A-Z][A-Za-z]*|[a-z]+|\d+|[α-ω])/u,
     // A power in brackets, a decimal or a fraction: e^(−Eₐ/RT), 2^1.4, A^⅓.
     /\^(?:\(((?:[^()]|\([^()]*\))+)\)|(\d+\.\d+|[¼-¾⅐-⅞]))/u,
+    // Low letters, and high Greek ones: Eₖ, vₘₐₓ, Rᵢₙ, pVᵞ. A formula's ₙ, ₓ and ᵣ are SciText's.
+    /([ₙₓᵣ]*[ₐₑₕᵢⱼₖₗₘₒₚₛₜᵤᵥᵦᵧᵨᵩᵪ][ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪ]*)|([ᵝᵞᵟ])/u,
   ]
     .map((r) => r.source)
     .join("|"),
@@ -1475,11 +1486,14 @@ export function smallRuns(text: string): SmallRun[] {
   const push = (kind: SmallRun["kind"], t: string) => t && runs.push({ text: t, kind });
   let at = 0;
   for (const m of text.matchAll(SMALL)) {
-    const [whole, label, power, plain] = m;
+    const [whole, label, power, plain, low, high] = m;
     push("text", text.slice(at, m.index));
-    push("typed", power ? "^(" : whole[0]);
-    push(label ? "sub" : "sup", label ?? power ?? plain);
-    if (power) push("typed", ")");
+    if (low || high) push(low ? "sub" : "sup", plainLetters(whole));
+    else {
+      push("typed", power ? "^(" : whole[0]);
+      push(label ? "sub" : "sup", label ?? power ?? plain);
+      if (power) push("typed", ")");
+    }
     at = m.index + whole.length;
   }
   push("text", text.slice(at));
