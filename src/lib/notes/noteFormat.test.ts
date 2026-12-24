@@ -231,6 +231,8 @@ describe("a value stays on one line", () => {
     expect(parts("is 8.31 J mol⁻¹ K⁻¹ here")[1]).toBe("8.31\u00a0J\u00a0mol⁻¹\u00a0K⁻¹");
     expect(parts("a mass of **12** g")[3]).toBe("**12**\u00a0g");
     expect(parts("a 30 \u00b5m cell")[1]).toBe("30\u00a0\u00b5m");
+    expect(parts("4200 J/kg °C")).toEqual(["4200\u00a0J/kg\u00a0°C"]);
+    expect(parts("in J/(kg °C)")[1]).toBe("J/(kg\u00a0°C)");
   });
 
   test("so do standard form, a ratio, a long number and a symbol with its value", () => {
@@ -239,10 +241,19 @@ describe("a value stays on one line", () => {
     expect(parts("24 000 cm³")).toEqual(["24\u00a0000\u00a0cm³"]);
     expect(parts("(Aᵣ = 32)")).toEqual(["(Aᵣ\u00a0=\u00a032)"]);
     expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
+    expect(holdTogether("carbon-14")).toBe("carbon-\u206014");
   });
 
   test("a line can still end between words, and in a sum", () => {
-    for (const s of ["8 atoms of 3 kinds", "2 metals", "moles = 4 ÷ 2", "3 × 24 = 72", "2 C₆H₆"])
+    for (const s of [
+      "8 atoms of 3 kinds",
+      "2 metals",
+      "moles = 4 ÷ 2",
+      "3 × 24 = 72",
+      "2 C₆H₆",
+      "propan-1-ol",
+      "heat in °C",
+    ])
       expect(holdTogether(s)).toBe(s);
   });
 

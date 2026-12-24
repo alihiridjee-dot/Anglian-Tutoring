@@ -1393,6 +1393,8 @@ const HELD: [RegExp, string][] = [
   [new RegExp(`(?<=[\\d⁰¹²³⁴-⁹]\\**) (?=\\**${UNIT}(?![A-Za-z₀-₉]))`, "g"), "\u00a0"],
   // The rest of a unit written with powers: J mol⁻¹ K⁻¹.
   [/(?<=[A-Za-zΩ¹²³⁴-⁹]) (?=(?:[A-Za-zμΩ]{1,4}|°C)⁻[¹²³⁴-⁹])/g, "\u00a0"],
+  // The °C at the end of a unit: J/kg °C, J/(kg °C).
+  [/(?<=\/\(?kg) (?=°C)/g, "\u00a0"],
   // Standard form, a ratio and a long number: 6.02 × 10²³, 1 : 1.5, 24 000.
   [/(?<=\d) × (?=10[⁰¹²³⁴-⁹⁻])/g, "\u00a0×\u00a0"],
   [/(?<=\d) : (?=\d)/g, "\u00a0:\u00a0"],
@@ -1404,6 +1406,8 @@ const HELD: [RegExp, string][] = [
   ],
   // An ion and its state symbol: a browser may end a line after a raised + or −.
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
+  // An isotope and its number: carbon-14. A longer name, propan-1-ol, can still part.
+  [/(?<=\p{L}{2}-)(?=\d{1,3}(?![\d,-]))/gu, "\u2060"],
 ];
 
 /**
