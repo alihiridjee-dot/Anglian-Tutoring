@@ -1477,26 +1477,33 @@ const SMALL = new RegExp(
     /((?<=Δ)(?!pH)(?:[a-z]{1,4}|LE|Ldiss)(?=[GHS](?![a-z]))|(?<=Δ[GHS][ᶿ⦵]?)[a-z]+(?!\p{L})|(?<=E[ᶿ⦵]?)cell)|([ᶿ⦵])/u,
     // Letters typed at full size: Ka, pKw, Kc, Rf, Ea, Vmax, Vout, t½.
     /((?<=(?<![A-Za-z])(?:p?K))[abcmpw](?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
+    // A particle's two numbers: ¹₀n, ⁰₋₁e, ⁴₂α. SciText stacks them only before a capital, ²³⁸₉₂U.
+    /([⁰¹²³⁴-⁹]+(?:[₊₋][₀-₉]+|[₀-₉]+(?=[α-ω]|[enp](?!\p{L}))))/u,
   ]
     .map((r) => r.source)
     .join("|"),
   "gu",
 );
 
-type SmallRun = { text: string; kind: "text" | "sub" | "sup" | "typed" | "standard" };
+type SmallRun = {
+  text: string;
+  kind: "text" | "sub" | "sup" | "typed" | "standard" | "particle";
+};
 
 /**
  * Text split at its small letters. "typed" is what typed one: the _, or the ^
- * and its brackets. "standard" is the standard sign of ΔH⦵ and Eᶿ.
+ * and its brackets. "standard" is the standard sign of ΔH⦵ and Eᶿ;
+ * "particle" is the two numbers before a particle's symbol.
  */
 export function smallRuns(text: string): SmallRun[] {
   const runs: SmallRun[] = [];
   const push = (kind: SmallRun["kind"], t: string) => t && runs.push({ text: t, kind });
   let at = 0;
   for (const m of text.matchAll(SMALL)) {
-    const [whole, label, power, plain, low, high, energy, standard, full] = m;
+    const [whole, label, power, plain, low, high, energy, standard, full, particle] = m;
     push("text", text.slice(at, m.index));
-    if (low || high || energy || standard || full)
+    if (particle) push("particle", whole);
+    else if (low || high || energy || standard || full)
       push(standard ? "standard" : high ? "sup" : "sub", plainLetters(whole));
     else {
       push("typed", power ? "^(" : whole[0]);

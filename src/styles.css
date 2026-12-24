@@ -1069,6 +1069,17 @@ button.trail-step:active .trail-dot {
   bottom: 0;
 }
 
+/* A particle's: a 0 under a 1 is as wide as the 1, and the −1 under the 0 of an
+   electron has room for its sign, so neither leans on what stands before it. */
+.sci-particle {
+  margin-left: 0.15em;
+  font-variant-numeric: tabular-nums;
+}
+.sci-particle-low::before {
+  content: "−";
+  visibility: hidden;
+}
+
 /* An equation lifted out of its question, drawn by <SciBlock>: one step is a
    strip in display type, several are a route of boxed compounds. The arrows
    are SVG lines that stretch to their labels; the ink and the wash come from

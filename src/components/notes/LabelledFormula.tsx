@@ -187,10 +187,15 @@ export function LabelledFormula({
       const onLine: number[] = [];
       for (const p of parts) {
         // The small 2 of O₂ is a box of its own, so every box on the first one's line is joined.
+        // The letter says where that line is: the 0 and the −1 of ⁰₋₁e are far apart.
         const all = [...(rangeOver(f, onPage(p.start), onPage(p.end))?.getClientRects() ?? [])];
         if (!all.length) return show("list");
-        const mid = (r: DOMRect) => (r.top + r.bottom) / 2;
-        const on = all.filter((r) => Math.abs(mid(r) - mid(all[0])) < lh / 2);
+        const apart = (a: DOMRect, b: DOMRect) =>
+          Math.abs((a.top + a.bottom) / 2 - (b.top + b.bottom) / 2);
+        const letter = all
+          .filter((r) => apart(r, all[0]) < lh * 0.9)
+          .reduce((tallest, r) => (r.height > tallest.height ? r : tallest));
+        const on = all.filter((r) => apart(r, letter) < lh / 2);
         const left = Math.min(...on.map((r) => r.left));
         const top = Math.min(...on.map((r) => r.top));
         const m = {

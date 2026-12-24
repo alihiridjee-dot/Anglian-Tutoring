@@ -255,9 +255,14 @@ describe("small letters typed with _ or ^", () => {
     smallRuns(text)
       .map(
         (r) =>
-          ({ text: r.text, sub: `⌄${r.text}|`, sup: `⌃${r.text}|`, typed: "", standard: "⦵" })[
-            r.kind
-          ],
+          ({
+            text: r.text,
+            sub: `⌄${r.text}|`,
+            sup: `⌃${r.text}|`,
+            typed: "",
+            standard: "⦵",
+            particle: `[${r.text}]`,
+          })[r.kind],
       )
       .join("");
 
@@ -297,6 +302,12 @@ describe("small letters typed with _ or ^", () => {
     expect(seen("Vout ÷ Vin, then Vmax")).toBe("V⌄out| ÷ V⌄in|, then V⌄max|");
     for (const text of ["3 K", "½mv²", "Kr, Mr and Ar", "KCl", "Each Vein"])
       expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
+  });
+
+  test("a particle's two numbers are stacked", () => {
+    expect(seen("¹₁p → ¹₀n + ⁰₊₁e + ⁰₀νₑ")).toBe("[¹₁]p → [¹₀]n + [⁰₊₁]e + [⁰₀]ν⌄e|");
+    expect(seen("²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂α")).toBe("²³⁸₉₂U → ²³⁴₉₀Th + [⁴₂]α");
+    expect(seen("⁰₋₁X, x²₁")).toBe("[⁰₋₁]X, x²₁");
   });
 
   test("a gap to fill in, and what SciText draws, are left alone", () => {

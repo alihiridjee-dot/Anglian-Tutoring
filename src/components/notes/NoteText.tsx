@@ -1,5 +1,6 @@
 import { SciText as Notation } from "@/components/Shared";
 import { smallRuns } from "@/lib/notes/noteFormat";
+import { sciRuns } from "@/lib/platform/sciNotation";
 
 /**
  * A note's text in proper notation, as the shared SciText draws it, with the
@@ -16,6 +17,8 @@ export function SciText({ text, context }: { text: string; context?: string }) {
           <span key={i} hidden>
             {r.text}
           </span>
+        ) : r.kind === "particle" ? (
+          <Stacked key={i} text={r.text} />
         ) : r.kind === "standard" ? (
           <sup key={i} className="sci-sup sci-standard">
             {r.text}
@@ -33,5 +36,17 @@ export function SciText({ text, context }: { text: string; context?: string }) {
         ),
       )}
     </>
+  );
+}
+
+/** A particle's mass number over its charge, as SciText draws a nuclide's. */
+function Stacked({ text }: { text: string }) {
+  const [over, under] = sciRuns(text);
+  const low = under.text.length > over.text.length ? " sci-particle-low" : "";
+  return (
+    <span className={`sci-nuclide sci-particle${low}`}>
+      <sup>{over.text}</sup>
+      <sub>{under.text}</sub>
+    </span>
   );
 }
