@@ -1475,8 +1475,8 @@ const SMALL = new RegExp(
     /([ₙₓᵣ]*[ₐₑₕᵢⱼₖₗₘₒₚₛₜᵤᵥᵦᵧᵨᵩᵪ][ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪ]*)|([ᵝᵞᵟ])/u,
     // Which energy change it is: ΔfH, ΔLEH, ΔSsystem, Eᶿcell. Then the standard sign itself.
     /((?<=Δ)(?!pH)(?:[a-z]{1,4}|LE|Ldiss)(?=[GHS](?![a-z]))|(?<=Δ[GHS][ᶿ⦵]?)[a-z]+(?!\p{L})|(?<=E[ᶿ⦵]?)cell)|([ᶿ⦵])/u,
-    // Letters typed at full size: Ka, pKw, Kc, Rf, Ea, Vmax, Vout, t½.
-    /((?<=(?<![A-Za-z])(?:p?K))[abcmpw](?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
+    // Letters typed at full size: Ka, pKw, Kc, Rf, Ea, Vmax, Vout, t½, and the phosphate Pi.
+    /((?<=(?<![A-Za-z])(?:p?K))[abcmpw](?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])P)i(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
     // A particle's two numbers: ¹₀n, ⁰₋₁e, ⁴₂α. SciText stacks them only before a capital, ²³⁸₉₂U.
     /([⁰¹²³⁴-⁹]+(?:[₊₋][₀-₉]+|[₀-₉]+(?=[α-ω]|[enp](?!\p{L}))))/u,
   ]

@@ -300,6 +300,7 @@ describe("small letters typed with _ or ^", () => {
     expect(seen("Kc, Kp and pKa")).toBe("K⌄c|, K⌄p| and pK⌄a|");
     expect(seen("Rf = 0.6, λt½ = ln 2")).toBe("R⌄f| = 0.6, λt⌄½| = ln 2");
     expect(seen("Vout ÷ Vin, then Vmax")).toBe("V⌄out| ÷ V⌄in|, then V⌄max|");
+    expect(seen("ADP + Pi, not Pipette")).toBe("ADP + P⌄i|, not Pipette");
     for (const text of ["3 K", "½mv²", "Kr, Mr and Ar", "KCl", "Each Vein"])
       expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
   });
