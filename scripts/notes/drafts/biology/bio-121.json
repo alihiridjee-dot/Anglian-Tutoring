@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atoms are never used up in an ecosystem. They pass from the air and soil into living things and back again, over and over. Nitrogen is one of the materials that cycles like this."
+          "text": "Atoms are never used up in an ecosystem (the living things in a place and their surroundings). They pass from the air and soil into living things and back again, over and over. Nitrogen is one of the materials that cycles like this."
         },
         {
           "type": "rows",
@@ -27,7 +27,7 @@
             {
               "emoji": "🌿",
               "lead": "Biotic parts:",
-              "text": "the living parts: plants, animals and **microorganisms**."
+              "text": "the living parts, such as plants, animals and **microorganisms**."
             },
             {
               "emoji": "🔁",
@@ -120,32 +120,44 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "With more nitrate, a plant makes more protein and grows faster. With too little, it grows slowly and its leaves turn pale. The chart shows made-up results for tomato plants. Only the nitrate was different."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Four stops: nitrate in the soil is absorbed by roots, made into plant protein, and eaten by an animal.",
-            "stops": [
-              {
-                "emoji": "🟤",
-                "label": "Soil",
-                "word": "Nitrate ions"
+            "kind": "figure",
+            "title": "Nitrate and the growth of tomato plants",
+            "alt": "Mean mass of the plants: 4 g with no nitrate, 11 g with low nitrate, 19 g with medium and 25 g with high.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "nitrate in the soil",
+                "categories": [
+                  "none",
+                  "low",
+                  "medium",
+                  "high"
+                ]
               },
-              {
-                "emoji": "🌾",
-                "label": "Roots",
-                "word": "Absorb it"
+              "y": {
+                "title": "mean mass of plants in g",
+                "min": 0,
+                "max": 30,
+                "step": 5
               },
-              {
-                "emoji": "🌿",
-                "label": "Plant",
-                "word": "Protein"
-              },
-              {
-                "emoji": "🐄",
-                "label": "Animal",
-                "word": "Eats protein"
-              }
-            ]
+              "series": [
+                {
+                  "name": "tomato plants",
+                  "values": [
+                    4,
+                    11,
+                    19,
+                    25
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -189,38 +201,101 @@
             {
               "emoji": "🫘",
               "lead": "Nitrogen-fixing bacteria",
-              "text": "turn **nitrogen gas** from the air into nitrogen compounds. Some live free in the soil. Others live in **root nodules** on peas, beans and clover."
+              "text": "turn **nitrogen gas** from the air into nitrogen compounds. Some live free in the soil. Others live in **root nodules**, small lumps on the roots of peas, beans and clover."
             },
             {
               "emoji": "💨",
               "lead": "Denitrifying bacteria",
-              "text": "turn nitrate in the soil back into **nitrogen gas**, which goes into the air."
+              "text": "turn nitrate in the soil back into **nitrogen gas**, which goes into the air. They work best where there is little oxygen, such as in waterlogged soil."
             }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The graph shows nitrifying bacteria at work. Ammonium was added to some soil in a lab. The made-up figures count the milligrams of nitrogen in each kilogram of soil."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Three stops of nitrification: ammonium ions become nitrite ions, which become nitrate ions.",
-            "stops": [
-              {
-                "emoji": "1️⃣",
-                "label": "Ammonium",
-                "word": "From decay"
+            "kind": "figure",
+            "title": "Ammonium turning into nitrate in soil",
+            "alt": "Over 20 days, ammonium falls from 40 to 2 mg per kg of soil, while nitrate rises from 5 to 43 mg per kg.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in days",
+                "min": 0,
+                "max": 20,
+                "step": 5
               },
-              {
-                "emoji": "2️⃣",
-                "label": "Nitrite",
-                "word": "In between"
+              "y": {
+                "title": "mg per kg",
+                "min": 0,
+                "max": 50,
+                "step": 10
               },
-              {
-                "emoji": "3️⃣",
-                "label": "Nitrate",
-                "word": "For plants"
-              }
-            ]
+              "series": [
+                {
+                  "name": "ammonium",
+                  "points": [
+                    [
+                      0,
+                      40
+                    ],
+                    [
+                      5,
+                      30
+                    ],
+                    [
+                      10,
+                      16
+                    ],
+                    [
+                      15,
+                      6
+                    ],
+                    [
+                      20,
+                      2
+                    ]
+                  ]
+                },
+                {
+                  "name": "nitrate",
+                  "points": [
+                    [
+                      0,
+                      5
+                    ],
+                    [
+                      5,
+                      14
+                    ],
+                    [
+                      10,
+                      28
+                    ],
+                    [
+                      15,
+                      39
+                    ],
+                    [
+                      20,
+                      43
+                    ]
+                  ]
+                }
+              ]
+            }
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "As ammonium falls, nitrate rises. Nitrite is the step in between, but the bacteria turn it into nitrate as fast as it forms."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two more things to know about nitrogen fixation:"
         },
         {
           "type": "rows",
@@ -250,7 +325,7 @@
             },
             {
               "wrong": "Plants absorb ammonia made by decomposers.",
-              "right": "Nitrifying bacteria turn it into **nitrate** first; plants absorb nitrate."
+              "right": "Nitrifying bacteria turn it into **nitrate** first. Plants absorb mostly nitrate."
             }
           ]
         },
@@ -320,7 +395,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop puts every step on one picture. Each lettered arrow is one process."
+          "text": "This stop puts every step on one picture. Each lettered arrow is one process. Try to name each one before you read the list."
         },
         {
           "type": "diagram",
@@ -389,7 +464,7 @@
             {
               "emoji": "🅰️",
               "lead": "A, nitrogen fixation:",
-              "text": "by nitrogen-fixing bacteria and by lightning."
+              "text": "by nitrogen-fixing bacteria and by lightning. The bacteria make ammonia, which is then turned into nitrate."
             },
             {
               "emoji": "🅱️",
@@ -448,7 +523,7 @@
     },
     {
       "q": "Most of the air is nitrogen, yet a plant can run short of nitrogen. Explain why.",
-      "a": "Plants can't use nitrogen gas. They can only absorb nitrogen as nitrate ions from the soil, so if the soil has little nitrate the plant runs short.",
+      "a": "Plants can't use nitrogen gas. They absorb nitrogen as nitrate ions from the soil, so if the soil has little nitrate the plant runs short.",
       "marks": 2,
       "points": [
         "Plants **can't use nitrogen gas** from the air.",
@@ -515,7 +590,7 @@
                 {
                   "emoji": "📈",
                   "lead": "Why it matters:",
-                  "text": "nitrate is needed to make **amino acids** and **protein** (and DNA), and protein is needed for **growth**. More growth gives a bigger yield."
+                  "text": "nitrate is needed to make **amino acids** and **protein** (and DNA), and protein is needed for growth. More growth gives a bigger yield (more crop)."
                 },
                 {
                   "emoji": "🧪",
@@ -535,6 +610,53 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Here is one field over four years. Beans are its legume."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "A four-year crop rotation",
+                "alt": "A loop of four boxes: wheat in year 1, beans in year 2, barley in year 3, potatoes in year 4, then back to wheat.",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "Year 1: wheat",
+                      "Year 2: beans"
+                    ],
+                    [
+                      "Year 4: potatoes",
+                      "Year 3: barley"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "Year 1: wheat",
+                      "to": "Year 2: beans",
+                      "letter": ""
+                    },
+                    {
+                      "from": "Year 2: beans",
+                      "to": "Year 3: barley",
+                      "letter": ""
+                    },
+                    {
+                      "from": "Year 3: barley",
+                      "to": "Year 4: potatoes",
+                      "letter": ""
+                    },
+                    {
+                      "from": "Year 4: potatoes",
+                      "to": "Year 1: wheat",
+                      "letter": ""
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "subheading",
               "text": "Why legumes help"
             },
@@ -542,15 +664,15 @@
               "type": "steps",
               "items": [
                 {
-                  "lead": "Nodules",
-                  "text": "Legumes have **nitrogen-fixing bacteria** living in **root nodules** (a mutualistic relationship)."
+                  "lead": "Nodules.",
+                  "text": "Legumes have **nitrogen-fixing bacteria** living in **root nodules**. Both gain, so this is a mutualistic relationship."
                 },
                 {
-                  "lead": "Fixing",
-                  "text": "The bacteria fix **nitrogen gas from the air** into ammonia and other nitrogen compounds."
+                  "lead": "Fixing.",
+                  "text": "The bacteria turn **nitrogen gas from the air** into ammonia and other nitrogen compounds."
                 },
                 {
-                  "lead": "Ploughing in",
+                  "lead": "Ploughing in.",
                   "text": "The legume's roots and leftovers are ploughed in. Decomposers and nitrifying bacteria turn them into nitrate for the next crop."
                 }
               ]
@@ -630,45 +752,59 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course follows nitrogen through living things as well as through the soil."
+              "text": "(Supplement) Your course follows nitrogen through living things as well as through the soil. In an animal, amino acids can go two ways."
             },
             {
               "type": "diagram",
               "diagram": {
-                "kind": "trail",
-                "alt": "Six stops: plant amino acids and proteins, feeding, digestion to amino acids, deamination in the liver, urea excreted, and decomposition back to ammonium ions.",
-                "stops": [
-                  {
-                    "emoji": "🌿",
-                    "label": "Plant",
-                    "word": "Proteins"
-                  },
-                  {
-                    "emoji": "🐑",
-                    "label": "Feeding",
-                    "word": "Eats plant"
-                  },
-                  {
-                    "emoji": "🧪",
-                    "label": "Digestion",
-                    "word": "Amino acids"
-                  },
-                  {
-                    "emoji": "🫀",
-                    "label": "Deamination",
-                    "word": "In the liver"
-                  },
-                  {
-                    "emoji": "🚽",
-                    "label": "Excretion",
-                    "word": "Urea"
-                  },
-                  {
-                    "emoji": "🍂",
-                    "label": "Decay",
-                    "word": "Ammonium"
-                  }
-                ]
+                "kind": "figure",
+                "title": "Nitrogen through an animal",
+                "alt": "Plant protein becomes amino acids in the animal. Some become animal protein and the rest become urea in urine. Both end up as ammonium ions in the soil.",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "Plant protein"
+                    ],
+                    [
+                      "Amino acids in the animal"
+                    ],
+                    [
+                      "Animal protein",
+                      "Urea in urine"
+                    ],
+                    [
+                      "Ammonium ions in the soil"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "Plant protein",
+                      "to": "Amino acids in the animal",
+                      "letter": ""
+                    },
+                    {
+                      "from": "Amino acids in the animal",
+                      "to": "Animal protein",
+                      "letter": ""
+                    },
+                    {
+                      "from": "Amino acids in the animal",
+                      "to": "Urea in urine",
+                      "letter": ""
+                    },
+                    {
+                      "from": "Animal protein",
+                      "to": "Ammonium ions in the soil",
+                      "letter": ""
+                    },
+                    {
+                      "from": "Urea in urine",
+                      "to": "Ammonium ions in the soil",
+                      "letter": ""
+                    }
+                  ]
+                }
               }
             },
             {
@@ -750,7 +886,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "9c6bdc5e-c134-4aa2-b450-44beee7f0b81",
       "25ac4b5c-b102-4fca-87f4-b78e48b455e2",
