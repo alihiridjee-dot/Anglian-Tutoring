@@ -132,7 +132,8 @@ export function Sequence({ d }: { d: SequenceDiagram }) {
             <span className="min-w-0 flex-1">
               <Inline text={d.steps[step]} />
             </span>
-            <span className="flex shrink-0 gap-1">
+            {/* One above the other on a phone, so the step's words have room. */}
+            <span className="flex shrink-0 flex-col gap-1 sm:flex-row">
               <button
                 className={iconBtn}
                 onClick={() => move(i, -1)}
