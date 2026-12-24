@@ -278,8 +278,9 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
   const D = d.alleles.dominant;
   const [p1, setP1] = useState(d.parent_options[0][0]);
   const [p2, setP2] = useState(d.parent_options[1][0]);
-  const norm = (a: string, b: string) =>
-    [a, b].sort((x, y) => (x === D ? -1 : y === D ? 1 : 0)).join("");
+  // A mixed pair is written as the note writes it: Bb, but XY.
+  const mixed = d.parent_options.flat().find((g) => g[0] !== g[1]) ?? `${D}${d.alleles.recessive}`;
+  const norm = (a: string, b: string) => (a === b ? a + b : mixed);
   const pheno = (g: string) => (g.includes(D) ? d.phenotypes.dominant : d.phenotypes.recessive);
   const cells = [...p2].map((r) => [...p1].map((c) => norm(c, r)));
   const flat = cells.flat();
