@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "Disorders you inherit" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "Disorders you inherit"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,26 +20,60 @@
           "type": "analogy",
           "text": "Think of each gene as a recipe you get two copies of, one from each parent. A spelling slip in a copy can change the dish.",
           "map": [
-            { "emoji": "📖", "lead": "The two copies:", "text": "your two **alleles** of one gene." },
-            { "emoji": "📢", "lead": "A loud slip:", "text": "a **dominant** allele. One copy is enough to change the dish." },
-            { "emoji": "🤫", "lead": "A quiet slip:", "text": "a **recessive** allele. Both copies must have it before the dish changes." }
+            {
+              "emoji": "📖",
+              "lead": "The two copies:",
+              "text": "your two **alleles** of one gene."
+            },
+            {
+              "emoji": "📢",
+              "lead": "A loud slip:",
+              "text": "a **dominant** allele. One copy is enough to change the dish."
+            },
+            {
+              "emoji": "🤫",
+              "lead": "A quiet slip:",
+              "text": "a **recessive** allele. Both copies must have it before the dish changes."
+            }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Inherited disorder", "meaning": "A disorder caused by inheriting certain alleles." },
-            { "term": "Dominant allele", "meaning": "Shows in the phenotype even if there is only one copy." },
-            { "term": "Recessive allele", "meaning": "Shows only when there are two copies." },
-            { "term": "Carrier", "meaning": "Has one copy of a recessive disorder allele but not the disorder." },
-            { "term": "Embryo screening", "meaning": "Testing an embryo's DNA for the alleles that cause a disorder." }
+            {
+              "term": "Inherited disorder",
+              "meaning": "A disorder caused by inheriting certain alleles."
+            },
+            {
+              "term": "Dominant allele",
+              "meaning": "Shows in the phenotype even if there is only one copy."
+            },
+            {
+              "term": "Recessive allele",
+              "meaning": "Shows only when there are two copies."
+            },
+            {
+              "term": "Carrier",
+              "meaning": "Has one copy of a recessive disorder allele but not the disorder."
+            },
+            {
+              "term": "Embryo screening",
+              "meaning": "Testing an embryo's DNA for the alleles that cause a disorder."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A carrier of a recessive disorder has how many copies of the disorder allele?",
-          "options": ["None", "One", "Two"],
+          "options": [
+            "None",
+            "One",
+            "Two"
+          ],
           "answer": 1,
           "right": "Right. One copy, so no disorder, but the allele can still be passed on.",
           "wrong": "Not quite. A carrier does not have the disorder, but can pass the allele on."
@@ -45,7 +82,10 @@
     },
     {
       "heading": "Polydactyly",
-      "stop": { "emoji": "🖐️", "word": "One copy is enough" },
+      "stop": {
+        "emoji": "🖐️",
+        "word": "One copy is enough"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -54,23 +94,65 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔤", "lead": "Letters:", "text": "here **E** is the polydactyly allele and **e** is the allele for the usual number of fingers and toes." },
-            { "emoji": "🖐️", "lead": "EE or Ee:", "text": "has polydactyly. One E is enough, because E is dominant." },
-            { "emoji": "✋", "lead": "ee:", "text": "no polydactyly. Only this genotype has the usual number." },
-            { "emoji": "👪", "lead": "In a family:", "text": "a child with polydactyly almost always has a parent with it, because the allele cannot hide in a carrier." }
+            {
+              "emoji": "🔤",
+              "lead": "Letters:",
+              "text": "here **E** is the polydactyly allele and **e** is the allele for the usual number of fingers and toes."
+            },
+            {
+              "emoji": "🖐️",
+              "lead": "EE or Ee:",
+              "text": "has polydactyly. One E is enough, because E is dominant."
+            },
+            {
+              "emoji": "✋",
+              "lead": "ee:",
+              "text": "no polydactyly. Only this genotype has the usual number."
+            },
+            {
+              "emoji": "👪",
+              "lead": "In a family:",
+              "text": "a child with polydactyly almost always has a parent with it, because the allele cannot hide in a carrier."
+            },
+            {
+              "emoji": "🧬",
+              "lead": "A new case:",
+              "text": "if neither parent has the allele, a **mutation** made it when an egg or sperm formed by **meiosis**. (Biology only) (Higher tier) The changed gene gives a different order of amino acids, so a different protein is made."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The square opens on an Ee parent and an ee parent. Each child has a 1 in 2 chance of polydactyly. Tap other parents to see what changes."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "punnett",
             "alt": "Choose the genotypes of two parents to see the chance of a child having polydactyly, caused by the dominant allele E.",
-            "alleles": { "dominant": "E", "recessive": "e" },
-            "phenotypes": { "dominant": "Polydactyly", "recessive": "No polydactyly" },
-            "parent_labels": ["Parent 1", "Parent 2"],
+            "alleles": {
+              "dominant": "E",
+              "recessive": "e"
+            },
+            "phenotypes": {
+              "dominant": "Polydactyly",
+              "recessive": "No polydactyly"
+            },
+            "parent_labels": [
+              "Parent 1",
+              "Parent 2"
+            ],
             "parent_options": [
-              ["EE", "Ee", "ee"],
-              ["EE", "Ee", "ee"]
+              [
+                "Ee",
+                "EE",
+                "ee"
+              ],
+              [
+                "ee",
+                "Ee",
+                "EE"
+              ]
             ]
           }
         },
@@ -83,18 +165,77 @@
             "brief": {
               "kind": "family-tree",
               "people": [
-                { "id": "1", "sex": "male", "affected": true, "carrier": false },
-                { "id": "2", "sex": "female", "affected": false, "carrier": false },
-                { "id": "3", "sex": "female", "affected": true, "carrier": false },
-                { "id": "4", "sex": "male", "affected": false, "carrier": false },
-                { "id": "5", "sex": "male", "affected": true, "carrier": false },
-                { "id": "6", "sex": "male", "affected": false, "carrier": false },
-                { "id": "7", "sex": "male", "affected": true, "carrier": false },
-                { "id": "8", "sex": "female", "affected": false, "carrier": false }
+                {
+                  "id": "1",
+                  "sex": "male",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "2",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "3",
+                  "sex": "female",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "4",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "5",
+                  "sex": "male",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "6",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "7",
+                  "sex": "male",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "8",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": false
+                }
               ],
               "couples": [
-                { "parents": ["1", "2"], "children": ["3", "4", "5"] },
-                { "parents": ["3", "6"], "children": ["7", "8"] }
+                {
+                  "parents": [
+                    "1",
+                    "2"
+                  ],
+                  "children": [
+                    "3",
+                    "4",
+                    "5"
+                  ]
+                },
+                {
+                  "parents": [
+                    "3",
+                    "6"
+                  ],
+                  "children": [
+                    "7",
+                    "8"
+                  ]
+                }
               ]
             }
           }
@@ -110,7 +251,11 @@
         {
           "type": "quick-check",
           "q": "Which genotype has no polydactyly?",
-          "options": ["EE", "Ee", "ee"],
+          "options": [
+            "EE",
+            "Ee",
+            "ee"
+          ],
           "answer": 2,
           "right": "Right. Without a dominant E, there is no polydactyly.",
           "wrong": "Not quite. One dominant allele is enough to cause it."
@@ -119,7 +264,10 @@
     },
     {
       "heading": "Cystic fibrosis",
-      "stop": { "emoji": "🫁", "word": "Two copies needed" },
+      "stop": {
+        "emoji": "🫁",
+        "word": "Two copies needed"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -128,15 +276,91 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔤", "lead": "Letters:", "text": "here **f** is the CF allele and **F** is the dominant allele for not having CF." },
-            { "emoji": "🙂", "lead": "FF:", "text": "no CF, and not a carrier." },
-            { "emoji": "🎒", "lead": "Ff:", "text": "no CF, but a **carrier**. The F allele hides the f, yet f can be passed on." },
-            { "emoji": "🫁", "lead": "ff:", "text": "has CF. Thick, sticky mucus builds up in the lungs and the digestive system." }
+            {
+              "emoji": "🔤",
+              "lead": "Letters:",
+              "text": "here **f** is the CF allele and **F** is the dominant allele for not having CF."
+            },
+            {
+              "emoji": "🙂",
+              "lead": "FF:",
+              "text": "no CF, and not a carrier."
+            },
+            {
+              "emoji": "🎒",
+              "lead": "Ff:",
+              "text": "no CF, but a **carrier**. The F allele hides the f, yet f can be passed on."
+            },
+            {
+              "emoji": "🫁",
+              "lead": "ff:",
+              "text": "has CF. The cell membranes don't move substances as they should, so thick, sticky mucus builds up in the lungs and the digestive system."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Because carriers look healthy, CF can turn up in a child whose parents do not have it. Pick two parents to see the chances for each child."
+          "text": "Because carriers look healthy, CF can turn up in a child whose parents do not have it. In this family, A and B are both carriers (half shaded), so each is **Ff**. Their son D got an f from each, so he is **ff**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Cystic fibrosis in one family",
+            "alt": "A family tree of 5 people in 2 generations, lettered, with a key: squares are males, circles are females, shaded symbols are affected and half-shaded symbols are carriers. A (male, a carrier) and B (female, a carrier) are a couple; their children are C (female), D (male, affected) and E (female, a carrier).",
+            "brief": {
+              "kind": "family-tree",
+              "people": [
+                {
+                  "id": "A",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": true
+                },
+                {
+                  "id": "B",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": true
+                },
+                {
+                  "id": "C",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "D",
+                  "sex": "male",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "E",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": true
+                }
+              ],
+              "couples": [
+                {
+                  "parents": [
+                    "A",
+                    "B"
+                  ],
+                  "children": [
+                    "C",
+                    "D",
+                    "E"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Now pick two parents to see the chances for each child. It opens on two carriers, like A and B."
         },
         {
           "type": "diagram",
@@ -144,27 +368,94 @@
             "kind": "predictor",
             "alt": "Choose two parents' genotypes for cystic fibrosis to see the chance that each child has CF, is a carrier, or has neither.",
             "prompt": "Pick the two parents",
-            "result_labels": ["Children", "Chance of CF", "Chance of a carrier", "Chance of neither"],
+            "result_labels": [
+              "Children",
+              "Chance of CF",
+              "Chance of a carrier",
+              "Chance of neither"
+            ],
             "options": [
-              { "label": "Ff × FF", "results": ["FF, FF, Ff, Ff", "0", "1 in 2", "1 in 2"] },
-              { "label": "Ff × Ff", "results": ["FF, Ff, Ff, ff", "1 in 4", "1 in 2", "1 in 4"] },
-              { "label": "ff × FF", "results": ["Ff, Ff, Ff, Ff", "0", "every child", "0"] },
-              { "label": "ff × Ff", "results": ["Ff, Ff, ff, ff", "1 in 2", "1 in 2", "0"] }
+              {
+                "label": "Ff × Ff",
+                "results": [
+                  "FF, Ff, Ff, ff",
+                  "1 in 4",
+                  "1 in 2",
+                  "1 in 4"
+                ]
+              },
+              {
+                "label": "Ff × FF",
+                "results": [
+                  "FF, FF, Ff, Ff",
+                  "0",
+                  "1 in 2",
+                  "1 in 2"
+                ]
+              },
+              {
+                "label": "ff × FF",
+                "results": [
+                  "Ff, Ff, Ff, Ff",
+                  "0",
+                  "every child",
+                  "0"
+                ]
+              },
+              {
+                "label": "ff × Ff",
+                "results": [
+                  "Ff, Ff, ff, ff",
+                  "1 in 2",
+                  "1 in 2",
+                  "0"
+                ]
+              }
             ]
           }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "A carrier has a mild form of CF.", "right": "A carrier (Ff) has **no CF** at all." },
-            { "wrong": "Parents without CF cannot have a child with CF.", "right": "Two **carriers** can, because each can pass on f." },
-            { "wrong": "Polydactyly has carriers too.", "right": "It is **dominant**, so anyone with the allele has the disorder." }
+            {
+              "wrong": "A carrier has a mild form of CF.",
+              "right": "A carrier (Ff) has **no CF** at all."
+            },
+            {
+              "wrong": "Parents without CF cannot have a child with CF.",
+              "right": "Two **carriers** can, because each can pass on f."
+            },
+            {
+              "wrong": "Polydactyly has carriers too.",
+              "right": "It is **dominant**, so anyone with the allele has the disorder."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "(Higher tier) Why recessive disorders are rare"
+        },
+        {
+          "type": "paragraph",
+          "text": "To have a recessive disorder, a child needs **two** copies of the allele: one from the egg and one from the sperm. So multiply the two chances. Say 1 in 40 alleles of the gene in a population is the disorder allele (a made-up value)."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Chance from the egg = 1/40",
+            "Chance from the sperm = 1/40",
+            "Both = 1/40 × 1/40 = **1/1600**",
+            "So about 1 person in 1600 has it"
           ]
         },
         {
           "type": "quick-check",
           "q": "Which person is a carrier of cystic fibrosis?",
-          "options": ["FF", "Ff", "ff"],
+          "options": [
+            "FF",
+            "Ff",
+            "ff"
+          ],
           "answer": 1,
           "right": "Right. One f allele, hidden by F.",
           "wrong": "Not quite. A carrier has one copy of the allele but no CF."
@@ -173,50 +464,112 @@
     },
     {
       "heading": "Embryo screening",
-      "stop": { "emoji": "🔬", "word": "Test the embryo" },
+      "stop": {
+        "emoji": "🔬",
+        "word": "Test the embryo"
+      },
       "blocks": [
         {
           "type": "paragraph",
           "text": "This stop covers how embryos are tested for disorder alleles, and the issues that testing raises."
         },
-        { "type": "subheading", "text": "Two routes" },
+        {
+          "type": "subheading",
+          "text": "Two routes"
+        },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🤰", "lead": "During a pregnancy:", "text": "cells from the developing baby are collected and their DNA is tested." },
-            { "emoji": "🧫", "lead": "Before a pregnancy:", "text": "embryos are made by **IVF**, each is tested, and only an embryo without the disorder is put into the uterus." }
+            {
+              "emoji": "🤰",
+              "lead": "During a pregnancy:",
+              "text": "cells from the developing baby are collected and their DNA is tested."
+            },
+            {
+              "emoji": "🧫",
+              "lead": "Before a pregnancy:",
+              "text": "embryos are made by **IVF**, each is tested, and only an embryo without the disorder is put into the uterus."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Four stops for screening IVF embryos: eggs are fertilised in a lab, one cell is taken from each embryo, its DNA is tested, and a healthy embryo is put into the uterus.",
+            "alt": "Four stops for screening IVF embryos: eggs are fertilised in a lab, one cell is taken from each embryo, its DNA is tested, and an embryo without the disorder is put into the uterus.",
             "stops": [
-              { "emoji": "🧪", "label": "IVF", "word": "Eggs fertilised in a lab" },
-              { "emoji": "🔍", "label": "One cell", "word": "Taken from each embryo" },
-              { "emoji": "🧬", "label": "DNA test", "word": "For disorder alleles" },
-              { "emoji": "🏠", "label": "Implant", "word": "A healthy embryo only" }
+              {
+                "emoji": "🧪",
+                "label": "IVF",
+                "word": "Eggs fertilised in a lab"
+              },
+              {
+                "emoji": "🔍",
+                "label": "One cell",
+                "word": "Taken from each embryo"
+              },
+              {
+                "emoji": "🧬",
+                "label": "DNA test",
+                "word": "For disorder alleles"
+              },
+              {
+                "emoji": "🏠",
+                "label": "Implant",
+                "word": "One without the disorder"
+              }
             ]
           }
         },
-        { "type": "subheading", "text": "The issues" },
+        {
+          "type": "subheading",
+          "text": "The issues"
+        },
         {
           "type": "rows",
           "items": [
-            { "emoji": "💷", "lead": "Economic:", "text": "testing costs money, and IVF costs more. But caring for someone with a lifelong disorder also costs a lot." },
-            { "emoji": "👪", "lead": "Social:", "text": "parents can prepare, and fewer people may suffer. But people with the disorder may face more prejudice." },
-            { "emoji": "⚖️", "lead": "Ethical:", "text": "an embryo cannot give consent, and embryos may be destroyed or a pregnancy ended. Some fear parents will one day choose other features." },
-            { "emoji": "⚠️", "lead": "Risk:", "text": "testing during a pregnancy carries a small risk of **miscarriage**." }
+            {
+              "emoji": "💷",
+              "lead": "Economic:",
+              "text": "testing costs money, and IVF costs more. But caring for someone with a lifelong disorder also costs a lot."
+            },
+            {
+              "emoji": "👪",
+              "lead": "Social:",
+              "text": "parents can prepare, and fewer people may suffer. But people with the disorder may face more prejudice."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Ethical:",
+              "text": "an embryo cannot give consent, and embryos may be destroyed or a pregnancy ended. Some fear parents will one day choose other features."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "Risk:",
+              "text": "testing during a pregnancy is stressful and carries a small risk of **miscarriage**."
+            }
           ]
         },
-        { "type": "subheading", "text": "Making an informed judgement" },
+        {
+          "type": "subheading",
+          "text": "Making an informed judgement"
+        },
         {
           "type": "steps",
           "items": [
-            { "lead": "Read the information.", "text": "Pick out facts on cost, risk, success and who can get the test.", "why": "Judgement questions reward reasons taken from the information given." },
-            { "lead": "Give both sides.", "text": "Write at least one point for and one point against." },
-            { "lead": "Decide.", "text": "Say which side you think is stronger, and why, using one of those facts." }
+            {
+              "lead": "Read the information",
+              "text": "Pick out facts on cost, risk, success and who can get the test.",
+              "why": "Judgement questions reward reasons taken from the information given."
+            },
+            {
+              "lead": "Give both sides",
+              "text": "Write at least one point for and one point against."
+            },
+            {
+              "lead": "Decide",
+              "text": "Say which side you think is stronger, and why, using one of those facts."
+            }
           ]
         },
         {
@@ -226,7 +579,11 @@
         {
           "type": "quick-check",
           "q": "Which of these is an economic issue of embryo screening?",
-          "options": ["The cost of the tests", "The embryo cannot consent", "Prejudice against people with the disorder"],
+          "options": [
+            "The cost of the tests",
+            "The embryo cannot consent",
+            "The risk of a miscarriage"
+          ],
           "answer": 0,
           "right": "Right. Economic issues are about money.",
           "wrong": "Not quite. Economic means to do with money."
@@ -239,36 +596,54 @@
       "q": "Two parents both have polydactyly. Their son does not. Give the genotype of each parent and explain how you know.",
       "a": "Both are Ee. The son is ee, so each parent passed him an e allele, and each must also have an E because they have polydactyly.",
       "marks": 2,
-      "points": ["Both parents are **Ee** (heterozygous).", "The son is **ee**, so each parent must have given him an **e**."]
+      "points": [
+        "Both parents are **Ee** (heterozygous).",
+        "The son is **ee**, so each parent must have given him an **e**."
+      ]
     },
     {
       "q": "A father with cystic fibrosis (ff) and a mother who is FF have children. What chance does each child have of CF? Explain.",
       "a": "No chance. Every child gets f from the father and F from the mother, so every child is Ff: a carrier without CF.",
       "marks": 2,
-      "points": ["**0** (no chance).", "Every child is **Ff**, a carrier, because the mother can only pass on F."]
+      "points": [
+        "**0** (no chance).",
+        "Every child is **Ff**, a carrier, because the mother can only pass on F."
+      ]
     },
     {
       "q": "Explain why cystic fibrosis can appear in a child whose parents do not have it, but polydactyly normally cannot.",
       "a": "The CF allele is recessive, so both parents can be carriers and each pass on f. The polydactyly allele is dominant, so anyone who has it has the disorder.",
       "marks": 2,
-      "points": ["CF allele is **recessive**, so healthy **carriers** can each pass it on.", "Polydactyly allele is **dominant**, so a parent with it would have polydactyly."]
+      "points": [
+        "CF allele is **recessive**, so healthy **carriers** can each pass it on.",
+        "Polydactyly allele is **dominant**, so a parent with it would have polydactyly."
+      ]
     },
     {
       "q": "Give one economic argument for and one economic argument against screening embryos for cystic fibrosis.",
       "a": "For: fewer people with CF needing lifelong care saves money. Against: the tests, and IVF, are expensive.",
       "marks": 2,
-      "points": ["For: saves the cost of **lifelong care** or treatment.", "Against: the **cost** of testing (or of IVF)."]
+      "points": [
+        "For: saves the cost of **lifelong care** or treatment.",
+        "Against: the **cost** of testing (or of IVF)."
+      ]
     },
     {
       "q": "A woman with polydactyly is EE. Her partner is ee. What percentage of their children will have polydactyly? Explain.",
       "a": "100%. She can only pass on E, so every child is Ee, and one dominant E is enough to cause polydactyly.",
       "marks": 2,
-      "points": ["**100%** (every child).", "Every child is **Ee**: one dominant E allele is enough."]
+      "points": [
+        "**100%** (every child).",
+        "Every child is **Ee**: one dominant E allele is enough."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA T 4.6.1.5", "AQA 6.7"],
+      "spec_codes": [
+        "AQA T 4.6.1.5",
+        "AQA 6.7"
+      ],
       "worked_example": {
         "exemplar_id": "04e7d8ea-5bdb-4a38-8d34-ba32b65d3558",
         "source": "AQA jun 2020, Paper 2 (H), Q05.4",
@@ -293,9 +668,13 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
-    "spec_point_ids": ["bd48148e-9191-4133-9fc0-c7011b8981db"],
-    "exemplar_ids": ["04e7d8ea-5bdb-4a38-8d34-ba32b65d3558"],
+    "spec_point_ids": [
+      "bd48148e-9191-4133-9fc0-c7011b8981db"
+    ],
+    "exemplar_ids": [
+      "04e7d8ea-5bdb-4a38-8d34-ba32b65d3558"
+    ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

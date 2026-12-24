@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "Predicting offspring" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "Predicting offspring"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,20 +20,51 @@
           "type": "analogy",
           "text": "Each parent tosses a coin to decide which of its two alleles goes into a gamete. Heads is one allele, tails the other.",
           "map": [
-            { "emoji": "🪙", "lead": "One coin toss:", "text": "which allele goes into one **gamete**." },
-            { "emoji": "🪙", "lead": "Two coins together:", "text": "**fertilisation**: one allele from each parent." },
-            { "emoji": "🎲", "lead": "Many tosses:", "text": "many offspring, which come out close to the predicted **ratio**." }
+            {
+              "emoji": "🪙",
+              "lead": "One coin toss:",
+              "text": "which allele goes into one **gamete**."
+            },
+            {
+              "emoji": "🪙",
+              "lead": "Two coins together:",
+              "text": "**fertilisation**: one allele from each parent."
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Many tosses:",
+              "text": "many offspring, which come out close to the predicted **ratio**."
+            }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Monohybrid cross", "meaning": "A cross that follows just one gene." },
-            { "term": "Punnett square", "meaning": "A grid that shows every way the parents' gametes can join." },
-            { "term": "Ratio", "meaning": "How the numbers of each kind compare, such as 3 : 1." },
-            { "term": "Probability", "meaning": "The chance of one outcome, as a fraction, decimal or percentage." }
+            {
+              "term": "Monohybrid cross",
+              "meaning": "A cross that follows just one gene."
+            },
+            {
+              "term": "Punnett square",
+              "meaning": "A grid that shows every way the parents' gametes can join."
+            },
+            {
+              "term": "Ratio",
+              "meaning": "How the numbers of each kind compare, such as 3 : 1."
+            },
+            {
+              "term": "Probability",
+              "meaning": "The chance of one outcome, as a fraction, decimal or percentage."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most characteristics come from many genes working together. The crosses here are for the few that are controlled by one gene."
         },
         {
           "type": "paragraph",
@@ -39,7 +73,11 @@
         {
           "type": "quick-check",
           "q": "A monohybrid cross follows how many genes?",
-          "options": ["One", "Two", "All of them"],
+          "options": [
+            "One",
+            "Two",
+            "All of them"
+          ],
           "answer": 0,
           "right": "Right. Mono means one.",
           "wrong": "Not quite. Think of what mono means, as in monorail."
@@ -48,7 +86,10 @@
     },
     {
       "heading": "Drawing a cross",
-      "stop": { "emoji": "✏️", "word": "Fill the square" },
+      "stop": {
+        "emoji": "✏️",
+        "word": "Fill the square"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -61,30 +102,92 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Parents' genotypes", "text": "Write them first: Kk × Kk." },
-            { "lead": "Gametes", "text": "Each parent makes two kinds of gamete: K and k.", "why": "A gamete carries only one allele of each gene." },
-            { "lead": "Square", "text": "Put one parent's gametes along the top and the other's down the side." },
-            { "lead": "Fill in", "text": "In each box, write the allele from the top and the allele from the side. Capital letter first." },
-            { "lead": "Read off", "text": "List the genotypes, turn each into a phenotype, then give the ratio or probability." }
+            {
+              "lead": "Parents' genotypes",
+              "text": "Write them first: Kk × Kk."
+            },
+            {
+              "lead": "Gametes",
+              "text": "Each parent makes two kinds of gamete: K and k.",
+              "why": "A gamete carries only one allele of each gene."
+            },
+            {
+              "lead": "Square",
+              "text": "Put one parent's gametes along the top and the other's down the side."
+            },
+            {
+              "lead": "Fill in",
+              "text": "In each box, write the allele from the top and the allele from the side. Capital letter first."
+            },
+            {
+              "lead": "Read off",
+              "text": "List the genotypes, turn each into a phenotype, then give the ratio or probability."
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Gametes", "K", "k"],
-          "rows": [
-            ["K", "KK: red", "Kk: red"],
-            ["k", "Kk: red", "kk: yellow"]
-          ]
+          "type": "paragraph",
+          "text": "This square opens on the same cross, Kk × Kk. Read it first, then tap other parents to see what changes."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "punnett",
+            "alt": "Choose the genotypes of two tomato plants to see a Punnett square of their offspring, with red or yellow fruit.",
+            "alleles": {
+              "dominant": "K",
+              "recessive": "k"
+            },
+            "phenotypes": {
+              "dominant": "Red fruit",
+              "recessive": "Yellow fruit"
+            },
+            "parent_options": [
+              [
+                "Kk",
+                "KK",
+                "kk"
+              ],
+              [
+                "Kk",
+                "KK",
+                "kk"
+              ]
+            ],
+            "parent_labels": [
+              "Parent plant 1",
+              "Parent plant 2"
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "For Kk × Kk, the square gives:"
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🧬", "lead": "Genotypes:", "text": "1 KK : 2 Kk : 1 kk." },
-            { "emoji": "🍅", "lead": "Phenotypes:", "text": "3 red : 1 yellow." },
-            { "emoji": "🎯", "lead": "Chance of yellow fruit:", "text": "1 box in 4, so 1/4, 0.25 or 25%." }
+            {
+              "emoji": "🧬",
+              "lead": "Genotypes:",
+              "text": "1 KK : 2 Kk : 1 kk."
+            },
+            {
+              "emoji": "🍅",
+              "lead": "Phenotypes:",
+              "text": "3 red : 1 yellow."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Chance of yellow fruit:",
+              "text": "1 box in 4, so 1/4, 0.25 or 25%."
+            }
           ]
         },
-        { "type": "subheading", "text": "The full genetic diagram" },
+        {
+          "type": "subheading",
+          "text": "The full genetic diagram"
+        },
         {
           "type": "paragraph",
           "text": "Some questions ask for a genetic diagram in rows instead of a square. It holds the same information, in this order:"
@@ -102,25 +205,24 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Writing Kk on the edge of the square.", "right": "The edges hold **gametes**: one allele each." },
-            { "wrong": "Stopping at the genotypes.", "right": "Turn every genotype into a **phenotype** before giving the answer." }
+            {
+              "wrong": "Writing Kk on the edge of the square.",
+              "right": "The edges hold **gametes**: one allele each."
+            },
+            {
+              "wrong": "Stopping at the genotypes.",
+              "right": "Turn every genotype into a **phenotype** before giving the answer."
+            }
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "punnett",
-            "alt": "Choose the genotypes of two tomato plants to see a Punnett square of their offspring, with red or yellow fruit.",
-            "alleles": { "dominant": "K", "recessive": "k" },
-            "phenotypes": { "dominant": "Red fruit", "recessive": "Yellow fruit" },
-            "parent_options": [["KK", "Kk", "kk"], ["KK", "Kk", "kk"]],
-            "parent_labels": ["Parent plant 1", "Parent plant 2"]
-          }
         },
         {
           "type": "quick-check",
           "q": "What goes along the top and down the side of a Punnett square?",
-          "options": ["The gametes, one allele each", "The parents' genotypes", "The offspring's phenotypes"],
+          "options": [
+            "The parents' gametes",
+            "The parents' genotypes",
+            "The offspring's phenotypes"
+          ],
           "answer": 0,
           "right": "Right. The boxes then show every way two gametes can join.",
           "wrong": "Not quite. The boxes are the offspring, so what joins to make them?"
@@ -129,7 +231,10 @@
     },
     {
       "heading": "Ratios and chances",
-      "stop": { "emoji": "🎲", "word": "Ratio, chance, number" },
+      "stop": {
+        "emoji": "🎲",
+        "word": "Ratio, chance, number"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -137,36 +242,79 @@
         },
         {
           "type": "table",
-          "columns": ["Cross", "Offspring genotypes", "Offspring phenotypes"],
+          "columns": [
+            "Cross",
+            "Offspring genotypes",
+            "Offspring phenotypes"
+          ],
           "rows": [
-            ["KK × kk", "All Kk", "All red"],
-            ["KK × Kk", "1 KK : 1 Kk", "All red"],
-            ["Kk × Kk", "1 KK : 2 Kk : 1 kk", "3 red : 1 yellow"],
-            ["Kk × kk", "1 Kk : 1 kk", "1 red : 1 yellow"]
+            [
+              "KK × kk",
+              "All Kk",
+              "All red"
+            ],
+            [
+              "KK × Kk",
+              "1 KK : 1 Kk",
+              "All red"
+            ],
+            [
+              "Kk × Kk",
+              "1 KK : 2 Kk : 1 kk",
+              "3 red : 1 yellow"
+            ],
+            [
+              "Kk × kk",
+              "1 Kk : 1 kk",
+              "1 red : 1 yellow"
+            ]
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "➗", "lead": "Probability:", "text": "a fraction, decimal or percentage. A 1 in 2 chance is 1/2, 0.5 or 50%." },
-            { "emoji": "⚖️", "lead": "Ratio:", "text": "compares the groups. A 1 in 4 chance of yellow means a ratio of 3 red : 1 yellow." }
+            {
+              "emoji": "➗",
+              "lead": "Probability:",
+              "text": "a fraction, decimal or percentage. A 1 in 2 chance is 1/2, 0.5 or 50%."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Ratio:",
+              "text": "compares the groups. A 1 in 4 chance of yellow means a ratio of 3 red : 1 yellow."
+            }
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "A 50% chance written as 1 : 2.", "right": "1 : 2 means 1 in 3. A 50% chance is **1 : 1**, or 1 in 2." },
-            { "wrong": "Three offspring were red, so the next one must be yellow.", "right": "Each fertilisation is a **separate chance**. Earlier offspring don't change it." }
+            {
+              "wrong": "A 50% chance written as 1 : 2.",
+              "right": "1 : 2 means 1 in 3. A 50% chance is **1 : 1**, or 1 in 2."
+            },
+            {
+              "wrong": "Three offspring were red, so the next one must be yellow.",
+              "right": "Each fertilisation is a **separate chance**. Earlier offspring don't change it."
+            }
           ]
         },
-        { "type": "subheading", "text": "Expected numbers" },
+        {
+          "type": "subheading",
+          "text": "Expected numbers"
+        },
         {
           "type": "equation",
           "label": "Expected number of offspring",
           "formula": "expected number = total offspring × probability",
           "arrows": [
-            { "point": "total offspring", "label": "How many there are in all" },
-            { "point": "probability", "label": "As a fraction or decimal" }
+            {
+              "point": "total offspring",
+              "label": "How many there are in all"
+            },
+            {
+              "point": "probability",
+              "label": "As a fraction or decimal"
+            }
           ]
         },
         {
@@ -175,15 +323,28 @@
             "kind": "practice",
             "alt": "Work out how many plants from a Kk × Kk cross are expected to have red fruit.",
             "question": "Two Kk tomato plants are crossed, and {n} offspring grow. How many would you expect to have red fruit?",
-            "variables": [{ "id": "n", "min": 200, "max": 440, "step": 40 }],
-            "answer": { "formula": "n * 3 / 4", "decimals": 0 },
+            "variables": [
+              {
+                "id": "n",
+                "min": 200,
+                "max": 440,
+                "step": 40
+              }
+            ],
+            "answer": {
+              "formula": "n * 3 / 4",
+              "decimals": 0
+            },
             "working": [
               "Kk × Kk gives 3 red : 1 yellow, so the probability of red is 3/4 = 0.75",
               "Expected number = {n} × 0.75 = {answer}"
             ]
           }
         },
-        { "type": "subheading", "text": "Real results" },
+        {
+          "type": "subheading",
+          "text": "Real results"
+        },
         {
           "type": "paragraph",
           "text": "Real crosses come close to the ratio but rarely hit it exactly. Which gametes join is random, so each offspring is a separate chance. The more offspring, the closer you usually get."
@@ -207,7 +368,11 @@
         {
           "type": "quick-check",
           "q": "A cross gives a 1 in 2 chance of yellow fruit. How do you write the ratio of red to yellow?",
-          "options": ["1 : 1", "1 : 2", "2 : 1"],
+          "options": [
+            "1 : 1",
+            "1 : 2",
+            "2 : 1"
+          ],
           "answer": 0,
           "right": "Right. Half red and half yellow means equal groups, so 1 : 1.",
           "wrong": "Not quite. If half are yellow, how many are red for each yellow one?"
@@ -216,7 +381,10 @@
     },
     {
       "heading": "Family trees",
-      "stop": { "emoji": "🌳", "word": "Read a family tree" },
+      "stop": {
+        "emoji": "🌳",
+        "word": "Read a family tree"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -231,18 +399,77 @@
             "brief": {
               "kind": "family-tree",
               "people": [
-                { "id": "1", "sex": "male", "affected": false, "carrier": false },
-                { "id": "2", "sex": "female", "affected": false, "carrier": false },
-                { "id": "3", "sex": "female", "affected": true, "carrier": false },
-                { "id": "4", "sex": "male", "affected": false, "carrier": false },
-                { "id": "5", "sex": "female", "affected": false, "carrier": false },
-                { "id": "6", "sex": "female", "affected": true, "carrier": false },
-                { "id": "7", "sex": "male", "affected": false, "carrier": false },
-                { "id": "8", "sex": "female", "affected": true, "carrier": false }
+                {
+                  "id": "1",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "2",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "3",
+                  "sex": "female",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "4",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "5",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "6",
+                  "sex": "female",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "7",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "8",
+                  "sex": "female",
+                  "affected": true,
+                  "carrier": false
+                }
               ],
               "couples": [
-                { "parents": ["1", "2"], "children": ["3", "4", "5"] },
-                { "parents": ["4", "6"], "children": ["7", "8"] }
+                {
+                  "parents": [
+                    "1",
+                    "2"
+                  ],
+                  "children": [
+                    "3",
+                    "4",
+                    "5"
+                  ]
+                },
+                {
+                  "parents": [
+                    "4",
+                    "6"
+                  ],
+                  "children": [
+                    "7",
+                    "8"
+                  ]
+                }
               ]
             }
           }
@@ -250,13 +477,32 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⬜", "lead": "Squares are males,", "text": "circles are females. Shaded people have the characteristic." },
-            { "emoji": "➖", "lead": "A line between two people", "text": "joins a couple. Their children hang below it." },
-            { "emoji": "🔍", "lead": "Recessive:", "text": "two parents **without** it have a child **with** it. Both parents must be heterozygous." },
-            { "emoji": "👑", "lead": "Dominant:", "text": "two parents **with** it have a child **without** it. Both parents must be heterozygous." }
+            {
+              "emoji": "⬜",
+              "lead": "Squares are males,",
+              "text": "circles are females. Shaded people have the characteristic: the key calls them \"affected\"."
+            },
+            {
+              "emoji": "➖",
+              "lead": "A line between two people",
+              "text": "joins a couple. Their children hang below it."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Recessive:",
+              "text": "two parents **without** it have a child **with** it. Both parents must be heterozygous."
+            },
+            {
+              "emoji": "👑",
+              "lead": "Dominant:",
+              "text": "two parents **with** it have a child **without** it. Both parents must be heterozygous."
+            }
           ]
         },
-        { "type": "subheading", "text": "Working out genotypes" },
+        {
+          "type": "subheading",
+          "text": "Working out genotypes"
+        },
         {
           "type": "paragraph",
           "text": "In this family, 1 and 2 don't have the characteristic, but their daughter 3 does. So it is recessive. Call the alleles Q and q."
@@ -264,19 +510,103 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Shaded people", "text": "3, 6 and 8 have the recessive phenotype, so each is **qq**." },
-            { "lead": "Parents 1 and 2", "text": "They gave daughter 3 a q each, but don't have it themselves. So both are **Qq**." },
-            { "lead": "Person 4", "text": "He doesn't have it, but his daughter 8 is qq and got a q from him. So he is **Qq**." },
-            { "lead": "Person 5", "text": "She could be **QQ or Qq**. The tree can't tell which." }
+            {
+              "lead": "Shaded people",
+              "text": "3, 6 and 8 have the recessive phenotype, so each is **qq**."
+            },
+            {
+              "lead": "Parents 1 and 2",
+              "text": "They gave daughter 3 a q each, but don't have it themselves. So both are **Qq**."
+            },
+            {
+              "lead": "Person 4",
+              "text": "He doesn't have it, but his daughter 8 is qq and got a q from him. So he is **Qq**."
+            },
+            {
+              "lead": "Person 5",
+              "text": "She could be **QQ or Qq**. The tree can't tell which."
+            },
+            {
+              "lead": "Person 7",
+              "text": "He doesn't have it, so he has a Q. His mother, 6, is qq and gave him a q. So he is **Qq**."
+            }
           ]
         },
         {
+          "type": "subheading",
+          "text": "A dominant characteristic"
+        },
+        {
+          "type": "paragraph",
+          "text": "In this second family, A and B both have the characteristic, but their son D does not. If it were recessive, A and B would have only recessive alleles to pass on, so all their children would have it. So it must be **dominant**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A second family tree",
+            "alt": "A family tree of 5 people in 2 generations, lettered, with a key: squares are males, circles are females, shaded symbols are affected. A (male, affected) and B (female, affected) are a couple; their children are C (female, affected), D (male) and E (male, affected).",
+            "brief": {
+              "kind": "family-tree",
+              "people": [
+                {
+                  "id": "A",
+                  "sex": "male",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "B",
+                  "sex": "female",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "C",
+                  "sex": "female",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "D",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "E",
+                  "sex": "male",
+                  "affected": true,
+                  "carrier": false
+                }
+              ],
+              "couples": [
+                {
+                  "parents": [
+                    "A",
+                    "B"
+                  ],
+                  "children": [
+                    "C",
+                    "D",
+                    "E"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "quick-check",
-          "q": "What is the genotype of person 7?",
-          "options": ["Qq", "QQ", "qq"],
+          "q": "In the second family tree, which two people must be heterozygous?",
+          "options": [
+            "A and B",
+            "C and D",
+            "C and E"
+          ],
           "answer": 0,
-          "right": "Right. He doesn't have it, so he has a Q, and his mother 6 is qq, so she gave him a q.",
-          "wrong": "Not quite. Which allele could his mother, person 6, give him?"
+          "right": "Right. D has two recessive alleles, so each parent gave him one.",
+          "wrong": "Not quite. Who gave D his two recessive alleles?"
         }
       ]
     }
@@ -286,36 +616,56 @@
       "q": "In hamsters, short hair (V) is dominant to long hair (v). A Vv hamster mates with a vv hamster. Use a Punnett square to find the percentage of young expected to have long hair.",
       "a": "Gametes V and v × v and v. Offspring Vv, Vv, vv, vv. 2 in 4 are long-haired, so 50%.",
       "marks": 3,
-      "points": ["Gametes **V and v**, and **v** (and v).", "Offspring genotypes **Vv, Vv, vv, vv**.", "**50%** have long hair."]
+      "points": [
+        "Gametes **V and v**, and **v** (and v).",
+        "Offspring genotypes **Vv, Vv, vv, vv**.",
+        "**50%** have long hair."
+      ]
     },
     {
       "q": "A Vv hamster and a vv hamster have 36 young over several litters. Calculate how many you would expect to have short hair.",
       "a": "Half the young are expected to be Vv, so the probability of short hair is 0.5. Expected number = 36 × 0.5 = 18.",
       "marks": 2,
-      "points": ["Probability of short hair (Vv) is **1/2** (0.5).", "36 × 0.5 = **18**."]
+      "points": [
+        "Probability of short hair (Vv) is **1/2** (0.5).",
+        "36 × 0.5 = **18**."
+      ]
     },
     {
       "q": "In sunflowers, large heads (S) are dominant to small heads (s). A cross gives 151 plants with large heads and 147 with small heads. Suggest the genotypes of the parents and explain.",
       "a": "Ss and ss. The results are close to 1 : 1, which is what a heterozygous parent crossed with a homozygous recessive parent gives.",
       "marks": 2,
-      "points": ["Parents **Ss and ss**.", "The results are close to a **1 : 1** ratio."]
+      "points": [
+        "Parents **Ss and ss**.",
+        "The results are close to a **1 : 1** ratio."
+      ]
     },
     {
-      "q": "Use the family tree in this note to explain why the characteristic is caused by a recessive allele.",
+      "q": "Use the first family tree in this note to explain why its characteristic is caused by a recessive allele.",
       "a": "People 1 and 2 don't have it, but their daughter 3 does. So 1 and 2 each carry an allele that doesn't show in them, which must be recessive.",
       "marks": 2,
-      "points": ["Parents **1 and 2** don't have it but their child **3** does.", "So each parent carries a hidden allele: it must be **recessive** (a dominant allele would show)."]
+      "points": [
+        "Parents **1 and 2** don't have it but their child **3** does.",
+        "So each parent carries a hidden allele: it must be **recessive** (a dominant allele would show)."
+      ]
     },
     {
       "q": "A couple have a 1 in 4 chance of a child with a recessive characteristic. Their first two children both have it. Explain the chance for their third child.",
       "a": "It is still 1 in 4. Each fertilisation is a separate, random event, so earlier children don't change the chance.",
       "marks": 2,
-      "points": ["Still **1 in 4** (25%).", "Each fertilisation is a **separate random event**."]
+      "points": [
+        "Still **1 in 4** (25%).",
+        "Each fertilisation is a **separate random event**."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 6.7", "AQA T 4.6.1.4", "AQA T 4.6.1.5"],
+      "spec_codes": [
+        "AQA 6.7",
+        "AQA T 4.6.1.4",
+        "AQA T 4.6.1.5"
+      ],
       "worked_example": {
         "exemplar_id": "0770f1e0-7384-4709-a346-30def20d4202",
         "source": "AQA jun 2020, Paper 2 (H), Q05.3",
@@ -332,12 +682,15 @@
           "**tt** is ringed as the child with CF.",
           "Probability = **1 in 4** (0.25, 25%)."
         ],
-        "tip": "A ratio of 1 : 3 also scores here. A wrong set of gametes can still earn the later marks if the square is filled in correctly from them."
+        "tip": "(Higher tier) A ratio of 1 : 3 also scores here. A wrong set of gametes can still earn the later marks if the square is filled in correctly from them."
       },
       "extra": [
         {
           "heading": "Two named disorders",
-          "stop": { "emoji": "🖐️", "word": "Named disorders" },
+          "stop": {
+            "emoji": "🖐️",
+            "word": "Named disorders"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -346,14 +699,25 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🖐️", "lead": "Polydactyly:", "text": "extra fingers or toes. Caused by a **dominant** allele, so one copy is enough." },
-                { "emoji": "🫁", "lead": "Cystic fibrosis:", "text": "a disorder of cell membranes. Caused by a **recessive** allele, so a person needs two copies." }
+                {
+                  "emoji": "🖐️",
+                  "lead": "Polydactyly:",
+                  "text": "extra fingers or toes. Caused by a **dominant** allele, so one copy is enough."
+                },
+                {
+                  "emoji": "🫁",
+                  "lead": "Cystic fibrosis:",
+                  "text": "a disorder of cell membranes. Caused by a **recessive** allele, so a person needs two copies."
+                }
               ]
             },
             {
               "type": "quick-check",
               "q": "How many copies of the polydactyly allele does a person need to have the disorder?",
-              "options": ["One", "Two"],
+              "options": [
+                "One",
+                "Two"
+              ],
               "answer": 0,
               "right": "Right. It is dominant, so one copy shows.",
               "wrong": "Not quite. Is the polydactyly allele dominant or recessive?"
@@ -363,7 +727,10 @@
       ]
     },
     "edexcel": {
-      "spec_codes": ["EDEX 3.14", "EDEX 3.16"],
+      "spec_codes": [
+        "EDEX 3.14",
+        "EDEX 3.16"
+      ],
       "worked_example": {
         "exemplar_id": "a1c9a368-61d4-4cbe-90ac-28d335a9e843",
         "source": "EDEXCEL jun 2024, Paper 1 (H), Q4(a)(ii)",
@@ -382,7 +749,9 @@
       }
     },
     "ocr": {
-      "spec_codes": ["OCR 5.1j"],
+      "spec_codes": [
+        "OCR 5.1j"
+      ],
       "worked_example": {
         "exemplar_id": "7a951f24-4648-4273-a0e1-ff7963e08ec7",
         "source": "OCR jun 2019, Paper 2, Q20(b)",
@@ -402,7 +771,13 @@
       }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 17.4.10", "CAIE 17.4.11", "CAIE 17.4.12", "CAIE 17.4.13S", "CAIE 17.4.1"],
+      "spec_codes": [
+        "CAIE 17.4.10",
+        "CAIE 17.4.11",
+        "CAIE 17.4.12",
+        "CAIE 17.4.13S",
+        "CAIE 17.4.1"
+      ],
       "worked_example": {
         "exemplar_id": "b8f01430-c108-4f29-9fc4-ff47998c8cda",
         "source": "CAMBRIDGE jun 2025, Paper 42, Q1(c)",
@@ -425,24 +800,47 @@
       "extra": [
         {
           "heading": "The test cross (Supplement)",
-          "stop": { "emoji": "🧪", "word": "Find the genotype" },
+          "stop": {
+            "emoji": "🧪",
+            "word": "Find the genotype"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) A red-fruited tomato plant could be KK or Kk: they look the same. A **test cross** tells you which."
+              "text": "A red-fruited tomato plant could be KK or Kk: they look the same. A **test cross** tells you which. You cross it with a **homozygous recessive** plant, kk."
             },
             {
-              "type": "steps",
+              "type": "rows",
               "items": [
-                { "lead": "Cross", "text": "Cross it with a **homozygous recessive** plant, kk.", "why": "A kk plant can only give k, so every offspring's phenotype shows which allele came from the unknown parent." },
-                { "lead": "All red", "text": "If all the offspring have red fruit, the unknown plant is **KK**." },
-                { "lead": "Some yellow", "text": "If about half have yellow fruit, the unknown plant is **Kk**." }
+                {
+                  "emoji": "🟡",
+                  "lead": "Why kk:",
+                  "text": "it can only give k, so each offspring's phenotype shows which allele came from the unknown plant."
+                },
+                {
+                  "emoji": "🍅",
+                  "lead": "All red:",
+                  "text": "the unknown plant is **KK**. It gave every offspring a K."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "Some yellow:",
+                  "text": "the unknown plant is **Kk**. It gave k to about half of them."
+                }
               ]
             },
             {
+              "type": "paragraph",
+              "text": "You can see both results in the square in \"Drawing a cross\": pick KK and kk, then Kk and kk."
+            },
+            {
               "type": "quick-check",
-              "q": "(Supplement) A red-fruited plant is crossed with a kk plant. Of the offspring, 26 have red fruit and 22 have yellow fruit. What is the red plant's genotype?",
-              "options": ["Kk", "KK", "kk"],
+              "q": "A red-fruited plant is crossed with a kk plant. Of the offspring, 26 have red fruit and 22 have yellow fruit. What is the red plant's genotype?",
+              "options": [
+                "Kk",
+                "KK",
+                "kk"
+              ],
               "answer": 0,
               "right": "Right. About half the offspring are kk, so the red plant gave k to half of them.",
               "wrong": "Not quite. A KK plant could only give K. Where did the yellow offspring's second k come from?"
@@ -452,7 +850,11 @@
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 3.23", "IGCSE 3.24", "IGCSE 3.25"],
+      "spec_codes": [
+        "IGCSE 3.23",
+        "IGCSE 3.24",
+        "IGCSE 3.25"
+      ],
       "worked_example": {
         "exemplar_id": "d75fac89-e26b-4d8d-ac57-6367ec9496b5",
         "source": "EDEXCEL nov 2020, Paper 1 (BR), Q9(b)(i)",
@@ -470,7 +872,58 @@
           "Phenotypes: **3 cleft chin : 1 without** a cleft chin."
         ],
         "tip": "Full marks can come from a Punnett square. Wrong parent genotypes can still earn the gamete and offspring marks if you follow them through."
-      }
+      },
+      "extra": [
+        {
+          "heading": "The test cross",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Find the genotype"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A red-fruited tomato plant could be KK or Kk: they look the same. A **test cross** tells you which. You cross it with a **homozygous recessive** plant, kk."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🟡",
+                  "lead": "Why kk:",
+                  "text": "it can only give k, so each offspring's phenotype shows which allele came from the unknown plant."
+                },
+                {
+                  "emoji": "🍅",
+                  "lead": "All red:",
+                  "text": "the unknown plant is **KK**. It gave every offspring a K."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "Some yellow:",
+                  "text": "the unknown plant is **Kk**. It gave k to about half of them."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You can see both results in the square in \"Drawing a cross\": pick KK and kk, then Kk and kk."
+            },
+            {
+              "type": "quick-check",
+              "q": "A red-fruited plant is crossed with a kk plant. All 40 offspring have red fruit. What is the red plant's genotype?",
+              "options": [
+                "KK",
+                "Kk",
+                "kk"
+              ],
+              "answer": 0,
+              "right": "Right. A Kk plant would have given k to about half of them.",
+              "wrong": "Not quite. Would a Kk plant give only red-fruited offspring?"
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
@@ -478,7 +931,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "b05dce89-aa59-4cbf-9e38-1dcb89efe429",
       "e97c4ffc-896d-4789-ba5b-46a1ee1761f9",

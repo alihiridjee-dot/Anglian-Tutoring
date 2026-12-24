@@ -18,7 +18,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Biology only) On some courses this whole topic is Biology only. On others the urinary organs are core."
+          "text": "(Biology only) On some courses this whole topic is for Biology, not combined science. On others the urinary organs are core. Not every course asks for the parts of the kidney or the nephron."
         },
         {
           "type": "analogy",
@@ -27,7 +27,7 @@
             {
               "emoji": "📤",
               "lead": "Tipping it all out:",
-              "text": "**filtration**. Every small molecule leaves the blood, useful or not."
+              "text": "**filtration**. Small molecules of every kind leave the blood, useful or not."
             },
             {
               "emoji": "📥",
@@ -161,7 +161,7 @@
             {
               "emoji": "🔵",
               "lead": "Renal vein:",
-              "text": "takes the cleaned blood **away**."
+              "text": "takes the cleaned blood **away**. It has less urea and oxygen than the artery, and more carbon dioxide."
             },
             {
               "emoji": "⬇️",
@@ -345,7 +345,7 @@
             },
             {
               "lead": "Through the gaps",
-              "text": "Small molecules are forced out of the capillaries, through a **partially permeable membrane**, into the capsule."
+              "text": "Small molecules and ions are forced out of the capillaries, through a **partially permeable membrane**, into the capsule."
             },
             {
               "lead": "Left behind",
@@ -373,7 +373,7 @@
           "items": [
             {
               "wrong": "Only waste is filtered out.",
-              "right": "Every small molecule is filtered, useful or not. The useful ones are taken back later."
+              "right": "Small molecules of every kind are filtered, useful or not. The useful ones are taken back later."
             },
             {
               "wrong": "Proteins are filtered, then reabsorbed.",
@@ -389,7 +389,7 @@
           "type": "quick-check",
           "q": "Antibodies are large protein molecules in the blood. Where do they end up?",
           "options": [
-            "They stay in the blood",
+            "In the blood",
             "In the filtrate",
             "In the urine"
           ],
@@ -426,12 +426,12 @@
             {
               "emoji": "💧",
               "lead": "Most of the water:",
-              "text": "taken back by **osmosis**, much of it from the collecting duct. The amount changes with the body's needs."
+              "text": "taken back by **osmosis** in several parts of the nephron. The collecting duct takes back more or less, to match what the body needs."
             },
             {
               "emoji": "🚫",
               "lead": "Urea:",
-              "text": "not selectively reabsorbed. The body has no use for it, so it stays in the tubule and leaves in urine."
+              "text": "not selectively reabsorbed, because it is waste. About half diffuses back into the blood. The rest leaves in urine."
             }
           ]
         },
@@ -463,6 +463,64 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "This chart compares what is filtered with what is left in the urine in one day (made-up values). Glucose has no urine bar, because all of it is taken back. Protein has no bars at all, because it is never filtered."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Mass filtered and mass left in urine",
+            "alt": "A bar chart of grams in a day for each substance. filtered: glucose: 150, urea: 50, protein: 0; in urine: glucose: 0, urea: 25, protein: 0.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "substance",
+                "categories": [
+                  "glucose",
+                  "urea",
+                  "protein"
+                ]
+              },
+              "y": {
+                "title": "grams in a day",
+                "min": 0,
+                "max": 200,
+                "step": 50
+              },
+              "series": [
+                {
+                  "name": "filtered",
+                  "values": [
+                    150,
+                    50,
+                    0
+                  ]
+                },
+                {
+                  "name": "in urine",
+                  "values": [
+                    0,
+                    25,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Some courses ask for the percentage reabsorbed: the mass taken back as a percentage of the mass filtered. Here it is for the urea on the chart."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Mass taken back = 50 − 25 = 25 g",
+            "As a %: 25 ÷ 50 × 100 = 50%"
+          ]
+        },
+        {
           "type": "quick-check",
           "q": "A sample of liquid from a nephron has plenty of urea but no glucose. Where could it have come from?",
           "options": [
@@ -471,7 +529,7 @@
             "The glomerulus"
           ],
           "answer": 0,
-          "right": "Right. By then all the glucose has been taken back, but the urea is still there.",
+          "right": "Right. By then all the glucose has been taken back, but plenty of urea is left.",
           "wrong": "Not quite. Glucose is filtered in at the start. Where has it all been taken back by?"
         }
       ]
@@ -750,7 +808,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "d3519732-063c-4ce3-af43-afa0a2c04120",
       "f3da0cc0-2031-4473-b9cf-8bf5cf85451e",
