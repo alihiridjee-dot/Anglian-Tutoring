@@ -3,7 +3,7 @@
   "concept_id": "bio-074",
   "subject": "biology",
   "title": "Control of blood glucose",
-  "key_idea": "The **pancreas** monitors blood glucose concentration. When it is too high, **insulin** makes the liver and muscles take up glucose and store it as **glycogen**. (Higher tier) (Supplement) When it is too low, **glucagon** turns glycogen back into glucose.",
+  "key_idea": "The **pancreas** monitors blood glucose concentration. If it is too high, the pancreas releases **insulin**, and the liver and muscles take up glucose and store it as **glycogen**. (Higher tier) (Supplement) If it is too low, the pancreas releases **glucagon**, and the liver turns glycogen back into glucose.",
   "sections": [
     {
       "heading": "Start here",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every cell needs glucose for respiration. You eat at odd times, but the glucose in your blood stays within narrow limits. The **pancreas** checks the level and releases hormones to put it right."
+          "text": "Every cell needs glucose for respiration, which releases energy. You eat at odd times, but your blood glucose stays within narrow limits. Receptor cells in the **pancreas** detect the level. The pancreas then releases hormones, chemical messengers in the blood, to put it right."
         },
         {
           "type": "analogy",
@@ -27,7 +27,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Blood glucose concentration", "meaning": "How much glucose is dissolved in the blood." },
+            { "term": "Blood glucose concentration", "meaning": "How much glucose is dissolved in a given volume of blood. It is also called the blood sugar level." },
             { "term": "Glycogen", "meaning": "A storage carbohydrate made from many glucose molecules, kept in liver and muscle cells." },
             { "term": "Insulin", "meaning": "A hormone from the pancreas that lowers blood glucose concentration." },
             { "term": "Glucagon", "meaning": "(Higher tier) (Supplement) A hormone from the pancreas that raises blood glucose concentration." }
@@ -36,7 +36,7 @@
         {
           "type": "quick-check",
           "q": "In the money analogy, what does the savings account stand for?",
-          "options": ["Glycogen in the liver and muscles", "Glucose in the blood", "Insulin"],
+          "options": ["Glycogen in the liver", "Glucose in the blood", "Insulin in the blood"],
           "answer": 0,
           "right": "Right. Glycogen is the glucose store, like savings put aside.",
           "wrong": "Not quite. Which one is the store you can draw on later?"
@@ -76,7 +76,27 @@
         },
         {
           "type": "tip",
-          "text": "Write that glucose is **converted** to glycogen. Building a large store from small glucose molecules is not \"breaking down\" glucose."
+          "text": "Write that glucose is **converted** to glycogen. \"Broken down\" is wrong: glycogen is built by joining many glucose molecules together."
+        },
+        { "type": "subheading", "text": "On a graph" },
+        {
+          "type": "paragraph",
+          "text": "This graph uses made-up values for one person who eats at 0 minutes. Glucose peaks first, at 30 minutes. Insulin peaks after it, at 60 minutes, because the pancreas responds to the rise. As glucose returns to normal, insulin falls too."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Glucose and insulin after a meal",
+            "alt": "A line graph of glucose and insulin in the blood for 3 hours after a meal, both in arbitrary units. Glucose starts at 5, peaks at 8 at 30 minutes, then falls to 7.5 at 60, 6.4 at 90 and 5.5 at 120, and is back to 5 from 150 minutes. Insulin starts at 1, is 3 at 30 minutes, peaks at 5 at 60 minutes, then falls to 4.2 at 90, 2.5 at 120, 1.4 at 150 and 1 at 180 minutes.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "time in minutes", "min": 0, "max": 180, "step": 30 },
+              "y": { "title": "level in arbitrary units", "min": 0, "max": 12, "step": 2 },
+              "series": [{ "name": "glucose", "points": [[0, 5], [30, 8], [60, 7.5], [90, 6.4], [120, 5.5], [150, 5], [180, 5]] }, { "name": "insulin", "points": [[0, 1], [30, 3], [60, 5], [90, 4.2], [120, 2.5], [150, 1.4], [180, 1]] }]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -94,7 +114,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) Between meals, or during exercise, cells keep using glucose and the concentration falls. A second pancreas hormone, glucagon, brings it back up."
+          "text": "Between meals, or during exercise, cells keep using glucose and the concentration falls. A second pancreas hormone, glucagon, brings it back up. If your course has no Higher tier or Supplement, you can skip this stop and the next."
         },
         {
           "type": "diagram",
@@ -126,11 +146,11 @@
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) (Supplement) Which one is a storage carbohydrate?",
+          "q": "Which one is a storage carbohydrate?",
           "options": ["Glycogen", "Glucagon"],
           "answer": 0,
-          "right": "Right. Glycogen is the store. Glucagon is the hormone that releases it.",
-          "wrong": "Not quite. One is a hormone, one is a store. Which ends like \"gen\"?"
+          "right": "Right. Glycogen is the store. Glucagon is the hormone that gets it turned back into glucose.",
+          "wrong": "Not quite. Think \"glucose gone\": glucagon is the hormone released when glucose runs low."
         }
       ]
     },
@@ -140,28 +160,28 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) Insulin and glucagon work against each other. Whichever way the level moves, the pancreas releases the hormone that reverses it. This is **negative feedback**."
+          "text": "Insulin and glucagon work against each other. Whichever way the level moves, the pancreas detects it and releases the hormone that reverses it. This is **negative feedback**."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "Insulin and glucagon working together",
-            "alt": "A flow diagram. The pancreas detects a change in blood glucose. Too high: insulin is released and glucose is stored as glycogen. Too low: glucagon is released and glycogen is made into glucose. Either way blood glucose returns to normal.",
+            "alt": "A flow diagram with two separate paths. Left: blood glucose too high, the pancreas detects the rise, insulin is released, and glucose is stored as glycogen. Right: blood glucose too low, the pancreas detects the fall, glucagon is released, and glycogen is made into glucose. Both paths end at blood glucose back to normal.",
             "brief": {
               "kind": "flow-diagram",
               "rows": [
                 ["blood glucose too high", "blood glucose too low"],
-                ["pancreas detects change"],
+                ["pancreas detects rise", "pancreas detects fall"],
                 ["insulin released", "glucagon released"],
                 ["glucose stored as glycogen", "glycogen made into glucose"],
                 ["blood glucose back to normal"]
               ],
               "arrows": [
-                { "from": "blood glucose too high", "to": "pancreas detects change", "letter": "" },
-                { "from": "blood glucose too low", "to": "pancreas detects change", "letter": "" },
-                { "from": "pancreas detects change", "to": "insulin released", "letter": "" },
-                { "from": "pancreas detects change", "to": "glucagon released", "letter": "" },
+                { "from": "blood glucose too high", "to": "pancreas detects rise", "letter": "" },
+                { "from": "blood glucose too low", "to": "pancreas detects fall", "letter": "" },
+                { "from": "pancreas detects rise", "to": "insulin released", "letter": "" },
+                { "from": "pancreas detects fall", "to": "glucagon released", "letter": "" },
                 { "from": "insulin released", "to": "glucose stored as glycogen", "letter": "" },
                 { "from": "glucagon released", "to": "glycogen made into glucose", "letter": "" },
                 { "from": "glucose stored as glycogen", "to": "blood glucose back to normal", "letter": "" },
@@ -169,6 +189,10 @@
               ]
             }
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Once the level is back to normal, the pancreas releases less of the hormone. Try each situation to follow the steps."
         },
         {
           "type": "diagram",
@@ -185,13 +209,9 @@
           }
         },
         {
-          "type": "paragraph",
-          "text": "Once the level is back to normal, the pancreas releases less of the hormone. Insulin lowering a high level is core for every course."
-        },
-        {
           "type": "quick-check",
-          "q": "(Higher tier) (Supplement) Blood glucose has fallen below normal. What does negative feedback do?",
-          "options": ["Glucagon is released and the level rises", "Insulin is released and the level falls further", "Nothing until the next meal"],
+          "q": "Blood glucose has fallen below normal. What does negative feedback do?",
+          "options": ["Glucagon is released and the level rises", "Insulin is released and the level falls", "Glucagon is released and the level falls"],
           "answer": 0,
           "right": "Right. The response reverses the fall.",
           "wrong": "Not quite. Negative feedback works against the change. Which hormone raises glucose?"
@@ -220,9 +240,9 @@
     },
     {
       "q": "(Higher tier) (Supplement) Once blood glucose is back to normal, the pancreas releases less insulin. Why is this an example of negative feedback?",
-      "a": "The response reversed the change. With the change gone, the stimulus for insulin release is removed.",
+      "a": "The response reversed the change. With the level back to normal, the stimulus for releasing insulin (the high level) is gone.",
       "marks": 2,
-      "points": ["The response **reverses** the change.", "Once the level is normal, the **stimulus is removed**, so release falls."]
+      "points": ["The response **reverses** the change.", "Once the level is normal, the **stimulus** (the high level) **is removed**, so release falls."]
     }
   ],
   "boards": {
@@ -245,7 +265,7 @@
           "When blood glucose falls, the pancreas releases **glucagon**.",
           "Glucagon makes glycogen convert into **glucose**, which is released into the blood."
         ],
-        "tip": "Cover both directions. If neither insulin point scores, saying glucose moves into cells earns one mark."
+        "tip": "(Higher tier) Cover both directions. Say glucose moves into **liver or muscle** cells: \"cells\" alone can lose a mark."
       }
     },
     "edexcel": {
@@ -305,7 +325,7 @@
           "Insulin also promotes **respiration** in cells.",
           "Glucagon **increases** blood glucose; it stimulates conversion of glycogen to glucose."
         ],
-        "tip": "Any six points score. Name the organ, both hormones and what each does."
+        "tip": "(Supplement) Any six points score. Name the organ, both hormones and what each does."
       },
       "extra": [
         {
@@ -315,17 +335,17 @@
             {
               "type": "list",
               "items": [
-                "(Supplement) Negative feedback works around a **set point**, the normal glucose level. When the level moves away from it, the response brings it back.",
-                "(Supplement) The **liver**'s part, storing glucose as glycogen and turning it back, is Supplement. Insulin lowering blood glucose is core."
+                "Negative feedback works around a **set point**, the normal glucose level. When the level moves away from it, the response brings it back.",
+                "The **liver**'s part, storing glucose as glycogen and turning it back, is Supplement. Insulin lowering blood glucose is core."
               ]
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) Adrenaline also raises blood glucose. It makes the liver convert glycogen into glucose, and it raises heart rate. Muscles then get more glucose for respiration. Adrenaline has its own note."
+              "text": "Adrenaline also raises blood glucose. It makes the liver convert glycogen into glucose, and it raises heart rate. Muscles then get more glucose for respiration. Adrenaline has its own note."
             },
             {
               "type": "quick-check",
-              "q": "(Supplement) Which hormone raises blood glucose and also raises heart rate?",
+              "q": "Which hormone raises blood glucose and also raises heart rate?",
               "options": ["Adrenaline", "Insulin", "Glucagon"],
               "answer": 0,
               "right": "Right. Adrenaline does both, ready for action.",
@@ -344,7 +364,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "a0581644-7bb1-4117-a4f1-082ebc1acf64",
       "85daac87-9957-46c2-834d-d08d1f48dc0c",

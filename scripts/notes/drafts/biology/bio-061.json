@@ -26,10 +26,11 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Anaerobic respiration", "meaning": "Breaking down glucose to release energy without using oxygen." },
+            { "term": "Anaerobic respiration", "meaning": "Chemical reactions in cells that break down nutrients, such as glucose, to release energy without using oxygen." },
             { "term": "Lactic acid", "meaning": "What muscle cells make when they respire anaerobically." },
             { "term": "Ethanol", "meaning": "The alcohol that plant and yeast cells make when they respire anaerobically." },
-            { "term": "Fermentation", "meaning": "Anaerobic respiration in yeast cells." }
+            { "term": "Fermentation", "meaning": "Anaerobic respiration in yeast cells." },
+            { "term": "ATP", "meaning": "The molecule that holds the energy from respiration, ready for the cell to use." }
           ]
         },
         {
@@ -71,14 +72,33 @@
           "items": [
             "No carbon dioxide and no water are made.",
             "The glucose is only partly broken down: its **oxidation is incomplete**.",
-            "So **much less energy** is transferred per glucose than in aerobic respiration, and much less ATP is made.",
-            "Lactic acid builds up in the muscles and makes them tired. The exercise note shows how the body gets rid of it."
+            "So **much less energy** is transferred per glucose molecule than in aerobic respiration, and much less ATP is made.",
+            "Lactic acid builds up in the muscles and lowers their pH. It makes them tired (**muscle fatigue**) and can cause cramp. The exercise note shows how the body gets rid of it."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some lactic acid passes into the blood, where it can be measured. This graph uses made-up data for one runner. Up to 10 km/h, the lactic acid stays low. Above that, the muscles respire anaerobically too, so it builds up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Lactic acid in a runner's blood",
+            "alt": "A line graph of lactic acid in mmol/dm³ from 0 to 12 against running speed in km/h from 6 to 18. Points, joined by a smooth curve: (6, 1), (8, 1), (10, 1), (12, 2), (14, 4), (16, 7), (18, 11).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "running speed in km/h", "min": 6, "max": 18, "step": 2 },
+              "y": { "title": "lactic acid in mmol/dm³", "min": 0, "max": 12, "step": 2 },
+              "series": [{ "name": "runner", "points": [[6, 1], [8, 1], [10, 1], [12, 2], [14, 4], [16, 7], [18, 11]] }]
+            }
+          }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Anaerobic respiration in muscles makes carbon dioxide.", "right": "Muscles make lactic acid only. Carbon dioxide comes from yeast and plants." },
+            { "wrong": "Anaerobic respiration in muscles makes carbon dioxide.", "right": "It makes only lactic acid. Yeast and plant cells are the ones that make carbon dioxide this way." },
             { "wrong": "Anaerobic respiration releases no energy.", "right": "It releases some energy, but much less per glucose." }
           ]
         },
@@ -116,7 +136,7 @@
         {
           "type": "list",
           "items": [
-            "You may see this written as glucose → **alcohol** + carbon dioxide. The alcohol is ethanol.",
+            "Some questions write **alcohol** in place of ethanol. Ethanol is the alcohol they mean.",
             "Plant root cells do this in waterlogged soil, where there is little oxygen.",
             "Yeast is a single-celled fungus. Its anaerobic respiration is called **fermentation**."
           ]
@@ -125,8 +145,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🍞", "lead": "Bread:", "text": "the **carbon dioxide** gets trapped as bubbles in the dough, so the dough rises. Baking kills the yeast and drives off the ethanol." },
-            { "emoji": "🍺", "lead": "Beer and wine:", "text": "yeast ferments the sugar, and the **ethanol** is the alcohol in the drink." }
+            { "emoji": "🍺", "lead": "Beer and wine:", "text": "yeast ferments the sugar, and the **ethanol** is the alcohol in the drink." },
+            { "emoji": "🍞", "lead": "Bread:", "text": "the **carbon dioxide** gets trapped as bubbles in the dough, so the dough rises. Baking kills the yeast and drives off the ethanol." }
           ]
         },
         {
@@ -162,7 +182,7 @@
         },
         {
           "type": "table",
-          "columns": ["Feature", "Aerobic", "Anaerobic in muscles", "Anaerobic in plants and yeast"],
+          "columns": ["Feature", "Aerobic", "Anaerobic (muscle)", "Anaerobic (plant, yeast)"],
           "rows": [
             ["Oxygen", "Needed", "Not needed", "Not needed"],
             ["Reactant", "Glucose (and oxygen)", "Glucose", "Glucose"],
@@ -221,8 +241,8 @@
       ]
     },
     {
-      "heading": "Yeast at different temperatures",
-      "stop": { "emoji": "🌡️", "word": "Warm it up" },
+      "heading": "Investigating yeast",
+      "stop": { "emoji": "🧪", "word": "Measure the gas" },
       "blocks": [
         {
           "type": "paragraph",
@@ -231,35 +251,12 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Mix", "text": "yeast with glucose solution in a test tube.", "why": "Glucose is what the yeast respires." },
-            { "lead": "Seal", "text": "cover the mixture with a layer of oil.", "why": "The oil stops oxygen getting in, so the yeast must respire anaerobically." },
-            { "lead": "Warm", "text": "stand the tube in a water bath at a set temperature, checked with a thermometer. Leave it a few minutes first.", "why": "The water bath keeps the temperature the same, and waiting lets the mixture reach it." },
-            { "lead": "Measure", "text": "count the bubbles, or collect the gas in a gas syringe, in a set time.", "why": "More gas in the same time means faster respiration. A gas syringe is more accurate than counting bubbles." },
-            { "lead": "Test the gas", "text": "bubble it through limewater.", "why": "Limewater turns cloudy (milky) with carbon dioxide." },
-            { "lead": "Repeat", "text": "at other temperatures, keeping the yeast, the glucose and the volumes the same.", "why": "Then only temperature can change the rate." }
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Yeast respiration and temperature",
-            "alt": "A line graph of rate of carbon dioxide production by yeast, in cm³ per minute, against temperature. The rate is 0.5 at 10 °C, 1.2 at 20 °C, 3.0 at 30 °C and peaks at 3.8 at 40 °C. It then falls to 1.0 at 50 °C and 0.1 at 60 °C.",
-            "brief": {
-              "kind": "line-graph",
-              "curve": true,
-              "x": { "title": "temperature in °C", "min": 0, "max": 70, "step": 10 },
-              "y": { "title": "rate in cm³ per minute", "min": 0, "max": 4, "step": 0.5 },
-              "series": [{ "name": "yeast", "points": [[10, 0.5], [20, 1.2], [30, 3.0], [40, 3.8], [50, 1.0], [60, 0.1]] }]
-            }
-          }
-        },
-        {
-          "type": "rows",
-          "items": [
-            { "emoji": "🥶", "lead": "Cool:", "text": "enzymes and glucose molecules have less kinetic energy, so they collide less often. Respiration is slow." },
-            { "emoji": "🎯", "lead": "Optimum:", "text": "the fastest rate. In this graph it is about 40 °C." },
-            { "emoji": "🥵", "lead": "Too hot:", "text": "the enzymes' active sites change shape, so they **denature**. Glucose no longer fits, and respiration stops." }
+            { "lead": "Mix", "text": "Put yeast and glucose solution in a test tube.", "why": "Glucose is what the yeast respires." },
+            { "lead": "Seal", "text": "Cover the mixture with a layer of oil.", "why": "The oil stops oxygen getting in, so the yeast must respire anaerobically." },
+            { "lead": "Warm", "text": "Stand the tube in a water bath at a set temperature, checked with a thermometer. Leave it for a few minutes before you measure.", "why": "The water bath keeps the temperature the same, and waiting lets the mixture reach it." },
+            { "lead": "Measure", "text": "Collect the gas in a gas syringe for a set time, or count the bubbles.", "why": "More gas in the same time means faster respiration. A gas syringe is more accurate, because bubbles vary in size and are easy to miscount." },
+            { "lead": "Test the gas", "text": "Bubble it through limewater.", "why": "Limewater turns cloudy (milky) with carbon dioxide." },
+            { "lead": "Repeat", "text": "Do it all again at other temperatures. Keep the volume and concentration of the yeast and of the glucose the same.", "why": "Then only temperature can change the rate." }
           ]
         },
         { "type": "subheading", "text": "Working out the rate" },
@@ -295,6 +292,35 @@
           "type": "tip",
           "text": "Asked how to measure the rate, give a **volume of gas in a set time**, collected in a gas syringe or measuring cylinder. Some mark schemes give no mark for counting bubbles there."
         },
+        { "type": "subheading", "text": "What temperature does" },
+        {
+          "type": "paragraph",
+          "text": "Plot the rate against the temperature. These made-up results show the shape you should get."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Yeast respiration and temperature",
+            "alt": "A line graph of rate of carbon dioxide production by yeast, in cm³ per minute, against temperature. The rate is 0.5 at 10 °C, 1.2 at 20 °C, 3.0 at 30 °C and peaks at 3.8 at 40 °C. It then falls to 1.0 at 50 °C and 0.1 at 60 °C.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "temperature in °C", "min": 0, "max": 70, "step": 10 },
+              "y": { "title": "rate in cm³ per minute", "min": 0, "max": 4, "step": 0.5 },
+              "series": [{ "name": "yeast", "points": [[10, 0.5], [20, 1.2], [30, 3.0], [40, 3.8], [50, 1.0], [60, 0.1]] }]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🥶", "lead": "Cool:", "text": "enzymes and glucose molecules have less kinetic energy, so they collide less often. Respiration is slow." },
+            { "emoji": "📈", "lead": "Warming up:", "text": "the molecules gain kinetic energy and collide more often. More glucose fits into the enzymes' active sites (more **enzyme-substrate complexes**), so the rate rises." },
+            { "emoji": "🎯", "lead": "Optimum:", "text": "the temperature with the fastest rate. In this graph it is about 40 °C." },
+            { "emoji": "🥵", "lead": "Too hot:", "text": "the enzymes **denature**. Their active sites change shape, so glucose no longer fits. Respiration slows, then stops." }
+          ]
+        },
         {
           "type": "quick-check",
           "q": "In the graph above, what happens to the rate between 40 °C and 60 °C, and why?",
@@ -302,6 +328,23 @@
           "answer": 0,
           "right": "Right. Above the optimum, the active sites change shape, so respiration slows and stops.",
           "wrong": "Not quite. Look at the line after the peak. What happens to enzymes when they get too hot?"
+        },
+        { "type": "subheading", "text": "Changing the glucose instead" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🍬", "lead": "More glucose:", "text": "the enzymes meet it more often, so more enzyme-substrate complexes form. More carbon dioxide is made in the same time." },
+            { "emoji": "⚪", "lead": "The control:", "text": "the same yeast in water, with no glucose. Comparing with it shows that the glucose made the difference." },
+            { "emoji": "🛑", "lead": "Why it stops:", "text": "the glucose runs out, or the ethanol builds up and kills the yeast." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The yeast in a very strong wine has stopped fermenting, but there is still sugar left. Why did it stop?",
+          "options": ["The ethanol killed the yeast", "The yeast ran out of oxygen", "The yeast used up the carbon dioxide"],
+          "answer": 0,
+          "right": "Right. Ethanol builds up as the yeast ferments, and too much of it kills the yeast.",
+          "wrong": "Not quite. The sugar hasn't run out. What builds up in the wine as yeast ferments?"
         }
       ]
     }
@@ -461,11 +504,24 @@
               ]
             },
             {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Making ethanol fuel: a crop gives sugar; yeast ferments the sugar without oxygen; the ethanol is separated from the mixture; the ethanol is burned as a fuel.",
+                "stops": [
+                  { "emoji": "🌽", "label": "Crop", "word": "Gives the sugar" },
+                  { "emoji": "🦠", "label": "Ferment", "word": "Yeast, no oxygen" },
+                  { "emoji": "⚗️", "label": "Separate", "word": "Ethanol taken out" },
+                  { "emoji": "🚗", "label": "Burn", "word": "Used as a fuel" }
+                ]
+              }
+            },
+            {
               "type": "quick-check",
               "q": "Why are the tanks for making fuel ethanol kept free of air?",
-              "options": ["So the yeast respires anaerobically and makes ethanol", "So the yeast stays cool", "So the yeast makes oxygen"],
+              "options": ["So the yeast makes ethanol", "So the yeast stays cool", "So the yeast makes oxygen"],
               "answer": 0,
-              "right": "Right. With oxygen, yeast would respire aerobically and make no ethanol.",
+              "right": "Right. Without oxygen, the yeast respires anaerobically, which makes ethanol. With oxygen, it would respire aerobically and make none.",
               "wrong": "Not quite. Which kind of respiration makes ethanol?"
             }
           ]
@@ -498,7 +554,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "04d52e95-b605-4c02-8e0c-90780a5c6925",
       "3d3b702b-262c-4ade-91d6-1456ebdb51bc",
