@@ -1040,19 +1040,21 @@ export function RoadBlock({
           <span>
             <SciText text={/=\s*$/.test(b.lhs) ? b.lhs : `${b.lhs} =`} />
           </span>
-          <span className="nr-frac">
-            <span>
-              <Inline text={b.top} />
+          <span className="nr-eq-side">
+            <span className="nr-frac">
+              <span>
+                <Inline text={b.top} />
+              </span>
+              <span>
+                <Inline text={b.bottom} />
+              </span>
             </span>
-            <span>
-              <Inline text={b.bottom} />
-            </span>
+            {b.rhs ? (
+              <span className="shrink-0">
+                <SciText text={b.rhs} />
+              </span>
+            ) : null}
           </span>
-          {b.rhs ? (
-            <span>
-              <SciText text={b.rhs} />
-            </span>
-          ) : null}
         </div>
       );
     case "worked":
