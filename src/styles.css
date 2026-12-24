@@ -6700,6 +6700,10 @@ html[data-tour="dock"] [data-guide="page-content"] {
   line-height: 1.3;
   text-align: center;
 }
+/* The points on a graph's second line take that line's colour, not the first's. */
+.nr-figure .qf-data2 ~ .qf-dot {
+  fill: var(--qf-second);
+}
 /* A fraction and its "× 100" stay together, and wrap their own words before
    they leave the line. On a phone they drop under a long left side, with a gap
    that shows where the fraction starts. */

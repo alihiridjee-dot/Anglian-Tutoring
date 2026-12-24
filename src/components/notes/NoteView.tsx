@@ -737,7 +737,12 @@ function Figure({ d }: { d: FigureDiagram }) {
         </p>
       ) : null}
       <ZoomableFigure label={d.alt} naturalWidth={CANVAS_WIDTH}>
-        <div role="img" aria-label={d.alt} dangerouslySetInnerHTML={{ __html: drawn.svg }} />
+        <div
+          role="img"
+          aria-label={d.alt}
+          className="nr-figure"
+          dangerouslySetInnerHTML={{ __html: drawn.svg }}
+        />
       </ZoomableFigure>
     </figure>
   );
