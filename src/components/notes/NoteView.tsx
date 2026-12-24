@@ -194,9 +194,28 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
   const xNameY = (d.bands?.length ? bandsY : Math.max(tickY, Y0)) + 8 + xBig;
   const height = xNameY + (xLines.length - 1) * xBig * 1.25 + 8;
 
+  const key =
+    d.series.length > 1 ? (
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-bold">
+        {d.series.map((s, i) => (
+          <button
+            key={s.name}
+            onClick={() => setActive(active === s.name ? null : s.name)}
+            aria-pressed={active === s.name}
+            className={`${SERIES_TINTS[i]} inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
+          >
+            <span className="h-1 w-4 rounded-full bg-[var(--tint)]" aria-hidden />
+            <span>
+              <SciText text={s.name} />
+            </span>
+          </button>
+        ))}
+      </div>
+    ) : null;
+
   return (
     <figure className="space-y-3">
-      <ZoomableFigure label={d.alt} naturalWidth={FULL}>
+      <ZoomableFigure label={d.alt} naturalWidth={FULL} below={key}>
         <svg viewBox={`0 0 ${W} ${height}`} className="w-full" role="img" aria-label={d.alt}>
           <line
             x1={X0}
@@ -351,23 +370,7 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
           ))}
         </svg>
       </ZoomableFigure>
-      {d.series.length > 1 ? (
-        <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-bold">
-          {d.series.map((s, i) => (
-            <button
-              key={s.name}
-              onClick={() => setActive(active === s.name ? null : s.name)}
-              aria-pressed={active === s.name}
-              className={`${SERIES_TINTS[i]} inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
-            >
-              <span className="h-1 w-4 rounded-full bg-[var(--tint)]" aria-hidden />
-              <span>
-                <SciText text={s.name} />
-              </span>
-            </button>
-          ))}
-        </figcaption>
-      ) : null}
+      {key ? <figcaption>{key}</figcaption> : null}
     </figure>
   );
 }
