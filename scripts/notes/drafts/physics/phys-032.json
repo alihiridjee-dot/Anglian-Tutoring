@@ -81,7 +81,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each particle has a relative charge and a relative mass. You need to know all of them."
+          "text": "Each particle has a relative charge and a relative mass. You need to know all of them. **Relative** means compared with a proton."
         },
         {
           "type": "table",
@@ -96,6 +96,10 @@
             ["Neutron", "In the nucleus", "0", "1"],
             ["Electron", "Orbiting the nucleus", "−1", "Very small (about 1/2000)"]
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a carbon atom. The C marks its nucleus, and the dots are its 6 electrons. It is not to scale: a real nucleus is far smaller than this."
         },
         {
           "type": "diagram",
@@ -117,13 +121,13 @@
           "items": [
             {
               "emoji": "➕",
-              "lead": "The nucleus is positive",
-              "text": "because it holds the protons. Neutrons add no charge."
+              "lead": "The nucleus is positive.",
+              "text": "It holds the protons. Neutrons add no charge."
             },
             {
               "emoji": "🏋️",
-              "lead": "Almost all the mass is in the nucleus,",
-              "text": "because protons and neutrons are far heavier than electrons."
+              "lead": "Almost all the mass is in the nucleus.",
+              "text": "Protons and neutrons are far heavier than electrons."
             },
             {
               "emoji": "⚖️",
@@ -185,7 +189,7 @@
           "type": "worked",
           "items": [
             "An atom has a radius of **1.4 × 10⁻¹⁰ m**. Its nucleus has a radius of **7 × 10⁻¹⁵ m**.",
-            "Divide the atom by the nucleus: 1.4 × 10⁻¹⁰ ÷ 7 × 10⁻¹⁵",
+            "Divide the atom by the nucleus: 1.4 × 10⁻¹⁰ ÷ (7 × 10⁻¹⁵)",
             "= **2 × 10⁴**, so the atom is 20 000 times wider"
           ]
         },
@@ -200,10 +204,16 @@
         {
           "type": "worked",
           "items": [
-            "**12** atoms, each of radius **1.5 × 10⁻¹⁰ m**, sit in a line.",
-            "Diameter = 2 × 1.5 × 10⁻¹⁰ = 3.0 × 10⁻¹⁰ m",
-            "Length = 12 × 3.0 × 10⁻¹⁰ = **3.6 × 10⁻⁹ m**"
+            "**12** atoms, each of radius **1.5 × 10⁻¹⁰ m**, sit in a line. How long is the line?",
+            "Diameter = 2 × 1.5 × 10⁻¹⁰ m",
+            "Diameter = 3.0 × 10⁻¹⁰ m",
+            "Length = 12 × 3.0 × 10⁻¹⁰ m",
+            "Length = **3.6 × 10⁻⁹ m**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To find how many atoms fit along a length, go the other way: divide the length by the diameter of one atom."
         },
         {
           "type": "mistakes",
@@ -247,6 +257,7 @@
             "working": [
               "Diameter = 2 × {r} × 10⁻¹⁰ m",
               "Length = {n} × 2 × {r} × 10⁻¹⁰ m",
+              "1 nm = 10⁻⁹ m, so divide by 10⁻⁹",
               "Length = {answer} nm"
             ]
           }
@@ -275,6 +286,10 @@
         {
           "type": "paragraph",
           "text": "Electrons orbit the nucleus only at certain set distances. Each distance is an **energy level** (a shell). Further out means more energy."
+        },
+        {
+          "type": "paragraph",
+          "text": "An electron changes level by absorbing (taking in) or emitting (giving out) **electromagnetic radiation**, such as light."
         },
         {
           "type": "diagram",
@@ -314,7 +329,7 @@
           "type": "definitions",
           "items": [
             {
-              "term": "Excited",
+              "term": "Excited electron",
               "meaning": "An electron that has absorbed energy and moved up to a higher energy level."
             },
             {
@@ -381,8 +396,8 @@
           "type": "quick-check",
           "q": "An electron absorbs energy from some ultraviolet. Where does it go?",
           "options": [
-            "To a higher energy level, further out",
-            "To a lower energy level, closer in",
+            "To a higher energy level",
+            "To a lower energy level",
             "Into the nucleus"
           ],
           "answer": 0,
@@ -400,7 +415,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Change the number of electrons and you get an ion. A nuclear symbol shows how many protons and neutrons a nucleus has."
+          "text": "Change the number of electrons and you get an **ion**: an atom with an overall charge. A nuclear symbol shows how many protons and neutrons a nucleus has."
         },
         {
           "type": "rows",
@@ -434,16 +449,62 @@
               "point": "Al",
               "label": "Element symbol"
             }
+          ],
+          "where": [
+            "Mass number is also called nucleon number.",
+            "Atomic number is also called proton number."
           ]
         },
         {
           "type": "worked",
           "items": [
+            "Find the particles in an aluminium atom, then in its ion, Al³⁺.",
             "Protons = 13",
             "Neutrons = 27 − 13 = **14**",
             "Electrons in the neutral atom = 13",
             "The ion Al³⁺ has lost 3 electrons: 13 − 3 = **10** electrons"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 3 electrons it loses are the ones in its outer shell. Here is the atom, then the ion."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "An aluminium atom, with 13 electrons",
+            "alt": "A diagram of an atom: a nucleus labelled Al, with 3 shells around it holding 2, 8 and 3 electrons, from the inside out.",
+            "brief": {
+              "kind": "electron-shells",
+              "element": "Al",
+              "charge": 0,
+              "shells": [
+                2,
+                8,
+                3
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "An aluminium ion, with 10 electrons",
+            "alt": "A diagram of an ion, in square brackets with the charge 3+ at the top right: a nucleus labelled Al, with 2 shells around it holding 2 and 8 electrons, from the inside out.",
+            "brief": {
+              "kind": "electron-shells",
+              "element": "Al",
+              "charge": 3,
+              "shells": [
+                2,
+                8
+              ],
+              "letter": null
+            }
+          }
         },
         {
           "type": "paragraph",
@@ -490,6 +551,16 @@
       "points": [
         "Protons and neutrons (in the nucleus) have relative mass **1**",
         "Electrons have a **very small** mass"
+      ]
+    },
+    {
+      "q": "A material glows when ultraviolet shines on it. Explain why, in terms of electrons and energy levels.",
+      "a": "Electrons absorb energy from the ultraviolet and move to a higher energy level. They then fall back to lower levels and emit energy as visible light.",
+      "marks": 3,
+      "points": [
+        "Electrons **absorb** energy from the ultraviolet and move to a **higher energy level** (they are excited)",
+        "They then fall back to a **lower energy level**",
+        "As they fall, they **emit** energy as **visible light**"
       ]
     },
     {
@@ -556,7 +627,7 @@
           "Dividing powers of ten: subtract the powers."
         ],
         "answer_points": [
-          "ratio = 1.0 × 10⁻¹⁰ ÷ 1.0 × 10⁻¹⁵",
+          "ratio = 1.0 × 10⁻¹⁰ ÷ (1.0 × 10⁻¹⁵)",
           "= 10⁵ (100 000 : 1)"
         ],
         "tip": "The ratio the wrong way round scores 1 mark. The right answer with no working scores both."
@@ -589,7 +660,7 @@
               "type": "quick-check",
               "q": "How does a positron differ from an electron?",
               "options": [
-                "It has a charge of +1 instead of −1",
+                "Its charge is +1, not −1",
                 "It is much heavier",
                 "It has no charge"
               ],
@@ -661,8 +732,10 @@
             {
               "type": "worked",
               "items": [
-                "A nucleus has 26 protons and 30 neutrons.",
-                "Relative charge = 26 × (+1) + 30 × 0 = **+26**"
+                "A nucleus has 26 protons and 30 neutrons. Find its relative charge.",
+                "Protons: 26 × (+1) = +26",
+                "Neutrons: 30 × 0 = 0",
+                "Relative charge = **+26**"
               ]
             },
             {
@@ -707,7 +780,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "e94dd4a0-cddb-4ee8-9714-7f1db1c91e97",
       "f8f2395b-05a1-4711-9ecd-f6b482d40d52",

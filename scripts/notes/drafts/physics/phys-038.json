@@ -50,25 +50,29 @@
             },
             {
               "term": "Natural source",
-              "meaning": "One that would be there without people, such as rocks or space."
+              "meaning": "One that would be there without people, such as rocks or cosmic rays."
             },
             {
               "term": "Man-made source",
               "meaning": "One that comes from things people do, such as nuclear weapons tests."
+            },
+            {
+              "term": "Count rate",
+              "meaning": "How many counts a detector records each second or each minute."
             }
           ]
         },
         {
           "type": "quick-check",
-          "q": "A detector clicks with no radioactive source anywhere near it. Why?",
+          "q": "A detector clicks with no radioactive source anywhere near it. What is it picking up?",
           "options": [
-            "It is detecting background radiation",
-            "It is broken",
-            "It is detecting sound"
+            "Background radiation",
+            "Sounds in the room",
+            "Radio waves in the air"
           ],
           "answer": 0,
           "right": "Right. Background radiation is always present, so the detector always counts something.",
-          "wrong": "Not quite. Is there ever a place with no radiation at all?"
+          "wrong": "Not quite. It counts ionising radiation. Is there ever a place with none at all?"
         }
       ]
     },
@@ -92,25 +96,29 @@
           "items": [
             {
               "emoji": "💨",
-              "lead": "Radon gas in the air.",
-              "text": "**Radon** is a radioactive gas that seeps out of rocks and soil. It is the biggest single source."
+              "lead": "Radon gas in the air:",
+              "text": "a radioactive gas that seeps out of rocks and soil. It is usually the biggest single source."
             },
             {
               "emoji": "🪨",
-              "lead": "Rocks and buildings.",
-              "text": "Rocks such as granite hold radioactive isotopes, and so do bricks and stone made from them."
+              "lead": "Rocks and buildings:",
+              "text": "rocks such as granite hold radioactive isotopes, and so do the bricks and stone in buildings."
             },
             {
               "emoji": "🍌",
-              "lead": "Food and drink.",
-              "text": "Everything you eat and drink holds a little of some radioactive isotopes."
+              "lead": "Food and drink:",
+              "text": "all of it holds tiny amounts of radioactive isotopes."
             },
             {
               "emoji": "🌌",
-              "lead": "Cosmic rays.",
-              "text": "**Cosmic rays** reach us from space and the Sun. The air absorbs some, so they are stronger high up."
+              "lead": "Cosmic rays:",
+              "text": "these reach us from space and the Sun. The air absorbs some, so they are stronger high up."
             }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write **cosmic rays**, not just \"space\". The cosmic microwave background is something else: its microwaves don't ionise."
         },
         {
           "type": "subheading",
@@ -119,48 +127,51 @@
         {
           "type": "list",
           "items": [
-            "**Fallout** from nuclear weapons testing",
+            "**Fallout** (radioactive dust) from nuclear weapons testing",
             "**Nuclear accidents** at power stations",
-            "Medical uses, such as X-rays and radiotherapy",
-            "Waste from nuclear power stations"
+            "**Medical uses**, such as X-rays and radiotherapy",
+            "**Waste** from nuclear power stations"
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "How much comes from each"
+        },
+        {
+          "type": "paragraph",
+          "text": "This chart shows where a person in the UK gets their radiation from in a typical year. Nearly half is radon. Slices A to D are natural, 84% in all. E is X-rays and other medical uses. Other man-made sources are too small to show."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Where a UK dose comes from",
-            "alt": "A bar chart of the share of a typical yearly background dose in the UK: radon 50%, rocks and buildings 13%, cosmic rays from space 12%, food and drink 11%, and medical X-rays and scans 14%.",
+            "title": "Where a person's radiation comes from",
+            "alt": "A pie chart of where a person in the UK gets their radiation from in a typical year. Clockwise from the top: A radon 48%, B rocks and buildings 13%, C cosmic rays 12%, D food and drink 11%, E medical uses 16%.",
             "brief": {
-              "kind": "bar-chart",
-              "x": {
-                "title": "source",
-                "categories": [
-                  "Radon",
-                  "Rocks",
-                  "Space",
-                  "Food",
-                  "X-ray"
-                ]
-              },
-              "y": {
-                "title": "% of yearly dose",
-                "min": 0,
-                "max": 60,
-                "step": 10
-              },
-              "series": [
+              "kind": "pie-chart",
+              "slices": [
                 {
-                  "name": "share",
-                  "values": [
-                    50,
-                    13,
-                    12,
-                    11,
-                    14
-                  ]
+                  "name": "Radon",
+                  "percent": 48
+                },
+                {
+                  "name": "Rocks",
+                  "percent": 13
+                },
+                {
+                  "name": "Cosmic",
+                  "percent": 12
+                },
+                {
+                  "name": "Food",
+                  "percent": 11
+                },
+                {
+                  "name": "Medical",
+                  "percent": 16
                 }
-              ]
+              ],
+              "showValues": true
             }
           }
         },
@@ -212,7 +223,7 @@
                 "group": 0
               },
               {
-                "text": "Bricks and stone in walls",
+                "text": "Radon gas in the air",
                 "group": 0
               },
               {
@@ -253,11 +264,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Your detector counts the background as well as your source. So every reading is a bit too high, and you correct it."
+          "text": "Your detector counts the background as well as your source. Move the source far away, and the reading still doesn't fall to zero: what's left is the background. So every reading is a bit too high, and you correct it."
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) If your course splits topics into Core and Supplement, correcting a count rate is Supplement."
+          "text": "(Supplement) If your course splits into Core and Supplement, correcting a count rate is Supplement. If your course has no Supplement, it is core for you."
         },
         {
           "type": "steps",
@@ -268,16 +279,17 @@
             },
             {
               "lead": "Count the background.",
-              "text": "Count for a long time, such as 10 minutes. Repeat it and take a **mean**.",
+              "text": "Use a **Geiger–Müller tube** and a counter. Count for a long time, such as 10 minutes, and divide the count by the time. Repeat and take a **mean**.",
               "why": "Decay is random, so one short count can be well above or below the true background."
             },
             {
               "lead": "Measure with the source.",
-              "text": "Put the source back and find the count rate."
+              "text": "Put the source in front of the tube and find the count rate in the same way."
             },
             {
               "lead": "Subtract.",
-              "text": "Take the background count rate away from every reading."
+              "text": "Take the background count rate away from every reading.",
+              "why": "The background doesn't fall as the source decays. So correct every reading before you use it, for example to find a half-life."
             }
           ]
         },
@@ -299,9 +311,9 @@
         {
           "type": "worked",
           "items": [
-            "A detector records **1260 counts in 2 minutes** near a source. The background is **22 counts per minute**.",
-            "Measured count rate = 1260 ÷ 2 = 630 counts per minute",
-            "Corrected count rate = 630 − 22 = **608 counts per minute**"
+            "A detector records **1260 counts in 2 minutes** near a source. The background is **22 counts per minute**. Find the corrected count rate.",
+            "Measured rate: 1260 ÷ 2 = 630 counts per minute",
+            "Corrected rate: 630 − 22 = **608 counts per minute**"
           ]
         },
         {
@@ -389,6 +401,14 @@
       ]
     },
     {
+      "q": "Name two man-made sources of background radiation.",
+      "a": "Medical uses, such as X-rays, and fallout from nuclear weapons testing. Nuclear accidents and nuclear waste are right too.",
+      "marks": 2,
+      "points": [
+        "Any two: **medical uses**, such as X-rays or radiotherapy; **fallout** from weapons tests; **nuclear accidents**; **nuclear waste**."
+      ]
+    },
+    {
       "q": "A detector records 2400 counts in 4 minutes near a source. With the source removed, it records 90 counts in 3 minutes. Calculate the corrected count rate.",
       "a": "Measured count rate = 2400 ÷ 4 = 600 counts per minute. Background = 90 ÷ 3 = 30 counts per minute. Corrected = 600 − 30 = 570 counts per minute.",
       "marks": 3,
@@ -431,9 +451,9 @@
           "Divide that by the worker's dose for one day."
         ],
         "answer_points": [
-          "Pilot's dose in 24 hours = 24 × 0.0030 = 0.072 mSv",
-          "Number of days = 0.072 ÷ 0.00050",
-          "Number of days = 144"
+          "Pilot's dose = 24 × 0.0030 = 0.072 mSv",
+          "Days needed = 0.072 ÷ 0.00050",
+          "Days needed = 144"
         ],
         "tip": "Any correct route scores, such as finding the worker's hourly dose first."
       },
@@ -472,10 +492,14 @@
             {
               "type": "worked",
               "items": [
-                "A worker may receive up to **20 mSv** in a year. Each shift gives them **0.08 mSv**. How many shifts reach the limit?",
-                "Number of shifts = 20 ÷ 0.08 = **250**",
-                "In sieverts, the limit is 20 ÷ 1000 = 0.02 Sv"
+                "A worker may receive up to **20 mSv** in a year. Each shift gives them **0.08 mSv**. How many shifts reach the limit, and what is the limit in sieverts?",
+                "Shifts = 20 ÷ 0.08 = **250**",
+                "Limit = 20 ÷ 1000 = **0.02 Sv**"
               ]
+            },
+            {
+              "type": "tip",
+              "text": "To judge whether a dose matters, work out the dose for a whole year. Then compare it with a figure in the question, such as the lowest dose known to cause harm."
             },
             {
               "type": "quick-check",
@@ -508,10 +532,10 @@
           "Name a source, not a type of radiation."
         ],
         "answer_points": [
-          "Any two from: cosmic rays, the Sun, rocks or the ground, nuclear tests or nuclear waste, nuclear power stations, plants, buildings, food, water, medical sources, radon",
-          "Nuclear accidents, named foods, X-rays and radiotherapy are also accepted"
+          "Radon gas, from rocks in the ground",
+          "Cosmic rays, from space"
         ],
-        "tip": "Alpha, beta and gamma are types of radiation, not sources, so they score nothing here."
+        "tip": "The Sun, rocks, buildings, plants, food, water, medical uses such as X-rays, and nuclear tests, waste, accidents or power stations score too. Alpha, beta and gamma are types of radiation, not sources, so they score nothing here."
       }
     },
     "cambridge_igcse": {
@@ -531,9 +555,10 @@
           "Make them different: not rocks and buildings together."
         ],
         "answer_points": [
-          "Any two from: radon gas (in the air); rocks or buildings; food or drink; cosmic rays"
+          "Radon gas in the air",
+          "Cosmic rays"
         ],
-        "tip": "Rocks and buildings count as one answer, as do food and drink."
+        "tip": "Rocks or buildings would score too, and so would food or drink. Rocks and buildings count as one answer, as do food and drink."
       }
     },
     "edexcel_igcse": {
@@ -579,6 +604,6 @@
       "c3401281-0744-45cb-b5ae-150315624c43"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-24"
   }
 }

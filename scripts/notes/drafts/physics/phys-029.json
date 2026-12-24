@@ -3,7 +3,7 @@
   "concept_id": "phys-029",
   "subject": "physics",
   "title": "Required practical: specific heat capacity",
-  "key_idea": "Heat a known mass with an electric heater. Measure the **energy supplied** and the **temperature rise**, then use c = ΔE ÷ (m × Δθ). Insulation cuts wasted energy. A graph of temperature against energy has a gradient of 1 ÷ (m × c).",
+  "key_idea": "Heat a known mass with an electric heater. Measure the **energy supplied** and the **temperature rise**, then work out c = ΔE ÷ (m × Δθ). Insulation cuts wasted energy. A graph of temperature against energy has a gradient of 1 ÷ (m × c).",
   "sections": [
     {
       "heading": "Start here",
@@ -81,7 +81,7 @@
               },
               {
                 "name": "Immersion heater",
-                "detail": "Turns electrical energy into thermal energy inside the block. Run it from a low-voltage supply."
+                "detail": "The current in it does work, and this raises the block's thermal energy store. Run it from a low-voltage supply."
               },
               {
                 "name": "Thermometer",
@@ -125,7 +125,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Here is the method for a metal block. Each step has a reason, and the reasons earn marks."
+          "text": "Here is the method for a metal block. Learn the reasons as well as the steps, because questions ask for both."
         },
         {
           "type": "steps",
@@ -166,6 +166,109 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Step 6 matters, as this example for a 1.0 kg aluminium block shows. The upright line is when the heater was switched off. The temperature still rose for 3 more minutes, to **42.5 °C**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Heating an aluminium block",
+            "alt": "A line graph of temperature in °C from 15 to 45 against time in min from 0 to 20. Points, joined by a smooth curve: (0, 20), (1, 20.8), (2, 22.5), (4, 26.8), (6, 31.4), (8, 36), (10, 40.4), (11, 41.9), (12, 42.4), (13, 42.5), (14, 42.4), (16, 42.1), (18, 41.7), (20, 41.4). A straight line is drawn from (10, 15) to (10, 45).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in min",
+                "min": 0,
+                "max": 20,
+                "step": 5
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 15,
+                "max": 45,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "aluminium block",
+                  "points": [
+                    [
+                      0,
+                      20
+                    ],
+                    [
+                      1,
+                      20.8
+                    ],
+                    [
+                      2,
+                      22.5
+                    ],
+                    [
+                      4,
+                      26.8
+                    ],
+                    [
+                      6,
+                      31.4
+                    ],
+                    [
+                      8,
+                      36
+                    ],
+                    [
+                      10,
+                      40.4
+                    ],
+                    [
+                      11,
+                      41.9
+                    ],
+                    [
+                      12,
+                      42.4
+                    ],
+                    [
+                      13,
+                      42.5
+                    ],
+                    [
+                      14,
+                      42.4
+                    ],
+                    [
+                      16,
+                      42.1
+                    ],
+                    [
+                      18,
+                      41.7
+                    ],
+                    [
+                      20,
+                      41.4
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    10,
+                    15
+                  ],
+                  "to": [
+                    10,
+                    45
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
@@ -178,17 +281,7 @@
               "Switch the heater on for about 10 minutes",
               "Switch off and read the joulemeter",
               "Record the highest temperature reached",
-              "Calculate c = ΔE ÷ (m × Δθ)"
-            ],
-            "free": [
-              [
-                0,
-                1
-              ],
-              [
-                4,
-                5
-              ]
+              "Calculate the specific heat capacity"
             ]
           }
         },
@@ -221,7 +314,7 @@
             {
               "emoji": "🔒",
               "lead": "You keep the same:",
-              "text": "the material, the insulation, and the p.d. across the heater."
+              "text": "the p.d. across the heater. To compare two materials, also use the same mass, heating time, starting temperature and insulation."
             }
           ]
         },
@@ -239,9 +332,9 @@
           "type": "quick-check",
           "q": "Why keep reading the thermometer after the heater is switched off?",
           "options": [
-            "The temperature can still rise for a while",
+            "To get the highest reading",
             "To check the heater is off",
-            "The block starts to melt"
+            "To see the block melting"
           ],
           "answer": 0,
           "right": "Yes. Energy is still spreading from the heater through the block, so you wait for the highest reading.",
@@ -281,12 +374,31 @@
         },
         {
           "type": "paragraph",
-          "text": "If you have an ammeter and a voltmeter instead, the power is P = V × I. So the energy is E = V × I × t."
+          "text": "If you don't know the power, measure the heater's p.d. with a voltmeter and its current with an ammeter. Power is p.d. × current, so you can use:"
+        },
+        {
+          "type": "equation",
+          "label": "energy transferred = potential difference × current × time",
+          "formula": "E = V × I × t",
+          "arrows": [
+            {
+              "point": "V",
+              "label": "Potential difference (V)"
+            },
+            {
+              "point": "I",
+              "label": "Current (A)"
+            },
+            {
+              "point": "t",
+              "label": "Time (s)"
+            }
+          ]
         },
         {
           "type": "worked",
           "items": [
-            "A heater runs at **12 V** and **3.0 A** for **10 minutes**. It warms a **1.0 kg** aluminium block from **20.0 °C** to **42.5 °C**.",
+            "A heater runs at **12 V** and **3.0 A** for **10 minutes**. It warms a **1.0 kg** aluminium block from **20.0 °C** to **42.5 °C**. Find c.",
             "P = V × I = 12 × 3.0 = 36 W",
             "t = 10 × 60 = 600 s",
             "E = P × t = 36 × 600 = 21 600 J",
@@ -451,7 +563,9 @@
         {
           "type": "worked",
           "items": [
-            "From the graph: the temperature rises 40 − 20 = 20 °C while 20 kJ = 20 000 J goes in.",
+            "Use the graph to find c for the steel. The mass is **2.0 kg**.",
+            "Rise = 40 − 20 = 20 °C",
+            "Energy = 20 kJ = 20 000 J",
             "gradient = 20 ÷ 20 000 = 0.001 °C/J",
             "c = 1 ÷ (2.0 × 0.001) = **500 J/kg °C**"
           ]
@@ -460,8 +574,30 @@
           "type": "list",
           "items": [
             "A straight line shows c stays the same over this temperature range.",
-            "A line of best fit uses all the readings, so one bad reading matters less.",
-            "If you plot temperature against **time** instead, the gradient is P ÷ (m × c). Then c = P ÷ (m × gradient)."
+            "A line of best fit uses all the readings, so one bad reading matters less."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With no joulemeter, you can plot temperature against **time** instead. If the heater's power P is steady, the gradient is P ÷ (m × c)."
+        },
+        {
+          "type": "equation",
+          "label": "specific heat capacity = power ÷ (mass × gradient)",
+          "formula": "c = P ÷ (m × gradient)",
+          "arrows": [
+            {
+              "point": "P",
+              "label": "Heater's power (W)"
+            },
+            {
+              "point": "m",
+              "label": "Mass (kg)"
+            },
+            {
+              "point": "gradient",
+              "label": "Temperature rise each second (°C/s)"
+            }
           ]
         },
         {
@@ -546,7 +682,7 @@
           "type": "list",
           "items": [
             "Some energy heats the **surroundings**, the heater itself and the thermometer, not the block.",
-            "So the block warms less than it should. Δθ is on the bottom of c = ΔE ÷ (m × Δθ), so c comes out too big.",
+            "So the block warms less than it should. Δθ is on the bottom of the equation for c, so c comes out too big.",
             "In the 1.0 kg aluminium example, 960 J/kg °C is above the true 900 J/kg °C for this reason."
           ]
         },
@@ -598,7 +734,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers two more practicals: dropping a hot block into cold water, and a temperature–time graph for melting ice."
+          "text": "This stop covers two more practicals: putting a hot block into cold water, and a temperature–time graph for melting ice."
         },
         {
           "type": "subheading",
@@ -629,15 +765,32 @@
         },
         {
           "type": "paragraph",
-          "text": "The energy the water gains comes from the block. So energy lost by the block = energy gained by the water."
+          "text": "The energy the water gains comes from the block. So **energy lost by the block = energy gained by the water**."
         },
         {
           "type": "worked",
           "items": [
-            "A **0.50 kg** block at **100 °C** goes into **0.30 kg** of water at **15 °C**. Both end at **37 °C**.",
-            "Water gains: 0.30 × 4200 × (37 − 15) = 0.30 × 4200 × 22 = 27 720 J",
-            "Block falls: 100 − 37 = 63 °C",
-            "c = 27 720 ÷ (0.50 × 63) = 27 720 ÷ 31.5 = **880 J/kg °C**"
+            "A **0.50 kg** block at **100 °C** goes into **0.30 kg** of water at **15 °C**. Both end at **37 °C**. Find c for the block. For water, c = 4200 J/kg °C.",
+            "Water: Δθ = 37 − 15 = 22 °C",
+            "ΔE = 0.30 × 4200 × 22 = 27 720 J",
+            "Block: Δθ = 100 − 37 = 63 °C",
+            "c = 27 720 ÷ (0.50 × 63)",
+            "c = 27 720 ÷ 31.5 = **880 J/kg °C**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📉",
+              "lead": "This value is often too low.",
+              "text": "Some of the block's energy goes to the air and the cup, so the water gains less than the block loses."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "You can get closer.",
+              "text": "Move the block faster and put a lid on the cup. Or use less water, so that its temperature rises more."
+            }
           ]
         },
         {
@@ -658,19 +811,19 @@
           "diagram": {
             "kind": "figure",
             "title": "Heating curve for crushed ice",
-            "alt": "A temperature–time graph for crushed ice heated steadily. The temperature rises from −10 °C to 0 °C in 2 minutes. It stays at 0 °C until 20 minutes while the ice melts, then rises steadily to 25 °C at 30 minutes once all of the ice is water.",
+            "alt": "A temperature–time graph for crushed ice heated steadily. The temperature rises from −20 °C to 0 °C in 2 minutes. It stays at 0 °C until 18 minutes while the ice melts, then rises steadily to 20 °C at 22 minutes once all of the ice is water.",
             "brief": {
               "kind": "line-graph",
               "x": {
                 "title": "time in min",
                 "min": 0,
-                "max": 30,
-                "step": 5
+                "max": 24,
+                "step": 2
               },
               "y": {
                 "title": "temperature in °C",
-                "min": -10,
-                "max": 25,
+                "min": -20,
+                "max": 20,
                 "step": 5
               },
               "series": [
@@ -679,18 +832,22 @@
                   "points": [
                     [
                       0,
-                      -10
-                    ],
-                    [
-                      1,
-                      -5
+                      -20
                     ],
                     [
                       2,
                       0
                     ],
                     [
-                      5,
+                      4,
+                      0
+                    ],
+                    [
+                      6,
+                      0
+                    ],
+                    [
+                      8,
                       0
                     ],
                     [
@@ -698,32 +855,28 @@
                       0
                     ],
                     [
-                      15,
+                      12,
+                      0
+                    ],
+                    [
+                      14,
+                      0
+                    ],
+                    [
+                      16,
+                      0
+                    ],
+                    [
+                      18,
                       0
                     ],
                     [
                       20,
-                      0
-                    ],
-                    [
-                      22,
-                      5
-                    ],
-                    [
-                      24,
                       10
                     ],
                     [
-                      26,
-                      15
-                    ],
-                    [
-                      28,
+                      22,
                       20
-                    ],
-                    [
-                      30,
-                      25
                     ]
                   ]
                 }
@@ -735,7 +888,7 @@
           "type": "quick-check",
           "q": "In the hot block method, why must the block be moved into the water quickly?",
           "options": [
-            "So it loses less energy to the air on the way",
+            "So it loses less energy",
             "So the water doesn't boil",
             "So the thread doesn't burn"
           ],
@@ -901,7 +1054,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "60e73727-82bc-489c-9aec-4905102a2a7b",
       "920d5b82-0da1-4056-ae3e-efd5805bc95c",

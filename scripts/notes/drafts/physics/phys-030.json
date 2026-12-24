@@ -3,7 +3,7 @@
   "concept_id": "phys-030",
   "subject": "physics",
   "title": "Gas temperature, pressure and absolute zero",
-  "key_idea": "Gas particles move randomly and hit the walls of their container. Each hit pushes on the wall: that is **pressure**. Heat a gas in a fixed volume and its particles move faster, so the pressure rises. **Absolute zero** is 0 K, which is −273 °C.",
+  "key_idea": "Gas particles move randomly and hit the walls of their container. The force of the hits on each square metre is the **pressure**. Heat a gas in a fixed volume and its particles move faster, so the pressure rises. **Absolute zero** is 0 K, which is −273 °C.",
   "sections": [
     {
       "heading": "Start here",
@@ -32,7 +32,7 @@
             },
             {
               "emoji": "👋",
-              "lead": "The push on the wall",
+              "lead": "The push on each bit of wall",
               "text": "is the gas pressure."
             }
           ]
@@ -195,7 +195,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Keep the temperature the same but make the volume smaller. The particles have less room, so they hit the walls **more often**. The pressure goes up. The next note covers this in detail."
+          "text": "Keep the temperature the same but make the volume smaller. The particles have less room, so they hit the walls **more often**. The pressure goes up. If your course covers this in detail, it has its own note."
         },
         {
           "type": "quick-check",
@@ -272,7 +272,7 @@
             },
             {
               "lead": "More often.",
-              "text": "Faster particles reach the walls sooner, so there are more collisions each second."
+              "text": "Faster particles reach the walls sooner, so they collide with the walls more often."
             },
             {
               "lead": "Harder.",
@@ -285,8 +285,19 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Cool the gas and every step runs backwards: slower particles, fewer and softer hits, lower pressure."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🚗",
+              "lead": "On a long drive,",
+              "text": "friction with the road warms a car's tyres and the air inside them. So the air pressure in the tyres rises."
+            },
+            {
+              "emoji": "❄️",
+              "lead": "When a gas cools,",
+              "text": "every step runs backwards: slower particles, fewer and softer hits, lower pressure."
+            }
+          ]
         },
         {
           "type": "mistakes",
@@ -301,7 +312,11 @@
             },
             {
               "wrong": "There are more particles",
-              "right": "A sealed container keeps the same number of particles"
+              "right": "The number stays the same, unless a liquid inside is turning into gas"
+            },
+            {
+              "wrong": "The particles move further apart",
+              "right": "The volume is fixed, so their average distance apart stays the same"
             }
           ]
         },
@@ -314,8 +329,8 @@
           "q": "Heating a gas in a rigid box raises its pressure. Which is NOT part of the reason?",
           "options": [
             "The particles get bigger",
-            "The particles hit the walls more often",
-            "Each hit pushes on the wall harder"
+            "The particles hit more often",
+            "The particles hit harder"
           ],
           "answer": 0,
           "right": "Yes. The particles stay the same size. They move faster, so they hit the walls more often and harder.",
@@ -346,6 +361,10 @@
               "meaning": "A temperature scale that starts at absolute zero, 0 K. A rise of 1 K is the same size as a rise of 1 °C."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph is for a gas in a container of fixed volume, with temperature up the side. Follow the line down: as the gas cools, its pressure falls."
         },
         {
           "type": "diagram",
@@ -415,7 +434,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The line shows why there is an absolute zero. As the gas cools, the pressure falls. At −273 °C the particles would stop, and there would be no collisions and no pressure at all."
+          "text": "The line reaches zero pressure at **−273 °C**. There the particles would stop, so there would be no collisions with the walls and no pressure at all. That is why there is an absolute zero."
         },
         {
           "type": "equation",
@@ -435,9 +454,10 @@
         {
           "type": "worked",
           "items": [
-            "°C to K, add 273: 150 °C is 150 + 273 = **423 K**",
-            "K to °C, subtract 273: 250 K is 250 − 273 = **−23 °C**",
-            "Absolute zero: 0 − 273 = **−273 °C**"
+            "150 °C in kelvin? Add 273.",
+            "150 + 273 = **423 K**",
+            "250 K in °C? Subtract 273.",
+            "250 − 273 = **−23 °C**"
           ]
         },
         {
@@ -681,7 +701,44 @@
             },
             {
               "type": "paragraph",
-              "text": "For a fixed mass of gas at constant volume, the pressure is **directly proportional** to the kelvin temperature. So pressure ÷ temperature stays the same."
+              "text": "For a fixed mass of gas at constant volume, the pressure is **directly proportional** to the kelvin temperature. The graph is a straight line that starts from zero."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Pressure against kelvin temperature",
+                "alt": "A sketch graph of pressure in kPa against temperature in K for a gas in a fixed volume. The line is straight and starts from zero. The axes carry no numbers.",
+                "brief": {
+                  "kind": "math-curve",
+                  "sketch": true,
+                  "x": {
+                    "title": "temperature in K",
+                    "min": 0,
+                    "max": 100,
+                    "step": 25
+                  },
+                  "y": {
+                    "title": "pressure in kPa",
+                    "min": 0,
+                    "max": 50,
+                    "step": 10
+                  },
+                  "curves": [
+                    {
+                      "model": {
+                        "fn": "linear",
+                        "m": 0.45,
+                        "c": 0
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "Everywhere on that line, pressure ÷ temperature has the same value. This gives the equation:"
             },
             {
               "type": "equation",
@@ -709,8 +766,9 @@
             {
               "type": "worked",
               "items": [
-                "A gas at **140 kPa** and **7 °C** is heated to **47 °C** in a fixed volume.",
-                "T₁ = 7 + 273 = 280 K and T₂ = 47 + 273 = 320 K",
+                "A gas at **140 kPa** and **7 °C** is heated to **47 °C** in a fixed volume. Find its new pressure.",
+                "T₁ = 7 + 273 = 280 K",
+                "T₂ = 47 + 273 = 320 K",
                 "140 ÷ 280 = p₂ ÷ 320",
                 "p₂ = 140 × 320 ÷ 280 = **160 kPa**"
               ]
@@ -777,7 +835,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "a1c6178c-4bae-4d8e-a0ec-1148f48c4c69",
       "6dca44f0-361d-4f15-b172-c9acf2837a69",
