@@ -50,7 +50,9 @@ made. Each is tested, alone and with the others, and the full test run passes.
 
 - About 6,000 sums, 1,657 chemical equations, 44 nuclear equations, the working
   of 454 practice questions, the relative formula masses, the electrons in every
-  drawn atom, and 2,075 worked exam questions against the real ones.
+  drawn atom, and 2,075 worked exam questions against the real ones. Another
+  219 exam questions, in the notes done before this run, had no pack here to be
+  compared with.
 - What didn't match is in `redo/`, one file a note: for notes not yet re-read,
   the writer gets it (abio-006, abio-025, abio-073, achem-019, achem-038,
   aphys-025, aphys-037). For a note already signed, it is still to be corrected:
