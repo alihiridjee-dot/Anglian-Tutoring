@@ -14,11 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Push a magnet into a coil and you get a quick flick of voltage. Keep a coil **turning** in a field and you get a voltage all the time. That is a generator, and it is how power stations make electricity."
+          "text": "Push a magnet into a coil and you get a quick flick of voltage. Keep a coil **turning** in a field, or a magnet turning in a coil, and the voltage keeps coming. That is a generator, and it is how power stations make electricity."
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Physics only) On a course with tiers, this whole topic is Higher tier and Physics only. (Supplement) On a course with Core and Supplement, the generator stops are Supplement. Courses with neither teach them to everyone."
+          "text": "(Higher tier) (Physics only) On a GCSE course, this is all Higher tier and Physics only. (Supplement) On an IGCSE course you need the alternator and its graph, which are Supplement if your course has Supplement. The dynamo and microphone stops are for GCSE courses."
         },
         {
           "type": "subheading",
@@ -86,8 +86,8 @@
             },
             {
               "lead": "Reverse",
-              "text": "After **half a turn**, each side of the coil is moving the opposite way through the field. So the p.d., and the current, **reverse every half turn**.",
-              "why": "That is what makes it alternating current."
+              "text": "The p.d. **reverses every half turn**, so the current changes direction too. That makes it an alternating current.",
+              "why": "After half a turn, each side of the coil moves the opposite way through the field."
             }
           ]
         },
@@ -97,12 +97,12 @@
             {
               "emoji": "💍",
               "lead": "Slip rings:",
-              "text": "each end of the coil is joined to its own ring, which turns with the coil."
+              "text": "each end of the coil is joined to its own ring. The rings turn with the coil and keep it in **continuous contact** with the circuit, so the wires never twist up."
             },
             {
               "emoji": "🪥",
               "lead": "Brushes:",
-              "text": "press on the rings and keep a **continuous contact** with the circuit, so the wires never twist up as the coil spins."
+              "text": "stay still and press on the turning rings, so the current can pass out to the circuit."
             }
           ]
         },
@@ -122,9 +122,9 @@
           "type": "quick-check",
           "q": "Why does a generator with a spinning magnet inside a fixed coil need no slip rings?",
           "options": [
-            "The magnet makes d.c.",
+            "The output is d.c., so nothing has to reverse",
             "The coil doesn't turn, so its wires can't twist",
-            "Slip rings only work with magnets"
+            "The field stays steady, so nothing is induced"
           ],
           "answer": 1,
           "right": "Yes. Slip rings and brushes are only needed to connect a coil that turns.",
@@ -141,38 +141,129 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop links where the coil is to the shape of its p.d.–time graph, and shows what turning faster does."
+          "text": "This stop links where the coil is to the shape of its graph of p.d. (or e.m.f.) against time, and shows what turning faster does."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows one turn of the coil. Picture the magnet's poles to its left and right, so the field runs straight across. The words at the top say whether the coil is upright or flat."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "One turn of an alternator's coil, starting with the coil at right angles to the field. The p.d. is zero, then a peak when the coil is flat, zero at the half turn, a negative peak at three quarters, and zero again after a full turn.",
-            "stops": [
+            "kind": "line-graph",
+            "alt": "The induced p.d. of an alternator for one turn of its coil. The p.d. is zero with the coil upright, at the start, at half a turn and at one turn. It is at a peak with the coil flat at a quarter of a turn, and at a trough, below zero, with the coil flat at three quarters of a turn.",
+            "x": {
+              "label": "Number of turns",
+              "min": 0,
+              "max": 1,
+              "ticks": [
+                0,
+                0.25,
+                0.5,
+                0.75,
+                1
+              ],
+              "unit": "turns"
+            },
+            "y": {
+              "label": "Induced p.d.",
+              "zero": 0.5
+            },
+            "series": [
               {
-                "emoji": "🕛",
-                "label": "Start",
-                "word": "Coil upright: zero"
+                "name": "Alternator (a.c.)",
+                "points": [
+                  [
+                    0,
+                    0.5
+                  ],
+                  [
+                    0.0625,
+                    0.672
+                  ],
+                  [
+                    0.125,
+                    0.818
+                  ],
+                  [
+                    0.1875,
+                    0.916
+                  ],
+                  [
+                    0.25,
+                    0.95
+                  ],
+                  [
+                    0.3125,
+                    0.916
+                  ],
+                  [
+                    0.375,
+                    0.818
+                  ],
+                  [
+                    0.4375,
+                    0.672
+                  ],
+                  [
+                    0.5,
+                    0.5
+                  ],
+                  [
+                    0.5625,
+                    0.328
+                  ],
+                  [
+                    0.625,
+                    0.182
+                  ],
+                  [
+                    0.6875,
+                    0.084
+                  ],
+                  [
+                    0.75,
+                    0.05
+                  ],
+                  [
+                    0.8125,
+                    0.084
+                  ],
+                  [
+                    0.875,
+                    0.182
+                  ],
+                  [
+                    0.9375,
+                    0.328
+                  ],
+                  [
+                    1,
+                    0.5
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 0,
+                "label": "Upright"
               },
               {
-                "emoji": "🕒",
-                "label": "¼ turn",
-                "word": "Coil flat: peak"
+                "x": 0.25,
+                "label": "Flat"
               },
               {
-                "emoji": "🕕",
-                "label": "½ turn",
-                "word": "Upright: zero"
+                "x": 0.5,
+                "label": "Upright"
               },
               {
-                "emoji": "🕘",
-                "label": "¾ turn",
-                "word": "Flat: negative peak"
+                "x": 0.75,
+                "label": "Flat"
               },
               {
-                "emoji": "🔁",
-                "label": "1 turn",
-                "word": "Zero, then repeat"
+                "x": 1,
+                "label": "Upright"
               }
             ]
           }
@@ -183,18 +274,18 @@
             {
               "emoji": "⛰️",
               "lead": "Peak or trough:",
-              "text": "the coil's flat face is **parallel to the field**. Its sides move straight across the field lines, cutting them fastest."
+              "text": "the coil is flat, so its face is **parallel to the field**. Its sides move straight across the field lines, cutting them fastest."
             },
             {
               "emoji": "0️⃣",
               "lead": "Zero:",
-              "text": "the coil's face is **at right angles to the field**. Its sides move along the field lines for an instant and cut none."
+              "text": "the coil is upright, so its face is **at right angles to the field**. Its sides move along the field lines for an instant and cut none."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "So the p.d. is zero twice in every turn, and it changes sign each time. One whole wave on the graph is **one turn** of the coil."
+          "text": "So the p.d. is zero twice in every turn, and it changes sign each time. The zero at the end of one turn is the start of the next. One whole wave on the graph is **one turn** of the coil."
         },
         {
           "type": "subheading",
@@ -202,7 +293,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Here the coil turns 25 times each second. One turn takes 40 ms, and the peak p.d. is 3 V."
+          "text": "Here the coil turns 25 times each second, so one turn takes 40 milliseconds (ms). The peak p.d. is 3 V. The coil starts upright, so the first peak comes after a quarter of a turn, at 10 ms."
         },
         {
           "type": "diagram",
@@ -318,6 +409,10 @@
               "text": "the current **does not reverse**. It is d.c., rising and falling but always one way."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph compares an alternator and a dynamo over two turns. In the first half of each turn the lines lie on top of each other. In the second half the alternator's p.d. goes below zero, but the dynamo's does not."
         },
         {
           "type": "diagram",
@@ -621,7 +716,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The same split-ring commutator keeps a d.c. motor turning. The motors note explains that."
+          "text": "A d.c. motor has the same parts as a dynamo, working the other way round. In a motor, a current makes the coil turn. In a generator, turning the coil makes a current. The motors note explains the motor."
         },
         {
           "type": "mistakes",
@@ -659,7 +754,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A microphone turns the **pressure variations** in a sound wave into **variations in current**. A moving-coil (dynamic) microphone does it by induction."
+          "text": "A microphone turns the **pressure variations** in a sound wave into **variations in current**. A moving-coil (dynamic) microphone does it by induction. Inside, a thin sheet called the **diaphragm** is joined to a coil, and the coil sits in a magnet's field."
         },
         {
           "type": "diagram",
@@ -699,7 +794,7 @@
           "type": "list",
           "items": [
             "The coil moves one way, then back, so the induced current keeps changing direction: it is **alternating**.",
-            "The current alternates at the **same frequency** as the sound."
+            "The current alternates at the **same frequency** as the sound. A louder sound makes the coil vibrate further, so the peak current is bigger too."
           ]
         },
         {
@@ -719,11 +814,11 @@
           "items": [
             {
               "lead": "Current",
-              "text": "An alternating current flows in a coil fixed to a paper cone. The coil sits in the field of a permanent magnet."
+              "text": "An alternating current in a coil makes a **changing magnetic field** round it. The coil is fixed to a paper cone and sits in the field of a permanent magnet."
             },
             {
               "lead": "Force",
-              "text": "A current in a magnetic field feels a **force**. As the current reverses, so does the force."
+              "text": "The two fields interact, so the coil feels a **force**. As the current reverses, so does the force."
             },
             {
               "lead": "Vibrate",
@@ -731,7 +826,7 @@
             },
             {
               "lead": "Sound",
-              "text": "The cone pushes on the air, making the **pressure variations** of a sound wave at the same frequency as the current."
+              "text": "The cone pushes on the air, making the **pressure variations** of a sound wave at the same frequency as the current. A bigger current makes a louder sound."
             }
           ]
         },
@@ -822,7 +917,7 @@
           "Every half turn the potential difference reverses direction.",
           "So every half turn the current changes direction."
         ],
-        "tip": "Five separate marks: the last two need \"every half turn\", not just \"it keeps changing\"."
+        "tip": "Five separate marks. The fourth needs \"every half turn\", not just \"it keeps changing\"."
       }
     },
     "edexcel": {
@@ -925,7 +1020,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "bd6a6121-0679-43a7-b464-72bbdc66a77a",
       "f1251ac2-de25-425e-a3e8-e610ae209d77",

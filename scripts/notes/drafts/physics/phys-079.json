@@ -18,7 +18,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) This practical is physics only on one course and for everyone on the others."
+          "text": "(Physics only) On some courses that split physics from combined science, this practical is physics only. On others, everyone does it."
         },
         {
           "type": "subheading",
@@ -164,11 +164,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Supplement) On a course with Core and Supplement, describing these experiments is Supplement."
-        },
-        {
-          "type": "paragraph",
-          "text": "This stop shows how to compare how well surfaces emit infrared."
+          "text": "(Supplement) This stop compares how well surfaces emit infrared. On a course with Core and Supplement, describing these experiments is Supplement."
         },
         {
           "type": "steps",
@@ -176,7 +172,7 @@
             {
               "lead": "Fill the cube.",
               "text": "Stand the Leslie cube on a heatproof mat and fill it with hot water from a kettle.",
-              "why": "Hot water makes every side the same high temperature."
+              "why": "Hot water makes every side the same high temperature. The mat is a poor conductor, so less energy is lost to the bench."
             },
             {
               "lead": "Wait a moment.",
@@ -199,6 +195,10 @@
               "why": "This reduces the effect of random errors."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The bar chart shows example readings, in millivolts (mV). The matt black side reads highest, so it emits the most infrared."
         },
         {
           "type": "diagram",
@@ -241,7 +241,87 @@
         },
         {
           "type": "paragraph",
-          "text": "Fill two identical cans, one dull black and one shiny silver, with equal volumes of hot water at the same temperature. Record each temperature at regular times as they cool. The faster cooler is the better emitter."
+          "text": "Fill two identical cans, one dull black and one shiny silver, with equal volumes of hot water at the same temperature. Record each temperature at regular times as they cool. The can whose temperature **falls more in the same time** is the better emitter."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows example readings. Both curves start at the same point. The shiny silver can's curve is higher and less steep, because it cools more slowly."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Cooling curves for two cans of hot water",
+            "alt": "A line graph of water temperature against time for two cans. Both curves start at 86 °C and fall more and more slowly. After 20 minutes the dull black can is at 43.5 °C and the shiny silver can is at 60 °C, so the silver can's curve is always the higher one.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in minutes",
+                "min": 0,
+                "max": 20,
+                "step": 5
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "shiny silver can",
+                  "points": [
+                    [
+                      0,
+                      86
+                    ],
+                    [
+                      5,
+                      78.2
+                    ],
+                    [
+                      10,
+                      71.4
+                    ],
+                    [
+                      15,
+                      65.4
+                    ],
+                    [
+                      20,
+                      60
+                    ]
+                  ]
+                },
+                {
+                  "name": "dull black can",
+                  "points": [
+                    [
+                      0,
+                      86
+                    ],
+                    [
+                      5,
+                      71
+                    ],
+                    [
+                      10,
+                      59.4
+                    ],
+                    [
+                      15,
+                      50.5
+                    ],
+                    [
+                      20,
+                      43.5
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -278,18 +358,18 @@
             },
             {
               "lead": "Seal and measure.",
-              "text": "Put a bung and thermometer in each, and record the starting temperatures.",
+              "text": "Put a bung and thermometer in each, and record the starting temperatures. They should be the **same**.",
               "why": "The bung cuts energy lost to the air."
             },
             {
               "lead": "Place the heater.",
-              "text": "Put an infrared heater the **same distance** from each flask.",
+              "text": "Put an infrared heater the **same distance** from each flask, and don't change its setting.",
               "why": "So both receive the same infrared."
             },
             {
               "lead": "Time it.",
-              "text": "Record each temperature at regular times, such as every minute for 10 minutes.",
-              "why": "The faster riser is the better absorber."
+              "text": "Record each temperature at regular times, such as every minute for 10 minutes. Read the scale at eye level.",
+              "why": "So you can see which flask warms faster. That one is the better absorber."
             }
           ]
         },
@@ -300,6 +380,11 @@
               "emoji": "🔥",
               "lead": "Safety:",
               "text": "the heater and hot water can burn or scald. Don't touch the heater, and handle hot water with care."
+            },
+            {
+              "emoji": "📈",
+              "lead": "Levelling off (Higher tier):",
+              "text": "after a while both temperatures stop rising. Each flask is then losing energy as fast as it absorbs it."
             }
           ]
         },
@@ -411,6 +496,10 @@
               "right": "Talk about infrared emitted, or energy transferred"
             }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "In a plan, some schemes give a mark for the results table. Put the quantity and its unit in every heading, such as \"temperature in °C\"."
         },
         {
           "type": "quick-check",
@@ -539,7 +628,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "9c02dcdb-ea91-4850-b402-0e26e063f32a",
       "773272b7-d34c-4ca3-b499-51c4b23ae849",
