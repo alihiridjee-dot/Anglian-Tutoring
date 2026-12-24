@@ -291,6 +291,14 @@ describe("small letters typed with _ or ^", () => {
       expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
   });
 
+  test("a label's letters typed at full size are drawn low", () => {
+    expect(seen("Kc, Kp and pKa")).toBe("K⌄c|, K⌄p| and pK⌄a|");
+    expect(seen("Rf = 0.6, λt½ = ln 2")).toBe("R⌄f| = 0.6, λt⌄½| = ln 2");
+    expect(seen("Vout ÷ Vin, then Vmax")).toBe("V⌄out| ÷ V⌄in|, then V⌄max|");
+    for (const text of ["3 K", "½mv²", "Kr, Mr and Ar", "KCl", "Each Vein"])
+      expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
+  });
+
   test("a gap to fill in, and what SciText draws, are left alone", () => {
     for (const text of [
       "called ______.",

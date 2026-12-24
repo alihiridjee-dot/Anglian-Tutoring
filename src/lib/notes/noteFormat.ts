@@ -1475,6 +1475,8 @@ const SMALL = new RegExp(
     /([ₙₓᵣ]*[ₐₑₕᵢⱼₖₗₘₒₚₛₜᵤᵥᵦᵧᵨᵩᵪ][ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪ]*)|([ᵝᵞᵟ])/u,
     // Which energy change it is: ΔfH, ΔLEH, ΔSsystem, Eᶿcell. Then the standard sign itself.
     /((?<=Δ)(?!pH)(?:[a-z]{1,4}|LE|Ldiss)(?=[GHS](?![a-z]))|(?<=Δ[GHS][ᶿ⦵]?)[a-z]+(?!\p{L})|(?<=E[ᶿ⦵]?)cell)|([ᶿ⦵])/u,
+    // Letters typed at full size: Ka, pKw, Kc, Rf, Ea, Vmax, Vout, t½.
+    /((?<=(?<![A-Za-z])(?:p?K))[abcmpw](?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
   ]
     .map((r) => r.source)
     .join("|"),
@@ -1492,9 +1494,9 @@ export function smallRuns(text: string): SmallRun[] {
   const push = (kind: SmallRun["kind"], t: string) => t && runs.push({ text: t, kind });
   let at = 0;
   for (const m of text.matchAll(SMALL)) {
-    const [whole, label, power, plain, low, high, energy, standard] = m;
+    const [whole, label, power, plain, low, high, energy, standard, full] = m;
     push("text", text.slice(at, m.index));
-    if (low || high || energy || standard)
+    if (low || high || energy || standard || full)
       push(standard ? "standard" : high ? "sup" : "sub", plainLetters(whole));
     else {
       push("typed", power ? "^(" : whole[0]);
