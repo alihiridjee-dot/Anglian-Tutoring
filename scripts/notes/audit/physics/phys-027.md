@@ -17,7 +17,7 @@
 - [page] s1.b1, s2.b0, s2.b4 and ocr.e0.b2: an equation sat inside a sentence and broke over two lines, in s2.b0 on a desktop too. Now said in words, or left to its own box.
 - [page] s1.b9: the slider came with no words. One line says what to change and what to look for.
 - [page] s1.b10, ocr.e0.b4, one thinking line each in the `aqa` and `edexcel` worked examples, and the last answer lines for `ocr` and `edexcel_igcse`: an equation broke over a line on a phone. Reworded, shortened or split.
-- [site] J/kg °C and J/(kg °C) can break before °C, although a number and its unit are kept together. Seen on a desktop in the practice question of s1.b11 and in the `cambridge_igcse` worked example's question.
+- [site] J/kg °C and J/(kg °C) can break before °C, although a number and its unit are kept together. Seen on a desktop in the practice question of s1.b11 and in the `cambridge_igcse` worked example's question. (Fixed 2026-12-24.)
 
 Worked through and found right: 252 000 J, 10 °C (the example now goes on to 30 °C), 12 600 J, 18 000 J, 450 J/kg °C, 12 000 J and 6000 J; the slider (84 000 J as it opens) and the practice at both ends (975 J and 46 800 J); the three equations and their units; the two latent heats; the five worked examples against their questions and schemes (168 000 J, 440 000 J to 2 figures, 480 J/kg °C, 6300 J, 46 °C) and their tips; the five checks (35 100 J and 3.0 kg among them).
 

@@ -16,8 +16,8 @@
 - [readability] cambridge_igcse.e0.b0: "decays" came with no meaning.
 - [page] s1.b4, s4.b4 and the `edexcel` worked example's thinking lines: an equation broke after a sign on a phone. Now sentences, and two short lines of working.
 - [page] s1.b2 and the first check: on a phone "chromium-" ended a line with 52 on the next, and the symbol for potassium-39 left its K behind. Reworded so that neither breaks.
-- [site] On a phone a nuclear symbol can break between its stacked numbers and its letter: twice in the `cambridge_igcse` worked example's question. A name can break after its hyphen too, as nitrogen-14 does in that example's answer.
-- [site] s2.b2 on a phone: the stacked numbers of the two symbols sit one under the other and almost touch.
+- [site] On a phone a nuclear symbol can break between its stacked numbers and its letter: twice in the `cambridge_igcse` worked example's question. A name can break after its hyphen too, as nitrogen-14 does in that example's answer. (Fixed 2026-12-24, the names too.)
+- [site] s2.b2 on a phone: the stacked numbers of the two symbols sit one under the other and almost touch. (Fixed 2026-12-24.)
 
 Worked through and found right: the neutrons practice at both ends (58 and 74, every pair a real nuclide), chromium-52 with 28 neutrons, the two silicons and the slider (mass numbers 26 to 32, all real), the three pairs of s2.b7, the two coppers, 13 neutrons for charge +12 and mass 25, K⁺ and the +2 ion; the charges and masses in s0.b2; the definition of isotopes against every scheme that asks for it; the five worked examples and their tips against their schemes; the five checks.
 
