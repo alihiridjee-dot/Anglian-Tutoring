@@ -98,6 +98,18 @@ function Verdict({ ok, children }: { ok: boolean; children: ReactNode }) {
   );
 }
 
+/** A checked row's tick or cross. Colour alone can't say "right": biology's own rows are green already. */
+function Mark({ ok }: { ok: boolean }) {
+  const Icon = ok ? Check : X;
+  return (
+    <Icon
+      className="size-5 shrink-0 text-[color-mix(in_oklab,var(--tint)_80%,var(--foreground))]"
+      role="img"
+      aria-label={ok ? "Right" : "Wrong"}
+    />
+  );
+}
+
 // ── Order it ────────────────────────────────────────────────────────────────
 
 export function Sequence({ d }: { d: SequenceDiagram }) {
@@ -133,7 +145,10 @@ export function Sequence({ d }: { d: SequenceDiagram }) {
               checked ? (places[i] ? "tint-emerald" : "tint-rose") : ""
             } border-[color-mix(in_oklab,var(--tint)_35%,transparent)] bg-[color-mix(in_oklab,var(--tint)_6%,var(--card))]`}
           >
-            <span className="numeral w-6 shrink-0 text-center">{i + 1}</span>
+            <span className="numeral flex w-6 shrink-0 flex-col items-center gap-1">
+              {i + 1}
+              {checked ? <Mark ok={places[i]} /> : null}
+            </span>
             <span className="min-w-0 flex-1">
               <Inline text={d.steps[step]} />
             </span>
@@ -211,8 +226,11 @@ export function Sort({ d }: { d: SortDiagram }) {
             key={it.text}
             className={`rounded-xl border-[1.5px] p-3 ${checked && placed[i] != null ? (placed[i] === it.group ? "tint-emerald" : "tint-rose") : ""} border-[color-mix(in_oklab,var(--tint)_35%,transparent)] bg-[color-mix(in_oklab,var(--tint)_6%,var(--card))]`}
           >
-            <p>
-              <Inline text={it.text} />
+            <p className="flex justify-between gap-2">
+              <span>
+                <Inline text={it.text} />
+              </span>
+              {checked && placed[i] != null ? <Mark ok={placed[i] === it.group} /> : null}
             </p>
             <div
               className="mt-2 flex flex-wrap gap-2"
