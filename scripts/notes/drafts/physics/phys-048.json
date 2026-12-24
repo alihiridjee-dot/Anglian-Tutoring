@@ -31,7 +31,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Independent variable", "meaning": "What you change: the **force**, by adding weights." },
+            { "term": "Independent variable", "meaning": "What you change: the **force** (or load), by adding weights." },
             { "term": "Dependent variable", "meaning": "What you measure: the **extension**." },
             { "term": "Control variable", "meaning": "What you keep the same: the **same spring** all the way through." },
             { "term": "Parallax error", "meaning": "A misread scale caused by looking at it from an angle, not straight on." }
@@ -62,9 +62,9 @@
             { "lead": "Fix the ruler.", "text": "Clamp a metre rule **vertically**, close beside the spring. Check it is vertical with a set square.", "why": "A ruler held by hand, or leaning, gives wrong readings." },
             { "lead": "Add a pointer.", "text": "Fix a pointer to the bottom of the spring so it points at the ruler's scale.", "why": "A sharp pointer is easier to read than the curved end of a spring." },
             { "lead": "Read the start.", "text": "Read where the pointer is with **no weight** on the spring. Read it with your eye **level** with the pointer.", "why": "Looking from above or below gives a parallax error." },
-            { "lead": "Add one weight.", "text": "Hang a weight hanger and a 1 N weight on the spring. Wait for it to stop moving, then read the pointer again." },
+            { "lead": "Add one weight.", "text": "Hang a 1 N weight on the spring. If you use a hanger, count its weight too. Wait until nothing moves, then read the pointer again." },
             { "lead": "Work out the extension.", "text": "Extension = new reading − starting reading.", "why": "Force is proportional to the extension, not to the spring's whole length." },
-            { "lead": "Repeat.", "text": "Add weights one at a time, reading the pointer each time, until you have at least five readings." },
+            { "lead": "Repeat.", "text": "Add weights one at a time, reading the pointer each time, until you have at least five readings.", "why": "Several readings show up any anomalous result and reduce the effect of random error." },
             { "lead": "Unload and check.", "text": "Take the weights off one at a time, reading as you go. The pointer should return to its start.", "why": "If it doesn't, the spring has been stretched past its elastic limit and is permanently longer." }
           ]
         },
@@ -103,7 +103,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🥽", "lead": "Wear eye protection.", "text": "An overloaded spring can snap or fly off." },
-            { "emoji": "🦶", "lead": "Keep your feet clear.", "text": "Falling weights can hurt. Don't load the spring more than it needs." }
+            { "emoji": "🦶", "lead": "Keep your feet clear.", "text": "Falling weights can hurt. Don't add more weight than you need." }
           ]
         },
         {
@@ -126,20 +126,20 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop turns your readings into a graph, and the graph into a spring constant."
+          "text": "This stop turns your readings into a graph, and the graph into a spring constant. Here is one set of results, with its graph below."
         },
         {
           "type": "table",
-          "columns": ["Force in N", "Pointer reading in cm", "Extension in cm"],
+          "columns": ["Force", "Pointer reading in cm", "Extension in cm"],
           "rows": [
-            ["0", "30.0", "0.0"],
-            ["1.0", "32.8", "2.8"],
-            ["2.0", "35.8", "5.8"],
-            ["3.0", "38.6", "8.6"],
-            ["4.0", "41.5", "11.5"],
-            ["5.0", "44.2", "14.2"],
-            ["6.0", "47.1", "17.1"],
-            ["7.0", "52.6", "22.6"]
+            ["0 N", "30.0", "0.0"],
+            ["1.0 N", "32.8", "2.8"],
+            ["2.0 N", "35.8", "5.8"],
+            ["3.0 N", "38.6", "8.6"],
+            ["4.0 N", "41.5", "11.5"],
+            ["5.0 N", "44.2", "14.2"],
+            ["6.0 N", "47.1", "17.1"],
+            ["7.0 N", "52.6", "22.6"]
           ]
         },
         {
@@ -166,8 +166,9 @@
           "type": "steps",
           "items": [
             { "lead": "Plot.", "text": "Force on the y-axis, extension on the x-axis. Mark each point with a small cross." },
-            { "lead": "Draw the best-fit line.", "text": "A straight line through the origin, with the points scattered evenly either side.", "why": "One line through all the points evens out small reading errors." },
+            { "lead": "Draw the best-fit line.", "text": "A straight line through the origin, with the points scattered evenly either side.", "why": "It evens out small errors in the readings." },
             { "lead": "Leave out points past the limit.", "text": "The 7.0 N point falls below the line: the spring has passed its limit of proportionality there." },
+            { "lead": "Say what it shows.", "text": "The line is **straight** and goes **through the origin**, so force and extension are directly proportional. That is Hooke's law." },
             { "lead": "Find the gradient.", "text": "Pick a point far up the line: 8.4 N at 24 cm. Change to metres: 0.24 m." },
             { "lead": "Work out k.", "text": "k = 8.4 ÷ 0.24 = 35, so k = **35 N/m**." }
           ]
@@ -176,7 +177,8 @@
           "type": "rows",
           "items": [
             { "emoji": "⬆️", "lead": "Force on the y-axis:", "text": "the gradient **is k**." },
-            { "emoji": "➡️", "lead": "Extension on the y-axis:", "text": "the gradient is 1 ÷ k, so **k = 1 ÷ gradient**. Check the axes first." }
+            { "emoji": "➡️", "lead": "Extension on the y-axis:", "text": "the gradient is 1 ÷ k, which means **k = 1 ÷ gradient**. Check the axes first." },
+            { "emoji": "📏", "lead": "Length on an axis:", "text": "the line misses the origin, because the unstretched length isn't zero. Plot the extension instead." }
           ]
         },
         {
@@ -306,11 +308,72 @@
             },
             {
               "type": "paragraph",
-              "text": "The area is a triangle, so work done = ½ × force × extension. On the graph above, the line passes 5.6 N at 16 cm: ½ × 5.6 × 0.16 = 0.448 J."
+              "text": "The picture shows the best-fit line up to 16 cm, where the force is 5.6 N. The area under it is a triangle."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "The area under the line up to 16 cm",
+                "alt": "The best-fit line of force against extension, a straight line from the origin to 5.6 N at 16 cm. A vertical line drops from there to the extension axis, so the area under the line is a triangle.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "extension in cm",
+                    "min": 0,
+                    "max": 24,
+                    "step": 4
+                  },
+                  "y": {
+                    "title": "force in N",
+                    "min": 0,
+                    "max": 9,
+                    "step": 1
+                  },
+                  "series": [
+                    {
+                      "name": "spring",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          16,
+                          5.6
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        16,
+                        0
+                      ],
+                      "to": [
+                        16,
+                        5.6
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Find the work done in stretching the spring by **16 cm**.",
+                "Extension = 16 ÷ 100 = 0.16 m",
+                "Area = ½ × base × height",
+                "Work done = 0.5 × 0.16 × 5.6",
+                "Work done = **0.448 J**",
+                "Check: 0.5 × 35 × 0.16² = 0.448 J"
+              ]
             },
             {
               "type": "paragraph",
-              "text": "That matches ½ × k × e²: 0.5 × 35 × 0.16² = 0.448 J. The work done is stored in the spring as elastic potential energy."
+              "text": "The check uses ½ × k × e², and it agrees. The work done is stored in the spring as elastic potential energy."
             },
             {
               "type": "paragraph",
@@ -319,7 +382,7 @@
             {
               "type": "quick-check",
               "q": "On a force–extension graph, what does the area under the straight line tell you?",
-              "options": ["The spring constant", "The work done stretching the spring", "The limit of proportionality"],
+              "options": ["The spring constant", "The work done on the spring", "The limit of proportionality"],
               "answer": 1,
               "right": "Right. Force × distance is work, and the area adds that up.",
               "wrong": "Not quite. The gradient gives k. What does the area give?"
@@ -384,12 +447,91 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Here is a rubber band being loaded, with made-up numbers. The curve is steep at first, less steep in the middle, then steep again."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Loading a rubber band",
+                "alt": "Force against extension for a rubber band. The curve rises steeply at first, to 2 N at 4.5 cm, then less steeply, to 5 N at 18.5 cm, then steeply again, to 10 N at 27.8 cm. No part of it is straight.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "extension in cm",
+                    "min": 0,
+                    "max": 30,
+                    "step": 5
+                  },
+                  "y": {
+                    "title": "force in N",
+                    "min": 0,
+                    "max": 10,
+                    "step": 1
+                  },
+                  "curve": true,
+                  "series": [
+                    {
+                      "name": "rubber band",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          1.5,
+                          1
+                        ],
+                        [
+                          4.5,
+                          2
+                        ],
+                        [
+                          9,
+                          3
+                        ],
+                        [
+                          14,
+                          4
+                        ],
+                        [
+                          18.5,
+                          5
+                        ],
+                        [
+                          22,
+                          6
+                        ],
+                        [
+                          24.5,
+                          7
+                        ],
+                        [
+                          26,
+                          8
+                        ],
+                        [
+                          27,
+                          9
+                        ],
+                        [
+                          27.8,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "quick-check",
               "q": "Why use a long wire when testing a metal wire?",
               "options": [
-                "A long wire stretches more, so the extension is big enough to measure",
-                "A long wire is safer",
-                "A long wire obeys Hooke's law for longer"
+                "Its extension is big enough to measure",
+                "It is much less likely to snap",
+                "It obeys Hooke's law for bigger forces"
               ],
               "answer": 0,
               "right": "Right. A short wire's extension would be too tiny to read on a ruler.",
@@ -415,6 +557,6 @@
       "044e0104-7480-4aa3-a0a9-caeb54eef68a"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-24"
   }
 }

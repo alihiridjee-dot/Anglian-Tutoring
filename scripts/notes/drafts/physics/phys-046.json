@@ -65,7 +65,7 @@
         {
           "type": "worked",
           "items": [
-            "In a tug of war, team A pulls left with **650 N**. Team B pulls right with **580 N**.",
+            "In a tug of war, team A pulls left with **650 N**. Team B pulls right with **580 N**. Find the resultant force.",
             "Opposite directions, so subtract: 650 − 580 = 70",
             "Resultant force = **70 N to the left**"
           ]
@@ -73,8 +73,8 @@
         {
           "type": "worked",
           "items": [
-            "A go-kart's engine pushes it forwards with **900 N**. Air resistance is **340 N** backwards, and friction is **160 N** backwards.",
-            "Add the backward forces: 340 + 160 = 500",
+            "A go-kart's engine pushes it forwards with **900 N**. Air resistance is **340 N** backwards, and friction is **160 N** backwards. Find the resultant force.",
+            "Backwards: 340 + 160 = 500",
             "Subtract: 900 − 500 = 400",
             "Resultant force = **400 N forwards**"
           ]
@@ -124,7 +124,7 @@
             { "lead": "Draw the object.", "text": "A simple box or a dot is enough. Draw only this one object." },
             { "lead": "Add an arrow for each force.", "text": "Start each arrow on the object and point it the way the force acts." },
             { "lead": "Size the arrows.", "text": "A bigger force gets a **longer arrow**. Equal forces get equal arrows." },
-            { "lead": "Label every arrow.", "text": "Name the force: weight, normal contact force, friction, air resistance, thrust, tension." }
+            { "lead": "Label every arrow.", "text": "Name the force: weight, normal contact force, friction, air resistance, upthrust, thrust or tension." }
           ]
         },
         {
@@ -139,24 +139,40 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "A cyclist at a steady speed",
-            "alt": "Free body diagram of a cyclist on a flat road at a steady speed: normal contact force 800 N up, weight 800 N down, driving force 45 N forwards, air resistance 45 N backwards.",
+            "title": "A crate pushed at a steady speed",
+            "alt": "Free body diagram, to scale, of a crate pushed across a flat floor at a steady speed: normal contact force 500 N up, weight 500 N down, push 200 N to the right, friction 200 N to the left.",
             "brief": {
               "kind": "forces",
-              "object": "cyclist",
+              "object": "crate",
               "forces": [
-                { "direction": "up", "name": "normal contact force", "size": 800 },
-                { "direction": "down", "name": "weight", "size": 800 },
-                { "direction": "right", "name": "driving force", "size": 45 },
-                { "direction": "left", "name": "air resistance", "size": 45 }
+                {
+                  "direction": "up",
+                  "name": "normal contact force",
+                  "size": 500
+                },
+                {
+                  "direction": "down",
+                  "name": "weight",
+                  "size": 500
+                },
+                {
+                  "direction": "right",
+                  "name": "push",
+                  "size": 200
+                },
+                {
+                  "direction": "left",
+                  "name": "friction",
+                  "size": 200
+                }
               ],
-              "toScale": false
+              "toScale": true
             }
           }
         },
         {
           "type": "paragraph",
-          "text": "Up and down cancel, and forwards and backwards cancel. The resultant force is zero, so the cyclist keeps the **same velocity**. Balanced forces don't mean an object is still: it may be moving steadily."
+          "text": "Up and down cancel, and so do left and right. The resultant force is zero, so the crate keeps the **same velocity**. Balanced forces don't mean an object is still: it may be moving steadily."
         },
         { "type": "subheading", "text": "Unbalanced: a resultant force" },
         {
@@ -181,6 +197,10 @@
           "text": "Here 720 − 300 = 420, so the resultant is 420 N downwards. The skydiver speeds up. A resultant force changes an object's speed or direction."
         },
         {
+          "type": "paragraph",
+          "text": "As the skydiver speeds up, air resistance grows. The resultant gets smaller, and so does the acceleration. When air resistance equals the weight, the resultant is zero and the speed stops changing. That steady speed is the **terminal velocity**."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
@@ -195,7 +215,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) The same idea works for a car. Its air resistance grows as it speeds up, until it equals the driving force. Then the car is at its top speed."
+          "text": "The same idea works for a car. Its air resistance grows as it speeds up, until it equals the driving force. Then the car is at its top speed."
         },
         {
           "type": "diagram",
@@ -232,11 +252,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) When two forces act at right angles, you can't just add them. You find the resultant with a **scale drawing**."
+          "text": "When two forces act at right angles, you can't just add them. You find the resultant with a **scale drawing**."
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Finding the resultant of two forces at right angles is Supplement content on one course."
+          "text": "(Supplement) On one course this is Supplement content, and you only need to find a resultant, not resolve a force. If your course has no Higher tier and no Supplement, skip this stop."
         },
         { "type": "subheading", "text": "Finding a resultant" },
         {
@@ -249,6 +269,29 @@
             { "lead": "Measure it.", "text": "It is 8.5 cm long, and 8.5 × 10 = 85, so the resultant is **85 N**." },
             { "lead": "Measure the angle.", "text": "Use a protractor at the start of the first arrow: about **28° north of east**.", "why": "A force needs a direction as well as a size, and marks are given for both." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The picture shows both forces starting at the crate: a is the 75 N and b is the 40 N. The dashed line on the right is b again, moved to the tip of a, so your triangle is there too."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Adding a (75 N east) and b (40 N north)",
+            "alt": "Two force arrows from one point: a, 75 N to the east, and b, 40 N to the north. Dashed lines complete the rectangle, and the resultant, 85 N, is its diagonal, at 28° from east.",
+            "brief": {
+              "kind": "vector-diagram",
+              "setup": "resolve",
+              "symbol": "R",
+              "size": 85,
+              "angle": 28,
+              "letters": {
+                "horizontal": "a",
+                "vertical": "b"
+              }
+            }
+          }
         },
         {
           "type": "tip",
@@ -266,6 +309,25 @@
             { "lead": "Make a rectangle.", "text": "Draw a horizontal and a vertical line from the start. From the tip, drop lines at right angles onto each one." },
             { "lead": "Measure each side.", "text": "Horizontal side: about 5.2 cm, so about **52 N** along the ground. Vertical side: 3.0 cm, so **30 N** upwards." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Splitting 60 N into x (52 N) and y (30 N)",
+            "alt": "An arrow for the 60 N pull of the rope, at 30° above the ground. Dashed lines from its tip drop at right angles onto its two components: x, 52 N along the ground, and y, 30 N straight up.",
+            "brief": {
+              "kind": "vector-diagram",
+              "setup": "resolve",
+              "symbol": "F",
+              "size": 60,
+              "angle": 30,
+              "letters": {
+                "horizontal": "x",
+                "vertical": "y"
+              }
+            }
+          }
         },
         { "type": "subheading", "text": "Equilibrium" },
         {
@@ -415,7 +477,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course lets you calculate the resultant of two forces or two velocities at right angles, instead of drawing it."
+              "text": "Your course lets you calculate the resultant of two forces or two velocities at right angles, instead of drawing it."
             },
             {
               "type": "equation",
@@ -438,7 +500,7 @@
             },
             {
               "type": "paragraph",
-              "text": "You still need the direction. Draw the triangle to scale and measure the angle with a protractor."
+              "text": "You still need the direction. Measure the angle on a scale drawing, or work it out: tan θ = 9 ÷ 40 = 0.225, so θ is 13° north of east."
             },
             {
               "type": "diagram",
@@ -517,6 +579,6 @@
       "14c197f0-3eae-4ea2-bc1f-6aee6e21c0ed"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-24"
   }
 }

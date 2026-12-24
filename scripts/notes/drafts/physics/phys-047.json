@@ -3,7 +3,7 @@
   "concept_id": "phys-047",
   "subject": "physics",
   "title": "Forces and elasticity",
-  "key_idea": "Changing an object's shape needs **more than one force**. An elastic object goes back to its shape; an inelastic one doesn't. For a spring, **F = k × e** until the limit of proportionality, and the energy stored is ½ × k × e².",
+  "key_idea": "Changing an object's shape needs **more than one force**. An elastic object goes back to its shape; an inelastic one doesn't. A spring follows **F = k × e** up to the limit of proportionality, and stores ½ × k × e² of energy.",
   "sections": [
     {
       "heading": "Start here",
@@ -47,12 +47,37 @@
         },
         {
           "type": "paragraph",
-          "text": "Pull a spring with one hand and nothing holding the other end, and the whole spring just moves towards you. To change its shape, something must **pull or push back** on the other end."
+          "text": "Pull a spring with one hand and nothing holding the other end, and the whole spring just moves towards you. To change its shape, something must **pull or push back** on the other end. Below, a mass and a clamp each pull with 3 N."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The two pulls on a hanging spring",
+            "alt": "Force diagram of a spring hanging still from a clamp with a mass on its end. The clamp pulls its top up with 3 N and the mass pulls its bottom down with 3 N.",
+            "brief": {
+              "kind": "forces",
+              "object": "spring",
+              "forces": [
+                {
+                  "direction": "up",
+                  "name": "pull of clamp",
+                  "size": 3
+                },
+                {
+                  "direction": "down",
+                  "name": "pull of mass",
+                  "size": 3
+                }
+              ],
+              "toScale": true
+            }
+          }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "↔️", "lead": "Stretching:", "text": "two forces **pull** in opposite directions. A spring hung from a clamp has its weight pulling down and the clamp pulling up." },
+            { "emoji": "↔️", "lead": "Stretching:", "text": "two forces **pull** in opposite directions. A spring with a mass on it is pulled down by the mass and up by the clamp." },
             { "emoji": "🗜️", "lead": "Compressing:", "text": "two forces **push** towards each other, like squeezing a sponge between your hands." },
             { "emoji": "🏊", "lead": "Bending:", "text": "forces act at different places. On a diving board, the diver pushes down at the end and the support holds the other end." }
           ]
@@ -126,7 +151,7 @@
           "type": "worked",
           "items": [
             "A spring has k = **125 N/m**. Find the force that stretches it by **4.4 cm**.",
-            "Change cm to m: 4.4 ÷ 100 = 0.044 m",
+            "e = 4.4 ÷ 100 = 0.044 m",
             "F = k × e = 125 × 0.044 = 5.5",
             "F = **5.5 N**"
           ]
@@ -142,7 +167,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Defining k as force per unit extension, and using k = F ÷ x, is Supplement content on one course and core on the others."
+          "text": "(Supplement) Defining k as force per unit extension, and using k = F ÷ x, is Supplement content on one IGCSE course and core at GCSE."
         },
         {
           "type": "mistakes",
@@ -210,7 +235,7 @@
           "items": [
             { "emoji": "📏", "lead": "Linear part:", "text": "a **straight line through the origin**. Force and extension are directly proportional. Here that is up to 7.0 N." },
             { "emoji": "🎯", "lead": "Limit of proportionality:", "text": "the point where the line **starts to curve**. Here it is at 7.0 N and 20 cm." },
-            { "emoji": "〰️", "lead": "Non-linear part:", "text": "a **curve**. The extension is no longer proportional to the force, so F = k × e no longer works." }
+            { "emoji": "〰️", "lead": "Non-linear part:", "text": "a **curve**, bending away from the thin straight line. Force and extension are no longer proportional, so F = k × e doesn't work." }
           ]
         },
         {
@@ -226,7 +251,7 @@
           "type": "rows",
           "items": [
             { "emoji": "⬆️", "lead": "Force on the y-axis:", "text": "the gradient of the straight part **is k**. Here, 7.0 ÷ 0.20 = 35, so k = 35 N/m." },
-            { "emoji": "➡️", "lead": "Extension on the y-axis:", "text": "the gradient is **1 ÷ k**. Find the gradient, then k = 1 ÷ gradient." }
+            { "emoji": "➡️", "lead": "Extension on the y-axis:", "text": "the gradient is **1 ÷ k**. Find the gradient, then k = 1 ÷ gradient. Past the limit, this graph curves upwards." }
           ]
         },
         {
@@ -262,7 +287,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The force that stretches a spring **does work** on it. That work is stored as **elastic potential energy**. If the spring isn't inelastically deformed, the work done and the energy stored are equal."
+          "text": "The force that stretches a spring **does work** on it. That work is stored as **elastic potential energy**. If the spring isn't inelastically deformed, the work done and the energy stored are equal. IGCSE courses name this store but don't ask for these sums."
         },
         {
           "type": "equation",
@@ -280,14 +305,23 @@
           "items": [
             "A spring with k = **220 N/m** is stretched by **6.5 cm**. Find the energy stored.",
             "e = 6.5 ÷ 100 = 0.065 m",
-            "Square it first: 0.065² = 0.004225",
-            "Eₑ = 0.5 × 220 × 0.004225 = 0.46475",
-            "Eₑ = **0.46 J** (2 significant figures)"
+            "e² = 0.065² = 0.004225",
+            "Eₑ = 0.5 × 220 × 0.004225",
+            "Eₑ = 0.46475, or **0.46 J** to 2 significant figures"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A spring with k = **50 N/m** stores **0.64 J**. Find its extension.",
+            "0.64 = 0.5 × 50 × e² = 25 × e²",
+            "e² = 0.64 ÷ 25 = 0.0256",
+            "e = √0.0256 = **0.16 m**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Because the extension is squared, doubling the extension makes the energy **four times** bigger."
+          "text": "Because the extension is squared, doubling the extension makes the energy **four times** bigger. If the spring then launches something, its stored energy becomes the object's kinetic energy, so a question may ask you to set the two equal."
         },
         {
           "type": "mistakes",
@@ -529,6 +563,6 @@
       "51ed2a8e-8840-4909-97b4-a2b0981b869e"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-24"
   }
 }
