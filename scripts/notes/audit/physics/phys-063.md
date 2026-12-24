@@ -19,7 +19,7 @@
 - [readability] s3.b3: the sliders came with no words, so a tool and an astronaut appeared from nowhere. One line now sets the scene.
 - [page] s2: the sums ran on, one numbered list under another. Three small headings now part them.
 - [page] s1.b2, s2.b7 and the `cambridge_igcse` worked example: sums broke after a × or a ÷ on a phone. Shorter lines now hold them together.
-- [site] The unit kg m/s can end a line after "kg", with "m/s" on the next. It shows in s1.b4 on a phone. A number and its unit are held together, but not the two halves of this one.
+- [site] The unit kg m/s can end a line after "kg", with "m/s" on the next. It shows in s1.b4 on a phone. A number and its unit are held together, but not the two halves of this one. (Fixed 2026-12-24.)
 
 Worked through and found right: 170 g is 0.17 kg and 0.17 × 3.0 = 0.51; 6 against 5 kg m/s; 3000 − 5500 = −2500; 12 − 8 = 4; 18 000 ÷ 2400 = 7.5; 540 − 330 = 210; the practice at both ends (4.35 and 15.30 m/s); 12 ÷ 6 = 2; the sliders at both ends (0.5 kg m/s and 0.004 m/s; 50 kg m/s and 0.417 m/s); the five checks; the exam tip against the `aqa` schemes; the elastic collision and its quick check; the five worked examples against their questions and schemes (3.2 × 10⁻²³ kg m/s, 1.6, 0.19 and 2.2 m/s).
 
@@ -35,7 +35,7 @@ Worked through and found right: 170 g is 0.17 kg and 0.17 × 3.0 = 0.51; 6 again
 - s3.b2: 5.0 × 120 = 600 and 600 ÷ 750 = 0.80. The cannon's 750 and the ball's 600 can no longer be mixed up.
 - s2.b2 "A total of zero": this is the chain the `aqa` scheme wants for two cars that stop.
 - s3.b0: a firework at the top of its climb is at rest for a moment. True.
-- [site] The split of "kg" from "m/s" is real on a phone. It is also in the first answer line of the `edexcel_igcse` worked example.
+- [site] The split of "kg" from "m/s" is real on a phone. It is also in the first answer line of the `edexcel_igcse` worked example. (Fixed 2026-12-24.)
 - The two `[wanted]` lines stand: no kind draws moving carts.
 
 Signed 2026-12-24 (50766e17a7).

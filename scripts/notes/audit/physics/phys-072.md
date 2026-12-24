@@ -15,7 +15,7 @@
 - [readability] s2.b1 "Medical scans": "foetus" came at the end with no meaning. It now comes first, with "unborn baby" beside it. "Unlike X-rays" says why not being ionising matters.
 - [readability] s3.b0: "(Higher tier)" stood twice running, in the heading and in the first line. The second is out.
 - [page] s1.b4 and s2.b5: the sums broke after the first number on a phone. Shorter lines keep each product whole.
-- [site] "S-waves" can split at its hyphen, with "S-" at the end of a line. It shows twice in s3.b2 on a phone.
+- [site] "S-waves" can split at its hyphen, with "S-" at the end of a line. It shows twice in s3.b2 on a phone. (Fixed 2026-12-24.)
 
 Worked through and found right: 540 and 270 m; the slider at both ends (75 and 1500 m); the practice at both ends (97.5 and 727.5 m); 150 m in the quick check; 0.1001 m and 5.0 cm; the graph's points (15, 25, 30 and 50 s, from 5 and 3 km/s); every item in the sort; the trail's order; the five checks (30 kHz, 0.059 m); the tip against the `aqa` scheme; the uses of infrasound and the other waves in medical imaging; the four worked examples against their questions and schemes (36 m, 0.029 s).
 

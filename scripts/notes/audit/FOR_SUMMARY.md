@@ -21,7 +21,7 @@ Things the runner saw that no note's audit file says. Fold them into
 - **On a desktop**, a picture of one or two test tubes is drawn very large: its
   words are 26 px, bigger than the text around it.
 
-## Three fixes ready for a yes
+## Four fixes ready for a yes
 
 Each is a small change to code that quizzes and marking use too, so it is not
 made. Each is tested, alone and with the others, and the full test run passes.
@@ -41,3 +41,7 @@ made. Each is tested, alone and with the others, and the full test run passes.
   This spreads them between the ions. The number of electrons is the same. It is
   used in chem-016, chem-025, chem-105, achem-017, phys-011, phys-018 and
   phys-021 (`src/lib/figures/kinds/metalLattice.ts`).
+- **`orbit-label.patch`**: in the drawing of two orbits, the inner body's name
+  stands beside the outer orbit, so it seems to name that one. This joins the
+  name to its own body with a line. It is used in phys-060 and phys-088
+  (`src/lib/figures/kinds/orbitDiagram.ts`).

@@ -34,6 +34,6 @@ Worked through and found right: the sort; the comparison table; both count-rate 
 - s3.b2: "rate" is the word in the `aqa` point. s3.b1: a tube does not detect everything that enters it, so the new line is the true one.
 - s1.b3 and s3.b6: both parts are Supplement for `cambridge_igcse` alone.
 - The `[wanted]` lines are right: no kind draws beams stopped by barriers, a source with its counter, or paths bending between plates.
-- [site] s3.b9 on a phone: `counts/s` is not held to its number as other units are, so 18.0 ended one line and counts/s began the next. It can still part in a longer line.
+- [site] s3.b9 on a phone: `counts/s` is not held to its number as other units are, so 18.0 ended one line and counts/s began the next. It can still part in a longer line. (Fixed 2026-12-24.)
 
 Signed 2026-12-24 (9b1116ba22).

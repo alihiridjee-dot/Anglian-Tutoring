@@ -11,7 +11,7 @@
 - [precision] the `ocr` worked example, answer points: "perpendicular" and "no work is done" were in one line, and the scheme gives each its own mark. Now two lines.
 - [readability] s1.b0: nothing on the page said the four steps were one lap of a circle, or which way round. Now it does.
 - [readability] the `cambridge_igcse` worked example, tip: only repeated "any two from". It now gives another answer the scheme accepts.
-- [site] s2.b4: the drawing puts both names to the right of the outer circle, so "GPS satellite" sits nearer the Moon's orbit than its own. The words above the picture say who is on which circle.
+- [site] s2.b4: the drawing puts both names to the right of the outer circle, so "GPS satellite" sits nearer the Moon's orbit than its own. The words above the picture say who is on which circle. (Not fixed: questions use the same drawing. Tested fix: `scripts/notes/audit/fixes/orbit-label.patch`.)
 
 Worked through and found right: the key words; the trail's four directions; the picker's four objects; the chain from a changing direction to a force; every item of the sort; what happens when the force stops; the three mistakes; every quick check (half a lap turns north into south); the four checks (east with the centre to the north, then north with the centre to the west); the three patterns for force, speed, radius and mass against the Supplement point; the three worked examples against their questions and schemes.
 
