@@ -24,7 +24,7 @@
 - [readability] `edexcel` and `cambridge_igcse` worked examples: a list of everything a scheme takes stood as the answer, with one tick. Now two sources, as a student would write them, and the rest is in the tip.
 - [page] s0.b4 quick check: the right option was the only long one and ran to two lines. Now all three are alike.
 - [page] s2.b4, aqa.e0.b3 and the `aqa` worked example: sums broke in the middle on a phone. Reworded.
-- [site] On a phone the page breaks "man-made" after its hyphen.
+- [site] On a phone the page breaks "man-made" after its hyphen. (Left: an ordinary word can part at its hyphen, as it does in print.)
 
 Worked through and found right: the café picture; the meaning of background radiation against the `cambridge_igcse` and `edexcel_igcse` schemes and the `aqa` spec point; the five shares, which add up to 100%, and the four natural ones, 86%; why granite, height and some jobs raise it; every other item in the sort; 608 counts per minute; 0.4 × 60 = 24; the practice at both ends (273 and 885 counts per minute); 325; 250 shifts and 0.02 Sv; 500 mSv; the checks (570 counts per minute); every quick check; the four worked examples against their questions and schemes (0.072 mSv and 144 days).
 

@@ -25,7 +25,7 @@
 - [page] s3.b15 and cambridge_igcse.e0.b1 tables: on a phone the rows were headed "1", "2", "0" and "14". Now "1 half-life" and "After 14 minutes". The fractions are all in one form.
 - [page] s3.b6, cambridge_igcse.e0.b4 and the `cambridge_igcse` worked example: sums broke in the middle on a phone. Reworded.
 - [page] s1.b7 and cambridge_igcse.e0.b6 quick checks: the right option was the longest, and the options ran to three lines. Shortened and made alike.
-- [site] On a phone the page breaks "half-life" after its hyphen, and "7 days" after the number.
+- [site] On a phone the page breaks "half-life" after its hyphen, and "7 days" after the number. (Left: an ordinary word can part at its hyphen, as it does in print.)
 
 Worked through and found right: the coin picture; every point of the old curve (480 halved every 9 minutes); the mean of the twelve counts, 50; the new curve (160 halved every 14 minutes, plus 20) and the 17 minutes that halving the raw reading gives; the slider at 0, 24 and 60 minutes; 150 Bq; 9 hours; 360 mg; the practice at both ends (3840 Bq and 120 Bq); the four ratios; the seven checks (15 minutes, 400 mg, 3000 nuclei, 12 days, 12 half-lives); every quick check; the other three worked examples against their questions and schemes (552 days, 2.4 kBq, 140 days).
 

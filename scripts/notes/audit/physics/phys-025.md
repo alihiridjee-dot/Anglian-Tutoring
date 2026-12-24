@@ -17,7 +17,7 @@
 - [readability] s3.b8: said the temperature is "recorded every minute", and the graph has five points. Now says how far the heating goes.
 - [readability] s4.b3: "Supplement on one course, core on another" left a reader unsure. Now in the words the other notes use.
 - [precision] `aqa` worked example: a dash stood in for the minus sign of −190 °C.
-- [site] s1.b5, the slider: its solid and its liquid are both drawn with gaps between the particles, beside words that say liquid particles touch. A scheme would refuse that drawing of a solid. The new picture two stops later has them touching. chem-015 uses the same scene.
+- [site] s1.b5, the slider: its solid and its liquid are both drawn with gaps between the particles, beside words that say liquid particles touch. A scheme would refuse that drawing of a solid. The new picture two stops later has them touching. chem-015 uses the same scene. (Fixed 2026-12-24.)
 
 Worked through and found right: the slider at both ends and at 0 °C and 100 °C; both sorts; the heating curve, whose times keep to water's own values (1, 8 and 10 minutes for warming the ice, melting it and warming the water); 9 − 1 = 8 minutes; the four other quick checks; the tip against the `ocr` schemes; the five worked examples against their questions and schemes; and the other four checks with their marks.
 
@@ -33,7 +33,7 @@ Worked through and found right: the slider at both ends and at 0 °C and 100 °C
 - s3.b2 "Liquid": the `aqa` scheme credits stronger forces in a solid than in a liquid.
 - s3.b10: the `ocr` scheme credits overcoming the attractive forces, and the new words hold for melting and boiling alike.
 - The `[wanted]` line is right: the particle kind draws the three states only.
-- [site] The slider's line stands. At 100 °C one gas particle also drifts out of its box, and its negative temperatures have a hyphen for a minus sign.
+- [site] The slider's line stands. At 100 °C one gas particle also drifts out of its box, and its negative temperatures have a hyphen for a minus sign. (Fixed 2026-12-24.)
 - Worked again: the heating curve (42, 334 and 420 kJ for each kilogram, so 1, 8 and 10 minutes), 9 − 1 = 8 minutes, both sorts, every quick check and the five cards.
 
 Signed 2026-12-24 (50cb067125).

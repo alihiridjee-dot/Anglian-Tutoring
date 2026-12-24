@@ -5,7 +5,7 @@
 - [added] edexcel_igcse.e0.b3 math-curve: a straight line from zero, pressure against temperature in kelvin. The stop said "directly proportional" and showed nothing, and this is the graph textbooks print for it.
 - [wanted] s2.b1: a box of gas particles, each with an arrow in its own direction, some of them striking the walls. Papers print it for "how does a gas exert a pressure". The particle picture has no arrows, and without them it says nothing about motion.
 - [site] s4.b3: the graph kit can't print a number as long as −300 along the bottom, so this graph has temperature up the side, where a textbook has it along the bottom. The new words before it say so.
-- [site] s4.b8: the practice prints a negative temperature with a hyphen (-90 °C), where the rest of the page has a minus sign. Any practice that draws a negative number does the same.
+- [site] s4.b8: the practice prints a negative temperature with a hyphen (-90 °C), where the rest of the page has a minus sign. Any practice that draws a negative number does the same. (Fixed 2026-12-24.)
 - [precision] key idea: said each hit's push "is pressure". Pressure is the force on each square metre, which several schemes ask for. Said so. The analogy's last line has the same fix.
 - [accuracy] s3.b4, "There are more particles": said a sealed container always keeps the same number. Not when a liquid boils inside it, which `aqa` and `cambridge_igcse` both ask about. Now says so.
 - [coverage] s3.b4: a fourth pair, for thinking the particles spread out when a gas is heated in a fixed volume. `edexcel` asks what stays the same.
