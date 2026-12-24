@@ -1,0 +1,17 @@
+diff --git a/src/components/Shared.tsx b/src/components/Shared.tsx
+index c7033818..16267f1c 100644
+--- a/src/components/Shared.tsx
++++ b/src/components/Shared.tsx
+@@ -769,7 +769,11 @@ export function DataTable({
+       <div className="divide-y divide-border font-normal sm:hidden">
+         {rows.map((r, i) => (
+           <div key={i} className="py-3">
+-            <div className="font-display text-lg font-extrabold">{at(i, 0)}</div>
++            <div className="font-display text-lg font-extrabold">
++              {/* A number or a blank says nothing without its column's name. */}
++              {/^[\s_.]*$|^[−+-]?\d/.test(r[0]) ? <>{cell(columns[0])}: </> : null}
++              {at(i, 0)}
++            </div>
+             {r.slice(1).map((_, j) => (
+               <div key={j} className={gap ? "mt-2" : undefined}>
+                 <b>{cell(columns[j + 1])}:</b> {at(i, j + 1)}

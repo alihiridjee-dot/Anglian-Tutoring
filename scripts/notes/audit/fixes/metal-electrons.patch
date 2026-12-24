@@ -1,0 +1,46 @@
+diff --git a/src/lib/figures/kinds/metalLattice.ts b/src/lib/figures/kinds/metalLattice.ts
+index b1d94d41..6a1aa0e6 100644
+--- a/src/lib/figures/kinds/metalLattice.ts
++++ b/src/lib/figures/kinds/metalLattice.ts
+@@ -32,31 +32,17 @@ const LARGE = 34;
+ const chargeText = (n: number) => (n === 1 ? "+" : `${n}+`);
+ 
+ /**
+- * Where the electrons go: the points half a step apart over the grid and a
+- * half step round it, but the ions' own, taken farthest first from those
+- * already taken, so any number up to 40 spreads evenly and no two share a place.
++ * Where the electrons go, from the top left ion: most of them between the ions,
++ * none on one, and no two within half a gap of each other. The first 9 places,
++ * the first 18 and all 27 are each spread evenly over the whole metal.
+  */
+-function electronSpots(n: number): Pt[] {
+-  const free: Pt[] = [];
+-  for (let i = -1; i <= 5; i++)
+-    for (let j = -1; j <= 5; j++) if (i % 2 || j % 2) free.push([(i * STEP) / 2, (j * STEP) / 2]);
+-  const taken: Pt[] = [
+-    free.splice(
+-      free.findIndex(([x, y]) => x === STEP / 2 && y === STEP / 2),
+-      1,
+-    )[0],
+-  ];
+-  while (taken.length < n) {
+-    let best = 0;
+-    let far = -1;
+-    free.forEach(([x, y], k) => {
+-      const d = Math.min(...taken.map(([a, b]) => Math.hypot(x - a, y - b)));
+-      if (d > far + 1e-9) [best, far] = [k, d];
+-    });
+-    taken.push(free.splice(best, 1)[0]);
+-  }
+-  return taken;
+-}
++// prettier-ignore
++const SEA: Pt[] = [
++  [128, 92], [1, 48], [5, 203], [71, 128], [49, 3], [2, 132], [197, -36], [134, 162], [166, 37],
++  [159, 206], [-34, 90], [89, 42], [146, -40], [-36, 13], [125, 7], [41, 167], [208, 177], [47, 69],
++  [48, -38], [127, 51], [-5, -39], [114, 205], [34, 108], [-39, 199], [163, 128], [111, 128], [204, 50],
++];
++const electronSpots = (n: number): Pt[] => SEA.slice(0, n);
+ 
+ /** The alloy's atoms about its middle: [x, y, larger]. Atoms beside the larger ones are pushed out of their rows. */
+ const ALLOY: [number, number, boolean][] = [

@@ -15,3 +15,23 @@ Things the runner saw that no note's audit file says. Fold them into
   the shared `SciText`: achem-033, achem-043, aphys-072, aphys-087, phys-020.
 - **On a desktop**, a picture of one or two test tubes is drawn very large: its
   words are 26 px, bigger than the text around it.
+
+## Three fixes ready for a yes
+
+Each is a small change to code that quizzes and marking use too, so it is not
+made. Each is tested, alone and with the others, and the full test run passes.
+`git apply scripts/notes/audit/fixes/<name>.patch` puts one in.
+
+- **`table-first-column.patch`**: on a phone, a table whose first column holds
+  numbers shows each row's first number with no name: a bare "5", now "pH: 5".
+  It affects 27 tables in 24 notes, and tables in questions
+  (`src/components/Shared.tsx`, `DataTable`).
+- **`particle-symbols.patch`**: the two numbers in front of a symbol are stacked
+  only when it starts with a capital. A neutron, an electron, a proton and an α
+  show the top number, then the bottom one. This stacks them as exam papers do:
+  105 symbols in 9 notes (`src/components/Shared.tsx`, `SciText`).
+- **`metal-electrons.patch`**: in the drawing of a metal, most of the delocalised
+  electrons were outside the ions, and with 2+ and 3+ ions most were on the left.
+  This spreads them between the ions. The number of electrons is the same. It is
+  used in chem-016, chem-025, chem-105, achem-017, phys-011, phys-018 and
+  phys-021 (`src/lib/figures/kinds/metalLattice.ts`).
