@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) Most genes sit on the 22 pairs of ordinary chromosomes. A few sit on the **X chromosome**. Those are inherited along with sex, so they behave differently in males and females."
+          "text": "Most genes sit on the 22 pairs of ordinary chromosomes. Some sit on the **X chromosome**. Those are inherited along with sex, so they behave differently in males and females."
         },
         {
           "type": "paragraph",
@@ -23,7 +23,7 @@
           "items": [
             { "term": "Sex-linked characteristic", "meaning": "A feature whose gene is on a sex chromosome, which makes it more common in one sex." },
             { "term": "Sex-linked disorder", "meaning": "A disorder caused by an allele on a sex chromosome, usually the X." },
-            { "term": "Carrier", "meaning": "Has one recessive disorder allele but not the disorder, and can pass it on." }
+            { "term": "Carrier", "meaning": "Has one recessive disorder allele but not the disorder, and can pass the allele on." }
           ]
         },
         {
@@ -36,7 +36,7 @@
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) (Supplement) Where is the gene for red-green colour blindness?",
+          "q": "Where is the gene for red-green colour blindness?",
           "options": ["On the X chromosome", "On the Y chromosome", "On an ordinary chromosome"],
           "answer": 0,
           "right": "Right. That is why it is called sex-linked.",
@@ -50,7 +50,44 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) This stop covers why sex-linked disorders turn up in males far more often than in females."
+          "text": "This stop covers why sex-linked disorders turn up in males far more often than in females. About 1 in 12 men are colour blind, which is 8.3%, but only 1 in 200 women, which is 0.5%."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Colour blindness in men and women",
+            "alt": "A bar chart of colour blind in % for each sex. men: 8.3, women: 0.5.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "sex",
+                "categories": [
+                  "men",
+                  "women"
+                ]
+              },
+              "y": {
+                "title": "colour blind in %",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "colour blind",
+                  "values": [
+                    8.3,
+                    0.5
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The gap comes from the number of X chromosomes that each sex has."
         },
         {
           "type": "diagram",
@@ -75,7 +112,7 @@
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) (Supplement) Why can't a male be a carrier of colour blindness?",
+          "q": "Why can't a male be a carrier of colour blindness?",
           "options": ["He has only one copy of the gene", "His Y chromosome carries the dominant allele", "Males cannot inherit X chromosomes"],
           "answer": 0,
           "right": "Right. With one copy, if he has the allele he shows it.",
@@ -89,7 +126,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) Write the allele as a small letter above the X. Here **Xᴺ** carries the dominant allele for normal vision and **Xⁿ** carries the recessive allele for colour blindness. The Y gets no letter."
+          "text": "Write the allele as a raised letter beside the X. Here **Xᴺ** carries the dominant allele for normal vision and **Xⁿ** carries the recessive allele for colour blindness. The Y gets no letter. Haemophilia questions may use Xᴴ and Xʰ in the same way."
         },
         {
           "type": "table",
@@ -114,7 +151,7 @@
           "diagram": {
             "kind": "sort",
             "alt": "Sort each genotype into colour blind, carrier or normal vision and not a carrier.",
-            "prompt": "Sort each genotype by its phenotype.",
+            "prompt": "Sort each genotype into the right group.",
             "groups": ["Colour blind", "Carrier", "Normal, not a carrier"],
             "items": [
               { "text": "Xⁿ Y", "group": 0 },
@@ -133,7 +170,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) This stop works through a sex-linked cross. Keep the X and Y in every gamete, so you can tell sons from daughters."
+          "text": "This stop works through a sex-linked cross. Write the X or the Y in every gamete, so you can tell sons from daughters."
         },
         {
           "type": "rows",
@@ -144,20 +181,88 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "In this family the father, A, is colour blind. The mother, B, does not have the allele. Every daughter is a carrier, and no son is colour blind."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A family with a colour-blind father",
+            "alt": "A family tree of 6 people in 2 generations, lettered, with a key: squares are males, circles are females, shaded symbols are affected and half-shaded symbols are carriers. A (male, affected) and B (female) are a couple; their children are C (female, a carrier), D (male), E (female, a carrier) and F (male).",
+            "brief": {
+              "kind": "family-tree",
+              "people": [
+                {
+                  "id": "A",
+                  "sex": "male",
+                  "affected": true,
+                  "carrier": false
+                },
+                {
+                  "id": "B",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "C",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": true
+                },
+                {
+                  "id": "D",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                },
+                {
+                  "id": "E",
+                  "sex": "female",
+                  "affected": false,
+                  "carrier": true
+                },
+                {
+                  "id": "F",
+                  "sex": "male",
+                  "affected": false,
+                  "carrier": false
+                }
+              ],
+              "couples": [
+                {
+                  "parents": [
+                    "A",
+                    "B"
+                  ],
+                  "children": [
+                    "C",
+                    "D",
+                    "E",
+                    "F"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        { "type": "subheading", "text": "When the mother is a carrier" },
+        {
           "type": "steps",
           "items": [
-            { "lead": "Write the parents.", "text": "A carrier mother, Xᴺ Xⁿ, and a father with normal vision, Xᴺ Y." },
-            { "lead": "Write the gametes.", "text": "Mother: Xᴺ or Xⁿ. Father: Xᴺ or Y." },
-            { "lead": "Fill in the square.", "text": "Xᴺ Xᴺ, Xᴺ Xⁿ, Xᴺ Y, Xⁿ Y." },
-            { "lead": "Read sons and daughters apart.", "text": "No daughter is colour blind, but half are carriers. Half of the sons are colour blind.", "why": "Questions often ask about a son or a daughter, not any child." }
+            { "lead": "Write the parents", "text": "A carrier mother is Xᴺ Xⁿ. A father with normal vision is Xᴺ Y." },
+            { "lead": "Write the gametes", "text": "The mother's eggs carry Xᴺ or Xⁿ. The father's sperm carry Xᴺ or Y." },
+            { "lead": "Fill in the square", "text": "The four boxes are Xᴺ Xᴺ, Xᴺ Xⁿ, Xᴺ Y and Xⁿ Y." },
+            { "lead": "Read sons and daughters apart", "text": "No daughter is colour blind, but each has a 1 in 2 chance of being a carrier. Each son has a 1 in 2 chance of being colour blind.", "why": "Questions often ask about a son or a daughter, not any child." }
           ]
         },
         {
           "type": "table",
-          "columns": ["Gametes", "Xᴺ (father)", "Y (father)"],
+          "columns": ["Gametes", "Xᴺ (mother)", "Xⁿ (mother)"],
           "rows": [
-            ["Xᴺ (mother)", "Xᴺ Xᴺ: normal girl", "Xᴺ Y: normal boy"],
-            ["Xⁿ (mother)", "Xᴺ Xⁿ: carrier girl", "Xⁿ Y: colour-blind boy"]
+            ["Xᴺ (father)", "Xᴺ Xᴺ (girl, normal vision)", "Xᴺ Xⁿ (girl, a carrier)"],
+            ["Y (father)", "Xᴺ Y (boy, normal vision)", "Xⁿ Y (boy, colour blind)"]
           ]
         },
         {
@@ -198,12 +303,13 @@
           "type": "list",
           "items": [
             "Only males in this tree are colour blind.",
-            "Son 7 got his Xⁿ from his mother, 4, because his father gave him a Y. So 4 must be a carrier."
+            "Son 7 got his Xⁿ from his mother, 4, because his father gave him a Y. So 4 must be a carrier.",
+            "A girl is colour blind only if she gets Xⁿ from **both** parents, so her father must be colour blind."
           ]
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) (Supplement) A boy's X chromosome comes from which parent?",
+          "q": "A boy's X chromosome comes from which parent?",
           "options": ["His mother", "His father", "Either parent"],
           "answer": 0,
           "right": "Right. His father gave him the Y.",
@@ -244,7 +350,7 @@
       "worked_example": {
         "exemplar_id": "c07fd92d-edd8-4078-87b2-76a0cc472c6d",
         "source": "EDEXCEL nov 2020, Paper 1 (H), Q10(b)(ii)",
-        "question": "(Higher tier) Colour blindness is a sex-linked genetic disorder caused by a recessive allele. Colour blindness only affects 1 in 200 women.\n\n**Explain why more men than women are colour blind.**",
+        "question": "(Higher tier) Colour blindness affects approximately 1 in 12 men.\n\nColour blindness is a sex-linked genetic disorder caused by a recessive allele. Colour blindness only affects 1 in 200 women.\n\n**Explain why more men than women are colour blind.**",
         "marks": 2,
         "think": [
           "Which chromosome is the allele on?",
@@ -286,6 +392,6 @@
     ],
     "exemplar_ids": ["c07fd92d-edd8-4078-87b2-76a0cc472c6d", "63ba3028-94f4-48f2-ac36-42d1298d150e"],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

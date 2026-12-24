@@ -49,18 +49,50 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the three causes of variation. Your genome and its interaction with the environment shape your phenotype."
+          "text": "This stop covers the three causes of variation. Your genome and its interaction with the environment shape your phenotype. The picture shows one characteristic for each cause."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Three stops: the genes inherited and the environment both feed into the phenotype.",
-            "stops": [
-              { "emoji": "🧬", "label": "Genes", "word": "Inherited" },
-              { "emoji": "🌦️", "label": "Environment", "word": "Conditions" },
-              { "emoji": "🧑", "label": "Phenotype", "word": "What you see" }
-            ]
+            "kind": "figure",
+            "title": "What causes three characteristics",
+            "alt": "A flow diagram of 5 boxes in 2 rows joined by arrows. Top row: genes and environment. Bottom row: blood group, height and a scar. Arrows: from genes to blood group; from genes to height; from environment to height; from environment to a scar.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "genes",
+                  "environment"
+                ],
+                [
+                  "blood group",
+                  "height",
+                  "a scar"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "genes",
+                  "to": "blood group",
+                  "letter": ""
+                },
+                {
+                  "from": "genes",
+                  "to": "height",
+                  "letter": ""
+                },
+                {
+                  "from": "environment",
+                  "to": "height",
+                  "letter": ""
+                },
+                {
+                  "from": "environment",
+                  "to": "a scar",
+                  "letter": ""
+                }
+              ]
+            }
           }
         },
         {
@@ -75,7 +107,7 @@
           "type": "list",
           "items": [
             "Environmental factors for animals include **diet**, exercise, sunlight, disease and injury.",
-            "For plants they include **light**, water, temperature and minerals in the soil."
+            "For plants they include **light**, water, temperature and mineral ions in the soil."
           ]
         },
         {
@@ -221,19 +253,24 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⚡", "lead": "Mutation:", "text": "a random change in DNA that makes a **new allele**." },
+            { "emoji": "⚡", "lead": "Mutation:", "text": "a random change in the base sequence of DNA. This is how **new alleles** form." },
             { "emoji": "✂️", "lead": "Meiosis:", "text": "each gamete gets a different mix of alleles. This is how **sexual reproduction** shuffles alleles." },
             { "emoji": "👫", "lead": "Random mating:", "text": "any male may breed with any female. In plants, any pollen may reach any flower." },
             { "emoji": "💞", "lead": "Random fertilisation:", "text": "any male gamete may fuse with any female gamete, so each offspring gets a new combination of alleles." }
           ]
         },
+        { "type": "subheading", "text": "What mutations do" },
         {
           "type": "paragraph",
-          "text": "Every new variant first arises from a **mutation**. Most mutations have **no effect** on the phenotype, some have a **small effect**, and very few determine it. The note on mutations covers them fully."
+          "text": "Every new version of a gene, called a variant, first arises from a **mutation**. Mutations happen all the time, and ionising radiation and some chemicals make them more likely. The note on mutations covers them fully."
         },
         {
-          "type": "paragraph",
-          "text": "Mutations happen all the time. Very rarely, one gives a **new phenotype**. If that phenotype suits a change in the environment, the species can change quite quickly."
+          "type": "rows",
+          "items": [
+            { "emoji": "⚪", "lead": "Most mutations", "text": "have **no effect** on the phenotype." },
+            { "emoji": "🟡", "lead": "Some", "text": "have a **small effect** on it." },
+            { "emoji": "🌟", "lead": "Very few", "text": "determine it, and give a **new phenotype**. If that suits a change in the environment, the species can change quite quickly." }
+          ]
         },
         {
           "type": "quick-check",
@@ -325,7 +362,7 @@
             {
               "type": "quick-check",
               "q": "A weightlifter builds large arm muscles. Will her children inherit them?",
-              "options": ["No, it is an acquired characteristic", "Yes, all features are inherited", "Only her sons will"],
+              "options": ["No, they are acquired", "Yes, all features are inherited", "Only her sons will"],
               "answer": 0,
               "right": "Right. Training changed her muscles, not her genes.",
               "wrong": "Not quite. Did training change her DNA?"
@@ -376,12 +413,16 @@
             {
               "type": "steps",
               "items": [
-                { "lead": "Choose a feature", "text": "A continuous one, such as hand span, or a discontinuous one, such as pea seed colour." },
+                { "lead": "Choose a feature", "text": "Pick a continuous feature, such as hand span, or a discontinuous one, such as pea seed colour." },
                 { "lead": "Use a large sample", "text": "Measure or count at least 30 individuals of the same species.", "why": "A large sample makes the pattern clear." },
                 { "lead": "Record", "text": "Measure continuous features to the same precision, such as the nearest 0.5 cm." },
                 { "lead": "Group", "text": "Put continuous values into equal classes, such as 16.0 to 16.9 cm, and tally each class." },
                 { "lead": "Plot", "text": "Draw a **histogram** for continuous data and a **bar chart** for discontinuous data." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You may also be asked for the **mean** of some results. Add them up, then divide by how many there are."
             },
             {
               "type": "worked",
@@ -453,6 +494,6 @@
       "40368fc4-352c-4b28-a7f9-381095ef3df5"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

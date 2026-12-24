@@ -54,7 +54,7 @@
             },
             {
               "term": "Variant",
-              "meaning": "An individual with a different version of a gene, so a different phenotype."
+              "meaning": "A different version of a gene, also called an **allele**. It can change the **phenotype**, the characteristics an organism shows."
             },
             {
               "term": "Selection pressure",
@@ -93,40 +93,73 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the steps of natural selection. They are the same for every species, so learn them in order."
+          "text": "This stop covers the steps of natural selection. They are the same for every species, so learn them in order. The picture shows what happens in each generation."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Five stops: variation in the population, more offspring than can survive, the better adapted survive, they breed and pass on their alleles, and over many generations the population changes.",
-            "stops": [
-              {
-                "emoji": "🎨",
-                "label": "Variation",
-                "word": "All different"
-              },
-              {
-                "emoji": "🐣",
-                "label": "Too many young",
-                "word": "Competition"
-              },
-              {
-                "emoji": "💪",
-                "label": "Best suited",
-                "word": "Survive"
-              },
-              {
-                "emoji": "🧬",
-                "label": "Breed",
-                "word": "Pass on alleles"
-              },
-              {
-                "emoji": "⏳",
-                "label": "Generations",
-                "word": "Population changes"
-              }
-            ]
+            "kind": "figure",
+            "title": "Natural selection in each generation",
+            "alt": "A flow diagram of 7 boxes in 5 rows joined by arrows. Top row: variation in the population. Next row: more born than can survive. Next row: better suited and less suited. Next row: more survive and breed and fewer survive and breed. Bottom row: useful allele more common. Arrows: from variation in the population to more born than can survive; from more born than can survive to better suited; from more born than can survive to less suited; from better suited to more survive and breed; from less suited to fewer survive and breed; from more survive and breed to useful allele more common; from fewer survive and breed to useful allele more common.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "variation in the population"
+                ],
+                [
+                  "more born than can survive"
+                ],
+                [
+                  "better suited",
+                  "less suited"
+                ],
+                [
+                  "more survive and breed",
+                  "fewer survive and breed"
+                ],
+                [
+                  "useful allele more common"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "variation in the population",
+                  "to": "more born than can survive",
+                  "letter": ""
+                },
+                {
+                  "from": "more born than can survive",
+                  "to": "better suited",
+                  "letter": ""
+                },
+                {
+                  "from": "more born than can survive",
+                  "to": "less suited",
+                  "letter": ""
+                },
+                {
+                  "from": "better suited",
+                  "to": "more survive and breed",
+                  "letter": ""
+                },
+                {
+                  "from": "less suited",
+                  "to": "fewer survive and breed",
+                  "letter": ""
+                },
+                {
+                  "from": "more survive and breed",
+                  "to": "useful allele more common",
+                  "letter": ""
+                },
+                {
+                  "from": "fewer survive and breed",
+                  "to": "useful allele more common",
+                  "letter": ""
+                }
+              ]
+            }
           }
         },
         {
@@ -230,12 +263,12 @@
             {
               "emoji": "🌟",
               "lead": "Rarely useful:",
-              "text": "most mutations do nothing. Very rarely one gives a phenotype **better suited** to the environment."
+              "text": "most mutations have **no effect** on the phenotype. Very rarely one gives a phenotype **better suited** to the environment."
             },
             {
               "emoji": "🎯",
               "lead": "Not by chance:",
-              "text": "selection is not random. The environment decides which variants survive."
+              "text": "selection is not random. The environment decides which variants spread. If the environment changes, a different variant may do best."
             }
           ]
         },
@@ -251,7 +284,7 @@
               "right": "Individuals don't change. The **population** changes as survivors pass on alleles."
             },
             {
-              "wrong": "It happens in one generation.",
+              "wrong": "Evolution happens in one generation.",
               "right": "It takes **many generations**."
             }
           ]
@@ -305,6 +338,10 @@
               "text": "The allele for long roots becomes more common, until most of the population has long roots."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph follows the grass for 60 generations. Its numbers are made up."
         },
         {
           "type": "diagram",
@@ -501,7 +538,7 @@
                 },
                 {
                   "emoji": "📉",
-                  "lead": "No survivors to breed:",
+                  "lead": "Few left to breed:",
                   "text": "few or none have an advantage, so few reproduce and the species **cannot evolve**."
                 },
                 {
@@ -588,7 +625,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) **Adaptation** is also the name of a process: the result of natural selection."
+              "text": "**Adaptation** is also the name of a process. These four parts make up its meaning."
             },
             {
               "type": "rows",
@@ -682,6 +719,6 @@
       "24dcfe0b-9442-44e6-8504-a57ef68cccf9"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }
