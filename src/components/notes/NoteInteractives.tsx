@@ -88,7 +88,11 @@ function Verdict({ ok, children }: { ok: boolean; children: ReactNode }) {
       className={`${ok ? "tint-emerald" : "tint-rose"} flex items-center gap-2 font-bold text-[color-mix(in_oklab,var(--tint)_80%,var(--foreground))]`}
       role="status"
     >
-      {ok ? <Check className="size-5" aria-hidden /> : <X className="size-5" aria-hidden />}
+      {ok ? (
+        <Check className="size-5 shrink-0" aria-hidden />
+      ) : (
+        <X className="size-5 shrink-0" aria-hidden />
+      )}
       {children}
     </p>
   );
@@ -462,7 +466,7 @@ export function Practice({ d }: { d: PracticeDiagram }) {
         <Verdict ok={verdict}>
           {verdict
             ? holdTogether(`Correct: ${values.answer}`)
-            : `Not quite. Give your answer to ${d.answer.decimals} decimal place${d.answer.decimals === 1 ? "" : "s"}, or look at the working.`}
+            : `Not quite. Give your answer to ${d.answer.decimals ? `${d.answer.decimals} decimal place${d.answer.decimals === 1 ? "" : "s"}` : "the nearest whole number"}, or look at the working.`}
         </Verdict>
       ) : null}
       {working ? (
