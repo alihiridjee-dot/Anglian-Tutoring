@@ -29,9 +29,9 @@ made. Each is tested, alone and with the others, and the full test run passes.
 
 - **`table-first-column.patch`**: on a phone, a table whose first column holds
   numbers shows each row's first number with no name: a bare "5", now "pH: 5".
-  It affects 27 tables in 24 notes, and tables in questions. It also leaves out
-  the colon after a heading that asks a question ("Use it?:"), in three notes
-  (`src/components/Shared.tsx`, `DataTable`).
+  It affects 42 tables in 37 notes: 24 of the notes' own and 18 in worked exam
+  questions. It also leaves out the colon after a heading that asks a question
+  ("Use it?:"), in three notes (`src/components/Shared.tsx`, `DataTable`).
 - **`particle-symbols.patch`**: the two numbers in front of a symbol are stacked
   only when it starts with a capital. A neutron, an electron, a proton and an α
   show the top number, then the bottom one. This stacks them as exam papers do:
@@ -53,6 +53,9 @@ made. Each is tested, alone and with the others, and the full test run passes.
   drawn atom, and 2,075 worked exam questions against the real ones. Another
   219 exam questions, in the notes done before this run, had no pack here to be
   compared with.
+- The practice questions: over their whole range none gives an impossible number,
+  and read by eye the values are believable. Three printed an answer without its
+  unit (achem-052, achem-053, achem-071), which their writer gets.
 - What didn't match is in `redo/`, one file a note: for notes not yet re-read,
   the writer gets it (abio-006, abio-025, abio-073, achem-018, achem-019,
   achem-038, aphys-025, aphys-033, aphys-037). For a note already signed, it is
@@ -62,10 +65,9 @@ made. Each is tested, alone and with the others, and the full test run passes.
 
 They were read under the older brief, which didn't add pictures or list the ones
 missing. The figures pass of 8 December had given eight of them a picture
-(achem-003, achem-007, aphys-004, aphys-041,
-chem-002, chem-076, phys-002, phys-076). 133 of their 381 stops have a
-picture (35%), about where the GCSE notes stood before the re-read (33%). They
-are live. About seven batches would give
-them the same pass, if Ali wants it. Signed notes don't come up in `next`, so it
-needs a list of its own: the 56 are the notes whose audit file was added before
-22 December.
+(achem-003, achem-007, aphys-004, aphys-041, chem-002, chem-076, phys-002,
+phys-076). 133 of their 381 stops have a picture (35%), about where the GCSE
+notes stood before the re-read (33%). They are live. About seven batches would
+give them the same pass, if Ali wants it. Signed notes don't come up in `next`,
+so it needs a list of its own: the 56 are the notes whose audit file was added
+before 22 December.
