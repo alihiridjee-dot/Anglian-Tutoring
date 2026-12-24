@@ -23,7 +23,7 @@
 - [page] s3.b1: gravity had a picture of a magnet, which is a different force. Now a clamp, as in the note on fusion.
 - [left] The `edexcel_igcse` layer has no worked example, though its pack holds two good three-mark questions. The pass can't add one.
 - [left] Two points listed for `cambridge_igcse`, what the Sun is made of and the light-year, are taught in the notes on the life cycle of stars and on light-years.
-- [site] s1.b4 and ocr.e0.b5: as in phys-060, the names stand to the right of the outer circle, so the inner body's name is nearer the wrong orbit. The words above each picture say which is which.
+- [site] s1.b4 and ocr.e0.b5: as in phys-060, the names stand to the right of the outer circle, so the inner body's name is nearer the wrong orbit. The words above each picture say which is which. (Not fixed: questions use the same drawing. Tested fix: `scripts/notes/audit/fixes/orbit-label.patch`.)
 
 Worked through and found right: all eight diameters against the Earth's, the order and the letters of the memory line; every item of the sort; the two trails; the balance in a star; the story from an Earth-centred to a Sun-centred model against its scheme; geostationary and polar orbits; the accretion steps; every quick check; the five cards and their marks; the four worked examples against their questions and schemes.
 
