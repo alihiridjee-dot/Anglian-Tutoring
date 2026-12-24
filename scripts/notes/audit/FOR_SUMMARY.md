@@ -47,7 +47,7 @@ made. Each is tested, alone and with the others, and the full test run passes.
   name to its own body with a line. It is used in phys-060 and phys-088
   (`src/lib/figures/kinds/orbitDiagram.ts`).
 
-## Checked by a script, over every note (24 Dec)
+## Checked by a script (24 Dec), over every note unless it says otherwise
 
 - About 6,000 sums, 1,657 chemical equations, 44 nuclear equations, the working
   of 454 practice questions, the relative formula masses, the electrons in every
@@ -59,8 +59,23 @@ made. Each is tested, alone and with the others, and the full test run passes.
   unit (achem-052, achem-053, achem-071), which their writer gets.
 - What didn't match is in `redo/`, one file a note: for notes not yet re-read,
   the writer gets it (abio-006, abio-025, abio-073, achem-018, achem-019,
-  achem-038, aphys-025, aphys-033, aphys-037). For a note already signed, it is
-  still to be corrected: chem-062 and aphys-020.
+  achem-038, aphys-025, aphys-033, aphys-037). Four signed notes had one small
+  slip each, corrected and signed again on 24 December: chem-062, aphys-020,
+  bio-101 and phys-041.
+- The "Check yourself" cards: all 3,307 show enough points for their marks, and
+  the 323 that ask for a number of things carry the marks to match.
+- The labels of 2,391 parts of formulas, and the places of the right answers in
+  4,189 quick checks (even on the page: 1,304, 1,369 and 1,280 in first, second
+  and third place). In the notes already re-read the right answer is much longer
+  than the others in 7%, and in those to come in 21%.
+- Spelling, common slips of English, a and an, board names and UK spelling: none
+  wrong in any note.
+- 655 notes at 360 px, a small phone (all but the 17 on hold in the older
+  layout): nothing sticks out of the page or is cut off.
+- Text against its background, in 26 notes: all easy to read but one of the
+  site's own colours. White on the biology green is 3.4 to 1, and 4.5 is the
+  usual minimum for small text. It shows in the chosen chips of biology's
+  activities and on the ticks.
 
 ## The 56 notes finished before this run
 
