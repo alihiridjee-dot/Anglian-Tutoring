@@ -3,7 +3,7 @@
   "concept_id": "bio-111",
   "subject": "biology",
   "title": "Genetic engineering",
-  "key_idea": "**Genetic engineering** changes an organism's genes to give it a feature it needs. A gene is cut out with a **restriction enzyme**, joined into a **vector** such as a plasmid with **ligase**, and carried into a new cell. Bacteria then make human insulin; crops resist pests or weedkiller.",
+  "key_idea": "**Genetic engineering** changes an organism's genes to give it a desired characteristic. A gene is cut out with a **restriction enzyme**, joined by **ligase** into a **vector** such as a plasmid, and carried into a new cell. Bacteria then make human insulin; crops resist pests or weedkiller.",
   "sections": [
     {
       "heading": "Start here",
@@ -15,12 +15,12 @@
         },
         {
           "type": "analogy",
-          "text": "Think of copying one recipe from a friend's cookbook into yours. You cut the page out, tape it into your book, and post the book home. Now your kitchen can make that dish.",
+          "text": "Think of moving one recipe from a friend's cookbook to your kitchen. You cut the page out, tape it into a small notebook and carry the notebook home. Now your kitchen can make that dish.",
           "map": [
             { "emoji": "📄", "lead": "The recipe:", "text": "the **gene** you want." },
             { "emoji": "✂️", "lead": "The scissors:", "text": "a **restriction enzyme**, which cuts DNA." },
             { "emoji": "🩹", "lead": "The tape:", "text": "**ligase**, which joins DNA." },
-            { "emoji": "📦", "lead": "The parcel:", "text": "a **vector**, which carries the gene into the new cell." }
+            { "emoji": "📓", "lead": "The notebook:", "text": "a **vector**, which carries the gene into the new cell." }
           ]
         },
         { "type": "subheading", "text": "Key words" },
@@ -57,12 +57,13 @@
             { "emoji": "🧪", "lead": "Herbicide resistance:", "text": "crops survive a weedkiller that kills the weeds around them." },
             { "emoji": "🐛", "lead": "Insect resistance:", "text": "crops make a substance that kills **insect pests** that eat them." },
             { "emoji": "🦠", "lead": "Disease resistance:", "text": "crops resist a disease that would damage them." },
+            { "emoji": "🏜️", "lead": "Tougher crops:", "text": "crops survive a drought or a frost that would kill others." },
             { "emoji": "🍎", "lead": "Better food:", "text": "bigger, better fruit, or crops with more vitamins and better **nutritional quality**." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Crops whose genes have been changed are called **GM crops**. They generally give bigger yields."
+          "text": "Crops whose genes have been changed are called **GM crops**. They generally give bigger **yields**: more crop from the same field."
         },
         { "type": "subheading", "text": "Why herbicide resistance raises yield" },
         {
@@ -122,10 +123,80 @@
             { "lead": "Open the vector", "text": "Cut a bacterial plasmid with the **same** restriction enzyme.", "why": "The same enzyme leaves matching, complementary sticky ends, so the gene and plasmid fit together." },
             { "lead": "Join", "text": "Mix them. The sticky ends pair up, and **ligase** joins the gene into the plasmid. This makes a **recombinant plasmid**." },
             { "lead": "Insert", "text": "The vector carries the gene into the new cell: here, the plasmid is taken up by a bacterium." },
-            { "lead": "Or use a virus", "text": "A **virus** can be the vector instead. The gene is joined into the virus's DNA, and the virus puts it into the cell it infects." },
             { "lead": "Multiply", "text": "The bacterium divides again and again. Every new cell has a copy of the plasmid." },
-            { "lead": "Make the protein", "text": "The bacteria **express** the gene: they read it and make the human protein." }
+            { "lead": "Make the protein", "text": "The bacteria **express** the gene: they read it and make the human protein.", "why": "All organisms use the same genetic code, so a bacterium can read a human gene." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Steps 1 to 3 make a recombinant plasmid",
+            "alt": "A flow diagram of 7 boxes in 5 rows joined by arrows. Top row: human DNA and bacterial plasmid. Next row: restriction enzyme cuts. Next row: gene with sticky ends and plasmid with sticky ends. Next row: ligase joins. Bottom row: recombinant plasmid. Arrows: from human DNA to restriction enzyme cuts; from bacterial plasmid to restriction enzyme cuts; from restriction enzyme cuts to gene with sticky ends; from restriction enzyme cuts to plasmid with sticky ends; from gene with sticky ends to ligase joins; from plasmid with sticky ends to ligase joins; from ligase joins to recombinant plasmid.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "human DNA",
+                  "bacterial plasmid"
+                ],
+                [
+                  "restriction enzyme cuts"
+                ],
+                [
+                  "gene with sticky ends",
+                  "plasmid with sticky ends"
+                ],
+                [
+                  "ligase joins"
+                ],
+                [
+                  "recombinant plasmid"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "human DNA",
+                  "to": "restriction enzyme cuts",
+                  "letter": ""
+                },
+                {
+                  "from": "bacterial plasmid",
+                  "to": "restriction enzyme cuts",
+                  "letter": ""
+                },
+                {
+                  "from": "restriction enzyme cuts",
+                  "to": "gene with sticky ends",
+                  "letter": ""
+                },
+                {
+                  "from": "restriction enzyme cuts",
+                  "to": "plasmid with sticky ends",
+                  "letter": ""
+                },
+                {
+                  "from": "gene with sticky ends",
+                  "to": "ligase joins",
+                  "letter": ""
+                },
+                {
+                  "from": "plasmid with sticky ends",
+                  "to": "ligase joins",
+                  "letter": ""
+                },
+                {
+                  "from": "ligase joins",
+                  "to": "recombinant plasmid",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A **virus** can be the vector instead of a plasmid. The gene is joined into the virus's DNA, and the virus puts it into the cell it infects."
         },
         {
           "type": "diagram",
@@ -239,7 +310,7 @@
             {
               "type": "quick-check",
               "q": "Why is a gene put into a crop when it is a single cell, not a full-grown plant?",
-              "options": ["Because grown plants have no DNA", "So the plant grows faster", "So every cell of the plant that grows from it has the gene"],
+              "options": ["So that the grown plant needs no DNA", "So that the plant grows much faster", "So that every cell gets the new gene"],
               "answer": 2,
               "right": "Right. Each cell division copies the new gene into the next cells.",
               "wrong": "Not quite. Think about how many cells would get the gene in each case."
@@ -356,7 +427,7 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "⏩", "lead": "Fast:", "text": "they have a **rapid reproduction rate**, so they soon make huge numbers of cells." },
+                { "emoji": "⏩", "lead": "Fast:", "text": "they have a **rapid reproduction rate**, so they soon make huge numbers of identical cells." },
                 { "emoji": "🧩", "lead": "Skilled:", "text": "they can make **complex molecules**, such as proteins." },
                 { "emoji": "⚖️", "lead": "(Supplement) Few worries:", "text": "there are **few ethical concerns** over changing and growing them." },
                 { "emoji": "⭕", "lead": "(Supplement) Plasmids:", "text": "they contain **plasmids**, ready-made rings of DNA to carry a new gene." }
@@ -365,7 +436,7 @@
             {
               "type": "quick-check",
               "q": "Why does a fast reproduction rate matter to a company making a human protein?",
-              "options": ["Lots of bacteria, and so lots of protein, are made quickly", "Fast-growing bacteria never die", "It makes the protein safer"],
+              "options": ["More protein is made in less time", "Fast-growing bacteria never die", "The protein is safer to use"],
               "answer": 0,
               "right": "Right. More cells, sooner, means more product.",
               "wrong": "Not quite. Think about how much protein each extra cell adds."
@@ -407,11 +478,11 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🧼", "lead": "Aseptic:", "text": "the tank is sterilised first, so no other microorganisms get in to contaminate or compete." },
+                { "emoji": "🧼", "lead": "Aseptic:", "text": "the tank is sterilised with **steam** first, so no other microorganisms contaminate it or compete for food." },
                 { "emoji": "🥣", "lead": "Food:", "text": "a nutrient broth gives the bacteria what they need to grow." },
                 { "emoji": "🌀", "lead": "Mixing:", "text": "paddles stir the contents, so food and oxygen reach every cell." },
                 { "emoji": "💨", "lead": "Oxygen:", "text": "air is bubbled in for aerobic respiration." },
-                { "emoji": "🌡️", "lead": "Temperature and pH:", "text": "kept at the best values for the bacteria's enzymes." }
+                { "emoji": "🌡️", "lead": "Temperature and pH:", "text": "kept at the best values for the bacteria's enzymes. A **cooling jacket** of cold water takes heat away." }
               ]
             },
             {
@@ -436,7 +507,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "e47e1787-ae3f-4ea4-bd60-864917265b60",
       "bd6ac9e8-038e-488d-b404-d6627d252bd9",
