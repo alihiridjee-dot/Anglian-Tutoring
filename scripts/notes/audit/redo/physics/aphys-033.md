@@ -1,5 +1,5 @@
-# aphys-033: a lead, not an earlier pass
+# aphys-033: a small lead, not an earlier pass
 
-- s5.b6, first line: "as in the picture above". The diverging lens is drawn in s3,
-  and a student sees one stop at a time, so there is no picture above. Draw it
-  here if it helps, or drop the words.
+- s5.b6, first line: "as in the picture above". The diverging lens is drawn two
+  stops up the page, in s3, so it is hard to find from here. Name the stop, draw
+  it here if that helps, or drop the words.
