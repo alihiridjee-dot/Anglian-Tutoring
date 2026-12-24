@@ -10,7 +10,7 @@
 - [precision] edexcel.e0.b1 last step: "turns it into electricity" didn't say what "it" was, or that the turbine drives the generator.
 - [readability] s3.b3: lowering and raising the rods were numbered 1 and 2, as if one came after the other. They are two choices, so now two rows under a small heading.
 - [readability] edexcel_igcse.e0.b2: the stop went from shielding to waste with nothing to say so. A small heading now does.
-- [site] cambridge_igcse.e0.b1 on a phone: the equation breaks before its arrow, as it should, but the two rows sit so close that uranium's 92 is nearly level with rubidium's 90, and the two coloured boxes touch. A little more room between rows would do it.
+- [site] cambridge_igcse.e0.b1 on a phone: the equation breaks before its arrow, as it should, but the two rows sit so close that uranium's 92 is nearly level with rubidium's 90, and the two coloured boxes touch. A little more room between rows would do it. (Fixed 2026-12-24.)
 
 Worked through and found right: the mousetrap picture; what goes in and what comes out of one fission, against the `aqa`, `ocr` and `edexcel_igcse` schemes; moderator and control rods, and the predictor's four answers; E = N × e, 2400 MJ ÷ 3.0 × 10⁻¹¹ J = 8.0 × 10¹⁹; the practice sums for each number it can pick; 1.4 × 10⁹ ÷ (4.0 × 10¹⁹) = 3.5 × 10⁻¹¹ J; both nuclide equations, top and bottom; for and against; every quick check; the five checks; the five worked examples against their questions and schemes.
 
