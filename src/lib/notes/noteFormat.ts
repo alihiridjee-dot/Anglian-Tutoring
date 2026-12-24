@@ -1454,6 +1454,38 @@ const HELD: [RegExp, string][] = [
 export const holdTogether = (text: string) =>
   HELD.reduce((t, [gap, held]) => t.replace(gap, held), text);
 
+/** What a note types for a small letter that has no character of its own. */
+const SMALL = new RegExp(
+  [
+    // A label: R_f, c_rms, A_OL, ν_μ. SciText has its own for one after a raised letter, ᴬ_ZY.
+    /(?<=[\p{Lu}\p{Ll}\p{Mn}\d)])_([A-Z][A-Za-z]*|[a-z]+|\d+|[α-ω])/u,
+    // A power in brackets, a decimal or a fraction: e^(−Eₐ/RT), 2^1.4, A^⅓.
+    /\^(?:\(((?:[^()]|\([^()]*\))+)\)|(\d+\.\d+|[¼-¾⅐-⅞]))/u,
+  ]
+    .map((r) => r.source)
+    .join("|"),
+  "gu",
+);
+
+type SmallRun = { text: string; kind: "text" | "sub" | "sup" | "typed" };
+
+/** Text split at its small letters. "typed" is what typed one: the _, or the ^ and its brackets. */
+export function smallRuns(text: string): SmallRun[] {
+  const runs: SmallRun[] = [];
+  const push = (kind: SmallRun["kind"], t: string) => t && runs.push({ text: t, kind });
+  let at = 0;
+  for (const m of text.matchAll(SMALL)) {
+    const [whole, label, power, plain] = m;
+    push("text", text.slice(at, m.index));
+    push("typed", power ? "^(" : whole[0]);
+    push(label ? "sub" : "sup", label ?? power ?? plain);
+    if (power) push("typed", ")");
+    at = m.index + whole.length;
+  }
+  push("text", text.slice(at));
+  return runs;
+}
+
 /** What capitals would spoil: a formula (NaCl, PCl₅), a symbol (pH, Kc, v, β⁻), a unit (mol/dm³). */
 const OWN_CASE = new RegExp(
   `(${[

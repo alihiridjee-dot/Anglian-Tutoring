@@ -25,7 +25,8 @@ import {
   PredictorSceneView,
 } from "@/components/notes/SceneLibrary";
 import { BookOpen, Eye, EyeOff, ArrowRight, RotateCcw } from "lucide-react";
-import { DataTable, Meter, PageHeader, SciBlock, SciText } from "@/components/Shared";
+import { DataTable, Meter, PageHeader, SciBlock } from "@/components/Shared";
+import { SciText } from "@/components/notes/NoteText";
 import { SUBJECT_LABEL, SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
 import {
   enzymeFactor,

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import { SciBlock, SciText } from "@/components/Shared";
+import { SciBlock } from "@/components/Shared";
+import { SciText } from "@/components/notes/NoteText";
 import { SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
 import {
   inlineRuns,

@@ -12,7 +12,7 @@
  * With no arrows it is only the formula, broken over lines in the same way.
  */
 import { useId, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { SciText } from "@/components/Shared";
+import { SciText } from "@/components/notes/NoteText";
 import { sciRuns, toSciNotation } from "@/lib/platform/sciNotation";
 import { arrowSpan, type EquationArrow } from "@/lib/notes/noteFormat";
 import {

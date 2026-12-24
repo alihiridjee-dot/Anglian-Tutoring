@@ -10,6 +10,7 @@ import {
   inlineRuns,
   noteLayerFor,
   partClue,
+  smallRuns,
   pickNoteLayer,
   resultDecimals,
   sequencePlaces,
@@ -244,6 +245,46 @@ describe("partClue", () => {
       ["Ca²⁺ calcium", "Two Ca²⁺ ions bind to troponin."],
     ])
       expect(partClue({ name, detail })).toBe(detail);
+  });
+});
+
+describe("small letters typed with _ or ^", () => {
+  // What a student sees: ⌄ before a low run and ⌃ before a high one.
+  const seen = (text: string) =>
+    smallRuns(text)
+      .map((r) => ({ text: r.text, sub: `⌄${r.text}|`, sup: `⌃${r.text}|`, typed: "" })[r.kind])
+      .join("");
+
+  test("a label is drawn low, and stops at its own end", () => {
+    expect(seen("N = nN_A")).toBe("N = nN⌄A|");
+    expect(seen("c_rms = 500 m/s")).toBe("c⌄rms| = 500 m/s");
+    expect(seen("A_OL(V₊ − V₋)")).toBe("A⌄OL|(V₊ − V₋)");
+    expect(seen("I_Aω_A")).toBe("I⌄A|ω⌄A|");
+    expect(seen("ν̄_μ and v_B²")).toBe("ν̄⌄μ| and v⌄B|²");
+  });
+
+  test("a power is drawn high, without its brackets", () => {
+    expect(seen("k = Ae^(−Eₐ/RT)")).toBe("k = Ae⌃−Eₐ/RT|");
+    expect(seen("10^((8 − 3 + 5) ÷ 5) pc")).toBe("10⌃(8 − 3 + 5) ÷ 5| pc");
+    expect(seen("R = r₀A^⅓, and 5^1.4 = 9.5")).toBe("R = r₀A⌃⅓|, and 5⌃1.4| = 9.5");
+  });
+
+  test("a gap to fill in, and what SciText draws, are left alone", () => {
+    for (const text of [
+      "called ______.",
+      "a ____m wire",
+      "ᴬ_ZY",
+      "v²_max",
+      "SO4^2-",
+      "10^-3",
+      "f(x)",
+    ])
+      expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
+    expect(
+      smallRuns("I₀e^(−μx)")
+        .map((r) => r.text)
+        .join(""),
+    ).toBe("I₀e^(−μx)");
   });
 });
 

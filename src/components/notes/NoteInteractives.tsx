@@ -2,7 +2,7 @@ import { useMemo, useState, type ReactNode } from "react";
 import { ArrowDown, ArrowUp, Check, RotateCcw, X } from "lucide-react";
 import { evaluate, parseFormula } from "@/lib/notes/formula";
 import { answerReadings, flipSign, roundAnswer } from "@/lib/notes/practiceAnswer";
-import { SciText } from "@/components/Shared";
+import { SciText } from "@/components/notes/NoteText";
 import {
   fillTemplate,
   fillWorking,
