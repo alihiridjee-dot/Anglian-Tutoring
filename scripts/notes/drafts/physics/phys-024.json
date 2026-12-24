@@ -73,7 +73,7 @@
               },
               {
                 "name": "Ruler or vernier callipers",
-                "detail": "Measures the length, width and height of a regular solid. Callipers have a smaller resolution, so they suit small objects."
+                "detail": "Measures the length, width and height of a regular solid. Callipers show a smaller change than a ruler, so they suit small objects."
               },
               {
                 "name": "Measuring cylinder",
@@ -81,7 +81,7 @@
               },
               {
                 "name": "Eureka can",
-                "detail": "A can with a spout. Filled to the spout, it pours out exactly the volume of water an object pushes aside."
+                "detail": "A can with a spout, also called a displacement can. Filled to the spout, it pours out exactly the volume of water an object pushes aside."
               },
               {
                 "name": "Thread",
@@ -113,7 +113,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A regular solid, such as a cuboid, has straight sides. You can work out its volume from its measurements."
+          "text": "A regular solid has a simple shape, such as a cuboid. You can work out its volume from its measurements."
         },
         {
           "type": "steps",
@@ -140,9 +140,37 @@
         {
           "type": "worked",
           "items": [
-            "A block measures **3.0 cm × 2.0 cm × 2.0 cm** and has a mass of **31.2 g**.",
+            "A block is **3.0 cm by 2.0 cm by 2.0 cm**. Its mass is **31.2 g**. Find its density.",
             "V = 3.0 × 2.0 × 2.0 = 12 cm³",
             "ρ = 31.2 ÷ 12 = **2.6 g/cm³**, which is 2600 kg/m³"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The block and its three measurements",
+            "alt": "A cuboid drawn in 3D with its three measurements marked: length 3.0 cm, width 2.0 cm and height 2.0 cm.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "cm",
+              "decimals": 1,
+              "sizes": {
+                "width": 3,
+                "height": 2,
+                "depth": 2
+              },
+              "letters": {}
+            }
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "For a **cylinder or a disc**, the volume is the area of its end × its height.",
+            "For a **ball**, hold it between two blocks and measure the gap. That is its diameter. Halve it to get r, then use V = 4/3 × π × r³.",
+            "For something **thin**, such as a metal strip, measure a stack of several and divide by the number."
           ]
         },
         {
@@ -194,13 +222,17 @@
             },
             {
               "lead": "Subtract.",
-              "text": "Volume of stone = new reading − starting reading."
+              "text": "The stone's volume is the new reading minus the starting one."
             },
             {
               "lead": "Divide.",
               "text": "Density = mass ÷ volume."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are the readings for one stone, before and after it goes in. Each small division is 2 cm³."
         },
         {
           "type": "diagram",
@@ -243,8 +275,12 @@
           }
         },
         {
-          "type": "paragraph",
-          "text": "The stone's volume is 58 − 40 = 18 cm³. If it has a mass of 45 g, its density is 45 ÷ 18 = 2.5 g/cm³."
+          "type": "worked",
+          "items": [
+            "This stone has a mass of **45 g**. Find its density.",
+            "V = 58 − 40 = 18 cm³",
+            "ρ = 45 ÷ 18 = **2.5 g/cm³**"
+          ]
         },
         {
           "type": "subheading",
@@ -264,9 +300,13 @@
             },
             {
               "lead": "Collect every drop.",
-              "text": "The water collected has the same volume as the object."
+              "text": "Read the volume of the water in the measuring cylinder. It is the same as the volume of the object."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both methods need an object that **sinks**. Wood is less dense than water, so it floats. It pushes aside less water than its own volume, and the volume you find is too small."
         },
         {
           "type": "diagram",
@@ -288,7 +328,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate the density of an object from its mass and the water levels before and after it goes in.",
-            "question": "An object that sinks has a mass of {m} g. A measuring cylinder holds {i} cm³ of water. With the object in, the level reads {f} cm³. Calculate the density of the object.",
+            "question": "An object that sinks has a mass of {m} g. A measuring cylinder holds {i} cm³ of water. With the object in, the level reads {f} cm³. Calculate the density of the object, to 2 decimal places.",
             "variables": [
               {
                 "id": "m",
@@ -353,7 +393,7 @@
           "items": [
             {
               "lead": "Weigh the empty cylinder.",
-              "text": "Or put it on the balance and press zero (tare).",
+              "text": "Record the cylinder's mass in g, or press zero (tare) with it on the balance.",
               "why": "Then you can take the cylinder's mass away, leaving just the liquid's."
             },
             {
@@ -363,7 +403,7 @@
             },
             {
               "lead": "Weigh again.",
-              "text": "Mass of liquid = full reading − empty reading."
+              "text": "The liquid's mass is the full reading minus the empty one."
             },
             {
               "lead": "Divide.",
@@ -374,18 +414,22 @@
         {
           "type": "worked",
           "items": [
-            "Empty cylinder: **72.0 g**. With **50.0 cm³** of oil: **118.0 g**.",
-            "Mass of oil = 118.0 − 72.0 = 46.0 g",
+            "An empty cylinder has a mass of **72.0 g**. With **50.0 cm³** of oil in it, the mass is **118.0 g**. Find the density of the oil.",
+            "m = 118.0 − 72.0 = 46.0 g",
             "ρ = 46.0 ÷ 50.0 = **0.92 g/cm³**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The same subtraction works for a **gas** in a container: weigh the container with no gas in it, then full."
         },
         {
           "type": "quick-check",
           "q": "Why zero the balance with the empty cylinder on it?",
           "options": [
-            "So the reading is the mass of the liquid alone",
-            "So the liquid doesn't spill",
-            "So the volume reads correctly"
+            "So it reads the mass of the liquid alone",
+            "So it reads the mass of the cylinder alone",
+            "So it reads the two masses together"
           ],
           "answer": 0,
           "right": "Yes. Zeroing takes away the cylinder's mass for you.",
@@ -420,7 +464,7 @@
             {
               "emoji": "🔒",
               "lead": "You keep the same:",
-              "text": "the same zeroed balance and measuring cylinder, and dry samples weighed before they go in water."
+              "text": "the balance and the measuring cylinder. Weigh every sample dry, before it goes in water."
             }
           ]
         },
@@ -436,7 +480,7 @@
               "right": "Eye level with the bottom of the meniscus: no parallax error"
             },
             {
-              "wrong": "Eureka can not filled to the spout, or drips not collected",
+              "wrong": "Not filling the eureka can to the spout, or missing some drips",
               "right": "Fill until it drips, wait, then collect every drop"
             },
             {
@@ -452,14 +496,14 @@
         {
           "type": "list",
           "items": [
-            "A measuring cylinder with smaller divisions, or a balance with more decimal places, has a smaller **resolution**, so readings are more precise.",
+            "A measuring cylinder with smaller divisions, or a balance with more decimal places, has a better **resolution**: it shows a smaller change, so readings are more precise.",
             "A bigger volume of liquid makes a reading error a smaller fraction of the total.",
             "Repeat each measurement and take a mean. This reduces the effect of random errors and shows up anomalies."
           ]
         },
         {
           "type": "tip",
-          "text": "When a question asks how to make a result **more accurate**, name a specific step, such as reading at eye level or using a cylinder with smaller divisions. Some mark schemes give no mark for \"repeat and take a mean\", though others accept it, so never give it as your only improvement."
+          "text": "When a question asks how to be **more accurate**, name a specific step, such as reading at eye level. Some mark schemes give nothing for \"repeat and take a mean\", so never give it on its own."
         },
         {
           "type": "quick-check",
@@ -489,12 +533,12 @@
     },
     {
       "q": "An empty beaker has a mass of 85.0 g. With 40.0 cm³ of a liquid in it, the mass is 117.2 g. Calculate the density of the liquid.",
-      "a": "Mass of liquid = 117.2 − 85.0 = 32.2 g. ρ = 32.2 ÷ 40.0 = 0.805 g/cm³, about 0.81 g/cm³.",
+      "a": "Mass of liquid = 117.2 − 85.0 = 32.2 g. ρ = 32.2 ÷ 40.0 = 0.805 g/cm³.",
       "marks": 3,
       "points": [
         "Mass of liquid = **32.2 g**",
         "ρ = 32.2 ÷ 40.0",
-        "= **0.81 g/cm³** (0.805)"
+        "= **0.805 g/cm³**"
       ]
     },
     {
@@ -502,8 +546,7 @@
       "a": "Any two: the can was not filled to the spout; some drips were not collected; the object was not fully under water; water splashed out.",
       "marks": 2,
       "points": [
-        "Can **not filled to the spout**, or drips not collected",
-        "Object **not fully submerged**, or water splashed out"
+        "Any two: the can was **not filled to the spout**; some drips were **not collected**; the object was **not fully under water**; water **splashed out**."
       ]
     },
     {
@@ -630,7 +673,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "bd41094a-c05e-47a3-b02a-5fc869c893cd",
       "4b04e177-b7df-48ce-a00d-8f731a9df7fd",

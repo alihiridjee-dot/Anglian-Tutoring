@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A current can flow one way all the time, or keep reversing. Cells and batteries give the first kind. The mains sockets at home give the second."
+          "text": "A current can flow one way all the time, or keep reversing. Cells, batteries and solar cells give the first kind. The mains sockets at home give the second."
         },
         {
           "type": "analogy",
@@ -50,7 +50,7 @@
             },
             {
               "term": "Direct p.d.",
-              "meaning": "A p.d. that is always in the same direction. It drives a direct current."
+              "meaning": "A p.d. (**voltage**) that is always in the same direction. It drives a direct current."
             },
             {
               "term": "Alternating p.d.",
@@ -68,7 +68,7 @@
           ],
           "answer": 0,
           "right": "Right. Batteries and cells push charge one way only.",
-          "wrong": "Not quite. The mains supply at home reverses direction."
+          "wrong": "Not quite. Which of them pushes charge one way only?"
         }
       ]
     },
@@ -216,18 +216,114 @@
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "What makes it a.c. is the change of **direction**, not a change of size.",
-            "A d.c. that gets bigger and smaller is still d.c., as long as it never reverses."
-          ]
+          "type": "paragraph",
+          "text": "What makes it a.c. is the change of **direction**, not a change of size. The p.d. below rises to 6 V and falls to 2 V, but its line never crosses zero. It never reverses, so it is still d.c."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A direct p.d. that gets bigger and smaller",
+            "alt": "A graph of p.d. against time from 0 to 40 ms. The line is a wave that rises to +6 V and falls to +2 V, over and over. It stays above zero the whole time, so it is d.c.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "y": {
+                "title": "p.d. in V",
+                "min": -8,
+                "max": 8,
+                "step": 2
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "d.c.",
+                  "points": [
+                    [
+                      0,
+                      4
+                    ],
+                    [
+                      2.5,
+                      5.41
+                    ],
+                    [
+                      5,
+                      6
+                    ],
+                    [
+                      7.5,
+                      5.41
+                    ],
+                    [
+                      10,
+                      4
+                    ],
+                    [
+                      12.5,
+                      2.59
+                    ],
+                    [
+                      15,
+                      2
+                    ],
+                    [
+                      17.5,
+                      2.59
+                    ],
+                    [
+                      20,
+                      4
+                    ],
+                    [
+                      22.5,
+                      5.41
+                    ],
+                    [
+                      25,
+                      6
+                    ],
+                    [
+                      27.5,
+                      5.41
+                    ],
+                    [
+                      30,
+                      4
+                    ],
+                    [
+                      32.5,
+                      2.59
+                    ],
+                    [
+                      35,
+                      2
+                    ],
+                    [
+                      37.5,
+                      2.59
+                    ],
+                    [
+                      40,
+                      4
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
           "items": [
             {
-              "wrong": "a.c. means the current changes size",
-              "right": "a.c. means the current changes **direction**"
+              "wrong": "Any line that goes up and down is a.c.",
+              "right": "Only a line that **crosses zero** is a.c."
             },
             {
               "wrong": "In a.c. the charges travel round the circuit",
@@ -239,9 +335,9 @@
           "type": "quick-check",
           "q": "A supply's p.d.–time graph keeps dipping below zero. What does that tell you?",
           "options": [
-            "It is a.c.: the p.d. reverses direction",
-            "It is d.c. that is running down",
-            "The supply is faulty"
+            "It is a.c.",
+            "It is d.c.",
+            "It could be either"
           ],
           "answer": 0,
           "right": "Yes. Below zero means the p.d. points the other way, so it alternates.",
@@ -265,18 +361,18 @@
           "items": [
             {
               "emoji": "🔁",
-              "lead": "Frequency: 50 Hz",
-              "text": "50 complete cycles every second. The **hertz** (Hz) means cycles per second."
+              "lead": "Frequency",
+              "text": "is **50 Hz**. The **hertz** (Hz) means cycles per second, so there are 50 complete cycles every second."
             },
             {
               "emoji": "⏱️",
               "lead": "One cycle",
-              "text": "takes 1 ÷ 50 = **0.020 s**, which is 20 ms. The time for one cycle is the **period**: period = 1 ÷ frequency."
+              "text": "takes **0.020 s**, or 20 ms. This time is the **period**. It is 1 ÷ frequency, here 1 ÷ 50."
             },
             {
               "emoji": "⚡",
-              "lead": "p.d.: about 230 V",
-              "text": "between the live wire and neutral."
+              "lead": "p.d.",
+              "text": "is about **230 V** between the live wire and the neutral wire."
             },
             {
               "emoji": "🔄",
@@ -289,7 +385,8 @@
           "type": "list",
           "items": [
             "A phone or laptop charger changes the mains a.c. into a small direct p.d. for the battery.",
-            "Batteries need d.c. to charge, because charge must be pushed one way into them."
+            "Batteries need d.c. to charge, because charge must be pushed one way into them.",
+            "A **diode** lets current through one way only, so it can change a.c. into d.c. An LED on an a.c. supply flashes: it lights only while the current flows its way."
           ]
         },
         {
@@ -399,6 +496,15 @@
         "0.10 ÷ 0.020 = 5 cycles",
         "2 changes per cycle: **10** times"
       ]
+    },
+    {
+      "q": "State the frequency and the p.d. of the UK mains supply, with a unit for each.",
+      "a": "The frequency is 50 Hz and the p.d. is about 230 V.",
+      "marks": 2,
+      "points": [
+        "Frequency: **50 Hz**",
+        "p.d.: about **230 V**"
+      ]
     }
   ],
   "boards": {
@@ -498,7 +604,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "dbe2ebcc-b375-4696-a42d-696b747c9834",
       "2e48e850-95fc-4f51-a5d2-513a9aec7de5",

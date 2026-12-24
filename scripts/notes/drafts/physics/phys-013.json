@@ -3,7 +3,7 @@
   "concept_id": "phys-013",
   "subject": "physics",
   "title": "I–V characteristics, thermistors and LDRs",
-  "key_idea": "An **I–V graph** shows how current changes with potential difference. A fixed resistor gives a straight line through the origin. A filament lamp curves as it heats. A diode conducts one way only. Thermistor and LDR resistance falls as temperature or light rises.",
+  "key_idea": "An **I–V graph** shows how current changes with potential difference. A fixed resistor gives a straight line through the origin. A filament lamp gives a curve as it heats. A diode conducts one way only. A thermistor's resistance falls as it warms, and an LDR's as light gets brighter.",
   "sections": [
     {
       "heading": "Start here",
@@ -42,24 +42,24 @@
           "items": [
             {
               "emoji": "📏",
-              "lead": "Fixed resistor",
-              "text": "Resistance stays the same, as long as its temperature does."
+              "lead": "Fixed resistor.",
+              "text": "Its resistance stays the same, as long as its temperature does."
             },
             {
               "emoji": "🔀",
-              "lead": "Lamps, diodes, thermistors and LDRs",
-              "text": "Resistance is **not constant**. It changes as the current through them changes, or with their temperature or the light on them."
+              "lead": "Lamps, diodes, thermistors and LDRs.",
+              "text": "Their resistance is **not constant**. It changes as the current through them changes, or with their temperature or the light on them."
             },
             {
               "emoji": "➖",
-              "lead": "Negative values",
-              "text": "mean the p.d. and current point the other way. You get them by swapping the supply's connections."
+              "lead": "Negative values.",
+              "text": "These mean the p.d. and current are in the opposite direction. You get them by swapping the supply's connections."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) On one course, sketching and explaining these three I–V graphs is Supplement content. On the others it is core."
+          "text": "(Supplement) If your course splits into Core and Supplement, the I–V graphs of a resistor, a lamp and a diode are Supplement. If your course has no Supplement, they are core for you."
         },
         {
           "type": "quick-check",
@@ -84,7 +84,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop compares a 30 Ω fixed resistor with a filament lamp, from −6 V to +6 V."
+          "text": "This stop compares a 30 Ω fixed resistor with a filament lamp, from −6 V to +6 V. On this graph the origin (0 V, 0 mA) is in the middle, not in the corner."
         },
         {
           "type": "diagram",
@@ -193,7 +193,7 @@
         {
           "type": "list",
           "items": [
-            "At constant temperature its graph is a **straight line through the origin**.",
+            "At constant temperature its graph is a **straight line through the origin**. If it gets hot, its resistance rises and the line curves.",
             "Current is directly proportional to p.d.: double the p.d. and the current doubles.",
             "So its resistance stays the same. A conductor like this is called **ohmic**.",
             "A steeper line means more current for each volt, so a smaller resistance."
@@ -216,14 +216,19 @@
           "items": [
             "Its graph is a curve that gets **less steep** as the p.d. rises.",
             "Each extra volt adds less current than the one before, so the **resistance increases**.",
+            "The current is **not** directly proportional to the p.d. From 1 V to 2 V the p.d. doubles, but the current only goes from 100 mA to 150 mA.",
             "The curve has the same shape for negative p.d.: a lamp works either way round."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A metal is made of positive **ions**, with electrons moving between them. Here is how more current leads to more resistance."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Why a lamp's resistance rises: more current, more collisions of electrons with ions, a hotter filament, more resistance.",
+            "alt": "Why a lamp's resistance rises: more current, more collisions of electrons with ions, a hotter filament, ions that vibrate more and are hit more often, more resistance.",
             "stops": [
               {
                 "emoji": "⚡",
@@ -241,6 +246,11 @@
                 "word": "Filament heats up"
               },
               {
+                "emoji": "📳",
+                "label": "Ions vibrate more",
+                "word": "Even more collisions"
+              },
+              {
                 "emoji": "🧱",
                 "label": "Resistance",
                 "word": "Goes up"
@@ -251,8 +261,8 @@
         {
           "type": "worked",
           "items": [
-            "At **1.0 V** the lamp's current is 0.10 A: R = 1.0 ÷ 0.10 = **10 Ω**",
-            "At **6.0 V** the lamp's current is 0.20 A: R = 6.0 ÷ 0.20 = **30 Ω**",
+            "At **1.0 V** the lamp carries 100 mA (0.10 A): R = 1.0 ÷ 0.10 = **10 Ω**",
+            "At **6.0 V** the lamp carries 200 mA (0.20 A): R = 6.0 ÷ 0.20 = **30 Ω**",
             "The resistance has tripled, because the filament is much hotter."
           ]
         },
@@ -275,7 +285,7 @@
         },
         {
           "type": "tip",
-          "text": "To explain a lamp's rising resistance, link the steps in order: the filament heats up, there are more collisions, of electrons with the ions in the metal."
+          "text": "To explain a lamp's rising resistance, say three things: the filament heats up, there are more collisions, and it is **electrons** that collide with the ions."
         },
         {
           "type": "quick-check",
@@ -369,18 +379,18 @@
           "items": [
             {
               "emoji": "➡️",
-              "lead": "Forward",
+              "lead": "Forward.",
               "text": "Once the p.d. passes a small value, the current rises steeply. The resistance is low."
             },
             {
               "emoji": "⬅️",
-              "lead": "Reverse",
+              "lead": "Reverse.",
               "text": "The diode has a **very high resistance**, so the current is almost zero."
             },
             {
               "emoji": "💡",
-              "lead": "LED",
-              "text": "Same graph shape. It lights only when the current flows the forward way."
+              "lead": "LED.",
+              "text": "Its graph has the same shape. It lights only when the current flows the forward way. An a.c. supply keeps reversing the current, so the LED flashes on and off."
             }
           ]
         },
@@ -427,7 +437,7 @@
           "items": [
             {
               "term": "Thermistor (NTC)",
-              "meaning": "Its resistance decreases as its temperature increases."
+              "meaning": "A temperature-dependent resistor. Its resistance decreases as its temperature increases. NTC stands for negative temperature coefficient."
             },
             {
               "term": "LDR",
@@ -597,12 +607,12 @@
           "items": [
             {
               "emoji": "🏠",
-              "lead": "Thermostat",
-              "text": "A thermistor senses the room temperature and switches a heating system on or off."
+              "lead": "Thermostat.",
+              "text": "A thermistor senses the room temperature. The circuit uses its resistance to switch the heating on or off."
             },
             {
               "emoji": "🌃",
-              "lead": "Lights at dusk",
+              "lead": "Lights at dusk.",
               "text": "As it gets dark, an LDR's resistance rises. The circuit uses that change to switch a lamp on."
             }
           ]
@@ -723,7 +733,7 @@
           "items": [
             {
               "lead": "Loop.",
-              "text": "Join the supply, a variable resistor, an **ammeter** and the component in series."
+              "text": "Join the supply, a switch, a variable resistor, an **ammeter** and the component in series."
             },
             {
               "lead": "Voltmeter.",
@@ -735,25 +745,26 @@
               "why": "A range of readings is what draws the line."
             },
             {
+              "lead": "Cool.",
+              "text": "Switch off between readings.",
+              "why": "A component that warms up changes its resistance."
+            },
+            {
               "lead": "Repeat.",
               "text": "Take each reading more than once and find a mean.",
-              "why": "It spots and reduces random errors."
+              "why": "Anomalies show up, and the mean reduces the effect of random errors."
             },
             {
               "lead": "Reverse.",
               "text": "Swap the supply's connections and repeat.",
               "why": "This gives the negative half of the graph."
-            },
-            {
-              "lead": "Cool.",
-              "text": "Switch off between readings.",
-              "why": "A component that warms up changes its resistance."
             }
           ]
         },
         {
           "type": "list",
           "items": [
+            "To see how the resistance changes, work out R = V ÷ I for each pair of readings.",
             "To test a thermistor, change its temperature and measure V and I each time.",
             "To test an LDR, change the light falling on it."
           ]
@@ -768,7 +779,7 @@
           ],
           "answer": 0,
           "right": "Right. A better ammeter reads the current more precisely, but it doesn't change the p.d.",
-          "wrong": "Not quite. Two of these change what pushes the current round the loop."
+          "wrong": "Not quite. Step 3 above lists the ways to set a new p.d."
         }
       ]
     }
@@ -882,7 +893,7 @@
       "worked_example": {
         "exemplar_id": "02d778ff-a56f-4799-8ed5-69069b84ae04",
         "source": "OCR jun 2024, Paper 3, Q18(c)",
-        "question": "A student has written two sentences about the resistance of different electrical components.\n\n*The resistance of a filament lamp is so high in one direction, that no current can pass through.*\n\n*The resistance of a thermistor changes as the light intensity changes.*\n\nThe student has made two mistakes about the components.\n\n**Identify the mistakes and write the correct word or words to replace each of them.**",
+        "question": "A student has written two sentences about the resistance of different electrical components.\n\n“The resistance of a filament lamp is so high in one direction, that no current can pass through.”\n\n“The resistance of a thermistor changes as the light intensity changes.”\n\nThe student has made two mistakes about the components.\n\n**Identify the mistakes and write the correct word or words to replace each of them.**",
         "marks": 4,
         "think": [
           "Which component blocks current in one direction? Not a lamp.",
@@ -892,10 +903,10 @@
         "answer_points": [
           "Mistake 1: filament lamp.",
           "Correct word: diode (or LED).",
-          "Mistake 2: light intensity, corrected to temperature.",
-          "Or: thermistor, corrected to light-dependent resistor (LDR)."
+          "Mistake 2: light intensity.",
+          "Correct word: temperature."
         ],
-        "tip": "For the second mistake either fix scores: change the component to an LDR, or change light intensity to temperature."
+        "tip": "The second mistake can be fixed another way: change the thermistor to a light-dependent resistor (LDR)."
       },
       "extra": [
         {
@@ -913,9 +924,59 @@
               "type": "list",
               "items": [
                 "Resistance is **directly proportional** to length: double the length and the resistance doubles.",
-                "So a graph of resistance against length is a straight line through the origin.",
+                "So a graph of resistance against length is a straight line through the origin. On the one below, 50 cm has 4.0 Ω and 100 cm has 8.0 Ω.",
                 "Keep the current small and switch off between readings, so the wire stays cool."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Resistance against length for a wire",
+                "alt": "Resistance in ohms against length in centimetres for a wire: a straight line through the origin, with 4 Ω at 50 cm and 8 Ω at 100 cm.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "length in cm",
+                    "min": 0,
+                    "max": 100,
+                    "step": 25
+                  },
+                  "y": {
+                    "title": "resistance in Ω",
+                    "min": 0,
+                    "max": 10,
+                    "step": 2
+                  },
+                  "series": [
+                    {
+                      "name": "wire",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          25,
+                          2
+                        ],
+                        [
+                          50,
+                          4
+                        ],
+                        [
+                          75,
+                          6
+                        ],
+                        [
+                          100,
+                          8
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "quick-check",
@@ -1015,7 +1076,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "69aa4ef6-b189-497b-a1a4-f63a3c7e884d",
       "7bbf38c6-0e92-4039-ae5f-f81e17a2dd55",

@@ -50,7 +50,7 @@
             },
             {
               "term": "Density",
-              "meaning": "How much mass is packed into each unit of volume."
+              "meaning": "**Mass per unit volume**: how much mass is packed into each unit of volume."
             }
           ]
         },
@@ -131,12 +131,12 @@
             {
               "emoji": "🧱",
               "lead": "Solid.",
-              "text": "Particles touch, in a **regular pattern**. They **vibrate** about fixed positions. So a solid keeps its shape."
+              "text": "Particles touch, in a **regular pattern**. They **vibrate** about fixed positions. So a solid keeps its shape and its volume."
             },
             {
               "emoji": "💧",
               "lead": "Liquid.",
-              "text": "Particles still touch, but are arranged at **random**. They slide past each other. So a liquid flows and takes the shape of its container."
+              "text": "Particles still touch, but are arranged at **random**. They slide past each other. So a liquid flows and takes the shape of its container, but keeps its volume."
             },
             {
               "emoji": "💨",
@@ -257,23 +257,48 @@
             {
               "emoji": "🔁",
               "lead": "g/cm³ to kg/m³:",
-              "text": "**multiply by 1000**. Water is 1.0 g/cm³ = 1000 kg/m³."
+              "text": "**multiply by 1000**. Water has a density of 1.0 g/cm³, which is 1000 kg/m³."
             },
             {
               "emoji": "📦",
               "lead": "cm³ to m³:",
-              "text": "1 m³ = 100 × 100 × 100 = 1 000 000 cm³, so **divide by 1 000 000**."
+              "text": "**divide by 1 000 000**. A cubic metre is a cube of side 100 cm. Its volume is 100 × 100 × 100, which is 1 000 000 cm³."
             }
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "One cubic metre, in centimetres",
+            "alt": "A cube with each side marked 100 cm: its width, its height and its depth. It is one cubic metre.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "cm",
+              "decimals": 0,
+              "sizes": {
+                "width": 100,
+                "height": 100,
+                "depth": 100
+              },
+              "letters": {}
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
-            "A wooden block has a mass of **0.30 kg** and a volume of **400 cm³**.",
-            "Volume in m³: 400 ÷ 1 000 000 = 0.0004 m³",
-            "ρ = m ÷ V = 0.30 ÷ 0.0004 = **750 kg/m³**",
-            "In g/cm³: 750 ÷ 1000 = **0.75 g/cm³**. Check: 300 g ÷ 400 cm³ = 0.75 g/cm³"
+            "A wooden block has a mass of **0.30 kg** and a volume of **400 cm³**. Find its density in kg/m³ and in g/cm³.",
+            "400 ÷ 1 000 000 = 0.0004 m³",
+            "ρ = 0.30 ÷ 0.0004 = **750 kg/m³**",
+            "750 ÷ 1000 = **0.75 g/cm³**",
+            "300 g ÷ 400 cm³ gives 0.75 too."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now change the mass and the volume. More mass in the same volume means a higher density."
         },
         {
           "type": "diagram",
@@ -360,7 +385,7 @@
           "items": [
             {
               "wrong": "Using cm³ with a density in kg/m³",
-              "right": "Change cm³ to m³ first: divide by 1 000 000"
+              "right": "Change the volume to m³ first"
             },
             {
               "wrong": "Dividing by 1000 to change cm³ to m³",
@@ -378,11 +403,11 @@
           "options": [
             "2500 kg/m³",
             "0.0004 kg/m³",
-            "100 kg/m³"
+            "250 kg/m³"
           ],
           "answer": 0,
           "right": "Right. 0.50 ÷ 0.00020 = 2500 kg/m³.",
-          "wrong": "Not quite. Divide the mass by the volume."
+          "wrong": "Not quite. Divide the mass by the volume, then check your zeros."
         }
       ]
     },
@@ -398,42 +423,51 @@
           "text": "The same substance has a different density in each state. This stop explains why, using the particles."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "Why a gas is much less dense than the liquid it came from: the mass stays the same, the particles spread far apart, the volume grows hugely, so the density falls a lot.",
-            "stops": [
-              {
-                "emoji": "⚖️",
-                "label": "Same mass",
-                "word": "No particles lost"
-              },
-              {
-                "emoji": "↔️",
-                "label": "Far apart",
-                "word": "Big gaps"
-              },
-              {
-                "emoji": "📦",
-                "label": "Huge volume",
-                "word": "Much more space"
-              },
-              {
-                "emoji": "⬇️",
-                "label": "Low density",
-                "word": "Mass ÷ big volume"
-              }
-            ]
-          }
-        },
-        {
           "type": "list",
           "items": [
             "In a solid and a liquid the particles **touch**, so lots of mass fits in a small volume: high density.",
             "A liquid is usually only a little less dense than its solid. Its particles still touch, just less neatly.",
-            "In a gas the particles are **far apart**. The same mass fills a much bigger volume, so the density is far lower.",
-            "Water is the odd one out: ice is less dense than liquid water, which is why ice floats."
+            "In a gas the particles are **far apart**. The same mass fills a much bigger volume, so the density is far lower."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Liquid A, gas B: the same ten particles",
+            "alt": "Two boxes of the same size. In box A, ten particles of a liquid touch and fill only the bottom of the box. In box B, the same ten particles are a gas, spread far apart through the whole box.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 10
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 10
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Water is the odd one out: ice is less dense than liquid water, so ice floats. An object floats if it is **less dense** than the liquid."
         },
         {
           "type": "subheading",
@@ -446,9 +480,11 @@
         {
           "type": "worked",
           "items": [
-            "180 g of liquid water has a density of 1.0 g/cm³, so its volume is 180 ÷ 1.0 = 180 cm³.",
-            "It freezes. The mass is still **180 g**, and ice has a density of 0.92 g/cm³.",
-            "V = m ÷ ρ = 180 ÷ 0.92 = 195.65… cm³, about **196 cm³**. The ice takes up more space."
+            "**180 g** of water freezes. Water has a density of 1.0 g/cm³ and ice 0.92 g/cm³. Find the volume before and after, to the nearest cm³.",
+            "The mass stays at **180 g**.",
+            "Water: V = 180 ÷ 1.0 = **180 cm³**",
+            "Ice: V = 180 ÷ 0.92 = **196 cm³**",
+            "The ice takes up more space."
           ]
         },
         {
@@ -511,6 +547,17 @@
       "points": [
         "Mass is still **45 g**",
         "V = 45 ÷ 0.80 = **56 cm³** (56.25)"
+      ]
+    },
+    {
+      "q": "A solid melts. Describe how the arrangement and the motion of its particles change.",
+      "a": "In the solid the particles touch in a regular pattern and vibrate about fixed positions. In the liquid they still touch, but they are arranged at random and slide past each other.",
+      "marks": 4,
+      "points": [
+        "Solid: touching in a **regular pattern**",
+        "Solid: **vibrate** about fixed positions",
+        "Liquid: still touching, but at **random**",
+        "Liquid: **slide past** each other"
       ]
     }
   ],
@@ -732,7 +779,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "a71909cb-78e4-4320-a85d-190c20804675",
       "de0e77b3-8ca5-46a5-91d8-5244da45d799",

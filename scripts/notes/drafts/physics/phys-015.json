@@ -3,7 +3,7 @@
   "concept_id": "phys-015",
   "subject": "physics",
   "title": "Series and parallel circuits",
-  "key_idea": "In **series** there is one path: the current is the same everywhere, the p.d. is shared and resistances add. In **parallel** each branch has the full p.d., the branch currents add up, and the total resistance is less than the smallest resistor.",
+  "key_idea": "In **series** there is one path: the current is the same everywhere, the p.d. is shared and resistances add. In **parallel** each branch has the full p.d., the branch currents add up, and the total resistance is less than that of the smallest resistor.",
   "sections": [
     {
       "heading": "Start here",
@@ -90,7 +90,7 @@
           "options": [
             "In series",
             "In parallel",
-            "It can't be told"
+            "You can't tell"
           ],
           "answer": 0,
           "right": "Right. Unscrewing one breaks the only loop, so the current stops everywhere.",
@@ -132,10 +132,11 @@
         {
           "type": "equation",
           "label": "Total resistance in series",
-          "formula": "R_total = R₁ + R₂",
+          "formula": "R = R₁ + R₂",
           "arrows": [
             {
-              "point": "R_total",
+              "point": "R",
+              "in": "R =",
               "label": "Total resistance (Ω)"
             },
             {
@@ -151,10 +152,11 @@
         {
           "type": "worked",
           "items": [
-            "A **12 V** supply is in series with a **5.0 Ω** and a **15 Ω** resistor.",
-            "R_total = 5.0 + 15 = **20 Ω**",
+            "A **12 V** supply is in series with a **5.0 Ω** and a **15 Ω** resistor. Find the current and the p.d. across each resistor.",
+            "Total: R = 5.0 + 15 = **20 Ω**",
             "I = V ÷ R = 12 ÷ 20 = **0.60 A**, the same through both.",
-            "p.d. across 5.0 Ω: 0.60 × 5.0 = **3.0 V**. Across 15 Ω: 0.60 × 15 = **9.0 V**",
+            "5.0 Ω: V = 0.60 × 5.0 = **3.0 V**",
+            "15 Ω: V = 0.60 × 15 = **9.0 V**",
             "Check: 3.0 + 9.0 = 12 V, the supply p.d."
           ]
         },
@@ -163,8 +165,13 @@
           "items": [
             "The bigger resistor gets the **bigger share** of the p.d.: at the same current, more resistance means more p.d.",
             "Why resistance adds: the current must pass through every resistor, so each one opposes it again.",
-            "A higher supply p.d. pushes a bigger current. More components, or bigger ones, give a smaller current."
+            "A higher supply p.d. pushes a bigger current. More components, or ones with more resistance, give a smaller current.",
+            "If one resistance falls, the shares change. An LDR in brighter light has less resistance, so the current rises. The other resistor then takes more of the p.d., and the LDR gets less."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now change the supply or a resistor. The two p.d.s always add up to the supply p.d."
         },
         {
           "type": "diagram",
@@ -235,7 +242,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Find the current in a series circuit of two resistors.",
-            "question": "Resistors of {R1} Ω and {R2} Ω are in series with a {V} V supply. Calculate the current.",
+            "question": "Resistors of {R1} Ω and {R2} Ω are in series with a {V} V supply. Calculate the current, to 3 decimal places.",
             "variables": [
               {
                 "id": "R1",
@@ -262,8 +269,8 @@
               "decimals": 3
             },
             "working": [
-              "R_total = {R1} + {R2}",
-              "I = V ÷ R_total",
+              "Total: R = {R1} + {R2}",
+              "I = V ÷ R = {V} ÷ ({R1} + {R2})",
               "I = {answer} A"
             ]
           }
@@ -322,7 +329,7 @@
             {
               "emoji": "📉",
               "lead": "Resistance",
-              "text": "in total is **less than the smallest** resistor."
+              "text": "in total is **less than** that of the smallest resistor."
             }
           ]
         },
@@ -341,8 +348,8 @@
         {
           "type": "worked",
           "items": [
-            "**0.80 A** flows into a junction. One branch takes **0.35 A**.",
-            "Other branch = 0.80 − 0.35 = **0.45 A**"
+            "**0.80 A** flows into a junction. One branch takes **0.35 A**. What does the other take?",
+            "I = 0.80 − 0.35 = **0.45 A**"
           ]
         },
         {
@@ -352,53 +359,66 @@
         {
           "type": "worked",
           "items": [
-            "An **18 Ω** and a **9.0 Ω** resistor are in parallel on a **9.0 V** supply.",
-            "Each branch has 9.0 V. I₁ = 9.0 ÷ 18 = **0.50 A**. I₂ = 9.0 ÷ 9.0 = **1.0 A**",
-            "Supply current = 0.50 + 1.0 = **1.5 A**",
-            "Total resistance = 9.0 ÷ 1.5 = **6.0 Ω**, less than 9.0 Ω."
+            "An **18 Ω** and a **9.0 Ω** resistor are in parallel on a **9.0 V** supply. Find the supply current and the total resistance.",
+            "Each branch has the full 9.0 V.",
+            "18 Ω: I = 9.0 ÷ 18 = **0.50 A**",
+            "9.0 Ω: I = 9.0 ÷ 9.0 = **1.0 A**",
+            "Supply: I = 0.50 + 1.0 = **1.5 A**",
+            "Total: R = 9.0 ÷ 1.5 = **6.0 Ω**, less than 9.0 Ω."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Branch currents add up",
-            "alt": "A bar chart of current: 0.50 A in the 18 Ω branch, 1.0 A in the 9.0 Ω branch and 1.5 A from the supply. The supply bar equals the two branch bars added together.",
+            "title": "How the current splits and joins again",
+            "alt": "The current in the parallel circuit. 1.5 A comes from the supply and splits: 0.50 A goes through the 18 Ω resistor and 1.0 A through the 9.0 Ω resistor. The two join again, and 1.5 A goes back to the supply.",
             "brief": {
-              "kind": "bar-chart",
-              "x": {
-                "title": "branch or supply",
-                "categories": [
-                  "18 Ω",
-                  "9.0 Ω",
-                  "supply"
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "1.5 A from the supply"
+                ],
+                [
+                  "0.50 A through 18 Ω",
+                  "1.0 A through 9.0 Ω"
+                ],
+                [
+                  "1.5 A back to the supply"
                 ]
-              },
-              "y": {
-                "title": "current in A",
-                "min": 0,
-                "max": 1.5,
-                "step": 0.5
-              },
-              "series": [
+              ],
+              "arrows": [
                 {
-                  "name": "current",
-                  "values": [
-                    0.5,
-                    1.0,
-                    1.5
-                  ]
+                  "from": "1.5 A from the supply",
+                  "to": "0.50 A through 18 Ω",
+                  "letter": ""
+                },
+                {
+                  "from": "1.5 A from the supply",
+                  "to": "1.0 A through 9.0 Ω",
+                  "letter": ""
+                },
+                {
+                  "from": "0.50 A through 18 Ω",
+                  "to": "1.5 A back to the supply",
+                  "letter": ""
+                },
+                {
+                  "from": "1.0 A through 9.0 Ω",
+                  "to": "1.5 A back to the supply",
+                  "letter": ""
                 }
               ]
             }
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Why the total falls: a new branch gives the charge **another path**. More current flows for the same p.d., so the total resistance is lower.",
-            "The junction rule, its reason, and using the current and p.d. rules in calculations are core for most students. If your course has Supplement content, they are Supplement content for you."
-          ]
+          "type": "paragraph",
+          "text": "Why the total falls: a new branch gives the charge **another path**. More current flows for the same p.d., so the total resistance is lower."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) If your course splits into Core and Supplement, the junction rule, the reason for it, and sums with shared p.d.s or branch currents are Supplement. If your course has no Supplement, they are core for you."
         },
         {
           "type": "mistakes",
@@ -440,30 +460,35 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each layout suits different jobs. Lights in a house are wired in parallel."
+          "text": "Each layout suits different jobs. Lights in a house are wired in parallel, for the first three reasons below."
         },
         {
           "type": "rows",
           "items": [
             {
               "emoji": "💡",
-              "lead": "Full p.d.",
-              "text": "Each lamp in parallel gets the whole supply p.d., so it shines at full brightness."
+              "lead": "Full brightness.",
+              "text": "Each lamp in parallel gets the whole supply p.d."
             },
             {
               "emoji": "🔘",
-              "lead": "Own switch",
+              "lead": "Own switch.",
               "text": "Each branch can be switched on and off on its own."
             },
             {
               "emoji": "🛟",
-              "lead": "Keeps going",
+              "lead": "Keeps going.",
               "text": "If one lamp breaks, the others stay lit."
             },
             {
               "emoji": "🔗",
-              "lead": "Series suits",
-              "text": "a set where one switch controls everything, and each part needs only a small p.d."
+              "lead": "String of lamps.",
+              "text": "In series, each needs only a small p.d. and one switch controls them all. If one fails, they all go out."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "Safety switches.",
+              "text": "With two switches in series, both must be closed before a current flows."
             }
           ]
         },
@@ -523,7 +548,7 @@
           ],
           "answer": 0,
           "right": "Right. Each appliance gets the full p.d., and one can run without the other.",
-          "wrong": "Not quite. Two of these describe series."
+          "wrong": "Not quite. Can you unplug one and still use the other? Which layout allows that?"
         }
       ]
     }
@@ -531,10 +556,10 @@
   "checks": [
     {
       "q": "Resistors of 3.0 Ω, 5.0 Ω and 10 Ω are in series with a 9.0 V battery. Calculate the current, then the p.d. across the 10 Ω resistor.",
-      "a": "R_total = 3.0 + 5.0 + 10 = 18 Ω. I = 9.0 ÷ 18 = 0.50 A. V = 0.50 × 10 = 5.0 V.",
+      "a": "Total R = 3.0 + 5.0 + 10 = 18 Ω. I = 9.0 ÷ 18 = 0.50 A. V = 0.50 × 10 = 5.0 V.",
       "marks": 3,
       "points": [
-        "R_total = **18 Ω**",
+        "Total R = **18 Ω**",
         "I = 9.0 ÷ 18 = **0.50 A**",
         "V = 0.50 × 10 = **5.0 V**"
       ]
@@ -573,7 +598,7 @@
       "points": [
         "0.40 A and 0.60 A in the branches",
         "Supply current = **1.0 A**",
-        "R_total = 6.0 ÷ 1.0 = **6.0 Ω**"
+        "Total R = 6.0 ÷ 1.0 = **6.0 Ω**"
       ]
     }
   ],
@@ -590,7 +615,7 @@
         "marks": 2,
         "think": [
           "The resistors are in parallel, not series.",
-          "In parallel the total is less than the smallest resistor.",
+          "In parallel the total is less than the smallest resistance.",
           "So compare 26 Ω with 20 Ω."
         ],
         "answer_points": [
@@ -638,12 +663,12 @@
         "question": "A student takes voltage and current measurements for four resistors.\n\nResistor A: 12.0 V, 2.0 A\nResistor B: 6.0 V, 1.5 A\nResistor C: 7.5 V, 1.5 A\nResistor D: 8.0 V, 2.0 A\n\n**Calculate the maximum resistance that can be made using all four resistors.**",
         "marks": 1,
         "think": [
-          "Find each resistance with R = V ÷ I.",
+          "Find each resistance: R = V ÷ I.",
           "The biggest total comes from putting all four in series."
         ],
         "answer_points": [
           "A = 6.0 Ω, B = 4.0 Ω, C = 5.0 Ω, D = 4.0 Ω",
-          "All in series: 6.0 + 4.0 + 5.0 + 4.0 = **19 Ω**"
+          "6.0 + 4.0 + 5.0 + 4.0 = **19 Ω**, all in series."
         ],
         "tip": "If an earlier resistance is wrong, the mark can still come from adding your own values correctly."
       },
@@ -664,12 +689,12 @@
               "items": [
                 {
                   "emoji": "🔗",
-                  "lead": "Series",
+                  "lead": "Series.",
                   "text": "Each charge passes through every component. The energy it gets from the supply is **shared** between them, so the p.d. is shared."
                 },
                 {
                   "emoji": "🔀",
-                  "lead": "Parallel",
+                  "lead": "Parallel.",
                   "text": "Each charge passes through only one branch. It transfers all its energy there, so each branch has the full supply p.d."
                 }
               ]
@@ -683,7 +708,7 @@
                 "13 J"
               ],
               "answer": 0,
-              "right": "Yes. The energy is shared: 9 − 4 = 5 J per coulomb, so that lamp has 5 V across it.",
+              "right": "Yes. 9 − 4 = 5 J per coulomb, because the energy is shared. So that lamp has 5 V across it.",
               "wrong": "Not quite. In series each coulomb shares its energy between the lamps."
             }
           ]
@@ -718,7 +743,8 @@
         "answer_points": [
           "The voltmeter reading decreases.",
           "The e.m.f. of the supply is constant.",
-          "The LDR is now a smaller proportion of the total resistance, so it gets a smaller share of the e.m.f. (R₁ ÷ R₂ = V₁ ÷ V₂)."
+          "The LDR is now a smaller proportion of the total resistance, so it gets a smaller share of the e.m.f.",
+          "Or give the rule: R₁/R₂ = V₁/V₂."
         ],
         "tip": "One mark is for saying the reading decreases; the other two come from any two reasons."
       },
@@ -757,12 +783,17 @@
             {
               "type": "worked",
               "items": [
-                "(Supplement) A **30 Ω** and a **60 Ω** resistor are in parallel.",
-                "1/R = 1/30 + 1/60 = 2/60 + 1/60 = 3/60",
-                "R = 60 ÷ 3 = **20 Ω**",
-                "Shortcut for two resistors: R = (30 × 60) ÷ (30 + 60) = 1800 ÷ 90 = 20 Ω",
-                "20 Ω is less than 30 Ω, as it must be."
+                "(Supplement) A **30 Ω** and a **60 Ω** resistor are in parallel. Find their combined resistance.",
+                "1/R = 1/30 + 1/60",
+                "1/R = 2/60 + 1/60 = 3/60",
+                "R = 60 ÷ 3 = **20 Ω**, less than 30 Ω, as it must be.",
+                "Shortcut for two resistors: multiply them (1800), add them (90), then divide.",
+                "R = 1800 ÷ 90 = **20 Ω** again."
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) A **potential divider** is two resistors in series across a supply. They share its p.d. in the same ratio as their resistances."
             },
             {
               "type": "equation",
@@ -790,8 +821,8 @@
             {
               "type": "worked",
               "items": [
-                "(Supplement) A **3.0 kΩ** and a **9.0 kΩ** resistor are in series on a **12 V** supply.",
-                "The p.d.s are in the ratio 3.0 : 9.0, which is 1 : 3. So the supply splits into 4 equal parts of 3.0 V.",
+                "(Supplement) A **3.0 kΩ** and a **9.0 kΩ** resistor are in series on a **12 V** supply. Find the p.d. across each.",
+                "The p.d.s are in the ratio 3.0 : 9.0, which is 1 : 3. So split the 12 V into 1 + 3 = 4 equal parts of 3.0 V.",
                 "V₁ = **3.0 V** and V₂ = **9.0 V**. Check: 3.0 + 9.0 = 12 V."
               ]
             },
@@ -809,7 +840,7 @@
               ],
               "answer": 0,
               "right": "Yes. (12 × 24) ÷ (12 + 24) = 288 ÷ 36 = 8.0 Ω, less than 12 Ω.",
-              "wrong": "Not quite. In parallel the answer must be less than the smallest resistor."
+              "wrong": "Not quite. In parallel the answer must be less than the smaller resistance."
             }
           ]
         }
@@ -846,7 +877,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "dd2dfc70-cca6-469a-ae6b-c4c7ce98c051",
       "487305da-ab95-4fe7-93b1-5d565e3bed14",
