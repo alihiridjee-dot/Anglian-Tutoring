@@ -10,7 +10,7 @@
 - [accuracy] s1.b3 and the s2.b2 tip: "one mark scheme" gives zero for ionic, covalent or intermolecular was too few. Several `ocr` schemes do, and an `edexcel_igcse` one refuses both its marks.
 - [page] cambridge_igcse.e0.b1: three of the four rows ran a bold heading straight into a bold key word, so the two could not be told apart. All four now read on in the same way, "it has a low density".
 - [page] the `edexcel_igcse` worked example: "Five of these marking points score full marks" stood in the answer with a tick, as if it were something to write. It is in the tip now.
-- [site] s1.b2: the drawing puts 13 of the 18 electrons outside the block of ions, most of them down the left side. Papers draw them in the gaps, and one `ocr` scheme needs at least one there. The same fault is recorded in chem-016. Aluminium was tried and is just as one-sided.
+- [site] s1.b2: the drawing puts 13 of the 18 electrons outside the block of ions, most of them down the left side. Papers draw them in the gaps, and one `ocr` scheme needs at least one there. The same fault is recorded in chem-016. Aluminium was tried and is just as one-sided. (Not fixed: quizzes use the same code. Tested fix: `scripts/notes/audit/fixes/metal-electrons.patch`.)
 - [left] s0.b1: this "(Supplement)" line stands in a stop every course reads, but it covers nearly the whole note and says plainly who it is for.
 - [left] s5.b1: `ocr` also asks how metals and non-metals react with oxygen. Its point is shared with chem-010, which is the note on the two groups.
 

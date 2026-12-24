@@ -34,6 +34,6 @@ All 17 changes confirmed as they stand. Looked at on the phone, the whole page i
 - s1.b4 and b5: 12.85 is halfway between two small lines on the page, as the new line says.
 - s4.b4: all three rows hold. The last one is only true for a 1 : 1 reaction, and it says so.
 - No new picture is right. The set-up is the one that is missing, and no kind draws it. The [left] line is right too.
-- [site] s2.b1: on a phone a heading that ends in a question mark gets a colon after it ("Use it?:"). chem-052 has the same table. Only the page can leave the colon out.
+- [site] s2.b1: on a phone a heading that ends in a question mark gets a colon after it ("Use it?:"). chem-052 has the same table. Only the page can leave the colon out. (Not fixed: quizzes use the same code. Tested fix: `scripts/notes/audit/fixes/table-first-column.patch`.)
 
 Signed 2026-12-23 (bb7e19439f).

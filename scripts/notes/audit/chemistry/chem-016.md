@@ -27,7 +27,7 @@ All 12 changes confirmed, two of them altered. Looked at on the phone in all thr
 - Altered, s2.b2: box B is drawn as a liquid, and chlorine is a gas at room temperature. The line now says B is liquid chlorine.
 - s1.b4 then passes the five questions: nine 2+ ions and two electrons for each, in rows, straight after the line that says what the sea is.
 - s2.b3 passes them: ten black and ten white in turn, touching, and nine white pairs lying at random. It shows the one thing the stop asks, where the strong bonds stop.
-- [site] The metal-lattice drawing leaves most electrons round the outside: eight of nine for a 1+ metal and 13 of 18 for a 2+ one. Papers draw them in the gaps between the ions. It shows here at s1.b4 and in chem-025.
+- [site] The metal-lattice drawing leaves most electrons round the outside: eight of nine for a 1+ metal and 13 of 18 for a 2+ one. Papers draw them in the gaps between the ions. It shows here at s1.b4 and in chem-025. (Not fixed: quizzes use the same code. Tested fix: `scripts/notes/audit/fixes/metal-electrons.patch`.)
 - s3.b5: each of the four lines was tried on the substances in the `ocr` schemes, and each comes out as the scheme has it.
 - s3.b6: all seven items worked. Each has one home, now that the first one says melted too.
 - s3.b3, bending: `ocr` gives one mark for the layers or ions and one for sliding over each other. The row has both.

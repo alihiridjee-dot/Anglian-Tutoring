@@ -19,7 +19,7 @@
 - [page] s3.b7 to s3.b13: four worked examples ran together, twelve numbered lines with nothing between them. Two subheadings now part them, and the practice question on charge (it was after all four) follows the two examples on charge.
 - [page] `aqa` worked example, think line 1: on a phone the line broke between × and 3600. Now "multiply by 3600".
 - [page] key idea, s3.b9, s3.b12, s3.b13 and the `edexcel_igcse` worked example's last answer line: an equation broke over a line, on a phone or on a desktop. Reworded, shortened or split.
-- [site] s1.b4: as in chem-016, the drawing puts most of the electrons on its left side. In a note on current that could be read as charge collecting at one end.
+- [site] s1.b4: as in chem-016, the drawing puts most of the electrons on its left side. In a note on current that could be read as charge collecting at one end. (Not fixed: quizzes use the same code. Tested fix: `scripts/notes/audit/fixes/metal-electrons.patch`.)
 
 Worked through and found right: 1560 C, 420 C, 2.8 A and 18 minutes; the practice at both ends (19.8 C and 253.8 C, never more than one decimal place); the five checks (25 mA, 540 C, 160 A, 3.0 hours); every quick check; the tip on the unit against the schemes that give it a mark of its own; and the five worked examples against their questions and schemes (0.3125 A, 3.5 minutes, 3 A, 1440 C, 26 minutes).
 

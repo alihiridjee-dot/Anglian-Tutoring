@@ -12,7 +12,7 @@
 - [readability] s4.b6: ammonia was said to make "no water" right after a base was defined by making a salt and water. Now it says why ammonia still counts as a base: it accepts a proton.
 - [readability] s3.b6 worked: the first line did not say what the lines after it were doing. Now "Write a balanced equation for copper(II) oxide and nitric acid".
 - [site] `ocr` worked example, on a phone: the paper leaves the first cell of one row blank to be filled in. The page heads that block with the bare blank and never shows the first column's name, so a student can't see that an acid is asked for. The page could write the column's name when a row's first cell is a blank. (Not fixed: the table, `DataTable` in `src/components/Shared.tsx`, is shared with the quizzes, so it is for Ali to decide. Tested fix, 2026-12-24: on a phone, print the first column's name before a first cell that is a number or a blank, as in "pH: 5". The same fault is in bio-020 and bio-021, and in 27 tables of 24 notes whose first column is numbers.)
-- [site] s4.b2: an atom with one shell is drawn in the space made for three, so there is a gap above and below it.
+- [site] s4.b2: an atom with one shell is drawn in the space made for three, so there is a gap above and below it. (Fixed 2026-12-24.)
 - [left] s0.b2 and s1.b3: quick checks with two options. A third would be padding.
 
 ## Check

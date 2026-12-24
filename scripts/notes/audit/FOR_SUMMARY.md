@@ -13,6 +13,11 @@ Things the runner saw that no note's audit file says. Fold them into
   bio-056, as they were on 23 December. Look again at the end.
 - **A value split from its unit at the end of a line**, in a few titles drawn by
   the shared `SciText`: achem-033, achem-043, aphys-072, aphys-087, phys-020.
+- **F = BIl in phys-083 and aphys-073**: a capital I and a small l look the same
+  in both of the site's typefaces, and neither has an l with a tail. Both have
+  the curly ℓ, which would tell them apart. The exam papers print an l.
+- **Seventeen of the notes on hold** have no stops (ibio-007 to ibio-017,
+  ichem-007 to ichem-012), so they still show in the page's older layout.
 - **On a desktop**, a picture of one or two test tubes is drawn very large: its
   words are 26 px, bigger than the text around it.
 
@@ -24,7 +29,8 @@ made. Each is tested, alone and with the others, and the full test run passes.
 
 - **`table-first-column.patch`**: on a phone, a table whose first column holds
   numbers shows each row's first number with no name: a bare "5", now "pH: 5".
-  It affects 27 tables in 24 notes, and tables in questions
+  It affects 27 tables in 24 notes, and tables in questions. It also leaves out
+  the colon after a heading that asks a question ("Use it?:"), in three notes
   (`src/components/Shared.tsx`, `DataTable`).
 - **`particle-symbols.patch`**: the two numbers in front of a symbol are stacked
   only when it starts with a capital. A neutron, an electron, a proton and an α

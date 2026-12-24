@@ -1,8 +1,8 @@
 diff --git a/src/components/Shared.tsx b/src/components/Shared.tsx
-index c7033818..16267f1c 100644
+index c7033818..6c23a0dd 100644
 --- a/src/components/Shared.tsx
 +++ b/src/components/Shared.tsx
-@@ -769,7 +769,11 @@ export function DataTable({
+@@ -769,10 +769,18 @@ export function DataTable({
        <div className="divide-y divide-border font-normal sm:hidden">
          {rows.map((r, i) => (
            <div key={i} className="py-3">
@@ -14,4 +14,12 @@ index c7033818..16267f1c 100644
 +            </div>
              {r.slice(1).map((_, j) => (
                <div key={j} className={gap ? "mt-2" : undefined}>
-                 <b>{cell(columns[j + 1])}:</b> {at(i, j + 1)}
+-                <b>{cell(columns[j + 1])}:</b> {at(i, j + 1)}
++                <b>
++                  {cell(columns[j + 1])}
++                  {columns[j + 1].endsWith("?") ? "" : ":"}
++                </b>{" "}
++                {at(i, j + 1)}
+               </div>
+             ))}
+           </div>
