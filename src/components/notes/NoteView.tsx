@@ -30,6 +30,7 @@ import { SUBJECT_LABEL, SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
 import {
   enzymeFactor,
   headingIds,
+  holdTogether,
   inlineRuns,
   caseRuns,
   isRoadNote,
@@ -471,12 +472,15 @@ function Predictor({ d }: { d: PredictorDiagram }) {
 
 function fmt(n: number, decimals = 1) {
   return Number.isFinite(n)
-    ? n
-        .toLocaleString("en-GB", {
-          maximumFractionDigits: decimals,
-          minimumFractionDigits: decimals,
-        })
-        .replace("-", "−")
+    ? holdTogether(
+        n
+          .toLocaleString("en-GB", {
+            useGrouping: false,
+            maximumFractionDigits: decimals,
+            minimumFractionDigits: decimals,
+          })
+          .replace("-", "−"),
+      )
     : "–";
 }
 

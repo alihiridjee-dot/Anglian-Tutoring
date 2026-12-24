@@ -249,6 +249,14 @@ describe("a value stays on one line", () => {
     expect(holdTogether("S-waves and β-glucose")).toBe("S-\u2060waves and β-\u2060glucose");
   });
 
+  test("a number of five figures or more is spaced in threes", () => {
+    expect(holdTogether("21000 ÷ 35")).toBe("21\u00a0000 ÷ 35");
+    expect(holdTogether("= **1234567** cells")).toBe("= **1\u00a0234\u00a0567** cells");
+    expect(holdTogether("−212300.5 J")).toBe("−212\u00a0300.5\u00a0J");
+    for (const s of ["7500", "1859", "0.00012345", "3.14159", "9999.123456"])
+      expect(holdTogether(s)).toBe(s);
+  });
+
   test("a line can still end between words, and in a sum", () => {
     for (const s of [
       "8 atoms of 3 kinds",

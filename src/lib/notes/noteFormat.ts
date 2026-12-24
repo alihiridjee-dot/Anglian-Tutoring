@@ -1404,6 +1404,11 @@ const HELD: [RegExp, string][] = [
   [/(?<=\d) × (?=10[⁰¹²³⁴-⁹⁻])/g, "\u00a0×\u00a0"],
   [/(?<=\d) : (?=\d)/g, "\u00a0:\u00a0"],
   [/(?<=\d) (?=\d{3}(?!\d))/g, "\u00a0"],
+  // A number of five figures or more is spaced in threes, as exam papers print it: 45000, but not 7500.
+  [
+    /(?<=(?<![\p{L}\d.])\d{2,})(?=(?:\d{3})+(?!\d))|(?<=(?<![\p{L}\d.])\d)(?=(?:\d{3}){2,}(?!\d))/gu,
+    "\u00a0",
+  ],
   // A symbol and its plain value: S = 32, Mᵣ = 44.
   [
     /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?) = (?=[−+]?\d[\d.,]*(?![\d.,]|[ \u00a0][×:]))/gu,

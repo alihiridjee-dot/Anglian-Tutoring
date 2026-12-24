@@ -6,6 +6,7 @@ import { SciText } from "@/components/Shared";
 import {
   fillTemplate,
   fillWorking,
+  holdTogether,
   inlineRuns,
   sequencePlaces,
   stepsOf,
@@ -458,7 +459,7 @@ export function Practice({ d }: { d: PracticeDiagram }) {
       {verdict != null ? (
         <Verdict ok={verdict}>
           {verdict
-            ? `Correct: ${values.answer}`
+            ? holdTogether(`Correct: ${values.answer}`)
             : `Not quite. Give your answer to ${d.answer.decimals} decimal place${d.answer.decimals === 1 ? "" : "s"}, or look at the working.`}
         </Verdict>
       ) : null}
