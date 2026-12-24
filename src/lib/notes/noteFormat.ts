@@ -1413,6 +1413,28 @@ const HELD: [RegExp, string][] = [
 export const holdTogether = (text: string) =>
   HELD.reduce((t, [gap, held]) => t.replace(gap, held), text);
 
+/** What capitals would spoil: a formula (NaCl, PCl₅), a symbol (pH, Kc, v, β⁻), a unit (mol/dm³). */
+const OWN_CASE = new RegExp(
+  `(${[
+    // NaOH, pH, aA(g), HCl, C–Br, Co²⁺ and Cl₂, up to the next space or comma.
+    /[^\s,]*(?:[a-z][A-Z]|[A-Z]{2}[a-z]|\b[A-Z][a-z]?–[A-Z][a-z]\b|[A-Z][a-z][₀-₉⁰¹²³⁴-⁹⁺⁻]|\((?:s|l|g|aq)\))[^\s,]*/,
+    /[α-ω][⁺⁻]?/,
+    /\b(?:K[acpw]|Rf|[AM]r)\b/,
+    /\b[a-z]{1,3}\/[a-z]{1,2}[²³]?/,
+    // A letter on its own is a symbol (v, a t-test), except the word "a".
+    /(?<![\w.'’-])(?:[b-z](?![\w.'’])|a$)/,
+  ]
+    .map((r) => r.source)
+    .join("|")})`,
+);
+
+/** Splits a heading set in capitals into runs, marking those that keep their own case. */
+export const caseRuns = (label: string): { text: string; own: boolean }[] =>
+  label
+    .split(OWN_CASE)
+    .map((text, i) => ({ text, own: i % 2 === 1 }))
+    .filter((r) => r.text);
+
 /** Splits text on **bold** markers into plain and bold runs, each value held on one line. */
 export function inlineRuns(text: string): { text: string; bold: boolean }[] {
   return holdTogether(text)

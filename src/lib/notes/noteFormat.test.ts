@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import {
   arrowSpan,
+  caseRuns,
   enzymeFactor,
   fillTemplate,
   fillWorking,
@@ -192,6 +193,31 @@ describe("helpers", () => {
   });
   test("stepsOf avoids float drift", () => {
     expect(stepsOf({ min: 0.1, max: 0.5, step: 0.1 })).toEqual([0.1, 0.2, 0.3, 0.4, 0.5]);
+  });
+});
+
+describe("a heading set in capitals", () => {
+  const drawn = (label: string) =>
+    caseRuns(label)
+      .map((r) => (r.own ? r.text : r.text.toUpperCase()))
+      .join("");
+
+  test("a formula, a symbol and a unit keep their own case", () => {
+    expect(drawn("Chlorine with hot NaOH")).toBe("CHLORINE WITH HOT NaOH");
+    expect(drawn("With SOCl₂, then HCl")).toBe("WITH SOCl₂, THEN HCl");
+    expect(drawn("Fission of a C–Br bond")).toBe("FISSION OF A C–Br BOND");
+    expect(drawn("Kp for aA(g) + bB(g)")).toBe("Kp FOR aA(g) + bB(g)");
+    expect(drawn("pKa")).toBe("pKa");
+    expect(drawn("β⁻ decay")).toBe("β⁻ DECAY");
+    expect(drawn("mol/dm³ to g/dm³")).toBe("mol/dm³ TO g/dm³");
+    expect(drawn("Displacement without v")).toBe("DISPLACEMENT WITHOUT v");
+    expect(drawn("t-test")).toBe("t-TEST");
+    expect(drawn("No a")).toBe("NO a");
+  });
+
+  test("words are still in capitals", () => {
+    for (const s of ["Born–Haber cycle", "Copper(II) and a base", "E.m.f. of a coil", "Fick's law"])
+      expect(drawn(s)).toBe(s.toUpperCase());
   });
 });
 
