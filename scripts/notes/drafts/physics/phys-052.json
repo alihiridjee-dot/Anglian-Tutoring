@@ -3,7 +3,7 @@
   "concept_id": "phys-052",
   "subject": "physics",
   "title": "Atmospheric pressure",
-  "key_idea": "The atmosphere is a thin layer of air round the Earth. Air molecules hitting a surface make **atmospheric pressure**. The higher you go, the less air there is above you, and the thinner the air, so atmospheric pressure **decreases with height**.",
+  "key_idea": "The atmosphere is a thin layer of air round the Earth. Air molecules hitting a surface make **atmospheric pressure**. The higher you go, the less air there is above you and the less dense it is, so atmospheric pressure **decreases with height**.",
   "sections": [
     {
       "heading": "Start here",
@@ -70,15 +70,15 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌍", "lead": "A thin layer:", "text": "the atmosphere is very **thin** compared with the size of the Earth, like the skin on an apple." },
-            { "emoji": "🧲", "lead": "Held by gravity:", "text": "the air has weight, so it presses down on everything below it." },
+            { "emoji": "🌍", "lead": "A thin layer:", "text": "nearly all the air is within 100 km of the ground. The Earth's radius is about 6400 km, so that is very **thin**, like the skin on an apple." },
+            { "emoji": "⚖️", "lead": "Held by gravity:", "text": "the air has weight, so it presses down on everything below it." },
             { "emoji": "🎯", "lead": "Every surface:", "text": "air pushes at right angles on any surface it touches, whichever way it faces." }
           ]
         },
         {
           "type": "quick-check",
           "q": "What causes the air to put a pressure on a wall?",
-          "options": ["Air molecules colliding with it", "The wall attracting the air", "Wind blowing on it"],
+          "options": ["Air molecules hitting it", "The wall attracting the air", "Wind blowing on it"],
           "answer": 0,
           "right": "Yes. Each collision pushes on the wall, and together they make a pressure, even in still air.",
           "wrong": "Not quite. Air presses on the wall even when there is no wind. What are the air molecules doing?"
@@ -115,16 +115,47 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Here is what less dense means. A is air near the ground. B is the same amount of space high up, with fewer molecules in it."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A sketch showing atmospheric pressure falling as height above the Earth's surface increases. It falls quickly at first, then more slowly. It shows the shape only.",
-            "x": { "label": "Height above the Earth's surface", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "km" },
-            "y": { "label": "Atmospheric pressure (sketch)" },
-            "series": [
-              { "name": "Atmospheric pressure", "points": [[0, 0.95], [2, 0.78], [4, 0.62], [6, 0.48], [8, 0.36], [10, 0.27]] }
-            ]
+            "kind": "figure",
+            "title": "Air near the ground and high up",
+            "alt": "2 boxes of particles, lettered A and B, their atoms drawn as shaded circles. Box A holds 10 particles of a single shaded atom, spread far apart. Box B holds 4 particles of a single shaded atom, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 10
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                }
+              ]
+            }
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Thin air like B also gives less **air resistance**. So a skydiver who jumps from very high up speeds up for longer, and reaches a higher speed."
         },
         {
           "type": "mistakes",
@@ -137,6 +168,87 @@
         {
           "type": "tip",
           "text": "Mark schemes for why pressure falls with height credit \"less air above, so less weight pushing down\". Some ignore answers about gravity, and some ignore density, so lead with the air above."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows typical pressures at each altitude. 1 kPa is 1000 Pa. The pressure falls quickly at first, then more slowly. The straight lines show one reading: 62 kPa at 4 km, down from 101 kPa at sea level."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Air pressure falls with height",
+            "alt": "A line graph of atmospheric pressure in kPa from 0 to 120 against height above sea level in km from 0 to 10. Points, joined by a smooth curve: (0, 101), (2, 79), (4, 62), (6, 47), (8, 36), (10, 26). A straight line is drawn from (4, 0) to (4, 62). A straight line is drawn from (0, 62) to (4, 62).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "height above sea level in km",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "atmospheric pressure in kPa",
+                "min": 0,
+                "max": 120,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "pressure",
+                  "points": [
+                    [
+                      0,
+                      101
+                    ],
+                    [
+                      2,
+                      79
+                    ],
+                    [
+                      4,
+                      62
+                    ],
+                    [
+                      6,
+                      47
+                    ],
+                    [
+                      8,
+                      36
+                    ],
+                    [
+                      10,
+                      26
+                    ]
+                  ]
+                }
+              ],
+              "curve": true,
+              "lines": [
+                {
+                  "from": [
+                    4,
+                    0
+                  ],
+                  "to": [
+                    4,
+                    62
+                  ]
+                },
+                {
+                  "from": [
+                    0,
+                    62
+                  ],
+                  "to": [
+                    4,
+                    62
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -224,14 +336,14 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Questions may give you a graph of pressure against height and ask how much it changes."
+              "text": "Questions may give you a graph like the one in the stop above, and ask how much the pressure changes."
             },
             {
               "type": "worked",
               "items": [
-                "Pressure is 101 kPa at sea level and 62 kPa at a height of 4000 m. Find the percentage change.",
+                "The graph reads 101 kPa at sea level and 62 kPa at 4 km. Find the percentage change.",
                 "Change = 62 − 101 = −39 kPa",
-                "Percentage change = −39 ÷ 101 × 100",
+                "% change = −39 ÷ 101 × 100",
                 "= **−38.6%**, a fall of about 39%"
               ]
             },
@@ -239,7 +351,15 @@
               "type": "list",
               "items": [
                 "Divide by the **starting** value, at sea level.",
-                "Air higher up is also **colder**. Lower temperature is a third reason the pressure is lower."
+                "The minus sign shows that the pressure **fell**."
+              ]
+            },
+            { "type": "subheading", "text": "Two more things to know" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🥶", "lead": "Colder air:", "text": "it is also colder higher up. Lower **temperature** is a third reason the pressure is lower." },
+                { "emoji": "✈️", "lead": "Inside and outside:", "text": "at 10 km the air outside a plane is at 26 kPa. If the cabin is at 75 kPa, the **pressure difference** is 49 kPa (75 − 26)." }
               ]
             },
             {
@@ -277,14 +397,18 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🌍", "lead": "One layer:", "text": "a single layer of gas covering the Earth. You don't need to know its layers." },
-                { "emoji": "📏", "lead": "Thin:", "text": "its thickness is **small** compared with the diameter of the Earth." },
-                { "emoji": "🟰", "lead": "Uniform density:", "text": "the model treats the air as having the **same density** all the way up." }
+                { "emoji": "🌍", "lead": "One layer:", "text": "a single layer of gas covers the Earth, up to about 700 km. Real air has several layers, but you don't need to know them." },
+                { "emoji": "📏", "lead": "Thin:", "text": "its thickness is **small** compared with the diameter of the Earth, about 12 800 km." },
+                { "emoji": "🟰", "lead": "Uniform density:", "text": "the model treats the air as having the **same density** all the way up. Real air gets less dense." }
               ]
             },
             {
               "type": "paragraph",
               "text": "Even with the same density everywhere, the pressure still falls as you go up. There is simply less air above, so less weight pushing down."
+            },
+            {
+              "type": "paragraph",
+              "text": "Air is far less dense than water. That is why the whole atmosphere presses only as hard as about 10 m of water."
             },
             {
               "type": "quick-check",
@@ -304,7 +428,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "6c302e10-72be-40fc-a6af-ccab7739ad92",
       "e73c19b1-78f7-40ed-88ea-980d46e20325",

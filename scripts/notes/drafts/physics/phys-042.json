@@ -75,7 +75,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🔗", "lead": "Light nuclei join:", "text": "for example, isotopes of **hydrogen** fuse to make **helium**." },
-            { "emoji": "📉", "lead": "Mass goes down:", "text": "the new nucleus has slightly **less mass** than the nuclei that made it." },
+            { "emoji": "📉", "lead": "Mass goes down:", "text": "what comes out has slightly **less mass** in total than what went in." },
             { "emoji": "✨", "lead": "Mass becomes energy:", "text": "the lost mass is **converted into energy**, given out as radiation and as the kinetic energy of the products." }
           ]
         },
@@ -118,7 +118,7 @@
           "items": [
             { "lead": "Nuclei repel", "text": "Every nucleus contains **protons**, so every nucleus is positive. Two positive nuclei push each other apart.", "why": "This **electrostatic repulsion** grows stronger the closer they get." },
             { "lead": "Very high temperature", "text": "The nuclei move very fast, with lots of **kinetic energy**.", "why": "Only fast nuclei can get close enough to fuse before the repulsion stops them." },
-            { "lead": "Very high pressure", "text": "The nuclei are packed close together, at a high density.", "why": "They **collide more often**, so fusions happen often enough." }
+            { "lead": "Very high pressure", "text": "The nuclei are packed close together, at a high density.", "why": "They **collide more often**, so fusions happen often enough. Packing them in is hard, because they repel." }
           ]
         },
         {
@@ -148,20 +148,21 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both release energy from nuclei, and in both the mass goes down. Everything else is different."
+          "text": "Both release energy from nuclei, and in both the mass goes down. Here is how they differ."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "Nuclear fission and nuclear fusion compared: what happens, the nuclei involved, what starts it, the conditions, chain reactions and where each happens now.",
+            "alt": "Nuclear fission and nuclear fusion compared: what happens, the nuclei involved, what starts it, the conditions, chain reactions, waste and where each happens now.",
             "items": ["Nuclear fission", "Nuclear fusion"],
             "rows": [
               { "feature": "What happens", "values": ["One nucleus splits", "Two nuclei join"] },
               { "feature": "Nuclei", "values": ["Heavy, such as uranium", "Light, such as hydrogen"] },
               { "feature": "What starts it", "values": ["A neutron is absorbed", "Nuclei collide very fast"] },
               { "feature": "Conditions", "values": ["No extreme heat needed", "Very high temperature and pressure"] },
-              { "feature": "Chain reaction", "values": ["Yes", "No"] },
+              { "feature": "Chain reaction", "values": ["Yes, so it has to be controlled", "No, so it can't run away"] },
+              { "feature": "Waste", "values": ["Very radioactive, for a very long time", "Far less radioactive, for a shorter time"] },
               { "feature": "Where now", "values": ["Today's nuclear power stations", "Stars, and research reactors"] }
             ]
           }
@@ -192,7 +193,7 @@
           "type": "rows",
           "items": [
             { "emoji": "☀️", "lead": "In a stable star:", "text": "**hydrogen** nuclei fuse into **helium** nuclei in the core." },
-            { "emoji": "🧲", "lead": "Why it works there:", "text": "the star's huge gravity squeezes the core, so it is extremely hot and dense." },
+            { "emoji": "🗜️", "lead": "Why it works there:", "text": "the star's huge gravity squeezes the core, so it is extremely hot and dense." },
             { "emoji": "🔬", "lead": "On Earth:", "text": "scientists are researching how to use fusion to make electricity on a large scale." }
           ]
         },
@@ -250,8 +251,8 @@
       "points": ["Alike: both **release energy** / both lose mass", "Different: fission **splits** a heavy nucleus, fusion **joins** light nuclei", "Different: fusion needs very high temperature and pressure, or only fission makes a chain reaction"]
     },
     {
-      "q": "Identify X in this fusion reaction: ³₂He + ²₁H → ⁴₂He + X",
-      "a": "Top: 3 + 2 − 4 = 1. Bottom: 2 + 1 − 2 = 1. X is ¹₁H, a proton.",
+      "q": "Identify X in this fusion reaction: ²₁H + ²₁H → ³₁H + X",
+      "a": "Top: 2 + 2 − 3 = 1. Bottom: 1 + 1 − 1 = 1. X is ¹₁H, a proton.",
       "marks": 2,
       "points": ["Mass number 1 and atomic number 1", "X is a **proton**, ¹₁H"]
     },
@@ -363,7 +364,7 @@
       "worked_example": {
         "exemplar_id": "0b8ee910-4037-445f-b9b5-7f2084802565",
         "source": "OCR jun 2025, Paper 4, Q21(b)",
-        "question": "Scientists are working on nuclear fusion technology so that, in the future, nuclear fusion power stations could be built to generate electricity.\n\nScientists think that nuclear fusion would be a better energy source than nuclear fission. The table gives information about nuclear fission power stations and nuclear fusion power stations.\n\nNuclear fission: fuel used uranium; power output from power station 1.0 × 10⁹ W; waste products very radioactive with long half-life.\n\nNuclear fusion: fuel used hydrogen; power output from power station 1.3 × 10⁹ W (expected); waste products slightly radioactive with short half-life.\n\n**Use the information in the table to compare a nuclear fission power station with a nuclear fusion power station.**\n\nIn your answer, write about:\n• differences between a fission reaction and a fusion reaction\n• the benefits of using nuclear fusion instead of fission\n• the difficulties associated with using nuclear fusion.",
+        "question": "Scientists are working on nuclear fusion technology so that, in the future, nuclear fusion power stations could be built to generate electricity.\n\nScientists think that nuclear fusion would be a better energy source than nuclear fission. The table gives information about nuclear fission power stations and nuclear fusion power stations.\n\nType of power station | Fuel used | Power output from power station (W) | Waste products\nNuclear fission | uranium | 1.0 × 10⁹ | very radioactive with long half-life\nNuclear fusion | hydrogen | 1.3 × 10⁹ (expected) | slightly radioactive with short half-life\n\n**Use the information in the table to compare a nuclear fission power station with a nuclear fusion power station.**\n\nIn your answer, write about:\n• differences between a fission reaction and a fusion reaction\n• the benefits of using nuclear fusion instead of fission\n• the difficulties associated with using nuclear fusion.",
         "marks": 6,
         "think": [
           "Reactions: split a heavy nucleus, or join light ones?",
@@ -458,7 +459,8 @@
         ],
         "answer_points": [
           "The nuclei repel each other.",
-          "At low temperature the nuclei move too slowly to get close enough to fuse.",
+          "At low temperature the nuclei move too slowly.",
+          "So they can't get close enough to fuse.",
           "At low pressure the nuclei collide less often."
         ],
         "tip": "Any three of these points score. You can argue the other way round, from high temperature and pressure."
@@ -470,7 +472,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "25eb4194-b3a4-491a-81d8-634c00837ce1",
       "27e00b33-6cb2-4531-ae2a-cfb72b39a5f4",

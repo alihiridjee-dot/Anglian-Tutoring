@@ -23,7 +23,7 @@ must not move.
 
 <!-- table -->
 
-As of 2026-12-24 13:39 UTC:
+As of 2026-12-24 14:45 UTC:
 
 | Family | Notes | Checked | Changed | Awaiting check | Not started |
 | --- | --: | --: | --: | --: | --: |
@@ -33,5 +33,5 @@ As of 2026-12-24 13:39 UTC:
 | chem | 105 | 105 | 105 | 0 | 0 |
 | aphys | 99 | 8 | 8 | 0 | 91 |
 | iphys | 16 | 1 | 1 | 0 | 15 |
-| phys | 88 | 15 | 15 | 0 | 73 |
-| **All** | 626 | 274 | 274 | | |
+| phys | 88 | 23 | 23 | 0 | 65 |
+| **All** | 626 | 282 | 282 | | |

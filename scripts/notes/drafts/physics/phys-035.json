@@ -26,7 +26,7 @@
           "type": "definitions",
           "items": [
             { "term": "Radioactive decay", "meaning": "An unstable nucleus changing and giving out radiation, so it becomes more stable." },
-            { "term": "Random", "meaning": "You can't predict **which** nucleus will decay next, or **when**. Decay is also spontaneous: nothing outside sets it off." },
+            { "term": "Random", "meaning": "You can't predict **which** nucleus will decay next, or **when**. Decay is also spontaneous: unlike the popcorn, nothing outside sets it off." },
             { "term": "Ionising radiation", "meaning": "Radiation that knocks electrons off atoms, turning them into **ions**." }
           ]
         },
@@ -69,6 +69,10 @@
         },
         {
           "type": "paragraph",
+          "text": "(Supplement) If your course splits into Core and Supplement, the neutron turning into a proton is Supplement. If your course has no Supplement, it is core for you."
+        },
+        {
+          "type": "paragraph",
           "text": "There are no electrons in a nucleus. In beta decay, a **neutron turns into a proton and an electron**. The proton stays, and the electron shoots out."
         },
         {
@@ -79,10 +83,6 @@
             { "point": "proton", "label": "Stays in the nucleus" },
             { "point": "electron", "label": "Leaves: the beta particle" }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "(Supplement) If your course splits topics into Core and Supplement, the neutron turning into a proton is Supplement."
         },
         {
           "type": "quick-check",
@@ -119,6 +119,7 @@
         {
           "type": "rows",
           "items": [
+            { "emoji": "➕", "lead": "Charge helps to ionise.", "text": "Alpha has the most charge, +2, so it ionises the most. Beta has less, −1. Gamma has none, so it ionises the least." },
             { "emoji": "🔁", "lead": "The two go opposite ways.", "text": "Each time radiation ionises an atom it loses some energy. Alpha ionises so strongly that it runs out of energy in a short distance. Gamma ionises weakly, so it goes much further." }
           ]
         },
@@ -146,7 +147,7 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Gamma is stopped by lead", "right": "Thick lead only reduces gamma" },
+            { "wrong": "A few mm of aluminium cuts gamma down", "right": "It makes no real difference to gamma; several cm of lead does" },
             { "wrong": "Gamma is the most dangerous, so the most ionising", "right": "Gamma is the least ionising; it is the most penetrating" }
           ]
         },
@@ -171,14 +172,14 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "📟", "lead": "Geiger–Müller tube:", "text": "connected to a **counter**. Each time radiation enters the tube, the counter adds one." },
+            { "emoji": "📟", "lead": "Geiger–Müller tube:", "text": "connected to a **counter**. Each time the tube detects radiation, the counter adds one." },
             { "emoji": "🎞️", "lead": "Photographic film:", "text": "radiation darkens it. The more radiation, the darker it gets." }
           ]
         },
         {
           "type": "definitions",
           "items": [
-            { "term": "Activity", "meaning": "How many nuclei in a source decay each second. Measured in **becquerels (Bq)**: 1 Bq is one decay per second. It falls as time goes on." },
+            { "term": "Activity", "meaning": "The rate at which the nuclei in a source decay: how many decay each second. Measured in **becquerels (Bq)**: 1 Bq is one decay per second. It falls as time goes on." },
             { "term": "Count rate", "meaning": "How many counts a detector records each second (counts/s) or each minute (counts/min)." },
             { "term": "Background radiation", "meaning": "Radiation that is around us all the time. A detector counts it even with no source." }
           ]
@@ -203,22 +204,34 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) If your course splits topics into Core and Supplement, correcting for background is Supplement."
+          "text": "(Supplement) If your course splits into Core and Supplement, correcting for background is Supplement. If your course has no Supplement, it is core for you."
         },
         {
           "type": "steps",
           "items": [
             { "lead": "Background", "text": "Take every source away. Count for a set time, several times, and find the mean count rate.", "why": "Background changes from moment to moment, so a mean is more reliable." },
             { "lead": "Source", "text": "Put the source near the tube and count for a set time." },
-            { "lead": "Subtract", "text": "Corrected count rate = measured count rate − background count rate." }
+            { "lead": "Subtract", "text": "Take the background rate away. What is left comes from the source." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Corrected count rate",
+          "formula": "corrected = total − background",
+          "arrows": [
+            { "point": "corrected", "label": "Rate from the source alone" },
+            { "point": "total", "label": "Rate with the source there" },
+            { "point": "background", "label": "Rate with no source" }
           ]
         },
         {
           "type": "worked",
           "items": [
             "A tube records **2 160** counts in **120 s** near a source. Background is **0.40 counts/s**.",
-            "Count rate = 2 160 ÷ 120 = 18.0 counts/s",
-            "Corrected count rate = 18.0 − 0.40 = **17.6 counts/s**"
+            "Count rate = 2 160 ÷ 120",
+            "Count rate = 18.0 counts/s",
+            "Corrected rate = 18.0 − 0.40",
+            "Corrected rate = **17.6 counts/s**"
           ]
         },
         {
@@ -232,11 +245,11 @@
               { "id": "t", "min": 200, "max": 400, "step": 200 },
               { "id": "b", "min": 0.5, "max": 0.9, "step": 0.1 }
             ],
-            "answer": { "formula": "c / t - b", "unit": "counts/s", "decimals": 2 },
+            "answer": { "formula": "c / t - b", "unit": "counts/s", "decimals": 1 },
             "working": [
               "count rate = {c} ÷ {t}",
-              "corrected count rate = ({c} ÷ {t}) − {b}",
-              "corrected count rate = {answer} counts/s"
+              "corrected rate = ({c} ÷ {t}) − {b}",
+              "corrected rate = {answer} counts/s"
             ]
           }
         },
@@ -267,16 +280,15 @@
           "items": [
             { "lead": "Background", "text": "Measure the background count with no source." },
             { "lead": "No absorber", "text": "Count with the source a few cm from the tube." },
-            { "lead": "Paper", "text": "A big drop means **alpha** is given out." },
-            { "lead": "Aluminium", "text": "A few mm of aluminium. A further big drop means **beta**." },
-            { "lead": "Lead", "text": "Still above background with aluminium in place? Then **gamma** is given out. Thick lead brings the count down further." }
+            { "lead": "Paper", "text": "Put a sheet of paper in the gap. A big drop in the count means **alpha** is given out." },
+            { "lead": "Aluminium", "text": "Swap the paper for a few mm of aluminium. A further big drop means **beta** is given out." },
+            { "lead": "Lead", "text": "Is the count still above background with the aluminium in place? Then **gamma** is given out. Thick lead brings the count down further." }
           ]
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "⚖️", "lead": "Fair test:", "text": "keep the distance and the counting time the same. Only the absorber changes. Repeat each count and find the mean." },
-            { "emoji": "📏", "lead": "Range in air:", "text": "move the tube away step by step until the count falls to background. Alpha isn't detected beyond a few cm." },
             { "emoji": "🧤", "lead": "Stay safe:", "text": "handle the source with tongs, keep it at arm's length, and put it back in its lead box as soon as you can." }
           ]
         },
@@ -285,9 +297,22 @@
           "text": "Reading the results"
         },
         {
+          "type": "paragraph",
+          "text": "Here is one source, counted for 60 s each time. The background count is **30**."
+        },
+        {
+          "type": "table",
+          "columns": ["Absorber", "Counts in 60 s"],
+          "rows": [
+            ["No absorber", "1 180"],
+            ["Paper", "655"],
+            ["Aluminium", "650"],
+            ["Lead", "48"]
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "Counts in 60 s. Background: **30**. No absorber: **1 180**. Paper: **655**. Aluminium: **650**. Lead: **48**.",
             "Paper: 1 180 → 655, a big drop. Some radiation was stopped, so **alpha** is given out.",
             "Aluminium: 655 → 650, no real change. So there is **no beta**.",
             "650 is far above background, and lead cuts it down. So **gamma** is given out too."
@@ -296,6 +321,134 @@
         {
           "type": "tip",
           "text": "Give the evidence, then the conclusion: \"the count fell a lot with paper, so alpha\". On some mark schemes the conclusion only scores if the evidence is there."
+        },
+        {
+          "type": "subheading",
+          "text": "Range in air is a second clue"
+        },
+        {
+          "type": "paragraph",
+          "text": "Move the tube back step by step. Each time, measure the distance and the count. In these example results, the count from an alpha source is down to background (30) by 5 cm. A beta source is still well above it at 10 cm."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Counts at different distances",
+            "alt": "A line graph of counts in 60 s from 0 to 1200 against distance in cm from 0 to 10. Points, joined by a smooth curve: alpha source: (1, 1000), (2, 700), (3, 430), (4, 150), (5, 30), (6, 30), (7, 30), (8, 30), (9, 30), (10, 30); beta source: (1, 1130), (2, 840), (3, 650), (4, 520), (5, 425), (6, 355), (7, 305), (8, 265), (9, 230), (10, 205).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance in cm",
+                "min": 0,
+                "max": 10,
+                "step": 1
+              },
+              "y": {
+                "title": "counts in 60 s",
+                "min": 0,
+                "max": 1200,
+                "step": 200
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "alpha source",
+                  "points": [
+                    [
+                      1,
+                      1000
+                    ],
+                    [
+                      2,
+                      700
+                    ],
+                    [
+                      3,
+                      430
+                    ],
+                    [
+                      4,
+                      150
+                    ],
+                    [
+                      5,
+                      30
+                    ],
+                    [
+                      6,
+                      30
+                    ],
+                    [
+                      7,
+                      30
+                    ],
+                    [
+                      8,
+                      30
+                    ],
+                    [
+                      9,
+                      30
+                    ],
+                    [
+                      10,
+                      30
+                    ]
+                  ]
+                },
+                {
+                  "name": "beta source",
+                  "points": [
+                    [
+                      1,
+                      1130
+                    ],
+                    [
+                      2,
+                      840
+                    ],
+                    [
+                      3,
+                      650
+                    ],
+                    [
+                      4,
+                      520
+                    ],
+                    [
+                      5,
+                      425
+                    ],
+                    [
+                      6,
+                      355
+                    ],
+                    [
+                      7,
+                      305
+                    ],
+                    [
+                      8,
+                      265
+                    ],
+                    [
+                      9,
+                      230
+                    ],
+                    [
+                      10,
+                      205
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A gamma source would stay high too. So this graph can pick out alpha, but it can't tell beta from gamma. For that, use aluminium."
         },
         {
           "type": "quick-check",
@@ -364,7 +517,7 @@
       "q": "Alpha is the most ionising radiation. Explain why it also has the shortest range.",
       "a": "Each time it ionises an atom it loses energy. Alpha ionises so many atoms close together that it loses all its energy in a short distance.",
       "marks": 2,
-      "points": ["Ionising an atom **uses up energy**", "Alpha ionises strongly, so it **loses its energy quickly** and stops after a short distance"]
+      "points": ["Radiation **loses energy** each time it ionises an atom", "Alpha ionises strongly, so it **loses its energy quickly** and stops after a short distance"]
     }
   ],
   "boards": {
@@ -485,7 +638,7 @@
               "type": "rows",
               "items": [
                 { "emoji": "🔋", "lead": "More kinetic energy:", "text": "an alpha particle carries more energy to knock electrons off atoms." },
-                { "emoji": "➕", "lead": "More charge:", "text": "+2 against −1, so it pulls on electrons in nearby atoms more strongly." }
+                { "emoji": "➕", "lead": "More charge:", "text": "+2 against −1, so it pulls on electrons in nearby atoms more strongly. Gamma has no charge, so it ionises the least." }
               ]
             }
           ]
@@ -563,7 +716,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "b758998b-5e89-4aa6-b4c0-684260f47d93",
       "cce72e59-8593-4696-be59-8733ba238025",
