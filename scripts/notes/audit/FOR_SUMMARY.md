@@ -54,6 +54,6 @@ made. Each is tested, alone and with the others, and the full test run passes.
   219 exam questions, in the notes done before this run, had no pack here to be
   compared with.
 - What didn't match is in `redo/`, one file a note: for notes not yet re-read,
-  the writer gets it (abio-006, abio-025, abio-073, achem-019, achem-038,
-  aphys-025, aphys-037). For a note already signed, it is still to be corrected:
-  chem-062.
+  the writer gets it (abio-006, abio-025, abio-073, achem-018, achem-019,
+  achem-038, aphys-020, aphys-025, aphys-033, aphys-037). For a note already
+  signed, it is still to be corrected: chem-062.
