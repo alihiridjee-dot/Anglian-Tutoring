@@ -20,6 +20,9 @@ missed the lesson could learn the topic from this note alone.
   go in a `list`. Prose is only for the "because" that joins facts together.
 - **Signpost.** Open each section with one sentence saying what it covers. Use a
   `subheading` when a section has two distinct parts.
+- **Name another note by its topic**, never by its place: "the note on
+  vaccination", not "the next note". A student opens a note from a spec point,
+  and every course has its points in its own order.
 - **Key words go in a `definitions` panel** where they are first needed, not in
   the middle of a paragraph. Meanings are one line each.
 - **Every equation or formula goes in its own `equation` box**, never inside a
