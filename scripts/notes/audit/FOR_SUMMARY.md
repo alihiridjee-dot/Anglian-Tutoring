@@ -34,8 +34,9 @@ made. Each is tested, alone and with the others, and the full test run passes.
   ("Use it?:"), in three notes (`src/components/Shared.tsx`, `DataTable`).
 - **`particle-symbols.patch`**: the two numbers in front of a symbol are stacked
   only when it starts with a capital. A neutron, an electron, a proton and an α
-  show the top number, then the bottom one. This stacks them as exam papers do:
-  105 symbols in 9 notes (`src/components/Shared.tsx`, `SciText`).
+  show the top number, then the bottom one. The notes now stack them as exam
+  papers do. This does the same for quizzes and exam questions
+  (`src/components/Shared.tsx`, `SciText`).
 - **`metal-electrons.patch`**: in the drawing of a metal, most of the delocalised
   electrons were outside the ions, and with 2+ and 3+ ions most were on the left.
   This spreads them between the ions. The number of electrons is the same. It is

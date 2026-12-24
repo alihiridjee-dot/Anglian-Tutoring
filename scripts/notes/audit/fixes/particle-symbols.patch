@@ -1,43 +1,21 @@
 diff --git a/src/components/Shared.tsx b/src/components/Shared.tsx
-index c7033818..b42723d4 100644
+index c7033818..f9cb15c9 100644
 --- a/src/components/Shared.tsx
 +++ b/src/components/Shared.tsx
-@@ -682,10 +682,15 @@ export function SciText({
+@@ -682,10 +682,13 @@ export function SciText({
      const r = runs[i];
      const below = runs[i + 1];
      // A nuclide, ²³⁸₉₂U: mass number stacked over atomic number, in front of
 -    // the symbol, as exam papers print it.
 -    if (r.kind === "sup" && below?.kind === "sub" && /^[A-Z]/.test(runs[i + 2]?.text ?? "")) {
 +    // the symbol, as exam papers print it. A particle's too: ¹₀n, ⁰₋₁e, ⁴₂α.
-+    if (
-+      r.kind === "sup" &&
-+      below?.kind === "sub" &&
-+      /^[A-Zα-ω]|^[enp](?![a-z])/.test(runs[i + 2]?.text ?? "")
-+    ) {
-+      const low = below.text.length > r.text.length;
++    const symbol = runs[i + 2]?.text ?? "";
++    const particle = /^[α-ω]|^[enp](?![a-z])/.test(symbol) || /^[+−]/.test(below?.text ?? "");
++    if (r.kind === "sup" && below?.kind === "sub" && (particle || /^[A-Z]/.test(symbol))) {
++      const low = below.text.length > r.text.length ? " sci-particle-low" : "";
        out.push(
 -        <span key={i} className="sci-nuclide">
-+        <span key={i} className={low ? "sci-nuclide sci-nuclide-low" : "sci-nuclide"}>
++        <span key={i} className={particle ? `sci-nuclide sci-particle${low}` : "sci-nuclide"}>
            <sup>{r.text}</sup>
            <sub>{below.text}</sub>
          </span>,
-diff --git a/src/styles.css b/src/styles.css
-index 070e08be..0ebdcf9e 100644
---- a/src/styles.css
-+++ b/src/styles.css
-@@ -1053,6 +1053,15 @@ button.trail-step:active .trail-dot {
-   right: 0;
-   bottom: 0;
- }
-+/* A 0 under a 1 is as wide as the 1, and the −1 under the 0 of an electron has
-+   room for its sign, so neither leans on what stands before it. */
-+.sci-nuclide {
-+  font-variant-numeric: tabular-nums;
-+}
-+.sci-nuclide-low::before {
-+  content: "−";
-+  visibility: hidden;
-+}
- 
- /* An equation lifted out of its question, drawn by <SciBlock>: one step is a
-    strip in display type, several are a route of boxed compounds. The arrows
