@@ -29,7 +29,7 @@
         },
         {
           "type": "quick-check",
-          "q": "A particle in a solid vibrates about a fixed position. Which part of its internal energy comes from that movement?",
+          "q": "The particles in a solid vibrate about fixed positions. Which part of the solid's internal energy comes from that movement?",
           "options": ["Kinetic energy", "Potential energy", "Chemical energy"],
           "answer": 0,
           "right": "Right. Energy from moving is kinetic energy. Potential energy comes from the forces between the particles.",
@@ -53,14 +53,89 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "(Supplement) A rise in temperature means a rise in the **average kinetic energy** of all the particles. This is Supplement on one course, but the other courses credit it too."
-        },
-        {
           "type": "list",
           "items": [
             "Temperature rises, so internal energy **increases**.",
-            "Temperature falls, so internal energy **decreases**: the particles slow down."
+            "Temperature falls, so internal energy **decreases**: the particles slow down.",
+            "More particles, so **more** internal energy: a bath of warm water holds far more than a cupful at the same temperature."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) A rise in temperature means a rise in the **average kinetic energy** of all the particles. If your course splits into Core and Supplement, this is Supplement. If your course has no Supplement, it is core for you."
+        },
+        {
+          "type": "subheading",
+          "text": "Solid, liquid and gas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are the same nine particles as a solid (A), a liquid (B) and a gas (C). Melting and boiling weaken or break the **bonds** between them, which are the forces holding them together. So from A to C, their potential energy rises."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The same particles as a solid, a liquid and a gas",
+            "alt": "3 boxes of particles, lettered A, B and C, their atoms drawn as shaded circles. Box A holds 9 particles of a single shaded atom, touching in regular rows. Box B holds 9 particles of a single shaded atom, touching but arranged irregularly at the bottom. Box C holds 9 particles of a single shaded atom, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 9
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 9
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 9
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧊",
+              "lead": "Solid (A).",
+              "text": "The particles touch in a **regular pattern**. They vibrate about **fixed positions**."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Liquid (B).",
+              "text": "The particles still touch, but in a **random arrangement**. They slide past each other."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Gas (C).",
+              "text": "The particles are **far apart**. They move fast and freely, in all directions."
+            }
           ]
         },
         {
@@ -97,35 +172,74 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌡️", "lead": "Temperature rises", "text": "the particles move faster, so their **kinetic energy** increases." },
-            { "emoji": "🫠", "lead": "State changes", "text": "the particles are pulled apart, so their **potential energy** increases. Their kinetic energy, and the temperature, stay the same." }
+            { "emoji": "🌡️", "lead": "Temperature rises.", "text": "The particles move faster, so their **kinetic energy** increases." },
+            { "emoji": "🫠", "lead": "State changes.", "text": "The bonds between the particles are weakened or broken, so their **potential energy** increases. Their kinetic energy, and the temperature, stay the same." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph shows both. Ice at −40 °C is heated at a steady rate until it is steam at 140 °C."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Temperature against time as a block of ice is heated until it melts, the water warms, boils and becomes steam. The line is flat while the ice melts and while the water boils.",
-            "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "min" },
-            "y": { "label": "Temperature" },
-            "series": [
-              { "name": "Temperature", "points": [[0, 0.1], [0.8, 0.3], [1.8, 0.3], [3.1, 0.7], [9, 0.7], [10, 0.85]] }
-            ],
-            "bands": [
-              { "from": 0, "to": 0.8, "label": "Solid warms" },
-              { "from": 0.8, "to": 1.8, "label": "Melting" },
-              { "from": 1.8, "to": 3.1, "label": "Liquid warms" },
-              { "from": 3.1, "to": 9, "label": "Boiling" },
-              { "from": 9, "to": 10, "label": "Gas warms" }
-            ]
+            "kind": "figure",
+            "title": "Heating ice until it is steam",
+            "alt": "A line graph of temperature in °C from −40 to 140 against time in minutes from 0 to 40. Points: (0, −40), (1, 0), (5, 0), (10, 100), (37, 100), (38, 140).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in minutes",
+                "min": 0,
+                "max": 40,
+                "step": 5
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": -40,
+                "max": 140,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "water",
+                  "points": [
+                    [
+                      0,
+                      -40
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      5,
+                      0
+                    ],
+                    [
+                      10,
+                      100
+                    ],
+                    [
+                      37,
+                      100
+                    ],
+                    [
+                      38,
+                      140
+                    ]
+                  ]
+                }
+              ]
+            }
           }
         },
         {
           "type": "list",
           "items": [
-            "On the **sloping** parts, the energy raises the kinetic energy of the particles.",
-            "On the **flat** parts, the energy raises their potential energy. The heater is still on, but the temperature doesn't change.",
-            "Boiling takes much longer than melting: pulling the particles right apart into a gas needs far more energy.",
+            "On the **sloping** parts, the ice, then the water, then the steam warms up. The energy raises the kinetic energy of the particles.",
+            "On the **flat** parts, the ice melts at 0 °C and the water boils at 100 °C. The energy raises the particles' potential energy. The heater is still on, but the temperature doesn't change.",
+            "Boiling takes much longer (27 minutes) than melting (4 minutes). Pulling the particles right apart into a gas needs far more energy.",
             "Cooling runs it backwards. When a substance condenses or freezes, the potential energy of its particles falls, so its internal energy **decreases**."
           ]
         },
@@ -140,7 +254,7 @@
               { "text": "Soup warms from 40 °C to 70 °C", "group": 0 },
               { "text": "A radiator cools down overnight", "group": 0 },
               { "text": "An iron nail is warmed in a flame", "group": 0 },
-              { "text": "Butter melts in a hot pan", "group": 1 },
+              { "text": "An ice cube melts at 0 °C", "group": 1 },
               { "text": "Water in a kettle boils at 100 °C", "group": 1 },
               { "text": "Steam turns to droplets at 100 °C", "group": 1 }
             ]
@@ -159,7 +273,7 @@
         },
         {
           "type": "quick-check",
-          "q": "In the Boiling part of the graph, which energy of the particles is increasing?",
+          "q": "On the flat part of the graph at 100 °C, which energy of the particles is increasing?",
           "options": ["Potential energy", "Kinetic energy", "Neither"],
           "answer": 0,
           "right": "Right. The line is flat, so kinetic energy is steady. The energy pulls the particles apart.",
@@ -173,7 +287,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions often ask you to describe heating using energy stores. An electric hob heating a pan of soup is a good example."
+          "text": "Exam questions often ask you to describe heating using energy stores. When an object warms up, its internal energy rises, and we say its **thermal energy store** increases. An electric hob heating a pan of soup is a good example."
         },
         {
           "type": "steps",
@@ -186,7 +300,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Rubbing your hands together works too. Work done against friction raises the internal energy of your skin, so it warms up."
+          "text": "You can heat things without electricity too. A flame, sunlight or a bath of hot water will do it. So will friction: rub your hands together, and the work done against friction raises the internal energy of your skin."
         },
         {
           "type": "quick-check",
@@ -204,7 +318,7 @@
       "q": "Beaker A holds 2 kg of water at 50 °C. Beaker B holds 1 kg of water at 50 °C. Explain why the water in A has more internal energy.",
       "a": "Internal energy is the total kinetic and potential energy of all the particles. A has twice as many particles, each with the same average energy, so its total is greater.",
       "marks": 2,
-      "points": ["Internal energy is the **total** kinetic + potential energy of **all the particles**", "A has **more particles** (same temperature, so the same average kinetic energy)"]
+      "points": ["Internal energy is the **total** kinetic and potential energy of **all the particles**", "A has **more particles** (same temperature, so the same average kinetic energy)"]
     },
     {
       "q": "Two identical mugs hold the same mass of tea. One is at 30 °C and the other at 70 °C. Which tea has more internal energy? Explain.",
@@ -345,7 +459,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "38ac1ccd-c458-450d-832a-78dff68182f3",
       "ab072255-4ced-4e4f-a518-e8aedc1316b9",

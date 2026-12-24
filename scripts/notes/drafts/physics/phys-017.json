@@ -3,7 +3,7 @@
   "concept_id": "phys-017",
   "subject": "physics",
   "title": "Mains electricity and plug safety",
-  "key_idea": "Mains appliances connect through a **live**, a **neutral** and an **earth** wire. The live wire is at about 230 V, so touching it can kill. The earth wire and a fuse or circuit breaker make a fault safe.",
+  "key_idea": "Most mains appliances connect through a **live**, a **neutral** and an **earth** wire. The live wire is at about 230 V, so touching it can kill. The earth wire and a fuse or circuit breaker make a fault safe.",
   "sections": [
     {
       "heading": "Start here",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The sockets in a UK home give **alternating current** (a.c.) at about 230 V and 50 Hz. Most appliances connect to them with a three-core cable and a plug."
+          "text": "The sockets in a UK home give **alternating current** (a.c.), which keeps changing direction. The supply is about 230 V and 50 Hz. Most appliances connect to it with a three-core cable and a plug."
         },
         {
           "type": "paragraph",
@@ -33,7 +33,7 @@
             "alt": "Tap each part inside a three-pin plug to learn its colour and job, then test yourself.",
             "prompt": "Tap a part of the plug to see its job.",
             "parts": [
-              { "name": "Live wire", "detail": "Brown. It carries the alternating p.d. from the supply, at about 230 V compared with earth." },
+              { "name": "Live wire", "detail": "Brown. It carries the alternating potential difference from the supply, at about 230 V compared with earth." },
               { "name": "Neutral wire", "detail": "Blue. It completes the circuit, so current flows back to the supply. It is at, or close to, 0 V." },
               { "name": "Earth wire", "detail": "Green and yellow stripes. A safety wire joined to a metal case. It is at 0 V and carries a current only if there is a fault." },
               { "name": "Fuse", "detail": "Connected to the live pin. Its thin wire melts if the current is too large, which cuts off the live supply." },
@@ -47,7 +47,7 @@
           "options": ["a.c. at about 230 V", "d.c. at about 230 V", "a.c. at about 12 V"],
           "answer": 0,
           "right": "Right. UK mains is alternating, at about 230 V and 50 Hz.",
-          "wrong": "Not quite. Mains current keeps changing direction, and the voltage is high."
+          "wrong": "Not quite. Does the current from a socket keep changing direction? And could 12 V give a deadly shock?"
         }
       ]
     },
@@ -55,20 +55,20 @@
       "heading": "What each wire does",
       "stop": { "emoji": "🔌", "word": "Three jobs" },
       "blocks": [
-        { "type": "paragraph", "text": "This stop gives each wire's job and its potential difference (p.d.) compared with earth." },
+        { "type": "paragraph", "text": "This stop gives each wire's job and its potential difference (p.d., or voltage) compared with earth." },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🟤", "lead": "Live (brown)", "text": "Carries the alternating p.d. from the supply. About **230 V** compared with earth." },
-            { "emoji": "🔵", "lead": "Neutral (blue)", "text": "**Completes the circuit**. It carries the current back in normal use, but sits at about **0 V**." },
-            { "emoji": "🟢", "lead": "Earth (green and yellow)", "text": "A **safety wire** at 0 V. It stops the appliance becoming live, and carries a current only in a fault." }
+            { "emoji": "🟤", "lead": "Live (brown).", "text": "It carries the alternating p.d. from the supply, at about **230 V** compared with earth." },
+            { "emoji": "🔵", "lead": "Neutral (blue).", "text": "It **completes the circuit**. It carries the current back in normal use, but sits at about **0 V**." },
+            { "emoji": "🟢", "lead": "Earth (green and yellow).", "text": "It is a **safety wire** at 0 V. It stops the appliance becoming live, and carries a current only in a fault." }
           ]
         },
         {
           "type": "list",
           "items": [
             "Live to neutral: about **230 V**. This p.d. drives the current through the appliance.",
-            "Live to earth: about **230 V** too, because the neutral sits near 0 V.",
+            "Live to earth: about **230 V** too, because the neutral and the earth are both at about 0 V.",
             "Neutral to earth: about **0 V**."
           ]
         },
@@ -129,9 +129,9 @@
         {
           "type": "list",
           "items": [
-            "A live wire can be dangerous **even when a switch is open**. Every wire on the supply side of the switch is still at 230 V.",
-            "**Any connection** between the live wire and earth is dangerous. A large current flows through whatever makes it: a person, a tool, or a wet surface.",
-            "A large current can also heat the wiring and start a fire.",
+            "A live wire can be dangerous **even when a switch is open**. The part of it on the supply side of the switch is still at 230 V.",
+            "**Any connection** between the live wire and earth is dangerous. A current flows to earth through whatever makes it: a person, a tool, or a wet surface.",
+            "If the connection has a low resistance, the current is very large. It can heat the wiring and start a fire.",
             "So switch off at the mains before working on any part of a circuit."
           ]
         },
@@ -139,14 +139,14 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "✅", "lead": "In the live wire", "text": "Opening the switch, or melting the fuse, cuts the appliance off from the 230 V. Nothing inside it stays live." },
-            { "emoji": "❌", "lead": "In the neutral wire", "text": "The current stops, but the appliance is still joined to the live. Touch a part inside and you could get a shock." }
+            { "emoji": "✅", "lead": "In the live wire.", "text": "Opening the switch, or melting the fuse, cuts the appliance off from the 230 V. Nothing inside it stays live." },
+            { "emoji": "❌", "lead": "In the neutral wire.", "text": "The current stops, but the appliance is still joined to the live. Touch a part inside and you could get a shock." }
           ]
         },
         {
           "type": "quick-check",
           "q": "The switch in the live wire to a heater is open. Which statement is true?",
-          "options": ["The live wire between the supply and the switch is still at 230 V", "Every wire in the circuit is now at 0 V", "The neutral wire is now at 230 V"],
+          "options": ["Part of the live wire is still at 230 V", "Every wire in the circuit is now at 0 V", "The whole neutral wire is now at 230 V"],
           "answer": 0,
           "right": "Yes. The open switch stops the current, but the live wire on the supply side of it is still at 230 V.",
           "wrong": "Not quite. An open switch stops the current, but which side of it is still joined to the supply?"
@@ -175,17 +175,17 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Earth wire.", "text": "It joins the metal case to earth, so the case is kept at 0 V.", "why": "A person touching the case then has no p.d. across them." },
-            { "lead": "Low resistance.", "text": "The earth wire has a much lower resistance than a person, so the charge flows through it instead.", "why": "That gives a very large current." },
-            { "lead": "Fuse melts.", "text": "The large current heats the thin fuse wire past its melting point, so it melts and breaks the circuit.", "why": "The appliance is cut off from the live supply." }
+            { "lead": "Earth wire.", "text": "The earth wire joins the metal case to earth, so the case is kept at 0 V.", "why": "A person touching the case then has no p.d. across them." },
+            { "lead": "Low resistance.", "text": "The charge flows to earth through the earth wire instead of through a person, and the current is very large.", "why": "The earth wire has a very low resistance, much lower than a person's." },
+            { "lead": "Fuse melts.", "text": "The large current heats the thin fuse wire past its melting point. It melts and breaks the circuit, so the appliance is cut off from the live supply.", "why": "The larger the current in a wire, the hotter the wire gets." }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🧵", "lead": "Fuse", "text": "Thin wire in the live side of the plug. Melts when the current is too large. It must be **replaced** after it melts." },
-            { "emoji": "🔘", "lead": "Circuit breaker", "text": "An automatic switch, also called a **trip switch**. It switches off when the current is too large. Switch it back on to reset it. It also acts faster than a fuse." },
-            { "emoji": "🏠", "lead": "Protects the wiring", "text": "Both stop a large current overheating the cables, which could start a fire." }
+            { "emoji": "🧵", "lead": "A fuse", "text": "is a thin wire in the live side of the plug. It melts when the current is too large, and must then be **replaced**." },
+            { "emoji": "🔘", "lead": "A circuit breaker", "text": "is an automatic switch, also called a **trip switch**. It switches off when the current is too large. Switch it back on to reset it. It also acts faster than a fuse." },
+            { "emoji": "🏠", "lead": "Both protect the wiring", "text": "by stopping a large current that would overheat the cables and could start a fire." }
           ]
         },
         { "type": "subheading", "text": "Insulation and double insulation" },
@@ -268,7 +268,7 @@
           "items": [
             { "wrong": "Choosing a fuse just below the current", "right": "It would melt in normal use: go just above" },
             { "wrong": "Using 13 A for everything", "right": "A small appliance needs a small fuse, or a fault may never melt it" },
-            { "wrong": "Using the power in kW with 230 V", "right": "Change kW to W first: 1.5 kW = 1500 W" }
+            { "wrong": "Using the power in kW with 230 V", "right": "Use watts: 1.5 kW = 1500 W" }
           ]
         },
         {
@@ -390,23 +390,23 @@
         ],
         "answer_points": [
           "10 A fuse.",
-          "The fuse rating must be higher than the normal current, 2000 ÷ 230 = 8.7 A, so a smaller fuse would melt in normal use."
+          "The fuse rating must be higher than the normal current. That is 2000 ÷ 230 = 8.7 A, so a smaller fuse would melt in normal use."
         ],
-        "tip": "13 A with a reason earns only one mark. The smallest fuse above the current earns both."
+        "tip": "13 A with a reason earns only one mark, and so does 10 A with no reason. For both marks, give 10 A and a reason."
       },
       "extra": [
         {
           "heading": "Mains hazards and trip settings",
           "stop": { "emoji": "🧯", "word": "Hazards" },
           "blocks": [
-            { "type": "paragraph", "text": "Your course also asks you to name the hazards of using the mains, and to choose a trip switch setting." },
+            { "type": "paragraph", "text": "Your course also asks you to name the hazards of using the mains, and to choose a trip switch setting. It may call the live wire the **line wire**." },
             {
               "type": "rows",
               "items": [
-                { "emoji": "✂️", "lead": "Damaged insulation", "text": "Exposes the live wire, so touching it gives an electric shock." },
-                { "emoji": "🔥", "lead": "Overheating cables", "text": "Can melt the insulation and start a fire." },
-                { "emoji": "💧", "lead": "Damp conditions", "text": "Water conducts, so a current can reach you more easily: a shock is more likely." },
-                { "emoji": "🔌", "lead": "Overloading", "text": "Too many appliances on one plug, extension lead or socket draw an excess current. The cables overheat, which can start a fire." }
+                { "emoji": "✂️", "lead": "Damaged insulation", "text": "exposes the live wire, so touching it gives an electric shock." },
+                { "emoji": "🔥", "lead": "Overheating cables", "text": "can melt the insulation and start a fire." },
+                { "emoji": "💧", "lead": "Damp conditions", "text": "let a current reach you more easily, because water conducts. A shock is more likely." },
+                { "emoji": "🔌", "lead": "Overloading", "text": "means too many appliances on one plug, extension lead or socket. They draw an excess current, so the cables overheat and can start a fire." }
               ]
             },
             {
@@ -455,7 +455,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "29dc0b1e-f9e2-4b24-9ef9-af9aca956979",
       "4146f63c-747a-424f-9d5e-0482d11a4003",

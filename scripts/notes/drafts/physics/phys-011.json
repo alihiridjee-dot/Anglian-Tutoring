@@ -3,7 +3,7 @@
   "concept_id": "phys-011",
   "subject": "physics",
   "title": "Charge and current",
-  "key_idea": "**Current** is the rate of flow of charge. In a metal wire the charge is carried by free electrons. Charge flows only round a closed circuit with a source of potential difference. Charge flow = current × time.",
+  "key_idea": "**Current** is the rate of flow of charge. In a metal wire the charge is carried by free electrons. In a circuit, charge flows only if the loop is closed and has a source of potential difference. To find the charge flow, multiply current by time.",
   "sections": [
     {
       "heading": "Start here",
@@ -15,7 +15,7 @@
         },
         {
           "type": "analogy",
-          "text": "Picture people going through the gates at a football ground. A counter clicks every time someone passes. The more people per second, the faster the crowd is flowing.",
+          "text": "Picture people going through the gates at a football ground. A counter clicks every time someone passes. The more people per second, the greater the flow.",
           "map": [
             { "emoji": "🚶", "lead": "The people", "text": "are the **charge**." },
             { "emoji": "🎟️", "lead": "People through the gate each second", "text": "is the **current**." },
@@ -37,7 +37,7 @@
           "options": ["The coulomb (C)", "The ampere (A)", "The volt (V)"],
           "answer": 0,
           "right": "Right. Charge is in coulombs; current, the rate it flows, is in amperes.",
-          "wrong": "Not quite. Amperes measure how fast charge flows, not the charge itself."
+          "wrong": "Not quite. Amperes measure how much charge passes each second, not the charge itself."
         }
       ]
     },
@@ -62,10 +62,31 @@
           "text": "Inside a metal wire"
         },
         {
+          "type": "paragraph",
+          "text": "A metal is made of rows of **positive ions** (atoms that have lost electrons), with **free electrons** moving between them. In aluminium each atom has lost three, so every ion is marked 3+. The dots are the free electrons."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Free electrons in aluminium",
+            "alt": "A metal lattice: nine positive ions in a regular square grid, each marked 3+, with 27 delocalised electrons drawn as dots between them.",
+            "brief": {
+              "kind": "metal-lattice",
+              "mode": "pure",
+              "metal": "Al"
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is what happens to the free electrons when a cell is connected:"
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "What happens in a metal wire: the free electrons drift at random, a cell is connected, they are pushed the same way, and this flow of charge is the current.",
+            "alt": "What happens in a metal wire: the free electrons move at random, a cell is connected, they are pushed the same way, and this flow of charge is the current.",
             "stops": [
               { "emoji": "🎲", "label": "Free electrons", "word": "Move at random" },
               { "emoji": "🔋", "label": "Cell connected", "word": "Gives a push" },
@@ -79,7 +100,7 @@
           "items": [
             "In a solid metal the current is a flow of **electrons**.",
             "Electrons carry **negative** charge.",
-            "Every part of the loop starts moving at once, so the lamp lights straight away."
+            "Electrons all round the loop start to drift at once, so a lamp lights straight away."
           ]
         },
         {
@@ -104,8 +125,16 @@
           "type": "rows",
           "items": [
             { "emoji": "🔄", "lead": "Charge is not used up.", "text": "Every coulomb that leaves the cell comes back to it." },
-            { "emoji": "💡", "lead": "Components transfer energy,", "text": "not charge. A lamp takes energy from the charge, then the charge flows on." },
-            { "emoji": "📏", "lead": "So any ammeter in the loop", "text": "shows the same reading, before or after a component." }
+            {
+              "emoji": "💡",
+              "lead": "Components transfer energy.",
+              "text": "A lamp takes energy from the charge, but the charge itself flows on."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Every ammeter agrees.",
+              "text": "An ammeter measures current. It shows the same reading anywhere in the loop, before or after a component."
+            }
           ]
         },
         {
@@ -155,7 +184,11 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Defining current as charge per unit time and using I = Q ÷ t is Supplement content on one course and core on the others."
+          "text": "(Supplement) If your course splits into Core and Supplement, this stop is Supplement, and so is defining current as charge per unit time. If your course has no Supplement, you need all of it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most calculations take these four steps:"
         },
         {
           "type": "diagram",
@@ -171,6 +204,10 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "Finding the charge"
+        },
+        {
           "type": "worked",
           "items": [
             "A hairdryer has a current of **6.5 A** for **4 minutes**. Find the charge.",
@@ -182,24 +219,9 @@
           "type": "worked",
           "items": [
             "A phone screen draws **350 mA** for **20 minutes**. Find the charge.",
-            "Convert: 350 mA = 350 ÷ 1000 = 0.35 A and 20 min = 1200 s",
+            "Convert: 350 ÷ 1000 = 0.35 A",
+            "Convert: 20 × 60 = 1200 s",
             "Q = 0.35 × 1200 = **420 C**"
-          ]
-        },
-        {
-          "type": "worked",
-          "items": [
-            "**1260 C** passes through a heater in **7.5 minutes**. Find the current.",
-            "Convert: 7.5 min = 7.5 × 60 = 450 s",
-            "I = Q ÷ t = 1260 ÷ 450 = **2.8 A**"
-          ]
-        },
-        {
-          "type": "worked",
-          "items": [
-            "A **0.75 A** lamp passes **810 C**. Find the time in minutes.",
-            "t = Q ÷ I = 810 ÷ 0.75 = 1080 s",
-            "In minutes: 1080 ÷ 60 = **18 minutes**"
           ]
         },
         {
@@ -209,19 +231,61 @@
             "alt": "Calculate the charge from a current in milliamperes and a time in minutes, with new numbers each time.",
             "question": "A lamp has a current of {I} mA. It is switched on for {t} minutes. Calculate the charge that flows.",
             "variables": [
-              { "id": "I", "min": 110, "max": 470, "step": 40 },
-              { "id": "t", "min": 3, "max": 9, "step": 1 }
+              {
+                "id": "I",
+                "min": 110,
+                "max": 470,
+                "step": 40
+              },
+              {
+                "id": "t",
+                "min": 3,
+                "max": 9,
+                "step": 1
+              }
             ],
-            "answer": { "formula": "I / 1000 * t * 60", "unit": "C", "decimals": 1 },
-            "working": ["Convert: I = {I} ÷ 1000 A and t = {t} × 60 s", "Q = I × t", "Q = {answer} C"]
+            "answer": {
+              "formula": "I / 1000 * t * 60",
+              "unit": "C",
+              "decimals": 1
+            },
+            "working": [
+              "Convert: I = {I} ÷ 1000 A and t = {t} × 60 s",
+              "Q = I × t",
+              "Q = {answer} C"
+            ]
           }
+        },
+        {
+          "type": "subheading",
+          "text": "Finding the current or the time"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**1260 C** passes through a heater in **7.5 minutes**. Find the current.",
+            "Convert: 7.5 × 60 = 450 s",
+            "I = Q ÷ t = 1260 ÷ 450 = **2.8 A**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **0.75 A** lamp passes **810 C**. Find the time in minutes.",
+            "t = Q ÷ I = 810 ÷ 0.75 = 1080 s",
+            "1080 ÷ 60 = **18 minutes**"
+          ]
         },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "Using minutes or hours as they stand", "right": "× 60 for minutes, × 3600 for hours" },
             { "wrong": "Using mA as amperes", "right": "Divide mA by 1000 first" },
-            { "wrong": "Working out t ÷ Q for the current", "right": "Current is charge ÷ time: I = Q ÷ t" }
+            { "wrong": "Working out t ÷ Q for the current", "right": "Current is charge ÷ time: I = Q ÷ t" },
+            {
+              "wrong": "Writing C for charge in the equation",
+              "right": "Charge is **Q**; C is its unit, the coulomb"
+            }
           ]
         },
         {
@@ -280,7 +344,7 @@
         "question": "A house has a solar power system. The solar cells generate electricity. When the electricity generated by the solar cells is not needed, the energy is stored in a large battery.\n\nThe charge flow through the cable between the solar cells and the battery in 24 hours was 27 000 coulombs.\n\n**Calculate the mean current in the cable.**",
         "marks": 4,
         "think": [
-          "Change 24 hours to seconds: × 3600.",
+          "Change 24 hours to seconds: multiply by 3600.",
           "Put the numbers into Q = I × t, then rearrange for I."
         ],
         "answer_points": [
@@ -360,9 +424,13 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔩", "lead": "Conductor:", "text": "has **free electrons** that can move through it. Metals such as copper, and graphite." },
-                { "emoji": "🧤", "lead": "Insulator:", "text": "has no free electrons, so charge cannot flow. Plastic, rubber, glass and dry wood." }
+                { "emoji": "🔩", "lead": "Conductor:", "text": "has **free electrons** that can move through it. Examples are graphite and metals such as copper." },
+                { "emoji": "🧤", "lead": "Insulator:", "text": "has no free electrons, so charge cannot flow. Examples are plastic, rubber, glass and dry wood." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "This test tells you which group a material is in:"
             },
             {
               "type": "steps",
@@ -409,7 +477,7 @@
         "answer_points": [
           "3.8 × 10³ = 2.4 × t, so t = Q ÷ I",
           "t = 3800 ÷ 2.4 = 1583.3… s (about 1600 s)",
-          "In minutes: 3800 ÷ 2.4 ÷ 60 = 26.4, so about **26 minutes**"
+          "3800 ÷ 2.4 ÷ 60 = 26.4, so about **26 minutes**"
         ],
         "tip": "Each step is marked on its own, so a slip in the seconds still lets the conversion to minutes score."
       }
@@ -445,6 +513,6 @@
       "003de273-0dc6-4095-b560-8a31af317f02"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-24"
   }
 }

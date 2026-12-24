@@ -3,7 +3,7 @@
   "concept_id": "phys-018",
   "subject": "physics",
   "title": "Electrical power and the heating effect of current",
-  "key_idea": "**Power** is the energy transferred each second, in watts. Electrical power is P = I × V or P = I² × R. A current heats a wire because electrons collide with the ions in the metal and make them vibrate more.",
+  "key_idea": "**Power** is the energy transferred each second, in watts. For an electrical device, P = I × V or P = I² × R. A current heats a wire because electrons collide with the ions in the metal and make them vibrate more.",
   "sections": [
     {
       "heading": "Start here",
@@ -39,8 +39,13 @@
           ]
         },
         {
+          "type": "equation",
+          "label": "Energy transferred",
+          "formula": "E = P × t"
+        },
+        {
           "type": "paragraph",
-          "text": "Rearranged, E = P × t. With power in kW and time in hours, the energy comes out in kilowatt-hours (kW h). The next note covers this."
+          "text": "Put the power in kW and the time in hours, and the energy is in kilowatt-hours (kW h). The next note uses this equation with everyday appliances."
         },
         {
           "type": "quick-check",
@@ -56,7 +61,7 @@
       "heading": "Power from current and p.d.",
       "stop": { "emoji": "⚡", "word": "Current times p.d." },
       "blocks": [
-        { "type": "paragraph", "text": "This stop links a device's power to the current through it and the potential difference (p.d.) across it." },
+        { "type": "paragraph", "text": "This stop links a device's power to the current through it and the potential difference (p.d., or voltage) across it." },
         {
           "type": "equation",
           "label": "power = current × potential difference",
@@ -70,9 +75,9 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔋", "lead": "P.d. is energy per charge", "text": "Each coulomb of charge transfers V joules as it passes through the device." },
-            { "emoji": "🌊", "lead": "Current is charge per second", "text": "I coulombs pass through the device each second." },
-            { "emoji": "✖️", "lead": "So I × V is energy per second", "text": "Joules per coulomb × coulombs per second = joules per second. That is the power." }
+            { "emoji": "🔋", "lead": "P.d. is energy per charge.", "text": "Each coulomb of charge transfers V joules as it passes through the device." },
+            { "emoji": "🌊", "lead": "Current is charge per second.", "text": "In each second, a charge of I coulombs passes through the device." },
+            { "emoji": "✖️", "lead": "So I × V is energy per second.", "text": "Joules per coulomb times coulombs per second gives joules per second. That is the power." }
           ]
         },
         {
@@ -86,14 +91,24 @@
           "type": "worked",
           "items": [
             "A 6.0 V motor carries a current of **0.40 A**.",
-            "P = I × V = 0.40 × 6.0 = **2.4 W**",
-            "A 3.0 W bike light runs from 6.0 V. I = P ÷ V = 3.0 ÷ 6.0 = **0.50 A**"
+            "P = I × V = 0.40 × 6.0 = **2.4 W**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To find the current, divide the power by the p.d.:"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 3.0 W bike light runs from 6.0 V.",
+            "I = P ÷ V = 3.0 ÷ 6.0 = **0.50 A**"
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Putting 2.5 kW straight into the equation", "right": "Change to watts first: 2.5 kW = 2500 W" },
+            { "wrong": "Putting 2.5 kW straight into the equation", "right": "Use watts: 2.5 kW = 2500 W" },
             { "wrong": "Using a current in mA as it stands", "right": "Divide by 1000: 250 mA = 0.25 A" }
           ]
         },
@@ -126,16 +141,20 @@
           "items": [
             "It comes from P = I × V with V = I × R put in for V.",
             "**Square the current first**, then multiply by the resistance.",
-            "At the same resistance, double the current and the power goes up **four times**."
+            "At the same resistance, double the current and the power becomes **four times as big**."
           ]
         },
         {
           "type": "worked",
           "items": [
             "A current of **0.30 A** flows through a **50 Ω** resistor.",
-            "P = I² × R = 0.30² × 50 = 0.09 × 50 = **4.5 W**",
-            "Rearranged: R = P ÷ I². A resistor giving out 8.0 W with 0.40 A has R = 8.0 ÷ 0.16 = **50 Ω**"
+            "P = I² × R = 0.30² × 50",
+            "P = 0.09 × 50 = **4.5 W**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Change the current and the resistance here. Both equations always give the same power."
         },
         {
           "type": "diagram",
@@ -168,6 +187,30 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "To find the resistance, divide the power by the current squared:"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A resistor has a power of 8.0 W and a current of 0.40 A.",
+            "R = P ÷ I² = 8.0 ÷ 0.40²",
+            "R = 8.0 ÷ 0.16 = **50 Ω**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To find the current, work out I² first, then take its square root:"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 45 W heater has a resistance of 5.0 Ω.",
+            "I² = P ÷ R = 45 ÷ 5.0 = 9.0",
+            "I = √9.0 = **3.0 A**"
+          ]
+        },
+        {
           "type": "mistakes",
           "items": [
             { "wrong": "Multiplying I × R and calling it power", "right": "I × R is the p.d.; power needs I² × R" },
@@ -177,7 +220,7 @@
         {
           "type": "quick-check",
           "q": "The current in a resistor doubles. Its resistance stays the same. What happens to its power?",
-          "options": ["It becomes four times bigger", "It doubles", "It halves"],
+          "options": ["It becomes four times as big", "It becomes twice as big", "It stays the same size"],
           "answer": 0,
           "right": "Right. P = I² × R, and 2² = 4.",
           "wrong": "Not quite. Which quantity is squared in P = I² × R?"
@@ -192,9 +235,30 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Lattice", "meaning": "The regular pattern of positive metal ions that makes up a metal." },
-            { "term": "Ion", "meaning": "An atom that has lost electrons, so it is charged." }
+            { "term": "Ion", "meaning": "A charged atom. A metal atom that has lost electrons is a positive ion." },
+            { "term": "Lattice", "meaning": "The regular pattern of positive ions that makes up a metal." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The electrons that the atoms have lost are free to move through the lattice. In this picture of aluminium, each circle is an ion, marked 3+ because its atom has lost three electrons. The dots are the free electrons."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ions and free electrons in aluminium",
+            "alt": "A metal lattice: nine positive ions in a regular square grid, each marked 3+, with 27 delocalised electrons drawn as dots between them.",
+            "brief": {
+              "kind": "metal-lattice",
+              "mode": "pure",
+              "metal": "Al"
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A current is those electrons flowing past the ions. This is how it heats the wire:"
         },
         {
           "type": "diagram",
@@ -215,7 +279,7 @@
           "items": [
             "The current does **work against the resistance**: electrons lose energy in each collision.",
             "That energy goes to the ions, so the lattice vibrates more and the wire gets hotter.",
-            "The wire then passes **thermal energy** to its surroundings. The energy is **dissipated**.",
+            "The wire then passes **thermal energy** to its surroundings. The energy is **dissipated**: it spreads out.",
             "In a lamp filament the wire gets hot enough to glow, so it gives out light too."
           ]
         },
@@ -226,7 +290,7 @@
         {
           "type": "quick-check",
           "q": "A current flows through a resistor for a minute. Where does the energy transferred in the resistor end up?",
-          "options": ["In the surroundings, as thermal energy", "Stored in the electrons", "Back in the power supply"],
+          "options": ["Spread out in the surroundings", "Stored in the electrons", "Back in the power supply"],
           "answer": 0,
           "right": "Yes. The hot resistor passes thermal energy to its surroundings: the energy is dissipated.",
           "wrong": "Not quite. The resistor gets hot. Where does a hot object pass its energy?"
@@ -238,6 +302,21 @@
       "stop": { "emoji": "🍞", "word": "Help or harm" },
       "blocks": [
         { "type": "paragraph", "text": "Heating by a current is sometimes the whole point, and sometimes a waste. This stop sorts the two." },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "👍",
+              "lead": "Advantage.",
+              "text": "Heaters, kettles, toasters, irons and hair dryers all work by the heating effect."
+            },
+            {
+              "emoji": "👎",
+              "lead": "Disadvantage.",
+              "text": "Energy is **wasted** as heat in wires and devices. Wires that get too hot can melt their insulation or start a fire."
+            }
+          ]
+        },
         {
           "type": "diagram",
           "diagram": {
@@ -255,28 +334,21 @@
             ]
           }
         },
-        {
-          "type": "rows",
-          "items": [
-            { "emoji": "👍", "lead": "Advantage", "text": "Heaters, kettles, toasters, irons and hair dryers all work by the heating effect." },
-            { "emoji": "👎", "lead": "Disadvantage", "text": "Energy is **wasted** as heat in wires and devices. Wires that get too hot can melt their insulation or start a fire." }
-          ]
-        },
         { "type": "subheading", "text": "(Higher tier) Cutting the waste" },
         {
           "type": "list",
           "items": [
             "(Higher tier) Use wires with a **low resistance**: thicker wires, made of a good conductor such as copper.",
-            "(Higher tier) At the same current, P = I² × R is smaller, so **less thermal energy** is wasted in the wires.",
+            "(Higher tier) At the same current, a smaller R makes I² × R smaller, so **less thermal energy** is wasted in the wires.",
             "(Higher tier) Less p.d. is lost across the wires too, so more energy reaches the device. The circuit is **more efficient**."
           ]
         },
         {
           "type": "quick-check",
           "q": "(Higher tier) Which change cuts the energy wasted as heat in a cable carrying the same current?",
-          "options": ["A thicker cable with lower resistance", "A thinner cable", "A longer cable"],
+          "options": ["A thicker cable", "A thinner cable", "A longer cable"],
           "answer": 0,
-          "right": "Right. Lower resistance means a smaller I² × R, so less heating.",
+          "right": "Right. A thicker cable has a lower resistance, so I² × R is smaller and it heats up less.",
           "wrong": "Not quite. Which change lowers the resistance?"
         }
       ]
@@ -291,9 +363,9 @@
     },
     {
       "q": "A current of 40 mA flows through a 250 Ω resistor. Calculate the power transferred in the resistor.",
-      "a": "40 mA = 0.040 A. P = I² × R = 0.040² × 250 = 0.0016 × 250 = 0.4 W.",
+      "a": "40 mA = 0.040 A. P = I² × R = 0.040² × 250 = 0.0016 × 250 = 0.40 W.",
       "marks": 3,
-      "points": ["40 mA = **0.040 A**", "P = 0.040² × 250", "= **0.4 W**"]
+      "points": ["40 mA = **0.040 A**", "P = 0.040² × 250", "= **0.40 W**"]
     },
     {
       "q": "A toaster transfers 99 000 J of energy in 90 s. Calculate its power.",
@@ -426,12 +498,13 @@
           "heading": "Power and choosing a fuse",
           "stop": { "emoji": "🧵", "word": "Pick the fuse" },
           "blocks": [
-            { "type": "paragraph", "text": "Your course also uses P = I × V to choose the fuse for an appliance." },
+            { "type": "paragraph", "text": "Your course also uses P = I × V to choose a **fuse**: a thin wire in the plug that melts if the current is too large." },
             {
-              "type": "steps",
+              "type": "worked",
               "items": [
-                { "lead": "Find the current.", "text": "A 1.61 kW iron runs on 230 V. I = P ÷ V = 1610 ÷ 230 = 7.0 A." },
-                { "lead": "Choose the fuse.", "text": "From 3 A, 5 A and 13 A, pick the smallest rating above 7.0 A: **13 A**.", "why": "A smaller fuse would melt in normal use." }
+                "A 1.61 kW iron runs on 230 V mains.",
+                "I = P ÷ V = 1610 ÷ 230 = **7.0 A**",
+                "From 3 A, 5 A and 13 A, pick the smallest rating above 7.0 A: **13 A**. A smaller fuse would melt in normal use."
               ]
             },
             {
@@ -452,7 +525,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "92921793-b4ce-482a-9d00-8ee92f090730",
       "15501e5e-b43a-4c9b-b199-dfd22847fa96",

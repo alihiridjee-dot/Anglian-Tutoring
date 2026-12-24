@@ -3,7 +3,7 @@
   "concept_id": "phys-019",
   "subject": "physics",
   "title": "Energy transfers in everyday appliances",
-  "key_idea": "Appliances move energy from a battery or the mains into useful stores, and some is wasted as heat. The energy transferred is E = P × t, or E = Q × V. A potential difference is the energy transferred per coulomb of charge.",
+  "key_idea": "Appliances move energy from a battery or the mains into useful stores, and some is wasted as heat. To find the energy transferred, multiply **power by time**, or **charge by potential difference**. A potential difference is the energy transferred per coulomb of charge.",
   "sections": [
     {
       "heading": "Start here",
@@ -92,22 +92,22 @@
           "items": [
             {
               "emoji": "🔦",
-              "lead": "Battery torch",
+              "lead": "Battery torch.",
               "text": "The battery's **chemical store** goes down. Energy is carried away by light, and heats the surroundings."
             },
             {
               "emoji": "🌀",
-              "lead": "Mains fan or drill",
+              "lead": "Mains fan or drill.",
               "text": "The motor increases the **kinetic store** of the moving parts."
             },
             {
               "emoji": "♨️",
-              "lead": "Kettle or heater",
+              "lead": "Kettle or heater.",
               "text": "The element increases the **thermal store** of the water or air."
             },
             {
               "emoji": "📱",
-              "lead": "Phone on charge",
+              "lead": "Phone on charge.",
               "text": "The mains increases the **chemical store** of the battery."
             }
           ]
@@ -124,6 +124,37 @@
             "**In a heater**: some energy warms the casing and the room, not the thing you want to heat.",
             "All the wasted energy is dissipated to the surroundings, as heat."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is what might happen to **500 J** taken in by a food mixer. The arrow going straight on is useful, and the one turning down is wasted. The wider the arrow, the more energy it stands for."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the food mixer's energy goes",
+            "alt": "A Sankey diagram drawn to scale: electrical (500 J) in from the left, splitting into kinetic (350 J) straight on as the useful output, and thermal (150 J) wasted, turning down.",
+            "brief": {
+              "kind": "sankey",
+              "unit": "J",
+              "input": {
+                "name": "electrical",
+                "value": 500
+              },
+              "useful": {
+                "name": "kinetic",
+                "value": 350
+              },
+              "wasted": [
+                {
+                  "name": "thermal",
+                  "value": 150
+                }
+              ],
+              "showValues": true
+            }
+          }
         },
         {
           "type": "diagram",
@@ -218,11 +249,16 @@
         {
           "type": "worked",
           "items": [
-            "A **45 W** laptop runs for **2 hours**: t = 2 × 3600 = 7200 s.",
+            "A **45 W** laptop runs for **2 hours**, which is 2 × 3600 = 7200 s.",
             "E = P × t = 45 × 7200 = **324 000 J**",
-            "A **2400 W** kettle runs for **2 minutes**: E = 2400 × 120 = **288 000 J**",
+            "A **2400 W** kettle runs for **2 minutes**, which is 2 × 60 = 120 s.",
+            "E = 2400 × 120 = **288 000 J**",
             "The low-power laptop transfers more energy, because it is on for much longer."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Choose an appliance and a time here. See how each one changes the energy transferred."
         },
         {
           "type": "diagram",
@@ -285,15 +321,26 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "To find the time, divide the energy by the power:"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 60 W heater transfers 9000 J.",
+            "t = E ÷ P = 9000 ÷ 60 = **150 s**"
+          ]
+        },
+        {
           "type": "mistakes",
           "items": [
             {
               "wrong": "Using minutes or hours for t",
-              "right": "Change to seconds: 3 minutes = 180 s"
+              "right": "Use seconds: 3 minutes = 180 s"
             },
             {
               "wrong": "Using kW or kJ as they stand",
-              "right": "Change to W and J: 1.2 kW = 1200 W"
+              "right": "Use W and J: 1.2 kW = 1200 W"
             }
           ]
         },
@@ -320,7 +367,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Work is done whenever charge flows. This stop links the energy to the charge and the potential difference (p.d.)."
+          "text": "Work is done whenever charge flows. This stop links the energy to the charge and the potential difference (p.d., or voltage)."
         },
         {
           "type": "definitions",
@@ -360,7 +407,7 @@
         },
         {
           "type": "paragraph",
-          "text": "E = Q × V is core on most courses. (Supplement) On one course it is written V = W ÷ Q, with W the work done, and there it is Supplement."
+          "text": "(Supplement) If your course splits into Core and Supplement, this equation is Supplement. If your course has no Supplement, it is core for you."
         },
         {
           "type": "worked",
@@ -403,12 +450,23 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "To find the charge, divide the energy by the p.d.:"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 1.5 V cell transfers 600 J.",
+            "Q = E ÷ V = 600 ÷ 1.5 = **400 C**"
+          ]
+        },
+        {
           "type": "subheading",
           "text": "Adding current and time"
         },
         {
           "type": "paragraph",
-          "text": "Charge is current × time (Q = I × t). Put that into E = Q × V and you get a third equation. It is also power × time, because power is p.d. × current (P = I × V)."
+          "text": "Charge is current × time (Q = I × t). Put that into E = Q × V and you get a third equation. Since P = I × V, it is also power × time."
         },
         {
           "type": "equation",
@@ -429,7 +487,8 @@
           "type": "worked",
           "items": [
             "A 12 V pump carries **0.50 A** for **5 minutes** (300 s).",
-            "E = I × V × t = 0.50 × 12 × 300 = **1800 J**"
+            "E = I × V × t = 0.50 × 12 × 300",
+            "E = **1800 J**"
           ]
         },
         {
@@ -636,7 +695,7 @@
         "question": "Two identical electric heaters, A and B, are connected to a mains supply of 230 V. Only heater A is switched on. The current in heater A is 3.9 A.\n\n**Calculate the energy transferred by heater A in 5.0 minutes.**",
         "marks": 3,
         "think": [
-          "You know I, V and t: use E = I × V × t.",
+          "Use E = I × V × t, because you know I, V and t.",
           "Change the time to seconds: 5.0 × 60 = 300 s."
         ],
         "answer_points": [
@@ -648,7 +707,7 @@
       },
       "extra": [
         {
-          "heading": "e.m.f. and the kilowatt-hour",
+          "heading": "E.m.f. and the kilowatt-hour",
           "stop": {
             "emoji": "🧾",
             "word": "Pay for energy"
@@ -673,11 +732,53 @@
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) E = W ÷ Q gives the e.m.f., and V = W ÷ Q gives the p.d. W is the work done in joules and Q the charge in coulombs."
+              "text": "(Supplement) Your course writes the charge equation the other way round, with W for the work done. The e.m.f. has an equation of the same shape. In that one, E is the e.m.f., not the energy."
             },
             {
               "type": "equation",
-              "label": "energy (kW h) = power (kW) × time (h)",
+              "label": "Potential difference (Supplement)",
+              "formula": "V = W ÷ Q",
+              "arrows": [
+                {
+                  "point": "V",
+                  "label": "P.d. (V)"
+                },
+                {
+                  "point": "W",
+                  "label": "Work done (J)"
+                },
+                {
+                  "point": "Q",
+                  "label": "Charge (C)"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "E.m.f. (Supplement)",
+              "formula": "E = W ÷ Q",
+              "arrows": [
+                {
+                  "point": "E",
+                  "label": "E.m.f. (V)"
+                },
+                {
+                  "point": "W",
+                  "label": "Work done (J)"
+                },
+                {
+                  "point": "Q",
+                  "label": "Charge (C)"
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "The energy on a bill"
+            },
+            {
+              "type": "equation",
+              "label": "energy in kilowatt-hours",
               "formula": "E = P × t",
               "where": [
                 "Here P is in kW and t is in hours, so E comes out in kW h."
@@ -688,7 +789,8 @@
               "items": [
                 "A **1.5 kW** heater runs for **4 hours**: E = 1.5 × 4 = **6.0 kW h**",
                 "Electricity costs **28 p** per kW h: cost = 6.0 × 28 = **168 p**, which is £1.68.",
-                "1 kW h = 1000 W × 3600 s = 3 600 000 J."
+                "1 kW h = 1000 W × 3600 s",
+                "So 1 kW h = **3 600 000 J**"
               ]
             },
             {
@@ -736,7 +838,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "5beb6deb-2433-4fd4-a2e4-163739bc0209",
       "0a9521c2-89f4-425d-8060-8caacbaba5e1",
