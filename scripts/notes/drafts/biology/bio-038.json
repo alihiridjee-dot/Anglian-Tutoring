@@ -11,11 +11,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Leaves lose water vapour all day, but not always at the same speed. Four conditions in the air speed it up or slow it down."
+          "text": "Leaves lose water vapour all day. This is **transpiration**. Four conditions around the plant speed it up or slow it down."
         },
         {
           "type": "paragraph",
-          "text": "You need to explain each one, and to measure the effect with a potometer."
+          "text": "You may be asked to explain any of them, and to measure its effect with a potometer."
         },
         {
           "type": "analogy",
@@ -34,7 +34,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Rate of transpiration", "meaning": "How much water vapour a plant loses in a set time." },
+            { "term": "Rate of transpiration", "meaning": "The mass or volume of water vapour a plant loses in a set time." },
             { "term": "Humidity", "meaning": "How much water vapour the air already holds." },
             { "term": "Concentration gradient", "meaning": "The difference in concentration between two places. The bigger it is, the faster diffusion is." },
             { "term": "Potometer", "meaning": "Apparatus that measures how fast a cut shoot takes up water." }
@@ -68,6 +68,27 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The graph shows example readings for one shoot. Brighter light speeds up water loss until every stoma is fully open. After that, more light makes no difference."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Light intensity and water loss",
+            "alt": "A line graph of water lost in mm³ per minute against light intensity. It starts at 1 in the dark, rises steeply to 8 at a light intensity of 4, then levels off at 10 from a light intensity of 8.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "light intensity (arb. units)", "min": 0, "max": 10, "step": 2 },
+              "y": { "title": "water lost (mm³ per minute)", "min": 0, "max": 12, "step": 2 },
+              "series": [
+                { "name": "shoot", "points": [[0, 1], [2, 5], [4, 8], [6, 9.5], [8, 10], [10, 10]] }
+              ],
+              "curve": true
+            }
+          }
+        },
+        {
           "type": "quick-check",
           "q": "Why does water vapour leave a leaf faster at 30 °C than at 15 °C?",
           "options": ["The water molecules have more kinetic energy", "Heat makes the xylem wider", "Warmth makes the leaf grow more stomata"],
@@ -96,7 +117,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Humidity, and explaining every factor by evaporation and the gradient, are Supplement if your course splits into Core and Supplement. If your course has no Supplement, they are core for you."
+          "text": "(Supplement) Humidity, and explaining every factor by evaporation and the gradient, are Supplement if your course splits into Core and Supplement. If your course has no Supplement, the explanations are core for you."
         },
         {
           "type": "diagram",
@@ -130,7 +151,7 @@
         {
           "type": "quick-check",
           "q": "A clear plastic bag is sealed over a potted plant. Over the next hour, what happens to its rate of transpiration?",
-          "options": ["It falls, as humid air builds up in the bag", "It rises, as the bag traps light", "It stays the same"],
+          "options": ["It falls, as humid air builds up in the bag", "It rises, as the bag traps light", "It stays the same, as the soil is still wet"],
           "answer": 0,
           "right": "Yes. The vapour cannot escape, so the gradient becomes shallow.",
           "wrong": "Not quite. Where does the water vapour go inside a sealed bag?"
@@ -143,7 +164,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows how a potometer works. As the shoot loses water from its leaves, it draws water in at the cut end, and an air bubble in a narrow tube moves along."
+          "text": "This stop shows how a potometer works. As the shoot loses water from its leaves, it draws water in at the cut end, and an air bubble in a narrow tube moves towards the shoot."
         },
         {
           "type": "diagram",
@@ -162,23 +183,28 @@
           "type": "steps",
           "items": [
             { "lead": "Cut under water", "text": "Cut the shoot under water and fit it into the potometer under water.", "why": "This stops air getting into the xylem and blocking the flow." },
-            { "lead": "Seal", "text": "Seal the joints with petroleum jelly and dry the leaves.", "why": "The apparatus must be airtight and watertight." },
-            { "lead": "Set the bubble", "text": "Let one air bubble into the capillary tube and move it to zero with the reservoir tap." },
-            { "lead": "Measure", "text": "Record how far the bubble moves in a set time, such as 5 minutes." },
-            { "lead": "Change one factor", "text": "Change one condition, such as a fan's speed. Keep the others the same.", "why": "Then any change in the rate is caused by that one factor." },
-            { "lead": "Repeat", "text": "Take at least three readings in each condition and find the mean." }
+            { "lead": "Seal", "text": "Seal the joints with petroleum jelly and dry the leaves.", "why": "The apparatus must be airtight and watertight. Water on the leaves would slow transpiration." },
+            { "lead": "Set the bubble", "text": "Let one air bubble into the capillary tube. Open the reservoir tap to push it to zero, then close the tap." },
+            { "lead": "Measure", "text": "Record how far the bubble moves in a set time, such as 5 minutes. This is the **dependent variable**." },
+            { "lead": "Change one factor", "text": "Change one condition, such as a fan's speed. This is the **independent variable**. Keep the others the same. They are the **control variables**.", "why": "Then any change in the rate is caused by that one factor." },
+            { "lead": "Repeat", "text": "Take at least three readings in each condition and find the mean.", "why": "Repeats let you spot an **anomalous** result, one that doesn't fit, and leave it out of the mean." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "To change light intensity, move a lamp. Put a **heat sink**, a clear tank of water, between the lamp and the shoot. It absorbs heat, so the temperature stays the same.",
-            "Narrow tubing makes the bubble move a long way for a small volume of water, so changes are easier to measure."
+            "To change light intensity, move a lamp. Put a **heat sink**, a clear tank of water, between the lamp and the shoot. It absorbs heat, so the temperature, which also affects transpiration, stays the same.",
+            "Narrow tubing makes the bubble move a long way for a small volume of water. A small change is easier to see, so the **resolution** is better.",
+            "Use shoots of the same species with the same number of leaves. More leaves, bigger leaves or more stomata would lose water faster."
           ]
         },
         {
           "type": "paragraph",
           "text": "A potometer measures **water uptake**, not water loss. A little of the water taken up is used in photosynthesis or kept in the cells. So uptake is a close estimate of transpiration, not an exact measure."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows example readings for one shoot. With the fan on, the line is steeper, so water uptake is faster. The readings with the fan off are a **control**: something to compare the others with."
         },
         {
           "type": "diagram",
@@ -213,7 +239,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop turns potometer and mass readings into rates. A rate is always an amount divided by the time it took."
+          "text": "This stop turns potometer and mass readings into rates. Each rate is a distance, volume or mass divided by the time it took."
         },
         {
           "type": "subheading",
@@ -250,7 +276,7 @@
             "Radius = 0.8 ÷ 2 = 0.4 mm, so r² = 0.4 × 0.4 = 0.16 mm²",
             "Volume = 3.14 × 0.16 × 45 = 22.608 mm³",
             "By volume: 22.608 ÷ 3 = 7.536 mm³ per minute",
-            "Round only at the end: 7.5 mm³ per minute"
+            "Round only at the end: 7.5 mm³ per minute to 2 significant figures"
           ]
         },
         {
@@ -278,20 +304,20 @@
         },
         {
           "type": "paragraph",
-          "text": "You can also weigh a shoot or a potted plant. Seal a bag over the pot first, so water lost from the soil is not counted. Any mass lost is water lost from the leaves."
+          "text": "You can also weigh a potted plant, or a shoot in water (a **weight potometer**). Seal a bag round the pot, or put oil on the water, so only the leaves lose water. The mass lost is water that evaporated and left through the stomata."
         },
         {
           "type": "equation",
           "label": "Percentage change in mass",
-          "formula": "percentage change = (change in mass ÷ starting mass) × 100",
+          "formula": "percentage change = (change ÷ starting mass) × 100",
           "arrows": [
-            { "point": "change in mass", "label": "Final mass − starting mass (g)" },
+            { "point": "change", "in": "(change", "label": "Final mass − starting mass (g)" },
             { "point": "starting mass", "label": "Mass at the start (g)" }
           ]
         },
         {
           "type": "paragraph",
-          "text": "A leafy shoot weighs 20.0 g. Four hours later it weighs 18.5 g."
+          "text": "A leafy shoot has a mass of 20.0 g. Four hours later its mass is 18.5 g. Find the percentage change and the rate of water loss."
         },
         {
           "type": "worked",
@@ -322,7 +348,7 @@
   ],
   "checks": [
     {
-      "q": "Two identical leafy shoots are left for an hour. One is in a steamy bathroom just after a hot shower. The other is in a dry room with an open window. Explain which shoot takes up more water.",
+      "q": "Two identical leafy shoots are left for an hour. One is in a steamy bathroom. The other is in a dry room at the same temperature. Explain which shoot takes up more water.",
       "a": "The shoot in the dry room. The air there holds less water vapour, so the concentration gradient between the inside of the leaf and the air is steeper. Water vapour diffuses out faster, so more water is drawn up.",
       "marks": 3,
       "points": ["The shoot in the **dry** room takes up more.", "Lower humidity gives a steeper **concentration gradient** of water vapour.", "So water vapour diffuses out faster and more water is drawn up."]
@@ -436,11 +462,15 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "You can write a mean with its **uncertainty**, which is half the range. The counts run from 18 to 22, a range of 4, so the mean is 20 ± 2 stomata."
+            },
+            {
               "type": "quick-check",
               "q": "Why count stomata in several zones of the leaf, not just one?",
-              "options": ["The number varies across a leaf, so a mean is more reliable", "One zone is too small to see", "Stomata move between zones"],
+              "options": ["The number varies across a leaf, so a mean evens it out", "One zone is too small to see, so more zones are needed", "Stomata move between zones, so one count is soon wrong"],
               "answer": 0,
-              "right": "Yes. A mean of several zones evens out the variation.",
+              "right": "Yes. The mean of several zones makes random error matter less.",
               "wrong": "Not quite. Would every part of a leaf have exactly the same number?"
             }
           ]
@@ -462,7 +492,7 @@
         "answer_points": [
           "Use at least two different temperatures.",
           "Measure the time for the dye to reach the leaves or a set distance, or the distance the dye moves in a set time, or the number of cut sections with dye.",
-          "Say how each air temperature is kept, for example in a water bath or incubator.",
+          "Say how each air temperature is kept, for example with an incubator or a room heater.",
           "Slice the end off each stalk before putting it in the dye, or cut sections with a knife or scalpel.",
           "Keep constant: wind speed, humidity, light intensity, size of stalk, number of leaves, type and age of celery, and the colour, concentration and volume of dye.",
           "Do two or more replicates at each temperature.",
@@ -499,7 +529,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "39deadc2-70b2-4466-bcb8-b34c34abf5c1",
       "83f00c44-b5ed-475c-95d7-f78e57b411bb",
