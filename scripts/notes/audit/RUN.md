@@ -84,5 +84,6 @@ its own. Leave anything bigger for Ali.
 When `next` says nothing is left: write `scripts/notes/audit/SUMMARY.md`, one page
 for Ali, with how many notes changed, how many pictures were added, every
 `[wanted]` picture, every `[site]` fault not fixed, and every note restored and
-why. Run `bun test`, commit, push, then turn off the scheduled task that wakes the
+why. Fold in `FOR_SUMMARY.md`, which holds what the runner saw that no audit file
+says. Run `bun test`, commit, push, then turn off the scheduled task that wakes the
 run.
