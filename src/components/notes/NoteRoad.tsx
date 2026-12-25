@@ -965,10 +965,14 @@ export function RoadDiagram({ d }: { d: NoteDiagram }) {
 export function RoadBlock({
   b,
   fallback,
+  under,
 }: {
   b: NoteBlock;
   fallback: (b: NoteBlock) => ReactNode;
+  /** The stop has a sub-heading above this block, so a step's name sits a level below it. */
+  under?: boolean;
 }) {
+  const StepName = under ? "h4" : "h3";
   switch (b.type) {
     case "paragraph":
       return (
@@ -1016,9 +1020,9 @@ export function RoadBlock({
               <div>
                 <div className="nr-step-lead">
                   <span className="nr-num">{i + 1}</span>
-                  <h4>
+                  <StepName>
                     <SciText text={s.lead} />
-                  </h4>
+                  </StepName>
                 </div>
                 <p>
                   <Inline text={s.text} />
@@ -1280,7 +1284,14 @@ export function RoadNote({
               {s.exam ? (
                 <ExamStop note={note} board={board} />
               ) : (
-                s.blocks.map((b, k) => <RoadBlock key={k} b={b} fallback={fallback} />)
+                s.blocks.map((b, k) => (
+                  <RoadBlock
+                    key={k}
+                    b={b}
+                    fallback={fallback}
+                    under={s.blocks.slice(0, k).some((x) => x.type === "subheading")}
+                  />
+                ))
               )}
             </div>
           </section>

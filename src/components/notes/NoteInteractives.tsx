@@ -344,7 +344,7 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
         <table className="border-collapse text-center text-lg" aria-label="Punnett square">
           <thead>
             <tr>
-              <th className="size-12" />
+              <td className="size-12" />
               {[...p1].map((a, i) => (
                 <th key={i} className="font-display size-12 font-extrabold">
                   {a}

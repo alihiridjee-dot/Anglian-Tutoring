@@ -6547,7 +6547,7 @@ html[data-tour="dock"] [data-guide="page-content"] {
 /* Two lines of a sub-heading sit together, near the same length. One line keeps the room it had. */
 .nr-h3,
 .nr-fig h3,
-.nr-step-lead h4 {
+.nr-step-lead :is(h3, h4) {
   padding-block: 0.2em;
   line-height: 1.3;
   text-wrap: balance;
@@ -6701,7 +6701,7 @@ html[data-tour="dock"] [data-guide="page-content"] {
   gap: 0.6rem;
   margin-bottom: 0.25rem;
 }
-.nr-step-lead h4 {
+.nr-step-lead :is(h3, h4) {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 1.25rem;
