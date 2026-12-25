@@ -29,7 +29,7 @@ Addresses are the note's as it now stands. Every equation, count of moles, entha
 - [page] s3.b3: on a phone "+67" and "kJ mol⁻¹" fell on two lines.
 - [page] checks[2] and checks[4]: each equation has its own line.
 - [page] cambridge_alevel.e0: the stop had a fire extinguisher for its picture.
-- [site] A picker's prompt can break between a number and its unit, which the rest of the page never does. It was worded round here (s3.b3).
+- [site] A picker's prompt can break between a number and its unit, which the rest of the page never does. It was worded round here (s3.b3). (Fixed 2026-12-25: a picker's prompt, a picture's title and a key word now keep a value on one line too.)
 
 ## Check
 

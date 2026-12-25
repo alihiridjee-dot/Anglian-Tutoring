@@ -9,8 +9,6 @@ Things the runner saw that no note's audit file says. Fold them into
   active"). Shorter labels bring it back.
 - **Crowded graph labels on a phone**: bio-117, phys-026, achem-027, achem-004 and
   partly bio-056, as they were on 25 December. Look again at the end.
-- **A value split from its unit at the end of a line**, in a few titles drawn by
-  the shared `SciText`: achem-033, achem-043, aphys-072, aphys-087, phys-020.
 - **F = BIl in phys-083 and aphys-073**: a capital I and a small l look the same
   in both of the site's typefaces, and neither has an l with a tail. Both have
   the curly ℓ, which would tell them apart. The exam papers print an l.
@@ -99,10 +97,13 @@ made. Each is tested, alone and with the others, and the full test run passes.
   used: one thing to change. A step's name was a heading at the wrong level in 581
   of the 869 step lists, so a screen reader put it under "Quick check". Fixed, and
   nothing looks different.
-- Eleven whole notes read as a student sees them, nearly all from top to bottom, ten
-  at a phone's size and three on a computer: they read well.
+- Thirteen whole notes read as a student sees them, nearly all from top to bottom,
+  twelve at a phone's size and three on a computer: they read well.
 - Lines that ended inside a bond (C–H), a group (–OH) or a bond's value: 25 of 1,440 on
-  a phone. Now none does.
+  a phone. And 38 that ended inside a value ("47" then "kΩ", "θ =" then "30°"), in
+  titles and where the value is in bold. Now none does.
+- The results of 215 sliders. The unit was smaller than its number, so "3.0 V" read as
+  "3.0 v". It is now the same size.
 - The lines under an equation, 220 lists on 144 pages: on a computer 116 stood well to
   the left of their equation, and now all stand under it.
 - Small figures and bold words, about 260,000 on 2,471 pages (every note, for every
