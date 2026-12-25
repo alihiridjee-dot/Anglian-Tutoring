@@ -76,6 +76,15 @@ made. Each is tested, alone and with the others, and the full test run passes.
   site's own colours. White on the biology green is 3.4 to 1, and 4.5 is the
   usual minimum for small text. It shows in the chosen chips of biology's
   activities and on the ticks.
+- What a student taps on a phone, in 22 notes: the answers in the activities are
+  the site's small chips, 25 px high. That passes the accessibility minimum of
+  24, but phone makers suggest 44 to 48, which the quick checks' buttons have.
+  Taller chips in the activities would be one line of style, if Ali wants it.
+- Every sentence that names another note or another stop: each one exists. 27
+  signed notes said "the next note", which was wrong on about 40% of the courses
+  reading it, and now name it.
+- The terms that more than one note defines (about 640), and common values such
+  as the speed of sound: no two notes contradict each other.
 
 ## The 56 notes finished before this run
 
