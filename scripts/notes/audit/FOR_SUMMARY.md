@@ -17,7 +17,14 @@ Things the runner saw that no note's audit file says. Fold them into
   All are corrected. The other 350 notes done in batches may well have as many each.
   Ali has been asked whether to check them again one by one. `SECOND_CHECK.md` holds the
   instructions, and it takes about 18 minutes a note.
-- **bio-090** needs one line put right whatever the answer: `redo/biology/bio-090.md`.
+- **bio-090** has one line being put right: `redo/biology/bio-090.md`.
+- **The merge with main was tried** in a scratch copy on 25 December. There was no
+  conflict, and every test, the type check and the linter pass. Main stacks a fraction
+  made only of concentrations, top over bottom, as exam papers print it. That changes
+  ten chemistry notes, and their formula boxes were looked at on a phone and a computer.
+  Nine read better. In achem-034 an arrow points at the "/", which is then not drawn, so
+  its labels run into each other; that box is being put right too. The live site has
+  this fault now, in the old text of achem-034 and achem-043.
 - **Length.** The 18 notes from achem-050 to achem-074 each grew by about a fifth, which
   is all `gate.ts` allows and about 400 more words for a student to read. The helpers had
   been told to add every missing marking point and not to keep the note short. `WRITER.md`
