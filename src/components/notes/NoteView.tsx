@@ -850,7 +850,7 @@ function Block({ b }: { b: NoteBlock }) {
             />
           )}
           {b.where?.length ? (
-            <ul className="mx-auto mt-3 max-w-md space-y-1 text-left text-base">
+            <ul className="mx-auto mt-3 w-fit max-w-xl space-y-1 text-left text-base">
               {b.where.map((w, i) => (
                 <li key={i}>
                   <Inline text={w} />
