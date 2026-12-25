@@ -3,7 +3,7 @@
   "concept_id": "achem-077",
   "subject": "chemistry",
   "title": "Reactions of alcohols",
-  "key_idea": "Acidified dichromate oxidises primary alcohols to aldehydes (distil) or carboxylic acids (reflux), and secondary alcohols to ketones; tertiary alcohols resist. Hot acid removes water to give alkenes. Halide ions with acid, or PCl₅, swap the –OH for a halogen.",
+  "key_idea": "Acidified dichromate oxidises primary alcohols to aldehydes (distil) or carboxylic acids (reflux), and secondary alcohols to ketones; tertiary alcohols resist. Hot concentrated acid removes water to give alkenes. Halide ions with acid, or PCl₅, swap the –OH for a halogen.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An alcohol is a starting point. Change the reagent and the same –OH compound becomes an aldehyde, a ketone, an acid, an alkene or a halogenoalkane. This note shows you which reagent does which job."
+          "text": "An alcohol is a starting point. The alcohol, the reagent and the conditions decide the product: an aldehyde, a ketone, a carboxylic acid, an alkene or a halogenoalkane. This note shows you which reagent does which job."
         },
         {
           "type": "diagram",
@@ -25,7 +25,7 @@
               {
                 "emoji": "🍊",
                 "label": "Oxidise",
-                "word": "Carbonyl or acid"
+                "word": "Aldehyde, ketone or acid"
               },
               {
                 "emoji": "💧",
@@ -53,8 +53,12 @@
           "type": "definitions",
           "items": [
             {
+              "term": "Primary, secondary, tertiary",
+              "meaning": "The **C–OH carbon**, the one holding the –OH, is joined to one, two or three other carbons. Methanol counts as primary."
+            },
+            {
               "term": "Oxidation",
-              "meaning": "Here, losing hydrogen from the alcohol (or gaining oxygen)."
+              "meaning": "Here, losing hydrogen or gaining oxygen."
             },
             {
               "term": "[O]",
@@ -66,11 +70,11 @@
             },
             {
               "term": "Reflux",
-              "meaning": "Heating with a condenser upright, so vapours drip back into the flask."
+              "meaning": "Heating with an upright condenser, so vapours condense and drip back into the flask."
             },
             {
               "term": "Distillation",
-              "meaning": "Heating so a volatile product boils off, condenses and is collected."
+              "meaning": "Heating so a volatile (low-boiling) product boils off, condenses and is collected."
             }
           ]
         },
@@ -139,10 +143,6 @@
               "label": "Carboxylic acid"
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Straight to the acid in one equation: CH₃(CH₂)₄CH₂OH + 2[O] → CH₃(CH₂)₄COOH + H₂O."
         },
         {
           "type": "diagram",
@@ -546,13 +546,55 @@
           }
         },
         {
+          "type": "equation",
+          "label": "Primary alcohol to carboxylic acid",
+          "formula": "CH₃(CH₂)₄CH₂OH + 2[O] → CH₃(CH₂)₄COOH + H₂O",
+          "arrows": [
+            {
+              "point": "2[O]",
+              "label": "One [O] for each step"
+            },
+            {
+              "point": "H₂O",
+              "in": "+ H₂O",
+              "label": "Still only one H₂O"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "As a half-equation",
+          "formula": "CH₃(CH₂)₄CH₂OH + H₂O → CH₃(CH₂)₄COOH + 4H⁺ + 4e⁻",
+          "arrows": [
+            {
+              "point": "H₂O",
+              "in": "+ H₂O",
+              "label": "Supplies the oxygen"
+            },
+            {
+              "point": "4H⁺",
+              "label": "Balances the H"
+            },
+            {
+              "point": "4e⁻",
+              "label": "Balances the charge"
+            }
+          ]
+        },
+        {
           "type": "subheading",
           "text": "Secondary: ketone, and stop"
         },
         {
           "type": "equation",
           "label": "Secondary alcohol to ketone",
-          "formula": "CH₃CH₂CH(OH)CH₂CH₂CH₃ + [O] → CH₃CH₂COCH₂CH₂CH₃ + H₂O"
+          "formula": "CH₃CH₂CH(OH)CH₂CH₂CH₃ + [O] → CH₃CH₂COCH₂CH₂CH₃ + H₂O",
+          "arrows": [
+            {
+              "point": "CO",
+              "label": "Ketone: C=O inside the chain"
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -964,15 +1006,34 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "More than one –OH"
+        },
+        {
+          "type": "paragraph",
+          "text": "Under reflux with excess dichromate, every primary and secondary –OH is oxidised. A tertiary –OH isn't, and C=C and C–Cl bonds don't react."
+        },
+        {
+          "type": "equation",
+          "label": "Hexane-1,5-diol, fully oxidised",
+          "formula": "HO(CH₂)₄CH(OH)CH₃ + 3[O] → HOOC(CH₂)₃COCH₃ + 2H₂O",
+          "arrows": [
+            {
+              "point": "3[O]",
+              "label": "Primary 2, secondary 1"
+            },
+            {
+              "point": "2H₂O",
+              "label": "One for each –OH oxidised"
+            }
+          ]
+        },
+        {
           "type": "mistakes",
           "items": [
             {
               "wrong": "Leaving out the H₂O in the alcohol to aldehyde equation.",
-              "right": "Each [O] takes two H atoms from the alcohol, and they leave as **H₂O**."
-            },
-            {
-              "wrong": "Writing the aldehyde group as COH.",
-              "right": "Write **CHO**."
+              "right": "The [O] takes two H atoms from the alcohol, and they leave as **H₂O**."
             },
             {
               "wrong": "Saying a ketone oxidises on to an acid.",
@@ -1011,14 +1072,28 @@
             {
               "emoji": "💨",
               "lead": "Distil:",
-              "text": "heat gently and **distil the aldehyde off as it forms**, before it meets more oxidising agent. Don't use excess oxidising agent. Gives the **aldehyde**."
+              "text": "heat gently, below the alcohol's boiling point, and **distil the aldehyde off as it forms**, before it meets more oxidising agent. Don't use excess oxidising agent. Gives the **aldehyde**."
             },
             {
               "emoji": "🔁",
               "lead": "Reflux:",
-              "text": "heat under reflux with **excess** oxidising agent. The aldehyde drips back and is oxidised again. Gives the **carboxylic acid**."
+              "text": "heat under reflux with **excess** oxidising agent. The aldehyde condenses, drips back and is oxidised again. Gives the **carboxylic acid**."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Distilling the aldehyde off",
+            "alt": "Distillation: a round-bottomed flask with a thermometer in its neck, a sloping condenser leading down to a beaker, with cooling water going into the jacket at its lower end and out at its upper end.",
+            "brief": {
+              "kind": "apparatus-step",
+              "mode": "condenser",
+              "setup": "distillation",
+              "letters": null
+            }
+          }
         },
         {
           "type": "diagram",
@@ -1036,17 +1111,17 @@
         },
         {
           "type": "paragraph",
-          "text": "Why the aldehyde escapes: an aldehyde has no O–H, so its molecules can't hydrogen bond to each other. It has the **lowest boiling point** of the three, and boils off first."
+          "text": "Why the aldehyde escapes: with no O–H, its molecules can't hydrogen bond to each other. Their **permanent dipole–dipole forces** are weaker than the **hydrogen bonds** between alcohol or acid molecules. So the aldehyde has the lowest boiling point of the three and boils off first."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick an alcohol and how it is heated with acidified potassium dichromate(VI), and see the organic product and the colour afterwards.",
+            "alt": "Pick an alcohol and how it is heated with acidified potassium dichromate(VI), and see the organic product and the colour change.",
             "prompt": "Pick an alcohol and a method",
             "result_labels": [
               "Organic product",
-              "Colour afterwards"
+              "Colour change"
             ],
             "options": [
               {
@@ -1067,12 +1142,12 @@
                 }
               },
               {
-                "label": "Hexan-1-ol, reflux in excess",
+                "label": "Hexan-1-ol, reflux",
                 "results": [
                   "Hexanoic acid",
                   "Orange to green"
                 ],
-                "explanation": "The aldehyde is condensed back and oxidised further.",
+                "explanation": "The aldehyde is condensed back, and excess dichromate oxidises it further.",
                 "scene": {
                   "kind": "tubes",
                   "tubes": [
@@ -1104,7 +1179,7 @@
                 "label": "2-methylhexan-2-ol, reflux",
                 "results": [
                   "No reaction",
-                  "Stays orange"
+                  "None: stays orange"
                 ],
                 "explanation": "No H on the C–OH carbon, so no oxidation.",
                 "scene": {
@@ -1134,7 +1209,7 @@
             {
               "emoji": "🔵",
               "lead": "Fehling's or Benedict's solution:",
-              "text": "warm with the sample. An aldehyde turns the **blue solution** into a **brick-red precipitate** (Cu₂O). A ketone: stays blue."
+              "text": "warm with the sample. An aldehyde turns the **blue solution** into a **brick-red precipitate** (Cu₂O). With a ketone, it stays blue."
             }
           ]
         },
@@ -1180,22 +1255,160 @@
         },
         {
           "type": "equation",
-          "label": "Dehydration",
-          "formula": "C₆H₁₃OH → C₆H₁₂ + H₂O",
+          "label": "Dehydration of ethanol",
+          "formula": "CH₃CH₂OH → CH₂=CH₂ + H₂O",
           "arrows": [
             {
-              "point": "C₆H₁₂",
-              "label": "Alkene"
+              "point": "CH₂=CH₂",
+              "label": "Ethene, an alkene"
             },
             {
               "point": "H₂O",
+              "in": "+ H₂O",
               "label": "The water removed"
             }
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ethanol: A (C–H) and B (C–O) break",
+            "alt": "Displayed formula of ethanol. A is a C–H bond on the CH₃ carbon, and B is the C–O bond on the carbon next to it.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                {
+                  "symbol": "H",
+                  "cell": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "O",
+                  "cell": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "letter": "B"
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    5
+                  ],
+                  "order": 1,
+                  "letter": "A"
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    2,
+                    7
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    2,
+                    8
+                  ],
+                  "order": 1
+                }
+              ],
+              "polymer": null
+            }
+          }
+        },
+        {
           "type": "paragraph",
-          "text": "If the C–OH carbon has H atoms on more than one neighbouring carbon, more than one alkene can form. 2-methylhexan-2-ol can lose an H from a methyl group or from carbon 3."
+          "text": "Each different carbon next to the C–OH carbon can give its own alkene, if it has an H to lose. Propan-2-ol, the same on both sides, gives only propene. 2-methylhexan-2-ol can lose an H from a methyl group or from carbon 3."
         },
         {
           "type": "diagram",
@@ -1454,8 +1667,24 @@
           }
         },
         {
-          "type": "paragraph",
-          "text": "Unlike oxidation, dehydration works for **tertiary** alcohols too. It only needs an H on a carbon next to the C–OH."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔀",
+              "lead": "E/Z isomers",
+              "text": "count too. Hexan-3-ol gives hex-2-ene and hex-3-ene, each as an **E** and a **Z** isomer: four alkenes."
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "Tertiary alcohols",
+              "text": "aren't oxidised by dichromate, but can be dehydrated. That only needs an H on a carbon next to the C–OH carbon."
+            },
+            {
+              "emoji": "✌️",
+              "lead": "Two –OH groups",
+              "text": "can both leave, giving two C=C bonds."
+            }
+          ]
         },
         {
           "type": "quick-check",
@@ -1493,7 +1722,12 @@
             {
               "emoji": "🟢",
               "lead": "Chloroalkane:",
-              "text": "**PCl₅** at room temperature. Steamy fumes of HCl appear, which is also a test for an –OH group."
+              "text": "use NaCl in the same way, or **PCl₅** at room temperature. PCl₅ gives steamy fumes of HCl, so it also tests for an –OH group, in alcohols and carboxylic acids."
+            },
+            {
+              "emoji": "🟣",
+              "lead": "Iodoalkane:",
+              "text": "use NaI or KI with **phosphoric acid**, as concentrated sulfuric acid would oxidise I⁻ to I₂."
             }
           ]
         },
@@ -1511,7 +1745,7 @@
         },
         {
           "type": "paragraph",
-          "text": "In plenty of oxygen an alcohol burns to CO₂ and water. Balance C, then H, then O, and count the O in the alcohol."
+          "text": "In plenty of oxygen an alcohol burns completely, to CO₂ and water. Balance C, then H, then O, and count the O in the alcohol."
         },
         {
           "type": "worked",
@@ -1531,7 +1765,7 @@
             "To oxidise the bromide to bromine"
           ],
           "answer": 1,
-          "right": "Right. HBr is the species that swaps with the –OH.",
+          "right": "Right. The Br of HBr takes the place of the –OH.",
           "wrong": "Not quite. Which compound, made from NaBr and acid, does the substituting?"
         }
       ]
@@ -1621,7 +1855,7 @@
         "marks": 2,
         "think": [
           "Ethanol is oxidised first to the aldehyde, ethanal.",
-          "Ethanal has no hydrogen bonding, so it has a low boiling point.",
+          "Ethanal has no hydrogen bonds between its molecules, so it has a low boiling point.",
           "In distillation it boils off before it can be oxidised on to ethanoic acid."
         ],
         "answer_points": [
@@ -1743,7 +1977,7 @@
                 {
                   "emoji": "🚫",
                   "lead": "Ketone:",
-                  "text": "no change: the solution stays colourless."
+                  "text": "no change. The solution stays colourless."
                 }
               ]
             },
@@ -1753,7 +1987,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Here it is for 2-methylhexan-2-ol. Each curly arrow starts at a **lone pair or a bond**."
+              "text": "Here it is for 2-methylhexan-2-ol. A curly arrow shows a pair of electrons moving, so each one starts at a **lone pair or a bond**."
             },
             {
               "type": "diagram",
@@ -1904,17 +2138,17 @@
               "type": "steps",
               "items": [
                 {
-                  "lead": "1. Arrow from O's lone pair",
+                  "lead": "Arrow from O's lone pair",
                   "text": "A curly arrow goes from a **lone pair on the O** of the OH to an H⁺ from the acid. The O now carries a + charge."
                 },
                 {
-                  "lead": "2. Arrow from the C–O bond",
-                  "text": "A curly arrow goes from the C–O bond onto the O. **H₂O leaves** and a carbocation forms.",
-                  "why": "Water is a far better leaving group than OH⁻."
+                  "lead": "Arrow from the C–O bond",
+                  "text": "A curly arrow goes from the C–O bond onto the O. **H₂O leaves** and a carbocation (C⁺) forms.",
+                  "why": "H₂O leaves far more easily than OH⁻ would."
                 },
                 {
-                  "lead": "3. Arrow from a C–H bond",
-                  "text": "A curly arrow goes from a C–H bond on the **next carbon** to the C–C bond beside the C⁺. The C=C forms and H⁺ is lost.",
+                  "lead": "Arrow from a C–H bond",
+                  "text": "A curly arrow goes from a C–H bond on the **next carbon** to the bond between that carbon and the C⁺. The C=C forms and H⁺ is lost.",
                   "why": "The H⁺ goes back to the acid, so the acid is a catalyst."
                 }
               ]
@@ -2189,7 +2423,7 @@
                   ],
                   "rings": []
                 },
-                "title": "The carbocation"
+                "title": "After step 2: the carbocation"
               }
             },
             {
@@ -2321,39 +2555,6 @@
               }
             },
             {
-              "type": "paragraph",
-              "text": "Ethanol from fermentation can be dehydrated to ethene. Polymerising that ethene gives poly(ethene) **without monomers from crude oil**."
-            },
-            {
-              "type": "subheading",
-              "text": "Distilling a product"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "1. Flask",
-                  "text": "Heat the mixture in a round-bottomed flask with anti-bumping granules.",
-                  "why": "The granules give smooth boiling."
-                },
-                {
-                  "lead": "2. Still head",
-                  "text": "Fit a still head with a **thermometer** whose bulb sits at the side arm.",
-                  "why": "It reads the temperature of the vapour leaving."
-                },
-                {
-                  "lead": "3. Condenser",
-                  "text": "Water flows into the condenser at the **bottom** and out at the top.",
-                  "why": "The jacket stays full of cold water."
-                },
-                {
-                  "lead": "4. Collect",
-                  "text": "Collect the liquid that comes over at the product's boiling point, in a flask cooled in ice.",
-                  "why": "Cooling cuts loss of a volatile product."
-                }
-              ]
-            },
-            {
               "type": "quick-check",
               "q": "In step 2 of the dehydration mechanism, where does the curly arrow start?",
               "options": [
@@ -2364,6 +2565,72 @@
               "answer": 1,
               "right": "Right. The pair in the C–O bond moves onto the O, and water leaves.",
               "wrong": "Not quite. An arrow starts at a bond or a lone pair, never at a charge."
+            },
+            {
+              "type": "subheading",
+              "text": "Polymers without crude oil"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ethanol from fermentation can be dehydrated to ethene. Polymerising that ethene gives the addition polymer poly(ethene) **without monomers from crude oil**."
+            },
+            {
+              "type": "subheading",
+              "text": "Distilling a product"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Flask",
+                  "text": "Heat the mixture in a round-bottomed flask with anti-bumping granules.",
+                  "why": "The granules give smooth boiling."
+                },
+                {
+                  "lead": "Still head",
+                  "text": "Fit a still head with a **thermometer** whose bulb sits at the side arm.",
+                  "why": "It reads the temperature of the vapour leaving."
+                },
+                {
+                  "lead": "Condenser",
+                  "text": "Water flows into the condenser at the **bottom** and out at the top.",
+                  "why": "The jacket stays full of cold water."
+                },
+                {
+                  "lead": "Collect",
+                  "text": "Collect the liquid that comes over at the product's boiling point, in a vessel cooled in ice.",
+                  "why": "Cooling reduces evaporation of a volatile product."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Purifying a distilled alkene"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Wash",
+                  "text": "Shake the distillate with sodium carbonate solution in a separating funnel. Now and then, turn it upside down and open the tap.",
+                  "why": "The carbonate neutralises leftover acid, giving CO₂. Opening the tap lets it out, so pressure can't build up."
+                },
+                {
+                  "lead": "Separate",
+                  "text": "Let two layers form. The alkene floats, so run off the aqueous layer below it.",
+                  "why": "The liquids are **immiscible**: they don't mix."
+                },
+                {
+                  "lead": "Dry",
+                  "text": "Add anhydrous calcium chloride until the cloudy liquid goes **clear**, then filter.",
+                  "why": "Calcium chloride takes up water, and doesn't dissolve in or react with the alkene."
+                },
+                {
+                  "lead": "Distil again",
+                  "text": "Use fractional distillation to separate any by-products.",
+                  "why": "Concentrated sulfuric acid is also an **oxidising agent**, so a secondary alcohol can give some ketone."
+                }
+              ]
             }
           ]
         }
@@ -2381,7 +2648,7 @@
         "marks": 2,
         "think": [
           "Each –OH reacts with Na to give ½H₂: ROH + Na → RONa + ½H₂.",
-          "Moles of H₂ = 44.8 ÷ 22 400 = 0.0020 mol.",
+          "At s.t.p. 1 mol of gas is 22 400 cm³, so moles of H₂ = 44.8 ÷ 22 400 = 0.0020 mol.",
           "0.0020 mol of Q gives 0.0020 mol H₂, so each molecule gives one H₂: two OH groups."
         ],
         "answer_points": [
@@ -2392,7 +2659,7 @@
       },
       "extra": [
         {
-          "heading": "More reagents, sodium, esters and the iodoform test",
+          "heading": "More reagents, sodium, esters and the tri-iodomethane test",
           "stop": {
             "emoji": "🧰",
             "word": "More reactions"
@@ -2404,13 +2671,13 @@
             },
             {
               "type": "subheading",
-              "text": "Making chloroalkanes"
+              "text": "Chloroalkanes from hexan-1-ol"
             },
             {
               "type": "table",
               "columns": [
                 "Reagent",
-                "Equation, with hexan-1-ol"
+                "Equation"
               ],
               "rows": [
                 [
@@ -2437,7 +2704,18 @@
             },
             {
               "type": "paragraph",
-              "text": "Sodium fizzes gently in an alcohol, giving **hydrogen** and a sodium alkoxide: 2C₆H₁₃OH + 2Na → 2C₆H₁₃ONa + H₂."
+              "text": "Sodium fizzes gently in any alcohol, even a tertiary one, giving **hydrogen** and a sodium alkoxide. Sodium gives electrons to the alcohol, so it is the **reducing agent**."
+            },
+            {
+              "type": "equation",
+              "label": "Hexan-1-ol and sodium",
+              "formula": "2C₆H₁₃OH + 2Na → 2C₆H₁₃ONa + H₂",
+              "arrows": [
+                {
+                  "point": "H₂",
+                  "label": "½H₂ for each –OH"
+                }
+              ]
             },
             {
               "type": "subheading",
@@ -2449,17 +2727,17 @@
                 {
                   "emoji": "🪨",
                   "lead": "Dehydration over Al₂O₃:",
-                  "text": "pass the alcohol vapour over **heated aluminium oxide**, as well as the hot-acid method."
+                  "text": "pass the alcohol vapour over **heated aluminium oxide**, instead of heating it with acid."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Oxidation:",
+                  "text": "acidified **KMnO₄** can replace the dichromate. It goes from purple to colourless."
                 },
                 {
                   "emoji": "🍐",
                   "lead": "Esters:",
                   "text": "warm with a carboxylic acid and **concentrated H₂SO₄** catalyst. It is reversible."
-                },
-                {
-                  "emoji": "🔥",
-                  "lead": "Oxidation:",
-                  "text": "acidified **KMnO₄** works as well as dichromate: purple to colourless."
                 }
               ]
             },
@@ -2625,7 +2903,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Warm the alcohol with **alkaline iodine**, I₂ and NaOH(aq). A **pale yellow precipitate** of tri-iodomethane, CHI₃, shows a CH₃CH(OH) group, as in CH₃CH(OH)R."
+              "text": "Warm the alcohol with **alkaline iodine**, I₂ and NaOH(aq). A **pale yellow precipitate** of tri-iodomethane, CHI₃, shows a CH₃CH(OH) group, as in CH₃CH(OH)R, where R is H or an alkyl group."
             },
             {
               "type": "diagram",
@@ -2815,7 +3093,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "bea2c889-a715-4036-b91a-90e58487b2b1",
       "994da21d-ae0b-45f3-882b-89d47f36369a",
