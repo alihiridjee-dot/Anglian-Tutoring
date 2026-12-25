@@ -23,6 +23,8 @@ missed the lesson could learn the topic from this note alone.
 - **Name another note by its topic**, never by its place: "the note on
   vaccination", not "the next note". A student opens a note from a spec point,
   and every course has its points in its own order.
+  Do it only if every course that reads the sentence has that note. The same
+  goes for "it has its own note": `concepts/` says which courses have what.
 - **Key words go in a `definitions` panel** where they are first needed, not in
   the middle of a paragraph. Meanings are one line each.
 - **Every equation or formula goes in its own `equation` box**, never inside a
