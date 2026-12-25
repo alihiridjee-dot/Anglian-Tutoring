@@ -6441,6 +6441,9 @@ html[data-tour="dock"] [data-guide="page-content"] {
   --nr-wash: color-mix(in oklab, var(--tint) 9%, var(--card));
   font-size: 1.0625rem;
   line-height: 1.7;
+  /* Left to itself the body typeface draws 2x as 2×, and the second hyphen of
+     butan-2-ol as a minus sign. */
+  font-variant-ligatures: no-contextual;
 }
 .nr-big {
   margin-top: 1.5rem;
