@@ -7,8 +7,6 @@ Things the runner saw that no note's audit file says. Fold them into
   never shown. A bar chart's labels can be at most 14 characters, and three of
   its five are longer ("woman, desk job", "woman, pregnant", "woman, very
   active"). Shorter labels bring it back.
-- **achem-095**: on a phone the names under the row of five test tubes are about
-  6.5 px. The same names are printed in full just below, so nothing is lost.
 - **Crowded graph labels on a phone**: bio-117, phys-026, achem-027 and partly
   bio-056, as they were on 23 December. Look again at the end.
 - **A value split from its unit at the end of a line**, in a few titles drawn by
@@ -22,8 +20,6 @@ Things the runner saw that no note's audit file says. Fold them into
   same fault is out of every signed note.
 - **Seventeen of the notes on hold** have no stops (ibio-007 to ibio-017,
   ichem-007 to ichem-012), so they still show in the page's older layout.
-- **On a desktop**, a picture of one or two test tubes is drawn very large: its
-  words are 26 px, bigger than the text around it.
 - **Edexcel IGCSE, single subject or Double Award**: a point whose code ends in B,
   C or P (such as 8.13P) is only for the single subject. 104 notes have one. 30 of
   them carry a "(Biology only)" kind of line and 74 say nothing. The site has no
