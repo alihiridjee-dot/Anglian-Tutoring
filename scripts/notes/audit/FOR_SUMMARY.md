@@ -40,8 +40,8 @@ made. Each is tested, alone and with the others, and the full test run passes.
 - **`metal-electrons.patch`**: in the drawing of a metal, most of the delocalised
   electrons were outside the ions, and with 2+ and 3+ ions most were on the left.
   This spreads them between the ions. The number of electrons is the same. It is
-  used in chem-016, chem-025, chem-105, achem-017, phys-011, phys-018 and
-  phys-021 (`src/lib/figures/kinds/metalLattice.ts`).
+  used in chem-016, chem-025, chem-105, achem-017, phys-011, phys-018, phys-021
+  and iphys-007 (`src/lib/figures/kinds/metalLattice.ts`).
 - **`orbit-label.patch`**: in the drawing of two orbits, the inner body's name
   stands beside the outer orbit, so it seems to name that one. This joins the
   name to its own body with a line. It is used in phys-060 and phys-088
