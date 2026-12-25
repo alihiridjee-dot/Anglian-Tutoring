@@ -342,8 +342,8 @@ export function EnergyProfileView({ s }: { s: EnergyProfileScene }) {
 
       {s.catalyst ? (
         <g fontSize="12" fontWeight="700" fill="var(--foreground)">
-          <line x1="96" y1={H - 12} x2="124" y2={H - 12} stroke="var(--tint)" strokeWidth="3.5" />
-          <text x="130" y={H - 8}>
+          <line x1="56" y1={H - 12} x2="84" y2={H - 12} stroke="var(--tint)" strokeWidth="3.5" />
+          <text x="90" y={H - 8}>
             Without a catalyst
           </text>
           <line
