@@ -151,6 +151,9 @@ missed the lesson could learn the topic from this note alone.
    note is a `trophic-web`). Use a figure wherever an exam
    paper or textbook would show that picture, with the note's own numbers and
    labels. Figures don't count toward the limit below; give a note at most two.
+   The figure tool writes `alt` for you, but for a `math-curve` it only names the
+   axes. Rewrite it so a student who can't see the picture learns what each curve
+   does and where any marked point is.
 
    Choosing: give each note **one interactive** wherever one genuinely fits,
    picking the template that matches what students are examined on (recall a
