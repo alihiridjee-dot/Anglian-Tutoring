@@ -17,6 +17,10 @@ export function SciText({ text, context }: { text: string; context?: string }) {
           <span key={i} hidden>
             {r.text}
           </span>
+        ) : r.kind === "held" ? (
+          <span key={i} className="whitespace-nowrap">
+            <Notation text={r.text} context={context ?? text} />
+          </span>
         ) : r.kind === "particle" ? (
           <Stacked key={i} text={r.text} />
         ) : r.kind === "standard" ? (

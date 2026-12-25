@@ -1450,10 +1450,8 @@ const HELD: [RegExp, string][] = [
   ],
   // An ion and its state symbol: a browser may end a line after a raised + or −.
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
-  // An isotope and its number: carbon-14. A longer name, propan-1-ol, can still part.
-  [/(?<=\p{L}{2}-)(?=\d{1,3}(?![\d,-]))/gu, "\u2060"],
-  // A letter and the short word it goes with: S-waves, X-ray, β-glucose, y-axis.
-  [/(?<=(?<![\p{L}\d-])\p{L}-)(?=\p{L}{1,9}(?!\p{L}))/gu, "\u2060"],
+  // A bond and its value: C–H 413.
+  [/(?<=(?<![\p{L}₀-₉])\p{Lu}\p{Ll}?[–=≡]\p{Lu}\p{Ll}?) (?=[+−]?\d{3,4}(?![\d⁻]))/gu, "\u00a0"],
 ];
 
 /**
@@ -1488,6 +1486,10 @@ const SMALL = new RegExp(
     /((?<=(?<![A-Za-z])(?:p?K))(?:[abcmpw]|sp|pc|stab)(?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])P)i(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
     // A particle's two numbers: ¹₀n, ⁰₋₁e, ⁴₂α. SciText stacks them only before a capital, ²³⁸₉₂U.
     /([⁰¹²³⁴-⁹]+(?:[₊₋][₀-₉]+|[₀-₉]+(?=[α-ω]|[enp](?!\p{L}))))/u,
+    // What a line may not end inside: a bond, C–H; a group alone, –OH; an isotope, carbon-14, but
+    // not propan-1-ol; a letter and its short word, S-waves and β-glucose. A joiner typed after
+    // the dash won't do: SciText would read the dash as a charge.
+    /((?<![\p{L}₀-₉])\p{Lu}\p{Ll}?(?:–\p{Lu}\p{Ll}?(?!\p{L}))+|(?<![^\s(])–\p{Lu}[\p{L}₀-₉]*(?![\p{L}₀-₉⁺⁻–([])|(?<![\p{L}\d-])(?:\p{L}+-\d{1,3}(?![\d-]|,\d)|\p{L}-\p{L}{1,9}(?!\p{L})))/u,
   ]
     .map((r) => r.source)
     .join("|"),
@@ -1496,22 +1498,23 @@ const SMALL = new RegExp(
 
 type SmallRun = {
   text: string;
-  kind: "text" | "sub" | "sup" | "typed" | "standard" | "particle";
+  kind: "text" | "sub" | "sup" | "typed" | "standard" | "particle" | "held";
 };
 
 /**
  * Text split at its small letters. "typed" is what typed one: the _, or the ^
  * and its brackets. "standard" is the standard sign of ΔH⦵ and Eᶿ;
- * "particle" is the two numbers before a particle's symbol.
+ * "particle" is the two numbers before a particle's symbol; "held" stays on one line.
  */
 export function smallRuns(text: string): SmallRun[] {
   const runs: SmallRun[] = [];
   const push = (kind: SmallRun["kind"], t: string) => t && runs.push({ text: t, kind });
   let at = 0;
   for (const m of text.matchAll(SMALL)) {
-    const [whole, label, power, plain, low, high, energy, standard, full, particle] = m;
+    const [whole, label, power, plain, low, high, energy, standard, full, particle, held] = m;
     push("text", text.slice(at, m.index));
     if (particle) push("particle", whole);
+    else if (held) push("held", whole);
     else if (low || high || energy || standard || full)
       push(standard ? "standard" : high ? "sup" : "sub", plainLetters(whole));
     else {

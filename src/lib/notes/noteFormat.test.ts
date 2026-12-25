@@ -370,10 +370,34 @@ describe("a value stays on one line", () => {
     expect(parts("24 000 cm³")).toEqual(["24\u00a0000\u00a0cm³"]);
     expect(parts("(Aᵣ = 32)")).toEqual(["(Aᵣ\u00a0=\u00a032)"]);
     expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
-    expect(holdTogether("carbon-14")).toBe("carbon-\u206014");
-    expect(holdTogether("S-waves and β-glucose")).toBe("S-\u2060waves and β-\u2060glucose");
+    expect(parts("C–H 413, O=O 498")).toEqual(["C–H\u00a0413,", "O=O\u00a0498"]);
     expect(parts("n = sin i ÷ sin r")).toEqual(["n", "=", "sin\u00a0i", "÷", "sin\u00a0r"]);
     expect(parts("F cos 30° or ln **k₂**")).toEqual(["F", "cos\u00a030°", "or", "ln\u00a0**k₂**"]);
+  });
+
+  test("a bond, a group, an isotope and a letter with its word are held, with nothing typed in", () => {
+    const held = (text: string) =>
+      smallRuns(holdTogether(text))
+        .filter((r) => r.kind === "held")
+        .map((r) => r.text);
+    expect(held("the C–H bond, R–O–H and C–Br 290")).toEqual(["C–H", "R–O–H", "C–Br"]);
+    expect(held("the –OH group (–COOH), –NH₂")).toEqual(["–OH", "–COOH", "–NH₂"]);
+    expect(held("carbon-14, Cl-37 and U-235")).toEqual(["carbon-14", "Cl-37", "U-235"]);
+    expect(held("S-waves, β-glucose, an I-V graph")).toEqual(["S-waves", "β-glucose", "I-V"]);
+    for (const s of [
+      "CH₃–CH₂–CH₃",
+      "the Born–Haber cycle",
+      "Biuret – heat it",
+      "days 2–3",
+      "propan-1-ol",
+      "ethane-1,2-diol",
+      "–NH–(CH₂)₃CO–",
+      "–COO⁻",
+      "5-ray",
+      "x – y",
+    ])
+      expect(held(s)).toEqual([]);
+    expect(holdTogether("an H-bond and Cl-37")).toBe("an H-bond and Cl-37");
   });
 
   test("a number of five figures or more is spaced in threes", () => {
