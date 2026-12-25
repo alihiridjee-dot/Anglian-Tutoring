@@ -14,7 +14,7 @@ Addresses are the note's as it now stands. Every equation was balanced again for
 - [readability] s2.b2, steps 1 and 4: not full sentences, and "arrow" was used as a verb. Put right.
 - [readability] s3.b0: the Boltzmann curve was used without saying what it shows. Now says it in one sentence.
 - [readability] s3.b5 and ocr_alevel.e0.b3: the right option was much the longest. Cut to the length of the others; in the second, what was cut is in the feedback.
-- [site] s2.b1, "Catalysed", on a phone: in the key under the profile, "Without a catalyst" runs into the dashes that stand for "With a catalyst" (`EnergyProfileView` in `SceneLibrary.tsx`).
+- [site] s2.b1, "Catalysed", on a phone: in the key under the profile, "Without a catalyst" runs into the dashes that stand for "With a catalyst" (`EnergyProfileView` in `SceneLibrary.tsx`). (Fixed 25 December.)
 
 ## Check
 
