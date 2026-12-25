@@ -62,6 +62,17 @@ describe("an answer typed with more than its number", () => {
   });
 });
 
+describe("a power of ten typed where the box prints one", () => {
+  test.each([
+    ["3.0 × 10^2", "× 10²³ molecules", [300]],
+    ["1.6 x 10^-1", "× 10⁻¹⁹ C", [0.16]],
+    ["1.6 x 10^-19", "× 10⁻¹⁹ C", [1.6]],
+    ["1.6 x 10^19", "× 10⁻¹⁹ C", [1.6e19]],
+  ])("%p in %p reads as %p", (text, unit, values) => {
+    expect(answerReadings(text, unit)).toEqual(values);
+  });
+});
+
 describe("flipSign", () => {
   test("adds a minus, and takes it off again", () => {
     expect(flipSign("180")).toBe("-180");

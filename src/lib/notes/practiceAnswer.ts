@@ -17,9 +17,10 @@ export function answerReadings(text: string, unit = ""): number[] {
   if (!typed) return [];
   const [, number, rest] = typed;
   const [, power, after] = /^×10(-?\d+)(.*)$/.exec(rest) ?? [];
-  // "3.0 × 10^23" is 3.0 where the box prints "× 10²³ molecules" after it.
-  if (!rest || rest === own || (power && !after && own.startsWith(`×10${power}`)))
-    return numbersIn(number);
+  // "3.0 × 10^23" is 3.0 where the box prints "× 10²³ molecules" after it. The whole
+  // power has to match: "3.0 × 10^2" is not.
+  const [, printed] = /^×10(-?\d+)/.exec(own) ?? [];
+  if (!rest || rest === own || (power && !after && power === printed)) return numbersIn(number);
   if (power && (!after || after === own))
     return numbersIn(number).map((n) => Number(`${n}e${power}`));
   return [];

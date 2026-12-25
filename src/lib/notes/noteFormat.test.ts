@@ -277,6 +277,7 @@ describe("small letters typed with _ or ^", () => {
             typed: "",
             standard: "⦵",
             particle: `[${r.text}]`,
+            held: r.text,
           })[r.kind],
       )
       .join("");
