@@ -110,6 +110,7 @@ missed the lesson could learn the topic from this note alone.
      for every equation students must apply (magnification, SA:V, moles, V = IR,
      density, speed…). `question` and `working` use {id} and {answer}; ranges
      must give sensible GCSE numbers; set `decimals` to what a mark scheme expects.
+     A value that can be 1 can't stand before a plural ("in 1 hours"): start it at 2.
    - `explorer` (self-test): "tap a part to learn its job, then test yourself".
      For named parts with functions: cell structures, the heart, the eye, the
      kidney. 3 to 12 parts, each detail one or two sentences.
