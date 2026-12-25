@@ -416,7 +416,8 @@ export function HalfLifeView({ time, halfLife }: { time: number; halfLife: numbe
           <span className="numeral">{remaining}</span> of 100 left
         </p>
         <p className="mt-1">
-          After {fmtNum(time / halfLife)} half-lives. Coloured nuclei have not decayed yet.
+          After {time === halfLife ? "1 half-life" : `${fmtNum(time / halfLife)} half-lives`}.
+          Coloured nuclei have not decayed yet.
         </p>
       </div>
     </div>

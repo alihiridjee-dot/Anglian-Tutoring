@@ -37,6 +37,7 @@ import {
   isRoadNote,
   resultDecimals,
   sliderDecimals,
+  unitAfter,
   type CompareDiagram,
   type FigureDiagram,
   type FlowDiagram,
@@ -618,6 +619,10 @@ function Slider({ d }: { d: SliderDiagram }) {
     /* bar hidden below */
   }
 
+  const shown = d.outputs.map((o, n) =>
+    fmt(results[n], resultDecimals(results[n], o.decimals ?? 1)),
+  );
+
   return (
     <figure
       aria-label={d.alt}
@@ -659,7 +664,7 @@ function Slider({ d }: { d: SliderDiagram }) {
                 {inp.unit ? (
                   <>
                     {" "}
-                    <SciText text={inp.unit} />
+                    <SciText text={unitAfter(fmt(vals[inp.id], sliderDecimals(inp)), inp.unit)} />
                   </>
                 ) : (
                   ""
@@ -711,13 +716,11 @@ function Slider({ d }: { d: SliderDiagram }) {
               <SciText text={o.label} />
             </dt>
             <dd className="font-display text-2xl font-extrabold">
-              <span className="numeral">
-                {fmt(results[n], resultDecimals(results[n], o.decimals ?? 1))}
-              </span>
+              <span className="numeral">{shown[n]}</span>
               {o.unit ? (
                 <span className="text-base">
                   {" "}
-                  <SciText text={o.unit} />
+                  <SciText text={unitAfter(shown[n], o.unit)} />
                 </span>
               ) : null}
             </dd>

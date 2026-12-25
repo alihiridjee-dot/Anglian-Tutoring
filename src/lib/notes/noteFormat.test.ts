@@ -16,12 +16,27 @@ import {
   resultDecimals,
   sequencePlaces,
   sliderDecimals,
+  unitAfter,
   stepsOf,
   subjectOfNoteId,
   validateNote,
   type NoteDiagram,
   type SliderDiagram,
 } from "./noteFormat";
+
+describe("unitAfter", () => {
+  test("a unit that is a word is singular after 1, and only then", () => {
+    expect(unitAfter("1", "minutes")).toBe("minute");
+    expect(unitAfter("1", "arbitrary units")).toBe("arbitrary unit");
+    expect(unitAfter("4", "minutes")).toBe("minutes");
+    expect(unitAfter("1.0", "hours")).toBe("hours");
+  });
+
+  test("a symbol, and a number of times, are as the note wrote them", () => {
+    for (const u of ["s", "ms", "m/s", "cm³/s", "m s⁻¹", "kg", "times", "beats per minute"])
+      expect(unitAfter("1", u)).toBe(u);
+  });
+});
 
 describe("sliderDecimals", () => {
   test("shows every value a slider can reach", () => {

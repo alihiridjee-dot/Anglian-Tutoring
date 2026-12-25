@@ -677,6 +677,10 @@ export function resultDecimals(n: number, decimals: number): number {
   return Math.min(6, 1 - Math.floor(Math.log10(a)));
 }
 
+/** The unit after a printed number: "4 minutes", but "1 minute". "1 times" stays. */
+export const unitAfter = (printed: string, unit: string) =>
+  printed === "1" ? unit.replace(/(?<=[a-z]{3})(?<!\btime)s$/, "") : unit;
+
 /**
  * The page anchor for each section heading, in order. A heading that comes
  * round again (a layer can repeat one) gets "-2", "-3", so every contents link
