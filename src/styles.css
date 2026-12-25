@@ -7399,6 +7399,12 @@ html[data-tour="dock"] [data-guide="page-content"] {
   }
 }
 
+/* No wider on the page than the other drawn scenes. Its full-size view is outside the page. */
+.nr-page .nr-cell {
+  max-width: 560px;
+  margin-inline: auto;
+}
+
 /* A phone: the same road, narrower, and the drawings' words bigger. */
 @media (max-width: 599px) {
   .nr-road {
