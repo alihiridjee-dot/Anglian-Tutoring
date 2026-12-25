@@ -19,6 +19,7 @@
 - [left] aqa_alevel.e0.b2: the two ionisation equations sit inside the text of their steps, not in equation boxes. Each belongs to its step, and lifting them out would break the method up, so they stay.
 - [left] The `ocr_alevel` and `aqa_alevel` worked examples reword a few words of their questions; every number and all the context match the pack, so they stand.
 - [readability] sections 2, block 7 (2026-12-24, after signing): "Sub-shells and orbitals, in a later note, explain the finer detail." sent the student to a note by its place, and notes have no order on the site. It now names the topic: "Sub-shells and orbitals, in the note on electron configuration, explain the finer detail."
+- [readability] s3.b13 practice, working (2026-12-25, after signing): for a 1+ ion it read "has lost 1 electrons". Reworded so it is right for 1+, 2+ and 3+.
 
 ## Check
 
@@ -28,5 +29,6 @@ All 13 changes confirmed.
 - The mass of a mole, 84.1 g: carrying the unrounded mass of the ion gives 84.0 g. Both give the mass number 84, and 84.1 is what the numbers printed on the line give, so it stands.
 - "To 1 decimal place" for a relative atomic mass: confirmed in the full pack, where these questions ask for it.
 - s2.b7 (2026-12-24, after signing): reworded. "Sub-shells" is not in the title of achem-003, the note that teaches them, so the search finds nothing by the words the line gave. It now says "in the note on electron configuration", which is what that title starts with. All four courses have that note. Nothing else in the note moved.
+- s3.b13, working line 2 (2026-12-25, after signing): reworded. "Each positive charge is one electron lost" could be read as each proton, because the positive charge in this note is the protons' (s1.b4). The line was also long enough to split its sum over two lines on a phone every time ("11 −", then "1 = 10"). It now reads "Electrons: the 1+ ion has lost 1, so 11 − 1 = 10", as the worked example in this stop does (s3.b5, line 4). That is right for 1+, 2+ and 3+, and the sum stays on one line. Worked at the ends: 11 and 1+ give 10, 11 and 3+ give 8, 30 and 1+ give 29, 30 and 3+ give 27. Nothing else in the note moved. The question and its working were read on the phone at both ends.
 
-Signed 2026-12-24 (2dbb4e453e).
+Signed 2026-12-25 (25e6560333).

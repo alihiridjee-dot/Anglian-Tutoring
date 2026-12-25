@@ -15,6 +15,7 @@
 - [page] cambridge_igcse.e0 heading: started in lower case.
 
 Worked through and found right: 324 000 J, 288 000 J, 72 000 J, 3000 J, 1800 J and 10 J; the new 150 s and 400 C; the slider as it opens (240 s, 2160 J) and at its top end; both practices at both ends (30 J to 4800 J and 18 J to 14 400 J, always whole numbers); 6.0 kW h, £1.68, 3 600 000 J and 90 p; the sort and the trail; the tips against their schemes; the five worked examples (36 000 C, 0.65 A, 2.7 × 10⁵ J and 0.23 A) and the five checks.
+- [readability] s3.b12 practice (2026-12-25, after signing): with the time drawn as 1 it read "for 1 minutes". The time now starts at 2.
 
 ## Check
 
@@ -27,5 +28,6 @@ Worked through and found right: 324 000 J, 288 000 J, 72 000 J, 3000 J, 1800 J a
 - s3.b3: true for each course. The equation is Supplement for `cambridge_igcse` alone, and in the points of three of the others.
 - cambridge_igcse.e0.b2 to b4: both equations are Supplement points, and the letters match the course's own. The words now stop E being read as the energy.
 - s2.b3, s2.b9 and s3.b11, worked again: 7200 s, 324 000 J, 120 s, 288 000 J, 72 000 J and 1800 J. The kilowatt-hour sums too: 6.0 kW h, 168 p, 3 600 000 J and 90 p.
+- s3.b12 (2026-12-25, after signing): confirmed. The time runs from 2 to 10, so "minutes" is right every time, and the rest of the question reads well at every value. Worked at both ends: 0.1 A × 3 V × 120 s = 36 J, and 2 A × 12 V × 600 s = 14 400 J. So the lowest answer is now 36 J, not the 18 J given above, and every answer is still a whole number. The working is as it was signed and follows the equation above it. Nothing else in the note moved. The question and its working were read on the phone at both ends.
 
-Signed 2026-12-24 (d0c2218ec8).
+Signed 2026-12-25 (d286b22b33).
