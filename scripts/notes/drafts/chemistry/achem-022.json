@@ -3,7 +3,7 @@
   "concept_id": "achem-022",
   "subject": "chemistry",
   "title": "Born-Haber cycles and lattice enthalpy",
-  "key_idea": "**Lattice enthalpy** is the energy change when 1 mol of an ionic solid forms from its gaseous ions. It measures how strong the ionic bonding is. You can't measure it directly, so you find it from a **Born–Haber cycle**, which is Hess's law.",
+  "key_idea": "**Lattice enthalpy** is the enthalpy change when 1 mol of an ionic solid forms from its gaseous ions. It measures how strong the ionic bonding is. You can't measure it directly, so you find it from a **Born–Haber cycle**, which is Hess's law.",
   "sections": [
     {
       "heading": "Start here",
@@ -29,7 +29,7 @@
           "items": [
             {
               "term": "Lattice enthalpy, ΔLEH",
-              "meaning": "The enthalpy change when **1 mol of an ionic compound** forms from its **gaseous ions**. Always exothermic."
+              "meaning": "The enthalpy change when **1 mol of an ionic compound** forms from its **gaseous ions**. Always exothermic. Also called lattice energy, ΔHlatt."
             },
             {
               "term": "Born–Haber cycle",
@@ -87,32 +87,58 @@
           "text": "A cycle is built from a few kinds of step. Learn each one with its equation, because the state symbols are part of the definition."
         },
         {
-          "type": "rows",
-          "items": [
+          "type": "table",
+          "columns": [
+            "Step",
+            "What happens",
+            "Equation",
+            "Sign"
+          ],
+          "rows": [
+            [
+              "Atomisation, ΔatH",
+              "1 mol of **gaseous atoms** forms from the element in its standard state",
+              "Na(s) → Na(g)",
+              "Endothermic"
+            ],
+            [
+              "First ionisation energy, IE₁",
+              "1 mol of electrons is removed from 1 mol of gaseous atoms, to give 1 mol of gaseous 1+ ions",
+              "Na(g) → Na⁺(g) + e⁻",
+              "Endothermic"
+            ],
+            [
+              "Second ionisation energy, IE₂",
+              "1 mol of electrons is removed from 1 mol of gaseous 1+ ions",
+              "Mg⁺(g) → Mg²⁺(g) + e⁻",
+              "Endothermic, and bigger: the electron leaves a positive ion"
+            ],
+            [
+              "First electron affinity, EA₁",
+              "1 mol of electrons is added to 1 mol of gaseous atoms, to give 1 mol of gaseous 1− ions",
+              "Cl(g) + e⁻ → Cl⁻(g)",
+              "**Exothermic**"
+            ],
+            [
+              "Second electron affinity, EA₂",
+              "1 mol of electrons is added to 1 mol of gaseous 1− ions",
+              "O⁻(g) + e⁻ → O²⁻(g)",
+              "**Endothermic**"
+            ]
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Atomisation of chlorine",
+          "formula": "½Cl₂(g) → Cl(g)",
+          "arrows": [
             {
-              "emoji": "⚛️",
-              "lead": "Atomisation, ΔatH:",
-              "text": "1 mol of **gaseous atoms** from the element in its standard state. Na(s) → Na(g); ½Cl₂(g) → Cl(g). Endothermic."
+              "point": "½",
+              "label": "Half a mole of molecules"
             },
             {
-              "emoji": "⚡",
-              "lead": "First ionisation energy:",
-              "text": "1 mol of electrons removed from 1 mol of gaseous atoms. Na(g) → Na⁺(g) + e⁻. Endothermic."
-            },
-            {
-              "emoji": "✌️",
-              "lead": "Second ionisation energy:",
-              "text": "Mg⁺(g) → Mg²⁺(g) + e⁻. Bigger again: the electron leaves a positive ion."
-            },
-            {
-              "emoji": "🧲",
-              "lead": "First electron affinity:",
-              "text": "1 mol of electrons added to 1 mol of gaseous atoms. Cl(g) + e⁻ → Cl⁻(g). **Exothermic**."
-            },
-            {
-              "emoji": "🔙",
-              "lead": "Second electron affinity:",
-              "text": "O⁻(g) + e⁻ → O²⁻(g). **Endothermic**."
+              "point": "Cl(g)",
+              "label": "Makes 1 mol of atoms"
             }
           ]
         },
@@ -122,7 +148,7 @@
         },
         {
           "type": "paragraph",
-          "text": "From chlorine to iodine, the first electron affinity gets less exothermic. The atoms are bigger and more shielded, so the added electron is held less strongly, even though the nuclear charge rises."
+          "text": "From chlorine to iodine, the first electron affinity gets less exothermic. The atoms are bigger and more shielded, which outweighs the rise in nuclear charge. So the nucleus attracts the added electron less strongly."
         },
         {
           "type": "mistakes",
@@ -216,6 +242,69 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Born–Haber cycle for sodium chloride: two routes",
+            "alt": "A flow diagram of 6 boxes in 4 rows joined by arrows. Top row: Na⁺(g) + e⁻ + Cl(g). Next row: Na(g) + Cl(g) and Na⁺(g) + Cl⁻(g). Next row: Na(g) + ½Cl₂(g). Bottom row: Na(s) + ½Cl₂(g) and NaCl(s). Arrows: from Na(s) + ½Cl₂(g) to Na(g) + ½Cl₂(g); from Na(g) + ½Cl₂(g) to Na(g) + Cl(g); from Na(g) + Cl(g) to Na⁺(g) + e⁻ + Cl(g); from Na⁺(g) + e⁻ + Cl(g) to Na⁺(g) + Cl⁻(g); from Na⁺(g) + Cl⁻(g) to NaCl(s); from Na(s) + ½Cl₂(g) to NaCl(s).",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Na⁺(g) + e⁻ + Cl(g)"
+                ],
+                [
+                  "Na(g) + Cl(g)",
+                  "Na⁺(g) + Cl⁻(g)"
+                ],
+                [
+                  "Na(g) + ½Cl₂(g)"
+                ],
+                [
+                  "Na(s) + ½Cl₂(g)",
+                  "NaCl(s)"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Na(s) + ½Cl₂(g)",
+                  "to": "Na(g) + ½Cl₂(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "Na(g) + ½Cl₂(g)",
+                  "to": "Na(g) + Cl(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "Na(g) + Cl(g)",
+                  "to": "Na⁺(g) + e⁻ + Cl(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "Na⁺(g) + e⁻ + Cl(g)",
+                  "to": "Na⁺(g) + Cl⁻(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "Na⁺(g) + Cl⁻(g)",
+                  "to": "NaCl(s)",
+                  "letter": ""
+                },
+                {
+                  "from": "Na(s) + ½Cl₂(g)",
+                  "to": "NaCl(s)",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The long way round has five arrows, one for each step, and lattice enthalpy is the last. The arrow along the bottom is the direct route, ΔfH. On an energy level diagram NaCl(s) is drawn lowest, because ΔfH is exothermic."
+        },
+        {
           "type": "equation",
           "label": "Born–Haber cycle for NaCl",
           "formula": "ΔfH = ΔatH(Na) + ΔatH(Cl) + IE₁(Na) + EA₁(Cl) + ΔLEH",
@@ -233,8 +322,9 @@
         {
           "type": "worked",
           "items": [
-            "NaCl. ΔfH −411, ΔatH(Na) +107, ΔatH(Cl) +122, IE₁(Na) +496, EA₁(Cl) −349 kJ mol⁻¹.",
-            "Up the steps: 107 + 122 + 496 + (−349) = 376",
+            "NaCl, in kJ mol⁻¹: ΔfH −411, ΔatH(Na) +107, ΔatH(Cl) +122, IE₁(Na) +496, EA₁(Cl) −349.",
+            "Add up the four steps that lead to gaseous ions.",
+            "107 + 122 + 496 + (−349) = 376",
             "−411 = 376 + ΔLEH",
             "ΔLEH = −411 − 376 = **−787 kJ mol⁻¹**"
           ]
@@ -295,9 +385,11 @@
         {
           "type": "worked",
           "items": [
-            "ΔfH −796, ΔatH(Ca) +178, IE₁ +590, IE₂ +1145, ΔatH(Cl) +122, EA₁(Cl) −349.",
-            "Two Cl: 2 × 122 = 244 and 2 × (−349) = −698",
-            "Steps up: 178 + 590 + 1145 + 244 + (−698) = 1459",
+            "Values in kJ mol⁻¹: ΔfH −796, ΔatH(Ca) +178, IE₁(Ca) +590, IE₂(Ca) +1145, ΔatH(Cl) +122, EA₁(Cl) −349.",
+            "Two ΔatH(Cl): 2 × 122 = 244",
+            "Two EA₁(Cl): 2 × (−349) = −698",
+            "Add up the steps that lead to gaseous ions.",
+            "178 + 590 + 1145 + 244 + (−698) = 1459",
             "ΔLEH = −796 − 1459 = **−2255 kJ mol⁻¹**"
           ]
         },
@@ -308,8 +400,9 @@
         {
           "type": "worked",
           "items": [
-            "ΔfH −635, ΔatH(Ca) +178, IE₁ +590, IE₂ +1145, ΔatH(O) +249, EA₁(O) −141, EA₂(O) +798.",
-            "Steps up: 178 + 590 + 1145 + 249 + (−141) + 798 = 2819",
+            "Values in kJ mol⁻¹: ΔfH −635, ΔatH(Ca) +178, IE₁(Ca) +590, IE₂(Ca) +1145, ΔatH(O) +249, EA₁(O) −141, EA₂(O) +798.",
+            "Add up the steps that lead to gaseous ions.",
+            "178 + 590 + 1145 + 249 + (−141) + 798 = 2819",
             "ΔLEH = −635 − 2819 = **−3454 kJ mol⁻¹**"
           ]
         },
@@ -318,7 +411,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Practise using a Born–Haber cycle for calcium fluoride, with two fluoride ions, to find its lattice enthalpy.",
-            "question": "CaF₂: ΔfH **−{f}**, ΔatH(Ca) +178, IE₁(Ca) +590, IE₂(Ca) +1145, ΔatH(F) +79, EA₁(F) **−{ea}**, all in kJ mol⁻¹. Calculate the lattice enthalpy.",
+            "question": "CaF₂, in kJ mol⁻¹: ΔfH **−{f}**, ΔatH(Ca) +178, IE₁(Ca) +590, IE₂(Ca) +1145, ΔatH(F) +79 and EA₁(F) **−{ea}**. Calculate the lattice enthalpy.",
             "variables": [
               {
                 "id": "f",
@@ -340,7 +433,7 @@
             },
             "working": [
               "Two F: 2 × 79 = 158, and 2 × (−{ea})",
-              "Steps up: 178 + 590 + 1145 + 158 − 2 × {ea}",
+              "To gaseous ions: 178 + 590 + 1145 + 158 − 2 × {ea}",
               "ΔLEH = −{f} − (2071 − 2 × {ea}) = **{answer}** kJ mol⁻¹"
             ]
           }
@@ -384,7 +477,7 @@
             {
               "emoji": "🔋",
               "lead": "Higher charge:",
-              "text": "stronger attraction, so **more exothermic**. MgO is far bigger than NaCl."
+              "text": "stronger attraction, so **more exothermic**. MgO's lattice enthalpy is far more exothermic than NaCl's."
             },
             {
               "emoji": "🔬",
@@ -397,7 +490,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Sodium halides: bigger anion, smaller lattice enthalpy",
+            "title": "Sodium halides: lattice enthalpy gets less exothermic",
             "alt": "A bar chart of the size of the lattice enthalpy: NaF 923, NaCl 787, NaBr 747 and NaI 704 kJ per mole. The bars fall as the halide ion gets larger.",
             "brief": {
               "kind": "bar-chart",
@@ -457,7 +550,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A lattice enthalpy can also be worked out from theory. The **perfect ionic model** treats the ions as perfect spheres with their charge at the centre."
+          "text": "A lattice enthalpy can also be worked out from theory. The **perfect ionic model** treats the ions as perfect spheres, each acting as a point charge, with no covalent bonding."
         },
         {
           "type": "rows",
@@ -470,7 +563,7 @@
             {
               "emoji": "📈",
               "lead": "Born–Haber value more exothermic:",
-              "text": "the bonding is stronger than ions alone. It has some **covalent character**."
+              "text": "the bonding is stronger than the model allows, because it has some **covalent character**."
             }
           ]
         },
@@ -504,11 +597,11 @@
         },
         {
           "type": "quick-check",
-          "q": "The Born–Haber value for a compound is much more exothermic than the perfect ionic model. What does this show?",
+          "q": "The Born–Haber value for a compound is much more exothermic than the value from the perfect ionic model. What does this show about the bonding?",
           "options": [
-            "The compound is purely ionic",
-            "The ionic bonding has some covalent character",
-            "The data are wrong"
+            "It is purely ionic",
+            "It has some covalent character",
+            "It is weaker than the model says"
           ],
           "answer": 1,
           "right": "Right. Distorted anions share some electron density, which adds extra bonding.",
@@ -528,7 +621,7 @@
       ]
     },
     {
-      "q": "Calculate the lattice enthalpy of LiCl. ΔfH −409, ΔatH(Li) +159, IE₁(Li) +520, ΔatH(Cl) +122, EA₁(Cl) −349 kJ mol⁻¹.",
+      "q": "Calculate the lattice enthalpy of LiCl from these values, in kJ mol⁻¹:\n\nΔfH −409\nΔatH(Li) +159\nIE₁(Li) +520\nΔatH(Cl) +122\nEA₁(Cl) −349",
       "a": "ΔLEH = −409 − (159 + 520 + 122 − 349) = −409 − 452 = −861 kJ mol⁻¹.",
       "marks": 2,
       "points": [
@@ -537,7 +630,7 @@
       ]
     },
     {
-      "q": "Use these data for NaBr to find the first electron affinity of bromine: ΔfH −361, ΔatH(Na) +107, IE₁(Na) +496, ΔatH(Br) +112, ΔLEH −747 kJ mol⁻¹.",
+      "q": "Use these data for NaBr, in kJ mol⁻¹, to find the first electron affinity of bromine:\n\nΔfH −361\nΔatH(Na) +107\nIE₁(Na) +496\nΔatH(Br) +112\nΔLEH −747",
       "a": "−361 = 107 + 496 + 112 + EA − 747, so EA = −361 − 107 − 496 − 112 + 747 = −329 kJ mol⁻¹.",
       "marks": 2,
       "points": [
@@ -574,12 +667,12 @@
       "worked_example": {
         "exemplar_id": "d3a95982-268b-4e23-8b60-6f3ef47c5503",
         "source": "OCR jun 2019, Paper 1, Q16(d)(ii)",
-        "question": "Enthalpy changes involving potassium, oxygen and potassium oxide, K₂O, in kJ mol⁻¹:\n\nformation of potassium oxide −363; 1st electron affinity of oxygen −141; 2nd electron affinity of oxygen +790; 1st ionisation energy of potassium +419; atomisation of oxygen +249; atomisation of potassium +89.\n\n**Calculate the lattice enthalpy of potassium oxide.**",
+        "question": "The table shows enthalpy changes involving potassium, oxygen and potassium oxide, K₂O.\n\nEnthalpy change | Value / kJ mol⁻¹\nformation of potassium oxide | −363\n1st electron affinity of oxygen | −141\n2nd electron affinity of oxygen | +790\n1st ionisation energy of potassium | +419\natomisation of oxygen | +249\natomisation of potassium | +89\n\n**Calculate the lattice enthalpy of potassium oxide.**",
         "marks": 2,
         "think": [
           "K₂O has two K⁺ ions: atomise and ionise potassium twice each.",
           "One O²⁻ ion: atomise oxygen once, then both electron affinities.",
-          "ΔLEH = ΔfH − (all the steps up)."
+          "ΔLEH = ΔfH − (all the steps from the elements to gaseous ions)."
         ],
         "answer_points": [
           "−363 − (2 × 89 + 249 + 2 × 419 − 141 + 790) = −363 − 1914.",
@@ -602,7 +695,7 @@
       "worked_example": {
         "exemplar_id": "717d292d-2774-4d78-9bcd-fe1a77b75f28",
         "source": "EDEXCEL nov 2021, Paper 1, Q9(a)(ii)",
-        "question": "The theoretical and experimental lattice energy values of two compounds, in kJ mol⁻¹:\n\nmagnesium iodide: theoretical −1944, experimental −2327\n\nbarium iodide: theoretical −1831, experimental −1877\n\n**Explain why there is a significant difference in the lattice energy values for magnesium iodide.**",
+        "question": "The table shows the theoretical and experimental lattice energy values of two compounds.\n\nCompound | Theoretical / kJ mol⁻¹ | Experimental / kJ mol⁻¹\nmagnesium iodide | −1944 | −2327\nbarium iodide | −1831 | −1877\n\n**Explain why there is a significant difference in the lattice energy values for magnesium iodide.**",
         "marks": 4,
         "think": [
           "Start with the cation: Mg²⁺ is small and has a 2+ charge.",
@@ -625,7 +718,7 @@
       "worked_example": {
         "exemplar_id": "5228883a-52b0-4c1b-ad74-733091cc2846",
         "source": "AQA jun 2020, Paper 1, Q01.1",
-        "question": "Thermodynamic data, in kJ mol⁻¹:\n\nfirst ionisation energy of strontium +548; second ionisation energy of strontium +1060; enthalpy of atomisation of chlorine +121; enthalpy of atomisation of strontium +164; enthalpy of formation of strontium chloride −828; enthalpy of lattice formation of strontium chloride −2112.\n\n**Use these data to calculate a value for the electron affinity of chlorine.**",
+        "question": "The table shows some thermodynamic data.\n\nEnthalpy change | Value / kJ mol⁻¹\nfirst ionisation energy of strontium | +548\nsecond ionisation energy of strontium | +1060\nenthalpy of atomisation of chlorine | +121\nenthalpy of atomisation of strontium | +164\nenthalpy of formation of strontium chloride | −828\nenthalpy of lattice formation of strontium chloride | −2112\n\n**Use these data to calculate a value for the electron affinity of chlorine.**",
         "marks": 3,
         "think": [
           "SrCl₂: two Cl atoms, so atomisation and electron affinity of Cl each appear twice.",
@@ -657,17 +750,17 @@
                 {
                   "emoji": "🧊",
                   "lead": "Lattice formation:",
-                  "text": "gaseous ions → 1 mol of solid. Exothermic, such as −787 kJ mol⁻¹ for NaCl."
+                  "text": "the enthalpy change when 1 mol of an ionic solid forms from its gaseous ions. Exothermic: −787 kJ mol⁻¹ for NaCl."
                 },
                 {
                   "emoji": "💥",
                   "lead": "Lattice dissociation:",
-                  "text": "1 mol of solid → gaseous ions. Endothermic, +787 kJ mol⁻¹ for NaCl."
+                  "text": "the enthalpy change when 1 mol of an ionic solid separates into its gaseous ions. Endothermic: +787 kJ mol⁻¹ for NaCl."
                 },
                 {
                   "emoji": "🔗",
                   "lead": "Bond dissociation enthalpy:",
-                  "text": "O₂(g) → 2O(g) makes 2 mol of atoms. For one O atom in a cycle, use ½ × the bond enthalpy: ½ × 496 = 248."
+                  "text": "the enthalpy change when 1 mol of a covalent bond is broken in the gas state. Breaking 1 mol of O₂ takes 496 kJ and makes 2 mol of atoms. So 1 mol of O atoms takes ½ × 496 = 248 kJ."
                 }
               ]
             },
@@ -679,10 +772,55 @@
               "type": "definitions",
               "items": [
                 {
-                  "term": "Enthalpy of hydration",
+                  "term": "Enthalpy of hydration, ΔhydH",
                   "meaning": "The enthalpy change when 1 mol of gaseous ions dissolves in water to form aqueous ions."
+                },
+                {
+                  "term": "Enthalpy of solution, ΔsolH",
+                  "meaning": "The enthalpy change when 1 mol of an ionic solid dissolves in water to give a very dilute solution."
                 }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Two routes for dissolving KBr",
+                "alt": "A flow diagram of 3 boxes in 2 rows joined by arrows. Top row: K⁺(g) + Br⁻(g). Bottom row: KBr(s) and K⁺(aq) + Br⁻(aq). Arrows: from KBr(s) to K⁺(g) + Br⁻(g); from K⁺(g) + Br⁻(g) to K⁺(aq) + Br⁻(aq); from KBr(s) to K⁺(aq) + Br⁻(aq).",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "K⁺(g) + Br⁻(g)"
+                    ],
+                    [
+                      "KBr(s)",
+                      "K⁺(aq) + Br⁻(aq)"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "KBr(s)",
+                      "to": "K⁺(g) + Br⁻(g)",
+                      "letter": ""
+                    },
+                    {
+                      "from": "K⁺(g) + Br⁻(g)",
+                      "to": "K⁺(aq) + Br⁻(aq)",
+                      "letter": ""
+                    },
+                    {
+                      "from": "KBr(s)",
+                      "to": "K⁺(aq) + Br⁻(aq)",
+                      "letter": ""
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "The arrow up breaks the lattice, which is endothermic. The arrow down hydrates both ions, which is exothermic. The arrow along the bottom is the direct route, ΔsolH, so it equals the other two added together."
             },
             {
               "type": "equation",
@@ -702,7 +840,7 @@
             {
               "type": "worked",
               "items": [
-                "KBr: ΔLdissH +679, ΔhydH(K⁺) −340, ΔhydH(Br⁻) −315 kJ mol⁻¹.",
+                "KBr, in kJ mol⁻¹: ΔLdissH +679, ΔhydH(K⁺) −340, ΔhydH(Br⁻) −315.",
                 "ΔsolH = 679 + (−340) + (−315) = **+24 kJ mol⁻¹**"
               ]
             },
@@ -737,12 +875,12 @@
       "worked_example": {
         "exemplar_id": "29f22fed-82f0-430a-a601-efb9fa20fdd7",
         "source": "CAMBRIDGE jun 2024, Paper 42, Q1(d)(ii)",
-        "question": "Energy changes, in kJ mol⁻¹:\n\nstandard enthalpy change of atomisation of potassium +89; first ionisation energy of potassium +419; second ionisation energy of potassium +3070; standard enthalpy change of atomisation of sulfur +279; S–S bond energy +265; first ionisation energy of sulfur +1000; second ionisation energy of sulfur +2260; first electron affinity of sulfur −200; second electron affinity of sulfur +640; standard enthalpy change of formation of K₂S(s) −381.\n\n**Calculate the lattice energy, ΔHlatt, of K₂S(s) using relevant data from this list. Show your working.**",
+        "question": "The table shows some energy changes.\n\nEnergy change | Value / kJ mol⁻¹\nstandard enthalpy change of atomisation of potassium | +89\nfirst ionisation energy of potassium | +419\nsecond ionisation energy of potassium | +3070\nstandard enthalpy change of atomisation of sulfur | +279\nS–S bond energy | +265\nfirst ionisation energy of sulfur | +1000\nsecond ionisation energy of sulfur | +2260\nfirst electron affinity of sulfur | −200\nsecond electron affinity of sulfur | +640\nstandard enthalpy change of formation of K₂S(s) | −381\n\n**Calculate the lattice energy, ΔHlatt, of K₂S(s) using relevant data from the table. Show your working.**",
         "marks": 2,
         "think": [
           "K₂S holds K⁺ and S²⁻. Potassium only loses one electron, so its second ionisation energy is not needed. Sulfur's ionisation energies and the S–S bond are not needed either.",
           "Use six values: ΔfH, atomisation and IE₁ of K (each × 2), atomisation of S, and both electron affinities of S.",
-          "ΔHlatt = ΔfH − (all the steps up)."
+          "ΔHlatt = ΔfH − (all the steps from the elements to gaseous ions)."
         ],
         "answer_points": [
           "Only the six right values, with × 2 only on potassium: −381 = (2 × 89) + (2 × 419) + 279 + (−200) + 640 + ΔHlatt.",
@@ -760,7 +898,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A first electron affinity is the pull of the nucleus on the incoming electron. Three things set it."
+              "text": "A first electron affinity depends on how strongly the nucleus attracts the incoming electron. Three things set that."
             },
             {
               "type": "rows",
@@ -794,12 +932,12 @@
               "type": "quick-check",
               "q": "Why is the first electron affinity of fluorine less exothermic than that of chlorine?",
               "options": [
-                "Fluorine has fewer protons, so it attracts less",
-                "The F atom is so small that its electrons repel the added one",
-                "Fluorine is more shielded"
+                "A fluorine atom has more shielding",
+                "A fluorine atom repels the electron more",
+                "A fluorine atom has a larger radius"
               ],
               "answer": 1,
-              "right": "Right. Crowding in the small atom outweighs the closer nucleus.",
+              "right": "Right. The atom is so small that its electrons are crowded, and their repulsion outweighs the closer nucleus.",
               "wrong": "Not quite. Think about how much room there is in a very small atom."
             }
           ]
@@ -836,6 +974,6 @@
       "29f22fed-82f0-430a-a601-efb9fa20fdd7"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

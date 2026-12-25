@@ -3,7 +3,7 @@
   "concept_id": "achem-030",
   "subject": "chemistry",
   "title": "Rate graphs and half-life",
-  "key_idea": "Rate data come from initial-rate runs or from following one run all the way. The rate at any moment is the gradient of a tangent. The shape of a graph gives the order, and a **constant half-life** means first order, with k = ln 2 ÷ t½.",
+  "key_idea": "Rate data come from initial-rate runs or from following one run all the way. The rate at any moment is the gradient of a tangent. The shape of a graph gives the order. A **constant half-life** means first order. Then k is ln 2 ÷ t½.",
   "sections": [
     {
       "heading": "Start here",
@@ -26,6 +26,10 @@
             {
               "term": "Rate of reaction",
               "meaning": "The change in concentration per unit time, in mol dm⁻³ s⁻¹."
+            },
+            {
+              "term": "Order",
+              "meaning": "The power of a reactant's concentration in the rate equation. In rate = k[A]², the order in A is 2."
             },
             {
               "term": "Initial rate",
@@ -90,7 +94,7 @@
             {
               "emoji": "🎨",
               "lead": "Colorimetry",
-              "text": "suits a **coloured** reactant or product, such as iodine or manganate(VII). Absorbance is proportional to concentration, so readings can be taken without stopping the reaction."
+              "text": "suits a **coloured** reactant or product, such as iodine or manganate(VII). Absorbance is proportional to concentration, and you can read it without stopping the reaction."
             },
             {
               "emoji": "💨",
@@ -100,7 +104,7 @@
             {
               "emoji": "⚖️",
               "lead": "Mass change",
-              "text": "suits a reaction that gives off a **heavy** gas such as CO₂. Stand the open flask on a balance and record the loss in mass."
+              "text": "suits a reaction that gives off a **heavy** gas such as CO₂. Stand the flask on a balance and record the loss in mass. Loose cotton wool in its neck lets the gas out but keeps splashes in."
             },
             {
               "emoji": "🧴",
@@ -109,8 +113,8 @@
             },
             {
               "emoji": "🔌",
-              "lead": "Other ways:",
-              "text": "a pH meter if [H⁺] changes, or a conductivity meter if the number of ions changes."
+              "lead": "Other ways",
+              "text": "include a pH meter if [H⁺] changes, a conductivity meter if the number of ions changes, or a pressure gauge if the number of gas molecules changes."
             }
           ]
         },
@@ -131,12 +135,16 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "Gas volume and mass lost follow a **product**. The final reading minus the reading at time t is the product still to come. It is proportional to the reactant left, so you can plot it in place of a concentration."
+        },
+        {
           "type": "subheading",
           "text": "Stopping a sample: quenching"
         },
         {
           "type": "paragraph",
-          "text": "A sample taken for titration keeps reacting. So you **quench** it: stop the reaction, by cooling it in ice or by removing the catalyst. Its concentration then stays as it was at that time while you titrate."
+          "text": "A sample taken for titration keeps reacting. So you **quench** it: stop the reaction by cooling it in ice, diluting it, or neutralising an acid catalyst. Its concentrations then stop changing while you titrate."
         },
         {
           "type": "subheading",
@@ -148,22 +156,22 @@
         },
         {
           "type": "paragraph",
-          "text": "So [B] is effectively **constant**, and the rate depends only on [A]. One run then gives the order with respect to A on its own."
+          "text": "So [B] is effectively **constant**, and the rate depends only on [A]: rate = k₁[A], where k₁ is k × [B]. One run then gives the order with respect to A on its own."
         },
         {
           "type": "tip",
-          "text": "Explain an excess by saying the concentration of that reactant stays effectively constant. \"So it doesn't run out\" earns nothing."
+          "text": "Explain an excess by saying the concentration of that reactant stays effectively constant. \"So it doesn't run out\" earns nothing. For a solid, say its surface area stays effectively constant."
         },
         {
           "type": "quick-check",
           "q": "Magnesium reacts with dilute acid and gives off hydrogen. Why is measuring the loss in mass a poor choice here?",
           "options": [
-            "Hydrogen is so light that the mass change is too small to measure accurately",
-            "Hydrogen does not escape from the flask",
-            "The balance would react with the acid"
+            "The mass lost is too small",
+            "No gas leaves the flask",
+            "The flask gains mass"
           ],
           "answer": 0,
-          "right": "Right. Collecting the gas and measuring its volume works far better.",
+          "right": "Right. Hydrogen is very light, so the change in mass is too small to measure accurately. Measure the volume of gas instead.",
           "wrong": "Not quite. Think about how much 1 mol of H₂ weighs compared with 1 mol of CO₂."
         }
       ]
@@ -190,9 +198,9 @@
         {
           "type": "worked",
           "items": [
-            "[B] falls from 0.0500 to 0.0470 mol dm⁻³ in the first 8.0 s.",
+            "[B] falls from 0.0500 to 0.0470 mol dm⁻³ in the first 10.0 s.",
             "Change in [B] = 0.0500 − 0.0470 = 0.0030 mol dm⁻³",
-            "Initial rate = 0.0030 ÷ 8.0 = **0.000375 mol dm⁻³ s⁻¹** (3.75 × 10⁻⁴)"
+            "Initial rate = 0.0030 ÷ 10.0 = **3.0 × 10⁻⁴ mol dm⁻³ s⁻¹**"
           ]
         },
         {
@@ -208,11 +216,11 @@
           "items": [
             {
               "lead": "Add a little thiosulfate and some starch",
-              "text": "The reaction makes iodine. Thiosulfate turns it straight back into iodide."
+              "text": "The reaction makes iodine. Thiosulfate turns it straight back into iodide. Use the same amount of thiosulfate in every run."
             },
             {
               "lead": "Wait for the colour",
-              "text": "Once the thiosulfate is used up, iodine builds up and turns the starch **blue-black**."
+              "text": "Start timing as you mix in the last reactant. Once the thiosulfate is used up, iodine builds up and turns the starch **blue-black**."
             },
             {
               "lead": "Record the time, t",
@@ -220,8 +228,9 @@
               "why": "So a shorter time means a faster rate: rate ∝ 1 ÷ t."
             },
             {
-              "lead": "Keep everything else the same",
-              "text": "Temperature, total volume, the amount of starch, and how you judge the colour."
+              "lead": "Change one concentration and repeat",
+              "text": "Top up with water to keep the total volume the same. Keep the temperature, starch and stirring the same too, and judge the colour the same way.",
+              "why": "With one total volume, a reactant's volume is proportional to its concentration."
             }
           ]
         },
@@ -229,8 +238,23 @@
           "type": "worked",
           "items": [
             "Run 1 turns blue-black after 48 s. Run 2 has double the [X] and takes 24 s.",
-            "Rate ∝ 1 ÷ t, so rate 2 ÷ rate 1 = 48 ÷ 24 = 2",
+            "Rate ∝ 1 ÷ t",
+            "Rate 2 ÷ rate 1 = 48 ÷ 24 = 2",
             "Doubling [X] doubles the rate, so the reaction is **first order** in X"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The thiosulfate also tells you how much iodine formed, because **1 mol of I₂** reacts with **2 mol of S₂O₃²⁻**. So one run can give the rate itself."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "2.00 cm³ of 0.0050 mol dm⁻³ thiosulfate, in 50.0 cm³ of mixture, is used up in 40 s.",
+            "S₂O₃²⁻: 0.00200 × 0.0050 = 1.0 × 10⁻⁵ mol",
+            "I₂: 1.0 × 10⁻⁵ ÷ 2 = 5.0 × 10⁻⁶ mol",
+            "[I₂] formed = 5.0 × 10⁻⁶ ÷ 0.0500 = 1.0 × 10⁻⁴ mol dm⁻³",
+            "Rate = 1.0 × 10⁻⁴ ÷ 40 = **2.5 × 10⁻⁶ mol dm⁻³ s⁻¹**"
           ]
         },
         {
@@ -357,7 +381,7 @@
             {
               "emoji": "🛝",
               "lead": "First order:",
-              "text": "a **curve** that gets less steep. Less reactant means a slower rate."
+              "text": "a **curve** that gets less steep. The concentration falls, so collisions are less frequent and the rate falls."
             }
           ]
         },
@@ -374,7 +398,7 @@
           "diagram": {
             "kind": "figure",
             "title": "A tangent at 40 s",
-            "alt": "Concentration of A against time. The curve starts at 0.80 mol dm⁻³ and halves every 40 s, to 0.40 at 40 s, 0.20 at 80 s, 0.10 at 120 s and 0.05 at 160 s. A straight tangent touches it at 40 s, running from 0.68 at 0 s to 0.01 at 96 s.",
+            "alt": "A line graph of [A] in mol dm⁻³ from 0 to 0.8 against time in s from 0 to 160. Points, joined by a smooth curve: (0, 0.8), (20, 0.57), (40, 0.4), (60, 0.28), (80, 0.2), (100, 0.14), (120, 0.1), (140, 0.07), (160, 0.05). A straight line is drawn from (0, 0.68) to (96, 0.01).",
             "brief": {
               "kind": "line-graph",
               "x": {
@@ -398,16 +422,32 @@
                       0.8
                     ],
                     [
+                      20,
+                      0.57
+                    ],
+                    [
                       40,
                       0.4
+                    ],
+                    [
+                      60,
+                      0.28
                     ],
                     [
                       80,
                       0.2
                     ],
                     [
+                      100,
+                      0.14
+                    ],
+                    [
                       120,
                       0.1
+                    ],
+                    [
+                      140,
+                      0.07
                     ],
                     [
                       160,
@@ -435,10 +475,10 @@
         {
           "type": "worked",
           "items": [
-            "Pick two points far apart on the tangent: (0 s, 0.68) and (96 s, 0.01).",
+            "Pick two points far apart on the tangent: 0.68 mol dm⁻³ at 0 s and 0.01 mol dm⁻³ at 96 s.",
             "Change in [A] = 0.68 − 0.01 = 0.67 mol dm⁻³",
-            "Gradient = 0.67 ÷ 96 = 0.00698, and it slopes down",
-            "Rate at 40 s = **6.98 × 10⁻³ mol dm⁻³ s⁻¹**"
+            "Gradient = 0.67 ÷ 96 = 0.0070, and it slopes down",
+            "Rate at 40 s = **7.0 × 10⁻³ mol dm⁻³ s⁻¹**"
           ]
         },
         {
@@ -489,7 +529,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop is about the one shape that marks out a first-order reaction: it always takes the same time to halve."
+          "text": "This stop is about what marks out a first-order reaction: the reactant's concentration always takes the same time to halve."
         },
         {
           "type": "rows",
@@ -525,13 +565,93 @@
           ]
         },
         {
-          "type": "worked",
-          "items": [
-            "On the tangent graph, [A] falls from 0.80 to 0.40 mol dm⁻³ in 40 s.",
-            "It falls from 0.40 to 0.20 in the next 40 s: the half-life is constant, so first order",
-            "k = 0.693 ÷ 40 = **0.0173 s⁻¹**",
-            "Cross-check: rate at 40 s = k[A] = 0.017325 × 0.40 = 0.00693 mol dm⁻³ s⁻¹, close to the tangent's value"
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "First order: [A] halves every 40 s",
+            "alt": "A line graph of [A] in mol dm⁻³ from 0 to 0.8 against time in s from 0 to 160. Points, joined by a smooth curve: (0, 0.8), (20, 0.57), (40, 0.4), (60, 0.28), (80, 0.2), (100, 0.14), (120, 0.1), (140, 0.07), (160, 0.05). A straight line is drawn from (0, 0.4) to (40, 0.4). A straight line is drawn from (0, 0.2) to (80, 0.2).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 160,
+                "step": 40
+              },
+              "y": {
+                "title": "[A] in mol dm⁻³",
+                "min": 0,
+                "max": 0.8,
+                "step": 0.2
+              },
+              "series": [
+                {
+                  "name": "[A]",
+                  "points": [
+                    [
+                      0,
+                      0.8
+                    ],
+                    [
+                      20,
+                      0.57
+                    ],
+                    [
+                      40,
+                      0.4
+                    ],
+                    [
+                      60,
+                      0.28
+                    ],
+                    [
+                      80,
+                      0.2
+                    ],
+                    [
+                      100,
+                      0.14
+                    ],
+                    [
+                      120,
+                      0.1
+                    ],
+                    [
+                      140,
+                      0.07
+                    ],
+                    [
+                      160,
+                      0.05
+                    ]
+                  ]
+                }
+              ],
+              "curve": true,
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    0.4
+                  ],
+                  "to": [
+                    40,
+                    0.4
+                  ]
+                },
+                {
+                  "from": [
+                    0,
+                    0.2
+                  ],
+                  "to": [
+                    80,
+                    0.2
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "equation",
@@ -547,6 +667,15 @@
               "in": "ln 2 ÷ t½",
               "label": "Half-life (s)"
             }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "On the graph, [A] falls from 0.80 to 0.40 mol dm⁻³ in 40 s.",
+            "It falls from 0.40 to 0.20 mol dm⁻³ in the next 40 s: the half-life is constant, so first order",
+            "k = 0.693 ÷ 40 = **0.0173 s⁻¹**",
+            "Check: rate at 40 s = k[A] = 0.0173 × 0.40 = 0.0069 mol dm⁻³ s⁻¹. The tangent at 40 s gave 0.0070."
           ]
         },
         {
@@ -585,7 +714,7 @@
         {
           "type": "worked",
           "items": [
-            "A first-order reaction starts at 0.240 mol dm⁻³ and has t½ = 150 s. How long until 12.5% of A is left?",
+            "A first-order reaction starts at 0.240 mol dm⁻³, and its half-life is 150 s. How long until 12.5% of A is left?",
             "12.5% is one eighth, which is (½)³: three half-lives",
             "0.240 → 0.120 → 0.060 → 0.030 mol dm⁻³",
             "Time = 3 × 150 = **450 s**"
@@ -599,8 +728,8 @@
               "right": "The second half-life runs from a half to a quarter"
             },
             {
-              "wrong": "Using k = 0.693 ÷ t½ for a zero-order reaction",
-              "right": "It holds only for first order"
+              "wrong": "Using k = 0.693 ÷ t½ for a zero- or second-order reaction",
+              "right": "It holds only for first order, where the half-life is constant"
             },
             {
               "wrong": "Leaving k without units",
@@ -631,7 +760,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plot the initial rate of each run against its starting concentration. The shape gives the order 0, 1 or 2."
+          "text": "Plot the initial rate of each run against its starting concentration. For a clock reaction, plot 1 ÷ t instead of the rate. The shape gives the order 0, 1 or 2."
         },
         {
           "type": "diagram",
@@ -741,8 +870,9 @@
         {
           "type": "worked",
           "items": [
-            "The straight line through the origin passes through [A] = 0.040 mol dm⁻³, rate = 0.00012 mol dm⁻³ s⁻¹.",
-            "k = rate ÷ [A] = 0.00012 ÷ 0.040 = **0.0030 s⁻¹**"
+            "The line goes through the origin. Where [A] is 0.040 mol dm⁻³, the rate is 1.2 × 10⁻⁴ mol dm⁻³ s⁻¹.",
+            "k = gradient = 1.2 × 10⁻⁴ ÷ 0.040",
+            "k = **3.0 × 10⁻³ s⁻¹**"
           ]
         },
         {
@@ -756,10 +886,34 @@
         {
           "type": "list",
           "items": [
-            "Put each order into the rate equation: first order in A and second order in B gives rate = k[A][B]².",
+            "Rate = k[A][B]² if A is first order and B is second order. Each order becomes a power.",
             "A reactant in the rate equation takes part in, or before, the **rate-determining step**: the slowest step.",
             "A zero-order reactant only reacts after that step, so it is not in the rate equation.",
-            "The orders give clues to the mechanism. The next note covers this."
+            "So the orders give clues to the **mechanism**: the steps the reaction goes through."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If rate = k[A]²[B], then **two A and one B** are used up to and including the slowest step. An exam may give you the steps and ask which one it is."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "A + B → X",
+              "text": "uses an A and a B."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "X + A → Y",
+              "text": "uses the second A, so this is the **rate-determining step**."
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "Y + C → Z",
+              "text": "comes after it, so C is zero order."
+            }
           ]
         },
         {
@@ -798,7 +952,7 @@
       ]
     },
     {
-      "q": "A tangent drawn at 30 s on a concentration–time graph passes through (0 s, 0.150 mol dm⁻³) and (75 s, 0 mol dm⁻³). Calculate the rate at 30 s.",
+      "q": "A tangent drawn at 30 s on a concentration–time graph runs from 0.150 mol dm⁻³ at 0 s down to 0 mol dm⁻³ at 75 s. Calculate the rate at 30 s.",
       "a": "Gradient = 0.150 ÷ 75 = 0.0020, so the rate is 2.0 × 10⁻³ mol dm⁻³ s⁻¹.",
       "marks": 2,
       "points": [
@@ -846,7 +1000,7 @@
       "worked_example": {
         "exemplar_id": "eba5bf13-a559-4ab5-85c5-723ce3a21973",
         "source": "OCR nov 2021, Paper 3, Q4(c)(ii)",
-        "question": "Pent-1-ene and iodine react:\n\nCH₃CH₂CH₂CH=CH₂ + I₂ → CH₃CH₂CH₂CHICH₂I\n\nA student investigates the rate of this reaction by monitoring the concentration of iodine over time. The initial concentrations are I₂ 0.0200 mol dm⁻³ and pent-1-ene 2.0000 mol dm⁻³.\n\nIn this investigation, the order with respect to pent-1-ene can be assumed to be zero. Further experiments show that the reaction is first order with respect to both pent-1-ene and I₂.\n\n**Suggest how the investigation could be modified to show that the reaction is first order with respect to pent-1-ene.**",
+        "question": "Pent-1-ene and iodine react:\n\nCH₃CH₂CH₂CH=CH₂ + I₂ → CH₃CH₂CH₂CHICH₂I\n\nA student investigates the rate of this reaction by monitoring the concentration of iodine over time. The initial concentrations are shown in the table.\n\nSubstance | Concentration / mol dm⁻³\nI₂ | 0.0200\nCH₃CH₂CH₂CH=CH₂ | 2.0000\n\nIn this investigation, the order with respect to pent-1-ene can be assumed to be zero. Further experiments show that the reaction is first order with respect to both pent-1-ene and I₂.\n\n**Suggest how the investigation could be modified to show that the reaction is first order with respect to pent-1-ene.**",
         "marks": 2,
         "think": [
           "Pent-1-ene looks zero order only because it is in a huge excess: its concentration hardly changes.",
@@ -907,10 +1061,111 @@
               "text": "The gas still to come is proportional to the reactant left. So one half-life is the time to collect half the final volume. The next is the time from half to three-quarters."
             },
             {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Gas volume: two half-lives of 35 s",
+                "alt": "A line graph of volume of gas in cm³ from 0 to 100 against time in s from 0 to 280. Points, joined by a smooth curve: (0, 0), (17.5, 23.4), (35, 40), (52.5, 51.7), (70, 60), (87.5, 65.9), (105, 70), (140, 75), (175, 77.5), (210, 78.8), (245, 79.4), (280, 79.7). A straight line is drawn from (0, 40) to (35, 40). A straight line is drawn from (0, 60) to (70, 60).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "time in s",
+                    "min": 0,
+                    "max": 280,
+                    "step": 35
+                  },
+                  "y": {
+                    "title": "volume of gas in cm³",
+                    "min": 0,
+                    "max": 100,
+                    "step": 20
+                  },
+                  "series": [
+                    {
+                      "name": "volume",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          17.5,
+                          23.4
+                        ],
+                        [
+                          35,
+                          40
+                        ],
+                        [
+                          52.5,
+                          51.7
+                        ],
+                        [
+                          70,
+                          60
+                        ],
+                        [
+                          87.5,
+                          65.9
+                        ],
+                        [
+                          105,
+                          70
+                        ],
+                        [
+                          140,
+                          75
+                        ],
+                        [
+                          175,
+                          77.5
+                        ],
+                        [
+                          210,
+                          78.8
+                        ],
+                        [
+                          245,
+                          79.4
+                        ],
+                        [
+                          280,
+                          79.7
+                        ]
+                      ]
+                    }
+                  ],
+                  "curve": true,
+                  "lines": [
+                    {
+                      "from": [
+                        0,
+                        40
+                      ],
+                      "to": [
+                        35,
+                        40
+                      ]
+                    },
+                    {
+                      "from": [
+                        0,
+                        60
+                      ],
+                      "to": [
+                        70,
+                        60
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "worked",
               "items": [
-                "The final volume is 84 cm³. 84 ÷ 2 = 42 cm³ is collected by 35 s.",
-                "84 × 0.75 = 63 cm³ is collected by 70 s.",
+                "The final volume is 80 cm³. Half of it, 40 cm³, is collected by 35 s.",
+                "Three-quarters of it, 60 cm³, is collected by 70 s.",
                 "Second half-life = 70 − 35 = 35 s, the same as the first, so **first order**"
               ]
             },
@@ -987,7 +1242,8 @@
                 },
                 {
                   "lead": "Quench each sample",
-                  "text": "Add it to sodium hydrogencarbonate solution, which removes the acid catalyst. Then titrate the iodine left with sodium thiosulfate, using starch."
+                  "text": "Add it to sodium hydrogencarbonate solution, which neutralises the acid catalyst. Then titrate the iodine left with sodium thiosulfate, using starch.",
+                  "why": "The titre is proportional to the iodine left, so you can plot it in place of the concentration."
                 },
                 {
                   "lead": "Orders in propanone and H⁺",
@@ -996,8 +1252,18 @@
               ]
             },
             {
+              "type": "equation",
+              "label": "Rate equation",
+              "formula": "rate = k[CH₃COCH₃][H⁺]"
+            },
+            {
               "type": "paragraph",
-              "text": "So rate = k[CH₃COCH₃][H⁺]. The rate-determining step involves one propanone and one H⁺. Iodine is zero order, so it joins only in a fast step after the slow one."
+              "text": "The rate-determining step involves one propanone and one H⁺. Iodine is zero order, so it joins only in a fast step after the slow one."
+            },
+            {
+              "type": "equation",
+              "label": "A possible rate-determining step",
+              "formula": "CH₃COCH₃ + H⁺ → CH₃C⁺(OH)CH₃"
             },
             {
               "type": "diagram",
@@ -1027,12 +1293,12 @@
               "type": "quick-check",
               "q": "Why does changing [I₂] have no effect on the rate of this reaction?",
               "options": [
-                "Iodine is a catalyst",
-                "Iodine only reacts after the slow step",
-                "Iodine is in excess"
+                "It is a catalyst",
+                "It reacts in a fast step",
+                "It is in large excess"
               ],
               "answer": 1,
-              "right": "Right. The slow step sets the rate, and iodine is not in it.",
+              "right": "Right. The slow step sets the rate, and iodine joins only after it.",
               "wrong": "Not quite. Look at where iodine comes in on the mechanism."
             }
           ]
@@ -1079,7 +1345,7 @@
           "0.180 → 0.090 → 0.045, so the change in concentration = **0.135 mol dm⁻³**.",
           "Average rate = 0.135 ÷ 1800 = **7.5 × 10⁻⁵ mol dm⁻³ s⁻¹**."
         ],
-        "tip": "The first mark is for the change in concentration, 0.135, not the amount left, 0.045."
+        "tip": "The first mark is for the change in concentration, 0.135, not the concentration left, 0.045."
       }
     }
   },
@@ -1108,6 +1374,6 @@
       "84d2d3fd-308c-4472-bd5b-a557e33692bf"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-25"
   }
 }

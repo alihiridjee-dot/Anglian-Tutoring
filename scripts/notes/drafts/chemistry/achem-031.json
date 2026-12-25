@@ -63,6 +63,215 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Draw the energy as the reaction goes on, and each step has its own hump. The slow step has the taller climb: a larger **activation energy**. The intermediate sits in the dip between them."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Energy against progress of reaction for a reaction with two steps. The curve starts level at the reactants. In step 1, the slow step, it climbs over a tall hump and falls into a dip, where the intermediate is. In step 2, the fast step, it climbs over a small hump and falls to the products, which are lower than the reactants.",
+            "x": {
+              "label": "Progress of reaction",
+              "min": 0,
+              "max": 10,
+              "ticks": []
+            },
+            "y": {
+              "label": "Energy"
+            },
+            "series": [
+              {
+                "name": "Energy",
+                "points": [
+                  [
+                    0,
+                    0.32
+                  ],
+                  [
+                    0.25,
+                    0.32
+                  ],
+                  [
+                    0.5,
+                    0.32
+                  ],
+                  [
+                    0.75,
+                    0.32
+                  ],
+                  [
+                    1,
+                    0.343
+                  ],
+                  [
+                    1.25,
+                    0.408
+                  ],
+                  [
+                    1.5,
+                    0.505
+                  ],
+                  [
+                    1.75,
+                    0.62
+                  ],
+                  [
+                    2,
+                    0.735
+                  ],
+                  [
+                    2.25,
+                    0.832
+                  ],
+                  [
+                    2.5,
+                    0.897
+                  ],
+                  [
+                    2.75,
+                    0.92
+                  ],
+                  [
+                    3,
+                    0.906
+                  ],
+                  [
+                    3.25,
+                    0.866
+                  ],
+                  [
+                    3.5,
+                    0.806
+                  ],
+                  [
+                    3.75,
+                    0.735
+                  ],
+                  [
+                    4,
+                    0.664
+                  ],
+                  [
+                    4.25,
+                    0.604
+                  ],
+                  [
+                    4.5,
+                    0.564
+                  ],
+                  [
+                    4.75,
+                    0.55
+                  ],
+                  [
+                    5,
+                    0.561
+                  ],
+                  [
+                    5.25,
+                    0.593
+                  ],
+                  [
+                    5.5,
+                    0.635
+                  ],
+                  [
+                    5.75,
+                    0.677
+                  ],
+                  [
+                    6,
+                    0.709
+                  ],
+                  [
+                    6.25,
+                    0.72
+                  ],
+                  [
+                    6.5,
+                    0.705
+                  ],
+                  [
+                    6.75,
+                    0.663
+                  ],
+                  [
+                    7,
+                    0.596
+                  ],
+                  [
+                    7.25,
+                    0.513
+                  ],
+                  [
+                    7.5,
+                    0.42
+                  ],
+                  [
+                    7.75,
+                    0.327
+                  ],
+                  [
+                    8,
+                    0.244
+                  ],
+                  [
+                    8.25,
+                    0.177
+                  ],
+                  [
+                    8.5,
+                    0.135
+                  ],
+                  [
+                    8.75,
+                    0.12
+                  ],
+                  [
+                    9,
+                    0.12
+                  ],
+                  [
+                    9.25,
+                    0.12
+                  ],
+                  [
+                    9.5,
+                    0.12
+                  ],
+                  [
+                    9.75,
+                    0.12
+                  ],
+                  [
+                    10,
+                    0.12
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 4.75,
+                "label": "Intermediate"
+              }
+            ],
+            "bands": [
+              {
+                "from": 0,
+                "to": 4.75,
+                "label": "Step 1: slow"
+              },
+              {
+                "from": 4.75,
+                "to": 10,
+                "label": "Step 2: fast"
+              }
+            ]
+          }
+        },
+        {
           "type": "quick-check",
           "q": "Step 1 of a mechanism takes 50 ms and step 2 takes 3 minutes. Which step is rate-determining?",
           "options": [
@@ -103,26 +312,26 @@
             {
               "emoji": "⚡",
               "lead": "Not in the rate equation:",
-              "text": "a species that only reacts in a **fast step after** it. It is zero order."
+              "text": "a species that only reacts in a **fast step after** it. It is zero order, so changing its concentration does not change the rate."
             },
             {
               "emoji": "🔢",
-              "lead": "The order",
-              "text": "matches how many particles of that species are used up to and including the slow step."
+              "lead": "The order:",
+              "text": "how many particles of that species are used, up to and including the slow step."
             },
             {
               "emoji": "🎯",
               "lead": "Few particles per step.",
-              "text": "Two particles colliding is common, three is rare. Four or more hitting at once almost never happens, so a big balancing number never means a big order."
+              "text": "Two particles colliding is common, three is rare. Four or more hitting at once almost never happens, so a 5 in the balanced equation can't mean an order of 5. Ions with the same charge also repel, which makes a step slow."
             }
           ]
         },
         {
           "type": "quick-check",
-          "q": "A reaction is P + Q → R with rate = k[P]. What does this tell you about Q?",
+          "q": "A reaction P + Q → R has the rate equation rate = k[P]. What does this tell you about Q?",
           "options": [
             "Q is a catalyst",
-            "Q reacts only after the rate-determining step",
+            "Q reacts after the slow step",
             "Q is not used up"
           ],
           "answer": 1,
@@ -140,7 +349,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Given the steps and which one is slow, you can write the rate equation. Count what is used up up to and including the slow step."
+          "text": "Given the steps and which one is slow, you can write the rate equation. Count the particles used, up to and including the slow step."
         },
         {
           "type": "diagram",
@@ -179,11 +388,31 @@
           "text": "If a fast step makes something that the slow step uses, the species that made it count too. Trace each intermediate in the slow step back to the reactants."
         },
         {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "2NO → N₂O₂",
+              "text": "is fast."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "N₂O₂ + H₂ → N₂O + H₂O",
+              "text": "is the **slow** step."
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "N₂O + H₂ → N₂ + H₂O",
+              "text": "is fast."
+            }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "Overall: 2NO + 2H₂ → N₂ + 2H₂O.",
-            "Step 1, fast: 2NO → N₂O₂. Step 2, slow: N₂O₂ + H₂ → N₂O + H₂O. Step 3, fast: N₂O + H₂ → N₂ + H₂O.",
-            "The slow step uses N₂O₂, made from 2NO, and one H₂",
+            "Overall: 2NO + 2H₂ → N₂ + 2H₂O",
+            "The slow step uses one N₂O₂ and one H₂",
+            "The N₂O₂ was made from 2NO in step 1",
             "Rate = **k[NO]²[H₂]**"
           ]
         },
@@ -221,7 +450,7 @@
           "items": [
             {
               "lead": "Write the slow step",
-              "text": "Its reactants are exactly the species in the rate equation, as many of each as its order.",
+              "text": "Put it first. Its reactants are the species in the rate equation, as many of each as its order.",
               "why": "Every other step is built around it."
             },
             {
@@ -241,8 +470,8 @@
         {
           "type": "worked",
           "items": [
-            "Overall: 2A + B → A₂B, and rate = k[A][B].",
-            "Slow step: one A and one B: A + B → AB",
+            "Overall, 2A + B → A₂B. The rate equation is rate = k[A][B].",
+            "Slow step: A + B → AB, as there is one A and one B in the rate equation",
             "Fast step: AB + A → A₂B",
             "Add up: 2A + B + AB → AB + A₂B; cancel AB to get **2A + B → A₂B**"
           ]
@@ -252,12 +481,40 @@
           "text": "A mechanism that fits is only a **proposal**. It is consistent with the evidence; it is not proved."
         },
         {
+          "type": "paragraph",
+          "text": "A question may allow only **two particles** in each step. If the orders add up to three, let a fast step join two of them first. The slow step then adds the third."
+        },
+        {
           "type": "subheading",
           "text": "Which mechanism fits?"
         },
         {
           "type": "paragraph",
           "text": "When you are given several mechanisms, find the slow step in each. The one that fits has the rate equation's species, in the right numbers, used up in or before that step."
+        },
+        {
+          "type": "paragraph",
+          "text": "Or you may be given one mechanism and asked which step is slow. Count what has been used by the end of each step. The slow step is where the count first matches the rate equation."
+        },
+        {
+          "type": "equation",
+          "label": "Say the rate equation is",
+          "formula": "rate = k[L][M]²"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "L + M → LM",
+              "text": "has used one L and one M: too few M."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "LM + M → LM₂",
+              "text": "brings it to one L and two M. That matches, so this is the **slow step**."
+            }
+          ]
         },
         {
           "type": "mistakes",
@@ -272,7 +529,7 @@
             },
             {
               "wrong": "Leaving charges unbalanced in a step",
-              "right": "Balance atoms and charge in every step"
+              "right": "Balance atoms and charge in every step, with no loose electrons"
             }
           ]
         },
@@ -282,7 +539,7 @@
         },
         {
           "type": "quick-check",
-          "q": "Overall: J + 2K → JK₂, with rate = k[J][K]. Which is a possible slow first step?",
+          "q": "Overall, J + 2K → JK₂. The rate equation is rate = k[J][K]. Which is a possible slow first step?",
           "options": [
             "J + 2K → JK₂",
             "J + K → JK",
@@ -321,13 +578,34 @@
           ]
         },
         {
+          "type": "equation",
+          "label": "Hydrogen peroxide breaks down",
+          "formula": "2H₂O₂ → 2H₂O + O₂",
+          "where": [
+            "Iodide ions speed it up, in two steps."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "H₂O₂ + I⁻ → H₂O + IO⁻",
+              "text": "is the **slow** step."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "H₂O₂ + IO⁻ → H₂O + O₂ + I⁻",
+              "text": "is fast."
+            }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "Iodide ions speed up the breakdown of hydrogen peroxide: 2H₂O₂ → 2H₂O + O₂.",
-            "Step 1, slow: H₂O₂ + I⁻ → H₂O + IO⁻",
-            "Step 2, fast: H₂O₂ + IO⁻ → H₂O + O₂ + I⁻",
-            "I⁻ is used then remade: a **catalyst**. IO⁻ is made then used: an **intermediate**",
-            "I⁻ is in the slow step, so rate = k[H₂O₂][I⁻]: a catalyst **can** be in the rate equation"
+            "I⁻ is used in step 1 and made again in step 2: a **catalyst**",
+            "IO⁻ is made in step 1 and used up in step 2: an **intermediate**",
+            "Rate = k[H₂O₂][I⁻], from the slow step. So a catalyst **can** be in the rate equation"
           ]
         },
         {
@@ -390,7 +668,7 @@
       ]
     },
     {
-      "q": "A reaction 2X + Y → X₂Y goes by two steps. Step 1 (fast): X + Y → XY. Step 2 (slow): XY + X → X₂Y. Deduce the rate equation and explain your answer.",
+      "q": "A reaction goes by two steps.\n\nOverall: 2X + Y → X₂Y\nStep 1 (fast): X + Y → XY\nStep 2 (slow): XY + X → X₂Y\n\nDeduce the rate equation and explain your answer.",
       "a": "Rate = k[X]²[Y]. The slow step uses XY and one X; XY was made from one X and one Y before it, so two X and one Y are used up to and including the slow step.",
       "marks": 2,
       "points": [
@@ -408,7 +686,7 @@
       ]
     },
     {
-      "q": "Sulfur dioxide is oxidised in two steps. Step 1: SO₂ + NO₂ → SO₃ + NO. Step 2: NO + ½O₂ → NO₂. Write the overall equation and identify the catalyst and the intermediate.",
+      "q": "Sulfur dioxide is oxidised in two steps.\n\nStep 1: SO₂ + NO₂ → SO₃ + NO\nStep 2: NO + ½O₂ → NO₂\n\nWrite the overall equation and identify the catalyst and the intermediate.",
       "a": "SO₂ + ½O₂ → SO₃. NO₂ is the catalyst: used in step 1, made again in step 2. NO is the intermediate: made in step 1, used in step 2.",
       "marks": 3,
       "points": [
@@ -458,7 +736,7 @@
       "worked_example": {
         "exemplar_id": "6745c5fa-caf8-465c-81d8-b7f0f626ac8c",
         "source": "EDEXCEL jun 2023, Paper 2, Q6(c)(i)",
-        "question": "Iodine reacts with propanone in acidic conditions:\n\nI₂(aq) + CH₃COCH₃(aq) → CH₃COCH₂I(aq) + H⁺(aq) + I⁻(aq)   (H⁺ catalyst)\n\nA student predicted the rate equation rate = k[I₂][CH₃COCH₃][H⁺]⁰, because one molecule of iodine reacts with one molecule of propanone and the acid is a catalyst.\n\nExperiments showed that the correct rate equation is rate = k[CH₃COCH₃][H⁺][I₂]⁰.\n\n**Deduce a possible rate determining step in the mechanism of this reaction.** Curly arrows are not required.",
+        "question": "Iodine reacts with propanone in acidic conditions:\n\nI₂(aq) + CH₃COCH₃(aq) → CH₃COCH₂I(aq) + H⁺(aq) + I⁻(aq)   (H⁺ catalyst)\n\nA student predicted that the rate equation would be\n\nrate = k[I₂][CH₃COCH₃][H⁺]⁰\n\nbecause one molecule of iodine reacts with one molecule of propanone and the acid is a catalyst.\n\nExperiments showed that the correct rate equation is\n\nrate = k[CH₃COCH₃][H⁺][I₂]⁰\n\n**Deduce a possible rate determining step in the mechanism of this reaction.** Curly arrows are not required.",
         "marks": 2,
         "think": [
           "The rate-determining step must use what the rate equation shows: one propanone and one H⁺. No iodine.",
@@ -473,7 +751,7 @@
       },
       "extra": [
         {
-          "heading": "Evidence for SN₁ and SN₂",
+          "heading": "Evidence for S_N1 and S_N2",
           "stop": {
             "emoji": "🔀",
             "word": "One step or two"
@@ -484,24 +762,18 @@
               "text": "Halogenoalkanes react with hydroxide ions to give alcohols. The rate equation shows which of two mechanisms is at work."
             },
             {
-              "type": "rows",
-              "items": [
-                {
-                  "emoji": "1️⃣",
-                  "lead": "SN₁, for tertiary:",
-                  "text": "rate = k[halogenoalkane]. Zero order in OH⁻, so only the halogenoalkane is in the slow step."
-                },
-                {
-                  "emoji": "2️⃣",
-                  "lead": "SN₂, for primary:",
-                  "text": "rate = k[halogenoalkane][OH⁻]. Both are in the **one step**: OH⁻ attacks as the halide leaves."
-                }
+              "type": "equation",
+              "label": "S_N1, for tertiary halogenoalkanes",
+              "formula": "rate = k[halogenoalkane]",
+              "where": [
+                "Zero order in OH⁻, so only the halogenoalkane is in the slow step."
               ]
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "figure",
+                "title": "Tertiary: 2-chloro-2-methylpropane",
                 "alt": "Skeletal formula of 2-chloro-2-methylpropane, a tertiary halogenoalkane: the carbon bonded to chlorine also carries three methyl groups.",
                 "brief": {
                   "kind": "skeletal-formula",
@@ -611,11 +883,96 @@
               }
             },
             {
+              "type": "equation",
+              "label": "S_N2, for primary halogenoalkanes",
+              "formula": "rate = k[halogenoalkane][OH⁻]",
+              "where": [
+                "First order in both, so both are in the **one step**: OH⁻ attacks as the halide ion leaves."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Primary: 1-chloropropane",
+                "alt": "Skeletal formula of 1-chloropropane, a primary halogenoalkane: the carbon bonded to chlorine is at the end of the chain, so it carries one alkyl group and is easy to reach.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCl",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
               "type": "list",
               "items": [
-                "Tertiary goes SN₁: three alkyl groups push electrons towards the positive carbon, so the tertiary **carbocation** is stable enough to form.",
+                "Tertiary goes S_N1: three alkyl groups push electrons towards the positive carbon, so the tertiary **carbocation** is stable enough to form.",
                 "The crowded tertiary carbon also blocks OH⁻ from attacking directly.",
-                "Primary goes SN₂: a primary carbocation is too unstable, and the carbon is open to attack."
+                "Primary goes S_N2: a primary carbocation is too unstable, and the carbon is open to attack."
               ]
             },
             {
@@ -623,10 +980,10 @@
               "diagram": {
                 "kind": "sort",
                 "alt": "A sorting activity: decide whether each statement describes the SN₁ or the SN₂ hydrolysis of a halogenoalkane.",
-                "prompt": "Sort each statement into SN₁ or SN₂.",
+                "prompt": "Sort each statement into S_N1 or S_N2.",
                 "groups": [
-                  "SN₁",
-                  "SN₂"
+                  "S_N1",
+                  "S_N2"
                 ],
                 "items": [
                   {
@@ -660,12 +1017,12 @@
               "type": "quick-check",
               "q": "Doubling [OH⁻] doubles the rate of hydrolysis of 1-bromopropane. Which mechanism does this support?",
               "options": [
-                "SN₁",
-                "SN₂"
+                "S_N1",
+                "S_N2"
               ],
               "answer": 1,
-              "right": "Right. First order in OH⁻ means OH⁻ is in the slow step, as in the one-step SN₂.",
-              "wrong": "Not quite. Is OH⁻ in the slow step of SN₁?"
+              "right": "Right. First order in OH⁻ means OH⁻ is in the slow step, as in the one-step S_N2.",
+              "wrong": "Not quite. Is OH⁻ in the slow step of S_N1?"
             }
           ]
         }
@@ -678,7 +1035,7 @@
       "worked_example": {
         "exemplar_id": "91276079-0d73-41b0-94c6-10f24f9c34be",
         "source": "CAMBRIDGE mar 2025, Paper 42, Q2(b)",
-        "question": "Propanone reacts with acidified cyanide ions to form a hydroxynitrile, B:\n\nCH₃COCH₃ + H⁺ + CN⁻ → B\n\nThe rate equation is rate = k[CH₃COCH₃][H⁺].\n\nFour possible mechanisms are proposed.\n\nMechanism 1: fast CH₃COCH₃ + H⁺ → [CH₃C(OH)CH₃]⁺; slow [CH₃C(OH)CH₃]⁺ + CN⁻ → CH₃C(OH)(CN)CH₃\n\nMechanism 2: fast H⁺ + CN⁻ → HCN; slow CH₃COCH₃ + HCN → CH₃C(OH)(CN)CH₃\n\nMechanism 3: slow CH₃COCH₃ + CN⁻ → CH₃C(O⁻)(CN)CH₃; fast CH₃C(O⁻)(CN)CH₃ + H⁺ → CH₃C(OH)(CN)CH₃\n\nMechanism 4: slow CH₃COCH₃ + H⁺ → [CH₃C(OH)CH₃]⁺; fast [CH₃C(OH)CH₃]⁺ + CN⁻ → CH₃C(OH)(CN)CH₃\n\n**Suggest which of these mechanisms is consistent with the rate equation. Explain your answer.**",
+        "question": "Propanone reacts with acidified cyanide ions to form a hydroxynitrile, B:\n\nCH₃COCH₃ + H⁺ + CN⁻ → B\n\nThe rate equation is\n\nrate = k[CH₃COCH₃][H⁺]\n\nFour possible mechanisms are proposed.\n\nProposal | First step | Second step\nMechanism 1 | Fast: CH₃COCH₃ + H⁺ → [CH₃C(OH)CH₃]⁺ | Slow: [CH₃C(OH)CH₃]⁺ + CN⁻ → CH₃C(OH)(CN)CH₃\nMechanism 2 | Fast: H⁺ + CN⁻ → HCN | Slow: CH₃COCH₃ + HCN → CH₃C(OH)(CN)CH₃\nMechanism 3 | Slow: CH₃COCH₃ + CN⁻ → CH₃C(O⁻)(CN)CH₃ | Fast: CH₃C(O⁻)(CN)CH₃ + H⁺ → CH₃C(OH)(CN)CH₃\nMechanism 4 | Slow: CH₃COCH₃ + H⁺ → [CH₃C(OH)CH₃]⁺ | Fast: [CH₃C(OH)CH₃]⁺ + CN⁻ → CH₃C(OH)(CN)CH₃\n\n**Suggest which of these mechanisms is consistent with the rate equation. Explain your answer.**",
         "marks": 3,
         "think": [
           "Find the slow step in each mechanism.",
@@ -711,6 +1068,6 @@
       "91276079-0d73-41b0-94c6-10f24f9c34be"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }
