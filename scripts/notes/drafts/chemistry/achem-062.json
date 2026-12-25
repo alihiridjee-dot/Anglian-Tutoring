@@ -45,6 +45,14 @@
           "type": "definitions",
           "items": [
             {
+              "term": "Ligand",
+              "meaning": "A molecule or ion that donates a lone pair to a metal ion, forming a coordinate bond."
+            },
+            {
+              "term": "Coordination number",
+              "meaning": "The number of coordinate bonds to the metal ion."
+            },
+            {
               "term": "Ligand substitution",
               "meaning": "A reaction in which one ligand in a complex is replaced by another. Also called ligand exchange."
             },
@@ -64,7 +72,7 @@
           "options": [
             "The metal ion",
             "Some or all of the ligands",
-            "The number of protons in the metal"
+            "The number of protons"
           ],
           "answer": 1,
           "right": "Right. The metal ion stays; the ligands round it are swapped.",
@@ -242,21 +250,36 @@
           ]
         },
         {
+          "type": "equation",
+          "label": "A little ammonia, acting as a base",
+          "formula": "[Cu(H₂O)₆]²⁺ + 2NH₃ → [Cu(OH)₂(H₂O)₄] + 2NH₄⁺",
+          "arrows": [{ "point": "2NH₄⁺", "label": "Ammonia took the protons" }]
+        },
+        {
           "type": "paragraph",
-          "text": "A little ammonia does the same job, acting as a base: [Cu(H₂O)₆]²⁺ + 2NH₃ → [Cu(OH)₂(H₂O)₄] + 2NH₄⁺. Cobalt(II) behaves the same way, giving [Co(OH)₂(H₂O)₄]."
+          "text": "Cobalt(II) behaves the same way with both, giving [Co(OH)₂(H₂O)₄], a blue precipitate."
         },
         {
           "type": "subheading",
-          "text": "Excess ammonia: same size, same number"
+          "text": "Excess ammonia: similar size, same number"
         },
         {
-          "type": "worked",
-          "items": [
-            "[Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O",
-            "[Co(H₂O)₆]²⁺ + 6NH₃ → [Co(NH₃)₆]²⁺ + 6H₂O",
-            "From the precipitate: [Cu(OH)₂(H₂O)₄] + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 2H₂O + 2OH⁻",
-            "Check the copper one: N is 4 on each side, O is 6 on each side, charge 2+ on each side"
-          ]
+          "type": "equation",
+          "label": "Copper(II) with excess ammonia",
+          "formula": "[Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O",
+          "arrows": [{ "point": "[Cu(NH₃)₄(H₂O)₂]²⁺", "label": "Deep blue solution" }]
+        },
+        {
+          "type": "equation",
+          "label": "Cobalt(II) with excess ammonia",
+          "formula": "[Co(H₂O)₆]²⁺ + 6NH₃ → [Co(NH₃)₆]²⁺ + 6H₂O",
+          "arrows": [{ "point": "[Co(NH₃)₆]²⁺", "label": "Yellow-brown solution" }]
+        },
+        {
+          "type": "equation",
+          "label": "The copper precipitate dissolving",
+          "formula": "[Cu(OH)₂(H₂O)₄] + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 2H₂O + 2OH⁻",
+          "arrows": [{ "point": "2OH⁻", "label": "Hydroxide ligands leave as ions" }]
         },
         {
           "type": "rows",
@@ -283,12 +306,16 @@
           "text": "Concentrated HCl: bigger ligand, fewer of them"
         },
         {
-          "type": "worked",
-          "items": [
-            "[Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O",
-            "[Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O",
-            "Charge: +2 + 4 × (−1) = −2"
-          ]
+          "type": "equation",
+          "label": "Copper(II) with concentrated HCl",
+          "formula": "[Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O",
+          "arrows": [{ "point": "[CuCl₄]²⁻", "label": "Yellow solution" }]
+        },
+        {
+          "type": "equation",
+          "label": "Cobalt(II) with concentrated HCl",
+          "formula": "[Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O",
+          "arrows": [{ "point": "[CoCl₄]²⁻", "label": "Blue solution" }]
         },
         {
           "type": "rows",
@@ -302,6 +329,11 @@
               "emoji": "↩️",
               "lead": "It needs a high Cl⁻ concentration.",
               "text": "Adding water pushes the equilibrium back to the hexaaqua ion."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Heat shifts it too.",
+              "text": "The cobalt mixture turns blue when warmed and pink again in ice, so forming [CoCl₄]²⁻ is endothermic."
             }
           ]
         },
@@ -326,9 +358,9 @@
           "type": "quick-check",
           "q": "Why does the pale blue precipitate dissolve when more ammonia is added?",
           "options": [
-            "Ammonia ligands replace water and hydroxide, giving a soluble complex ion",
+            "A soluble complex ion forms",
             "The precipitate is oxidised",
-            "The extra water dilutes it away"
+            "The extra water dilutes it"
           ],
           "answer": 0,
           "right": "Right. The product, [Cu(NH₃)₄(H₂O)₂]²⁺, is charged and dissolves.",
@@ -345,7 +377,27 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop sums up which swaps keep the coordination number and which change it. Size and charge of the incoming ligand decide."
+          "text": "This stop sums up which swaps keep the coordination number and which change it. The size and charge of the new ligand decide."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟰",
+              "lead": "H₂O and NH₃",
+              "text": "are both small and uncharged, so swapping them keeps the number at **6**."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Cl⁻",
+              "text": "is larger, and charged. Swapping H₂O for Cl⁻ can take the number from **6 to 4**."
+            },
+            {
+              "emoji": "🦀",
+              "lead": "en and EDTA⁴⁻",
+              "text": "form more than one bond each: 2 for en, H₂NCH₂CH₂NH₂, and 6 for EDTA⁴⁻. Three en, or one EDTA⁴⁻, still make **6**."
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -353,52 +405,34 @@
             "kind": "sort",
             "alt": "Sort ligand substitutions by whether the coordination number changes.",
             "prompt": "Does the coordination number change?",
-            "groups": [
-              "Stays the same",
-              "Changes"
-            ],
+            "groups": ["Stays the same", "Changes"],
             "items": [
-              {
-                "text": "H₂O swapped for NH₃ on Cu²⁺",
-                "group": 0
-              },
-              {
-                "text": "H₂O swapped for NH₃ on Co²⁺",
-                "group": 0
-              },
-              {
-                "text": "Six H₂O swapped for three en on Ni²⁺",
-                "group": 0
-              },
-              {
-                "text": "Six H₂O swapped for one EDTA⁴⁻",
-                "group": 0
-              },
-              {
-                "text": "H₂O swapped for Cl⁻ on Cu²⁺",
-                "group": 1
-              },
-              {
-                "text": "H₂O swapped for Cl⁻ on Co²⁺",
-                "group": 1
-              }
+              { "text": "H₂O swapped for NH₃ on Cu²⁺", "group": 0 },
+              { "text": "H₂O swapped for NH₃ on Co²⁺", "group": 0 },
+              { "text": "Six H₂O swapped for three en on Ni²⁺", "group": 0 },
+              { "text": "Six H₂O swapped for one EDTA⁴⁻", "group": 0 },
+              { "text": "H₂O swapped for Cl⁻ on Cu²⁺", "group": 1 },
+              { "text": "H₂O swapped for Cl⁻ on Co²⁺", "group": 1 }
             ]
           }
         },
+        { "type": "subheading", "text": "Writing your own equation" },
         {
-          "type": "rows",
+          "type": "paragraph",
+          "text": "Six cyanide ions, CN⁻, replace the water ligands round iron(II). Work out the new complex before you write the equation."
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "emoji": "🟰",
-              "lead": "Small, uncharged for small, uncharged",
-              "text": "(H₂O ↔ NH₃): no change."
-            },
-            {
-              "emoji": "📉",
-              "lead": "Small, uncharged for large, charged",
-              "text": "(H₂O → Cl⁻): six goes down to four."
-            }
+            "Put on 6CN⁻ and take off 6H₂O",
+            "Charge: +2 + 6 × (−1) = −4",
+            "Complex: [Fe(CN)₆]⁴⁻"
           ]
+        },
+        {
+          "type": "equation",
+          "label": "The finished equation",
+          "formula": "[Fe(H₂O)₆]²⁺ + 6CN⁻ → [Fe(CN)₆]⁴⁻ + 6H₂O"
         },
         {
           "type": "quick-check",
@@ -406,7 +440,7 @@
           "options": [
             "Chloride ions are large",
             "Chloride has no lone pair",
-            "Cobalt has only four electrons"
+            "Cobalt has four electrons"
           ],
           "answer": 0,
           "right": "Right. Four large Cl⁻ ions fill the space that six water molecules would.",
@@ -474,8 +508,8 @@
             },
             {
               "emoji": "🧲",
-              "lead": "CO bonds more strongly than O₂",
-              "text": "(a larger Kstab), so it is not released. Less haemoglobin is free to carry oxygen."
+              "lead": "CO bonds more strongly",
+              "text": "than O₂, so it is not released. Its complex has a larger stability constant, Kstab. Less haemoglobin is left to carry oxygen."
             }
           ]
         },
@@ -508,8 +542,12 @@
           "type": "definitions",
           "items": [
             {
+              "term": "Bidentate ligand",
+              "meaning": "One that forms two coordinate bonds to the metal ion. A **multidentate** ligand forms several."
+            },
+            {
               "term": "en",
-              "meaning": "Ethane-1,2-diamine, H₂NCH₂CH₂NH₂. A bidentate ligand: it bonds through the lone pair on each N atom."
+              "meaning": "Ethane-1,2-diamine (1,2-diaminoethane), H₂NCH₂CH₂NH₂. A bidentate ligand: it bonds through the lone pair on each N atom."
             },
             {
               "term": "Entropy, S",
@@ -576,22 +614,159 @@
             },
             {
               "emoji": "🧮",
-              "lead": "So ΔG = ΔH − TΔS is negative.",
+              "lead": "So ΔG is negative.",
               "text": "The substitution is feasible and the chelate is the more stable complex."
+            },
+            {
+              "emoji": "📊",
+              "lead": "Equilibrium constants agree.",
+              "text": "The one for forming the chelate is much larger, so that equilibrium lies further to the right."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "EDTA⁴⁻ shows it even more. One ion replaces all six water ligands: [Ni(H₂O)₆]²⁺ + EDTA⁴⁻ → [Ni(EDTA)]²⁻ + 6H₂O. Two particles become seven."
+          "text": "EDTA⁴⁻ shows it even more. It has six donor atoms: two nitrogens, and an O⁻ on each of its four arms. One ion wraps round the metal ion and replaces all six water ligands."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The EDTA⁴⁻ ion",
+            "alt": "Skeletal formula of the EDTA⁴⁻ ion: two nitrogen atoms joined by a two-carbon chain. Each nitrogen carries two arms, and each arm ends in a C=O with an O⁻, so there are four O⁻ in all.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "[O-]C(=O)CN(CCN(CC(=O)[O-])CC(=O)[O-])CC(=O)[O-]",
+              "atoms": [
+                { "symbol": "O", "at": [265.00377355803823, 0], "h": 0, "charge": -1 },
+                { "symbol": "C", "at": [235.55890982936734, 17], "h": 0, "charge": 0 },
+                {
+                  "symbol": "O",
+                  "at": [235.55890982936734, 50.99999999999999],
+                  "h": 0,
+                  "charge": 0
+                },
+                { "symbol": "C", "at": [206.1140461006964, 0], "h": 2, "charge": 0 },
+                { "symbol": "N", "at": [176.6691823720255, 17], "h": 0, "charge": 0 },
+                { "symbol": "C", "at": [147.2243186433546, 0], "h": 2, "charge": 0 },
+                { "symbol": "C", "at": [117.77945491468367, 17], "h": 2, "charge": 0 },
+                { "symbol": "N", "at": [88.33459118601274, 0], "h": 0, "charge": 0 },
+                {
+                  "symbol": "C",
+                  "at": [88.33459118601274, -33.99999999999999],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [117.77945491468368, -50.999999999999986],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [147.2243186433546, -33.99999999999996],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [117.77945491468371, -84.99999999999999],
+                  "h": 0,
+                  "charge": -1
+                },
+                { "symbol": "C", "at": [58.889727457341834, 17], "h": 2, "charge": 0 },
+                { "symbol": "C", "at": [29.444863728670917, 0], "h": 0, "charge": 0 },
+                { "symbol": "O", "at": [29.444863728670903, -34], "h": 0, "charge": 0 },
+                { "symbol": "O", "at": [0, 17], "h": 0, "charge": -1 },
+                {
+                  "symbol": "C",
+                  "at": [176.66918237202546, 50.99999999999999],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [147.22431864335456, 67.99999999999997],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [117.77945491468367, 50.99999999999994],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [147.22431864335448, 101.99999999999999],
+                  "h": 0,
+                  "charge": -1
+                }
+              ],
+              "bonds": [
+                { "atoms": [0, 1], "order": 1, "wedge": null },
+                { "atoms": [1, 2], "order": 2, "wedge": null },
+                { "atoms": [1, 3], "order": 1, "wedge": null },
+                { "atoms": [3, 4], "order": 1, "wedge": null },
+                { "atoms": [4, 5], "order": 1, "wedge": null },
+                { "atoms": [5, 6], "order": 1, "wedge": null },
+                { "atoms": [6, 7], "order": 1, "wedge": null },
+                { "atoms": [7, 8], "order": 1, "wedge": null },
+                { "atoms": [8, 9], "order": 1, "wedge": null },
+                { "atoms": [9, 10], "order": 2, "wedge": null },
+                { "atoms": [9, 11], "order": 1, "wedge": null },
+                { "atoms": [7, 12], "order": 1, "wedge": null },
+                { "atoms": [12, 13], "order": 1, "wedge": null },
+                { "atoms": [13, 14], "order": 2, "wedge": null },
+                { "atoms": [13, 15], "order": 1, "wedge": null },
+                { "atoms": [4, 16], "order": 1, "wedge": null },
+                { "atoms": [16, 17], "order": 1, "wedge": null },
+                { "atoms": [17, 18], "order": 2, "wedge": null },
+                { "atoms": [17, 19], "order": 1, "wedge": null }
+              ],
+              "rings": []
+            }
+          }
+        },
+        {
+          "type": "equation",
+          "label": "One ion replaces six water ligands",
+          "formula": "[Ni(H₂O)₆]²⁺ + EDTA⁴⁻ → [Ni(EDTA)]²⁻ + 6H₂O",
+          "arrows": [{ "point": "EDTA⁴⁻", "label": "Multidentate: six bonds" }]
+        },
+        {
+          "type": "table",
+          "columns": ["Compare", "Three en", "One EDTA⁴⁻"],
+          "rows": [
+            ["Bonds from each ligand", "2", "6"],
+            ["Coordination number", "6", "6"],
+            ["Particles", "4 become 7", "2 become 7"],
+            ["Charge of the nickel complex", "2+", "2−"]
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Is the substitution feasible?",
+          "formula": "ΔG = ΔH − TΔS",
+          "arrows": [
+            { "point": "ΔG", "label": "Negative means feasible" },
+            { "point": "TΔS", "label": "ΔS in kJ K⁻¹ mol⁻¹" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Suppose a substitution has ΔH = −2 kJ mol⁻¹ and ΔS = +120 J K⁻¹ mol⁻¹. Find ΔG at 298 K."
         },
         {
           "type": "worked",
           "items": [
-            "Suppose a substitution has ΔH = −2 kJ mol⁻¹ and ΔS = +120 J K⁻¹ mol⁻¹, at 298 K",
-            "ΔS = 120 ÷ 1000 = 0.120 kJ K⁻¹ mol⁻¹",
-            "TΔS = 298 × 0.120 = 35.76 kJ mol⁻¹",
-            "ΔG = −2 − 35.76 = **−37.76 kJ mol⁻¹**, so it is feasible"
+            "ΔS = 120 ÷ 1000",
+            "ΔS = 0.120 kJ K⁻¹ mol⁻¹",
+            "TΔS = 298 × 0.120",
+            "TΔS = 35.76 kJ mol⁻¹",
+            "ΔG = −2 − 35.76",
+            "ΔG = **−37.8 kJ mol⁻¹**: feasible"
           ]
         },
         {
@@ -694,7 +869,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course adds one more substitution, with chromium(III). Its solutions usually look green, because the salt's anion has swapped in for some water ligands. Write it with complexed formulae, as for copper."
+              "text": "Chromium(III) swaps its ligands too. [Cr(H₂O)₆]³⁺ is violet when pure, but its solutions usually look green, because the salt's anions have replaced some water ligands."
             },
             {
               "type": "steps",
@@ -857,7 +1032,7 @@
         "question": "Aqueous solutions of cobalt(II) salts contain the complex ion [Co(H₂O)₆]²⁺.\n\nSamples of [Co(H₂O)₆]²⁺ are reacted separately with an excess of aqueous ammonia, with an excess of concentrated HCl and with an excess of aqueous sodium hydroxide.\n\nFor each reagent, give the formula of the cobalt species formed (A, B and C), its colour and state, and the type of reaction.\n\n**Complete the table.**\n\nAn excess of NH₃(aq): A\n\nAn excess of concentrated HCl: B\n\nAn excess of NaOH(aq): C",
         "marks": 4,
         "think": [
-          "Ammonia and water are the same size, so six NH₃ replace six H₂O.",
+          "Ammonia and water are similar in size, so six NH₃ replace six H₂O.",
           "Chloride is large, so only four fit: a tetrahedral complex.",
           "Hydroxide removes protons, giving a neutral solid: a precipitate."
         ],
@@ -892,6 +1067,11 @@
             },
             {
               "type": "equation",
+              "label": "The complex forming",
+              "formula": "Ag⁺(aq) + 2NH₃(aq) ⇌ [Ag(NH₃)₂]⁺(aq)"
+            },
+            {
+              "type": "equation",
               "label": "Kstab for the silver ammine complex",
               "formula": "Kstab = [[Ag(NH₃)₂]⁺] ÷ ([Ag⁺][NH₃]²)",
               "arrows": [
@@ -904,34 +1084,45 @@
                   "label": "Power = number of ligands"
                 }
               ],
-              "where": [
-                "Formed from Ag⁺ + 2NH₃ ⇌ [Ag(NH₃)₂]⁺; [H₂O] is never included"
-              ]
+              "where": ["[H₂O] on its own is never included"]
             },
             {
-              "type": "steps",
+              "type": "rows",
               "items": [
                 {
-                  "lead": "Units",
-                  "text": "Top over bottom: mol dm⁻³ ÷ (mol dm⁻³)³ = mol⁻² dm⁶ for this complex. In general, a complex that adds n ligands has units mol⁻ⁿ dm³ⁿ."
+                  "emoji": "📏",
+                  "lead": "The units here",
+                  "text": "are mol dm⁻³ ÷ (mol dm⁻³)³ = mol⁻² dm⁶."
                 },
                 {
-                  "lead": "Bigger Kstab",
-                  "text": "The equilibrium lies further right, so the complex is more stable."
+                  "emoji": "🔢",
+                  "lead": "With n ligands added,",
+                  "text": "the units are mol⁻ⁿ dm³ⁿ."
                 },
                 {
-                  "lead": "Ligand exchange",
-                  "text": "A ligand replaces another if its complex has a **larger Kstab**."
+                  "emoji": "⬆️",
+                  "lead": "A bigger Kstab",
+                  "text": "means the equilibrium lies further right, so the complex is more stable."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "One ligand replaces another",
+                  "text": "if its complex has a **larger Kstab**."
                 }
               ]
             },
             {
+              "type": "paragraph",
+              "text": "At equilibrium the complex is at 0.0306 mol dm⁻³, with [Ag⁺] = 2.0 × 10⁻⁸ mol dm⁻³ and [NH₃] = 0.30 mol dm⁻³. Find Kstab."
+            },
+            {
               "type": "worked",
               "items": [
-                "At equilibrium [Ag⁺] = 2.0 × 10⁻⁸, [NH₃] = 0.30 and [[Ag(NH₃)₂]⁺] = 0.0306 mol dm⁻³",
                 "[NH₃]² = 0.30 × 0.30 = 0.090",
-                "Kstab = 0.0306 ÷ (2.0 × 10⁻⁸ × 0.090)",
-                "Kstab = 0.0306 ÷ 1.8 × 10⁻⁹ = **1.7 × 10⁷ mol⁻² dm⁶**"
+                "[Ag⁺][NH₃]² = 2.0 × 10⁻⁸ × 0.090",
+                "[Ag⁺][NH₃]² = 1.8 × 10⁻⁹",
+                "Kstab = 0.0306 ÷ (1.8 × 10⁻⁹)",
+                "Kstab = **1.7 × 10⁷ mol⁻² dm⁶**"
               ]
             },
             {
@@ -958,7 +1149,7 @@
                   "formula": "0.17 * a * n ^ 2",
                   "unit": "mol dm⁻³",
                   "decimals": 4,
-                  "tolerance_percent": 1
+                  "tolerance_percent": 3
                 },
                 "working": [
                   "[[Ag(NH₃)₂]⁺] = Kstab × [Ag⁺] × [NH₃]²",
@@ -967,9 +1158,39 @@
                 ]
               }
             },
+            { "type": "subheading", "text": "Starting from the hexaaqua ion" },
             {
               "type": "paragraph",
-              "text": "Kstab also explains the colour changes. Ammonia replaces water round Cu²⁺ because [Cu(NH₃)₄(H₂O)₂]²⁺ has a larger Kstab than [Cu(H₂O)₆]²⁺. A ligand forming a complex with a larger Kstab still would replace ammonia in turn."
+              "text": "Copper(II) in water is already [Cu(H₂O)₆]²⁺, so that goes on the bottom. Water inside a complex stays in its formula. With four ligands added, the units are mol⁻⁴ dm¹²."
+            },
+            {
+              "type": "fraction",
+              "lhs": "Kstab =",
+              "top": "[[Cu(NH₃)₄(H₂O)₂]²⁺]",
+              "bottom": "[[Cu(H₂O)₆]²⁺][NH₃]⁴"
+            },
+            { "type": "subheading", "text": "Swapping one ligand for another" },
+            {
+              "type": "paragraph",
+              "text": "Kstab also explains the colour changes. Ammonia replaces water round Cu²⁺ because [Cu(NH₃)₄(H₂O)₂]²⁺ has a larger Kstab than [Cu(H₂O)₆]²⁺. A ligand whose complex has an even larger Kstab would replace the ammonia in turn."
+            },
+            {
+              "type": "fraction",
+              "lhs": "Kc for a swap =",
+              "top": "Kstab of the new complex",
+              "bottom": "Kstab of the old complex"
+            },
+            {
+              "type": "paragraph",
+              "text": "Suppose Kstab is 2.0 × 10⁵ for the old complex and 8.0 × 10⁹ for the new one."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Kc = 8.0 × 10⁹ ÷ (2.0 × 10⁵)",
+                "Kc = **4.0 × 10⁴**",
+                "Far above 1: the new ligand wins"
+              ]
             },
             {
               "type": "quick-check",
@@ -993,7 +1214,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "f3c88c2f-118f-4717-b79d-4f21761eceec",
       "b8386f66-d149-4480-88d9-544c59e5df40",

@@ -52,14 +52,14 @@
             },
             {
               "term": "Kinetic inhibition",
-              "meaning": "A feasible reaction that is too slow to see, because its activation energy is high."
+              "meaning": "When a feasible reaction is too slow to see, because its activation energy is high."
             }
           ]
         },
         {
           "type": "quick-check",
           "q": "Eᶿcell for a reaction is positive. What does that tell you?",
-          "options": ["The reaction is feasible", "The reaction is fast", "The reaction goes to completion at once"],
+          "options": ["The reaction is feasible", "The reaction is fast", "The reaction is over at once"],
           "answer": 0,
           "right": "Right. It can happen. Whether it is fast is a separate question.",
           "wrong": "Not quite. Electrode potentials are about energy, not rate."
@@ -80,12 +80,12 @@
             {
               "emoji": "➕",
               "lead": "More positive Eᶿ:",
-              "text": "this equilibrium **shifts right**. Its species gains electrons and is **reduced**. In a cell it is the **positive electrode**."
+              "text": "this equilibrium **shifts right**. The species on its left gains electrons and is **reduced**. In a cell, this half-cell is the **positive electrode**."
             },
             {
               "emoji": "➖",
               "lead": "More negative Eᶿ:",
-              "text": "this equilibrium **shifts left**. Its species loses electrons and is **oxidised**. In a cell it is the **negative electrode**."
+              "text": "this equilibrium **shifts left**. The species on its right loses electrons and is **oxidised**. In a cell, this half-cell is the **negative electrode**."
             },
             {
               "emoji": "➡️",
@@ -98,35 +98,61 @@
           "type": "steps",
           "items": [
             {
-              "lead": "Find both half-equations",
-              "text": "with their Eᶿ values, written as reductions."
+              "lead": "Find both half-equations.",
+              "text": "Write each one as a reduction, with its Eᶿ value beside it."
             },
             {
               "lead": "Pick the one that goes forwards.",
-              "text": "The more positive one is the reduction. Reverse the other one.",
-              "why": "Mark schemes credit this as \"the more positive system shifts right\"."
+              "text": "The one with the more positive Eᶿ is the reduction. Reverse the other one.",
+              "why": "The more positive its Eᶿ, the more strongly the species on the left takes electrons."
             },
             {
               "lead": "Match the electrons and add.",
-              "text": "Multiply so both half-equations have the same number of electrons, then add and cancel."
+              "text": "Multiply so both half-equations have the same number of electrons, then add and cancel. Never multiply an Eᶿ."
             },
             {
               "lead": "Work out Eᶿcell.",
-              "text": "Eᶿ(reduced) − Eᶿ(oxidised). Positive means feasible."
+              "text": "Subtract the Eᶿ of the half-equation you reversed. A positive answer means the reaction is feasible."
             }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Standard cell potential",
+          "formula": "Eᶿcell = Eᶿ(reduced) − Eᶿ(oxidised)",
+          "arrows": [
+            { "point": "Eᶿ(reduced)", "label": "The half-equation that goes forwards" },
+            { "point": "Eᶿ(oxidised)", "label": "The half-equation you reversed" }
           ]
         },
         { "type": "subheading", "text": "Step by step: chlorine and bromide ions" },
         {
+          "type": "paragraph",
+          "text": "Will chlorine react with bromide ions?"
+        },
+        {
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V"],
+          "rows": [["Cl₂(aq) + 2e⁻ ⇌ 2Cl⁻(aq)", "+1.36"], ["Br₂(aq) + 2e⁻ ⇌ 2Br⁻(aq)", "+1.09"]]
+        },
+        {
           "type": "worked",
           "items": [
-            "Cl₂(aq) + 2e⁻ ⇌ 2Cl⁻(aq) is **+1.36 V**. Br₂(aq) + 2e⁻ ⇌ 2Br⁻(aq) is **+1.09 V**",
-            "Chlorine is more positive, so it is **reduced**. Bromide ions are **oxidised**: 2Br⁻ → Br₂ + 2e⁻",
-            "Both have 2e⁻, so add them: **Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂**",
-            "Eᶿcell = +1.36 − (+1.09) = +0.27",
-            "Eᶿcell = **+0.27 V**: positive, so the reaction is feasible",
-            "In a cell, the chlorine half-cell is the **positive electrode**, so electrons flow through the wire from the bromide half-cell to the chlorine half-cell"
+            "Cl₂/Cl⁻ is more positive",
+            "**Reduced:** Cl₂ + 2e⁻ → 2Cl⁻",
+            "**Oxidised:** 2Br⁻ → Br₂ + 2e⁻",
+            "Both have 2e⁻, so add them",
+            "**Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂**",
+            "Eᶿcell = 1.36 − 1.09 = **+0.27 V**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Eᶿcell is positive, so the reaction is feasible. In a cell, the chlorine half-cell is the **positive electrode**, so electrons flow to it through the wire from the bromide half-cell."
+        },
+        {
+          "type": "tip",
+          "text": "To explain a reaction, name both systems and say whose Eᶿ is **more positive**. Then say which way each equilibrium shifts, and give the overall equation."
         },
         {
           "type": "diagram",
@@ -180,7 +206,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Eᶿ values rank how strong each species is as an oxidising agent or a reducing agent."
+          "text": "Eᶿ values rank how strong each species is as an oxidising agent or a reducing agent. They also show how far a reduction goes, and whether a species can react with itself."
         },
         {
           "type": "rows",
@@ -203,6 +229,58 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "A number line shows the rule. Fe³⁺/Fe²⁺ is +0.77 V, so Fe³⁺ can oxidise zinc (Zn²⁺/Zn, −0.76 V) and iodide ions (I₂/I⁻, +0.54 V). It can't oxidise bromide ions (Br₂/Br⁻, +1.09 V)."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "What Fe³⁺ can oxidise",
+            "alt": "A number line of electrode potential from −1 V to 1.5 V, with Zn²⁺/Zn at −0.76, I₂/I⁻ at 0.54, Fe³⁺/Fe²⁺ at 0.77 and Br₂/Br⁻ at 1.09. A bar below 0.77 reads: Fe³⁺ can oxidise Zn and I⁻. A bar above 0.77 reads: not Br⁻.",
+            "brief": {
+              "kind": "timeline",
+              "scale": {
+                "title": "electrode potential in V",
+                "min": -1,
+                "max": 1.5,
+                "step": 0.5,
+                "ago": false
+              },
+              "events": [
+                {
+                  "at": -0.76,
+                  "name": "Zn²⁺/Zn"
+                },
+                {
+                  "at": 0.54,
+                  "name": "I₂/I⁻"
+                },
+                {
+                  "at": 0.77,
+                  "name": "Fe³⁺/Fe²⁺"
+                },
+                {
+                  "at": 1.09,
+                  "name": "Br₂/Br⁻"
+                }
+              ],
+              "periods": [
+                {
+                  "from": -1,
+                  "to": 0.77,
+                  "name": "Fe³⁺ can oxidise Zn and I⁻"
+                },
+                {
+                  "from": 0.77,
+                  "to": 1.5,
+                  "name": "not Br⁻"
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "tip",
           "text": "Compare values as **more positive** or **more negative**. Some mark schemes ignore \"higher\" and \"lower\" for electrode potentials."
         },
@@ -213,6 +291,58 @@
           "answer": 0,
           "right": "Right. I₂/I⁻ is less positive, so iodine is the weaker oxidising agent. Eᶿcell would be +0.54 − 1.09 = −0.55 V.",
           "wrong": "Not quite. To oxidise bromide, the oxidising agent needs a more positive Eᶿ than Br₂/Br⁻."
+        },
+        { "type": "subheading", "text": "How far a reduction goes" },
+        {
+          "type": "paragraph",
+          "text": "Some elements can be reduced in stages. Test each stage against the same reducing agent, and stop at the first one with a negative Eᶿcell."
+        },
+        {
+          "type": "paragraph",
+          "text": "How far can nickel (Ni²⁺/Ni, −0.25 V) reduce acidified dichromate(VI) ions? Cr₂O₇²⁻ to Cr³⁺ is +1.33 V, and Cr³⁺ to Cr²⁺ is −0.41 V."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "To Cr³⁺: Eᶿcell = 1.33 − (−0.25)",
+            "Eᶿcell = **+1.58 V**, feasible",
+            "To Cr²⁺: Eᶿcell = −0.41 − (−0.25)",
+            "Eᶿcell = **−0.16 V**, not feasible",
+            "So the reduction stops at **Cr³⁺**"
+          ]
+        },
+        { "type": "subheading", "text": "Disproportionation" },
+        {
+          "type": "paragraph",
+          "text": "In **disproportionation**, one species is oxidised and reduced at the same time. Look for a species that sits on the left of one half-equation and on the right of another."
+        },
+        {
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V", "Here Cu⁺ is"],
+          "rows": [
+            ["Cu⁺(aq) + e⁻ ⇌ Cu(s)", "+0.52", "Reduced"],
+            ["Cu²⁺(aq) + e⁻ ⇌ Cu⁺(aq)", "+0.15", "Oxidised, so reverse it"]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Each has 1e⁻, so add them",
+            "**2Cu⁺ → Cu + Cu²⁺**",
+            "Eᶿcell = 0.52 − 0.15 = **+0.37 V**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That is feasible, so Cu⁺ disproportionates in water. The test: the Eᶿ where the species is reduced must be **more positive** than the Eᶿ where it is oxidised."
+        },
+        {
+          "type": "quick-check",
+          "q": "Fe²⁺ + 2e⁻ ⇌ Fe is −0.44 V. Fe³⁺ + e⁻ ⇌ Fe²⁺ is +0.77 V. Does Fe²⁺ disproportionate?",
+          "options": ["No", "Yes"],
+          "answer": 0,
+          "right": "Right. Fe²⁺ is reduced at −0.44 V and oxidised at +0.77 V. Eᶿcell = −0.44 − 0.77 = −1.21 V.",
+          "wrong": "Not quite. Is the half-equation where Fe²⁺ is reduced the more positive one?"
         }
       ]
     },
@@ -268,13 +398,41 @@
           "type": "quick-check",
           "q": "Eᶿcell for a reaction is +0.40 V, but nothing happens when you mix the solutions. What is the most likely reason?",
           "options": [
-            "The activation energy is high",
-            "Eᶿcell should be negative",
-            "The reaction is endothermic"
+            "A high activation energy",
+            "A wrong sign for Eᶿcell",
+            "An endothermic reaction"
           ],
           "answer": 0,
           "right": "Yes. Feasible but too slow: that is kinetic inhibition.",
           "wrong": "Not quite. A positive Eᶿcell means it can happen. What controls how fast?"
+        },
+        { "type": "subheading", "text": "Which way E moves with concentration" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "More of the oxidised species:",
+              "text": "the equilibrium shifts right, so E becomes **more positive**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "More of the reduced species:",
+              "text": "the equilibrium shifts left, so E becomes **less positive**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ecell is the gap between the two electrodes. It gets bigger if E of the positive electrode becomes more positive, and smaller if E of the negative electrode does."
+        },
+        {
+          "type": "quick-check",
+          "q": "In a zinc–copper cell, zinc is the negative electrode. [Zn²⁺] is raised above 1 mol dm⁻³. What happens to Ecell?",
+          "options": ["It gets smaller", "It gets bigger", "It stays the same"],
+          "answer": 0,
+          "right": "Yes. E of the zinc half-cell becomes less negative, so the gap shrinks.",
+          "wrong": "Not quite. Which way does extra Zn²⁺ move E of the zinc half-cell?"
         }
       ]
     }
@@ -329,7 +487,7 @@
         "question": "River water is polluted with a mixture of iron(II) and iron(III) ions. A student wants the combined concentration of iron(II) and iron(III) ions, found by titration with potassium manganate(VII):\n\nMnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 4H₂O(l) + 5Fe³⁺(aq)\n\nStep 1: Add excess zinc to a 250.0 cm³ sample of river water and warm gently.\n\nStep 2: Cool the solution and remove excess zinc by filtration.\n\nStep 3: Acidify 25.0 cm³ portions of the filtrate from Step 2. Then titrate each portion with 0.00250 mol dm⁻³ potassium manganate(VII) until a colour change is seen.\n\nRedox system 1: Zn²⁺(aq) + 2e⁻ ⇌ Zn(s)   Eᶿ = −0.76 V\n\nRedox system 2: Fe³⁺(aq) + e⁻ ⇌ Fe²⁺(aq)   Eᶿ = +0.77 V\n\nRedox system 3: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ ⇌ Mn²⁺(aq) + 4H₂O(l)   Eᶿ = +1.51 V\n\n**Use the information in the table to explain the reasons for Step 1 and Step 2.**",
         "marks": 4,
         "think": [
-          "Manganate(VII) only reacts with Fe²⁺. So Step 1 must turn all the Fe³⁺ into Fe²⁺.",
+          "Of the two ions, manganate(VII) only reacts with Fe²⁺. So Step 1 must turn all the Fe³⁺ into Fe²⁺.",
           "Compare zinc with Fe³⁺/Fe²⁺: zinc is more negative, so it is oxidised and Fe³⁺ is reduced.",
           "Step 2: any zinc left over would also react with manganate(VII). Compare those two values too."
         ],
@@ -352,7 +510,7 @@
         "think": [
           "Mn³⁺ is on the left of B (it can be reduced) and on the right of A (it can be oxidised).",
           "B is more positive, so B goes forwards and A goes backwards.",
-          "Add B (doubled) to A reversed and cancel. The same species is oxidised and reduced: that names the reaction."
+          "Each has one electron, so add B to A reversed and cancel. The same species is oxidised and reduced: that names the reaction."
         ],
         "answer_points": [
           "Some Mn³⁺ ions **oxidise** other Mn³⁺ ions, and some **reduce** them.",
@@ -364,40 +522,13 @@
       },
       "extra": [
         {
-          "heading": "Disproportionation, entropy and K",
-          "stop": { "emoji": "🎭", "word": "Both roles, one species" },
+          "heading": "Entropy and the equilibrium constant",
+          "stop": { "emoji": "📈", "word": "ΔS and ln K" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks two more things: how Eᶿ predicts disproportionation, and how Eᶿcell links to entropy and the equilibrium constant."
+              "text": "Your course also asks how Eᶿcell links to the total entropy change and to the equilibrium constant, K."
             },
-            { "type": "subheading", "text": "Disproportionation" },
-            {
-              "type": "paragraph",
-              "text": "In **disproportionation**, one species is oxidised and reduced at the same time. Look for a species that sits on the left of one half-equation and on the right of another."
-            },
-            {
-              "type": "worked",
-              "items": [
-                "Cu⁺(aq) + e⁻ ⇌ Cu(s) is **+0.52 V**: here Cu⁺ is reduced",
-                "Cu²⁺(aq) + e⁻ ⇌ Cu⁺(aq) is **+0.15 V**: reversed, Cu⁺ is oxidised",
-                "The reduction is the more positive one, so both can happen: **2Cu⁺ → Cu + Cu²⁺**",
-                "Eᶿcell = +0.52 − (+0.15) = **+0.37 V**: feasible, so Cu⁺ disproportionates in water"
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "The test: the Eᶿ where the species is reduced must be **more positive** than the Eᶿ where it is oxidised."
-            },
-            {
-              "type": "quick-check",
-              "q": "Fe²⁺ + 2e⁻ ⇌ Fe is −0.44 V. Fe³⁺ + e⁻ ⇌ Fe²⁺ is +0.77 V. Does Fe²⁺ disproportionate?",
-              "options": ["No", "Yes"],
-              "answer": 0,
-              "right": "Right. Fe²⁺ is reduced at −0.44 V and oxidised at +0.77 V. Eᶿcell = −0.44 − 0.77 = −1.21 V.",
-              "wrong": "Not quite. Is the half-equation where Fe²⁺ is reduced the more positive one?"
-            },
-            { "type": "subheading", "text": "Eᶿcell, entropy and K" },
             {
               "type": "rows",
               "items": [
@@ -416,6 +547,14 @@
             {
               "type": "tip",
               "text": "Eᶿcell is proportional to **ln K**, not K, and to **ΔS(total)**, not ΔS(system). The mark scheme gives no mark for the other versions."
+            },
+            {
+              "type": "quick-check",
+              "q": "Two cell reactions transfer the same number of electrons at 298 K. A has Eᶿcell = +0.15 V and B has +0.90 V. Which has the larger K?",
+              "options": ["Reaction B", "Reaction A", "They are equal"],
+              "answer": 0,
+              "right": "Yes. Eᶿcell is directly proportional to ln K, so B has the larger K.",
+              "wrong": "Not quite. What happens to ln K as Eᶿcell goes up?"
             }
           ]
         }
@@ -442,28 +581,12 @@
       },
       "extra": [
         {
-          "heading": "Concentration, Nernst and ΔGᶿ",
+          "heading": "The Nernst equation and ΔGᶿ",
           "stop": { "emoji": "🧮", "word": "Put numbers on it" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks you to say how E changes with concentration, to work it out with the Nernst equation, and to link Eᶿcell to ΔGᶿ."
-            },
-            { "type": "subheading", "text": "Which way E moves" },
-            {
-              "type": "rows",
-              "items": [
-                {
-                  "emoji": "⬆️",
-                  "lead": "More of the oxidised species:",
-                  "text": "the equilibrium shifts right, so E becomes **more positive**."
-                },
-                {
-                  "emoji": "⬇️",
-                  "lead": "More of the reduced species:",
-                  "text": "the equilibrium shifts left, so E becomes **less positive**."
-                }
-              ]
+              "text": "Your course asks you to work out E at any concentration with the Nernst equation, and to link Eᶿcell to ΔGᶿ."
             },
             { "type": "subheading", "text": "The Nernst equation" },
             {
@@ -478,18 +601,87 @@
               "where": ["A pure solid, such as Cu(s), is left out of the bracket."]
             },
             {
+              "type": "paragraph",
+              "text": "Find E for a Cu²⁺/Cu half-cell when [Cu²⁺] is 0.050 mol dm⁻³. Eᶿ is +0.34 V, and z = 2 because each Cu²⁺ takes two electrons."
+            },
+            {
               "type": "worked",
               "items": [
-                "Cu²⁺(aq) + 2e⁻ ⇌ Cu(s), Eᶿ = +0.34 V, with [Cu²⁺] = 0.050 mol dm⁻³. So z = 2",
                 "log 0.050 = −1.301",
                 "0.059 ÷ 2 × (−1.301) = −0.0384",
                 "E = 0.34 − 0.0384 = 0.3016",
-                "E = **+0.30 V**: less positive, as less Cu²⁺ predicts"
+                "E = **+0.30 V**"
               ]
             },
             {
               "type": "paragraph",
-              "text": "For Fe³⁺(aq) + e⁻ ⇌ Fe²⁺(aq), both ions go in the bracket and z = 1. With [Fe³⁺] = 0.10 mol dm⁻³ and [Fe²⁺] = 1.0 mol dm⁻³, the log term is −1, so E = 0.77 − 0.059 = +0.71 V."
+              "text": "That is less positive than Eᶿ, because [Cu²⁺] is below 1 mol dm⁻³. When both species are ions in solution, both go in the bracket."
+            },
+            {
+              "type": "paragraph",
+              "text": "Find E for an Fe³⁺/Fe²⁺ half-cell when [Fe³⁺] is 0.10 mol dm⁻³ and [Fe²⁺] is 1.0 mol dm⁻³. Eᶿ is +0.77 V and z = 1."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "log(0.10 ÷ 1.0) = −1",
+                "E = 0.77 + 0.059 × (−1) = 0.711",
+                "E = **+0.71 V**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For a metal and its ion, a graph of E against log [ion] is a straight line. The intercept, where the log is 0, is Eᶿ. The gradient is 0.059 ÷ z, so the graph also gives you z."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "E for Cu²⁺/Cu at different concentrations",
+                "alt": "A line graph of E in V from 0.2 to 0.36 against log [Cu²⁺] from −5 to 0. Points: (−4, 0.22), (−2, 0.28), (0, 0.34).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "log [Cu²⁺]",
+                    "min": -5,
+                    "max": 0,
+                    "step": 1
+                  },
+                  "y": {
+                    "title": "E in V",
+                    "min": 0.2,
+                    "max": 0.36,
+                    "step": 0.02
+                  },
+                  "series": [
+                    {
+                      "name": "Cu²⁺/Cu",
+                      "points": [
+                        [
+                          -4,
+                          0.22
+                        ],
+                        [
+                          -2,
+                          0.28
+                        ],
+                        [
+                          0,
+                          0.34
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Gradient = (0.34 − 0.22) ÷ 4",
+                "Gradient = 0.03 V",
+                "z = 0.059 ÷ 0.03 = 1.97, so **z = 2**"
+              ]
             },
             { "type": "subheading", "text": "Eᶿcell and ΔGᶿ" },
             {
@@ -504,23 +696,33 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Zinc reducing Cu²⁺ has Eᶿcell = +1.10 V. Two electrons are transferred, so n = 2. Find ΔGᶿ."
+            },
+            {
               "type": "worked",
               "items": [
-                "Zn + Cu²⁺ → Zn²⁺ + Cu has Eᶿcell = **+1.10 V** and n = 2",
-                "ΔGᶿ = −2 × 1.10 × 96500 = −212300",
-                "Divide by 1000: ΔGᶿ = **−212 kJ mol⁻¹**"
+                "ΔGᶿ = −2 × 1.10 × 96500",
+                "ΔGᶿ = −212300 J mol⁻¹",
+                "In kJ: ΔGᶿ = **−212 kJ mol⁻¹**"
               ]
             },
             {
               "type": "paragraph",
-              "text": "A positive Eᶿcell always gives a negative ΔGᶿ: the reaction is feasible. To go the other way, rearrange: Eᶿcell = −ΔGᶿ ÷ nF, with ΔGᶿ in J mol⁻¹."
+              "text": "A positive Eᶿcell always gives a negative ΔGᶿ: the reaction is feasible. To find Eᶿcell from ΔGᶿ, rearrange the equation."
             },
+            {
+              "type": "equation",
+              "label": "Cell potential from free energy",
+              "formula": "Eᶿcell = −ΔGᶿ / (nF)",
+              "arrows": [{ "point": "ΔGᶿ", "label": "In J mol⁻¹, not kJ mol⁻¹" }]
+            },
+            { "type": "paragraph", "text": "Find Eᶿcell when ΔGᶿ is −386 kJ mol⁻¹ and n = 2." },
             {
               "type": "worked",
               "items": [
-                "A reaction has ΔGᶿ = **−386 kJ mol⁻¹** and n = 2. Change to joules: −386000 J mol⁻¹",
-                "Eᶿcell = −ΔGᶿ ÷ nF = 386000 ÷ (2 × 96500)",
-                "386000 ÷ 193000 = 2.00",
+                "In joules, ΔGᶿ = −386000 J mol⁻¹",
+                "Eᶿcell = 386000 ÷ (2 × 96500)",
                 "Eᶿcell = **+2.00 V**"
               ]
             },
@@ -529,10 +731,10 @@
               "diagram": {
                 "kind": "practice",
                 "alt": "Calculate ΔGᶿ in kJ mol⁻¹ from a standard cell potential and the number of electrons transferred.",
-                "question": "A cell reaction transfers {n} moles of electrons and has Eᶿcell = +{e} V. Calculate ΔGᶿ in kJ mol⁻¹. F = 96500 C mol⁻¹.",
+                "question": "A cell reaction has n = {n} and Eᶿcell = +{e} V. Calculate ΔGᶿ in kJ mol⁻¹. F = 96500 C mol⁻¹.",
                 "variables": [
                   { "id": "n", "min": 1, "max": 6, "step": 1 },
-                  { "id": "e", "min": 0.2, "max": 2.5, "step": 0.01 }
+                  { "id": "e", "min": 0.21, "max": 2.49, "step": 0.02 }
                 ],
                 "answer": { "formula": "-n * e * 96.5", "unit": "kJ mol⁻¹", "decimals": 1, "tolerance_percent": 1 },
                 "working": [
@@ -559,7 +761,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "73569367-3de7-4034-8ed2-a1a68c12f26d",
       "b2d7f9c2-2d81-4b74-90b5-3e3c4c69172d",

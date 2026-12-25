@@ -54,7 +54,7 @@
         },
         {
           "type": "quick-check",
-          "q": "Which kind of cell never needs to be plugged in to recharge?",
+          "q": "Which kind of cell can keep running without ever being recharged?",
           "options": ["A fuel cell", "A rechargeable cell", "A non-rechargeable cell"],
           "answer": 0,
           "right": "Right. As long as fuel and oxygen keep coming, it keeps working.",
@@ -88,24 +88,34 @@
             {
               "emoji": "➖",
               "lead": "Negative electrode:",
-              "text": "the half-cell with the **more negative** Eᶿ. It is **oxidised** and releases electrons."
+              "text": "the half-cell with the **more negative** Eᶿ. **Oxidation** happens here and releases electrons."
             },
             {
               "emoji": "➕",
               "lead": "Positive electrode:",
-              "text": "the **more positive** Eᶿ. It is **reduced** and takes in electrons."
+              "text": "the half-cell with the **more positive** Eᶿ. **Reduction** happens here and takes in electrons."
             },
             {
               "emoji": "📏",
-              "lead": "The emf",
-              "text": "is Eᶿ(positive) − Eᶿ(negative)."
+              "lead": "The emf:",
+              "text": "the voltage of the whole cell, which is the gap between the two Eᶿ values."
             }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The emf of a cell",
+          "formula": "emf = Eᶿ(positive) − Eᶿ(negative)",
+          "arrows": [
+            { "point": "emf", "label": "Also written Eᶿcell" },
+            { "point": "Eᶿ(positive)", "label": "The positive electrode" },
+            { "point": "Eᶿ(negative)", "label": "The negative electrode" }
           ]
         },
         { "type": "subheading", "text": "Step by step: the lead–acid car battery" },
         {
           "type": "paragraph",
-          "text": "A car battery is a rechargeable storage cell. Here are its two electrodes."
+          "text": "A car battery is a rechargeable storage cell. Use its two half-equations to find its emf and overall equation."
         },
         {
           "type": "table",
@@ -118,17 +128,30 @@
         {
           "type": "worked",
           "items": [
-            "PbO₂ is more positive, so it is the **positive electrode** and goes forwards",
-            "Lead is more negative, so it is the **negative electrode** and runs backwards: Pb + SO₄²⁻ → PbSO₄ + 2e⁻",
-            "Both have 2e⁻, so add them: **Pb + PbO₂ + 4H⁺ + 2SO₄²⁻ → 2PbSO₄ + 2H₂O**",
+            "PbO₂ has the more positive Eᶿ, so it is the **positive electrode** and goes forwards",
+            "Lead has the more negative Eᶿ, so it is the **negative electrode** and runs backwards:",
+            "Pb + SO₄²⁻ → PbSO₄ + 2e⁻",
             "emf = +1.69 − (−0.36) = +2.05",
             "emf = **+2.05 V**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both half-equations have 2e⁻, so add them and cancel the electrons."
+        },
+        {
+          "type": "equation",
+          "label": "Overall, as the battery discharges",
+          "formula": "Pb + PbO₂ + 4H⁺ + 2SO₄²⁻ → 2PbSO₄ + 2H₂O",
+          "arrows": [
+            { "point": "Pb", "in": "Pb +", "label": "Oxidised at the negative electrode" },
+            { "point": "PbO₂", "label": "Reduced at the positive electrode" }
           ]
         },
         { "type": "subheading", "text": "Recharging" },
         {
           "type": "paragraph",
-          "text": "Push a current through the cell the other way and both electrode reactions run in **reverse**. The PbSO₄ turns back into Pb and PbO₂, ready to discharge again. A non-rechargeable cell can't do this, because its reaction can't be reversed."
+          "text": "Push a current through the cell the other way and both electrode reactions run in **reverse**. So the overall equation is written backwards. A non-rechargeable cell can't do this, because its reaction can't be reversed."
         },
         {
           "type": "diagram",
@@ -136,15 +159,15 @@
             "kind": "trail",
             "alt": "Discharging and recharging a lead–acid cell: discharging turns Pb and PbO₂ into PbSO₄; recharging pushes a current the other way and turns PbSO₄ back into Pb and PbO₂.",
             "stops": [
-              { "emoji": "🔋", "label": "Discharge", "word": "Pb + PbO₂ → PbSO₄" },
-              { "emoji": "🔌", "label": "Recharge", "word": "PbSO₄ → Pb + PbO₂" }
+              { "emoji": "🔋", "label": "Discharge", "word": "Pb, PbO₂ become PbSO₄" },
+              { "emoji": "🔌", "label": "Recharge", "word": "PbSO₄ becomes Pb, PbO₂" }
             ]
           }
         },
         {
           "type": "quick-check",
           "q": "In the lead–acid cell, which electrode do the electrons leave from?",
-          "options": ["The lead electrode", "The lead(IV) oxide electrode"],
+          "options": ["The lead one", "The lead(IV) oxide one"],
           "answer": 0,
           "right": "Yes. Lead has the more negative Eᶿ, so it is oxidised and gives up electrons.",
           "wrong": "Not quite. Electrons leave where oxidation happens."
@@ -157,32 +180,110 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A fuel cell is fed a fuel at the negative electrode and oxygen at the positive electrode. The commonest fuel is hydrogen."
+          "text": "A fuel cell is fed a fuel at the negative electrode, where it is oxidised. Oxygen is fed to the positive electrode, where it is reduced. The commonest fuel is hydrogen."
         },
         {
           "type": "list",
           "items": [
             "Each electrode is **porous** and coated in a catalyst such as platinum, so the gases can soak in and react.",
-            "The overall reaction is **2H₂ + O₂ → 2H₂O**, in acid or in alkali.",
             "The emf stays steady as long as fuel and oxygen keep flowing in. It never needs electrical recharging."
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Each half-equation here is written the way it runs. Its Eᶿ is still the value for the reduction, so don't change the sign."
+        },
+        {
           "type": "table",
-          "columns": ["Electrolyte", "Negative electrode (oxidation)", "Positive electrode (reduction)"],
+          "columns": ["Electrode", "Reaction", "Eᶿ / V"],
           "rows": [
-            ["Acidic", "H₂ → 2H⁺ + 2e⁻", "O₂ + 4H⁺ + 4e⁻ → 2H₂O"],
-            ["Alkaline", "H₂ + 2OH⁻ → 2H₂O + 2e⁻", "O₂ + 2H₂O + 4e⁻ → 4OH⁻"]
+            ["Acid: negative electrode", "H₂ → 2H⁺ + 2e⁻", "0.00"],
+            ["Acid: positive electrode", "O₂ + 4H⁺ + 4e⁻ → 2H₂O", "+1.23"],
+            ["Alkali: negative electrode", "H₂ + 2OH⁻ → 2H₂O + 2e⁻", "−0.83"],
+            ["Alkali: positive electrode", "O₂ + 2H₂O + 4e⁻ → 4OH⁻", "+0.40"]
           ]
         },
         {
           "type": "paragraph",
-          "text": "Double the hydrogen half-equation so both sides have 4e⁻, then add. In both electrolytes the H⁺ or OH⁻ cancels and you are left with 2H₂ + O₂ → 2H₂O."
+          "text": "Double the hydrogen half-equation so both have 4e⁻, then add and cancel. Acid and alkali give the same overall equation."
+        },
+        {
+          "type": "equation",
+          "label": "Overall, in acid or in alkali",
+          "formula": "2H₂ + O₂ → 2H₂O",
+          "arrows": [
+            { "point": "2H₂", "in": "2H₂ +", "label": "The fuel is oxidised" },
+            { "point": "O₂", "in": "+ O₂", "label": "Oxygen is reduced" },
+            { "point": "2H₂O", "label": "Water is the only product" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The same overall reaction gives the same emf."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "In acid: 1.23 − 0.00 = **+1.23 V**",
+            "In alkali: 0.40 − (−0.83) = **+1.23 V**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The same emf in acid and in alkali",
+            "alt": "A number line of electrode potential from −1 V to 1.5 V. In alkali the hydrogen electrode is at −0.83 and the oxygen electrode at 0.40. In acid they are at 0 and 1.23. A bar joins each pair, and both bars are 1.23 V long.",
+            "brief": {
+              "kind": "timeline",
+              "scale": {
+                "title": "electrode potential in V",
+                "min": -1,
+                "max": 1.5,
+                "step": 0.5,
+                "ago": false
+              },
+              "events": [
+                {
+                  "at": -0.83,
+                  "name": "H₂, alkali"
+                },
+                {
+                  "at": 0,
+                  "name": "H₂, acid"
+                },
+                {
+                  "at": 0.4,
+                  "name": "O₂, alkali"
+                },
+                {
+                  "at": 1.23,
+                  "name": "O₂, acid"
+                }
+              ],
+              "periods": [
+                {
+                  "from": -0.83,
+                  "to": 0.4,
+                  "name": "alkali: emf 1.23 V"
+                },
+                {
+                  "from": 0,
+                  "to": 1.23,
+                  "name": "acid: emf 1.23 V"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "In alkali, the OH⁻ used at one electrode is made at the other, so the electrolyte is not used up."
         },
         { "type": "subheading", "text": "Other fuels" },
         {
           "type": "paragraph",
-          "text": "**Methanol** and other hydrogen-rich fuels also work. They release H⁺ and electrons, but also make carbon dioxide."
+          "text": "**Methanol** and other hydrogen-rich fuels also work. Methanol is a liquid, so it is easier to store and transport than hydrogen. But it also makes carbon dioxide."
         },
         {
           "type": "equation",
@@ -220,28 +321,47 @@
           "type": "steps",
           "items": [
             {
-              "lead": "Missing half-equation:",
-              "text": "subtract the known half-equation from the overall equation, then balance with H₂O, H⁺ or OH⁻ to match the electrolyte, and add electrons to balance the charge."
-            },
-            {
-              "lead": "Missing Eᶿ:",
-              "text": "rearrange emf = Eᶿ(positive) − Eᶿ(negative).",
-              "why": "Eᶿ(negative) = Eᶿ(positive) − emf, and Eᶿ(positive) = emf + Eᶿ(negative)."
+              "lead": "Find the missing half-equation.",
+              "text": "Subtract the known half-equation from the overall equation. Balance with H₂O, and with H⁺ or OH⁻ to match the electrolyte. Then add electrons to balance the charge."
             },
             {
               "lead": "Check the direction.",
               "text": "The fuel is always oxidised, so its electrons go on the right."
+            },
+            {
+              "lead": "Find the missing Eᶿ.",
+              "text": "Put what you know into the emf equation and rearrange it."
             }
           ]
         },
+        {
+          "type": "equation",
+          "label": "Finding the negative electrode",
+          "formula": "Eᶿ(negative) = Eᶿ(positive) − emf",
+          "arrows": [{ "point": "Eᶿ(positive)", "label": "The electrode you know" }],
+          "where": ["For the positive electrode, Eᶿ(positive) = emf + Eᶿ(negative)."]
+        },
         { "type": "subheading", "text": "Step by step: a hydrazine fuel cell" },
+        {
+          "type": "paragraph",
+          "text": "The emf is 1.56 V, and the positive electrode has Eᶿ = +0.40 V. Find the half-equation and Eᶿ for the negative electrode."
+        },
+        {
+          "type": "table",
+          "columns": ["Part", "Equation"],
+          "rows": [
+            ["Overall, in alkali", "N₂H₄ + O₂ → N₂ + 2H₂O"],
+            ["Positive electrode", "O₂ + 2H₂O + 4e⁻ → 4OH⁻"]
+          ]
+        },
         {
           "type": "worked",
           "items": [
-            "Overall: N₂H₄ + O₂ → N₂ + 2H₂O, in alkali. Positive electrode: O₂ + 2H₂O + 4e⁻ → 4OH⁻, Eᶿ = **+0.40 V**. emf = **1.56 V**",
-            "Take the oxygen side away: N₂H₄ goes to N₂, with 4OH⁻ in and 4H₂O out",
-            "Negative electrode: **N₂H₄ + 4OH⁻ → N₂ + 4H₂O + 4e⁻**",
-            "Eᶿ(negative) = +0.40 − 1.56 = −1.16",
+            "Subtract oxygen's half-equation, atoms first:",
+            "N₂H₄ + 4OH⁻ → N₂ + 4H₂O",
+            "Then add 4e⁻ to balance the charge:",
+            "**N₂H₄ + 4OH⁻ → N₂ + 4H₂O + 4e⁻**",
+            "Eᶿ(negative) = 0.40 − 1.56",
             "Eᶿ(negative) = **−1.16 V**: the sign is part of the answer"
           ]
         },
@@ -250,10 +370,10 @@
           "diagram": {
             "kind": "practice",
             "alt": "Find the standard electrode potential of the negative electrode from the positive electrode's value and the cell's emf.",
-            "question": "A cell's positive electrode has Eᶿ = +{a} V. The cell's emf is {c} V. Calculate Eᶿ for the negative electrode.",
+            "question": "A cell's positive electrode has Eᶿ = +{a} V. The cell's emf is {c} V. Calculate Eᶿ for the negative electrode to 2 decimal places.",
             "variables": [
-              { "id": "a", "min": 0.3, "max": 1.3, "step": 0.01 },
-              { "id": "c", "min": 1.4, "max": 2.6, "step": 0.01 }
+              { "id": "a", "min": 0.31, "max": 1.29, "step": 0.02 },
+              { "id": "c", "min": 1.41, "max": 2.59, "step": 0.02 }
             ],
             "answer": { "formula": "a - c", "unit": "V", "decimals": 2 },
             "working": [
@@ -302,7 +422,7 @@
         },
         {
           "type": "tip",
-          "text": "\"More efficient\" on its own earns nothing on one mark scheme. Name the harmless product, or say it is less reliant on fossil fuels."
+          "text": "\"More efficient\" on its own earns nothing on one mark scheme. Say what is better: water is a harmless product, or less energy is wasted as heat than in a petrol engine."
         },
         {
           "type": "diagram",
@@ -317,7 +437,7 @@
               { "text": "A current in reverse remakes its reactants", "group": 1 },
               { "text": "Used many times, charged in between", "group": 1 },
               { "text": "Fuel and oxygen are fed in while it runs", "group": 2 },
-              { "text": "It never needs electrical recharging", "group": 2 }
+              { "text": "It keeps running without being recharged", "group": 2 }
             ]
           }
         }
@@ -421,33 +541,28 @@
               "text": "Your course asks you to know the simplified reactions in a lithium cell, the rechargeable cell in phones and laptops."
             },
             {
-              "type": "rows",
-              "items": [
-                {
-                  "emoji": "➖",
-                  "lead": "Negative electrode:",
-                  "text": "Li → Li⁺ + e⁻. Lithium is oxidised."
-                },
-                {
-                  "emoji": "➕",
-                  "lead": "Positive electrode:",
-                  "text": "Li⁺ + CoO₂ + e⁻ → Li⁺[CoO₂]⁻. Cobalt(IV) oxide is reduced."
-                },
-                {
-                  "emoji": "🔁",
-                  "lead": "Recharging",
-                  "text": "runs both reactions backwards, moving lithium back to the negative electrode."
-                }
-              ]
+              "type": "equation",
+              "label": "Negative electrode: oxidation",
+              "formula": "Li → Li⁺ + e⁻",
+              "arrows": [{ "point": "Li", "in": "Li →", "label": "Lithium is oxidised" }]
+            },
+            {
+              "type": "equation",
+              "label": "Positive electrode: reduction",
+              "formula": "Li⁺ + CoO₂ + e⁻ → Li⁺[CoO₂]⁻",
+              "arrows": [
+                { "point": "CoO₂", "in": "+ CoO₂ +", "label": "Cobalt(IV) oxide is reduced" }
+              ],
+              "where": ["Overall: Li + CoO₂ → Li⁺[CoO₂]⁻."]
             },
             {
               "type": "paragraph",
-              "text": "Lithium has a very negative Eᶿ, so its cells give a large EMF from a light electrode."
+              "text": "Recharging runs both reactions backwards, moving lithium back to the negative electrode. Lithium has a very negative Eᶿ, so its cells give a large emf from a light electrode."
             },
             {
               "type": "quick-check",
               "q": "In a lithium cell, which way do electrons flow in the external circuit?",
-              "options": ["From the lithium electrode to the cobalt oxide electrode", "From the cobalt oxide electrode to the lithium electrode"],
+              "options": ["From lithium to cobalt oxide", "From cobalt oxide to lithium"],
               "answer": 0,
               "right": "Right. Lithium is oxidised, so electrons leave from it.",
               "wrong": "Not quite. Which electrode releases electrons?"
@@ -462,7 +577,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "58d695cd-32d5-4b1d-b8d0-0123d767dbaa",
       "1ee9bcce-e836-4cfc-9de1-1afeb956fa4e",
