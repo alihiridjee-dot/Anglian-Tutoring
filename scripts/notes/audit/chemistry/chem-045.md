@@ -16,6 +16,7 @@
 - [precision] cambridge_igcse.e0.b0: said the course adds thymolphthalein to the others. It uses it in place of phenolphthalein, which it does not ask for. Now says so.
 - [page] edexcel_igcse.e0.b1: on a phone each row was headed by a bare number. The names of the bands now come first.
 - [left] How strength and dilution change the pH is taught in chem-046, and damp litmus as a test for ammonia in chem-047 and chem-090.
+- [readability] s2.b8 (2026-12-25, after signing): "The strength of an acid changes its pH too: that is the next topic.": notes have no order on the site, and every course has that note, so it is named. It now reads: "The strength of an acid changes its pH too, as the note on strong and weak acids shows."
 
 ## Check
 
@@ -27,5 +28,6 @@ All 12 changes confirmed, two of them reworded. Looked at on the phone in `aqa`,
 - s2.b1: the [wanted] line is right. No kind draws a pH scale: the timeline counts only years, and the scale to read has no pH meter.
 - cambridge_igcse.e0.b0: held against every pack. This course's points and questions never name phenolphthalein.
 - The [left] line is right.
+- s2.b8 (2026-12-25, after signing): confirmed. All six courses read this line, and each has a spec point that leads to the note on strong and weak acids, which has a whole stop on how strength changes the pH. The line reads well where it stands. The other pointer here, "Salts get their own topic" (s1.b7), names its topic, and all six courses have the note on neutralisation and salts, so it stays. No line sends anyone to a "later" or "next" note. The stop was read on the phone.
 
-Signed 2026-12-23 (c52f02c51f).
+Signed 2026-12-25 (c8fabc842b).

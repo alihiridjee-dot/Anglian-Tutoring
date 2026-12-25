@@ -24,6 +24,7 @@
 - [readability] s4.b3: "heat" is now "temperature", the word in the rest of the note.
 - [readability] ocr.e0.b1: half-sentences such as "Endothermic: a higher one" are now whole sentences.
 - [page] s2.b3: on a phone the table's rows were headed only "Exothermic" and "Endothermic". They now say it is the forward reaction.
+- [readability] s4.b4 (2026-12-25, after signing): "That is in its own note.": AQA Trilogy and Edexcel IGCSE don't have the note on conditions for industrial processes, so the pointer is out.
 
 ## Check
 
@@ -41,5 +42,6 @@ All 19 changes confirmed, three of them reworded. Looked at on the phone in all 
 - s1.b3 and s3.b6: the fourth change and the "no gases" case were both held against their questions, and both are right.
 - Length: the note is 19.6% longer, near the limit. What was added is asked for in the pack, or explains a word the note already used, so nothing was cut.
 - Both [wanted] lines are right: no kind draws a sealed tube, or a gas syringe with its molecules in it, and a particle holds three atoms at most.
+- s4.b4 (2026-12-25, after signing): confirmed. All six courses read this line, and AQA Trilogy and Edexcel IGCSE have no spec point that leads to the note on conditions for industrial processes. Neither of them asks about those conditions, so nothing goes in the pointer's place. What is left is true for every course and stands on its own: the shift is not all that decides the conditions. No other line here names another note or sends anyone to a "later" or "next" one. The stop was read on the phone.
 
-Signed 2026-12-23 (7e1a085cae).
+Signed 2026-12-25 (7abed5bec3).

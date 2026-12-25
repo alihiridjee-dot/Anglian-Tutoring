@@ -18,6 +18,7 @@
 - [page] ocr.e0.b0 and cambridge_igcse.e0.b0: the tier stood in the heading and again under it. It stays in the heading and in the quick check.
 
 Worked through and found right: the points of both curves, worked out again at 5000 K and 4000 K, and their peaks (0.58 μm and 0.72 μm); the definition of a perfect black body; the four choices in the picker; the 1200 W and 900 W check; every other quick check; the five worked examples and their tips against their questions and schemes.
+- [readability] s2.b4 (2026-12-25, after signing): "The practical note shows how to test surfaces like these.": OCR doesn't have that note, so the sentence now says it is for some courses. It now reads: "Some courses also ask you to test surfaces like these in a practical, which has its own note."
 
 ## Check
 
@@ -31,5 +32,6 @@ Worked through and found right: the points of both curves, worked out again at 5
 - The three choices under "The temperature of the Earth" are alike in length, and only one is right. There is no sunlight at night to reflect.
 - The two extra lines for `ocr` match what its schemes credit. "One reason" for the fins is right: they warm the air as well.
 - The [wanted] line stands. No kind draws the Sun, the Earth and the greenhouse gases, and the trail is not to be replaced.
+- Altered, s2.b4 (2026-12-25, after signing): the reason is true, because OCR has no spec point that leads to the note on the practical. But the new line still said the practical "has its own note", and OCR reads that line too. Those words are out. It now reads "Some courses also ask you to test surfaces like these in a practical." The other five courses all have that note, so the line is true for all six. No other line here names another note or sends anyone to a "later" or "next" one. The stop was read on the phone after the change.
 
-Signed 2026-12-24 (3266b54c9a).
+Signed 2026-12-25 (add10ffa0b).

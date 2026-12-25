@@ -14,6 +14,7 @@
 - [left] s2.b7: the practice was worked at both ends. It gives 25.0% and 93.3%, and energy from ore is always above energy from scrap.
 - [left] s3.b2: life cycle assessments and biological extraction are one line each here, since they have their own notes.
 - [left] `cambridge_igcse` and `edexcel_igcse` have no worked example. The first has only a question whose options are not in the pack, and two on another topic. The second has no main point here.
+- [readability] s3.b2 (2026-12-25, after signing): "from start to finish: they have their own note. Plants and bacteria can also extract metals from low-grade ores and waste, which the biological extraction note covers.": Cambridge IGCSE has neither of the two notes and Edexcel IGCSE only the second, so both pointers are out. It now reads: "from start to finish. Plants and bacteria can also extract metals from low-grade ores and waste."
 
 ## Check
 
@@ -28,5 +29,6 @@ All 8 changes confirmed, three of them reworded. Looked at on the phone in the `
 - The four shortened quick checks each still have one right option, and what left the option is in its feedback.
 - s2.b7 worked at both ends again: 25.0% and 93.3%.
 - No third picture is needed: the plastics stop is reasons, and the metal trail already shows its order.
+- s3.b2 (2026-12-25, after signing): confirmed. All six courses read this line. Cambridge IGCSE has no spec point that leads to the note on life cycle assessments or to the one on biological extraction, and Edexcel IGCSE has one only for the second. The other four have both notes. What is left is two whole sentences, both right, and the row on the environment just above shows which impact is meant, so nothing goes in the pointers' place. No other line here names another note or sends anyone to a "later" or "next" one. The stop was read on the phone.
 
-Signed 2026-12-23 (624e01f0ba).
+Signed 2026-12-25 (d43509acc6).

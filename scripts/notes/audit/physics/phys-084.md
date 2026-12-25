@@ -22,6 +22,7 @@
 - [page] s2.b2 to s2.b4: two paragraphs in a row carried the hardest idea in the note. Now one row for each position of the coil, then the line on why the current has to reverse. The commutator and the brushes have their own small heading, since they are not part of why it stops.
 
 Worked through and found right: the key idea; the split ring and the brushes against the three `cambridge_igcse` and `edexcel_igcse` schemes on them; all six choices in the predictor; the order of half a turn and its one free pair; every quick check; the trail's order; the five cards and their marks; the four worked examples against their questions and schemes, and each tip against the schemes.
+- [readability] s3.b7 (2026-12-25, after signing): "That is in the electromagnetic induction note.": AQA Trilogy doesn't have that note, so the pointer is out.
 
 ## Check
 
@@ -37,5 +38,6 @@ Worked through and found right: the key idea; the split ring and the brushes aga
 - `edexcel_igcse` question: seven answer points, one for each of the seven in its scheme, so "any four" is right.
 - New card: down is right, since the current runs the other way in that side. Two marks, two points.
 - The three `[wanted]` lines stand: no kind draws a coil on an axle or a loudspeaker cut open. A beam on a pivot would teach the wrong thing.
+- s3.b7 (2026-12-25, after signing): confirmed. All six courses read this line, and only AQA Trilogy has no spec point that leads to the note on electromagnetic induction, or to the one on generators. It doesn't ask for either. What is left is a whole sentence and right, and "motion makes a current" says what the reverse of a motor is, so nothing goes in the pointer's place. No other line here names another note or sends anyone to a "later" or "next" one. The stop was read on the phone.
 
-Signed 2026-12-24 (124ab81b1e).
+Signed 2026-12-25 (7320df9e8e).

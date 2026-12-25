@@ -15,6 +15,7 @@
 - [page] `aqa`, `edexcel` and `ocr` worked examples: the results were lines of text that broke between a number and its °C on a phone. Now the tables that the questions have.
 - [left] Nothing here on ΔH, which one course's Supplement point ties to this note: chem-061 has a whole stop on it.
 - [left] The energy of the reactants and the products is words only here: chem-061 draws it as a reaction profile.
+- [readability] s3.b5 (2026-12-25, after signing): "The practical itself is in its own note.": Cambridge IGCSE doesn't have that note, so the pointer is out.
 
 ## Check
 
@@ -27,5 +28,6 @@ All 10 changes confirmed. Looked at on the phone, the whole page in `aqa` and th
 - `cambridge_igcse` worked example: the scheme does give one mark for the container and the measuring apparatus together, so the points now match it. There are seven points for six marks, as the tip says.
 - "Heat energy": `edexcel_igcse` does turn down "energy" alone, in two questions.
 - The [wanted] line is right, and so are the two [left] lines: chem-061 draws the two reaction profiles and has the stop on ΔH.
+- s3.b5 (2026-12-25, after signing): confirmed. All six courses read this line, and only Cambridge IGCSE has no spec point that leads to the note on the practical. "This way" still points back to the two readings in s3.b2, which the graph just above shows, and the box for the temperature change comes straight after, so nothing goes in the pointer's place. The other five courses reach the practical from their own spec points. No other line here names another note or sends anyone to a "later" or "next" one. The stop was read on the phone.
 
-Signed 2026-12-23 (0bb469ac2c).
+Signed 2026-12-25 (015378dc7d).

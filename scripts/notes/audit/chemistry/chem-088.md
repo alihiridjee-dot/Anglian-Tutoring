@@ -14,6 +14,7 @@
 - [readability] s1.b2: both rows only repeated the table above them. They now say why hydrogen pops, with the water it forms, and why the splint relights in oxygen.
 - [readability] s3.b0: "it" stood for the paper and then for the gas in one clause. Reworded.
 - [readability] cambridge_igcse.e0.b1: the tubes in the picture are labelled KMnO₄, a formula the words never gave. Added beside the name.
+- [readability] s3.b8 (2026-12-25, after signing): "The tests for ions have a note of their own.": AQA Trilogy has no note on testing for ions, and the other courses have three, so the pointer is out.
 
 ## Check
 
@@ -27,5 +28,6 @@ All 9 changes confirmed. Looked at on the phone in all five layers and on the de
 - s1.b2: hydrogen burning in air does form water. Oxygen itself does not burn, it helps the wood to. The pop and the relighting are still in bold in both rows.
 - `cambridge_igcse`: KMnO₄ is the right formula, and it matches the label on the tube.
 - Both [wanted] lines are right. No kind draws a splint, or two tubes joined by a delivery tube.
+- s3.b8 (2026-12-25, after signing): confirmed. All six courses read this line, and AQA Trilogy has no spec point that leads to any note on testing for ions. The other five have the three on flame tests, metal hydroxides and negative ions. What is left is a whole sentence and right: warming an ammonium compound with sodium hydroxide solution gives off ammonia. It sits under the ammonia test and tells students where the gas comes from, so nothing goes in the pointer's place. No other line here names another note or sends anyone to a "later" or "next" one. The stop was read on the phone.
 
-Signed 2026-12-23 (59c42c4e3c).
+Signed 2026-12-25 (8af464d2fd).
