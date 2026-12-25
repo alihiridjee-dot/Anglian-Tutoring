@@ -298,6 +298,7 @@ describe("small letters typed with _ or ^", () => {
 
   test("a label's letters typed at full size are drawn low", () => {
     expect(seen("Kc, Kp and pKa")).toBe("K⌄c|, K⌄p| and pK⌄a|");
+    expect(seen("Ksp, Kpc and Kstab")).toBe("K⌄sp|, K⌄pc| and K⌄stab|");
     expect(seen("Rf = 0.6, λt½ = ln 2")).toBe("R⌄f| = 0.6, λt⌄½| = ln 2");
     expect(seen("Vout ÷ Vin, then Vmax")).toBe("V⌄out| ÷ V⌄in|, then V⌄max|");
     expect(seen("ADP + Pi, not Pipette")).toBe("ADP + P⌄i|, not Pipette");

@@ -1480,8 +1480,8 @@ const SMALL = new RegExp(
     /([ₙₓᵣ]*[ₐₑₕᵢⱼₖₗₘₒₚₛₜᵤᵥᵦᵧᵨᵩᵪ][ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪ]*)|([ᵝᵞᵟ])/u,
     // Which energy change it is: ΔfH, ΔLEH, ΔSsystem, Eᶿcell. Then the standard sign itself.
     /((?<=Δ)(?!pH)(?:[a-z]{1,4}|LE|Ldiss)(?=[GHS](?![a-z]))|(?<=Δ[GHS][ᶿ⦵]?)[a-z]+(?!\p{L})|(?<=E[ᶿ⦵]?)cell)|([ᶿ⦵])/u,
-    // Letters typed at full size: Ka, pKw, Kc, Rf, Ea, Vmax, Vout, t½, and the phosphate Pi.
-    /((?<=(?<![A-Za-z])(?:p?K))[abcmpw](?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])P)i(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
+    // Letters typed at full size: Ka, pKw, Kc, Ksp, Rf, Ea, Vmax, Vout, t½, and the phosphate Pi.
+    /((?<=(?<![A-Za-z])(?:p?K))(?:[abcmpw]|sp|pc|stab)(?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])P)i(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
     // A particle's two numbers: ¹₀n, ⁰₋₁e, ⁴₂α. SciText stacks them only before a capital, ²³⁸₉₂U.
     /([⁰¹²³⁴-⁹]+(?:[₊₋][₀-₉]+|[₀-₉]+(?=[α-ω]|[enp](?!\p{L}))))/u,
   ]
@@ -1527,7 +1527,7 @@ const OWN_CASE = new RegExp(
     // NaOH, pH, aA(g), HCl, C–Br, Co²⁺ and Cl₂, up to the next space or comma.
     /[^\s,]*(?:[a-z][A-Z]|[A-Z]{2}[a-z]|\b[A-Z][a-z]?–[A-Z][a-z]\b|[A-Z][a-z][₀-₉⁰¹²³⁴-⁹⁺⁻]|\((?:s|l|g|aq)\))[^\s,]*/,
     /[α-ω][⁺⁻]?/,
-    /\b(?:K[acpw]|Rf|[AM]r)\b/,
+    /\b(?:K(?:[acpw]|sp|pc|stab)|Rf|[AM]r)\b/,
     /\b[a-z]{1,3}\/[a-z]{1,2}[²³]?/,
     // A letter on its own is a symbol (v, a t-test), except the word "a".
     /(?<![\w.'’-])(?:[b-z](?![\w.'’])|a$)/,
