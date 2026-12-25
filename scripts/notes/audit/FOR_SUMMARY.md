@@ -24,6 +24,14 @@ Things the runner saw that no note's audit file says. Fold them into
   ichem-007 to ichem-012), so they still show in the page's older layout.
 - **On a desktop**, a picture of one or two test tubes is drawn very large: its
   words are 26 px, bigger than the text around it.
+- **Edexcel IGCSE, single subject or Double Award**: a point whose code ends in B,
+  C or P (such as 8.13P) is only for the single subject. 104 notes have one. 30 of
+  them carry a "(Biology only)" kind of line and 74 say nothing. The site has no
+  Double Award course, so this matters only if some students take it.
+- **Circuits**: the biggest group of missing pictures after lab set-ups, plants and
+  body drawings, about 35 in 19 notes. The site draws circuits for questions with
+  a paid model whose layout is then checked, and a note's pictures are drawn by
+  code alone, so no note can have one. One circuit drawer in code would fill them.
 
 ## Five fixes ready for a yes
 
@@ -91,6 +99,12 @@ made. Each is tested, alone and with the others, and the full test run passes.
   reach 44, or meet their neighbour where rows of chips sit closer than that.
   The chips look the same. The activities' buttons (Check, Reset and so on) were
   the only square ones on the site, and now have the site's round corners.
+- An accessibility audit (axe) of 72 notes, and of 41 after every control had been
+  used: one thing to change. A step's name was a heading at the wrong level in 581
+  of the 869 step lists, so a screen reader put it under "Quick check". Fixed, and
+  nothing looks different.
+- Six whole notes read from top to bottom as a phone shows them, two of them on a
+  computer too: they read well.
 - Words touching the outline of a shape, measured from the ink of the letters:
   1,061 still pictures, and 256 states of the drawn activities. One was found,
   the substrate's name in the enzyme activity, and it is fixed. A graph's pale
