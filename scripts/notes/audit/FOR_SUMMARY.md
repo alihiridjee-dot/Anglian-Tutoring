@@ -159,7 +159,13 @@ made. Each is tested, alone and with the others, and the full test run passes.
   are set in two rows. The drawn activities were tested in every option and at
   both ends of every slider (256 states): one key ran together, and that is fixed.
 
-## The first drawing to add for A-level chemistry
+## The first two drawings to add for A-level chemistry
+
+Curly arrows. Eleven notes teach a mechanism (achem-067, 070, 071, 073, 074, 076,
+077, 078, 080, 081 and 088), every A-level course asks students to draw one, and no
+kind can: the notes tell the arrows in words. `displayed-formula` already knows where
+each atom and bond is, so it may only need an option for an arrow that starts at a
+bond or a lone pair and ends at an atom or a bond, with the lone pairs drawn.
 
 The Born–Haber cycle as a ladder of energy levels: a line for each step with its
 species, and arrows up and down between them. Every A-level course prints it, it can
