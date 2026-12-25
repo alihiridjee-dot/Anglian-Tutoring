@@ -16,6 +16,10 @@ Things the runner saw that no note's audit file says. Fold them into
 - **F = BIl in phys-083 and aphys-073**: a capital I and a small l look the same
   in both of the site's typefaces, and neither has an l with a tail. Both have
   the curly ℓ, which would tell them apart. The exam papers print an l.
+- **Four notes on hold still point where a student may not be able to go**:
+  bio-129 (s3.b2), bio-130 (s0.b1), phys-091 (s4.b2) and ichem-006 (s3.b4) say
+  "the next note" or name a note that one of their courses doesn't have. The
+  same fault is out of every signed note.
 - **Seventeen of the notes on hold** have no stops (ibio-007 to ibio-017,
   ichem-007 to ichem-012), so they still show in the page's older layout.
 - **On a desktop**, a picture of one or two test tubes is drawn very large: its
@@ -90,6 +94,35 @@ made. Each is tested, alone and with the others, and the full test run passes.
   at together at a phone's width: nothing wrong or unreadable beyond what is
   listed here (the lopsided electrons, the orbit labels, small graph labels).
 - A tablet's width (768 px), in 164 notes: nothing sticks out or is cut off.
+- The very smallest phones (320 px), all 655: four A-level chemistry notes lost
+  the end of a long formula, and that is fixed on the page.
+- Words printed over other words, in the 994 pictures that have any: none, now
+  that the names under a crowded chromatography plate are set in two rows.
+
+## Missing pictures that a kind the site has nearly draws
+
+Most of the `[wanted]` pictures need a drawing the site has no kind for. These
+need only one more option on a kind that is already there, so they are the cheap
+ones to ask for first. (Add to this list from the A-level notes.)
+
+- The orbits without their force and speed arrows, as satellites over the Earth:
+  iphys-011, phys-074. With an ellipse, for a comet: iphys-014.
+- The Hertzsprung-Russell diagram with absolute magnitude up the side: iphys-016.
+- A bar chart whose bars touch, which makes it a histogram: bio-103.
+- The Periodic Table with some boxes shaded, or with words in one: chem-008,
+  chem-009, chem-029.
+- Particles with a + or a − in them, or with arrows for how fast they move, or in
+  a smaller box: chem-014, chem-019, chem-070, phys-031.
+- An energy profile with numbers up the side, or with two flat lines and no
+  curve: chem-061 (twice).
+- A Sankey diagram with two stages: phys-006.
+- Forces drawn into a box, not only out of it, or two in one direction: phys-047,
+  phys-051, phys-056.
+- Rays in a semicircular block, for the critical angle: iphys-009, phys-068,
+  phys-070.
+- Three vectors joined tip to tail: phys-046.
+- A line graph with a scale on each side, or with a triangle under its tangent:
+  chem-096, chem-067.
 
 ## The 56 notes finished before this run
 
