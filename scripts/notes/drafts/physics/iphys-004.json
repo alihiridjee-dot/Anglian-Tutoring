@@ -89,7 +89,7 @@
         },
         {
           "type": "quick-check",
-          "q": "A sealed bag holds water and air. Both warm up by the same amount. Which grows more?",
+          "q": "A sealed bag holds equal volumes of water and air. Both warm up by the same amount. Which grows more?",
           "options": [
             "The air",
             "The water",
@@ -133,8 +133,36 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Here is a thermometer in water at 60 °C. The liquid in the bulb has expanded, and the only way out is up the tube."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A thermometer at 60 °C",
+            "alt": "A thermometer with a bulb at the bottom, a narrow tube above it and a scale from 0 to 100 °C. The liquid from the bulb has risen up the tube to the 60 °C mark.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "thermometer",
+              "min": 0,
+              "max": 100,
+              "step": 20,
+              "minor": 2,
+              "readings": [
+                60
+              ],
+              "unit": "°C"
+            }
+          }
+        },
+        {
           "type": "subheading",
           "text": "How a thermostat switches off"
+        },
+        {
+          "type": "paragraph",
+          "text": "A **thermostat** keeps a room at a set temperature. In this one, a bimetallic strip is part of the heater's circuit."
         },
         {
           "type": "diagram",
@@ -167,7 +195,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The strip always bends so that the metal that expands more is on the **outside** of the curve. When the room cools, it straightens and the heater comes back on."
+          "text": "When heated, the strip bends with the metal that expands more on the **outside** of the curve. When the room cools, the strip straightens and the heater comes back on."
         },
         {
           "type": "quick-check",
@@ -266,12 +294,12 @@
           "type": "quick-check",
           "q": "Why are power cables hung loosely between pylons?",
           "options": [
-            "So they can contract in cold weather without snapping",
+            "So they don't snap when cold",
             "So they carry more current",
             "So birds can sit on them"
           ],
           "answer": 0,
-          "right": "Yes. In cold weather they get shorter, so the slack stops them pulling tight.",
+          "right": "Yes. In cold weather they contract, and the slack stops them pulling tight.",
           "wrong": "Not quite. Think about what happens to a metal cable's length on a freezing night."
         }
       ]
@@ -285,13 +313,13 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Supplement) The particle model explains why materials expand, and why gases expand most."
+          "text": "(Supplement) The particle model explains why materials expand, and why gases expand most. Here is how the particles are arranged in each state."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Particles in a solid, a liquid and a gas",
+            "title": "Particles in a solid (A), a liquid (B) and a gas (C)",
             "alt": "Three boxes. A: a solid, particles touching in regular rows. B: a liquid, particles touching but jumbled. C: a gas, a few particles far apart.",
             "brief": {
               "kind": "particle-diagram",
@@ -413,7 +441,7 @@
             },
             {
               "wrong": "Hot objects get heavier",
-              "right": "The **mass** doesn't change, only the volume"
+              "right": "The **mass** stays the same. The volume goes up, so the **density** goes down"
             }
           ]
         },
@@ -422,8 +450,8 @@
           "q": "(Supplement) Why does a liquid expand more than a solid?",
           "options": [
             "The forces between its particles are weaker",
-            "Its particles are bigger",
-            "It has more particles"
+            "The particles in it get bigger when heated",
+            "The number of particles in it goes up"
           ],
           "answer": 0,
           "right": "Right. Weaker forces let the particles move further apart.",
@@ -461,7 +489,7 @@
       ]
     },
     {
-      "q": "A metal ball just fits through a metal ring. After the ball is heated, it will not fit. What has changed about the ball, and what has not?",
+      "q": "A metal ball just fits through a metal ring. After the ball is heated, it will not fit. What has happened to the ball's volume, and to its mass?",
       "a": "Its volume has increased because it expanded. Its mass is the same.",
       "marks": 2,
       "points": [
@@ -471,7 +499,7 @@
     },
     {
       "q": "(Supplement) A glass jug of water is heated. The water expands much more than the glass. Explain this in terms of particles.",
-      "a": "Both sets of particles gain energy and move further apart. The forces between water particles are weaker than in the solid glass, so they move further apart.",
+      "a": "Both sets of particles gain energy and move further apart. The forces between particles are weaker in the water than in the solid glass, so the water particles spread out more.",
       "marks": 2,
       "points": [
         "Particles gain energy and their **average separation** increases.",
@@ -516,6 +544,6 @@
       "c80d063e-5499-4ce0-852d-6766057d2fa2"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

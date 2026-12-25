@@ -33,7 +33,7 @@
             },
             {
               "term": "Oscillation",
-              "meaning": "One complete swing, out and back to where it started."
+              "meaning": "One complete swing, from one side to the other and back again."
             },
             {
               "term": "Period",
@@ -92,26 +92,30 @@
             {
               "emoji": "↔️",
               "lead": "Two ends:",
-              "text": "read both ends and subtract. The end of a ruler may be worn, so you need not start at zero."
+              "text": "read both ends and subtract. The end of a ruler may be worn, so it is safer not to start at zero."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The small marks on a ruler are 1 mm apart, so read each end to the **nearest millimetre**. That is one decimal place in cm, or three in m."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "Reading a length",
-            "alt": "A ruler marked in centimetres from 0 to 8 cm, every 0.2 cm. An object's left end lies at 1.0 cm and its right end at 6.4 cm, so it is 5.4 cm long.",
+            "alt": "A ruler marked in centimetres from 0 to 5 cm, every 0.1 cm. An object's left end lies at 1.2 cm and its right end at 4.7 cm, so it is 3.5 cm long.",
             "brief": {
               "kind": "scale-reading",
               "instrument": "ruler",
               "min": 0,
-              "max": 8,
+              "max": 5,
               "step": 1,
-              "minor": 5,
+              "minor": 10,
               "readings": [
-                1.0,
-                6.4
+                1.2,
+                4.7
               ],
               "unit": "cm"
             }
@@ -120,8 +124,9 @@
         {
           "type": "worked",
           "items": [
-            "The left end is at **1.0 cm** and the right end is at **6.4 cm**.",
-            "length = 6.4 − 1.0 = **5.4 cm**"
+            "The left end is at **1.2 cm** and the right end is at **4.7 cm**.",
+            "length = 4.7 − 1.2 = **3.5 cm**",
+            "That is 35 mm, or 0.035 m."
           ]
         },
         {
@@ -181,7 +186,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how to read the volume of a liquid in a measuring cylinder."
+          "text": "This stop covers how to find the volume of a liquid, or of a solid, with a measuring cylinder."
         },
         {
           "type": "rows",
@@ -229,6 +234,28 @@
           }
         },
         {
+          "type": "worked",
+          "items": [
+            "There are 5 small spaces from one number to the next, so each is 10 ÷ 5 = 2 cm³.",
+            "The bottom of the curve is 2 spaces above 30, so the volume is 30 + 4 = **34 cm³**."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "An object with no straight sides"
+        },
+        {
+          "type": "paragraph",
+          "text": "Water can measure a stone. Read the volume of the water in a measuring cylinder, then lower the stone in on a thread until it is covered. The reading goes up by the **volume of the stone**."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The water in the picture reads **34 cm³**. With a stone in it, it reads **46 cm³**.",
+            "volume of stone = 46 − 34 = **12 cm³**"
+          ]
+        },
+        {
           "type": "mistakes",
           "items": [
             {
@@ -247,14 +274,14 @@
         },
         {
           "type": "quick-check",
-          "q": "A cylinder has numbered marks every 10 cm³, with 5 small spaces between them. What is one small space worth?",
+          "q": "A cylinder has numbered marks every 20 cm³, with 4 small spaces between them. What is one small space worth?",
           "options": [
-            "2 cm³",
             "5 cm³",
+            "4 cm³",
             "1 cm³"
           ],
           "answer": 0,
-          "right": "Right. 10 ÷ 5 = 2 cm³ per space.",
+          "right": "Right. 20 ÷ 4 = 5 cm³ per space.",
           "wrong": "Not quite. Share the gap between two numbers by the number of spaces."
         }
       ]
@@ -330,7 +357,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "One sheet of paper, or one swing of a pendulum, is too small to measure well on its own. Measure many together, then divide."
+          "text": "One sheet of paper is too thin, and one swing of a pendulum too quick, to measure well on its own. Measure many together, then divide to get an **average** for one."
         },
         {
           "type": "fraction",
@@ -341,8 +368,9 @@
         {
           "type": "worked",
           "items": [
-            "A stack of **120 sheets** of card is **14.4 mm** thick.",
-            "one sheet = 14.4 ÷ 120 = **0.12 mm**"
+            "A stack of **120 sheets** of paper is **14.4 mm** thick.",
+            "one sheet = 14.4 ÷ 120 = **0.12 mm**",
+            "This is an average, as the sheets may not all be exactly alike."
           ]
         },
         {
@@ -350,10 +378,14 @@
           "text": "The period of a pendulum"
         },
         {
+          "type": "paragraph",
+          "text": "A pendulum is a small mass, called the **bob**, swinging on a string. This is how to find its period."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Finding the period of a pendulum: pick a marker point, time 20 swings, divide by 20, then repeat and average.",
+            "alt": "Finding the period of a pendulum: pick a marker point, time 20 oscillations, divide by 20, then repeat and average.",
             "stops": [
               {
                 "emoji": "📍",
@@ -379,21 +411,30 @@
           }
         },
         {
+          "type": "list",
+          "items": [
+            "Put a marker behind the **middle** of the swing. The bob moves fastest there, so the moment it passes is clear.",
+            "Count \"zero\", not \"one\", as you start the timer.",
+            "The bob passes the marker twice in each oscillation, so count it only when it is going the **same way**."
+          ]
+        },
+        {
           "type": "worked",
           "items": [
             "20 oscillations take **31.6 s**.",
-            "period = 31.6 ÷ 20 = **1.58 s**"
+            "period = 31.6 ÷ 20 = **1.58 s**",
+            "31.6 s has 3 significant figures, so give the period to 3 as well."
           ]
         },
         {
           "type": "paragraph",
-          "text": "Why bother with 20? Your reaction time error is the same whether you time one swing or twenty. Over a longer time, it is a much smaller part of the result."
+          "text": "Why bother with 20? Your reaction time error is the same whether you time one oscillation or twenty. Over a longer time, it is a much smaller part of the result."
         },
         {
           "type": "worked",
           "items": [
-            "Timing one swing of 1.6 s, a 0.2 s error is 0.2 ÷ 1.6 × 100 = **12.5%**.",
-            "Timing 20 swings, 32 s, the same error is 0.2 ÷ 32 × 100 = **0.625%**."
+            "Timing one oscillation of 1.6 s, a 0.2 s error is 0.2 ÷ 1.6 × 100 = **12.5%**.",
+            "Timing 20 oscillations, 32 s, the same error is 0.2 ÷ 32 × 100 = **0.625%**."
           ]
         },
         {
@@ -429,10 +470,6 @@
           }
         },
         {
-          "type": "paragraph",
-          "text": "Start and stop the timer each time the bob passes the **same point**. The middle of the swing is best: the bob moves fastest there, so the moment it passes is easy to see."
-        },
-        {
           "type": "quick-check",
           "q": "A pile of 50 coins is 9.0 cm tall. How thick is one coin?",
           "options": [
@@ -463,6 +500,16 @@
       "marks": 1,
       "points": [
         "**30 cm³**"
+      ]
+    },
+    {
+      "q": "You have a measuring cylinder and some water. Describe how to find the volume of a small metal bolt.",
+      "a": "Read the volume of the water at eye level. Lower the bolt in until the water covers it, and read the new volume. Subtract the first reading from the second.",
+      "marks": 3,
+      "points": [
+        "Read the volume of the **water** on its own.",
+        "Lower the bolt in until it is covered, and **read again**.",
+        "**Subtract** to find the volume of the bolt."
       ]
     },
     {
@@ -534,6 +581,6 @@
       "ca94bc6f-2a7f-4918-a458-7399bd29995e"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

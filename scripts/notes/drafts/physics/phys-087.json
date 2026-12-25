@@ -3,7 +3,7 @@
   "concept_id": "phys-087",
   "subject": "physics",
   "title": "Transformers",
-  "key_idea": "A transformer changes the size of an **alternating** p.d. An a.c. in the primary coil makes a changing field in the iron core, inducing a p.d. in the secondary. **Vₚ ÷ Vₛ = Nₚ ÷ Nₛ**, and at 100% efficiency **Vₚ × Iₚ = Vₛ × Iₛ**.",
+  "key_idea": "A transformer changes the size of an **alternating** p.d. An a.c. in the primary coil makes a changing magnetic field in the iron core, inducing a p.d. in the secondary. **Vₚ ÷ Vₛ = Nₚ ÷ Nₛ**, and at 100% efficiency **Vₚ × Iₚ = Vₛ × Iₛ**.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,11 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Power stations send electricity across the country at hundreds of thousands of volts. Your phone charger needs only a few volts. A **transformer** changes one to the other, with no moving parts."
+          "text": "Power stations send electricity across the country at hundreds of thousands of volts. Your phone needs only a few volts. **Transformers** change one to the other, with no moving parts."
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) On a course with tiers, most of this topic is Higher tier, and on some it is Physics only. On an IGCSE course most of it is core, for everyone."
+          "text": "On a GCSE course, most of this topic is Higher tier, and on some courses it is Physics only. On an IGCSE course most of it is core, for everyone."
         },
         {
           "type": "rows",
@@ -36,12 +36,40 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Here is a transformer, with its primary on the left. Each loop of wire is called a **turn**. This primary has 2300 turns and takes in 230 V. The secondary has only 50 turns and gives out 5 V."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A transformer: two coils on one iron core",
+            "alt": "A transformer: an iron core with a coil on each side. The primary coil, on the left, is marked 230 V and 2300 turns; the secondary coil, on the right, 5 V and 50 turns.",
+            "brief": {
+              "kind": "transformer",
+              "vp": 230,
+              "vs": 5,
+              "np": 2300,
+              "ns": 50,
+              "letters": {}
+            }
+          }
+        },
+        {
           "type": "subheading",
           "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
+            {
+              "term": "Potential difference (p.d.)",
+              "meaning": "The push that drives a current, measured in volts (V). Also called **voltage**."
+            },
+            {
+              "term": "Alternating current (a.c.)",
+              "meaning": "A current that keeps changing direction. Mains electricity is a.c."
+            },
             {
               "term": "Primary coil",
               "meaning": "The input coil, connected to the a.c. supply."
@@ -97,7 +125,7 @@
               },
               {
                 "emoji": "🧲",
-                "label": "Field",
+                "label": "Magnetic field",
                 "word": "Keeps changing direction"
               },
               {
@@ -129,13 +157,13 @@
             {
               "emoji": "🔁",
               "lead": "Why a.c.?",
-              "text": "Only a **changing** field induces a p.d. A steady direct current makes a steady field, so nothing is induced in the secondary."
+              "text": "Only a **changing** field induces a p.d. A steady direct current (d.c.) makes a steady field, so nothing is induced in the secondary."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "The secondary is in a field that keeps reversing, so the induced p.d. keeps reversing too. A transformer's output is always **alternating**."
+          "text": "The secondary coil is in a magnetic field that keeps reversing, so the induced p.d. (or e.m.f.) keeps reversing too. A transformer's output is always **alternating**."
         },
         {
           "type": "mistakes",
@@ -152,11 +180,11 @@
         },
         {
           "type": "quick-check",
-          "q": "A transformer is connected to a battery, which gives a steady d.c. What does the secondary coil give?",
+          "q": "A transformer is connected to a battery. Once the current is steady, what does the secondary coil give?",
           "options": [
             "A steady p.d.",
             "An alternating p.d.",
-            "No p.d., once the current is steady"
+            "No p.d. at all"
           ],
           "answer": 2,
           "right": "Yes. A steady current makes a steady field, and a steady field induces nothing.",
@@ -232,7 +260,8 @@
           "type": "worked",
           "items": [
             "A lab transformer runs a **6.0 V** lamp from a **24 V** a.c. supply. The primary has **400** turns. How many turns does the secondary need?",
-            "Nₛ = Nₚ × Vₛ ÷ Vₚ",
+            "Nₚ ÷ Nₛ = Vₚ ÷ Vₛ",
+            "400 ÷ Nₛ = 24 ÷ 6.0",
             "Nₛ = 400 × 6.0 ÷ 24",
             "Nₛ = **100 turns**"
           ]
@@ -316,11 +345,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A transformer can't make energy. If it is 100% efficient, the power into the primary equals the power out of the secondary."
+          "text": "A transformer can't make energy. If it is 100% efficient, the power into the primary equals the power out of the secondary. A real one wastes a little energy, which warms it up, so its thermal store increases."
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) This equation is Higher tier on some tiered courses and Supplement on a course with Core and Supplement. Other courses teach it to everyone."
+          "text": "On some GCSE courses this equation is Higher tier. On a course with Core and Supplement, it is Supplement. Other courses teach it to everyone."
         },
         {
           "type": "equation",
@@ -337,7 +366,8 @@
             }
           ],
           "where": [
-            "Each side is a power, p.d. × current, in watts."
+            "Each side is a power, p.d. × current, in watts.",
+            "If you are told the output power, put it in place of Vₛ × Iₛ."
           ]
         },
         {
@@ -358,7 +388,7 @@
         {
           "type": "worked",
           "items": [
-            "The lab transformer above takes **0.40 A** from the 24 V supply and gives 6.0 V. Calculate the current in the lamp.",
+            "The lab transformer above takes **0.40 A** from the 24 V supply and gives 6.0 V. It is 100% efficient. Calculate the current in the lamp.",
             "Vₚ × Iₚ = Vₛ × Iₛ",
             "24 × 0.40 = 6.0 × Iₛ",
             "Iₛ = 24 × 0.40 ÷ 6.0",
@@ -372,10 +402,12 @@
         {
           "type": "worked",
           "items": [
-            "A transformer has **1500** turns on the primary and **64** on the secondary. The primary is on **400 V** and takes **0.30 A**. Calculate the secondary current.",
-            "Vₛ = 400 × 64 ÷ 1500 = 17.0666… V (keep every figure)",
-            "Iₛ = Vₚ × Iₚ ÷ Vₛ = 400 × 0.30 ÷ 17.0666…",
-            "Iₛ = 120 ÷ 17.0666… = 7.03125 A",
+            "A 100% efficient transformer has **1500** turns on the primary and **64** on the secondary. The primary is on **400 V** and takes **0.30 A**. Calculate the secondary current.",
+            "Vₛ = 400 × 64 ÷ 1500",
+            "Vₛ = 17.0666… V (keep every figure)",
+            "Iₛ = Vₚ × Iₚ ÷ Vₛ",
+            "Iₛ = 400 × 0.30 ÷ 17.0666…",
+            "Iₛ = 7.03125 A",
             "Iₛ = **7.0 A** (2 significant figures)"
           ]
         },
@@ -570,8 +602,8 @@
           "q": "Why does sending electricity at a higher p.d. waste less energy?",
           "options": [
             "The cables have less resistance",
-            "The current is smaller, so the cables heat up less",
-            "Less power is sent"
+            "The cables carry a smaller current",
+            "The cables carry less power"
           ],
           "answer": 1,
           "right": "Yes. Same power, higher p.d., smaller current, less heating.",
@@ -581,6 +613,16 @@
     }
   ],
   "checks": [
+    {
+      "q": "The two coils of a transformer are not joined by any wire. Explain how an alternating current in the primary coil can light a lamp connected to the secondary coil.",
+      "a": "The alternating current makes a changing magnetic field in the iron core. The secondary coil is in this changing field, so a p.d. is induced across it. The lamp completes the circuit, so the p.d. drives a current through it.",
+      "marks": 3,
+      "points": [
+        "The a.c. makes a **changing magnetic field** in the iron core",
+        "The secondary coil is in this field, so a **p.d. is induced** across it",
+        "The lamp completes the circuit, so the p.d. drives a **current** through it"
+      ]
+    },
     {
       "q": "A step-down transformer has 2400 turns on its primary coil and 150 turns on its secondary coil. The p.d. across the secondary is 14 V. Calculate the p.d. across the primary.",
       "a": "Vₚ = Vₛ × Nₚ ÷ Nₛ = 14 × 2400 ÷ 150 = 224 V.",
@@ -641,7 +683,7 @@
         "question": "Transformers are used to change alternating potential differences.\n\nA transformer has 345 turns on the primary coil and 6000 turns on the secondary coil.\n\nThe potential difference across the secondary coil is 400 kV.\n\n**Calculate the potential difference across the primary coil.**\n\nGive your answer in volts.",
         "think": [
           "Change 400 kV to volts first.",
-          "Put the numbers into Vₚ ÷ Vₛ = Nₚ ÷ Nₛ.",
+          "Substitute into Vₚ ÷ Vₛ = Nₚ ÷ Nₛ.",
           "Rearrange for Vₚ and work it out. Fewer primary turns, so expect a smaller p.d."
         ],
         "answer_points": [
@@ -724,7 +766,7 @@
                 {
                   "lead": "Connect",
                   "text": "Connect the primary to a low-voltage **a.c.** supply and a voltmeter across the secondary.",
-                  "why": "A d.c. supply would induce nothing."
+                  "why": "A steady d.c. supply would induce nothing. The supply is kept low because stepping it up could give a dangerous p.d."
                 },
                 {
                   "lead": "Measure",
@@ -738,7 +780,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Real transformers waste a little energy, so measured outputs are often a bit below what the equation predicts."
+              "text": "The secondary p.d. should be **directly proportional** to the secondary turns: double the turns and the p.d. doubles. Real transformers waste a little energy, so measured outputs are often a bit below what the equation predicts."
             }
           ]
         }
@@ -803,7 +845,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "a68da0a9-2bb1-4b04-a0b8-ca93fffa780e",
       "1921039c-2987-4eda-98e3-9d84b3fb8222",

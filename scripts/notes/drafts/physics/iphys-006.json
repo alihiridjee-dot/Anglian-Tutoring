@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A puddle dries up on a cool day, long before it could boil. Getting out of a swimming pool, you feel cold even when the air is warm. Both are evaporation."
+          "text": "A puddle dries up on a cool day, long before it could boil. Getting out of a swimming pool, you feel cold even when the air is warm. Evaporation causes both."
         },
         {
           "type": "analogy",
@@ -104,7 +104,7 @@
             {
               "emoji": "☁️",
               "lead": "Into the air:",
-              "text": "the escaped particles are now a gas: water vapour."
+              "text": "the escaped particles are now a gas. For water, that is water vapour."
             }
           ]
         },
@@ -167,7 +167,7 @@
           "items": [
             "The particles that escape are the **more energetic** ones.",
             "So the particles left behind have a **lower average kinetic energy**.",
-            "The temperature of a liquid goes with the average kinetic energy of its particles.",
+            "A lower average kinetic energy means a lower temperature.",
             "So the **temperature of the liquid falls**."
           ]
         },
@@ -210,9 +210,13 @@
             },
             {
               "lead": "Object cools",
-              "text": "The object loses thermal energy, so its **temperature falls**. This keeps going while the liquid evaporates."
+              "text": "The object loses thermal energy, so its **temperature falls**."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are two thermometers in a room at 20 °C. One has its bulb wrapped in wet cotton wool."
         },
         {
           "type": "diagram",
@@ -300,18 +304,18 @@
         },
         {
           "type": "paragraph",
-          "text": "The water evaporating from the cotton wool cools the bulb. The same thing happens when sweat evaporates from your skin."
+          "text": "The water evaporating from the cotton wool cools the bulb. The curve levels off when the bulb gains energy from the warmer room as fast as it loses it. Sweat evaporating from your skin cools you in the same way."
         },
         {
           "type": "quick-check",
-          "q": "(Supplement) In the graph, why does the wet thermometer reading fall?",
+          "q": "(Supplement) In the graph, why does the wet thermometer's reading fall?",
           "options": [
-            "The water is colder than the room to start with",
-            "Evaporation cools the water, so thermal energy flows from the bulb into it",
-            "The cotton wool is an insulator"
+            "The water was colder than the room at the start",
+            "Evaporation cools the water around the bulb",
+            "The cotton wool keeps the warm air out"
           ],
           "answer": 1,
-          "right": "Right. Both start at 20 °C. Evaporation makes the water cooler, and the bulb loses energy to it.",
+          "right": "Right. Evaporation makes the water cooler than the bulb, so thermal energy flows from the bulb into it.",
           "wrong": "Not quite. Both readings start at 20 °C. What is happening to the water on the wet one?"
         }
       ]
@@ -396,7 +400,7 @@
             {
               "emoji": "🔥",
               "lead": "Higher temperature:",
-              "text": "more particles have **enough energy** to escape."
+              "text": "more particles have **enough energy** to escape. So as a liquid cools by evaporating, the evaporation slows down."
             },
             {
               "emoji": "↔️",
@@ -409,6 +413,10 @@
               "text": "it **carries the vapour away**, so fewer escaped particles fall back into the liquid."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A lid does the opposite of moving air: it traps the vapour. So a hot drink with a lid on cools more slowly."
         },
         {
           "type": "diagram",
@@ -460,15 +468,128 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "Testing one change"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Change one thing",
+              "text": "Pour water into dishes of different widths. Measure each width with a ruler."
+            },
+            {
+              "lead": "Keep the rest the same",
+              "text": "Use the same mass of water, at the same starting temperature, in the same room.",
+              "why": "Then only the width can change the result."
+            },
+            {
+              "lead": "Measure",
+              "text": "Use a stopwatch to time how long each dish takes to dry, or a balance to find the mass of water left each hour."
+            },
+            {
+              "lead": "Compare",
+              "text": "Put your results in a table with units, then plot a graph."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are made-up results for 40 g of water in each of two dishes. The wide dish has four times the surface area. It loses 4 g an hour, and the narrow dish loses 1 g an hour. A steeper line means faster evaporation."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Water left in a wide and a narrow dish",
+            "alt": "Mass of water against time for two dishes that each start with 40 g. The wide dish falls steeply, to 20 g after 5 hours. The narrow dish falls gently, to 35 g after 5 hours.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in hours",
+                "min": 0,
+                "max": 5,
+                "step": 1
+              },
+              "y": {
+                "title": "mass of water in g",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "narrow dish",
+                  "points": [
+                    [
+                      0,
+                      40
+                    ],
+                    [
+                      1,
+                      39
+                    ],
+                    [
+                      2,
+                      38
+                    ],
+                    [
+                      3,
+                      37
+                    ],
+                    [
+                      4,
+                      36
+                    ],
+                    [
+                      5,
+                      35
+                    ]
+                  ]
+                },
+                {
+                  "name": "wide dish",
+                  "points": [
+                    [
+                      0,
+                      40
+                    ],
+                    [
+                      1,
+                      36
+                    ],
+                    [
+                      2,
+                      32
+                    ],
+                    [
+                      3,
+                      28
+                    ],
+                    [
+                      4,
+                      24
+                    ],
+                    [
+                      5,
+                      20
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "quick-check",
           "q": "(Supplement) Why do wet clothes dry faster on a windy day?",
           "options": [
-            "The wind carries the vapour away, so fewer particles return",
+            "The wind carries the vapour away",
             "The wind makes the water boil",
             "The wind gives the water a larger surface"
           ],
           "answer": 0,
-          "right": "Right. Moving air sweeps the vapour away from the clothes.",
+          "right": "Right. Then fewer of the escaped particles fall back into the water.",
           "wrong": "Not quite. Think about the water particles that have just escaped. Where does the wind take them?"
         }
       ]
@@ -544,7 +665,7 @@
           "Boiling happens at a **specific temperature**; evaporation happens at **any temperature** below the boiling point.",
           "Evaporation happens at the **surface** of the water; boiling happens **throughout** the water."
         ],
-        "tip": "Either side of each difference earns the mark: \"evaporation happens at a range of temperatures\" scores as well as \"boiling happens at a specific temperature\"."
+        "tip": "Give one difference about **temperature** and one about **where** it happens. Two facts about temperature earn only one mark."
       }
     }
   },
@@ -563,6 +684,6 @@
       "bdd52770-b379-4b73-a1a8-2a45997ffe49"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }
