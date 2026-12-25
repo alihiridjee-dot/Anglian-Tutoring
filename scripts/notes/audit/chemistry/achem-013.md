@@ -39,4 +39,15 @@ Addresses are the note's as it now stands. Every electron count was worked again
 - s3.b6 was held against the schemes: SO₂ is bent, and N in an amine and O in an alcohol take the angles of NH₃ and H₂O.
 - All the other changes confirmed, with each changed option read in its place.
 
-Signed 2026-12-25 (5d0bd60c92).
+Second check, 2026-12-25, on its own:
+
+- Altered, s3.b0: wrong as it stood. It said that the method works for any central atom joined by single bonds. It doesn't for a transition metal ion, or where a dative bond joins two neutral molecules: the count then comes out with half a pair in it. It now says what the method is for, and that other cases come after it.
+- Altered, s3.b6, a new last row: a transition metal ion can't be counted this way, and why. `aqa_alevel` gives a mark for the reason, and no stop had it. It says that the count fails, not that the pairs don't repel, because the note on complexes explains its shapes by that repulsion.
+- Altered, s3.b6, a new second row: a lone pair that makes a dative bond is now a bonding pair, so the angle goes up. `ocr_alevel` and `cambridge_alevel` both give marks for this, and only one option of the picker in s4.b8 said it.
+- Altered, s3.b6 "In a bigger molecule": it gave the angles round N and O but not the shapes, and `aqa_alevel` marks the shapes. Now pyramidal and non-linear are there as well.
+- Altered, s3.b6 "With a double bond": the lone pair on S came from nowhere, since the steps above count single bonds only. The row now works it out from sulfur's six outer electrons.
+- Altered, s3.b2 step 4: it said that the bonded atoms "give" the bonding pairs, but in step 2 each of them gives one electron, not a pair. Now there is one bonding pair for each bonded atom.
+
+That is 6 altered: 1 wrong science, 3 missing mark-scheme points, 2 wording. The rest was read again against the full packs of all four courses, with every species counted afresh, and looked at on a phone in each, with every activity, quick check and card tried, and it stands. The four drawings pass the five questions. H₂O is still not drawn, because the note already has its two new pictures.
+
+Signed 2026-12-25 (316330eb50).
