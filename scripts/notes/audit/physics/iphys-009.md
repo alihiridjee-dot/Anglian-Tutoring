@@ -22,7 +22,7 @@
 - [readability] the `edexcel_igcse` worked example: "Up to five marks come from the seven points above" had a tick beside it, as if it were part of the answer. It is now in the tip.
 - [page] edexcel_igcse.e0.b2: four of the six points were hidden under the line of best fit. They are now a little off it on both sides, as real readings are. The line and its gradient are the same.
 - [page] cambridge_igcse.e0.b1: the word equation ran over three lines on a phone. It is shorter, takes two, and has an arrow to each part.
-- [site] The big idea: on a phone the line breaks inside "sin i". The page could keep sin and its angle together, as it does a number and its unit.
+- [site] The big idea: on a phone the line breaks inside "sin i". The page could keep sin and its angle together, as it does a number and its unit. (Fixed 25 December.)
 
 Worked through and found right: the picture of the block (55° in, 35° inside, 55° out) and 1.43; 25.4°, 1.56, 24.6°, 2.29 × 10⁸ m/s and 1.33; the practice at both ends (n = 1.25 gives 2.40, n = 2.45 gives 1.22); the predictor's three results; the quick checks; the cards (1.44 and 33.7°) and their marks; the gradient of the graph, and the six points against it; both worked examples against their questions and schemes, 2.04 × 10⁸ m/s included; the uses and advantages of fibres against the schemes for both.
 
