@@ -20,7 +20,7 @@ Addresses are the note's as it now stands. Every sum was done again: the four wo
 - [readability] s3.b1, steps 1 and 3 ran on from their headings. Both are full sentences now.
 - [readability] s1.b2: its title was an equation alone. Now it says what the bars show.
 - [page] s2.b3, s2.b10, s2.b11, s3.b2, s4.b6, checks question 2 and the `edexcel_alevel` worked example: on a phone a bond was cut from its value, or a sum in the middle, and three lists had no unit. The equation has its own line and the values follow with the unit first.
-- [site] on a phone a line can end inside a bond ("H–" then "F +568" in the `ocr_alevel` question) or between a bond and its value ("O–H" then "464" in the `edexcel_alevel` one). Both are quoted questions, so the note can't mend them. `holdTogether` in `noteFormat.ts` could hold the dash of a bond and the number after it.
+- [site] on a phone a line can end inside a bond ("H–" then "F +568" in the `ocr_alevel` question) or between a bond and its value ("O–H" then "464" in the `edexcel_alevel` one). Both are quoted questions, so the note can't mend them. `holdTogether` in `noteFormat.ts` could hold the dash of a bond and the number after it. (Fixed 2026-12-25: a bond, a group and a bond's value now stay on one line.)
 - [left] an `edexcel_alevel` question asks whether light can break a bond, from the energy of a photon. The note on reaction types and mechanisms has it as that course's worked example.
 - [left] an `aqa_alevel` question sets a calorimetry value beside a bond enthalpy one. This note has the second half, and the note on calorimetry has the first.
 
