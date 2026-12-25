@@ -205,7 +205,7 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
             key={s.name}
             onClick={() => setActive(active === s.name ? null : s.name)}
             aria-pressed={active === s.name}
-            className={`${SERIES_TINTS[i]} inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
+            className={`${SERIES_TINTS[i]} tap-target inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
           >
             <span className="h-1 w-4 rounded-full bg-[var(--tint)]" aria-hidden />
             <span>
@@ -433,7 +433,7 @@ function Predictor({ d }: { d: PredictorDiagram }) {
             role="radio"
             aria-checked={n === i}
             onClick={() => setI(n)}
-            className={`chip ${n === i ? "chip-solid" : ""}`}
+            className={`chip tap-target ${n === i ? "chip-solid" : ""}`}
           >
             {/* One child, so the chip's gap doesn't split Mg from ²⁺. */}
             <span>
@@ -636,7 +636,7 @@ function Slider({ d }: { d: SliderDiagram }) {
                   role="radio"
                   aria-checked={vals[inp.id] === c.value}
                   onClick={() => setVals((v) => ({ ...v, [inp.id]: c.value }))}
-                  className={`chip ${vals[inp.id] === c.value ? "chip-solid" : ""}`}
+                  className={`chip tap-target ${vals[inp.id] === c.value ? "chip-solid" : ""}`}
                 >
                   <span>
                     <SciText text={c.label} />
@@ -677,7 +677,7 @@ function Slider({ d }: { d: SliderDiagram }) {
                 const n = Number(e.target.value);
                 setVals((v) => ({ ...v, [inp.id]: n }));
               }}
-              className="mt-2 w-full accent-[var(--tint)]"
+              className="h-11 w-full accent-[var(--tint)] sm:pointer-fine:mt-2 sm:pointer-fine:h-auto"
             />
           </div>
         ),

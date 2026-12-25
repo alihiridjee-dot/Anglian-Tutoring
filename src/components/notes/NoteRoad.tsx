@@ -662,6 +662,7 @@ export function NmrFigure({ d }: { d: NmrDiagram }) {
             <button
               key={k}
               type="button"
+              className="tap-target"
               aria-pressed={sel === f.peak}
               onClick={() => setSel(f.peak!)}
             >

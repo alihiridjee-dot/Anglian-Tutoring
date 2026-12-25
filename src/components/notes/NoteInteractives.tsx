@@ -82,7 +82,7 @@ function Frame({ alt, title, children }: { alt: string; title: string; children:
 const btn =
   "btn-premium inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-sm min-h-11 sm:pointer-fine:min-h-0";
 const iconBtn =
-  "inline-flex size-8 items-center justify-center rounded-lg border border-border bg-card disabled:opacity-30";
+  "tap-target inline-flex size-8 items-center justify-center rounded-lg border border-border bg-card disabled:opacity-30";
 
 function Verdict({ ok, children }: { ok: boolean; children: ReactNode }) {
   return (
@@ -250,7 +250,7 @@ export function Sort({ d }: { d: SortDiagram }) {
                     setPlaced(p);
                     setChecked(false);
                   }}
-                  className={`chip ${placed[i] === gi ? "chip-solid" : ""}`}
+                  className={`chip tap-target ${placed[i] === gi ? "chip-solid" : ""}`}
                 >
                   {/* One child, so the chip's gap doesn't split Mg from ²⁺. */}
                   <span>
@@ -325,7 +325,7 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
             role="radio"
             aria-checked={g === value}
             onClick={() => set(g)}
-            className={`chip ${g === value ? "chip-solid" : ""}`}
+            className={`chip tap-target ${g === value ? "chip-solid" : ""}`}
           >
             {g} <span className="font-normal">({pheno(g)})</span>
           </button>
@@ -459,12 +459,12 @@ export function Practice({ d }: { d: PracticeDiagram }) {
             setVerdict(null);
           }}
           placeholder="Your answer"
-          className="w-36 rounded-lg border-[1.5px] border-border bg-card px-3 py-1.5 text-base font-bold"
+          className="min-h-11 w-36 rounded-lg border-[1.5px] border-border bg-card px-3 py-1.5 text-base font-bold sm:pointer-fine:min-h-0"
         />
         {/* A phone's number pad has no minus key, and some answers are negative. */}
         <button
           type="button"
-          className={`${iconBtn} tap-target font-bold`}
+          className={`${iconBtn} font-bold`}
           onClick={() => {
             setGuess(flipSign(guess));
             setVerdict(null);
@@ -547,7 +547,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
           role="tab"
           aria-selected={mode === "learn"}
           onClick={() => setMode("learn")}
-          className={`chip ${mode === "learn" ? "chip-solid" : ""}`}
+          className={`chip tap-target ${mode === "learn" ? "chip-solid" : ""}`}
         >
           Learn
         </button>
@@ -558,7 +558,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
             setMode("test");
             restart();
           }}
-          className={`chip ${mode === "test" ? "chip-solid" : ""}`}
+          className={`chip tap-target ${mode === "test" ? "chip-solid" : ""}`}
         >
           Test yourself
         </button>
@@ -572,7 +572,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
                 role="radio"
                 aria-checked={i === sel}
                 onClick={() => setSel(i)}
-                className={`chip ${i === sel ? "chip-solid" : ""}`}
+                className={`chip tap-target ${i === sel ? "chip-solid" : ""}`}
               >
                 {p.name}
               </button>
@@ -605,7 +605,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
                   setPicked(c);
                   if (c === target) setScore(score + 1);
                 }}
-                className={`chip ${picked != null && c === target ? "tint-emerald chip-solid" : picked === c ? "tint-rose chip-solid" : ""}`}
+                className={`chip tap-target ${picked != null && c === target ? "tint-emerald chip-solid" : picked === c ? "tint-rose chip-solid" : ""}`}
               >
                 {d.parts[c].name}
               </button>
