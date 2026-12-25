@@ -104,8 +104,10 @@ made. Each is tested, alone and with the others, and the full test run passes.
   which its writer gets: ln 2 ÷ 5730 is 1.210 × 10⁻⁴, not 1.209 × 10⁻⁴.
 - The very smallest phones (320 px), all 655: four A-level chemistry notes lost
   the end of a long formula, and that is fixed on the page.
-- Words printed over other words, in the 994 pictures that have any: none, now
-  that the names under a crowded chromatography plate are set in two rows.
+- Words printed over other words, in the 1,009 pictures that have any, on a phone
+  and on a desktop: none, now that the names under a crowded chromatography plate
+  are set in two rows. The drawn activities were tested in every option and at
+  both ends of every slider (256 states): one key ran together, and that is fixed.
 
 ## Missing pictures that a kind the site has nearly draws
 
