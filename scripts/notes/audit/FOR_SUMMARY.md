@@ -25,7 +25,7 @@ Things the runner saw that no note's audit file says. Fold them into
 - **On a desktop**, a picture of one or two test tubes is drawn very large: its
   words are 26 px, bigger than the text around it.
 
-## Four fixes ready for a yes
+## Five fixes ready for a yes
 
 Each is a small change to code that quizzes and marking use too, so it is not
 made. Each is tested, alone and with the others, and the full test run passes.
@@ -50,6 +50,11 @@ made. Each is tested, alone and with the others, and the full test run passes.
   stands beside the outer orbit, so it seems to name that one. This joins the
   name to its own body with a line. It is used in phys-060 and phys-088
   (`src/lib/figures/kinds/orbitDiagram.ts`).
+- **`digit-x.patch`**: the site's body typeface draws an x straight after a digit
+  as a multiply sign, so 2x reads 2×, and a hyphen after a digit as a minus, as in
+  butan-2-ol. The notes' page no longer does. This moves the same line up, so
+  quizzes, tasks and exam questions stop too (`src/styles.css`). No page types an x
+  to mean times.
 
 ## Checked by a script (24 and 25 Dec), over every note unless it says otherwise
 
