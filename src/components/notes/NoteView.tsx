@@ -104,7 +104,7 @@ export function Reveal({ q, a, marks }: { q: string; a: ReactNode; marks?: numbe
       <button
         onClick={() => setOpen(!open)}
         aria-expanded={open}
-        className="btn-premium mt-3 inline-flex items-center gap-2 px-3 py-1.5 text-sm"
+        className="btn-premium mt-3 inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-sm min-h-11 sm:pointer-fine:min-h-0"
       >
         {open ? <EyeOff className="size-4" aria-hidden /> : <Eye className="size-4" aria-hidden />}
         {open ? "Hide answer" : "Show answer"}

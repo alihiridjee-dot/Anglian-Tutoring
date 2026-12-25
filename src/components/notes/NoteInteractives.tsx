@@ -79,7 +79,8 @@ function Frame({ alt, title, children }: { alt: string; title: string; children:
   );
 }
 
-const btn = "btn-premium inline-flex items-center gap-2 px-3 py-1.5 text-sm";
+const btn =
+  "btn-premium inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-sm min-h-11 sm:pointer-fine:min-h-0";
 const iconBtn =
   "inline-flex size-8 items-center justify-center rounded-lg border border-border bg-card disabled:opacity-30";
 
