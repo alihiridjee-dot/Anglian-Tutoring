@@ -85,6 +85,10 @@ made. Each is tested, alone and with the others, and the full test run passes.
   reading it, and now name it.
 - The terms that more than one note defines (about 640), and common values such
   as the speed of sound: no two notes contradict each other.
+- Every new or redrawn picture up to phys-087 and iphys-008, 376 of them, looked
+  at together at a phone's width: nothing wrong or unreadable beyond what is
+  listed here (the lopsided electrons, the orbit labels, small graph labels).
+- A tablet's width (768 px), in 164 notes: nothing sticks out or is cut off.
 
 ## The 56 notes finished before this run
 
