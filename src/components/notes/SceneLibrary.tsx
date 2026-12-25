@@ -1,7 +1,7 @@
 import { useId } from "react";
 import { useReducedMotion } from "motion/react";
 import { ElectrolysisCell } from "@/components/notes/NoteScenes";
-import { wrapLabel } from "@/lib/notes/graphLayout";
+import { textWidth, wrapLabel } from "@/lib/notes/graphLayout";
 import type {
   EnergyProfileScene,
   PredictorScene,
@@ -51,17 +51,26 @@ const CLOUDY: readonly SceneColour[] = ["white", "cream"];
 export function TubesView({ s }: { s: TubesScene }) {
   const still = !!useReducedMotion();
   const cloud = `cloud-${useId().replace(/:/g, "")}`;
-  const w = 70,
-    gap = 26;
+  // Four or more stand closer, so a phone doesn't shrink their names until they can't be read.
+  const close = s.tubes.length > 3;
+  const w = close ? 50 : 70,
+    gap = close ? 10 : 26;
   const W = Math.max(260, s.tubes.length * (w + gap) + gap);
   const x0 = (W - (s.tubes.length * (w + gap) - gap)) / 2;
   // A long name takes two lines under its tube, so it never runs into the next one.
-  const names = s.tubes.map((t) => wrapLabel(t.label, 12, w + gap - 8));
-  const H = names.some((n) => n.length > 1) ? 240 : 225;
+  const fit = (max: number) => s.tubes.map((t) => wrapLabel(t.label, 12, max));
+  const half = (n: string[]) => Math.max(...n.map((l) => textWidth(l, 12))) / 2;
+  let names = fit(w + gap - 8);
+  // Names that would still meet go in two rows, as under a crowded chromatography plate.
+  const crowded = names.some((n, i) => i > 0 && half(n) + half(names[i - 1]) > w + gap);
+  if (crowded) names = fit(2 * (w + gap) - 8);
+  const nameY = close ? 193 : 205;
+  const H = nameY + 20 + (names.some((n) => n.length > 1) ? 15 : 0) + (crowded ? 17 : 0);
   return (
     <svg
       viewBox={`0 0 ${W} ${H}`}
-      className="mx-auto w-full max-w-[560px]"
+      className="mx-auto w-full"
+      style={{ maxWidth: W * 1.2 }}
       role="img"
       aria-label={s.tubes
         .map(
@@ -137,7 +146,7 @@ export function TubesView({ s }: { s: TubesScene }) {
               : null}
             <text
               x={x + w / 2}
-              y={205}
+              y={crowded && i % 2 ? nameY + 17 : nameY}
               textAnchor="middle"
               fontSize="12"
               fontWeight="800"
