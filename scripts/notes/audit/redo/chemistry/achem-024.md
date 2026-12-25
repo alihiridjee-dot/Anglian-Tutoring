@@ -3,3 +3,6 @@
 - s2.b2, the bar chart: the upright axis is called "S⦵ in J K⁻¹ mol⁻¹". A
   picture can't raise the ⦵, so it prints low, like a small letter under the S.
   Words read better there: "Standard entropy in J K⁻¹ mol⁻¹".
+- s1.b1, third item: standard entropy "at 298 K and 100 kPa", for every course.
+  The `cambridge_alevel` syllabus takes standard pressure as 101 kPa. achem-046
+  and achem-018 say "some courses use 101 kPa".
