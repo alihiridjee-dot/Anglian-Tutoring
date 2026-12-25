@@ -557,7 +557,7 @@ export function ChromatogramFigure({ d }: { d: ChromatogramDiagram }) {
           const y = gy(peakSignal(d, q, q.t));
           return (
             <g key={q.name}>
-              <text className="nr-s-bold" x={gx(q.t)} y={y - 28} textAnchor="middle">
+              <text className="nr-s-bold" x={gx(q.t)} y={y - 32} textAnchor="middle">
                 {q.name}
               </text>
               <text className="nr-s-small" x={gx(q.t)} y={y - 10} textAnchor="middle">
