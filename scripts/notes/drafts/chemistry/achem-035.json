@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Many important equilibria are all gases. For a gas, pressure is easier to measure than concentration. So instead of Kc you often use **Kp**, an equilibrium constant made from pressures."
+          "text": "Many important equilibria happen between gases. For a gas, pressure is easier to measure than concentration. So instead of Kc you often use **Kp**, an equilibrium constant made from pressures."
         },
         {
           "type": "analogy",
@@ -105,17 +105,77 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Box A holds two gases at a total of 400 kPa. Boxes B and C show each gas alone, in the same volume and at the same temperature."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two gases mixed, then each one alone",
+            "alt": "3 boxes of particles, lettered A, B and C, their atoms drawn as black and white circles. Box A holds 2 particles of a single black atom and 6 particles of a single white atom, spread far apart. Box B holds 2 particles of a single black atom, spread far apart. Box C holds 6 particles of a single white atom, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 2
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 6
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The black gas is 2 of the 8 particles in box A, so its mole fraction is 2 ÷ 8 = 0.25. Alone, it gives 0.25 × 400 = **100 kPa**. That is its partial pressure. The white gas gives the other 300 kPa."
+        },
+        {
           "type": "rows",
           "items": [
             {
               "emoji": "1️⃣",
-              "lead": "The mole fractions",
-              "text": "of all the gases add up to 1."
+              "lead": "Mole fractions add up to 1.",
+              "text": "If you know all but one, take them away from 1."
             },
             {
               "emoji": "🧮",
-              "lead": "The partial pressures",
-              "text": "add up to the total pressure."
+              "lead": "Partial pressures add up to the total.",
+              "text": "In the picture, 100 + 300 = 400 kPa."
             },
             {
               "emoji": "🚫",
@@ -127,7 +187,7 @@
         {
           "type": "worked",
           "items": [
-            "A mixture holds 0.30 mol N₂, 0.50 mol O₂ and 0.20 mol Ar at 150 kPa.",
+            "Find p(O₂) in a mixture of 0.30 mol N₂, 0.50 mol O₂ and 0.20 mol Ar at 150 kPa.",
             "Total moles = 0.30 + 0.50 + 0.20 = 1.00 mol",
             "Mole fraction of O₂ = 0.50 ÷ 1.00 = 0.50",
             "p(O₂) = 0.50 × 150 = **75 kPa**"
@@ -138,7 +198,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Practise finding a partial pressure from moles of gas and total pressure.",
-            "question": "A mixture contains **{n} mol** of gas X out of **{t} mol** of gas in total, at a total pressure of **{P} kPa**. Calculate the partial pressure of X.",
+            "question": "A mixture contains **{n} mol** of gas X out of **{t} mol** of gas in total, at a total pressure of **{P} kPa**. Calculate the partial pressure of X to 1 decimal place.",
             "variables": [
               {
                 "id": "n",
@@ -233,19 +293,27 @@
           "text": "Only gases go into Kp. Solids and liquids have no partial pressure that can change, so they are left out."
         },
         {
-          "type": "rows",
-          "items": [
+          "type": "equation",
+          "label": "Calcium carbonate breaking down",
+          "formula": "CaCO₃(s) ⇌ CaO(s) + CO₂(g)",
+          "arrows": [
             {
-              "emoji": "🪨",
-              "lead": "CaCO₃(s) ⇌ CaO(s) + CO₂(g):",
-              "text": "**Kp = p(CO₂)**"
+              "point": "CaCO₃(s)",
+              "label": "Solid: left out"
             },
             {
-              "emoji": "🧂",
-              "lead": "NH₄Cl(s) ⇌ NH₃(g) + HCl(g):",
-              "text": "**Kp = p(NH₃) p(HCl)**"
+              "point": "CaO(s)",
+              "label": "Solid: left out"
+            },
+            {
+              "point": "CO₂(g)",
+              "label": "Gas: stays in"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both solids drop out, so **Kp = p(CO₂)**."
         },
         {
           "type": "worked",
@@ -319,7 +387,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most Kp questions give you starting moles, one equilibrium amount and the total pressure. The route is always the same."
+          "text": "Most Kp questions give you starting moles, one equilibrium amount and the total pressure. If an amount comes as a mass, a gas volume or a percentage reacted, turn it into moles first. The route is always the same."
         },
         {
           "type": "diagram",
@@ -352,7 +420,21 @@
         },
         {
           "type": "paragraph",
-          "text": "0.80 mol of PCl₅ is heated in a sealed flask. At equilibrium 0.20 mol of Cl₂ has formed, and the total pressure is 250 kPa."
+          "text": "0.80 mol of PCl₅ is heated in a sealed flask. At equilibrium 0.20 mol of Cl₂ has formed, and the total pressure is 250 kPa. Calculate Kp."
+        },
+        {
+          "type": "equation",
+          "formula": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+          "arrows": [
+            {
+              "point": "PCl₃(g)",
+              "label": "1 from each PCl₅"
+            },
+            {
+              "point": "Cl₂(g)",
+              "label": "1 from each PCl₅"
+            }
+          ]
         },
         {
           "type": "table",
@@ -392,11 +474,18 @@
         {
           "type": "worked",
           "items": [
-            "0.20 mol Cl₂ formed, so 0.20 mol PCl₅ reacted: 0.80 − 0.20 = 0.60 mol left, and 0.20 mol PCl₃",
+            "0.20 mol Cl₂ formed, so 0.20 mol PCl₃ formed and 0.20 mol PCl₅ was used",
+            "PCl₅ left = 0.80 − 0.20 = 0.60 mol",
             "Total moles of gas = 0.60 + 0.20 + 0.20 = 1.00 mol",
-            "p(PCl₅) = 0.60 ÷ 1.00 × 250 = 150 kPa, and p(PCl₃) = p(Cl₂) = 0.20 ÷ 1.00 × 250 = 50 kPa",
-            "Kp = (50 × 50) ÷ 150 = **16.7 kPa**"
+            "p(PCl₅) = 0.60 ÷ 1.00 × 250 = 150 kPa",
+            "p(PCl₃) = p(Cl₂) = 0.20 ÷ 1.00 × 250 = 50 kPa",
+            "Kp = p(PCl₃) p(Cl₂) ÷ p(PCl₅)",
+            "Kp = (50 × 50) ÷ 150 = **17 kPa**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sometimes you know only the product's mole fraction. CO and H₂ react 1 : 2 to make methanol, so if they start 1 : 2 they stay 1 : 2. With methanol at 0.40, the other 0.60 splits into 0.20 CO and 0.40 H₂."
         },
         {
           "type": "mistakes",
@@ -415,7 +504,7 @@
             },
             {
               "wrong": "Rounding each partial pressure hard",
-              "right": "Keep 3 or more figures until the end"
+              "right": "Keep 3 or more figures, then round once at the end"
             }
           ]
         },
@@ -424,7 +513,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Practise calculating Kp for PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) from partial pressures.",
-            "question": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium p(PCl₅) = **{a} kPa**, and p(PCl₃) = p(Cl₂) = **{b} kPa**. Calculate Kp.",
+            "question": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium p(PCl₅) = **{a} kPa**, and p(PCl₃) = p(Cl₂) = **{b} kPa**. Calculate Kp to 1 decimal place.",
             "variables": [
               {
                 "id": "a",
@@ -477,8 +566,23 @@
           "text": "If you know Kp, you can find a missing partial pressure, then the total pressure. Rearrange the expression before you put the numbers in."
         },
         {
+          "type": "equation",
+          "formula": "COCl₂(g) ⇌ CO(g) + Cl₂(g)",
+          "arrows": [
+            {
+              "point": "CO(g)",
+              "label": "1 from each COCl₂"
+            },
+            {
+              "point": "Cl₂(g)",
+              "in": "+ Cl₂(g)",
+              "label": "1 from each COCl₂"
+            }
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "COCl₂(g) ⇌ CO(g) + Cl₂(g) has Kp = 0.50 atm at one temperature. Pure COCl₂ is heated, and at equilibrium p(COCl₂) = 2.0 atm. Find the total pressure."
+          "text": "This reaction has Kp = 0.50 atm at one temperature. Pure COCl₂ is heated, and at equilibrium p(COCl₂) = 2.0 atm. Find the total pressure."
         },
         {
           "type": "worked",
@@ -490,8 +594,21 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "Starting from mole fractions"
+        },
+        {
           "type": "paragraph",
-          "text": "If you are given mole fractions instead, write each partial pressure as mole fraction × P. Put them into Kp and solve for P."
+          "text": "You may be given mole fractions instead. Write each partial pressure as mole fraction × P, put them into Kp, then solve for P. If P² is left, take the square root at the end."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) has Kp = 25 kPa. The mole fractions are 0.50 PCl₅, 0.25 PCl₃ and 0.25 Cl₂. Find P.",
+            "p(PCl₅) = 0.50P, and p(PCl₃) = p(Cl₂) = 0.25P",
+            "Kp = (0.25P × 0.25P) ÷ 0.50P = 0.125P",
+            "0.125P = 25, so P = 25 ÷ 0.125 = **200 kPa**"
+          ]
         },
         {
           "type": "quick-check",
@@ -537,12 +654,12 @@
     },
     {
       "q": "2.00 mol of NOCl is heated in a sealed flask. 2NOCl(g) ⇌ 2NO(g) + Cl₂(g). At equilibrium there is 0.40 mol of Cl₂ and the total pressure is 300 kPa. Calculate Kp.",
-      "a": "At equilibrium: Cl₂ 0.40, NO 0.80, NOCl 1.20 mol; total 2.40 mol. Partial pressures: NOCl 150, NO 100, Cl₂ 50 kPa. Kp = 100² × 50 ÷ 150² = 22.2 kPa.",
+      "a": "At equilibrium: Cl₂ 0.40, NO 0.80, NOCl 1.20 mol; total 2.40 mol. Partial pressures: NOCl 150, NO 100, Cl₂ 50 kPa. Kp = 100² × 50 ÷ 150² = 22 kPa.",
       "marks": 3,
       "points": [
         "Equilibrium moles: NO **0.80**, NOCl **1.20**, total **2.40**.",
         "p(NOCl) = 150, p(NO) = 100, p(Cl₂) = 50 kPa",
-        "Kp = (100² × 50) ÷ 150² = **22.2 kPa**"
+        "Kp = (100² × 50) ÷ 150² = **22 kPa**"
       ]
     },
     {
@@ -769,6 +886,6 @@
       "34295608-8f4d-4258-985a-41ffcd7e30fe"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

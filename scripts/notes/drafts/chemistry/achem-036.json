@@ -3,7 +3,7 @@
   "concept_id": "achem-036",
   "subject": "chemistry",
   "title": "What changes an equilibrium constant",
-  "key_idea": "Only **temperature** changes the value of an equilibrium constant. Concentration, pressure and a catalyst don't. A change of concentration or pressure upsets the ratio, and the mixture shifts until it equals the same K again.",
+  "key_idea": "Only **temperature** changes the value of an equilibrium constant. Concentration, pressure and a catalyst don't. A change of concentration or pressure can upset the mixture, but it then shifts until it matches the **same K** again.",
   "sections": [
     {
       "heading": "Start here",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You already know how to predict which way an equilibrium shifts. At A-level you explain it with K. The rule is short: K is fixed at one temperature, and the mixture always moves to match it."
+          "text": "You already know how to predict which way an equilibrium shifts. At A-level you explain it with the equilibrium constant, **K**. The rule is short: K is fixed at one temperature, and the mixture always moves to match it."
         },
         {
           "type": "analogy",
@@ -86,7 +86,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Why does K stay put? Diluting the mixture, or squeezing it into a smaller flask, changes the ratio, not K. The mixture then shifts until its ratio equals the **same K** again."
+          "text": "Why does K stay put? Diluting the mixture, or squeezing it into a smaller flask, can change the ratio, but not K. The mixture then shifts until its ratio equals the **same K** again."
         },
         {
           "type": "diagram",
@@ -139,7 +139,32 @@
         },
         {
           "type": "paragraph",
-          "text": "Take 2CrO₄²⁻(aq) + 2H⁺(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l). Chromate is yellow and dichromate is orange. Kc = [Cr₂O₇²⁻] ÷ ([CrO₄²⁻]²[H⁺]²)."
+          "text": "Here are those four stages in a real mixture."
+        },
+        {
+          "type": "equation",
+          "label": "Chromate and dichromate",
+          "formula": "2CrO₄²⁻(aq) + 2H⁺(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l)",
+          "arrows": [
+            {
+              "point": "CrO₄²⁻",
+              "label": "Chromate: yellow"
+            },
+            {
+              "point": "Cr₂O₇²⁻",
+              "label": "Dichromate: orange"
+            },
+            {
+              "point": "H₂O(l)",
+              "label": "Solvent: left out of Kc"
+            }
+          ]
+        },
+        {
+          "type": "fraction",
+          "lhs": "Kc =",
+          "top": "[Cr₂O₇²⁻]",
+          "bottom": "[CrO₄²⁻]²[H⁺]²"
         },
         {
           "type": "steps",
@@ -186,11 +211,28 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Raising the total pressure raises every partial pressure by the same factor. The side with more moles of gas has more powers, so it is affected more."
+          "text": "Squeezing the gases into a smaller space raises every partial pressure by the same factor. The side with more moles of gas has more powers, so it is affected more."
         },
         {
-          "type": "paragraph",
-          "text": "Take PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), with Kp = p(PCl₃) p(Cl₂) ÷ p(PCl₅)."
+          "type": "equation",
+          "label": "PCl₅ breaking down",
+          "formula": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+          "arrows": [
+            {
+              "point": "PCl₅(g)",
+              "label": "1 mole of gas"
+            },
+            {
+              "point": "PCl₃(g) + Cl₂(g)",
+              "label": "2 moles of gas"
+            }
+          ]
+        },
+        {
+          "type": "fraction",
+          "lhs": "Kp =",
+          "top": "p(PCl₃) × p(Cl₂)",
+          "bottom": "p(PCl₅)"
         },
         {
           "type": "worked",
@@ -204,7 +246,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Left is the side with fewer moles of gas, which matches Le Chatelier's principle. Kp is still 25 kPa."
+          "text": "Left is the side with fewer moles of gas, which matches Le Chatelier's principle. Kp is still 25 kPa. Below, pick +1 and 2.0 for this example, then try others."
         },
         {
           "type": "diagram",
@@ -274,6 +316,102 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The graph shows one of each kind. The numbers are made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How K changes with temperature",
+            "alt": "A line graph of value of K (no units) from 0 to 10 against temperature in °C from 0 to 100. Points, joined by a smooth curve: Exothermic: (0, 9.65), (20, 7.15), (40, 5.5), (60, 4.37), (80, 3.56), (100, 2.97); Endothermic: (0, 0.19), (20, 0.36), (40, 0.6), (60, 0.95), (80, 1.43), (100, 2.06).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "y": {
+                "title": "value of K (no units)",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "Exothermic",
+                  "points": [
+                    [
+                      0,
+                      9.65
+                    ],
+                    [
+                      20,
+                      7.15
+                    ],
+                    [
+                      40,
+                      5.5
+                    ],
+                    [
+                      60,
+                      4.37
+                    ],
+                    [
+                      80,
+                      3.56
+                    ],
+                    [
+                      100,
+                      2.97
+                    ]
+                  ]
+                },
+                {
+                  "name": "Endothermic",
+                  "points": [
+                    [
+                      0,
+                      0.19
+                    ],
+                    [
+                      20,
+                      0.36
+                    ],
+                    [
+                      40,
+                      0.6
+                    ],
+                    [
+                      60,
+                      0.95
+                    ],
+                    [
+                      80,
+                      1.43
+                    ],
+                    [
+                      100,
+                      2.06
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Questions often give K at two temperatures. If K is bigger at the higher temperature, the forward reaction is **endothermic** and ΔH is positive. If K is smaller, it is **exothermic** and ΔH is negative. This works for any K, including Kw for water."
+        },
+        {
+          "type": "paragraph",
+          "text": "To explain a change of temperature, go through these three steps in order."
+        },
+        {
           "type": "steps",
           "items": [
             {
@@ -291,8 +429,23 @@
           ]
         },
         {
+          "type": "equation",
+          "label": "Cobalt ions with chloride ions",
+          "formula": "[Co(H₂O)₆]²⁺(aq) + 4Cl⁻(aq) ⇌ [CoCl₄]²⁻(aq) + 6H₂O(l)",
+          "arrows": [
+            {
+              "point": "[Co(H₂O)₆]²⁺",
+              "label": "Pink"
+            },
+            {
+              "point": "[CoCl₄]²⁻",
+              "label": "Blue"
+            }
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "Take [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O. The forward reaction is endothermic. Pink [Co(H₂O)₆]²⁺ is on the left and blue [CoCl₄]²⁻ on the right. Warm it and Kc goes up, so the position moves right and the solution turns blue."
+          "text": "The forward reaction is endothermic. Warm the mixture and Kc goes up, so the position moves right and the solution turns blue. Cool it and Kc goes down, so it turns pink again."
         },
         {
           "type": "diagram",
@@ -309,6 +462,10 @@
               { "label": "Add a catalyst", "results": ["Same", "No change"], "explanation": "Both directions speed up equally. Equilibrium is reached sooner." }
             ]
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Two changes at once can pull opposite ways. Take the exothermic reaction above: a higher temperature shifts it left, and a higher pressure shifts it right. You can't predict the result, because you don't know which effect is bigger."
         },
         {
           "type": "mistakes",
@@ -356,7 +513,7 @@
       ]
     },
     {
-      "q": "For the same reaction, the total pressure is raised at constant temperature. What happens to Kp, and which way does the position move?",
+      "q": "CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g). The total pressure is raised at constant temperature. What happens to Kp, and which way does the position move?",
       "a": "Kp stays the same. The right has 4 moles of gas and the left 2, so the ratio rises above Kp and the position shifts left.",
       "marks": 2,
       "points": ["Kp is **unchanged**.", "The position shifts **left**, towards fewer moles of gas."]
@@ -441,7 +598,67 @@
           "So the position shifts to the **right**, towards the products."
         ],
         "tip": "The second mark depends on the first: say what happens to Kp before you say which way the position moves."
-      }
+      },
+      "extra": [
+        {
+          "heading": "K at another temperature",
+          "stop": {
+            "emoji": "🧮",
+            "word": "Using ln K"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some questions give you an equation that links K at two temperatures. You don't have to learn it, only to use it."
+            },
+            {
+              "type": "equation",
+              "label": "K₁ is at T₁ and K₂ is at T₂",
+              "formula": "ln(K₂/K₁) = ΔH/R × (1/T₁ − 1/T₂)",
+              "arrows": [
+                {
+                  "point": "ΔH",
+                  "label": "In J mol⁻¹, not kJ mol⁻¹"
+                },
+                {
+                  "point": "R",
+                  "label": "Gas constant, 8.31 J K⁻¹ mol⁻¹"
+                },
+                {
+                  "point": "T₂",
+                  "label": "In kelvin"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A reaction has K₁ = 4.0 at 300 K, and ΔH = −20 kJ mol⁻¹. Find K₂ at 320 K.",
+                "1/T₁ − 1/T₂ = 1/300 − 1/320 = 2.08 × 10⁻⁴ K⁻¹",
+                "ln(K₂/4.0) = −20000 ÷ 8.31 × 2.08 × 10⁻⁴ = −0.50",
+                "Undo the ln: K₂/4.0 = e^(−0.50) = 0.61",
+                "K₂ = 4.0 × 0.61 = **2.4**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Check the answer against the sign of ΔH. This reaction is exothermic, so K should be smaller at the higher temperature, and it is."
+            },
+            {
+              "type": "quick-check",
+              "q": "The equation gives ln(K₂/K₁) = +1.2. How does K₂ compare with K₁?",
+              "options": [
+                "It is bigger",
+                "It is smaller",
+                "It is the same"
+              ],
+              "answer": 0,
+              "right": "Right. A positive ln means K₂/K₁ is more than 1.",
+              "wrong": "Not quite. Which numbers have a positive ln: those above 1 or below 1?"
+            }
+          ]
+        }
+      ]
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 7.1.9"],
@@ -469,7 +686,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "f015d49a-7d29-4657-84c3-ccff40c801cb",
       "16043c23-8ea0-4647-906a-e4f5e1f8d206",
