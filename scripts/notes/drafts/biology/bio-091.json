@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "DNA is a long chain of small units. Each unit carries one of four **bases**. The order of those bases is a code that tells the cell which protein to build."
+          "text": "DNA is two long strands coiled into a **double helix**. Each strand is a chain of small units, and each unit carries one of four **bases**. The order of those bases is a code that tells the cell which protein to build."
         },
         {
           "type": "analogy",
@@ -27,14 +27,21 @@
           "type": "definitions",
           "items": [
             { "term": "Nucleotide", "meaning": "One repeating unit of DNA: a **sugar**, a **phosphate** group and one **base**." },
+            {
+              "term": "Polymer",
+              "meaning": "A long chain of many small **repeating units** joined together. DNA is a polymer of nucleotides."
+            },
             { "term": "Complementary bases", "meaning": "Bases that always pair across the two strands: A with T, C with G." },
             { "term": "Triplet", "meaning": "A group of **three bases** that codes for one amino acid." },
             { "term": "Amino acid", "meaning": "One small unit of a protein. Proteins are chains of amino acids." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "(Biology only) On some courses this whole note is for Biology (separate science) only. If you take combined science, check with your teacher."
+          "type": "list",
+          "items": [
+            "(Biology only) On some courses this whole note is for Biology, not combined science. If you take combined science, check with your teacher.",
+            "(Supplement) If your course splits into Core and Supplement, all of this topic is Supplement."
+          ]
         },
         {
           "type": "quick-check",
@@ -52,7 +59,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the repeating unit DNA is built from."
+          "text": "This stop covers the repeating unit DNA is built from. On an IGCSE course, you can skip it."
         },
         {
           "type": "rows",
@@ -91,7 +98,7 @@
           "items": [
             { "emoji": "🔵", "lead": "A pairs with T.", "text": "Adenine on one strand always faces thymine on the other." },
             { "emoji": "🟢", "lead": "C pairs with G.", "text": "Cytosine always faces guanine." },
-            { "emoji": "🤝", "lead": "Held by bonds:", "text": "weak bonds between each pair of bases hold the two strands together." }
+            { "emoji": "🤝", "lead": "Held by bonds:", "text": "weak bonds (hydrogen bonds) between each pair of bases hold the two strands together." }
           ]
         },
         { "type": "subheading", "text": "Writing the other strand" },
@@ -100,13 +107,13 @@
           "items": [
             { "lead": "Read one strand.", "text": "It reads G C A T G G." },
             { "lead": "Swap each base for its partner.", "text": "G becomes C, C becomes G, A becomes T, T becomes A." },
-            { "lead": "Write the new strand in the same order.", "text": "C G T A C C." }
+            { "lead": "Write the new strand in the same order.", "text": "It reads C G T A C C. This is called the **complementary strand**." }
           ]
         },
         { "type": "subheading", "text": "Percentages of bases" },
         {
           "type": "paragraph",
-          "text": "Every A has a T opposite it, so there is as much A as T. In the same way there is as much C as G. All four add up to 100%."
+          "text": "Every A has a T opposite it, so there is as much A as T. In the same way there is as much C as G. All four add up to 100%, or to the total number of bases if the question gives numbers."
         },
         {
           "type": "worked",
@@ -116,6 +123,43 @@
             "A + T = 100 − 36 = 64%.",
             "A and T are equal, so adenine = 64 ÷ 2 = 32%."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The same sample: each pair is equal",
+            "alt": "A bar chart of percentage of the bases for each base. A: 32, T: 32, C: 18, G: 18.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "base",
+                "categories": [
+                  "A",
+                  "T",
+                  "C",
+                  "G"
+                ]
+              },
+              "y": {
+                "title": "percentage of the bases",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "this sample",
+                  "values": [
+                    32,
+                    32,
+                    18,
+                    18
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -135,8 +179,8 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Writing U in a DNA strand.", "right": "DNA uses **T**. U is only found in RNA." },
-            { "wrong": "Assuming all four bases are 25%.", "right": "Only the pairs match: **A = T** and **C = G**." },
+            { "wrong": "Writing U in a DNA strand.", "right": "DNA uses **T**. The base U is only found in RNA, which the note on protein synthesis covers." },
+            { "wrong": "Assuming all four bases are 25%.", "right": "Only pairs match: **A = T**, **C = G**." },
             { "wrong": "Halving 100 − A to get C.", "right": "Take away A **and** T first, then halve what is left." }
           ]
         },
@@ -156,7 +200,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how the order of bases decides the protein. (Higher tier) (Supplement) On some courses this stop is Higher tier or Supplement. On others, three bases for one amino acid is **core** for everyone."
+          "text": "This stop covers how the order of bases decides the protein. (Higher tier) (Supplement) On some courses all of it is Higher tier or Supplement. On one course, only the last part, on protein shape, is Higher tier."
         },
         {
           "type": "diagram",
@@ -176,10 +220,70 @@
           "type": "rows",
           "items": [
             { "emoji": "3️⃣", "lead": "Triplet code:", "text": "each group of **three bases** codes for **one amino acid**." },
-            { "emoji": "🔢", "lead": "Order in, order out:", "text": "the **order of bases** in the gene decides the **order of amino acids** in the protein." },
-            { "emoji": "🌀", "lead": "Folding:", "text": "the finished chain **folds** into a unique, specific **shape**." },
-            { "emoji": "🔑", "lead": "Shape gives the job:", "text": "an **enzyme**'s active site fits its substrate; a **receptor** fits its signal molecule; a **hormone** fits its target; a **carrier** in a membrane fits what it moves; **collagen** gives strength to body structures." }
+            { "emoji": "🔢", "lead": "Order in, order out:", "text": "the **order of bases** in the gene decides the **order of amino acids** in the protein." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a strand of nine bases. Read in threes, it codes for three amino acids, in the same order."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Nine bases, read in threes",
+            "alt": "A flow diagram of 7 boxes in 3 rows joined by arrows. Top row: C G T A C C G A T. Next row: triplet C G T, triplet A C C and triplet G A T. Bottom row: amino acid 1, amino acid 2 and amino acid 3. Arrows: from C G T A C C G A T to triplet C G T; from C G T A C C G A T to triplet A C C; from C G T A C C G A T to triplet G A T; from triplet C G T to amino acid 1; from triplet A C C to amino acid 2; from triplet G A T to amino acid 3.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "C G T A C C G A T"
+                ],
+                [
+                  "triplet C G T",
+                  "triplet A C C",
+                  "triplet G A T"
+                ],
+                [
+                  "amino acid 1",
+                  "amino acid 2",
+                  "amino acid 3"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "C G T A C C G A T",
+                  "to": "triplet C G T",
+                  "letter": ""
+                },
+                {
+                  "from": "C G T A C C G A T",
+                  "to": "triplet A C C",
+                  "letter": ""
+                },
+                {
+                  "from": "C G T A C C G A T",
+                  "to": "triplet G A T",
+                  "letter": ""
+                },
+                {
+                  "from": "triplet C G T",
+                  "to": "amino acid 1",
+                  "letter": ""
+                },
+                {
+                  "from": "triplet A C C",
+                  "to": "amino acid 2",
+                  "letter": ""
+                },
+                {
+                  "from": "triplet G A T",
+                  "to": "amino acid 3",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "paragraph",
@@ -206,8 +310,26 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "Shape gives the job"
+        },
+        {
           "type": "paragraph",
-          "text": "A change in the bases can change an amino acid, and so the shape. The next note covers these changes, called mutations."
+          "text": "The order of the amino acids decides how the finished chain **folds**. So each protein has a unique, specific **shape**, and that shape lets it do its job."
+        },
+        {
+          "type": "list",
+          "items": [
+            "An **enzyme** has an active site that fits its substrate.",
+            "A **receptor** in a cell membrane fits its signal molecule, such as a neurotransmitter.",
+            "A protein **hormone**, such as insulin, fits receptors in its target organ.",
+            "A **carrier** in a cell membrane fits the substance it moves.",
+            "**Collagen** gives strength to body structures."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the bases change, they may code for a different amino acid, and that can change the protein's shape. The note on genetic variants and mutations covers these changes."
         },
         {
           "type": "quick-check",
@@ -225,10 +347,10 @@
       "q": "In a sample of DNA, 26% of the bases are guanine. Calculate the percentage of thymine.",
       "a": "C = 26%, so C + G = 52%. A + T = 48%, so T = 24%.",
       "marks": 2,
-      "points": ["C + G = 26 + 26 = 52%, so A + T = 100 − 52 = 48%.", "T = 48 ÷ 2 = **24%**."]
+      "points": ["C + G = 26 + 26 = 52%.", "A + T = 100 − 52 = 48%, so T is half of that: **24%**."]
     },
     {
-      "q": "One strand of DNA reads C C A T G A. Write the bases on the other strand.",
+      "q": "C C A T G A is one strand of DNA. Write the bases on the other strand.",
       "a": "G G T A C T.",
       "marks": 1,
       "points": ["**G G T A C T**, in that order."]
@@ -330,7 +452,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "d185a254-38b1-4eca-921c-2e250a18e7df",
       "d8964e83-1011-42d7-a53a-6d19222dd09f",

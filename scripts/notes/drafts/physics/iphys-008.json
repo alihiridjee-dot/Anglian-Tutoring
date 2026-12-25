@@ -3,7 +3,7 @@
   "concept_id": "iphys-008",
   "subject": "physics",
   "title": "Diffraction of waves",
-  "key_idea": "Waves can reflect, refract and diffract. Diffraction is a wave spreading out as it passes through a gap or round an edge. (Supplement) The spreading is greatest when the gap is about the wavelength, and longer wavelengths spread more.",
+  "key_idea": "Waves can reflect, refract and diffract. Diffraction is a wave spreading out as it passes through a gap or round an edge. (Supplement) The spreading through a gap is greatest when the gap is about one wavelength wide. Round an edge, longer wavelengths spread more.",
   "sections": [
     {
       "heading": "Start here",
@@ -25,11 +25,15 @@
           "items": [
             {
               "term": "Wavefront",
-              "meaning": "A line joining the crests of a wave. Water waves from a straight bar have straight wavefronts."
+              "meaning": "A line along one crest of a wave. Water waves from a straight bar have straight wavefronts."
             },
             {
               "term": "Wavelength",
-              "meaning": "The distance from one crest to the next."
+              "meaning": "The distance from one crest, or wavefront, to the next."
+            },
+            {
+              "term": "Frequency",
+              "meaning": "How many waves pass a point each second."
             },
             {
               "term": "Reflection",
@@ -37,7 +41,7 @@
             },
             {
               "term": "Refraction",
-              "meaning": "A wave changing speed as it passes into a different medium (or a different depth of water), so its wavelength changes."
+              "meaning": "A wave changing speed as it passes into a different material (or a different depth of water). Its wavelength changes, and often its direction too."
             },
             {
               "term": "Diffraction",
@@ -110,7 +114,7 @@
             {
               "emoji": "🪞",
               "lead": "Reflection:",
-              "text": "put a flat barrier in the path of the waves. They bounce off it."
+              "text": "put a flat barrier in the path of the waves. They bounce off at the **same angle** as they hit it."
             },
             {
               "emoji": "🐢",
@@ -133,12 +137,12 @@
           "type": "quick-check",
           "q": "How do you make the water waves slow down in a ripple tank?",
           "options": [
-            "Make the water shallower with a glass plate",
+            "Lay a glass plate on the bottom",
             "Put in a barrier with a gap",
-            "Turn up the lamp"
+            "Turn up the lamp above the tank"
           ],
           "answer": 0,
-          "right": "Yes. Water waves travel more slowly in shallower water.",
+          "right": "Yes. It makes the water shallower, and water waves are slower in shallow water.",
           "wrong": "Not quite. Speed depends on the water itself. What can you change about it?"
         }
       ]
@@ -196,15 +200,130 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "Here is an example, seen from the side. The shallow part starts 8 cm from the bar, at the upright line. There the waves slow down, and the wavelength drops from 4 cm to 2 cm. Going into deeper water, speed and wavelength both increase."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Waves crossing into shallow water",
+            "alt": "The height of the water surface against distance from the bar. From 0 to 8 cm the water is deep and one wavelength is 4 cm. A line at 8 cm marks where the shallow part starts. From 8 to 12 cm one wavelength is 2 cm. The waves are the same height throughout.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance from the bar in cm",
+                "min": 0,
+                "max": 12,
+                "step": 2
+              },
+              "y": {
+                "title": "height in mm",
+                "min": -1,
+                "max": 1,
+                "step": 1
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "water surface",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      -1
+                    ],
+                    [
+                      4,
+                      0
+                    ],
+                    [
+                      5,
+                      1
+                    ],
+                    [
+                      6,
+                      0
+                    ],
+                    [
+                      7,
+                      -1
+                    ],
+                    [
+                      8,
+                      0
+                    ],
+                    [
+                      8.5,
+                      1
+                    ],
+                    [
+                      9,
+                      0
+                    ],
+                    [
+                      9.5,
+                      -1
+                    ],
+                    [
+                      10,
+                      0
+                    ],
+                    [
+                      10.5,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      11.5,
+                      -1
+                    ],
+                    [
+                      12,
+                      0
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    8,
+                    -1
+                  ],
+                  "to": [
+                    8,
+                    1
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "mistakes",
           "items": [
             {
               "wrong": "Refraction always bends a wave",
-              "right": "Waves meeting the boundary straight on slow down but don't turn"
+              "right": "Waves meeting the boundary straight on change speed but don't turn"
             },
             {
               "wrong": "The frequency drops in shallow water",
-              "right": "The frequency is set by the source and never changes"
+              "right": "The source sets the frequency, so it stays the same"
             }
           ]
         },
@@ -248,19 +367,15 @@
             },
             {
               "emoji": "📏",
-              "lead": "Nothing else changes:",
-              "text": "the wavelength, frequency and speed are the **same** before and after."
+              "lead": "What stays the same:",
+              "text": "the wavelength, frequency and speed. If you draw it, keep the wavefronts the **same distance apart** on both sides."
             },
             {
               "emoji": "🔊",
               "lead": "Every kind of wave:",
-              "text": "water waves, sound and light all diffract."
+              "text": "water waves, sound and light all diffract. Sound spreads through a doorway, so you can hear people you can't see."
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "(Supplement) Sound has wavelengths of centimetres to metres, close to the size of doors and buildings, so it diffracts a lot. Light's wavelength is under a thousandth of a millimetre, so it hardly spreads round everyday objects."
         },
         {
           "type": "quick-check",
@@ -302,8 +417,8 @@
             },
             {
               "emoji": "🌊",
-              "lead": "Longer wavelength, same gap:",
-              "text": "**more** spreading."
+              "lead": "For more spreading:",
+              "text": "make the gap **narrower** or the wavelength **longer**, until the two are about equal. In a ripple tank, slow the motor to get longer waves."
             },
             {
               "emoji": "🧱",
@@ -311,6 +426,10 @@
               "text": "a **longer wavelength** bends further round. A short one bends little, leaving a sharp shadow."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sound has wavelengths of centimetres to metres, close to the size of doors and buildings, so it diffracts a lot. Light's wavelength is under a thousandth of a millimetre, so it hardly spreads round everyday objects."
         },
         {
           "type": "diagram",
@@ -338,14 +457,14 @@
                 ]
               },
               {
-                "label": "Same gap, longer wavelength",
+                "label": "Wide gap, longer wavelength",
                 "results": [
                   "More",
-                  "The waves fan out more widely than before."
+                  "The waves fan out more widely than short ones do."
                 ]
               },
               {
-                "label": "Same gap, shorter wavelength",
+                "label": "Wide gap, shorter wavelength",
                 "results": [
                   "Less",
                   "The waves go more nearly straight through."
@@ -387,7 +506,7 @@
         },
         {
           "type": "tip",
-          "text": "When comparing two sounds, give both links: the higher frequency has the **shorter wavelength**, and the shorter wavelength **diffracts less**."
+          "text": "To compare two sounds, first say that a wave diffracts most when the gap is about **one wavelength**. Then link the two: the higher frequency has the **shorter wavelength**, so it diffracts less."
         },
         {
           "type": "diagram",
@@ -429,7 +548,7 @@
         },
         {
           "type": "quick-check",
-          "q": "(Supplement) A deep foghorn and a high whistle sound behind a tall cliff. Which is heard better in the cliff's shadow?",
+          "q": "(Supplement) A deep foghorn and a high whistle sound on the far side of a cliff. Which can you hear better from this side?",
           "options": [
             "The deep foghorn",
             "The high whistle",
@@ -526,6 +645,6 @@
       "2dd76df3-ac33-4a1c-a18f-6942585c5e1b"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

@@ -35,7 +35,7 @@
           "type": "definitions",
           "items": [
             { "term": "Gas exchange", "meaning": "Oxygen moving into the blood and carbon dioxide moving out." },
-            { "term": "Diffusion", "meaning": "The spreading of particles from a high concentration to a low one." },
+            { "term": "Diffusion", "meaning": "The net (overall) movement of particles from a higher concentration to a lower one." },
             { "term": "Alveoli", "meaning": "Tiny air sacs in the lungs where gas exchange happens (one is an alveolus)." },
             { "term": "Capillary", "meaning": "The smallest blood vessel, with a wall one cell thick." },
             { "term": "Ventilation", "meaning": "Breathing air in and out of the lungs." }
@@ -90,9 +90,68 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "❤️", "lead": "To the lungs:", "text": "the **right ventricle** pumps blood low in oxygen along the pulmonary artery." },
-            { "emoji": "↩️", "lead": "Back to the heart:", "text": "blood rich in oxygen returns along the pulmonary vein, ready to be pumped to the body." }
+            { "emoji": "❤️", "lead": "To the lungs:", "text": "blood low in oxygen comes back from the body to the right side of the heart. The **right ventricle** pumps it along the pulmonary artery." },
+            { "emoji": "↩️", "lead": "Back to the heart:", "text": "blood rich in oxygen returns along the pulmonary vein to the left side, which pumps it to the rest of the body." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How blood gets to the lungs and back",
+            "alt": "A flow diagram of 6 boxes in 4 rows joined by arrows. Top row: capillaries in the lungs. Next row: pulmonary artery and pulmonary vein. Next row: right side of the heart and left side of the heart. Bottom row: rest of the body. Arrows: from right side of the heart to pulmonary artery; from pulmonary artery to capillaries in the lungs; from capillaries in the lungs to pulmonary vein; from pulmonary vein to left side of the heart; from left side of the heart to rest of the body; from rest of the body to right side of the heart.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "capillaries in the lungs"
+                ],
+                [
+                  "pulmonary artery",
+                  "pulmonary vein"
+                ],
+                [
+                  "right side of the heart",
+                  "left side of the heart"
+                ],
+                [
+                  "rest of the body"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "right side of the heart",
+                  "to": "pulmonary artery",
+                  "letter": ""
+                },
+                {
+                  "from": "pulmonary artery",
+                  "to": "capillaries in the lungs",
+                  "letter": ""
+                },
+                {
+                  "from": "capillaries in the lungs",
+                  "to": "pulmonary vein",
+                  "letter": ""
+                },
+                {
+                  "from": "pulmonary vein",
+                  "to": "left side of the heart",
+                  "letter": ""
+                },
+                {
+                  "from": "left side of the heart",
+                  "to": "rest of the body",
+                  "letter": ""
+                },
+                {
+                  "from": "rest of the body",
+                  "to": "right side of the heart",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -125,7 +184,8 @@
           "items": [
             { "emoji": "🧱", "lead": "Through two walls:", "text": "each gas crosses the alveolus wall and the capillary wall. Both are one cell thick, and gases pass through their membranes." },
             { "emoji": "💧", "lead": "Moist lining:", "text": "the alveoli are lined with a thin film of water. Gases **dissolve** in it, then diffuse through the wall." },
-            { "emoji": "🗑️", "lead": "Excretion:", "text": "carbon dioxide is a waste product of respiration. Breathing it out means the lungs **excrete** it." }
+            { "emoji": "🗑️", "lead": "Excretion:", "text": "carbon dioxide is a waste product of respiration. Breathing it out means the lungs **excrete** it." },
+            { "emoji": "💨", "lead": "Breathed-out air:", "text": "has less oxygen than breathed-in air, because cells use it in respiration. It has more carbon dioxide, because respiration makes it. Nitrogen stays the same, as the body doesn't use it." }
           ]
         },
         {
@@ -169,7 +229,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🫧", "lead": "Large surface area:", "text": "millions of alveoli give a huge area, so more gas diffuses at once." },
-            { "emoji": "📏", "lead": "Thin walls:", "text": "alveolus and capillary walls are one cell thick and pressed together, so the **diffusion distance** is short." },
+            { "emoji": "📏", "lead": "Thin walls:", "text": "alveolus and capillary walls are one cell thick and pressed together. Red blood cells pass one at a time, close to the wall. So the **diffusion distance** is short." },
             { "emoji": "🩸", "lead": "Good blood supply:", "text": "a capillary network carries oxygen away and brings carbon dioxide, keeping the gradient steep." },
             { "emoji": "🌬️", "lead": "Ventilation:", "text": "breathing brings in fresh air high in oxygen and removes carbon dioxide, keeping the gradient steep." }
           ]
@@ -196,18 +256,19 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Alveoli have thin cell walls", "right": "Animal cells have no cell wall. Say the alveolus wall is one cell thick" },
+            { "wrong": "Alveoli have thin cell walls", "right": "Animal cells have no cell wall, so this scores nothing" },
+            { "wrong": "Alveoli are thin", "right": "Name the wall: the alveolus wall is one cell thick" },
             { "wrong": "Naming a feature and stopping", "right": "Add what it does: \"…so the diffusion distance is short\"" }
           ]
         },
         {
           "type": "tip",
-          "text": "Mark schemes give no mark for \"thin cell walls\". Write \"the wall of the alveolus is thin\" or \"one cell thick\"."
+          "text": "Name both gases and which way they go: oxygen into the blood, carbon dioxide out of it. \"Gases are exchanged\" is too vague for full marks."
         },
         {
           "type": "quick-check",
-          "q": "Blood flows quickly past the alveoli. How does this help gas exchange?",
-          "options": ["It keeps the oxygen concentration gradient steep", "It makes the alveolus wall thinner", "It adds more alveoli"],
+          "q": "Blood keeps flowing past the alveoli. How does this help gas exchange?",
+          "options": ["It keeps the gradient steep", "It makes the walls thinner", "It adds more alveoli"],
           "answer": 0,
           "right": "Right. Oxygen-rich blood is carried away, so the blood arriving is always low in oxygen.",
           "wrong": "Not quite. Think about what flowing blood does to the oxygen that has just diffused in."
@@ -360,12 +421,12 @@
       },
       "extra": [
         {
-          "heading": "More parts, and breathing in",
+          "heading": "More on breathing",
           "stop": { "emoji": "🫁", "word": "Ribs and diaphragm" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course names more parts of the breathing system, and how it is protected."
+              "text": "Your course names more parts of the breathing system. It also asks how you breathe in and out, and what keeps the airways clean."
             },
             {
               "type": "rows",
@@ -385,9 +446,17 @@
               "items": [
                 { "lead": "Muscles contract.", "text": "The diaphragm contracts and flattens. The external intercostal muscles contract, and the internal ones relax." },
                 { "lead": "Ribs move.", "text": "The ribs move up and out." },
-                { "lead": "Volume rises.", "text": "The volume of the thorax increases, so the pressure inside falls." },
+                { "lead": "Volume rises.", "text": "The volume of the thorax (the chest) increases, so the pressure inside it falls." },
                 { "lead": "Air rushes in.", "text": "Air pressure outside is now higher, so air is drawn into the lungs." }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "(Supplement) Breathing out"
+            },
+            {
+              "type": "paragraph",
+              "text": "This is the reverse. The diaphragm and external intercostal muscles relax, and the internal ones contract. The ribs move down and in, the volume falls, the pressure rises and air is pushed out."
             },
             {
               "type": "subheading",
@@ -451,10 +520,10 @@
             {
               "type": "quick-check",
               "q": "Which of these leaves the body in sweat?",
-              "options": ["Water, salts and a little urea", "Carbon dioxide", "Undigested food"],
+              "options": ["Water and salts", "Carbon dioxide", "Undigested food"],
               "answer": 0,
               "right": "Yes. Sweat is mostly water, with some salts and a little urea.",
-              "wrong": "Not quite. Sweat is a liquid made by the skin. Which list is dissolved in water?"
+              "wrong": "Not quite. Sweat is a liquid made by the skin. Think of how it tastes."
             }
           ]
         }
@@ -466,7 +535,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "fa537cb3-6883-4a41-9632-c731ed800246",
       "329f9f7d-d630-437c-9840-12a4b0456350",

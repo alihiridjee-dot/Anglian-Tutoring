@@ -92,21 +92,93 @@
           "items": [
             {
               "lead": "Sun warms",
-              "text": "Energy from the Sun reaches and warms the Earth's surface."
+              "text": "Sunlight passes through the air and warms the Earth's surface."
             },
             {
               "lead": "Earth gives off heat",
-              "text": "The warm surface gives off heat (infrared radiation) back towards space."
+              "text": "The warm surface gives off heat (infrared radiation). Some of it escapes to space."
             },
             {
               "lead": "Gases trap it",
-              "text": "Greenhouse gases absorb some of this heat, so it stays in the atmosphere."
+              "text": "Greenhouse gases absorb some of the heat and give it out again in all directions. Part of it comes back down, so less escapes to space."
             },
             {
               "lead": "More gas, more heat",
               "text": "Extra greenhouse gases trap more heat: the **enhanced greenhouse effect**. The average temperature rises."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow the arrows to see where the sunlight and the heat go."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the heat goes",
+            "alt": "A flow diagram of 6 boxes in 4 rows joined by arrows. Top row: Sun and space. Next row: greenhouse gases. Next row: sunlight and heat (infrared). Bottom row: Earth's surface. Arrows: from Sun to sunlight; from sunlight to Earth's surface; from Earth's surface to heat (infrared); from heat (infrared) to space; from heat (infrared) to greenhouse gases; from greenhouse gases to space; from greenhouse gases to Earth's surface.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Sun",
+                  "space"
+                ],
+                [
+                  "greenhouse gases"
+                ],
+                [
+                  "sunlight",
+                  "heat (infrared)"
+                ],
+                [
+                  "Earth's surface"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Sun",
+                  "to": "sunlight",
+                  "letter": ""
+                },
+                {
+                  "from": "sunlight",
+                  "to": "Earth's surface",
+                  "letter": ""
+                },
+                {
+                  "from": "Earth's surface",
+                  "to": "heat (infrared)",
+                  "letter": ""
+                },
+                {
+                  "from": "heat (infrared)",
+                  "to": "space",
+                  "letter": ""
+                },
+                {
+                  "from": "heat (infrared)",
+                  "to": "greenhouse gases",
+                  "letter": ""
+                },
+                {
+                  "from": "greenhouse gases",
+                  "to": "space",
+                  "letter": ""
+                },
+                {
+                  "from": "greenhouse gases",
+                  "to": "Earth's surface",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Say that the gases trap **some** of the heat. Don't write that they trap all of it, or that they trap light. Leave out the ozone layer: it is a different topic."
         },
         {
           "type": "subheading",
@@ -153,7 +225,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Methane traps far more heat than the same mass of carbon dioxide, but there is much less of it in the air."
+          "text": "Methane traps far more heat than the same mass of carbon dioxide. But there is much less of it in the air, and it doesn't last as long there."
         },
         {
           "type": "diagram",
@@ -216,7 +288,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the biological consequences: what a warmer world does to habitats and the species in them."
+          "text": "This stop covers the biological consequences: what a warmer world does to habitats and the species in them. One change leads to the next:"
         },
         {
           "type": "diagram",
@@ -267,7 +339,12 @@
             {
               "emoji": "⛈️",
               "lead": "Extreme weather:",
-              "text": "more storms, floods and droughts, and rain falls at different times and places."
+              "text": "more storms, floods and droughts. Rain falls at different times and places, and some land turns to desert."
+            },
+            {
+              "emoji": "🐠",
+              "lead": "Coral reefs:",
+              "text": "warmer seas turn coral white (**bleaching**) and can kill it, so reef animals lose their home. Carbon dioxide dissolving in the sea also makes it more acidic, which harms many sea animals."
             }
           ]
         },
@@ -286,12 +363,12 @@
             {
               "emoji": "⛰️",
               "lead": "Nowhere to go:",
-              "text": "species already at a mountain top or a pole can't move further, so they may become **extinct**."
+              "text": "species already at a mountain top or a pole can't move further, so they may become **extinct** (die out completely)."
             },
             {
               "emoji": "🏚️",
               "lead": "Habitat loss:",
-              "text": "flooding, drought and melting ice destroy habitats, so **biodiversity** falls."
+              "text": "flooding, drought and melting ice destroy habitats, so species are lost and **biodiversity** falls."
             },
             {
               "emoji": "🦢",
@@ -324,12 +401,16 @@
           ]
         },
         {
+          "type": "tip",
+          "text": "If a question asks for effects of climate change, don't write \"it gets hotter\": that earns nothing. Name what follows, such as ice caps melting, crops failing or species moving."
+        },
+        {
           "type": "quick-check",
           "q": "A wading bird feeds on mudflats along a low coast. Which change is most likely to harm it?",
           "options": [
-            "Sea level rises and floods the mudflats",
-            "More crops grow inland",
-            "The bird's eggs get warmer"
+            "Rising seas flood the mudflats",
+            "More crops are grown inland",
+            "Its eggs are kept warmer"
           ],
           "answer": 0,
           "right": "Right. Rising seas cover its feeding ground, so it loses its habitat.",
@@ -346,39 +427,48 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Questions often give data showing a species shifting as the climate warms. Here is some made-up data for a mountain flower."
+          "text": "Questions often give data showing a species shifting as the climate warms. This graph shows the highest place a flower grows on one mountain, surveyed every ten years. The numbers are made up."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Highest point where a mountain flower grows",
-            "alt": "A bar chart of made-up data: the highest point where a mountain flower grows rises from 1380 m in 1985 to 1430 m in 1995, 1500 m in 2005 and 1590 m in 2015.",
+            "title": "A flower moving up a mountain",
+            "alt": "A line graph of highest point in m from 1380 to 1540 against years since the first survey from 0 to 30. Points: (0, 1400), (10, 1420), (20, 1460), (30, 1520).",
             "brief": {
-              "kind": "bar-chart",
+              "kind": "line-graph",
               "x": {
-                "title": "year",
-                "categories": [
-                  "1985",
-                  "1995",
-                  "2005",
-                  "2015"
-                ]
+                "title": "years since the first survey",
+                "min": 0,
+                "max": 30,
+                "step": 10
               },
               "y": {
                 "title": "highest point in m",
-                "min": 0,
-                "max": 1800,
-                "step": 200
+                "min": 1380,
+                "max": 1540,
+                "step": 20
               },
               "series": [
                 {
-                  "name": "highest point",
-                  "values": [
-                    1380,
-                    1430,
-                    1500,
-                    1590
+                  "name": "flower",
+                  "points": [
+                    [
+                      0,
+                      1400
+                    ],
+                    [
+                      10,
+                      1420
+                    ],
+                    [
+                      20,
+                      1460
+                    ],
+                    [
+                      30,
+                      1520
+                    ]
                   ]
                 }
               ]
@@ -391,7 +481,7 @@
             {
               "emoji": "⬆️",
               "lead": "The trend:",
-              "text": "the flower is found higher up the mountain each decade, and the rise is getting faster."
+              "text": "the flower is found higher up at every survey. The line gets steeper, so the flower is moving up faster."
             },
             {
               "emoji": "🌡️",
@@ -401,11 +491,21 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Questions may ask for the mean rate: how far the flower moved up each year, on average."
+        },
+        {
+          "type": "fraction",
+          "lhs": "Mean rate",
+          "top": "rise in m",
+          "bottom": "number of years"
+        },
+        {
           "type": "worked",
           "items": [
-            "Rise from 1985 to 2015: 1590 − 1380 = 210 m.",
-            "Number of years: 2015 − 1985 = 30.",
-            "Mean rate: 210 ÷ 30 = 7 m per year."
+            "Read the first and last points: 1400 m and 1520 m.",
+            "Rise: 1520 − 1400 = 120 m, in 30 years.",
+            "Mean rate: 120 ÷ 30 = 4 m per year."
           ]
         },
         {
@@ -448,15 +548,15 @@
         },
         {
           "type": "quick-check",
-          "q": "In the flower data, between which two surveys did the flower move up the most?",
+          "q": "On the graph, between which two surveys did the flower move up the most?",
           "options": [
-            "1985 and 1995",
-            "1995 and 2005",
-            "2005 and 2015"
+            "Years 0 and 10",
+            "Years 10 and 20",
+            "Years 20 and 30"
           ],
           "answer": 2,
-          "right": "Right. 1590 − 1500 = 90 m, the biggest rise of the three.",
-          "wrong": "Not quite. Work out the difference between each pair of bars."
+          "right": "Right. 1520 − 1460 = 60 m, the biggest rise of the three.",
+          "wrong": "Not quite. Work out the difference between each pair of points."
         }
       ]
     }
@@ -464,15 +564,15 @@
   "checks": [
     {
       "q": "The warm surface of the Earth gives off heat towards space. Describe what greenhouse gases do to this heat, and what happens when people add more of them.",
-      "a": "They absorb some of the heat and keep it in the atmosphere. More of the gases trap more heat, the enhanced greenhouse effect, so the Earth's average temperature rises.",
+      "a": "They absorb some of the heat and send part of it back down, so less escapes to space. More of the gases trap more heat, the enhanced greenhouse effect, so the Earth's average temperature rises.",
       "marks": 2,
       "points": [
-        "Greenhouse gases **absorb** some of the heat, so it stays in the atmosphere.",
+        "Greenhouse gases **absorb** some of the heat and send part of it back down, so less escapes to space.",
         "More gases trap more heat (**enhanced greenhouse effect**), so the average temperature rises."
       ]
     },
     {
-      "q": "In a northern region, a butterfly was found in 12 of 40 survey squares in 2000 and in 30 of 40 squares in 2020. Calculate the percentage of squares it was found in during 2020, and suggest why its range grew.",
+      "q": "In a northern region, a butterfly was found in 12 of 40 survey squares in 2000 and in 30 of 40 squares in 2020. Calculate the percentage of squares it was found in during 2020, and suggest why it is now found in more of them.",
       "a": "30 ÷ 40 × 100 = 75%. The climate has warmed, so squares that used to be too cold for it are now warm enough.",
       "marks": 3,
       "points": [
@@ -621,6 +721,30 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Questions also ask how to slow global warming. These all help:"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🚲",
+                  "lead": "Burn less fossil fuel:",
+                  "text": "use wind and solar power, and walk, cycle or take the bus."
+                },
+                {
+                  "emoji": "🌳",
+                  "lead": "Protect trees:",
+                  "text": "stop deforestation and plant more, so more carbon dioxide is taken in."
+                },
+                {
+                  "emoji": "🐄",
+                  "lead": "Cut methane:",
+                  "text": "keep fewer cattle and grow less rice."
+                }
+              ]
+            },
+            {
               "type": "quick-check",
               "q": "A farmer spreads extra nitrogen fertiliser on her fields. Which greenhouse gas could this add to the air?",
               "options": [
@@ -630,7 +754,7 @@
               ],
               "answer": 0,
               "right": "Right. Soil releases nitrous oxide from nitrogen fertiliser.",
-              "wrong": "Not quite. Look for the gas named after nitrogen."
+              "wrong": "Not quite. Look back at where each gas comes from."
             }
           ]
         }
@@ -655,6 +779,6 @@
       "7e0a8470-336a-49f7-8615-8a16a4412592"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

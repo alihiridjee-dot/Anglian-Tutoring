@@ -15,22 +15,27 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) On one course this whole topic is Supplement. On the other courses it is core."
+          "text": "(Supplement) If your course splits into Core and Supplement, this whole topic is Supplement. If your course has no Supplement, it is core for you."
         },
         {
           "type": "definitions",
           "items": [
             { "term": "Specific heat capacity (c)", "meaning": "The energy needed to raise the temperature of **1 kg** of a substance by **1 °C**." },
             { "term": "Thermal energy store", "meaning": "The energy an object holds because of its temperature." },
-            { "term": "Temperature change (Δθ)", "meaning": "Final temperature minus starting temperature." }
+            { "term": "Temperature change (Δθ)", "meaning": "The difference between the starting and the final temperature. It can be a rise or a fall." }
           ]
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "💧", "lead": "Water: about 4200 J/kg °C.", "text": "It takes 4200 J to warm 1 kg of water by 1 °C. That's a **high** value." },
-            { "emoji": "🥉", "lead": "Copper: about 390 J/kg °C.", "text": "The same energy warms copper about ten times as much." },
-            { "emoji": "↩️", "lead": "It works both ways.", "text": "A substance with a high c also gives out a lot of energy as it cools." }
+            { "emoji": "🥉", "lead": "Copper: about 390 J/kg °C.", "text": "The same energy warms 1 kg of copper about 11 times as much as 1 kg of water." },
+            { "emoji": "↩️", "lead": "It works both ways.", "text": "A substance with a high c also gives out a lot of energy as it cools." },
+            {
+              "emoji": "🚗",
+              "lead": "A high c is useful.",
+              "text": "Water takes in a lot of energy for a small temperature rise. That makes it good for cooling a car engine."
+            }
           ]
         },
         {
@@ -61,7 +66,10 @@
             { "point": "c", "label": "Specific heat capacity (J/kg °C)" },
             { "point": "Δθ", "label": "Temperature change (°C)" }
           ],
-          "where": ["You may also see it as ΔQ = m × c × ΔT. The unit J/(kg °C) means the same as J/kg °C."]
+          "where": [
+            "Some courses write **ΔQ** for ΔE, and **ΔT** for Δθ.",
+            "The unit J/(kg °C) means the same as J/kg °C."
+          ]
         },
         {
           "type": "paragraph",
@@ -82,13 +90,77 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "To find the temperature change or the mass, rearrange in the same way: divide the energy by the other two."
+        },
+        {
           "type": "worked",
           "items": [
-            "A **5.0 kg** copper block gains **19 500 J**. c = 390 J/kg °C. How much does it warm up?",
+            "A **5.0 kg** copper block at **20 °C** gains **19 500 J**. c = 390 J/kg °C. What is its final temperature?",
             "Rearrange: Δθ = ΔE ÷ (m × c)",
-            "Δθ = 19 500 ÷ (5.0 × 390) = 19 500 ÷ 1950",
-            "Δθ = **10 °C**"
+            "Δθ = 19 500 ÷ (5.0 × 390)",
+            "Δθ = 19 500 ÷ 1950 = 10 °C",
+            "It ends at 20 + 10 = **30 °C**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph shows 1 kg of water and 1 kg of cooking oil heated by the same heater. After 84 kJ, the water has warmed by 20 °C and the oil by 42 °C. The lower the specific heat capacity, the **steeper** the line."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Heating water and cooking oil, 1 kg each",
+            "alt": "A line graph of temperature rise in °C from 0 to 50 against energy supplied in kJ from 0 to 84. Points: cooking oil: (0, 0), (84, 42); water: (0, 0), (84, 20).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "energy supplied in kJ",
+                "min": 0,
+                "max": 84,
+                "step": 12
+              },
+              "y": {
+                "title": "temperature rise in °C",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "cooking oil",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      84,
+                      42
+                    ]
+                  ]
+                },
+                {
+                  "name": "water",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      84,
+                      20
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Now try other materials. Keep the mass and the temperature rise the same. Which one needs the most energy?"
         },
         {
           "type": "diagram",
@@ -100,19 +172,34 @@
                 "id": "c",
                 "label": "Material",
                 "choices": [
-                  { "label": "Water, 4200 J/kg °C", "value": 4200 },
-                  { "label": "Ice, 2100 J/kg °C", "value": 2100 },
-                  { "label": "Cooking oil, 2000 J/kg °C", "value": 2000 },
-                  { "label": "Concrete, 880 J/kg °C", "value": 880 },
-                  { "label": "Copper, 390 J/kg °C", "value": 390 }
+                  {
+                    "label": "Water, 4200 J/kg °C",
+                    "value": 4200
+                  },
+                  {
+                    "label": "Cooking oil, 2000 J/kg °C",
+                    "value": 2000
+                  },
+                  {
+                    "label": "Concrete, 880 J/kg °C",
+                    "value": 880
+                  },
+                  {
+                    "label": "Iron, 450 J/kg °C",
+                    "value": 450
+                  },
+                  {
+                    "label": "Copper, 390 J/kg °C",
+                    "value": 390
+                  }
                 ]
               },
               { "id": "m", "label": "Mass", "unit": "kg", "min": 0.5, "max": 5, "step": 0.5, "value": 1 },
               { "id": "t", "label": "Temperature rise", "unit": "°C", "min": 5, "max": 80, "step": 5, "value": 20 }
             ],
             "outputs": [
-              { "label": "Energy needed, ΔE = m × c × Δθ", "unit": "J", "formula": "m * c * t", "decimals": 0 },
-              { "label": "Energy needed", "unit": "kJ", "formula": "m * c * t / 1000", "decimals": 1 }
+              { "label": "ΔE = m × c × Δθ", "unit": "J", "formula": "m * c * t", "decimals": 0 },
+              { "label": "The same energy in kJ", "unit": "kJ", "formula": "m * c * t / 1000", "decimals": 1 }
             ]
           }
         },
@@ -158,15 +245,33 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This is a required practical. Here is the short version: you measure everything you need for c = ΔE ÷ (m × Δθ)."
+          "text": "You can be asked how to measure specific heat capacity. Here is the method in short. If your course has a separate note on this practical, it gives every step and its reason."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Heat a block, or a beaker of water, of known **mass** with an electric heater.",
-            "Measure the **energy** supplied with a joulemeter, or with E = P × t.",
-            "Measure the **temperature rise** with a thermometer. Insulate the block so little energy escapes.",
-            "Work out c = ΔE ÷ (m × Δθ). The full method, step by step, is in the required practical note."
+            {
+              "lead": "Measure the mass.",
+              "text": "Put the block on a balance. For water, weigh the empty beaker first, then the beaker with the water in, and subtract."
+            },
+            {
+              "lead": "Set it up.",
+              "text": "Put an electric heater and a thermometer in the block or the water. Wrap insulation round the block or the beaker. Record the starting temperature.",
+              "why": "Insulation cuts the energy that escapes to the surroundings."
+            },
+            {
+              "lead": "Switch the heater on.",
+              "text": "Read the energy the heater supplies from a joulemeter. Or time the heating, then multiply the heater's power by the time."
+            },
+            {
+              "lead": "Switch it off.",
+              "text": "If you are heating water, stir it. Record the highest temperature the thermometer reaches.",
+              "why": "Energy takes time to spread out, so the temperature goes on rising for a while."
+            },
+            {
+              "lead": "Work out c.",
+              "text": "Find the temperature rise. Then divide the energy by the mass times the temperature rise."
+            }
           ]
         },
         {
@@ -181,17 +286,26 @@
         {
           "type": "worked",
           "items": [
-            "A **36 W** heater is on for **500 s**: E = 36 × 500 = 18 000 J",
-            "The **1.25 kg** block warms by **32 °C**.",
-            "c = ΔE ÷ (m × Δθ) = 18 000 ÷ (1.25 × 32) = 18 000 ÷ 40",
-            "c = **450 J/kg °C**"
+            "A **36 W** heater is on for **500 s**. It warms a **1.25 kg** block by **32 °C**.",
+            "E = P × t = 36 × 500 = 18 000 J",
+            "If no energy escapes, ΔE is 18 000 J too.",
+            "c = 18 000 ÷ (1.25 × 32)",
+            "c = 18 000 ÷ 40 = **450 J/kg °C**"
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "📈", "lead": "Why results come out too high", "text": "some energy escapes to the surroundings. The block warms less than it should, so ΔE ÷ (m × Δθ) is bigger than the true value." },
-            { "emoji": "🧤", "lead": "The fix", "text": "better insulation, and good contact between the heater and the block." }
+            {
+              "emoji": "📈",
+              "lead": "The value comes out too high.",
+              "text": "Some energy escapes to the surroundings, so the block warms less than it should. Dividing by a smaller rise makes c too big."
+            },
+            {
+              "emoji": "🧤",
+              "lead": "The fix.",
+              "text": "Insulate the block. Push the heater all the way in, with a little oil round it for good contact."
+            }
           ]
         },
         {
@@ -215,8 +329,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌡️", "lead": "Specific heat capacity", "text": "energy to raise 1 kg by 1 °C. It is about a **temperature change**." },
-            { "emoji": "🫠", "lead": "Specific latent heat", "text": "energy to change the state of 1 kg, with **no temperature change**." }
+            { "emoji": "🌡️", "lead": "Specific heat capacity.", "text": "The energy to raise 1 kg by 1 °C. It is about a **temperature change**." },
+            { "emoji": "🫠", "lead": "Specific latent heat.", "text": "The energy to change the state of 1 kg, with **no temperature change**." }
           ]
         },
         {
@@ -279,7 +393,7 @@
         "marks": 3,
         "think": [
           "Find the temperature change first: final − start.",
-          "Then put m, c and Δθ into ΔE = m × c × Δθ."
+          "Then use ΔE = m × c × Δθ."
         ],
         "answer_points": [
           "Δθ = 100 − 20 = 80 °C",
@@ -297,7 +411,7 @@
         "question": "An electric kettle contains 1.41 kg of water at 25 °C. The kettle is switched on. After a while, the water reaches boiling point at 100 °C.\n\nThe specific heat capacity of water is 4200 J/kg °C.\n\n**Calculate the amount of thermal energy supplied to the water by the kettle.**\n\nGive your answer to the appropriate number of significant figures.",
         "marks": 3,
         "think": [
-          "The temperature change is 100 − 25 = 75 °C.",
+          "Take 25 from 100: the temperature change is 75 °C.",
           "Use ΔQ = m × c × Δθ.",
           "The least precise value, 4200, has 2 significant figures, so round the answer to 2 at the end."
         ],
@@ -324,8 +438,8 @@
         "answer_points": [
           "24 kJ = 24 000 J",
           "specific heat capacity = change in thermal energy ÷ (mass × change in temperature)",
-          "specific heat capacity = 24 000 ÷ (2.0 × 25)",
-          "specific heat capacity = 480 J/kg °C"
+          "c = 24 000 ÷ (2.0 × 25)",
+          "c = 480 J/kg °C"
         ],
         "tip": "Change kJ to J. Left in kJ, the answer 0.48 earns 3 of the 4 marks, not all 4."
       },
@@ -341,14 +455,14 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔥", "lead": "Heating", "text": "energy flows from a hotter object. The thermal store of the colder one increases." },
-                { "emoji": "🔨", "lead": "Work done by a force", "text": "a drill bit gets hot as it drills. Work done against friction increases its thermal store." },
-                { "emoji": "🔌", "lead": "Work done by a current", "text": "the current in a heater transfers energy electrically to its thermal store." }
+                { "emoji": "🔥", "lead": "Heating.", "text": "Energy flows from a hotter object to a colder one. The thermal store of the colder one increases." },
+                { "emoji": "🔨", "lead": "Work done by a force.", "text": "A drill bit gets hot as it drills. Work done against friction increases its thermal store." },
+                { "emoji": "🔌", "lead": "Work done by a current.", "text": "The current in a heater transfers energy electrically to its thermal store." }
               ]
             },
             {
               "type": "paragraph",
-              "text": "Whichever way the energy gets in, use it as ΔE in ΔE = m × c × Δθ. Here ΔE is the change in the **internal energy** of the material."
+              "text": "Whichever way the energy gets in, it is the ΔE in the equation for specific heat capacity. Here ΔE is the change in the **internal energy** of the material."
             },
             {
               "type": "equation",
@@ -363,7 +477,8 @@
               "type": "worked",
               "items": [
                 "A **12 V** heater carries **2.5 A** for **200 s**.",
-                "E = V × I × t = 12 × 2.5 × 200 = **6000 J**"
+                "E = V × I × t = 12 × 2.5 × 200",
+                "E = **6000 J**"
               ]
             },
             {
@@ -414,7 +529,7 @@
           "210 000 = 4.5 × 4200 × ΔT",
           "ΔT = 210 000 ÷ (4.5 × 4200)",
           "ΔT = 11 °C",
-          "Final temperature = 35 + 11 = 46 °C"
+          "35 + 11 = 46 °C, the final temperature"
         ],
         "tip": "The last mark is for adding the change to 35 °C. Stopping at 11 °C loses it."
       }
@@ -425,7 +540,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "920d5b82-0da1-4056-ae3e-efd5805bc95c",
       "d6e13b88-d99b-4a5b-9920-522afb61d365",

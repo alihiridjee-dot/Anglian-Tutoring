@@ -17,11 +17,11 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Electromagnetic wave", "meaning": "A transverse wave that carries energy and can travel through a vacuum." },
             { "term": "Transverse wave", "meaning": "A wave whose vibrations are at right angles to the direction it travels." },
+            { "term": "Vacuum", "meaning": "Completely empty space, with no particles at all. It is also called free space." },
+            { "term": "Electromagnetic wave", "meaning": "A transverse wave that carries energy and can travel through a vacuum." },
             { "term": "Wavelength", "meaning": "The distance from one point on a wave to the same point on the next wave, in metres (m)." },
-            { "term": "Frequency", "meaning": "The number of waves passing a point each second, in hertz (Hz)." },
-            { "term": "Vacuum", "meaning": "Completely empty space, with no particles at all." }
+            { "term": "Frequency", "meaning": "The number of waves passing a point each second, in hertz (Hz)." }
           ]
         },
         { "type": "subheading", "text": "What every EM wave shares" },
@@ -29,9 +29,9 @@
           "type": "rows",
           "items": [
             { "emoji": "〰️", "lead": "Transverse:", "text": "every EM wave is a **transverse** wave." },
-            { "emoji": "🌌", "lead": "No medium needed:", "text": "they can travel through a **vacuum**, such as space." },
-            { "emoji": "⚡", "lead": "Same speed:", "text": "in a vacuum they all travel at **3.0 × 10⁸ m/s**. In air the speed is almost exactly the same." },
-            { "emoji": "🔋", "lead": "Carry energy:", "text": "they transfer energy from a **source** to an **absorber**." }
+            { "emoji": "🌌", "lead": "No medium needed:", "text": "they need no material to carry them, so they can cross a **vacuum**, such as space." },
+            { "emoji": "⚡", "lead": "Same speed:", "text": "in a vacuum they all travel at **3.0 × 10⁸ m/s**, which is 300 million metres every second. In air the speed is almost exactly the same." },
+            { "emoji": "🔋", "lead": "Carry energy:", "text": "they transfer energy from a **source**, which gives them out, to an **absorber**, which takes them in." }
           ]
         },
         {
@@ -93,10 +93,58 @@
           "text": "Visible light is itself a spread of colours: red, orange, yellow, green, blue, indigo and violet. **Red** has the longest wavelength and lowest frequency. **Violet** has the shortest wavelength and highest frequency."
         },
         {
+          "type": "paragraph",
+          "text": "The picture compares violet light (A) with red light (B), drawn to scale. Violet light has a wavelength of about 400 nm and red light about 700 nm. 1 nm (nanometre) is 10⁻⁹ m."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Violet light (A) and red light (B)",
+            "alt": "A sketch graph of vibration against distance along the wave, with two waves of the same height starting together. Wave A, violet light, fits three and a half waves into the distance. Wave B, red light, fits only two, so its wavelength is longer.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "distance along the wave",
+                "min": 0,
+                "max": 14,
+                "step": 2
+              },
+              "y": {
+                "title": "vibration",
+                "min": -1.5,
+                "max": 1.5,
+                "step": 0.5
+              },
+              "curves": [
+                {
+                  "name": "A",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 4,
+                    "start": "centre-up"
+                  }
+                },
+                {
+                  "name": "B",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 7,
+                    "start": "centre-up"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
-            { "emoji": "👁️", "lead": "Our eyes", "text": "detect only visible light, a **small part** of the spectrum." },
-            { "emoji": "📷", "lead": "Everything else", "text": "is invisible to us, so we need special detectors and cameras to find it." }
+            { "emoji": "👁️", "lead": "Our eyes", "text": "detect only visible light, which is a **limited range** of all EM waves." },
+            { "emoji": "📷", "lead": "The other six groups", "text": "are invisible to us. We need special cameras or detectors for them." }
           ]
         },
         {
@@ -142,10 +190,10 @@
         },
         {
           "type": "quick-check",
-          "q": "Your phone picks up a radio signal from a mast. What is the absorber?",
-          "options": ["The mast", "The phone's aerial", "The air"],
+          "q": "A car radio picks up radio waves from a mast. What is the absorber?",
+          "options": ["The aerial on the mast", "The aerial on the car", "The air between them"],
           "answer": 1,
-          "right": "Right. The mast is the source; the aerial in the phone takes in the energy.",
+          "right": "Right. The mast is the source; the aerial on the car takes in the energy.",
           "wrong": "Not quite. Where does the energy end up?"
         }
       ]
@@ -156,7 +204,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The wave equation links speed, frequency and wavelength. For EM waves in a vacuum or air, the speed is always 3.0 × 10⁸ m/s."
+          "text": "The wave equation links speed, frequency and wavelength. For EM waves in a vacuum or in air, use 3.0 × 10⁸ m/s as the speed."
         },
         {
           "type": "equation",
@@ -176,12 +224,23 @@
         },
         { "type": "subheading", "text": "Units first" },
         {
-          "type": "rows",
+          "type": "paragraph",
+          "text": "A letter in front of Hz or m is a **prefix**. Swap it for its power of ten before you use the equation."
+        },
+        {
+          "type": "list",
           "items": [
-            { "emoji": "1️⃣", "lead": "kHz, MHz, GHz, THz:", "text": "× 10³, × 10⁶, × 10⁹ and × 10¹² Hz." },
-            { "emoji": "2️⃣", "lead": "μm (micrometre):", "text": "× 10⁻⁶ m." },
-            { "emoji": "3️⃣", "lead": "nm (nanometre):", "text": "× 10⁻⁹ m. To turn metres into nm, multiply by 10⁹." }
+            "1 kHz (kilohertz) = 10³ Hz",
+            "1 MHz (megahertz) = 10⁶ Hz",
+            "1 GHz (gigahertz) = 10⁹ Hz",
+            "1 THz (terahertz) = 10¹² Hz",
+            "1 μm (micrometre) = 10⁻⁶ m",
+            "1 nm (nanometre) = 10⁻⁹ m"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To turn an answer in metres into nm, multiply by 10⁹."
         },
         { "type": "subheading", "text": "Standard form by hand" },
         {
@@ -192,7 +251,7 @@
           "type": "worked",
           "items": [
             "A microwave has a frequency of **15 GHz**. Calculate its wavelength.",
-            "f = 15 GHz = 1.5 × 10¹⁰ Hz",
+            "f = 15 × 10⁹ Hz = 1.5 × 10¹⁰ Hz",
             "λ = v ÷ f = 3.0 × 10⁸ ÷ (1.5 × 10¹⁰)",
             "Front numbers: 3.0 ÷ 1.5 = 2.0",
             "Powers: 10⁸ ÷ 10¹⁰ = 10⁻² (8 take away 10)",
@@ -202,13 +261,18 @@
         {
           "type": "worked",
           "items": [
-            "A long-wave radio signal has a wavelength of **1200 m**. Calculate its frequency.",
-            "λ = 1200 m = 1.2 × 10³ m",
-            "f = v ÷ λ = 3.0 × 10⁸ ÷ (1.2 × 10³)",
-            "Front numbers: 3.0 ÷ 1.2 = 2.5",
-            "Powers: 10⁸ ÷ 10³ = 10⁵",
-            "f = **2.5 × 10⁵ Hz**, which is 250 kHz"
+            "Some green light has a wavelength of **500 nm**. Calculate its frequency.",
+            "λ = 500 × 10⁻⁹ m = 5.0 × 10⁻⁷ m",
+            "f = v ÷ λ = 3.0 × 10⁸ ÷ (5.0 × 10⁻⁷)",
+            "Front numbers: 3.0 ÷ 5.0 = 0.60",
+            "Powers: 10⁸ ÷ 10⁻⁷ = 10¹⁵ (taking away −7 adds 7)",
+            "f = 0.60 × 10¹⁵ Hz",
+            "0.60 is below 1, so write 6.0 and take 1 off the power: **6.0 × 10¹⁴ Hz**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Change the frequency on the slider and watch the wavelength. A frequency of 1 gives infrared, about 4 to 7 gives visible light, and 10 gives ultraviolet."
         },
         {
           "type": "diagram",
@@ -226,10 +290,7 @@
             "scene": { "kind": "wave", "amplitude": "A", "frequency": "f" }
           }
         },
-        {
-          "type": "paragraph",
-          "text": "On the slider, a frequency of 1 gives infrared, about 4 to 7 gives visible light, and 10 gives ultraviolet."
-        },
+
         {
           "type": "mistakes",
           "items": [
@@ -264,7 +325,7 @@
           "options": ["Half the wavelength of Q", "Twice the wavelength of Q", "Twice the speed of Q"],
           "answer": 0,
           "right": "Yes. The speed is the same, so doubling f halves λ.",
-          "wrong": "Not quite. v = f × λ, and v can't change. What must λ do?"
+          "wrong": "Not quite. v stays the same. What happens to λ when f doubles?"
         }
       ]
     }
@@ -416,6 +477,10 @@
             },
             {
               "type": "paragraph",
+              "text": "Distances in space are often given in km. Multiply by **1000** to change km to m first. If a signal goes there and back, **double** the distance."
+            },
+            {
+              "type": "paragraph",
               "text": "Thermal radiation is infrared. Like every EM wave it needs **no medium**, so it reaches the Earth from the Sun across empty space."
             },
             {
@@ -438,16 +503,16 @@
         "question": "X-rays are electromagnetic waves used to obtain images of bones. An X-ray machine produces X-rays with a frequency of 1.25 × 10¹⁸ Hz.\n\nX-rays have a speed of 3.00 × 10⁸ m/s in air.\n\n**Calculate the wavelength of these X-rays.**",
         "marks": 3,
         "think": [
-          "Write the wave equation: v = f × λ.",
-          "Rearrange it for wavelength: λ = v ÷ f.",
+          "Start from v = f × λ.",
+          "Rearrange it to get λ = v ÷ f.",
           "Divide the front numbers, then subtract the powers of ten."
         ],
         "answer_points": [
-          "wave speed = frequency × wavelength",
-          "3.00 × 10⁸ = 1.25 × 10¹⁸ × λ, or λ = 3.00 × 10⁸ ÷ (1.25 × 10¹⁸)",
+          "v = f × λ, so λ = v ÷ f",
+          "λ = 3.00 × 10⁸ ÷ (1.25 × 10¹⁸)",
           "λ = 2.40 × 10⁻¹⁰ m"
         ],
-        "tip": "A wrong power of ten loses one mark. 2.4 × 10⁻¹⁰ m is accepted too."
+        "tip": "Putting the numbers in before you rearrange scores the same mark. A wrong power of ten loses one mark. 2.4 × 10⁻¹⁰ m is accepted too."
       }
     }
   },
@@ -456,7 +521,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "3176b85f-d4cd-4efb-8c8d-752b5a4490bf",
       "1cd948c2-d27d-42ca-b0ae-730b7a7d8eb6",

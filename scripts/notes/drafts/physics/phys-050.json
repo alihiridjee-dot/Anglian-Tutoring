@@ -26,9 +26,9 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Pressure", "meaning": "The force acting at right angles on each unit of area of a surface." },
+            { "term": "Pressure", "meaning": "The force per unit area: how much force acts at right angles on each unit of area." },
             { "term": "Normal", "meaning": "At right angles to a surface." },
-            { "term": "Pascal (Pa)", "meaning": "The unit of pressure. 1 Pa = 1 N/m²." },
+            { "term": "Pascal (Pa)", "meaning": "The unit of pressure. 1 Pa = 1 N/m², and 1 kPa = 1000 Pa." },
             { "term": "Fluid", "meaning": "A liquid or a gas." }
           ]
         },
@@ -68,7 +68,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔪", "lead": "Small area, big pressure:", "text": "a sharp knife edge or a nail point puts a large pressure on what it touches, so it cuts or goes in." },
+            { "emoji": "🔪", "lead": "Small area, big pressure:", "text": "a sharp knife edge or a nail point has a tiny area. The **same force** then gives a large pressure, so it cuts or goes in." },
             { "emoji": "🎒", "lead": "Big area, small pressure:", "text": "wide rucksack straps and snowshoes spread the force, so the pressure is less." },
             { "emoji": "💪", "lead": "Bigger force, same area:", "text": "bigger pressure." }
           ]
@@ -96,12 +96,32 @@
             "working": ["p = F ÷ A", "p = {F} ÷ {A}", "p = {answer} Pa"]
           }
         },
+        { "type": "subheading", "text": "Finding an area" },
+        {
+          "type": "worked",
+          "items": [
+            "A statue weighs 9000 N and puts a pressure of 45 kPa on the ground. Find the area of its base.",
+            "45 kPa = 45 000 Pa",
+            "A = F ÷ p = 9000 ÷ 45 000",
+            "A = **0.20 m²**"
+          ]
+        },
+        { "type": "subheading", "text": "Your pressure on the ground" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Find the force", "text": "Stand on scales to find your mass, then work out your weight in newtons." },
+            { "lead": "Find the area", "text": "Draw round both feet on squared paper and count the squares." },
+            { "lead": "Find the pressure", "text": "Divide your weight by the total area of both feet." }
+          ]
+        },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "Using an area in cm² and calling the answer Pa", "right": "Pa needs m². With cm², the answer is in **N/cm²**" },
-            { "wrong": "Using a mass in kg as the force", "right": "Work out the **weight** first: W = m × g" },
-            { "wrong": "Dividing area by force", "right": "Pressure is **force ÷ area**" }
+            { "wrong": "Using a mass in kg as the force", "right": "Find the **weight** first: W = m × g" },
+            { "wrong": "Dividing area by force", "right": "Pressure is **force ÷ area**" },
+            { "wrong": "Using the area of one foot or tyre", "right": "Use the **total** area touching the ground" }
           ]
         },
         {
@@ -125,16 +145,62 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "↔️", "lead": "At right angles:", "text": "the pressure in a fluid causes a force **normal** to every surface it touches." },
-            { "emoji": "⬇️", "lead": "Deeper:", "text": "pressure in a liquid **increases with depth**." },
+            { "emoji": "↔️", "lead": "At right angles:", "text": "the pressure in a fluid causes a force **normal** to every surface it touches. So water leaves a hole in a bottle at 90° to its side." },
+            { "emoji": "⬇️", "lead": "Deeper:", "text": "pressure in a liquid **increases with depth**. That is why a dam is thickest at the bottom." },
             { "emoji": "🧂", "lead": "Denser:", "text": "at the same depth, a **denser** liquid gives a bigger pressure. Salt water beats fresh water." },
-            { "emoji": "🌬️", "lead": "Air on top:", "text": "the total pressure at a depth is the liquid's pressure **plus** atmospheric pressure on the surface." }
+            { "emoji": "🌬️", "lead": "Air on top:", "text": "the total pressure at a depth is the liquid's pressure **plus** atmospheric pressure on the surface (one atmosphere). Every 10 m of water adds about one more, so at 30 m the total is about 4 atmospheres." },
+            { "emoji": "🛢️", "lead": "Any width:", "text": "in the same liquid, a wide tank and a narrow one have the same pressure at the same depth." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph is for fresh water. Both lines are straight. The total starts at 100 kPa, not at 0, because the air already presses on the surface. In a denser liquid both lines would be **steeper**, from the same starting points."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Pressure under fresh water",
+            "alt": "Pressure against depth in fresh water, with g = 9.8 N/kg. The pressure due to the water rises in a straight line from 0 at the surface to 392 kPa at 40 m. The total pressure starts at 100 kPa, atmospheric pressure, and rises to 492 kPa at 40 m.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "depth in m", "min": 0, "max": 40, "step": 10 },
+              "y": { "title": "pressure in kPa", "min": 0, "max": 500, "step": 100 },
+              "series": [
+                { "name": "water", "points": [[0, 0], [10, 98], [20, 196], [30, 294], [40, 392]] },
+                { "name": "water + air", "points": [[0, 100], [10, 198], [20, 296], [30, 394], [40, 492]] }
+              ]
+            }
+          }
         },
         { "type": "subheading", "text": "(Higher tier) Why it grows with depth" },
         {
           "type": "paragraph",
           "text": "On a tiered course, this reason is Higher tier. Courses without tiers can ask for it too, so learn it either way."
+        },
+        {
+          "type": "paragraph",
+          "text": "Picture all the water above a surface as a **column**. This one is 2.0 m tall on a base 1.0 m by 1.0 m. It holds 2000 kg of fresh water, and the weight of that water presses on the base."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A column of water 2.0 m tall",
+            "alt": "A column of water drawn as a tall block, 2.0 m high, standing on a base 1.0 m by 1.0 m. Each size is marked beside its edge.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "m",
+              "decimals": 1,
+              "sizes": {
+                "width": 1,
+                "height": 2,
+                "depth": 1
+              },
+              "letters": {}
+            }
+          }
         },
         {
           "type": "diagram",
@@ -189,7 +255,7 @@
             { "point": "ρ", "label": "Density of the liquid (kg/m³)" },
             { "point": "g", "label": "Gravitational field strength (N/kg)" }
           ],
-          "where": ["g is about 9.8 N/kg near Earth's surface; some courses round it to 10. Use the value the question gives."]
+          "where": ["g is about 9.8 N/kg near Earth's surface; some courses round it to 10. Use the value the question gives.", "The equation has no area in it, so the width of the tank makes no difference."]
         },
         {
           "type": "worked",
@@ -203,33 +269,17 @@
         { "type": "subheading", "text": "A change in depth" },
         {
           "type": "paragraph",
-          "text": "For the change in pressure between two depths, use the change in depth: Δp = Δh × ρ × g."
+          "text": "For the change in pressure between two depths, use the change in depth."
         },
+        { "type": "equation", "label": "Change in pressure", "formula": "Δp = Δh × ρ × g", "where": ["Δ means \"change in\"."] },
         {
           "type": "worked",
           "items": [
             "A fish swims down from 2.0 m to 6.5 m in fresh water of density 1000 kg/m³. g = 9.8 N/kg. Find the increase in pressure.",
-            "Change in depth = 6.5 − 2.0 = 4.5 m",
+            "Δh = 6.5 − 2.0 = 4.5 m",
             "Δp = 4.5 × 1000 × 9.8",
             "Δp = **44 100 Pa**"
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Pressure under fresh water",
-            "alt": "Pressure against depth in fresh water, with g = 9.8 N/kg. The pressure due to the water rises in a straight line from 0 at the surface to 392 kPa at 40 m. The total pressure starts at 100 kPa, atmospheric pressure, and rises to 492 kPa at 40 m.",
-            "brief": {
-              "kind": "line-graph",
-              "x": { "title": "depth in m", "min": 0, "max": 40, "step": 10 },
-              "y": { "title": "pressure in kPa", "min": 0, "max": 500, "step": 100 },
-              "series": [
-                { "name": "water", "points": [[0, 0], [10, 98], [20, 196], [30, 294], [40, 392]] },
-                { "name": "water + air", "points": [[0, 100], [10, 198], [20, 296], [30, 394], [40, 492]] }
-              ]
-            }
-          }
         },
         {
           "type": "diagram",
@@ -241,6 +291,21 @@
             "answer": { "formula": "h * 920 * 9.8", "unit": "Pa", "decimals": 0 },
             "working": ["p = h × ρ × g", "p = {h} × 920 × 9.8", "p = {answer} Pa"]
           }
+        },
+        { "type": "subheading", "text": "Finding a depth" },
+        {
+          "type": "worked",
+          "items": [
+            "The total pressure on the bed of a lake is 394 kPa. Atmospheric pressure is 100 kPa, the water's density is 1000 kg/m³ and g = 9.8 N/kg. Find the depth.",
+            "Water only: 394 − 100 = 294 kPa",
+            "294 kPa = 294 000 Pa",
+            "294 000 = h × 1000 × 9.8",
+            "h = 294 000 ÷ 9800 = **30 m**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now change the depth and the liquid yourself, with g = 9.8 N/kg. See which one makes the bigger difference."
         },
         {
           "type": "diagram",
@@ -259,7 +324,7 @@
               }
             ],
             "outputs": [
-              { "label": "Pressure due to the liquid (g = 9.8 N/kg)", "unit": "kPa", "formula": "h * rho * 9.8 / 1000", "decimals": 1, "bar": true }
+              { "label": "Pressure due to the liquid", "unit": "kPa", "formula": "h * rho * 9.8 / 1000", "decimals": 1, "bar": true }
             ]
           }
         },
@@ -267,7 +332,8 @@
           "type": "mistakes",
           "items": [
             { "wrong": "Using the depth of the lower point for a change in pressure", "right": "Use the **difference** in depth" },
-            { "wrong": "Putting a depth in cm into p = hρg", "right": "Change it to **m** first" }
+            { "wrong": "Putting a depth in cm into p = hρg", "right": "Change it to **m** first" },
+            { "wrong": "Using the total pressure to find a depth", "right": "Take away **atmospheric pressure** first" }
           ]
         },
         {
@@ -339,7 +405,7 @@
         "marks": 3,
         "think": ["Recall p = F ÷ A.", "Put in the force and the area.", "Divide, and give the answer in Pa."],
         "answer_points": ["p = F ÷ A", "p = 2400 ÷ 0.80", "p = 3000 Pa"],
-        "tip": "Writing the equation can be implied by a right substitution, and the right answer alone scores all 3 marks."
+        "tip": "A right substitution earns the equation mark as well, and the right answer alone scores all 3 marks."
       }
     },
     "ocr": {
@@ -371,14 +437,15 @@
               "items": [
                 { "lead": "Push", "text": "A force on the small piston makes a pressure in the liquid: p = F ÷ A." },
                 { "lead": "Pass on", "text": "The liquid can't be squashed, so the **same pressure** acts everywhere in it." },
-                { "lead": "Lift", "text": "On the large piston, F = p × A. A bigger area gives a **bigger force**.", "why": "This makes the system a force multiplier." }
+                { "lead": "Lift", "text": "On the large piston, F = p × A. A bigger area gives a **bigger force**, so the system is a force multiplier.", "why": "The pressure is the same on both pistons, so the force goes up with the area." }
               ]
             },
             {
               "type": "worked",
               "items": [
                 "A 150 N force acts on a piston of area 4.0 × 10⁻⁴ m². The other piston has area 6.0 × 10⁻³ m². Find the force on it.",
-                "p = 150 ÷ (4.0 × 10⁻⁴) = 375 000 Pa",
+                "p = 150 ÷ (4.0 × 10⁻⁴)",
+                "p = 375 000 Pa",
                 "F = 375 000 × 6.0 × 10⁻³",
                 "F = **2250 N**"
               ]
@@ -408,8 +475,8 @@
           "Ice: find its weight with W = mg, then divide by the area it rests on."
         ],
         "answer_points": [
-          "Pressure due to the water = 1000 × 9.8 × 0.45 = 4410 Pa",
-          "Weight of the ice = 690 × 9.8 = 6762 N, so its pressure = 6762 ÷ 5.0 = 1352.4 Pa",
+          "Water: 1000 × 9.8 × 0.45 = 4410 Pa",
+          "Ice: weight = 690 × 9.8 = 6762 N, so p = 6762 ÷ 5.0 = 1352.4 Pa",
           "Total pressure = 4410 + 1352.4",
           "Total pressure = 5.8 × 10³ Pa"
         ],
@@ -448,9 +515,9 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🐟", "lead": "A fish at 2 m down", "text": "feels the same pressure on its top, its sides and its underside." },
-                { "emoji": "🎈", "lead": "A balloon", "text": "is pushed out evenly all round by the air inside, so it stays round." },
-                { "emoji": "📏", "lead": "Only depth matters:", "text": "turning a surface to face another way at the same depth doesn't change the pressure on it." }
+                { "emoji": "💧", "lead": "Two holes at the same depth", "text": "on opposite sides of a bottle let the water out at the same speed. The pressure is the same both ways." },
+                { "emoji": "🎈", "lead": "A balloon", "text": "is pushed out evenly all round. The gas particles inside move **randomly** and hit every part of it equally often." },
+                { "emoji": "🔄", "lead": "Direction doesn't matter:", "text": "turning a surface to face another way at the same depth doesn't change the pressure on it." }
               ]
             },
             {
@@ -471,7 +538,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "39ed39c8-27c1-43ec-9a67-5db2025b5c5b",
       "0898e510-4f0d-407b-9c28-969ce9eebd8f",

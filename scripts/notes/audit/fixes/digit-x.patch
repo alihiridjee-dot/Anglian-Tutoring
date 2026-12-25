@@ -1,0 +1,24 @@
+diff --git a/src/styles.css b/src/styles.css
+index e8b4dc81..f02feb80 100644
+--- a/src/styles.css
++++ b/src/styles.css
+@@ -2261,6 +2261,9 @@ body {
+   font-family: var(--font-sans);
+   -webkit-font-smoothing: antialiased;
+   text-rendering: optimizeLegibility;
++  /* Left to itself the body typeface draws 2x as 2×, and the second hyphen of
++     butan-2-ol as a minus sign. */
++  font-variant-ligatures: no-contextual;
+ }
+ 
+ /* Display type is the loudest part of the redesign: tight, heavy, and never
+@@ -6441,9 +6444,6 @@ html[data-tour="dock"] [data-guide="page-content"] {
+   --nr-wash: color-mix(in oklab, var(--tint) 9%, var(--card));
+   font-size: 1.0625rem;
+   line-height: 1.7;
+-  /* Left to itself the body typeface draws 2x as 2×, and the second hyphen of
+-     butan-2-ol as a minus sign. */
+-  font-variant-ligatures: no-contextual;
+ }
+ .nr-big {
+   margin-top: 1.5rem;

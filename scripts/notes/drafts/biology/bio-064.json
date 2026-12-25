@@ -84,11 +84,11 @@
             "prompt": "Pick a large molecule",
             "result_labels": ["Made from", "Elements", "Broken down by", "Job"],
             "options": [
-              { "label": "Starch", "results": ["Glucose", "C, H, O", "Amylase (a carbohydrase)", "Energy store in plants"] },
-              { "label": "Glycogen", "results": ["Glucose", "C, H, O", "Enzymes in liver and muscle cells", "Energy store in animals"] },
-              { "label": "Cellulose", "results": ["Glucose", "C, H, O", "Humans can't digest it", "Strengthens plant cell walls"] },
-              { "label": "Protein", "results": ["Amino acids", "C, H, O, N", "Protease", "Enzymes, growth and repair"] },
-              { "label": "Lipid", "results": ["1 glycerol + 3 fatty acids", "C, H, O", "Lipase", "Energy store, insulation"] }
+              { "label": "Starch", "results": ["Glucose", "Carbon, hydrogen, oxygen", "Amylase (a carbohydrase)", "Energy store in plants"] },
+              { "label": "Glycogen", "results": ["Glucose", "Carbon, hydrogen, oxygen", "Enzymes in liver and muscle cells", "Energy store in animals"] },
+              { "label": "Cellulose", "results": ["Glucose", "Carbon, hydrogen, oxygen", "Humans can't digest it", "Strengthens plant cell walls"] },
+              { "label": "Protein", "results": ["Amino acids", "Carbon, hydrogen, oxygen, nitrogen", "Protease", "Enzymes, growth and repair"] },
+              { "label": "Lipid", "results": ["1 glycerol + 3 fatty acids", "Carbon, hydrogen, oxygen", "Lipase", "Energy store, insulation"] }
             ]
           }
         },
@@ -121,9 +121,9 @@
         {
           "type": "list",
           "items": [
-            "The large molecule fits the enzyme's **active site**, and the bonds between its units are broken.",
+            "The large molecule fits into the enzyme's **active site**, the part where the reaction happens. There, the bonds between its units are broken.",
             "Each enzyme's active site fits only one kind of molecule. So amylase acts on starch, but not on proteins or lipids.",
-            "Cells then use the small units: glucose for respiration, or to build new large molecules such as proteins for growth."
+            "Cells then use the small units: glucose in respiration, amino acids to build new proteins for growth, and fatty acids and glycerol to build new lipids."
           ]
         },
         {
@@ -154,11 +154,15 @@
         },
         {
           "type": "quick-check",
-          "q": "A protease is added to egg white, which is mostly protein. What is made?",
-          "options": ["Amino acids", "Glucose", "Fatty acids and glycerol"],
+          "q": "You digest the starch and the protein in a slice of bread. Which small units do you get?",
+          "options": [
+            "Glucose and amino acids",
+            "Glucose and fatty acids",
+            "Amino acids and glycerol"
+          ],
           "answer": 0,
-          "right": "Right. Proteases break proteins into their monomers, amino acids.",
-          "wrong": "Not quite. What are proteins built from?"
+          "right": "Right. Starch is built from glucose, and proteins are built from amino acids.",
+          "wrong": "Not quite. What is starch built from, and what are proteins built from?"
         }
       ]
     },
@@ -251,40 +255,95 @@
       },
       "extra": [
         {
-          "heading": "Nitrate, amino acids and urea",
+          "heading": "Nitrate, urea and metabolic rate",
           "stop": { "emoji": "🌱", "word": "Nitrogen in and out" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course adds two more metabolic reactions, both about the nitrogen in amino acids."
+              "text": "Your course adds two more metabolic reactions, both about the nitrogen in amino acids, and the idea of metabolic rate. In the first reaction, a plant uses nitrate ions from the soil with glucose from photosynthesis to make amino acids."
             },
             {
               "type": "diagram",
               "diagram": {
-                "kind": "trail",
-                "alt": "In a plant, glucose and nitrate ions from the soil make amino acids, which are joined into proteins.",
-                "stops": [
-                  { "emoji": "🍬", "label": "Glucose", "word": "From photosynthesis" },
-                  { "emoji": "🪨", "label": "Nitrate ions", "word": "From the soil" },
-                  { "emoji": "🔗", "label": "Amino acids", "word": "Made in the plant" },
-                  { "emoji": "🧬", "label": "Proteins", "word": "Joined up" }
-                ]
+                "kind": "figure",
+                "title": "How a plant makes proteins",
+                "alt": "A flow diagram of 4 boxes in 3 rows joined by arrows. Top row: glucose and nitrate ions. Next row: amino acids. Bottom row: proteins. Arrows: from glucose to amino acids; from nitrate ions to amino acids; from amino acids to proteins.",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "glucose",
+                      "nitrate ions"
+                    ],
+                    [
+                      "amino acids"
+                    ],
+                    [
+                      "proteins"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "glucose",
+                      "to": "amino acids",
+                      "letter": ""
+                    },
+                    {
+                      "from": "nitrate ions",
+                      "to": "amino acids",
+                      "letter": ""
+                    },
+                    {
+                      "from": "amino acids",
+                      "to": "proteins",
+                      "letter": ""
+                    }
+                  ]
+                }
               }
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "🌱", "lead": "In plants:", "text": "nitrate ions supply the nitrogen that glucose lacks, so together they form amino acids." },
-                { "emoji": "🚽", "lead": "In animals:", "text": "excess proteins (amino acids) can't be stored. They are broken down to form **urea**, which is excreted." }
+                { "emoji": "🌱", "lead": "In plants:", "text": "nitrate ions supply the nitrogen that glucose lacks, so together they form amino acids. These are joined into proteins." },
+                { "emoji": "🚽", "lead": "In animals:", "text": "excess proteins (amino acids) can't be stored. They are broken down in the liver to form **urea**, which is excreted." }
               ]
             },
             {
               "type": "quick-check",
               "q": "A person eats more protein than they need. What happens to the extra?",
-              "options": ["It is broken down to urea and excreted", "It is stored as glycogen", "It is stored as protein in the liver"],
+              "options": [
+                "It is broken down to urea and excreted",
+                "It is stored as glycogen",
+                "It is stored as protein in the liver"
+              ],
               "answer": 0,
               "right": "Right. Excess protein can't be stored, so it becomes urea.",
               "wrong": "Not quite. Can the body store extra protein?"
+            },
+            {
+              "type": "subheading",
+              "text": "Metabolic rate"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⏱️",
+                  "lead": "Metabolic rate",
+                  "text": "is how fast all the reactions in the body happen. Respiration is a large part of metabolism."
+                },
+                {
+                  "emoji": "🏃",
+                  "lead": "When you move,",
+                  "text": "your muscles contract more and need more energy. They respire faster, so your metabolic rate rises."
+                },
+                {
+                  "emoji": "🐁",
+                  "lead": "A small warm-blooded animal",
+                  "text": "has a large surface area to volume ratio (a lot of skin for its size), so it loses heat quickly. It respires faster to stay warm, so its metabolic rate is high for its size."
+                }
+              ]
             }
           ]
         }
@@ -352,7 +411,7 @@
       "worked_example": {
         "exemplar_id": "b053562e-d543-407a-90a7-bcc45359b519",
         "source": "EDEXCEL jun 2023, Paper 2 (BR), Q3(a)",
-        "question": "A table shows nutritional information for two biscuits, per 100 g.\n\nBiscuit A: energy 1860 kJ; lipid 13.6 g; carbohydrates: starch 66.5 g, sugars 1.5 g, total 68.0 g; protein 10.0 g; salt 1.2 g.\n\nBiscuit B: energy 1653 kJ; lipid 3.7 g; carbohydrates: starch 75.8 g, sugars 1.2 g, total 77.0 g; protein 10.5 g; salt 0.9 g.\n\n**Calculate the percentage of the total carbohydrate in biscuit A that is starch.**",
+        "question": "The table shows some nutritional information for two biscuits. Every value is for 100 g of biscuit.\n\nBiscuit | Energy (kJ) | Lipid (g) | Starch (g) | Sugars (g) | Total carbohydrate (g) | Protein (g) | Salt (g)\nBiscuit A | 1860 | 13.6 | 66.5 | 1.5 | 68.0 | 10.0 | 1.2\nBiscuit B | 1653 | 3.7 | 75.8 | 1.2 | 77.0 | 10.5 | 0.9\n\n**Calculate the percentage of the total carbohydrate in biscuit A that is starch.**",
         "marks": 2,
         "think": [
           "Pick out biscuit A's starch and its total carbohydrate.",
@@ -371,7 +430,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "7073e13a-b626-4532-9ec0-5fd65aa494d1",
       "6052ddc4-1d05-4482-9b42-ef95e2e27014",

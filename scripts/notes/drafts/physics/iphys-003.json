@@ -18,7 +18,7 @@
         },
         {
           "type": "analogy",
-          "text": "Balance a plate on one fingertip. There is just one spot where it stays level. Push there and it is as if the whole plate pressed down on that one spot.",
+          "text": "Balance a plate on one fingertip. There is just one spot where it stays level. Support it there and it is as if the whole plate pressed down on that one spot.",
           "map": [
             {
               "emoji": "🍽️",
@@ -55,6 +55,10 @@
             {
               "term": "Stability",
               "meaning": "How hard it is to make an object topple over."
+            },
+            {
+              "term": "Uniform",
+              "meaning": "The same thickness and the same material all the way through."
             }
           ]
         },
@@ -99,34 +103,9 @@
             {
               "emoji": "🔢",
               "lead": "Size:",
-              "text": "the arrow's size is the whole weight, in newtons."
+              "text": "one arrow stands for the whole weight. If a crate weighs 300 N, label the arrow 300 N."
             }
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Weight acting through G",
-            "alt": "A crate resting on the floor. Its weight of 300 N is drawn as one arrow straight down from its centre, and the floor pushes up with 300 N.",
-            "brief": {
-              "kind": "forces",
-              "object": "crate",
-              "forces": [
-                {
-                  "direction": "down",
-                  "name": "weight",
-                  "size": 300
-                },
-                {
-                  "direction": "up",
-                  "name": "push of floor",
-                  "size": 300
-                }
-              ],
-              "toScale": true
-            }
-          }
         },
         {
           "type": "mistakes",
@@ -185,6 +164,34 @@
               "text": "you can't work it out by eye, so you find it by experiment."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a uniform 100 cm ruler that weighs 1.2 N. Its centre of gravity is at the 50 cm mark. Put a pivot right under that point and the ruler **balances**. The arrow is drawn above it to leave room for the pivot."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A uniform ruler balanced on a pivot",
+            "alt": "A uniform ruler lying level on a pivot at its middle. One arrow, its weight of 1.2 N, points straight down at the middle of the ruler, right above the pivot.",
+            "brief": {
+              "kind": "moments",
+              "length": 100,
+              "unit": "cm",
+              "pivot": 50,
+              "forces": [
+                {
+                  "at": 50,
+                  "direction": "down",
+                  "name": "weight",
+                  "size": 1.2,
+                  "distance": null
+                }
+              ],
+              "equilibrium": true
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -340,13 +347,13 @@
             },
             {
               "type": "paragraph",
-              "text": "For a long, thin object, balance it on a pivot with nothing else on it. Move it until it balances. The balance point is its centre of gravity."
+              "text": "For a long, thin object, move it on a pivot until it balances, with nothing else on it. The balance point is its centre of gravity. Read the scale there: on a real metre ruler it may not be exactly 50.0 cm."
             },
             {
               "type": "quick-check",
               "q": "Why must the lamina swing freely on the pin?",
               "options": [
-                "So it settles with G directly below the pin",
+                "So G settles below the pin",
                 "So the plumb line stays still",
                 "So the holes don't tear"
               ],
@@ -531,7 +538,7 @@
         "answer_points": [
           "**Centre of gravity** (centre of mass is also accepted)."
         ],
-        "tip": "Centre of mass is accepted too, and so is \"centre of weight\"."
+        "tip": "\"Centre of weight\" is allowed here too. Learn **centre of gravity**: it is the name your course uses."
       }
     }
   },
@@ -550,6 +557,6 @@
       "e3adc50d-3525-4af0-9f31-6e44641ac368"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

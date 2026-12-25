@@ -3,7 +3,7 @@
   "concept_id": "chem-028",
   "subject": "chemistry",
   "title": "Conservation of mass",
-  "key_idea": "No atoms are made or lost in a reaction, so the **mass of the products equals the mass of the reactants**. If the mass seems to change, a gas has joined from the air or escaped, and it was not weighed.",
+  "key_idea": "No atoms are made or lost in a reaction, so the **mass of the products equals the mass of the reactants**. If the mass seems to change, a gas has usually joined from the air or escaped, and it was not weighed.",
   "sections": [
     {
       "heading": "Start here",
@@ -27,7 +27,7 @@
           "type": "definitions",
           "items": [
             { "term": "Conservation of mass", "meaning": "No atoms are lost or made, so mass of products = mass of reactants." },
-            { "term": "Closed system", "meaning": "Nothing can get in or out, such as a sealed flask." },
+            { "term": "Closed system", "meaning": "No substance can get in or out, such as a sealed flask." },
             { "term": "Non-enclosed system", "meaning": "Gases can get in or out, such as an open flask." }
           ]
         },
@@ -51,7 +51,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows why a balanced equation proves that mass is conserved."
+          "text": "This stop shows how to count the atoms in an equation, and why the masses on both sides match."
         },
         {
           "type": "equation",
@@ -65,14 +65,63 @@
         },
         {
           "type": "paragraph",
+          "text": "In this picture white circles are hydrogen atoms and black circles are chlorine atoms. Box A is before the reaction and box B is after it. Each box holds 2 H and 2 Cl."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "H₂ + Cl₂ → 2HCl",
+            "alt": "Box A holds one hydrogen molecule, two white atoms joined, and one chlorine molecule, two black atoms joined. Box B holds two hydrogen chloride molecules, each a white hydrogen atom joined to a black chlorine atom. Both boxes have 2 hydrogen and 2 chlorine atoms.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 1
+                    },
+                    {
+                      "atoms": [
+                        "black",
+                        "black"
+                      ],
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
           "text": "A balanced equation has the same atoms on both sides. So the masses on both sides must match too."
         },
         {
           "type": "worked",
           "items": [
-            "Fe₂O₃ + 3CO → 2Fe + 3CO₂, with Aᵣ: Fe = 56, C = 12, O = 16",
-            "Left: (2 × 56 + 3 × 16) + 3 × (12 + 16) = 244",
-            "Right: (2 × 56) + 3 × (12 + 2 × 16) = 244",
+            "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+            "Fe = 56, C = 12 and O = 16 are the relative atomic masses (Aᵣ).",
+            "Left: (2 × 56 + 3 × 16) + 3 × (12 + 16) = 160 + 84 = 244",
+            "Right: (2 × 56) + 3 × (12 + 2 × 16) = 112 + 132 = 244",
             "Both sides are 244, so mass is conserved."
           ]
         },
@@ -92,7 +141,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers a reaction in a sealed flask, where nothing can get in or out."
+          "text": "This stop covers a reaction in a sealed flask, where no substance can get in or out."
         },
         {
           "type": "steps",
@@ -103,12 +152,24 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "No gas was made, so even an open beaker would keep the same reading. The total before equals the total after, so you can also work out a missing mass."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "8.0 g of methane burns in 32.0 g of oxygen. It makes 22.0 g of carbon dioxide and some water.",
+            "Total = 8.0 + 32.0 = 40.0 g",
+            "Water = 40.0 − 22.0 = 18.0 g"
+          ]
+        },
+        {
           "type": "quick-check",
           "q": "A sealed flask of reactants reads 85.0 g. A reaction makes a gas inside it. What does the balance read afterwards?",
           "options": ["85.0 g", "Less than 85.0 g", "More than 85.0 g"],
           "answer": 0,
           "right": "Yes. The gas is trapped inside, so it is still weighed.",
-          "wrong": "Not quite. Can anything get in or out of a sealed flask?"
+          "wrong": "Not quite. Can any substance get in or out of a sealed flask?"
         }
       ]
     },
@@ -118,14 +179,19 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In an open container, the mass can go up or down. A gas is always the reason."
+          "text": "In an open container, the mass can go up or down. A gas is usually the reason."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "⬆️", "lead": "Mass goes up:", "text": "a gas from the air is a **reactant**. A metal heated in air gains oxygen atoms to become a metal oxide." },
             { "emoji": "⬇️", "lead": "Mass goes down:", "text": "a gas is a **product** and **escapes**. A metal carbonate heated loses carbon dioxide, leaving the metal oxide." },
-            { "emoji": "🫧", "lead": "Why gases escape:", "text": "gas particles are far apart and move quickly in all directions, so they spread out of an open container." }
+            { "emoji": "🫧", "lead": "Why gases escape:", "text": "gas particles are far apart and move quickly in all directions, so they spread out of an open container." },
+            {
+              "emoji": "🔁",
+              "lead": "To be sure the reaction is over:",
+              "text": "heat, cool and weigh again until the mass stops changing. This is heating to **constant mass**."
+            }
           ]
         },
         {
@@ -135,6 +201,10 @@
             "It becomes 3.24 g of zinc oxide.",
             "Mass of oxygen that joined = 3.24 − 2.60 = 0.64 g"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph follows an open flask while a gas is made. The mass falls from 96.40 g to 95.65 g, so 0.75 g of gas escaped. The line goes flat when the reaction has finished."
         },
         {
           "type": "diagram",
@@ -186,8 +256,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔍", "lead": "(g) on the left:", "text": "a gas is taken in, so an open container gains mass." },
-            { "emoji": "🔎", "lead": "(g) on the right:", "text": "a gas is given out, so an open container loses mass." }
+            { "emoji": "🔍", "lead": "(g) on the left only:", "text": "a gas is taken in, so an open container gains mass, as in 2Zn(s) + O₂(g) → 2ZnO(s)." },
+            { "emoji": "🔎", "lead": "(g) on the right only:", "text": "a gas is given out, so an open container loses mass, as in MgCO₃(s) → MgO(s) + CO₂(g)." }
           ]
         },
         {
@@ -195,6 +265,10 @@
           "items": [
             { "wrong": "\"Atoms were lost.\"", "right": "Atoms are never lost. The gas **escaped** and was not weighed." },
             { "wrong": "\"A gas is made\" and stopping there", "right": "Say both: a gas is **produced** and it **escapes**." },
+            {
+              "wrong": "\"It evaporated\", or naming the wrong gas",
+              "right": "Some mark schemes refuse both. If you are not sure which gas it is, write \"a gas\"."
+            },
             { "wrong": "\"The metal got heavier because heat was added.\"", "right": "Heat has no mass. **Oxygen atoms** joined the metal." }
           ]
         },
@@ -218,10 +292,10 @@
     },
     {
       "q": "Explain why a sealed flask is used to show that mass is conserved in a reaction that makes a gas.",
-      "a": "A sealed flask is a closed system, so nothing can get in or out. The gas stays inside and is weighed, so the total mass stays the same.",
+      "a": "A sealed flask is a closed system, so no substance can get in or out. The gas stays inside and is weighed, so the total mass stays the same.",
       "marks": 2,
       "points": [
-        "It is a **closed system**: nothing can get in or out.",
+        "It is a **closed system**: no substance can get in or out.",
         "The gas **stays inside** and is weighed, so the mass stays the same."
       ]
     },
@@ -286,7 +360,7 @@
         ],
         "answer_points": [
           "5.000 − 2.800 = 2.2 g",
-          "To three significant figures: **2.20 g**."
+          "**2.20 g** to three significant figures."
         ],
         "tip": "2.2 scores only one mark. Three significant figures means writing the zero: 2.20."
       }
@@ -316,7 +390,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": ["6d9966c1-8e06-4eed-826c-4061da842ad1", "84e4ba2e-36a4-40f2-bea8-e8e62439b683", "eedf06ce-3b8b-4ca1-8849-3b5841c3b583", "87053ee4-08f1-4f57-ae48-bc82440c37d6", "cb73850c-5950-4fdc-99e6-d8f6a883b171", "f3e3f0b6-51c3-47d2-b7a1-44260eec5784", "1e6159b8-5832-428c-94b4-3896cf199adf"],
     "exemplar_ids": [
       "0f5ea6b2-24c5-4f1b-9839-ba70759892a7",

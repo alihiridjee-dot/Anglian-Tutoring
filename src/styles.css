@@ -1029,24 +1029,55 @@ button.trail-step:active .trail-dot {
 .sci-sup {
   bottom: 0.5em;
 }
+/* The standard sign of ΔH⦵, which few of a phone's fonts have: an o with a bar
+   through its middle, a little wider than the o. */
+.sci-standard {
+  margin-left: 0.08em;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-underline-offset: -0.3em;
+}
+.sci-standard::before {
+  content: "\200a";
+}
+.sci-standard::after {
+  content: "\200a\2060";
+}
 /* A nuclide's mass number over its atomic number (²³⁸₉₂U), right-aligned
    against the symbol that follows. */
 .sci-nuclide {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-end;
-  /* The box sits on its top line's baseline: raised like a superscript, so
-     the bottom line falls where a subscript would, inside the line. */
-  vertical-align: 0.6em;
+  /* Plain text, not a box: a line can break beside a box, which left the
+     numbers at the end of one line and their letter on the next. */
+  position: relative;
   font-size: 0.58em;
-  line-height: 0.95;
+  line-height: 0;
   margin-right: 0.08em;
 }
 .sci-nuclide > sup,
 .sci-nuclide > sub {
   font-size: 1em;
-  line-height: inherit;
-  vertical-align: baseline;
+  line-height: 0;
+}
+/* Raised like a superscript, with the atomic number where a subscript falls. */
+.sci-nuclide > sup {
+  vertical-align: 0.6em;
+}
+.sci-nuclide > sub {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+/* A particle's: a 0 under a 1 is as wide as the 1, and the −1 under the 0 of an
+   electron has room for its sign, so neither leans on what stands before it. */
+.sci-particle {
+  margin-left: 0.15em;
+  font-variant-numeric: tabular-nums;
+}
+.sci-particle-low::before {
+  content: "−";
+  visibility: hidden;
 }
 /* A concentration fraction (K꜀ = [C]² over [A][B]), stacked by <SciText> as
    exam papers print it, with the rule in the text's own colour like the
@@ -6433,6 +6464,9 @@ html[data-tour="dock"] [data-guide="page-content"] {
   --nr-wash: color-mix(in oklab, var(--tint) 9%, var(--card));
   font-size: 1.0625rem;
   line-height: 1.7;
+  /* Left to itself the body typeface draws 2x as 2×, and the second hyphen of
+     butan-2-ol as a minus sign. */
+  font-variant-ligatures: no-contextual;
 }
 .nr-big {
   margin-top: 1.5rem;
@@ -6497,6 +6531,15 @@ html[data-tour="dock"] [data-guide="page-content"] {
     background 0.2s,
     outline-width 0.2s;
 }
+/* An icon can be the colour of its badge (a leaf on green), so a light edge
+   keeps it in sight. */
+.nr-dot,
+.nr-trail .point-stop-dot {
+  text-shadow:
+    0 0 1px white,
+    0 0 1px white,
+    0 0 2px white;
+}
 .nr-sec.is-past .nr-dot,
 .nr-sec.is-here .nr-dot {
   background: var(--tint);
@@ -6523,6 +6566,14 @@ html[data-tour="dock"] [data-guide="page-content"] {
   margin-top: 0.75rem;
   font-size: 1.25rem;
   font-weight: 800;
+}
+/* Two lines of a sub-heading sit together, near the same length. One line keeps the room it had. */
+.nr-h3,
+.nr-fig h3,
+.nr-step-lead :is(h3, h4) {
+  padding-block: 0.2em;
+  line-height: 1.3;
+  text-wrap: balance;
 }
 .nr-finish {
   align-items: flex-start;
@@ -6626,7 +6677,7 @@ html[data-tour="dock"] [data-guide="page-content"] {
 }
 @media (min-width: 640px) {
   .nr-words {
-    grid-template-columns: 11rem minmax(0, 1fr);
+    grid-template-columns: minmax(min-content, 11rem) minmax(0, 1fr);
   }
   .nr-words dd {
     margin: 0;
@@ -6673,7 +6724,7 @@ html[data-tour="dock"] [data-guide="page-content"] {
   gap: 0.6rem;
   margin-bottom: 0.25rem;
 }
-.nr-step-lead h4 {
+.nr-step-lead :is(h3, h4) {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 1.25rem;
@@ -6713,7 +6764,7 @@ html[data-tour="dock"] [data-guide="page-content"] {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.6rem 0.85rem;
+  gap: 1rem 0.85rem;
   background: var(--nr-wash);
   border-radius: var(--radius);
   padding: 1.2rem 1rem;
@@ -6723,9 +6774,38 @@ html[data-tour="dock"] [data-guide="page-content"] {
   line-height: 1.3;
   text-align: center;
 }
+/* A stacked symbol (²³⁵₉₂U) is taller than a line of words, so a line that
+   holds one is too: its upper number ran into the lower number of the line
+   above. A formula's arrows count its lines, so all of its lines are set. */
+.nr-road .sci-nuclide > sup {
+  line-height: 3.7;
+}
+[data-arrows] .sci-nuclide > sup {
+  line-height: 0;
+}
+[data-arrows] p:has(> span + span .sci-nuclide, > .sci-nuclide ~ .sci-nuclide) {
+  line-height: 1.8;
+}
+/* The points on a graph's second line take that line's colour, not the first's. */
+.nr-figure .qf-data2 ~ .qf-dot {
+  fill: var(--qf-second);
+}
+/* A fraction and its "× 100" stay together, and wrap their own words before
+   they leave the line. On a phone they drop under a long left side, with a gap
+   that shows where the fraction starts. */
+.nr-eq-side {
+  display: flex;
+  flex: 1 1 13rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  min-width: min-content;
+  max-width: max-content;
+}
 .nr-frac {
   display: inline-grid;
   min-width: 0;
+  text-wrap: balance;
 }
 .nr-frac > span:first-child {
   border-bottom: 2.5px solid var(--foreground);
@@ -6887,13 +6967,15 @@ html[data-tour="dock"] [data-guide="page-content"] {
 .nr-exam-q > * {
   max-width: 100%;
 }
+/* A card is as wide as its column at most, so a long formula in it wraps. */
 .nr-cards {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 @media (min-width: 720px) {
   .nr-cards {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 .nr-flip {
@@ -6908,6 +6990,7 @@ html[data-tour="dock"] [data-guide="page-content"] {
 }
 .nr-flip-in {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   height: 100%;
   transform-style: preserve-3d;
   transition: transform 0.55s cubic-bezier(0.3, 1.25, 0.5, 1);
@@ -7339,6 +7422,12 @@ html[data-tour="dock"] [data-guide="page-content"] {
   }
 }
 
+/* No wider on the page than the other drawn scenes. Its full-size view is outside the page. */
+.nr-page .nr-cell {
+  max-width: 560px;
+  margin-inline: auto;
+}
+
 /* A phone: the same road, narrower, and the drawings' words bigger. */
 @media (max-width: 599px) {
   .nr-road {
@@ -7346,6 +7435,13 @@ html[data-tour="dock"] [data-guide="page-content"] {
   }
   .nr-sec {
     gap: 0.7rem;
+  }
+  /* The ring is as much smaller as its stop, so it stays off the heading. */
+  .nr-dot {
+    outline-offset: 2px;
+  }
+  .nr-sec.is-here .nr-dot {
+    outline-width: 3px;
   }
   .nr-body {
     padding-top: 0.2rem;
@@ -7371,6 +7467,19 @@ html[data-tour="dock"] [data-guide="page-content"] {
   }
   .nr-chart .nr-s-bold {
     font-size: 22px;
+  }
+  .nr-wave text {
+    font-size: 20px;
+  }
+  .nr-cell text {
+    font-size: 17px;
+  }
+  .nr-syringe text,
+  .nr-ph text {
+    font-size: 16px;
+  }
+  .nr-profile text {
+    font-size: 15px;
   }
   .nr-steps li.has-pic {
     grid-template-columns: 3.75rem minmax(0, 1fr);

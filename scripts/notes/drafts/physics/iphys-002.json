@@ -17,6 +17,10 @@
           "text": "Push your hand through water and you feel it push back. Air does the same, more gently. This note is about that push, and why falling things stop speeding up."
         },
         {
+          "type": "paragraph",
+          "text": "If your course splits into Core and Supplement, the three stops on falling are Supplement. If it has no Supplement, all of this note is core for you."
+        },
+        {
           "type": "subheading",
           "text": "Key words"
         },
@@ -37,11 +41,11 @@
             },
             {
               "term": "Resultant force",
-              "meaning": "The single force left when all the forces are added up."
+              "meaning": "The single force that has the same effect as all the forces together."
             },
             {
               "term": "Terminal velocity",
-              "meaning": "The steady top speed of a falling object, when drag equals weight."
+              "meaning": "The steady speed a falling object reaches when drag equals its weight."
             }
           ]
         },
@@ -86,7 +90,7 @@
             {
               "emoji": "↩️",
               "lead": "Direction:",
-              "text": "drag always acts **opposite** to the motion."
+              "text": "drag always acts **opposite** to the motion. It takes energy from the moving object, and this heats the surroundings."
             },
             {
               "emoji": "🏎️",
@@ -97,6 +101,11 @@
               "emoji": "🪂",
               "lead": "Area:",
               "text": "a bigger area facing the flow means more drag."
+            },
+            {
+              "emoji": "🚤",
+              "lead": "Steady speed:",
+              "text": "when the drag on a boat **balances** the forward force, there is no resultant force, so its speed is constant."
             }
           ]
         },
@@ -115,7 +124,7 @@
       ]
     },
     {
-      "heading": "Falling with no air",
+      "heading": "Falling with no air (Supplement)",
       "stop": {
         "emoji": "🌑",
         "word": "Only weight acts"
@@ -123,7 +132,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers a fall with no air resistance, such as a fall on the Moon, or a heavy object over a short drop."
+          "text": "This stop covers a fall with no air resistance, as on the Moon. A heavy object over a short drop comes very close to it."
         },
         {
           "type": "rows",
@@ -131,7 +140,7 @@
             {
               "emoji": "⬇️",
               "lead": "One force:",
-              "text": "the only force is **weight**, so it never changes."
+              "text": "only **weight** acts, and it stays the same all the way down."
             },
             {
               "emoji": "📈",
@@ -148,8 +157,9 @@
         {
           "type": "worked",
           "items": [
-            "An object falls from rest with no air resistance. Find its speed after **2.5 s**.",
-            "speed = acceleration × time = 9.8 × 2.5 = **24.5 m/s**"
+            "A heavy ball falls from rest. Drag is too small to matter. Find its speed after **0.50 s**.",
+            "speed = acceleration × time",
+            "speed = 9.8 × 0.50 = **4.9 m/s**"
           ]
         },
         {
@@ -167,7 +177,7 @@
       ]
     },
     {
-      "heading": "Reaching terminal velocity",
+      "heading": "Reaching terminal velocity (Supplement)",
       "stop": {
         "emoji": "⚖️",
         "word": "Forces balance"
@@ -195,7 +205,7 @@
               },
               {
                 "emoji": "📉",
-                "label": "Less force",
+                "label": "Resultant shrinks",
                 "word": "Less acceleration"
               },
               {
@@ -204,6 +214,90 @@
                 "word": "Steady speed"
               }
             ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a foam ball falling. The steeper the line, the bigger the acceleration. Both lines start alike, because there is no drag at rest. With drag the line bends over, until it is flat at the **terminal velocity**, here about 10 m/s."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A ball falling with and without drag",
+            "alt": "A speed-time graph for a falling ball. With no drag the line is straight, from 0 to 29.4 m/s in 3 s. With drag the line starts as steeply, then curves over and is flat at about 10 m/s, the terminal velocity.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 3,
+                "step": 0.5
+              },
+              "y": {
+                "title": "speed in m/s",
+                "min": 0,
+                "max": 30,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "no drag",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      9.8
+                    ],
+                    [
+                      2,
+                      19.6
+                    ],
+                    [
+                      3,
+                      29.4
+                    ]
+                  ]
+                },
+                {
+                  "name": "with drag",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.5,
+                      4.5
+                    ],
+                    [
+                      1,
+                      7.5
+                    ],
+                    [
+                      1.5,
+                      9
+                    ],
+                    [
+                      2,
+                      9.6
+                    ],
+                    [
+                      2.5,
+                      9.9
+                    ],
+                    [
+                      3,
+                      9.9
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
           }
         },
         {
@@ -245,6 +339,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Here is a stone part of the way down. It is still speeding up."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
@@ -275,7 +373,8 @@
             "The stone has a mass of **0.20 kg**, so its weight is **2.0 N** (using 10 N/kg). Drag is **0.5 N**.",
             "resultant force = 2.0 − 0.5 = **1.5 N** downwards",
             "a = F ÷ m = 1.5 ÷ 0.20 = **7.5 m/s²**",
-            "Later, drag reaches 2.0 N. resultant force = 2.0 − 2.0 = 0 N, so a = 0 and the speed is steady."
+            "Later, drag reaches 2.0 N, so the resultant force is 2.0 − 2.0 = 0 N.",
+            "Now a = 0, and the speed is steady."
           ]
         },
         {
@@ -365,7 +464,7 @@
       ]
     },
     {
-      "heading": "When a parachute opens",
+      "heading": "When a parachute opens (Supplement)",
       "stop": {
         "emoji": "🪂",
         "word": "Slow, then steady"
@@ -373,7 +472,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A skydiver reaches terminal velocity twice: once before the parachute opens and once after. The graph shows the shape of the speed."
+          "text": "A skydiver reaches terminal velocity twice: once before the parachute opens and once after. The graph shows how the speed changes."
         },
         {
           "type": "diagram",
@@ -528,7 +627,7 @@
       ]
     },
     {
-      "q": "A 60 kg diver falls with a weight of 600 N. At one moment the drag on her is 240 N. Calculate her acceleration.",
+      "q": "(Supplement) A 60 kg skydiver has a weight of 600 N. At one moment the drag on her is 240 N. Calculate her acceleration.",
       "a": "Resultant force = 600 − 240 = 360 N. a = 360 ÷ 60 = 6.0 m/s².",
       "marks": 3,
       "points": [
@@ -538,7 +637,7 @@
       ]
     },
     {
-      "q": "A raindrop falls from a cloud. Explain why it ends up falling at a steady speed.",
+      "q": "(Supplement) A raindrop falls from a cloud. Explain why it ends up falling at a steady speed.",
       "a": "Its weight makes it accelerate. As its speed rises, air resistance increases, so the resultant force falls. When air resistance equals weight, the resultant force is zero and the speed is constant.",
       "marks": 3,
       "points": [
@@ -548,7 +647,7 @@
       ]
     },
     {
-      "q": "An astronaut on the Moon drops a feather and a hammer together. Explain why they land at the same time.",
+      "q": "(Supplement) An astronaut on the Moon drops a feather and a hammer together. Explain why they land at the same time.",
       "a": "There is no air on the Moon, so no air resistance. Only weight acts, so both have the same acceleration.",
       "marks": 2,
       "points": [
@@ -622,6 +721,6 @@
       "720e2ef8-f1c1-455f-a0f0-957a67a84b2a"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

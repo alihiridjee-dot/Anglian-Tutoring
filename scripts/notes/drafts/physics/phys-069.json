@@ -30,10 +30,10 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Refraction", "meaning": "A wave changing direction as it passes from one material into another." },
+            { "term": "Refraction", "meaning": "A wave changing direction as it passes from one material (or **medium**) into another." },
             { "term": "Boundary", "meaning": "The surface where two materials meet, such as air and glass." },
             { "term": "Normal", "meaning": "A line drawn at **90°** to the boundary, where the ray meets it." },
-            { "term": "Angle of incidence", "meaning": "The angle between the ray going in and the **normal**." },
+            { "term": "Angle of incidence", "meaning": "The angle between the incident ray (the one arriving) and the **normal**." },
             { "term": "Angle of refraction", "meaning": "The angle between the refracted ray and the **normal**." }
           ]
         },
@@ -59,7 +59,7 @@
           "type": "rows",
           "items": [
             { "emoji": "⬇️", "lead": "Air into glass or water:", "text": "the ray bends **towards the normal**. The angle of refraction is smaller than the angle of incidence." },
-            { "emoji": "⬆️", "lead": "Glass or water into air:", "text": "the ray bends **away from the normal**. The angle of refraction is bigger." },
+            { "emoji": "⬆️", "lead": "Glass or water into air:", "text": "the ray bends **away from the normal**. The angle of refraction is bigger than the angle of incidence." },
             { "emoji": "🎯", "lead": "Along the normal:", "text": "a ray that meets the boundary at 90° goes **straight on**. It does not change direction." },
             { "emoji": "➡️", "lead": "Inside the glass:", "text": "the ray travels in a **straight line**. It only bends at a boundary." }
           ]
@@ -130,11 +130,11 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Draw the boundary.", "text": "A straight line between the two materials. Label each side, such as air and glass." },
-            { "lead": "Draw the normal.", "text": "A dashed line at 90° to the boundary, where the ray meets it." },
-            { "lead": "Draw the incident ray.", "text": "A straight line to the boundary, with an arrow pointing towards it." },
-            { "lead": "Draw the refracted ray.", "text": "Into glass or water, closer to the normal. Out into air, further from it.", "why": "The mark is for bending the right way." },
-            { "lead": "Mark the angles.", "text": "Label the angle of incidence and the angle of refraction, both between a ray and the normal." }
+            { "lead": "Draw the boundary.", "text": "Rule a straight line between the two materials. Label each side, such as air and glass." },
+            { "lead": "Draw the normal.", "text": "Make it a dashed line at 90° to the boundary, where the ray will meet it." },
+            { "lead": "Draw the incident ray.", "text": "Rule a straight line to the boundary, with an arrow pointing towards it." },
+            { "lead": "Draw the refracted ray.", "text": "Going into glass or water, draw it closer to the normal. Coming out into air, draw it further from the normal.", "why": "The mark is for bending the right way." },
+            { "lead": "Mark the angles.", "text": "Label the angle of incidence and the angle of refraction. Each one is between a ray and the normal." }
           ]
         },
         {
@@ -143,6 +143,20 @@
             { "wrong": "Measuring the angle from the surface", "right": "Measure every angle from the normal" },
             { "wrong": "Bending the ray on the wrong side of the normal", "right": "The refracted ray crosses to the other side of the normal" },
             { "wrong": "Forgetting the arrows", "right": "Put an arrow on each ray to show its direction" }
+          ]
+        },
+        { "type": "subheading", "text": "Measuring the angles" },
+        {
+          "type": "paragraph",
+          "text": "You may also be asked how to measure these angles. You need a ray box, a glass block, paper and a protractor."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Mark the rays.", "text": "Draw round the block and shine a ray into it. Put crosses along the ray going in and the ray coming out." },
+            { "lead": "Join them.", "text": "Take the block away and rule both rays through their crosses. Then join the two points where they meet the outline. That line is the ray inside the glass." },
+            { "lead": "Measure.", "text": "Draw the normal where the ray went in. Use the protractor to measure both angles from it." },
+            { "lead": "Repeat.", "text": "Do the same at other angles of incidence. Divide one angle by the other each time. The answer isn't always the same, so the two angles are not directly proportional." }
           ]
         },
         {
@@ -161,12 +175,12 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This stop explains refraction with speed. If your course has no tiers, learn this stop too."
+          "text": "This stop explains refraction with speed. If your course has no tiers, learn this stop too."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🐌", "lead": "Slower in glass:", "text": "light travels more slowly in glass and water than in air. Glass is **optically denser** than air." },
+            { "emoji": "🐌", "lead": "Slower in glass:", "text": "light travels more slowly in glass and water than in air. We say they are **optically denser** than air." },
             { "emoji": "⬇️", "lead": "Slowing down:", "text": "a wave that slows down bends **towards** the normal." },
             { "emoji": "⬆️", "lead": "Speeding up:", "text": "a wave that speeds up bends **away from** the normal." },
             { "emoji": "🌊", "lead": "Water waves:", "text": "they travel more slowly in shallow water than in deep water, so they refract at a change in depth." }
@@ -176,7 +190,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Wavefront", "meaning": "A line joining matching points on a wave, such as every crest. Wavefronts are one wavelength apart." }
+            { "term": "Wavefront", "meaning": "A line along one crest of a wave, joining points that move in step. Wavefronts drawn at each crest are one wavelength apart." }
           ]
         },
         {
@@ -207,24 +221,25 @@
         },
         {
           "type": "paragraph",
-          "text": "Along the normal, the wavefronts are parallel to the boundary. Every point on a wavefront reaches the glass at the same moment and slows down together, so the wave goes straight on."
+          "text": "A wave going along the normal has wavefronts parallel to the boundary. Every point on a wavefront reaches the glass and slows down at the same moment, so the wave goes straight on."
         },
         { "type": "subheading", "text": "Frequency and wavelength" },
+        { "type": "equation", "label": "Wave equation", "formula": "wave speed = frequency × wavelength" },
         {
           "type": "list",
           "items": [
-            "The **frequency** does not change at a boundary.",
-            "Wave speed = frequency × wavelength, so a wave that slows down gets a **shorter wavelength**.",
+            "The **frequency** does not change at a boundary. Each second, as many waves leave it as reach it.",
+            "So a wave that slows down gets a **shorter wavelength**.",
             "On a wavefront diagram, the wavefronts are closer together in the slower material."
           ]
         },
         {
           "type": "worked",
           "items": [
-            "A water wave of frequency **2.0 Hz** slows from **0.30 m/s** to **0.20 m/s** as it moves into shallow water.",
+            "A water wave of frequency **2.0 Hz** slows from **0.30 m/s** to **0.20 m/s** as it moves into shallow water. Calculate its wavelength before and after.",
             "wavelength = speed ÷ frequency",
-            "Deep water: 0.30 ÷ 2.0 = 0.15 m",
-            "Shallow water: 0.20 ÷ 2.0 = **0.10 m**"
+            "Before = 0.30 ÷ 2.0 = 0.15 m",
+            "After = 0.20 ÷ 2.0 = **0.10 m**"
           ]
         },
         {
@@ -245,7 +260,7 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes want the speed change with its direction: the light is slower in glass. Writing only that the speed changes can lose the mark."
+          "text": "Say which way the speed changes: the light is slower in glass. Writing only that the speed changes can lose the mark."
         },
         {
           "type": "quick-check",
@@ -263,7 +278,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Materials treat waves differently depending on their wavelength. If your course has no tiers, the prism part of this stop is for you too."
+          "text": "Materials treat waves differently depending on their wavelength. If your course has no tiers, the prism is the part you may be asked about."
         },
         {
           "type": "paragraph",
@@ -405,7 +420,7 @@
         "think": [
           "Light slows down in a denser material such as plastic.",
           "Frequency never changes at a boundary.",
-          "Wave speed = frequency × wavelength, so a lower speed with the same frequency means what for the wavelength?"
+          "The speed falls and the frequency stays the same. What must happen to the wavelength?"
         ],
         "answer_points": [
           "Speed: decreases",
@@ -443,6 +458,6 @@
       "ec77e21a-d541-404c-8d57-6e556b29c4d7"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

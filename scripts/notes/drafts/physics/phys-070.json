@@ -25,7 +25,7 @@
             { "term": "Normal", "meaning": "A line at 90° to the surface, where the ray meets it." },
             { "term": "Angle of incidence", "meaning": "The angle between the ray going in and the normal." },
             { "term": "Angle of refraction", "meaning": "The angle between the ray inside the glass and the normal." },
-            { "term": "Protractor", "meaning": "The instrument you measure the angles with." }
+            { "term": "Protractor", "meaning": "The instrument that measures angles, in degrees." }
           ]
         },
         {
@@ -33,7 +33,7 @@
           "items": [
             { "emoji": "🎚️", "lead": "Independent variable:", "text": "the **angle of incidence**. You change it." },
             { "emoji": "📏", "lead": "Dependent variable:", "text": "the **angle of refraction**. You measure it." },
-            { "emoji": "🔒", "lead": "Control variables:", "text": "the same block, the same colour of light, and the same point on the surface." }
+            { "emoji": "🔒", "lead": "Control variables:", "text": "the same block and the same colour of light." }
           ]
         },
         {
@@ -42,7 +42,7 @@
           "options": ["The angle of incidence", "The angle of refraction", "The angle between the ray and the surface"],
           "answer": 1,
           "right": "Right. You set the angle of incidence and measure what the angle of refraction becomes.",
-          "wrong": "Not quite. One angle you choose, the other you find out. Which one do you find out?"
+          "wrong": "Not quite. You choose one angle and measure the other. Which one do you measure?"
         }
       ]
     },
@@ -76,12 +76,16 @@
             { "lead": "Join the marks.", "text": "Remove the block. Join the crosses with a ruler, and join where the ray went in to where it came out.", "why": "This last line is the path of the ray inside the glass." },
             { "lead": "Draw the normal.", "text": "Draw a line at 90° to the surface where the ray went in." },
             { "lead": "Measure.", "text": "Use the protractor to measure the angle of incidence and the angle of refraction, both from the normal." },
-            { "lead": "Change the angle.", "text": "Repeat for a range of angles of incidence, with a fresh outline each time." }
+            { "lead": "Change the angle.", "text": "Repeat for a range of angles of incidence, such as every 15° from 15° to 75°. Draw a fresh outline each time." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Instead of crosses, you can push **optical pins** into the paper along each ray, then mark where they stood."
+          "text": "Instead of crosses, you can push **optical pins** into the paper along each ray, then mark where they stood. With no ray box, stand two pins in front of the block. Look through it from the far side, and line up two more with them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Your trace should look like this picture. The angle of incidence is i, and the angle of refraction is r."
         },
         {
           "type": "diagram",
@@ -122,7 +126,7 @@
         {
           "type": "quick-check",
           "q": "Why do you draw round the block before you shine the ray?",
-          "options": ["So you know where its edges were after you remove it", "So the ray bends more", "So the block does not get warm"],
+          "options": ["To mark its edges", "To bend the ray more", "To keep the block cool"],
           "answer": 0,
           "right": "Yes. Once the block is gone, the outline shows where the ray went in and came out.",
           "wrong": "Not quite. Think about what you need to see once the block has been taken away."
@@ -135,7 +139,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows a set of results and what you can conclude from them."
+          "text": "This stop shows a set of results and what you can conclude from them. Each row starts with the angle of incidence."
         },
         {
           "type": "table",
@@ -207,21 +211,46 @@
             "Put the crosses or pins **far apart** on each ray.",
             "With pins, keep them **vertical** and line them up by looking at their bases.",
             "Dim the room lights, so the ray is easy to see.",
-            "Put the centre of the protractor exactly where the ray meets the surface."
+            "Put the centre of the protractor exactly where the ray meets the surface, with 0° on the normal."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The picture shows how to read a protractor. The flat line is the normal, on 0°, and the sloping line is the ray. Each small division here is 2°. The ray is four past 20°, so it is at 28° to the normal."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Reading 28° on a protractor",
+            "alt": "A protractor with a number every 10° from 0° to 180°, and four small marks between one number and the next, so each small division is 2°. Two lines start at its centre. One is the normal, along 0°. The other is the ray, which crosses the scale four small divisions past 20°, at 28°.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "protractor",
+              "min": 0,
+              "max": 180,
+              "step": 10,
+              "minor": 5,
+              "readings": [
+                28
+              ],
+              "unit": "°"
+            }
+          }
         },
         { "type": "subheading", "text": "Repeats and uncertainty" },
         {
           "type": "paragraph",
-          "text": "Repeat readings at the same angle usually differ a little. This spread is caused by **random error**, such as your eye being in a slightly different place each time."
+          "text": "Repeat readings at the same angle usually differ a little. This spread is caused by **random error**, such as your eye being in a slightly different place each time. Leave out an **anomaly**, a reading far from the rest, before you find the mean."
         },
         {
           "type": "worked",
           "items": [
-            "Three readings of the angle of refraction at one angle of incidence: **31°, 34° and 33°**.",
+            "Three readings of one angle of refraction are **31°, 34° and 33°**. Find the mean and the uncertainty.",
             "Mean = (31 + 34 + 33) ÷ 3 = 32.67, so about **33°**",
             "Range = 34 − 31 = 3°",
-            "Uncertainty = half the range = 3 ÷ 2 = **±1.5°**"
+            "Uncertainty = half the range",
+            "Uncertainty = 3 ÷ 2 = **±1.5°**"
           ]
         },
         {
@@ -247,12 +276,12 @@
       ]
     },
     {
-      "heading": "Blocks of other shapes",
+      "heading": "Other shapes and materials",
       "stop": { "emoji": "🔺", "word": "Semicircle and prism" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The same tracing method works with blocks of other shapes. Each shape bends the ray in its own way."
+          "text": "The same tracing method works with blocks of other shapes and materials. Each shape bends the ray in its own way."
         },
         {
           "type": "rows",
@@ -266,13 +295,18 @@
           "type": "paragraph",
           "text": "With white light, a prism also spreads the colours out into a spectrum, because each colour bends by a different amount."
         },
+        { "type": "subheading", "text": "Blocks of other materials" },
+        {
+          "type": "paragraph",
+          "text": "To compare materials, such as glass and clear plastic, swap the block and keep the angle of incidence the same. Now the material is the independent variable. The one that bends light more gives a smaller angle of refraction."
+        },
         {
           "type": "quick-check",
           "q": "A ray passes right through a rectangular glass block. How does the ray coming out compare with the ray going in?",
-          "options": ["It is parallel to it", "It is at 90° to it", "It has bent towards the base"],
+          "options": ["They are parallel", "They are at 90°", "They are in line"],
           "answer": 0,
           "right": "Right. The two faces are parallel, so the second bend undoes the first.",
-          "wrong": "Not quite. The ray bends one way going in and the opposite way coming out."
+          "wrong": "Not quite. The ray bends one way going in and the opposite way coming out. In between, it crosses the block at a slant."
         }
       ]
     }
@@ -348,13 +382,13 @@
           "How many angles of incidence does a graph need?"
         ],
         "answer_points": [
-          "Record the incident ray, such as with crosses or a pencil line along it",
+          "Record the incident ray, such as with crosses or a pencil line",
           "Record the refracted ray, by marking where it leaves and joining up",
           "Draw the normal where the ray enters",
           "Measure the angles with the protractor",
           "Use a range of angles of incidence"
         ],
-        "tip": "Any four of these score. Marks can come from a clear, labelled diagram."
+        "tip": "Any four of these score. Marks can come from a clear, labelled diagram. Working out the refractive index has its own note."
       }
     }
   },
@@ -373,6 +407,6 @@
       "a6593e32-4f7d-4c9a-9aa6-91b803a8e9b2"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

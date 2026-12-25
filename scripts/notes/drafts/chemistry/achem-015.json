@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a covalent bond, two atoms share a pair of electrons. They rarely share it equally. Electronegativity tells you which atom pulls the pair closer, and that decides how a bond, and a whole molecule, behaves."
+          "text": "In a covalent bond, two atoms share a pair of electrons, but often not equally. Electronegativity tells you which atom pulls the pair closer. That decides how polar the bond is, and helps decide whether the whole molecule is polar."
         },
         {
           "type": "analogy",
@@ -35,10 +35,10 @@
         },
         {
           "type": "quick-check",
-          "q": "In a bond between two atoms of different electronegativity, where does the bonding pair sit?",
-          "options": ["Exactly halfway between them", "Closer to the more electronegative atom", "Closer to the less electronegative atom"],
+          "q": "On the Pauling scale, H is 2.1 and Br is 2.8. Where does the bonding pair in H–Br sit?",
+          "options": ["Halfway between them", "Closer to Br", "Closer to H"],
           "answer": 1,
-          "right": "Right. The more electronegative atom pulls the pair towards itself.",
+          "right": "Right. Br is more electronegative, so it pulls the pair towards itself.",
           "wrong": "Not quite. Think of the stronger person pulling the ribbon."
         }
       ]
@@ -119,9 +119,9 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⬇️", "lead": "Group 17:", "text": "F 4.0, Cl 3.0, Br 2.8, I 2.5." },
+            { "emoji": "⬇️", "lead": "The halogens show it.", "text": "Fluorine is 4.0, chlorine 3.0, bromine 2.8 and iodine 2.5." },
             { "emoji": "🧅", "lead": "More shells.", "text": "The bonding pair is **further from the nucleus** and **more shielded**." },
-            { "emoji": "⚖️", "lead": "Outweighs the protons.", "text": "The nuclear charge does rise, but the distance and shielding win, so the attraction is weaker." }
+            { "emoji": "⚖️", "lead": "More protons too.", "text": "The nuclear charge does rise, but the extra distance and shielding outweigh it, so the attraction is weaker." }
           ]
         },
         {
@@ -218,17 +218,18 @@
         {
           "type": "worked",
           "items": [
-            "O–H: O is 3.5 and H is 2.1, so 3.5 − 2.1 = 1.4",
-            "N–H: N is 3.0, so 3.0 − 2.1 = 0.9",
-            "O is more electronegative than N, so **O–H is more polar** than N–H"
+            "O is 3.5, N is 3.0 and H is 2.1",
+            "O–H: 3.5 − 2.1 = 1.4",
+            "N–H: 3.0 − 2.1 = 0.9",
+            "The difference is bigger in O–H, so **O–H is the more polar bond**"
           ]
         },
         { "type": "subheading", "text": "Why polarity matters" },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🎯", "lead": "C–Br in a bromoalkane.", "text": "Br is more electronegative, so the carbon is **δ+**. A nucleophile donates its lone pair to that δ+ carbon." },
-            { "emoji": "💧", "lead": "C–Mg in a Grignard reagent.", "text": "Mg is less electronegative, so the carbon is **δ−**. It is attracted to a δ+ hydrogen in water." }
+            { "emoji": "🎯", "lead": "C–Br in a bromoalkane.", "text": "Br is more electronegative than C, so the carbon is **δ+**. A nucleophile donates its lone pair to that δ+ carbon." },
+            { "emoji": "💧", "lead": "C–Mg in a Grignard reagent, such as CH₃MgBr.", "text": "Mg is less electronegative than C, so the carbon is **δ−**. It is attracted to a δ+ hydrogen in water." }
           ]
         },
         {
@@ -245,7 +246,7 @@
         {
           "type": "quick-check",
           "q": "In a C–F bond, which atom carries δ−?",
-          "options": ["Carbon", "Fluorine", "Neither: the bond is non-polar"],
+          "options": ["Carbon", "Fluorine", "Neither atom"],
           "answer": 1,
           "right": "Right. 4.0 − 2.5 = 1.5, and fluorine pulls the pair towards itself.",
           "wrong": "Not quite. Which atom is the most electronegative of all?"
@@ -279,8 +280,38 @@
             { "emoji": "💧", "lead": "H₂O is V-shaped.", "text": "The two **lone pairs** on oxygen bend it, so the O–H dipoles don't cancel: polar." },
             { "emoji": "🔺", "lead": "BCl₃ is trigonal planar.", "text": "Three equal dipoles at 120° cancel: non-polar." },
             { "emoji": "⛺", "lead": "PCl₃ is pyramidal.", "text": "A lone pair on phosphorus makes it unsymmetrical, so the dipoles don't cancel: polar." },
-            { "emoji": "🧊", "lead": "CF₄ is tetrahedral.", "text": "Four identical dipoles cancel: non-polar. Swap one F for H, as in CHF₃, and it becomes polar." }
+            { "emoji": "🧊", "lead": "CCl₄ is tetrahedral.", "text": "Four identical dipoles cancel: non-polar. Swap one Cl for H, as in CHCl₃, and it becomes polar." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are the first two. Picture an arrow along each bond, pointing at the O. In CO₂ the arrows pull opposite ways. In H₂O both point upwards, so they can't cancel."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The shape of CO₂: linear",
+            "alt": "A diagram of CO₂: the central C atom with two double bonds to O atoms (two in the plane of the page).",
+            "brief": {
+              "kind": "vsepr",
+              "species": "CO₂",
+              "angle": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The shape of H₂O: V-shaped",
+            "alt": "A diagram of H₂O: the central O atom with two bonds to H atoms (two in the plane of the page) and two lone pairs.",
+            "brief": {
+              "kind": "vsepr",
+              "species": "H₂O",
+              "angle": null
+            }
+          }
         },
         {
           "type": "diagram",
@@ -288,16 +319,16 @@
             "kind": "sort",
             "alt": "Sort the molecules into polar and non-polar.",
             "prompt": "Does the molecule have an overall dipole?",
-            "groups": ["Polar molecule", "Non-polar molecule"],
+            "groups": ["Polar", "Non-polar"],
             "items": [
               { "text": "H₂O", "group": 0 },
               { "text": "CO₂", "group": 1 },
               { "text": "NH₃", "group": 0 },
-              { "text": "CCl₄", "group": 1 },
+              { "text": "CBr₄", "group": 1 },
               { "text": "BF₃", "group": 1 },
               { "text": "HCl", "group": 0 },
               { "text": "CH₄", "group": 1 },
-              { "text": "CHCl₃", "group": 0 },
+              { "text": "CH₃Cl", "group": 0 },
               { "text": "PCl₃", "group": 0 },
               { "text": "SF₆", "group": 1 }
             ]
@@ -306,30 +337,37 @@
         { "type": "subheading", "text": "How polar" },
         {
           "type": "paragraph",
-          "text": "Two unsymmetrical molecules can still differ. Ethanol and ethylamine are both polar. Oxygen is more electronegative than nitrogen, so the bonds to O are more polar and ethanol is the more polar molecule."
+          "text": "The **dipole moment** measures how strong a molecule's overall dipole is. For molecules of a similar shape, more polar bonds give a bigger one."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🍷", "lead": "Ethanol and ethylamine.", "text": "Ethanol is V-shaped round its O and ethylamine is pyramidal round its N. Neither is symmetrical, so both are polar. O is more electronegative than N, so its bonds are more polar, and so is ethanol." },
+            { "emoji": "🔄", "lead": "Isomers.", "text": "Where the groups sit matters too. The two NO₂ groups in 1,4-dinitrobenzene are at opposite ends of the ring, so their **dipoles** cancel. In 1,2-dinitrobenzene they are side by side, so it is polar." }
+          ]
         },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "CO₂ is non-polar because its bonds are non-polar", "right": "Its bonds are polar. The dipoles cancel because it is linear" },
-            { "wrong": "The charges cancel", "right": "Say the **dipoles** cancel" },
+            { "wrong": "The charges cancel", "right": "That earns no credit. Say the **dipoles** cancel" },
             { "wrong": "Ignoring lone pairs on the central atom", "right": "Lone pairs change the shape, so they can stop dipoles cancelling" }
           ]
         },
         {
           "type": "tip",
-          "text": "Say the **dipoles** cancel, and give the shape as the reason. Mark schemes give no credit for \"the charges cancel\"."
+          "text": "Answer in three steps: name the shape, say whether it is symmetrical, then say whether the **dipoles** cancel."
         },
         {
           "type": "quick-check",
           "q": "SiCl₄ has polar Si–Cl bonds. Why is it a non-polar molecule?",
           "options": [
-            "Si and Cl have the same electronegativity",
-            "It is tetrahedral, so the four dipoles cancel",
-            "It has a lone pair on silicon"
+            "Si and Cl pull equally",
+            "Its four dipoles cancel",
+            "Si has a lone pair"
           ],
           "answer": 1,
-          "right": "Yes. Four identical dipoles arranged symmetrically cancel out.",
+          "right": "Yes. It is tetrahedral, so four identical dipoles cancel out.",
           "wrong": "Not quite. The bonds are polar. What does the shape do to their dipoles?"
         }
       ]
@@ -353,11 +391,11 @@
       ]
     },
     {
-      "q": "Electronegativity values: Mg 1.2, C 2.5, O 3.5, Cl 3.0. Predict the type of bonding in MgO and in a C–Cl bond.",
-      "a": "MgO: 3.5 − 1.2 = 2.3, a large difference, so ionic. C–Cl: 3.0 − 2.5 = 0.5, a small difference, so polar covalent.",
+      "q": "Electronegativity values: Na 0.9, C 2.5, O 3.5, Cl 3.0. Predict the type of bonding in Na₂O and in a C–Cl bond.",
+      "a": "Na₂O: 3.5 − 0.9 = 2.6, a large difference, so ionic. C–Cl: 3.0 − 2.5 = 0.5, a small difference, so polar covalent.",
       "marks": 2,
       "points": [
-        "MgO: difference 2.3, so **ionic**.",
+        "Na₂O: difference 2.6, so **ionic**.",
         "C–Cl: difference 0.5, so **polar covalent**, with Cl δ−."
       ]
     },
@@ -372,10 +410,10 @@
       ]
     },
     {
-      "q": "Which is the more polar bond, O–H or N–H? Explain.",
-      "a": "O–H, because oxygen is more electronegative than nitrogen, so the electronegativity difference with hydrogen is bigger.",
+      "q": "H–F or H–Cl: which bond is more polar? Explain.",
+      "a": "H–F, because fluorine is more electronegative than chlorine, so the electronegativity difference with hydrogen is bigger.",
       "marks": 2,
-      "points": ["**O–H** is more polar.", "O is more electronegative than N, so the **difference** with H is bigger."]
+      "points": ["**H–F** is more polar.", "F is more electronegative than Cl, so the **difference** with H is bigger."]
     },
     {
       "q": "Show the partial charges on the C–Cl bond in chloromethane, and explain why a nucleophile attacks the carbon.",
@@ -398,7 +436,7 @@
           "Four identical dipoles arranged symmetrically **cancel**."
         ],
         "answer_points": [
-          "F is **more electronegative** than C, so the C–F bonds are polar (Cδ+–Fδ−).",
+          "F is **more electronegative** than C, so C is **δ+** and F is **δ−**: the C–F bonds are polar.",
           "CF₄ is **tetrahedral** and symmetrical, so the dipoles cancel."
         ],
         "tip": "Never say C is the more electronegative atom: that loses the first mark. For the second, say the dipoles cancel, not the charges."
@@ -472,7 +510,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "fd94f779-8f5a-4891-8cfe-dc1ed116dd4e",
       "8c78df06-82dd-4451-bb71-b69370d30969",

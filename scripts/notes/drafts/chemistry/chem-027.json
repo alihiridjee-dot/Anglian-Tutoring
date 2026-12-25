@@ -125,8 +125,8 @@
           "items": [
             {
               "emoji": "🔩",
-              "lead": "Metals and carbon",
-              "text": "are written as the symbol alone: Al, Fe, C."
+              "lead": "Metals, carbon and sulfur",
+              "text": "are written as the symbol alone: Al, Fe, C, S."
             },
             {
               "emoji": "👯",
@@ -137,6 +137,19 @@
               "emoji": "🧪",
               "lead": "Compounds",
               "text": "need their formula: aluminium oxide is Al₂O₃."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "lithium + oxygen → lithium oxygen",
+              "right": "The non-metal's name changes in the compound: lithium **oxide**."
+            },
+            {
+              "wrong": "zinc and iodine → zinc iodide",
+              "right": "Put a **+** between the substances, never \"and\" or \"&\"."
             }
           ]
         },
@@ -164,6 +177,10 @@
         {
           "type": "paragraph",
           "text": "This stop shows how to balance an equation so every atom on the left is also on the right."
+        },
+        {
+          "type": "paragraph",
+          "text": "In this picture, black circles are carbon atoms and white circles are oxygen atoms. Box A is before the reaction and box B is after it."
         },
         {
           "type": "diagram",
@@ -263,8 +280,12 @@
               "right": "Don't change a formula to make it fit. Aluminium oxide is **Al₂O₃**."
             },
             {
-              "wrong": "4Al + 3O₂ → 2Al₂O₃ counted as 2 O on the left",
+              "wrong": "Counting 2 O on the left of 4Al + 3O₂ → 2Al₂O₃",
               "right": "Multiply: 3O₂ is **3 × 2 = 6** oxygen atoms."
+            },
+            {
+              "wrong": "Counting 1 O and 2 H in Zn(OH)₂",
+              "right": "The small 2 doubles the whole bracket: **2 O and 2 H**."
             },
             {
               "wrong": "Writing O for oxygen gas",
@@ -295,7 +316,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the four state symbols. Each goes in brackets straight after a formula."
+          "text": "This stop covers the four state symbols. Each goes in brackets, in small letters, straight after a formula."
         },
         {
           "type": "table",
@@ -328,6 +349,73 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "In these pictures A is (s), B is (l) and C is (g): the three states of matter. D is (aq), which is not a state. The black particles are dissolved, spread out among the white water particles."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Solid, liquid, gas and aqueous",
+            "alt": "Four boxes of particles. A is a solid: white circles touching in regular rows. B is a liquid: white circles touching with no pattern. C is a gas: six white circles far apart. D is an aqueous solution: a liquid of white water particles with four black dissolved particles spread out among them.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 24
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 27
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 6
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 23
+                    },
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "equation",
           "label": "With state symbols",
           "formula": "Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)",
@@ -354,6 +442,16 @@
               "emoji": "💧",
               "lead": "Water itself",
               "text": "is (l), not (aq). Aqueous means dissolved **in** water."
+            },
+            {
+              "emoji": "♨️",
+              "lead": "Steam",
+              "text": "is water as a gas, so it is H₂O(g)."
+            },
+            {
+              "emoji": "🌋",
+              "lead": "A molten substance",
+              "text": "has melted, so it is (l). Molten iron is Fe(l)."
             },
             {
               "emoji": "🌫️",
@@ -452,7 +550,7 @@
             },
             {
               "lead": "Balance.",
-              "text": "2 N on the left, so 2Li₃N. That needs 6 Li: 6Li + N₂ → 2Li₃N."
+              "text": "There are 2 N on the left, so write 2Li₃N. That needs 6 lithium atoms: 6Li + N₂ → 2Li₃N."
             },
             {
               "lead": "Add states.",
@@ -504,7 +602,7 @@
             {
               "lead": "Split every (aq) ionic compound.",
               "text": "Al³⁺ + 3Cl⁻ + 3Na⁺ + 3OH⁻ → Al(OH)₃(s) + 3Na⁺ + 3Cl⁻",
-              "why": "Solids, liquids and gases stay as formulae."
+              "why": "Solids, liquids and gases stay as formulae. Hydrochloric, sulfuric and nitric acid split too: HCl(aq) is H⁺ and Cl⁻."
             },
             {
               "lead": "Cancel the spectators.",
@@ -565,7 +663,7 @@
         {
           "type": "equation",
           "label": "Charges balance as well as atoms",
-          "formula": "Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s)",
+          "formula": "Cu²⁺(aq) + Fe(s) → Cu(s) + Fe²⁺(aq)",
           "arrows": [
             {
               "point": "²⁺",
@@ -613,7 +711,7 @@
       ]
     },
     {
-      "q": "Ammonia gas reacts with hydrogen chloride gas to make solid ammonium chloride, NH₄Cl. Write the balanced equation with state symbols.",
+      "q": "Ammonia gas, NH₃, reacts with hydrogen chloride gas to make solid ammonium chloride, NH₄Cl. Write the balanced equation with state symbols.",
       "a": "NH₃(g) + HCl(g) → NH₄Cl(s)",
       "marks": 2,
       "points": [
@@ -741,9 +839,9 @@
                   "text": "single atoms: He, Ne, Ar."
                 },
                 {
-                  "emoji": "♨️",
-                  "lead": "Conditions matter:",
-                  "text": "water made as steam is H₂O(g), and a solid heated above its melting point is (l)."
+                  "emoji": "🔠",
+                  "lead": "Copy the letters exactly:",
+                  "text": "Na and Cl, not NA or CL. A wrong capital can lose a mark."
                 }
               ]
             }
@@ -868,6 +966,6 @@
       "1c176b9c-ac22-4f66-beb6-4753f6e2154b"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-23"
   }
 }

@@ -8,6 +8,7 @@
  * Must not move: the note's identity and meta, its board layers, their codes
  * and the question each worked example cites, the number of stops, and every
  * picture, interactive, quick check and worked calculation it had.
+ * A picture may be added when the audit file has an "[added]" line for it.
  * Measured: how many of the note's lines of text changed, and its length.
  * --signed also refuses a changed note the checker has not signed, or one that
  * was edited after it was signed. --load prints the loader's commands for
@@ -139,7 +140,7 @@ for (const id of ids) {
   }
   if (was.sections.length !== now.sections.length) problems.push("a stop was added or removed");
 
-  // Nothing a student had is lost, and the pass adds no picture or interactive.
+  // Nothing a student had is lost, no interactive is added, and a new picture is accounted for.
   for (const kind of INTERACTIVE) {
     const [a, b] = [was, now].map((n) => count(n, (x) => kindOf(x) === kind));
     if (a !== b)
@@ -147,8 +148,11 @@ for (const id of ids) {
   }
   const allowedOut = (audit.match(/^- \[removed\]/gm) ?? []).length;
   const [picsWas, picsNow] = [was, now].map((n) => count(n, isPicture));
-  if (picsNow > picsWas)
-    problems.push(`pictures: ${picsWas} before, ${picsNow} now (the pass adds none)`);
+  const allowedIn = (audit.match(/^- \[added\]/gm) ?? []).length;
+  if (picsNow > picsWas + allowedIn)
+    problems.push(
+      `pictures: ${picsWas} before, ${picsNow} now (each new one needs an "- [added]" line in the audit)`,
+    );
   if (picsNow < picsWas - allowedOut)
     problems.push(
       `pictures: ${picsWas} before, ${picsNow} now (a picture may go only with a "- [removed]" line in the audit)`,

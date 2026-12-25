@@ -1,0 +1,22 @@
+diff --git a/src/lib/figures/kinds/orbitDiagram.ts b/src/lib/figures/kinds/orbitDiagram.ts
+index 1ff4d141..1727ba5f 100644
+--- a/src/lib/figures/kinds/orbitDiagram.ts
++++ b/src/lib/figures/kinds/orbitDiagram.ts
+@@ -123,6 +123,17 @@ function layout(b: OrbitDiagramBrief): Part[] {
+         lines: [body.speed],
+       });
+     }
++    // The outer orbit comes between the inner body and its name, so a line joins them.
++    if (i === 0)
++      parts.push({
++        what: `${body.name}'s label line`,
++        el: "line",
++        cls: "qf-line",
++        pts: [
++          [at[0] + 8, at[1]],
++          [COLUMN - 5, at[1]],
++        ],
++      });
+     // Its name, then what is given or asked, in the column beside it.
+     const lines: [string, "qf-text" | "qf-strong"][] = [[body.name, "qf-text"]];
+     if (body.radius)

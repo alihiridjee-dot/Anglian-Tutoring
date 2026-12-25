@@ -85,6 +85,60 @@
         },
         {
           "type": "paragraph",
+          "text": "The graph shows cells given different doses of X-rays. Even with no X-rays, there are a few mutations. The bigger the dose, the more there are. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "More X-rays, more mutations",
+            "alt": "A line graph of mutations per 10 000 cells from 0 to 25 against X-ray dose (arbitrary units) from 0 to 4. Points: (0, 2), (1, 7), (2, 12), (3, 17), (4, 22).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "X-ray dose (arbitrary units)",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "mutations per 10 000 cells",
+                "min": 0,
+                "max": 25,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "cells",
+                  "points": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      7
+                    ],
+                    [
+                      2,
+                      12
+                    ],
+                    [
+                      3,
+                      17
+                    ],
+                    [
+                      4,
+                      22
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
           "text": "UV in sunlight can cause mutations in skin cells. Some of those mutations can lead to skin cancer."
         },
         {
@@ -119,9 +173,73 @@
           "items": [
             "Several triplets code for the **same amino acid**. The new triplet may still code for the same one, so the protein is unchanged.",
             "A new amino acid may barely change the protein's **shape**, so it still works.",
-            "The change may be in **non-coding DNA** that does nothing for that protein.",
+            "The change may be in **non-coding DNA**. Then the code for the protein is untouched.",
             "The new allele may be **recessive**. A dominant allele beside it hides it."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow one mutation down. Each box on the left is a way out, with little or no change to the protein. Only the last box on the right can stop a protein working."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where one mutation can lead",
+            "alt": "A flow diagram of 7 boxes in 4 rows joined by arrows. Top row: one mutation. Next row: in non-coding DNA and in coding DNA. Next row: same amino acid and new amino acid. Bottom row: shape hardly changes and new shape. Arrows: from one mutation to in non-coding DNA; from one mutation to in coding DNA; from in coding DNA to same amino acid; from in coding DNA to new amino acid; from new amino acid to shape hardly changes; from new amino acid to new shape.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "one mutation"
+                ],
+                [
+                  "in non-coding DNA",
+                  "in coding DNA"
+                ],
+                [
+                  "same amino acid",
+                  "new amino acid"
+                ],
+                [
+                  "shape hardly changes",
+                  "new shape"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "one mutation",
+                  "to": "in non-coding DNA",
+                  "letter": ""
+                },
+                {
+                  "from": "one mutation",
+                  "to": "in coding DNA",
+                  "letter": ""
+                },
+                {
+                  "from": "in coding DNA",
+                  "to": "same amino acid",
+                  "letter": ""
+                },
+                {
+                  "from": "in coding DNA",
+                  "to": "new amino acid",
+                  "letter": ""
+                },
+                {
+                  "from": "new amino acid",
+                  "to": "shape hardly changes",
+                  "letter": ""
+                },
+                {
+                  "from": "new amino acid",
+                  "to": "new shape",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "paragraph",
@@ -143,11 +261,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This stop follows a mutation in **coding DNA**, the part that codes for a protein, all the way to the protein's job."
+          "text": "This stop follows a mutation in **coding DNA**, the part that codes for a protein, all the way to the protein's job."
         },
         {
           "type": "paragraph",
-          "text": "This stop is Higher tier on most courses. If your course has no tiers, it is **core** for you. (Biology only) On some courses it is for Biology (separate science) only."
+          "text": "If your course has no tiers, you need this stop too. (Biology only) On some courses it is for Biology, not combined science."
         },
         {
           "type": "diagram",
@@ -166,20 +284,42 @@
         { "type": "subheading", "text": "One base, one new amino acid" },
         {
           "type": "paragraph",
-          "text": "Each triplet of three bases codes for one amino acid. Here one base in the middle triplet has changed from T to A."
+          "text": "Each triplet codes for one amino acid, shown in brackets by its short name. In the mutated gene, one base in the middle triplet has changed from T to A."
         },
         {
           "type": "table",
-          "columns": ["Gene", "Triplet 1", "Triplet 2", "Triplet 3"],
+          "columns": [
+            "Part of the gene",
+            "Normal gene",
+            "Mutated gene"
+          ],
           "rows": [
-            ["Normal", "GGA: Gly", "CTT: Leu", "AAC: Asn"],
-            ["Mutated", "GGA: Gly", "CAT: His", "AAC: Asn"]
+            [
+              "First triplet",
+              "GGA (Gly)",
+              "GGA (Gly)"
+            ],
+            [
+              "Middle triplet",
+              "CTT (Leu)",
+              "**CAT (His)**"
+            ],
+            [
+              "Last triplet",
+              "AAC (Asn)",
+              "AAC (Asn)"
+            ]
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔗", "lead": "New amino acid:", "text": "the middle triplet now codes for a different amino acid, so the **order of amino acids** changes." },
+            {
+              "emoji": "📄",
+              "lead": "Changed mRNA:",
+              "text": "**transcription** copies the change, so one **codon** (three bases) on the mRNA is different too."
+            },
+            { "emoji": "🔗", "lead": "New amino acid:", "text": "in **translation**, a different tRNA pairs with that codon and brings a different amino acid. So the **order of amino acids** changes." },
             { "emoji": "🌀", "lead": "New shape:", "text": "the chain **folds** into a different shape." },
             { "emoji": "🔑", "lead": "An enzyme:", "text": "its **active site** changes shape. The substrate no longer fits, so no enzyme–substrate complex forms." },
             { "emoji": "🦴", "lead": "A structural protein:", "text": "such as collagen, may **lose its strength**." }
@@ -187,7 +327,7 @@
         },
         {
           "type": "paragraph",
-          "text": "If the base had changed from T to C instead, the triplet CTC still codes for Leu. The protein would be exactly the same."
+          "text": "If the last T in the middle triplet had changed to C instead, it would read CTC. That still codes for Leu, so the protein would be exactly the same."
         },
         {
           "type": "mistakes",
@@ -198,7 +338,7 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes give a mark for each link in the chain. Go in order: bases, then amino acids, then shape, then the job."
+          "text": "Mark schemes give a mark for each link in the chain. Go in order: bases, mRNA, amino acids, shape, then the job."
         },
         {
           "type": "diagram",
@@ -218,7 +358,7 @@
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) After a mutation, an enzyme's active site is a different shape. Why does the enzyme stop working?",
+          "q": "After a mutation, an enzyme's active site is a different shape. Why does the enzyme stop working?",
           "options": ["Its substrate no longer fits", "It has been heated", "It has run out of amino acids"],
           "answer": 0,
           "right": "Right. The active site must fit the substrate for an enzyme–substrate complex to form.",
@@ -232,16 +372,16 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Most of your DNA does not code for proteins. This stop shows what some of it does, and what a mutation there changes."
+          "text": "Most of your DNA does not code for proteins. This stop shows what some of it does, and what a mutation there changes."
         },
         {
           "type": "paragraph",
-          "text": "This stop is Higher tier on the courses that ask for it. (Biology only) On some courses it is for Biology (separate science) only."
+          "text": "If your course has no Higher tier, you can skip this stop. (Biology only) On some courses it is for Biology, not combined science."
         },
         {
           "type": "list",
           "items": [
-            "**Non-coding DNA** can switch genes **on and off**. This controls how much of each protein a cell makes.",
+            "**Non-coding DNA** can switch genes **on and off**, for example when a protein binds to it. This controls how much of each protein a cell makes.",
             "To make a protein, an enzyme called **RNA polymerase** first binds to non-coding DNA just in front of the gene. It then copies the gene into mRNA.",
             "A variant in that non-coding DNA can stop RNA polymerase binding well."
           ]
@@ -291,7 +431,7 @@
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) A variant in non-coding DNA changes how much of a protein is made. What happens to the protein's amino acid order?",
+          "q": "A variant in non-coding DNA changes how much of a protein is made. What happens to the protein's amino acid order?",
           "options": ["It stays the same", "It changes", "It is reversed"],
           "answer": 0,
           "right": "Right. The gene itself is unchanged, so the protein is normal. Only the amount changes.",
@@ -452,7 +592,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "2f766f63-874a-499f-b946-2624736d2ea3",
       "c5d4b9b9-1006-4899-a305-1f261df2297e",

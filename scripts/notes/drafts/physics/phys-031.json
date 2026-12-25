@@ -3,7 +3,7 @@
   "concept_id": "phys-031",
   "subject": "physics",
   "title": "Gas pressure, volume and doing work on a gas",
-  "key_idea": "Squeeze a gas into a smaller volume at the same temperature and its particles hit the walls more often, so the pressure rises. For a fixed mass of gas, **pressure × volume = constant**. Doing **work** on a gas, as in a bicycle pump, raises its temperature.",
+  "key_idea": "Squeeze a gas into a smaller volume and its particles hit the walls more often, so the pressure rises. For a fixed mass at constant temperature, **pressure × volume = constant**. Doing **work** on a gas, as in a bicycle pump, can raise its temperature.",
   "sections": [
     {
       "heading": "Start here",
@@ -45,6 +45,10 @@
           "type": "definitions",
           "items": [
             {
+              "term": "Pressure",
+              "meaning": "The force on each unit of area of a surface. In a gas, it comes from particles hitting the walls."
+            },
+            {
               "term": "Compress",
               "meaning": "Squeeze a gas into a smaller volume."
             },
@@ -62,7 +66,7 @@
           "type": "quick-check",
           "q": "In the hall, the walls move in but everyone walks at the same speed. What changes?",
           "options": [
-            "How often people bump into the walls",
+            "How often people hit a wall",
             "How fast people walk",
             "How many people there are"
           ],
@@ -97,9 +101,14 @@
               "text": "Its particles are far apart, so a change in pressure can **compress** it or let it **expand**."
             },
             {
-              "emoji": "🎈",
+              "emoji": "💉",
               "lead": "A syringe shows it.",
-              "text": "Block the end and push the plunger: the air is compressed. Pull the plunger out: the air expands."
+              "text": "Block the end and push the plunger: the air is compressed. Pull the plunger out: the air expands. A sliding part like the plunger is called a piston."
+            },
+            {
+              "emoji": "🎈",
+              "lead": "Bubbles and balloons grow as they rise.",
+              "text": "The pressure outside them gets lower on the way up. The gas inside pushes out and expands."
             }
           ]
         },
@@ -142,7 +151,7 @@
             },
             {
               "lead": "More hits.",
-              "text": "The particles reach the walls more often, so there are **more collisions each second**."
+              "text": "The particles reach the walls more often. There are **more collisions with the walls each second**."
             },
             {
               "lead": "Higher pressure.",
@@ -218,7 +227,80 @@
         },
         {
           "type": "paragraph",
-          "text": "So halve the volume and the pressure doubles. Before and after a change, use this form:"
+          "text": "So halve the volume and the pressure doubles: pressure is **inversely proportional** to volume. On this graph, going from 0.6 m³ to 0.3 m³ takes the pressure from 150 kPa to 300 kPa."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Pressure against volume",
+            "alt": "A fixed mass of gas at constant temperature: its pressure falls as its volume rises, 450 kPa at 0.2 m³, 300 kPa at 0.3 m³ and 150 kPa at 0.6 m³. Pressure × volume is the same at every point, and the curve never reaches zero.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "volume in m³",
+                "min": 0,
+                "max": 0.6,
+                "step": 0.1
+              },
+              "y": {
+                "title": "pressure in kPa",
+                "min": 0,
+                "max": 500,
+                "step": 100
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "gas",
+                  "points": [
+                    [
+                      0.2,
+                      450
+                    ],
+                    [
+                      0.25,
+                      360
+                    ],
+                    [
+                      0.3,
+                      300
+                    ],
+                    [
+                      0.4,
+                      225
+                    ],
+                    [
+                      0.5,
+                      180
+                    ],
+                    [
+                      0.6,
+                      150
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "To test some results, work out p × V (also written pV) for at least two of them. The answers should be the same, or very close for real readings."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Three points on the graph are 450 kPa at 0.2 m³, 300 kPa at 0.3 m³ and 150 kPa at 0.6 m³. Do they fit the equation?",
+            "450 × 0.2 = 90",
+            "300 × 0.3 = 90",
+            "150 × 0.6 = 90",
+            "The answers are the same, so **they fit**."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Before and after a change, use this form:"
         },
         {
           "type": "equation",
@@ -246,7 +328,7 @@
         {
           "type": "worked",
           "items": [
-            "A gas at **80 kPa** fills **0.45 m³**. It is slowly squeezed into **0.15 m³**.",
+            "A gas at **80 kPa** fills **0.45 m³**. It is slowly squeezed into **0.15 m³**. Find its new pressure.",
             "p₁ × V₁ = 80 × 0.45 = 36",
             "p₂ × 0.15 = 36",
             "p₂ = 36 ÷ 0.15 = **240 kPa**"
@@ -255,6 +337,10 @@
         {
           "type": "paragraph",
           "text": "Pressures in kPa and volumes in cm³ are fine, as long as both sides use the same units."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now change the volume of the gas on the graph. Its pressure changes, but pressure × volume does not."
         },
         {
           "type": "diagram",
@@ -332,8 +418,8 @@
           "type": "quick-check",
           "q": "A gas is squeezed to one third of its volume at constant temperature. What happens to its pressure?",
           "options": [
-            "It becomes three times bigger",
-            "It becomes one third as big",
+            "It is multiplied by 3",
+            "It is divided by 3",
             "It stays the same"
           ],
           "answer": 0,
@@ -351,7 +437,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Physics only) Pump up a bike tyre and the pump barrel gets warm. That's because you are doing work on the air."
+          "text": "(Physics only) Pump up a bike tyre and the pump barrel gets warm. That's because you are doing work on the air. If your course has no Higher tier, you can skip this stop."
         },
         {
           "type": "definitions",
@@ -441,7 +527,7 @@
     },
     {
       "q": "A gas has a pressure of 2.0 × 10⁵ Pa and a volume of 6.0 × 10⁻³ m³. At constant temperature its pressure rises to 5.0 × 10⁵ Pa. Calculate its new volume.",
-      "a": "V₂ = (2.0 × 10⁵ × 6.0 × 10⁻³) ÷ 5.0 × 10⁵ = 1200 ÷ 500 000 = 2.4 × 10⁻³ m³.",
+      "a": "V₂ = (2.0 × 10⁵ × 6.0 × 10⁻³) ÷ (5.0 × 10⁵) = 1200 ÷ 500 000 = 2.4 × 10⁻³ m³.",
       "marks": 3,
       "points": [
         "2.0 × 10⁵ × 6.0 × 10⁻³ = 5.0 × 10⁵ × V₂",
@@ -456,6 +542,16 @@
       "points": [
         "Average speed (kinetic energy) depends on **temperature**",
         "Temperature is **constant**, so the speed doesn't change"
+      ]
+    },
+    {
+      "q": "A fixed mass of gas is squeezed into a smaller volume at constant temperature. Explain, in terms of particles, why its pressure goes up.",
+      "a": "The particles are closer together, so they hit the walls more often. That gives a bigger total force on a smaller area, so the pressure is higher.",
+      "marks": 3,
+      "points": [
+        "The particles are **closer together**",
+        "They hit the walls **more often** (more collisions with the walls each second)",
+        "**Bigger total force on a smaller area**, so a higher pressure"
       ]
     },
     {
@@ -559,7 +655,7 @@
         "question": "Cylinder 1 contains 350 cm³ of gas at a pressure of 9.0 × 10⁴ Pa. The gas is transferred to cylinder 2 and the pressure increases to 1.6 × 10⁵ Pa. The temperature remains constant.\n\n**Calculate the volume of cylinder 2.**",
         "marks": 3,
         "think": [
-          "Constant temperature, so pV = constant.",
+          "The temperature is constant, so pV = constant.",
           "Rearrange for V₂ and keep the volume in cm³."
         ],
         "answer_points": [
@@ -579,51 +675,18 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course also asks you to show pV = constant on a graph. Both graphs below are for the same gas as the slider, where p × V = 90."
-            },
-            {
-              "type": "diagram",
-              "diagram": {
-                "kind": "figure",
-                "title": "Pressure against volume",
-                "alt": "A fixed mass of gas at constant temperature: its pressure falls as its volume rises, 450 kPa at 0.2 m³, 225 kPa at 0.4 m³ and 150 kPa at 0.6 m³. Pressure × volume is the same at every point, and the curve never reaches zero.",
-                "brief": {
-                  "kind": "line-graph",
-                  "x": {
-                    "title": "volume in m³",
-                    "min": 0,
-                    "max": 0.6,
-                    "step": 0.1
-                  },
-                  "y": {
-                    "title": "pressure in kPa",
-                    "min": 0,
-                    "max": 500,
-                    "step": 100
-                  },
-                  "curve": true,
-                  "series": [
-                    {
-                      "name": "gas",
-                      "points": [
-                        [0.2, 450],
-                        [0.25, 360],
-                        [0.3, 300],
-                        [0.4, 225],
-                        [0.5, 180],
-                        [0.6, 150]
-                      ]
-                    }
-                  ]
-                }
-              }
+              "text": "(Supplement) Your course also asks you to show pV = constant on a graph. There are two ways, here for the same gas as before, where p × V = 90."
             },
             {
               "type": "list",
               "items": [
-                "Pressure against volume is a **curve**. The pressure falls as the volume rises, but never reaches zero.",
+                "Pressure against volume is a **curve**, the one you have already seen. The pressure falls as the volume rises, but never reaches zero.",
                 "Pressure against 1 ÷ volume is a **straight line through the origin**. That shows pressure is **inversely proportional** to volume."
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For the straight line, work out 1 ÷ V for each volume and plot that along the bottom. For 0.5 m³, 1 ÷ 0.5 = 2."
             },
             {
               "type": "diagram",
@@ -695,12 +758,12 @@
         "question": "Before being pumped into a tyre, some air has a volume of 0.0043 m³ at a pressure of 100 kPa.\n\nThe pressure of this air inside the tyre is 270 kPa.\n\n**Calculate the volume of this air inside the tyre**, assuming the temperature of the air does not change.\n\nGive your answer in standard form.",
         "marks": 3,
         "think": [
-          "Constant temperature, so p₁ × V₁ = p₂ × V₂.",
+          "The temperature is constant, so use p₁ × V₁ = p₂ × V₂.",
           "Rearrange for V₂, then write it in standard form."
         ],
         "answer_points": [
           "100 × 0.0043 = 270 × V₂",
-          "V₂ = 100 × 0.0043 ÷ 270 = 0.0016 m³",
+          "V₂ = 0.43 ÷ 270 = 0.0016 m³",
           "V₂ = 1.6 × 10⁻³ m³"
         ],
         "tip": "The pressures can stay in kPa, because the same unit is on both sides."
@@ -712,7 +775,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "74f5ee80-2911-4c81-8ca5-c0fb92292aa2",
       "98b26a14-d04e-45be-9b21-aae970dfea06",

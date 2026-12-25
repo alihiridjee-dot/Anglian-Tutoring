@@ -29,14 +29,14 @@
             { "term": "Lattice", "meaning": "A regular, repeating 3D arrangement of particles in a solid." },
             { "term": "Giant structure", "meaning": "A lattice of a huge number of particles, held by strong bonds throughout." },
             { "term": "Simple molecular", "meaning": "Small molecules held in a lattice by weak intermolecular forces." },
-            { "term": "Macromolecular", "meaning": "Another name for giant covalent." },
+            { "term": "Macromolecular", "meaning": "Another name for giant covalent. So is giant molecular." },
             { "term": "Delocalised electrons", "meaning": "Electrons not tied to one atom or bond, so free to move through the structure." }
           ]
         },
         {
           "type": "quick-check",
           "q": "When liquid bromine boils, what is overcome?",
-          "options": ["The covalent bond in each Br₂ molecule", "The weak forces between Br₂ molecules", "Ionic bonds"],
+          "options": ["Covalent bonds inside Br₂", "Forces between molecules", "Ionic bonds"],
           "answer": 1,
           "right": "Right. The Br₂ molecules separate but stay whole.",
           "wrong": "Not quite. Is bromine vapour still made of Br₂ molecules?"
@@ -62,7 +62,7 @@
           "items": [
             { "emoji": "⚡", "lead": "Conducts, solid or liquid.", "text": "The delocalised electrons are **mobile** and carry charge through the metal." },
             { "emoji": "🔥", "lead": "High melting point.", "text": "Lots of energy is needed to overcome the strong attraction between ions and electrons." },
-            { "emoji": "🔨", "lead": "Malleable and ductile.", "text": "Layers of ions can slide over each other, and the electron sea still holds them." },
+            { "emoji": "🔨", "lead": "Malleable and ductile.", "text": "Layers of ions slide over each other, so the metal can be beaten flat or pulled into wires. The electron sea still holds them." },
             { "emoji": "🚫", "lead": "Insoluble.", "text": "No solvent can overcome the metallic bonding." }
           ]
         },
@@ -70,7 +70,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "➕", "lead": "Higher ion charge.", "text": "Na⁺ gives one electron to the sea, Mg²⁺ two and Al³⁺ three. More charge, more electrons: **stronger attraction**." },
+            { "emoji": "➕", "lead": "Higher ion charge.", "text": "Each Na atom gives one electron to the sea and becomes Na⁺. Mg gives two (Mg²⁺) and Al three (Al³⁺). More charge, more electrons: **stronger attraction**. More electrons also make Al the best conductor of the three." },
             { "emoji": "📏", "lead": "Smaller ion.", "text": "The delocalised electrons are closer to the ions' nuclei, so they are attracted more strongly." }
           ]
         },
@@ -79,7 +79,7 @@
           "diagram": {
             "kind": "figure",
             "title": "Metallic bonding in magnesium",
-            "alt": "A metal lattice: nine positive ions in a regular square grid, each marked 2+, with 18 delocalised electrons drawn as dots between them.",
+            "alt": "A metal lattice: nine positive ions in a regular square grid, each marked 2+, with 18 delocalised electrons drawn as dots around them.",
             "brief": {
               "kind": "metal-lattice",
               "mode": "pure",
@@ -98,9 +98,9 @@
         {
           "type": "quick-check",
           "q": "Why does a metal still conduct when it is molten?",
-          "options": ["Its ions become mobile", "Its delocalised electrons can still move", "It forms molecules"],
+          "options": ["Its ions can now move", "Its electrons still move", "It forms molecules"],
           "answer": 1,
-          "right": "Yes. The electron sea is still there in the liquid, so charge still flows.",
+          "right": "Yes. The sea of delocalised electrons is still there in the liquid, so charge still flows.",
           "wrong": "Not quite. What carries the charge in a solid metal?"
         }
       ]
@@ -111,7 +111,37 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sodium chloride and magnesium oxide are giant ionic lattices: positive and negative ions alternate in every direction."
+          "text": "Sodium chloride and magnesium oxide are giant ionic lattices: positive and negative ions alternate in every direction. In one layer each ion touches four of the other kind. One above and one below make six."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "One layer of sodium chloride: Na⁺ black, Cl⁻ white",
+            "alt": "Four rows of five touching circles, one layer of a lattice. Black circles, for sodium ions, and white circles, for chloride ions, take turns along every row and up every column.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 10
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 10
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "rows",
@@ -123,7 +153,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Mg²⁺ has twice the charge of Na⁺ and is smaller, so it attracts O²⁻ more strongly. That is why magnesium oxide melts far higher than sodium oxide."
+          "text": "Mg²⁺ has twice the charge of Na⁺ and is smaller, so it attracts O²⁻ more strongly. That is why magnesium oxide melts far higher than sodium oxide. A smaller negative ion does the same: NaF melts higher than NaCl."
         },
         {
           "type": "tip",
@@ -132,9 +162,9 @@
         {
           "type": "quick-check",
           "q": "When does calcium chloride conduct electricity?",
-          "options": ["Only as a solid", "When molten and when dissolved in water", "Never"],
+          "options": ["Only as a solid", "Molten or dissolved", "Never"],
           "answer": 1,
-          "right": "Right. Both free its ions to move.",
+          "right": "Right. Melting it or dissolving it in water frees its ions to move.",
           "wrong": "Not quite. When are the ions able to move?"
         }
       ]
@@ -155,7 +185,8 @@
             "items": ["Diamond", "Graphite", "Graphene"],
             "rows": [
               { "feature": "Bonds per C atom", "values": ["4", "3", "3"] },
-              { "feature": "Shape", "values": ["Tetrahedral network, 109.5°", "Stacked layers of hexagons, 120°", "One layer of hexagons, 120°"] },
+              { "feature": "Shape", "values": ["Tetrahedral network", "Stacked layers of hexagons", "One layer of hexagons"] },
+              { "feature": "Bond angle", "values": ["109.5°", "120°", "120°"] },
               { "feature": "Conducts?", "values": ["No", "Yes, along the layers", "Yes, very well"] },
               { "feature": "Strength", "values": ["Very hard", "Soft: layers slide", "Very strong for its mass"] }
             ]
@@ -165,16 +196,489 @@
           "type": "rows",
           "items": [
             { "emoji": "💎", "lead": "Diamond.", "text": "All four outer electrons are in bonds, so none is free to move: **no conduction**." },
+            { "emoji": "🏖️", "lead": "Silicon and SiO₂.", "text": "Networks like diamond, with very high melting points. In SiO₂, each Si is bonded to four O and each O to two Si." },
             { "emoji": "✏️", "lead": "Graphite.", "text": "Each C uses three electrons in bonds. The fourth is **delocalised** between the layers, so it conducts. Weak London forces hold the layers." },
-            { "emoji": "🕸️", "lead": "Graphene.", "text": "A single layer of graphite, one atom thick. Strong covalent bonds make it very strong; delocalised electrons make it conduct." },
-            { "emoji": "🏖️", "lead": "Silicon and SiO₂.", "text": "Networks like diamond, with very high melting points. SiO₂ does not conduct." }
+            { "emoji": "🕸️", "lead": "Graphene.", "text": "A single layer of graphite, one atom thick. Strong covalent bonds make it very strong; delocalised electrons make it conduct." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Part of one graphite layer, with a C at each corner",
+            "alt": "Seven regular hexagons joined edge to edge like a honeycomb, with a carbon atom at every corner. The pattern carries on in every direction.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C1CC2CCC3CCC4CCC5CCC6CCC1C7C2C3C4C5C67",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    34
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    51
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867093,
+                    85
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734184,
+                    102
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    85
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468365,
+                    101.99999999999997
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.22431864335456,
+                    84.99999999999999
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.22431864335456,
+                    50.999999999999986
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.66918237202546,
+                    34.00000000000001
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    1.887379141862766e-15
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.22431864335456,
+                    -17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.22431864335456,
+                    -51.000000000000014
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468365,
+                    -68
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601273,
+                    -50.999999999999986
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734182,
+                    -68
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    -51.00000000000001
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670896,
+                    -16.999999999999993
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734182,
+                    -7.549516567451064e-15
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734183,
+                    33.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    50.999999999999986
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468365,
+                    33.99999999999998
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468365,
+                    -2.6423307986078726e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601272,
+                    -16.999999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    8,
+                    9
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    9,
+                    10
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    10,
+                    11
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    11,
+                    12
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    12,
+                    13
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    13,
+                    14
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    14,
+                    15
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    15,
+                    16
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    16,
+                    17
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    0,
+                    17
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    17,
+                    18
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    18,
+                    19
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    19
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    19,
+                    20
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    20
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    20,
+                    21
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    8,
+                    21
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    21,
+                    22
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    11,
+                    22
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    22,
+                    23
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    14,
+                    23
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    18,
+                    23
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
         },
         {
           "type": "list",
           "items": [
             "Giant covalent substances are **insoluble**: no solvent can break the covalent bonds.",
-            "They don't melt easily enough to test as liquids, but molten SiO₂ still has no mobile charges."
+            "SiO₂ doesn't conduct, even when molten: it has no mobile charges."
           ]
         },
         {
@@ -183,15 +687,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Why does graphite conduct electricity but diamond does not?",
-          "options": [
-            "Graphite has ions that move",
-            "Graphite has one delocalised electron per carbon atom",
-            "Diamond's bonds are weaker"
-          ],
+          "q": "What does the fourth outer electron of each carbon in graphite do?",
+          "options": ["Forms a fourth bond", "Moves along the layers", "Holds the layers together"],
           "answer": 1,
-          "right": "Yes. In diamond every outer electron is used in a bond.",
-          "wrong": "Not quite. Count how many electrons each carbon uses in bonds."
+          "right": "Yes. It is delocalised, so graphite conducts. Diamond uses all four in bonds.",
+          "wrong": "Not quite. Only three are used in bonds. What lets graphite conduct?"
         }
       ]
     },
@@ -228,7 +728,7 @@
         {
           "type": "quick-check",
           "q": "Methane is a simple molecular solid at very low temperature. Which forces hold its lattice together?",
-          "options": ["Covalent bonds between molecules", "London forces", "Ionic bonds"],
+          "options": ["Covalent bonds", "London forces", "Ionic bonds"],
           "answer": 1,
           "right": "Right. Methane is non-polar, so London forces are the only ones between its molecules.",
           "wrong": "Not quite. What acts between non-polar molecules?"
@@ -281,7 +781,8 @@
           "type": "list",
           "items": [
             "Never conducts and a **very high** melting point: giant covalent.",
-            "Never conducts and a **low** melting point: simple molecular."
+            "Never conducts and a **low** melting point: simple molecular.",
+            "Two giant structures: the one that melts higher has the **stronger bonding**."
           ]
         },
         {
@@ -391,10 +892,10 @@
             },
             {
               "type": "quick-check",
-              "q": "Why is graphene a good electrical conductor?",
-              "options": ["It contains mobile ions", "It has delocalised electrons that move across the layer", "Its layers slide"],
+              "q": "What makes graphene a good electrical conductor?",
+              "options": ["Mobile ions", "Delocalised electrons", "Sliding layers"],
               "answer": 1,
-              "right": "Right. Each carbon has one electron not used in a bond.",
+              "right": "Right. Each carbon has one electron not used in a bond, and it moves across the layer.",
               "wrong": "Not quite. How many bonds does each carbon make, and what about its fourth electron?"
             }
           ]
@@ -454,16 +955,20 @@
               "type": "rows",
               "items": [
                 { "emoji": "🧂", "lead": "Sodium chloride:", "text": "Na⁺ and Cl⁻ alternating in a cube, each ion next to six of the other." },
-                { "emoji": "🔩", "lead": "Magnesium:", "text": "a regular lattice of Mg²⁺ ions, with delocalised electrons drawn between them." },
+                { "emoji": "🔩", "lead": "Magnesium:", "text": "a regular lattice of Mg²⁺ ions, with two delocalised electrons drawn for each ion." },
                 { "emoji": "💎", "lead": "Diamond:", "text": "each C bonded to four others, tetrahedrally." },
-                { "emoji": "✏️", "lead": "Graphite:", "text": "flat layers of hexagons, with gaps between layers." },
-                { "emoji": "🟣", "lead": "Iodine:", "text": "I₂ molecules in a regular lattice, not touching through bonds." },
-                { "emoji": "🧊", "lead": "Ice:", "text": "H₂O molecules joined by hydrogen bonds in an open lattice." }
+                { "emoji": "✏️", "lead": "Graphite:", "text": "each C bonded to three others in flat layers of hexagons, with gaps between the layers." },
+                { "emoji": "🟣", "lead": "Iodine:", "text": "pairs of I atoms in regular rows, with a bond inside each pair and none between pairs." },
+                { "emoji": "🧊", "lead": "Ice:", "text": "each H₂O joined to four others by hydrogen bonds, drawn as dotted lines, with open space between." }
               ]
             },
             {
               "type": "paragraph",
               "text": "Melting and boiling take energy in, to overcome the forces between particles. In giant structures that means bonds; in molecular solids, only intermolecular forces."
+            },
+            {
+              "type": "paragraph",
+              "text": "That energy goes into overcoming forces, so the temperature stays the same while the state changes. Boiling takes more than melting, because the particles separate completely. Freezing and condensing give energy out."
             },
             {
               "type": "quick-check",
@@ -506,7 +1011,8 @@
               "items": [
                 { "emoji": "⚽", "lead": "Buckminsterfullerene, C₆₀:", "text": "simple molecular. Each C₆₀ ball is held to the next by London forces, so it melts far lower than diamond and doesn't conduct." },
                 { "emoji": "🟤", "lead": "Copper:", "text": "giant metallic: positive copper ions in a sea of delocalised electrons." },
-                { "emoji": "🧱", "lead": "Magnesium oxide:", "text": "giant ionic, Mg²⁺ and O²⁻." }
+                { "emoji": "🧱", "lead": "Magnesium oxide:", "text": "giant ionic, like NaCl. Each ion has six neighbours of the opposite charge, a **coordination number** of 6." },
+                { "emoji": "💦", "lead": "A clue from water:", "text": "a covalent chloride like SiCl₄ reacts with it to give an acidic solution. An ionic one like NaCl just dissolves." }
               ]
             },
             {
@@ -515,10 +1021,10 @@
             },
             {
               "type": "quick-check",
-              "q": "Why does C₆₀ melt at a far lower temperature than diamond?",
-              "options": ["C₆₀ has weaker covalent bonds", "Melting C₆₀ only overcomes forces between molecules", "C₆₀ is ionic"],
+              "q": "C₆₀ melts at a far lower temperature than diamond. What is overcome when it melts?",
+              "options": ["Bonds inside each ball", "Forces between the balls", "Ionic bonds"],
               "answer": 1,
-              "right": "Right. C₆₀ is simple molecular; diamond is giant covalent.",
+              "right": "Right. C₆₀ is simple molecular; diamond is giant covalent, so its covalent bonds must break.",
               "wrong": "Not quite. Is C₆₀ a giant structure or separate molecules?"
             }
           ]
@@ -531,7 +1037,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "d0fdcabe-f621-4874-a12c-3566926a97b3",
       "f063b522-49ee-4137-a1fc-94b43950a3cb",

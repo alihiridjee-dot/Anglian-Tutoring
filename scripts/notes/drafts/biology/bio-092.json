@@ -14,11 +14,15 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) Genes stay in the nucleus, but proteins are built out in the cytoplasm. So the cell makes a copy of the gene and sends the copy out. This note follows that journey."
+          "text": "Genes stay in the nucleus, but proteins are built out in the cytoplasm. So the cell makes a copy of the gene and sends the copy out. This note follows that journey."
         },
         {
-          "type": "paragraph",
-          "text": "This topic is Higher tier or Supplement on most courses. If your course has neither, it is **core** for you. (Biology only) On some courses it is for Biology (separate science) only."
+          "type": "list",
+          "items": [
+            "This topic is Higher tier or Supplement on most courses. If yours has neither, you need all of it.",
+            "(Biology only) On some courses it is for Biology, not combined science.",
+            "(Supplement) You can skip the finer detail: RNA polymerase, uracil, tRNA and codons."
+          ]
         },
         {
           "type": "analogy",
@@ -75,7 +79,7 @@
             },
             {
               "term": "Codon",
-              "meaning": "A triplet of three bases on the mRNA that codes for one amino acid."
+              "meaning": "Three bases on the mRNA that code for one amino acid."
             }
           ]
         },
@@ -102,25 +106,25 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) This stop covers the first stage: making mRNA from a gene, in the nucleus."
+          "text": "This stop covers the first stage: making mRNA from a gene, in the nucleus."
         },
         {
           "type": "rows",
           "items": [
-            {
-              "emoji": "🤐",
-              "lead": "Unzip:",
-              "text": "the DNA double helix **unzips** around the gene, so the two strands separate."
-            },
             {
               "emoji": "🎯",
               "lead": "Enzyme binds:",
               "text": "an enzyme, **RNA polymerase**, binds to **non-coding DNA** just in front of the gene."
             },
             {
+              "emoji": "🤐",
+              "lead": "Unzip:",
+              "text": "the DNA double helix **unzips** around the gene, so the two strands separate."
+            },
+            {
               "emoji": "📝",
               "lead": "Copy:",
-              "text": "it joins nucleotides into an mRNA strand that is **complementary** to the gene's coding DNA. The DNA acts as a **template**."
+              "text": "the enzyme joins nucleotides into an mRNA strand that is **complementary** to the gene's coding DNA. The DNA acts as a **template**."
             },
             {
               "emoji": "🔁",
@@ -156,7 +160,7 @@
             },
             {
               "lead": "Write the mRNA.",
-              "text": "G U A C G A."
+              "text": "It reads G U A C G A."
             }
           ]
         },
@@ -184,7 +188,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) This stop covers the second stage: building the protein at a ribosome, in the cytoplasm."
+          "text": "This stop covers the second stage: building the protein at a ribosome, in the cytoplasm."
         },
         {
           "type": "diagram",
@@ -226,7 +230,7 @@
             {
               "emoji": "📄",
               "lead": "Attach:",
-              "text": "the mRNA attaches to (passes through) a **ribosome**."
+              "text": "the mRNA attaches to a **ribosome** and passes through it."
             },
             {
               "emoji": "3️⃣",
@@ -246,9 +250,74 @@
             {
               "emoji": "🌀",
               "lead": "Fold:",
-              "text": "the finished chain **folds** into the protein's unique shape."
+              "text": "the finished chain **folds** into the protein's unique shape, which lets it do its job."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "C A T G C T is the DNA from the last stop. Take it one triplet at a time. Each triplet is copied into a codon. The codon pairs with the anticodon on a tRNA, which brings one amino acid."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "From DNA triplet to amino acid",
+            "alt": "A flow diagram of 8 boxes in 4 rows joined by arrows. Top row: DNA triplet C A T and DNA triplet G C T. Next row: mRNA codon G U A and mRNA codon C G A. Next row: tRNA anticodon C A U and tRNA anticodon G C U. Bottom row: amino acid 1 and amino acid 2. Arrows: from DNA triplet C A T to mRNA codon G U A; from mRNA codon G U A to tRNA anticodon C A U; from tRNA anticodon C A U to amino acid 1; from DNA triplet G C T to mRNA codon C G A; from mRNA codon C G A to tRNA anticodon G C U; from tRNA anticodon G C U to amino acid 2.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "DNA triplet C A T",
+                  "DNA triplet G C T"
+                ],
+                [
+                  "mRNA codon G U A",
+                  "mRNA codon C G A"
+                ],
+                [
+                  "tRNA anticodon C A U",
+                  "tRNA anticodon G C U"
+                ],
+                [
+                  "amino acid 1",
+                  "amino acid 2"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "DNA triplet C A T",
+                  "to": "mRNA codon G U A",
+                  "letter": ""
+                },
+                {
+                  "from": "mRNA codon G U A",
+                  "to": "tRNA anticodon C A U",
+                  "letter": ""
+                },
+                {
+                  "from": "tRNA anticodon C A U",
+                  "to": "amino acid 1",
+                  "letter": ""
+                },
+                {
+                  "from": "DNA triplet G C T",
+                  "to": "mRNA codon C G A",
+                  "letter": ""
+                },
+                {
+                  "from": "mRNA codon C G A",
+                  "to": "tRNA anticodon G C U",
+                  "letter": ""
+                },
+                {
+                  "from": "tRNA anticodon G C U",
+                  "to": "amino acid 2",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -292,6 +361,10 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "The amount of mRNA matters too. More copies of the mRNA mean more of the protein. If a drug blocks or destroys the mRNA, it can't be translated. So the protein isn't made, though the gene is still there."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
@@ -313,7 +386,7 @@
         },
         {
           "type": "quick-check",
-          "q": "A codon on the mRNA reads G C A. What is the anticodon on the tRNA that pairs with it?",
+          "q": "A codon reads G C A. What is the anticodon on the tRNA that pairs with it?",
           "options": [
             "C G U",
             "C G T",
@@ -334,7 +407,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) Because the bases set the amino acids, a change in the DNA can change the protein. A change in the base sequence is a **mutation**."
+          "text": "Because the bases set the amino acids, a change in the DNA can change the protein. A change in the base sequence is a **mutation**."
         },
         {
           "type": "diagram",
@@ -371,6 +444,10 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "The codon on the mRNA changes along with the triplet. A tRNA with a different anticodon then pairs with it, and may bring a different amino acid."
+        },
+        {
           "type": "rows",
           "items": [
             {
@@ -385,8 +462,8 @@
             },
             {
               "emoji": "🤷",
-              "lead": "Most mutations:",
-              "text": "mutations happen all the time, but most change the protein **not at all**, or so slightly that it still works."
+              "lead": "Little or no change:",
+              "text": "mutations happen all the time, but most leave the protein **the same**, or change it so slightly that it still works."
             },
             {
               "emoji": "🎚️",
@@ -416,7 +493,7 @@
   ],
   "checks": [
     {
-      "q": "(Higher tier) (Supplement) A DNA template strand reads G A C C T A. Write the mRNA made from it.",
+      "q": "(Higher tier) Write the mRNA made from this DNA template strand: G A C C T A.",
       "a": "C U G G A U.",
       "marks": 1,
       "points": [
@@ -424,7 +501,7 @@
       ]
     },
     {
-      "q": "(Higher tier) (Supplement) Give two ways an mRNA molecule differs from DNA.",
+      "q": "(Higher tier) Give two ways an mRNA molecule differs from DNA.",
       "a": "mRNA is single stranded, and it has uracil (U) instead of thymine (T).",
       "marks": 2,
       "points": [
@@ -433,7 +510,7 @@
       ]
     },
     {
-      "q": "(Higher tier) (Supplement) An mRNA codon reads U A C. Name the molecule that pairs with it during translation, and give its anticodon.",
+      "q": "(Higher tier) An mRNA codon reads U A C. Name the molecule that pairs with it during translation, and give its anticodon.",
       "a": "tRNA, with the anticodon A U G.",
       "marks": 2,
       "points": [
@@ -468,7 +545,7 @@
         "answer_points": [
           "It gives a different set of **three bases** (a different triplet).",
           "This codes for a **different amino acid**.",
-          "Which alters the shape of the enzyme's **active site**.",
+          "This alters the shape of the enzyme's **active site**.",
           "So the substrate (tyrosine) **no longer fits**: no enzyme-substrate complex forms."
         ],
         "tip": "One mark for each link: a different triplet, a different amino acid, a changed active site, and the substrate no longer fits."
@@ -485,7 +562,7 @@
         "question": "The genetic material from a virus is transcribed by a plant cell.\n\n**Describe how mRNA is produced during transcription.**",
         "marks": 4,
         "think": [
-          "What must happen to the DNA first?",
+          "What must happen to the DNA before it can be copied?",
           "Which enzyme does the copying, and where does it bind?",
           "How does the mRNA match the DNA, and which base is different?"
         ],
@@ -563,7 +640,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) DNA controls what a cell does by controlling which proteins it makes."
+              "text": "DNA controls what a cell does by controlling which proteins it makes. Three kinds show how:"
             },
             {
               "type": "rows",
@@ -599,7 +676,7 @@
             },
             {
               "type": "quick-check",
-              "q": "(Supplement) A gene is not expressed in a cell. What does that mean?",
+              "q": "A gene is not expressed in a cell. What does that mean?",
               "options": [
                 "The cell does not make that gene's protein",
                 "The gene has been removed from the cell",
@@ -646,7 +723,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "388de71a-6ae6-485c-90f7-1939b21ac8b5",
       "995b4e16-b612-48bb-9cc0-48c0c570417f",

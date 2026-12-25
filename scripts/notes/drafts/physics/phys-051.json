@@ -3,7 +3,7 @@
   "concept_id": "phys-051",
   "subject": "physics",
   "title": "Upthrust and floating",
-  "key_idea": "A fluid pushes up on anything in it: the **upthrust**. It comes from the pressure on the bottom being bigger than on the top, and equals the weight of fluid pushed aside. An object floats when upthrust equals its weight, and only if it is less dense than the fluid.",
+  "key_idea": "A fluid (liquid or gas) pushes up on anything in it: the **upthrust**. It comes from the pressure on the bottom being bigger than on the top, and equals the weight of fluid pushed aside. An object less dense than the fluid floats, and then upthrust equals its weight.",
   "sections": [
     {
       "heading": "Start here",
@@ -26,20 +26,21 @@
         {
           "type": "definitions",
           "items": [
+            { "term": "Fluid", "meaning": "A liquid or a gas." },
             { "term": "Upthrust", "meaning": "The resultant upward force a fluid puts on an object in it." },
             { "term": "Displaced fluid", "meaning": "The fluid an object pushes out of the way." },
-            { "term": "Fully immersed", "meaning": "Completely under the fluid." },
+            { "term": "Fully immersed", "meaning": "Completely surrounded by the fluid, like a submarine under the sea or a balloon in the air. Also called submerged." },
             { "term": "Partially immersed", "meaning": "Only partly under a liquid, like a floating boat." },
             { "term": "Density", "meaning": "Mass per unit volume: how tightly packed the mass is." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only."
+          "text": "(Higher tier) (Physics only) On a GCSE course, this whole topic is Higher tier and Physics only."
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) If your course has tiers, this whole topic is Higher tier. Courses without tiers teach floating from density to everyone."
+          "text": "On an IGCSE course, you only need the density shortcut, in the stop \"Float or sink\". It tells you what floats and what sinks."
         },
         {
           "type": "quick-check",
@@ -60,6 +61,13 @@
           "text": "This stop explains upthrust using pressure. Pressure in a liquid increases with depth, and that is the whole trick."
         },
         {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌊", "lead": "Deeper:", "text": "there is more liquid above, and its weight pushes down. So the pressure is **bigger**." },
+            { "emoji": "🧂", "lead": "Denser:", "text": "the same depth of a denser liquid weighs more. So the pressure is bigger too." }
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
@@ -78,16 +86,31 @@
             "Water pushes on every face of the object, at right angles to it.",
             "The pushes on the sides cancel out.",
             "The push up on the bottom is bigger than the push down on the top.",
-            "The **resultant** of these two forces is the upthrust."
+            "The **resultant** of these two forces is the upthrust.",
+            "A floating object has air above it. The air pushes down less than the water pushes up, so there is still an upthrust."
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Pressure in a liquid",
+          "formula": "p = h × ρ × g",
+          "arrows": [
+            { "point": "p", "label": "Pressure (Pa)" },
+            { "point": "h", "label": "Depth (m)" },
+            { "point": "ρ", "label": "Density of the liquid (kg/m³)" },
+            { "point": "g", "label": "Gravitational field strength (N/kg)" }
+          ],
+          "where": ["Then force = pressure × area gives the push on one face."]
         },
         {
           "type": "worked",
           "items": [
             "A cube with 0.20 m sides is held under water (1000 kg/m³, g = 9.8 N/kg). Its top is 0.30 m deep and its bottom 0.50 m deep. Find the upthrust.",
-            "Area of one face = 0.20 × 0.20 = 0.04 m²",
-            "Pressure on top = 0.30 × 1000 × 9.8 = 2940 Pa, so force down = 2940 × 0.04 = 117.6 N",
-            "Pressure on bottom = 0.50 × 1000 × 9.8 = 4900 Pa, so force up = 4900 × 0.04 = 196 N",
+            "Area = 0.20 × 0.20 = 0.04 m²",
+            "Pressure on the top of the cube: 0.30 × 1000 × 9.8 = 2940 Pa",
+            "So the force down on the top is 2940 × 0.04 = 117.6 N",
+            "Pressure on the bottom of it: 0.50 × 1000 × 9.8 = 4900 Pa",
+            "So the force up on the bottom is 4900 × 0.04 = 196 N",
             "Upthrust = 196 − 117.6 = **78.4 N** upwards"
           ]
         },
@@ -97,11 +120,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is the force of the water on the bottom of a submerged object bigger than on its top?",
-          "options": ["The bottom is deeper, where the pressure is bigger", "The bottom has a bigger area", "Water is denser lower down"],
+          "q": "Why is the force of the water on the bottom of a submerged cube bigger than on its top?",
+          "options": ["The pressure is bigger there", "The area is bigger there", "The water is denser there"],
           "answer": 0,
           "right": "Yes. Pressure increases with depth, and the bottom is deeper.",
-          "wrong": "Not quite. The top and bottom are the same size. What changes with depth?"
+          "wrong": "Not quite. The top and bottom are the same size, in the same water. What changes with depth?"
         }
       ]
     },
@@ -117,17 +140,17 @@
           "type": "worked",
           "items": [
             "Take the same cube. It pushes aside its own volume of water.",
-            "Volume = 0.20 × 0.20 × 0.20 = 0.008 m³",
-            "Mass of water displaced = 0.008 × 1000 = 8 kg",
-            "Weight of water displaced = 8 × 9.8 = **78.4 N**, the same upthrust as before"
+            "Volume = 0.20³ = 0.008 m³",
+            "Mass of the water it pushes aside: 0.008 × 1000 = 8 kg",
+            "Its weight = 8 × 9.8 = **78.4 N**, the same upthrust as before"
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🤿", "lead": "Fully immersed:", "text": "the object displaces its whole volume." },
+            { "emoji": "🤿", "lead": "Fully immersed:", "text": "the fluid displaced has the same volume as the whole object." },
             { "emoji": "🚣", "lead": "Partially immersed:", "text": "only the part under the surface displaces liquid." },
-            { "emoji": "🎈", "lead": "Gases too:", "text": "a balloon displaces air. A helium balloon rises because the air it displaces weighs more than the balloon." }
+            { "emoji": "🎈", "lead": "Gases too:", "text": "a balloon displaces air. A helium balloon rises because the air it displaces weighs more than the balloon and its helium." }
           ]
         },
         {
@@ -155,6 +178,10 @@
             { "emoji": "⬇️", "lead": "Sinking:", "text": "weight is **bigger** than the biggest upthrust the fluid can give." },
             { "emoji": "⬆️", "lead": "Rising:", "text": "upthrust is bigger than weight, until it floats at the surface." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A ball that weighs 3 N floats when the upthrust reaches 3 N. A rock that weighs 7 N gets only 2 N of upthrust, so it sinks."
         },
         {
           "type": "diagram",
@@ -190,13 +217,18 @@
             }
           }
         },
+        {
+          "type": "paragraph",
+          "text": "Once the rock rests on the bottom, the ground pushes up on it too, with a **normal contact force** of 5 N. Upthrust plus normal contact force now equals the weight (2 + 5 = 7 N), so the rock stays still."
+        },
         { "type": "subheading", "text": "The density shortcut" },
         {
           "type": "rows",
           "items": [
             { "emoji": "🪶", "lead": "Less dense than the fluid:", "text": "it **floats**." },
             { "emoji": "🪨", "lead": "Denser than the fluid:", "text": "it **sinks**." },
-            { "emoji": "🚢", "lead": "Hollow objects:", "text": "use the **overall density**, air spaces included. A metal ship floats because its average density is less than water's." }
+            { "emoji": "⚖️", "lead": "Same density as the fluid:", "text": "it stays where it is, neither rising nor sinking." },
+            { "emoji": "🚢", "lead": "Hollow objects:", "text": "use the **overall density** (or average density), air spaces included. A metal ship floats because its overall density is less than water's." }
           ]
         },
         {
@@ -223,14 +255,14 @@
           "type": "list",
           "items": [
             "Add a load to a floating object and its weight goes up. It sinks lower, displacing more liquid, until the upthrust matches the new weight.",
-            "In a **denser** liquid, a smaller volume gives the same weight of liquid displaced. So the same object floats **higher**."
+            "In a **denser** liquid, a smaller volume gives the same weight of liquid displaced. So the same object floats **higher**, with the same upthrust."
           ]
         },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "Heavy things sink, light things float", "right": "Compare **density**, not weight" },
-            { "wrong": "A floating object has no forces on it", "right": "Weight and upthrust act, and they are **equal**" },
+            { "wrong": "No forces act on a floating object", "right": "Weight and upthrust act, and they are **equal**" },
             { "wrong": "It floats because it is hollow", "right": "Say its **overall density** is less than the liquid's" }
           ]
         },
@@ -262,7 +294,7 @@
       "q": "A stone of volume 0.0015 m³ is fully under water of density 1000 kg/m³. g = 9.8 N/kg. Calculate the upthrust on the stone.",
       "a": "Mass of water displaced = 0.0015 × 1000 = 1.5 kg. Upthrust = weight of water displaced = 1.5 × 9.8 = 14.7 N.",
       "marks": 3,
-      "points": ["Mass displaced = 0.0015 × 1000 = **1.5 kg**", "Upthrust = weight of water displaced", "1.5 × 9.8 = **14.7 N**"]
+      "points": ["Mass of water displaced: 0.0015 × 1000 = **1.5 kg**", "Upthrust = weight of water displaced", "1.5 × 9.8 = **14.7 N**"]
     },
     {
       "q": "A solid plastic toy has a density of 1150 kg/m³. Does it float in fresh water (1000 kg/m³)? Does it float in a salt solution of density 1200 kg/m³? Explain.",
@@ -272,7 +304,7 @@
     },
     {
       "q": "A helium balloon is let go and rises. Name the upward force on it, and compare that force with the balloon's weight.",
-      "a": "Upthrust from the air. It is bigger than the balloon's weight, because the air the balloon displaces weighs more than the balloon.",
+      "a": "Upthrust from the air. It is bigger than the balloon's weight, because the air the balloon displaces weighs more than the balloon and its helium.",
       "marks": 2,
       "points": ["**Upthrust** (from the air)", "It is **bigger than the weight** of the balloon"]
     }
@@ -374,7 +406,12 @@
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) If you're given mass and volume instead, work out each density first with density = mass ÷ volume, then put them in order."
+              "text": "(Supplement) If you're given mass and volume instead, work out each density first."
+            },
+            { "type": "equation", "label": "Density", "formula": "density = mass ÷ volume" },
+            {
+              "type": "paragraph",
+              "text": "Then put the densities in order. If the masses are all equal, the liquid with the smallest volume is the densest."
             },
             {
               "type": "quick-check",
@@ -394,7 +431,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "085054ef-ce52-4737-8fc5-daa264f2350e",
       "a003684d-a39e-46cc-b753-4ccc26c5c1cf",

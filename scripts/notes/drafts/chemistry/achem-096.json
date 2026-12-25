@@ -136,7 +136,7 @@
         },
         {
           "type": "paragraph",
-          "text": "A hazard belongs to the substance. A risk depends on the hazard **and** on how much you use, how concentrated it is, and what you do with it. A volatile substance gets into the air; one dissolved in water mostly stays put."
+          "text": "A hazard belongs to the substance. A risk depends on the hazard **and** on how much you use, how concentrated it is, and what you do with it. A volatile substance evaporates easily and gets into the air; one dissolved in water mostly stays put."
         },
         {
           "type": "subheading",
@@ -202,11 +202,15 @@
           "text": "A fair method changes one variable, measures one, and keeps the rest the same. Then any change in the result must come from the variable you chose."
         },
         {
+          "type": "paragraph",
+          "text": "Take one example. Magnesium reacts with acid of several concentrations, and you time how long 20 cm³ of gas takes to collect."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
             "alt": "Sort the variables in a rate experiment: magnesium ribbon reacting with hydrochloric acid of different concentrations, timing how long the gas takes to reach 20 cm³.",
-            "prompt": "Magnesium reacts with acids of different concentrations. You time how long 20 cm³ of gas takes. Sort the variables.",
+            "prompt": "Sort the variables",
             "groups": [
               "Independent",
               "Dependent",
@@ -248,6 +252,7 @@
           "type": "list",
           "items": [
             "Pick apparatus that measures to the precision you need. A **pipette** or **burette** measures a volume far more precisely than a measuring cylinder.",
+            "Match its size to the amount. A 100 cm³ measuring cylinder is no use for 2 cm³: its marks are too far apart.",
             "Use chemistry to justify a choice. A gas syringe suits a gas that dissolves in water; collecting it over water would lose some.",
             "Plan enough values of the independent variable, with repeats, to show a trend."
           ]
@@ -263,11 +268,7 @@
         {
           "type": "quick-check",
           "q": "You need exactly 25.0 cm³ of a solution. Which apparatus measures it most precisely?",
-          "options": [
-            "A 50 cm³ measuring cylinder",
-            "A 25.0 cm³ pipette",
-            "A 100 cm³ beaker"
-          ],
+          "options": ["A measuring cylinder", "A 25.0 cm³ pipette", "A 100 cm³ beaker"],
           "answer": 1,
           "right": "Right. A pipette is made to deliver one volume, to about ±0.04 cm³.",
           "wrong": "Not quite. Which one is made to measure one volume only?"
@@ -306,7 +307,7 @@
                 "feature": "Example",
                 "values": [
                   "Judging an end point colour by eye",
-                  "A balance that reads 0.02 g too high"
+                  "A balance that reads 0.2 g too high"
                 ]
               },
               {
@@ -327,6 +328,34 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "Suppose you weigh a 5.0 g mass five times on two poor balances. The black line is the true mass."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A 5.0 g mass weighed on two balances",
+            "alt": "A graph of five repeat readings on two balances, with a straight line at the true mass of 5.0 g. The balance with a random error reads 5.06, 4.94, 5.04, 4.95 and 5.03 g, some above the line and some below. The balance with a systematic error reads close to 5.2 g every time, above the line.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "repeat number", "min": 0, "max": 6, "step": 1 },
+              "y": { "title": "balance reading in g", "min": 4.8, "max": 5.6, "step": 0.1 },
+              "series": [
+                {
+                  "name": "random error",
+                  "points": [[1, 5.06], [2, 4.94], [3, 5.04], [4, 4.95], [5, 5.03]]
+                },
+                {
+                  "name": "systematic error",
+                  "points": [[1, 5.2], [2, 5.21], [3, 5.2], [4, 5.19], [5, 5.2]]
+                }
+              ],
+              "lines": [{ "from": [0, 5], "to": [6, 5] }]
+            }
+          }
+        },
+        {
           "type": "definitions",
           "items": [
             {
@@ -339,9 +368,13 @@
             },
             {
               "term": "Uncertainty",
-              "meaning": "The range either side of a reading where the true value is expected to lie, such as ±0.05 cm³."
+              "meaning": "The range either side of a reading where the true value is expected to lie, such as ±0.05 cm³. It is also called the margin of error."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So the balance with the systematic error is **precise but not accurate**. Its readings agree, and all of them are about 0.2 g too high."
         },
         {
           "type": "subheading",
@@ -361,14 +394,32 @@
         {
           "type": "worked",
           "items": [
-            "Burette readings: 0.50 cm³ and 22.80 cm³, so the titre is 22.30 cm³",
-            "Uncertainty in the titre = 2 × 0.05 = ±0.10 cm³",
-            "% uncertainty = 0.10 ÷ 22.30 × 100 = **0.45%**"
+            "Titre: 22.80 − 0.50 = 22.30 cm³",
+            "Uncertainty: 2 × 0.05 = 0.10 cm³",
+            "0.10 ÷ 22.30 × 100 = **0.45%**"
           ]
         },
         {
           "type": "paragraph",
           "text": "The same doubling applies to a mass found by weighing before and after, and to a temperature change."
+        },
+        {
+          "type": "paragraph",
+          "text": "A pipette or a volumetric flask is filled once, so it carries **one** uncertainty. Fill the same pipette twice and you add the two together."
+        },
+        {
+          "type": "table",
+          "columns": ["Measurement", "Readings", "% uncertainty"],
+          "rows": [
+            ["25.0 cm³ by pipette, ±0.04 cm³", "One", "0.16%"],
+            ["2.50 g by difference, ±0.005 g each", "Two", "0.40%"],
+            ["Titre of 22.30 cm³, ±0.05 cm³ each", "Two", "0.45%"],
+            ["Rise of 12.0 °C, ±0.1 °C each", "Two", "1.7%"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The biggest percentage marks the weakest measurement. Here it is the temperature rise, so that is the one to improve."
         },
         {
           "type": "diagram",
@@ -405,7 +456,7 @@
             {
               "emoji": "📈",
               "lead": "Measure more:",
-              "text": "a bigger mass, volume or temperature change. The same uncertainty is then a smaller fraction."
+              "text": "a bigger mass, volume or temperature change. The same uncertainty is then a smaller fraction. In a titration, a more dilute solution in the burette gives a bigger titre."
             },
             {
               "emoji": "⚖️",
@@ -415,7 +466,7 @@
             {
               "emoji": "1️⃣",
               "lead": "Take fewer readings:",
-              "text": "for example, tare the balance so the mass is one reading, not two."
+              "text": "tare the balance (set it to zero with the container on it), so the mass is one reading, not two."
             }
           ]
         },
@@ -425,7 +476,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Percentage error compares your result with an accepted value. If it is bigger than your total percentage uncertainty, something other than the apparatus is at work: look for a systematic error."
+          "text": "Percentage error compares your result with an accepted value. If it is bigger than your total percentage uncertainty, more precise apparatus won't close the gap: look for a systematic error in the method."
         },
         {
           "type": "fraction",
@@ -433,6 +484,14 @@
           "top": "your value − accepted value",
           "bottom": "accepted value",
           "rhs": "× 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "Suppose you find the molar mass of CaCO₃ as 103.2 g mol⁻¹. The accepted value is 100.1 g mol⁻¹."
+        },
+        {
+          "type": "worked",
+          "items": ["Difference: 103.2 − 100.1 = 3.1", "3.1 ÷ 100.1 × 100 = **3.1%**"]
         },
         {
           "type": "tip",
@@ -502,6 +561,27 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "These slips come up often. Say what the slip does to the reading, then follow it through to the answer."
+        },
+        {
+          "type": "table",
+          "columns": ["Slip", "What it does", "Fix"],
+          "rows": [
+            ["Air bubble leaves the burette's tip", "Titre too big", "Run some solution out first"],
+            ["Funnel left in the burette drips", "Titre too small", "Take the funnel out"],
+            [
+              "Both readings at the top of the meniscus",
+              "No change: the slip cancels",
+              "Read the bottom each time"
+            ],
+            ["Bung put in too slowly", "Volume of gas too small", "Have the bung ready"],
+            ["Gas measured while hot", "Volume of gas too big", "Let it cool first"],
+            ["Water of crystallisation left in", "Mass lost too small", "Heat to constant mass"],
+            ["Solid spits out of the crucible", "Mass lost too big", "Heat gently with a lid on"]
+          ]
+        },
+        {
           "type": "subheading",
           "text": "Improvements that earn marks"
         },
@@ -539,8 +619,8 @@
           "q": "What does \"heat to constant mass\" mean?",
           "options": [
             "Heat for exactly ten minutes",
-            "Heat, cool and weigh until the mass stops changing",
-            "Heat until the solid changes colour"
+            "Heat until two masses agree",
+            "Heat until it turns white"
           ],
           "answer": 1,
           "right": "Right. Two weighings that agree show nothing more is being lost.",
@@ -664,9 +744,9 @@
               "type": "quick-check",
               "q": "Why should you cite a source?",
               "options": [
-                "So a reader can find and check it",
+                "So a reader can check it",
                 "To make the report longer",
-                "Because every source is reliable"
+                "To prove you are right"
               ],
               "answer": 0,
               "right": "Right. A citation lets anyone trace and check the information.",
@@ -743,9 +823,9 @@
               "type": "quick-check",
               "q": "Why is a mixture of flammable organic liquids heated under reflux rather than in an open flask?",
               "options": [
-                "The vapours condense and return, so none escapes",
-                "It makes the reaction exothermic",
-                "It removes the product at once"
+                "No vapour escapes",
+                "The product leaves at once",
+                "The mixture stays cool"
               ],
               "answer": 0,
               "right": "Right. The condenser stops flammable vapour escaping and keeps the reactants in the flask.",
@@ -761,7 +841,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "876665b3-28ef-4c09-8e4d-34c8f2f711f7",
       "e710ef4a-da28-4c16-878f-7d230bfe8d89",

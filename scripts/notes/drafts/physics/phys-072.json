@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) If your course splits science into separate sciences, this topic is in physics only."
+          "text": "(Physics only) If your course splits science into separate sciences, this topic is in physics only. (Higher tier) On a GCSE course, all of it is Higher tier."
         },
         {
           "type": "analogy",
@@ -89,7 +89,7 @@
           "type": "worked",
           "items": [
             "A ship's echo sounder gets an echo from the sea bed after **0.36 s**. Sound travels at **1500 m/s** in sea water.",
-            "Distance there and back = 1500 × 0.36 = 540 m",
+            "There and back: 1500 × 0.36 = 540 m",
             "Depth = 540 ÷ 2 = **270 m**"
           ]
         },
@@ -149,13 +149,13 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) Every use relies on the same idea: an echo from each boundary, and its time giving the depth."
+          "text": "(Higher tier) (Supplement) These uses all rely on the same idea: an echo from each boundary, and its time giving the depth."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🤰", "lead": "Medical scans:", "text": "pulses reflect from boundaries between soft tissues, such as around an unborn baby. A computer turns the echo times into an image. Ultrasound is not ionising, so it is safe for a foetus." },
-            { "emoji": "🚢", "lead": "Sonar and echo sounding:", "text": "a ship sends pulses down. Echoes give the depth of the water, or show objects such as a shoal of fish or a wreck." },
+            { "emoji": "🤰", "lead": "Medical scans:", "text": "pulses reflect from boundaries between soft tissues, such as around a **foetus** (an unborn baby). A computer turns the echo times into an image. Unlike X-rays, ultrasound is not ionising, so it is safe for the foetus." },
+            { "emoji": "🚢", "lead": "Sonar and echo sounding:", "text": "a ship sends pulses down. Echoes give the depth of the water, or show objects such as a wreck or a fish. A fish gives a **weaker** echo than the sea bed, because it reflects only a small part of the pulse." },
             { "emoji": "🏭", "lead": "Industrial imaging:", "text": "pulses sent into a metal part reflect from any crack inside. The part is tested without being damaged, called **non-destructive testing**." }
           ]
         },
@@ -164,10 +164,81 @@
           "text": "Each boundary sends back its own echo. A deeper boundary sends its echo back later, so the gaps between echoes show how thick each layer is."
         },
         {
+          "type": "paragraph",
+          "text": "Say a scan of a leg gives this trace. The tall line at 0 is the pulse going in. The next peak is the echo from the edge of a muscle. The last is the echo from the bone."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Echoes from inside a leg",
+            "alt": "A line graph of signal in mV from 0 to 10 against time in μs from 0 to 80. Points: (0, 9), (2, 0), (23, 0), (25, 2), (27, 0), (63, 0), (65, 5), (67, 0), (80, 0).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in μs",
+                "min": 0,
+                "max": 80,
+                "step": 10
+              },
+              "y": {
+                "title": "signal in mV",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "signal",
+                  "points": [
+                    [
+                      0,
+                      9
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      23,
+                      0
+                    ],
+                    [
+                      25,
+                      2
+                    ],
+                    [
+                      27,
+                      0
+                    ],
+                    [
+                      63,
+                      0
+                    ],
+                    [
+                      65,
+                      5
+                    ],
+                    [
+                      67,
+                      0
+                    ],
+                    [
+                      80,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
-            "A scanner sends ultrasound into a leg. An echo from a bone returns after **6.5 × 10⁻⁵ s**. Ultrasound travels at **1540 m/s** in soft tissue.",
-            "Distance there and back = 1540 × 6.5 × 10⁻⁵ = 0.1001 m",
+            "How deep is the bone? Its echo returns after **65 μs**. Ultrasound travels at **1540 m/s** in soft tissue.",
+            "1 μs is a millionth of a second, so 65 μs = 6.5 × 10⁻⁵ s",
+            "There and back: 1540 × 6.5 × 10⁻⁵ = 0.1001 m",
             "Depth = 0.1001 ÷ 2 = 0.05005 m, so about **5.0 cm**"
           ]
         },
@@ -187,7 +258,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Earthquakes make **seismic waves** that travel through the Earth. Instruments called seismometers detect them all over the world."
+          "text": "Earthquakes make **seismic waves** that travel through the Earth. Instruments called seismometers detect them all over the world."
         },
         {
           "type": "rows",
@@ -195,6 +266,69 @@
             { "emoji": "🅿️", "lead": "P-waves:", "text": "**longitudinal**. Faster, so they arrive first. They travel through solids and liquids, at different speeds." },
             { "emoji": "🐍", "lead": "S-waves:", "text": "**transverse**. Slower. They travel through solids but **cannot travel through liquids**." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Say P-waves go at 5 km/s. S-waves go at 3 km/s. After 75 km, the S-waves are 10 s behind. After 150 km, they are 20 s behind. This gap is **directly proportional** to the distance from the earthquake."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "When P-waves and S-waves arrive",
+            "alt": "A line graph of time taken in s from 0 to 60 against distance travelled in km from 0 to 150. Points: P-waves: (0, 0), (75, 15), (150, 30); S-waves: (0, 0), (75, 25), (150, 50).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance travelled in km",
+                "min": 0,
+                "max": 150,
+                "step": 25
+              },
+              "y": {
+                "title": "time taken in s",
+                "min": 0,
+                "max": 60,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "P-waves",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      75,
+                      15
+                    ],
+                    [
+                      150,
+                      30
+                    ]
+                  ]
+                },
+                {
+                  "name": "S-waves",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      75,
+                      25
+                    ],
+                    [
+                      150,
+                      50
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -216,13 +350,16 @@
         },
         { "type": "subheading", "text": "What they reveal" },
         {
+          "type": "paragraph",
+          "text": "Going down, the Earth has a thin **crust**, a thick **mantle**, an **outer core** and an **inner core**. Seismic waves are how we know."
+        },
+        {
           "type": "list",
           "items": [
             "S-waves are not detected on a large part of the Earth facing away from the earthquake. They are stopped by the **outer core**, so it must be **liquid**.",
             "The size of this S-wave shadow shows how big the core is.",
             "P-waves change speed and direction (refract) at the boundary with the core. This leaves places where few P-waves arrive, which also shows the core's size.",
-            "Inside each layer the waves change speed with depth, so their paths curve.",
-            "P-waves pull further ahead of S-waves the further they travel, so the gap between their arrivals grows with distance from the earthquake."
+            "Inside each layer the waves get faster with depth, as the pressure and density rise. So their paths curve."
           ]
         },
         {
@@ -438,6 +575,6 @@
       "866af461-72cc-4f73-97c6-a5735be8907c"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

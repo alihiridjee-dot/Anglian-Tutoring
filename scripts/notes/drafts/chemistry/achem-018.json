@@ -3,7 +3,7 @@
   "concept_id": "achem-018",
   "subject": "chemistry",
   "title": "Enthalpy changes and standard conditions",
-  "key_idea": "An **enthalpy change**, ΔH, is the heat energy change at constant pressure. It is negative for an **exothermic** reaction and positive for an **endothermic** one. Standard values are measured at 100 kPa and a stated temperature, usually 298 K, so they can be compared.",
+  "key_idea": "An **enthalpy change**, ΔH, is the heat energy change at constant pressure. It is negative for an **exothermic** reaction and positive for an **endothermic** one. Standard values are measured at 100 kPa (101 kPa on some courses) and a stated temperature, usually 298 K, so they can be compared.",
   "sections": [
     {
       "heading": "Start here",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every reaction moves heat between the chemicals and everything around them. Enthalpy change measures how much heat, and which way. It lets you compare fuels, design reactions and predict temperature changes."
+          "text": "Reactions move heat between the chemicals and everything around them. Enthalpy change measures how much heat, and which way. It lets you compare fuels, design reactions and predict temperature changes."
         },
         {
           "type": "analogy",
@@ -155,11 +155,36 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Axes", "text": "Enthalpy up the side. Progress of reaction along the bottom." },
-            { "lead": "Two levels", "text": "A line for the reactants and one for the products, labelled with formulae. Products lower for exothermic, higher for endothermic." },
-            { "lead": "ΔH", "text": "An arrow from the reactant level to the product level: **down** for exothermic, **up** for endothermic." },
-            { "lead": "The hill", "text": "A curve rising from the reactants and falling to the products. Eₐ is the arrow from the **reactants up to the peak**." }
+            { "lead": "Axes", "text": "Put enthalpy (or energy) up the side and progress of reaction along the bottom." },
+            { "lead": "Two levels", "text": "Draw a line for the reactants and one for the products, labelled with formulae. The products go lower for exothermic, higher for endothermic." },
+            { "lead": "ΔH", "text": "Draw an arrow from the reactant level to the product level: **down** for exothermic, **up** for endothermic." },
+            { "lead": "The hill", "text": "Draw a curve that rises from the reactants and falls to the products. Eₐ is the arrow from the **reactants up to the peak**." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the profile for heating calcium carbonate, which is endothermic. Only ΔH is left for you to add: one arrow from the CaCO₃ level **up** to the products."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Heating calcium carbonate",
+            "alt": "A reaction profile from CaCO₃(s) to CaO(s) + CO₂(g). The products line is above the reactants line. A double-headed arrow is labelled Eₐ.",
+            "brief": {
+              "kind": "energy-profile",
+              "reaction": "endothermic",
+              "catalyst": false,
+              "reactants": "CaCO₃(s)",
+              "products": "CaO(s) + CO₂(g)",
+              "arrows": [
+                {
+                  "shows": "activation energy",
+                  "letter": "Eₐ"
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -174,7 +199,7 @@
           "options": ["The products to the peak", "The reactants to the peak", "The reactants to the products"],
           "answer": 1,
           "right": "Right. It is the climb the reactants must make before they can react.",
-          "wrong": "Not quite. The last option is ΔH. Who has to climb the hill?"
+          "wrong": "Not quite. From reactants to products is ΔH. Who has to climb the hill?"
         }
       ]
     },
@@ -184,7 +209,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "ΔH changes with pressure, temperature and the states of substances. To compare values, everyone measures under the same **standard conditions**."
+          "text": "ΔH changes with pressure, temperature and the states of substances. To compare values, measure them all under the same **standard conditions**."
         },
         {
           "type": "equation",
@@ -199,7 +224,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🎈", "lead": "Pressure:", "text": "**100 kPa** (1 bar)." },
+            { "emoji": "🎈", "lead": "Pressure:", "text": "**100 kPa** (1 bar). If your course uses 101 kPa, a later stop says so." },
             { "emoji": "🌡️", "lead": "Temperature:", "text": "a **stated temperature**, usually **298 K** (25 °C)." },
             { "emoji": "🧪", "lead": "Standard states:", "text": "each substance in its normal state under those conditions: H₂O(l), O₂(g), C(s, graphite), Na(s)." }
           ]
@@ -211,14 +236,14 @@
         },
         {
           "type": "tip",
-          "text": "Give 100 kPa (or 1 bar) and a stated temperature, such as 298 K. One scheme refuses 1 atm."
+          "text": "Give both the pressure in kPa and a stated temperature, such as 298 K. One scheme refuses 1 atm."
         },
         {
           "type": "quick-check",
           "q": "What is the standard state of water at 298 K?",
           "options": ["H₂O(g)", "H₂O(l)", "H₂O(s)"],
           "answer": 1,
-          "right": "Yes. At 25 °C and 100 kPa, water is a liquid.",
+          "right": "Yes. At 25 °C and standard pressure, water is a liquid.",
           "wrong": "Not quite. What state is water in at room temperature?"
         }
       ]
@@ -253,32 +278,38 @@
         },
         {
           "type": "equation",
-          "label": "Combustion of methanol",
-          "formula": "CH₃OH(l) + 1½O₂(g) → CO₂(g) + 2H₂O(l)",
+          "label": "Combustion of ethane",
+          "formula": "C₂H₆(g) + 3½O₂(g) → 2CO₂(g) + 3H₂O(l)",
           "arrows": [
-            { "point": "CH₃OH(l)", "label": "Exactly 1 mol of fuel" },
-            { "point": "1½O₂(g)", "label": "Enough oxygen to burn it completely" }
+            { "point": "C₂H₆(g)", "label": "Exactly 1 mol of fuel" },
+            { "point": "3½O₂(g)", "label": "Enough oxygen to burn it completely" }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Neutralisation",
+          "formula": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+          "arrows": [{ "point": "H₂O(l)", "label": "Exactly 1 mol of water" }]
         },
         {
           "type": "list",
           "items": [
             "ΔfH⦵ of an **element** in its standard state is **zero**: nothing has to happen to make it.",
             "Combustion is always exothermic, so ΔcH⦵ is always negative.",
-            "A strong acid and a strong alkali give about −57 kJ mol⁻¹, because each is just H⁺(aq) + OH⁻(aq) → H₂O(l). A weak acid gives a less negative value, as some energy goes into breaking it up into ions."
+            "A strong acid and a strong alkali give about −57 kJ mol⁻¹ whichever pair you pick, because the same ions react each time. A weak acid gives a less negative value, as some energy goes into breaking it up into ions."
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(l) for ΔcH⦵", "right": "Halve it: the definition is for **1 mol** of fuel" },
+            { "wrong": "2C₂H₆(g) + 7O₂(g) → 4CO₂(g) + 6H₂O(l) for ΔcH⦵", "right": "Halve it: the definition is for **1 mol** of fuel" },
             { "wrong": "2Al(s) + 3O(g) → Al₂O₃(s)", "right": "Oxygen's standard state is **O₂(g)**: 2Al(s) + 1½O₂(g) → Al₂O₃(s)" },
             { "wrong": "Leaving out state symbols", "right": "They show the standard states, so every species needs one" }
           ]
         },
         {
           "type": "tip",
-          "text": "For formation, end with **\"from its elements in their standard states\"**: that is a mark of its own. For combustion, multiples of the equation get no mark."
+          "text": "For formation, end with **\"from its elements in their standard states\"**: some schemes give that a mark of its own. For combustion, a doubled equation loses its mark."
         },
         {
           "type": "quick-check",
@@ -300,7 +331,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A ΔH value is per mole of the amounts in its equation. To find the heat for any amount, work out the moles and multiply."
+          "text": "A ΔH value goes with the amounts in its equation. For combustion that is 1 mol of fuel. To find the heat for any other amount, work out the moles and multiply."
         },
         {
           "type": "equation",
@@ -372,9 +403,9 @@
     },
     {
       "q": "A data book lists ΔfH⦵₂₉₈ values. What do the ⦵ and the 298 tell you about how they were measured?",
-      "a": "⦵ means standard conditions: 100 kPa, with every substance in its standard state. 298 is the stated temperature, 298 K.",
+      "a": "⦵ means standard conditions: 100 kPa (101 kPa on some courses), with every substance in its standard state. 298 is the stated temperature, 298 K.",
       "marks": 2,
-      "points": ["⦵: **100 kPa**, all substances in their **standard states**.", "298: a temperature of **298 K**."]
+      "points": ["⦵: **100 kPa** (101 kPa on some courses), all substances in their **standard states**.", "298: a temperature of **298 K**."]
     },
     {
       "q": "Explain, in terms of bonds, why a reaction is exothermic.",
@@ -433,9 +464,13 @@
           "stop": { "emoji": "📊", "word": "Two kinds of diagram" },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "This course asks for two diagrams by name. Both show ΔH, but only one shows the activation energy."
+            },
+            {
               "type": "rows",
               "items": [
-                { "emoji": "📊", "lead": "Enthalpy level diagram:", "text": "just the reactant and product levels, with a ΔH arrow and its sign between them. **No** activation energy." },
+                { "emoji": "📊", "lead": "Enthalpy level diagram:", "text": "just the reactant and product levels, with a ΔH arrow and its sign between them. **No** activation energy. To draw one, take the first three steps for a profile and stop before the hill." },
                 { "emoji": "⛰️", "lead": "Reaction profile diagram:", "text": "adds the curve between the levels, so it **does** show the activation energy." }
               ]
             },
@@ -495,11 +530,16 @@
           "stop": { "emoji": "🏷️", "word": "101 kPa, ΔHf" },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "This course has its own standard conditions, symbols and name for the profile. Use these in its papers."
+            },
+            {
               "type": "rows",
               "items": [
-                { "emoji": "🎈", "lead": "Standard conditions:", "text": "this course takes them as **298 K and 101 kPa**, shown by ⦵." },
+                { "emoji": "🎈", "lead": "Standard conditions:", "text": "**298 K and 101 kPa**, not 100 kPa, shown by ⦵." },
                 { "emoji": "🏷️", "lead": "Symbols:", "text": "write the type after the H: **ΔHr, ΔHf, ΔHc, ΔHneut**." },
-                { "emoji": "⛰️", "lead": "Reaction pathway diagram:", "text": "this course's name for the profile. Show both ΔH and Eₐ on it." }
+                { "emoji": "⛰️", "lead": "Reaction pathway diagram:", "text": "the name for an enthalpy profile. Show both ΔH and Eₐ on it." },
+                { "emoji": "🔁", "lead": "The reverse reaction:", "text": "read the diagram from right to left. The products are now what reacts, so its Eₐ is the climb from the **products** up to the same peak. If the forward reaction is exothermic, the reverse one has the bigger Eₐ." }
               ]
             }
           ]
@@ -512,7 +552,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "610b0c59-7ddb-4e6e-812e-5433da828c2d",
       "64552414-57d3-42dd-8fe3-60394a590a36",

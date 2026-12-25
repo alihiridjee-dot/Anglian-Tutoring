@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Amylase breaks starch down into sugar. This practical finds how pH changes the speed of that reaction."
+          "text": "Amylase breaks starch down into sugar. This practical finds how pH changes the **rate** of that reaction: how fast it goes."
         },
         {
           "type": "paragraph",
@@ -20,7 +20,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🟫", "lead": "Iodine solution:", "text": "orange-brown on its own." },
+            { "emoji": "🟫", "lead": "Iodine solution:", "text": "orange-brown on its own (some papers say yellow-brown)." },
             { "emoji": "⚫", "lead": "Starch present:", "text": "the iodine turns **blue-black**." },
             { "emoji": "✅", "lead": "Starch all gone:", "text": "the iodine stays orange-brown." }
           ]
@@ -31,8 +31,9 @@
           "items": [
             { "term": "Independent variable", "meaning": "The one thing you change. Here, the pH." },
             { "term": "Dependent variable", "meaning": "What you measure. Here, the time until the starch is gone." },
-            { "term": "Control variables", "meaning": "Things kept the same so the test is fair: temperature, and the volume and concentration of each solution." },
+            { "term": "Control variables", "meaning": "Things kept the same so the test is fair and the results are **valid**: temperature, and the volume and concentration of each solution." },
             { "term": "Buffer", "meaning": "A solution that holds the mixture at one pH." },
+            { "term": "Optimum pH", "meaning": "The pH at which the enzyme works fastest." },
             { "term": "Continuous sampling", "meaning": "Testing small samples of the same mixture again and again, at set times." }
           ]
         },
@@ -57,13 +58,32 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Iodine ready.", "text": "Put one drop of iodine solution in each well of a spotting tile.", "why": "Each sample gets its own fresh drop of iodine." },
-            { "lead": "Warm first.", "text": "Stand tubes of amylase, starch and a pH buffer in a water bath for a few minutes.", "why": "They all reach the water's temperature before the reaction starts." },
-            { "lead": "Mix and time.", "text": "Mix them and start the stopwatch at once." },
+            { "lead": "Iodine ready.", "text": "Wear eye protection, as iodine solution is an irritant. Put one drop in each well of a spotting tile.", "why": "Each sample gets its own fresh drop of iodine." },
+            { "lead": "Warm first.", "text": "Stand separate tubes of amylase, starch and a pH buffer in a water bath for a few minutes.", "why": "They all reach the water's temperature before the reaction starts." },
+            { "lead": "Mix and time.", "text": "Mix them and start the stopwatch at once. Leave the tube in the water bath.", "why": "The bath keeps the temperature the same, so only the pH is changed." },
             { "lead": "Sample.", "text": "Every 30 seconds, put one drop of the mixture into a new well of iodine." },
             { "lead": "Stop.", "text": "When a drop leaves the iodine orange-brown, record the time.", "why": "That is when all the starch has been broken down." },
             { "lead": "Repeat.", "text": "Do the same with buffers of other pH values, such as pH 5, 6, 7, 8 and 9. Keep everything else the same." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This is one test at pH 6, drop by drop. The iodine first stays orange-brown at 150 seconds (2.5 minutes), so that is the time to write down."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Six drops tested with iodine, 30 seconds apart. The drops at 0, 30, 60, 90 and 120 seconds turn blue-black. The drop at 150 seconds stays orange-brown.",
+            "stops": [
+              { "emoji": "⚫", "label": "0 s", "word": "Blue-black" },
+              { "emoji": "⚫", "label": "30 s", "word": "Blue-black" },
+              { "emoji": "⚫", "label": "60 s", "word": "Blue-black" },
+              { "emoji": "⚫", "label": "90 s", "word": "Blue-black" },
+              { "emoji": "⚫", "label": "120 s", "word": "Blue-black" },
+              { "emoji": "🟤", "label": "150 s", "word": "Orange-brown" }
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -106,13 +126,13 @@
         },
         {
           "type": "table",
-          "columns": ["pH", "Time for starch to go (minutes)", "Rate (per minute)"],
+          "columns": ["Buffer", "Time for starch to go (minutes)", "Rate (per minute)"],
           "rows": [
-            ["5", "5.0", "0.2"],
-            ["6", "2.5", "0.4"],
-            ["7", "2.0", "0.5"],
-            ["8", "4.0", "0.25"],
-            ["9", "still blue-black after 10", "too slow to measure"]
+            ["pH 5", "5.0", "0.20"],
+            ["pH 6", "2.5", "0.40"],
+            ["pH 7", "2.0", "0.50"],
+            ["pH 8", "4.0", "0.25"],
+            ["pH 9", "still blue-black after 10", "too slow to measure"]
           ]
         },
         {
@@ -129,9 +149,13 @@
           "items": [
             "At pH 6 the starch is gone after **2.5 minutes**",
             "Rate = 1 ÷ time",
-            "1 ÷ 2.5 = 0.4",
-            "Rate = **0.4 per minute**"
+            "1 ÷ 2.5 = 0.40",
+            "Rate = **0.40 per minute**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now plot pH along the bottom and rate up the side. The highest point is the tested pH nearest the **optimum**. pH 9 has no time, so it has no point."
         },
         {
           "type": "diagram",
@@ -150,11 +174,15 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "The rate falls on both sides because the **active site**, the part of the amylase that starch fits into, changes shape. Far from the optimum the amylase is **denatured** and stops working."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
             "alt": "Practise turning the time for the starch to disappear into a rate.",
-            "question": "The iodine first stays orange-brown after **{t} seconds**. Calculate the rate using rate = 1 ÷ time, in s⁻¹. Give your answer to 4 decimal places.",
+            "question": "The iodine first stays orange-brown after **{t} seconds**. Calculate the rate in per second (s⁻¹), using rate = 1 ÷ time. Give your answer to 4 decimal places.",
             "variables": [{ "id": "t", "min": 60, "max": 270, "step": 30 }],
             "answer": { "formula": "1 / t", "unit": "s⁻¹", "decimals": 4 },
             "working": ["Rate = 1 ÷ time", "Rate = 1 ÷ {t} = **{answer}**"]
@@ -165,7 +193,7 @@
           "q": "On the graph, at which pH does amylase work fastest?",
           "options": ["pH 7", "pH 5", "pH 8"],
           "answer": 0,
-          "right": "Yes. The rate peaks at 0.5 per minute at pH 7. That is the closest tested value to the optimum.",
+          "right": "Yes. The rate peaks at 0.50 per minute at pH 7. That is the closest tested value to the optimum.",
           "wrong": "Not quite. Look for the highest point on the line."
         }
       ]
@@ -182,9 +210,9 @@
           "type": "rows",
           "items": [
             { "emoji": "⏱️", "lead": "Sample more often:", "text": "the starch could vanish any time between two samples, so a shorter gap gives a more exact time." },
-            { "emoji": "🔎", "lead": "Close in on the optimum:", "text": "test more pH values close to the fastest one, such as 6.6, 7.0 and 7.4." },
+            { "emoji": "🔎", "lead": "Close in on the optimum:", "text": "it may lie on either side of the fastest pH you tried. Test more values close to that one, such as 6.6, 7.0 and 7.4." },
             { "emoji": "👁️", "lead": "Judging colour is **subjective**:", "text": "two people may see it differently. Use the same person each time, or a colorimeter that measures colour." },
-            { "emoji": "🔁", "lead": "Repeat:", "text": "do each pH at least three times and find the mean. Leave out any anomaly." },
+            { "emoji": "🔁", "lead": "Repeat:", "text": "do each pH at least three times and find the mean. Leave out any **anomaly**, a result far from the others." },
             { "emoji": "🚫", "lead": "Control tube:", "text": "starch with water instead of amylase. It shows the starch does not break down without the enzyme." },
             { "emoji": "🟠", "lead": "Test the product too:", "text": "Benedict's solution, heated, turns from blue to orange or brick-red when sugar is there. The pH that makes sugar soonest is nearest the optimum." }
           ]
@@ -199,9 +227,9 @@
         {
           "type": "quick-check",
           "q": "One repeat at pH 6 takes 6 minutes. The other two take 2.5 minutes. What should you do?",
-          "options": ["Treat 6 minutes as an anomaly and repeat that test", "Use only the 6-minute result", "Average all three as they are"],
+          "options": ["Leave out the 6-minute result", "Use only the 6-minute result", "Average all three as they are"],
           "answer": 0,
-          "right": "Right. An anomaly is far from the others, so leave it out of the mean and check it.",
+          "right": "Right. 6 minutes is an anomaly, so it stays out of the mean. Do that test again.",
           "wrong": "Not quite. One result is far from the other two. What do you call it?"
         }
       ]
@@ -217,9 +245,19 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🫧", "lead": "Gas made:", "text": "catalase breaks hydrogen peroxide into water and oxygen. Measure the gas made in a set time, as a volume, a bubble count or a height of foam." },
+            { "emoji": "🫧", "lead": "Gas made:", "text": "catalase breaks hydrogen peroxide into water and oxygen. Measure the volume of gas with a gas syringe, or the height of the foam with a ruler, after a set time." },
             { "emoji": "🩷", "lead": "Indicator colour:", "text": "lipase breaks fat into fatty acids and glycerol. The acids lower the pH, so phenolphthalein turns from pink to colourless. Time the change." },
             { "emoji": "🟠", "lead": "Product test:", "text": "time how long until Benedict's shows sugar has been made." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Rate from the gas made",
+          "formula": "rate = volume ÷ time",
+          "arrows": [
+            { "point": "rate", "label": "Rate (cm³ per minute)" },
+            { "point": "volume", "label": "Volume of gas made (cm³)" },
+            { "point": "time", "label": "Time (minutes)" }
           ]
         },
         {
@@ -227,7 +265,7 @@
           "q": "Tube A makes 30 cm³ of oxygen in 5 minutes. Tube B makes 18 cm³ in 5 minutes. Which has the faster rate?",
           "options": ["Tube A", "Tube B", "They are the same"],
           "answer": 0,
-          "right": "Yes. In the same time, more gas means a faster rate: 6 cm³ per minute against 3.6.",
+          "right": "Yes. 30 ÷ 5 = 6 cm³ per minute, but tube B makes only 18 ÷ 5 = 3.6 cm³ per minute.",
           "wrong": "Not quite. Both ran for 5 minutes. Which made more gas?"
         }
       ]
@@ -242,9 +280,9 @@
     },
     {
       "q": "Explain why the time for the starch to disappear can be used as a measure of the rate of reaction.",
-      "a": "Each tube starts with the same amount of starch. A shorter time means that starch was broken down faster, so the rate is higher.",
+      "a": "Each tube starts with the same mass of starch. A shorter time means that starch was broken down faster, so the rate is higher.",
       "marks": 2,
-      "points": ["Every tube has the **same amount of starch** to break down.", "A **shorter time** means a faster rate (rate = 1 ÷ time)."]
+      "points": ["Every tube has the **same mass of starch** to break down.", "A **shorter time** means a faster rate (rate = 1 ÷ time)."]
     },
     {
       "q": "Explain why each drop of the mixture goes into a new well of iodine.",
@@ -341,15 +379,15 @@
               "items": [
                 { "emoji": "💧", "lead": "Water uptake:", "text": "some reactions use water up. Measure the volume taken up in a set time." },
                 { "emoji": "💉", "lead": "Collecting gas:", "text": "a gas syringe is more accurate than collecting gas over water, because some gas dissolves in the water." },
-                { "emoji": "🔥", "lead": "Bunsen and water bath:", "text": "it heats unevenly and is hard to hold at one temperature. The water may differ from the inside of the flask, and overheating can denature the enzyme." }
+                { "emoji": "🔥", "lead": "Bunsen and water bath:", "text": "it heats unevenly and is hard to hold at one temperature. The flask may not be as hot as the water round it, and overheating can denature the enzyme." }
               ]
             },
             {
               "type": "quick-check",
               "q": "A reaction uses water up. What do you measure to follow its rate?",
-              "options": ["The volume of water taken up in a set time", "The colour of iodine solution", "The mass of the enzyme"],
+              "options": ["The volume of water taken up", "The colour of iodine solution", "The mass of the enzyme"],
               "answer": 0,
-              "right": "Yes. More water used in the same time means a faster rate.",
+              "right": "Yes. Measure it over a set time: more water taken up means a faster rate.",
               "wrong": "Not quite. The enzyme is not used up. What does the reaction take in?"
             }
           ]
@@ -403,7 +441,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "82a928db-f5de-4bed-9b60-5b76834c399c",
       "3309e2ec-798f-4f59-a638-f9dba7f0248f",

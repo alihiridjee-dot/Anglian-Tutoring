@@ -32,6 +32,7 @@
           "items": [
             { "term": "Fuel cell", "meaning": "A cell fed with a fuel and oxygen (or air) from outside, which react to make a potential difference." },
             { "term": "Potential difference", "meaning": "The voltage a cell makes, which pushes a current round a circuit." },
+            { "term": "Electrode", "meaning": "A solid part of the cell, joined to the wire, where a gas reacts." },
             { "term": "Oxidised", "meaning": "Has lost electrons (or gained oxygen)." }
           ]
         },
@@ -70,8 +71,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⛽", "lead": "Hydrogen is the fuel.", "text": "Oxygen comes from the air." },
-            { "emoji": "🔋", "lead": "The hydrogen is oxidised", "text": "in the cell. Its electrons flow round the outside circuit, and that flow is the current." },
+            { "emoji": "⛽", "lead": "Hydrogen is the fuel.", "text": "The oxygen usually comes from the air." },
+            { "emoji": "🔋", "lead": "Hydrogen is oxidised.", "text": "It reacts to make water, and the electrons it loses flow round the outside circuit. That flow is the current." },
             { "emoji": "💧", "lead": "Water is the only product.", "text": "The cell itself gives off no carbon dioxide." }
           ]
         },
@@ -87,7 +88,56 @@
         },
         {
           "type": "paragraph",
-          "text": "In words: hydrogen + oxygen → water. It is the same reaction as hydrogen burning, but the energy comes out as electricity, not as a flame."
+          "text": "In words: hydrogen + oxygen → water. Like hydrogen burning, this reaction is **exothermic**: it gives out energy. Here the energy comes out as electricity, not as a flame."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the picture, hydrogen atoms are white and oxygen atoms are black. Two hydrogen molecules and one oxygen molecule (A) make two water molecules (B). Both boxes hold the same atoms, so the equation balances."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two H₂ and one O₂ (A) make two H₂O (B)",
+            "alt": "2 boxes of particles, lettered A and B, their atoms drawn as black and white circles. Box A holds 2 particles of two white atoms joined and 1 particle of two black atoms joined, spread far apart. Box B holds 2 particles of a black atom between two white atoms, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 2
+                    },
+                    {
+                      "atoms": [
+                        "black",
+                        "black"
+                      ],
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -105,11 +155,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This stop writes what happens at each electrode as a half equation. The usual cell has an acid electrolyte, so hydrogen ions, H⁺, carry charge inside it."
+          "text": "(Higher tier) Not every course asks for these half equations. Between the electrodes is an **electrolyte**, which ions can move through. Often it is an acid, so hydrogen ions, H⁺, carry the charge."
         },
         {
           "type": "equation",
-          "label": "Negative electrode: hydrogen is oxidised",
+          "label": "Negative electrode (anode): hydrogen is oxidised",
           "formula": "H₂ → 2H⁺ + 2e⁻",
           "arrows": [
             { "point": "2e⁻", "label": "Electrons lost: oxidation" },
@@ -118,7 +168,7 @@
         },
         {
           "type": "equation",
-          "label": "Positive electrode: oxygen is reduced",
+          "label": "Positive electrode (cathode): oxygen is reduced",
           "formula": "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
           "arrows": [
             { "point": "4e⁻", "label": "Electrons gained: reduction" },
@@ -136,7 +186,8 @@
         {
           "type": "worked",
           "items": [
-            "Oxygen needs 4 electrons, but one H₂ gives only 2. So double the hydrogen equation: 2H₂ → 4H⁺ + 4e⁻",
+            "Oxygen needs 4 electrons, but one H₂ gives only 2. So double the hydrogen equation.",
+            "2H₂ → 4H⁺ + 4e⁻",
             "Add the two: 2H₂ + O₂ + 4H⁺ + 4e⁻ → 4H⁺ + 4e⁻ + 2H₂O",
             "4H⁺ and 4e⁻ appear on both sides, so cancel them.",
             "What is left is the overall reaction: **2H₂ + O₂ → 2H₂O**"
@@ -145,13 +196,24 @@
         { "type": "subheading", "text": "With an alkaline electrolyte" },
         {
           "type": "paragraph",
-          "text": "Some fuel cells use an alkali, so hydroxide ions, OH⁻, carry the charge. The half equations change, but they still add up to the same overall reaction."
+          "text": "Some fuel cells use an alkali, so hydroxide ions, OH⁻, carry the charge. The two half equations below add up to the same overall reaction. In a written answer either pair scores, unless the question names the electrolyte."
         },
         {
-          "type": "list",
-          "items": [
-            "Negative electrode: H₂ + 2OH⁻ → 2H₂O + 2e⁻",
-            "Positive electrode: O₂ + 2H₂O + 4e⁻ → 4OH⁻"
+          "type": "equation",
+          "label": "Negative electrode (anode), in alkali",
+          "formula": "H₂ + 2OH⁻ → 2H₂O + 2e⁻",
+          "arrows": [
+            { "point": "2OH⁻", "label": "Hydroxide ions used up" },
+            { "point": "2e⁻", "label": "Electrons lost" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Positive electrode (cathode), in alkali",
+          "formula": "O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+          "arrows": [
+            { "point": "4e⁻", "label": "Electrons gained" },
+            { "point": "4OH⁻", "label": "Hydroxide ions made" }
           ]
         },
         {
@@ -184,24 +246,24 @@
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A hydrogen fuel cell compared with a rechargeable battery for refuelling, range, voltage, products, disposal, storage and cost.",
+            "alt": "A hydrogen fuel cell compared with a rechargeable battery for refuelling, range, voltage, products, disposal, efficiency and cost.",
             "items": ["Hydrogen fuel cell", "Rechargeable battery"],
             "rows": [
               { "feature": "Energy from", "values": ["Hydrogen and oxygen fed in", "Chemicals sealed inside"] },
               { "feature": "Topping up", "values": ["Quick to refuel", "Slow to recharge"] },
-              { "feature": "Range", "values": ["Goes further", "Shorter"] },
+              { "feature": "Range", "values": ["Longer", "Shorter"] },
               { "feature": "Voltage", "values": ["Steady while fed", "Falls as it runs down"] },
               { "feature": "Products", "values": ["Only water", "None while in use"] },
               { "feature": "End of life", "values": ["No toxic chemicals", "May release toxic chemicals"] },
-              { "feature": "Fuel", "values": ["Hydrogen: flammable, hard to store", "Charging points widespread"] },
-              { "feature": "Cost", "values": ["Expensive to make", "Cheaper"] }
+              { "feature": "Efficiency", "values": ["Lower", "Higher"] },
+              { "feature": "Cost", "values": ["More to make and to refuel", "Less to make and to recharge"] }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "Hydrogen is a gas, so it takes up a lot of space. It needs strong tanks and is **flammable**.",
+            "Hydrogen is a gas, so it takes up a lot of space. It is stored at **high pressure** in strong tanks, and it is **flammable**.",
             "Most hydrogen is made from **fossil fuels**, which gives off carbon dioxide. Made by electrolysis with renewable electricity, it is renewable.",
             "There are far fewer hydrogen filling stations than charging points.",
             "A rechargeable battery wears out: after many recharges it holds less."
@@ -237,10 +299,10 @@
         },
         {
           "type": "quick-check",
-          "q": "A warehouse robot's fuel cell lasts 20 000 hours before it must be replaced. Its battery lasts 8 000 hours. Which is the best evaluation point?",
-          "options": ["The fuel cell lasts 12 000 hours longer", "The battery lasts 8 000 hours", "The fuel cell lasts 20 000 hours"],
+          "q": "A warehouse robot's fuel cell lasts 20 000 hours before it must be replaced. Its battery lasts 8000 hours. Which is the best evaluation point?",
+          "options": ["The fuel cell lasts 12 000 hours longer", "The battery lasts 8000 hours", "The fuel cell lasts 20 000 hours"],
           "answer": 0,
-          "right": "Right. It compares the two, and 20 000 − 8 000 = 12 000 hours.",
+          "right": "Right. It compares the two, and 20 000 − 8000 = 12 000 hours.",
           "wrong": "Not quite. That only repeats one number. Which option compares them?"
         }
       ]
@@ -327,7 +389,7 @@
       "worked_example": {
         "exemplar_id": "27ab86f3-fc58-4c28-9014-e030aa76d66d",
         "source": "OCR jun 2018, Paper 4, Q16(d)",
-        "question": "Car manufacturers are developing cars that are powered by hydrogen/oxygen fuel cells.\n\nThe table shows some information about a 200 km journey using an electric car and a car using a fuel cell.\n\nRefuelling time in minutes: electric 360, fuel cell 4\nCost of refuelling in £: electric 3.20, fuel cell 4.20\nCO₂ emitted in kg: electric 48, fuel cell 36\nMass of car in kg: electric 1550, fuel cell 1200\n\n**Evaluate the advantages and disadvantages of using a car powered by a fuel cell, rather than an electric car for the 200 km journey.**",
+        "question": "Car manufacturers are developing cars that are powered by hydrogen/oxygen fuel cells.\n\nThe table shows some information about a 200 km journey using an electric car and a car using a fuel cell.\n\nFeature | Electric | Fuel cell\nRefuelling time in minutes | 360 | 4\nCost of refuelling in £ | 3.20 | 4.20\nCO₂ emitted in kg | 48 | 36\nMass of car in kg | 1550 | 1200\n\n**Evaluate the advantages and disadvantages of using a car powered by a fuel cell, rather than an electric car for the 200 km journey.**",
         "marks": 3,
         "think": [
           "Go down the table row by row. Which car wins each row?",
@@ -362,7 +424,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Here the fuel cell is compared with a petrol (gasoline) engine in a car, not with a battery."
+              "text": "(Supplement) This is the comparison your course asks for: a fuel cell against a petrol (gasoline) engine in a car, not against a battery."
             },
             {
               "type": "rows",
@@ -391,7 +453,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "1486a17c-869e-4c3f-81bb-eab95945b0fd",
       "ee52c863-a428-47dd-9314-954af15d6a97",

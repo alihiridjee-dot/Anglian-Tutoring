@@ -50,32 +50,61 @@
           "text": "What decomposers do"
         },
         {
+          "type": "paragraph",
+          "text": "Follow the arrows from dead material to the living plants that use it again."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Four stops: decomposers release enzymes, digest large molecules into small ones, absorb and respire them, and release carbon dioxide and mineral ions.",
-            "stops": [
-              {
-                "emoji": "🍂",
-                "label": "Enzymes out",
-                "word": "Onto dead matter"
-              },
-              {
-                "emoji": "✂️",
-                "label": "Digest",
-                "word": "Big to small"
-              },
-              {
-                "emoji": "🦠",
-                "label": "Respire",
-                "word": "Release energy"
-              },
-              {
-                "emoji": "🌱",
-                "label": "Give back",
-                "word": "CO₂ and minerals"
-              }
-            ]
+            "kind": "figure",
+            "title": "What decomposers give back",
+            "alt": "A flow diagram. Dead plants and animals go to decomposers. Decomposers release carbon dioxide into the air, which leaves of living plants take in, and mineral ions into the soil, which their roots take in.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Dead plants and animals"
+                ],
+                [
+                  "Decomposers"
+                ],
+                [
+                  "Carbon dioxide in the air",
+                  "Mineral ions in the soil"
+                ],
+                [
+                  "Leaves of living plants",
+                  "Roots of living plants"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Dead plants and animals",
+                  "to": "Decomposers",
+                  "letter": ""
+                },
+                {
+                  "from": "Decomposers",
+                  "to": "Carbon dioxide in the air",
+                  "letter": ""
+                },
+                {
+                  "from": "Decomposers",
+                  "to": "Mineral ions in the soil",
+                  "letter": ""
+                },
+                {
+                  "from": "Carbon dioxide in the air",
+                  "to": "Leaves of living plants",
+                  "letter": ""
+                },
+                {
+                  "from": "Mineral ions in the soil",
+                  "to": "Roots of living plants",
+                  "letter": ""
+                }
+              ]
+            }
           }
         },
         {
@@ -89,12 +118,17 @@
             {
               "emoji": "💨",
               "lead": "Respire:",
-              "text": "they use the small molecules in respiration, which releases **carbon dioxide** into the air."
+              "text": "they use the small molecules in respiration. This releases energy for them, and **carbon dioxide** goes into the air."
             },
             {
               "emoji": "🌱",
               "lead": "Return minerals:",
-              "text": "**mineral ions** such as nitrate and phosphate go back into the soil for plant roots to take up."
+              "text": "**mineral ions** such as nitrate and phosphate go back into the soil."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "Used again:",
+              "text": "leaves take in the carbon dioxide by diffusion, for **photosynthesis**. Roots take up the ions by active transport: nitrate to make proteins, phosphate to make DNA."
             }
           ]
         },
@@ -121,7 +155,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the three factors that change how fast decay happens: temperature, water and oxygen."
+          "text": "This stop covers the three main factors that change how fast decay happens: temperature, water and oxygen."
         },
         {
           "type": "rows",
@@ -139,7 +173,7 @@
             {
               "emoji": "🔥",
               "lead": "Too hot:",
-              "text": "the decomposers' enzymes **denature** and the microorganisms die, so decay slows and then stops."
+              "text": "the decomposers' enzymes **denature** (their active sites change shape, so they stop working) and the microorganisms die. Decay slows, then stops. A very low pH can do this too."
             },
             {
               "emoji": "💧",
@@ -159,78 +193,95 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "These made-up results show how temperature changes the rate. The upright line marks the **optimum**, the temperature where decay is fastest."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A sketch of the rate of decay against temperature. The rate rises as the temperature rises, peaks at an optimum, then falls quickly as the enzymes denature.",
-            "x": {
-              "label": "Temperature",
-              "min": 0,
-              "max": 80,
-              "ticks": [],
-              "unit": "°C"
-            },
-            "y": {
-              "label": "Rate of decay"
-            },
-            "series": [
-              {
-                "name": "Rate of decay",
-                "points": [
-                  [
-                    0,
-                    0.03
-                  ],
-                  [
-                    10,
-                    0.15
-                  ],
-                  [
-                    20,
-                    0.35
-                  ],
-                  [
-                    30,
-                    0.6
-                  ],
-                  [
-                    40,
-                    0.88
-                  ],
-                  [
-                    45,
-                    1
-                  ],
-                  [
-                    50,
-                    0.9
-                  ],
-                  [
-                    60,
-                    0.45
-                  ],
-                  [
-                    70,
-                    0.08
-                  ],
-                  [
-                    75,
-                    0.02
+            "kind": "figure",
+            "title": "Rate of decay at different temperatures",
+            "alt": "A line graph of mass lost in grams per day against temperature. The curve rises from 0.2 at 0 °C to a peak of 9 at 45 °C, marked by an upright line, then falls quickly to 3.4 at 60 °C and 0 at 80 °C.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 80,
+                "step": 10
+              },
+              "y": {
+                "title": "mass lost in g per day",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "rate of decay",
+                  "points": [
+                    [
+                      0,
+                      0.2
+                    ],
+                    [
+                      10,
+                      1.2
+                    ],
+                    [
+                      20,
+                      3
+                    ],
+                    [
+                      30,
+                      5.6
+                    ],
+                    [
+                      40,
+                      8.4
+                    ],
+                    [
+                      45,
+                      9
+                    ],
+                    [
+                      50,
+                      8.2
+                    ],
+                    [
+                      60,
+                      3.4
+                    ],
+                    [
+                      70,
+                      0.6
+                    ],
+                    [
+                      80,
+                      0
+                    ]
                   ]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 45,
-                "label": "Optimum"
-              }
-            ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    45,
+                    0
+                  ],
+                  "to": [
+                    45,
+                    9
+                  ]
+                }
+              ]
+            }
           }
         },
         {
           "type": "paragraph",
-          "text": "The sketch shows the shape only. The best temperature depends on which decomposers are there."
+          "text": "Above the optimum the rate falls fast, because enzymes are denaturing. The best temperature depends on which decomposers are there."
         },
         {
           "type": "mistakes",
@@ -255,7 +306,7 @@
           "options": [
             "Dry hay has no carbon in it",
             "The barn is too hot for enzymes",
-            "Decomposers need water to grow and carry out their reactions"
+            "Decomposers need water to grow"
           ],
           "answer": 2,
           "right": "Right. Without water, decomposers can't grow or carry out reactions.",
@@ -285,7 +336,7 @@
             {
               "emoji": "🔄",
               "lead": "Keep it airy:",
-              "text": "turning the heap mixes in **oxygen** for aerobic respiration."
+              "text": "turning the heap mixes in **oxygen** for aerobic respiration. Gaps in the sides of a bin let air in and extra water out."
             },
             {
               "emoji": "💧",
@@ -300,7 +351,7 @@
             {
               "emoji": "✂️",
               "lead": "Chop it small:",
-              "text": "smaller pieces have a bigger **surface area** for enzymes to work on."
+              "text": "smaller pieces have a bigger total **surface area** for enzymes to work on."
             }
           ]
         },
@@ -350,6 +401,106 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "Decomposers release heat as they respire, so the temperature of a heap shows how fast it is decaying. This graph has made-up results for two heaps."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Temperature inside two compost heaps",
+            "alt": "A line graph of temperature against time over 42 days. The airy heap warms from 18 °C to 48 °C by day 14, then cools to 21 °C. The sealed heap stays between 18 °C and 25 °C.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in days",
+                "min": 0,
+                "max": 42,
+                "step": 7
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "airy",
+                  "points": [
+                    [
+                      0,
+                      18
+                    ],
+                    [
+                      7,
+                      40
+                    ],
+                    [
+                      14,
+                      48
+                    ],
+                    [
+                      21,
+                      42
+                    ],
+                    [
+                      28,
+                      33
+                    ],
+                    [
+                      35,
+                      26
+                    ],
+                    [
+                      42,
+                      21
+                    ]
+                  ]
+                },
+                {
+                  "name": "sealed",
+                  "points": [
+                    [
+                      0,
+                      18
+                    ],
+                    [
+                      7,
+                      20
+                    ],
+                    [
+                      14,
+                      23
+                    ],
+                    [
+                      21,
+                      25
+                    ],
+                    [
+                      28,
+                      24
+                    ],
+                    [
+                      35,
+                      22
+                    ],
+                    [
+                      42,
+                      20
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The airy heap heats up because aerobic respiration releases a lot of energy. It cools as less is left to decay, so respiration slows. In the sealed heap, **anaerobic** respiration releases much less energy."
+        },
+        {
           "type": "quick-check",
           "q": "Grass cuttings are squashed into a sealed bag. Which gas is the slow decay inside most likely to make?",
           "options": [
@@ -372,7 +523,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "As material decays, its mass goes down. The rate of decay is how much mass is lost in each unit of time."
+          "text": "As material decays, its mass goes down, mostly because carbon leaves as carbon dioxide. The rate of decay is how much mass is lost in each unit of time."
         },
         {
           "type": "equation",
@@ -392,6 +543,10 @@
               "label": "Time (days)"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph shows made-up results for a bag of grass cuttings, weighed every 6 days."
         },
         {
           "type": "diagram",
@@ -477,25 +632,54 @@
         },
         {
           "type": "subheading",
+          "text": "Planning an investigation"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎯",
+              "lead": "Change one thing:",
+              "text": "such as the temperature. Keep the rest the same: the type, size and mass of the pieces, and the water, air and soil around them."
+            },
+            {
+              "emoji": "☀️",
+              "lead": "Weigh it dry:",
+              "text": "some of the mass lost may be water, and losing water isn't decay."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Repeat it:",
+              "text": "use several bags, leave out any anomalies (results that don't fit) and take a mean."
+            },
+            {
+              "emoji": "🥛",
+              "lead": "Milk is different:",
+              "text": "decay makes acids in it, so measure how fast its pH falls instead of its mass."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
           "text": "Drawing the graph yourself"
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Axes",
-              "text": "Time goes on the x-axis, because you chose it. Mass goes on the y-axis. Label both with units."
+              "lead": "Axes.",
+              "text": "Time goes on the x-axis, because you choose when to weigh. Mass goes on the y-axis. Label both with units."
             },
             {
-              "lead": "Scale",
+              "lead": "Scale.",
               "text": "Pick even steps (1, 2, 5 or 10 per square) so the points fill more than half the grid."
             },
             {
-              "lead": "Plot",
+              "lead": "Plot.",
               "text": "Mark each point with a small, neat cross."
             },
             {
-              "lead": "Line",
+              "lead": "Line.",
               "text": "Draw a smooth curve or straight line of best fit through the points. A steeper line means faster decay."
             }
           ]
@@ -572,10 +756,10 @@
     },
     {
       "q": "Explain why garden waste decays faster when it is chopped into small pieces.",
-      "a": "Small pieces have a bigger surface area, so decomposers and their enzymes can reach more of the material at once.",
+      "a": "Small pieces have a bigger total surface area, so decomposers and their enzymes can reach more of the material at once.",
       "marks": 2,
       "points": [
-        "Bigger **surface area**.",
+        "Bigger total **surface area**.",
         "More of the material is exposed to decomposers and their **enzymes**, so it is digested faster."
       ]
     },
@@ -645,20 +829,20 @@
               "type": "steps",
               "items": [
                 {
-                  "lead": "Set up",
-                  "text": "Put the same volume of fresh milk in each of several tubes, with a few drops of indicator or a pH probe."
+                  "lead": "Set up.",
+                  "text": "Put the same volume of fresh milk in each of several tubes. Add a few drops of universal indicator, or use a pH meter."
                 },
                 {
-                  "lead": "Temperatures",
-                  "text": "Keep each tube at a different temperature in a water bath.",
+                  "lead": "Temperatures.",
+                  "text": "Keep each tube in its own water bath, each at a different temperature.",
                   "why": "Temperature is the only thing you change."
                 },
                 {
-                  "lead": "Measure",
+                  "lead": "Measure.",
                   "text": "Read the pH of each tube at regular times."
                 },
                 {
-                  "lead": "Compare",
+                  "lead": "Compare.",
                   "text": "The faster the pH falls, the faster the milk is decaying."
                 }
               ]
@@ -669,19 +853,28 @@
                 {
                   "emoji": "🧈",
                   "lead": "Why the pH falls:",
-                  "text": "bacteria break down the **lipids** in milk into **fatty acids**, which lower the pH."
+                  "text": "bacteria break down the **lipids** in milk into **fatty acids**, which lower the pH. It stops falling once the lipids are used up."
                 },
                 {
                   "emoji": "🌡️",
                   "lead": "Warmer:",
-                  "text": "enzymes are more active and more bacteria are made, so fatty acids are made faster."
+                  "text": "enzymes are more active and bacteria multiply faster. The lipids are broken down faster, so fatty acids are made faster."
                 },
                 {
                   "emoji": "⚖️",
                   "lead": "Keep the same:",
-                  "text": "volume and type of milk, its starting pH, and the time between readings."
+                  "text": "the volume, type and age of the milk, its starting pH, and the time between readings."
+                },
+                {
+                  "emoji": "📈",
+                  "lead": "Make it better:",
+                  "text": "test more temperatures, read the pH more often, and repeat each one to find a mean."
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "This graph shows made-up results at two of the temperatures."
             },
             {
               "type": "diagram",
@@ -786,7 +979,7 @@
                 {
                   "emoji": "🌾",
                   "lead": "Leftovers:",
-                  "text": "the remaining sludge can be spread on fields as a fertiliser."
+                  "text": "the sludge that is left still holds **mineral ions**, so it is spread on fields as a fertiliser."
                 }
               ]
             },
@@ -795,8 +988,8 @@
               "q": "Why must a biogas generator be sealed from the air?",
               "options": [
                 "Oxygen would cool the tank",
-                "Methane is made only by anaerobic decay",
-                "Air would add more decomposers"
+                "Methane forms only without oxygen",
+                "Air would bring in more decomposers"
               ],
               "answer": 1,
               "right": "Right. Methane comes from decay without oxygen.",
@@ -839,7 +1032,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Food decays when decomposers grow on it. Preserving food takes away one thing they need."
+              "text": "Food decays when decomposers grow on it. Preserving food takes away something they need, or kills them."
             },
             {
               "type": "rows",
@@ -856,13 +1049,18 @@
                 },
                 {
                   "emoji": "🍇",
-                  "lead": "Drying:",
-                  "text": "removes **water**, which decomposers need to grow and carry out reactions."
+                  "lead": "Drying or salting:",
+                  "text": "removes **water**, which decomposers need to grow and carry out reactions. Salt draws it out by osmosis."
+                },
+                {
+                  "emoji": "🛍️",
+                  "lead": "Vacuum packing:",
+                  "text": "removes **oxygen**, so aerobic decomposers can't respire. Filling a pack with nitrogen does the same job."
                 },
                 {
                   "emoji": "🥫",
-                  "lead": "Vacuum packing and canning:",
-                  "text": "remove **oxygen**, so aerobic decomposers can't respire."
+                  "lead": "Canning:",
+                  "text": "heat kills the decomposers, and the sealed can keeps air and new ones out."
                 }
               ]
             },
@@ -910,7 +1108,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "327f9481-a4f4-4aef-96b7-e5367376e6cb",
       "f52db4cd-aefb-4424-959d-411f92aa1fdf",

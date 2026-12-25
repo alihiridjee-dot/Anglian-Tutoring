@@ -107,11 +107,43 @@
         },
         {
           "type": "paragraph",
+          "text": "Plot the rate against [A] and each order has its own shape. Zero order is flat, first order is a straight line through the origin, and second order is a curve that gets steeper."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Rate against concentration for three orders. Zero order is a flat line. First order is a straight line through the origin. Second order is a curve through the origin that gets steeper.",
+            "x": { "label": "Concentration of A", "min": 0, "max": 1.4, "ticks": [0] },
+            "y": { "label": "Initial rate" },
+            "series": [
+              { "name": "Zero order", "points": [[0, 0.35], [0.25, 0.35], [0.5, 0.35], [0.75, 0.35], [1, 0.35]] },
+              { "name": "First order", "points": [[0, 0], [0.25, 0.23], [0.5, 0.46], [0.75, 0.69], [1, 0.92]] },
+              { "name": "Second order", "points": [[0, 0], [0.25, 0.039], [0.5, 0.155], [0.75, 0.349], [1, 0.62]] }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
           "text": "Orders come **only from experiments**. The numbers in the balanced equation don't tell you them."
         },
         {
           "type": "paragraph",
-          "text": "For example, 2-bromo-2-methylpropane reacts with hydroxide ions one to one, yet rate = k[(CH₃)₃CBr]. The reaction is zero order with respect to OH⁻."
+          "text": "For example, 2-bromo-2-methylpropane reacts with hydroxide ions one to one."
+        },
+        {
+          "type": "equation",
+          "label": "Balanced equation",
+          "formula": "(CH₃)₃CBr + OH⁻ → (CH₃)₃COH + Br⁻"
+        },
+        {
+          "type": "equation",
+          "label": "Rate equation, from experiments",
+          "formula": "rate = k[(CH₃)₃CBr]"
+        },
+        {
+          "type": "paragraph",
+          "text": "[OH⁻] is not in the rate equation, so the reaction is **zero order** with respect to OH⁻."
         },
         {
           "type": "mistakes",
@@ -131,6 +163,10 @@
           ]
         },
         {
+          "type": "tip",
+          "text": "A reactant in **large excess** also looks zero order. To explain why, say that its concentration stays almost constant."
+        },
+        {
           "type": "quick-check",
           "q": "A reaction is second order in C. [C] is halved. What happens to the rate?",
           "options": ["It halves", "It falls to a quarter", "It stays the same"],
@@ -146,14 +182,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In the initial-rates method you do several runs with different starting concentrations, and measure the rate right at the start of each."
+          "text": "In the initial-rates method you do several runs with different starting concentrations. For each one you measure the **initial rate**: the rate right at the start, while you still know every concentration."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Pick two runs",
-              "text": "where only one concentration changes.",
+              "lead": "Pick two runs.",
+              "text": "Choose a pair where only one concentration changes.",
               "why": "Then the change in rate is caused by that reactant alone."
             },
             {
@@ -165,18 +201,22 @@
               "text": "Same factor: first order. Factor squared: second order. Rate unchanged: zero order."
             },
             {
-              "lead": "If two change at once,",
-              "text": "take out the effect of the order you already know, and see what is left."
+              "lead": "Handle two changes.",
+              "text": "If two concentrations change at once, take out the effect of the order you already know, and see what is left."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Try it on these three runs of a reaction between P and Q."
         },
         {
           "type": "table",
           "columns": ["Run", "[P] / mol dm⁻³", "[Q] / mol dm⁻³", "Initial rate / mol dm⁻³ s⁻¹"],
           "rows": [
-            ["1", "0.050", "0.10", "1.2 × 10⁻⁴"],
-            ["2", "0.050", "0.40", "4.8 × 10⁻⁴"],
-            ["3", "0.150", "0.20", "2.16 × 10⁻³"]
+            ["Run 1", "0.050", "0.10", "1.2 × 10⁻⁴"],
+            ["Run 2", "0.050", "0.40", "4.8 × 10⁻⁴"],
+            ["Run 3", "0.150", "0.20", "2.16 × 10⁻³"]
           ]
         },
         {
@@ -190,7 +230,7 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes credit each order only with its evidence: the factor the concentration changed by and the factor the rate changed by. Say which runs you compared so the examiner can follow you."
+          "text": "When you are asked to explain an order, give its evidence: the factor the concentration changed by and the factor the rate changed by. Say which runs you compared so the examiner can follow you."
         },
         {
           "type": "quick-check",
@@ -224,19 +264,25 @@
           "text": "Units of k"
         },
         {
+          "type": "fraction",
+          "lhs": "Units of k =",
+          "top": "mol dm⁻³ s⁻¹",
+          "bottom": "(mol dm⁻³)³"
+        },
+        {
           "type": "steps",
           "items": [
             {
               "lead": "Write units in.",
-              "text": "k = (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³, one lot of mol dm⁻³ for each power."
+              "text": "The units of rate go on top. Below goes one mol dm⁻³ for each power: here, three."
             },
             {
               "lead": "Cancel.",
-              "text": "One mol dm⁻³ cancels, leaving 1 ÷ (mol dm⁻³)² × s⁻¹."
+              "text": "One mol dm⁻³ cancels from each line. That leaves s⁻¹ on top and (mol dm⁻³)² below."
             },
             {
               "lead": "Flip the powers.",
-              "text": "k = 0.48 **dm⁶ mol⁻² s⁻¹**."
+              "text": "Squared out, the bottom is mol² dm⁻⁶. On the top line its powers change sign, so k = 0.48 **dm⁶ mol⁻² s⁻¹**."
             }
           ]
         },
@@ -252,7 +298,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Each extra order adds dm³ mol⁻¹. So the units of k also tell you the overall order."
+          "text": "Each extra order multiplies the units by dm³ mol⁻¹. If the rate is per minute, write min⁻¹ in place of s⁻¹. The units of k also tell you the overall order:"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Say k is in dm³ mol⁻¹ s⁻¹.",
+            "rate ÷ k = (mol dm⁻³ s⁻¹) ÷ (dm³ mol⁻¹ s⁻¹) = mol² dm⁻⁶",
+            "That is concentration **squared**, so the reaction is second order overall."
+          ]
         },
         {
           "type": "subheading",
@@ -266,10 +320,10 @@
           "type": "worked",
           "items": [
             "New rate: [P] = 0.080 and [Q] = 0.25 mol dm⁻³.",
-            "rate = 0.48 × 0.080² × 0.25 = **0.000768** mol dm⁻³ s⁻¹",
+            "rate = 0.48 × 0.080² × 0.25 = 7.68 × 10⁻⁴, so **7.7 × 10⁻⁴** mol dm⁻³ s⁻¹",
             "Missing concentration: rate = 1.2 × 10⁻³ mol dm⁻³ s⁻¹ with [Q] = 0.10 mol dm⁻³.",
             "[P]² = 1.2 × 10⁻³ ÷ (0.48 × 0.10) = 0.025",
-            "[P] = square root of 0.025 = **0.158** mol dm⁻³"
+            "[P] = square root of 0.025 = 0.158, so **0.16** mol dm⁻³"
           ]
         },
         {
@@ -312,6 +366,13 @@
           "text": "A rearrangement upside down loses the method mark. Write k = rate ÷ (…) before putting in numbers."
         },
         {
+          "type": "list",
+          "items": [
+            "k changes with temperature: a higher temperature gives a larger k.",
+            "Changing a concentration does not change k; it changes the rate."
+          ]
+        },
+        {
           "type": "quick-check",
           "q": "Which change alters the value of k?",
           "options": ["Doubling [P]", "Raising the temperature", "Halving [Q]"],
@@ -327,7 +388,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Three more terms go with rate equations. The next notes use them in full."
+          "text": "Three more terms go with rate equations. Two of them are about the **mechanism**: the series of steps by which a reaction happens."
         },
         {
           "type": "definitions",
@@ -344,13 +405,6 @@
               "term": "Intermediate",
               "meaning": "A species made in one step of a mechanism and used up in a later one."
             }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "k changes with temperature: a higher temperature gives a larger k.",
-            "Changing a concentration does not change k; it changes the rate."
           ]
         },
         {
@@ -377,12 +431,12 @@
     },
     {
       "q": "rate = k[G]²[H]. Give the overall order and the units of k. The rate is in mol dm⁻³ s⁻¹.",
-      "a": "Overall order 3. k = rate ÷ [G]²[H], so units are (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³ = dm⁶ mol⁻² s⁻¹.",
+      "a": "Overall order 3. k = rate ÷ ([G]²[H]), so units are (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³ = dm⁶ mol⁻² s⁻¹.",
       "marks": 2,
       "points": ["Overall order **3**.", "k in **dm⁶ mol⁻² s⁻¹**."]
     },
     {
-      "q": "In run 1, [S] = 0.020 and [T] = 0.10 mol dm⁻³. In run 2, [S] = 0.060 and [T] = 0.10. In run 3, [S] = 0.020 and [T] = 0.30. The rates are 5.0 × 10⁻⁵, 5.0 × 10⁻⁵ and 4.5 × 10⁻⁴ mol dm⁻³ s⁻¹. Deduce the rate equation.",
+      "q": "Deduce the rate equation from these runs. Concentrations are in mol dm⁻³ and rates in mol dm⁻³ s⁻¹.\n\nRun | [S] | [T] | Initial rate\nRun 1 | 0.020 | 0.10 | 5.0 × 10⁻⁵\nRun 2 | 0.060 | 0.10 | 5.0 × 10⁻⁵\nRun 3 | 0.020 | 0.30 | 4.5 × 10⁻⁴",
       "a": "Runs 1 and 2: [S] × 3, rate unchanged, so zero order in S. Runs 1 and 3: [T] × 3, rate × 9, so second order in T. rate = k[T]².",
       "marks": 3,
       "points": [
@@ -413,7 +467,7 @@
       "worked_example": {
         "exemplar_id": "a8192971-b3a0-4f9f-940d-f7d85226bb01",
         "source": "OCR jun 2025, Paper 1, Q18(b)",
-        "question": "Nitrogen monoxide reacts with oxygen: 2NO(g) + O₂(g) → 2NO₂(g)\n\nResults at a constant temperature:\n\nExperiment 1: [NO] 0.040, [O₂] 0.035 mol dm⁻³, rate 7.45 × 10⁻⁴ mol dm⁻³ s⁻¹\n\nExperiment 2: [NO] 0.040, [O₂] 0.070 mol dm⁻³, rate 1.49 × 10⁻³ mol dm⁻³ s⁻¹\n\nExperiment 3: [NO] 0.060, [O₂] 0.035 mol dm⁻³, rate 1.68 × 10⁻³ mol dm⁻³ s⁻¹\n\n**Determine the orders with respect to NO and O₂. Explain your reasoning. Determine the rate equation and calculate the rate constant, k, including units.**",
+        "question": "Nitrogen monoxide reacts with oxygen: 2NO(g) + O₂(g) → 2NO₂(g)\n\nResults at a constant temperature:\n\nExperiment | [NO] / mol dm⁻³ | [O₂] / mol dm⁻³ | Rate / mol dm⁻³ s⁻¹\nExperiment 1 | 0.040 | 0.035 | 7.45 × 10⁻⁴\nExperiment 2 | 0.040 | 0.070 | 1.49 × 10⁻³\nExperiment 3 | 0.060 | 0.035 | 1.68 × 10⁻³\n\n**Determine the orders with respect to NO and O₂. Explain your reasoning. Determine the rate equation and calculate the rate constant, k, including units.**",
         "marks": 5,
         "think": [
           "Experiments 1 and 2: only [O₂] changes. Compare the factors.",
@@ -435,7 +489,7 @@
       "worked_example": {
         "exemplar_id": "b1dde576-0079-4fa2-acfd-0cf01f8f8790",
         "source": "EDEXCEL jun 2017, Paper 2, Q9(b)(ii)",
-        "question": "The initial rates method was used to investigate the orders with respect to reactants X, Y and Z. Initial concentrations in mol dm⁻³, rates in mol dm⁻³ s⁻¹:\n\nRun 1: X 0.00100, Y 0.00300, Z 0.00600, rate 2.17 × 10⁻⁶\n\nRun 2: X 0.00100, Y 0.00600, Z 0.00600, rate 8.68 × 10⁻⁶\n\nRun 3: X 0.00050, Y 0.00600, Z 0.00600, rate 4.34 × 10⁻⁶\n\nRun 4: X 0.00300, Y 0.00300, Z 0.00300, rate 6.51 × 10⁻⁶\n\nThe reaction is first order in X, second order in Y and zero order in Z.\n\n**Give the rate equation for the reaction and hence calculate the rate constant, k, to an appropriate number of significant figures. Include units in your answer.**",
+        "question": "The initial rates method was used to investigate the orders with respect to reactants X, Y and Z. Initial concentrations in mol dm⁻³, rates in mol dm⁻³ s⁻¹:\n\nRun | X | Y | Z | Initial rate\nRun 1 | 0.00100 | 0.00300 | 0.00600 | 2.17 × 10⁻⁶\nRun 2 | 0.00100 | 0.00600 | 0.00600 | 8.68 × 10⁻⁶\nRun 3 | 0.00050 | 0.00600 | 0.00600 | 4.34 × 10⁻⁶\nRun 4 | 0.00300 | 0.00300 | 0.00300 | 6.51 × 10⁻⁶\n\nThe reaction is first order in X, second order in Y and zero order in Z.\n\n**Give the rate equation for the reaction and hence calculate the rate constant, k, to an appropriate number of significant figures. Include units in your answer.**",
         "marks": 4,
         "think": [
           "Write the rate equation from the three orders; Z can be left out.",
@@ -452,7 +506,7 @@
       },
       "extra": [
         {
-          "heading": "Two more terms",
+          "heading": "Activation energy and catalysts",
           "stop": { "emoji": "🧪", "word": "Eₐ and catalysts" },
           "blocks": [
             {
@@ -530,16 +584,20 @@
             {
               "type": "worked",
               "items": [
-                "A = 4.0 × 10¹⁰ s⁻¹, Eₐ = 75 kJ mol⁻¹ = 75 000 J mol⁻¹, T = 320 K.",
+                "A = 4.00 × 10¹⁰ s⁻¹, Eₐ = 75.0 kJ mol⁻¹ = 75 000 J mol⁻¹, T = 320 K.",
                 "Eₐ ÷ RT = 75 000 ÷ (8.31 × 320) = 28.204",
-                "e^(−28.204) = 5.639 × 10⁻¹³",
-                "k = 4.0 × 10¹⁰ × 5.639 × 10⁻¹³ = **2.26 × 10⁻² s⁻¹**",
+                "e^(−28.204) = 5.64 × 10⁻¹³",
+                "k = 4.00 × 10¹⁰ × 5.64 × 10⁻¹³ = **2.26 × 10⁻² s⁻¹**",
                 "At 330 K the same sum gives 5.30 × 10⁻² s⁻¹: a 10 K rise more than doubles k."
               ]
             },
             {
               "type": "subheading",
               "text": "The straight-line form"
+            },
+            {
+              "type": "paragraph",
+              "text": "Take natural logs (ln) of both sides and you get the equation of a straight line."
             },
             {
               "type": "equation",
@@ -567,6 +625,81 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Here is the reaction worked out above, at five temperatures from 300 K to 340 K."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "ln k against 1/T",
+                "alt": "Five points on a straight line that slopes down, from −1.76 at 1/T = 2.90 × 10⁻³ K⁻¹ to −6.27 at 3.40 × 10⁻³ K⁻¹.",
+                "brief": {
+                  "kind": "scatter",
+                  "x": {
+                    "title": "1/T in 10⁻³ K⁻¹",
+                    "min": 2.9,
+                    "max": 3.4,
+                    "step": 0.1
+                  },
+                  "y": {
+                    "title": "ln k",
+                    "min": -7,
+                    "max": -1,
+                    "step": 1
+                  },
+                  "series": [
+                    {
+                      "name": "ln k",
+                      "points": [
+                        [
+                          2.94,
+                          -2.13
+                        ],
+                        [
+                          3.03,
+                          -2.94
+                        ],
+                        [
+                          3.13,
+                          -3.79
+                        ],
+                        [
+                          3.23,
+                          -4.7
+                        ],
+                        [
+                          3.33,
+                          -5.67
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        2.9,
+                        -1.76
+                      ],
+                      "to": [
+                        3.4,
+                        -6.27
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The point for 330 K: 1/T = 1 ÷ 330 = 0.00303 K⁻¹, which is 3.03 on this axis, and ln k = ln(5.30 × 10⁻²) = −2.94",
+                "Two points far apart on the line: (0.00290, −1.76) and (0.00340, −6.27)",
+                "Gradient = (−6.27 + 1.76) ÷ (0.00340 − 0.00290) = −9020 K",
+                "Eₐ = 9020 × 8.31 = 74 956 J mol⁻¹ = **75.0 kJ mol⁻¹**"
+              ]
+            },
+            {
               "type": "diagram",
               "diagram": {
                 "kind": "practice",
@@ -579,6 +712,22 @@
                   "Divide by 1000: Eₐ = **{answer}** kJ mol⁻¹"
                 ]
               }
+            },
+            {
+              "type": "paragraph",
+              "text": "If you are given ln A, you don't need a graph. One value of k and its temperature are enough."
+            },
+            {
+              "type": "equation",
+              "label": "Log form, rearranged",
+              "formula": "Eₐ = RT(ln A − ln k)"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "ln A = 24.41 and k = 2.26 × 10⁻² s⁻¹ at 320 K, so ln k = −3.79",
+                "Eₐ = 8.31 × 320 × (24.41 + 3.79) = 74 989 J mol⁻¹ = **75.0 kJ mol⁻¹**"
+              ]
             },
             {
               "type": "mistakes",
@@ -610,7 +759,7 @@
       "worked_example": {
         "exemplar_id": "81a8ce60-bd8a-4148-b861-b68492552645",
         "source": "CAMBRIDGE jun 2024, Paper 42, Q5(a)(i)",
-        "question": "Nitrosyl chloride forms from nitrogen monoxide and chlorine: 2NO + Cl₂ → 2NOCl\n\nInitial rates, in mol dm⁻³ min⁻¹:\n\nExperiment 1: [NO] 0.0250, [Cl₂] 0.0150 mol dm⁻³, rate 3.68 × 10⁻²\n\nExperiment 2: [NO] 0.0750, [Cl₂] 0.0150 mol dm⁻³, rate 3.32 × 10⁻¹\n\nExperiment 3: [NO] 0.0500, [Cl₂] 0.0600 mol dm⁻³, rate 5.89 × 10⁻¹\n\n**Use the data to deduce the rate equation for this reaction. Explain your reasoning.**",
+        "question": "Nitrosyl chloride forms from nitrogen monoxide and chlorine: 2NO + Cl₂ → 2NOCl\n\nThe initial rate is measured from different starting concentrations:\n\nExperiment | [NO] / mol dm⁻³ | [Cl₂] / mol dm⁻³ | Initial rate / mol dm⁻³ min⁻¹\nExperiment 1 | 0.0250 | 0.0150 | 3.68 × 10⁻²\nExperiment 2 | 0.0750 | 0.0150 | 3.32 × 10⁻¹\nExperiment 3 | 0.0500 | 0.0600 | 5.89 × 10⁻¹\n\n**Use the data to deduce the rate equation for this reaction. Explain your reasoning.**",
         "marks": 3,
         "think": [
           "Experiments 1 and 2: only [NO] changes, by 3. The rate changes by 9.",
@@ -631,20 +780,114 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You can also find an order from a graph, or from half-lives. The rate graphs note shows how to draw and measure them."
+              "text": "You can also find an order from a graph. The stop on what each order means shows rate against concentration. This is the other kind, concentration against time. The rate graphs note shows how to draw and measure both."
             },
             {
               "type": "diagram",
               "diagram": {
-                "kind": "line-graph",
-                "alt": "Rate against concentration for three orders. Zero order is a flat line. First order is a straight line through the origin. Second order is a curve through the origin that gets steeper.",
-                "x": { "label": "Concentration of A", "min": 0, "max": 1, "ticks": [0, 0.25, 0.5, 0.75, 1] },
-                "y": { "label": "Initial rate" },
-                "series": [
-                  { "name": "Zero order", "points": [[0, 0.45], [0.25, 0.45], [0.5, 0.45], [0.75, 0.45], [1, 0.45]] },
-                  { "name": "First order", "points": [[0, 0], [0.25, 0.225], [0.5, 0.45], [0.75, 0.675], [1, 0.9]] },
-                  { "name": "Second order", "points": [[0, 0], [0.25, 0.056], [0.5, 0.225], [0.75, 0.506], [1, 0.9]] }
-                ]
+                "kind": "figure",
+                "title": "First and second order half-lives",
+                "alt": "Two curves of [A] against time, both from 0.80 mol dm⁻³. Both reach 0.40 at 45 s. The first-order curve reaches 0.20 at 90 s and the second-order curve not until 135 s.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "time in s",
+                    "min": 0,
+                    "max": 180,
+                    "step": 45
+                  },
+                  "y": {
+                    "title": "[A] in mol dm⁻³",
+                    "min": 0,
+                    "max": 0.8,
+                    "step": 0.2
+                  },
+                  "series": [
+                    {
+                      "name": "First order",
+                      "points": [
+                        [
+                          0,
+                          0.8
+                        ],
+                        [
+                          22.5,
+                          0.57
+                        ],
+                        [
+                          45,
+                          0.4
+                        ],
+                        [
+                          67.5,
+                          0.28
+                        ],
+                        [
+                          90,
+                          0.2
+                        ],
+                        [
+                          112.5,
+                          0.14
+                        ],
+                        [
+                          135,
+                          0.1
+                        ],
+                        [
+                          157.5,
+                          0.07
+                        ],
+                        [
+                          180,
+                          0.05
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "Second order",
+                      "points": [
+                        [
+                          0,
+                          0.8
+                        ],
+                        [
+                          22.5,
+                          0.53
+                        ],
+                        [
+                          45,
+                          0.4
+                        ],
+                        [
+                          67.5,
+                          0.32
+                        ],
+                        [
+                          90,
+                          0.27
+                        ],
+                        [
+                          112.5,
+                          0.23
+                        ],
+                        [
+                          135,
+                          0.2
+                        ],
+                        [
+                          157.5,
+                          0.18
+                        ],
+                        [
+                          180,
+                          0.16
+                        ]
+                      ]
+                    }
+                  ],
+                  "curve": true
+                }
               }
             },
             {
@@ -658,18 +901,18 @@
                 {
                   "emoji": "📏",
                   "lead": "First order:",
-                  "text": "rate–concentration is a straight line through the origin; concentration–time is a curve with a **constant half-life**."
+                  "text": "rate–concentration is a straight line through the origin; concentration–time is a curve with a **constant half-life**, here 45 s each time."
                 },
                 {
                   "emoji": "⤴️",
                   "lead": "Second order:",
-                  "text": "rate–concentration is a curve getting steeper; on concentration–time, each half-life is longer than the last."
+                  "text": "rate–concentration is a curve getting steeper; on concentration–time, each half-life is longer than the last, here 45 s and then 90 s."
                 }
               ]
             },
             {
               "type": "equation",
-              "label": "Rate constant from half-life (first order)",
+              "label": "First-order rate constant",
               "formula": "k = 0.693 / t½",
               "arrows": [
                 { "point": "k", "label": "Rate constant (s⁻¹)" },
@@ -679,9 +922,13 @@
             {
               "type": "worked",
               "items": [
-                "A first-order reaction has t½ = 45 s.",
-                "k = 0.693 ÷ 45 = **0.0154 s⁻¹**"
+                "The first-order curve has t½ = 45 s.",
+                "k = 0.693 ÷ 45 = 0.0154, so **0.015 s⁻¹**"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "This also works for a reaction that is first order in A when every other reactant is in **large excess**. Their concentrations stay almost constant, so under these conditions the reaction is first order overall."
             },
             {
               "type": "quick-check",
@@ -701,7 +948,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "f9a23e9a-f80d-4674-bab8-14006a186fcf",
       "5833d644-3521-4de2-9bc8-c8d85b8ba47e",

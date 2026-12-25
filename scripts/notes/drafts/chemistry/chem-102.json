@@ -3,7 +3,7 @@
   "concept_id": "chem-102",
   "subject": "chemistry",
   "title": "Biological methods of metal extraction",
-  "key_idea": "(Higher tier) Rich copper ores are running out, so we use living things to work low-grade ores. In **phytomining**, plants absorb metal ions and are burned to ash. In **bioleaching**, bacteria make a leachate solution. Scrap iron or electrolysis then gives the metal.",
+  "key_idea": "(Higher tier) Rich copper ores are running out, so we use living things to get copper from low-grade ores. In **phytomining**, plants absorb metal ions and are burned to ash. In **bioleaching**, bacteria make a leachate solution. Scrap iron or electrolysis then gives the metal.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,11 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most metals come from **ores**: rocks with enough metal compound to be worth extracting. The best copper ores are nearly used up. This note shows how plants and bacteria get copper out of poorer rock."
+          "text": "Most metals come from **ores**: rocks with enough metal compound to be worth extracting. The best copper ores are becoming scarce. This note shows how plants and bacteria get copper out of poorer rock."
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) This whole topic is for the Higher tier only."
+          "text": "(Higher tier) On GCSE courses this whole topic is Higher tier only. On other courses you only need to judge a method from facts you are given."
         },
         {
           "type": "subheading",
@@ -106,6 +106,47 @@
             "Waste rock: 400 − 1 = 399 kg",
             "So for every **1 kg** of copper, almost **400 kg** of rock must be dug up and moved."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The poorer the ore, the worse it gets. Each time the percentage of copper halves, you need twice as much rock."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ore needed for 1 kg of copper",
+            "alt": "A bar chart of mass of ore in kg for each copper in the ore by mass. 2%: 50, 1%: 100, 0.5%: 200, 0.25%: 400.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "copper in the ore by mass",
+                "categories": [
+                  "2%",
+                  "1%",
+                  "0.5%",
+                  "0.25%"
+                ]
+              },
+              "y": {
+                "title": "mass of ore in kg",
+                "min": 0,
+                "max": 400,
+                "step": 50
+              },
+              "series": [
+                {
+                  "name": "ore",
+                  "values": [
+                    50,
+                    100,
+                    200,
+                    400
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -215,6 +256,18 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "How much richer is the ash?"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Say 200 kg of dried plants are 0.5% copper. Copper in them: 200 × 0.5 ÷ 100 = **1 kg**",
+            "Burning leaves 20 kg of ash. The 1 kg of copper is still in it, as copper compounds",
+            "Percentage of copper in the ash: 1 ÷ 20 × 100 = **5%**, ten times the percentage in the plants"
+          ]
+        },
+        {
           "type": "mistakes",
           "items": [
             {
@@ -231,9 +284,9 @@
           "type": "quick-check",
           "q": "In phytomining, what is left after the plants are burned?",
           "options": [
-            "Pure copper metal",
-            "Copper sulfide ore",
-            "An ash containing metal compounds"
+            "Lumps of pure copper metal",
+            "A solution of copper ions",
+            "An ash of metal compounds"
           ],
           "answer": 2,
           "right": "Right. The ash is rich in metal compounds, which then go into solution.",
@@ -299,7 +352,79 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both methods end with a solution of a copper compound. There are two ways to get copper metal from it."
+          "text": "Both methods end with a solution of a copper compound, such as copper sulfate. There are two ways to get copper metal from it: displacement with scrap iron, or electrolysis."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "From low-grade ore to copper",
+            "alt": "A flow diagram of 7 boxes in 5 rows joined by arrows. Top row: Low-grade ore. Next row: Plants, then ash in acid and Bacteria, then leachate. Next row: Copper sulfate solution. Next row: Displacement by iron and Electrolysis. Bottom row: Copper metal. Arrows: from Low-grade ore to Plants, then ash in acid; from Low-grade ore to Bacteria, then leachate; from Plants, then ash in acid to Copper sulfate solution; from Bacteria, then leachate to Copper sulfate solution; from Copper sulfate solution to Displacement by iron; from Copper sulfate solution to Electrolysis; from Displacement by iron to Copper metal; from Electrolysis to Copper metal.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Low-grade ore"
+                ],
+                [
+                  "Plants, then ash in acid",
+                  "Bacteria, then leachate"
+                ],
+                [
+                  "Copper sulfate solution"
+                ],
+                [
+                  "Displacement by iron",
+                  "Electrolysis"
+                ],
+                [
+                  "Copper metal"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Low-grade ore",
+                  "to": "Plants, then ash in acid",
+                  "letter": ""
+                },
+                {
+                  "from": "Low-grade ore",
+                  "to": "Bacteria, then leachate",
+                  "letter": ""
+                },
+                {
+                  "from": "Plants, then ash in acid",
+                  "to": "Copper sulfate solution",
+                  "letter": ""
+                },
+                {
+                  "from": "Bacteria, then leachate",
+                  "to": "Copper sulfate solution",
+                  "letter": ""
+                },
+                {
+                  "from": "Copper sulfate solution",
+                  "to": "Displacement by iron",
+                  "letter": ""
+                },
+                {
+                  "from": "Copper sulfate solution",
+                  "to": "Electrolysis",
+                  "letter": ""
+                },
+                {
+                  "from": "Displacement by iron",
+                  "to": "Copper metal",
+                  "letter": ""
+                },
+                {
+                  "from": "Electrolysis",
+                  "to": "Copper metal",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "subheading",
@@ -307,7 +432,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Iron is **more reactive** than copper, so it pushes copper out of its compound. Scrap iron is cheap and would otherwise be waste."
+          "text": "Iron is **more reactive** than copper, so it **displaces** copper: it pushes copper out of its compound. Scrap iron is cheap and would otherwise be waste."
         },
         {
           "type": "equation",
@@ -409,9 +534,11 @@
         {
           "type": "list",
           "items": [
+            "**True of both**: they save high-grade ore, and they damage the landscape less than mining.",
             "**Carbon neutral**: the carbon dioxide given off when the plants burn was taken in as they grew.",
             "**No sulfur dioxide**: heating sulfide ores in a furnace makes this polluting gas. Bacteria don't.",
-            "**Why phytomining is rare**: high-grade ores are still available, land is needed, it is slow, and the technology is new."
+            "**Why phytomining is rare**: high-grade ores are still available, land is needed, it is slow, and the technology is new.",
+            "**Not only copper**: the same stages are used for other metals, such as nickel and gold."
           ]
         },
         {
@@ -455,7 +582,7 @@
                 "group": 2
               },
               {
-                "text": "Very slow",
+                "text": "Slower than mining",
                 "group": 2
               },
               {
@@ -609,6 +736,6 @@
       "5047f0a6-d23e-4f76-8a18-81254b079392"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-23"
   }
 }

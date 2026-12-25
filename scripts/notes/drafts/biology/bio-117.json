@@ -19,7 +19,7 @@
           "map": [
             { "emoji": "☀️", "lead": "The start line:", "text": "sunlight, where the energy comes from." },
             { "emoji": "🏃", "lead": "The first runner:", "text": "the **producer**, which takes in the energy." },
-            { "emoji": "🪄", "lead": "The baton:", "text": "the **energy** stored in food." },
+            { "emoji": "🪄", "lead": "The baton:", "text": "the **energy** stored in food. One difference: a baton is passed on whole, but only part of the energy is." },
             { "emoji": "🏃‍♀️", "lead": "The next runners:", "text": "the **consumers**, each getting energy by eating the one before." }
           ]
         },
@@ -27,7 +27,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Producer", "meaning": "An organism that makes its own organic nutrients, usually by **photosynthesis** using energy from sunlight. Green plants and algae." },
+            { "term": "Producer", "meaning": "An organism that makes its own organic nutrients, such as glucose, usually by **photosynthesis** using energy from sunlight. Green plants and algae are producers." },
             { "term": "Consumer", "meaning": "An organism that gets its energy by **feeding on other organisms**." },
             { "term": "Predator", "meaning": "A consumer that kills and eats other animals." },
             { "term": "Prey", "meaning": "An animal that is killed and eaten by a predator." }
@@ -36,7 +36,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌱", "lead": "Producers make biomass.", "text": "A plant or alga uses light to make **glucose**, then builds the other molecules it needs from it." },
+            { "emoji": "🌱", "lead": "Producers make biomass.", "text": "Their chlorophyll absorbs light, which they use to make **glucose**. From that they build biomass: the material living things are made of." },
             { "emoji": "🌍", "lead": "Life depends on them.", "text": "Photosynthetic organisms are the producers of **biomass** for life on Earth. Every consumer's food traces back to one." }
           ]
         },
@@ -119,7 +119,8 @@
           "items": [
             { "emoji": "☘️", "lead": "Clover", "text": "is eaten by snails and voles." },
             { "emoji": "🌾", "lead": "Grass", "text": "is eaten by voles and grasshoppers." },
-            { "emoji": "🐦", "lead": "Song thrushes", "text": "eat snails. **Shrews** eat grasshoppers." },
+            { "emoji": "🐦", "lead": "Song thrushes", "text": "eat snails." },
+            { "emoji": "🐁", "lead": "Shrews", "text": "eat grasshoppers." },
             { "emoji": "🦅", "lead": "Kestrels", "text": "eat voles, song thrushes and shrews." }
           ]
         },
@@ -207,7 +208,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Everything in a web depends on everything else. Change the number of one organism and the change spreads along every chain it is part of."
+          "text": "The organisms in a web depend on each other. Change the number of one and the change can spread along every chain it is part of."
         },
         {
           "type": "quick-check",
@@ -225,49 +226,154 @@
       "blocks": [
         { "type": "paragraph", "text": "In a stable community, the numbers of a predator and its prey rise and fall in cycles. This stop covers why, and how to read the graph." },
         {
+          "type": "paragraph",
+          "text": "The graph counts lemmings (the prey) and stoats (the predator) in one place, every two years. The numbers are made up."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Lemming and stoat numbers over 20 years. Lemmings peak at 3 and 13 years. Stoats are always fewer and peak at 5 and 15 years, two years after each lemming peak. Lemmings are lowest at 8 and 18 years, stoats at 10 and 20 years.",
-            "x": { "label": "Time", "min": 0, "max": 20, "ticks": [0, 5, 10, 15, 20], "unit": "years" },
-            "y": { "label": "Number of animals" },
-            "series": [
-              {
-                "name": "Lemmings (prey)",
-                "points": [[0, 0.45], [3, 0.9], [5.5, 0.55], [8, 0.3], [10.5, 0.55], [13, 0.9], [15.5, 0.55], [18, 0.3], [20, 0.45]]
+            "kind": "figure",
+            "title": "Lemmings and stoats over 20 years",
+            "alt": "A line graph of two populations over 20 years. Lemmings peak in years 4 and 14. Stoats are always fewer and peak two years later, in years 6 and 16.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in years",
+                "min": 0,
+                "max": 20,
+                "step": 2
               },
-              {
-                "name": "Stoats (predator)",
-                "points": [[0, 0.1], [2.5, 0.25], [5, 0.4], [7.5, 0.25], [10, 0.1], [12.5, 0.25], [15, 0.4], [17.5, 0.25], [20, 0.1]]
-              }
-            ],
-            "markers": [
-              { "x": 3, "label": "Lemming peak" },
-              { "x": 5, "label": "Stoat peak" }
-            ]
+              "y": {
+                "title": "number",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "lemmings",
+                  "points": [
+                    [
+                      0,
+                      30
+                    ],
+                    [
+                      2,
+                      58
+                    ],
+                    [
+                      4,
+                      90
+                    ],
+                    [
+                      6,
+                      66
+                    ],
+                    [
+                      8,
+                      40
+                    ],
+                    [
+                      10,
+                      28
+                    ],
+                    [
+                      12,
+                      60
+                    ],
+                    [
+                      14,
+                      92
+                    ],
+                    [
+                      16,
+                      68
+                    ],
+                    [
+                      18,
+                      41
+                    ],
+                    [
+                      20,
+                      30
+                    ]
+                  ]
+                },
+                {
+                  "name": "stoats",
+                  "points": [
+                    [
+                      0,
+                      12
+                    ],
+                    [
+                      2,
+                      16
+                    ],
+                    [
+                      4,
+                      30
+                    ],
+                    [
+                      6,
+                      42
+                    ],
+                    [
+                      8,
+                      32
+                    ],
+                    [
+                      10,
+                      18
+                    ],
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      14,
+                      28
+                    ],
+                    [
+                      16,
+                      43
+                    ],
+                    [
+                      18,
+                      33
+                    ],
+                    [
+                      20,
+                      19
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
           }
         },
         {
           "type": "steps",
           "items": [
-            { "lead": "Prey rise.", "text": "Few predators are eating them, so more lemmings survive and breed." },
-            { "lead": "Predators rise.", "text": "There is more food, so more stoats survive and breed.", "why": "Predators take time to breed, so their peak comes after the prey peak." },
-            { "lead": "Prey fall.", "text": "Lots of stoats eat lots of lemmings." },
-            { "lead": "Predators fall.", "text": "There is less food, so stoats starve or breed less. Then the prey can rise again." }
+            { "lead": "Prey rise.", "text": "Few stoats are eating them, so more lemmings survive and breed (years 0 to 4)." },
+            { "lead": "Predators rise.", "text": "There is more food, so more stoats survive and breed (up to year 6).", "why": "Predators take time to breed, so their peak comes after the prey peak." },
+            { "lead": "Prey fall.", "text": "Lots of stoats eat lots of lemmings (years 4 to 10)." },
+            { "lead": "Predators fall.", "text": "There is less food, so stoats starve or breed less (years 6 to 12). Then the prey can rise again." }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "⏱️", "lead": "The lag:", "text": "the **predator peak comes after the prey peak**, and the same goes for the lowest points." },
-            { "emoji": "🔢", "lead": "Fewer predators:", "text": "the predator line is usually lower than the prey line." },
+            { "emoji": "⏱️", "lead": "The lag:", "text": "the **predator peak comes after the prey peak**. Here lemmings peak in year 4 and stoats in year 6. The same goes for the lowest points." },
+            { "emoji": "🔢", "lead": "Fewer predators:", "text": "the predator line is usually lower than the prey line, as each predator eats many prey." },
             { "emoji": "⚖️", "lead": "Stable overall:", "text": "the numbers go up and down, but over many years each stays within the same range." }
           ]
         },
         {
           "type": "quick-check",
           "q": "On a predator-prey graph, why does the predator peak come after the prey peak?",
-          "options": ["Predators eat all the prey at once", "Predators need time to breed once there is more food", "Prey breed more slowly than predators"],
+          "options": ["Predators eat all the prey at once", "Predators take time to breed", "Prey breed more slowly than predators"],
           "answer": 1,
           "right": "Right. More food lets more predators survive and breed, and that takes time.",
           "wrong": "Not quite. What does more food let a predator do, and how quickly?"
@@ -375,6 +481,10 @@
               "text": "In grass → grasshopper → shrew → stoat → eagle, the eagle is the quaternary consumer. The grasshopper is a herbivore; the shrew, stoat and eagle are carnivores."
             },
             {
+              "type": "paragraph",
+              "text": "How does food become part of the eater? It is **digested**. **Respiration** then releases energy from it, which the eater uses to grow new cells. Those cells are its new biomass."
+            },
+            {
               "type": "quick-check",
               "q": "In grass → grasshopper → shrew → stoat → eagle, which trophic level is the stoat at?",
               "options": ["Secondary consumer", "Tertiary consumer", "Quaternary consumer"],
@@ -395,7 +505,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "08aa2ba9-2abe-4388-88a6-89587ddd6fc6",
       "a8d07d91-dff6-4a0e-b385-244fca623ebf",

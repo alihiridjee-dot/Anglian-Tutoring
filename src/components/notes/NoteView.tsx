@@ -2,6 +2,7 @@ import {
   Fragment,
   useMemo,
   useState,
+  useSyncExternalStore,
   type MouseEvent as ReactMouseEvent,
   type ReactNode,
 } from "react";
@@ -24,15 +25,19 @@ import {
   PredictorSceneView,
 } from "@/components/notes/SceneLibrary";
 import { BookOpen, Eye, EyeOff, ArrowRight, RotateCcw } from "lucide-react";
-import { DataTable, PageHeader, SciBlock, SciText } from "@/components/Shared";
+import { DataTable, Meter, PageHeader, SciBlock } from "@/components/Shared";
+import { SciText } from "@/components/notes/NoteText";
 import { SUBJECT_LABEL, SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
 import {
   enzymeFactor,
   headingIds,
+  holdTogether,
   inlineRuns,
+  caseRuns,
   isRoadNote,
   resultDecimals,
   sliderDecimals,
+  unitAfter,
   type CompareDiagram,
   type FigureDiagram,
   type FlowDiagram,
@@ -49,6 +54,7 @@ import {
   fitSize,
   labelBox,
   monotonePath,
+  narrowestClear,
   placeLabels,
   sampleCurve,
   textWidth,
@@ -99,7 +105,7 @@ export function Reveal({ q, a, marks }: { q: string; a: ReactNode; marks?: numbe
       <button
         onClick={() => setOpen(!open)}
         aria-expanded={open}
-        className="btn-premium mt-3 inline-flex items-center gap-2 px-3 py-1.5 text-sm"
+        className="btn-premium mt-3 inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-sm min-h-11 sm:pointer-fine:min-h-0"
       >
         {open ? <EyeOff className="size-4" aria-hidden /> : <Eye className="size-4" aria-hidden />}
         {open ? "Hide answer" : "Show answer"}
@@ -112,15 +118,47 @@ export function Reveal({ q, a, marks }: { q: string; a: ReactNode; marks?: numbe
 
 const SERIES_TINTS = ["tint-primary", "tint-rose", "tint-amber", "tint-chem", "tint-emerald"];
 
+/** A phone, as the notes' styles have it. */
+const PHONE = "(max-width: 599px)";
+
+/** Whether the screen is a phone's; false until the page has hydrated. */
+function usePhone() {
+  return useSyncExternalStore(
+    (onChange) => {
+      const query = window.matchMedia(PHONE);
+      query.addEventListener("change", onChange);
+      return () => query.removeEventListener("change", onChange);
+    },
+    () => window.matchMedia(PHONE).matches,
+    () => false,
+  );
+}
+
 function LineGraph({ d }: { d: LineGraphDiagram }) {
   const [active, setActive] = useState<string | null>(null);
-  const W = 640,
+  const FULL = 640,
     X0 = 44,
-    X1 = 600,
     TOP = 30,
     Y0 = 200,
     H = Y0 - TOP;
-  const sx = (x: number) => X0 + ((x - d.x.min) / (d.x.max - d.x.min)) * (X1 - X0);
+  const across = (x: number, w: number) =>
+    X0 + ((x - d.x.min) / (d.x.max - d.x.min)) * (w - 40 - X0);
+  // Marker labels stay inside the drawing.
+  const markersOn = (w: number) =>
+    (d.markers ?? []).map((m) => {
+      const half = textWidth(m.label, 12) / 2;
+      const lx = Math.min(Math.max(across(m.x, w), half + 4), w - 4 - half);
+      return { ...m, lx, box: labelBox(lx, TOP - 12, m.label, 12) };
+    });
+  const bandsOn = (w: number) =>
+    (d.bands ?? []).map((b) => labelBox((across(b.from, w) + across(b.to, w)) / 2, 0, b.label, 12));
+  // At 640 wide the words came out at 6 px on a phone.
+  const phone = usePhone();
+  const W = phone
+    ? narrowestClear((w) => [markersOn(w).map((m) => m.box), bandsOn(w)], FULL)
+    : FULL;
+  const X1 = W - 40;
+  const sx = (x: number) => across(x, W);
   const sy = (y: number) => Y0 - y * H;
   // When x runs through zero (an I–V graph) the axes cross at the origin, as on exam papers.
   const quadrant = d.x.min < 0 && d.x.max > 0;
@@ -130,17 +168,13 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
   const ticks = d.x.ticks.filter((t) => !(quadrant && t === 0));
   const pixels = d.series.map((s) => s.points.map(([x, y]) => [sx(x), sy(y)] as Pt));
 
-  // Marker labels stay inside the drawing.
-  const markers = (d.markers ?? []).map((m) => {
-    const half = textWidth(m.label, 12) / 2;
-    const lx = Math.min(Math.max(sx(m.x), half + 4), W - 4 - half);
-    return { ...m, lx, box: labelBox(lx, TOP - 12, m.label, 12) };
-  });
+  const markers = markersOn(W);
   // Each line is named where its name fits clearly; the key below names every line.
   const avoid: Box[] = [
     ...markers.map((m) => m.box),
     ...ticks.map((t) => labelBox(sx(t), tickY, String(t), 12)),
     { x0: axisX - 2, y0: TOP - 10, x1: axisX + 2, y1: Y0 },
+    { x0: X0, y0: axisY - 2, x1: X1, y1: axisY + 2 },
   ];
   const labels =
     d.series.length > 1
@@ -154,11 +188,38 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
   const yLines = wrapLabel(d.y.label, 12, H + 24);
   const ySize = fitSize(yLines, 12, H + 24);
   const bandsY = Y0 + 44;
-  const height = d.bands?.length ? bandsY + 14 : Y0 + 30;
+  // The bottom axis is named in the picture, so it keeps its name at full size. A crowded
+  // graph keeps a wide canvas on a phone: there the name is drawn larger, to stay readable.
+  const xName =
+    d.x.unit && !d.x.label.includes(d.x.unit) ? `${d.x.label} (${d.x.unit})` : d.x.label;
+  const xBig = phone ? 12 * Math.max(1, W / 400) : 12;
+  const xLines = wrapLabel(xName, xBig, W - 12);
+  const xSize = fitSize(xLines, xBig, W - 12);
+  const xNameY = (d.bands?.length ? bandsY : Math.max(tickY, Y0)) + 8 + xBig;
+  const height = xNameY + (xLines.length - 1) * xBig * 1.25 + 8;
+
+  const key =
+    d.series.length > 1 ? (
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-bold">
+        {d.series.map((s, i) => (
+          <button
+            key={s.name}
+            onClick={() => setActive(active === s.name ? null : s.name)}
+            aria-pressed={active === s.name}
+            className={`${SERIES_TINTS[i]} tap-target inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
+          >
+            <span className="h-1 w-4 rounded-full bg-[var(--tint)]" aria-hidden />
+            <span>
+              <SciText text={s.name} />
+            </span>
+          </button>
+        ))}
+      </div>
+    ) : null;
 
   return (
     <figure className="space-y-3">
-      <ZoomableFigure label={d.alt} naturalWidth={W}>
+      <ZoomableFigure label={d.alt} naturalWidth={FULL} below={key}>
         <svg viewBox={`0 0 ${W} ${height}`} className="w-full" role="img" aria-label={d.alt}>
           <line
             x1={X0}
@@ -298,36 +359,22 @@ function LineGraph({ d }: { d: LineGraphDiagram }) {
                   {b.label}
                 </text>
               ))}
+          {xLines.map((line, k) => (
+            <text
+              key={k}
+              x={(X0 + X1) / 2}
+              y={xNameY + k * xBig * 1.25}
+              textAnchor="middle"
+              fontSize={xSize}
+              fontWeight="700"
+              fill="var(--foreground)"
+            >
+              {line}
+            </text>
+          ))}
         </svg>
       </ZoomableFigure>
-      <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-bold">
-        <span>
-          <SciText text={d.x.label} />
-          {d.x.unit && !d.x.label.includes(d.x.unit) ? (
-            <>
-              {" ("}
-              <SciText text={d.x.unit} />)
-            </>
-          ) : (
-            ""
-          )}
-        </span>
-        {d.series.length > 1
-          ? d.series.map((s, i) => (
-              <button
-                key={s.name}
-                onClick={() => setActive(active === s.name ? null : s.name)}
-                aria-pressed={active === s.name}
-                className={`${SERIES_TINTS[i]} inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 hover:bg-[color-mix(in_oklab,var(--tint)_12%,transparent)] ${active === s.name ? "bg-[color-mix(in_oklab,var(--tint)_16%,transparent)]" : ""}`}
-              >
-                <span className="h-1 w-4 rounded-full bg-[var(--tint)]" aria-hidden />
-                <span>
-                  <SciText text={s.name} />
-                </span>
-              </button>
-            ))
-          : null}
-      </figcaption>
+      {key ? <figcaption>{key}</figcaption> : null}
     </figure>
   );
 }
@@ -387,7 +434,7 @@ function Predictor({ d }: { d: PredictorDiagram }) {
             role="radio"
             aria-checked={n === i}
             onClick={() => setI(n)}
-            className={`chip ${n === i ? "chip-solid" : ""}`}
+            className={`chip tap-target ${n === i ? "chip-solid" : ""}`}
           >
             {/* One child, so the chip's gap doesn't split Mg from ²⁺. */}
             <span>
@@ -427,10 +474,15 @@ function Predictor({ d }: { d: PredictorDiagram }) {
 
 function fmt(n: number, decimals = 1) {
   return Number.isFinite(n)
-    ? n.toLocaleString("en-GB", {
-        maximumFractionDigits: decimals,
-        minimumFractionDigits: decimals,
-      })
+    ? holdTogether(
+        n
+          .toLocaleString("en-GB", {
+            useGrouping: false,
+            maximumFractionDigits: decimals,
+            minimumFractionDigits: decimals,
+          })
+          .replace("-", "−"),
+      )
     : "–";
 }
 
@@ -461,10 +513,13 @@ function SliderSceneView({
   vals: Record<string, number>;
   results: number[];
 }) {
+  const phone = usePhone();
   const s = d.scene!;
   switch (s.kind) {
     case "road":
-      return <RoadScene thinking={results[s.thinking]} braking={results[s.braking]} />;
+      return (
+        <RoadScene thinking={results[s.thinking]} braking={results[s.braking]} phone={phone} />
+      );
     case "wave":
       return (
         <WaveScene
@@ -488,7 +543,8 @@ function SliderSceneView({
     case "gas-syringe":
       return (
         <GasSyringeView
-          volume={results[s.volume]}
+          // Read to as many decimal places as the box under it.
+          volume={+results[s.volume].toFixed(d.outputs[s.volume].decimals ?? 1)}
           max={s.max}
           rate={s.rate != null ? results[s.rate] : undefined}
         />
@@ -563,6 +619,10 @@ function Slider({ d }: { d: SliderDiagram }) {
     /* bar hidden below */
   }
 
+  const shown = d.outputs.map((o, n) =>
+    fmt(results[n], resultDecimals(results[n], o.decimals ?? 1)),
+  );
+
   return (
     <figure
       aria-label={d.alt}
@@ -581,7 +641,7 @@ function Slider({ d }: { d: SliderDiagram }) {
                   role="radio"
                   aria-checked={vals[inp.id] === c.value}
                   onClick={() => setVals((v) => ({ ...v, [inp.id]: c.value }))}
-                  className={`chip ${vals[inp.id] === c.value ? "chip-solid" : ""}`}
+                  className={`chip tap-target ${vals[inp.id] === c.value ? "chip-solid" : ""}`}
                 >
                   <span>
                     <SciText text={c.label} />
@@ -604,7 +664,7 @@ function Slider({ d }: { d: SliderDiagram }) {
                 {inp.unit ? (
                   <>
                     {" "}
-                    <SciText text={inp.unit} />
+                    <SciText text={unitAfter(fmt(vals[inp.id], sliderDecimals(inp)), inp.unit)} />
                   </>
                 ) : (
                   ""
@@ -622,13 +682,14 @@ function Slider({ d }: { d: SliderDiagram }) {
                 const n = Number(e.target.value);
                 setVals((v) => ({ ...v, [inp.id]: n }));
               }}
-              className="mt-2 w-full accent-[var(--tint)]"
+              // A shade under the tint: Chrome draws a near-black track under biology's own green.
+              className="h-11 w-full accent-[color-mix(in_oklab,var(--tint)_95%,black)] sm:pointer-fine:mt-2 sm:pointer-fine:h-auto"
             />
           </div>
         ),
       )}
       {d.scene ? <SliderSceneView d={d} vals={vals} results={results} /> : null}
-      {barIdx.length && d.scene?.kind !== "road" ? (
+      {barIdx.length > 1 && d.scene?.kind !== "road" ? (
         <div
           className="flex h-6 overflow-hidden rounded-full bg-[color-mix(in_oklab,var(--foreground)_8%,transparent)]"
           aria-hidden
@@ -655,16 +716,20 @@ function Slider({ d }: { d: SliderDiagram }) {
               <SciText text={o.label} />
             </dt>
             <dd className="font-display text-2xl font-extrabold">
-              <span className="numeral">
-                {fmt(results[n], resultDecimals(results[n], o.decimals ?? 1))}
-              </span>
+              <span className="numeral">{shown[n]}</span>
               {o.unit ? (
-                <span className="text-base">
+                <>
                   {" "}
-                  <SciText text={o.unit} />
-                </span>
+                  <SciText text={unitAfter(shown[n], o.unit)} />
+                </>
               ) : null}
             </dd>
+            {/* A bar on its own belongs to one result, so it stands with that result. */}
+            {o.bar && barIdx.length === 1 && d.scene?.kind !== "road" ? (
+              <dd className="mt-2" aria-hidden>
+                <Meter value={(Math.max(0, results[n]) / scale) * 100} size="lg" />
+              </dd>
+            ) : null}
           </div>
         ))}
       </dl>
@@ -690,7 +755,12 @@ function Figure({ d }: { d: FigureDiagram }) {
         </p>
       ) : null}
       <ZoomableFigure label={d.alt} naturalWidth={CANVAS_WIDTH}>
-        <div role="img" aria-label={d.alt} dangerouslySetInnerHTML={{ __html: drawn.svg }} />
+        <div
+          role="img"
+          aria-label={d.alt}
+          className="nr-figure"
+          dangerouslySetInnerHTML={{ __html: drawn.svg }}
+        />
       </ZoomableFigure>
     </figure>
   );
@@ -756,8 +826,12 @@ function Block({ b }: { b: NoteBlock }) {
       return (
         <div className="rounded-2xl bg-[color-mix(in_oklab,var(--tint)_11%,var(--card))] px-4 py-4 text-center sm:px-6">
           {b.label ? (
-            <p className="font-display text-sm font-extrabold uppercase tracking-widest text-[color-mix(in_oklab,var(--tint)_75%,var(--foreground))]">
-              <SciText text={b.label} />
+            <p className="font-display text-sm font-extrabold uppercase tracking-widest text-balance text-[color-mix(in_oklab,var(--tint)_75%,var(--foreground))]">
+              {caseRuns(b.label).map((r, i) => (
+                <span key={i} className={r.own ? "normal-case" : undefined}>
+                  <SciText text={r.text} context={b.label} />
+                </span>
+              ))}
             </p>
           ) : null}
           {b.arrows?.length ? (
@@ -770,12 +844,13 @@ function Block({ b }: { b: NoteBlock }) {
               />
             </div>
           ) : (
-            <p className="font-display mt-1 text-xl font-extrabold sm:text-2xl">
-              <SciText text={b.formula} />
-            </p>
+            <LabelledFormula
+              formula={b.formula}
+              className="font-display mt-1 text-xl font-extrabold sm:text-2xl"
+            />
           )}
           {b.where?.length ? (
-            <ul className="mx-auto mt-3 max-w-md space-y-1 text-left text-base">
+            <ul className="mx-auto mt-3 w-fit max-w-xl space-y-1 text-left text-base">
               {b.where.map((w, i) => (
                 <li key={i}>
                   <Inline text={w} />

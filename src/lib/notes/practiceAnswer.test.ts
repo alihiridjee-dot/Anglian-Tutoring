@@ -33,6 +33,46 @@ describe("answerReadings", () => {
   });
 });
 
+describe("an answer typed with more than its number", () => {
+  test.each([
+    ["45000 N", "N", [45000]],
+    ["45 000N", "N", [45000]],
+    ["12.5%", "%", [12.5]],
+    ["-9.8 m s^-2", "m s⁻²", [-9.8]],
+    ["8 kg/m3", "kg/m³", [8]],
+    ["30 \u00b5m", "μm", [30]],
+    ["400x", "×", [400]],
+    ["4.5 × 10⁴", "N", [45000]],
+    ["4.5x10^4 N", "N", [45000]],
+    ["4.5 * 10^-4", undefined, [0.00045]],
+    ["3.0 × 10²³", "× 10²³ molecules", [3]],
+    ["3.0 × 10^23 molecules", "× 10²³ molecules", [3]],
+  ])("%p in %p reads as %p", (text, unit, values) => {
+    expect(answerReadings(text, unit)).toEqual(values);
+  });
+
+  // Another unit may mean another size, so it is never read as the box's own.
+  test.each([
+    ["45 kN", "N"],
+    ["45 N", "kN"],
+    ["5 m", "mm"],
+    ["45 N", undefined],
+  ])("%p is not read where the box says %p", (text, unit) => {
+    expect(answerReadings(text, unit)).toEqual([]);
+  });
+});
+
+describe("a power of ten typed where the box prints one", () => {
+  test.each([
+    ["3.0 × 10^2", "× 10²³ molecules", [300]],
+    ["1.6 x 10^-1", "× 10⁻¹⁹ C", [0.16]],
+    ["1.6 x 10^-19", "× 10⁻¹⁹ C", [1.6]],
+    ["1.6 x 10^19", "× 10⁻¹⁹ C", [1.6e19]],
+  ])("%p in %p reads as %p", (text, unit, values) => {
+    expect(answerReadings(text, unit)).toEqual(values);
+  });
+});
+
 describe("flipSign", () => {
   test("adds a minus, and takes it off again", () => {
     expect(flipSign("180")).toBe("-180");

@@ -50,11 +50,11 @@
             },
             {
               "term": "Count rate",
-              "meaning": "How many decays a detector, such as a Geiger–Müller tube, records each second or minute."
+              "meaning": "How many decays a detector, such as a Geiger–Müller tube, records each second or minute. It misses some, so the count rate is less than the activity."
             },
             {
               "term": "Half-life",
-              "meaning": "The time for the number of undecayed nuclei in a sample to halve, or for its activity (count rate) to fall to half."
+              "meaning": "The time for the number of undecayed nuclei in a sample to halve, or for its activity (or count rate) to fall to half."
             },
             {
               "term": "Random",
@@ -98,7 +98,7 @@
             {
               "emoji": "🌌",
               "lead": "A sample is predictable.",
-              "text": "A tiny sample holds billions of nuclei. With so many, half of them decay in the same time, again and again. That time is the **half-life**."
+              "text": "A tiny sample holds billions of nuclei. With so many, half of what is left decays in the same time, again and again. That time is the **half-life**."
             },
             {
               "emoji": "📉",
@@ -108,7 +108,7 @@
             {
               "emoji": "🪨",
               "lead": "Each isotope has its own half-life.",
-              "text": "It can be less than a second or billions of years. A **longer half-life** means each nucleus is **less likely to decay**: it is more stable."
+              "text": "It can be less than a second or billions of years. A **longer half-life** means each nucleus is **less likely to decay** in any one second: it is more stable."
             }
           ]
         },
@@ -117,24 +117,119 @@
           "text": "Why readings jump about"
         },
         {
+          "type": "paragraph",
+          "text": "Here are 12 example counts of one source, each lasting 10 seconds. The line is their mean, 50. The source has a long half-life, so its activity is almost steady. The jumps come from chance."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Twelve counts of the same source",
+            "alt": "A scatter graph of 12 counts, each lasting 10 seconds, against reading number. In order they are 52, 43, 58, 49, 38, 54, 61, 46, 50, 44, 57 and 48. They lie above and below a level line at their mean, 50, with no pattern.",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "reading number",
+                "min": 0,
+                "max": 12,
+                "step": 2
+              },
+              "y": {
+                "title": "counts in 10 seconds",
+                "min": 0,
+                "max": 70,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "readings",
+                  "points": [
+                    [
+                      1,
+                      52
+                    ],
+                    [
+                      2,
+                      43
+                    ],
+                    [
+                      3,
+                      58
+                    ],
+                    [
+                      4,
+                      49
+                    ],
+                    [
+                      5,
+                      38
+                    ],
+                    [
+                      6,
+                      54
+                    ],
+                    [
+                      7,
+                      61
+                    ],
+                    [
+                      8,
+                      46
+                    ],
+                    [
+                      9,
+                      50
+                    ],
+                    [
+                      10,
+                      44
+                    ],
+                    [
+                      11,
+                      57
+                    ],
+                    [
+                      12,
+                      48
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    50
+                  ],
+                  "to": [
+                    12,
+                    50
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "list",
           "items": [
             "Count the same source three times and you get three different numbers. That's because decay is **random**, not because you were careless.",
             "The jumps matter most at **low count rates**, where a few extra counts make a big difference.",
-            "Count for **longer** and take a mean. A bigger count varies less, so your count rate is more precise."
+            "Count for **longer**, timed with a stopwatch, and divide the count by the time. A bigger count varies less for its size, so the count rate is more precise.",
+            "Repeat the count and take a **mean**."
           ]
         },
         {
           "type": "tip",
-          "text": "Write that decay is **random**, or that you **can't predict when** a particular nucleus will decay. That's the wording mark schemes credit."
+          "text": "Write that decay is **random**, or that you **can't predict when** a particular nucleus will decay. That's the wording mark schemes credit. \"Difficult to predict\" is not enough."
         },
         {
           "type": "quick-check",
-          "q": "A sample holds about a million nuclei. Which can you predict?",
+          "q": "A sample holds about a million nuclei. What can you predict about its next half-life?",
           "options": [
-            "When one particular nucleus will decay",
-            "Roughly how many will have decayed after one half-life",
-            "Which nucleus will decay next"
+            "When each nucleus decays",
+            "Roughly how many decay",
+            "Which nuclei will decay"
           ],
           "answer": 1,
           "right": "Yes. With so many nuclei, about half decay in each half-life.",
@@ -151,7 +246,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plot activity against time and you get a curve that falls steeply, then levels off. It never quite reaches zero."
+          "text": "Plot activity, or count rate, against time and you get a curve that falls steeply, then levels off. It never quite reaches zero. The lines on this one mark one half-life."
         },
         {
           "type": "diagram",
@@ -347,20 +442,20 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every half-life sum starts the same way: work out how many half-lives have passed."
+          "text": "Every half-life sum starts the same way: work out how many half-lives have passed. The activity, the count rate, the number of undecayed nuclei and the mass of the isotope all halve together."
         },
         {
           "type": "equation",
           "label": "Number of half-lives",
-          "formula": "n = time passed ÷ half-life",
+          "formula": "n = time ÷ half-life",
           "arrows": [
             {
               "point": "n",
               "label": "Number of half-lives"
             },
             {
-              "point": "time passed",
-              "label": "Same unit as the half-life"
+              "point": "time",
+              "label": "Time passed (same unit as the half-life)"
             }
           ]
         },
@@ -379,7 +474,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Halving 4 times is the same as dividing by 16, because 2 × 2 × 2 × 2 = 16. So 2400 ÷ 16 = 150."
+          "text": "Halving 4 times is the same as dividing by 16, because 2 × 2 × 2 × 2 = 16. So **1/16** is left, and 2400 ÷ 16 = 150."
         },
         {
           "type": "subheading",
@@ -389,7 +484,7 @@
           "type": "worked",
           "items": [
             "A count rate falls from **1200** to **75** counts per minute in **36 hours**. Find the half-life.",
-            "How many times smaller: 1200 ÷ 75 = 16",
+            "1200 ÷ 75 = 16, so it is 16 times smaller",
             "16 = 2 × 2 × 2 × 2, so 4 half-lives have passed",
             "Half-life = 36 ÷ 4 = **9 hours**"
           ]
@@ -400,7 +495,14 @@
         },
         {
           "type": "paragraph",
-          "text": "To find the starting amount, double once for each half-life. After 3 half-lives a sample has 45 mg left, so it started with 45 × 2 × 2 × 2 = 360 mg."
+          "text": "To find the starting amount, double once for each half-life."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "After 3 half-lives, a sample has **45 mg** of an isotope left. How much did it start with?",
+            "45 × 2 × 2 × 2 = **360 mg**"
+          ]
         },
         {
           "type": "mistakes",
@@ -416,6 +518,10 @@
             {
               "wrong": "Mixing days and years",
               "right": "Put the time and the half-life in the same unit"
+            },
+            {
+              "wrong": "Giving the amount left when asked how much has decayed",
+              "right": "Take what is left away from the starting amount"
             }
           ]
         },
@@ -462,33 +568,33 @@
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) The net decline compares what's left with what you started with. Each half-life halves it once more."
+          "text": "The net decline compares what's left with what you started with. Each half-life halves it once more. If your course has no Higher tier, you only need the fractions."
         },
         {
           "type": "table",
           "columns": [
-            "Half-lives passed",
+            "Time passed",
             "Fraction left",
             "Final : initial"
           ],
           "rows": [
             [
-              "1",
-              "½",
+              "1 half-life",
+              "1/2",
               "1 : 2"
             ],
             [
-              "2",
-              "¼",
+              "2 half-lives",
+              "1/4",
               "1 : 4"
             ],
             [
-              "3",
-              "⅛",
+              "3 half-lives",
+              "1/8",
               "1 : 8"
             ],
             [
-              "4",
+              "4 half-lives",
               "1/16",
               "1 : 16"
             ]
@@ -528,7 +634,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The half-life tells you how dangerous a source is at first, and how long the danger lasts."
+          "text": "The half-life helps you judge how dangerous a source is at first, and how long the danger lasts."
         },
         {
           "type": "rows",
@@ -545,8 +651,8 @@
             },
             {
               "emoji": "⏳",
-              "lead": "Compare the time with the half-life.",
-              "text": "If the time passed is tiny next to the half-life, the activity has barely changed. If it is several half-lives, the activity has fallen a lot."
+              "lead": "After some time:",
+              "text": "compare the time passed with the half-life. A tiny part of a half-life barely changes the activity. Several half-lives cut it a lot."
             }
           ]
         },
@@ -568,11 +674,11 @@
   "checks": [
     {
       "q": "Give two ways of saying what the half-life of a radioactive isotope is.",
-      "a": "The time for the number of undecayed nuclei in a sample to halve. The time for the activity (count rate) of the sample to fall to half.",
+      "a": "The time for the number of undecayed nuclei in a sample to halve. The time for the activity (or count rate) of the sample to fall to half.",
       "marks": 2,
       "points": [
         "The time for the **number of undecayed nuclei** to halve",
-        "The time for the **activity** (count rate) to fall to half"
+        "The time for the **activity** (or count rate) to fall to half"
       ]
     },
     {
@@ -710,10 +816,10 @@
           "Halve the source's count rate that many times, then add the background back on."
         ],
         "answer_points": [
-          "Count rate from the source = 550 − 30 = 520 counts / min",
+          "Source alone = 550 − 30 = 520 counts / min",
           "75 minutes is 3 half-lives, so the source's count rate falls to 1/8",
-          "Source's count rate = 520 ÷ 8 = 65 counts / min",
-          "Reading on the detector = 65 + 30 = 95 counts / min"
+          "Source after that = 520 ÷ 8 = 65 counts / min",
+          "Final reading = 65 + 30 = 95 counts / min"
         ],
         "tip": "The background does not halve. Take it away first and add it back at the end."
       },
@@ -732,48 +838,124 @@
             {
               "type": "table",
               "columns": [
-                "Time in minutes",
+                "Time",
                 "Reading in counts/min",
-                "Minus background of 18"
+                "Minus background of 20"
               ],
               "rows": [
                 [
-                  "0",
-                  "658",
-                  "640"
-                ],
-                [
-                  "14",
-                  "338",
-                  "320"
-                ],
-                [
-                  "28",
-                  "178",
+                  "At the start",
+                  "180",
                   "160"
+                ],
+                [
+                  "After 14 minutes",
+                  "100",
+                  "80"
+                ],
+                [
+                  "After 28 minutes",
+                  "60",
+                  "40"
                 ]
               ]
             },
             {
+              "type": "paragraph",
+              "text": "On a graph, these readings fall towards the background, 20 counts per minute, and not towards zero. The straight line marks the background."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "A decay curve with background left in",
+                "alt": "A curve of the reading in counts per minute against time in minutes. It starts at 180 and falls to 100 at 14 minutes, 60 at 28, 40 at 42 and 30 at 56. A level line at 20 marks the background. The curve gets closer to that line but stays above it.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "time in minutes",
+                    "min": 0,
+                    "max": 56,
+                    "step": 14
+                  },
+                  "y": {
+                    "title": "reading in counts/min",
+                    "min": 0,
+                    "max": 200,
+                    "step": 20
+                  },
+                  "curve": true,
+                  "series": [
+                    {
+                      "name": "reading",
+                      "points": [
+                        [
+                          0,
+                          180
+                        ],
+                        [
+                          7,
+                          133.1
+                        ],
+                        [
+                          14,
+                          100
+                        ],
+                        [
+                          21,
+                          76.6
+                        ],
+                        [
+                          28,
+                          60
+                        ],
+                        [
+                          42,
+                          40
+                        ],
+                        [
+                          56,
+                          30
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        0,
+                        20
+                      ],
+                      "to": [
+                        56,
+                        20
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "worked",
               "items": [
-                "Take off the background: 658 − 18 = 640",
-                "Halve it: 640 ÷ 2 = 320",
-                "Add the background back: 320 + 18 = 338, which is the reading at 14 minutes",
-                "Half-life = **14 minutes**"
+                "Find the half-life from these readings.",
+                "Source alone: 180 − 20 = 160",
+                "Half of that: 160 ÷ 2 = 80",
+                "With background: 80 + 20 = 100",
+                "The reading is 100 at 14 minutes, so the half-life is **14 minutes**"
               ]
             },
             {
               "type": "paragraph",
-              "text": "Halving the raw reading instead gives 329, a time a little over 14 minutes. That is wrong, because the background was halved too."
+              "text": "Halving the raw reading instead gives 90, which the curve reaches at about 17 minutes. That is wrong, because the background was halved too."
             },
             {
               "type": "quick-check",
               "q": "Why do you subtract the background before you halve a reading?",
               "options": [
-                "Only the source's count rate halves; the background stays the same",
-                "The background halves faster than the source",
-                "The detector counts background twice"
+                "It doesn't halve",
+                "It halves faster",
+                "It is counted twice"
               ],
               "answer": 0,
               "right": "Right. The background stays steady, so only the source's part should be halved.",
@@ -803,7 +985,8 @@
         ],
         "answer_points": [
           "2100 ÷ 700 = 3 half-lives",
-          "After 1 half-life there are 3200 million uranium nuclei; after 3 half-lives there are 800 million",
+          "After 1 half-life: 3200 million uranium nuclei",
+          "After 3 half-lives: 800 million uranium nuclei",
           "Thorium nuclei = 6400 − 800 = 5600 million",
           "5600 ÷ 800 = 7, so there are seven times more thorium nuclei"
         ],
@@ -839,6 +1022,6 @@
       "9c08da0a-350b-4178-8e3e-2e9fc40c6dc3"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-24"
   }
 }

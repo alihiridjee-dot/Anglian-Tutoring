@@ -2,11 +2,13 @@ import { useMemo, useState, type ReactNode } from "react";
 import { ArrowDown, ArrowUp, Check, RotateCcw, X } from "lucide-react";
 import { evaluate, parseFormula } from "@/lib/notes/formula";
 import { answerReadings, flipSign, roundAnswer } from "@/lib/notes/practiceAnswer";
-import { SciText } from "@/components/Shared";
+import { SciText } from "@/components/notes/NoteText";
 import {
   fillTemplate,
   fillWorking,
+  holdTogether,
   inlineRuns,
+  partClue,
   sequencePlaces,
   stepsOf,
   type ExplorerDiagram,
@@ -77,9 +79,10 @@ function Frame({ alt, title, children }: { alt: string; title: string; children:
   );
 }
 
-const btn = "btn-premium inline-flex items-center gap-2 px-3 py-1.5 text-sm";
+const btn =
+  "btn-premium inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-sm min-h-11 sm:pointer-fine:min-h-0";
 const iconBtn =
-  "inline-flex size-8 items-center justify-center rounded-lg border border-border bg-card disabled:opacity-30";
+  "tap-target inline-flex size-8 items-center justify-center rounded-lg border border-border bg-card disabled:opacity-30";
 
 function Verdict({ ok, children }: { ok: boolean; children: ReactNode }) {
   return (
@@ -87,9 +90,25 @@ function Verdict({ ok, children }: { ok: boolean; children: ReactNode }) {
       className={`${ok ? "tint-emerald" : "tint-rose"} flex items-center gap-2 font-bold text-[color-mix(in_oklab,var(--tint)_80%,var(--foreground))]`}
       role="status"
     >
-      {ok ? <Check className="size-5" aria-hidden /> : <X className="size-5" aria-hidden />}
+      {ok ? (
+        <Check className="size-5 shrink-0" aria-hidden />
+      ) : (
+        <X className="size-5 shrink-0" aria-hidden />
+      )}
       {children}
     </p>
+  );
+}
+
+/** A checked row's tick or cross. Colour alone can't say "right": biology's own rows are green already. */
+function Mark({ ok }: { ok: boolean }) {
+  const Icon = ok ? Check : X;
+  return (
+    <Icon
+      className="size-5 shrink-0 text-[color-mix(in_oklab,var(--tint)_80%,var(--foreground))]"
+      role="img"
+      aria-label={ok ? "Right" : "Wrong"}
+    />
   );
 }
 
@@ -128,11 +147,15 @@ export function Sequence({ d }: { d: SequenceDiagram }) {
               checked ? (places[i] ? "tint-emerald" : "tint-rose") : ""
             } border-[color-mix(in_oklab,var(--tint)_35%,transparent)] bg-[color-mix(in_oklab,var(--tint)_6%,var(--card))]`}
           >
-            <span className="numeral w-6 shrink-0 text-center">{i + 1}</span>
+            <span className="numeral flex w-6 shrink-0 flex-col items-center gap-1">
+              {i + 1}
+              {checked ? <Mark ok={places[i]} /> : null}
+            </span>
             <span className="min-w-0 flex-1">
               <Inline text={d.steps[step]} />
             </span>
-            <span className="flex shrink-0 gap-1">
+            {/* One above the other on a phone, so the step's words have room. */}
+            <span className="flex shrink-0 flex-col gap-1 sm:flex-row">
               <button
                 className={iconBtn}
                 onClick={() => move(i, -1)}
@@ -205,8 +228,11 @@ export function Sort({ d }: { d: SortDiagram }) {
             key={it.text}
             className={`rounded-xl border-[1.5px] p-3 ${checked && placed[i] != null ? (placed[i] === it.group ? "tint-emerald" : "tint-rose") : ""} border-[color-mix(in_oklab,var(--tint)_35%,transparent)] bg-[color-mix(in_oklab,var(--tint)_6%,var(--card))]`}
           >
-            <p>
-              <Inline text={it.text} />
+            <p className="flex justify-between gap-2">
+              <span className="min-w-0">
+                <Inline text={it.text} />
+              </span>
+              {checked && placed[i] != null ? <Mark ok={placed[i] === it.group} /> : null}
             </p>
             <div
               className="mt-2 flex flex-wrap gap-2"
@@ -224,7 +250,7 @@ export function Sort({ d }: { d: SortDiagram }) {
                     setPlaced(p);
                     setChecked(false);
                   }}
-                  className={`chip ${placed[i] === gi ? "chip-solid" : ""}`}
+                  className={`chip tap-target ${placed[i] === gi ? "chip-solid" : ""}`}
                 >
                   {/* One child, so the chip's gap doesn't split Mg from ²⁺. */}
                   <span>
@@ -277,8 +303,9 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
   const D = d.alleles.dominant;
   const [p1, setP1] = useState(d.parent_options[0][0]);
   const [p2, setP2] = useState(d.parent_options[1][0]);
-  const norm = (a: string, b: string) =>
-    [a, b].sort((x, y) => (x === D ? -1 : y === D ? 1 : 0)).join("");
+  // A mixed pair is written as the note writes it: Bb, but XY.
+  const mixed = d.parent_options.flat().find((g) => g[0] !== g[1]) ?? `${D}${d.alleles.recessive}`;
+  const norm = (a: string, b: string) => (a === b ? a + b : mixed);
   const pheno = (g: string) => (g.includes(D) ? d.phenotypes.dominant : d.phenotypes.recessive);
   const cells = [...p2].map((r) => [...p1].map((c) => norm(c, r)));
   const flat = cells.flat();
@@ -298,7 +325,7 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
             role="radio"
             aria-checked={g === value}
             onClick={() => set(g)}
-            className={`chip ${g === value ? "chip-solid" : ""}`}
+            className={`chip tap-target ${g === value ? "chip-solid" : ""}`}
           >
             {g} <span className="font-normal">({pheno(g)})</span>
           </button>
@@ -317,7 +344,7 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
         <table className="border-collapse text-center text-lg" aria-label="Punnett square">
           <thead>
             <tr>
-              <th className="size-12" />
+              <td className="size-12" />
               {[...p1].map((a, i) => (
                 <th key={i} className="font-display size-12 font-extrabold">
                   {a}
@@ -365,7 +392,9 @@ export function Punnett({ d }: { d: PunnettDiagram }) {
 
 // ── Calculation practice ────────────────────────────────────────────────────
 
-const show = (n: number, dp = 4) => (Number.isFinite(n) ? String(+n.toFixed(dp)) : "–");
+/** A number as the page prints it. With `all`, every decimal place shows: 29 to one place is 29.0. */
+const show = (n: number, dp = 4, all = false) =>
+  Number.isFinite(n) ? (all ? n.toFixed(dp) : String(+n.toFixed(dp))).replace("-", "−") : "–";
 
 export function Practice({ d }: { d: PracticeDiagram }) {
   const tree = useMemo(() => parseFormula(d.answer.formula), [d.answer.formula]);
@@ -383,9 +412,11 @@ export function Practice({ d }: { d: PracticeDiagram }) {
 
   const answer = evaluate(tree, vars);
   const rounded = roundAnswer(answer, d.answer.decimals);
+  // A question that asks for decimal places is answered with all of them.
+  const bare = show(rounded, d.answer.decimals, d.question.includes("decimal place"));
   const values = {
     ...Object.fromEntries(Object.entries(vars).map(([k, v]) => [k, show(v)])),
-    answer: `${show(rounded, d.answer.decimals)}${d.answer.unit ? ` ${d.answer.unit}` : ""}`,
+    answer: `${bare}${d.answer.unit ? ` ${d.answer.unit}` : ""}`,
   };
   const check = () => {
     const tol =
@@ -393,7 +424,9 @@ export function Practice({ d }: { d: PracticeDiagram }) {
         ? Math.abs(answer) * (d.answer.tolerance_percent / 100)
         : 0.5 * 10 ** -d.answer.decimals;
     // "1,250" may be 1250 or 1.250, so any fair reading of it can be right.
-    setVerdict(answerReadings(guess).some((g) => Math.abs(g - answer) <= tol + 1e-12));
+    setVerdict(
+      answerReadings(guess, d.answer.unit).some((g) => Math.abs(g - answer) <= tol + 1e-12),
+    );
   };
   const next = () => {
     setVars(draw(Math.random));
@@ -426,12 +459,12 @@ export function Practice({ d }: { d: PracticeDiagram }) {
             setVerdict(null);
           }}
           placeholder="Your answer"
-          className="w-36 rounded-lg border-[1.5px] border-border bg-card px-3 py-1.5 text-base font-bold"
+          className="min-h-11 w-36 rounded-lg border-[1.5px] border-border bg-card px-3 py-1.5 text-base font-bold sm:pointer-fine:min-h-0"
         />
         {/* A phone's number pad has no minus key, and some answers are negative. */}
         <button
           type="button"
-          className={`${iconBtn} tap-target font-bold`}
+          className={`${iconBtn} font-bold`}
           onClick={() => {
             setGuess(flipSign(guess));
             setVerdict(null);
@@ -452,17 +485,15 @@ export function Practice({ d }: { d: PracticeDiagram }) {
       {verdict != null ? (
         <Verdict ok={verdict}>
           {verdict
-            ? `Correct: ${values.answer}`
-            : `Not quite. Give your answer to ${d.answer.decimals} decimal place${d.answer.decimals === 1 ? "" : "s"}, or look at the working.`}
+            ? holdTogether(`Correct: ${values.answer}`)
+            : `Not quite. Give your answer to ${d.answer.decimals ? `${d.answer.decimals} decimal place${d.answer.decimals === 1 ? "" : "s"}` : "the nearest whole number"}, or look at the working.`}
         </Verdict>
       ) : null}
       {working ? (
         <ol className="list-decimal space-y-1 pl-6">
           {d.working.map((w, i) => (
             <li key={i}>
-              <Inline
-                text={fillWorking(w, values, show(rounded, d.answer.decimals), d.answer.unit)}
-              />
+              <Inline text={fillWorking(w, values, bare, d.answer.unit)} />
             </li>
           ))}
         </ol>
@@ -516,7 +547,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
           role="tab"
           aria-selected={mode === "learn"}
           onClick={() => setMode("learn")}
-          className={`chip ${mode === "learn" ? "chip-solid" : ""}`}
+          className={`chip tap-target ${mode === "learn" ? "chip-solid" : ""}`}
         >
           Learn
         </button>
@@ -527,7 +558,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
             setMode("test");
             restart();
           }}
-          className={`chip ${mode === "test" ? "chip-solid" : ""}`}
+          className={`chip tap-target ${mode === "test" ? "chip-solid" : ""}`}
         >
           Test yourself
         </button>
@@ -541,9 +572,11 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
                 role="radio"
                 aria-checked={i === sel}
                 onClick={() => setSel(i)}
-                className={`chip ${i === sel ? "chip-solid" : ""}`}
+                className={`chip tap-target ${i === sel ? "chip-solid" : ""}`}
               >
-                {p.name}
+                <span>
+                  <SciText text={p.name} />
+                </span>
               </button>
             ))}
           </div>
@@ -551,7 +584,9 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
             className="rounded-xl bg-[color-mix(in_oklab,var(--tint)_7%,var(--card))] p-4"
             aria-live="polite"
           >
-            <p className="font-display text-lg font-extrabold">{d.parts[sel].name}</p>
+            <p className="font-display text-lg font-extrabold">
+              <SciText text={d.parts[sel].name} />
+            </p>
             <p className="mt-1">
               <Inline text={d.parts[sel].detail} />
             </p>
@@ -563,7 +598,7 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
             Question {q + 1} of {queue.length} · score {score}
           </p>
           <div className="rounded-xl bg-[color-mix(in_oklab,var(--tint)_7%,var(--card))] p-4">
-            <Inline text={d.parts[target].detail} />
+            <Inline text={partClue(d.parts[target])} />
           </div>
           <div className="flex flex-wrap gap-2">
             {choices.map((c) => (
@@ -574,16 +609,24 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
                   setPicked(c);
                   if (c === target) setScore(score + 1);
                 }}
-                className={`chip ${picked != null && c === target ? "tint-emerald chip-solid" : picked === c ? "tint-rose chip-solid" : ""}`}
+                className={`chip tap-target ${picked != null && c === target ? "tint-emerald chip-solid" : picked === c ? "tint-rose chip-solid" : ""}`}
               >
-                {d.parts[c].name}
+                <span>
+                  <SciText text={d.parts[c].name} />
+                </span>
               </button>
             ))}
           </div>
           {picked != null ? (
             <div className="flex flex-wrap items-center gap-3">
               <Verdict ok={picked === target}>
-                {picked === target ? "Correct." : `It's the ${d.parts[target].name}.`}
+                {picked === target ? (
+                  "Correct."
+                ) : (
+                  <span>
+                    <SciText text={`Answer: ${d.parts[target].name}.`} />
+                  </span>
+                )}
               </Verdict>
               <button
                 className={btn}

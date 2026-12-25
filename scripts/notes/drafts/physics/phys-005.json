@@ -25,7 +25,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Power", "meaning": "The rate at which energy is transferred, or the rate at which work is done." },
+            { "term": "Power", "meaning": "The rate at which energy is transferred, or the rate at which work is done. Here, rate means how much each second." },
             { "term": "Watt (W)", "meaning": "The unit of power. 1 watt is 1 joule of energy transferred per second (1 W = 1 J/s)." },
             { "term": "Kilowatt (kW)", "meaning": "1000 watts. A megawatt (MW) is 1 000 000 watts." }
           ]
@@ -46,16 +46,20 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the example every course uses to explain power."
+          "text": "This stop compares two motors that do the same job, to show what power means."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🐢", "lead": "Motor B", "text": "lifts a load to the top of a building in 8 s." },
-            { "emoji": "🐇", "lead": "Motor A", "text": "lifts the same load the same height in 4 s." },
+            { "emoji": "🐇", "lead": "Motor A:", "text": "lifts a load to the top of a building in 4 s." },
+            { "emoji": "🐢", "lead": "Motor B:", "text": "lifts the same load the same height in 8 s." },
             { "emoji": "⚖️", "lead": "Same work done:", "text": "both transfer the same energy to the load." },
             { "emoji": "⚡", "lead": "More power:", "text": "motor A does it in half the time, so it has **twice the power**." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Say it takes 600 J to lift the load. The graph shows how much energy each motor has transferred as the seconds go by."
         },
         {
           "type": "diagram",
@@ -79,8 +83,13 @@
           "items": [
             "The **steeper** the line, the more energy each second, so the greater the power.",
             "Motor A: 600 ÷ 4 = 150 J every second, so 150 W.",
-            "Motor B: 600 ÷ 8 = 75 J every second, so 75 W."
+            "Motor B: 600 ÷ 8 = 75 J every second, so 75 W.",
+            "Doing **more work** in the same time gives more power too."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **power rating** on a device tells you how much energy it transfers each second."
         },
         {
           "type": "rows",
@@ -105,7 +114,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the power equation, which you must learn and use. It comes in two forms that work the same way."
+          "text": "This stop covers the power equation. Most courses expect you to learn it. It comes in two forms that work the same way."
         },
         {
           "type": "equation",
@@ -123,6 +132,10 @@
           "label": "power = work done ÷ time",
           "formula": "P = W / t",
           "arrows": [{ "point": "W", "label": "Work done (J)" }]
+        },
+        {
+          "type": "paragraph",
+          "text": "Every power calculation follows the same four steps."
         },
         {
           "type": "diagram",
@@ -146,13 +159,18 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "If the numbers are in kJ or minutes, change them to J and s first."
+        },
+        {
           "type": "worked",
           "items": [
-            "An electric drill does **34 kJ** of work in **1.5 minutes**. Find its power to 2 significant figures.",
+            "An electric drill does **34 kJ** of work in **1.5 minutes**. Find its power to 1 decimal place, and to 2 significant figures.",
             "Convert: 34 kJ = 34 000 J and 1.5 min = 90 s",
-            "P = W / t = 34 000 ÷ 90 = 377.777… W",
-            "To 1 decimal place: P = 377.8 W",
-            "To 2 significant figures: P = **380 W**"
+            "P = W / t = 34 000 ÷ 90",
+            "P = 377.777… W",
+            "To 1 decimal place: **377.8 W**",
+            "To 2 significant figures: **380 W**"
           ]
         },
         {
@@ -175,7 +193,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate the power of a vacuum cleaner from the energy it transfers and the time.",
-            "question": "A vacuum cleaner transfers {E} J of energy in {t} s. Calculate its power.",
+            "question": "A vacuum cleaner transfers {E} J of energy in {t} s. Calculate its power to the nearest watt.",
             "variables": [
               { "id": "E", "min": 12000, "max": 36000, "step": 2000 },
               { "id": "t", "min": 15, "max": 40, "step": 5 }
@@ -187,8 +205,8 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Using a time in minutes or hours", "right": "Change it to seconds first: × 60 for minutes, × 3600 for hours" },
-            { "wrong": "Using kJ or MJ as they stand", "right": "Change to joules: × 1000 for kJ, × 1 000 000 for MJ" },
+            { "wrong": "Using a time in minutes or hours", "right": "Change it to seconds first: 1 minute = 60 s and 1 hour = 3600 s" },
+            { "wrong": "Using kJ or MJ as they stand", "right": "Change them to joules: 1 kJ = 1000 J and 1 MJ = 1 000 000 J" },
             { "wrong": "Working out t ÷ E", "right": "Energy goes on top: P = E / t" }
           ]
         },
@@ -212,25 +230,28 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers questions that give you the power and ask for the energy or the time."
+          "text": "This stop covers questions that give you the power and ask for the energy or the time. You rearrange P = E / t."
         },
+        { "type": "subheading", "text": "Finding the energy" },
         {
           "type": "equation",
           "label": "Energy transferred",
           "formula": "E = P × t"
         },
         {
-          "type": "equation",
-          "label": "Time taken",
-          "formula": "t = E / P"
-        },
-        {
           "type": "worked",
           "items": [
             "A **2.4 kW** fan heater runs for **25 minutes**. Find the energy transferred.",
             "Convert: 2.4 kW = 2400 W and 25 min = 1500 s",
-            "E = P × t = 2400 × 1500 = **3 600 000 J** (3.6 MJ)"
+            "E = P × t = 2400 × 1500",
+            "E = **3 600 000 J** (3.6 MJ)"
           ]
+        },
+        { "type": "subheading", "text": "Finding the time" },
+        {
+          "type": "equation",
+          "label": "Time taken",
+          "formula": "t = E / P"
         },
         {
           "type": "worked",
@@ -241,11 +262,16 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "If the question wants the time in hours, work in seconds first. Then divide by 3600."
+        },
+        {
           "type": "worked",
           "items": [
             "A **2.0 kW** storage heater transfers **25.2 MJ**. Give the time in hours.",
-            "Convert: 2.0 kW = 2000 W and 25.2 MJ = 25 200 000 J",
-            "t = 25 200 000 ÷ 2000 = 12 600 s",
+            "Convert: 2.0 kW = 2000 W and 25.2 MJ = 25 200 000 J (2.52 × 10⁷ J)",
+            "t = E / P = 25 200 000 ÷ 2000",
+            "t = 12 600 s",
             "In hours: 12 600 ÷ 3600 = **3.5 h**"
           ]
         },
@@ -270,20 +296,25 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Weigh.", "text": "Measure your mass on **scales**. Weight = mass × g, where g = 9.8 N/kg.", "why": "Guessing your weight adds a big error." },
+            { "lead": "Weigh.", "text": "Measure your mass with **scales**, then work out your weight: mass × g. On Earth g is about 9.8 N/kg. Some courses round it to 10 N/kg.", "why": "Guessing your weight adds a big error." },
             { "lead": "Height.", "text": "Measure the **vertical height** of the stairs with a tape measure.", "why": "Work against gravity depends on the height straight up, not the length of the stairs." },
             { "lead": "Time.", "text": "Time the run with a **stopwatch**. Repeat and take the mean." },
-            { "lead": "Calculate.", "text": "Work done = weight × height. Power = work done ÷ time." }
+            { "lead": "Calculate.", "text": "Work done = weight × height. Then divide by the time to get the power." }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "A student of mass 55 kg runs up stairs 3.6 m high in 4.0 s.",
+            "A student of mass **55 kg** runs up stairs **3.6 m** high in **4.0 s**. Find the power.",
             "Weight = 55 × 9.8 = 539 N",
             "Work done = 539 × 3.6 = 1940.4 J",
-            "P = 1940.4 ÷ 4.0 = 485.1 W, about **490 W**"
+            "P = 1940.4 ÷ 4.0 = 485.1 W",
+            "To 2 significant figures: **490 W**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step-ups, or lifting a known weight again and again, work the same way. Multiply the weight by the total height it rises, then divide by the time."
         },
         {
           "type": "diagram",
@@ -305,9 +336,9 @@
           "type": "quick-check",
           "q": "Why do you measure the height of the stairs straight up, and not along the slope?",
           "options": [
-            "Work done against gravity depends on the vertical height",
+            "Work against gravity depends on height",
             "The slope is too hard to measure",
-            "Power does not depend on distance"
+            "Power doesn't depend on distance"
           ],
           "answer": 0,
           "right": "Right. Gravity pulls straight down, so only the height you rise counts.",
@@ -346,6 +377,17 @@
       "a": "One joule of energy transferred every second.",
       "marks": 1,
       "points": ["**1 joule per second** (1 J/s)."]
+    },
+    {
+      "q": "Describe how a student could find their own power by running up a flight of stairs.",
+      "a": "Measure their weight, the vertical height of the stairs and the time to run up. Work done = weight × height, and power = work done ÷ time.",
+      "marks": 4,
+      "points": [
+        "Weight, from mass measured on **scales**",
+        "**Vertical height** of the stairs, with a tape measure",
+        "**Time** for the run, with a stopwatch",
+        "Work done = weight × height, then power = work done ÷ time"
+      ]
     }
   ],
   "boards": {
@@ -429,20 +471,20 @@
             {
               "type": "definitions",
               "items": [
-                { "term": "Kilowatt-hour (kW h)", "meaning": "The energy transferred by a 1 kW device in 1 hour. 1 kW h = 3 600 000 J." }
+                { "term": "Kilowatt-hour (kW h)", "meaning": "The energy transferred by a 1 kW device in 1 hour. 1 kW h = 3 600 000 J. It is a unit of energy, not of power." }
               ]
             },
             {
               "type": "list",
               "items": [
                 "Energy in kW h = power in **kW** × time in **hours**.",
-                "Cost = energy in kW h × cost of 1 kW h."
+                "Cost = number of kW h × cost of each one."
               ]
             },
             {
               "type": "worked",
               "items": [
-                "A 2.0 kW oven runs for 3.0 hours. 1 kW h costs 28p.",
+                "A **2.0 kW** oven runs for **3.0 hours**. 1 kW h costs **28p**. Find the cost.",
                 "Energy = 2.0 × 3.0 = 6.0 kW h",
                 "Cost = 6.0 × 28 = **168p** (£1.68)"
               ]
@@ -467,7 +509,7 @@
         "question": "A family has a television set.\n\nThe television set has a low power mode called standby. When on standby, the power rating of the television set is 0.27 W.\n\n**Calculate the energy transferred to the television set on standby in 12 hours.**",
         "marks": 3,
         "think": [
-          "Change 12 hours to seconds: × 3600.",
+          "Change 12 hours to seconds: 1 hour = 3600 s.",
           "Put the numbers into P = W / t, then rearrange for the energy."
         ],
         "answer_points": [
@@ -484,7 +526,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "df53252b-9c3e-4677-8422-d55f935fa497",
       "c9c4562d-74ae-48b9-846e-d74709c02a4a",

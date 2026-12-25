@@ -3,7 +3,7 @@
   "concept_id": "achem-072",
   "subject": "chemistry",
   "title": "Addition polymers",
-  "key_idea": "Alkene **monomers** join into a long chain when each C=C opens. The **repeat unit** has the same atoms as the monomer, with a single C–C bond. The chains are unreactive, so waste is recycled, burned for energy or cracked as feedstock.",
+  "key_idea": "Alkene **monomers** join into a long chain when each C=C opens. The **repeat unit** has the same atoms as the monomer, with a single C–C bond. The chains are unreactive and don't biodegrade, so waste is recycled, burned for energy or used as a feedstock for new chemicals.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plastic bags, drainpipes and non-stick pans are all made of addition polymers. Each is a huge molecule made of thousands of small alkene molecules joined end to end. This note shows how they join, how to draw them, and what to do with the waste."
+          "text": "Many plastic bags, drainpipes and non-stick coatings are made of addition polymers. Each polymer molecule is huge: thousands of small alkene molecules joined end to end. This note shows how they join, how to draw them, and what to do with the waste."
         },
         {
           "type": "analogy",
@@ -51,7 +51,7 @@
           "items": [
             {
               "term": "Monomer",
-              "meaning": "A small molecule that joins with many others to make a polymer."
+              "meaning": "A small molecule that joins with many others to make a polymer. Here it is an alkene or a **substituted alkene**: one with another atom or group, such as Cl, in place of an H."
             },
             {
               "term": "Polymer",
@@ -59,11 +59,11 @@
             },
             {
               "term": "Addition polymerisation",
-              "meaning": "Many alkene monomers join by opening their C=C bonds. The polymer is the only product."
+              "meaning": "Many alkene monomers join by opening their C=C bonds. The polymer is the only product. Write **addition** polymer, never \"additional\"."
             },
             {
               "term": "Repeat unit",
-              "meaning": "The smallest group of atoms that repeats along the chain."
+              "meaning": "The part of the chain that repeats along its whole length, usually what one monomer becomes. Also called the **repeating unit**."
             },
             {
               "term": "Saturated",
@@ -100,63 +100,37 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "alt": "Skeletal formula of ethene: two carbons joined by a double bond.",
+            "title": "Ethene, before and after it joins",
+            "alt": "On the left, n molecules of ethene, each with a C=C. On the right, a repeat unit of poly(ethene) in brackets with n: the same atoms, a C–C single bond and a bond out of each end.",
             "brief": {
-              "kind": "skeletal-formula",
-              "smiles": "C=C",
-              "atoms": [
-                {
-                  "symbol": "C",
-                  "at": [
-                    29.444863728670917,
-                    0
-                  ],
-                  "h": 2,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    0,
-                    17
-                  ],
-                  "h": 2,
-                  "charge": 0
-                }
+              "kind": "polymer-unit",
+              "groups": [
+                "H",
+                "H",
+                "H",
+                "H"
               ],
-              "bonds": [
-                {
-                  "atoms": [
-                    0,
-                    1
-                  ],
-                  "order": 2,
-                  "wedge": null
-                }
-              ],
-              "rings": []
-            },
-            "title": "Ethene"
+              "show": "both"
+            }
           }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "1. The C=C opens",
-              "text": "One of the two bonds in each C=C breaks. That is the weaker **π bond**; the σ bond stays."
+              "lead": "The C=C opens",
+              "text": "One of the two bonds in each C=C breaks. It is the weaker one, called the **π bond**. The stronger σ bond stays."
             },
             {
-              "lead": "2. Each carbon has a spare bond",
+              "lead": "Each carbon has a spare bond",
               "text": "Both carbons of the old double bond now need one more bond."
             },
             {
-              "lead": "3. Monomers link",
-              "text": "Each spare bond joins to a carbon of the next monomer, so a new **C–C single bond** forms.",
-              "why": "This happens thousands of times, so the chain is very long."
+              "lead": "Monomers link",
+              "text": "Each spare bond joins to a carbon of the next monomer, so a new **C–C single bond** forms. This happens thousands of times, so the chain is very long."
             },
             {
-              "lead": "4. Nothing else forms",
+              "lead": "Nothing else forms",
               "text": "Every atom of every monomer ends up in the polymer. There is no other product."
             }
           ]
@@ -175,7 +149,7 @@
               {
                 "emoji": "🔓",
                 "label": "Open",
-                "word": "C=C breaks"
+                "word": "π bond breaks"
               },
               {
                 "emoji": "🔗",
@@ -211,15 +185,15 @@
         },
         {
           "type": "paragraph",
-          "text": "The polymer has **no C=C** left, so it is saturated. Because the polymer is the only product, the atom economy is **100%**."
+          "text": "The polymer has **no C=C** left, so it is saturated. Because the polymer is the only product, the atom economy is **100%**: all the mass of the monomers ends up in the useful product."
         },
         {
           "type": "quick-check",
           "q": "Why is poly(ethene) described as saturated, although ethene is not?",
           "options": [
-            "Each C=C has opened to a single bond",
-            "Hydrogen was added to it",
-            "It is a solid"
+            "Each C=C has become a single bond",
+            "Hydrogen has added to each C=C",
+            "Its long chains pack into a solid"
           ],
           "answer": 0,
           "right": "Right. Only C–C and C–H single bonds are left in the chain.",
@@ -236,38 +210,43 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop turns any alkene into the repeat unit of its polymer. The trick: only the **two carbons of the C=C** go into the chain."
+          "text": "This stop turns any alkene into the repeat unit of its polymer. The trick: only the **two carbons of the C=C** go into the main chain, or **backbone**."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "1. Find the C=C",
+              "lead": "Find the C=C",
               "text": "Find the two carbons joined by the double bond."
             },
             {
-              "lead": "2. Put them in a row",
+              "lead": "Put them in a row",
               "text": "Draw those two carbons side by side, joined by a **single bond**."
             },
             {
-              "lead": "3. Keep every side group",
+              "lead": "Keep every side group",
               "text": "Each group on those carbons stays on the same carbon, drawn above or below the chain.",
-              "why": "The repeat unit has exactly the same atoms as the monomer."
+              "why": "The repeat unit has exactly the same atoms as the monomer, so it has the same empirical formula too."
             },
             {
-              "lead": "4. Add the end bonds",
-              "text": "Draw a bond out of each end, through square brackets, and write n after the bracket."
+              "lead": "Add the end bonds",
+              "text": "Draw a bond out of each end, through square brackets. Write n after the bracket to show the whole polymer."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The monomer may be given as a skeletal formula, like the two below. The double line is the C=C, so the carbon at each end of it goes into the chain."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "Propene",
             "alt": "Skeletal formula of propene: a double bond between carbons 1 and 2, with a methyl group on carbon 2.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "C=CC",
+              "smiles": "CC=C",
               "atoms": [
                 {
                   "symbol": "C",
@@ -275,7 +254,7 @@
                     58.889727457341834,
                     17
                   ],
-                  "h": 2,
+                  "h": 3,
                   "charge": 0
                 },
                 {
@@ -293,7 +272,7 @@
                     0,
                     17
                   ],
-                  "h": 3,
+                  "h": 2,
                   "charge": 0
                 }
               ],
@@ -303,7 +282,7 @@
                     0,
                     1
                   ],
-                  "order": 2,
+                  "order": 1,
                   "wedge": null
                 },
                 {
@@ -311,31 +290,31 @@
                     1,
                     2
                   ],
-                  "order": 1,
+                  "order": 2,
                   "wedge": null
                 }
               ],
               "rings": []
-            },
-            "title": "Propene"
+            }
           }
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "Chloroethene",
             "alt": "Skeletal formula of chloroethene: a double bond between two carbons, with a chlorine on one of them.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "C=CCl",
+              "smiles": "ClC=C",
               "atoms": [
                 {
-                  "symbol": "C",
+                  "symbol": "Cl",
                   "at": [
                     58.889727457341834,
                     17
                   ],
-                  "h": 2,
+                  "h": 0,
                   "charge": 0
                 },
                 {
@@ -348,12 +327,12 @@
                   "charge": 0
                 },
                 {
-                  "symbol": "Cl",
+                  "symbol": "C",
                   "at": [
                     0,
                     17
                   ],
-                  "h": 0,
+                  "h": 2,
                   "charge": 0
                 }
               ],
@@ -363,7 +342,7 @@
                     0,
                     1
                   ],
-                  "order": 2,
+                  "order": 1,
                   "wedge": null
                 },
                 {
@@ -371,13 +350,30 @@
                     1,
                     2
                   ],
-                  "order": 1,
+                  "order": 2,
                   "wedge": null
                 }
               ],
               "rings": []
-            },
-            "title": "Chloroethene"
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Making poly(chloroethene), PVC",
+            "alt": "An addition polymerisation. On the left, n molecules of an alkene: two carbons joined by a C=C double bond, with H and H on the left carbon and H and Cl on the right. An arrow. On the right, the repeat unit in square brackets with n: the same two carbons joined by a single bond, with the same groups, and a bond out through each bracket.",
+            "brief": {
+              "kind": "polymer-unit",
+              "groups": [
+                "H",
+                "H",
+                "H",
+                "Cl"
+              ],
+              "show": "both"
+            }
           }
         },
         {
@@ -411,24 +407,6 @@
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Chloroethene and the repeat unit of PVC",
-            "alt": "An addition polymerisation. On the left, n molecules of an alkene: two carbons joined by a C=C double bond, with H and H on the left carbon and H and Cl on the right. An arrow. On the right, the repeat unit in square brackets with n: the same two carbons joined by a single bond, with the same groups, and a bond out through each bracket.",
-            "brief": {
-              "kind": "polymer-unit",
-              "groups": [
-                "H",
-                "H",
-                "H",
-                "Cl"
-              ],
-              "show": "both"
-            }
-          }
-        },
-        {
           "type": "paragraph",
           "text": "To name the polymer, put the monomer name in brackets after **poly**: propene gives poly(propene)."
         },
@@ -440,10 +418,11 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "But-1-ene",
             "alt": "Skeletal formula of but-1-ene: a four-carbon chain with the double bond between carbons 1 and 2.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "C=CCC",
+              "smiles": "CCC=C",
               "atoms": [
                 {
                   "symbol": "C",
@@ -451,7 +430,7 @@
                     88.33459118601274,
                     0
                   ],
-                  "h": 2,
+                  "h": 3,
                   "charge": 0
                 },
                 {
@@ -460,7 +439,7 @@
                     58.889727457341834,
                     17
                   ],
-                  "h": 1,
+                  "h": 2,
                   "charge": 0
                 },
                 {
@@ -469,7 +448,7 @@
                     29.444863728670917,
                     0
                   ],
-                  "h": 2,
+                  "h": 1,
                   "charge": 0
                 },
                 {
@@ -478,7 +457,7 @@
                     0,
                     17
                   ],
-                  "h": 3,
+                  "h": 2,
                   "charge": 0
                 }
               ],
@@ -488,7 +467,7 @@
                     0,
                     1
                   ],
-                  "order": 2,
+                  "order": 1,
                   "wedge": null
                 },
                 {
@@ -504,29 +483,29 @@
                     2,
                     3
                   ],
-                  "order": 1,
+                  "order": 2,
                   "wedge": null
                 }
               ],
               "rings": []
-            },
-            "title": "But-1-ene"
+            }
           }
         },
         {
           "type": "worked",
           "items": [
-            "But-1-ene is CH₂=CH–CH₂CH₃. The C=C joins carbon 1 and carbon 2.",
+            "But-1-ene is CH₂=CHCH₂CH₃. The C=C joins carbon 1 and carbon 2.",
             "Only carbons 1 and 2 go into the backbone. Carbon 1 keeps its two H atoms.",
             "Carbon 2 keeps its H and its **ethyl group**, CH₂CH₃, as a branch.",
-            "Repeat unit: –[CH₂–CH(CH₂CH₃)]ₙ–. The polymer is **poly(but-1-ene)**."
+            "–[CH₂–CH(CH₂CH₃)]– is the repeat unit.",
+            "**Poly(but-1-ene)** is the polymer."
           ]
         },
         {
           "type": "mistakes",
           "items": [
             {
-              "wrong": "Putting all four carbons of but-1-ene in the backbone",
+              "wrong": "Putting all four but-1-ene carbons in the backbone",
               "right": "Only the two C=C carbons go in the chain; the rest is a branch"
             },
             {
@@ -535,9 +514,35 @@
             },
             {
               "wrong": "No bonds through the brackets",
-              "right": "Draw a bond out of each end, then n"
+              "right": "Draw a bond out of each end: it joins the next unit"
             }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "A group on each carbon"
+        },
+        {
+          "type": "paragraph",
+          "text": "In some alkenes, **each** C=C carbon has a side group. In hex-3-ene, CH₃CH₂CH=CHCH₂CH₃, each of those carbons holds one H and one ethyl group, C₂H₅. So every backbone carbon has a branch."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Hex-3-ene and its repeat unit",
+            "alt": "On the left, hex-3-ene: two carbons joined by a C=C, each with one H and one C₂H₅. On the right, its repeat unit: the same groups, a C–C single bond and a bond out of each end.",
+            "brief": {
+              "kind": "polymer-unit",
+              "groups": [
+                "H",
+                "C₂H₅",
+                "H",
+                "C₂H₅"
+              ],
+              "show": "both"
+            }
+          }
         },
         {
           "type": "diagram",
@@ -589,6 +594,14 @@
                   "Poly(but-1-ene)"
                 ],
                 "explanation": "Only carbons 1 and 2 join the chain. The ethyl group is a branch."
+              },
+              {
+                "label": "1,2-difluoroethene",
+                "results": [
+                  "–[CHF–CHF]–",
+                  "Poly(1,2-difluoroethene)"
+                ],
+                "explanation": "Each C=C carbon holds one H and one F, and keeps them both."
               }
             ]
           }
@@ -599,14 +612,13 @@
         },
         {
           "type": "paragraph",
-          "text": "Every repeat unit has the same Mᵣ as the monomer. So the Mᵣ of a chain is the monomer's Mᵣ times the number of units."
+          "text": "Every repeat unit has the same Mᵣ as the monomer. So the Mᵣ of a chain is the monomer's Mᵣ times the number of units. How many units are in a poly(propene) chain with Mᵣ = 210000?"
         },
         {
           "type": "worked",
           "items": [
-            "Propene, C₃H₆: Mᵣ = 3 × 12.0 + 6 × 1.0 = 42.0",
-            "A poly(propene) chain has Mᵣ = 210000.",
-            "Number of units = 210000 ÷ 42.0 = **5000**"
+            "3 × 12.0 + 6 × 1.0 = 42.0, the Mᵣ of propene, C₃H₆",
+            "210000 ÷ 42.0 = **5000** units"
           ]
         },
         {
@@ -625,7 +637,7 @@
             ],
             "answer": {
               "formula": "62.5 * n",
-              "decimals": 1
+              "decimals": 0
             },
             "working": [
               "Each repeat unit has the same atoms as the monomer, so Mᵣ = 62.5 per unit.",
@@ -635,15 +647,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Which repeat unit comes from tetrafluoroethene, CF₂=CF₂?",
+          "q": "1,2-dichloroethene is CHCl=CHCl. Which repeat unit does it make?",
           "options": [
-            "–[CF₂=CF₂]–",
-            "–[CF₂–CF₂]–",
-            "–[CF–CF]–"
+            "–[CHCl=CHCl]–",
+            "–[CHCl–CHCl]–",
+            "–[CH₂–CCl₂]–"
           ],
           "answer": 1,
-          "right": "Right. Same four F atoms, and the double bond is now single.",
-          "wrong": "Not quite. Check the bond between the carbons, and count the fluorines."
+          "right": "Right. The double bond is now single, and each carbon keeps its own H and Cl.",
+          "wrong": "Not quite. Check the bond between the carbons, and which carbon holds each Cl."
         }
       ]
     },
@@ -662,21 +674,21 @@
           "type": "steps",
           "items": [
             {
-              "lead": "1. Find the repeat unit",
+              "lead": "Find the repeat unit",
               "text": "Mark off **two backbone carbons** at a time. The pattern should repeat exactly.",
               "why": "A monomer with one C=C adds two carbons to the backbone."
             },
             {
-              "lead": "2. Make the C=C",
+              "lead": "Make the C=C",
               "text": "Put a double bond between those two carbons and remove the end bonds."
             },
             {
-              "lead": "3. Keep the side groups",
+              "lead": "Keep the side groups",
               "text": "Every atom or group on those carbons stays where it was."
             },
             {
-              "lead": "4. Name it",
-              "text": "Name the alkene you have drawn."
+              "lead": "Name it",
+              "text": "Name the alkene by its **longest carbon chain** that contains the C=C. That chain can run on into the side groups."
             }
           ]
         },
@@ -685,30 +697,42 @@
           "text": "Worked example"
         },
         {
+          "type": "equation",
+          "label": "A section of a polymer chain",
+          "formula": "–CH₂–CF₂–CH₂–CF₂–",
+          "arrows": [
+            {
+              "point": "CH₂–CF₂",
+              "in": "–CH₂–CF₂–CH₂",
+              "label": "One repeat unit"
+            }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "A section of polymer: –CH₂–CF₂–CH₂–CF₂–CH₂–CF₂–",
-            "Two backbone carbons repeat: –[CH₂–CF₂]–",
+            "–[CH₂–CF₂]– is the part that repeats: two backbone carbons.",
             "Make the C=C: CH₂=CF₂",
-            "The monomer is **1,1-difluoroethene**: both F atoms on the same carbon."
+            "**1,1-difluoroethene** is the monomer: both F atoms are on the same carbon."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "1,1-difluoroethene",
             "alt": "Skeletal formula of 1,1-difluoroethene: a carbon–carbon double bond with both fluorines on the same carbon.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "C=C(F)F",
+              "smiles": "FC(F)=C",
               "atoms": [
                 {
-                  "symbol": "C",
+                  "symbol": "F",
                   "at": [
                     58.889727457341834,
                     17
                   ],
-                  "h": 2,
+                  "h": 0,
                   "charge": 0
                 },
                 {
@@ -730,12 +754,12 @@
                   "charge": 0
                 },
                 {
-                  "symbol": "F",
+                  "symbol": "C",
                   "at": [
                     0,
                     17
                   ],
-                  "h": 0,
+                  "h": 2,
                   "charge": 0
                 }
               ],
@@ -745,7 +769,7 @@
                     0,
                     1
                   ],
-                  "order": 2,
+                  "order": 1,
                   "wedge": null
                 },
                 {
@@ -761,13 +785,12 @@
                     1,
                     3
                   ],
-                  "order": 1,
+                  "order": 2,
                   "wedge": null
                 }
               ],
               "rings": []
-            },
-            "title": "1,1-difluoroethene"
+            }
           }
         },
         {
@@ -780,12 +803,16 @@
             {
               "wrong": "Moving a side group to the other carbon",
               "right": "Keep each group on the carbon it sits on"
+            },
+            {
+              "wrong": "Naming CH(C₂H₅)=CH(C₂H₅) as a substituted ethene",
+              "right": "Its longest chain runs through both ethyl groups: hex-3-ene"
             }
           ]
         },
         {
           "type": "quick-check",
-          "q": "A polymer section is –CH₂–CH(CN)–CH₂–CH(CN)–. Which monomer made it?",
+          "q": "–CH₂–CH(CN)–CH₂–CH(CN)– is a section of a polymer. Which monomer made it?",
           "options": [
             "CH₃–CH₂–CN",
             "CH₂=CH–CN",
@@ -800,7 +827,7 @@
     {
       "heading": "Why they last",
       "stop": {
-        "emoji": "🪨",
+        "emoji": "🧱",
         "word": "Hard to break down"
       },
       "blocks": [
@@ -819,17 +846,22 @@
             {
               "emoji": "⚖️",
               "lead": "Non-polar bonds.",
-              "text": "The C–C bonds of the backbone are non-polar, so a **nucleophile** is not attracted to them. Even in PVC, the polar C–Cl bonds are on the side, not in the chain."
+              "text": "The C–C bonds of the backbone are non-polar, so a **nucleophile**, an electron-pair donor such as OH⁻, is not attracted to them. Even in PVC, the polar C–Cl bonds are on the side, not in the chain."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "No C=C.",
+              "text": "An alkene's **π bond** is a region of high electron density, so it attracts **electrophiles** (electron-pair acceptors). The chain has no π bond."
             },
             {
               "emoji": "💧",
               "lead": "No hydrolysis.",
-              "text": "There are no polar links, such as ester links, for water to split."
+              "text": "The chain has no polar links, such as ester links, for water, acids or alkalis to split."
             },
             {
               "emoji": "🦠",
               "lead": "Not biodegradable.",
-              "text": "Microorganisms cannot break these bonds, so the polymer lasts for centuries."
+              "text": "Microorganisms cannot break these bonds, so the polymer can last for centuries."
             }
           ]
         },
@@ -839,15 +871,15 @@
         },
         {
           "type": "tip",
-          "text": "For why a poly(alkene) won't biodegrade, mark schemes credit C–C bonds being non-polar or strong, not attacked by nucleophiles, or not able to be hydrolysed."
+          "text": "For why a poly(alkene) won't biodegrade, mark schemes credit C–C bonds being non-polar or strong, not attacked by nucleophiles, or not able to be hydrolysed. Write C–C, never C=C: the chain has none."
         },
         {
           "type": "quick-check",
           "q": "A poly(ethene) bag is buried in landfill. What happens to it?",
           "options": [
             "Microbes digest it within a year",
-            "It stays largely unchanged for a very long time",
-            "It dissolves in rainwater"
+            "It hardly changes for many years",
+            "It slowly dissolves in rainwater"
           ],
           "answer": 1,
           "right": "Right. Its strong, non-polar bonds resist attack, so it barely changes.",
@@ -864,7 +896,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Dumping polymers in landfill wastes them and takes up space. This stop covers the better options, and how chemists cut the harm."
+          "text": "Dumping polymers in landfill wastes them and takes up space. This stop covers the better options, and how chemists cut the harm. First, the waste can be sorted into single types of polymer, and each type used in one of three ways."
         },
         {
           "type": "rows",
@@ -872,17 +904,17 @@
             {
               "emoji": "🔄",
               "lead": "Recycle.",
-              "text": "Sort the waste into **single types** of polymer, then melt and remould it. Mixed types melt at different temperatures and give a weak product."
+              "text": "Melt a **single type** of polymer and remould it. Mixed types melt at different temperatures and give a weak product."
             },
             {
               "emoji": "🔥",
               "lead": "Burn for energy.",
-              "text": "**Incinerate** the waste and use the heat to make electricity. It cuts landfill, but releases CO₂."
+              "text": "**Incinerate** the waste and use the energy released to generate electricity. This saves fossil fuels and cuts landfill, but it releases CO₂."
             },
             {
               "emoji": "🏭",
-              "lead": "Use as feedstock.",
-              "text": "**Crack** the waste into small molecules, such as monomers, to make new plastics and other organic chemicals."
+              "lead": "Use as an organic feedstock.",
+              "text": "A **feedstock** is a raw material for a chemical process. **Crack** the waste into small molecules, such as monomers, to make new plastics and other organic chemicals. This saves crude oil."
             }
           ]
         },
@@ -893,14 +925,18 @@
         {
           "type": "list",
           "items": [
-            "**Carbon monoxide** and **soot** form when burning is incomplete.",
+            "Incomplete combustion can form **carbon monoxide**, which is toxic, and **soot**, which causes breathing problems.",
             "**Carbon dioxide** is a greenhouse gas.",
-            "Polymers containing chlorine, such as PVC, release toxic **hydrogen chloride**, HCl."
+            "**Halogenated** polymers, which contain a halogen such as chlorine, release toxic gases when burned: PVC gives **hydrogen chloride**, HCl."
           ]
         },
         {
+          "type": "tip",
+          "text": "Why is burning PVC a problem? Say the gases are **toxic**, or name HCl. Some mark schemes give nothing for \"harmful\" on its own."
+        },
+        {
           "type": "paragraph",
-          "text": "Chemists remove HCl by passing the waste gases through a **base**, such as calcium oxide. The base neutralises the acid gas before it leaves the chimney."
+          "text": "Chemists remove HCl by passing the waste gases through a **gas scrubber**, which holds a **base** such as calcium oxide. The base neutralises acidic gases, such as HCl and SO₂, before they leave the chimney."
         },
         {
           "type": "equation",
@@ -923,14 +959,14 @@
         },
         {
           "type": "paragraph",
-          "text": "A **biodegradable** polymer is broken down by microorganisms. Many contain polar links, such as ester or amide links, that can be hydrolysed."
+          "text": "Chemists also develop **biodegradable** polymers, which microorganisms can break down. Many contain polar links, such as ester or amide links, that can be **hydrolysed**."
         },
         {
           "type": "list",
           "items": [
-            "They do not build up in landfill or as litter.",
+            "In the right conditions they break down, so they do not build up in landfill or as litter.",
             "Many are made from plants, which are renewable, so less crude oil is used.",
-            "They need the right conditions to break down, and they can spoil a batch of recycled poly(alkene)."
+            "If mixed in, they can spoil a batch of recycled poly(alkene)."
           ]
         },
         {
@@ -950,7 +986,7 @@
                 "group": 0
               },
               {
-                "text": "Sorted into one polymer type first",
+                "text": "Gives a weak product if types are mixed",
                 "group": 0
               },
               {
@@ -976,9 +1012,9 @@
           "type": "quick-check",
           "q": "Why is calcium oxide used to treat the waste gases from burning PVC?",
           "options": [
-            "It is a base that neutralises the acidic HCl",
-            "It burns the polymer more completely",
-            "It absorbs carbon dioxide only"
+            "It neutralises the hydrogen chloride",
+            "It helps the polymer burn completely",
+            "It cools the hot waste gases"
           ],
           "answer": 0,
           "right": "Right. HCl is an acid gas, so a base removes it.",
@@ -989,16 +1025,16 @@
   ],
   "checks": [
     {
-      "q": "Give the repeat unit of the polymer made from 2-methylpropene, CH₂=C(CH₃)₂.",
+      "q": "2-methylpropene is CH₂=C(CH₃)₂. Give the repeat unit of its polymer.",
       "a": "–[CH₂–C(CH₃)₂]–, with a bond out of each end.",
       "marks": 2,
       "points": [
-        "Two backbone carbons joined by a **single bond**, with both CH₃ groups on the second carbon.",
+        "**–[CH₂–C(CH₃)₂]–**: a **single bond** joins the two backbone carbons, and both CH₃ groups are on the second.",
         "A bond out of **each end** of the repeat unit."
       ]
     },
     {
-      "q": "A polymer section is –CH₂–CCl₂–CH₂–CCl₂–. Give the structure of its monomer.",
+      "q": "–CH₂–CCl₂–CH₂–CCl₂– is a section of a polymer. Give the structure of its monomer.",
       "a": "CH₂=CCl₂ (1,1-dichloroethene).",
       "marks": 1,
       "points": [
@@ -1021,6 +1057,15 @@
       "points": [
         "Mᵣ of propene, C₃H₆ = **42.0**.",
         "168000 ÷ 42.0 = **4000**."
+      ]
+    },
+    {
+      "q": "–CH(CH₃)–C(CH₃)₂– is the repeat unit of a polymer. Give the structure and the name of its monomer.",
+      "a": "CH₃CH=C(CH₃)₂, which is 2-methylbut-2-ene.",
+      "marks": 2,
+      "points": [
+        "**CH₃CH=C(CH₃)₂**, with the C=C between the two backbone carbons.",
+        "**2-methylbut-2-ene**: the longest chain with the C=C in it has four carbons."
       ]
     },
     {
@@ -1066,7 +1111,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A **photodegradable** polymer contains bonds that absorb light, often groups such as C=O. The absorbed energy breaks bonds, so the chain falls into smaller pieces."
+              "text": "This stop covers polymers that sunlight breaks down. A **photodegradable** polymer contains groups, such as C=O, that absorb light. The absorbed energy breaks bonds, so the chain falls into smaller pieces."
             },
             {
               "type": "list",
@@ -1074,6 +1119,10 @@
                 "It breaks down in sunlight, so it does not last for centuries as litter.",
                 "It must be exposed to light, so buried waste breaks down far more slowly."
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Asked why a polymer is **biodegradable**? Don't write about light. Name the link that is hydrolysed, such as the **ester** bond. \"Its bonds break\" is not enough."
             },
             {
               "type": "quick-check",
@@ -1084,7 +1133,7 @@
                 "There is no oxygen to burn it"
               ],
               "answer": 0,
-              "right": "Right. The bonds only break when they absorb light.",
+              "right": "Right. This polymer only breaks down when it absorbs light.",
               "wrong": "Not quite. What does a photodegradable polymer need to break down?"
             }
           ]
@@ -1169,6 +1218,11 @@
                   "text": "use catalysts so less energy is needed, and processes with high atom economy."
                 },
                 {
+                  "emoji": "🛍️",
+                  "lead": "Use:",
+                  "text": "make products that last and can be used again, so fewer are needed."
+                },
+                {
                   "emoji": "🔁",
                   "lead": "End of life:",
                   "text": "design products that are easy to sort and recycle, or that biodegrade."
@@ -1180,8 +1234,8 @@
               "q": "Why does a life-cycle view look at every stage?",
               "options": [
                 "A saving at one stage can be lost at another",
-                "Only disposal causes pollution",
-                "It makes the polymer stronger"
+                "Only the last stage uses energy and resources",
+                "It shows which polymer is the strongest"
               ],
               "answer": 0,
               "right": "Right. A plant-based polymer is little help if growing and processing it uses more energy overall.",
@@ -1201,7 +1255,7 @@
         "question": "This question is about polymers.\n\n**State why PVC is not biodegradable.**",
         "marks": 1,
         "think": [
-          "Biodegrading means being broken down, for example by hydrolysis or attack by a nucleophile.",
+          "Biodegrading means microorganisms break the polymer down, for example by hydrolysis or attack by a nucleophile.",
           "Look at the backbone of PVC: it is a chain of C–C bonds.",
           "What stops those bonds being attacked?"
         ],
@@ -1228,7 +1282,7 @@
                 {
                   "emoji": "🌫️",
                   "lead": "Poly(alkene)s are non-polar,",
-                  "text": "so only **London forces** act between the chains."
+                  "text": "so only **London forces** (van der Waals forces) act between the chains."
                 },
                 {
                   "emoji": "📏",
@@ -1238,7 +1292,7 @@
                 {
                   "emoji": "⚡",
                   "lead": "PVC has polar C–Cl bonds,",
-                  "text": "so **permanent dipole–dipole** forces act between its chains too. Pure PVC is rigid."
+                  "text": "so **permanent dipole–dipole** forces act between its chains too. They help to make pure PVC rigid."
                 }
               ]
             },
@@ -1265,10 +1319,14 @@
                 ],
                 [
                   "Plasticised",
-                  "Softer and flexible",
+                  "Softer and more flexible",
                   "Cable insulation, flooring"
                 ]
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Asked how a plasticiser changes PVC? Compare: it becomes **softer** or **more flexible**. \"Flexible\" on its own is not enough."
             },
             {
               "type": "subheading",
@@ -1276,7 +1334,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Poly(ethene) was first made by accident in the 1930s, at very high pressure. In the 1950s, new catalysts made it at low pressure with straighter chains, giving a denser, stronger plastic. Polymer science keeps developing in this way."
+              "text": "Chemists made poly(ethene) by accident in the 1930s, at very high pressure. In the 1950s, new catalysts made it at low pressure with straighter chains, giving a denser, stronger plastic. Polymer science keeps developing in this way."
             },
             {
               "type": "quick-check",
@@ -1322,9 +1380,14 @@
                   "text": "If two different two-carbon units alternate along the chain, the polymer was made from **two alkenes**. Split it into two-carbon units and turn each into its alkene."
                 },
                 {
-                  "emoji": "🪢",
+                  "emoji": "⛓️",
                   "lead": "A C=C left in the chain.",
-                  "text": "A diene such as **buta-1,3-diene**, CH₂=CH–CH=CH₂, adds four backbone carbons. Both C=C open, and a new C=C forms between the middle two carbons."
+                  "text": "An alkene with two C=C bonds is a **diene**. **Buta-1,3-diene**, CH₂=CHCH=CH₂, adds four backbone carbons: both C=C open, and a new C=C forms between the middle two."
+                },
+                {
+                  "emoji": "⏪",
+                  "lead": "Working back to the diene.",
+                  "text": "Mark off four backbone carbons with the C=C in the middle. Make it a single bond, and make the bond on each side of it double."
                 }
               ]
             },
@@ -1406,8 +1469,160 @@
               }
             },
             {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Repeat unit from buta-1,3-diene",
+                "alt": "The repeat unit from buta-1,3-diene in brackets with n: four carbons in a row, a C=C between the middle two, and a bond out of each end.",
+                "brief": {
+                  "kind": "displayed-formula",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "cell": [
+                        0,
+                        1
+                      ]
+                    },
+                    {
+                      "symbol": "C",
+                      "cell": [
+                        1,
+                        1
+                      ]
+                    },
+                    {
+                      "symbol": "C",
+                      "cell": [
+                        2,
+                        1
+                      ]
+                    },
+                    {
+                      "symbol": "C",
+                      "cell": [
+                        3,
+                        1
+                      ]
+                    },
+                    {
+                      "symbol": "H",
+                      "cell": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "symbol": "H",
+                      "cell": [
+                        0,
+                        2
+                      ]
+                    },
+                    {
+                      "symbol": "H",
+                      "cell": [
+                        1,
+                        0
+                      ]
+                    },
+                    {
+                      "symbol": "H",
+                      "cell": [
+                        2,
+                        0
+                      ]
+                    },
+                    {
+                      "symbol": "H",
+                      "cell": [
+                        3,
+                        0
+                      ]
+                    },
+                    {
+                      "symbol": "H",
+                      "cell": [
+                        3,
+                        2
+                      ]
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        0,
+                        4
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        0,
+                        5
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        6
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        7
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        8
+                      ],
+                      "order": 1
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        9
+                      ],
+                      "order": 1
+                    }
+                  ],
+                  "polymer": [
+                    0,
+                    3
+                  ]
+                }
+              }
+            },
+            {
               "type": "quick-check",
-              "q": "A polymer section is –CH₂–CH₂–CH₂–CH(CH₃)–CH₂–CH₂–CH₂–CH(CH₃)–. Which monomers made it?",
+              "q": "–CH₂–CH₂–CH₂–CH(CH₃)– is the repeat unit of a polymer. Which monomers made it?",
               "options": [
                 "Ethene and propene",
                 "Butene only",
@@ -1427,7 +1642,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "43aa57a4-a6af-4927-803f-54223a50f460",
       "9fc51203-f11f-4a2e-9b6a-5118221261f0",

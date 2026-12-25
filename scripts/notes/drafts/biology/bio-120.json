@@ -11,13 +11,13 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Almost all the Earth's water is salty sea water, which land plants and animals can't use. The water cycle turns some of it into fresh water and drops it on the land. Every living thing on land depends on that."
+          "text": "Almost all the Earth's water is salty sea water, which most land plants and animals can't use. The water cycle turns some of it into fresh water and drops it on the land. Every living thing on land depends on that."
         },
         {
           "type": "analogy",
           "text": "Think of a pan of boiling water with a cold lid held over it. Steam rises, hits the cold lid, and drips back down.",
           "map": [
-            { "emoji": "🍲", "lead": "The pan:", "text": "the **sea**, heated by the Sun." },
+            { "emoji": "🍲", "lead": "The pan:", "text": "the **sea**, warmed by the Sun. It doesn't boil, but its water still evaporates." },
             { "emoji": "♨️", "lead": "The steam:", "text": "**water vapour** rising into the air." },
             { "emoji": "🫕", "lead": "The cold lid:", "text": "the cool air high up, where vapour **condenses**." },
             { "emoji": "💧", "lead": "The drips:", "text": "**precipitation**, falling back down." }
@@ -27,7 +27,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Evaporation", "meaning": "Liquid water turning into water vapour, from the sea, lakes and wet ground." },
+            { "term": "Evaporation", "meaning": "Liquid water turning into water vapour (a gas), from the sea, lakes and wet ground." },
             { "term": "Transpiration", "meaning": "Plants losing water vapour from their **leaves**." },
             { "term": "Condensation", "meaning": "Water vapour turning back into tiny liquid droplets, which form clouds." },
             { "term": "Precipitation", "meaning": "Water falling from clouds as rain, snow, sleet or hail." },
@@ -48,7 +48,7 @@
       "heading": "Round the cycle",
       "stop": { "emoji": "🌧️", "word": "Up, then down" },
       "blocks": [
-        { "type": "paragraph", "text": "This stop follows water all the way round, one process at a time." },
+        { "type": "paragraph", "text": "This stop follows water all the way round, one process at a time. Try to name the process at each letter before you read the list." },
         {
           "type": "diagram",
           "diagram": {
@@ -129,10 +129,10 @@
         },
         {
           "type": "quick-check",
-          "q": "There is no rain on a heath for months. Why do the plants there suffer first?",
-          "options": ["They can't get carbon dioxide","The soil dries out, so roots can't take in water","Run-off washes them away"],
+          "q": "There is no rain on a heath for months. Why do the plants wilt?",
+          "options": ["They run out of carbon dioxide","The soil round their roots dries out","Run-off washes the soil away"],
           "answer": 1,
-          "right": "Right. Rain is what refills the soil the roots draw on.",
+          "right": "Right. Rain refills the soil with water, and roots take it in from there.",
           "wrong": "Not quite. Where do plants get their water from?"
         }
       ]
@@ -155,7 +155,7 @@
       "q": "Give two ways the water cycle helps living things on land.",
       "a": "Any two: provides fresh water for plants and animals; refills the soil for roots; keeps rivers and lakes from drying out; carries mineral ions.",
       "marks": 2,
-      "points": ["Any two: **fresh water** for plants and animals to take in; refills the **soil**;", "keeps **habitats** such as lakes from drying out; carries **mineral ions**."]
+      "points": ["Any two: gives plants and animals **fresh water**; refills the **soil**; keeps **habitats** such as lakes from drying out; carries **mineral ions**."]
     },
     {
       "q": "A large forest is cut down. Suggest why less rain might fall in the area afterwards.",
@@ -193,7 +193,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "In areas of **drought**, people can run short of water that is safe to drink. Your course asks how that water is made."
+              "text": "In a **drought**, a long time with little or no rain, people can run short of water that is safe to drink. Your course asks how that water is made."
             },
             {
               "type": "definitions",
@@ -203,26 +203,40 @@
               ]
             },
             { "type": "subheading", "text": "From fresh water" },
+            { "type": "paragraph", "text": "Water from rivers and lakes is treated in two stages:" },
             {
               "type": "rows",
               "items": [
                 { "emoji": "🕸️", "lead": "Filter:", "text": "remove solids such as twigs, leaves and grit." },
-                { "emoji": "🧪", "lead": "Sterilise:", "text": "add chemicals such as chlorine to kill **pathogens**." }
+                { "emoji": "🧪", "lead": "Sterilise:", "text": "add chemicals such as chlorine to kill **pathogens** (microbes that cause disease)." }
               ]
             },
             { "type": "subheading", "text": "From seawater" },
             {
+              "type": "paragraph",
+              "text": "One way is **distillation**. The picture shows it in a lab. Seawater goes in the round flask, and fresh water collects in the beaker."
+            },
+            {
               "type": "diagram",
               "diagram": {
-                "kind": "trail",
-                "alt": "Desalination by distillation: seawater is heated, the water evaporates and leaves the salt behind, the vapour is cooled and condenses, and fresh water is collected.",
-                "stops": [
-                  { "emoji": "🌊", "label": "Heat", "word": "Seawater boils" },
-                  { "emoji": "♨️", "label": "Evaporate", "word": "Salt left behind" },
-                  { "emoji": "❄️", "label": "Condense", "word": "Vapour cooled" },
-                  { "emoji": "🚰", "label": "Collect", "word": "Fresh water" }
-                ]
+                "kind": "figure",
+                "title": "Distilling seawater",
+                "alt": "A round flask with a thermometer in its neck. A sloping tube, cooled by water running round it, leads down from the flask to a beaker.",
+                "brief": {
+                  "kind": "apparatus-step",
+                  "mode": "condenser",
+                  "setup": "distillation",
+                  "letters": null
+                }
               }
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Heat.", "text": "The seawater is heated until the water **evaporates**. The salt is left behind in the flask." },
+                { "lead": "Cool.", "text": "The water vapour passes down the sloping tube. Cold water runs round the outside, in at the bottom and out at the top. The vapour cools and **condenses**." },
+                { "lead": "Collect.", "text": "Fresh water drips into the beaker." }
+              ]
             },
             {
               "type": "paragraph",
@@ -231,10 +245,10 @@
             {
               "type": "quick-check",
               "q": "Why is desalination not used everywhere to make drinking water?",
-              "options": ["It leaves pathogens in the water","It only works on rainwater","It uses a lot of energy, so it is expensive"],
+              "options": ["It leaves the salt in the water","It only works on rainwater","It needs a lot of energy"],
               "answer": 2,
-              "right": "Right. Boiling large amounts of water takes a lot of energy.",
-              "wrong": "Not quite. Think about what it takes to boil the sea."
+              "right": "Right. Heating that much water takes a lot of energy, so it is expensive.",
+              "wrong": "Not quite. What does it take to turn seawater into vapour?"
             }
           ]
         }
@@ -267,7 +281,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "90544310-d6c3-4c49-8fd4-bb5317278687",
       "e38c4fde-704d-49db-af8d-cc81020f70ca",

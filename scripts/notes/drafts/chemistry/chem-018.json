@@ -27,7 +27,7 @@
           "type": "definitions",
           "items": [
             { "term": "Ion", "meaning": "An atom or group of atoms with a charge, because it has lost or gained electrons." },
-            { "term": "Electrostatic force", "meaning": "The pull between opposite charges, + and −." },
+            { "term": "Electrostatic force of attraction", "meaning": "The pull between opposite charges, + and −." },
             { "term": "Ionic bonding", "meaning": "The strong electrostatic forces between oppositely charged ions, acting in all directions." },
             { "term": "Giant lattice", "meaning": "A huge, regular arrangement of particles, repeated in all directions." }
           ]
@@ -52,7 +52,37 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop describes how the ions sit in the solid. There are no separate molecules, just one huge lattice."
+          "text": "This stop describes how the ions sit in the solid. There are no separate molecules, just one huge lattice. Here is a small part of one layer."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Sodium chloride: Na⁺ black, Cl⁻ white",
+            "alt": "Four rows of five touching circles. Black circles, for sodium ions, and white circles, for chloride ions, take turns along every row and up every column.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 10
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 10
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "rows",
@@ -60,26 +90,21 @@
             { "emoji": "📐", "lead": "Regular:", "text": "the ions sit in a repeating pattern." },
             { "emoji": "🔁", "lead": "Alternating:", "text": "positive and negative ions take turns, so each ion is surrounded by ions of the **opposite charge**." },
             { "emoji": "💪", "lead": "Strong:", "text": "the electrostatic forces between the ions are strong." },
-            { "emoji": "🌐", "lead": "All directions:", "text": "each ion pulls on every neighbour around it, not just one partner." }
-          ]
-        },
-        { "type": "subheading", "text": "One layer of sodium chloride" },
-        {
-          "type": "table",
-          "columns": ["Na⁺", "Cl⁻", "Na⁺", "Cl⁻"],
-          "rows": [
-            ["Cl⁻", "Na⁺", "Cl⁻", "Na⁺"],
-            ["Na⁺", "Cl⁻", "Na⁺", "Cl⁻"],
-            ["Cl⁻", "Na⁺", "Cl⁻", "Na⁺"]
+            { "emoji": "🌐", "lead": "All directions:", "text": "each ion pulls on every neighbour around it, not just one partner." },
+            {
+              "emoji": "🔒",
+              "lead": "Held in place:",
+              "text": "the ions in a solid can only vibrate, so the solid does not conduct electricity. Melt or dissolve it and the ions can move, so it conducts."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Describe the lattice as a **regular arrangement of alternating positive and negative ions**. Those words are what the marks are for."
+          "text": "Describe the lattice as a **regular arrangement of alternating positive and negative ions**. Those words are what the marks are for."
         },
         {
           "type": "paragraph",
-          "text": "Because the forces are strong and act in all directions, a lot of energy is needed to pull the ions apart."
+          "text": "Because the forces are strong and act in all directions, a lot of energy is needed to overcome them. So ionic compounds have high melting points."
         },
         {
           "type": "mistakes",
@@ -110,12 +135,12 @@
           "type": "table",
           "columns": ["Group", "Charge", "Examples"],
           "rows": [
-            ["1", "1+", "Li⁺, Na⁺, K⁺"],
-            ["2", "2+", "Mg²⁺, Ca²⁺, Ba²⁺"],
-            ["3", "3+", "Al³⁺"],
-            ["5", "3−", "N³⁻ (nitride)"],
-            ["6", "2−", "O²⁻ (oxide), S²⁻ (sulfide)"],
-            ["7", "1−", "F⁻, Cl⁻, Br⁻, I⁻"]
+            ["Group 1", "1+", "Li⁺, Na⁺, K⁺"],
+            ["Group 2", "2+", "Mg²⁺, Ca²⁺, Ba²⁺"],
+            ["Group 3", "3+", "Al³⁺"],
+            ["Group 5", "3−", "N³⁻ (nitride)"],
+            ["Group 6", "2−", "O²⁻ (oxide), S²⁻ (sulfide)"],
+            ["Group 7", "1−", "F⁻, Cl⁻, Br⁻, I⁻"]
           ]
         },
         {
@@ -123,7 +148,12 @@
           "items": [
             { "emoji": "➕", "lead": "Metals", "text": "lose electrons, so they form **positive** ions." },
             { "emoji": "➖", "lead": "Non-metals", "text": "gain electrons, so they form **negative** ions." },
-            { "emoji": "🔢", "lead": "Roman numerals", "text": "give the charge on a metal with more than one ion: copper(II) is Cu²⁺, iron(III) is Fe³⁺." }
+            { "emoji": "🔢", "lead": "Roman numerals", "text": "give the charge on a metal with more than one ion: copper(II) is Cu²⁺, iron(III) is Fe³⁺. Zinc is always Zn²⁺ and silver always Ag⁺, so they need none." },
+            {
+              "emoji": "🏷️",
+              "lead": "Names",
+              "text": "put the positive ion first, and a single non-metal ends in -ide: Al₂O₃ is aluminium oxide. NH₄Cl is ammonium chloride, and ZnSO₄ is zinc sulfate."
+            }
           ]
         },
         { "type": "subheading", "text": "More ions to learn" },
@@ -149,6 +179,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Exam questions usually give you the formula of any other compound ion, such as phosphate, PO₄³⁻."
+        },
+        {
           "type": "quick-check",
           "q": "Potassium is in Group 1 and iodine is in Group 7. What are their ions?",
           "options": ["K⁺ and I⁻", "K⁻ and I⁺", "K²⁺ and I²⁻"],
@@ -167,23 +201,11 @@
           "text": "This stop shows how to turn two ions into a formula. The compound has **no overall charge**, so the charges must cancel."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "Three stops for writing a formula: write the two ions, balance the charges, then write the numbers small and low.",
-            "stops": [
-              { "emoji": "✍️", "label": "Write the ions", "word": "Ions" },
-              { "emoji": "⚖️", "label": "Balance the charges", "word": "Balance" },
-              { "emoji": "🔽", "label": "Write the numbers small", "word": "Formula" }
-            ]
-          }
-        },
-        {
           "type": "steps",
           "items": [
             { "lead": "Write the ions.", "text": "Positive ion first: for magnesium bromide, Mg²⁺ and Br⁻." },
             { "lead": "Balance the charges.", "text": "One Mg²⁺ is 2+, so you need two Br⁻ to make 2−.", "why": "The total positive charge must equal the total negative charge." },
-            { "lead": "Write the formula.", "text": "Drop the charges and write the numbers small and low: MgBr₂." }
+            { "lead": "Write the formula.", "text": "Drop the charges and write the numbers small and low: MgBr₂. That is three ions in all, one Mg²⁺ and two Br⁻." }
           ]
         },
         { "type": "subheading", "text": "A harder one: iron(III) sulfate" },
@@ -202,9 +224,18 @@
           "label": "Brackets round a compound ion",
           "formula": "Fe₂(SO₄)₃",
           "arrows": [
-            { "point": "₂", "in": "Fe₂", "label": "Two iron(III) ions" },
-            { "point": "₃", "in": ")₃", "label": "Three sulfate ions" },
-            { "point": "₄", "label": "Part of the ion: never change it" }
+            {
+              "point": "Fe₂",
+              "label": "Two iron(III) ions"
+            },
+            {
+              "point": ")₃",
+              "label": "Three sulfate ions"
+            },
+            {
+              "point": "₄",
+              "label": "Part of the ion: never change it"
+            }
           ]
         },
         {
@@ -224,7 +255,14 @@
               { "label": "Magnesium hydroxide", "results": ["Mg²⁺ and OH⁻", "2+ and 2 × 1− = 2−", "**Mg(OH)₂**"] },
               { "label": "Copper(II) nitrate", "results": ["Cu²⁺ and NO₃⁻", "2+ and 2 × 1− = 2−", "**Cu(NO₃)₂**"] },
               { "label": "Aluminium hydroxide", "results": ["Al³⁺ and OH⁻", "3+ and 3 × 1− = 3−", "**Al(OH)₃**"] },
-              { "label": "Calcium nitride", "results": ["Ca²⁺ and N³⁻", "3 × 2+ = 6+ and 2 × 3− = 6−", "**Ca₃N₂**"] }
+              {
+                "label": "Magnesium phosphate",
+                "results": [
+                  "Mg²⁺ and PO₄³⁻",
+                  "3 × 2+ = 6+ and 2 × 3− = 6−",
+                  "**Mg₃(PO₄)₂**"
+                ]
+              }
             ]
           }
         },
@@ -232,6 +270,21 @@
         {
           "type": "paragraph",
           "text": "You can also find an ion's charge from a formula. Chromium oxide is Cr₂O₃. Three O²⁻ make 6−, so two chromium ions make 6+. Each one is Cr³⁺."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔎",
+              "lead": "Listing the ions:",
+              "text": "Mg(NO₃)₂ holds one Mg²⁺ and two NO₃⁻. NH₄Al(SO₄)₂ has three kinds of ion: NH₄⁺, Al³⁺ and two SO₄²⁻."
+            },
+            {
+              "emoji": "❓",
+              "lead": "Finding a new ion:",
+              "text": "in Na₂SeO₄, two Na⁺ make 2+. So the other ion is SeO₄²⁻."
+            }
+          ]
         },
         {
           "type": "mistakes",
@@ -267,20 +320,57 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Is it ionic?", "text": "Look for two kinds of particle labelled + and −, alternating in a regular lattice." },
+            { "lead": "Is it ionic?", "text": "Look for two kinds of particle, labelled + and −, in a regular lattice." },
             { "lead": "Count.", "text": "Count each kind of ion in the part shown." },
             { "lead": "Simplify.", "text": "Divide both numbers by the biggest number that goes into both.", "why": "The formula is the **simplest whole-number ratio** of ions." },
             { "lead": "Check the charges.", "text": "The ratio must make the charges cancel." }
           ]
         },
         {
+          "type": "subheading",
+          "text": "An example to count"
+        },
+        {
+          "type": "paragraph",
+          "text": "This flat model of lithium oxide is for counting. In the real 3D lattice, every Li⁺ is surrounded by O²⁻ ions."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Lithium oxide model: Li⁺ black, O²⁻ white",
+            "alt": "Three rows of four touching circles, a flat model of part of a lattice. Eight circles are black, for lithium ions, and four are white, for oxide ions. No two white circles touch.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 8
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
-            "The sodium chloride layer above has 8 Na⁺ and 8 Cl⁻.",
-            "8 : 8 simplifies to 1 : 1, so the formula is NaCl.",
-            "A model of another lattice shows 8 Li⁺ and 4 O²⁻.",
+            "There are 8 Li⁺ and 4 O²⁻.",
             "8 : 4 simplifies to 2 : 1, so the formula is Li₂O.",
-            "Check: 2 × 1+ = 2+, which cancels 2−."
+            "Check: two 1+ cancel one 2−.",
+            "The sodium chloride picture has 10 Na⁺ and 10 Cl⁻. 10 : 10 simplifies to 1 : 1, so the formula is NaCl."
           ]
         },
         {
@@ -400,11 +490,11 @@
             },
             {
               "type": "table",
-              "columns": ["Model", "What it leaves out"],
+              "columns": ["Model", "Its limits"],
               "rows": [
                 ["Dot and cross", "Shows how electrons move, but not how the ions are arranged in the lattice"],
                 ["Ball and stick", "The sticks look like bonds between pairs of ions, but the forces act in all directions. The gaps between ions are too big"],
-                ["2D diagram", "Shows only one layer"],
+                ["2D diagram", "Shows only one layer, like the sodium chloride picture above"],
                 ["3D diagram", "Hides the ions in the middle. Sizes and gaps may not be to scale"]
               ]
             },
@@ -486,12 +576,12 @@
               "q": "What does the ending of \"calcium nitrate\" tell you that \"calcium nitride\" does not?",
               "options": [
                 "The negative ion contains oxygen",
-                "The compound contains sodium",
-                "The sulfur has no charge"
+                "The compound contains nitrogen",
+                "The calcium ion has no charge"
               ],
               "answer": 0,
               "right": "Yes. -ate means oxygen is in the negative ion too.",
-              "wrong": "Not quite. Both names have calcium. Look at the ending."
+              "wrong": "Not quite. Both compounds have calcium and nitrogen, and both have ions. Look at the ending."
             }
           ]
         }
@@ -523,7 +613,8 @@
           "Magnesium is in Group 2: Mg²⁺. Fluorine is in Group 7: F⁻.",
           "Two F⁻ ions balance one Mg²⁺."
         ],
-        "answer_points": ["**MgF₂**"]
+        "answer_points": ["**MgF₂**"],
+        "tip": "(Supplement) Working out an ionic formula from the charges or from a model is Supplement content, and so is the giant lattice."
       }
     },
     "edexcel_igcse": {
@@ -586,7 +677,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "4e5e550e-e760-4063-8ec5-2ff9d9f292c4",
       "588c6424-ae3e-45a2-aaca-678805219fd6",

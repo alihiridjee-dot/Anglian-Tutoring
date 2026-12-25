@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) If your course splits science into separate sciences, this topic is in physics only."
+          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only."
         },
         {
           "type": "analogy",
@@ -44,7 +44,7 @@
         {
           "type": "quick-check",
           "q": "A bell rings across a room. What carries the sound to your ear?",
-          "options": ["Air particles vibrating and passing it on", "Air flowing from the bell to you", "Light from the bell"],
+          "options": ["Vibrating air particles", "Air flowing from the bell", "Light from the bell"],
           "answer": 0,
           "right": "Right. The particles only vibrate, but the vibration travels.",
           "wrong": "Not quite. Think of the queue: does anyone actually walk to the end?"
@@ -57,7 +57,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Sound can travel through solids, and it can make solids vibrate. This stop shows how."
+          "text": "Sound can travel through solids, and it can make solids vibrate. If your course has no Higher tier, you don't need this stop or the next one."
         },
         {
           "type": "steps",
@@ -69,16 +69,26 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The picture shows layers of particles as lines. They bunch up at a compression and spread out at a rarefaction."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Compressions and rarefactions",
+            "title": "Compression (C) and rarefaction (R)",
             "alt": "A row of lines like the layers of particles in a material, bunched together at compressions and spread apart at rarefactions. Arrow C marks a compression and arrow R marks a rarefaction.",
             "brief": {
               "kind": "longitudinal-wave",
               "arrows": [
-                { "shows": "compression", "letter": "C" },
-                { "shows": "rarefaction", "letter": "R" }
+                {
+                  "shows": "compression",
+                  "letter": "C"
+                },
+                {
+                  "shows": "rarefaction",
+                  "letter": "R"
+                }
               ]
             }
           }
@@ -109,7 +119,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Your ear changes sound waves in air into vibrations of solid parts, and then into nerve impulses. Tap each part to learn its job."
+          "text": "Your ear changes sound waves in air into vibrations of solid parts, and then into nerve impulses. Tap each part to learn its job."
         },
         {
           "type": "diagram",
@@ -122,7 +132,7 @@
               { "name": "Ear canal", "detail": "Carries the sound waves to the ear drum." },
               { "name": "Ear drum", "detail": "A thin membrane that vibrates when sound waves reach it." },
               { "name": "Ossicles", "detail": "Three tiny bones that pass the vibrations on and make them bigger (amplify them)." },
-              { "name": "Cochlea", "detail": "A coiled tube of liquid. The liquid moves and makes tiny hairs vibrate, which starts nerve impulses." },
+              { "name": "Cochlea", "detail": "A coiled tube of liquid. The liquid moves and makes tiny hairs (cilia) vibrate, which starts nerve impulses." },
               { "name": "Auditory nerve", "detail": "Carries the nerve impulses from the cochlea to the brain." }
             ]
           }
@@ -160,7 +170,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Humans can hear only part of the range of sound frequencies."
+          "text": "Humans can hear only part of the range of sound frequencies. On some courses, this stop is Higher tier only."
         },
         {
           "type": "rows",
@@ -174,15 +184,15 @@
         {
           "type": "list",
           "items": [
-            "(Higher tier) Changing sound into vibrations of a solid only works over a **limited range of frequencies**.",
-            "(Higher tier) The ear drum, ossicles and cochlea have a certain size and stiffness, so they only vibrate well over a certain range.",
-            "(Higher tier) Different parts of the cochlea respond to different frequencies.",
-            "(Higher tier) Outside the range, the parts don't vibrate enough, so no signal reaches the brain."
+            "Changing sound into vibrations of a solid only works over a **limited range of frequencies**.",
+            "The ear drum, ossicles and cochlea have a certain size and stiffness, so they only vibrate well over a certain range.",
+            "Different parts of the cochlea respond to different frequencies.",
+            "Outside the range, the parts don't vibrate enough, so no signal reaches the brain."
           ]
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) As people get older, the highest frequency they can hear gets **lower**. The tiny hairs in the cochlea that detect high frequencies get damaged."
+          "text": "As people get older, the highest frequency they can hear gets **lower**. The tiny hairs in the cochlea that detect high frequencies get damaged."
         },
         {
           "type": "quick-check",
@@ -225,9 +235,57 @@
           "text": "With the frequency fixed, the wavelength is **directly proportional** to the speed. If the speed doubles, the wavelength doubles."
         },
         {
+          "type": "paragraph",
+          "text": "The graph shows one sound in air, A, and in water, B. Sound is over four times faster in water, so each wave is over four times as long."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "One sound in air (A) and in water (B)",
+            "alt": "A sketch graph of displacement against distance with two waves of the same height, starting together at zero. Wave A, in air, has short waves, with a little over four of them across the graph. Wave B, in water, is one long wave across the same distance.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "distance",
+                "min": 0,
+                "max": 3,
+                "step": 0.5
+              },
+              "y": {
+                "title": "displacement",
+                "min": -1.5,
+                "max": 1.5,
+                "step": 0.5
+              },
+              "curves": [
+                {
+                  "name": "A",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 0.68,
+                    "start": "centre-up"
+                  }
+                },
+                {
+                  "name": "B",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 3,
+                    "start": "centre-up"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
-            "A note of **250 Hz** passes from air (**340 m/s**) into a wooden door, where sound travels at **4000 m/s**.",
+            "A note of **250 Hz** passes from air (**340 m/s**) into a wooden door, where sound travels at **4000 m/s**. Calculate both wavelengths.",
             "λ = v ÷ f",
             "In air: λ = 340 ÷ 250 = 1.36 m",
             "In wood: λ = 4000 ÷ 250 = **16 m**",
@@ -265,7 +323,7 @@
         {
           "type": "quick-check",
           "q": "Why does the frequency of a sound not change when it passes into a new material?",
-          "options": ["The frequency is set by the source", "The speed stays the same", "The wavelength stays the same"],
+          "options": ["The source sets it", "The speed is fixed", "The wavelength is fixed"],
           "answer": 0,
           "right": "Right. The source keeps vibrating at the same rate, whatever the sound travels through.",
           "wrong": "Not quite. The speed and wavelength both change. What decides how many vibrations happen each second?"
@@ -316,7 +374,7 @@
         ],
         "answer_points": [
           "The particles at the end of the rod vibrate (about fixed positions)",
-          "They make neighbouring particles vibrate, so the vibrations are passed along the rod"
+          "They make neighbouring particles vibrate, so the vibrations pass along the rod"
         ],
         "tip": "Atoms, ions or molecules are accepted for particles. Compressions and rarefactions, or a longitudinal wave, are also credited."
       }
@@ -400,6 +458,6 @@
       "6371da5a-57fa-4a50-b7ef-e4b85001f84e"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

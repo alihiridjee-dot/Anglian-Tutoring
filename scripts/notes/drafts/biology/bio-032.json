@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The World Health Organization (WHO) defines health as a state of complete **physical, mental and social well-being**, and not merely the absence of disease or infirmity."
+          "text": "The World Health Organization (WHO) defines health as a state of complete **physical, mental and social well-being**, and not merely the absence of disease or infirmity (being weak or frail)."
         },
         {
           "type": "analogy",
@@ -68,7 +68,7 @@
               { "feature": "Cause", "values": ["A pathogen", "Not a pathogen: genes, lifestyle, diet or ageing"] },
               { "feature": "Spread", "values": ["Passed from person to person", "Not passed from person to person"] },
               { "feature": "Inherited?", "values": ["Never", "Some can be"] },
-              { "feature": "Examples", "values": ["Flu, tuberculosis (TB), malaria", "Coronary heart disease, most cancers"] }
+              { "feature": "Examples", "values": ["Flu, tuberculosis (TB), malaria", "Coronary heart disease, cancer"] }
             ]
           }
         },
@@ -117,12 +117,16 @@
           "text": "This stop covers how having one disease can make you **susceptible** to another."
         },
         {
+          "type": "paragraph",
+          "text": "**HIV** is a virus that destroys white blood cells. Without treatment it leads to **AIDS**, when the immune system is too weak to destroy other pathogens, such as the bacteria that cause tuberculosis (TB)."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
             "alt": "How HIV makes tuberculosis more likely: HIV infects and destroys white blood cells, the immune system is weakened, TB bacteria are not destroyed, and the person develops TB.",
             "stops": [
-              { "emoji": "🦠", "label": "HIV infects", "word": "White cells destroyed" },
+              { "emoji": "🦠", "label": "HIV infects", "word": "White blood cells destroyed" },
               { "emoji": "🛡️", "label": "Immune system", "word": "Weakened" },
               { "emoji": "🫁", "label": "TB bacteria", "word": "Not destroyed" },
               { "emoji": "🤒", "label": "TB develops", "word": "Second disease" }
@@ -133,7 +137,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🛡️", "lead": "Weak immune system, more infections:", "text": "a defect in the immune system, such as the damage HIV causes, means a person catches infectious diseases more easily." },
-            { "emoji": "🧬", "lead": "Viruses can trigger cancer:", "text": "viruses living inside cells can trigger cancers. **HPV** (human papillomavirus) can lead to cervical cancer." },
+            { "emoji": "🧬", "lead": "Viruses can trigger cancer:", "text": "viruses living inside cells can trigger cancers. **HPV** (human papillomavirus) infects the cervix, the opening of the uterus, and can lead to cervical cancer." },
             { "emoji": "🤧", "lead": "Infections can trigger allergies:", "text": "an immune reaction first caused by a pathogen can trigger allergies, such as skin rashes and asthma." },
             { "emoji": "😔", "lead": "Physical illness affects the mind:", "text": "severe physical ill health can lead to depression and other mental illness." }
           ]
@@ -226,7 +230,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks you to read and draw data about how common a disease is, and to judge how far you can trust it."
+              "text": "Your course asks you to read and draw data about the **incidence** of a disease, which means how often it occurs, and to judge how far you can trust it. The numbers in both charts are examples to practise on."
             },
             {
               "type": "diagram",
@@ -246,9 +250,91 @@
               "type": "rows",
               "items": [
                 { "emoji": "📈", "lead": "Graph to numbers:", "text": "read each bar off the axis, then you can compare groups. 130 ÷ 13 = 10, so the oldest group has 10 times the rate of the 20 to 39 group." },
-                { "emoji": "🔵", "lead": "Scatter diagrams:", "text": "plot two variables against each other. If the points slope up together, there is a positive **correlation**. A correlation does not prove one causes the other." },
-                { "emoji": "🧮", "lead": "Frequency tables and histograms:", "text": "count how many people fall in each group, then draw a bar for each group." }
+                { "emoji": "🧮", "lead": "Frequency tables and histograms:", "text": "count how many people fall in each group, then draw a bar for each group. If the groups are equal ranges of a measurement, such as body mass, draw a histogram: its bars touch." },
+                { "emoji": "🔵", "lead": "Scatter diagrams:", "text": "plot two variables against each other and draw a line of best fit. If it slopes up, as it does below, there is a positive **correlation**. A correlation does not prove one causes the other." }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Obesity and type 2 diabetes in ten towns",
+                "alt": "A scatter graph of type 2 diabetes cases per 1000 people against the percentage of adults who are obese, for ten towns. The points rise from 20 cases at 8% to 78 cases at 36%, and the line of best fit slopes up, showing a positive correlation.",
+                "brief": {
+                  "kind": "scatter",
+                  "x": {
+                    "title": "adults who are obese in %",
+                    "min": 0,
+                    "max": 40,
+                    "step": 10
+                  },
+                  "y": {
+                    "title": "cases per 1000 people",
+                    "min": 0,
+                    "max": 100,
+                    "step": 20
+                  },
+                  "series": [
+                    {
+                      "name": "towns",
+                      "points": [
+                        [
+                          8,
+                          20
+                        ],
+                        [
+                          11,
+                          30
+                        ],
+                        [
+                          14,
+                          28
+                        ],
+                        [
+                          17,
+                          42
+                        ],
+                        [
+                          20,
+                          40
+                        ],
+                        [
+                          23,
+                          54
+                        ],
+                        [
+                          26,
+                          52
+                        ],
+                        [
+                          29,
+                          66
+                        ],
+                        [
+                          32,
+                          64
+                        ],
+                        [
+                          36,
+                          78
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        5,
+                        15
+                      ],
+                      "to": [
+                        39,
+                        82
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "subheading",
@@ -257,14 +343,15 @@
             {
               "type": "list",
               "items": [
-                "Data come from a **sample** of people, not everyone. Large samples, studied for a long time, give more valid results.",
+                "Data come from a **sample** of people, not everyone. Choose them at random, so that the sample represents the whole population.",
+                "Large samples, studied for a long time, give more valid results.",
                 "Other factors that could affect the disease should be controlled or matched between groups.",
                 "Not every case is reported, and people may over- or under-estimate their own habits in surveys."
               ]
             },
             {
               "type": "quick-check",
-              "q": "Using the chart, how many people per 1000 aged 40 to 59 have the disease?",
+              "q": "Using the bar chart, how many people per 1000 aged 40 to 59 have the disease?",
               "options": ["58", "13", "130"],
               "answer": 0,
               "right": "Yes. The 40 to 59 bar reaches 58 on the axis.",
@@ -301,7 +388,7 @@
         "marks": 3,
         "think": [
           "First find the one that is not caused by a pathogen.",
-          "Then match the three communicable ones to a virus, a bacterium and a fungus."
+          "Then match the three communicable ones to a virus, a bacterium and a fungus. Two clues: HIV causes AIDS, and powdery mildew is a fungus."
         ],
         "answer_points": [
           "Caused by a bacterium: **crown gall disease**.",
@@ -349,7 +436,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "c89c8a72-4d4c-4e9b-8cda-f9315692c4ab",
       "5081bd49-f175-434e-b11e-fbedabaea0cb",

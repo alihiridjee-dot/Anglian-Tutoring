@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Inside a molecule, atoms are held by strong covalent bonds. Between molecules there are much weaker attractions: **intermolecular forces**. They decide whether a substance is a gas, a liquid or a solid at room temperature."
+          "text": "Inside a molecule, atoms are held by strong covalent bonds. Between molecules there are much weaker attractions: **intermolecular forces**. They decide whether a molecular substance is a gas, a liquid or a solid at room temperature."
         },
         {
           "type": "analogy",
@@ -28,9 +28,9 @@
           "type": "definitions",
           "items": [
             { "term": "Intermolecular force", "meaning": "An attraction between molecules, not a bond inside one." },
-            { "term": "Dipole", "meaning": "A molecule, or part of one, with a δ+ end and a δ− end." },
+            { "term": "Dipole", "meaning": "A slightly positive end, δ+, and a slightly negative end, δ−, on a molecule or a bond." },
             { "term": "Lone pair", "meaning": "A pair of outer electrons on an atom that is not used in a bond." },
-            { "term": "Van der Waals' forces", "meaning": "A name for intermolecular forces in general. It covers both induced and permanent dipole forces." }
+            { "term": "Van der Waals' forces", "meaning": "A name for intermolecular forces in general. Some people use it for London forces only, so name the exact force in an answer." }
           ]
         },
         {
@@ -40,7 +40,7 @@
         {
           "type": "quick-check",
           "q": "When water boils, what is overcome?",
-          "options": ["The O–H covalent bonds", "The forces between water molecules", "The bonds inside the oxygen atom"],
+          "options": ["The covalent O–H bonds", "Forces between molecules", "All its bonds and forces"],
           "answer": 1,
           "right": "Right. The molecules separate but stay whole: H₂O is still H₂O as steam.",
           "wrong": "Not quite. Is steam still made of H₂O molecules?"
@@ -81,7 +81,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔢", "lead": "More electrons.", "text": "A bigger electron cloud gives bigger dipoles: Cl₂ has 34 electrons and I₂ has 106." },
+            { "emoji": "🔢", "lead": "More electrons.", "text": "A bigger electron cloud gives bigger dipoles. I₂ has 106 electrons and Cl₂ has 34, so iodine boils higher. S₈ has 128 and P₄ has 60, so sulfur melts higher than phosphorus." },
             { "emoji": "📏", "lead": "More points of contact.", "text": "Long, straight molecules touch along more of their length than compact, branched ones." }
           ]
         },
@@ -126,14 +126,14 @@
           "type": "list",
           "items": [
             "They act **as well as** London forces, never instead of them.",
-            "A molecule only has them if its bond dipoles don't cancel. BCl₃ is symmetrical and has none. PCl₃ is pyramidal, so it does.",
+            "A molecule only has them if its bond dipoles don't cancel. BCl₃ is **trigonal planar**, so they cancel. PCl₃ is **pyramidal**, so they don't.",
             "Propanone, CH₃COCH₃, and aldehydes such as propanal have pd-pd forces from their polar C=O bond."
           ]
         },
         {
           "type": "quick-check",
           "q": "Which forces act between ethanal molecules, CH₃CHO?",
-          "options": ["London forces only", "London and permanent dipole–dipole forces", "Hydrogen bonds"],
+          "options": ["London forces only", "London and pd-pd forces", "Hydrogen bonds"],
           "answer": 1,
           "right": "Right. The C=O bond makes it polar, and London forces act between all molecules.",
           "wrong": "Not quite. Is there a polar bond? Is there an H on O, N or F?"
@@ -171,7 +171,8 @@
           "items": [
             "Draw it as a dotted line from the H to the lone pair, with **δ+** and **δ−** shown.",
             "O–H···O lies in a straight line: the angle at the H is about **180°**.",
-            "Water, liquid ammonia and liquid HF all hydrogen bond. So do alcohols, carboxylic acids and amines with an N–H."
+            "Water, liquid ammonia and liquid HF all hydrogen bond. So do alcohols, carboxylic acids and amines with an N–H.",
+            "O is more electronegative than N, so its hydrogen bonds are **stronger**. That is why ethanol boils higher than ethylamine."
           ]
         },
         { "type": "subheading", "text": "How many per molecule" },
@@ -185,10 +186,23 @@
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "Two H atoms and two lone pairs on H₂O",
+            "alt": "A diagram of H₂O: the central O atom with two bonds to H atoms (two in the plane of the page) and two lone pairs.",
+            "brief": {
+              "kind": "vsepr",
+              "species": "H₂O",
+              "angle": null
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "sort",
             "alt": "Sort substances by the strongest type of intermolecular force between their molecules.",
             "prompt": "What is the strongest force between the molecules?",
-            "groups": ["London forces only", "Permanent dipole–dipole", "Hydrogen bonding"],
+            "groups": ["London", "pd-pd", "Hydrogen"],
             "items": [
               { "text": "Bromine, Br₂", "group": 0 },
               { "text": "Methane, CH₄", "group": 0 },
@@ -213,7 +227,7 @@
         {
           "type": "quick-check",
           "q": "Why can't methoxyethane molecules, CH₃OCH₂CH₃, hydrogen bond with each other?",
-          "options": ["O has no lone pair", "There is no H bonded to the O", "O is not electronegative enough"],
+          "options": ["O has no lone pair", "No H is bonded to O", "O isn't electronegative"],
           "answer": 1,
           "right": "Yes. All its H atoms are on carbon, so none is δ+ enough.",
           "wrong": "Not quite. Check the two conditions: H on N, O or F, and a lone pair."
@@ -257,7 +271,7 @@
         { "type": "subheading", "text": "Alcohols against alkanes" },
         {
           "type": "paragraph",
-          "text": "Ethanol and propane both have 26 electrons, so similar London forces. Ethanol boils at 351 K and propane at 231 K, because only ethanol has **hydrogen bonds** as well."
+          "text": "Ethanol and propane both have 26 electrons, so similar London forces. Ethanol boils at 351 K and propane at 231 K, because only ethanol has **hydrogen bonds** as well. So ethanol is **less volatile**: it evaporates less easily."
         },
         { "type": "subheading", "text": "The hydrogen halides" },
         {
@@ -295,13 +309,9 @@
         {
           "type": "quick-check",
           "q": "Why does pentane boil higher than 2,2-dimethylpropane, its isomer?",
-          "options": [
-            "Pentane has more electrons",
-            "Pentane has more points of contact, so stronger London forces",
-            "Pentane has hydrogen bonds"
-          ],
+          "options": ["More electrons", "More points of contact", "Hydrogen bonds"],
           "answer": 1,
-          "right": "Right. Same electrons, but the straight chain touches its neighbours along more of its length.",
+          "right": "Right. The straight chain touches its neighbours along more of its length, so its London forces are stronger.",
           "wrong": "Not quite. They are isomers. What is different about their shape?"
         }
       ]
@@ -318,9 +328,46 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "💧", "lead": "H₂O:", "text": "373 K, with only 10 electrons." },
-            { "emoji": "🥚", "lead": "H₂S:", "text": "213 K, with 18 electrons. Then H₂Se 232 K and H₂Te 271 K, rising with London forces." }
+            { "emoji": "💧", "lead": "H₂O", "text": "boils at 373 K, with only 10 electrons." },
+            { "emoji": "🥚", "lead": "H₂S", "text": "boils at 213 K, with 18 electrons. Then H₂Se is 232 K and H₂Te 271 K, rising with London forces." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Boiling points of H₂O, H₂S, H₂Se and H₂Te",
+            "alt": "A bar chart of boiling point in K for each molecule. H₂O: 373, H₂S: 213, H₂Se: 232, H₂Te: 271.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "molecule",
+                "categories": [
+                  "H₂O",
+                  "H₂S",
+                  "H₂Se",
+                  "H₂Te"
+                ]
+              },
+              "y": {
+                "title": "boiling point in K",
+                "min": 0,
+                "max": 400,
+                "step": 100
+              },
+              "series": [
+                {
+                  "name": "boiling point",
+                  "values": [
+                    373,
+                    213,
+                    232,
+                    271
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "paragraph",
@@ -336,15 +383,15 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The H–O–H bond angle changes too. In steam it is about 105°, because oxygen's two **lone pairs repel more** than its two bonding pairs. In ice the lone pairs are held in hydrogen bonds, and it is about 109°."
+        },
+        {
           "type": "quick-check",
           "q": "Why is ice less dense than liquid water?",
-          "options": [
-            "Ice molecules are bigger",
-            "Hydrogen bonds hold the molecules further apart in an open lattice",
-            "Ice has no hydrogen bonds"
-          ],
+          "options": ["Bigger molecules", "Molecules further apart", "No hydrogen bonds"],
           "answer": 1,
-          "right": "Yes. The open lattice has more space in it than the liquid.",
+          "right": "Yes. Hydrogen bonds hold the molecules in an open lattice, with more space than in the liquid.",
           "wrong": "Not quite. Think about how the hydrogen bonds arrange the molecules in ice."
         }
       ]
@@ -362,11 +409,11 @@
       ]
     },
     {
-      "q": "Butane and methylpropane are isomers. Explain why butane has the higher boiling point.",
-      "a": "Butane is a straight chain, so it has more points of contact between molecules. Its London forces are stronger, so more energy is needed to overcome them.",
+      "q": "Hexane and 2,2-dimethylbutane are isomers. Explain why hexane has the higher boiling point.",
+      "a": "Hexane is a straight chain, so it has more points of contact between molecules. Its London forces are stronger, so more energy is needed to overcome them.",
       "marks": 2,
       "points": [
-        "Butane has **more points of contact** (straight chain, not branched).",
+        "Hexane has **more points of contact** (straight chain, not branched).",
         "So **stronger London forces**, needing more energy to overcome."
       ]
     },
@@ -454,7 +501,7 @@
               "type": "rows",
               "items": [
                 { "emoji": "🧂", "lead": "Ionic compounds in water.", "text": "Water's δ− O atoms surround cations and its δ+ H atoms surround anions. This **hydration** of the ions releases energy." },
-                { "emoji": "🍷", "lead": "Simple alcohols in water.", "text": "The O–H group forms **hydrogen bonds** with water molecules." },
+                { "emoji": "🍷", "lead": "Simple alcohols in water.", "text": "The O–H group forms **hydrogen bonds** with water, about as strong as the ones that break." },
                 { "emoji": "🚫", "lead": "Halogenoalkanes in water.", "text": "They are polar but **can't hydrogen bond** with water, so they can't replace the hydrogen bonds they would break. They dissolve poorly." },
                 { "emoji": "🛢️", "lead": "Non-aqueous solvents.", "text": "A non-polar solute dissolves in a solvent with **similar intermolecular forces**, such as hexane." }
               ]
@@ -462,13 +509,9 @@
             {
               "type": "quick-check",
               "q": "Why doesn't hexane mix with water?",
-              "options": [
-                "Hexane forms hydrogen bonds with water",
-                "Hexane can only form London forces with water, too weak to replace water's hydrogen bonds",
-                "Hexane reacts with water"
-              ],
+              "options": ["It reacts with water", "It can't hydrogen bond", "It is an ionic compound"],
               "answer": 1,
-              "right": "Right. Breaking water's hydrogen bonds costs more than the weak new forces give back.",
+              "right": "Right. Its London forces with water are too weak to make up for the hydrogen bonds that would break.",
               "wrong": "Not quite. What forces can a non-polar hexane molecule form?"
             }
           ]
@@ -480,7 +523,7 @@
       "worked_example": {
         "exemplar_id": "65b186d1-7f3b-46c6-b8d9-4253df0775c4",
         "source": "AQA jun 2019, Paper 1, Q08.2",
-        "question": "This question is about structure and bonding.\n\nMethoxymethane (CH₃OCH₃) is an isomer of ethanol. Ethanol boils at 78 °C and methoxymethane at –24 °C.\n\n**In terms of the intermolecular forces involved, explain the difference in boiling points.**",
+        "question": "This question is about structure and bonding.\n\nMethoxymethane (CH₃OCH₃) is an isomer of ethanol. Ethanol boils at 78 °C and methoxymethane at −24 °C.\n\n**In terms of the intermolecular forces involved, explain the difference in boiling points.**",
         "marks": 3,
         "think": [
           "Ethanol has an O–H group, so its molecules **hydrogen bond**.",
@@ -533,7 +576,7 @@
             {
               "type": "quick-check",
               "q": "Which type of van der Waals' force is a hydrogen bond?",
-              "options": ["id-id", "pd-pd", "Neither: it is a covalent bond"],
+              "options": ["id-id", "pd-pd", "Neither of them"],
               "answer": 1,
               "right": "Yes. It is an especially strong permanent dipole–permanent dipole force.",
               "wrong": "Not quite. Is the dipole on an O–H bond temporary or permanent?"
@@ -548,7 +591,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "9858944b-0f87-4867-93eb-04a4d08666e8",
       "dbf302f9-1bfd-4ea9-9954-bf2e58402709",

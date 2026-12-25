@@ -68,6 +68,7 @@
             { "emoji": "📈", "lead": "Over time:", "text": "the allele becomes more common, until most of the population is resistant." }
           ]
         },
+        { "type": "paragraph", "text": "The graph follows a made-up infection while a patient takes an antibiotic." },
         {
           "type": "diagram",
           "diagram": {
@@ -100,9 +101,9 @@
         {
           "type": "quick-check",
           "q": "Look at the graph. What has happened by day 8?",
-          "options": ["The non-resistant bacteria are gone, and the resistant ones have risen to about 16 million", "Both groups have fallen to zero", "Both groups have grown"],
+          "options": ["Only the resistant bacteria are left", "Both groups have fallen to zero", "Both groups have grown"],
           "answer": 0,
-          "right": "Right. The antibiotic killed the non-resistant bacteria, while the resistant ones kept multiplying.",
+          "right": "Right. The antibiotic killed the non-resistant bacteria, while the resistant ones rose to about 16 million.",
           "wrong": "Not quite. Read each line at day 8."
         }
       ]
@@ -124,6 +125,43 @@
             { "emoji": "🏥", "lead": "MRSA:", "text": "a resistant strain that spreads among patients in hospitals." },
             { "emoji": "🐒", "lead": "Evidence for evolution:", "text": "we can watch natural selection happen in a few years. That **supports Darwin's theory**." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a made-up test on a strain like MRSA. Bacteria cover the dish, and each dot is a disc with a different antibiotic. The ring round C is a **clear zone**, where bacteria were killed. Only C works, so doctors have one choice left."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Five antibiotics tested on one strain",
+            "alt": "An agar plate seen from above: a Petri dish with 5 paper discs, labelled A, B, C, D and E clockwise from the top, each with the clear zone round it, if any, drawn to scale. A scale bar shows 10 mm.",
+            "brief": {
+              "kind": "agar-plate",
+              "discs": [
+                {
+                  "label": "A",
+                  "zone": 0
+                },
+                {
+                  "label": "B",
+                  "zone": 0
+                },
+                {
+                  "label": "C",
+                  "zone": 22
+                },
+                {
+                  "label": "D",
+                  "zone": 0
+                },
+                {
+                  "label": "E",
+                  "zone": 0
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -153,9 +191,87 @@
             { "emoji": "🩺", "lead": "Only when essential:", "text": "doctors should not prescribe antibiotics for **viral** infections, which they cannot kill, or for **mild** ones the immune system can fight." },
             { "emoji": "🎯", "lead": "The right drug:", "text": "use an antibiotic that works on that particular bacterium." },
             { "emoji": "✅", "lead": "Finish the course:", "text": "patients should take every dose, so **all** the bacteria are killed and none survive to mutate and form resistant strains." },
-            { "emoji": "🐄", "lead": "Farming:", "text": "**restrict** the use of antibiotics in farm animals, so fewer bacteria are exposed to them." },
+            { "emoji": "🐄", "lead": "Farming:", "text": "**restrict** the use of antibiotics in farm animals, so fewer bacteria are exposed to them. Antibiotics in animal waste reach rivers, and bacteria there become resistant." },
             { "emoji": "🧼", "lead": "Hygiene:", "text": "hand washing, cleaning wards and keeping infected patients apart all slow the **spread** of resistant strains." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows made-up data for eight countries. Where people take more antibiotics, more infections are **resistant**. Each time the drugs are used, any resistant bacteria **survive and reproduce**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Antibiotic use and resistance",
+            "alt": "A scatter graph of resistant infections in % from 0 to 50 against doses per person in a year from 0 to 14. Points: (2, 12), (3, 6), (5, 20), (6, 13), (8, 29), (9, 22), (11, 38), (13, 35). A straight line is drawn from (1, 5.4) to (14, 40.3).",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "doses per person in a year",
+                "min": 0,
+                "max": 14,
+                "step": 2
+              },
+              "y": {
+                "title": "resistant infections in %",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "countries",
+                  "points": [
+                    [
+                      2,
+                      12
+                    ],
+                    [
+                      3,
+                      6
+                    ],
+                    [
+                      5,
+                      20
+                    ],
+                    [
+                      6,
+                      13
+                    ],
+                    [
+                      8,
+                      29
+                    ],
+                    [
+                      9,
+                      22
+                    ],
+                    [
+                      11,
+                      38
+                    ],
+                    [
+                      13,
+                      35
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    1,
+                    5.4
+                  ],
+                  "to": [
+                    14,
+                    40.3
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -222,7 +338,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also asks why we can't just invent our way out. Developing a **new antibiotic** is costly and slow. It is unlikely to keep up with new resistant strains."
+              "text": "Your course also asks why **new antibiotics** are not enough on their own. Developing one is **costly and slow**, so it is unlikely to keep up with new resistant strains."
             },
             {
               "type": "paragraph",
@@ -265,7 +381,7 @@
       "extra": [
         {
           "heading": "Support for Darwin",
-          "stop": { "emoji": "🐒", "word": "Darwin, proved right" },
+          "stop": { "emoji": "🐒", "word": "Evidence for Darwin" },
           "blocks": [
             {
               "type": "paragraph",
@@ -366,6 +482,6 @@
       "ca128ab8-e2fb-429f-94ab-4cd1fff93bf5"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

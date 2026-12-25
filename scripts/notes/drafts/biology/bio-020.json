@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Your cells run thousands of reactions every second. At body temperature, almost all of them would be far too slow to keep you alive. Enzymes speed them up."
+          "text": "Your cells run thousands of different reactions. At body temperature, almost all of them would be far too slow on their own to keep you alive. Enzymes speed them up."
         },
         {
           "type": "analogy",
@@ -41,10 +41,10 @@
         {
           "type": "quick-check",
           "q": "Why do living things need enzymes?",
-          "options": ["Without them, reactions in cells would be too slow to sustain life", "They provide energy for every reaction", "They are used up as food by cells"],
+          "options": ["Reactions would be too slow without them", "Reactions would have no energy without them", "Cells would have no food without them"],
           "answer": 0,
           "right": "Yes. Enzymes speed reactions up enough at body temperature to keep you alive.",
-          "wrong": "Not quite. Catalysts don't supply energy or get used up. What do they do to a reaction?"
+          "wrong": "Not quite. Enzymes don't supply energy or food. What do they do to a reaction?"
         }
       ]
     },
@@ -97,6 +97,102 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "Used again and again"
+        },
+        {
+          "type": "paragraph",
+          "text": "In this made-up example, one enzyme molecule has 100 substrate molecules to work on. Each becomes one product molecule."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Substrate runs out as product builds up",
+            "alt": "A line graph of the number of molecules against time in seconds, with two lines. Substrate starts at 100 and falls to 55, 30, 15, 5 and then 0 at 5 seconds. Product starts at 0 and rises to 45, 70, 85, 95 and then 100 at 5 seconds.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in seconds",
+                "min": 0,
+                "max": 5,
+                "step": 1
+              },
+              "y": {
+                "title": "molecules",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "substrate",
+                  "points": [
+                    [
+                      0,
+                      100
+                    ],
+                    [
+                      1,
+                      55
+                    ],
+                    [
+                      2,
+                      30
+                    ],
+                    [
+                      3,
+                      15
+                    ],
+                    [
+                      4,
+                      5
+                    ],
+                    [
+                      5,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "product",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      45
+                    ],
+                    [
+                      2,
+                      70
+                    ],
+                    [
+                      3,
+                      85
+                    ],
+                    [
+                      4,
+                      95
+                    ],
+                    [
+                      5,
+                      100
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "By 5 seconds the substrate has run out, so the reaction stops. What is left is the product, and the same enzyme molecule, unchanged."
+        },
+        {
           "type": "mistakes",
           "items": [
             { "wrong": "The active site is the same shape as the substrate", "right": "It is complementary: the two shapes fit together" },
@@ -110,7 +206,7 @@
         {
           "type": "quick-check",
           "q": "What happens to the enzyme once the products have left its active site?",
-          "options": ["It can bind another substrate molecule", "It is broken down too", "It becomes one of the products"],
+          "options": ["It can bind another substrate molecule", "It is broken down like the substrate", "It becomes one of the products"],
           "answer": 0,
           "right": "Right. A catalyst is not used up, so one enzyme molecule works over and over.",
           "wrong": "Not quite. Think about the key and lock: does the lock break when it opens?"
@@ -123,13 +219,19 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each enzyme has an active site of one particular shape. So it can only catalyse one reaction. Enzymes are **specific**."
+          "text": "Each enzyme has an active site of one particular shape. Only a substrate with the complementary shape can bind there. So each enzyme catalyses only one type of reaction. Enzymes are **specific**."
+        },
+        {
+          "type": "paragraph",
+          "text": "A molecule of any other shape can't bind. No enzyme-substrate complex forms, so no reaction happens. That is why amylase can't break down protein."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "✂️", "lead": "Breaking down:", "text": "carbohydrases turn carbohydrates into sugars. Proteases turn proteins into amino acids. Lipases turn lipids into fatty acids and glycerol." },
-            { "emoji": "🧱", "lead": "Building up:", "text": "other enzymes join small molecules into big ones, such as glucose into starch or glycogen, and amino acids into proteins." }
+            { "emoji": "🍞", "lead": "Carbohydrases:", "text": "turn carbohydrates into sugars. Amylase is one. It breaks down starch." },
+            { "emoji": "🥚", "lead": "Proteases:", "text": "turn proteins into amino acids." },
+            { "emoji": "🧈", "lead": "Lipases:", "text": "turn lipids (fats and oils) into fatty acids and glycerol. The fatty acids make the pH fall." },
+            { "emoji": "🧱", "lead": "Enzymes that build:", "text": "join small molecules into big ones, such as glucose into starch or glycogen, amino acids into proteins, and fatty acids and glycerol into lipids." }
           ]
         },
         {
@@ -165,7 +267,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers what speeds an enzyme up and what stops it. The next note goes into more detail."
+          "text": "This stop covers what speeds an enzyme up and what stops it. The note on factors affecting enzyme activity goes into more detail."
         },
         {
           "type": "rows",
@@ -173,7 +275,8 @@
             { "emoji": "🔥", "lead": "Warmer:", "text": "molecules have more **kinetic energy**. They collide more often, so enzyme-substrate complexes form faster." },
             { "emoji": "🎯", "lead": "Optimum:", "text": "the temperature or pH at which the enzyme works fastest." },
             { "emoji": "💥", "lead": "Too hot, or the wrong pH:", "text": "the bonds holding the enzyme's shape break. The active site changes shape and the substrate no longer fits. The enzyme is **denatured**." },
-            { "emoji": "➕", "lead": "More substrate or enzyme:", "text": "more collisions, so a faster rate, until something else runs short." }
+            { "emoji": "➕", "lead": "More substrate or enzyme:", "text": "more collisions, so a faster rate. Adding substrate stops helping once every active site is busy." },
+            { "emoji": "🚫", "lead": "A drug or a mutation:", "text": "a drug can block the active site. A mutation (a change in a gene) can swap one amino acid and so change the active site's shape. Either way, the substrate can't bind." }
           ]
         },
         {
@@ -194,8 +297,12 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "A graph drawn from a few readings may miss the true optimum, which could lie between two of them. To find it, test more temperatures close to the peak."
+        },
+        {
           "type": "tip",
-          "text": "Never say an enzyme is killed or has died. Enzymes are not alive, and mark schemes refuse it. Say **denatured**."
+          "text": "Never say an enzyme is killed or has died. Enzymes are not alive, and mark schemes refuse it. Say **denatured**. Cold doesn't denature an enzyme. It only slows it down."
         },
         {
           "type": "quick-check",
@@ -343,7 +450,7 @@
             {
               "type": "quick-check",
               "q": "Why does adding pectinase to crushed fruit give more juice?",
-              "options": ["It breaks down the cell walls, so juice is released", "It turns sugar into juice", "It makes the fruit cells take in water"],
+              "options": ["It breaks down the cell walls", "It turns sugar into juice", "It makes the cells take in water"],
               "answer": 0,
               "right": "Yes. With pectin broken down, the walls give way and the juice runs out.",
               "wrong": "Not quite. Pectin is part of the cell wall. What happens when it is broken down?"
@@ -380,7 +487,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "120da19d-3949-41c9-a63b-e1ffb407cfc6",
       "7d51f483-b22a-473b-969a-818aaff2f264",

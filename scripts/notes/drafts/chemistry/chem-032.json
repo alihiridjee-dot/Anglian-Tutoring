@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) On some courses the mole method in this note is Higher tier only. (Supplement) On one course it is Supplement, and core students there use simple proportion, in the last stop. On the other courses everyone learns both."
+          "text": "(Higher tier) On some courses the mole method is Higher tier only. (Supplement) On one course it is Supplement. If you don't need it, use simple proportion, in the stop called Scale the masses. On the other courses everyone learns both."
         },
         {
           "type": "analogy",
@@ -23,7 +23,7 @@
           "map": [
             { "emoji": "🚲", "lead": "The parts", "text": "are the reactants and products." },
             { "emoji": "🔢", "lead": "1 frame : 2 wheels", "text": "is the **mole ratio** from the big numbers." },
-            { "emoji": "⚖️", "lead": "Different part weights", "text": "are different **Mᵣ** values, so the masses are not in the same ratio." }
+            { "emoji": "⚖️", "lead": "Different part weights", "text": "are different relative formula masses (**Mᵣ**), so the masses are not in the same ratio." }
           ]
         },
         {
@@ -36,6 +36,64 @@
             { "point": "₂", "in": "MgCl₂", "label": "Part of the formula, not moles" }
           ],
           "where": ["So 1 mol of Mg reacts with 2 mol of HCl to make 1 mol of MgCl₂ and 1 mol of H₂."]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is 2H₂ + O₂ → 2H₂O as molecules. Box A is hydrogen (white), B is oxygen (black) and C is the water they make. Count them: 4, 2 and 4, so 2 : 1 : 2."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "2H₂ + O₂ → 2H₂O in molecules",
+            "alt": "3 boxes of particles, lettered A, B and C, their atoms drawn as black and white circles. Box A holds 4 particles of two white atoms joined, spread far apart. Box B holds 2 particles of two black atoms joined, spread far apart. Box C holds 4 particles of a black atom between two white atoms, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black",
+                        "black"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The masses are not 2 : 1 : 2. For 2 mol of H₂, 1 mol of O₂ and 2 mol of H₂O they are 4 g, 32 g and 36 g."
         },
         {
           "type": "definitions",
@@ -59,7 +117,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Every reacting-mass sum uses the same three steps. The mole ratio is the bridge between the two substances."
+          "text": "(Higher tier) Any reacting-mass sum can be done in three steps. The mole ratio is the bridge between the two substances. For a metal, use its relative atomic mass (Aᵣ) in place of Mᵣ."
         },
         {
           "type": "diagram",
@@ -75,34 +133,23 @@
           }
         },
         {
+          "type": "equation",
+          "label": "Lithium and oxygen",
+          "formula": "4Li + O₂ → 2Li₂O",
+          "arrows": [
+            { "point": "4Li", "label": "4 moles of lithium" },
+            { "point": "2Li₂O", "label": "2 moles of lithium oxide" }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "4Li + O₂ → 2Li₂O. What mass of lithium oxide forms from 2.8 g of lithium? Aᵣ: Li = 7, O = 16",
+            "2.8 g of lithium burns in oxygen. What mass of lithium oxide forms? Aᵣ: Li = 7, O = 16",
             "Moles of Li = 2.8 ÷ 7 = 0.4 mol",
             "Ratio Li : Li₂O = 4 : 2, so moles of Li₂O = 0.4 × 2 ÷ 4 = 0.2 mol",
             "Mᵣ of Li₂O = (2 × 7) + 16 = 30",
             "Mass of Li₂O = 0.2 × 30 = **6.0 g**"
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Steps for a reacting mass",
-            "alt": "A flow diagram of the method: the mass given ÷ its Mᵣ gives the moles given, × the mole ratio from the equation gives the moles wanted, and × their Mᵣ gives the mass wanted.",
-            "brief": {
-              "kind": "flow-diagram",
-              "rows": [["mass given", "÷ Mᵣ", "moles given"], ["× mole ratio"], ["mass wanted", "× Mᵣ", "moles wanted"]],
-              "arrows": [
-                { "from": "mass given", "to": "÷ Mᵣ", "letter": "" },
-                { "from": "÷ Mᵣ", "to": "moles given", "letter": "" },
-                { "from": "moles given", "to": "× mole ratio", "letter": "" },
-                { "from": "× mole ratio", "to": "moles wanted", "letter": "" },
-                { "from": "moles wanted", "to": "× Mᵣ", "letter": "" },
-                { "from": "× Mᵣ", "to": "mass wanted", "letter": "" }
-              ]
-            }
-          }
         },
         {
           "type": "diagram",
@@ -124,13 +171,14 @@
           "type": "mistakes",
           "items": [
             { "wrong": "Using the big numbers as a mass ratio", "right": "The big numbers compare **moles**. Change masses to moles first." },
+            { "wrong": "Leaving out the ratio step", "right": "Compare the big numbers. Unless they are equal, the moles **change**." },
             { "wrong": "Multiplying the Mᵣ by the big number, then using the ratio too", "right": "Use the ratio **once**: either in moles, or in the scaled masses." },
             { "wrong": "Rounding the moles early", "right": "Keep the **unrounded** value in your calculator until the end." }
           ]
         },
         {
           "type": "tip",
-          "text": "The right answer on its own usually scores full marks. A wrong answer scores nothing without working, but each correct step can still earn a mark. Show every step."
+          "text": "The right answer on its own usually scores full marks. If your answer is wrong, each correct step can still earn a mark. So show every step."
         },
         {
           "type": "quick-check",
@@ -151,9 +199,18 @@
           "text": "(Higher tier) The same three steps work in reverse. Start from the product you want and find how much reactant you need."
         },
         {
+          "type": "equation",
+          "label": "Calcium and water",
+          "formula": "Ca + 2H₂O → Ca(OH)₂ + H₂",
+          "arrows": [
+            { "point": "Ca", "in": "Ca +", "label": "1 mole" },
+            { "point": "Ca(OH)₂", "label": "1 mole" }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "Ca + 2H₂O → Ca(OH)₂ + H₂. What mass of calcium makes 3.7 g of calcium hydroxide? Mᵣ: Ca(OH)₂ = 74; Aᵣ: Ca = 40",
+            "What mass of calcium is needed to make 3.7 g of calcium hydroxide? Aᵣ: Ca = 40; Mᵣ: Ca(OH)₂ = 74",
             "Moles of Ca(OH)₂ = 3.7 ÷ 74 = 0.05 mol",
             "Ratio Ca : Ca(OH)₂ = 1 : 1, so moles of Ca = 0.05 mol",
             "Mass of Ca = 0.05 × 40 = **2.0 g**"
@@ -163,7 +220,9 @@
           "type": "rows",
           "items": [
             { "emoji": "🏭", "lead": "Kilograms.", "text": "Change kg to g first (× 1000), and back at the end if the question asks." },
-            { "emoji": "🚛", "lead": "Tonnes.", "text": "1 tonne = 1000 kg = 1 000 000 g. Or work in tonnes all the way through, as the next stop shows." }
+            { "emoji": "🚛", "lead": "Tonnes (t).", "text": "1 tonne = 1000 kg = 1 million g. Or work in tonnes all the way through, as the next stop shows." },
+            { "emoji": "💊", "lead": "Milligrams.", "text": "1 g = 1000 mg. To give an answer in mg, multiply the grams by 1000." },
+            { "emoji": "🧪", "lead": "Weighed in a container?", "text": "Subtract the mass of the empty container first." }
           ]
         },
         {
@@ -171,7 +230,7 @@
           "q": "In Ca + 2H₂O → Ca(OH)₂ + H₂, how many moles of water react with 0.05 mol of calcium?",
           "options": ["0.1 mol", "0.05 mol", "0.025 mol"],
           "answer": 0,
-          "right": "Right. Two water for every calcium: 0.05 × 2 = 0.1.",
+          "right": "Right. 1 mol of calcium reacts with 2 mol of water, so 0.05 × 2 = 0.1.",
           "wrong": "Not quite. Look at the big number in front of H₂O."
         }
       ]
@@ -187,14 +246,15 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Masses in the equation.", "text": "ZnCO₃ → ZnO + CO₂. Mᵣ: ZnCO₃ = 125, ZnO = 81. So 125 t of zinc carbonate makes 81 t of zinc oxide.", "why": "Multiply each Mᵣ by its big number first. Here they are all 1." },
+            { "lead": "Masses in the equation.", "text": "ZnCO₃ → ZnO + CO₂. Mᵣ: ZnCO₃ = 125, ZnO = 81. So 125 t of zinc carbonate makes 81 t of zinc oxide.", "why": "One ZnCO₃ makes one ZnO, and their Mᵣ values compare their masses." },
             { "lead": "Scale.", "text": "You have 25 t of zinc carbonate: 25 ÷ 125 = 0.2 of the equation amount." },
-            { "lead": "Answer.", "text": "Mass of ZnO = 81 × 25 ÷ 125 = **16.2 t**." }
+            { "lead": "Answer.", "text": "Mass of ZnO = 0.2 × 81 = **16.2 t**." }
           ]
         },
         {
           "type": "list",
           "items": [
+            "Some questions give you the two masses. Then go straight to scaling.",
             "Any mass unit works, as long as both substances use the same one.",
             "If a big number is not 1, multiply that Mᵣ by it. In 4Li + O₂ → 2Li₂O, 4 × 7 = 28 g of Li makes 2 × 30 = 60 g of Li₂O."
           ]
@@ -316,7 +376,7 @@
         "think": [
           "The bracket doubles everything inside: Mg + 2N + 6O.",
           "The ratio Mg(NO₃)₂ : NO₂ is 2 : 4.",
-          "One mole of gas at r.t.p. is 24 000 cm³."
+          "At r.t.p., one mole of any gas takes up 24 000 cm³."
         ],
         "answer_points": [
           "Mᵣ of Mg(NO₃)₂ = 148",
@@ -346,9 +406,18 @@
               "where": ["For cm³, use 24 000 instead (1 dm³ = 1000 cm³)."]
             },
             {
+              "type": "equation",
+              "label": "Heating potassium chlorate",
+              "formula": "2KClO₃ → 2KCl + 3O₂",
+              "arrows": [
+                { "point": "2KClO₃", "label": "2 moles" },
+                { "point": "3O₂", "label": "3 moles of gas" }
+              ]
+            },
+            {
               "type": "worked",
               "items": [
-                "2KClO₃ → 2KCl + 3O₂. What volume of oxygen forms from 2.45 g of KClO₃? Mᵣ: KClO₃ = 122.5",
+                "What volume of oxygen forms from 2.45 g of potassium chlorate? Mᵣ: KClO₃ = 122.5",
                 "Moles of KClO₃ = 2.45 ÷ 122.5 = 0.02 mol",
                 "Ratio KClO₃ : O₂ = 2 : 3, so moles of O₂ = 0.02 × 3 ÷ 2 = 0.03 mol",
                 "Volume = 0.03 × 24 000 = **720 cm³**"
@@ -412,6 +481,6 @@
       "13f5f65d-71b6-46f8-a0dc-4bceab8266bc"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-23"
   }
 }

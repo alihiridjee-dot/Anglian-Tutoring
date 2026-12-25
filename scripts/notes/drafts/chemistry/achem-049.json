@@ -35,15 +35,15 @@
           "items": [
             {
               "term": "Electrolyte",
-              "meaning": "A molten or dissolved ionic compound. Its ions move, so it conducts."
+              "meaning": "A molten ionic compound, or a solution of ions. The ions move, so it conducts."
             },
             {
               "term": "Cathode",
-              "meaning": "The negative electrode. Positive ions go there and are **reduced**."
+              "meaning": "The negative electrode. Positive ions go to it, and **reduction** happens there."
             },
             {
               "term": "Anode",
-              "meaning": "The positive electrode. Negative ions go there and are **oxidised**."
+              "meaning": "The positive electrode. Negative ions go to it, and **oxidation** happens there."
             },
             {
               "term": "Inert electrode",
@@ -51,7 +51,7 @@
             },
             {
               "term": "Discharged",
-              "meaning": "An ion that gains or loses electrons at an electrode and turns into an element."
+              "meaning": "When an ion has gained or lost electrons at an electrode and turned into an element."
             }
           ]
         },
@@ -95,28 +95,87 @@
             {
               "emoji": "➖",
               "lead": "At the cathode:",
-              "text": "the species with the **more positive Eᶿ** is reduced. Cu²⁺ (+0.34 V) and Ag⁺ (+0.80 V) give the metal. Ions with very negative Eᶿ, like Na⁺ or K⁺, stay put and **hydrogen** forms."
+              "text": "the species with the **more positive Eᶿ** is reduced. Cu²⁺ (+0.34 V) and Ag⁺ (+0.80 V) give the metal. Ions with a very negative Eᶿ, like Na⁺ or K⁺, stay in solution and **hydrogen** forms."
             },
             {
               "emoji": "➕",
               "lead": "At the anode:",
-              "text": "the species that is most easily oxidised loses electrons. Iodide and bromide give the **halogen**. Sulfate and nitrate are never oxidised, so water gives **oxygen**. Chloride gives **chlorine** only when concentrated."
+              "text": "the species with the **less positive Eᶿ** is oxidised. Iodide (+0.54 V) and bromide (+1.07 V) give the **halogen**. Sulfate and nitrate are never oxidised, so water (+1.23 V) gives **oxygen**."
             },
             {
               "emoji": "📈",
-              "lead": "Why concentration matters:",
-              "text": "more of an ion shifts its equilibrium and changes its E. Cl₂/Cl⁻ (+1.36 V) and O₂/H₂O (+1.23 V) are close, so Cl⁻ is discharged from concentrated NaCl, but oxygen forms from dilute NaCl."
+              "lead": "Chloride depends on concentration:",
+              "text": "Cl₂/Cl⁻ (+1.36 V) is only just more positive than water. A lot of Cl⁻ makes its E **less positive**, so **chlorine** forms from a concentrated solution. A dilute one gives oxygen."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Hydrogen at the cathode: **2H⁺(aq) + 2e⁻ → H₂(g)**, or 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) in a neutral solution.",
-            "Oxygen at the anode: **2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻** in acidic or neutral solution, where water is the source.",
-            "In an alkaline solution OH⁻ ions are plentiful, so write **4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻**. Both give 1 mol of O₂ per 4 mol of electrons.",
-            "A **copper anode** is not inert. It dissolves, Cu → Cu²⁺ + 2e⁻, so it loses mass and no gas forms."
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How easily each is oxidised at the anode",
+            "alt": "A number line of electrode potential from 0.4 V to 1.6 V, with I⁻ at 0.54, Br⁻ at 1.07, water at 1.23 and Cl⁻ at 1.36. A bar below 1.23 reads: easier than water. A bar above 1.23 reads: harder.",
+            "brief": {
+              "kind": "timeline",
+              "scale": {
+                "title": "electrode potential in V",
+                "min": 0.4,
+                "max": 1.6,
+                "step": 0.2,
+                "ago": false
+              },
+              "events": [
+                {
+                  "at": 0.54,
+                  "name": "I⁻"
+                },
+                {
+                  "at": 1.07,
+                  "name": "Br⁻"
+                },
+                {
+                  "at": 1.23,
+                  "name": "water"
+                },
+                {
+                  "at": 1.36,
+                  "name": "Cl⁻"
+                }
+              ],
+              "periods": [
+                {
+                  "from": 0.4,
+                  "to": 1.23,
+                  "name": "easier than water"
+                },
+                {
+                  "from": 1.23,
+                  "to": 1.6,
+                  "name": "harder"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "These are the half-equations to know for an aqueous solution."
+        },
+        {
+          "type": "table",
+          "columns": ["Half-equation", "Where", "When"],
+          "rows": [
+            ["2H⁺(aq) + 2e⁻ → H₂(g)", "Cathode", "Acidic or neutral solution"],
+            ["2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)", "Cathode", "Neutral or alkaline solution"],
+            ["2Cl⁻(aq) → Cl₂(g) + 2e⁻", "Anode", "Concentrated chloride"],
+            ["2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻", "Anode", "Acidic or neutral solution"],
+            ["4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻", "Anode", "Alkaline solution"],
+            ["Cu(s) → Cu²⁺(aq) + 2e⁻", "Anode", "Copper anode"]
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In a neutral solution, either hydrogen half-equation is right. Both oxygen ones give 1 mol of O₂ for every 4 mol of electrons. A **copper anode** is not inert: it dissolves, so it loses mass and no gas forms."
         },
         {
           "type": "diagram",
@@ -139,7 +198,7 @@
               },
               {
                 "label": "Silver nitrate solution",
-                "results": ["Silver", "Oxygen", "Ag⁺ is more positive than H⁺. Nitrate is not discharged, so water is."],
+                "results": ["Silver", "Oxygen", "Ag⁺ has a more positive Eᶿ than H⁺. Nitrate is not discharged, so water is."],
                 "scene": {
                   "kind": "electrolysis",
                   "ions": ["Ag⁺", "NO₃⁻"],
@@ -169,7 +228,7 @@
               },
               {
                 "label": "Copper(II) chloride solution, concentrated",
-                "results": ["Copper", "Chlorine", "Cu²⁺ is more positive than H⁺, and Cl⁻ is concentrated."],
+                "results": ["Copper", "Chlorine", "Cu²⁺ has a more positive Eᶿ than H⁺, and Cl⁻ is concentrated."],
                 "scene": {
                   "kind": "electrolysis",
                   "ions": ["Cu²⁺", "Cl⁻"],
@@ -219,8 +278,12 @@
           ]
         },
         {
+          "type": "worked",
+          "items": ["F = 6.02 × 10²³ × 1.60 × 10⁻¹⁹", "F = **9.63 × 10⁴ C mol⁻¹**"]
+        },
+        {
           "type": "paragraph",
-          "text": "Multiply them out: 6.02 × 10²³ × 1.60 × 10⁻¹⁹ = 9.63 × 10⁴ C mol⁻¹. Data books give F = 96500 C mol⁻¹."
+          "text": "Data booklets give the more exact value, F = 96500 C mol⁻¹, so use that one."
         },
         {
           "type": "equation",
@@ -228,6 +291,7 @@
           "formula": "n(e⁻) = Q ÷ F",
           "arrows": [
             { "point": "n(e⁻)", "label": "Moles of electrons (mol)" },
+            { "point": "Q", "label": "Charge (C)" },
             { "point": "F", "label": "96500 C mol⁻¹" }
           ]
         },
@@ -258,23 +322,26 @@
               { "emoji": "⏱️", "label": "Charge", "word": "Q = It" },
               { "emoji": "➗", "label": "Electrons", "word": "Q ÷ F" },
               { "emoji": "⚗️", "label": "Product", "word": "Use the half-equation" },
-              { "emoji": "⚖️", "label": "Mass or volume", "word": "× Ar or × 24.0" }
+              { "emoji": "⚖️", "label": "Mass or volume", "word": "× Aᵣ or × 24.0" }
             ]
           }
         },
         { "type": "subheading", "text": "Step by step: copper at the cathode" },
         {
           "type": "paragraph",
-          "text": "A current of 0.800 A flows through copper(II) sulfate solution for 25.0 minutes. Find the mass of copper deposited. Ar(Cu) = 63.5."
+          "text": "A current of 0.800 A flows through copper(II) sulfate solution for 25.0 minutes. Find the mass of copper deposited. Aᵣ(Cu) = 63.5."
         },
         {
           "type": "worked",
           "items": [
-            "Time in seconds: 25.0 × 60 = 1500 s",
+            "t = 25.0 × 60 = 1500 s",
             "Q = 0.800 × 1500 = 1200 C",
-            "Moles of electrons = 1200 ÷ 96500 = 0.0124352 mol",
-            "Cu²⁺ + 2e⁻ → Cu, so moles of Cu = 0.0124352 ÷ 2 = 0.0062176 mol",
-            "Mass = 0.0062176 × 63.5 = 0.39482 g, so **0.395 g**"
+            "n(e⁻) = 1200 ÷ 96500",
+            "n(e⁻) = 0.0124352 mol",
+            "Cu²⁺ + 2e⁻ → Cu, so divide by 2",
+            "n(Cu) = 0.0062176 mol",
+            "Mass = 0.0062176 × 63.5",
+            "Mass = 0.39482 g, so **0.395 g**"
           ]
         },
         { "type": "subheading", "text": "Step by step: hydrogen gas" },
@@ -285,29 +352,37 @@
         {
           "type": "worked",
           "items": [
-            "Time in seconds: 10.0 × 60 = 600 s",
+            "t = 10.0 × 60 = 600 s",
             "Q = 2.50 × 600 = 1500 C",
-            "Moles of electrons = 1500 ÷ 96500 = 0.015544 mol",
-            "2H⁺ + 2e⁻ → H₂, so moles of H₂ = 0.015544 ÷ 2 = 0.0077720 mol",
-            "Volume = 0.0077720 × 24.0 = 0.18653 dm³, so **187 cm³**"
+            "n(e⁻) = 1500 ÷ 96500",
+            "n(e⁻) = 0.015544 mol",
+            "2H⁺ + 2e⁻ → H₂, so divide by 2",
+            "n(H₂) = 0.0077720 mol",
+            "Volume = 0.0077720 × 24.0",
+            "Volume = 0.18653 dm³",
+            "0.18653 × 1000 = **187 cm³**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Working backwards is the same route in reverse. From a mass, find moles of product, then moles of electrons, then Q = n(e⁻) × F, then I = Q ÷ t or t = Q ÷ I."
+          "text": "Working backwards is the same route in reverse. From a mass, find the moles of product, then the moles of electrons, then the charge, and last the current or the time."
         },
         { "type": "subheading", "text": "Step by step: working backwards to a time" },
         {
           "type": "paragraph",
-          "text": "How long must 0.500 A flow through copper(II) sulfate solution to deposit 1.00 g of copper? Ar(Cu) = 63.5."
+          "text": "How long must 0.500 A flow through copper(II) sulfate solution to deposit 1.00 g of copper? Aᵣ(Cu) = 63.5."
         },
         {
           "type": "worked",
           "items": [
-            "Moles of Cu = 1.00 ÷ 63.5 = 0.015748 mol",
-            "Cu²⁺ + 2e⁻ → Cu, so moles of electrons = 0.015748 × 2 = 0.031496 mol",
-            "Q = 0.031496 × 96500 = 3039.4 C",
-            "t = Q ÷ I = 3039.4 ÷ 0.500 = 6078.8 s, so **6080 s** (about 101 minutes)"
+            "n(Cu) = 1.00 ÷ 63.5",
+            "n(Cu) = 0.015748 mol",
+            "Cu²⁺ + 2e⁻ → Cu, so times 2",
+            "n(e⁻) = 0.031496 mol",
+            "Q = 0.031496 × 96500",
+            "Q = 3039.4 C",
+            "t = 3039.4 ÷ 0.500 = 6078.8 s",
+            "t = **6080 s** (about 101 minutes)"
           ]
         },
         {
@@ -323,9 +398,9 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate the mass of copper deposited from the current and the time.",
-            "question": "A current of {i} A passes through copper(II) sulfate solution for {t} s. Calculate the mass of copper deposited at the cathode. F = 96500 C mol⁻¹, Ar(Cu) = 63.5.",
+            "question": "A current of {i} A passes through copper(II) sulfate solution for {t} s. Calculate the mass of copper deposited at the cathode to 3 decimal places. F = 96500 C mol⁻¹, Aᵣ(Cu) = 63.5.",
             "variables": [
-              { "id": "i", "min": 0.5, "max": 3, "step": 0.5 },
+              { "id": "i", "min": 0.55, "max": 2.95, "step": 0.1 },
               { "id": "t", "min": 600, "max": 3600, "step": 300 }
             ],
             "answer": { "formula": "i * t / (2 * 96500) * 63.5", "unit": "g", "decimals": 3, "tolerance_percent": 1 },
@@ -340,7 +415,7 @@
         {
           "type": "quick-check",
           "q": "The same charge deposits silver from Ag⁺ and copper from Cu²⁺. How do the moles of metal compare?",
-          "options": ["Twice as many moles of silver", "The same moles of each", "Twice as many moles of copper"],
+          "options": ["Twice as many for silver", "The same for both", "Twice as many for copper"],
           "answer": 0,
           "right": "Right. Ag⁺ needs one electron per atom, Cu²⁺ needs two.",
           "wrong": "Not quite. Count the electrons each ion needs."
@@ -359,34 +434,51 @@
           "type": "steps",
           "items": [
             {
-              "lead": "Weigh",
-              "text": "a clean, dry copper cathode. Set it up with a copper anode in copper(II) sulfate solution.",
+              "lead": "Weigh the cathode",
+              "text": "Use a clean, dry copper cathode. Then set it up with a copper anode in copper(II) sulfate solution.",
               "why": "Any dirt or water on the cathode would add to its mass."
             },
             {
-              "lead": "Run",
-              "text": "a constant current, read on an ammeter, for a measured time. Adjust a variable resistor to keep the current steady."
+              "lead": "Run the current",
+              "text": "Pass a constant current, read on an ammeter, for a measured time. Adjust a variable resistor to keep the current steady."
             },
             {
-              "lead": "Reweigh",
-              "text": "the cathode after rinsing it with water, then propanone, and drying it. The gain is the copper deposited."
+              "lead": "Reweigh it",
+              "text": "Rinse the cathode with water, then propanone, and dry it before you weigh it again. The gain is the copper deposited."
             },
             {
-              "lead": "Calculate",
-              "text": "electrons = Q ÷ e, atoms of Cu = electrons ÷ 2, and L = atoms ÷ moles of Cu."
+              "lead": "Count the atoms",
+              "text": "Divide the charge by e to get the number of electrons. Halve it to get the number of copper atoms, because each Cu²⁺ takes two."
             }
           ]
         },
-        { "type": "subheading", "text": "Step by step: 0.500 A for 30.0 minutes, cathode gains 0.296 g" },
+        {
+          "type": "equation",
+          "label": "The Avogadro constant",
+          "formula": "L = number of Cu atoms ÷ moles of Cu",
+          "arrows": [
+            { "point": "number of Cu atoms", "label": "From the charge" },
+            { "point": "moles of Cu", "label": "From the mass: mass ÷ Aᵣ" }
+          ]
+        },
+        { "type": "subheading", "text": "Step by step: a value for L" },
+        {
+          "type": "paragraph",
+          "text": "A current of 0.500 A flows for 30.0 minutes and the cathode gains 0.296 g of copper. Find L. Use e = 1.60 × 10⁻¹⁹ C and Aᵣ(Cu) = 63.5."
+        },
         {
           "type": "worked",
           "items": [
-            "Time in seconds: 30.0 × 60 = 1800 s",
+            "t = 30.0 × 60 = 1800 s",
             "Q = 0.500 × 1800 = 900 C",
-            "Number of electrons = 900 ÷ (1.60 × 10⁻¹⁹) = 5.625 × 10²¹",
-            "Each Cu²⁺ takes 2 electrons, so atoms of Cu = 2.8125 × 10²¹",
-            "Moles of Cu = 0.296 ÷ 63.5 = 0.004661 mol",
-            "L = 2.8125 × 10²¹ ÷ 0.004661 = 6.03 × 10²³ mol⁻¹"
+            "Electrons = 900 ÷ (1.60 × 10⁻¹⁹)",
+            "Electrons = 5.625 × 10²¹",
+            "Cu²⁺ + 2e⁻ → Cu, so divide by 2",
+            "Cu atoms = 2.8125 × 10²¹",
+            "n(Cu) = 0.296 ÷ 63.5",
+            "n(Cu) = 0.004661 mol",
+            "L = 2.8125 × 10²¹ ÷ 0.004661",
+            "L = **6.03 × 10²³ mol⁻¹**"
           ]
         },
         {
@@ -397,9 +489,9 @@
           "type": "quick-check",
           "q": "Why must the current stay constant during the experiment?",
           "options": [
-            "So that Q = It gives the true charge",
-            "So the anode doesn't dissolve",
-            "So no hydrogen forms at the anode"
+            "So that Q = It can be used",
+            "So the anode isn't used up",
+            "So no hydrogen forms"
           ],
           "answer": 0,
           "right": "Right. Q = It only works if I has one steady value the whole time.",
@@ -416,7 +508,7 @@
       "points": ["Cathode: **copper**.", "Anode: **chlorine**."]
     },
     {
-      "q": "Calculate the mass of silver deposited when 2.00 A flows for 965 s through silver nitrate solution. F = 96500 C mol⁻¹, Ar(Ag) = 107.9.",
+      "q": "Calculate the mass of silver deposited when 2.00 A flows for 965 s through silver nitrate solution. F = 96500 C mol⁻¹, Aᵣ(Ag) = 107.9.",
       "a": "Q = 2.00 × 965 = 1930 C. Moles of e⁻ = 1930 ÷ 96500 = 0.0200. Ag⁺ + e⁻ → Ag, so moles of Ag = 0.0200. Mass = 0.0200 × 107.9 = 2.16 g.",
       "marks": 3,
       "points": [
@@ -426,7 +518,7 @@
       ]
     },
     {
-      "q": "0.540 g of silver is deposited in 20.0 minutes. Calculate the current. F = 96500 C mol⁻¹, Ar(Ag) = 107.9.",
+      "q": "0.540 g of silver is deposited in 20.0 minutes. Calculate the current. F = 96500 C mol⁻¹, Aᵣ(Ag) = 107.9.",
       "a": "Moles of Ag = 0.540 ÷ 107.9 = 0.0050046. Q = 0.0050046 × 96500 = 482.94 C. Time = 20.0 × 60 = 1200 s. I = 482.94 ÷ 1200 = 0.402 A.",
       "marks": 3,
       "points": [
@@ -443,9 +535,12 @@
     },
     {
       "q": "Explain why oxygen, not chlorine, forms at the anode when dilute sodium chloride solution is electrolysed.",
-      "a": "The chloride ions are too dilute to be discharged. Water is oxidised instead, giving oxygen.",
+      "a": "O₂/H₂O (+1.23 V) is less positive than Cl₂/Cl⁻ (+1.36 V), so water is oxidised more easily. The Cl⁻ is too dilute to change that.",
       "marks": 2,
-      "points": ["Cl⁻ is at **low concentration**, so it is not discharged.", "**Water** is oxidised to oxygen instead."]
+      "points": [
+        "O₂/H₂O has the **less positive Eᶿ**, so water is oxidised more easily.",
+        "Cl⁻ is at **low concentration**, so it is not discharged in its place."
+      ]
     }
   ],
   "boards": {
@@ -459,7 +554,7 @@
         "think": [
           "Charge first: Q = It, with the time in seconds.",
           "Moles of electrons = Q ÷ F.",
-          "Each Al³⁺ takes 3 electrons, so divide by 3. Then multiply by Ar(Al) = 27.0."
+          "Each Al³⁺ takes 3 electrons, so divide by 3. Then multiply by Aᵣ(Al) = 27.0."
         ],
         "answer_points": [
           "Q = 1.5 × 30 × 60 = **2700 C**",
@@ -476,7 +571,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "2f892c97-5e4e-4411-bcc5-800ada3a1d61",
       "a935287d-e086-4b3c-82b9-50730e93ea0f",

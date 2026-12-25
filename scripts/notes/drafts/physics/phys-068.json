@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A boundary is where one material meets another, such as air and glass, or water and the seabed. When a wave reaches one, its energy splits three ways. This note is about the part that bounces back."
+          "text": "A boundary is where one material meets another, such as air and glass, or water and the seabed. When any kind of wave reaches one, its energy can split three ways. This note is about the part that bounces back."
         },
         {
           "type": "rows",
@@ -23,7 +23,42 @@
         },
         {
           "type": "paragraph",
-          "text": "Most boundaries do all three at once. The more energy is absorbed or transmitted, the less is left to reflect. A transmitted wave can also change direction: that is refraction, which has its own note."
+          "text": "A transmitted wave can also change direction as it goes in. That is refraction, which has its own note."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most boundaries do all three at once. The more energy is absorbed or transmitted, the less is left to reflect. The diagram shows the shares for one tinted window: the wider the arrow, the bigger the share."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the light goes at a tinted window",
+            "alt": "A diagram drawn to scale for light reaching a tinted window. Of the light that arrives, 55% is transmitted, 35% is absorbed and 10% is reflected.",
+            "brief": {
+              "kind": "sankey",
+              "unit": "%",
+              "input": {
+                "name": "light",
+                "value": 100
+              },
+              "useful": {
+                "name": "transmitted",
+                "value": 55
+              },
+              "wasted": [
+                {
+                  "name": "absorbed",
+                  "value": 35
+                },
+                {
+                  "name": "reflected",
+                  "value": 10
+                }
+              ],
+              "showValues": true
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -53,18 +88,28 @@
         },
         { "type": "equation", "label": "Law of reflection", "formula": "angle of incidence = angle of reflection" },
         {
+          "type": "paragraph",
+          "text": "The picture shows a plane (flat) mirror. The angles i and r sit on either side of the normal, and here both are 40°."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "A ray at a plane mirror",
-            "alt": "A ray diagram of a plane mirror with a dashed normal at 90° to it. The incoming ray makes 52° with the mirror surface. The reflected ray leaves on the other side of the normal, and its angle to the normal is marked r.",
+            "alt": "A ray diagram of a plane mirror with a dashed normal at 90° to it. The incoming ray and the reflected ray are on either side of the normal. The angle between the incoming ray and the normal is marked i, and the angle between the reflected ray and the normal is marked r. Both are 40°.",
             "brief": {
               "kind": "ray-diagram",
               "setup": "plane-mirror",
-              "incidence": 38,
+              "incidence": 40,
               "angles": [
-                { "at": "incident-mirror", "label": "52°" },
-                { "at": "reflection", "label": "r" }
+                {
+                  "at": "incidence",
+                  "label": "i"
+                },
+                {
+                  "at": "reflection",
+                  "label": "r"
+                }
               ],
               "names": true
             }
@@ -74,16 +119,16 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Draw the surface", "text": "with a ruler, and mark where the ray will hit it." },
-            { "lead": "Draw the normal", "text": "as a dashed line at 90° to the surface at that point." },
-            { "lead": "Draw the incoming ray", "text": "to that point, with an arrow towards the surface. Measure its angle from the normal with a protractor." },
-            { "lead": "Draw the reflected ray", "text": "on the other side of the normal at the same angle, with an arrow pointing away." }
+            { "lead": "Draw the surface.", "text": "Use a ruler, and mark the point where the ray will hit it." },
+            { "lead": "Draw the normal.", "text": "Make it a dashed line at 90° to the surface at that point." },
+            { "lead": "Draw the incoming ray.", "text": "Draw it to that point, with an arrow towards the surface. Use a protractor to measure its angle from the normal." },
+            { "lead": "Draw the reflected ray.", "text": "Draw it on the other side of the normal at the same angle, with an arrow pointing away." }
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Measuring the angle from the mirror", "right": "Measure from the normal: take the angle to the mirror away from 90°" },
+            { "wrong": "Measuring the angle from the mirror", "right": "Measure from the normal: 90° minus the angle to the mirror" },
             { "wrong": "Drawing rays without arrows", "right": "Arrows show which way the light travels" }
           ]
         },
@@ -100,7 +145,7 @@
         },
         {
           "type": "quick-check",
-          "q": "In the mirror figure, the incoming ray makes 52° with the mirror. What is angle r?",
+          "q": "An incoming ray makes an angle of 52° with a mirror. What is the angle of reflection, r?",
           "options": ["52°", "38°", "90°"],
           "answer": 1,
           "right": "Yes. The angle of incidence is 90° − 52° = 38°, and r equals it.",
@@ -114,7 +159,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every single ray obeys the law of reflection. What changes is the surface, and so the direction of the normal at each point."
+          "text": "A smooth surface gives **specular** reflection, and a rough one gives **diffuse** reflection. Every single ray still obeys the law. What changes is the direction of the normal at each point."
         },
         {
           "type": "diagram",
@@ -126,7 +171,7 @@
               { "feature": "Surface", "values": ["Smooth and shiny", "Rough, even if only slightly"] },
               { "feature": "Normals", "values": ["All point the same way", "Point in many directions"] },
               { "feature": "Parallel rays", "values": ["Stay parallel", "Scatter in many directions"] },
-              { "feature": "Image", "values": ["Clear image", "No clear image, or a blurred one"] },
+              { "feature": "Image", "values": ["Clear", "Blurred, or none at all"] },
               { "feature": "Examples", "values": ["Mirror, still water, polished metal", "Paper, a wall, a steamed-up mirror"] }
             ]
           }
@@ -134,7 +179,7 @@
         {
           "type": "quick-check",
           "q": "A car's paint is polished until it gleams. Why can you now see a clear reflection in it?",
-          "options": ["The surface is now smooth, so the rays stay together", "The paint absorbs more light", "Polishing makes the light go faster"],
+          "options": ["The surface is now smooth", "The paint absorbs more light", "The light now goes faster"],
           "answer": 0,
           "right": "Right. A smooth surface gives specular reflection, so parallel rays stay parallel.",
           "wrong": "Not quite. Think about what polishing does to the surface."
@@ -151,16 +196,21 @@
         },
         {
           "type": "paragraph",
-          "text": "Ships use **sonar**: a pulse of ultrasound goes down, reflects off the seabed or a shoal of fish, and is detected when it returns. The pulse goes there and back, so the depth uses half the time."
+          "text": "Ships use **sonar**. A pulse of **ultrasound** (sound too high for us to hear) goes down, reflects off the seabed or a shoal of fish, and is detected when it returns. It goes there and back, so the depth uses half the time."
         },
         {
           "type": "worked",
           "items": [
-            "A sonar pulse returns after **0.8 s**. Sound travels at **1480 m/s** in this sea water.",
-            "Time to reach the seabed = 0.8 ÷ 2 = 0.4 s",
-            "Depth = speed × time = 1480 × 0.4",
+            "A sonar pulse returns after **0.8 s**. Sound travels at **1480 m/s** in this sea water. Calculate the depth.",
+            "Time one way = 0.8 ÷ 2 = 0.4 s",
+            "Depth = speed × time",
+            "Depth = 1480 × 0.4",
             "Depth = **592 m**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You may be given the distance to a wall and asked when the echo comes back. Then double the distance first, and divide by the speed."
         },
         {
           "type": "quick-check",
@@ -168,7 +218,7 @@
           "options": ["It has halved", "It has doubled", "It is the same"],
           "answer": 1,
           "right": "Yes. At the same speed, twice the time means twice the distance.",
-          "wrong": "Not quite. Distance = speed × time. What happens if the time doubles?"
+          "wrong": "Not quite. The speed hasn't changed. How much further does the pulse go in twice the time?"
         }
       ]
     },
@@ -178,13 +228,17 @@
       "blocks": [
         {
           "type": "paragraph",
+          "text": "This stop shows how light can be trapped inside glass or water. Not every course asks for it."
+        },
+        {
+          "type": "paragraph",
           "text": "Light inside glass, water or plastic can meet the surface and bounce back in, as if the surface were a perfect mirror. This only happens going from a denser material, where light is slower, into a less dense one such as air."
         },
         {
           "type": "definitions",
           "items": [
             { "term": "Critical angle (c)", "meaning": "The angle of incidence inside the denser material at which the light leaving it travels **along the boundary** (angle of refraction 90°)." },
-            { "term": "Total internal reflection", "meaning": "**All** the light is reflected back into the denser material. It happens when the angle of incidence is **bigger than the critical angle**." }
+            { "term": "Total internal reflection (TIR)", "meaning": "**All** the light is reflected back into the denser material. It happens when the angle of incidence is **bigger than the critical angle**." }
           ]
         },
         {
@@ -196,6 +250,10 @@
           ]
         },
         { "type": "subheading", "text": "Finding the critical angle" },
+        {
+          "type": "paragraph",
+          "text": "Use a ray box and a semicircular glass block. Aim the ray through the curved side at the centre of the flat side. It goes in along a radius, at 90° to the curve, so it doesn't bend. Repeat these steps and take a mean."
+        },
         {
           "type": "diagram",
           "diagram": {
@@ -209,14 +267,11 @@
             ]
           }
         },
-        {
-          "type": "paragraph",
-          "text": "Use a semicircular glass block. Aim the ray at the centre of the flat side through the curved side: it enters along a radius, so it doesn't bend on the way in. Repeat and take a mean."
-        },
+        { "type": "subheading", "text": "Where it is used" },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌐", "lead": "Optical fibres", "text": "carry light along thin glass strands for broadband and for endoscopes inside the body." },
+            { "emoji": "🌐", "lead": "Optical fibres", "text": "carry light along thin glass strands. They bring broadband to homes, and doctors use them in endoscopes to see inside the body." },
             { "emoji": "🔭", "lead": "Prisms", "text": "in binoculars and periscopes turn light through 90° or 180°." },
             { "emoji": "💍", "lead": "Diamonds", "text": "sparkle because light is trapped and reflected many times inside." }
           ]
@@ -258,7 +313,7 @@
       "points": ["Most is **transmitted**", "A little is **reflected** (or absorbed)"]
     },
     {
-      "q": "State what is meant by the critical angle.",
+      "q": "If your course asks for total internal reflection, state what is meant by the critical angle.",
       "a": "The angle of incidence, inside the denser material, at which the angle of refraction is 90°, so the light leaving runs along the boundary.",
       "marks": 2,
       "points": ["The **angle of incidence** in the denser material", "At which the angle of refraction is **90°** (the ray runs along the boundary)"]
@@ -289,7 +344,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "For your course, everything in this note is Physics only. It also has a required practical on how different surfaces reflect light."
+              "text": "For your course, everything in this note is Physics only, and you don't need total internal reflection. You do need this required practical, on how different surfaces reflect light."
             },
             {
               "type": "steps",
@@ -298,13 +353,17 @@
                 { "lead": "Shine a ray.", "text": "Darken the room. Aim a narrow ray from a ray box at the point where the normal meets the surface.", "why": "A narrow ray makes its centre easier to mark, which cuts random error." },
                 { "lead": "Mark the rays.", "text": "Put small crosses along the centre of each ray, then join them with a ruler." },
                 { "lead": "Measure.", "text": "Use a protractor to measure the angles of incidence and reflection from the normal. Repeat for several angles." },
-                { "lead": "Compare surfaces.", "text": "Swap the mirror for other surfaces and compare how bright and sharp the reflected ray is." }
+                { "lead": "Compare surfaces.", "text": "Swap the mirror for rougher surfaces. The reflected ray gets fainter and more spread out, because the reflection is diffuse." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Take three readings at each angle and find the mean. The **uncertainty** is half the range. For 48°, 50° and 52°, the mean is 50° and the uncertainty is 2°. The results fit the law if the angle of incidence lies inside that range."
             },
             {
               "type": "quick-check",
               "q": "(Physics only) Why is the room darkened for this practical?",
-              "options": ["So the ray is easier to see and mark", "So the mirror reflects more", "So the angles come out equal"],
+              "options": ["So the ray is easier to see", "So the mirror reflects more", "So the angles come out equal"],
               "answer": 0,
               "right": "Yes. A clear, bright ray is easier to mark accurately.",
               "wrong": "Not quite. What makes the ray hard to see?"
@@ -347,10 +406,10 @@
             {
               "type": "worked",
               "items": [
-                "**0.40 J** of light reaches a tinted window. **55%** is transmitted and **10%** is reflected.",
-                "Absorbed share = 100 − 55 − 10 = 35%",
-                "Absorbed energy = 0.40 × 35 ÷ 100",
-                "= **0.14 J**"
+                "**0.40 J** of light reaches a tinted window. **55%** is transmitted and **10%** is reflected. Calculate the energy absorbed.",
+                "Absorbed = 100 − 55 − 10 = 35%",
+                "Energy = 0.40 × 35 ÷ 100",
+                "Energy = **0.14 J**"
               ]
             },
             {
@@ -377,7 +436,7 @@
           "Multiply the speed by that time."
         ],
         "answer_points": [
-          "Time to the seabed = 0.60 ÷ 2 = 0.3 s",
+          "Time one way = 0.60 ÷ 2 = 0.3 s",
           "Distance = 1500 × 0.3",
           "Distance = 450 m"
         ],
@@ -385,19 +444,30 @@
       },
       "extra": [
         {
-          "heading": "Ultrasound scans",
-          "stop": { "emoji": "🩺", "word": "Echoes inside you" },
+          "heading": "Mirrors and ultrasound",
+          "stop": { "emoji": "🩺", "word": "Mirrors and echoes" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also asks how ultrasound is used to see inside the body."
+              "text": "Your course also asks how to test the law of reflection, and how ultrasound shows the inside of the body. It doesn't ask for total internal reflection."
             },
+            { "type": "subheading", "text": "Testing the law of reflection" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Set up.", "text": "Stand a mirror on paper in a darkened room. Draw a line along it and a normal at 90°." },
+                { "lead": "Shine a ray.", "text": "Aim a narrow ray from a ray box at the point where the normal meets the mirror." },
+                { "lead": "Mark and measure.", "text": "Put crosses along both rays and join them with a ruler. Use a protractor to measure the angles of incidence and reflection from the normal." },
+                { "lead": "Repeat.", "text": "Try several angles of incidence. The two angles should be equal every time." }
+              ]
+            },
+            { "type": "subheading", "text": "Ultrasound scans" },
             {
               "type": "rows",
               "items": [
                 { "emoji": "↩️", "lead": "Partial reflection:", "text": "at each boundary between tissues, some ultrasound reflects and the rest is transmitted deeper." },
                 { "emoji": "⏱️", "lead": "Timing:", "text": "echoes from deeper boundaries take longer to return. A thicker layer gives a longer gap between echoes." },
-                { "emoji": "🖥️", "lead": "The image:", "text": "the speed of ultrasound is known, so a computer turns each echo time into a depth (speed × time, halved)." }
+                { "emoji": "🖥️", "lead": "The image:", "text": "the speed of ultrasound is known, so a computer turns each echo time into a depth. It multiplies the speed by half the time." }
               ]
             },
             {
@@ -451,7 +521,7 @@
             {
               "type": "steps",
               "items": [
-                { "lead": "Two rays.", "text": "(Supplement) Draw two rays from one point of the object to the mirror, each with its normal." },
+                { "lead": "Two rays.", "text": "Draw two rays from one point of the object to the mirror, each with its normal." },
                 { "lead": "Reflect them.", "text": "Draw each reflected ray at the same angle to its normal." },
                 { "lead": "Trace back.", "text": "Extend the reflected rays behind the mirror as dashed lines. The image is where they meet." }
               ]
@@ -459,8 +529,8 @@
             {
               "type": "worked",
               "items": [
-                "(Supplement) A girl stands **1.6 m** in front of a plane mirror. How far is she from her image?",
-                "Image distance behind the mirror = 1.6 m",
+                "A girl stands **1.6 m** in front of a plane mirror. How far is she from her image?",
+                "Her image is 1.6 m behind the mirror.",
                 "Girl to image = 1.6 + 1.6 = **3.2 m**"
               ]
             },
@@ -476,7 +546,7 @@
             {
               "type": "quick-check",
               "q": "Why can't the image in a plane mirror be shown on a screen?",
-              "options": ["It is too small", "It is virtual: no light really reaches it", "The mirror absorbs the light"],
+              "options": ["It is too small", "It is a virtual image", "The mirror absorbs it"],
               "answer": 1,
               "right": "Right. The rays only appear to come from behind the mirror.",
               "wrong": "Not quite. Does any light actually travel behind the mirror?"
@@ -511,7 +581,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": ["a884de6f-c06d-44d3-970a-b46ddef6cb24", "253f581d-07e9-4825-a37d-7805a76df70b", "cb2769f2-4515-42c7-8787-537e9ef1b056", "acda7ec6-65d1-4482-8000-ac995c9fc6b6", "d08bb6ac-395d-4c7b-871c-f97481f32b4e", "e9debc07-7a09-40b8-b08e-ba242db021e8", "f1d9ff48-c932-4664-ac42-4fe2fd33a1ef", "265a4ea8-4089-4075-9e6e-15de93bdf7c6", "1e256494-f25c-451d-92ee-cf65e729bb3a", "72e872f0-6317-4357-9c36-5de9b9cb477b", "734628e3-f702-426d-b0ce-c76314306238", "1c18291a-0561-4d45-81a5-d554affa3ba7", "3e03e87a-6c1d-46bd-86de-6f1d98505f57", "3ea053ca-145c-4246-8a16-17ce7cfc7f7b", "8fc830e0-b29b-4148-ad5a-11f01e5f5ad1", "d595617c-1584-436b-94f1-bb81a5c1cafc", "3c9abeea-71ea-4a3d-9dbd-3a4a5b8c76c4"],
     "exemplar_ids": [
       "6962f64d-d012-494a-9295-032ac35266f5",

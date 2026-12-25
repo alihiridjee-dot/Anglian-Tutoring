@@ -19,7 +19,7 @@
           "items": [
             { "term": "Finite resource", "meaning": "One that will run out, because it is used far faster than it forms. Crude oil and metal ores are finite." },
             { "term": "Renewable resource", "meaning": "One that is replaced as fast as it is used, such as wood from trees that are replanted." },
-            { "term": "Sustainable development", "meaning": "Meeting the needs of people today without stopping future generations from meeting their own needs." }
+            { "term": "Sustainable development", "meaning": "Meeting the needs of people today without **compromising** (harming) the ability of future generations to meet theirs." }
           ]
         },
         {
@@ -70,6 +70,74 @@
             { "emoji": "♻️", "lead": "Recycle:", "text": "break the material down and make something new. Glass bottles can be crushed and melted into different glass products." }
           ]
         },
+        {
+          "type": "paragraph",
+          "text": "The chart follows a product through its life. Reducing means less goes in at the top. Reusing sends a product straight back to be used. Recycling sends its material back to be made into something new. The rest ends up in landfill."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The life of a product",
+            "alt": "A flow diagram of 6 boxes in 4 rows joined by arrows. Top row: Raw materials. Next row: Making and Recycling. Next row: Using and Reusing. Bottom row: Landfill. Arrows: from Raw materials to Making; from Making to Using; from Using to Reusing; from Reusing to Using; from Using to Recycling; from Recycling to Making; from Using to Landfill.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Raw materials"
+                ],
+                [
+                  "Making",
+                  "Recycling"
+                ],
+                [
+                  "Using",
+                  "Reusing"
+                ],
+                [
+                  "Landfill"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Raw materials",
+                  "to": "Making",
+                  "letter": ""
+                },
+                {
+                  "from": "Making",
+                  "to": "Using",
+                  "letter": ""
+                },
+                {
+                  "from": "Using",
+                  "to": "Reusing",
+                  "letter": ""
+                },
+                {
+                  "from": "Reusing",
+                  "to": "Using",
+                  "letter": ""
+                },
+                {
+                  "from": "Using",
+                  "to": "Recycling",
+                  "letter": ""
+                },
+                {
+                  "from": "Recycling",
+                  "to": "Making",
+                  "letter": ""
+                },
+                {
+                  "from": "Using",
+                  "to": "Landfill",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
         { "type": "subheading", "text": "What the three Rs save" },
         {
           "type": "list",
@@ -82,7 +150,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Some products can't be reused, so they are recycled into something different. That is still worth doing if it costs less energy and money than making the new product from raw materials, and if people want to buy it."
+          "text": "Some products can't be reused, so they are recycled for a different use. Single-use plastic bottles, for example, are shredded, melted and drawn into fibres for fleece jackets."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is **viable**, or worth doing, if it takes less energy and money than making the fibres from crude oil, and if people want to buy the jackets."
         },
         {
           "type": "quick-check",
@@ -120,19 +192,53 @@
           "type": "list",
           "items": [
             "How much sorting is needed depends on the metal and on what the new product needs. A wire must be very pure. A girder can be less pure.",
-            "Some **scrap steel** is added to iron from a blast furnace. Then less iron has to be extracted from iron ore."
+            "Some **scrap steel** is added to iron from a blast furnace. Then less iron has to be extracted from iron ore.",
+            "Recycling **aluminium** avoids electrolysis, which uses huge amounts of electricity. Recycling **iron** avoids heating its ore with carbon, which takes a lot of heat and gives off carbon dioxide."
           ]
         },
         { "type": "subheading", "text": "Working out the energy saved" },
         {
           "type": "paragraph",
-          "text": "Say making 1 kg of steel from iron ore uses 24 MJ, and making it from scrap uses 9 MJ. How much is saved?"
+          "text": "Say making 1 kg of steel from iron ore uses 24 MJ, and making it from scrap uses 9 MJ. The difference in height between the bars is the energy saved."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Energy to make 1 kg of steel",
+            "alt": "A bar chart of energy in MJ for each source of the steel. iron ore: 24, scrap: 9.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "source of the steel",
+                "categories": [
+                  "iron ore",
+                  "scrap"
+                ]
+              },
+              "y": {
+                "title": "energy in MJ",
+                "min": 0,
+                "max": 27,
+                "step": 3
+              },
+              "series": [
+                {
+                  "name": "energy",
+                  "values": [
+                    24,
+                    9
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "worked",
           "items": [
             "Energy saved for each kilogram: 24 − 9 = **15 MJ**",
-            "For 50 kg of steel: 15 × 50 = **750 MJ**",
+            "For 50 kg: 15 × 50 = **750 MJ**",
             "As a percentage of the energy from ore: 15 ÷ 24 × 100 = **62.5%**"
           ]
         },
@@ -166,11 +272,11 @@
           "q": "Why does recycling a metal cut carbon dioxide emissions?",
           "options": [
             "Recycled metal absorbs carbon dioxide",
-            "It needs less energy, so less fossil fuel is burned",
+            "Less fossil fuel is burned for energy",
             "Melting metal gives off oxygen"
           ],
           "answer": 1,
-          "right": "Yes. Most of the energy comes from burning fossil fuels, so less energy means less carbon dioxide.",
+          "right": "Yes. Recycling needs less energy, and most of that energy comes from burning fossil fuels.",
           "wrong": "Not quite. Where does most of the energy for industry come from?"
         }
       ]
@@ -196,7 +302,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Life cycle assessments weigh up a product's impact from start to finish: they have their own note. Plants and bacteria can also extract metals from low-grade ores and waste, which the biological extraction note covers."
+          "text": "Life cycle assessments weigh up a product's impact from start to finish. Plants and bacteria can also extract metals from low-grade ores and waste."
         },
         {
           "type": "tip",
@@ -222,11 +328,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plastics are polymers. The property that makes them useful, being **unreactive**, is what makes them hard to get rid of."
+          "text": "Plastics are polymers. The property that makes them useful, being **unreactive** (inert), is what makes them hard to get rid of."
         },
         {
           "type": "paragraph",
-          "text": "(Chemistry only) On some GCSE courses the problems of plastics are for separate chemistry only. On other courses, everyone learns them."
+          "text": "On some courses the problems of plastics are for separate Chemistry only. On others, everyone learns them."
         },
         {
           "type": "rows",
@@ -253,8 +359,8 @@
           "type": "quick-check",
           "q": "Why must different types of plastic be separated before recycling?",
           "options": [
-            "So each type can be melted and reformed into a new product",
-            "Because plastics react with each other when mixed",
+            "So each type can be melted and reformed",
+            "So they don't react with each other",
             "So they can be burned more easily"
           ],
           "answer": 0,
@@ -419,12 +525,12 @@
               "type": "quick-check",
               "q": "What happens to PET in this kind of recycling?",
               "options": [
-                "It is turned back into monomers, which are polymerised again",
+                "It is turned back into its monomers",
                 "It is burned to release energy",
                 "It is buried until it biodegrades"
               ],
               "answer": 0,
-              "right": "Right. Taking it back to monomers means the new PET is as good as the old.",
+              "right": "Right. The monomers are then polymerised again, so the new PET is as good as the old.",
               "wrong": "Not quite. Look at the trail above."
             }
           ]
@@ -440,7 +546,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "3aa2613d-e699-4ce5-820c-8a9240ea2273",
       "1aaeaa9e-1550-4cab-8c5d-b6d6d29c7ced",

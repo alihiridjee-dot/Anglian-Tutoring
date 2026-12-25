@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import { SciBlock, SciText } from "@/components/Shared";
+import { SciBlock } from "@/components/Shared";
+import { SciText } from "@/components/notes/NoteText";
 import { SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
+import { labelBox } from "@/lib/notes/graphLayout";
 import {
   inlineRuns,
   type AnimationDiagram,
@@ -257,8 +259,17 @@ function Plate({
   const fy = start + t * (g.frontY - start);
   const climbed = Math.max(0, g.BASE - fy) / g.S;
   const mix = d.lanes[0];
+  // Long names on neighbouring lanes would print over each other, so every
+  // other one drops a line. 18 is the size a phone draws them at.
+  const names = d.lanes.map((l, i) => labelBox(laneX(i, d.lanes.length), 300, l.name, 18));
+  const crowded = names.some((n, i) => i > 0 && n.x0 < names[i - 1].x1);
   return (
-    <svg className="nr-fig-svg nr-plate" viewBox="0 0 406 314" role="img" aria-label={d.alt}>
+    <svg
+      className="nr-fig-svg nr-plate"
+      viewBox={`0 0 406 ${crowded ? 338 : 314}`}
+      role="img"
+      aria-label={d.alt}
+    >
       <rect
         className="nr-s-plate"
         x={PLATE.X0}
@@ -339,7 +350,12 @@ function Plate({
               </g>
             );
           })}
-          <text className="nr-s-text" x={laneX(i, d.lanes.length)} y="300" textAnchor="middle">
+          <text
+            className="nr-s-text"
+            x={laneX(i, d.lanes.length)}
+            y={crowded && i % 2 ? 324 : 300}
+            textAnchor="middle"
+          >
             {l.name}
           </text>
         </g>
@@ -432,7 +448,7 @@ export function TlcFigure({ d }: { d: TlcDiagram }) {
           <Plate d={d} t={t} guides={t >= 1 && !running} />
           <div className="flex flex-wrap gap-2">
             <button type="button" className="btn-solid nr-btn" onClick={run} disabled={running}>
-              {t >= 1 && !running ? "↺ Run it again" : "▶ Run the plate"}
+              {t >= 1 && !running ? "↺ Run it again" : "▶ Run it"}
             </button>
           </div>
           {t >= 1 && !running ? (
@@ -440,7 +456,7 @@ export function TlcFigure({ d }: { d: TlcDiagram }) {
               The {mix.name.toLowerCase()} made {COUNT[mix.spots.length] ?? mix.spots.length}{" "}
               {mix.spots.length === 1 ? "spot" : "spots"}.{" "}
               {reading.found.length
-                ? `${mix.spots.length === 1 ? "It sits" : "They sit"} level with ${and(reading.found)}, so the ${mix.name.toLowerCase()} ${reading.found.length > 1 ? `is a mixture of ${and(reading.found)}` : `is ${reading.found[0]}`}.`
+                ? `${mix.spots.length === 1 ? "It sits" : "They sit"} level with ${and(reading.found)}, so it ${reading.found.length > 1 ? `is a mixture of ${and(reading.found)}` : `is ${reading.found[0]}`}.`
                 : ""}
               {reading.absent.length ? ` It has no ${reading.absent.join(" or ")} in it.` : ""}
             </p>
@@ -467,7 +483,8 @@ export function TlcFigure({ d }: { d: TlcDiagram }) {
             ))}
           </div>
           <p className="nr-readout" aria-live="polite">
-            Rf = {f1(mix.spots[sel])} ÷ {f1(d.front)} = <b>{rfOf(mix.spots[sel], d.front)}</b>
+            <SciText text="Rf" /> = {f1(mix.spots[sel])} ÷ {f1(d.front)} ={" "}
+            <b>{rfOf(mix.spots[sel], d.front)}</b>
           </p>
         </>
       )}
@@ -540,7 +557,7 @@ export function ChromatogramFigure({ d }: { d: ChromatogramDiagram }) {
           const y = gy(peakSignal(d, q, q.t));
           return (
             <g key={q.name}>
-              <text className="nr-s-bold" x={gx(q.t)} y={y - 28} textAnchor="middle">
+              <text className="nr-s-bold" x={gx(q.t)} y={y - 32} textAnchor="middle">
                 {q.name}
               </text>
               <text className="nr-s-small" x={gx(q.t)} y={y - 10} textAnchor="middle">
@@ -645,6 +662,7 @@ export function NmrFigure({ d }: { d: NmrDiagram }) {
             <button
               key={k}
               type="button"
+              className="tap-target"
               aria-pressed={sel === f.peak}
               onClick={() => setSel(f.peak!)}
             >
@@ -947,10 +965,14 @@ export function RoadDiagram({ d }: { d: NoteDiagram }) {
 export function RoadBlock({
   b,
   fallback,
+  under,
 }: {
   b: NoteBlock;
   fallback: (b: NoteBlock) => ReactNode;
+  /** The stop has a sub-heading above this block, so a step's name sits a level below it. */
+  under?: boolean;
 }) {
+  const StepName = under ? "h4" : "h3";
   switch (b.type) {
     case "paragraph":
       return (
@@ -998,9 +1020,9 @@ export function RoadBlock({
               <div>
                 <div className="nr-step-lead">
                   <span className="nr-num">{i + 1}</span>
-                  <h4>
+                  <StepName>
                     <SciText text={s.lead} />
-                  </h4>
+                  </StepName>
                 </div>
                 <p>
                   <Inline text={s.text} />
@@ -1038,21 +1060,23 @@ export function RoadBlock({
       return (
         <div className="nr-eq" role="math">
           <span>
-            <SciText text={b.lhs} />
+            <SciText text={/=\s*$/.test(b.lhs) ? b.lhs : `${b.lhs} =`} />
           </span>
-          <span className="nr-frac">
-            <span>
-              <Inline text={b.top} />
+          <span className="nr-eq-side">
+            <span className="nr-frac">
+              <span>
+                <Inline text={b.top} />
+              </span>
+              <span>
+                <Inline text={b.bottom} />
+              </span>
             </span>
-            <span>
-              <Inline text={b.bottom} />
-            </span>
+            {b.rhs ? (
+              <span className="shrink-0">
+                <SciText text={b.rhs} />
+              </span>
+            ) : null}
           </span>
-          {b.rhs ? (
-            <span>
-              <SciText text={b.rhs} />
-            </span>
-          ) : null}
         </div>
       );
     case "worked":
@@ -1260,7 +1284,14 @@ export function RoadNote({
               {s.exam ? (
                 <ExamStop note={note} board={board} />
               ) : (
-                s.blocks.map((b, k) => <RoadBlock key={k} b={b} fallback={fallback} />)
+                s.blocks.map((b, k) => (
+                  <RoadBlock
+                    key={k}
+                    b={b}
+                    fallback={fallback}
+                    under={s.blocks.slice(0, k).some((x) => x.type === "subheading")}
+                  />
+                ))
               )}
             </div>
           </section>

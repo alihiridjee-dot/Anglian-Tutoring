@@ -9,6 +9,8 @@ must not move.
 - Left alone (`HOLD`, 46 notes): every `ibio-` and `ichem-` note, `bio-129` to
   `bio-134`, `chem-106` to `chem-111`, `phys-089` to `phys-093`. Their files are
   part-way through the road rebuild and are not what is live.
+- The first 56 were loaded on 22 Dec 2026, with the figures pass's 45 notes.
+  The rest are read under `REREAD_BRIEF.md`, run as `RUN.md` says.
 - Nothing here is live until it is loaded:
   `bun scripts/notes/audit/gate.ts --signed --load` prints the commands.
 - The 12 awaiting check (`abio-006`, `abio-007`, `bio-009`, `achem-008` to
@@ -21,15 +23,15 @@ must not move.
 
 <!-- table -->
 
-As of 2026-12-15 09:54 UTC:
+As of 2026-12-25 21:44 UTC:
 
 | Family | Notes | Checked | Changed | Awaiting check | Not started |
 | --- | --: | --: | --: | --: | --: |
 | abio | 90 | 8 | 8 | 0 | 82 |
-| bio | 128 | 12 | 12 | 0 | 116 |
-| achem | 100 | 9 | 9 | 0 | 91 |
-| chem | 105 | 11 | 11 | 0 | 94 |
+| bio | 128 | 128 | 128 | 0 | 0 |
+| achem | 100 | 80 | 80 | 0 | 20 |
+| chem | 105 | 105 | 105 | 0 | 0 |
 | aphys | 99 | 8 | 8 | 0 | 91 |
-| iphys | 16 | 1 | 1 | 0 | 15 |
-| phys | 88 | 7 | 7 | 0 | 81 |
-| **All** | 626 | 56 | 56 | | |
+| iphys | 16 | 16 | 16 | 0 | 0 |
+| phys | 88 | 88 | 88 | 0 | 0 |
+| **All** | 626 | 433 | 433 | | |

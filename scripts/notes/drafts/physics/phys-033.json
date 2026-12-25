@@ -14,6 +14,10 @@
           "text": "Every nucleus can be summed up by two numbers. One tells you which element the atom is. The other tells you how heavy its nucleus is."
         },
         {
+          "type": "paragraph",
+          "text": "First, the three particles in an atom. **Relative** means compared with a proton."
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "🔴", "lead": "Proton:", "text": "in the nucleus. Relative charge +1, relative mass 1." },
@@ -52,7 +56,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A nucleus is written as its chemical symbol with two numbers in front. The mass number A goes top left. The atomic number Z goes bottom left."
+          "text": "A nucleus is written as its chemical symbol with two numbers in front. The mass number A goes top left. The atomic number Z goes bottom left. You may see this called **nuclide notation**."
         },
         {
           "type": "equation",
@@ -67,15 +71,24 @@
         },
         {
           "type": "paragraph",
-          "text": "The number in a name like chromium-52 is the mass number. The neutrons are what is left once you take the protons away."
+          "text": "In a name like chromium-52, the number is the mass number. The neutrons are what is left once you take the protons away."
         },
         {
           "type": "equation",
           "label": "Number of neutrons",
           "formula": "neutrons = A − Z",
           "arrows": [
-            { "point": "A", "label": "Mass (nucleon) number" },
-            { "point": "Z", "label": "Atomic (proton) number" }
+            {
+              "point": "A",
+              "label": "Mass (nucleon) number"
+            },
+            {
+              "point": "Z",
+              "label": "Atomic (proton) number"
+            }
+          ],
+          "where": [
+            "To find the protons instead, take the neutrons away from A."
           ]
         },
         {
@@ -84,7 +97,7 @@
             "Read ⁵²₂₄Cr: A = 52 and Z = 24.",
             "Protons = Z = **24**",
             "Neutrons = 52 − 24 = **28**",
-            "Electrons in the neutral atom = protons = **24**"
+            "A neutral atom has as many electrons as protons: **24**."
           ]
         },
         {
@@ -115,14 +128,18 @@
         },
         {
           "type": "tip",
-          "text": "Asked what a number in the symbol means, say what it counts: **the number of protons**, or **the number of protons and neutrons**. That earns the mark everywhere. A bare name such as \"atomic number\" is not always enough."
+          "text": "Asked what a number in the symbol means, say what it counts: **the number of protons**, or **the number of protons and neutrons**. A bare name such as \"atomic number\" is not always enough."
         },
         {
           "type": "quick-check",
-          "q": "How many neutrons are in a nucleus of ⁴⁰₂₀Ca?",
-          "options": ["20", "40", "60"],
+          "q": "How many neutrons are in a nucleus of ⁴⁴₂₀Ca?",
+          "options": [
+            "24",
+            "44",
+            "64"
+          ],
           "answer": 0,
-          "right": "Yes. 40 − 20 = 20 neutrons.",
+          "right": "Yes. 44 − 20 = 24 neutrons.",
           "wrong": "Not quite. Take the bottom number away from the top one."
         }
       ]
@@ -206,7 +223,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) If your course splits topics into Core and Supplement, this stop is Supplement."
+          "text": "(Supplement) If your course splits into Core and Supplement, this stop is Supplement. If your course has no Supplement, it is core for you."
         },
         {
           "type": "rows",
@@ -227,7 +244,7 @@
         },
         {
           "type": "tip",
-          "text": "Explaining why every nucleus of an element has the same charge, say the charge comes from the **protons** and the number of protons is the same. Writing \"the same number of protons and neutrons\" scores nothing."
+          "text": "Explaining why every nucleus of an element has the same charge, say the charge comes from the **protons** and the number of protons is the same. Writing \"the same number of protons and neutrons\" loses a mark."
         },
         {
           "type": "quick-check",
@@ -245,7 +262,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An atom can lose or gain electrons. It is then an **ion**, with an overall charge. The nucleus doesn't change, so it is still the same element."
+          "text": "An atom can lose or gain electrons. It is then an **ion**, with an overall charge. We say it has been **ionised**. The nucleus doesn't change, so it is still the same element."
         },
         {
           "type": "rows",
@@ -255,10 +272,35 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "This is a potassium atom. Its 19 electrons sit in four shells (energy levels). One is alone in the outer shell, and that is the one it loses."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A potassium atom",
+            "alt": "A diagram of an atom: a nucleus labelled K, with 4 shells around it holding 2, 8, 8 and 1 electrons, from the inside out.",
+            "brief": {
+              "kind": "electron-shells",
+              "element": "K",
+              "charge": 0,
+              "shells": [
+                2,
+                8,
+                8,
+                1
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
             "A potassium atom has 19 protons and 19 electrons.",
-            "It loses 1 outer electron: 19 − 1 = 18 electrons.",
+            "It loses its outer electron.",
+            "Electrons = 19 − 1 = 18",
             "Charge = 19 − 18 = **+1**, so it is K⁺."
           ]
         },
@@ -275,7 +317,7 @@
   ],
   "checks": [
     {
-      "q": "A potassium nucleus is written ³⁹₁₉K. State the numbers of protons, neutrons and electrons in a neutral atom of potassium-39.",
+      "q": "³⁹₁₉K is a potassium nucleus. State the numbers of protons, neutrons and electrons in a neutral atom of potassium-39.",
       "a": "Protons: 19. Neutrons: 39 − 19 = 20. Electrons: 19.",
       "marks": 3,
       "points": ["**19** protons", "39 − 19 = **20** neutrons", "**19** electrons"]
@@ -333,8 +375,8 @@
         "question": "Carbon-13 and carbon-14 are isotopes of carbon.\n\nNuclei of carbon-13 and carbon-14 can be represented by the symbols ¹³₆C and ¹⁴₆C.\n\n**Complete the table for an atom of carbon-13 and an atom of carbon-14.** Give the number of neutrons in the nucleus and the number of electrons in orbit around the nucleus.",
         "marks": 2,
         "think": [
-          "Neutrons = top number − bottom number.",
-          "In a neutral atom, electrons = protons = the bottom number."
+          "For the neutrons, take the bottom number from the top one.",
+          "A neutral atom has as many electrons as protons: the bottom number."
         ],
         "answer_points": [
           "Neutrons: carbon-13 has 7, carbon-14 has 8.",
@@ -386,7 +428,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Some isotopes of an element are stable. Others are radioactive: their nucleus is unstable and decays."
+              "text": "(Supplement) Some isotopes of an element are stable. Others are **radioactive**: their nucleus is unstable, so it changes and gives out radiation. This is called **decay**."
             },
             {
               "type": "rows",
@@ -397,11 +439,15 @@
             },
             {
               "type": "quick-check",
-              "q": "Potassium-39 is stable. Potassium-40 is radioactive. Suggest why.",
-              "options": ["Potassium-40 has an extra neutron", "Potassium-40 has an extra proton", "Potassium-40 has an extra electron"],
+              "q": "Sodium-23 is stable. Sodium-24 is radioactive. Suggest why.",
+              "options": [
+                "Sodium-24 has an extra neutron",
+                "Sodium-24 has an extra proton",
+                "Sodium-24 has an extra electron"
+              ],
               "answer": 0,
               "right": "Right. Same protons, one more neutron: an excess of neutrons makes the nucleus unstable.",
-              "wrong": "Not quite. Both are potassium. What can be different between isotopes?"
+              "wrong": "Not quite. Both are sodium. What can be different between isotopes?"
             }
           ]
         }
@@ -431,7 +477,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "4214a5da-b95b-420c-a248-d29d6aa0384c",
       "acd7d4d4-03e3-4a81-99e3-435d86d8e979",

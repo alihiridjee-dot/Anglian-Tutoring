@@ -46,6 +46,44 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Follow nitrogen along this trail. Its number falls at each stop, so it has gained electrons: **reduction**. Going back is **oxidation**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Nitrogen's oxidation number falls: NO₃⁻ +5, NO₂ +4, NO +2, N₂ 0, NH₃ −3.",
+            "stops": [
+              {
+                "emoji": "🌱",
+                "label": "NO₃⁻",
+                "word": "+5"
+              },
+              {
+                "emoji": "🟤",
+                "label": "NO₂",
+                "word": "+4"
+              },
+              {
+                "emoji": "🚗",
+                "label": "NO",
+                "word": "+2"
+              },
+              {
+                "emoji": "🌬️",
+                "label": "N₂",
+                "word": "0"
+              },
+              {
+                "emoji": "🧼",
+                "label": "NH₃",
+                "word": "−3"
+              }
+            ]
+          }
+        },
+        {
           "type": "quick-check",
           "q": "An atom's oxidation number goes from +2 to +3. What has happened to it?",
           "options": [
@@ -82,6 +120,11 @@
               "emoji": "⚖️",
               "lead": "The total matches the charge:",
               "text": "0 for a neutral compound, the ion's charge for an ion."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Known groups keep their charge:",
+              "text": "count SO₄²⁻ as −2 and NH₄⁺ as +1. In a complex ion, count H₂O and NH₃ as 0."
             },
             {
               "emoji": "🧂",
@@ -124,8 +167,8 @@
           "type": "worked",
           "items": [
             "Oxygen is −2, and there are three: 3 × (−2) = −6",
-            "Let each S be x. Then 2x + (−6) = −2",
-            "2x = +4, so each sulfur is **+2**"
+            "Let each S be y. Then 2y + (−6) = −2",
+            "2y = +4, so each sulfur is **+2**"
           ]
         },
         {
@@ -146,6 +189,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Atoms of one element can differ. In NH₄NO₃, nitrogen is −3 in NH₄⁺ and +5 in NO₃⁻, so take each ion on its own. Fe₃O₄ gives +8/3, an average: one Fe²⁺ and two Fe³⁺."
+        },
+        {
           "type": "tip",
           "text": "Write the sign every time, as +4, not 4. One mark scheme takes a mark, once, for a missing + sign."
         },
@@ -153,8 +200,8 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise finding the oxidation number of chlorine in a chlorine oxoanion.",
-            "question": "A chlorine oxoanion has one chlorine atom, **{n}** oxygen atoms and an overall charge of 1−. Calculate the oxidation number of chlorine.",
+            "alt": "Practise finding the oxidation number of chlorine in an ion of chlorine and oxygen.",
+            "question": "An ion with a charge of 1− has one Cl atom. Its number of O atoms is **{n}**. Calculate the oxidation number of chlorine.",
             "variables": [
               {
                 "id": "n",
@@ -168,9 +215,9 @@
               "decimals": 0
             },
             "working": [
-              "The oxygen atoms total {n} × (−2) = −2 × {n}",
-              "Let chlorine be x. Then x + (−2 × {n}) = −1",
-              "x = **+{answer}**"
+              "Each O is −2, so the oxygen atoms total {n} × (−2)",
+              "Let chlorine be y. Then y + {n} × (−2) = −1",
+              "y = **+{answer}**"
             ]
           }
         }
@@ -197,8 +244,8 @@
             },
             {
               "emoji": "🧪",
-              "lead": "After an anion's stem:",
-              "text": "chlorate(I) is ClO⁻, chlorate(III) is ClO₂⁻, chlorate(V) is ClO₃⁻."
+              "lead": "After -ate:",
+              "text": "the numeral is for the element that isn't oxygen. Chlorate(I) is ClO⁻, chlorate(III) is ClO₂⁻, chlorate(V) is ClO₃⁻ and chlorate(VII) is ClO₄⁻."
             },
             {
               "emoji": "🔤",
@@ -208,7 +255,7 @@
             {
               "emoji": "↔️",
               "lead": "Other forms:",
-              "text": "sulfate(IV) is SO₃²⁻ and nitrate(III) is NO₂⁻."
+              "text": "sulfate(IV) is SO₃²⁻ and nitrate(III) is NO₂⁻. Acids do the same: phosphoric(V) acid is H₃PO₄."
             }
           ]
         },
@@ -294,9 +341,31 @@
           }
         },
         {
+          "type": "equation",
+          "label": "Aluminium with iron(III) oxide",
+          "formula": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe",
+          "arrows": [
+            {
+              "point": "2Al",
+              "label": "Al is 0"
+            },
+            {
+              "point": "Fe₂O₃",
+              "label": "Fe is +3"
+            },
+            {
+              "point": "Al₂O₃",
+              "label": "Al is +3"
+            },
+            {
+              "point": "2Fe",
+              "label": "Fe is 0"
+            }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "2Al + Fe₂O₃ → Al₂O₃ + 2Fe",
             "Al goes from 0 to +3: it loses electrons, so it is **oxidised**",
             "Fe goes from +3 to 0: it gains electrons, so it is **reduced**",
             "Al is the **reducing agent** and Fe₂O₃ is the **oxidising agent**"
@@ -357,17 +426,42 @@
           "text": "In **disproportionation**, one element in a single species is oxidised and reduced at the same time."
         },
         {
-          "type": "rows",
-          "items": [
+          "type": "equation",
+          "label": "Chlorine in cold alkali",
+          "formula": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O",
+          "arrows": [
             {
-              "emoji": "🏊",
-              "lead": "Chlorine in cold alkali:",
-              "text": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O. Cl goes from 0 to −1 (reduced) and from 0 to +1 (oxidised)."
+              "point": "Cl₂",
+              "label": "Cl is 0"
             },
             {
-              "emoji": "🥉",
-              "lead": "Copper(I) in water:",
-              "text": "2Cu⁺ → Cu + Cu²⁺. Cu goes from +1 to 0 (reduced) and from +1 to +2 (oxidised)."
+              "point": "NaCl",
+              "in": "→ NaCl +",
+              "label": "−1: reduced"
+            },
+            {
+              "point": "NaClO",
+              "label": "+1: oxidised"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Copper(I) in water",
+          "formula": "2Cu⁺ → Cu + Cu²⁺",
+          "arrows": [
+            {
+              "point": "2Cu⁺",
+              "label": "Cu is +1"
+            },
+            {
+              "point": "Cu",
+              "in": "→ Cu +",
+              "label": "0: reduced"
+            },
+            {
+              "point": "Cu²⁺",
+              "label": "+2: oxidised"
             }
           ]
         },
@@ -405,7 +499,7 @@
           "items": [
             {
               "lead": "Balance the main atom.",
-              "text": "Everything except O and H."
+              "text": "Balance every element except O and H first."
             },
             {
               "lead": "Balance O with H₂O.",
@@ -433,12 +527,54 @@
         {
           "type": "worked",
           "items": [
-            "Copper reacts with dilute nitric acid to give Cu²⁺ and NO",
-            "Oxidation: Cu → Cu²⁺ + 2e⁻",
-            "Reduction: NO₃⁻ → NO needs 2H₂O on the right, then 4H⁺ on the left",
-            "Charge: left is −1 + 4 = +3, right is 0, so add 3e⁻ on the left: NO₃⁻ + 4H⁺ + 3e⁻ → NO + 2H₂O",
-            "Match 6e⁻: three Cu halves, two NO₃⁻ halves",
-            "Overall: **3Cu + 2NO₃⁻ + 8H⁺ → 3Cu²⁺ + 2NO + 4H₂O**"
+              "Copper and dilute nitric acid give Cu²⁺ and NO. Start with NO₃⁻ → NO",
+              "The right is short of two O: add 2H₂O",
+              "The left is now short of four H: add 4H⁺",
+              "Charge is −1 + 4 = +3 on the left, 0 on the right: add 3e⁻ on the left"
+            ]
+        },
+        {
+          "type": "equation",
+          "label": "The reduction half",
+          "formula": "NO₃⁻ + 4H⁺ + 3e⁻ → NO + 2H₂O",
+          "arrows": [
+            {
+              "point": "2H₂O",
+              "label": "Balances O"
+            },
+            {
+              "point": "4H⁺",
+              "label": "Balances H"
+            },
+            {
+              "point": "3e⁻",
+              "label": "Balances charge"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+              "The other half is Cu → Cu²⁺ + 2e⁻. Match both at 6e⁻",
+              "3Cu → 3Cu²⁺ + 6e⁻",
+              "2NO₃⁻ + 8H⁺ + 6e⁻ → 2NO + 4H₂O",
+              "Add them, and the 6e⁻ cancel"
+            ]
+        },
+        {
+          "type": "equation",
+          "label": "The full equation",
+          "formula": "3Cu + 2NO₃⁻ + 8H⁺ → 3Cu²⁺ + 2NO + 4H₂O",
+          "arrows": [
+            {
+              "point": "3Cu",
+              "in": "3Cu + 2",
+              "label": "Oxidised: 0 to +2"
+            },
+            {
+              "point": "2NO₃⁻",
+              "label": "N reduced: +5 to +2"
+            }
           ]
         },
         {
@@ -458,12 +594,30 @@
           }
         },
         {
-          "type": "rows",
+          "type": "subheading",
+          "text": "In alkali"
+        },
+        {
+          "type": "paragraph",
+          "text": "Balance with H⁺ as usual. Then add one OH⁻ to **both** sides for each H⁺. Each H⁺ with an OH⁻ makes H₂O."
+        },
+        {
+          "type": "worked",
           "items": [
+              "Balance MnO₄⁻ → MnO₂ in alkali",
+              "With H⁺ first: MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O",
+              "Add 4OH⁻ to both sides, so 4H⁺ becomes 4H₂O",
+              "Cancel 2H₂O from both sides"
+            ]
+        },
+        {
+          "type": "equation",
+          "label": "Manganate(VII) in alkali",
+          "formula": "MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻",
+          "arrows": [
             {
-              "emoji": "🧴",
-              "lead": "In alkali:",
-              "text": "balance with H⁺ as usual, then add the same number of OH⁻ to both sides. Each H⁺ + OH⁻ becomes H₂O."
+              "point": "4OH⁻",
+              "label": "OH⁻, with no H⁺ left"
             }
           ]
         },
@@ -488,13 +642,13 @@
           "type": "quick-check",
           "q": "Which is the balanced half-equation for SO₃²⁻ turning into SO₄²⁻ in acid?",
           "options": [
-            "SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + 2e⁻",
-            "SO₃²⁻ + 2e⁻ → SO₄²⁻",
-            "SO₃²⁻ + O → SO₄²⁻"
-          ],
+              "SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + 2e⁻",
+              "SO₃²⁻ + H₂O + 2e⁻ → SO₄²⁻ + 2H⁺",
+              "SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + e⁻"
+            ],
           "answer": 0,
           "right": "Yes. Water supplies the O, H⁺ balances H, and 2e⁻ on the right balance charge: S goes from +4 to +6.",
-          "wrong": "Not quite. Balance O with water, then H with H⁺, then charge."
+          "wrong": "Not quite. Total the charge on each side. Where must electrons go?"
         }
       ]
     },
@@ -518,7 +672,7 @@
             },
             {
               "lead": "Size each change.",
-              "text": "Per atom, then times the atoms in each formula."
+              "text": "Find the change for one atom. Then multiply by the number of those atoms in the formula."
             },
             {
               "lead": "Make the rise equal the fall.",
@@ -526,19 +680,72 @@
             },
             {
               "lead": "Balance the rest.",
-              "text": "O with H₂O, H with H⁺, then check the charge."
+              "text": "Balance O with H₂O and H with H⁺. Then check the charge."
             }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "Iodate(V) ions react with iodide ions in acid to give iodine",
-            "I in IO₃⁻ falls from +5 to 0: a fall of 5",
-            "I in I⁻ rises from −1 to 0: a rise of 1",
-            "So 5 I⁻ for each IO₃⁻: IO₃⁻ + 5I⁻ → 3I₂",
-            "Three O make 3H₂O, needing 6H⁺: **IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O**",
-            "Charge check: left −1 − 5 + 6 = 0, right 0"
+              "Iodate(V) ions react with iodide ions in acid to give iodine",
+              "I in IO₃⁻ falls from +5 to 0: a fall of 5",
+              "I in I⁻ rises from −1 to 0: a rise of 1",
+              "So each IO₃⁻ needs 5I⁻, and they make 3I₂",
+              "Three O make 3H₂O, which needs 6H⁺",
+              "Charge check: −1 − 5 + 6 = 0 on the left, 0 on the right"
+            ]
+        },
+        {
+          "type": "equation",
+          "label": "Iodate(V) with iodide",
+          "formula": "IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O",
+          "arrows": [
+            {
+              "point": "IO₃⁻",
+              "label": "I is +5"
+            },
+            {
+              "point": "5I⁻",
+              "label": "I is −1"
+            },
+            {
+              "point": "3I₂",
+              "label": "I is 0"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "When one element does both"
+        },
+        {
+          "type": "worked",
+          "items": [
+              "NO₂ reacts with water to give HNO₃ and NO",
+              "N rises from +4 to +5 in HNO₃: a rise of 1",
+              "N falls from +4 to +2 in NO: a fall of 2",
+              "So two HNO₃ form for each NO, from 3NO₂",
+              "Balance H with one H₂O"
+            ]
+        },
+        {
+          "type": "equation",
+          "label": "Nitrogen dioxide in water",
+          "formula": "3NO₂ + H₂O → 2HNO₃ + NO",
+          "arrows": [
+            {
+              "point": "3NO₂",
+              "label": "N is +4"
+            },
+            {
+              "point": "2HNO₃",
+              "label": "+5: oxidised"
+            },
+            {
+              "point": "NO",
+              "in": "+ NO",
+              "label": "+2: reduced"
+            }
           ]
         },
         {
@@ -559,7 +766,7 @@
   "checks": [
     {
       "q": "Give the oxidation number of nitrogen in N₂H₄ and of hydrogen in LiAlH₄.",
-      "a": "N is −2 (2x + 4 = 0). H is −1, because LiAlH₄ is a metal hydride (+1 + 3 + 4x = 0).",
+      "a": "N is −2 (2y + 4 = 0). H is −1, because LiAlH₄ is a metal hydride (+1 + 3 + 4y = 0).",
       "marks": 2,
       "points": [
         "N in N₂H₄: **−2**",
@@ -595,13 +802,13 @@
       ]
     },
     {
-      "q": "Explain why 3HNO₂ → HNO₃ + 2NO + H₂O is a disproportionation reaction.",
-      "a": "Nitrogen in HNO₂ (+3) is both oxidised, to +5 in HNO₃, and reduced, to +2 in NO, in the same reaction.",
+      "q": "Explain why S₂O₃²⁻ + 2H⁺ → S + SO₂ + H₂O is a disproportionation reaction.",
+      "a": "Sulfur in S₂O₃²⁻ (+2) is both oxidised, to +4 in SO₂, and reduced, to 0 in S, in the same reaction.",
       "marks": 2,
       "points": [
-        "N: **+3 to +5** in HNO₃, oxidised",
-        "N: **+3 to +2** in NO, reduced, so the same element in one species does both"
-      ]
+          "S: **+2 to +4** in SO₂, oxidised",
+          "S: **+2 to 0** in S, reduced, so the same element in one species does both"
+        ]
     }
   ],
   "boards": {
@@ -644,26 +851,36 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A metal and a dilute acid give a salt and hydrogen. The metal is oxidised, and H⁺ from the acid is reduced. You need the full equations."
+              "text": "A metal and a dilute acid give a salt and hydrogen. The metal is oxidised, and H⁺ from the acid is reduced, from +1 to 0. You need the full equations."
             },
             {
-              "type": "rows",
-              "items": [
-                {
-                  "emoji": "🥛",
-                  "lead": "s-block:",
-                  "text": "Ca + 2HCl → CaCl₂ + H₂. Ca goes from 0 to +2."
-                },
-                {
-                  "emoji": "🥫",
-                  "lead": "p-block:",
-                  "text": "2Al + 6HCl → 2AlCl₃ + 3H₂. Al goes from 0 to +3."
-                },
-                {
-                  "emoji": "🔩",
-                  "lead": "d-block:",
-                  "text": "Zn + H₂SO₄ → ZnSO₄ + H₂, and Fe + 2HCl → FeCl₂ + H₂. Iron goes to +2, not +3."
-                }
+              "type": "table",
+              "columns": [
+                "Metal",
+                "Equation",
+                "Change"
+              ],
+              "rows": [
+                [
+                  "Calcium (s-block)",
+                  "Ca + 2HCl → CaCl₂ + H₂",
+                  "Ca from 0 to +2"
+                ],
+                [
+                  "Aluminium (p-block)",
+                  "2Al + 6HCl → 2AlCl₃ + 3H₂",
+                  "Al from 0 to +3"
+                ],
+                [
+                  "Zinc (d-block)",
+                  "Zn + H₂SO₄ → ZnSO₄ + H₂",
+                  "Zn from 0 to +2"
+                ],
+                [
+                  "Iron (d-block)",
+                  "Fe + 2HCl → FeCl₂ + H₂",
+                  "Fe from 0 to +2, not +3"
+                ]
               ]
             },
             {
@@ -675,9 +892,32 @@
               "text": "Concentrated nitric acid does not give hydrogen. Use oxidation numbers to see what is going on."
             },
             {
+              "type": "equation",
+              "label": "Copper in concentrated nitric acid",
+              "formula": "Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O",
+              "arrows": [
+                {
+                  "point": "Cu",
+                  "in": "Cu + 4",
+                  "label": "Cu is 0"
+                },
+                {
+                  "point": "4HNO₃",
+                  "label": "N is +5"
+                },
+                {
+                  "point": "Cu(NO₃)₂",
+                  "label": "Cu is +2, N is +5"
+                },
+                {
+                  "point": "2NO₂",
+                  "label": "N is +4"
+                }
+              ]
+            },
+            {
               "type": "worked",
               "items": [
-                "Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O",
                 "Cu rises from 0 to +2: copper loses electrons and is **oxidised**",
                 "N in two of the HNO₃ falls from +5 to +4 in NO₂: it is **reduced**",
                 "N in the other two stays +5 in the nitrate ions: they are not reduced"
@@ -747,17 +987,32 @@
               "text": "When elements form ions, metals usually lose electrons and non-metals usually gain them."
             },
             {
-              "type": "rows",
-              "items": [
+              "type": "equation",
+              "label": "Metals form positive ions",
+              "formula": "Ca → Ca²⁺ + 2e⁻",
+              "arrows": [
                 {
-                  "emoji": "➕",
-                  "lead": "Metals form positive ions:",
-                  "text": "Ca → Ca²⁺ + 2e⁻. The oxidation number **rises** from 0 to +2."
+                  "point": "Ca²⁺",
+                  "label": "Number rises, from 0 to +2"
                 },
                 {
-                  "emoji": "➖",
-                  "lead": "Non-metals form negative ions:",
-                  "text": "O₂ + 4e⁻ → 2O²⁻. The oxidation number **falls** from 0 to −2."
+                  "point": "2e⁻",
+                  "label": "Electrons lost"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Non-metals form negative ions",
+              "formula": "O₂ + 4e⁻ → 2O²⁻",
+              "arrows": [
+                {
+                  "point": "4e⁻",
+                  "label": "Electrons gained"
+                },
+                {
+                  "point": "2O²⁻",
+                  "label": "Number falls, from 0 to −2"
                 }
               ]
             },
@@ -796,7 +1051,44 @@
           "**3NO₂ + 4NH₃ → 3.5N₂ + 6H₂O**, or doubled: 6NO₂ + 8NH₃ → 7N₂ + 12H₂O"
         ],
         "tip": "Multiples and fractions are both accepted, so 3.5N₂ and the doubled equation each earn the mark."
-      }
+      },
+      "extra": [
+        {
+          "heading": "An unknown oxidation state",
+          "stop": {
+            "emoji": "🕵️",
+            "word": "Electrons per ion"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The moles that react tell you how many electrons each ion gives or takes."
+            },
+            {
+              "type": "worked",
+              "items": [
+                  "In acid, 3.00 × 10⁻⁴ mol of MnO₄⁻ oxidises 5.00 × 10⁻⁴ mol of V²⁺. Find vanadium's new oxidation state",
+                  "Mn falls from +7 to +2, so each MnO₄⁻ takes 5e⁻",
+                  "Electrons taken = 5 × 3.00 × 10⁻⁴ = 1.50 × 10⁻³ mol",
+                  "Each V²⁺ gives 1.50 × 10⁻³ ÷ (5.00 × 10⁻⁴) = 3 electrons",
+                  "New oxidation state = +2 + 3 = **+5**"
+                ]
+            },
+            {
+              "type": "quick-check",
+              "q": "0.020 mol of M³⁺ ions take 0.020 mol of electrons. What is M's new oxidation state?",
+              "options": [
+                "+2",
+                "+3",
+                "+4"
+              ],
+              "answer": 0,
+              "right": "Right. Each ion takes one electron, so its number falls by one.",
+              "wrong": "Not quite. How many electrons does each ion take?"
+            }
+          ]
+        }
+      ]
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -869,6 +1161,6 @@
       "7db939f2-7105-4cd4-b89c-3db86ad5dd4c"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

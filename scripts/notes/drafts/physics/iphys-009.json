@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Light bends when it passes from air into glass or water. The **refractive index** puts a number on how much. It also tells you when light gets trapped inside, which is how optical fibres carry the internet."
+          "text": "Light bends when it passes at an angle from air into glass or water. The **refractive index** puts a number on how much. It also tells you when light gets trapped inside, which is how optical fibres carry the internet."
         },
         {
           "type": "paragraph",
@@ -81,7 +81,8 @@
             { "point": "n", "in": "n =", "label": "Refractive index (no unit)" },
             { "point": "i", "in": "i ÷", "label": "Angle of incidence, in air (°)" },
             { "point": "r", "in": "sin r", "label": "Angle of refraction, in the material (°)" }
-          ]
+          ],
+          "where": ["To find r, rearrange to sin r = sin i ÷ n, then press shift and sin (sin⁻¹) on your calculator."]
         },
         {
           "type": "worked",
@@ -90,6 +91,14 @@
             "n = sin 55° ÷ sin 35°",
             "n = 0.8192 ÷ 0.5736",
             "n = **1.43** (no unit)"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Now find r. A ray in air meets glass with n = 1.5 at i = 40°.",
+            "sin r = sin i ÷ n = sin 40° ÷ 1.5 = 0.4285",
+            "r = sin⁻¹ 0.4285 = **25.4°**"
           ]
         },
         {
@@ -123,7 +132,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers light going the other way: from glass or water out into air. At a steep enough angle it cannot get out."
+          "text": "This stop covers light going the other way: from glass or water out into air. At a big enough angle of incidence it cannot get out."
         },
         {
           "type": "definitions",
@@ -147,6 +156,10 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "Total internal reflection only happens when **both** of these are true."
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "1️⃣", "lead": "Condition one:", "text": "the light goes from a material with a **higher refractive index** to one with a lower one, such as glass to air." },
@@ -166,6 +179,14 @@
         {
           "type": "worked",
           "items": [
+            "A plastic has a critical angle of **40°**. Find its refractive index.",
+            "n = 1 ÷ sin c = 1 ÷ sin 40°",
+            "n = 1 ÷ 0.6428 = **1.56**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
             "Diamond has a refractive index of **2.4**. Find its critical angle.",
             "sin c = 1 ÷ n = 1 ÷ 2.4 = 0.4167",
             "c = sin⁻¹ 0.4167",
@@ -174,7 +195,7 @@
         },
         {
           "type": "paragraph",
-          "text": "A bigger refractive index gives a **smaller critical angle**. Diamond's is tiny, so light inside it is trapped and bounces about. That is why diamonds sparkle."
+          "text": "A bigger refractive index gives a **smaller critical angle**. Diamond's is only about 25°, so light reflects many times inside it before it gets out. That is why diamonds sparkle."
         },
         {
           "type": "quick-check",
@@ -209,6 +230,10 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "The light stays in because both conditions are met. The fibre has a **higher refractive index** than the air around it, and the light hits the wall at **more than the critical angle**."
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "🌐", "lead": "Telecommunications:", "text": "broadband internet, telephone networks and cable TV send data as pulses of light." },
@@ -223,7 +248,7 @@
         {
           "type": "list",
           "items": [
-            "They use **visible light** and **infrared**, because glass is transparent to both.",
+            "They use **visible light** and some **infrared**, because glass is transparent to these.",
             "These waves carry data at a **very high rate**.",
             "Little of the signal is lost, so it can travel a long way.",
             "The signal is hard to tap into, so it is secure."
@@ -267,9 +292,9 @@
     },
     {
       "q": "Explain how light travels from one end of an optical fibre to the other, even when the fibre is bent.",
-      "a": "The light meets the wall of the fibre at an angle bigger than the critical angle. It is totally internally reflected each time, so it zigzags along the fibre and cannot escape.",
-      "marks": 2,
-      "points": ["Light hits the wall at more than the **critical angle**.", "It is **totally internally reflected** again and again along the fibre."]
+      "a": "The fibre has a higher refractive index than the air around it. The light meets the wall of the fibre at an angle bigger than the critical angle. It is totally internally reflected each time, so it zigzags along the fibre and cannot escape.",
+      "marks": 3,
+      "points": ["The fibre has a **higher refractive index** than the air around it.", "Light hits the wall at more than the **critical angle**.", "It is **totally internally reflected** again and again along the fibre."]
     }
   ],
   "boards": {
@@ -298,22 +323,24 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course also defines the refractive index using the speed of light."
+              "text": "(Supplement) Your course also defines the refractive index as the **ratio of the speeds** of a wave in two different regions. For light, these are air and the material."
             },
             {
               "type": "equation",
               "label": "Refractive index from speeds",
-              "formula": "n = speed of light in air ÷ speed of light in the material",
+              "formula": "n = speed in air ÷ speed in material",
               "arrows": [
                 { "point": "n", "in": "n =", "label": "Refractive index (no unit)" },
-                { "point": "speed of light in air", "label": "About 3.0 × 10⁸ m/s" }
+                { "point": "speed in air", "label": "3.0 × 10⁸ m/s for light" },
+                { "point": "speed in material", "label": "Light's speed in the material (m/s)" }
               ]
             },
             {
               "type": "rows",
               "items": [
                 { "emoji": "🟰", "lead": "No unit:", "text": "it is a ratio of two speeds, so the m/s cancel." },
-                { "emoji": "🐢", "lead": "Bigger n:", "text": "the light travels **more slowly** in the material." }
+                { "emoji": "🐢", "lead": "Bigger n:", "text": "the light travels **more slowly** in the material." },
+                { "emoji": "〰️", "lead": "Wavelength:", "text": "when light slows down, its wavelength gets **shorter**. Its frequency stays the same." }
               ]
             },
             {
@@ -372,10 +399,9 @@
           "Mark the incident and refracted rays.",
           "Measure the angles **from the normal**.",
           "Repeat for **different angles of incidence**.",
-          "Up to five marks come from the seven points above.",
           "Plot sin i against sin r: the **gradient** is n."
         ],
-        "tip": "This scheme gives no mark for a torch: name a **ray box** or a **laser** for the thin beam. Marks can come from a clear labelled diagram too."
+        "tip": "Any five of the first seven points earn five marks, and the graph earns the sixth. There is no mark for a torch: name a **ray box** or a **laser**. A clear labelled diagram can earn marks too."
       },
       "extra": [
         {
@@ -391,9 +417,10 @@
               "items": [
                 { "lead": "Draw round", "text": "Put the block on paper and draw round it in pencil." },
                 { "lead": "Shine", "text": "Use a **ray box** to send a thin ray into one side, at an angle.", "why": "A thin ray gives sharp lines to mark and measure." },
-                { "lead": "Mark", "text": "Mark the ray going in and the ray coming out with crosses. Remove the block and join them up to show the ray inside." },
+                { "lead": "Mark", "text": "Mark the ray going in and the ray coming out with crosses. Remove the block and join them up with a ruler to show the ray inside." },
                 { "lead": "Measure", "text": "Draw the normal where the ray enters. Measure i and r from it with a **protractor**." },
-                { "lead": "Repeat", "text": "Do it again for at least five different angles of incidence.", "why": "A graph of many readings gives a more reliable value than one." }
+                { "lead": "Repeat", "text": "Do it again for at least five different angles of incidence. This angle is the **independent variable**.", "why": "A graph of many readings gives a more reliable value than one." },
+                { "lead": "Plot", "text": "Plot **sin i** against **sin r** and draw the line of best fit. Its gradient is n." }
               ]
             },
             {
@@ -401,13 +428,64 @@
               "diagram": {
                 "kind": "figure",
                 "title": "sin i against sin r",
-                "alt": "A graph of sin i on the vertical axis against sin r on the horizontal axis. Six points lie close to a straight line through the origin, which reaches sin i = 1.0 at sin r = 0.70.",
+                "alt": "A scatter graph of sin i from 0 to 1 against sin r from 0 to 0.7. Points: (0.22, 0.34), (0.37, 0.5), (0.44, 0.64), (0.55, 0.77), (0.59, 0.87), (0.67, 0.94). A straight line is drawn from (0, 0) to (0.7, 1).",
                 "brief": {
                   "kind": "scatter",
-                  "x": { "title": "sin r", "min": 0, "max": 0.7, "step": 0.1 },
-                  "y": { "title": "sin i", "min": 0, "max": 1.0, "step": 0.2 },
-                  "series": [{ "name": "readings", "points": [[0.24, 0.34], [0.35, 0.5], [0.45, 0.64], [0.54, 0.77], [0.6, 0.87], [0.66, 0.94]] }],
-                  "lines": [{ "from": [0, 0], "to": [0.7, 1.0] }]
+                  "x": {
+                    "title": "sin r",
+                    "min": 0,
+                    "max": 0.7,
+                    "step": 0.1
+                  },
+                  "y": {
+                    "title": "sin i",
+                    "min": 0,
+                    "max": 1,
+                    "step": 0.2
+                  },
+                  "series": [
+                    {
+                      "name": "readings",
+                      "points": [
+                        [
+                          0.22,
+                          0.34
+                        ],
+                        [
+                          0.37,
+                          0.5
+                        ],
+                        [
+                          0.44,
+                          0.64
+                        ],
+                        [
+                          0.55,
+                          0.77
+                        ],
+                        [
+                          0.59,
+                          0.87
+                        ],
+                        [
+                          0.67,
+                          0.94
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        0,
+                        0
+                      ],
+                      "to": [
+                        0.7,
+                        1
+                      ]
+                    }
+                  ]
                 }
               }
             },
@@ -426,16 +504,16 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔺", "lead": "A 45° prism:", "text": "light meets the long face at 45°. That is bigger than the critical angle of glass, so it is **totally internally reflected**." },
-                { "emoji": "↪️", "lead": "Turn through 90°:", "text": "one reflection, used in **periscopes**." },
-                { "emoji": "🔄", "lead": "Turn through 180°:", "text": "two reflections, used in **binoculars** and bike reflectors." },
+                { "emoji": "🔺", "lead": "A 45° prism:", "text": "inside, light meets a face at 45°. That is bigger than the critical angle of glass (about 42°), so it is **totally internally reflected**." },
+                { "emoji": "↪️", "lead": "Turn through 90°:", "text": "one reflection, off the long face. Used in **periscopes**." },
+                { "emoji": "🔄", "lead": "Turn through 180°:", "text": "two reflections, one off each short face. Used in **binoculars** and bike reflectors." },
                 { "emoji": "✨", "lead": "Better than a mirror:", "text": "all the light is reflected, so the image is bright." }
               ]
             },
             {
               "type": "quick-check",
               "q": "Why is a ray box better than a torch for this practical?",
-              "options": ["It makes a thin ray you can mark", "It is brighter", "It changes the refractive index"],
+              "options": ["It makes a thin ray you can mark", "It gives a much brighter light", "It changes the refractive index"],
               "answer": 0,
               "right": "Yes. You need a thin, sharp ray to mark its path and measure its angles.",
               "wrong": "Not quite. Think about what you have to draw and measure on the paper."
@@ -450,7 +528,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "3349903e-42dc-4aff-ab4f-3ff4c6b6b9aa",
       "c64f0817-dfbf-4f25-afc4-8650c90fb14b",

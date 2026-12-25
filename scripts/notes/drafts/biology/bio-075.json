@@ -3,7 +3,7 @@
   "concept_id": "bio-075",
   "subject": "biology",
   "title": "Diabetes",
-  "key_idea": "In **type 1** diabetes the pancreas makes too little insulin, so it is treated with insulin injections. In **type 2** the body cells no longer respond to insulin, so it is treated with diet and exercise. Obesity is a risk factor for type 2.",
+  "key_idea": "In **type 1** diabetes the pancreas makes too little insulin, so it is treated with insulin injections. In **type 2** the body cells no longer respond to insulin, so it is treated with a carbohydrate-controlled diet and exercise. Obesity is a risk factor for type 2.",
   "sections": [
     {
       "heading": "Start here",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Diabetes** is a disorder in which the body cannot control its blood glucose concentration. The glucose stays too high. There are two types, with different causes and different treatments."
+          "text": "**Diabetes** is a disorder in which the body cannot control its blood glucose concentration. Normally **insulin**, a hormone from the pancreas, makes cells take up glucose. When this fails, blood glucose stays too high. There are two types, with different causes and treatments."
         },
         {
           "type": "analogy",
@@ -27,6 +27,8 @@
         {
           "type": "definitions",
           "items": [
+            { "term": "Blood glucose concentration", "meaning": "How much glucose is dissolved in a given volume of blood, measured in mmol/dm³." },
+            { "term": "Glycogen", "meaning": "A storage carbohydrate made from many glucose molecules, kept in liver and muscle cells." },
             { "term": "Type 1 diabetes", "meaning": "The pancreas fails to produce enough insulin." },
             { "term": "Type 2 diabetes", "meaning": "The body cells no longer respond to the insulin the pancreas produces." },
             { "term": "Risk factor", "meaning": "Something that makes a disease more likely." }
@@ -35,7 +37,7 @@
         {
           "type": "quick-check",
           "q": "In the key analogy, what goes wrong in type 2 diabetes?",
-          "options": ["The locks stop working: cells don't respond", "No keys are made", "There is too little glucose"],
+          "options": ["The locks stop working", "Too few keys are made", "The locks stay open"],
           "answer": 0,
           "right": "Right. Insulin is made, but the cells ignore it.",
           "wrong": "Not quite. In type 2, is insulin missing, or are the cells the problem?"
@@ -48,25 +50,51 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the cause of type 1 diabetes and how it is treated."
+          "text": "This stop covers the cause of type 1 diabetes and how it is treated. (Supplement) If your course splits into Core and Supplement, treating type 1 is Supplement and type 2 isn't on your course. If it has no Supplement, learn both types."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🏭", "lead": "Cause:", "text": "the cells in the pancreas that make insulin are damaged, so it makes **too little insulin**." },
-            { "emoji": "📈", "lead": "Effect:", "text": "glucose cannot move into cells, so blood glucose stays **uncontrolled and high**." },
+            { "emoji": "🏭", "lead": "Cause:", "text": "the cells in the pancreas that make insulin are destroyed, so the pancreas makes **too little insulin**." },
+            { "emoji": "📈", "lead": "Effect:", "text": "less glucose moves into cells, so blood glucose stays **uncontrolled and high**." },
             { "emoji": "💉", "lead": "Treatment:", "text": "**insulin injections**, usually several times a day." },
             { "emoji": "🏦", "lead": "How that works:", "text": "the injected insulin makes the liver and muscles take up glucose, so blood glucose falls." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "It often starts in childhood and comes on quickly. People also check their blood glucose and match their carbohydrate intake to how active they are."
+          "text": "Type 1 often starts in childhood and comes on quickly. People with it also check their blood glucose, and match their carbohydrate intake to how active they are."
+        },
+        { "type": "subheading", "text": "What an injection does" },
+        {
+          "type": "paragraph",
+          "text": "This graph uses made-up values for a person with type 1 diabetes. They eat at 0 minutes, but only inject insulin at 60 minutes, where the upright line is. Blood glucose climbs until the injection, then falls."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Blood glucose before and after an insulin injection",
+            "alt": "A line graph of blood glucose for 3 hours after a meal, in a person with type 1 diabetes. It starts at 8 mmol/dm³, rises to 11 at 30 minutes and peaks at 14 at 60 minutes, where an upright line marks an insulin injection. It then falls to 12.5 at 90 minutes, 10 at 120, 8 at 150 and 6.5 mmol/dm³ at 180 minutes.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "time in minutes", "min": 0, "max": 180, "step": 30 },
+              "y": { "title": "blood glucose in mmol/dm³", "min": 0, "max": 16, "step": 4 },
+              "series": [{ "name": "blood glucose", "points": [[0, 8], [30, 11], [60, 14], [90, 12.5], [120, 10], [150, 8], [180, 6.5]] }],
+              "lines": [
+                {
+                  "from": [60, 0],
+                  "to": [60, 13]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
           "q": "Why can't a person with type 1 diabetes control blood glucose on their own?",
-          "options": ["Their pancreas makes too little insulin", "Their cells cannot respond to insulin", "They eat too much sugar"],
+          "options": ["Their pancreas makes too little insulin", "Their cells cannot respond to insulin", "Their diet contains too much sugar"],
           "answer": 0,
           "right": "Right. Without enough insulin, glucose stays in the blood.",
           "wrong": "Not quite. Type 1 is about the pancreas. What does it fail to make?"
@@ -79,7 +107,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In type 2 diabetes the pancreas still makes insulin. The problem is that body cells, including liver and muscle cells, **no longer respond** to it. This is called **insulin resistance**."
+          "text": "In type 2 diabetes the pancreas still makes insulin, but body cells, including liver and muscle cells, **no longer respond** to it. This is called **insulin resistance**. Less glucose is taken up and stored as glycogen, so blood glucose stays high."
         },
         { "type": "subheading", "text": "How it is treated" },
         {
@@ -94,13 +122,13 @@
         { "type": "subheading", "text": "Who gets it" },
         {
           "type": "paragraph",
-          "text": "**Obesity** is a risk factor for type 2 diabetes. It usually starts later in life, but more young people now have it as obesity becomes more common."
+          "text": "**Obesity** (having too much body fat) is a risk factor for type 2 diabetes. Type 2 usually starts later in life, but more young people now have it as obesity becomes more common."
         },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "People with type 2 diabetes make no insulin.", "right": "They make insulin. Their cells don't respond to it." },
-            { "wrong": "Type 2 is always treated with insulin injections.", "right": "The usual treatment is diet and exercise." }
+            { "wrong": "Type 2 is always treated with insulin injections.", "right": "The usual treatment is a carbohydrate-controlled diet and exercise." }
           ]
         },
         {
@@ -131,7 +159,7 @@
               { "feature": "Cause", "values": ["Pancreas makes too little insulin", "Cells no longer respond to insulin"] },
               { "feature": "Insulin made?", "values": ["Too little", "Yes"] },
               { "feature": "Usually starts", "values": ["In childhood, quickly", "Later in life, slowly"] },
-              { "feature": "Treatment", "values": ["Insulin injections", "Diet and exercise"] }
+              { "feature": "Treatment", "values": ["Insulin injections", "Carbohydrate-controlled diet and exercise"] }
             ]
           }
         },
@@ -154,7 +182,7 @@
         },
         {
           "type": "tip",
-          "text": "If a question asks about **treatment**, write the treatment for each type, not its cause."
+          "text": "If a question asks about **treatment**, write the treatment for each type, not its cause. For diet, say what changes: less carbohydrate or less sugar. \"A healthy diet\" can score nothing."
         },
         {
           "type": "quick-check",
@@ -172,7 +200,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Graphs like this one show blood glucose after a meal, with and without diabetes."
+          "text": "Graphs like this one show blood glucose after a meal, with and without diabetes. The values here are made up."
         },
         {
           "type": "diagram",
@@ -206,7 +234,7 @@
           "items": [
             "Untreated diabetes line: start 7.5 mmol/dm³, peak 15.0 mmol/dm³ at 90 minutes.",
             "Rise = 15.0 − 7.5 = 7.5 mmol/dm³",
-            "At 180 minutes it is still 12.0 mmol/dm³, well above its start: no insulin is bringing it down."
+            "At 180 minutes it is still 12.0 mmol/dm³, well above its start: insulin has not brought it back to normal."
           ]
         },
         {
@@ -316,7 +344,7 @@
               "type": "worked",
               "items": [
                 "A person is 1.60 m tall with a mass of 64 kg.",
-                "Height² = 1.60 × 1.60 = 2.56",
+                "Height² = 1.60 × 1.60 = 2.56 m²",
                 "BMI = 64 ÷ 2.56 = 25.0 kg/m²"
               ]
             },
@@ -347,11 +375,30 @@
                 "Ratio = 76 ÷ 95 = 0.80"
               ]
             },
+            { "type": "subheading", "text": "The link to type 2 diabetes" },
+            {
+              "type": "paragraph",
+              "text": "A BMI of 30 or more counts as obese. The higher a person's BMI, the more likely they are to have type 2 diabetes. This pattern is called a **correlation**. The chart shows it with made-up results."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Type 2 diabetes in three BMI groups",
+                "alt": "A bar chart of the percentage of people with type 2 diabetes in three BMI groups. BMI under 25: 2%. BMI 25 to 29.9: 6%. BMI 30 or more: 14%.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": { "title": "BMI in kg/m²", "categories": ["under 25", "25 to 29.9", "30 or more"] },
+                  "y": { "title": "people with type 2 (%)", "min": 0, "max": 16, "step": 4 },
+                  "series": [{ "name": "people", "values": [2, 6, 14] }]
+                }
+              }
+            },
             {
               "type": "rows",
               "items": [
-                { "emoji": "📊", "lead": "The link:", "text": "people with a higher BMI or waist-to-hip ratio are more likely to have type 2 diabetes." },
-                { "emoji": "🤔", "lead": "But a link is not proof:", "text": "age, diet, exercise and genes affect the risk too." },
+                { "emoji": "📏", "lead": "Waist-to-hip ratio:", "text": "a higher ratio means more fat round the middle. It is linked to type 2 diabetes too." },
+                { "emoji": "🤔", "lead": "But a correlation is not proof:", "text": "age, diet, exercise and genes affect the risk too." },
                 { "emoji": "💪", "lead": "BMI's limit:", "text": "it cannot tell muscle from fat, so a muscular athlete can have a high BMI and a low risk." }
               ]
             },
@@ -403,7 +450,7 @@
           "Controlling **carbohydrate** intake.",
           "**Exercise** after eating."
         ],
-        "tip": "Any three points score."
+        "tip": "(Supplement) Any three points score. Say how insulin is given: by injection or by a pump."
       },
       "extra": [
         {
@@ -412,7 +459,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) You need the whole treatment of type 1 diabetes, not just insulin."
+              "text": "You need the whole treatment of type 1 diabetes, not just insulin."
             },
             {
               "type": "rows",
@@ -425,8 +472,8 @@
             },
             {
               "type": "quick-check",
-              "q": "(Supplement) Why does a person with type 1 diabetes check their blood glucose often?",
-              "options": ["To match their insulin dose to it", "To make their pancreas work again", "To cure the disease"],
+              "q": "Why does a person with type 1 diabetes check their blood glucose often?",
+              "options": ["To match their insulin dose to it", "To make their pancreas work again", "To cure their diabetes for good"],
               "answer": 0,
               "right": "Right. The dose they need changes with food and activity.",
               "wrong": "Not quite. Monitoring does not cure it. What does it help them decide?"
@@ -441,7 +488,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "2379c612-83c0-49b3-b6cd-2c4c72bb525d",
       "3e79cc14-db30-458a-b9cd-c583fdd1f5a6",

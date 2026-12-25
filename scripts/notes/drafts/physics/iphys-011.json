@@ -3,7 +3,7 @@
   "concept_id": "iphys-011",
   "subject": "physics",
   "title": "Communication using electromagnetic waves",
-  "key_idea": "Satellites are reached mainly by microwaves. (Supplement) Phones and wi-fi use microwaves, Bluetooth uses radio waves, and optical fibres carry light or infrared. Digital signals can be rebuilt cleanly along the way, so they travel further and carry data faster.",
+  "key_idea": "Satellites are reached mainly by microwaves. (Supplement) Phones and wi-fi use microwaves, Bluetooth uses radio waves, and optical fibres carry light or infrared. Digital signals carry data faster, and they travel further because they can be rebuilt cleanly along the way.",
   "sections": [
     {
       "heading": "Start here",
@@ -23,11 +23,40 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Communication uses four parts of the spectrum: radio waves, microwaves, infrared and visible light. They are the four with the longest wavelengths."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The electromagnetic spectrum",
+            "alt": "The electromagnetic spectrum as a row of seven boxes, left to right: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. Under the boxes, an arrow pointing right is labelled decreasing wavelength.",
+            "brief": {
+              "kind": "em-spectrum",
+              "regions": [
+                "radio waves",
+                "microwaves",
+                "infrared",
+                "visible light",
+                "ultraviolet",
+                "X-rays",
+                "gamma rays"
+              ],
+              "blanks": [],
+              "arrow": {
+                "label": "decreasing wavelength",
+                "points": "right"
+              }
+            }
+          }
+        },
+        {
           "type": "quick-check",
           "q": "What do all the waves in this note have in common?",
           "options": ["They are electromagnetic waves", "They are sound waves", "They need air to travel"],
           "answer": 0,
-          "right": "Right. They are all part of the electromagnetic spectrum, so they all travel at the speed of light.",
+          "right": "Right. They are all part of the electromagnetic spectrum, so they all travel at the same speed in a vacuum.",
           "wrong": "Not quite. Signals reach satellites in space. Could sound do that?"
         }
       ]
@@ -49,7 +78,7 @@
           "diagram": {
             "kind": "compare",
             "alt": "Low-orbit and geostationary satellites compared: how high they are, how they move across the sky, and what they are used for.",
-            "items": ["Low-orbit satellite", "Geostationary satellite"],
+            "items": ["Low orbit", "Geostationary"],
             "rows": [
               { "feature": "Height", "values": ["Close to the Earth", "Far out, about 36 000 km up"] },
               { "feature": "In the sky", "values": ["Moves across the sky", "Stays over the same point on the equator"] },
@@ -95,7 +124,7 @@
             "options": [
               { "label": "Mobile phone or wireless internet", "results": ["Microwaves", "They pass through some walls and need only a short aerial to send and receive."] },
               { "label": "Bluetooth", "results": ["Radio waves", "They pass through walls, but the signal is weakened, so it only reaches a short distance."] },
-              { "label": "Cable TV and high-speed broadband", "results": ["Visible light or infrared, in optical fibres", "Glass is transparent to them, and they carry data at a very high rate."] },
+              { "label": "Cable TV and high-speed broadband", "results": ["Visible light or infrared, in optical fibres", "Glass is transparent to visible light and some infrared, and they carry data at a very high rate."] },
               { "label": "Satellite phone or satellite TV", "results": ["Microwaves", "They pass through the atmosphere to and from space."] }
             ]
           }
@@ -105,7 +134,8 @@
           "items": [
             { "emoji": "📶", "lead": "Short aerial:", "text": "microwaves have short wavelengths, so the aerial in a phone can be tiny." },
             { "emoji": "🧱", "lead": "Through walls:", "text": "microwaves get through **some** walls. Radio waves get through walls but **lose strength**." },
-            { "emoji": "🎧", "lead": "Bluetooth range:", "text": "the weak signal fades after a few metres, especially through walls, so it suits devices close together." }
+            { "emoji": "🎧", "lead": "Bluetooth range:", "text": "the weak signal fades after a few metres, especially through walls, so it suits devices close together." },
+            { "emoji": "🧵", "lead": "Optical fibres", "text": "carry visible light or infrared, for cable TV and fast broadband. Glass is transparent to visible light and **some** infrared, and they carry data at a **high rate**." }
           ]
         },
         {
@@ -138,17 +168,41 @@
           "text": "Think of a dimmer switch, which can set a lamp to any brightness. That is analogue. An ordinary light switch is only on or off. That is digital."
         },
         {
+          "type": "paragraph",
+          "text": "Here is one of each. The analogue voltage takes every value between 0.5 V and 3.5 V. The digital voltage is only ever 0 V or 3 V."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "An analogue signal",
-            "alt": "A graph of voltage against time for an analogue signal. The voltage rises and falls smoothly between 0.5 V and 3.5 V, taking every value in between.",
+            "alt": "A graph of voltage against time for an analogue signal. A smooth wave rises to 3.5 V and falls to 0.5 V, taking every value in between.",
             "brief": {
-              "kind": "line-graph",
-              "x": { "title": "time in ms", "min": 0, "max": 8, "step": 1 },
-              "y": { "title": "voltage in V", "min": 0, "max": 4, "step": 1 },
-              "curve": true,
-              "series": [{ "name": "analogue", "points": [[0, 2], [1, 3.5], [2, 2.6], [3, 1.2], [4, 0.5], [5, 1.8], [6, 3.2], [7, 2.4], [8, 1.5]] }]
+              "kind": "math-curve",
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 8,
+                "step": 1
+              },
+              "y": {
+                "title": "voltage in V",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "curves": [
+                {
+                  "name": "analogue",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1.5,
+                    "period": 4,
+                    "start": "centre-up",
+                    "c": 2
+                  }
+                }
+              ]
             }
           }
         },
@@ -216,6 +270,173 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "This digital signal arrives weak and noisy (the dashed line). It is still clear which parts are on and which are off. So it can be rebuilt as a clean copy (the solid line)."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A digital signal being regenerated",
+            "alt": "A line graph of voltage in V from 0 to 4 against time in ms from 0 to 8. Points: rebuilt: (0, 0), (1, 0), (1, 3), (3, 3), (3, 0), (4, 0), (4, 3), (5, 3), (5, 0), (7, 0), (7, 3), (8, 3); arrives: (0, 0.3), (0.5, 0.1), (1, 0.4), (1, 1.7), (1.7, 2.2), (2.4, 1.5), (3, 2), (3, 0.2), (3.5, 0.5), (4, 0.1), (4, 1.6), (4.5, 2.2), (5, 1.7), (5, 0.4), (5.7, 0.1), (6.4, 0.5), (7, 0.2), (7, 1.9), (7.5, 1.5), (8, 2.1).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 8,
+                "step": 1
+              },
+              "y": {
+                "title": "voltage in V",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "rebuilt",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      3
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      4,
+                      0
+                    ],
+                    [
+                      4,
+                      3
+                    ],
+                    [
+                      5,
+                      3
+                    ],
+                    [
+                      5,
+                      0
+                    ],
+                    [
+                      7,
+                      0
+                    ],
+                    [
+                      7,
+                      3
+                    ],
+                    [
+                      8,
+                      3
+                    ]
+                  ]
+                },
+                {
+                  "name": "arrives",
+                  "points": [
+                    [
+                      0,
+                      0.3
+                    ],
+                    [
+                      0.5,
+                      0.1
+                    ],
+                    [
+                      1,
+                      0.4
+                    ],
+                    [
+                      1,
+                      1.7
+                    ],
+                    [
+                      1.7,
+                      2.2
+                    ],
+                    [
+                      2.4,
+                      1.5
+                    ],
+                    [
+                      3,
+                      2
+                    ],
+                    [
+                      3,
+                      0.2
+                    ],
+                    [
+                      3.5,
+                      0.5
+                    ],
+                    [
+                      4,
+                      0.1
+                    ],
+                    [
+                      4,
+                      1.6
+                    ],
+                    [
+                      4.5,
+                      2.2
+                    ],
+                    [
+                      5,
+                      1.7
+                    ],
+                    [
+                      5,
+                      0.4
+                    ],
+                    [
+                      5.7,
+                      0.1
+                    ],
+                    [
+                      6.4,
+                      0.5
+                    ],
+                    [
+                      7,
+                      0.2
+                    ],
+                    [
+                      7,
+                      1.9
+                    ],
+                    [
+                      7.5,
+                      1.5
+                    ],
+                    [
+                      8,
+                      2.1
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
             { "emoji": "🎯", "lead": "Accurate regeneration:", "text": "the receiver only has to tell on from off, so it can rebuild the signal **exactly** and the noise is removed." },
@@ -269,6 +490,12 @@
       "a": "A microphone turns the sound into a voltage that varies like the sound. The voltage is measured many times each second, and each value is sent as a code of 1s and 0s.",
       "marks": 2,
       "points": ["A **microphone** gives a varying (analogue) voltage.", "It is measured many times a second and sent as **1s and 0s**."]
+    },
+    {
+      "q": "(Supplement) A laptop gets the internet from a wireless router in the next room. Name the type of wave used, and give two reasons why it suits this job.",
+      "a": "Microwaves. They can pass through some walls, and they only need a short aerial to send and receive.",
+      "marks": 3,
+      "points": ["**Microwaves**.", "They can pass through **some walls**.", "They only need a **short aerial**."]
     }
   ],
   "boards": {
@@ -287,9 +514,9 @@
         "answer_points": [
           "**Faster** data transmission rate, or the data can be compressed.",
           "It can be sent over **longer distances**, as the signal can be regenerated.",
-          "**Noise** is easily removed, or the signal can be regenerated. Any two."
+          "**Noise** is easily removed, or the signal can be regenerated."
         ],
-        "tip": "Each point earns one mark. Removing noise and regenerating the signal are the same point, so give only one of them, with faster data or longer range."
+        "tip": "Any two of the three points earn the two marks. Removing noise and regenerating the signal are the same point, so give only one of them, with faster data or longer range."
       }
     }
   },
@@ -298,7 +525,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "eac1801b-9d0d-4c29-a325-010d5eac8584",
       "c6eaa4b9-3e90-4fb2-ab12-3daad3fee9f7",

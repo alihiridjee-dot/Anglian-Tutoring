@@ -15,11 +15,11 @@
         },
         {
           "type": "analogy",
-          "text": "Think of picking a football team every season. You keep the best players, and their skills shape next year's squad. Season after season, the team gets better at the one thing you pick for.",
+          "text": "Think of improving a biscuit recipe. You bake a few versions, pick the tastiest, and base the next batch on that one. Batch after batch, the biscuits get tastier, because that is what you pick for.",
           "map": [
-            { "emoji": "🧑‍🌾", "lead": "The coach:", "text": "the breeder, who decides who stays in." },
-            { "emoji": "⚽", "lead": "The best players:", "text": "the parents that show the **feature you want**." },
-            { "emoji": "📅", "lead": "Each new season:", "text": "a new **generation**, where you pick again." }
+            { "emoji": "🧑‍🍳", "lead": "The baker:", "text": "the breeder, who does the choosing." },
+            { "emoji": "🍪", "lead": "The tastiest version:", "text": "the parents that show the **feature you want**." },
+            { "emoji": "📅", "lead": "Each new batch:", "text": "a new **generation**, where you pick again." }
           ]
         },
         { "type": "subheading", "text": "Key words" },
@@ -28,8 +28,9 @@
           "items": [
             { "term": "Selective breeding", "meaning": "Humans breeding plants and animals for particular genetic characteristics. Also called **artificial selection**." },
             { "term": "Characteristic", "meaning": "A feature, such as fruit size or a calm nature, passed on in the genes." },
-            { "term": "Generation", "meaning": "One round of parents and their offspring." },
-            { "term": "Variation", "meaning": "The differences between individuals in a population." }
+            { "term": "Generation", "meaning": "One step in a family line. Parents are one generation and their offspring are the next." },
+            { "term": "Variation", "meaning": "The differences between individuals in a population." },
+            { "term": "Inbreeding", "meaning": "Breeding between **closely related** individuals." }
           ]
         },
         {
@@ -67,7 +68,7 @@
           "type": "steps",
           "items": [
             { "lead": "Choose parents", "text": "From a mixed population, pick the individuals that show the **desired characteristic**.", "why": "Their genes give the feature, so their offspring can inherit it." },
-            { "lead": "Breed them", "text": "Cross these individuals together to make the next generation. In plants, pollen from one is put on the other." },
+            { "lead": "Breed them", "text": "Breed these individuals with each other, which is called **crossing** them. In plants, pollen from one is put on the other." },
             { "lead": "Select offspring", "text": "Pick the **offspring** that show the feature most strongly." },
             { "lead": "Breed the offspring", "text": "Breed those chosen offspring together." },
             { "lead": "Repeat", "text": "Keep going for **many generations**, until all the offspring show the feature." }
@@ -76,11 +77,6 @@
         {
           "type": "tip",
           "text": "Mark schemes give no mark for breeding the same original parents again. The next round always uses the chosen offspring."
-        },
-        { "type": "subheading", "text": "Joining two features" },
-        {
-          "type": "paragraph",
-          "text": "Sometimes the feature you want is split between two varieties. One tomato plant gives large fruit; another resists a leaf disease. Cross them, then keep only the offspring that have **both** features, and breed those."
         },
         {
           "type": "diagram",
@@ -97,10 +93,78 @@
             ]
           }
         },
+        { "type": "subheading", "text": "Joining two features" },
+        {
+          "type": "paragraph",
+          "text": "Sometimes the two features you want are in different varieties. One tomato plant has large fruit but gets a leaf disease. Another resists the disease but has small fruit. Cross them, then breed only from the offspring that have **both** features. Repeat over many generations."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Crossing two varieties of tomato plant",
+            "alt": "A flow diagram of 6 boxes in 4 rows joined by arrows. Top row: large fruit, gets disease and small fruit, resists disease. Next row: mixed offspring. Next row: only one feature, or none and both features. Bottom row: breed these together. Arrows: from large fruit, gets disease to mixed offspring; from small fruit, resists disease to mixed offspring; from mixed offspring to only one feature, or none; from mixed offspring to both features; from both features to breed these together; from breed these together to mixed offspring.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "large fruit, gets disease",
+                  "small fruit, resists disease"
+                ],
+                [
+                  "mixed offspring"
+                ],
+                [
+                  "only one feature, or none",
+                  "both features"
+                ],
+                [
+                  "breed these together"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "large fruit, gets disease",
+                  "to": "mixed offspring",
+                  "letter": ""
+                },
+                {
+                  "from": "small fruit, resists disease",
+                  "to": "mixed offspring",
+                  "letter": ""
+                },
+                {
+                  "from": "mixed offspring",
+                  "to": "only one feature, or none",
+                  "letter": ""
+                },
+                {
+                  "from": "mixed offspring",
+                  "to": "both features",
+                  "letter": ""
+                },
+                {
+                  "from": "both features",
+                  "to": "breed these together",
+                  "letter": ""
+                },
+                {
+                  "from": "breed these together",
+                  "to": "mixed offspring",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A question may give you a table of varieties. Pick two that have every wanted feature between them, and say which feature each one brings."
+        },
         {
           "type": "quick-check",
           "q": "A breeder has crossed two pigs that give lean meat. What should happen next?",
-          "options": ["Cross the same two pigs again and again", "Choose the piglets that grow the leanest and breed them", "Breed the piglets with any pig"],
+          "options": ["Cross the same two pigs again and again", "Choose the leanest piglets and breed them", "Breed all the piglets with any pig"],
           "answer": 1,
           "right": "Right. Picking from each new generation makes the feature stronger over time.",
           "wrong": "Not quite. The choosing has to carry on into the next generation."
@@ -118,7 +182,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🛡️", "lead": "Crops:", "text": "**disease resistance**, bigger yields, or fruit that ripens at a handy time." },
+            { "emoji": "🛡️", "lead": "Crops:", "text": "**disease resistance**, a bigger yield (more food from each field), or fruit that ripens at a handy time." },
             { "emoji": "🥩", "lead": "Farm animals:", "text": "more **meat or milk** from each animal." },
             { "emoji": "🐕", "lead": "Pets:", "text": "dogs with a **gentle nature**." },
             { "emoji": "🌹", "lead": "Garden plants:", "text": "**large or unusual flowers**." }
@@ -126,14 +190,74 @@
         },
         {
           "type": "paragraph",
-          "text": "Humans have done this since they first grew food crops from wild plants and tamed wild animals. It is one of the main ways farmers grow **more food** on the same land."
+          "text": "Humans have done this since they first grew food crops from wild plants and **domesticated** wild animals, breeding them to live with people. It is one of the main ways farmers grow **more food** on the same land."
         },
+        { "type": "subheading", "text": "Measuring the change" },
+        {
+          "type": "paragraph",
+          "text": "A grower breeds only from the tomato plants with the heaviest fruit. The mean mass of a fruit goes up a little in each generation. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Fruit mass goes up over five generations",
+            "alt": "A line graph of mean mass of a fruit in g from 70 to 100 against generation from 0 to 5. Points: (0, 80), (1, 82), (2, 85), (3, 87), (4, 90), (5, 92).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "generation",
+                "min": 0,
+                "max": 5,
+                "step": 1
+              },
+              "y": {
+                "title": "mean mass of a fruit in g",
+                "min": 70,
+                "max": 100,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "mean mass",
+                  "points": [
+                    [
+                      0,
+                      80
+                    ],
+                    [
+                      1,
+                      82
+                    ],
+                    [
+                      2,
+                      85
+                    ],
+                    [
+                      3,
+                      87
+                    ],
+                    [
+                      4,
+                      90
+                    ],
+                    [
+                      5,
+                      92
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        { "type": "fraction", "lhs": "Percentage increase", "top": "increase", "bottom": "start", "rhs": "× 100" },
         {
           "type": "worked",
           "items": [
-            "A tomato variety's mean fruit mass rises from 80 g to 92 g after several generations of breeding.",
+            "The mean mass starts at 80 g and is 92 g by generation 5.",
             "Increase: 92 − 80 = 12 g.",
-            "Percentage increase: (92 − 80) ÷ 80 × 100 = 15%."
+            "12 ÷ 80 × 100 = 15% increase."
           ]
         },
         {
@@ -166,7 +290,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "👯", "lead": "Less variation:", "text": "the individuals become **genetically similar**. Useful alleles can be lost for good." },
+            { "emoji": "👯", "lead": "Less variation:", "text": "only a few chosen parents breed, so the individuals become **genetically similar**. Useful alleles (versions of a gene) can be lost for good." },
             { "emoji": "🦠", "lead": "Same weakness:", "text": "they may all be prone to the **same disease**, so one disease can hit them all." },
             { "emoji": "🌡️", "lead": "Can't adapt:", "text": "with little variation, few may survive if the environment changes." },
             { "emoji": "🧬", "lead": "Inbreeding:", "text": "closely related individuals are bred together. Some breeds become prone to disease or **inherited defects**." },
@@ -174,14 +298,8 @@
           ]
         },
         {
-          "type": "definitions",
-          "items": [
-            { "term": "Inbreeding", "meaning": "Breeding between **closely related** individuals." }
-          ]
-        },
-        {
           "type": "paragraph",
-          "text": "Breeders can lower the risk by sometimes breeding in animals that are **not closely related**, over many generations. That brings new alleles back in."
+          "text": "Breeders can lower most of these risks by breeding animals that are **not closely related**, over many generations. That brings in different alleles."
         },
         {
           "type": "diagram",
@@ -210,7 +328,7 @@
         {
           "type": "quick-check",
           "q": "Why can a field of selectively bred wheat be wiped out by one new disease?",
-          "options": ["Selective breeding spreads the disease", "The plants grow too fast", "The plants are genetically similar, so few or none can resist it"],
+          "options": ["Selective breeding spreads the disease", "The plants grow too fast to fight it off", "They are genetically similar, so few can resist it"],
           "answer": 2,
           "right": "Right. With little variation, there may be no plants with alleles that resist it.",
           "wrong": "Not quite. Think about how alike the plants are."
@@ -356,7 +474,7 @@
                 "items": ["Natural selection", "Artificial selection"],
                 "rows": [
                   { "feature": "Who chooses", "values": ["The environment", "Humans"] },
-                  { "feature": "Which survive to breed", "values": ["The best adapted", "Those with the features humans want"] },
+                  { "feature": "Which get to breed", "values": ["The best adapted, as they survive", "Those with the features humans want"] },
                   { "feature": "Features favoured", "values": ["Help survival in that environment", "Useful or attractive to humans"] },
                   { "feature": "Speed", "values": ["Slower", "Faster"] },
                   { "feature": "Variation", "values": ["More is kept", "Reduced"] }
@@ -402,7 +520,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "3868e1ad-67e9-488c-897b-7d04b5b0990b",
       "aec8f10a-c479-498a-bfe5-040e61d3200f",

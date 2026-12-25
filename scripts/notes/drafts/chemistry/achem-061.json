@@ -18,7 +18,7 @@
         },
         {
           "type": "analogy",
-          "text": "Picture a step that only one size of jump can climb. A ball thrown too softly or too hard is ignored. Only the ball with exactly the right energy is used up climbing the step. Everything else bounces back to you.",
+          "text": "Picture balls thrown at a high step. One thrown too softly or too hard bounces back to you. Only a ball with exactly the right energy is used up climbing the step.",
           "map": [
             {
               "emoji": "🪜",
@@ -45,6 +45,10 @@
           "type": "definitions",
           "items": [
             {
+              "term": "Ligand",
+              "meaning": "A molecule or ion that donates a lone pair to a metal ion, forming a coordinate bond. The metal ion with its ligands is a **complex**."
+            },
+            {
               "term": "Ground state",
               "meaning": "The lowest-energy arrangement of the d electrons."
             },
@@ -67,7 +71,7 @@
           "q": "When a solution looks blue, what has happened to the blue light?",
           "options": [
             "It was absorbed",
-            "It passed through and reached your eye",
+            "It passed straight through",
             "It was given out by the ions"
           ],
           "answer": 1,
@@ -124,9 +128,9 @@
           "type": "quick-check",
           "q": "What makes the 3d orbitals have different energies?",
           "options": [
-            "The ligands bonded to the ion",
+            "The ligands round the ion",
             "The heat of the solution",
-            "The charge on the anion in the salt"
+            "The charge on the anion"
           ],
           "answer": 0,
           "right": "Right. The ligands' lone pairs repel some d orbitals more than others.",
@@ -196,6 +200,10 @@
         {
           "type": "paragraph",
           "text": "So a **bigger ΔE** means light of **higher frequency** (shorter wavelength) is absorbed. A smaller ΔE takes light from the red end."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows the light that [Cu(H₂O)₆]²⁺ absorbs at each wavelength. The ion absorbs orange and red and lets blue through, so the solution looks blue."
         },
         {
           "type": "diagram",
@@ -303,6 +311,11 @@
               "emoji": "🟢",
               "lead": "Absorbs green:",
               "text": "looks red or purple."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Each pair works both ways:",
+              "text": "a complex that absorbs violet looks yellow, as [CuCl₄]²⁻ does."
             }
           ]
         },
@@ -443,7 +456,7 @@
           "q": "Why is an ion with a 3d¹⁰ configuration colourless?",
           "options": [
             "Its d orbitals do not split",
-            "The higher d orbitals are already full",
+            "Its d orbitals are all full",
             "It has no d electrons"
           ],
           "answer": 1,
@@ -461,7 +474,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Anything that changes ΔE changes the frequency of light absorbed, so the colour changes too. A colour change tells you one of these has changed."
+          "text": "Anything that changes ΔE changes the frequency of light absorbed, so the colour changes too. Three changes do this."
         },
         {
           "type": "rows",
@@ -469,23 +482,23 @@
             {
               "emoji": "⚡",
               "lead": "Oxidation state:",
-              "text": "[V(H₂O)₆]²⁺ is violet but [V(H₂O)₆]³⁺ is green. Same metal and ligands, a different charge."
+              "text": "[Fe(H₂O)₆]²⁺ gives a pale green solution but [Fe(H₂O)₆]³⁺ gives a yellow-brown one. Same metal and ligands, a different charge."
             },
             {
               "emoji": "🔁",
               "lead": "Ligand:",
-              "text": "[Ni(H₂O)₆]²⁺ is green; with ammonia as the ligand, [Ni(NH₃)₆]²⁺ is blue-violet."
+              "text": "[Cu(H₂O)₆]²⁺ is pale blue; with ammonia as a ligand, [Cu(NH₃)₄(H₂O)₂]²⁺ is deep blue."
             },
             {
               "emoji": "🔢",
               "lead": "Coordination number:",
-              "text": "[Co(H₂O)₆]²⁺ is pink and octahedral; [CoCl₄]²⁻ is blue and tetrahedral."
+              "text": "[Co(H₂O)₆]²⁺ is pink and octahedral, with 6 coordinate bonds; [CoCl₄]²⁻ is blue and tetrahedral, with 4. The ligand has changed too."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "The metal matters too: different metal ions with the same ligands have different ΔE. That is why [Cr(H₂O)₆]³⁺ and [Ni(H₂O)₆]²⁺ differ in colour."
+          "text": "The metal matters too: different metal ions with the same ligands have different ΔE. That is why [Cu(H₂O)₆]²⁺ and [Ni(H₂O)₆]²⁺ differ in colour."
         },
         {
           "type": "mistakes",
@@ -505,7 +518,7 @@
           "q": "[V(H₂O)₆]²⁺ is oxidised to [V(H₂O)₆]³⁺. Why does the colour change?",
           "options": [
             "The ligands are different",
-            "The charge on the metal ion changes ΔE",
+            "The new charge changes ΔE",
             "The solution is more dilute"
           ],
           "answer": 1,
@@ -565,12 +578,7 @@
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 15A.7",
-        "EDEX 15A.8",
-        "EDEX 15A.9",
-        "EDEX 15A.10"
-      ],
+      "spec_codes": ["EDEX 15A.7", "EDEX 15A.8", "EDEX 15A.9", "EDEX 15A.10"],
       "worked_example": {
         "exemplar_id": "39ed7865-547f-4f87-8fbd-8b0e4262f236",
         "source": "EDEXCEL nov 2021, Paper 1, Q8(a)(ii)",
@@ -588,7 +596,52 @@
           "The frequencies **not absorbed** are transmitted or reflected, giving the colour seen"
         ],
         "tip": "Never say an electron falling back gives out light: answers about emission lose the last two marks."
-      }
+      },
+      "extra": [
+        {
+          "heading": "Flame test or complex ion?",
+          "stop": { "emoji": "🔥", "word": "Absorbed or given out" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Copper(II) is blue in solution but blue-green in a flame. In both, an electron moves between energy levels, and the size of the gap decides the colour. The rest is different."
+            },
+            {
+              "type": "table",
+              "columns": ["Question", "Complex ion", "Flame test"],
+              "rows": [
+                [
+                  "Which energy levels?",
+                  "Two sets of d orbitals, split by ligands",
+                  "Levels of the ion that need no ligands"
+                ],
+                ["What promotes the electron?", "Visible light", "Heat from the flame"],
+                [
+                  "What light do you see?",
+                  "The light **not absorbed**",
+                  "The light **given out** as the electron falls back"
+                ]
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Don't call a flame colour a d–d transition: one mark scheme gives no mark for it."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which of these colours is light given out by an ion?",
+              "options": [
+                "A blue copper(II) solution",
+                "A blue-green copper flame",
+                "A yellow [CuCl₄]²⁻ solution"
+              ],
+              "answer": 1,
+              "right": "Right. Heat promotes the electrons, and they give out light as they fall back.",
+              "wrong": "Not quite. Solutions absorb light. Where does heat promote the electrons?"
+            }
+          ]
+        }
+      ]
     },
     "aqa_alevel": {
       "spec_codes": [
@@ -638,16 +691,22 @@
                 }
               ],
               "where": [
-                "c = 3.00 × 10⁸ m s⁻¹"
+                "c = 3.00 × 10⁸ m s⁻¹",
+                "ν = ΔE ÷ h and λ = hc ÷ ΔE"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A complex absorbs most strongly at 580 nm. Find ΔE for its d orbitals."
             },
             {
               "type": "worked",
               "items": [
-                "A complex absorbs most strongly at 580 nm",
-                "λ = 580 × 10⁻⁹ m",
-                "ΔE = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ (580 × 10⁻⁹)",
-                "ΔE = 1.989 × 10⁻²⁵ ÷ 5.80 × 10⁻⁷ = **3.43 × 10⁻¹⁹ J**"
+                "λ = 580 nm = 580 × 10⁻⁹ m",
+                "hc = 6.63 × 10⁻³⁴ × 3.00 × 10⁸",
+                "hc = 1.989 × 10⁻²⁵ J m",
+                "ΔE = 1.989 × 10⁻²⁵ ÷ (580 × 10⁻⁹)",
+                "ΔE = **3.43 × 10⁻¹⁹ J**"
               ]
             },
             {
@@ -655,7 +714,7 @@
               "diagram": {
                 "kind": "practice",
                 "alt": "Calculate the energy gap from the wavelength of light a complex absorbs.",
-                "question": "A complex absorbs light of wavelength {l} nm. Calculate ΔE, the energy gained by each excited electron. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
+                "question": "A complex absorbs light of wavelength {l} nm. Calculate ΔE, the energy gained by each excited electron. Give the number before × 10⁻¹⁹ to 2 decimal places. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
                 "variables": [
                   {
                     "id": "l",
@@ -690,30 +749,110 @@
               "items": [
                 {
                   "lead": "Pick the light",
-                  "text": "Use a filter or wavelength the solution absorbs strongly: the complementary colour.",
-                  "why": "The biggest absorbance change per unit of concentration gives the most accurate reading."
+                  "text": "Use a filter or wavelength that the solution absorbs strongly: the complementary colour.",
+                  "why": "The absorbance then changes most with concentration, so the reading is more accurate."
                 },
                 {
-                  "lead": "Zero it",
+                  "lead": "Zero the colorimeter",
                   "text": "Set the absorbance to zero with a blank of the solvent."
                 },
                 {
-                  "lead": "Standards",
+                  "lead": "Measure the standards",
                   "text": "Measure the absorbance of several solutions of known concentration."
                 },
                 {
-                  "lead": "Calibration graph",
+                  "lead": "Plot a calibration graph",
                   "text": "Plot absorbance against concentration and draw the line."
                 },
                 {
-                  "lead": "Unknown",
-                  "text": "Measure its absorbance, then read its concentration off the graph."
+                  "lead": "Measure the unknown",
+                  "text": "Measure the absorbance of the unknown solution, then read its concentration off the graph."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "A pale or colourless ion can be turned into a deeply coloured complex first, by adding a suitable ligand. An ion with 3d¹⁰ absorbs no visible light, so it can't be measured this way."
+              "text": "On this graph the unknown has an absorbance of 0.42. Go across to the line, then down: its concentration is 7.0 × 10⁻³ mol dm⁻³."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Reading a concentration off a calibration graph",
+                "alt": "A graph of absorbance against concentration in 10⁻³ mol dm⁻³. The standard solutions lie on a straight line from the origin to an absorbance of 0.60 at a concentration of 10. A line goes across from an absorbance of 0.42 to the graph, then down to a concentration of 7.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "conc. in 10⁻³ mol dm⁻³",
+                    "min": 0,
+                    "max": 10,
+                    "step": 2
+                  },
+                  "y": {
+                    "title": "absorbance",
+                    "min": 0,
+                    "max": 0.7,
+                    "step": 0.1
+                  },
+                  "series": [
+                    {
+                      "name": "standard solutions",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0.12
+                        ],
+                        [
+                          4,
+                          0.24
+                        ],
+                        [
+                          6,
+                          0.36
+                        ],
+                        [
+                          8,
+                          0.48
+                        ],
+                        [
+                          10,
+                          0.6
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        0,
+                        0.42
+                      ],
+                      "to": [
+                        7,
+                        0.42
+                      ]
+                    },
+                    {
+                      "from": [
+                        7,
+                        0.42
+                      ],
+                      "to": [
+                        7,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "A pale solution can be made to absorb more light: add a ligand that turns the ion into a deeply coloured complex. An ion with a full 3d sub-shell, such as Cu⁺ in [CuCl₂]⁻, absorbs no visible light, so it can't be measured this way."
             },
             {
               "type": "quick-check",
@@ -826,6 +965,11 @@
                   "emoji": "🎨",
                   "lead": "The colour seen",
                   "text": "is the complementary colour of the light absorbed, so it shifts as ΔE changes."
+                },
+                {
+                  "emoji": "⚪",
+                  "lead": "A full d sub-shell",
+                  "text": "means no colour. [Ag(NH₃)₂]⁺ is colourless: Ag⁺ is 4d¹⁰, so no electron can be promoted."
                 }
               ]
             },
@@ -851,7 +995,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "6e4c215d-f8ee-4447-9dc7-c8c8dff1db31",
       "02c38e37-4b5d-4f9a-b875-60fe0eb26ce3",

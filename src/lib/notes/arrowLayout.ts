@@ -36,17 +36,85 @@ export function arrowSides(
   return sides as ArrowSide[];
 }
 
+type Label = { cx: number; w: number };
+type Placed = { x: number; line: number };
+
+/** How far an arrow keeps from another label's words. */
+const CLEAR = 6;
+
+/** The stretch, side to side, that a label's arrow takes up. */
+function reach(label: Label, x: number): [number, number] {
+  const from = arrowStartX({ x, w: label.w }, label.cx);
+  return [Math.min(from, label.cx), Math.max(from, label.cx)];
+}
+
+/** Whether every label's arrow keeps off the words of the labels nearer in. */
+export function isClear(labels: Label[], placed: Placed[]): boolean {
+  return labels.every((label, i) => {
+    const [from, to] = reach(label, placed[i].x);
+    return labels.every(
+      (near, j) =>
+        placed[j].line >= placed[i].line ||
+        placed[j].x >= to + CLEAR ||
+        placed[j].x + near.w <= from - CLEAR,
+    );
+  });
+}
+
+/**
+ * Labels placed so that no arrow coming in from a line further out runs over
+ * the words of a nearer one: each nearer label sits beside the arrows that
+ * pass it, on its own part's side of them. Every way of sharing the labels
+ * between lines is tried (there are four labels at most). The fewest lines
+ * win, then the labels nearest their parts. Null when nothing fits.
+ */
+function packClear(width: number, labels: Label[], gap: number): Placed[] | null {
+  const n = labels.length;
+  const order = labels.map((_, i) => i).sort((a, b) => labels[a].cx - labels[b].cx);
+  let best: { out: Placed[]; cost: number } | null = null;
+  next: for (let way = 0; way < n ** n; way++) {
+    const lines = labels.map((_, i) => Math.floor(way / n ** i) % n);
+    const out: Placed[] = new Array(n);
+    // From the furthest line in, so each line knows the arrows that pass it.
+    for (let line = Math.max(...lines); line >= 0; line--) {
+      const row = order.filter((i) => lines[i] === line);
+      if (!row.length) continue next;
+      const passing = labels.flatMap((l, k) =>
+        lines[k] > line ? [{ cx: l.cx, span: reach(l, out[k].x) }] : [],
+      );
+      const spots = row.map((i) => {
+        const { cx, w } = labels[i];
+        const min = Math.max(0, ...passing.filter((a) => a.cx < cx).map((a) => a.span[1] + CLEAR));
+        const max = Math.min(
+          width,
+          ...passing.filter((a) => a.cx >= cx).map((a) => a.span[0] - CLEAR),
+        );
+        return { min, max: max - w, w, x: Math.min(Math.max(cx - w / 2, min), max - w) };
+      });
+      // Pushed right past the label before, then back left from the end.
+      spots.forEach((s, k) => k && (s.x = Math.max(s.x, spots[k - 1].x + spots[k - 1].w + gap)));
+      for (let k = spots.length - 1; k >= 0; k--) {
+        const s = spots[k];
+        s.x = Math.min(s.x, s.max, k + 1 < spots.length ? spots[k + 1].x - gap - s.w : s.max);
+        if (s.x < s.min) continue next;
+      }
+      row.forEach((i, k) => (out[i] = { x: spots[k].x, line }));
+    }
+    const off = out.reduce((sum, p, i) => sum + Math.abs(p.x + labels[i].w / 2 - labels[i].cx), 0);
+    const cost = Math.max(...lines) * width * n + off;
+    if (!best || cost < best.cost) best = { out, cost };
+  }
+  return best?.out ?? null;
+}
+
 /**
  * Labels on one side, packed into lines left to right: each sits centred on
  * its part where it can, is pushed right past the label before it, and drops
  * to the next line out when it would run off the edge. `x` is the label's
- * left edge; line 0 is nearest the formula.
+ * left edge; line 0 is nearest the formula. If that leaves an arrow running
+ * over a nearer label's words, `packClear` finds them a clear place.
  */
-export function packLabels(
-  width: number,
-  labels: { cx: number; w: number }[],
-  gap = 12,
-): { x: number; line: number }[] {
+export function packLabels(width: number, labels: Label[], gap = 12): Placed[] {
   const order = labels.map((_, i) => i).sort((a, b) => labels[a].cx - labels[b].cx);
   const rightEdge: number[] = [];
   const out: { x: number; line: number }[] = new Array(labels.length);
@@ -63,7 +131,7 @@ export function packLabels(
       }
     }
   }
-  return out;
+  return (!isClear(labels, out) && packClear(width, labels, gap)) || out;
 }
 
 /**

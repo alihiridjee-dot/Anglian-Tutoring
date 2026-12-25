@@ -16,6 +16,7 @@
 - [left] s2.b9 tip: one scheme in the pack penalises early rounding and another allows rounded values in the sums. The tip says "one mark scheme", which is true, so it stands.
 - [left] cambridge_igcse: the pack also has one-mark multiple-choice items that ask for a missing mass number from Aᵣ. Trying each option in the forward sum answers them, so no block was added for them.
 - [left] s3.b0: "the mass of a compound" is loose for relative formula mass, but the exact term is defined in the very next block.
+- [readability] s3.b0 (2026-12-25, after signing): "A later topic uses this a lot.": notes have no order on the site, and every course has that note, so it is named. It now reads: "The note on relative formula mass uses this a lot."
 
 ## Check
 
@@ -24,5 +25,6 @@ All 13 changes confirmed.
 - cambridge_igcse.e0.b4, worked through from its question to its answer: every line holds (25% mass 37, 75% mass 35, and the forward sum gives 35.5 again). This course's full pack asks for an abundance from a given Aᵣ three times, each at Supplement level, and the block's method gives the credited answer to all three. It copies none of them, so it belongs in this layer with its "(Supplement)" mark.
 - s2.b8, fourth slip: held against every scheme in the full pack. Two courses set the sum with no rounding asked for; none of their schemes credits a bare whole number, and an answer with one decimal place is credited by all of them.
 - the `cambridge_igcse` worked example, question: the sentence taken out is in the pack, but the calculation does not need it and the question, its table and its numbers still match.
+- s3.b0 (2026-12-25, after signing): confirmed. All six courses read this line, and each has a main point that leads to the note on relative formula mass, so the pointer may name it. That note does put relative atomic masses to use all the way through. The key word right under the line gives the meaning of the term it names. No other line here names another note or sends anyone to a "later" or "next" one. The stop was read on the phone.
 
-Signed 2026-12-10 (977b069377).
+Signed 2026-12-25 (7993da5d8a).

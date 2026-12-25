@@ -1,0 +1,21 @@
+diff --git a/src/components/Shared.tsx b/src/components/Shared.tsx
+index c7033818..f9cb15c9 100644
+--- a/src/components/Shared.tsx
++++ b/src/components/Shared.tsx
+@@ -682,10 +682,13 @@ export function SciText({
+     const r = runs[i];
+     const below = runs[i + 1];
+     // A nuclide, ²³⁸₉₂U: mass number stacked over atomic number, in front of
+-    // the symbol, as exam papers print it.
+-    if (r.kind === "sup" && below?.kind === "sub" && /^[A-Z]/.test(runs[i + 2]?.text ?? "")) {
++    // the symbol, as exam papers print it. A particle's too: ¹₀n, ⁰₋₁e, ⁴₂α.
++    const symbol = runs[i + 2]?.text ?? "";
++    const particle = /^[α-ω]|^[enp](?![a-z])/.test(symbol) || /^[+−]/.test(below?.text ?? "");
++    if (r.kind === "sup" && below?.kind === "sub" && (particle || /^[A-Z]/.test(symbol))) {
++      const low = below.text.length > r.text.length ? " sci-particle-low" : "";
+       out.push(
+-        <span key={i} className="sci-nuclide">
++        <span key={i} className={particle ? `sci-nuclide sci-particle${low}` : "sci-nuclide"}>
+           <sup>{r.text}</sup>
+           <sub>{below.text}</sub>
+         </span>,

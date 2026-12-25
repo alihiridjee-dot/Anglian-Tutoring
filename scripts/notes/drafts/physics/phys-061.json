@@ -3,7 +3,7 @@
   "concept_id": "phys-061",
   "subject": "physics",
   "title": "Stopping distance and reaction time",
-  "key_idea": "**Stopping distance = thinking distance + braking distance.** The driver's reaction time sets the thinking distance. The brakes, tyres and road set the braking distance. Speed makes both longer.",
+  "key_idea": "The **stopping distance** is the **thinking distance** plus the **braking distance**. The driver's reaction time sets the thinking distance. The brakes, tyres and road set the braking distance. More speed makes both longer.",
   "sections": [
     {
       "heading": "Start here",
@@ -40,7 +40,11 @@
           "type": "equation",
           "label": "Stopping distance",
           "formula": "stopping distance = thinking distance + braking distance",
-          "where": ["All three distances are in metres, m."]
+          "arrows": [
+            { "point": "stopping distance", "label": "Total (m)" },
+            { "point": "thinking distance", "label": "While the driver reacts (m)" },
+            { "point": "braking distance", "label": "While the car brakes (m)" }
+          ]
         },
         {
           "type": "worked",
@@ -71,15 +75,78 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🧍", "lead": "It varies from person to person.", "text": "Typical reaction times are **0.2 s to 0.9 s**." },
+            { "emoji": "🧍", "lead": "Reaction time", "text": "varies from person to person. Typical values are **0.2 s to 0.9 s**." },
             { "emoji": "😴", "lead": "Tiredness", "text": "makes reaction time longer." },
             { "emoji": "🍺", "lead": "Alcohol and drugs", "text": "make reaction time longer. Some medicines do too." },
-            { "emoji": "📱", "lead": "Distractions", "text": "such as a phone, a satnav or a loud passenger, slow the driver's reaction." }
+            { "emoji": "📱", "lead": "Distractions", "text": "such as a phone, a satnav or a loud passenger make it longer too." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "During the reaction time the car keeps its full speed. So the thinking distance is just speed × time."
+          "text": "During the reaction time the car keeps its full speed. So a longer reaction time means a longer thinking distance."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph starts when two drivers at 10 m/s see a hazard. The alert one reacts in 0.3 s, the one on a phone in 0.9 s. Each line stays flat until the driver brakes. Then both brake for 2 s."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two drivers stopping from 10 m/s",
+            "alt": "A line graph of speed in m/s from 0 to 12 against time in s from 0 to 3. Points: alert: (0, 10), (0.3, 10), (2.3, 0); on a phone: (0, 10), (0.9, 10), (2.9, 0).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 3,
+                "step": 0.5
+              },
+              "y": {
+                "title": "speed in m/s",
+                "min": 0,
+                "max": 12,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "alert",
+                  "points": [
+                    [
+                      0,
+                      10
+                    ],
+                    [
+                      0.3,
+                      10
+                    ],
+                    [
+                      2.3,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "on a phone",
+                  "points": [
+                    [
+                      0,
+                      10
+                    ],
+                    [
+                      0.9,
+                      10
+                    ],
+                    [
+                      2.9,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "equation",
@@ -90,6 +157,11 @@
             { "point": "speed", "label": "Speed (m/s)" },
             { "point": "reaction time", "label": "Time (s)" }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Rearranged for reaction time",
+          "formula": "reaction time = thinking distance ÷ speed"
         },
         {
           "type": "worked",
@@ -118,17 +190,18 @@
           "type": "steps",
           "items": [
             { "lead": "Hold", "text": "A partner holds a ruler upright, with its zero mark level with the top of your open thumb and finger." },
-            { "lead": "Drop", "text": "Without warning, they let go. Wait a different time before each drop.", "why": "So you can't guess when it will fall." },
+            { "lead": "Drop", "text": "Without warning, they let go. They wait a different time before each drop.", "why": "So you can't guess when it will fall." },
             { "lead": "Catch", "text": "Catch it as fast as you can, and read the mark level with the top of your thumb." },
             { "lead": "Convert", "text": "Use a conversion chart to turn the distance into a time. A longer drop means a **longer reaction time**." },
-            { "lead": "Repeat", "text": "Do it several times from the same starting height, and take the mean.", "why": "One catch can be lucky. A mean is more reliable." }
+            { "lead": "Repeat", "text": "Do it several times from the same starting height, and take the mean.", "why": "Results vary from try to try. A mean cuts the effect of **random errors**." }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "💻", "lead": "A computer test:", "text": "click as soon as the screen changes. The computer times you, often in milliseconds, so there is no ruler to read." },
-            { "emoji": "📏", "lead": "A rough guide:", "text": "a ruler that falls about 20 cm before you catch it means a reaction time of about 0.2 s." }
+            { "emoji": "💻", "lead": "A computer test:", "text": "click as soon as the screen changes. The computer times you, so there is no ruler to read. It often uses milliseconds: 200 ms is 0.2 s." },
+            { "emoji": "📏", "lead": "A rough guide:", "text": "a ruler that falls about 20 cm before you catch it means a reaction time of about 0.2 s." },
+            { "emoji": "🎧", "lead": "Testing a factor:", "text": "to see if music matters, do the test with music and then without it. Keep everything else the same and compare the means." }
           ]
         },
         { "type": "subheading", "text": "Using data" },
@@ -164,9 +237,9 @@
           "items": [
             { "emoji": "🌧️", "lead": "Wet or icy road:", "text": "less **friction** between the tyres and the road, so the car slows more gently and goes further." },
             { "emoji": "🛞", "lead": "Worn tyres:", "text": "less grip on the road, so less friction and a longer braking distance." },
-            { "emoji": "🔧", "lead": "Worn brakes:", "text": "a smaller **braking force**, so the car slows down less quickly." },
-            { "emoji": "🧳", "lead": "More mass:", "text": "a heavier car has more **kinetic energy** to remove, so it needs further to stop." },
-            { "emoji": "⛰️", "lead": "Going downhill:", "text": "part of the car's weight pulls it on, against the brakes, so it needs further to stop." }
+            { "emoji": "🔧", "lead": "Worn brakes:", "text": "a smaller **braking force**, so the car slows down less quickly and goes further." },
+            { "emoji": "🧳", "lead": "More mass:", "text": "at the same speed, a heavier car has more **kinetic energy**. The brakes must do more work, so it needs further to stop." },
+            { "emoji": "⛰️", "lead": "Going downhill:", "text": "part of the car's weight pulls it on, against the brakes, so it needs further to stop. Going uphill does the opposite." }
           ]
         },
         {
@@ -200,6 +273,15 @@
           "type": "tip",
           "text": "When a question says explain, link each factor to its distance and a reason, such as less friction or a longer reaction time. Some mark schemes give no mark for a factor named on its own."
         },
+        { "type": "subheading", "text": "Testing braking distance" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Release", "text": "Let a toy car roll down a ramp from the same height each time, so it always reaches the floor at the same speed." },
+            { "lead": "Measure", "text": "Use a tape measure to find how far it goes along the floor before friction stops it." },
+            { "lead": "Compare", "text": "Change one thing only, such as the floor's surface, and test again. Repeat each test, leave out any odd (**anomalous**) result and take the mean." }
+          ]
+        },
         {
           "type": "quick-check",
           "q": "A car's tyres are replaced with new ones that grip the road better. What happens?",
@@ -222,14 +304,22 @@
           "type": "rows",
           "items": [
             { "emoji": "📈", "lead": "Thinking distance", "text": "is **proportional** to speed. Double the speed and it doubles, because the reaction time stays the same." },
-            { "emoji": "🚀", "lead": "Braking distance", "text": "grows much faster. Double the speed and it goes up about **four times**, because there is far more kinetic energy to remove." }
+            { "emoji": "🚀", "lead": "Braking distance", "text": "grows much faster. Double the speed and it is about **four times** as long, because there is four times the kinetic energy to remove." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Physics only) On some courses that split physics from combined science, estimating stopping distances over a range of speeds is physics only. Other courses teach it to everyone."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows both distances for one car. Its driver has a reaction time of 0.5 s."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Thinking and braking distance against speed",
+            "title": "Thinking and braking distances",
             "alt": "Thinking and braking distance for one car against speed, for a 0.5 s reaction time. Thinking distance is a straight line: 5 m at 10 m/s, 10 m at 20 m/s and 15 m at 30 m/s. Braking distance curves upwards: 10 m at 10 m/s, 40 m at 20 m/s and 90 m at 30 m/s.",
             "brief": {
               "kind": "line-graph",
@@ -296,10 +386,6 @@
             "scene": { "kind": "road", "thinking": 0, "braking": 1 }
           }
         },
-        {
-          "type": "paragraph",
-          "text": "(Physics only) On some courses that split physics from combined science, estimating stopping distances over a range of speeds is physics only. Other courses teach it to everyone."
-        },
         { "type": "subheading", "text": "Keeping safe" },
         {
           "type": "list",
@@ -332,25 +418,25 @@
       "q": "A driver travelling at 22 m/s has a reaction time of 0.45 s. The braking distance is 41 m. Calculate the stopping distance.",
       "a": "Thinking distance = 22 × 0.45 = 9.9 m. Stopping distance = 9.9 + 41 = 50.9 m.",
       "marks": 3,
-      "points": ["Thinking distance = 22 × 0.45", "= 9.9 m", "Stopping distance = 9.9 + 41 = **50.9 m**"]
+      "points": ["22 × 0.45 for the thinking distance", "Thinking distance = 9.9 m", "9.9 + 41 = **50.9 m** to stop"]
     },
     {
       "q": "Explain why a tired driver on a frosty road needs much further to stop than an alert driver on a dry road at the same speed.",
       "a": "Tiredness increases the reaction time, so the thinking distance is longer. Frost reduces the friction between the tyres and the road, so the braking distance is longer. Both parts add to the stopping distance.",
       "marks": 3,
-      "points": ["Tiredness increases **reaction time**, so a longer **thinking distance**", "Frost means less **friction** between tyres and road, so a longer **braking distance**", "Stopping distance = thinking + braking, so it is much longer"]
+      "points": ["Tiredness increases **reaction time**, so a longer **thinking distance**", "Frost means less **friction** between tyres and road, so a longer **braking distance**", "Both parts are longer, so the **stopping distance** is much longer"]
     },
     {
-      "q": "A student catches a dropped ruler after 12 cm, 17 cm and 13 cm. Find the mean, and say why the drop should be made without warning.",
-      "a": "Mean = (12 + 17 + 13) ÷ 3 = 14 cm. Without warning, the student can't predict the drop, so the test measures a true reaction.",
+      "q": "A student catches a dropped ruler after 12 cm, 16 cm and 14 cm. Find the mean, and say why the drop should be made without warning.",
+      "a": "Mean = (12 + 16 + 14) ÷ 3 = 14 cm. Without warning, the student can't predict the drop, so the test measures a true reaction.",
       "marks": 2,
-      "points": ["Mean = (12 + 17 + 13) ÷ 3 = **14 cm**", "So the catcher can't **predict** when it falls"]
+      "points": ["(12 + 16 + 14) ÷ 3 = **14 cm**", "So the catcher can't **predict** when it falls"]
     },
     {
       "q": "At 15 m/s a car's thinking distance is 9 m and its braking distance is 17 m. Estimate its stopping distance at 30 m/s.",
       "a": "Thinking distance doubles to 18 m. Braking distance goes up about four times, to 68 m. Stopping distance ≈ 18 + 68 = 86 m.",
       "marks": 3,
-      "points": ["Thinking distance doubles: **18 m**", "Braking distance × 4: **68 m**", "Stopping distance ≈ **86 m**"]
+      "points": ["Thinking distance × 2: **18 m**", "Braking distance × 4: **68 m**", "Stopping distance ≈ **86 m**"]
     }
   ],
   "boards": {
@@ -379,10 +465,14 @@
           "heading": "Lorries, brakes and heat",
           "stop": { "emoji": "🚚", "word": "Lorries and brakes" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop compares a car with a lorry, then follows what the brakes do."
+            },
             { "type": "subheading", "text": "Graphs for different vehicles" },
             {
               "type": "paragraph",
-              "text": "(Physics only) You may be given a graph of stopping distance against speed for more than one vehicle. Read each line at the same speed and compare."
+              "text": "(Physics only) You may be given a graph of stopping distance against speed for more than one vehicle. Read each line at the same speed and compare. Here both drivers react in 0.5 s."
             },
             {
               "type": "diagram",
@@ -406,7 +496,7 @@
               "type": "rows",
               "items": [
                 { "emoji": "🚚", "lead": "The lorry's line is higher:", "text": "its greater mass means more kinetic energy, so a longer braking distance." },
-                { "emoji": "↔️", "lead": "The gap widens with speed,", "text": "because braking distance grows faster than speed." }
+                { "emoji": "↔️", "lead": "The gap widens with speed:", "text": "braking distance grows faster than speed does." }
               ]
             },
             {
@@ -421,21 +511,31 @@
             {
               "type": "list",
               "items": [
-                "Pressing the brakes makes **friction** between the brakes and the wheel. The work done by this friction takes away the car's **kinetic energy**, and the brakes get **hotter**.",
+                "Pressing the brakes makes **friction** between the brakes and the wheel. The work done by this friction reduces the car's **kinetic energy**. The **thermal energy** of the brakes goes up, so they get hotter.",
                 "The faster the car, the bigger the **braking force** needed to stop it in a set distance.",
-                "A bigger braking force gives a bigger **deceleration**.",
+                "A bigger braking force gives a bigger **deceleration** and a shorter braking distance.",
                 "A very large deceleration can make the brakes **overheat**, or make the driver **lose control** as the car skids."
               ]
             },
             {
               "type": "paragraph",
-              "text": "(Higher tier) You may be asked to estimate a braking force. Use force = mass × deceleration, with a sensible mass: a family car is about 1000 kg."
+              "text": "(Higher tier) You may be asked to estimate a braking force. Choose a sensible mass, then use this equation."
+            },
+            {
+              "type": "equation",
+              "label": "Braking force",
+              "formula": "force = mass × deceleration",
+              "arrows": [
+                { "point": "force", "label": "Braking force (N)" },
+                { "point": "mass", "label": "Mass (kg)" },
+                { "point": "deceleration", "label": "Deceleration (m/s²)" }
+              ]
             },
             {
               "type": "worked",
               "items": [
                 "Estimate the braking force on a family car that slows at 5 m/s².",
-                "force = mass × deceleration",
+                "A family car is about 1000 kg.",
                 "force ≈ 1000 × 5",
                 "force ≈ **5000 N**"
               ]
@@ -445,7 +545,7 @@
               "q": "A driver brakes very hard on a dry road. Which is a danger of the large deceleration?",
               "options": ["The brakes overheat", "The thinking distance gets longer", "The car gains kinetic energy"],
               "answer": 0,
-              "right": "Right. The brakes turn a lot of kinetic energy into heat very quickly. The driver could also lose control.",
+              "right": "Right. A lot of energy goes to the brakes very quickly, so they get very hot. The driver could also lose control.",
               "wrong": "Not quite. Where does the car's kinetic energy go when it brakes?"
             }
           ]
@@ -461,7 +561,7 @@
         "marks": 3,
         "think": [
           "The 46 m is the thinking distance, covered at a steady 31 m/s.",
-          "distance = speed × time, so time = distance ÷ speed.",
+          "Divide this distance by the speed to find the time.",
           "Round only at the end, to 2 significant figures."
         ],
         "answer_points": ["46 = 31 × t", "t = 46 ÷ 31 = 1.48(3) s", "t = 1.5 s"],
@@ -477,10 +577,10 @@
         "marks": 3,
         "think": [
           "Reaction time links speed and thinking distance, not braking distance.",
-          "time = thinking distance ÷ speed.",
+          "Divide the thinking distance by the speed.",
           "Any row works, because the reaction time is the same."
         ],
-        "answer_points": ["Reaction time = thinking distance ÷ speed", "6 ÷ 8 (or 12 ÷ 16, or 24 ÷ 32)", "Reaction time = 0.75 s"],
+        "answer_points": ["Time = thinking distance ÷ speed", "6 ÷ 8 (or 12 ÷ 16, or 24 ÷ 32)", "Reaction time = 0.75 s"],
         "tip": "The right answer alone scores all 3 marks, but a substitution that isn't rearranged scores nothing."
       }
     },
@@ -531,6 +631,6 @@
       "ec0f03cb-4cdf-44c2-9f91-5cda4a6a2cc7"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

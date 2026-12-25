@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atoms are far too light to weigh one at a time. So chemists compare their masses instead. Adding up these relative masses gives the mass of a whole formula."
+          "text": "Atoms are far too light to weigh one at a time. So chemists compare their masses instead. Adding up these relative masses gives the relative mass of a whole formula."
         },
         {
           "type": "analogy",
@@ -26,9 +26,9 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Relative atomic mass (Aᵣ)", "meaning": "The average mass of an element's atoms, compared with carbon-12. It is on the Periodic Table." },
+            { "term": "Relative atomic mass (Aᵣ)", "meaning": "The average mass of an element's atoms, compared with 1/12 of the mass of a carbon-12 atom. It is on the Periodic Table." },
             { "term": "Relative molecular mass (Mᵣ)", "meaning": "The sum of the Aᵣ values in one molecule." },
-            { "term": "Relative formula mass (Mᵣ)", "meaning": "The same sum, used for ionic compounds, which are not molecules." }
+            { "term": "Relative formula mass (Mᵣ)", "meaning": "The same sum for any formula. Ionic compounds always use this name, because they are not made of molecules." }
           ]
         },
         {
@@ -51,7 +51,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows how to count the atoms in a formula, then add their masses."
+          "text": "This stop shows how to count the atoms in a formula, then add their masses. A small number counts the atom just before it, so SO₃ has 3 oxygen atoms."
         },
         {
           "type": "equation",
@@ -67,7 +67,7 @@
           "type": "worked",
           "items": [
             "Aᵣ: Fe = 56, O = 16, H = 1",
-            "Mᵣ of Fe(OH)₃ = 56 + (3 × 16) + (3 × 1)",
+            "Mᵣ = 56 + (3 × 16) + (3 × 1)",
             "= 56 + 48 + 3 = 107"
           ]
         },
@@ -105,18 +105,23 @@
         {
           "type": "worked",
           "items": [
-            "2KNO₃ → 2KNO₂ + O₂, with Aᵣ: K = 39, N = 14, O = 16",
-            "Left: 2 × (39 + 14 + 48) = 202",
-            "Right: 2 × (39 + 14 + 32) + 32 = 202"
+            "2KNO₃ → 2KNO₂ + O₂",
+            "The Mᵣ values are 101 for KNO₃, 85 for KNO₂ and 32 for O₂.",
+            "Left: 2 × 101 = 202",
+            "Right: (2 × 85) + 32 = 202"
           ]
         },
         { "type": "subheading", "text": "Find a missing Aᵣ" },
         {
           "type": "steps",
           "items": [
-            { "lead": "The data", "text": "A compound XBr₂ has Mᵣ = 200. Aᵣ: Br = 80." },
+            { "lead": "The data", "text": "The Mᵣ of XBr₂ is 200. The Aᵣ of Br is 80." },
             { "lead": "Take away what you know", "text": "2 × 80 = 160, and 200 − 160 = 40." },
-            { "lead": "Name it", "text": "Aᵣ of X = 40, so X is calcium.", "why": "Find 40 on the Periodic Table." }
+            {
+              "lead": "Count the X atoms",
+              "text": "XBr₂ has one X, so 40 is its Aᵣ. In X₂O you would divide by 2."
+            },
+            { "lead": "Name it", "text": "Aᵣ of X = 40, so X is calcium.", "why": "Find 40 on the Periodic Table. Argon is 40 too, but it does not react." }
           ]
         },
         {
@@ -135,15 +140,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows what share of a compound's mass comes from one element."
-        },
-        {
-          "type": "paragraph",
-          "text": "(Supplement) For one course this is Supplement content. For the other courses that teach it, it is core."
+          "text": "This stop shows what share of a compound's mass comes from one element. A share is part ÷ whole × 100, and that works for a mixture too."
         },
         {
           "type": "fraction",
-          "lhs": "percentage by mass",
+          "lhs": "percentage by mass =",
           "top": "Aᵣ × number of atoms of the element",
           "bottom": "Mᵣ of the compound",
           "rhs": "× 100"
@@ -151,25 +152,34 @@
         {
           "type": "worked",
           "items": [
-            "Percentage of nitrogen in potassium nitrate, KNO₃. Aᵣ: K = 39, N = 14, O = 16",
-            "Mᵣ = 39 + 14 + (3 × 16) = 101",
-            "Nitrogen: 1 × 14 = 14",
-            "14 ÷ 101 × 100 = 13.86",
-            "To 3 significant figures: 13.9%"
+            "Percentage of bromine in calcium bromide, CaBr₂",
+            "Aᵣ: Ca = 40, Br = 80",
+            "Mᵣ = 40 + (2 × 80) = 200",
+            "Bromine: 2 × 80 = 160",
+            "160 ÷ 200 × 100 = 80%"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The pie chart shows both shares. They add up to 100%, so the calcium must be 100 − 80 = 20%."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Mass in potassium nitrate, KNO₃",
-            "alt": "A pie chart of the percentage by mass of each element in potassium nitrate, KNO₃: oxygen 47.5%, potassium 38.6% and nitrogen 13.9%.",
+            "title": "Shares of the mass of CaBr₂",
+            "alt": "A pie chart of the percentage by mass of each element in calcium bromide, CaBr₂: bromine 80% and calcium 20%.",
             "brief": {
               "kind": "pie-chart",
               "slices": [
-                { "name": "O", "percent": 47.5 },
-                { "name": "K", "percent": 38.6 },
-                { "name": "N", "percent": 13.9 }
+                {
+                  "name": "bromine",
+                  "percent": 80
+                },
+                {
+                  "name": "calcium",
+                  "percent": 20
+                }
               ],
               "showValues": true
             }
@@ -178,7 +188,8 @@
         {
           "type": "worked",
           "items": [
-            "Percentage of copper in copper chloride, CuCl₂. Aᵣ: Cu = 63.5, Cl = 35.5",
+            "Percentage of copper in copper chloride, CuCl₂",
+            "Aᵣ: Cu = 63.5, Cl = 35.5",
             "Mᵣ = 63.5 + (2 × 35.5) = 134.5",
             "63.5 ÷ 134.5 × 100 = 47.21",
             "To 3 significant figures: 47.2%"
@@ -187,14 +198,14 @@
         { "type": "subheading", "text": "Mass of an element in a sample" },
         {
           "type": "paragraph",
-          "text": "The same fraction tells you how many grams of an element are in any mass of the compound."
+          "text": "The same fraction tells you how many grams of an element are in any mass of the compound. If a question gives the percentage, divide it by 100 and multiply by the mass: 36% of 250 g is 90 g."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
             "alt": "Practise working out the mass of copper in a sample of copper chloride.",
-            "question": "Copper chloride, CuCl₂, has Mᵣ = 134.5. Calculate the mass of copper in {m} g of copper chloride. (Aᵣ: Cu = 63.5)",
+            "question": "The Mᵣ of copper chloride, CuCl₂, is 134.5. Calculate the mass of copper in {m} g of copper chloride. (Aᵣ: Cu = 63.5)",
             "variables": [{ "id": "m", "min": 20, "max": 80, "step": 5 }],
             "answer": { "formula": "63.5 / 134.5 * m", "unit": "g", "decimals": 1, "tolerance_percent": 1 },
             "working": [
@@ -207,6 +218,10 @@
           "type": "mistakes",
           "items": [
             { "wrong": "Using one atom's Aᵣ when there are two", "right": "Multiply by the **number of atoms** of that element." },
+            {
+              "wrong": "Dividing grams by kilograms",
+              "right": "Use the **same unit** for both masses. 1 kg is 1000 g."
+            },
             { "wrong": "Rounding the Mᵣ or the fraction early", "right": "Keep every figure, and round **only the final answer**." },
             { "wrong": "An answer over 100%", "right": "A share must be **less than 100%**. Check you divided the right way." }
           ]
@@ -325,14 +340,14 @@
         "marks": 2,
         "think": [
           "Count the atoms: 2 N, 8 H, 1 S and 4 O.",
-          "Use Aᵣ from the Periodic Table: N = 14, H = 1, S = 32, O = 16.",
+          "The Periodic Table gives an Aᵣ of 14 for nitrogen, 1 for hydrogen, 32 for sulfur and 16 for oxygen.",
           "Nitrogen's total is 2 × 14."
         ],
         "answer_points": [
           "Mᵣ of (NH₄)₂SO₄ = (2 × 14) + (8 × 1) + 32 + (4 × 16) = **132**.",
           "2 × 14 = 28, and 28 ÷ 132 × 100 = **21.2%**."
         ],
-        "tip": "(Supplement) One mark for the Mᵣ, one for the percentage."
+        "tip": "(Supplement) Percentage by mass is Supplement content. One mark is for the Mᵣ, one for the percentage."
       }
     },
     "edexcel_igcse": {
@@ -343,13 +358,13 @@
         "question": "Ammonium sulfate, (NH₄)₂SO₄, is used by gardeners as a fertiliser because it contains nitrogen. Its relative formula mass is 132.\n\n**Calculate the mass, in grams, of nitrogen in 1.0 kg of ammonium sulfate.**",
         "marks": 3,
         "think": [
-          "One formula has 2 N atoms: 2 × 14 = 28.",
+          "Count the N atoms: 2 × 14 = 28.",
           "So 132 g of ammonium sulfate holds 28 g of nitrogen.",
           "1.0 kg is 1000 g: scale up."
         ],
         "answer_points": [
           "132 g of ammonium sulfate contains **28 g** of nitrogen.",
-          "1000 g contains 1000 × (28 ÷ 132) g.",
+          "In 1000 g: 1000 × (28 ÷ 132) g",
           "= **212 g**"
         ],
         "tip": "Using 14 instead of 28 gives 106 g, which still scores two of the three marks. Count both nitrogen atoms to get all three."
@@ -361,7 +376,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": ["9e257fbc-d158-4b11-8bf1-8be56a4d0b0b", "d1e872d6-63e0-4ff3-8f90-8d3396927619", "d6c2e220-83a2-4dd8-bbcd-d3d310642986", "45fa3927-17d8-481c-892d-2eb8d6f1f143", "3e9ad5f7-101f-424c-a41b-677950cbda15", "2f4759fc-b6a6-4e05-b665-d84cc4f009b5"],
     "exemplar_ids": [
       "ba378f38-db96-4c5c-94ca-439611bb44b5",

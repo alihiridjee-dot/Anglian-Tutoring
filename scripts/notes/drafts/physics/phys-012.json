@@ -37,7 +37,7 @@
           "options": ["Ohms (Ω)", "Volts (V)", "Amperes (A)"],
           "answer": 0,
           "right": "Right. Resistance is in ohms, written Ω.",
-          "wrong": "Not quite. Volts are for p.d. and amperes for current."
+          "wrong": "Not quite. Read the last key word above again."
         }
       ]
     },
@@ -47,7 +47,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the two things that set the current in a component, and what a graph of them looks like."
+          "text": "This stop covers the two things that set the current in a component, and how they show up on a graph of current against p.d."
         },
         {
           "type": "rows",
@@ -77,9 +77,75 @@
         {
           "type": "list",
           "items": [
-            "Each line is straight, so each resistance stays the **same** as the current changes.",
-            "At 5 V: 5 ÷ 0.5 = 10 Ω and 5 ÷ 0.2 = 25 Ω.",
-            "In some components the resistance **changes** with the current. A filament lamp gets hotter as the current rises, so its resistance goes up."
+            "Each line is straight and goes through the origin, so each resistance stays the **same** as the current changes.",
+            "The 25 Ω line is **less steep**: for the same p.d., more resistance means less current.",
+            "Resistance is p.d. ÷ current. At 5 V, the two lines give 5 ÷ 0.5 = 10 Ω and 5 ÷ 0.2 = 25 Ω."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "When the resistance changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "In some components the resistance **changes** with the current. A filament lamp gets hotter as the current rises, so its resistance goes up. On a graph, its line curves and gets less steep."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Current against p.d. for a filament lamp",
+            "alt": "Current in amperes against potential difference in volts for a filament lamp: a curve from the origin that gets less steep, through 0.10 A at 1 V and 0.20 A at 6 V.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "potential difference in V",
+                "min": 0,
+                "max": 6,
+                "step": 1
+              },
+              "y": {
+                "title": "current in A",
+                "min": 0,
+                "max": 0.25,
+                "step": 0.05
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "filament lamp",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0.1
+                    ],
+                    [
+                      2,
+                      0.15
+                    ],
+                    [
+                      4,
+                      0.19
+                    ],
+                    [
+                      6,
+                      0.2
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "At 1.0 V the current is 0.10 A, so the resistance is 1.0 ÷ 0.10 = 10 Ω.",
+            "At 6.0 V the current is 0.20 A, so the resistance is 6.0 ÷ 0.20 = 30 Ω."
           ]
         },
         {
@@ -111,14 +177,40 @@
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "A torch bulb has a resistance of **12 Ω** and a current of **0.35 A**. Find the p.d.",
+            "V = I × R = 0.35 × 12 = **4.2 V**"
+          ]
+        },
+        {
           "type": "equation",
           "label": "Resistance",
           "formula": "R = V ÷ I"
         },
         {
+          "type": "worked",
+          "items": [
+            "A buzzer has **9.0 V** across it and a current of **60 mA**. Find its resistance.",
+            "60 mA = 60 ÷ 1000 = 0.06 A",
+            "R = V ÷ I = 9.0 ÷ 0.06 = **150 Ω**"
+          ]
+        },
+        {
           "type": "equation",
           "label": "Current",
           "formula": "I = V ÷ R"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 12 V car headlamp has a resistance of **2.4 Ω**. Find the current.",
+            "I = V ÷ R = 12 ÷ 2.4 = **5.0 A**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Work in this order. Skip the first step if the current is already in amperes."
         },
         {
           "type": "diagram",
@@ -134,26 +226,8 @@
           }
         },
         {
-          "type": "worked",
-          "items": [
-            "A torch bulb has a resistance of **12 Ω** and a current of **0.35 A**. Find the p.d.",
-            "V = I × R = 0.35 × 12 = **4.2 V**"
-          ]
-        },
-        {
-          "type": "worked",
-          "items": [
-            "A buzzer has **9.0 V** across it and a current of **60 mA**. Find its resistance.",
-            "Convert: 60 mA = 60 ÷ 1000 = 0.06 A",
-            "R = V ÷ I = 9.0 ÷ 0.06 = **150 Ω**"
-          ]
-        },
-        {
-          "type": "worked",
-          "items": [
-            "A 12 V car headlamp has a resistance of **2.4 Ω**. Find the current.",
-            "I = V ÷ R = 12 ÷ 2.4 = **5.0 A**"
-          ]
+          "type": "paragraph",
+          "text": "Now change the p.d. or the resistance, and watch the current."
         },
         {
           "type": "diagram",
@@ -192,7 +266,7 @@
               { "id": "R", "min": 20, "max": 200, "step": 30 }
             ],
             "answer": { "formula": "I / 1000 * R", "unit": "V", "decimals": 2 },
-            "working": ["Convert: I = {I} ÷ 1000 A", "V = I × R", "V = {answer} V"]
+            "working": ["Convert: I = {I} ÷ 1000 A", "V = I × R = {I} ÷ 1000 × {R}", "V = {answer} V"]
           }
         },
         {
@@ -205,7 +279,7 @@
         },
         {
           "type": "tip",
-          "text": "Change mA to A before you substitute. The conversion is often a mark of its own, so a slip there costs you that mark."
+          "text": "Write the change from mA to A on its own line. It is often a mark of its own, and a slip there need not cost you the rest."
         },
         {
           "type": "quick-check",
@@ -230,8 +304,13 @@
           "items": [
             { "emoji": "➕", "lead": "Turn its resistance up:", "text": "the total resistance rises, so the current falls." },
             { "emoji": "➖", "lead": "Turn its resistance down:", "text": "the total resistance falls, so the current rises." },
+            { "emoji": "📉", "lead": "The p.d. changes too:", "text": "less current in the other component means less p.d. across it." },
             { "emoji": "🔥", "lead": "Why it matters:", "text": "a current heats a wire, so keeping the current small stops a test wire getting too hot." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here, a variable resistor is in series with a 20 Ω fixed resistor and a 6.0 V supply. Turn it up and down."
         },
         {
           "type": "diagram",
@@ -250,9 +329,8 @@
         {
           "type": "list",
           "items": [
-            "The slider uses a 6.0 V supply and a 20 Ω fixed resistor.",
-            "At 0 Ω the current is 6.0 ÷ 20 = 0.3 A, its largest value.",
-            "At 100 Ω the current is 6.0 ÷ 120 = 0.05 A."
+            "At 0 Ω, the total resistance is 20 Ω: 6.0 ÷ 20 = 0.3 A (300 mA), the largest current.",
+            "At 100 Ω, the total resistance is 120 Ω: 6.0 ÷ 120 = 0.05 A (50 mA)."
           ]
         }
       ]
@@ -284,10 +362,16 @@
       "points": ["The **10 Ω** resistor.", "Same p.d., **less resistance**, so more current (0.8 A against 0.2 A)."]
     },
     {
-      "q": "The current through a fixed resistor at constant temperature and through a filament lamp are both increased. Describe what happens to the resistance of each.",
+      "q": "The current is increased in a fixed resistor at constant temperature, and in a filament lamp. Describe what happens to the resistance of each.",
       "a": "The fixed resistor's resistance stays the same. The lamp's resistance increases, because the filament gets hotter.",
       "marks": 2,
       "points": ["Fixed resistor: resistance **stays the same**.", "Lamp: resistance **increases** (the filament heats up)."]
+    },
+    {
+      "q": "A lamp and a variable resistor are in series with a battery. Explain how to use the variable resistor to make the current smaller.",
+      "a": "Turn its resistance up. The total resistance of the circuit rises, so the same p.d. drives a smaller current.",
+      "marks": 2,
+      "points": ["**Increase** the resistance of the variable resistor.", "The **total resistance** rises, so the current falls."]
     }
   ],
   "boards": {
@@ -320,7 +404,7 @@
         "marks": 2,
         "think": [
           "Rearrange for R: R = V ÷ I.",
-          "Then divide and round sensibly."
+          "Then divide. The current has 2 significant figures, so round the answer to 2."
         ],
         "answer_points": [
           "1.56 = 0.45 × R, so R = 1.56 ÷ 0.45",
@@ -386,7 +470,8 @@
               "type": "list",
               "items": [
                 "(Supplement) Resistance is **directly proportional** to length: double the length, double the resistance.",
-                "(Supplement) Resistance is **inversely proportional** to cross-sectional area: double the area, half the resistance."
+                "(Supplement) Resistance is **inversely proportional** to cross-sectional area: double the area, half the resistance.",
+                "(Supplement) Double the **diameter** and the area is four times as big, so the resistance falls to a quarter."
               ]
             },
             {
@@ -394,8 +479,71 @@
               "items": [
                 "(Supplement) A wire 1.0 m long with area 0.50 mm² has resistance 3.0 Ω. Find the resistance of a wire of the same metal, 2.5 m long with area 1.0 mm².",
                 "Length × 2.5, so resistance × 2.5. Area × 2, so resistance ÷ 2.",
-                "R = 3.0 × 2.5 ÷ 2 = **3.75 Ω**"
+                "R = 3.0 × 2.5 ÷ 2 = 3.75 Ω, or **3.8 Ω** to 2 significant figures"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) The graph shows both rules for these two wires. Each line is straight and goes through the origin. At any length, the wire with twice the area has half the resistance."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Resistance against length for two wires",
+                "alt": "Resistance in ohms against length in metres for two wires of the same metal: two straight lines through the origin. At 2.5 m the 0.50 mm² wire has 7.5 Ω and the 1.0 mm² wire has half that, 3.75 Ω.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "length in m",
+                    "min": 0,
+                    "max": 2.5,
+                    "step": 0.5
+                  },
+                  "y": {
+                    "title": "resistance in Ω",
+                    "min": 0,
+                    "max": 8,
+                    "step": 1
+                  },
+                  "series": [
+                    {
+                      "name": "area 0.50 mm²",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          1,
+                          3
+                        ],
+                        [
+                          2.5,
+                          7.5
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "area 1.0 mm²",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          1,
+                          1.5
+                        ],
+                        [
+                          2.5,
+                          3.75
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "quick-check",
@@ -439,9 +587,9 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "➕", "lead": "Total resistance:", "text": "add them, R = R₁ + R₂." },
+                { "emoji": "➕", "lead": "Total resistance:", "text": "add the two resistances." },
                 { "emoji": "🔁", "lead": "Current:", "text": "the **same** in both." },
-                { "emoji": "🧮", "lead": "Voltages:", "text": "add up to the supply voltage." },
+                { "emoji": "🧮", "lead": "Voltages:", "text": "add up to the supply voltage. If one goes up, the other goes down." },
                 { "emoji": "📉", "lead": "More components in series:", "text": "more total resistance, so less current from the same supply." }
               ]
             },
@@ -458,10 +606,11 @@
             {
               "type": "worked",
               "items": [
-                "A 10 Ω and a 20 Ω resistor are in series with a 6.0 V supply.",
+                "A 10 Ω and a 20 Ω resistor are in series with a 6.0 V supply. Find the current, and the voltage across each resistor.",
                 "Total: R = 10 + 20 = 30 Ω",
                 "Current: I = 6.0 ÷ 30 = 0.2 A",
-                "Voltage across 10 Ω: 0.2 × 10 = 2.0 V. Across 20 Ω: 0.2 × 20 = 4.0 V",
+                "Across the 10 Ω: 0.2 × 10 = 2.0 V",
+                "Across the 20 Ω: 0.2 × 20 = 4.0 V",
                 "Check: 2.0 + 4.0 = 6.0 V"
               ]
             },
@@ -483,7 +632,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "2e51af61-1a73-4c93-ae6d-8011527f575b",
       "78532d25-a71d-4104-870b-53ed107e033e",

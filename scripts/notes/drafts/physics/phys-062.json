@@ -15,10 +15,10 @@
         },
         {
           "type": "analogy",
-          "text": "Rub your hands together fast. They push against each other, and they get warm. Brakes do the same thing: a pad rubs hard on a spinning disc on the wheel.",
+          "text": "Rub your hands together fast. Each one holds the other back, and both get warm. Brakes do the same thing: a pad rubs hard on a spinning disc on the wheel.",
           "map": [
             { "emoji": "🙌", "lead": "Your hands rubbing", "text": "are the **brake pads** pressing on the wheel's disc." },
-            { "emoji": "🤚", "lead": "The push between your hands", "text": "is the **friction force** that slows the wheel." },
+            { "emoji": "🤚", "lead": "The force holding them back", "text": "is the **friction force** that slows the wheel." },
             { "emoji": "🔥", "lead": "The warmth", "text": "is the energy that ends up in the **thermal store** of the brakes." }
           ]
         },
@@ -26,7 +26,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Kinetic energy", "meaning": "The energy a moving object has. More mass or more speed means more of it." },
+            { "term": "Kinetic energy", "meaning": "The energy an object has because it is moving. More mass or more speed means more of it." },
             { "term": "Work done", "meaning": "Energy transferred when a force moves through a distance." },
             { "term": "Braking force", "meaning": "The friction force from the brakes that slows the vehicle." },
             { "term": "Deceleration", "meaning": "Slowing down: how much the speed drops each second, in m/s²." }
@@ -100,7 +100,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) On some courses that split physics from combined science, these work-done sums are physics only. That a faster car needs further to stop, for the same braking force, is for everyone."
+          "text": "(Physics only) On some courses, the sums in this stop are for separate physics only. Everyone needs the idea behind them: with the same braking force, a faster car needs a longer distance to stop."
         },
         {
           "type": "equation",
@@ -117,7 +117,8 @@
           "type": "worked",
           "items": [
             "A 1250 kg car travels at 14 m/s. The brakes give a steady force of 5000 N. Find the braking distance.",
-            "Kinetic energy = ½ × 1250 × 14² = 0.5 × 1250 × 196 = 122500 J",
+            "Square the speed: 14² = 196",
+            "½ × 1250 × 196 = 122500 J of kinetic energy",
             "Work done = kinetic energy, so 5000 × d = 122500",
             "d = 122500 ÷ 5000 = **24.5 m**"
           ]
@@ -126,7 +127,8 @@
           "type": "worked",
           "items": [
             "The same car now travels at 28 m/s, double the speed. Find the braking distance with the same force.",
-            "Kinetic energy = 0.5 × 1250 × 28² = 0.5 × 1250 × 784 = 490000 J",
+            "Square the speed: 28² = 784",
+            "½ × 1250 × 784 = 490000 J of kinetic energy",
             "d = 490000 ÷ 5000 = **98 m**",
             "98 ÷ 24.5 = 4: double the speed, four times the braking distance."
           ]
@@ -137,6 +139,10 @@
             { "emoji": "✖️", "lead": "Kinetic energy depends on speed²,", "text": "so double the speed means four times the energy to remove." },
             { "emoji": "📏", "lead": "Same braking force,", "text": "so four times the work needs **four times the braking distance**." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows the same car with the same 5000 N. At 12 m/s it needs 18 m to brake. At 24 m/s it needs 72 m, four times as far."
         },
         {
           "type": "diagram",
@@ -158,6 +164,10 @@
               ]
             }
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the same car again. Set the speed to 10 m/s, then double it to 20 m/s. Leave the force alone and watch the braking distance."
         },
         {
           "type": "diagram",
@@ -190,7 +200,8 @@
             "working": [
               "Kinetic energy = ½ × {m} × {v}²",
               "Work done = kinetic energy, so {F} × d = ½ × {m} × {v}²",
-              "d = ½ × {m} × {v}² ÷ {F} = {answer} m"
+              "d = ½ × {m} × {v}² ÷ {F}",
+              "d = {answer} m"
             ]
           }
         },
@@ -210,19 +221,74 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A large deceleration means the speed drops a lot in a short time. That needs a large force, and it brings three dangers."
+          "text": "A large deceleration means the speed drops a lot in a short time. This graph shows one car stopping twice from 24 m/s. The steeper the line, the larger the deceleration: 8 m/s² for hard braking, 3 m/s² for gentle braking."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Gentle braking and hard braking",
+            "alt": "A line graph of speed in m/s from 0 to 30 against time in s from 0 to 10. Points: gentle braking: (0, 24), (8, 0); hard braking: (0, 24), (3, 0).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "speed in m/s",
+                "min": 0,
+                "max": 30,
+                "step": 6
+              },
+              "series": [
+                {
+                  "name": "gentle braking",
+                  "points": [
+                    [
+                      0,
+                      24
+                    ],
+                    [
+                      8,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "hard braking",
+                  "points": [
+                    [
+                      0,
+                      24
+                    ],
+                    [
+                      3,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A larger deceleration needs a larger force, and it brings three dangers."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔥", "lead": "The brakes overheat.", "text": "A lot of work is done on them quickly. Very hot brakes don't work properly." },
+            { "emoji": "🔥", "lead": "The brakes overheat.", "text": "They do a lot of work in a short time, and even more from a higher speed. Very hot brakes don't work properly." },
             { "emoji": "🌀", "lead": "The driver loses control.", "text": "The wheels can **lock** and the tyres lose their grip, so the car **skids** and can't be steered." },
-            { "emoji": "🤕", "lead": "People are hurt.", "text": "A large deceleration needs a large **force** on the people inside (F = m × a), which can injure them." }
+            { "emoji": "🤕", "lead": "People are hurt.", "text": "Force is mass times deceleration, so stopping fast needs a large **force** on the people inside. That force can injure them." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "In a crash, a car stops in a tiny fraction of a second. The deceleration, and so the force on the people inside, is huge."
+          "text": "In a crash, a car stops in a tiny fraction of a second. The deceleration, and so the force on the people inside, is huge. Seat belts, airbags and crumple zones make the stop last longer, so the force is smaller."
         },
         {
           "type": "tip",
@@ -251,12 +317,13 @@
           "items": [
             { "emoji": "🚗", "lead": "A family car:", "text": "about 1000 kg to 1500 kg." },
             { "emoji": "🧍", "lead": "An adult:", "text": "about 70 kg." },
-            { "emoji": "🏙️", "lead": "Speeds:", "text": "about 13 m/s in town and 30 m/s on a motorway." }
+            { "emoji": "🏙️", "lead": "Speeds:", "text": "about 13 m/s in town and 30 m/s on a motorway." },
+            { "emoji": "⏱️", "lead": "Time to stop:", "text": "a few seconds with the brakes, about 0.1 s in a crash." }
           ]
         },
         {
           "type": "equation",
-          "label": "Deceleration from a stop",
+          "label": "Deceleration",
           "formula": "a = (u − v) ÷ t",
           "arrows": [
             { "point": "a", "label": "Deceleration (m/s²)" },
@@ -280,9 +347,11 @@
           "items": [
             "Estimate the braking force on a car that stops from 25 m/s in 5 s. Then compare a crash that stops it in 0.1 s.",
             "Estimate the mass: about 1000 kg",
-            "Braking: a = 25 ÷ 5 = 5 m/s², so F = 1000 × 5 = **5000 N**",
-            "Crash: a = 25 ÷ 0.1 = 250 m/s², so F = 1000 × 250 = **250000 N**",
-            "50 times less time means 50 times the force."
+            "Braking: a = 25 ÷ 5 = 5 m/s²",
+            "F = 1000 × 5 = **5000 N**",
+            "Crash: a = 25 ÷ 0.1 = 250 m/s²",
+            "F = 1000 × 250 = **250000 N**",
+            "The time is 50 times shorter, so the force is 50 times bigger."
           ]
         },
         {
@@ -322,7 +391,7 @@
       "q": "A 1600 kg car travels at 15 m/s. Its brakes give a steady force of 6000 N. Calculate its braking distance.",
       "a": "Kinetic energy = 0.5 × 1600 × 15² = 180000 J. Work done = kinetic energy, so d = 180000 ÷ 6000 = 30 m.",
       "marks": 3,
-      "points": ["Kinetic energy = 0.5 × 1600 × 15² = 180000 J", "6000 × d = 180000", "d = **30 m**"]
+      "points": ["½ × 1600 × 15² = 180000 J of kinetic energy", "6000 × d = 180000", "d = **30 m**"]
     },
     {
       "q": "A car's braking distance at 10 m/s is 7 m. Estimate its braking distance at 30 m/s with the same braking force.",
@@ -359,7 +428,7 @@
         "marks": 3,
         "think": [
           "You aren't given the mass, so estimate it: a family car is about 1000 kg to 1500 kg.",
-          "Put your mass and the deceleration into force = mass × acceleration.",
+          "Put your mass and the deceleration into the equation you are given.",
           "Give the force in newtons."
         ],
         "answer_points": ["Estimate the mass of the car, e.g. 1500 kg", "F = 1500 × 6", "F = 9000 N"],
@@ -380,6 +449,6 @@
     ],
     "exemplar_ids": ["4ed13838-9ee5-4d8d-b482-179b3b42b1c0"],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

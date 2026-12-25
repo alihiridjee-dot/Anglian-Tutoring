@@ -46,7 +46,7 @@
           "items": [
             {
               "term": "Respiration",
-              "meaning": "Chemical reactions in cells that break down glucose to release energy."
+              "meaning": "Chemical reactions in cells that break down nutrient molecules, mainly glucose, to release energy."
             },
             {
               "term": "Aerobic",
@@ -54,7 +54,7 @@
             },
             {
               "term": "Anaerobic",
-              "meaning": "Without oxygen. It releases much less energy per glucose."
+              "meaning": "Without oxygen. It releases much less energy from each glucose molecule. Muscles make lactic acid this way, and yeast makes ethanol and carbon dioxide."
             },
             {
               "term": "Exothermic",
@@ -93,40 +93,62 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop gives aerobic respiration in words and in symbols."
+          "text": "This stop gives aerobic respiration as a picture, in words and in symbols."
+        },
+        {
+          "type": "paragraph",
+          "text": "In your cells, glucose from food and oxygen from the air go in. Carbon dioxide and water come out as waste. Some of the energy released is stored as **ATP**, ready to use."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Aerobic respiration in a mitochondrion: glucose and oxygen go in, carbon dioxide and water come out, and the energy released is stored as ATP.",
-            "stops": [
-              {
-                "emoji": "🍬",
-                "label": "Glucose",
-                "word": "From food"
-              },
-              {
-                "emoji": "🫁",
-                "label": "Oxygen",
-                "word": "From the air"
-              },
-              {
-                "emoji": "⚙️",
-                "label": "Mitochondria",
-                "word": "Reaction"
-              },
-              {
-                "emoji": "💨",
-                "label": "Carbon dioxide + water",
-                "word": "Waste"
-              },
-              {
-                "emoji": "🔋",
-                "label": "ATP",
-                "word": "Energy to use"
-              }
-            ]
+            "kind": "figure",
+            "title": "What goes in and what comes out",
+            "alt": "A flow diagram of 6 boxes in 3 rows joined by arrows. Top row: glucose and oxygen. Next row: respiration in mitochondria. Bottom row: carbon dioxide, water and ATP. Arrows: from glucose to respiration in mitochondria; from oxygen to respiration in mitochondria; from respiration in mitochondria to carbon dioxide; from respiration in mitochondria to water; from respiration in mitochondria to ATP.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "glucose",
+                  "oxygen"
+                ],
+                [
+                  "respiration in mitochondria"
+                ],
+                [
+                  "carbon dioxide",
+                  "water",
+                  "ATP"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "glucose",
+                  "to": "respiration in mitochondria",
+                  "letter": ""
+                },
+                {
+                  "from": "oxygen",
+                  "to": "respiration in mitochondria",
+                  "letter": ""
+                },
+                {
+                  "from": "respiration in mitochondria",
+                  "to": "carbon dioxide",
+                  "letter": ""
+                },
+                {
+                  "from": "respiration in mitochondria",
+                  "to": "water",
+                  "letter": ""
+                },
+                {
+                  "from": "respiration in mitochondria",
+                  "to": "ATP",
+                  "letter": ""
+                }
+              ]
+            }
           }
         },
         {
@@ -320,7 +342,87 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Respiration is **exothermic**: some of the energy is transferred to the surroundings as heat. And, like every reaction in cells, it is controlled by enzymes."
+          "text": "Respiration is **exothermic**: some of the energy is transferred to the surroundings as heat. And, like other reactions in cells, it is controlled by enzymes."
+        },
+        {
+          "type": "paragraph",
+          "text": "A thermometer can show that heat is given out. One flask holds living peas, which respire as they start to grow. The other holds boiled peas, which are dead and can't respire. Only the living peas warm up. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Peas left in two flasks that keep heat in",
+            "alt": "A line graph of temperature in °C from 0 to 40 against time in days from 0 to 4. Points, joined by a smooth curve: living peas: (0, 20), (1, 23), (2, 28), (3, 33), (4, 36); boiled peas: (0, 20), (1, 20), (2, 20), (3, 20), (4, 20).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in days",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 40,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "living peas",
+                  "points": [
+                    [
+                      0,
+                      20
+                    ],
+                    [
+                      1,
+                      23
+                    ],
+                    [
+                      2,
+                      28
+                    ],
+                    [
+                      3,
+                      33
+                    ],
+                    [
+                      4,
+                      36
+                    ]
+                  ]
+                },
+                {
+                  "name": "boiled peas",
+                  "points": [
+                    [
+                      0,
+                      20
+                    ],
+                    [
+                      1,
+                      20
+                    ],
+                    [
+                      2,
+                      20
+                    ],
+                    [
+                      3,
+                      20
+                    ],
+                    [
+                      4,
+                      20
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "rows",
@@ -338,7 +440,7 @@
             {
               "emoji": "🦎",
               "lead": "Temperature:",
-              "text": "respiration is controlled by enzymes, so it is faster in a warmer cell, up to the optimum. Too hot, and the enzymes denature."
+              "text": "respiration is faster in a warmer cell, up to the optimum, where its enzymes work fastest. Any hotter, and the enzymes denature: they lose their shape and stop working."
             },
             {
               "emoji": "🏃",
@@ -348,16 +450,20 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "Exercise in numbers"
+        },
+        {
           "type": "worked",
           "items": [
             "A runner uses 0.30 dm³ of oxygen a minute at rest and 2.4 dm³ a minute when running.",
             "2.4 ÷ 0.30 = 8",
-            "So the runner's cells use oxygen 8 times faster: respiration is much faster."
+            "So the runner's cells use oxygen 8 times faster: aerobic respiration is 8 times faster."
           ]
         },
         {
           "type": "tip",
-          "text": "Write that respiration releases or transfers energy. Some mark schemes give no mark for energy that is \"produced\" or \"made\"."
+          "text": "Write that respiration releases or transfers energy. Some mark schemes give no mark for energy that is \"produced\" or \"made\", or for saying that energy is needed for respiration."
         },
         {
           "type": "quick-check",
@@ -376,11 +482,11 @@
   ],
   "checks": [
     {
-      "q": "The middle of a large compost heap is warmer than the air around it. Explain why.",
-      "a": "Microorganisms in the heap are respiring. Respiration is exothermic, so it transfers energy to the surroundings as heat.",
+      "q": "In winter, honeybees crowd together inside the hive. The middle of the crowd stays far warmer than the air outside. Explain where this heat comes from.",
+      "a": "The bees' cells are respiring. Respiration is exothermic, so it transfers energy to the surroundings as heat.",
       "marks": 2,
       "points": [
-        "Microorganisms are **respiring**.",
+        "The bees' cells are **respiring**.",
         "Respiration is **exothermic**: it transfers energy as heat."
       ]
     },
@@ -483,9 +589,10 @@
         ],
         "answer_points": [
           "By (aerobic) **respiration**.",
-          "**Glucose** and **oxygen** are used.",
-          "**Carbon dioxide** and **water** are made.",
-          "Or: when oxygen is low, **anaerobic** respiration also makes ATP, producing lactic acid."
+          "**Glucose** is used.",
+          "**Oxygen** is used.",
+          "**Carbon dioxide and water** are made.",
+          "Also accepted: when oxygen is low, **anaerobic respiration** makes ATP too, and its product is **lactic acid**."
         ],
         "tip": "Any four points score. Don't mix the two: aerobic respiration that makes lactic acid, or anaerobic respiration that uses oxygen, earns no mark."
       }
@@ -522,7 +629,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course asks why the air you breathe out differs from the air you breathe in. Respiration explains it."
+              "text": "Your course asks why the air you breathe out differs from the air you breathe in. Respiration explains the change in oxygen and in carbon dioxide."
             },
             {
               "type": "rows",
@@ -594,7 +701,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "bb0f9ff1-64dc-4396-9e0e-0c2542576f5b",
       "888a0273-6824-40d3-94e5-777b04ad7690",

@@ -16,7 +16,7 @@
         {
           "type": "analogy",
           "animation": "walkway",
-          "text": "Friends step onto a moving walkway. It carries everyone forward. Some friends keep stepping off to look at the shops along the side. The one who never stops gets furthest. The one who stops most gets the least far.",
+          "text": "Friends step onto a moving walkway. It carries everyone forward. Some friends keep stepping off to look at the shops along the side. The one who never stops gets furthest. The one who stops most ends up furthest behind.",
           "map": [
             { "emoji": "⏩", "lead": "The walkway", "text": "is the **mobile phase**: the solvent that moves." },
             { "emoji": "🛍️", "lead": "The shops", "text": "are the **stationary phase**: the paper, which stays still." },
@@ -53,15 +53,6 @@
           "text": "Each substance is shared between the two phases. Separation depends on how each one is **distributed** between them."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "animation",
-            "animation": "two-pulls",
-            "title": "Two pulls on every substance",
-            "alt": "Two substances ride along with a moving solvent over a surface. One is carried straight along. The other keeps sticking to the surface, so it falls behind."
-          }
-        },
-        {
           "type": "rows",
           "items": [
             { "emoji": "🏃", "lead": "More soluble in the solvent:", "text": "it spends more time in the mobile phase, so it moves **further**." },
@@ -70,7 +61,39 @@
         },
         {
           "type": "paragraph",
-          "text": "Different substances move at different rates over the paper. So by the end they sit at different heights."
+          "text": "Different substances move at different rates over the paper. Below, the solvent moved 9 cm. Dye P is much more soluble in the solvent, so it moved 7 cm. Dye Q is more attracted to the paper, so it moved only 3 cm."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two dyes end up at different heights",
+            "alt": "A paper chromatogram of 2 samples, with a scale of distance in cm from the start line at 0 to 10. The solvent front is at 9. Spots: dye P at 7; dye Q at 3.",
+            "brief": {
+              "kind": "chromatogram",
+              "y": {
+                "title": "distance in cm",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "front": 9,
+              "samples": [
+                {
+                  "name": "dye P",
+                  "spots": [
+                    7
+                  ]
+                },
+                {
+                  "name": "dye Q",
+                  "spots": [
+                    3
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -112,9 +135,8 @@
               "why": "The solvent dries quickly, and then you can't see how far it went. You need that distance for Rf."
             },
             {
-              "picture": "tlc-show",
               "lead": "Dry and measure",
-              "text": "Leave the paper to dry. Measure from the start line to the centre of each spot, and to the solvent front."
+              "text": "Leave the paper to dry. Measure from the start line to the centre of each spot, and to the solvent front. Work out each Rf and compare it with known values."
             }
           ]
         },
@@ -146,7 +168,7 @@
         { "type": "subheading", "text": "Colourless substances" },
         {
           "type": "paragraph",
-          "text": "On one course this part is Supplement content."
+          "text": "(Supplement) On one course this part is Supplement content."
         },
         {
           "type": "list",
@@ -194,7 +216,7 @@
           "type": "rows",
           "items": [
             { "emoji": "1️⃣", "lead": "One spot:", "text": "a **pure** substance gives a single spot, in every solvent you try." },
-            { "emoji": "✌️", "lead": "Two or more spots:", "text": "the sample is a **mixture**, so it is impure." },
+            { "emoji": "✌️", "lead": "Two or more spots in one column:", "text": "the sample is a **mixture**, so it is impure." },
             { "emoji": "↔️", "lead": "Level with a known substance:", "text": "a spot that moves the same distance on the same paper is likely to be that substance." }
           ]
         },
@@ -227,11 +249,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Rf compares how far a spot moved with how far the solvent moved. A substance has the same Rf in the same solvent, so Rf helps identify it. In a different solvent its Rf is different."
+          "text": "Rf compares how far a spot moved with how far the solvent moved. With the same solvent and type of paper, a substance always has the same Rf, so Rf helps identify it. Change the solvent or the paper and its Rf is different."
         },
         {
           "type": "paragraph",
-          "text": "On one course the Rf equation is Supplement content. On the others everyone needs it."
+          "text": "(Supplement) On one course the Rf equation is Supplement content. On the others everyone needs it."
         },
         {
           "type": "fraction",
@@ -243,7 +265,8 @@
           "type": "rows",
           "items": [
             { "emoji": "📐", "lead": "Measure both from the start line,", "text": "to the **centre** of the spot and to the solvent front." },
-            { "emoji": "🎯", "lead": "Rf has no units", "text": "and is always less than 1." }
+            { "emoji": "🎯", "lead": "Rf has no units", "text": "and is always less than 1." },
+            { "emoji": "📜", "lead": "A longer paper", "text": "lets the spots and the solvent both go further, in the same ratio. Rf doesn't change, but the spots end up further apart and your value is more accurate." }
           ]
         },
         {
@@ -267,14 +290,14 @@
           "type": "worked",
           "items": [
             "Start line to the centre of the upper spot: **6.3 cm**",
-            "Start line to the solvent front: **9.0 cm**",
+            "Start line to solvent front: **9.0 cm**",
             "Divide the spot by the solvent: 6.3 ÷ 9.0 = 0.7",
             "Rf = **0.70**, with no unit"
           ]
         },
         {
           "type": "paragraph",
-          "text": "The lower spot works the same way: 2.7 ÷ 9.0 = 0.3, so its Rf is 0.30. Known dye L gives 0.30 too."
+          "text": "The lower spot works the same way: 2.7 ÷ 9.0 = 0.3, so its Rf is 0.30. Known dye L gives 0.30 too, so the spot is likely to be L. If you have a table of known Rf values, find the closest match."
         },
         { "type": "subheading", "text": "Rearranging" },
         {
@@ -291,6 +314,10 @@
             "Distance = Rf × solvent distance: 0.35 × 8.0 = 2.8",
             "The dye moves **2.8 cm**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the other way round, to find how far the solvent moved."
         },
         {
           "type": "worked",
@@ -337,9 +364,9 @@
   "checks": [
     {
       "q": "Explain why two dyes in the same ink end up at different heights on the chromatography paper.",
-      "a": "The dyes are distributed differently between the two phases. The one more soluble in the solvent moves further; the one more attracted to the paper moves less far.",
+      "a": "The dyes are distributed differently between the two phases. One is more soluble in the solvent, the other is more attracted to the paper. So they move up the paper at different rates.",
       "marks": 2,
-      "points": ["Different **solubility in the solvent** (mobile phase)", "Different **attraction to the paper** (stationary phase), so they move at different rates"]
+      "points": ["They are **distributed differently** between the solvent (mobile phase) and the paper (stationary phase)", "So they move up the paper at **different rates**"]
     },
     {
       "q": "A spot moves 4.7 cm and the solvent front moves 8.0 cm. Calculate the Rf value to 2 significant figures.",
@@ -412,24 +439,26 @@
               "text": "The core practical on inks uses two methods. Paper chromatography separates the dyes. **Simple distillation** separates the water from them."
             },
             {
-              "type": "diagram",
-              "diagram": {
-                "kind": "trail",
-                "alt": "Simple distillation of an ink: the ink is heated so the water boils, the steam is cooled in the condenser, and liquid water collects in a beaker while the dyes stay in the flask.",
-                "stops": [
-                  { "emoji": "🔥", "label": "Heat", "word": "Water boils" },
-                  { "emoji": "❄️", "label": "Condense", "word": "Steam cools" },
-                  { "emoji": "💧", "label": "Collect", "word": "Pure water" }
-                ]
-              }
-            },
-            {
               "type": "list",
               "items": [
-                "Heat the ink in a flask until the water **boils**. The dyes don't boil, so they stay in the flask.",
-                "The steam passes through the **condenser**, which is cooled by cold water.",
-                "The steam turns back into liquid water and drips into a beaker."
+                "Heat the ink in a flask with a Bunsen burner or an electric heater until the water **boils**. The dyes don't boil, so they stay in the flask.",
+                "The steam passes into the **condenser**. Cold water flows round it, in at the bottom and out at the top, and cools the steam.",
+                "The steam turns back into liquid water and drips into a beaker. The thermometer reads 100 °C while pure water distils."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Distilling the water out of an ink",
+                "alt": "Distillation: a round-bottomed flask with a thermometer in its neck, a sloping condenser leading down to a beaker, with cooling water going into the jacket at its lower end and out at its upper end.",
+                "brief": {
+                  "kind": "apparatus-step",
+                  "mode": "condenser",
+                  "setup": "distillation",
+                  "letters": null
+                }
+              }
             },
             {
               "type": "quick-check",
@@ -472,12 +501,12 @@
               "items": [
                 { "emoji": "🧫", "lead": "Thin-layer chromatography (TLC):", "text": "the stationary phase is a thin layer of solid, such as **silica**, on a plate. The mobile phase is a liquid solvent. Run it just like paper chromatography." },
                 { "emoji": "🔦", "lead": "Seeing TLC spots:", "text": "use a locating agent, or shine **UV light** on the plate." },
-                { "emoji": "💨", "lead": "Gas chromatography (GC):", "text": "the mobile phase is a **gas**. It carries the sample through a long tube that holds the stationary phase." }
+                { "emoji": "💨", "lead": "Gas chromatography (GC):", "text": "the mobile phase is a **gas**. It carries the sample through a long tube that holds the stationary phase. The sample must be a gas, or turn into one easily." }
               ]
             },
             {
               "type": "paragraph",
-              "text": "GC draws a peak for each substance as it comes out of the tube. A pure substance gives **one peak**. An impure sample gives more than one."
+              "text": "GC draws a peak for each substance as it comes out of the tube. The time it takes is its **retention time**. A bigger peak means more of that substance. A pure substance gives **one peak**. An impure sample gives more than one."
             },
             {
               "type": "diagram",
@@ -552,7 +581,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "9f573028-87b4-4b2f-8bb7-b393a6c169fd",
       "80b301e0-b4d1-411e-b5f5-a732d6ffa892",

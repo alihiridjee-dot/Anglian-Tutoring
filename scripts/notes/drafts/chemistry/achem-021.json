@@ -46,11 +46,11 @@
           "items": [
             {
               "term": "Bond enthalpy",
-              "meaning": "The enthalpy change to break 1 mol of a bond in gaseous molecules."
+              "meaning": "The enthalpy change to break 1 mol of a bond in gaseous molecules. Also called bond energy."
             },
             {
               "term": "Mean bond enthalpy",
-              "meaning": "The enthalpy to break 1 mol of a bond in gaseous molecules, **averaged over a range of compounds**."
+              "meaning": "The enthalpy change to break 1 mol of a bond in gaseous molecules, **averaged over a range of compounds**. Also called average bond enthalpy."
             },
             {
               "term": "Endothermic",
@@ -66,9 +66,9 @@
           "type": "quick-check",
           "q": "A data table lists every bond enthalpy as a positive number. What does that tell you?",
           "options": [
-            "Each value is for breaking a bond, and breaking takes energy in",
-            "Bonds are made in every reaction",
-            "The values were measured at room temperature"
+            "Each is for breaking a bond",
+            "Each is for making a bond",
+            "All reactions take in heat"
           ],
           "answer": 0,
           "right": "Right. A bond enthalpy is for breaking, and breaking always takes energy in.",
@@ -116,7 +116,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "H₂ + Cl₂ → 2HCl",
+            "title": "H₂ + Cl₂ → 2HCl is exothermic",
             "alt": "A bar chart. Breaking one H–H and one Cl–Cl bond takes in 679 kJ. Making two H–Cl bonds gives out 864 kJ. More comes out than goes in, so the reaction is exothermic.",
             "brief": {
               "kind": "bar-chart",
@@ -171,7 +171,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Count every bond broken and every bond made, using the balanced equation. Then take one total from the other."
+          "text": "Count every bond broken and every bond made, using the balanced equation. Then take the total made from the total broken."
         },
         {
           "type": "equation",
@@ -225,11 +225,151 @@
         {
           "type": "worked",
           "items": [
-            "H₂(g) + Cl₂(g) → 2HCl(g). H–H 436, Cl–Cl 243, H–Cl 432 kJ mol⁻¹.",
+            "H₂(g) + Cl₂(g) → 2HCl(g)",
+            "In kJ mol⁻¹: H–H 436, Cl–Cl 243, H–Cl 432",
             "Broken: 436 + 243 = 679",
             "Made: 2 × 432 = 864",
             "ΔH = 679 − 864 = **−185 kJ mol⁻¹**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Those molecules have one bond each. A formula such as C₂H₅OH hides more. Its displayed formula shows all eight: 5 C–H, 1 C–C, 1 C–O and 1 O–H."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Every bond in ethanol, C₂H₅OH",
+            "alt": "The displayed formula of ethanol. Two carbon atoms are joined by one C–C bond. There are five C–H bonds, one C–O bond and one O–H bond.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                {
+                  "symbol": "H",
+                  "cell": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "O",
+                  "cell": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    5
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    2,
+                    7
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    2,
+                    8
+                  ],
+                  "order": 1
+                }
+              ],
+              "polymer": null
+            }
+          }
         },
         {
           "type": "subheading",
@@ -237,14 +377,185 @@
         },
         {
           "type": "paragraph",
-          "text": "A bond that is in both the reactants and the products is broken and made again, so it cancels. You can leave it out of both sums."
+          "text": "A bond that is in both the reactants and the products is broken and made again, so it cancels. You can leave it out of both sums. A C=C that becomes C–C doesn't cancel: it is one C=C broken and one C–C made."
+        },
+        {
+          "type": "paragraph",
+          "text": "When HBr adds to propene, CH₃CH=CH₂, only three bonds in the product are new."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "CH₃CHBrCH₃, with new bonds X, Y and Z",
+            "alt": "The displayed formula of CH₃CHBrCH₃. X marks the bond between the middle carbon and one end carbon, Y marks a C–H bond on that end carbon, and Z marks the C–Br bond on the middle carbon.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                {
+                  "symbol": "H",
+                  "cell": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "Br",
+                  "cell": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    4,
+                    1
+                  ]
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    4
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "letter": "Z"
+                },
+                {
+                  "atoms": [
+                    4,
+                    7
+                  ],
+                  "order": 1,
+                  "letter": "X"
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    7,
+                    9
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    7,
+                    10
+                  ],
+                  "order": 1,
+                  "letter": "Y"
+                }
+              ],
+              "polymer": null
+            }
+          }
         },
         {
           "type": "worked",
           "items": [
-            "CH₃CH=CH₂(g) + HBr(g) → CH₃CHBrCH₃(g). C=C 612, H–Br 366, C–C 347, C–H 413, C–Br 290.",
+            "CH₃CH=CH₂(g) + HBr(g) → CH₃CHBrCH₃(g)",
+            "In kJ mol⁻¹: C=C 612, H–Br 366, C–C 347, C–H 413, C–Br 290",
             "Broken: one C=C and one H–Br: 612 + 366 = 978",
-            "Made: the new C–C, C–H and C–Br: 347 + 413 + 290 = 1050",
+            "Made: X is C–C, Y is C–H and Z is C–Br: 347 + 413 + 290 = 1050",
             "ΔH = 978 − 1050 = **−72 kJ mol⁻¹**"
           ]
         },
@@ -253,7 +564,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Practise finding ΔH for adding hydrogen to ethene from mean bond enthalpies.",
-            "question": "C₂H₄(g) + H₂(g) → C₂H₆(g). Count only the bonds that change. C=C **{d}**, H–H 436, C–C **{s}**, C–H **{h}** kJ mol⁻¹. Calculate ΔH.",
+            "question": "C₂H₄(g) + H₂(g) → C₂H₆(g). Bond enthalpies in kJ mol⁻¹: H–H 436, C=C **{d}**, C–C **{s}**, C–H **{h}**. Calculate ΔH, counting only the bonds that change.",
             "variables": [
               {
                 "id": "d",
@@ -333,7 +644,7 @@
           "items": [
             {
               "lead": "Write the sum",
-              "text": "ΔH = broken − made, with x for the unknown bond."
+              "text": "Write ΔH = broken − made, with x for the unknown bond. For a solid, the energy that turns it into gaseous atoms counts as bonds broken."
             },
             {
               "lead": "Put in ΔH with its sign",
@@ -341,7 +652,7 @@
             },
             {
               "lead": "Solve for x",
-              "text": "Then divide by how many of that bond there are."
+              "text": "Rearrange the sum, then divide by how many of that bond there are."
             },
             {
               "lead": "Check it",
@@ -353,10 +664,11 @@
         {
           "type": "worked",
           "items": [
-            "N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −92 kJ mol⁻¹. N≡N 945, H–H 436. Find N–H.",
+            "N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −92 kJ mol⁻¹",
+            "N≡N is 945 and H–H is 436 kJ mol⁻¹. Find N–H.",
             "Broken: 945 + 3 × 436 = 2253",
             "Made: 2NH₃ has 6 N–H bonds, so 6x",
-            "−92 = 2253 − 6x, so 6x = 2253 + 92 = 2345",
+            "−92 = 2253 − 6x, so 6x = 2345",
             "x = 2345 ÷ 6 = 390.83, so N–H = **+391 kJ mol⁻¹**"
           ]
         },
@@ -383,7 +695,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A ΔH from mean bond enthalpies is close to the real value, but not equal to it. There are two reasons."
+          "text": "A ΔH from mean bond enthalpies is close to the value from Hess's law or a data book, but not equal to it. There are two reasons."
         },
         {
           "type": "rows",
@@ -402,29 +714,29 @@
         },
         {
           "type": "paragraph",
-          "text": "A bond in a diatomic element, such as H–H or Cl–Cl, is found in only one molecule. So its bond energy is **exact**, not an average."
+          "text": "A bond in a diatomic molecule, such as H–H or H–Cl, is found in only one substance. So its bond enthalpy is **exact**, not an average."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort the bonds by whether their bond energy is exact or a mean value.",
-            "prompt": "Is the bond energy exact, or a mean over many compounds?",
+            "alt": "Sort the bonds by whether their bond enthalpy is exact or a mean value.",
+            "prompt": "Is the bond enthalpy exact, or a mean over many compounds?",
             "groups": [
               "Exact",
               "Mean"
             ],
             "items": [
               {
-                "text": "H–H in H₂",
+                "text": "H–H",
                 "group": 0
               },
               {
-                "text": "Cl–Cl in Cl₂",
+                "text": "Cl–Cl",
                 "group": 0
               },
               {
-                "text": "Br–Br in Br₂",
+                "text": "H–Cl",
                 "group": 0
               },
               {
@@ -452,16 +764,17 @@
         },
         {
           "type": "paragraph",
-          "text": "Bond enthalpies give water as a gas. Standard values have water as a liquid. Condensing gives out heat, so take away the enthalpy of vaporisation once for each mole of water."
+          "text": "Bond enthalpies give water as a gas, but standard values have it as a liquid. Turning 1 mol of liquid into gas takes in the enthalpy of vaporisation, ΔvapH. Condensing gives it back, so subtract it from ΔH once for each mole of water."
         },
         {
           "type": "worked",
           "items": [
-            "C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(g). C=C 612, C–H 413, O=O 498, C=O 805, O–H 464.",
+            "C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(g)",
+            "In kJ mol⁻¹: C=C 612, C–H 413, O=O 498, C=O 805, O–H 464",
             "Broken: 612 + 4 × 413 + 3 × 498 = 612 + 1652 + 1494 = 3758",
-            "Made: 4 × 805 + 4 × 464 = 3220 + 1856 = 5076",
+            "Made: 4 × 805 = 3220, 4 × 464 = 1856, so 5076 in all",
             "ΔH = 3758 − 5076 = −1318 kJ mol⁻¹ with water as steam",
-            "Condense 2 mol of water, ΔvapH = +44.0 each: −1318 − 2 × 44.0 = **−1406 kJ mol⁻¹** with liquid water"
+            "Condense 2 mol of water (ΔvapH is +44.0): −1318 − 2 × 44.0 = **−1406 kJ mol⁻¹** with liquid water"
           ]
         },
         {
@@ -470,14 +783,14 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is the H–H bond energy exact?",
+          "q": "Why is the H–H bond enthalpy exact?",
           "options": [
-            "Hydrogen is the lightest element",
-            "H–H is found only in H₂, so there is nothing to average",
-            "It is measured as a gas"
+            "It is in the lightest element",
+            "It is found only in H₂",
+            "It is measured in a gas"
           ],
           "answer": 1,
-          "right": "Right. One molecule, one value.",
+          "right": "Right. One molecule, one value, so there is nothing to average.",
           "wrong": "Not quite. In how many different molecules can an H–H bond be found?"
         }
       ]
@@ -486,7 +799,7 @@
   "checks": [
     {
       "q": "Define mean bond enthalpy.",
-      "a": "The enthalpy needed to break 1 mol of a bond in gaseous molecules, averaged over a range of compounds.",
+      "a": "The enthalpy change to break 1 mol of a bond in gaseous molecules, averaged over a range of compounds.",
       "marks": 2,
       "points": [
         "Breaking **1 mol of bonds** in **gaseous** molecules.",
@@ -494,7 +807,7 @@
       ]
     },
     {
-      "q": "Calculate ΔH for N₂H₄(g) + O₂(g) → N₂(g) + 2H₂O(g). Bond enthalpies: N–N 158, N–H 391, O=O 498, N≡N 945, O–H 464 kJ mol⁻¹.",
+      "q": "Calculate ΔH for N₂H₄(g) + O₂(g) → N₂(g) + 2H₂O(g). Bond enthalpies in kJ mol⁻¹: N–N 158, N–H 391, N≡N 945, O–H 464, O=O 498.",
       "a": "Broken: 158 + 4 × 391 + 498 = 2220. Made: 945 + 4 × 464 = 2801. ΔH = 2220 − 2801 = −581 kJ mol⁻¹.",
       "marks": 3,
       "points": [
@@ -513,8 +826,8 @@
       ]
     },
     {
-      "q": "Explain, in terms of bonds, why the combustion of a fuel is exothermic.",
-      "a": "More energy is released making the bonds in CO₂ and H₂O than is needed to break the bonds in the fuel and oxygen.",
+      "q": "Explain, in terms of bonds, why the combustion of a hydrocarbon is exothermic.",
+      "a": "More energy is released making the bonds in CO₂ and H₂O than is needed to break the bonds in the hydrocarbon and oxygen.",
       "marks": 1,
       "points": [
         "More **energy released** making bonds than **needed** breaking bonds."
@@ -566,11 +879,11 @@
         "marks": 3,
         "think": [
           "Only some bonds change. Broken: one C–C (it becomes C=C), one C–H and the C–O.",
-          "Made: one C=C, and one new O–H in water. The alcohol's O–H stays.",
+          "Made: one C=C, and a new O–H in water. The alcohol's O–H stays.",
           "Set broken − made = +42 and solve for C–O."
         ],
         "answer_points": [
-          "Broken: 347 + 413 + (C–O) = **(C–O) + 760**.",
+          "Broken: 347 + 413 + (C–O), which is **(C–O) + 760**.",
           "Made: 612 + 464 = **1076**.",
           "(C–O) + 760 − 1076 = 42, so C–O = **+358 kJ mol⁻¹**."
         ],
@@ -644,6 +957,6 @@
       "16089ac2-7822-43e3-8c33-f4b3149e6820"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

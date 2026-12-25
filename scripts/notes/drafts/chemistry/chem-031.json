@@ -3,7 +3,7 @@
   "concept_id": "chem-031",
   "subject": "chemistry",
   "title": "The mole and the Avogadro constant",
-  "key_idea": "(Higher tier) A **mole** is a fixed number of particles: 6.02 × 10²³, the **Avogadro constant**. One mole of a substance has a mass in grams equal to its Mᵣ. So you can count particles by weighing.",
+  "key_idea": "(Higher tier) A **mole** is a fixed number of particles: 6.02 × 10²³, the **Avogadro constant**. One mole of a substance has a mass in grams equal to its relative formula mass, Mᵣ. So you can count particles by weighing.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atoms are far too small and too many to count one by one. Chemists count them in a big fixed batch called a mole. Every reaction sum you meet later starts here."
+          "text": "Atoms are far too small and too many to count one by one. Chemists count them in a big fixed batch called a mole. Many of the sums you meet later start here."
         },
         {
           "type": "paragraph",
@@ -50,7 +50,11 @@
             },
             {
               "term": "Avogadro constant",
-              "meaning": "The number of particles in one mole: 6.02 × 10²³ per mole."
+              "meaning": "The number of particles in one mole: 6.02 × 10²³ per mole. Some questions call it the Avogadro number."
+            },
+            {
+              "term": "Relative formula mass (Mᵣ)",
+              "meaning": "The relative atomic masses (Aᵣ) of all the atoms in a formula, added up."
             }
           ]
         },
@@ -65,7 +69,7 @@
             {
               "emoji": "🧩",
               "lead": "Any particle.",
-              "text": "The particles can be atoms, molecules, ions or formula units. Always say which."
+              "text": "The particles can be atoms, molecules, ions or formula units. Always say which. One formula unit of NaCl is one Na⁺ and one Cl⁻."
             }
           ]
         },
@@ -110,9 +114,9 @@
               "6.02 × 10²³ atoms"
             ],
             [
-              "Methane, CH₄",
-              "16",
-              "16 g",
+              "Carbon dioxide, CO₂",
+              "44",
+              "44 g",
               "6.02 × 10²³ molecules"
             ],
             [
@@ -128,8 +132,49 @@
           "items": [
             "A mole of any substance holds the **same number** of particles as a mole of any other.",
             "The masses differ because the particles have different masses.",
-            "So 12 g of carbon and 16 g of methane hold the same number of particles."
+            "So 12 g of carbon and 44 g of carbon dioxide hold the same number of particles."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The boxes show 8 particles of each. A is carbon atoms (black). B is carbon dioxide molecules, each with two oxygen atoms (white) as well. The number is the same, but each particle in B has more mass."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Equal numbers, different masses",
+            "alt": "2 boxes of particles, lettered A and B, their atoms drawn as black and white circles. Box A holds 8 particles of a single black atom, touching in regular rows. Box B holds 8 particles of a black atom between two white atoms, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 8
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -176,11 +221,6 @@
           ]
         },
         {
-          "type": "equation",
-          "label": "Mass from moles",
-          "formula": "mass = moles × Mᵣ"
-        },
-        {
           "type": "worked",
           "items": [
             "Moles in 6.8 g of ammonia, NH₃. Aᵣ: N = 14, H = 1",
@@ -189,12 +229,21 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The mass must be in **grams**. If it is in kg, multiply by 1000 first. If it is in mg, divide by 1000 first."
+        },
+        {
           "type": "worked",
           "items": [
             "Moles in 2.5 kg of sodium hydroxide, NaOH. Mᵣ = 40",
             "Change kg to g first: 2.5 × 1000 = 2500 g",
             "moles = 2500 ÷ 40 = 62.5 mol"
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Mass from moles",
+          "formula": "mass = moles × Mᵣ"
         },
         {
           "type": "worked",
@@ -232,8 +281,8 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "Dividing a mass in kg by Mᵣ",
-              "right": "Change kg to **g** first: × 1000."
+              "wrong": "Dividing a mass in kg or mg by Mᵣ",
+              "right": "Change it to **g** first."
             },
             {
               "wrong": "Mᵣ ÷ mass",
@@ -247,9 +296,9 @@
         },
         {
           "type": "quick-check",
-          "q": "Which is the larger amount: 32 g of sulfur (Aᵣ 32) or 32 g of oxygen gas, O₂ (Mᵣ 32)?",
+          "q": "Which holds more moles: 32 g of sulfur (Aᵣ 32) or 32 g of oxygen gas, O₂ (Mᵣ 32)?",
           "options": [
-            "They are the same: 1 mol each",
+            "They are equal",
             "Sulfur",
             "Oxygen gas"
           ],
@@ -283,10 +332,12 @@
               "point": "6.02 × 10²³",
               "label": "The Avogadro constant"
             }
-          ],
-          "where": [
-            "To go back, moles = particles ÷ (6.02 × 10²³)."
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Moles from particles",
+          "formula": "moles = particles ÷ Avogadro constant"
         },
         {
           "type": "diagram",
@@ -405,7 +456,7 @@
         {
           "type": "worked",
           "items": [
-            "Mass of one methane molecule = mass of one mole ÷ 6.02 × 10²³",
+            "Mass of one methane molecule = mass of one mole ÷ Avogadro constant",
             "16 ÷ (6.02 × 10²³) = 2.66 × 10⁻²³ g"
           ]
         },
@@ -414,7 +465,7 @@
           "items": [
             {
               "wrong": "Multiplying the mass by 6.02 × 10²³",
-              "right": "Find **moles** first, then multiply."
+              "right": "Find **moles** first, then multiply. This slip can score nothing."
             },
             {
               "wrong": "Counting molecules when atoms were asked for",
@@ -423,12 +474,16 @@
             {
               "wrong": "Writing 12.04 × 10²³",
               "right": "Standard form has one digit before the point: **1.204 × 10²⁴**."
+            },
+            {
+              "wrong": "Typing 16 ÷ 6.02 × 10²³ into a calculator",
+              "right": "Put **brackets** round 6.02 × 10²³. Without them you multiply by 10²³."
             }
           ]
         },
         {
           "type": "tip",
-          "text": "Multiplying the mass straight by 6.02 × 10²³ scores nothing on one mark scheme and only one mark on another. Show the moles step."
+          "text": "If a question asks for 3 significant figures, one mark is for giving them. Don't round until the last line."
         },
         {
           "type": "quick-check",
@@ -439,7 +494,7 @@
             "7.25 mol"
           ],
           "answer": 0,
-          "right": "Yes. 1.204 × 10²⁴ ÷ 6.02 × 10²³ = 2.0.",
+          "right": "Yes. 1.204 × 10²⁴ ÷ (6.02 × 10²³) = 2.0.",
           "wrong": "Not quite. To go from particles to moles, divide by the Avogadro constant."
         }
       ]
@@ -487,7 +542,7 @@
       "a": "28 ÷ (6.02 × 10²³) = 4.65 × 10⁻²³ g",
       "marks": 2,
       "points": [
-        "28 ÷ 6.02 × 10²³",
+        "28 ÷ (6.02 × 10²³)",
         "= **4.65 × 10⁻²³ g**"
       ]
     },
@@ -536,15 +591,15 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) A mole works for any particle: atoms, molecules, ions, electrons, formulae, and whole equations."
+              "text": "(Higher tier) You can count atoms, molecules, ions, electrons and formulae in moles. You can read an equation in moles too."
             },
             {
               "type": "rows",
               "items": [
                 {
-                  "emoji": "⚫",
-                  "lead": "Atoms and molecules.",
-                  "text": "One mole of carbon atoms has the same number of particles as one mole of CO₂ molecules."
+                  "emoji": "➕",
+                  "lead": "Ions.",
+                  "text": "1 mol of calcium chloride, CaCl₂, holds 1 mol of Ca²⁺ ions and 2 mol of Cl⁻ ions."
                 },
                 {
                   "emoji": "⚡",
@@ -653,6 +708,10 @@
               ]
             },
             {
+              "type": "tip",
+              "text": "Asked what the Avogadro constant is? Write the number of **particles** in one mole. “Number of atoms” scores only beside a substance it fits, such as carbon."
+            },
+            {
               "type": "quick-check",
               "q": "How many atoms are in exactly 12 g of carbon-12?",
               "options": [
@@ -679,7 +738,7 @@
         "question": "Organic compounds contain hydrogen atoms.\n\n**Calculate the number of hydrogen atoms in 44.0 g of the ester methyl propanoate, CH₃CH₂COOCH₃.**\n\nOne mole of CH₃CH₂COOCH₃ contains 6.02 × 10²³ molecules.\n\nGive your answer in standard form.",
         "marks": 4,
         "think": [
-          "Count the atoms: 4 C, 8 H and 2 O, so Mᵣ = 48 + 8 + 32.",
+          "Count the atoms: it is C₄H₈O₂, so Mᵣ = 48 + 8 + 32.",
           "Moles of ester = mass ÷ Mᵣ.",
           "Each molecule has 8 H atoms. Multiply, then multiply by 6.02 × 10²³."
         ],
@@ -689,7 +748,7 @@
           "Moles of H atoms = 0.5 × 8 = 4.0",
           "H atoms = 4.0 × 6.02 × 10²³ = **2.408 × 10²⁴**"
         ],
-        "tip": "One mark for each step. Forgetting the 8 hydrogens per molecule loses the last two."
+        "tip": "One mark for each step. Don't stop at molecules: each one holds 8 hydrogen atoms."
       },
       "extra": [
         {
@@ -776,7 +835,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "c64ec80c-c0f4-43d9-9245-c7d4997e9741",
       "acb24f2d-64db-4342-ad62-9494d1854b70",

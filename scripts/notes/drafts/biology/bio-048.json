@@ -62,6 +62,14 @@
               "meaning": "A molecule on a pathogen's surface, with its own shape, that triggers lymphocytes."
             },
             {
+              "term": "Lymphocyte",
+              "meaning": "A white blood cell that makes antibodies."
+            },
+            {
+              "term": "Antibody",
+              "meaning": "A protein made by lymphocytes that binds to one antigen and helps to destroy the pathogen."
+            },
+            {
               "term": "Memory cell",
               "meaning": "A lymphocyte that stays in the blood and remembers one antigen."
             },
@@ -74,6 +82,10 @@
               "meaning": "When so many people are immune that a pathogen rarely spreads, so people who aren't immune are protected too."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) If your course splits into Core and Supplement, all of vaccination is Supplement. If your course has no Supplement, it is **core** for you: learn it."
         },
         {
           "type": "quick-check",
@@ -163,16 +175,16 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "A vaccine contains antibodies",
-              "right": "It contains antigens, on a dead or weakened pathogen. Your own lymphocytes make the antibodies"
+              "wrong": "A vaccine contains antibodies.",
+              "right": "It contains antigens, on a dead or weakened pathogen. Your own lymphocytes make the antibodies."
             },
             {
-              "wrong": "Antibodies turn into memory cells",
-              "right": "Memory cells are lymphocytes. Antibodies are proteins the lymphocytes make"
+              "wrong": "Antibodies turn into memory cells.",
+              "right": "Memory cells are lymphocytes. Antibodies are proteins the lymphocytes make."
             },
             {
-              "wrong": "The vaccine's antibodies stay in the blood for years",
-              "right": "The antibodies fade. The memory cells are what stay"
+              "wrong": "The vaccine's antibodies stay in the blood for years.",
+              "right": "The antibodies fade. The memory cells are what stay."
             }
           ]
         },
@@ -203,7 +215,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Months or years later, the live pathogen gets in. This time the memory cells are waiting."
+          "text": "Later, perhaps years later, the live pathogen gets in. This time the memory cells are waiting. On this graph it gets in on day 30."
         },
         {
           "type": "diagram",
@@ -334,7 +346,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Vaccines protect the person who has them. When enough people have them, they protect everyone else too."
+          "text": "Vaccines protect the person who has them. When enough people have them, they protect everyone else too. That is the aim of **mass vaccination**."
         },
         {
           "type": "rows",
@@ -365,12 +377,124 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "Herd immunity makes unvaccinated people immune",
-              "right": "They are not immune. They are protected because the pathogen rarely reaches them"
+              "wrong": "Herd immunity makes unvaccinated people immune.",
+              "right": "They are not immune. They are protected because the pathogen rarely reaches them."
             },
             {
-              "wrong": "Everyone must be vaccinated for herd immunity",
-              "right": "A high enough proportion is enough. The number depends on the disease"
+              "wrong": "Everyone must be vaccinated for herd immunity.",
+              "right": "A high enough proportion is enough. The number depends on the disease."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "How the number of cases changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "This graph shows the cases of a disease in one country over 40 years. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Number of cases of a disease against time in years. Cases stay high until the vaccine starts in year 10, then fall to very few by year 26. After a false claim in year 30, cases rise again.",
+            "x": {
+              "label": "Time",
+              "min": 0,
+              "max": 40,
+              "ticks": [
+                0,
+                10,
+                20,
+                30,
+                40
+              ],
+              "unit": "years"
+            },
+            "y": {
+              "label": "Number of cases"
+            },
+            "series": [
+              {
+                "name": "Cases of the disease",
+                "points": [
+                  [
+                    0,
+                    0.86
+                  ],
+                  [
+                    5,
+                    0.9
+                  ],
+                  [
+                    10,
+                    0.88
+                  ],
+                  [
+                    13,
+                    0.68
+                  ],
+                  [
+                    16,
+                    0.42
+                  ],
+                  [
+                    20,
+                    0.18
+                  ],
+                  [
+                    26,
+                    0.06
+                  ],
+                  [
+                    30,
+                    0.05
+                  ],
+                  [
+                    33,
+                    0.12
+                  ],
+                  [
+                    36,
+                    0.26
+                  ],
+                  [
+                    40,
+                    0.4
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 10,
+                "label": "Vaccine starts"
+              },
+              {
+                "x": 30,
+                "label": "False claim"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📉",
+              "lead": "Vaccine starts:",
+              "text": "more people are immune, so the number of cases falls."
+            },
+            {
+              "emoji": "📈",
+              "lead": "False claim:",
+              "text": "a report wrongly says the vaccine is unsafe. Fewer children are vaccinated, so fewer people are immune and the number of cases rises."
+            },
+            {
+              "emoji": "🙅",
+              "lead": "Other reasons to miss a vaccine:",
+              "text": "fear of side effects or needles, religious or cultural objections, or no access to healthcare."
             }
           ]
         },
@@ -520,7 +644,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Biology only) Your course asks you to discuss the advantages and disadvantages of immunisation."
+              "text": "(Biology only) Your course asks you to discuss the advantages and disadvantages of immunisation, including herd immunity."
             },
             {
               "type": "rows",
@@ -594,12 +718,12 @@
               "type": "quick-check",
               "q": "After a vaccine, a child has a sore arm for a day. How would you describe this?",
               "options": [
-                "A disadvantage, but a common and mild one",
+                "A mild disadvantage",
                 "An advantage of the vaccine",
                 "A rare and serious reaction"
               ],
               "answer": 0,
-              "right": "Yes. Mild side effects like this are common and soon pass.",
+              "right": "Yes. It is a disadvantage, but mild side effects like this soon pass.",
               "wrong": "Not quite. Is a sore arm a benefit? And is it rare and dangerous?"
             }
           ]
@@ -664,7 +788,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) For your course, vaccination is Supplement content. All of the stops above apply to you."
+              "text": "(Supplement) Your course also asks what kind of immunity a vaccine gives."
             },
             {
               "type": "rows",
@@ -678,6 +802,11 @@
                   "emoji": "🧠",
                   "lead": "Either way:",
                   "text": "your own lymphocytes make the antibodies, and memory cells give long-term protection."
+                },
+                {
+                  "emoji": "🍼",
+                  "lead": "Passive immunity is different:",
+                  "text": "the antibodies come from someone else, as in breast milk. It works at once, but it is short-term, because no memory cells are made."
                 }
               ]
             },
@@ -726,7 +855,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "c390de44-fee0-4bdc-b46f-1491f9ec20f8",
       "9bc43e3e-dbf6-4aa3-ae55-d3b308e16550",

@@ -35,9 +35,9 @@
         {
           "type": "quick-check",
           "q": "Why can't enthalpy alone decide whether a reaction happens?",
-          "options": ["Every reaction is exothermic", "Some endothermic reactions happen on their own at room temperature", "Enthalpy can't be measured"],
+          "options": ["Every reaction is exothermic", "Some feasible reactions are endothermic", "Enthalpy changes can't be measured"],
           "answer": 1,
-          "right": "Right. If only enthalpy mattered, an endothermic change could never happen on its own.",
+          "right": "Right. Some endothermic reactions happen on their own at room temperature. If only enthalpy mattered, they never could.",
           "wrong": "Not quite. Think of a salt that makes water go cold as it dissolves."
         }
       ]
@@ -55,7 +55,7 @@
           "items": [
             { "term": "Entropy, S", "meaning": "The **number of possible arrangements** of the particles and their energy in a system. Also: a measure of the **dispersal of energy**, greater the more disordered the system." },
             { "term": "Entropy change, ΔS", "meaning": "Final entropy minus starting entropy. Positive when the system gets more disordered." },
-            { "term": "Standard entropy, S⦵", "meaning": "The entropy of 1 mol of a substance at 298 K and 100 kPa." }
+            { "term": "Standard entropy, S⦵", "meaning": "The entropy of 1 mol of a substance under standard conditions, usually at 298 K." }
           ]
         },
         {
@@ -63,7 +63,7 @@
           "items": [
             { "emoji": "📏", "lead": "Units:", "text": "**J K⁻¹ mol⁻¹**. Joules, not kilojoules: entropy values are small." },
             { "emoji": "❄️", "lead": "Zero point:", "text": "a perfect crystal at 0 K has zero entropy. It has only one arrangement." },
-            { "emoji": "➕", "lead": "Every substance:", "text": "above 0 K, every pure substance has a positive standard entropy. Even elements do, unlike their enthalpy of formation." },
+            { "emoji": "➕", "lead": "Every substance:", "text": "above 0 K, every pure substance has a positive standard entropy. Even elements do, though their enthalpy of formation is zero." },
             { "emoji": "➡️", "lead": "Direction of change:", "text": "a change happens naturally if the **total** entropy, of the system and the surroundings together, increases." }
           ]
         },
@@ -83,7 +83,53 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The freer the particles are to move, the more ways they and their energy can be arranged."
+          "text": "The freer the particles are to move, the more **disordered** they are: there are more ways to arrange them and their energy."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Solid (A), liquid (B) and gas (C)",
+            "alt": "3 boxes of particles, lettered A, B and C, their atoms drawn as shaded circles. Box A holds 20 particles of a single shaded atom, touching in regular rows. Box B holds 20 particles of a single shaded atom, touching but arranged irregularly at the bottom. Box C holds 6 particles of a single shaded atom, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 20
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 20
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "shaded"
+                      ],
+                      "count": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "rows",
@@ -98,12 +144,37 @@
           "diagram": {
             "kind": "figure",
             "title": "Standard entropies at 298 K",
-            "alt": "A bar chart of standard entropies at 298 K: Cu(s) 33, H₂O(l) 70, Br₂(l) 152, H₂O(g) 189 and CO₂(g) 214 J K⁻¹ mol⁻¹. The gases are highest.",
+            "alt": "A bar chart of Entropy in J K⁻¹ mol⁻¹ for each substance. Cu(s): 33, H₂O(l): 70, Br₂(l): 152, H₂O(g): 189, CO₂(g): 214.",
             "brief": {
               "kind": "bar-chart",
-              "x": { "title": "substance", "categories": ["Cu(s)", "H₂O(l)", "Br₂(l)", "H₂O(g)", "CO₂(g)"] },
-              "y": { "title": "S⦵ in J K⁻¹ mol⁻¹", "min": 0, "max": 250, "step": 50 },
-              "series": [{ "name": "standard entropy", "values": [33, 70, 152, 189, 214] }]
+              "x": {
+                "title": "substance",
+                "categories": [
+                  "Cu(s)",
+                  "H₂O(l)",
+                  "Br₂(l)",
+                  "H₂O(g)",
+                  "CO₂(g)"
+                ]
+              },
+              "y": {
+                "title": "Entropy in J K⁻¹ mol⁻¹",
+                "min": 0,
+                "max": 250,
+                "step": 50
+              },
+              "series": [
+                {
+                  "name": "standard entropy",
+                  "values": [
+                    33,
+                    70,
+                    152,
+                    189,
+                    214
+                  ]
+                }
+              ]
             }
           }
         },
@@ -130,7 +201,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The boiling jump is the biggest because the particles go from close together to completely free and far apart."
+          "text": "The boiling jump is far bigger because the particles go from close together to completely free and far apart. So there are many more ways to arrange them and their energy."
         },
         {
           "type": "quick-check",
@@ -153,18 +224,18 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Moles of gas", "text": "Count the moles of gas on each side. More gas on the right means ΔS is **positive**; less means negative.", "why": "Gases have by far the most entropy, so this outweighs everything else." },
-            { "lead": "States", "text": "If no gas changes, look for solids becoming liquids or solutions (positive), or a precipitate forming (negative)." },
+            { "lead": "Moles of gas", "text": "Count the moles of gas on each side. More gas on the right means ΔS is **positive**; less means negative.", "why": "Gases have by far the most entropy, so this outweighs everything else, even a solid being made." },
+            { "lead": "States", "text": "If the moles of gas stay the same, look for solids becoming liquids or solutions (positive), or a precipitate forming (negative)." },
             { "lead": "Particles", "text": "Otherwise, count all the particles. More particles on the right means more arrangements, so ΔS is positive." }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔥", "lead": "CaCO₃(s) → CaO(s) + CO₂(g):", "text": "0 → 1 mol of gas. **Positive**." },
-            { "emoji": "🏭", "lead": "N₂(g) + 3H₂(g) → 2NH₃(g):", "text": "4 → 2 mol of gas. **Negative**." },
+            { "emoji": "🔥", "lead": "CaCO₃(s) → CaO(s) + CO₂(g):", "text": "a solid makes 1 mol of gas. **Positive**." },
+            { "emoji": "🏭", "lead": "N₂(g) + 3H₂(g) → 2NH₃(g):", "text": "4 mol of gas become 2. **Negative**." },
             { "emoji": "⬇️", "lead": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s):", "text": "free ions become an ordered solid. **Negative**." },
-            { "emoji": "🧪", "lead": "[Cu(H₂O)₆]²⁺ + 3en → [Cu(en)₃]²⁺ + 6H₂O:", "text": "4 particles → 7 particles. **Positive**." }
+            { "emoji": "🧪", "lead": "[Cu(H₂O)₆]²⁺ + 3en → [Cu(en)₃]²⁺ + 6H₂O:", "text": "4 particles become 7. **Positive**. (Here en is 1,2-diaminoethane.)" }
           ]
         },
         { "type": "subheading", "text": "Dissolving an ionic solid" },
@@ -230,7 +301,8 @@
         {
           "type": "worked",
           "items": [
-            "2SO₂(g) + O₂(g) → 2SO₃(g). S⦵: SO₂ 248.1, O₂ 205.0, SO₃ 256.7 J K⁻¹ mol⁻¹.",
+            "2SO₂(g) + O₂(g) → 2SO₃(g)",
+            "S⦵ in J K⁻¹ mol⁻¹: 248.1 for SO₂, 205.0 for O₂, 256.7 for SO₃.",
             "Products: 2 × 256.7 = 513.4",
             "Reactants: 2 × 248.1 + 205.0 = 701.2",
             "ΔS⦵ = 513.4 − 701.2 = **−187.8 J K⁻¹ mol⁻¹**",
@@ -242,11 +314,11 @@
           "diagram": {
             "kind": "practice",
             "alt": "Practise calculating the entropy change for a gas reaction, 2A + B → 2C, from new standard entropies each time.",
-            "question": "2A(g) + B(g) → 2C(g). S⦵: A **{a}**, B **{b}**, C **{c}** J K⁻¹ mol⁻¹. Calculate ΔS⦵.",
+            "question": "2A(g) + B(g) → 2C(g). S⦵ in J K⁻¹ mol⁻¹: A **{a}**, B **{b}**, C **{c}**. Calculate ΔS⦵.",
             "variables": [
-              { "id": "a", "min": 150, "max": 250, "step": 1 },
-              { "id": "b", "min": 150, "max": 250, "step": 1 },
-              { "id": "c", "min": 180, "max": 300, "step": 1 }
+              { "id": "a", "min": 195, "max": 250, "step": 1 },
+              { "id": "b", "min": 190, "max": 220, "step": 1 },
+              { "id": "c", "min": 210, "max": 260, "step": 1 }
             ],
             "answer": { "formula": "2*c - 2*a - b", "unit": "J K⁻¹ mol⁻¹", "decimals": 0 },
             "working": [
@@ -264,9 +336,11 @@
         {
           "type": "worked",
           "items": [
-            "H₂(g) + Cl₂(g) → 2HCl(g), ΔS⦵ = +20.0 J K⁻¹ mol⁻¹. S⦵: H₂ 130.6, HCl 186.8.",
+            "H₂(g) + Cl₂(g) → 2HCl(g)",
+            "In J K⁻¹ mol⁻¹, ΔS⦵ is +20.0. S⦵ is 130.6 for H₂ and 186.8 for HCl.",
             "20.0 = 2 × 186.8 − (130.6 + S⦵(Cl₂))",
-            "S⦵(Cl₂) = 373.6 − 130.6 − 20.0 = **223.0 J K⁻¹ mol⁻¹**"
+            "20.0 = 243.0 − S⦵(Cl₂)",
+            "S⦵(Cl₂) = 243.0 − 20.0 = **223.0 J K⁻¹ mol⁻¹**"
           ]
         },
         {
@@ -279,15 +353,15 @@
         },
         {
           "type": "tip",
-          "text": "Write the whole expression with the numbers in before you work it out. One mark scheme gives a mark for the expression alone, so a slip later doesn't cost you everything."
+          "text": "Write the whole expression with the numbers in before you work it out. Mark schemes often give a mark for the expression alone, so a slip later doesn't cost you everything."
         },
         {
           "type": "quick-check",
-          "q": "2Mg(s) + O₂(g) → 2MgO(s). S⦵: Mg 32.7, O₂ 205.0, MgO 26.9 J K⁻¹ mol⁻¹. What is ΔS⦵?",
-          "options": ["−210.8 J K⁻¹ mol⁻¹", "−216.6 J K⁻¹ mol⁻¹", "+216.6 J K⁻¹ mol⁻¹"],
+          "q": "2CO(g) + O₂(g) → 2CO₂(g). S⦵ in J K⁻¹ mol⁻¹: CO 197.7, O₂ 205.0, CO₂ 213.6. What is ΔS⦵?",
+          "options": ["−189.1 J K⁻¹ mol⁻¹", "−173.2 J K⁻¹ mol⁻¹", "+173.2 J K⁻¹ mol⁻¹"],
           "answer": 1,
-          "right": "Right. 2 × 26.9 − (2 × 32.7 + 205.0) = −216.6. The gas is used up, so it is negative.",
-          "wrong": "Not quite. Multiply both Mg and MgO by 2, then take products minus reactants."
+          "right": "Right. 2 × 213.6 − (2 × 197.7 + 205.0) = −173.2. 3 mol of gas become 2, so it is negative.",
+          "wrong": "Not quite. Multiply both CO and CO₂ by 2, then take products minus reactants."
         }
       ]
     }
@@ -306,13 +380,13 @@
       "points": ["ΔS is **negative**.", "2 mol of **gas** become a **solid**: fewer arrangements, less disorder."]
     },
     {
-      "q": "C(s) + H₂O(g) → CO(g) + H₂(g). S⦵ / J K⁻¹ mol⁻¹: C(s) 5.7, H₂O(g) 188.8, CO(g) 197.7, H₂(g) 130.7. Calculate ΔS⦵.",
+      "q": "Calculate ΔS⦵ for C(s) + H₂O(g) → CO(g) + H₂(g) from these values of S⦵, in J K⁻¹ mol⁻¹:\n\nC(s) 5.7\nH₂O(g) 188.8\nCO(g) 197.7\nH₂(g) 130.7",
       "a": "ΔS⦵ = (197.7 + 130.7) − (5.7 + 188.8) = 328.4 − 194.5 = +133.9 J K⁻¹ mol⁻¹.",
       "marks": 2,
       "points": ["(197.7 + 130.7) − (5.7 + 188.8).", "**+133.9 J K⁻¹ mol⁻¹**."]
     },
     {
-      "q": "2NO(g) + O₂(g) → 2NO₂(g) has ΔS⦵ = −146.2 J K⁻¹ mol⁻¹. S⦵: NO 210.8, O₂ 205.0 J K⁻¹ mol⁻¹. Calculate S⦵ of NO₂.",
+      "q": "For 2NO(g) + O₂(g) → 2NO₂(g), ΔS⦵ is −146.2 J K⁻¹ mol⁻¹. S⦵ is 210.8 J K⁻¹ mol⁻¹ for NO and 205.0 J K⁻¹ mol⁻¹ for O₂. Calculate S⦵ of NO₂.",
       "a": "−146.2 = 2S⦵(NO₂) − (2 × 210.8 + 205.0). So 2S⦵(NO₂) = −146.2 + 626.6 = 480.4, and S⦵(NO₂) = 240.2 J K⁻¹ mol⁻¹.",
       "marks": 3,
       "points": ["−146.2 = 2S⦵(NO₂) − (2 × 210.8 + 205.0).", "2S⦵(NO₂) = 480.4.", "S⦵(NO₂) = **240.2 J K⁻¹ mol⁻¹**."]
@@ -336,7 +410,7 @@
       "worked_example": {
         "exemplar_id": "5aa80c4e-08f7-487c-92f8-c20abb27e5ab",
         "source": "OCR jun 2025, Paper 1, Q17(a)(iv)",
-        "question": "Iron(III) oxide can be reduced by carbon monoxide.\n\nFe₂O₃(s) + 3CO(g) ⇌ 2Fe(s) + 3CO₂(g)\n\nStandard entropies, S⦵ / J K⁻¹ mol⁻¹: Fe₂O₃(s) 87, CO(g) 198, CO₂(g) 214.\n\nThe standard entropy change, ΔS⦵, for the forward reaction is +15 J K⁻¹ mol⁻¹.\n\n**Use the data to calculate the standard entropy, S⦵, of Fe.**",
+        "question": "Iron(III) oxide can be reduced by carbon monoxide.\n\nFe₂O₃(s) + 3CO(g) ⇌ 2Fe(s) + 3CO₂(g)\n\nSome standard entropy values, S⦵, are shown in the table.\n\nSubstance | S⦵ / J K⁻¹ mol⁻¹\nFe₂O₃(s) | 87\nCO(g) | 198\nFe(s) | to be calculated\nCO₂(g) | 214\n\nThe standard entropy change, ΔS⦵, for the forward reaction is +15 J K⁻¹ mol⁻¹.\n\n**Use data from the table to calculate the standard entropy, S⦵, of Fe.**",
         "marks": 2,
         "think": [
           "Write ΔS⦵ = products − reactants, with every number in front.",
@@ -381,14 +455,15 @@
               "items": [
                 { "emoji": "🔥", "lead": "Exothermic:", "text": "ΔH is negative, so ΔSsurroundings is **positive**." },
                 { "emoji": "🧊", "lead": "Endothermic:", "text": "ΔH is positive, so ΔSsurroundings is **negative**." },
-                { "emoji": "✅", "lead": "Feasible:", "text": "the reaction can happen when **ΔStotal is positive**." }
+                { "emoji": "✅", "lead": "Feasible:", "text": "the reaction can happen when **ΔStotal is positive**. If it is negative, the reaction isn't feasible, so the reactants are stable at that temperature." }
               ]
             },
             { "type": "subheading", "text": "Burning magnesium at 298 K" },
             {
               "type": "worked",
               "items": [
-                "2Mg(s) + O₂(g) → 2MgO(s), ΔH = −1203.2 kJ mol⁻¹, ΔSsystem = −216.6 J K⁻¹ mol⁻¹.",
+                "2Mg(s) + O₂(g) → 2MgO(s), ΔH = −1203.2 kJ mol⁻¹.",
+                "ΔSsystem = −216.6 J K⁻¹ mol⁻¹",
                 "ΔSsurroundings = −(−1203200) ÷ 298 = +4037.58 J K⁻¹ mol⁻¹",
                 "ΔStotal = −216.6 + 4037.58 = **+3821 J K⁻¹ mol⁻¹**",
                 "Positive, so feasible, even though ΔSsystem is negative."
@@ -440,7 +515,7 @@
       "worked_example": {
         "exemplar_id": "3dc638e0-e890-47f4-a144-a2cde7d71255",
         "source": "EDEXCEL jun 2023, Paper 3, Q10(b)(i)",
-        "question": "Nickel can be purified by passing carbon monoxide over impure nickel at 323 K.\n\nNi(s) + 4CO(g) → Ni(CO)₄(g)    ΔrH⦵ = −191 kJ mol⁻¹\n\nS⦵ / J mol⁻¹ K⁻¹: Ni(s) +29.9, CO(g) +197.6, Ni(CO)₄(g) +313.4.\n\n**Calculate the total entropy change, ΔS⦵total, for this reaction. Include a sign and units in your answer.**",
+        "question": "Nickel can be purified by passing carbon monoxide over impure nickel at 323 K.\n\nNi(s) + 4CO(g) → Ni(CO)₄(g)    ΔrH⦵ = −191 kJ mol⁻¹\n\nSubstance | S⦵ / J mol⁻¹ K⁻¹\nNi(s) | +29.9\nCO(g) | +197.6\nNi(CO)₄(g) | +313.4\n\n**Calculate the total entropy change, ΔS⦵total, for this reaction. Include a sign and units in your answer.**",
         "marks": 5,
         "think": [
           "ΔSsystem: products minus reactants, with 4 × CO.",
@@ -450,7 +525,7 @@
         "answer_points": [
           "ΔSsystem = 313.4 − (4 × 197.6 + 29.9)",
           "ΔSsystem = **−506.9 J mol⁻¹ K⁻¹**",
-          "ΔSsurroundings = −ΔH ÷ T = −(−191000 ÷ 323)",
+          "ΔSsurroundings = −(−191000 ÷ 323)",
           "ΔSsurroundings = **+591.3 J mol⁻¹ K⁻¹**",
           "ΔStotal = 591.3 − 506.9 = **+84.4 J mol⁻¹ K⁻¹**"
         ],
@@ -462,7 +537,7 @@
       "worked_example": {
         "exemplar_id": "9b91d3ca-cad2-4e7a-ab63-bb9c849bc053",
         "source": "CAMBRIDGE mar 2024, Paper 42, Q1(c)(i)",
-        "question": "Potassium iodide slowly oxidises in air.\n\n4KI(s) + 2CO₂(g) + O₂(g) → 2K₂CO₃(s) + 2I₂(s)\n\nS⦵ / J K⁻¹ mol⁻¹: CO₂(g) 213.6, I₂(s) 116.1, K₂CO₃(s) 155.5, KI(s) 106.3, O₂(g) 205.2.\n\n**Calculate the standard entropy change, ΔS⦵, of this reaction.**",
+        "question": "Potassium iodide slowly oxidises in air.\n\n4KI(s) + 2CO₂(g) + O₂(g) → 2K₂CO₃(s) + 2I₂(s)\n\nThe table shows some standard entropies, S⦵.\n\nSubstance | S⦵ / J K⁻¹ mol⁻¹\nCO₂(g) | 213.6\nI₂(s) | 116.1\nK₂CO₃(s) | 155.5\nKI(s) | 106.3\nO₂(g) | 205.2\n\n**Calculate the standard entropy change, ΔS⦵, of this reaction.**",
         "marks": 2,
         "think": [
           "Expect a negative answer: 3 mol of gas are used up and only solids are made.",
@@ -504,6 +579,6 @@
       "9b91d3ca-cad2-4e7a-ab63-bb9c849bc053"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

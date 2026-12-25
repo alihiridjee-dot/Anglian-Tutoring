@@ -62,7 +62,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Solid, liquid and gas",
+            "title": "Solid (A), liquid (B) and gas (C)",
             "alt": "Particles of one substance in three states: in the solid they touch in regular rows; in the liquid they touch but are arranged at random; in the gas they are far apart.",
             "brief": {
               "kind": "particle-diagram",
@@ -252,30 +252,78 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each change of state has a name. Heating causes some changes and cooling causes the others."
+          "text": "Each change of state has a name. In the picture, heating takes you up the left side and cooling brings you down the right side."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Heating takes a substance from solid to liquid by melting, then from liquid to gas by boiling or evaporating.",
-            "stops": [
-              {
-                "emoji": "🧊",
-                "label": "Solid",
-                "word": "Start"
-              },
-              {
-                "emoji": "💧",
-                "label": "Liquid",
-                "word": "Melting"
-              },
-              {
-                "emoji": "♨️",
-                "label": "Gas",
-                "word": "Boiling"
-              }
-            ]
+            "kind": "figure",
+            "title": "Melting, boiling, condensing and freezing",
+            "alt": "A ladder of three states: solid at the bottom, liquid in the middle, gas at the top. Up the left side, melting takes solid to liquid and boiling takes liquid to gas, with heat going in. Down the right side, condensing takes gas to liquid and freezing takes liquid to solid, with heat coming out.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "gas"
+                ],
+                [
+                  "boiling (heat in)",
+                  "condensing (heat out)"
+                ],
+                [
+                  "liquid"
+                ],
+                [
+                  "melting (heat in)",
+                  "freezing (heat out)"
+                ],
+                [
+                  "solid"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "solid",
+                  "to": "melting (heat in)",
+                  "letter": ""
+                },
+                {
+                  "from": "melting (heat in)",
+                  "to": "liquid",
+                  "letter": ""
+                },
+                {
+                  "from": "liquid",
+                  "to": "boiling (heat in)",
+                  "letter": ""
+                },
+                {
+                  "from": "boiling (heat in)",
+                  "to": "gas",
+                  "letter": ""
+                },
+                {
+                  "from": "gas",
+                  "to": "condensing (heat out)",
+                  "letter": ""
+                },
+                {
+                  "from": "condensing (heat out)",
+                  "to": "liquid",
+                  "letter": ""
+                },
+                {
+                  "from": "liquid",
+                  "to": "freezing (heat out)",
+                  "letter": ""
+                },
+                {
+                  "from": "freezing (heat out)",
+                  "to": "solid",
+                  "letter": ""
+                }
+              ]
+            }
           }
         },
         {
@@ -326,7 +374,7 @@
             },
             {
               "lead": "Melting.",
-              "text": "At the melting point they have enough energy to overcome some forces. They leave their fixed positions and the regular pattern breaks up."
+              "text": "At the melting point they have enough energy to overcome some of the forces between them. They leave their fixed positions and the regular pattern breaks up."
             },
             {
               "lead": "Boiling.",
@@ -345,7 +393,7 @@
             {
               "emoji": "🌬️",
               "lead": "Evaporating",
-              "text": "happens only at the surface of a liquid, and it can happen at temperatures below the boiling point. Boiling happens all through the liquid, at the boiling point."
+              "text": "happens only at the surface of a liquid, where the particles with the most energy escape. So it can happen below the boiling point. Boiling happens all through the liquid, at the boiling point."
             },
             {
               "emoji": "💨",
@@ -441,6 +489,11 @@
               "text": "such as methane, have weak forces between the molecules. Little energy overcomes them, so they melt and boil low."
             },
             {
+              "emoji": "🐘",
+              "lead": "Bigger molecules,",
+              "text": "such as iodine, have stronger forces between them than small ones, such as chlorine. More energy is needed, so they melt and boil higher."
+            },
+            {
               "emoji": "🏔️",
               "lead": "Giant structures,",
               "text": "such as silicon dioxide (sand) or sodium chloride, have strong bonds all through. A lot of energy is needed, so they melt high."
@@ -517,6 +570,83 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Follow one example. Hydrogen burns in oxygen to make steam, and then the steam condenses. White circles are hydrogen atoms and black circles are oxygen atoms."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Hydrogen and oxygen (A), steam (B), liquid water (C)",
+            "alt": "Three boxes of particles. A: hydrogen and oxygen gas, four white pairs and two black pairs, far apart. B: steam, four water molecules, each one black and two white circles joined, far apart. C: liquid water, the same four water molecules touching at the bottom of the box.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 4
+                    },
+                    {
+                      "atoms": [
+                        "black",
+                        "black"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "A to B is a chemical change:",
+              "text": "the atoms are rearranged to make new molecules."
+            },
+            {
+              "emoji": "💧",
+              "lead": "B to C is a physical change:",
+              "text": "the water molecules stay the same and only move closer together."
+            }
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
@@ -579,19 +709,22 @@
           "text": "Given a melting point and a boiling point, you can predict the state at any temperature."
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Below the melting point:",
-              "text": "solid."
+              "emoji": "🧊",
+              "lead": "Below the melting point",
+              "text": "the substance is a **solid**."
             },
             {
-              "lead": "Between the melting and boiling points:",
-              "text": "liquid."
+              "emoji": "💧",
+              "lead": "Between the melting point and the boiling point",
+              "text": "it is a **liquid**."
             },
             {
-              "lead": "Above the boiling point:",
-              "text": "gas."
+              "emoji": "♨️",
+              "lead": "Above the boiling point",
+              "text": "it is a **gas**."
             }
           ]
         },
@@ -609,8 +742,12 @@
           ]
         },
         {
+          "type": "tip",
+          "text": "Take care with negative temperatures: the number closer to zero is the warmer one. Ammonia melts at −78 °C and boils at −33 °C, so it is a liquid at −50 °C. At room temperature, about 20 °C, it is a gas."
+        },
+        {
           "type": "quick-check",
-          "q": "Sulfur melts at 115 °C and boils at 445 °C. What state is it in at 500 °C?",
+          "q": "Sulfur melts at 115 °C and boils at 445 °C. At 500 °C, what state is it in?",
           "options": [
             "Gas",
             "Liquid",
@@ -720,8 +857,7 @@
       "a": "Any two: it shows no forces between particles; real particles are not all spheres, solid or the same size; it does not show particle size compared with the spaces between them.",
       "marks": 2,
       "points": [
-        "Any two from:",
-        "It shows **no forces** between particles.",
+        "Any two of these: it shows **no forces** between particles.",
         "Real particles are not all **solid spheres** of the same size.",
         "It does not show the **size** of particles compared with the **spaces** between them."
       ]
@@ -773,7 +909,7 @@
                 {
                   "emoji": "⚛️",
                   "lead": "One atom or molecule",
-                  "text": "cannot melt or boil. Melting and boiling are about how many particles are arranged and held together."
+                  "text": "cannot melt or boil. A melting point or a boiling point depends on the forces between a large number of particles."
                 }
               ]
             },
@@ -810,13 +946,12 @@
           "Give both arrangement and movement, before and after."
         ],
         "answer_points": [
-          "Any three from:",
           "In the solution the ions are **moving freely**.",
           "In the solution the ions are **randomly arranged**.",
           "In the solid the ions are **fixed**, only vibrating.",
           "In the solid the ions are in a **regular arrangement** (a lattice)."
         ],
-        "tip": "Atoms, ions or particles are all fine, but calling them molecules loses a mark once."
+        "tip": "Any three of these score. Atoms, ions or particles are all fine, but calling them molecules loses a mark once."
       }
     },
     "ocr": {
@@ -837,14 +972,13 @@
           "Arrangement: regular and close, then random and far apart."
         ],
         "answer_points": [
-          "Any three from:",
           "Particles **move faster** in the gas (slower in the solid).",
           "Particles have **more energy** in the gas.",
           "Particles are **further apart** in the gas (closer in the solid).",
           "Particles are arranged **more randomly** in the gas (regularly in the solid).",
           "**Forces** between particles are weaker in the gas."
         ],
-        "tip": "Every point must compare: \"faster in the gas\", not just \"they move\"."
+        "tip": "Any three of these score. Every point must compare: \"faster in the gas\", not just \"they move\"."
       },
       "extra": [
         {
@@ -875,6 +1009,48 @@
                   "emoji": "📋",
                   "lead": "Read the right row:",
                   "text": "when a table gives values at several pressures, use the row for the pressure in the question."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Here is water at two pressures. Normal air pressure is about 0.1 MPa."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Pressure",
+                "Melting point",
+                "Boiling point",
+                "Sublimation point"
+              ],
+              "rows": [
+                [
+                  "0.1 MPa",
+                  "0 °C",
+                  "100 °C",
+                  "none"
+                ],
+                [
+                  "0.0001 MPa",
+                  "none",
+                  "none",
+                  "−20 °C"
+                ]
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💧",
+                  "lead": "At 0.1 MPa and 50 °C",
+                  "text": "water is a liquid, because 50 °C is between its melting and boiling points."
+                },
+                {
+                  "emoji": "❄️",
+                  "lead": "At 0.0001 MPa",
+                  "text": "it is never a liquid. It is ice below −20 °C and a gas above it."
                 }
               ]
             },
@@ -1036,7 +1212,7 @@
                 {
                   "emoji": "🌡️",
                   "lead": "(Supplement) Hotter gas:",
-                  "text": "particles move faster and hit the walls more often and harder. In a fixed volume the pressure rises; at a fixed pressure the volume grows."
+                  "text": "particles move faster and hit the walls more often and harder. These hits cause the gas's pressure, so in a fixed volume the pressure rises. At a fixed pressure the volume grows."
                 },
                 {
                   "emoji": "🗜️",
@@ -1070,13 +1246,12 @@
           "Three marks: give three separate facts."
         ],
         "answer_points": [
-          "Any three from:",
           "The particles are **close together** (touching).",
           "The particles are **regularly arranged** (a lattice).",
           "The particles **do not move around**.",
           "The particles **vibrate** about a fixed position."
         ],
-        "tip": "Fixed shape and fixed volume are properties of the solid, not of its particles, so they score nothing here."
+        "tip": "Any three of these score. Fixed shape and fixed volume are properties of the solid, not of its particles, so they score nothing here."
       }
     }
   },
@@ -1111,6 +1286,6 @@
       "c4580db5-7379-4c54-bc95-9fbc5093b075"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-23"
   }
 }

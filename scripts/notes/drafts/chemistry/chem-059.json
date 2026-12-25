@@ -3,7 +3,7 @@
   "concept_id": "chem-059",
   "subject": "chemistry",
   "title": "Exothermic and endothermic reactions",
-  "key_idea": "Energy is never made or lost in a reaction. An **exothermic** reaction transfers energy to the surroundings, so their temperature rises. An **endothermic** reaction takes in energy from the surroundings, so their temperature falls.",
+  "key_idea": "Energy is never made or lost in a reaction. An **exothermic** reaction transfers heat energy to the surroundings, so their temperature rises. An **endothermic** reaction takes in heat energy from the surroundings, so their temperature falls.",
   "sections": [
     {
       "heading": "Start here",
@@ -26,8 +26,8 @@
           "type": "definitions",
           "items": [
             { "term": "Surroundings", "meaning": "Everything around the reacting chemicals: the water they are in, the container and the air." },
-            { "term": "Exothermic", "meaning": "A reaction that transfers energy to the surroundings, so their temperature rises." },
-            { "term": "Endothermic", "meaning": "A reaction that takes in energy from the surroundings, so their temperature falls." }
+            { "term": "Exothermic", "meaning": "A reaction that gives out **heat energy** (thermal energy) to the surroundings, so their temperature rises." },
+            { "term": "Endothermic", "meaning": "A reaction that takes in **heat energy** (thermal energy) from the surroundings, so their temperature falls." }
           ]
         },
         {
@@ -109,6 +109,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Here are the two types side by side."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
@@ -153,7 +157,103 @@
         },
         {
           "type": "paragraph",
-          "text": "Dissolving salts, neutralisation, displacement and precipitation reactions can all be measured this way. The practical itself is in its own note."
+          "text": "The graph shows why. The temperature rises or falls while the chemicals react. Then the mixture drifts back to room temperature, as it loses heat to the air or gains heat from it. A late reading misses the biggest change."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two reactions that start at 24 °C",
+            "alt": "Temperature in °C against time in minutes. Both lines start at 24 °C. The exothermic line rises to its highest, 30 °C, at 2 minutes, then falls slowly. The endothermic line falls to its lowest, 19.5 °C, at 2 minutes, then rises slowly.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in minutes",
+                "min": 0,
+                "max": 6,
+                "step": 1
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 16,
+                "max": 40,
+                "step": 4
+              },
+              "series": [
+                {
+                  "name": "exothermic",
+                  "points": [
+                    [
+                      0,
+                      24
+                    ],
+                    [
+                      1,
+                      29
+                    ],
+                    [
+                      2,
+                      30
+                    ],
+                    [
+                      3,
+                      29.4
+                    ],
+                    [
+                      4,
+                      28.8
+                    ],
+                    [
+                      5,
+                      28.3
+                    ],
+                    [
+                      6,
+                      27.8
+                    ]
+                  ]
+                },
+                {
+                  "name": "endothermic",
+                  "points": [
+                    [
+                      0,
+                      24
+                    ],
+                    [
+                      1,
+                      20.3
+                    ],
+                    [
+                      2,
+                      19.5
+                    ],
+                    [
+                      3,
+                      19.8
+                    ],
+                    [
+                      4,
+                      20.1
+                    ],
+                    [
+                      5,
+                      20.4
+                    ],
+                    [
+                      6,
+                      20.7
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Dissolving salts, neutralisation, displacement and precipitation reactions can all be measured this way."
         },
         {
           "type": "equation",
@@ -165,6 +265,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The sign of the change tells you the type of reaction."
+        },
+        {
           "type": "table",
           "columns": ["The temperature", "Sign of the change", "Type of reaction"],
           "rows": [
@@ -172,6 +276,10 @@
             ["Falls", "Negative (−)", "Endothermic"],
             ["Stays the same", "Zero", "No energy change"]
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the endothermic reaction from the graph on a thermometer, first before mixing and then at its coldest."
         },
         {
           "type": "diagram",
@@ -186,14 +294,26 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "End temperature: 19.5 °C",
-            "alt": "The same thermometer scale with the liquid at 19.5 °C, the end temperature.",
-            "brief": { "kind": "scale-reading", "instrument": "thermometer", "min": 18, "max": 26, "step": 1, "minor": 2, "readings": [19.5], "unit": "°C" }
+            "title": "Lowest temperature: 19.5 °C",
+            "alt": "The same thermometer scale with the liquid at 19.5 °C, the lowest temperature reached.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "thermometer",
+              "min": 18,
+              "max": 26,
+              "step": 1,
+              "minor": 2,
+              "readings": [
+                19.5
+              ],
+              "unit": "°C"
+            }
           }
         },
         {
           "type": "worked",
           "items": [
+            "What is the temperature change, and what type of reaction is it?",
             "Initial temperature 24.0 °C, final temperature 19.5 °C",
             "Change = 19.5 − 24.0 = **−4.5 °C**",
             "The sign is negative, so the temperature fell: the reaction is **endothermic**"
@@ -206,7 +326,7 @@
             "alt": "Work out a temperature change with its sign, then say which type of reaction it is.",
             "question": "A mixture starts at **{T1} °C** and ends at **{T2} °C**. Work out the temperature change, with its sign.",
             "variables": [
-              { "id": "T1", "min": 18, "max": 24, "step": 0.5 },
+              { "id": "T1", "min": 18, "max": 24, "step": 1 },
               { "id": "T2", "min": 11.5, "max": 33.5, "step": 1 }
             ],
             "answer": { "formula": "T2 - T1", "unit": "°C", "decimals": 1 },
@@ -219,7 +339,7 @@
         },
         {
           "type": "tip",
-          "text": "Always write the sign and the unit, such as −3.5 °C. A bigger change, either way, means more energy was transferred."
+          "text": "Always write the sign and the unit, such as −3.5 °C. In the same amount of solution, a bigger change either way means more energy was transferred."
         },
         {
           "type": "quick-check",
@@ -315,15 +435,18 @@
     },
     {
       "q": "Explain why a self-heating can uses an exothermic reaction, not an endothermic one.",
-      "a": "An exothermic reaction gives out energy to its surroundings, which here is the food. An endothermic reaction would take energy from the food and cool it.",
+      "a": "An exothermic reaction gives out heat energy to its surroundings, which here is the food. An endothermic reaction would take heat energy from the food and cool it.",
       "marks": 2,
-      "points": ["Exothermic reactions **give out** energy, which heats the food", "An endothermic reaction would **take in** energy and cool it"]
+      "points": [
+        "Exothermic reactions **give out** heat energy, which warms the food",
+        "An endothermic reaction would **take in** heat energy and cool it"
+      ]
     },
     {
       "q": "Why does the temperature of the mixture rise when an acid neutralises an alkali?",
-      "a": "Neutralisation is exothermic. Energy is transferred from the reacting chemicals to the surroundings, the solution, so it gets hotter.",
+      "a": "Neutralisation is exothermic. Heat energy is transferred from the reacting chemicals to the surroundings, the solution, so it gets hotter.",
       "marks": 2,
-      "points": ["Neutralisation is **exothermic**", "Energy is transferred **to the surroundings** (the solution)"]
+      "points": ["Neutralisation is **exothermic**", "Heat energy is transferred **to the surroundings** (the solution)"]
     }
   ],
   "boards": {
@@ -332,7 +455,7 @@
       "worked_example": {
         "exemplar_id": "da1d197b-16ad-403d-830b-fe2ed54ffd62",
         "source": "AQA jun 2018, Paper 1 (H), Q05.2",
-        "question": "A student investigated the temperature change in displacement reactions between metals and copper sulfate solution.\n\nThe table shows the student's results.\n\nCopper: temperature increase 0 °C\nIron: temperature increase 13 °C\nMagnesium: temperature increase 43 °C\nZinc: temperature increase 17 °C\n\nThe student concluded that the reactions between the metals and copper sulfate solution are endothermic.\n\n**Give one reason why this conclusion is not correct.**",
+        "question": "A student investigated the temperature change in displacement reactions between metals and copper sulfate solution.\n\nThe table shows the student's results.\n\nMetal | Temperature increase in °C\nCopper | 0\nIron | 13\nMagnesium | 43\nZinc | 17\n\nThe student concluded that the reactions between the metals and copper sulfate solution are endothermic.\n\n**Give one reason why this conclusion is not correct.**",
         "marks": 1,
         "think": [
           "What does the temperature do in the results?",
@@ -347,7 +470,7 @@
       "worked_example": {
         "exemplar_id": "bb97208e-6277-4893-a91c-c1af037d7644",
         "source": "EDEXCEL jun 2024, Paper 2 (F), Q4(b)(iv)",
-        "question": "In an experiment, a salt is dissolved in water and the temperature change is measured.\n\nFour different salts, P, Q, R and S, are dissolved in water. The table shows the starting temperature of the water and the final temperature of the solution after the salt dissolves.\n\nSalt P: starting 20.0 °C, final 22.4 °C, change +2.4 °C\nSalt Q: starting 20.0 °C, final 19.5 °C, change −0.5 °C\nSalt R: starting 20.0 °C, final 23.0 °C\nSalt S: starting 20.0 °C, final 18.5 °C\n\n**Work out the temperature changes when salt R and salt S dissolve.**\n\n**State which salt absorbs the most heat energy when it dissolves.**",
+        "question": "In an experiment, a salt is dissolved in water and the temperature change is measured.\n\nFour different salts, P, Q, R and S, are dissolved in water. The table shows the starting temperature of the water and the final temperature of the solution after the salt dissolves.\n\nSalt | Starting temperature in °C | Final temperature in °C | Temperature change in °C\nSalt P | 20.0 | 22.4 | +2.4\nSalt Q | 20.0 | 19.5 | −0.5\nSalt R | 20.0 | 23.0 | ______\nSalt S | 20.0 | 18.5 | ______\n\n**Work out the temperature changes when salt R and salt S dissolve.**\n\n**State which salt absorbs the most heat energy when it dissolves.**",
         "marks": 4,
         "think": [
           "Change = final − initial, with a sign, as for P and Q.",
@@ -367,7 +490,7 @@
       "worked_example": {
         "exemplar_id": "17f70d70-88a8-4435-b55f-b5afb3dac3c0",
         "source": "OCR sample null, Paper 1, Q16(a)",
-        "question": "Phil investigates some exothermic and endothermic reactions. He measures the temperature changes during some chemical reactions. The table shows his results.\n\nReaction A: 15 °C at start, 25 °C at end, change +10 °C\nReaction B: 15 °C at start, 15 °C at end, change 0 °C\nReaction C: 18 °C at start, 15 °C at end, change −3 °C\nReaction D: 15 °C at start, 20 °C at end, change +5 °C\n\n**What can you conclude about the type of energy change in each reaction?**\n\n**Explain your answer.**",
+        "question": "Phil investigates some exothermic and endothermic reactions. He measures the temperature changes during some chemical reactions. The table shows his results.\n\nReaction | Temperature at start (°C) | Temperature at end (°C) | Temperature change (°C)\nReaction A | 15 | 25 | +10\nReaction B | 15 | 15 | 0\nReaction C | 18 | 15 | −3\nReaction D | 15 | 20 | +5\n\n**What can you conclude about the type of energy change in each reaction?**\n\n**Explain your answer.**",
         "marks": 4,
         "think": [
           "Look at the sign of each change.",
@@ -397,8 +520,8 @@
         ],
         "answer_points": [
           "Use a **known mass** of sodium hydrogencarbonate",
-          "Use a **known volume** of each acid, measured with a measuring cylinder",
-          "Do it in a named container, such as a **polystyrene cup**",
+          "Use the same **known volume** of each acid",
+          "Name the apparatus: react them in a **polystyrene cup**, and measure the acid with a **measuring cylinder**",
           "Measure the **temperature of the acid** before mixing",
           "Add the solid and **stir**",
           "Measure the **temperature after the reaction**",
@@ -431,7 +554,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "6c7a26d7-db6c-4d9f-a19c-85292604c7e5",
       "f66f3609-f421-43f7-b036-2e5ff458a849",

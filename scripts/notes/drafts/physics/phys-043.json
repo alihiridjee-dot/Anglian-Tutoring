@@ -3,7 +3,7 @@
   "concept_id": "phys-043",
   "subject": "physics",
   "title": "Scalars and vectors",
-  "key_idea": "A **scalar** has size only. A **vector** has size and direction. Distance and speed are scalars; displacement, velocity and force are vectors. A vector is drawn as an arrow: its length shows the size and it points in the direction.",
+  "key_idea": "A **scalar** has size only. A **vector** has size and direction. Distance and speed are scalars; displacement, velocity and force are vectors. A vector is drawn as an arrow: its length shows the size, and it points the way the vector acts.",
   "sections": [
     {
       "heading": "Start here",
@@ -51,7 +51,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Many quantities come in pairs: a scalar, and a vector that adds a direction to it."
+          "text": "Many quantities come in pairs that are easy to mix up. One of each pair is a scalar and the other is a vector."
         },
         {
           "type": "diagram",
@@ -62,20 +62,20 @@
             "rows": [
               { "feature": "How far", "values": ["Distance", "Displacement"] },
               { "feature": "How fast", "values": ["Speed", "Velocity"] },
-              { "feature": "How heavy", "values": ["Mass (kg)", "Weight (N)"] }
+              { "feature": "Mass and weight", "values": ["Mass (kg)", "Weight (N)"] }
             ]
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "📏", "lead": "Other scalars:", "text": "**energy**, **time** and **temperature**. None of them points anywhere." },
-            { "emoji": "➡️", "lead": "Other vectors:", "text": "**force**, **acceleration** and **momentum**. Each acts or moves in a direction." }
+            { "emoji": "📏", "lead": "Other scalars:", "text": "**energy**, **time** and **temperature**, and also power, charge and density. None of them points anywhere." },
+            { "emoji": "➡️", "lead": "Other vectors:", "text": "**force**, **acceleration** and **momentum**. Each one has a direction." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Every force is a vector, so weight, friction and air resistance are all vectors. A quick test: if \"which way?\" makes sense, it's a vector."
+          "text": "Every force is a vector, so weight, friction and air resistance are all vectors. A quick test: does a full answer have to say which way? If so, it's a vector."
         },
         {
           "type": "diagram",
@@ -123,7 +123,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Motion uses two of the pairs. The vector in each pair cares where you end up, not just how much ground you covered."
+          "text": "Motion uses two of the pairs: distance and displacement, then speed and velocity. In each pair, the vector is the one with a direction."
         },
         {
           "type": "rows",
@@ -133,6 +133,69 @@
             { "emoji": "⏱️", "lead": "Speed:", "text": "how fast you move. A **scalar**." },
             { "emoji": "🧭", "lead": "Velocity:", "text": "**speed in a stated direction**. A vector." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a walk round three sides of a field, seen from above. The distance is 40 + 100 + 40 = 180 m. The displacement is 100 m east. Go back to the start and your displacement is **zero**, however far you walked."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Round the field: path and displacement",
+            "alt": "A walk seen from above. The path goes 40 m north, 100 m east and 40 m south. A straight dashed line from its start to its finish shows the displacement, 100 m east.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "metres east",
+                "min": -20,
+                "max": 120,
+                "step": 20
+              },
+              "y": {
+                "title": "metres north",
+                "min": -20,
+                "max": 80,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "path",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      40
+                    ],
+                    [
+                      100,
+                      40
+                    ],
+                    [
+                      100,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "displacement",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      100,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "worked",
@@ -157,7 +220,7 @@
         {
           "type": "quick-check",
           "q": "A swimmer swims 50 m down the pool, then turns and swims 20 m back. What is her displacement?",
-          "options": ["30 m from the start", "70 m from the start", "50 m from the start"],
+          "options": ["30 m down the pool", "70 m down the pool", "50 m down the pool"],
           "answer": 0,
           "right": "Right. 50 − 20 = 30 m, in the direction she first swam. Her distance, though, is 70 m.",
           "wrong": "Not quite. Displacement only compares the start and the finish."
@@ -297,7 +360,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) Your course asks you to explain, with examples, that motion in a circle at a constant speed has a changing velocity."
+              "text": "Your course asks you to explain, with examples, that motion in a circle at a constant speed has a changing velocity."
             },
             {
               "type": "rows",
@@ -398,18 +461,43 @@
             {
               "type": "worked",
               "items": [
-                "A crate is pulled with 5 N east and 12 N north.",
-                "R² = 5² + 12² = 25 + 144 = 169",
-                "R = √169 = **13 N**"
+                "A crate is pulled with 12 N east and 5 N north.",
+                "R² = 12² + 5² = 144 + 25 = 169",
+                "R = √169 = **13 N**",
+                "For the direction, call the angle from east θ: tan θ = 5 ÷ 12 = 0.417, so θ = **22.6°**"
               ]
             },
             {
+              "type": "paragraph",
+              "text": "In the picture both pulls start at the crate. The dashed line on the right is the 5 N pull again, moved to the tip of the 12 N pull. That makes the triangle."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Adding a (12 N east) and b (5 N north)",
+                "alt": "Two force arrows from one point: a, 12 N to the east, and b, 5 N to the north. Dashed lines complete the rectangle, and the resultant, 13 N, is its diagonal, at 22.6° from east.",
+                "brief": {
+                  "kind": "vector-diagram",
+                  "setup": "resolve",
+                  "symbol": "R",
+                  "size": 13,
+                  "angle": 22.6,
+                  "letters": {
+                    "horizontal": "a",
+                    "vertical": "b"
+                  }
+                }
+              }
+            },
+            { "type": "subheading", "text": "Or draw it to scale" },
+            {
               "type": "steps",
               "items": [
-                { "lead": "Choose a scale", "text": "For example, 1 cm for 1 N.", "why": "A big drawing measures more accurately." },
-                { "lead": "Draw nose to tail", "text": "5 cm east, then 12 cm north from its tip, with a right angle between them." },
-                { "lead": "Draw the resultant", "text": "From the start to the end, with an arrow. Measure it: 13 cm, so 13 N." },
-                { "lead": "Measure the angle", "text": "Use a protractor to give the direction, such as the angle from north.", "why": "A vector answer needs its direction as well as its size." }
+                { "lead": "Choose a scale", "text": "Let 1 cm stand for 1 N, for example.", "why": "A big drawing measures more accurately." },
+                { "lead": "Draw nose to tail", "text": "Draw 12 cm east, then 5 cm north from its tip, with a right angle between them." },
+                { "lead": "Draw the resultant", "text": "Draw an arrow from the start of the first to the end of the second. It measures 13 cm, so the resultant is 13 N." },
+                { "lead": "Measure the angle", "text": "Use a protractor to find the direction. Here it is about 23° from east.", "why": "A vector answer needs its direction as well as its size." }
               ]
             },
             {
@@ -465,7 +553,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "ab8d07a6-d0a9-4065-937f-08f668332dbb",
       "c882c9fd-d41e-4082-8163-d314075073bd",

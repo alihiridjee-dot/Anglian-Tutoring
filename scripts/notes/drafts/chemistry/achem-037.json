@@ -54,7 +54,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "To find the acid and the base, follow the H⁺. The species that loses it is the acid. The species that gains it is the base."
+          "text": "To find the acid and the base, follow the H⁺. The species (molecule or ion) that loses it is the acid. The species that gains it is the base."
         },
         {
           "type": "diagram",
@@ -69,22 +69,47 @@
           }
         },
         {
-          "type": "rows",
-          "items": [
+          "type": "equation",
+          "label": "Hydrogen cyanide, an acid, in water",
+          "formula": "HCN + H₂O ⇌ CN⁻ + H₃O⁺",
+          "arrows": [
             {
-              "emoji": "💧",
-              "lead": "An acid in water:",
-              "text": "HCN + H₂O ⇌ CN⁻ + H₃O⁺. HCN donates H⁺, so it is the acid. Water accepts it, so here water is the base."
+              "point": "HCN",
+              "label": "Acid: donates H⁺"
             },
             {
-              "emoji": "🐟",
-              "lead": "A base in water:",
-              "text": "CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻. Methylamine accepts H⁺. Water donates it, so here water is the acid."
+              "point": "H₂O",
+              "label": "Base: accepts H⁺"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Methylamine, a base, in water",
+          "formula": "CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻",
+          "arrows": [
+            {
+              "point": "CH₃NH₂",
+              "label": "Base: accepts H⁺"
             },
             {
-              "emoji": "🧂",
-              "lead": "No water needed:",
-              "text": "HCl(g) + NH₃(g) → NH₄Cl(s). Hydrogen chloride donates H⁺ to the ammonia molecule."
+              "point": "H₂O",
+              "label": "Acid: donates H⁺"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "No water needed",
+          "formula": "HCl(g) + NH₃(g) → NH₄Cl(s)",
+          "arrows": [
+            {
+              "point": "HCl(g)",
+              "label": "Acid: donates H⁺"
+            },
+            {
+              "point": "NH₃(g)",
+              "label": "Base: accepts H⁺"
             }
           ]
         },
@@ -92,6 +117,137 @@
         {
           "type": "paragraph",
           "text": "H⁺ has no electrons at all. To hold on to it, the base must give it a **lone pair** of electrons, forming a new dative covalent bond. That is why N in amines and O in water and OH⁻ can act as bases."
+        },
+        {
+          "type": "subheading",
+          "text": "Which H an acid gives away"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ethanoic acid has four H atoms but donates only one. Oxygen is much more electronegative than hydrogen, so the O–H bond, A, is polar and its H can leave as H⁺. The C–H bonds, such as B, are hardly polar."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ethanoic acid, CH₃COOH",
+            "alt": "A displayed formula of a molecule, made of hydrogen, carbon and oxygen atoms joined by single and double bonds. Letters A and B mark two bonds.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                {
+                  "symbol": "H",
+                  "cell": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "symbol": "C",
+                  "cell": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "O",
+                  "cell": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "O",
+                  "cell": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    4,
+                    1
+                  ]
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "letter": "B"
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    1,
+                    4
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 2
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 1,
+                  "letter": "A"
+                }
+              ],
+              "polymer": null
+            }
+          }
         },
         { "type": "subheading", "text": "Which arrow to use" },
         {
@@ -105,7 +261,7 @@
             {
               "emoji": "🔁",
               "lead": "Transfer goes both ways:",
-              "text": "use ⇌. With a weak acid the products can pass the proton back, so you get an **equilibrium**."
+              "text": "use ⇌. A weak acid only **partially dissociates** in water. The products can pass the proton back, so you get an **equilibrium**."
             }
           ]
         },
@@ -140,27 +296,49 @@
           "items": [
             {
               "lead": "Find the acid on the left.",
-              "text": "It is the one that loses H⁺. Label it A1."
+              "text": "The acid is the species that loses H⁺. Label it A1."
             },
             {
-              "lead": "Find what it becomes on the right.",
-              "text": "That is its conjugate base, B1. It has one H fewer and a charge one lower."
+              "lead": "Find the acid's partner on the right.",
+              "text": "The acid's conjugate base is B1. It has one H fewer and a charge one lower."
             },
             {
               "lead": "Find the base on the left.",
-              "text": "It gains H⁺. Label it B2."
+              "text": "The base is the species that gains H⁺. Label it B2."
             },
             {
-              "lead": "Find what it becomes on the right.",
-              "text": "That is its conjugate acid, A2. Every acid–base equilibrium has **two pairs**.",
+              "lead": "Find the base's partner on the right.",
+              "text": "The base's conjugate acid is A2. Every acid–base equilibrium has **two pairs**.",
               "why": "Schemes mark the labels: each A must sit with the B it turns into."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The two pairs labelled",
+          "formula": "HCN + H₂O ⇌ CN⁻ + H₃O⁺",
+          "arrows": [
+            {
+              "point": "HCN",
+              "label": "A1"
+            },
+            {
+              "point": "H₂O",
+              "label": "B2"
+            },
+            {
+              "point": "CN⁻",
+              "label": "B1"
+            },
+            {
+              "point": "H₃O⁺",
+              "label": "A2"
             }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "HCN + H₂O ⇌ CN⁻ + H₃O⁺",
             "HCN loses H⁺ to become CN⁻: **HCN is A1, CN⁻ is B1**",
             "H₂O gains H⁺ to become H₃O⁺: **H₂O is B2, H₃O⁺ is A2**",
             "The pairs are HCN / CN⁻ and H₃O⁺ / H₂O"
@@ -218,19 +396,30 @@
           "text": "An ion that still has an H⁺ to give, and a lone pair to take one, can do both. The hydrogensulfite ion, HSO₃⁻, is one."
         },
         {
-          "type": "rows",
-          "items": [
+          "type": "equation",
+          "label": "Meeting a base",
+          "formula": "HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O",
+          "arrows": [
             {
-              "emoji": "🙌",
-              "lead": "Meeting a base:",
-              "text": "HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O. HSO₃⁻ donates H⁺, so here it is an **acid**."
-            },
-            {
-              "emoji": "🧤",
-              "lead": "Meeting an acid:",
-              "text": "HSO₃⁻ + H₃O⁺ → H₂SO₃ + H₂O. HSO₃⁻ accepts H⁺, so here it is a **base**."
+              "point": "HSO₃⁻",
+              "label": "Donates H⁺: an acid"
             }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Meeting an acid",
+          "formula": "HSO₃⁻ + H₃O⁺ → H₂SO₃ + H₂O",
+          "arrows": [
+            {
+              "point": "HSO₃⁻",
+              "label": "Accepts H⁺: a base"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So HSO₃⁻ is in two conjugate pairs: H₂SO₃ / HSO₃⁻ and HSO₃⁻ / SO₃²⁻. Any acid with two protons to give, such as H₂SO₄, gives them up one at a time like this."
         },
         { "type": "subheading", "text": "Two acids mixed" },
         {
@@ -238,10 +427,25 @@
           "text": "When two acids are mixed, the **stronger acid** donates a proton. The weaker acid is forced to accept it, so it acts as a **base**."
         },
         {
+          "type": "equation",
+          "label": "Sulfuric acid mixed with nitric acid",
+          "formula": "H₂SO₄ + HNO₃ ⇌ HSO₄⁻ + H₂NO₃⁺",
+          "arrows": [
+            {
+              "point": "H₂SO₄",
+              "label": "Stronger acid"
+            },
+            {
+              "point": "HNO₃",
+              "label": "Weaker acid, so the base here"
+            }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
             "Sulfuric acid is a stronger acid than nitric acid.",
-            "H₂SO₄ donates H⁺ to HNO₃: H₂SO₄ + HNO₃ ⇌ HSO₄⁻ + H₂NO₃⁺",
+            "So H₂SO₄ donates H⁺, and HNO₃ has to accept it.",
             "H₂SO₄ (A1) becomes HSO₄⁻ (B1)",
             "HNO₃ (B2) becomes H₂NO₃⁺ (A2)"
           ]
@@ -326,27 +530,46 @@
               "text": "All acids react the same way because they all give H⁺(aq). Ionic equations show just the H⁺ and what it reacts with, leaving out spectator ions."
             },
             {
-              "type": "rows",
-              "items": [
+              "type": "equation",
+              "label": "With a metal",
+              "formula": "Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g)",
+              "arrows": [
                 {
-                  "emoji": "🔩",
-                  "lead": "With a metal:",
-                  "text": "Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g). This is redox: H⁺ is **reduced** to H₂."
-                },
+                  "point": "2H⁺(aq)",
+                  "label": "Reduced to H₂, so this is redox"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "With a metal oxide",
+              "formula": "CuO(s) + 2H⁺(aq) → Cu²⁺(aq) + H₂O(l)",
+              "arrows": [
                 {
-                  "emoji": "🟫",
-                  "lead": "With a metal oxide:",
-                  "text": "CuO(s) + 2H⁺(aq) → Cu²⁺(aq) + H₂O(l). The oxide ion accepts the protons."
-                },
+                  "point": "CuO(s)",
+                  "label": "Its oxide ion accepts H⁺"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "With an alkali",
+              "formula": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+              "arrows": [
                 {
-                  "emoji": "🧴",
-                  "lead": "With an alkali:",
-                  "text": "H⁺(aq) + OH⁻(aq) → H₂O(l). OH⁻ accepts the proton."
-                },
+                  "point": "OH⁻(aq)",
+                  "label": "The hydroxide ion accepts H⁺"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "With a carbonate",
+              "formula": "CO₃²⁻(aq) + 2H⁺(aq) → H₂O(l) + CO₂(g)",
+              "arrows": [
                 {
-                  "emoji": "🫧",
-                  "lead": "With a carbonate:",
-                  "text": "CO₃²⁻(aq) + 2H⁺(aq) → H₂O(l) + CO₂(g). The carbonate ion accepts the protons."
+                  "point": "CO₃²⁻(aq)",
+                  "label": "The carbonate ion accepts H⁺"
                 }
               ]
             },
@@ -374,7 +597,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Only the H on the O–H group of a carboxylic acid is donated, so CH₃COOH is monobasic even though it has four H atoms."
+              "text": "CH₃COOH is monobasic because it donates only the H of its O–H group. Ethanedioic acid has two of these groups, so it is dibasic."
             },
             {
               "type": "quick-check",
@@ -423,7 +646,53 @@
           "Stage 2: **HSO₄⁻ ⇌ SO₄²⁻ + H⁺** (or with H₂O forming H₃O⁺)"
         ],
         "tip": "The arrows carry the marks: stage 1 is not allowed with ⇌, and stage 2 is not allowed with →."
-      }
+      },
+      "extra": [
+        {
+          "heading": "Why some acids are stronger",
+          "stop": {
+            "emoji": "💪",
+            "word": "Pull on the O–H"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Carboxylic acids are weak acids, but some dissociate more than others. The group beside the COOH decides. It pulls or pushes the electrons in the O–H bond, which is called the **inductive effect**."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧲",
+                  "lead": "Electron-withdrawing groups:",
+                  "text": "an electronegative atom such as Cl draws electrons away from the O–H bond. The two O atoms of a second COOH group, as in ethanedioic acid, do the same. The bond becomes **more polar**, with its H more δ+."
+                },
+                {
+                  "emoji": "👐",
+                  "lead": "Electron-pushing groups:",
+                  "text": "an alkyl group such as CH₃ pushes electrons towards the O–H bond, so it is **less polar**."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The more δ+ the H is, the more easily it leaves as H⁺. More molecules dissociate, so the acid is **stronger**. That is why chloroethanoic acid and ethanedioic acid are both stronger than ethanoic acid."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which of these is the strongest acid?",
+              "options": [
+                "CH₃COOH",
+                "CH₂FCOOH",
+                "C₂H₅COOH"
+              ],
+              "answer": 1,
+              "right": "Right. F is very electronegative, so it draws electrons away from the O–H bond.",
+              "wrong": "Not quite. Which one has an atom that draws electrons towards itself?"
+            }
+          ]
+        }
+      ]
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 7.2.3", "CAIE 25.1.1", "CAIE 25.1.2"],
@@ -450,7 +719,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "968d290d-cb3c-4dad-9617-a2154199aa0c",
       "d74c35ec-f92a-42b2-8eb2-69804305867d",

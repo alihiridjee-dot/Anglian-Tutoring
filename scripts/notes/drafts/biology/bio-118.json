@@ -105,11 +105,11 @@
             },
             {
               "lead": "Count.",
-              "text": "Count the organisms of your species inside the quadrat. Use a **key** if you need to identify them."
+              "text": "Count the organisms of your species inside the quadrat. Use a **key** (questions that lead you to a name) if you need to identify them."
             },
             {
               "lead": "Repeat.",
-              "text": "Use **lots of quadrats**, 10 or more, all the same size.",
+              "text": "Use **lots of quadrats**, ideally 10 or more, all the same size.",
               "why": "More samples make the result more **representative** of the whole area."
             },
             {
@@ -117,6 +117,80 @@
               "text": "Add up all the counts and divide by the number of quadrats."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a field seen from above. The two tapes run along its edges, and each dot is a quadrat. The random numbers 13 and 18 gave the top dot: 13 m along tape 1 and 18 m along tape 2."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ten random quadrats in a field",
+            "alt": "A field 30 m by 20 m seen from above, with ten dots at random positions. One is 13 m along the first tape and 18 m along the second.",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "distance along tape 1 in m",
+                "min": 0,
+                "max": 30,
+                "step": 5
+              },
+              "y": {
+                "title": "distance along tape 2 in m",
+                "min": 0,
+                "max": 20,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "quadrats",
+                  "points": [
+                    [
+                      1,
+                      15
+                    ],
+                    [
+                      4,
+                      12
+                    ],
+                    [
+                      13,
+                      18
+                    ],
+                    [
+                      16,
+                      8
+                    ],
+                    [
+                      20,
+                      9
+                    ],
+                    [
+                      21,
+                      2
+                    ],
+                    [
+                      24,
+                      12
+                    ],
+                    [
+                      25,
+                      8
+                    ],
+                    [
+                      26,
+                      17
+                    ],
+                    [
+                      29,
+                      6
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "rows",
@@ -138,8 +212,13 @@
             },
             {
               "emoji": "🌈",
-              "lead": "Measuring biodiversity:",
-              "text": "use a key to identify every species in each quadrat and count **how many different species** there are."
+              "lead": "Measuring biodiversity?",
+              "text": "Use a key to identify every species in each quadrat, and count **how many different species** there are."
+            },
+            {
+              "emoji": "🥾",
+              "lead": "Working safely?",
+              "text": "Look out for deep water, tides and slippery ground, and wash your hands afterwards."
             }
           ]
         },
@@ -298,11 +377,11 @@
           "items": [
             {
               "lead": "Lay the line.",
-              "text": "Stretch a tape measure in a straight line across the change, such as from the edge of a pond out into a field."
+              "text": "Stretch a tape measure in a straight line across the change, such as from a pond out into a field, at right angles to the pond's edge."
             },
             {
               "lead": "Place quadrats.",
-              "text": "Put a quadrat against the tape at **regular intervals**, such as every 3 m. A row of touching quadrats is a **belt transect**."
+              "text": "Put a quadrat against the tape at **regular intervals**, such as every 3 m. A line sampled with quadrats like this is called a **belt transect**."
             },
             {
               "lead": "Count.",
@@ -320,6 +399,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Each factor has its own instrument:"
+        },
+        {
           "type": "rows",
           "items": [
             {
@@ -330,7 +413,7 @@
             {
               "emoji": "💧",
               "lead": "Soil moisture:",
-              "text": "a soil moisture meter."
+              "text": "a soil moisture meter. Or weigh some soil, dry it, and weigh it again: the mass lost was water."
             },
             {
               "emoji": "🌡️",
@@ -343,6 +426,10 @@
               "text": "a pH meter, or universal indicator."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows made-up results from one transect. It starts at the edge of a pond and runs out into a field."
         },
         {
           "type": "diagram",
@@ -400,15 +487,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Rushes are most common at the wet pond edge and thin out as the ground gets drier. Soil moisture readings at each quadrat would test that idea."
+          "text": "Rushes are most common at the pond's edge and thin out further away. Perhaps the ground gets drier. Soil moisture readings at each quadrat would test that idea."
         },
         {
           "type": "quick-check",
           "q": "You want to see if a moss grows less as you move out of the shade of a wall. What should you use?",
           "options": [
             "Random quadrats across the whole garden",
-            "A transect out from the wall, measuring light at each quadrat",
-            "One quadrat by the wall"
+            "A transect out from the wall, with light readings",
+            "Several quadrats, all close to the wall"
           ],
           "answer": 1,
           "right": "Right. A transect follows the change, and the light readings let you link it to the moss.",
@@ -495,13 +582,25 @@
           ]
         },
         {
+          "type": "tip",
+          "text": "If your answer is not a whole number, round it. You can't have 0.6 of a woodlouse."
+        },
+        {
+          "type": "paragraph",
+          "text": "The estimate is only good if these things are true:"
+        },
+        {
           "type": "list",
           "items": [
-            "The mark must not harm the animal or make it easier for predators to see.",
-            "The mark must not rub off before the second sample.",
-            "Marked animals must have time to **mix back** into the population.",
-            "Few animals should be born, die, arrive or leave between the two samples."
+            "The mark does not harm the animal or make it easier for predators to see.",
+            "The mark does not rub off before the second sample.",
+            "Marked animals have time to **mix back** into the population.",
+            "Few animals are born, die, arrive or leave between the two samples."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To compare the population in spring and in summer, sample in the same way each time: the same traps, the same time of day, the same length of time."
         },
         {
           "type": "diagram",
@@ -662,7 +761,7 @@
             },
             {
               "type": "paragraph",
-              "text": "When you plot your results, choose scales that make the points fill most of the graph, and put distance or the factor you changed on the x-axis."
+              "text": "When you plot your results, choose scales that make the points fill most of the graph. Put the distance, or the factor you measured, on the x-axis."
             },
             {
               "type": "quick-check",
@@ -759,7 +858,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "e9360c59-9dd0-4970-948b-a88733144caf",
       "872079da-e686-47aa-b1c6-3952b0e6cf47",

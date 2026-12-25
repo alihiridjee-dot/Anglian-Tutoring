@@ -67,46 +67,75 @@
           "text": "Atoms lose or gain electrons until their outer shell is full. The ion then has the same electronic structure as a **noble gas** (Group 0)."
         },
         {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➕",
+              "lead": "Metals",
+              "text": "have few outer electrons. Losing them is easier than gaining more, so they form **positive** ions. Sodium loses one electron and becomes Na⁺."
+            }
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "A sodium atom, 2.8.1, loses its one outer electron and becomes a sodium ion, Na⁺, 2.8, with a full outer shell like neon.",
-            "stops": [
-              {
-                "emoji": "⚛️",
-                "label": "Na atom",
-                "word": "2.8.1"
-              },
-              {
-                "emoji": "➡️",
-                "label": "Loses 1 electron",
-                "word": "Transfer"
-              },
-              {
-                "emoji": "➕",
-                "label": "Na⁺ ion",
-                "word": "2.8"
-              }
-            ]
+            "kind": "figure",
+            "title": "Sodium atom, 2.8.1: one electron to lose",
+            "alt": "A sodium atom: the symbol Na in the nucleus, with three shells round it. The inner shell has 2 electrons, the middle shell has 8 and the outer shell has just 1.",
+            "brief": {
+              "kind": "electron-shells",
+              "element": "Na",
+              "charge": 0,
+              "shells": [
+                2,
+                8,
+                1
+              ],
+              "letter": null
+            }
           }
         },
         {
           "type": "rows",
           "items": [
             {
-              "emoji": "➕",
-              "lead": "Metals",
-              "text": "have few outer electrons. Losing them is easier than gaining more, so they form **positive** ions."
-            },
-            {
               "emoji": "➖",
               "lead": "Non-metals",
-              "text": "have nearly full outer shells. Gaining a few electrons fills them, so they form **negative** ions."
-            },
+              "text": "have nearly full outer shells. Gaining a few electrons fills them, so they form **negative** ions. Chlorine gains one electron and becomes Cl⁻."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Chlorine atom, 2.8.7: room for one more",
+            "alt": "A chlorine atom: the symbol Cl in the nucleus, with three shells round it. The inner shell has 2 electrons, the middle shell has 8 and the outer shell has 7.",
+            "brief": {
+              "kind": "electron-shells",
+              "element": "Cl",
+              "charge": 0,
+              "shells": [
+                2,
+                8,
+                7
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
             {
               "emoji": "💤",
               "lead": "Noble gases",
               "text": "already have full outer shells, so they do not form ions."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "Protons",
+              "text": "are positive and stay the same. Losing negative electrons leaves more protons than electrons, so the ion is positive: Al³⁺ has 13 protons and 10 electrons. Gaining them makes it negative: N³⁻ has 7 protons and 10 electrons."
             }
           ]
         },
@@ -124,37 +153,37 @@
           ],
           "rows": [
             [
-              "1",
+              "Group 1",
               "Lose 1",
               "1+",
               "Na⁺, K⁺"
             ],
             [
-              "2",
+              "Group 2",
               "Lose 2",
               "2+",
               "Mg²⁺, Ca²⁺"
             ],
             [
-              "3",
+              "Group 3",
               "Lose 3",
               "3+",
               "Al³⁺"
             ],
             [
-              "5",
+              "Group 5",
               "Gain 3",
               "3−",
               "N³⁻"
             ],
             [
-              "6",
+              "Group 6",
               "Gain 2",
               "2−",
               "O²⁻, S²⁻"
             ],
             [
-              "7",
+              "Group 7",
               "Gain 1",
               "1−",
               "Cl⁻, Br⁻"
@@ -173,6 +202,45 @@
             {
               "point": "²⁺",
               "label": "Charge: 2 electrons lost"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "A magnesium atom forms its ion",
+          "formula": "Mg → Mg²⁺ + 2e⁻",
+          "arrows": [
+            {
+              "point": "2e⁻",
+              "label": "The two electrons lost"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Which noble gas the ion matches"
+        },
+        {
+          "type": "paragraph",
+          "text": "For the groups in the table above, a non-metal ion matches the noble gas at the end of its own period. A metal ion matches the one at the end of the period before."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎈",
+              "lead": "Helium, 2:",
+              "text": "Li⁺"
+            },
+            {
+              "emoji": "💡",
+              "lead": "Neon, 2.8:",
+              "text": "N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺ and Al³⁺"
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Argon, 2.8.8:",
+              "text": "S²⁻, Cl⁻, K⁺ and Ca²⁺"
             }
           ]
         },
@@ -199,7 +267,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A dot-and-cross diagram shows where each electron goes. Dots are one atom's electrons and crosses are the other's."
+          "text": "A dot-and-cross diagram shows where each electron goes. Here crosses are the metal's electrons and dots are the non-metal's. All electrons are the same: the two signs only show where each one came from."
         },
         {
           "type": "table",
@@ -243,7 +311,7 @@
             },
             {
               "lead": "Check.",
-              "text": "The chloride ion has eight outer electrons, one of them the sodium's. The sodium ion's old outer shell is now empty, so draw it with no electrons, or leave it out."
+              "text": "The chloride ion has eight outer electrons, one of them the sodium's. The sodium ion has lost its outer shell, so the picture shows the full shell of eight underneath. An empty outer shell is right too."
             }
           ]
         },
@@ -325,7 +393,7 @@
             },
             {
               "lead": "Write the formula.",
-              "text": "One magnesium to two chlorine: MgCl₂."
+              "text": "One magnesium to two chlorine: MgCl₂. Each chloride ion below has one cross, the electron it took from magnesium."
             }
           ]
         },
@@ -355,6 +423,21 @@
               "shells": "outer"
             }
           }
+        },
+        {
+          "type": "equation",
+          "label": "Sodium reacting with chlorine",
+          "formula": "2Na + Cl₂ → 2NaCl",
+          "arrows": [
+            {
+              "point": "Cl₂",
+              "label": "Chlorine gas: atoms in pairs"
+            },
+            {
+              "point": "2NaCl",
+              "label": "Two chlorine atoms need two sodium atoms"
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -459,7 +542,7 @@
             {
               "emoji": "🌐",
               "lead": "In all directions:",
-              "text": "each ion pulls on every ion of opposite charge around it, so the ions build a **giant lattice**, not small molecules."
+              "text": "each ion pulls on every ion of opposite charge around it. So the ions build a **giant lattice**, a regular pattern of alternating positive and negative ions. There are no small molecules."
             },
             {
               "emoji": "🤝",
@@ -547,9 +630,9 @@
           "A sodium atom **loses one** electron.",
           "An oxygen atom **gains two** electrons.",
           "So **two sodium atoms** react with **one oxygen atom**.",
-          "Any one of: Na⁺ and O²⁻ form; sodium ions and oxide ions form; ions with **full outer shells** form."
+          "This makes **Na⁺ and O²⁻ ions**, which have **full outer shells**."
         ],
-        "tip": "The ratio has its own mark: two sodium atoms to one oxygen atom."
+        "tip": "The ratio has its own mark: two sodium atoms to one oxygen atom. The last mark is for naming the ions, or for saying their outer shells are full."
       }
     },
     "edexcel": {
@@ -570,10 +653,9 @@
         ],
         "answer_points": [
           "Ionic: an **electrostatic force** of attraction between **oppositely charged ions** (2 marks).",
-          "Covalent: atoms **share a pair of electrons** (2 marks).",
-          "Other points, one mark at most: ionic bonds form between metals and non-metals by **transfer** of electrons; covalent bonds form between non-metals."
+          "Covalent: atoms **share a pair of electrons** (2 marks)."
         ],
-        "tip": "The full ionic definition earns both ionic marks; \"a shared pair of electrons\" earns both covalent marks."
+        "tip": "The full ionic definition earns both ionic marks; \"a shared pair of electrons\" earns both covalent marks. Any other correct fact, such as electrons being **transferred** in ionic bonding, earns one mark at most."
       }
     },
     "ocr": {
@@ -658,34 +740,34 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks for the charges of some ions you cannot work out from the group number. Learn them."
+              "text": "Your course asks for the charges of some ions you cannot work out from the group number. Learn these. Others, such as nitride N³⁻ and oxide O²⁻, follow their group."
             },
             {
               "type": "table",
               "columns": [
-                "Positive ions",
-                "Negative ions"
+                "Charge",
+                "Ions"
               ],
               "rows": [
                 [
-                  "Silver, Ag⁺",
-                  "Hydroxide, OH⁻"
+                  "1+",
+                  "Silver Ag⁺, hydrogen H⁺, ammonium NH₄⁺"
                 ],
                 [
-                  "Copper(II), Cu²⁺",
-                  "Nitrate, NO₃⁻"
+                  "2+",
+                  "Copper(II) Cu²⁺, iron(II) Fe²⁺, lead(II) Pb²⁺, zinc Zn²⁺"
                 ],
                 [
-                  "Iron(II), Fe²⁺; iron(III), Fe³⁺",
-                  "Carbonate, CO₃²⁻"
+                  "3+",
+                  "Iron(III) Fe³⁺"
                 ],
                 [
-                  "Lead(II), Pb²⁺; zinc, Zn²⁺",
-                  "Sulfate, SO₄²⁻"
+                  "1−",
+                  "Hydroxide OH⁻, nitrate NO₃⁻"
                 ],
                 [
-                  "Hydrogen, H⁺; ammonium, NH₄⁺",
-                  "Nitride N³⁻, oxide O²⁻ and others: from the group"
+                  "2−",
+                  "Carbonate CO₃²⁻, sulfate SO₄²⁻"
                 ]
               ]
             },
@@ -755,6 +837,6 @@
       "784a95b4-dc67-4505-9851-c87f10409d1d"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-23"
   }
 }

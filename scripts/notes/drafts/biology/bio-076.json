@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Biology only) On some courses this whole topic is Biology only. On others it is core."
+          "text": "(Biology only) On some courses this whole topic is for Biology, not combined science. On others it is core."
         },
         {
           "type": "analogy",
@@ -30,7 +30,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Excretion", "meaning": "Removing waste products of metabolism, and substances the body has too much of." },
+            { "term": "Excretion", "meaning": "Removing waste products of metabolism (the body's chemical reactions), and substances the body has too much of." },
             { "term": "Urea", "meaning": "A nitrogen waste made in the liver from excess amino acids." },
             { "term": "Osmosis", "meaning": "Water moving across a partially permeable membrane, from a dilute solution to a more concentrated one." }
           ]
@@ -51,7 +51,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows where water, ions and urea leave the body."
+          "text": "This stop shows what leaves through the body's **organs of excretion**: the lungs, skin and kidneys."
         },
         {
           "type": "rows",
@@ -69,9 +69,9 @@
         {
           "type": "worked",
           "items": [
-            "Gained: drink 1.5 l, food 0.8 l, respiration 0.35 l. Total = 1.5 + 0.8 + 0.35 = 2.65 l",
-            "Lost without control: sweat 0.6 l, breath 0.35 l, faeces 0.15 l. Total = 0.6 + 0.35 + 0.15 = 1.1 l",
-            "For a steady balance, urine = 2.65 − 1.1 = 1.55 l"
+            "Gained, in litres: drink 1.5, food 0.8, respiration 0.35. Total = 1.5 + 0.8 + 0.35 = 2.65 litres",
+            "Lost without control, in litres: sweat 0.6, breath 0.35, faeces 0.15. Total = 0.6 + 0.35 + 0.15 = 1.1 litres",
+            "For a steady balance, urine = 2.65 − 1.1 = 1.55 litres"
           ]
         },
         {
@@ -79,17 +79,75 @@
           "diagram": {
             "kind": "practice",
             "alt": "Practise working out the volume of urine from a day's water gains and losses.",
-            "question": "In one day a person drinks **{d} l** of water, gains 0.8 l in food and 0.35 l from respiration. They lose **{s} l** in sweat, 0.35 l in breath and 0.15 l in faeces. Their water content stays the same. Calculate the volume of urine, in litres.",
+            "question": "In one day a person drinks **{d} litres** of water, gains 0.8 litres in food and 0.35 litres from respiration. They lose **{s} litres** in sweat, 0.35 litres in breath and 0.15 litres in faeces. Their water content stays the same. Calculate the volume of urine, in litres.",
             "variables": [
-              { "id": "d", "min": 1, "max": 1.9, "step": 0.1 },
+              { "id": "d", "min": 1.1, "max": 1.9, "step": 0.1 },
               { "id": "s", "min": 0.3, "max": 0.8, "step": 0.1 }
             ],
-            "answer": { "formula": "d + 0.8 + 0.35 - s - 0.35 - 0.15", "unit": "l", "decimals": 2, "tolerance_percent": 1 },
+            "answer": { "formula": "d + 0.8 + 0.35 - s - 0.35 - 0.15", "unit": "litres", "decimals": 2, "tolerance_percent": 1 },
             "working": [
               "Gained = {d} + 0.8 + 0.35",
               "Lost without control = {s} + 0.35 + 0.15",
-              "Urine = gained − lost = **{answer}** l"
+              "Urine = gained − lost = **{answer}** litres"
             ]
+          }
+        },
+        { "type": "subheading", "text": "A day of hard exercise" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💦", "lead": "More sweat:", "text": "exercise releases heat, so you sweat more to cool down." },
+            { "emoji": "🫁", "lead": "More water in your breath:", "text": "your muscles need more energy, so they respire more. You breathe faster and deeper to supply the oxygen." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This chart compares the day worked out above with a day of hard exercise (made-up values). The person gains 2.65 litres both times. More leaves as sweat and breath, so the kidneys make **less urine**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Water lost on rest and exercise days",
+            "alt": "A bar chart of litres lost for each way out of the body. rest day: sweat: 0.6, breath: 0.35, faeces: 0.15, urine: 1.55; exercise day: sweat: 1.4, breath: 0.5, faeces: 0.15, urine: 0.6.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "way out of the body",
+                "categories": [
+                  "sweat",
+                  "breath",
+                  "faeces",
+                  "urine"
+                ]
+              },
+              "y": {
+                "title": "litres lost",
+                "min": 0,
+                "max": 1.6,
+                "step": 0.4
+              },
+              "series": [
+                {
+                  "name": "rest day",
+                  "values": [
+                    0.6,
+                    0.35,
+                    0.15,
+                    1.55
+                  ]
+                },
+                {
+                  "name": "exercise day",
+                  "values": [
+                    1.4,
+                    0.5,
+                    0.15,
+                    0.6
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -163,7 +221,7 @@
         },
         {
           "type": "paragraph",
-          "text": "On some courses, urea being made in the liver from excess amino acids is Biology only, with no tier."
+          "text": "Some courses ask everyone taking Biology, not only Higher tier, to know that the liver makes urea from excess amino acids."
         },
         {
           "type": "quick-check",
@@ -181,12 +239,12 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The kidneys make urine in two steps. On some courses this mechanism is Higher tier."
+          "text": "The kidneys make urine in two steps. On some courses this mechanism is Higher tier or Supplement."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🧹", "lead": "Filtration:", "text": "small molecules are filtered out of the blood: water, glucose, ions and urea. Blood cells and proteins stay in the blood." },
+            { "emoji": "🧹", "lead": "Filtration:", "text": "water, glucose, ions and urea are small enough to be filtered out of the blood, into tiny **kidney tubules**. Blood cells and proteins are too large, so they stay in the blood." },
             { "emoji": "↩️", "lead": "Selective reabsorption:", "text": "useful substances are taken back into the blood: all the glucose, and as much water and ions as the body needs." },
             { "emoji": "🚽", "lead": "Left over:", "text": "urea, excess water and excess ions form **urine**." }
           ]
@@ -220,7 +278,7 @@
         { "type": "subheading", "text": "ADH (Higher tier)" },
         {
           "type": "paragraph",
-          "text": "(Higher tier) The hormone **ADH** controls how much water is reabsorbed. The **pituitary gland** releases it when the blood is too concentrated. ADH makes the kidney tubules **more permeable** to water."
+          "text": "The hormone **ADH** controls how much water is reabsorbed. The **pituitary gland** releases it when the blood is too concentrated. ADH makes the kidney tubules **more permeable** to water."
         },
         {
           "type": "diagram",
@@ -238,7 +296,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) When the blood is too dilute, less ADH is released, so less water is reabsorbed. The response reverses the change: this is **negative feedback**."
+          "text": "When the blood is too dilute, less ADH is released, so less water is reabsorbed. The response reverses the change: this is **negative feedback**."
         },
         {
           "type": "quick-check",
@@ -296,21 +354,44 @@
           "So ADH **increases the concentration** of urine.",
           "And ADH **decreases the volume** of urine."
         ],
-        "tip": "Writing the same points the other way round, for low ADH, also scores."
+        "tip": "(Higher tier) Writing the same points the other way round, for low ADH, also scores."
       },
       "extra": [
         {
-          "heading": "Ammonia and kidney failure (Biology only)",
+          "heading": "Urine data and kidney failure (Biology only)",
           "stop": { "emoji": "🏥", "word": "When kidneys fail" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) Deamination first forms **ammonia**. Ammonia is toxic, so the liver converts it to urea straight away for safe excretion."
+              "text": "Your course asks you to read tables and bar charts of substances before and after filtration. This table has made-up concentrations in g/dm³. The **filtrate** is the liquid just filtered out of the blood."
+            },
+            {
+              "type": "table",
+              "columns": ["Substance", "Blood plasma", "Filtrate", "Urine"],
+              "rows": [
+                ["Protein", "70", "0", "0"],
+                ["Glucose", "1", "1", "0"],
+                ["Ions", "7", "7", "10"],
+                ["Urea", "0.3", "0.3", "20"]
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⛔", "lead": "Protein:", "text": "none in the filtrate, because it is too large to be filtered." },
+                { "emoji": "🍬", "lead": "Glucose:", "text": "the same in the filtrate as in plasma, so it is filtered. None in urine, so all of it is reabsorbed." },
+                { "emoji": "🧪", "lead": "Ions and urea:", "text": "filtered too. They are more concentrated in urine, because most of the water is taken back." }
+              ]
+            },
+            { "type": "subheading", "text": "Ammonia (Higher tier)" },
+            {
+              "type": "paragraph",
+              "text": "Deamination first forms **ammonia**. Ammonia is toxic, so the liver converts it to urea straight away for safe excretion."
             },
             { "type": "subheading", "text": "Treating kidney failure" },
             {
               "type": "paragraph",
-              "text": "(Biology only) If the kidneys fail, urea and excess ions build up in the blood. There are two treatments."
+              "text": "If the kidneys fail, urea and excess ions build up in the blood. There are two treatments."
             },
             {
               "type": "rows",
@@ -322,12 +403,12 @@
             },
             {
               "type": "paragraph",
-              "text": "How the two treatments compare has its own note later."
+              "text": "How the two treatments compare has its own note."
             },
             {
               "type": "quick-check",
-              "q": "(Biology only) Why does dialysis fluid contain glucose at the same concentration as normal blood?",
-              "options": ["So glucose is not lost from the blood", "To feed the machine", "To remove urea faster"],
+              "q": "Why does dialysis fluid contain glucose at the same concentration as normal blood?",
+              "options": ["So no glucose is lost", "So glucose is gained", "So urea leaves faster"],
               "answer": 0,
               "right": "Right. No concentration difference means no glucose diffuses out.",
               "wrong": "Not quite. Think about which way glucose would diffuse if the fluid had none."
@@ -352,8 +433,8 @@
           "Excess amino acids are broken down into **urea** (deamination).",
           "This happens in the **liver**.",
           "Urea is carried in the **blood** to the kidney.",
-          "It is **filtered** into the nephron.",
-          "It is **not reabsorbed** back into the blood, so it stays in the urine."
+          "It is **filtered** out of the blood into the nephron (a kidney tubule).",
+          "It is **not selectively reabsorbed**, so it passes along the nephron and leaves in the urine."
         ],
         "tip": "Any four points score. Follow the urea from the liver, in the blood, to the kidney and out."
       }
@@ -374,7 +455,8 @@
           "Water is lost in **sweat**.",
           "The water concentration of the blood **falls**.",
           "The kidney tubules **reabsorb more water** into the blood.",
-          "The urine is **more concentrated** and **lower in volume**.",
+          "The urine is **more concentrated**.",
+          "The volume of urine is **lower**.",
           "ADH is released from the **pituitary** gland."
         ],
         "tip": "Any three points score. Saying the tubules become more permeable also scores."
@@ -391,7 +473,7 @@
             { "type": "subheading", "text": "Challenges (Higher tier)" },
             {
               "type": "paragraph",
-              "text": "(Higher tier) Your course asks how the body responds to different challenges. Each one changes the water concentration of the blood, and the kidneys and thirst put it right."
+              "text": "Your course asks how the body responds to different challenges. Each one changes the water concentration of the blood, and the kidneys and thirst put it right."
             },
             {
               "type": "rows",
@@ -403,8 +485,8 @@
             },
             {
               "type": "quick-check",
-              "q": "(Higher tier) A person eats a very salty meal. Which response helps?",
-              "options": ["Feeling thirsty and releasing more ADH", "Releasing less ADH", "Making more dilute urine"],
+              "q": "A person eats a very salty meal. Which response helps?",
+              "options": ["More thirst and more ADH", "Less thirst and less ADH", "A lot of dilute urine"],
               "answer": 0,
               "right": "Right. The blood is too concentrated, so the body keeps and takes in water.",
               "wrong": "Not quite. Salt makes the blood more concentrated. Does the body need to keep water or lose it?"
@@ -431,7 +513,7 @@
           "Urea passes into the **blood** to travel to the kidney.",
           "Breaking down **lactic acid**."
         ],
-        "tip": "Any four points score. Use the word deamination and say that urea is formed."
+        "tip": "(Supplement) Any four points score. Use the word deamination and say that urea is formed."
       },
       "extra": [
         {
@@ -447,7 +529,7 @@
               "items": [
                 { "emoji": "🍽️", "lead": "Digestion:", "text": "enzymes work in solution, and the products dissolve to be absorbed." },
                 { "emoji": "🚽", "lead": "Excretion:", "text": "urea and excess ions leave dissolved in urine." },
-                { "emoji": "🩸", "lead": "Transport:", "text": "nutrients, ions and hormones are carried dissolved in plasma." }
+                { "emoji": "🩸", "lead": "Transport:", "text": "nutrients, ions and hormones are carried dissolved in plasma. In plants, ions and sucrose are carried dissolved in water." }
               ]
             },
             {
@@ -457,7 +539,7 @@
             {
               "type": "quick-check",
               "q": "(Supplement) What happens to amino acids the body needs?",
-              "options": ["The liver builds them into proteins", "They are all turned into urea", "They are stored as glycogen"],
+              "options": ["They are built into proteins", "They are all turned into urea", "They are stored as glycogen"],
               "answer": 0,
               "right": "Right. Only the excess is deaminated.",
               "wrong": "Not quite. Urea comes only from the excess. What is built from the rest?"
@@ -489,7 +571,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "54150b15-fab5-4ca6-874e-57abd8434cee",
       "0dfddd94-f250-49c4-9e34-41bb6ebc890b",

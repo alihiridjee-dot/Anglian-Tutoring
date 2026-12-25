@@ -27,14 +27,61 @@
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "A hydrocarbon fuel burns. With plenty of oxygen its carbon becomes carbon dioxide. With limited oxygen it becomes carbon monoxide or soot. Its hydrogen becomes water either way.",
-            "stops": [
-              { "emoji": "⛽", "label": "Fuel", "word": "Carbon and hydrogen" },
-              { "emoji": "💨", "label": "Oxygen", "word": "Plenty or limited?" },
-              { "emoji": "🔥", "label": "Burns", "word": "Energy released" },
-              { "emoji": "🏭", "label": "Products", "word": "Into the air" }
-            ]
+            "kind": "figure",
+            "title": "How oxygen decides the products",
+            "alt": "A flow diagram of 7 boxes in 4 rows joined by arrows. Top row: Carbon in the fuel. Next row: Plenty of oxygen and Limited oxygen. Next row: Complete combustion and Incomplete combustion. Bottom row: Carbon dioxide and Carbon monoxide, soot. Arrows: from Carbon in the fuel to Plenty of oxygen; from Carbon in the fuel to Limited oxygen; from Plenty of oxygen to Complete combustion; from Limited oxygen to Incomplete combustion; from Complete combustion to Carbon dioxide; from Incomplete combustion to Carbon monoxide, soot.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Carbon in the fuel"
+                ],
+                [
+                  "Plenty of oxygen",
+                  "Limited oxygen"
+                ],
+                [
+                  "Complete combustion",
+                  "Incomplete combustion"
+                ],
+                [
+                  "Carbon dioxide",
+                  "Carbon monoxide, soot"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Carbon in the fuel",
+                  "to": "Plenty of oxygen",
+                  "letter": ""
+                },
+                {
+                  "from": "Carbon in the fuel",
+                  "to": "Limited oxygen",
+                  "letter": ""
+                },
+                {
+                  "from": "Plenty of oxygen",
+                  "to": "Complete combustion",
+                  "letter": ""
+                },
+                {
+                  "from": "Limited oxygen",
+                  "to": "Incomplete combustion",
+                  "letter": ""
+                },
+                {
+                  "from": "Complete combustion",
+                  "to": "Carbon dioxide",
+                  "letter": ""
+                },
+                {
+                  "from": "Incomplete combustion",
+                  "to": "Carbon monoxide, soot",
+                  "letter": ""
+                }
+              ]
+            }
           }
         },
         {
@@ -64,27 +111,77 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Next, look at the particles. Carbon atoms are black and oxygen atoms are white. Box A is carbon dioxide, box B is carbon monoxide and box C is soot. With less oxygen, fewer oxygen atoms join each carbon atom."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "CO₂ (A), CO (B) and soot (C)",
+            "alt": "3 boxes of particles, lettered A, B and C, their atoms drawn as black and white circles. Box A holds 4 particles of a black atom between two white atoms, spread far apart. Box B holds 4 particles of a black and a white atom joined in a row, spread far apart. Box C holds 12 particles of a single black atom, touching in regular rows.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black",
+                        "white"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 12
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
             "alt": "Pick how much oxygen reaches a burning hydrocarbon to see the flame, the products and the type of combustion.",
             "prompt": "How much oxygen reaches the fuel?",
-            "result_labels": ["Type of combustion", "Carbon ends up as", "Also made"],
+            "result_labels": ["Flame", "Type of combustion", "Carbon ends up as", "Also made"],
             "options": [
               {
                 "label": "Plenty of oxygen",
-                "results": ["Complete", "Carbon dioxide, CO₂", "Water"],
-                "scene": { "kind": "flame", "colour": "blue" }
+                "results": ["Clean and blue", "Complete", "Carbon dioxide, CO₂", "Water"]
               },
               {
                 "label": "Limited oxygen",
-                "results": ["Incomplete", "Carbon monoxide, CO, and some CO₂", "Water"],
-                "scene": { "kind": "flame", "colour": "yellow" }
+                "results": ["Yellow", "Incomplete", "Carbon monoxide, CO, and some CO₂", "Water"]
               },
               {
                 "label": "Very little oxygen",
-                "results": ["Incomplete", "Carbon monoxide and soot, C", "Water"],
-                "scene": { "kind": "flame", "colour": "orange" }
+                "results": ["Yellow and smoky", "Incomplete", "Carbon monoxide and soot, C", "Water"]
               }
             ]
           }
@@ -94,6 +191,13 @@
           "text": "Incomplete combustion also releases **less energy** from the same amount of fuel, because the carbon isn't fully oxidised."
         },
         { "type": "subheading", "text": "The equations, for propane" },
+        {
+          "type": "list",
+          "items": [
+            "Complete: propane + oxygen → carbon dioxide + water",
+            "Incomplete: propane + oxygen → carbon monoxide + carbon + water"
+          ]
+        },
         {
           "type": "equation",
           "label": "Complete combustion",
@@ -137,11 +241,7 @@
         {
           "type": "quick-check",
           "q": "A gas heater in a stuffy room burns with a yellow flame. What does that tell you?",
-          "options": [
-            "Combustion is complete",
-            "Not enough oxygen is reaching it, so combustion is incomplete",
-            "The fuel contains sulfur"
-          ],
+          "options": ["Combustion is complete", "Combustion is incomplete", "The fuel contains sulfur"],
           "answer": 1,
           "right": "Yes. A yellow, smoky flame means limited oxygen, so carbon monoxide and soot can form.",
           "wrong": "Not quite. Which flame colour comes with plenty of oxygen?"
@@ -197,7 +297,7 @@
           "q": "Why does a person breathing carbon monoxide feel drowsy?",
           "options": [
             "Carbon monoxide fills the lungs so no air gets in",
-            "Their blood carries less oxygen, so the brain gets less",
+            "Their blood carries less oxygen to the brain",
             "Carbon monoxide is an acid that burns the lungs"
           ],
           "answer": 1,
@@ -245,14 +345,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You can predict what a fuel gives off from two things: the **elements in it**, and the **conditions** it burns in. Each element ends up as its oxide."
+          "text": "You can predict what a fuel gives off from two things: the **elements in it**, and the **conditions** it burns in. With plenty of oxygen, each element ends up as its oxide."
         },
         {
           "type": "table",
           "columns": ["Product", "Where it comes from", "The problem"],
           "rows": [
             ["Carbon dioxide, CO₂", "Carbon in the fuel, plenty of oxygen", "A greenhouse gas: the climate change notes cover it"],
-            ["Water vapour, H₂O", "Hydrogen in the fuel", "None in this topic"],
+            ["Water vapour, H₂O", "Hydrogen in the fuel", "Not counted as a pollutant"],
             ["Carbon monoxide, CO", "Carbon in the fuel, limited oxygen", "Toxic"],
             ["Soot and unburned hydrocarbons", "Carbon in the fuel, very limited oxygen", "Global dimming, lung damage"],
             ["Sulfur dioxide, SO₂", "Sulfur impurities in the fuel", "Acid rain, breathing problems"],
@@ -260,8 +360,13 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Sulfur dioxide and oxides of nitrogen are taught fully in the acid rain note. A fuel with more sulfur in it gives off more sulfur dioxide."
+          "type": "list",
+          "items": [
+            "A flame is far hotter than 100 °C, the boiling point of water. So the water comes off as a gas.",
+            "A fuel with more sulfur in it gives off more sulfur dioxide.",
+            "A fuel with a higher proportion of carbon makes more carbon dioxide per kilogram. Coal can make more than natural gas for this reason.",
+            "Sulfur dioxide and oxides of nitrogen are taught fully in the acid rain note."
+          ]
         },
         {
           "type": "diagram",
@@ -299,10 +404,10 @@
       "points": ["Some carbon is **not fully oxidised** to carbon dioxide (it ends up as CO or soot)", "So **less energy** is released"]
     },
     {
-      "q": "Butane, C₄H₁₀, burns in very little oxygen and gives only soot and water. Write the balanced equation.",
-      "a": "2C₄H₁₀ + 5O₂ → 8C + 10H₂O",
+      "q": "Ethane, C₂H₆, burns in very little oxygen and gives only soot and water. Write the balanced equation.",
+      "a": "2C₂H₆ + 3O₂ → 4C + 6H₂O",
       "marks": 2,
-      "points": ["Correct formulae: C₄H₁₀ + O₂ → C + H₂O", "Balanced: **2C₄H₁₀ + 5O₂ → 8C + 10H₂O**"]
+      "points": ["Correct formulae: C₂H₆ + O₂ → C + H₂O", "Balanced: **2C₂H₆ + 3O₂ → 4C + 6H₂O**"]
     },
     {
       "q": "Give two reasons why carbon monoxide can poison people who do not know it is there.",
@@ -384,10 +489,14 @@
               "text": "That's why appliances are serviced every year, rooms need air vents, and homes have carbon monoxide detectors."
             },
             {
+              "type": "paragraph",
+              "text": "A Bunsen burner shows the same thing. With its air hole open, plenty of oxygen mixes with the gas and only carbon dioxide and water form. With it closed, less oxygen gets in, so carbon monoxide and soot can form."
+            },
+            {
               "type": "quick-check",
               "q": "Why is a blocked flue on a gas boiler dangerous?",
               "options": [
-                "Waste gases, including carbon monoxide, stay inside the house",
+                "Carbon monoxide stays indoors",
                 "The boiler gets too much oxygen",
                 "It makes the gas burn completely"
               ],
@@ -444,8 +553,8 @@
               "items": [
                 { "emoji": "🔥", "lead": "Carbon dioxide:", "text": "the **complete combustion** of fuels that contain carbon." },
                 { "emoji": "🟡", "lead": "Carbon monoxide and particulates:", "text": "the **incomplete combustion** of fuels that contain carbon." },
-                { "emoji": "🐄", "lead": "Methane:", "text": "decomposing vegetation, and waste gases from digestion in animals." },
-                { "emoji": "🚗", "lead": "Oxides of nitrogen:", "text": "car engines." },
+                { "emoji": "🐄", "lead": "Methane:", "text": "decomposing vegetation, and waste gases from digestion in animals. More of it means more **global warming**." },
+                { "emoji": "🚗", "lead": "Oxides of nitrogen:", "text": "car engines. They cause acid rain, **photochemical smog** (a haze made in sunlight) and respiratory problems." },
                 { "emoji": "🏭", "lead": "Sulfur dioxide:", "text": "burning fossil fuels that contain sulfur compounds." }
               ]
             },
@@ -487,7 +596,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "daa47949-258a-465a-846b-f17871cc9ca9",
       "30c1d0d5-2002-4171-b07e-999ee691e6b0",

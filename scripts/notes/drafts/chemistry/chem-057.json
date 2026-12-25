@@ -16,10 +16,14 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⬇️", "lead": "Below carbon:", "text": "heat the oxide with carbon. Carbon takes the oxygen. Iron is made this way." },
+            { "emoji": "⬇️", "lead": "Below carbon:", "text": "heat the oxide with carbon. Carbon takes the oxygen, so the oxide is **reduced**. Iron is made this way." },
             { "emoji": "⬆️", "lead": "Above carbon:", "text": "carbon can't take the oxygen, so you use **electrolysis** of a molten compound. Aluminium is made this way." },
             { "emoji": "⚠️", "lead": "Reacts with carbon:", "text": "a metal that would form a compound with carbon is also made by electrolysis." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the order, most reactive first: potassium, sodium, lithium, calcium, magnesium, aluminium, **carbon**, zinc, iron, nickel, tin, lead, copper."
         },
         {
           "type": "diagram",
@@ -45,7 +49,7 @@
           "items": [
             { "term": "Ore", "meaning": "A rock with enough metal compound in it to be worth extracting." },
             { "term": "Bauxite", "meaning": "The main ore of aluminium. Purified, it gives aluminium oxide, Al₂O₃." },
-            { "term": "Cryolite", "meaning": "An aluminium compound that melts at a lower temperature. Aluminium oxide dissolves in it." }
+            { "term": "Cryolite", "meaning": "An aluminium compound that melts at a lower temperature than aluminium oxide. The oxide dissolves in it when it is molten." }
           ]
         },
         {
@@ -98,9 +102,42 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌡️", "lead": "Aluminium oxide alone", "text": "melts at over 2000 °C. Keeping it that hot would take a huge amount of energy." },
+            { "emoji": "🌡️", "lead": "Aluminium oxide alone", "text": "melts at about 2050 °C. Keeping it that hot would take a huge amount of energy." },
             { "emoji": "🫕", "lead": "Dissolved in molten cryolite,", "text": "the mixture is liquid at about 950 °C. A **lower melting point** means **less energy** is needed, so it costs less." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Cryolite lowers the melting point",
+            "alt": "A bar chart of melting point in °C for each electrolyte. Oxide alone: 2050, With cryolite: 950.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "electrolyte",
+                "categories": [
+                  "Oxide alone",
+                  "With cryolite"
+                ]
+              },
+              "y": {
+                "title": "melting point in °C",
+                "min": 0,
+                "max": 2500,
+                "step": 500
+              },
+              "series": [
+                {
+                  "name": "melting point",
+                  "values": [
+                    2050,
+                    950
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "tip",
@@ -109,7 +146,7 @@
         {
           "type": "quick-check",
           "q": "What does the cryolite do?",
-          "options": ["Lowers the melting point of the electrolyte", "Speeds up the reaction as a catalyst", "Forms the aluminium"],
+          "options": ["Lowers the melting point", "Acts as a catalyst", "Forms the aluminium"],
           "answer": 0,
           "right": "Right. The oxide dissolves in it at a much lower temperature, which saves energy.",
           "wrong": "Not quite. Think about the temperature the electrolyte has to be kept at."
@@ -142,7 +179,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Supplement) These half equations are Higher tier, and Supplement content too. Some courses make half equations core, for every student."
+          "text": "(Higher tier) On courses with tiers, these half equations are Higher tier. (Supplement) On a course with Supplement content, they are Supplement. On any other course, learn them too."
         },
         {
           "type": "equation",
@@ -164,9 +201,9 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Oxygen forms", "text": "at the carbon anodes." },
+            { "lead": "Oxygen forms", "text": "Oxide ions lose electrons at the carbon anodes, and oxygen gas is made." },
             { "lead": "It reacts with them", "text": "The cell is very hot, so the oxygen reacts with the carbon: C + O₂ → CO₂." },
-            { "lead": "They wear away", "text": "The anodes burn away to carbon dioxide gas.", "why": "So they get smaller and must be **replaced** regularly. That adds to the cost." }
+            { "lead": "They burn away", "text": "The carbon leaves as carbon dioxide gas, so the anodes get smaller. They must be **replaced** regularly, which adds to the cost." }
           ]
         },
         {
@@ -185,7 +222,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electrolysis is a powerful way to extract a metal, but it is expensive. So it is used only when carbon won't work."
+          "text": "Electrolysis is a powerful way to extract a metal, and the metal it makes is very pure. But it is expensive, so it is mostly used when carbon won't work."
         },
         {
           "type": "rows",
@@ -334,12 +371,12 @@
             },
             {
               "type": "paragraph",
-              "text": "That bauxite is the ore and that aluminium is extracted by electrolysis is core for everyone. How bauxite is purified is not asked for."
+              "text": "Two facts are core for everyone: **bauxite** is the main ore of aluminium, and electrolysis extracts the metal. How the cell works is Supplement. You are not asked how bauxite is purified."
             },
             {
               "type": "quick-check",
               "q": "(Supplement) Which of these is a job of cryolite?",
-              "options": ["It improves the conductivity of the electrolyte", "It reacts with the oxygen", "It forms the cathode"],
+              "options": ["It improves the conductivity", "It reacts with the oxygen", "It forms the cathode"],
               "answer": 0,
               "right": "Right. It also acts as the solvent and lowers the operating temperature.",
               "wrong": "Not quite. Cryolite is part of the electrolyte, not the electrodes."
@@ -372,7 +409,7 @@
   "meta": {
     "status": "draft",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-23",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "spec_point_ids": [

@@ -68,7 +68,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two half-equations meet. The one with the more positive Eᶿ goes forwards and is reduced. The other goes backwards and is oxidised."
+          "text": "Two half-equations meet. The one with the more positive Eᶿ goes forwards, so the species on its left is reduced. The other goes backwards, so the species on its right is oxidised."
         },
         {
           "type": "equation",
@@ -90,24 +90,33 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Can acidified MnO₄⁻ oxidise Fe²⁺? First find the half-equation that holds each one."
+        },
+        {
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V"],
+          "rows": [["MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O", "+1.51"], ["Fe³⁺ + e⁻ ⇌ Fe²⁺", "+0.77"]]
+        },
+        {
           "type": "steps",
           "items": [
             {
-              "lead": "Find both couples",
-              "text": "Can acidified MnO₄⁻ oxidise Fe²⁺? MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O is +1.51 V. Fe³⁺ + e⁻ ⇌ Fe²⁺ is +0.77 V."
-            },
-            {
               "lead": "Pick the direction",
-              "text": "+1.51 is more positive, so MnO₄⁻ is reduced and Fe²⁺ is oxidised."
+              "text": "The MnO₄⁻ couple is more positive, so MnO₄⁻ is reduced and Fe²⁺ is oxidised."
             },
             {
               "lead": "Subtract",
-              "text": "Eᶿcell = 1.51 − 0.77 = +0.74 V. Positive, so it is feasible."
+              "text": "Eᶿcell = 1.51 − 0.77 = +0.74 V. It is positive, so the reaction is feasible."
             },
             {
               "lead": "Match the electrons",
-              "text": "Fe²⁺ → Fe³⁺ + e⁻ gives one electron, so take it five times. Then add the two half-equations.",
+              "text": "MnO₄⁻ takes five electrons but each Fe²⁺ gives only one, so take the iron one five times.",
               "why": "Electrons lost must equal electrons gained. Eᶿ values are never multiplied."
+            },
+            {
+              "lead": "Add and cancel",
+              "text": "Add the two half-equations. Cancel the electrons, and any H⁺ or H₂O found on both sides."
             }
           ]
         },
@@ -138,6 +147,11 @@
               "emoji": "🌡️",
               "lead": "Eᶿ is for standard conditions:",
               "text": "1 mol dm⁻³ solutions at 298 K. Other concentrations can change the answer."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Some ions are in two couples.",
+              "text": "Fe²⁺ can lose an electron (Fe³⁺/Fe²⁺, +0.77 V) or gain two (Fe²⁺/Fe, −0.44 V). Check both."
             }
           ]
         },
@@ -151,6 +165,10 @@
             {
               "wrong": "The more negative couple is reduced",
               "right": "It is oxidised: it runs backwards and gives electrons"
+            },
+            {
+              "wrong": "Saying that one Eᶿ is higher or lower",
+              "right": "Say **more positive** or **more negative**"
             }
           ]
         },
@@ -262,31 +280,44 @@
         },
         {
           "type": "paragraph",
-          "text": "Zinc in acid has Eᶿ = −0.76 V. That is more negative than the first three vanadium couples below, so zinc can reduce vanadium(V) all the way to vanadium(II)."
+          "text": "The zinc couple, Zn²⁺/Zn, is −0.76 V. That is more negative than the first three vanadium couples here, so zinc in acid reduces vanadium(V) all the way to vanadium(II)."
         },
         {
-          "type": "rows",
-          "items": [
-            {
-              "emoji": "1️⃣",
-              "lead": "VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O",
-              "text": "Eᶿ = +1.00 V"
-            },
-            {
-              "emoji": "2️⃣",
-              "lead": "VO²⁺ + 2H⁺ + e⁻ ⇌ V³⁺ + H₂O",
-              "text": "Eᶿ = +0.34 V"
-            },
-            {
-              "emoji": "3️⃣",
-              "lead": "V³⁺ + e⁻ ⇌ V²⁺",
-              "text": "Eᶿ = −0.26 V"
-            },
-            {
-              "emoji": "🛑",
-              "lead": "V²⁺ + 2e⁻ ⇌ V",
-              "text": "Eᶿ = −1.18 V: more negative than zinc, so no metal forms."
-            }
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V", "With zinc"],
+          "rows": [
+            ["VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O", "+1.00", "yellow to blue"],
+            ["VO²⁺ + 2H⁺ + e⁻ ⇌ V³⁺ + H₂O", "+0.34", "blue to green"],
+            ["V³⁺ + e⁻ ⇌ V²⁺", "−0.26", "green to violet"],
+            ["V²⁺ + 2e⁻ ⇌ V", "−1.18", "not feasible"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each zinc atom gives two electrons and each vanadium ion takes one, so two vanadium ions react with each zinc."
+        },
+        {
+          "type": "equation",
+          "label": "First: yellow to blue",
+          "formula": "Zn + 2VO₂⁺ + 4H⁺ → Zn²⁺ + 2VO²⁺ + 2H₂O",
+          "arrows": [{ "point": "2VO²⁺", "label": "Vanadium +4" }],
+          "where": ["Eᶿcell = 1.00 − (−0.76) = +1.76 V"]
+        },
+        {
+          "type": "equation",
+          "label": "Then: blue to green",
+          "formula": "Zn + 2VO²⁺ + 4H⁺ → Zn²⁺ + 2V³⁺ + 2H₂O",
+          "arrows": [{ "point": "2V³⁺", "label": "Vanadium +3" }],
+          "where": ["Eᶿcell = 0.34 − (−0.76) = +1.10 V"]
+        },
+        {
+          "type": "equation",
+          "label": "Last: green to violet",
+          "formula": "Zn + 2V³⁺ → Zn²⁺ + 2V²⁺",
+          "arrows": [{ "point": "2V²⁺", "label": "Vanadium +2" }],
+          "where": [
+            "Eᶿcell = −0.26 − (−0.76) = +0.50 V",
+            "To V metal: −1.18 − (−0.76) = −0.42 V"
           ]
         },
         {
@@ -298,22 +329,68 @@
           "text": "A weaker reducing agent stops sooner"
         },
         {
+          "type": "paragraph",
+          "text": "A reducing agent can drive only the couples more positive than its own. Each bar starts at one reducing agent's Eᶿ. That agent can make every vanadium change above its bar."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How far each reducing agent goes",
+            "alt": "A number line of electrode potential from −1.5 V to 1.5 V, with four vanadium changes marked: +2 to 0 at −1.18, +3 to +2 at −0.26, +4 to +3 at 0.34 and +5 to +4 at 1. The zinc bar starts at −0.76 and covers three of them, the tin bar starts at −0.14 and covers two, and the iodide bar starts at 0.54 and covers one.",
+            "brief": {
+              "kind": "timeline",
+              "scale": {
+                "title": "electrode potential in V",
+                "min": -1.5,
+                "max": 1.5,
+                "step": 0.5,
+                "ago": false
+              },
+              "events": [
+                { "at": -1.18, "name": "+2 to 0" },
+                { "at": -0.26, "name": "+3 to +2" },
+                { "at": 0.34, "name": "+4 to +3" },
+                { "at": 1, "name": "+5 to +4" }
+              ],
+              "periods": [
+                { "from": -0.76, "to": 1.5, "name": "zinc" },
+                { "from": -0.14, "to": 1.5, "name": "tin" },
+                { "from": 0.54, "to": 1.5, "name": "iodide" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "So tin, Sn²⁺/Sn at −0.14 V, stops at green V³⁺. Check iodide with the sums: I₂/I⁻ is +0.54 V."
+        },
+        {
           "type": "worked",
           "items": [
-            "Iodide: I₂ + 2e⁻ ⇌ 2I⁻ has Eᶿ = +0.54 V",
-            "VO₂⁺ to VO²⁺: Eᶿcell = 1.00 − 0.54 = +0.46 V, feasible",
-            "VO²⁺ to V³⁺: Eᶿcell = 0.34 − 0.54 = −0.20 V, not feasible",
-            "So iodide stops at **blue VO²⁺**: 2VO₂⁺ + 4H⁺ + 2I⁻ → 2VO²⁺ + I₂ + 2H₂O"
+            "+5 to +4: Eᶿcell = 1.00 − 0.54",
+            "Eᶿcell = +0.46 V, feasible",
+            "+4 to +3: Eᶿcell = 0.34 − 0.54",
+            "Eᶿcell = **−0.20 V**, not feasible"
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Iodide stops at vanadium(IV)",
+          "formula": "2VO₂⁺ + 4H⁺ + 2I⁻ → 2VO²⁺ + I₂ + 2H₂O",
+          "arrows": [
+            { "point": "2VO²⁺", "label": "Blue" },
+            { "point": "I₂", "label": "Brown, so it hides the blue" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Going up works the other way. An oxidising agent makes every less positive couple run backwards, so acidified MnO₄⁻, at +1.51 V, takes V²⁺ all the way up to yellow VO₂⁺."
         },
         {
           "type": "quick-check",
           "q": "Why does the solution look green part way through the first step?",
-          "options": [
-            "V³⁺ has formed",
-            "Yellow VO₂⁺ and blue VO²⁺ are both present",
-            "Zinc ions are green"
-          ],
+          "options": ["V³⁺ has already formed", "VO₂⁺ and VO²⁺ are mixed", "Zinc ions are green"],
           "answer": 1,
           "right": "Right. Yellow and blue together look green before all the VO₂⁺ is used up.",
           "wrong": "Not quite. Only the first step has started. Which two ions are there?"
@@ -356,6 +433,11 @@
           "text": "Down: zinc in acid"
         },
         {
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V"],
+          "rows": [["Cr₂O₇²⁻ + 14H⁺ + 6e⁻ ⇌ 2Cr³⁺ + 7H₂O", "+1.33"], ["Zn²⁺ + 2e⁻ ⇌ Zn", "−0.76"]]
+        },
+        {
           "type": "equation",
           "label": "Dichromate(VI) reduced by zinc",
           "formula": "Cr₂O₇²⁻ + 14H⁺ + 3Zn → 2Cr³⁺ + 3Zn²⁺ + 7H₂O",
@@ -372,8 +454,13 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Eᶿcell = 1.33 − (−0.76) = +2.09 V, using Eᶿ(Cr₂O₇²⁻/Cr³⁺) = +1.33 V. Check the charge: −2 + 14 = +12 on the left and +6 + 6 = +12 on the right."
+          "type": "worked",
+          "items": [
+            "Eᶿcell = 1.33 − (−0.76)",
+            "Eᶿcell = **+2.09 V**, feasible",
+            "Check charge, left: −2 + 14 = +12",
+            "Charge, right: +6 + 6 = +12"
+          ]
         },
         {
           "type": "subheading",
@@ -409,16 +496,35 @@
           }
         },
         {
-          "type": "worked",
-          "items": [
-            "Oxidation: 2[Cr(OH)₆]³⁻ + 3H₂O₂ → 2CrO₄²⁻ + 2OH⁻ + 8H₂O",
-            "Check O: 12 + 6 = 18 on the left and 8 + 2 + 8 = 18 on the right",
-            "Charge: −6 on the left and −4 − 2 = −6 on the right"
+          "type": "paragraph",
+          "text": "Why alkali? There the couple between chromium(VI) and chromium(III) is only −0.13 V, not +1.33 V, so chromium(III) gives up electrons far more easily."
+        },
+        {
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V"],
+          "rows": [
+            ["CrO₄²⁻ + 4H₂O + 3e⁻ ⇌ [Cr(OH)₆]³⁻ + 2OH⁻", "−0.13"],
+            ["H₂O₂ + 2e⁻ ⇌ 2OH⁻", "+0.88"]
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Why alkali helps: CrO₄²⁻ + 4H₂O + 3e⁻ ⇌ [Cr(OH)₆]³⁻ + 2OH⁻ is only −0.13 V, and H₂O₂ + 2e⁻ ⇌ 2OH⁻ is +0.88 V. So Eᶿcell = 0.88 − (−0.13) = +1.01 V, and the oxidation is feasible."
+          "type": "equation",
+          "label": "The oxidation, in alkali",
+          "formula": "2[Cr(OH)₆]³⁻ + 3H₂O₂ → 2CrO₄²⁻ + 2OH⁻ + 8H₂O",
+          "arrows": [
+            { "point": "2[Cr(OH)₆]³⁻", "label": "Dark green, Cr +3" },
+            { "point": "2CrO₄²⁻", "label": "Yellow, Cr +6" }
+          ],
+          "where": ["Eᶿcell = 0.88 − (−0.13) = +1.01 V"]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Check O, left: 12 + 6 = 18",
+            "O, right: 8 + 2 + 8 = 18",
+            "Charge, left: 2 × (−3) = −6",
+            "Charge, right: −4 − 2 = −6"
+          ]
         },
         {
           "type": "equation",
@@ -534,19 +640,36 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course adds three more changes. You build their equations from half-equations, so practise that rather than learning them."
+              "text": "Your course adds three more changes. You build their equations from half-equations, so practise that rather than learning them. These are the ones you need."
+            },
+            {
+              "type": "table",
+              "columns": ["Half-equation", "Eᶿ / V"],
+              "rows": [
+                ["Cu²⁺ + I⁻ + e⁻ ⇌ CuI", "+0.86"],
+                ["Fe³⁺ + e⁻ ⇌ Fe²⁺", "+0.77"],
+                ["I₂ + 2e⁻ ⇌ 2I⁻", "+0.54"],
+                ["Cu⁺ + e⁻ ⇌ Cu", "+0.52"],
+                ["Cu²⁺ + e⁻ ⇌ Cu⁺", "+0.15"]
+              ]
             },
             {
               "type": "subheading",
               "text": "Iron(III) reduced by iodide"
             },
             {
-              "type": "worked",
-              "items": [
-                "Fe³⁺ + e⁻ ⇌ Fe²⁺ is +0.77 V; I₂ + 2e⁻ ⇌ 2I⁻ is +0.54 V",
-                "Eᶿcell = 0.77 − 0.54 = +0.23 V, feasible",
-                "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂: the yellow solution turns brown with iodine"
-              ]
+              "type": "equation",
+              "label": "Iron(III) oxidises iodide",
+              "formula": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+              "arrows": [
+                { "point": "2Fe³⁺", "label": "Yellow solution" },
+                { "point": "I₂", "label": "Brown solution" }
+              ],
+              "where": ["Eᶿcell = 0.77 − 0.54 = +0.23 V"]
+            },
+            {
+              "type": "paragraph",
+              "text": "Iron(II) goes back up easily. In alkali, oxygen (+0.40 V) oxidises pale green Fe(OH)₂ (−0.56 V) to brown Fe(OH)₃, so the precipitate browns in air."
             },
             {
               "type": "subheading",
@@ -554,51 +677,39 @@
             },
             {
               "type": "equation",
-              "label": "A white precipitate in a brown solution",
+              "label": "White solid, brown solution",
               "formula": "2Cu²⁺ + 4I⁻ → 2CuI + I₂",
               "arrows": [
-                {
-                  "point": "2CuI",
-                  "label": "White solid, Cu +1"
-                },
-                {
-                  "point": "I₂",
-                  "label": "Brown in solution, I is 0"
-                }
-              ]
+                { "point": "2CuI", "label": "White solid, Cu +1" },
+                { "point": "I₂", "label": "Brown in solution, I is 0" }
+              ],
+              "where": ["Eᶿcell = 0.86 − 0.54 = +0.32 V"]
             },
             {
               "type": "paragraph",
-              "text": "Copper goes from +2 to +1 and iodine from −1 to 0. It works because CuI is insoluble: Cu²⁺ + I⁻ + e⁻ ⇌ CuI has Eᶿ = +0.86 V, so Eᶿcell = 0.86 − 0.54 = +0.32 V."
+              "text": "Copper goes from +2 to +1 and iodine from −1 to 0. It works because CuI is insoluble. In solution the Cu²⁺/Cu⁺ couple is only +0.15 V, less positive than I₂/I⁻."
             },
             {
               "type": "subheading",
               "text": "Copper(I) disproportionates"
             },
             {
-              "type": "rows",
-              "items": [
-                {
-                  "emoji": "🔀",
-                  "lead": "Disproportionation:",
-                  "text": "the same element is oxidised and reduced in one reaction."
-                },
-                {
-                  "emoji": "💧",
-                  "lead": "In water, 2Cu⁺ → Cu²⁺ + Cu.",
-                  "text": "Cu⁺ is oxidised to +2 and reduced to 0."
-                },
-                {
-                  "emoji": "🧮",
-                  "lead": "Why:",
-                  "text": "Cu⁺ + e⁻ ⇌ Cu is +0.52 V and Cu²⁺ + e⁻ ⇌ Cu⁺ is +0.15 V, so Eᶿcell = 0.52 − 0.15 = +0.37 V."
-                },
-                {
-                  "emoji": "🟫",
-                  "lead": "Seen with Cu₂O in dilute sulfuric acid:",
-                  "text": "a blue solution of Cu²⁺ and a brown solid of copper."
-                }
-              ]
+              "type": "paragraph",
+              "text": "**Disproportionation** means that the same element is oxidised and reduced in one reaction."
+            },
+            {
+              "type": "equation",
+              "label": "Copper(I) in water",
+              "formula": "2Cu⁺ → Cu²⁺ + Cu",
+              "arrows": [
+                { "point": "Cu²⁺", "label": "Oxidised, +1 to +2" },
+                { "point": "Cu", "in": "+ Cu", "label": "Reduced, +1 to 0" }
+              ],
+              "where": ["Eᶿcell = 0.52 − 0.15 = +0.37 V"]
+            },
+            {
+              "type": "paragraph",
+              "text": "You can see it with copper(I) oxide, Cu₂O, in dilute sulfuric acid: it gives a blue solution of Cu²⁺ and a brown solid, copper."
             },
             {
               "type": "quick-check",
@@ -606,7 +717,7 @@
               "options": [
                 "It is only oxidised",
                 "It is only reduced",
-                "It is both oxidised and reduced"
+                "It is oxidised and reduced"
               ],
               "answer": 2,
               "right": "Right. One Cu⁺ goes up to +2 and the other down to 0.",
@@ -649,16 +760,18 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course takes zinc's reduction of chromium one step past chromium(III)."
+              "text": "Your course takes zinc's reduction of chromium one step past chromium(III). The Cr³⁺/Cr²⁺ couple is −0.41 V, still more positive than zinc at −0.76 V."
+            },
+            {
+              "type": "equation",
+              "label": "Zinc reduces chromium(III)",
+              "formula": "2Cr³⁺ + Zn → 2Cr²⁺ + Zn²⁺",
+              "arrows": [{ "point": "2Cr²⁺", "label": "Blue solution" }],
+              "where": ["Eᶿcell = −0.41 − (−0.76) = +0.35 V"]
             },
             {
               "type": "rows",
               "items": [
-                {
-                  "emoji": "🔵",
-                  "lead": "Cr³⁺ + e⁻ ⇌ Cr²⁺ is −0.41 V.",
-                  "text": "Zinc is −0.76 V, so Eᶿcell = −0.41 − (−0.76) = +0.35 V: zinc reduces green Cr³⁺ to **blue Cr²⁺**."
-                },
                 {
                   "emoji": "🚫",
                   "lead": "Keep air out.",
@@ -667,18 +780,7 @@
                 {
                   "emoji": "🔁",
                   "lead": "The chromate equilibrium:",
-                  "text": "adding acid gives orange Cr₂O₇²⁻; adding alkali removes H⁺, so it shifts back to yellow CrO₄²⁻."
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "The second step",
-              "formula": "2Cr³⁺ + Zn → 2Cr²⁺ + Zn²⁺",
-              "arrows": [
-                {
-                  "point": "2Cr²⁺",
-                  "label": "Blue solution"
+                  "text": "adding acid gives orange Cr₂O₇²⁻. Adding alkali removes H⁺, because OH⁻ neutralises it, so the equilibrium shifts left, back to yellow CrO₄²⁻."
                 }
               ]
             },
@@ -686,9 +788,9 @@
               "type": "quick-check",
               "q": "Why must air be kept out to see blue Cr²⁺?",
               "options": [
-                "Air reduces it to chromium metal",
-                "Oxygen oxidises it back to Cr³⁺",
-                "Air makes the zinc react faster"
+                "Air reduces it to Cr metal",
+                "Oxygen oxidises it to Cr³⁺",
+                "Air makes zinc react faster"
               ],
               "answer": 1,
               "right": "Right. Cr²⁺ is a strong reducing agent and oxygen takes its electron.",
@@ -742,7 +844,7 @@
                 {
                   "emoji": "🟣",
                   "lead": "Its own indicator:",
-                  "text": "the end point is the first **permanent pale pink**, from one drop of unused MnO₄⁻."
+                  "text": "at the end point the solution goes from colourless (very pale green with Fe²⁺) to a **permanent pale pink**. That is one drop of unused MnO₄⁻."
                 },
                 {
                   "emoji": "🧪",
@@ -762,12 +864,27 @@
               ]
             },
             {
+              "type": "equation",
+              "label": "Ethanedioate and manganate(VII)",
+              "formula": "2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O",
+              "arrows": [
+                { "point": "2MnO₄⁻", "label": "Each takes five electrons" },
+                { "point": "10CO₂", "label": "Two electrons from each C₂O₄²⁻" }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Suppose 25.0 cm³ of Fe²⁺(aq) needs 22.40 cm³ of 0.0150 mol dm⁻³ MnO₄⁻. Find the concentration of Fe²⁺."
+            },
+            {
               "type": "worked",
               "items": [
-                "25.0 cm³ of Fe²⁺(aq) needs 22.40 cm³ of 0.0150 mol dm⁻³ MnO₄⁻",
-                "n(MnO₄⁻) = 0.0150 × 22.40 ÷ 1000 = 3.36 × 10⁻⁴ mol",
-                "n(Fe²⁺) = 5 × 3.36 × 10⁻⁴ = 1.68 × 10⁻³ mol",
-                "c(Fe²⁺) = 1.68 × 10⁻³ ÷ 0.0250 = **0.0672 mol dm⁻³**"
+                "n(MnO₄⁻) = 0.0150 × 0.02240",
+                "n(MnO₄⁻) = 3.36 × 10⁻⁴ mol",
+                "n(Fe²⁺) = 5 × 3.36 × 10⁻⁴",
+                "n(Fe²⁺) = 1.68 × 10⁻³ mol",
+                "c(Fe²⁺) = 1.68 × 10⁻³ ÷ 0.0250",
+                "c(Fe²⁺) = **0.0672 mol dm⁻³**"
               ]
             },
             {
@@ -775,7 +892,7 @@
               "diagram": {
                 "kind": "practice",
                 "alt": "Calculate the concentration of iron(II) from a manganate(VII) titration.",
-                "question": "25.0 cm³ of Fe²⁺(aq) needs {v} cm³ of 0.0150 mol dm⁻³ potassium manganate(VII). MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Calculate the concentration of Fe²⁺.",
+                "question": "25.0 cm³ of Fe²⁺(aq) needs {v} cm³ of 0.0150 mol dm⁻³ potassium manganate(VII). MnO₄⁻ and Fe²⁺ react in the ratio 1 : 5. Calculate the concentration of Fe²⁺.",
                 "variables": [
                   {
                     "id": "v",
@@ -796,6 +913,18 @@
                   "c = n(Fe²⁺) ÷ 0.0250 = {answer} mol dm⁻³"
                 ]
               }
+            },
+            {
+              "type": "paragraph",
+              "text": "Counting electrons gives an unknown oxidation state too. Suppose 0.0150 mol of zinc reacts exactly with 0.0100 mol of vanadium(V). Each Zn gives two electrons."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "n(e⁻) = 2 × 0.0150 = 0.0300 mol",
+                "Each V: 0.0300 ÷ 0.0100 = 3",
+                "New state: +5 − 3 = **+2**, violet V²⁺"
+              ]
             },
             {
               "type": "subheading",
@@ -840,9 +969,9 @@
               "type": "quick-check",
               "q": "Why is hydrochloric acid not used to acidify a manganate(VII) titration?",
               "options": [
-                "It is too weak",
-                "MnO₄⁻ oxidises chloride ions",
-                "It reacts with iron(II)"
+                "It is too weak an acid",
+                "MnO₄⁻ oxidises its Cl⁻",
+                "It reacts with the Fe²⁺"
               ],
               "answer": 1,
               "right": "Right. Some MnO₄⁻ would be used on Cl⁻, so the titre would be too large.",
@@ -880,7 +1009,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "20fe769b-714a-4ae5-837b-4456bd40a20b",
       "d6c9b503-106b-4693-b8f6-59da548b7a02",

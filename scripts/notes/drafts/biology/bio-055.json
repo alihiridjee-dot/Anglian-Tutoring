@@ -94,7 +94,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop gives the equation in words, then in symbols. Learn both."
+          "text": "First, what goes into a leaf and what comes out. Then the equation, in words and in symbols. Learn both."
         },
         {
           "type": "diagram",
@@ -123,7 +123,7 @@
                 "word": "Made in the leaf"
               },
               {
-                "emoji": "🫧",
+                "emoji": "🌬️",
                 "label": "Oxygen",
                 "word": "Given off"
               }
@@ -141,7 +141,7 @@
             },
             {
               "point": "→",
-              "label": "In light"
+              "label": "In light, with chlorophyll"
             },
             {
               "point": "glucose + oxygen",
@@ -228,6 +228,10 @@
               "right": "Light is the energy source. It goes above or beside the arrow, not with the reactants."
             },
             {
+              "wrong": "Photosynthesis makes starch.",
+              "right": "It makes **glucose**. The plant then turns some of that into starch to store. Several mark schemes refuse starch in the equation."
+            },
+            {
               "wrong": "Glucose is C₆H₆O₆.",
               "right": "Glucose has 12 hydrogen atoms: C₆H₁₂O₆."
             }
@@ -256,7 +260,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Making glucose needs energy. This stop covers where it comes from and where it ends up."
+          "text": "Making glucose needs energy. This stop covers where it comes from and where it ends up, then what changes at night."
         },
         {
           "type": "definitions",
@@ -278,7 +282,7 @@
             {
               "emoji": "🟢",
               "lead": "Absorbed:",
-              "text": "**chlorophyll** in the chloroplasts absorbs the light."
+              "text": "**chlorophyll** in the chloroplasts absorbs the light. It absorbs red and blue light well but reflects most green light, so leaves look green."
             },
             {
               "emoji": "🔋",
@@ -290,6 +294,94 @@
         {
           "type": "paragraph",
           "text": "So photosynthesis is **endothermic**. Respiration is the opposite: it releases energy from glucose, so it is exothermic."
+        },
+        {
+          "type": "tip",
+          "text": "For the energy source, write light or sunlight. Some mark schemes give nothing for \"the Sun\"."
+        },
+        {
+          "type": "subheading",
+          "text": "What changes in the dark"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔁",
+              "lead": "All the time:",
+              "text": "plants **respire**, day and night. This gives out carbon dioxide."
+            },
+            {
+              "emoji": "🌞",
+              "lead": "In bright light:",
+              "text": "photosynthesis is faster than respiration, so more carbon dioxide goes in than comes out."
+            },
+            {
+              "emoji": "🌙",
+              "lead": "In the dark:",
+              "text": "there is no photosynthesis, so carbon dioxide only comes out."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "If the two rates are equal:",
+              "text": "the amount of carbon dioxide around the plant stays the same."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This made-up graph shows the carbon dioxide in a sealed glass case with a plant inside: 12 hours of light, then 12 hours of dark. The carbon dioxide falls in the light and rises in the dark."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Carbon dioxide around a plant in light and dark",
+            "alt": "A line graph of carbon dioxide (arb. units) from 0 to 60 against time in hours from 0 to 24. Points: in the light: (0, 50), (12, 10); in the dark: (12, 10), (24, 30).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in hours",
+                "min": 0,
+                "max": 24,
+                "step": 4
+              },
+              "y": {
+                "title": "carbon dioxide (arb. units)",
+                "min": 0,
+                "max": 60,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "in the light",
+                  "points": [
+                    [
+                      0,
+                      50
+                    ],
+                    [
+                      12,
+                      10
+                    ]
+                  ]
+                },
+                {
+                  "name": "in the dark",
+                  "points": [
+                    [
+                      12,
+                      10
+                    ],
+                    [
+                      24,
+                      30
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -308,7 +400,7 @@
           "type": "quick-check",
           "q": "A plant is kept in total darkness for a day. What happens to its photosynthesis?",
           "options": [
-            "It stops, because there is no energy source",
+            "It stops, with no energy source",
             "It speeds up, to make up for it",
             "It carries on using heat instead"
           ],
@@ -334,7 +426,7 @@
           "items": [
             {
               "term": "Producer",
-              "meaning": "An organism that makes its own organic food, usually by photosynthesis."
+              "meaning": "An organism that makes its own organic nutrients, such as glucose, usually by photosynthesis."
             },
             {
               "term": "Biomass",
@@ -352,8 +444,8 @@
             },
             {
               "emoji": "🧱",
-              "lead": "Glucose builds the plant:",
-              "text": "some is respired for energy; some becomes starch or fats and oils to store, cellulose for cell walls, or proteins (with nitrate ions)."
+              "lead": "Glucose",
+              "text": "builds the plant. Some is respired to release energy. The rest becomes starch or fats and oils to store, cellulose for cell walls, or proteins (with nitrate ions)."
             },
             {
               "emoji": "🐇",
@@ -386,7 +478,7 @@
             "Water drunk by the fox"
           ],
           "answer": 0,
-          "right": "Right. The grass fixed carbon dioxide into glucose, and it passed along the chain.",
+          "right": "Right. The grass turned carbon dioxide into glucose, and the carbon passed along the chain.",
           "wrong": "Not quite. Which organism makes glucose from a gas?"
         }
       ]
@@ -404,10 +496,10 @@
     },
     {
       "q": "Give two ways a plant uses the glucose it makes.",
-      "a": "Any two from: respiration, to release energy; stored as starch; made into cellulose for cell walls; made into proteins (with nitrate ions).",
+      "a": "Any two from: respiration, to release energy; stored as starch; stored as fats or oils; made into cellulose for cell walls; made into proteins (with nitrate ions).",
       "marks": 2,
       "points": [
-        "Any two from: **respiration**; stored as **starch**; **cellulose** for cell walls; proteins, using nitrate ions."
+        "Any two from: **respiration**; stored as **starch**; stored as fats or oils; **cellulose** for cell walls; proteins, using nitrate ions."
       ]
     },
     {
@@ -435,6 +527,16 @@
       "points": [
         "It **takes in** energy from the surroundings.",
         "Light energy is transferred to **chemical energy** in glucose."
+      ]
+    },
+    {
+      "q": "At noon a leaf takes in more carbon dioxide than it gives out. At midnight it only gives carbon dioxide out. Explain why.",
+      "a": "In light, photosynthesis takes in carbon dioxide faster than respiration gives it out. In the dark there is no photosynthesis, but respiration carries on and gives out carbon dioxide.",
+      "marks": 3,
+      "points": [
+        "In light, **photosynthesis** is faster than respiration.",
+        "In the dark there is **no photosynthesis**.",
+        "**Respiration** goes on all the time and gives out carbon dioxide."
       ]
     }
   ],
@@ -526,7 +628,7 @@
               "type": "diagram",
               "diagram": {
                 "kind": "trail",
-                "alt": "The two stages of photosynthesis. Stage 1: light energy splits water into hydrogen and oxygen, and the oxygen is given off. Stage 2: the hydrogen is combined with carbon dioxide to make glucose.",
+                "alt": "The two stages of photosynthesis. Stage 1: light energy splits water. The hydrogen from it is passed to stage 2, where it is joined to carbon dioxide. This makes glucose.",
                 "stops": [
                   {
                     "emoji": "☀️",
@@ -534,14 +636,14 @@
                     "word": "Light splits water"
                   },
                   {
-                    "emoji": "🫧",
-                    "label": "Oxygen",
-                    "word": "Given off"
+                    "emoji": "🎈",
+                    "label": "Hydrogen",
+                    "word": "Passed to stage 2"
                   },
                   {
                     "emoji": "💨",
                     "label": "Stage 2",
-                    "word": "Hydrogen + carbon dioxide"
+                    "word": "Joins carbon dioxide"
                   },
                   {
                     "emoji": "🍬",
@@ -554,9 +656,10 @@
             {
               "type": "list",
               "items": [
-                "Stage 1 needs light. Light energy is also used to make **ATP**, which carries energy to stage 2.",
-                "Stage 2 doesn't use light directly. It joins hydrogen to carbon dioxide to make glucose.",
-                "So the oxygen a plant gives off comes from water, not carbon dioxide."
+                "Stage 1 needs light. The light energy splits **water** into hydrogen and oxygen, and the oxygen is given off.",
+                "So the oxygen a plant gives off comes from water, not carbon dioxide.",
+                "Light energy is also used to make **ATP**, which carries energy to stage 2.",
+                "Stage 2 doesn't use light directly. It joins the hydrogen to carbon dioxide to make glucose."
               ]
             },
             {
@@ -611,29 +714,29 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks you to show that photosynthesis needs chlorophyll, light and carbon dioxide. Leaves store their glucose as starch, so you test for starch."
+              "text": "Your course asks you to show that photosynthesis needs chlorophyll, light and carbon dioxide. A leaf turns its spare glucose into starch, so you test for starch."
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Destarch the plant",
-                  "text": "keep it in the dark for 1 to 2 days.",
+                  "text": "Keep the plant in the dark for 1 to 2 days, so it uses up its starch.",
                   "why": "Any starch found later must have been made during the test."
                 },
                 {
                   "lead": "Change one factor",
-                  "text": "remove light, chlorophyll or carbon dioxide from part of a leaf, or from one plant.",
+                  "text": "Keep light or carbon dioxide away from part of a leaf or from one plant. For chlorophyll, use a leaf with some parts that have none.",
                   "why": "Then only that factor can explain the result."
                 },
                 {
                   "lead": "Keep a control",
-                  "text": "a leaf or plant with everything it needs.",
+                  "text": "Use a second leaf or plant that has everything it needs.",
                   "why": "It shows starch is made when nothing is missing."
                 },
                 {
                   "lead": "Test for starch",
-                  "text": "after a few hours in light, dip the leaf in boiling water, then boil it in ethanol in a hot water bath. Rinse it, lay it on a tile and add iodine solution.",
+                  "text": "After a few hours in light, dip the leaf in boiling water, then boil it in ethanol in a hot water bath. Rinse it, lay it on a tile and add iodine solution.",
                   "why": "Boiling water kills the cells. Ethanol removes the green chlorophyll so the colour shows; keep it away from flames. Blue-black means starch; orange-brown means none."
                 }
               ]
@@ -722,9 +825,9 @@
                   "text": "photosynthesis takes in carbon dioxide and gives out oxygen. Respiration takes in oxygen and gives out carbon dioxide."
                 },
                 {
-                  "emoji": "🌙",
-                  "lead": "Respiration never stops:",
-                  "text": "it goes on day and night. Photosynthesis needs light."
+                  "emoji": "🔆",
+                  "lead": "Light matters:",
+                  "text": "respiration never stops, but photosynthesis gets faster as the light gets brighter."
                 },
                 {
                   "emoji": "🗑️",
@@ -835,6 +938,6 @@
       "47889a92-0272-4956-aed8-9aea1f89650c"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-24"
   }
 }

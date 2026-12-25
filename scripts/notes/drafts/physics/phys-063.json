@@ -22,7 +22,7 @@
           "items": [
             { "term": "Momentum", "meaning": "Mass × velocity. A property of every moving object." },
             { "term": "Velocity", "meaning": "Speed in a given direction." },
-            { "term": "Closed system", "meaning": "A group of objects with no outside force acting on them." },
+            { "term": "Closed system", "meaning": "A group of objects with no outside (**external**) force acting on them." },
             { "term": "Conservation of momentum", "meaning": "In a closed system, total momentum before an event = total momentum after it." }
           ]
         },
@@ -43,6 +43,16 @@
             "170 g = 170 ÷ 1000 = 0.17 kg",
             "p = 0.17 × 3.0",
             "p = **0.51 kg m/s**"
+          ]
+        },
+        { "type": "subheading", "text": "Finding velocity or mass" },
+        {
+          "type": "worked",
+          "items": [
+            "A 60 kg runner has a momentum of 240 kg m/s. Find their velocity.",
+            "Rearrange: v = p ÷ m",
+            "v = 240 ÷ 60 = **4.0 m/s**",
+            "To find a mass instead: m = p ÷ v"
           ]
         },
         {
@@ -67,7 +77,7 @@
           "type": "rows",
           "items": [
             { "emoji": "➡️", "lead": "Pick a positive direction,", "text": "say to the right. Anything moving right has **positive** momentum." },
-            { "emoji": "⬅️", "lead": "Moving the other way?", "text": "Its momentum is **negative**." },
+            { "emoji": "⬅️", "lead": "Anything moving the other way", "text": "has **negative** momentum." },
             { "emoji": "➕", "lead": "Add with the signs", "text": "to find the total momentum." },
             { "emoji": "🟰", "lead": "Equal and opposite momenta", "text": "add up to zero." }
           ]
@@ -77,9 +87,10 @@
           "items": [
             "A 250 kg motorbike moves right at 12 m/s. A 1100 kg car moves left at 5 m/s. Find the total momentum.",
             "Take right as positive.",
-            "Motorbike: 250 × 12 = +3000 kg m/s",
+            "Bike: 250 × 12 = +3000 kg m/s",
             "Car: 1100 × (−5) = −5500 kg m/s",
-            "Total = 3000 − 5500 = **−2500 kg m/s**, so 2500 kg m/s to the left"
+            "Total = 3000 − 5500 = −2500",
+            "The minus sign means left: **2500 kg m/s to the left**"
           ]
         },
         {
@@ -105,28 +116,61 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows what happens to momentum when two objects collide."
+          "text": "This stop shows what happens to momentum when two objects collide. Trolley A has 6 kg m/s of momentum. It hits trolley B, which is standing still."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "A collision in three stages: before, add up the total momentum; during, momentum passes from one object to the other; after, the total is the same as before.",
-            "stops": [
-              { "emoji": "1️⃣", "label": "Before", "word": "Add up the total" },
-              { "emoji": "💥", "label": "Collide", "word": "Momentum is passed on" },
-              { "emoji": "2️⃣", "label": "After", "word": "Same total" }
-            ]
+            "kind": "figure",
+            "title": "Momentum before and after a collision",
+            "alt": "A bar chart of momentum in kg m/s for each trolley. before: A: 6, B: 0, total: 6; after: A: 2, B: 4, total: 6.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "trolley",
+                "categories": [
+                  "A",
+                  "B",
+                  "total"
+                ]
+              },
+              "y": {
+                "title": "momentum in kg m/s",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "before",
+                  "values": [
+                    6,
+                    0,
+                    6
+                  ]
+                },
+                {
+                  "name": "after",
+                  "values": [
+                    2,
+                    4,
+                    6
+                  ]
+                }
+              ]
+            }
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "📉", "lead": "One object loses momentum.", "text": "Its mass stays the same, so its **velocity** falls." },
-            { "emoji": "📈", "lead": "The other gains the same amount,", "text": "so its velocity rises." },
-            { "emoji": "🟰", "lead": "The total stays the same,", "text": "as long as no outside force acts." }
+            { "emoji": "📉", "lead": "One object loses momentum.", "text": "A drops from 6 to 2 kg m/s. Its mass stays the same, so its **velocity** falls." },
+            { "emoji": "📈", "lead": "The other gains the same amount.", "text": "B gains 4 kg m/s, so its velocity rises." },
+            { "emoji": "🟰", "lead": "The total stays the same.", "text": "It is 6 kg m/s before and after, as long as no outside force acts, such as friction." },
+            { "emoji": "🛑", "lead": "A total of zero stays zero.", "text": "Two cars with equal and opposite momenta can crash head-on and both stop." }
           ]
         },
+        { "type": "subheading", "text": "Collision sums" },
         {
           "type": "paragraph",
           "text": "(Physics only) On some courses that split physics from combined science, collision sums are physics only. Explaining collisions in words is for everyone."
@@ -136,27 +180,30 @@
           "items": [
             { "lead": "Signs", "text": "Choose which direction is positive." },
             { "lead": "Before", "text": "Add up the momentum of every object before." },
-            { "lead": "After", "text": "Write the total after, using the unknown." },
-            { "lead": "Equate", "text": "Total before = total after. Solve for the unknown.", "why": "A minus answer just means the opposite direction." }
+            { "lead": "After", "text": "Write the total after, using the unknown. If an object bounces back, its sign changes." },
+            { "lead": "Equate", "text": "Total before = total after. Solve for the unknown. A minus answer means the opposite direction." }
           ]
         },
+        { "type": "subheading", "text": "One car standing still" },
         {
           "type": "worked",
           "items": [
             "A 1500 kg car at 12 m/s runs into the back of a stationary 900 kg car. They lock together. Find their velocity.",
             "Before: 1500 × 12 + 900 × 0 = 18000 kg m/s",
             "After: (1500 + 900) × v = 2400v",
-            "2400v = 18000, so v = 18000 ÷ 2400 = **7.5 m/s**"
+            "Before = after: 2400v = 18000",
+            "v = 18000 ÷ 2400 = **7.5 m/s**"
           ]
         },
+        { "type": "subheading", "text": "Head-on" },
         {
           "type": "worked",
           "items": [
-            "Head-on: a 90 kg rugby player runs right at 6.0 m/s. A 110 kg player runs left at 3.0 m/s. They hold on together. Find their velocity.",
+            "A 90 kg rugby player runs right at 6.0 m/s. A 110 kg player runs left at 3.0 m/s. They hold on together. Find their velocity.",
             "Take right as positive.",
             "Before: 90 × 6.0 + 110 × (−3.0) = 540 − 330 = 210 kg m/s",
             "After: (90 + 110) × v = 200v",
-            "v = 210 ÷ 200 = **1.05 m/s to the right**"
+            "v = 210 ÷ 200 = 1.05, so **1.1 m/s to the right**"
           ]
         },
         {
@@ -198,7 +245,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some events start with everything at rest: a gun firing, a firework bursting, a spring pushing two things apart."
+          "text": "Some events start with everything at rest: a gun firing, a spring pushing two things apart, a firework bursting at the top of its climb."
         },
         {
           "type": "rows",
@@ -212,12 +259,16 @@
         {
           "type": "worked",
           "items": [
-            "A 750 kg cannon fires a 5.0 kg ball forwards at 150 m/s. Find the cannon's recoil velocity.",
+            "A 750 kg cannon fires a 5.0 kg ball forwards at 120 m/s. The cannon recoils (kicks back). Find its velocity.",
             "Before: total momentum = 0",
-            "Ball: 5.0 × 150 = +750 kg m/s",
-            "After: 750 + 750 × v = 0, so v = −750 ÷ 750",
-            "v = **−1.0 m/s**: 1.0 m/s backwards"
+            "Ball: 5.0 × 120 = +600 kg m/s",
+            "After: 600 + 750 × v = 0, so v = −600 ÷ 750",
+            "v = **−0.80 m/s**: 0.80 m/s backwards"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An astronaut floats at rest in space, then throws a tool. Move the sliders to see how fast the astronaut drifts the other way."
         },
         {
           "type": "diagram",
@@ -337,7 +388,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Momentum is conserved in every collision. Kinetic energy usually isn't: some is transferred to heat and sound."
+              "text": "With no outside force, momentum is conserved in every collision. Kinetic energy usually isn't: some is transferred by heating and sound."
             },
             {
               "type": "definitions",
@@ -370,8 +421,8 @@
           "After, the joined trains have a mass of 0.66 kg. Divide the total by it."
         ],
         "answer_points": [
-          "Momentum before = (0.45 × 0.34) − (0.21 × 0.12) = 0.153 − 0.0252 = 0.1278 kg m/s",
-          "Momentum after = (0.45 + 0.21) × v = 0.66 × v",
+          "Before: 0.45 × 0.34 − 0.21 × 0.12 = 0.1278 kg m/s",
+          "After: (0.45 + 0.21) × v = 0.66 × v",
           "Momentum before = momentum after, so 0.66 × v = 0.1278",
           "v = 0.19 m/s, to the right"
         ],
@@ -425,6 +476,6 @@
       "bee5f7cf-d0d6-4d6a-aca8-88636bae73cd"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

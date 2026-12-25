@@ -14,24 +14,47 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) (Chemistry only) Chemists count particles in moles. So they often give a concentration in moles too. It tells you how many moles of solute are in each dm³."
+          "text": "(Higher tier) (Chemistry only) Chemists count particles in moles. So they often give a concentration in moles too. It tells you how many moles of solute (the dissolved substance) are in each dm³ of solution."
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) On one course, this whole note is Supplement content. On a course with tiers, it is Higher tier and for separate chemistry only."
+          "text": "(Supplement) On one course the calculations are Supplement content, but everyone must know that concentration can be measured in g/dm³ or mol/dm³. On a course with tiers, the whole note is Higher tier and for separate chemistry only."
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "dm³",
+              "meaning": "The volume of a cube 10 cm along each edge: 10 × 10 × 10 = 1000 cm³, or 1 litre."
+            },
+            {
               "term": "mol/dm³",
-              "meaning": "Moles of solute in 1 dm³ (1000 cm³) of solution."
+              "meaning": "Moles of solute in 1 dm³ of solution. Some courses write it mol dm⁻³."
             },
             {
               "term": "Mᵣ",
               "meaning": "Relative formula mass: the mass of 1 mol in grams."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "1 dm³: a cube 10 cm along each edge",
+            "alt": "A cuboid drawn in 3D, in proportion to its sizes, with each size marked beside its edge: its width 10 cm, its height 10 cm and its depth 10 cm.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "cm",
+              "decimals": 0,
+              "sizes": {
+                "width": 10,
+                "height": 10,
+                "depth": 10
+              }
+            }
+          }
         },
         {
           "type": "diagram",
@@ -107,14 +130,17 @@
           ]
         },
         {
-          "type": "equation",
-          "label": "Moles of solute",
-          "formula": "moles = concentration × volume"
+          "type": "worked",
+          "items": [
+            "0.0300 mol of sodium chloride is dissolved to make 150 cm³ of solution. What is its concentration?",
+            "Volume: 150 ÷ 1000 = 0.150 dm³",
+            "Concentration: 0.0300 ÷ 0.150 = **0.200 mol/dm³**"
+          ]
         },
         {
           "type": "equation",
-          "label": "Volume of solution",
-          "formula": "volume = moles ÷ concentration"
+          "label": "Moles of solute",
+          "formula": "moles = concentration × volume"
         },
         {
           "type": "worked",
@@ -125,12 +151,9 @@
           ]
         },
         {
-          "type": "worked",
-          "items": [
-            "0.0300 mol of sodium chloride is dissolved to make 150 cm³ of solution. What is its concentration?",
-            "Volume: 150 ÷ 1000 = 0.150 dm³",
-            "Concentration: 0.0300 ÷ 0.150 = **0.200 mol/dm³**"
-          ]
+          "type": "equation",
+          "label": "Volume of solution",
+          "formula": "volume = moles ÷ concentration"
         },
         {
           "type": "worked",
@@ -211,17 +234,17 @@
           ]
         },
         {
-          "type": "equation",
-          "label": "g/dm³ to mol/dm³",
-          "formula": "mol/dm³ = g/dm³ ÷ Mᵣ"
-        },
-        {
           "type": "worked",
           "items": [
             "Magnesium sulfate solution is 0.20 mol/dm³. Give it in g/dm³. Aᵣ: Mg = 24, S = 32, O = 16",
             "Mᵣ of MgSO₄ = 24 + 32 + (4 × 16) = 120",
             "0.20 × 120 = **24 g/dm³**"
           ]
+        },
+        {
+          "type": "equation",
+          "label": "g/dm³ to mol/dm³",
+          "formula": "mol/dm³ = g/dm³ ÷ Mᵣ"
         },
         {
           "type": "worked",
@@ -244,6 +267,11 @@
             {
               "lead": "Times by Mᵣ.",
               "text": "Mᵣ of NaCl = 58.5. Mass = 0.100 × 58.5 = **5.85 g**."
+            },
+            {
+              "lead": "Dissolve and top up.",
+              "text": "Dissolve the 5.85 g in a little water. Then add water until there is 200 cm³ of **solution**.",
+              "why": "The 200 cm³ is the volume of solution, not of the water you add."
             }
           ]
         },
@@ -429,9 +457,9 @@
             "kind": "trail",
             "alt": "Find the moles of the solution you know, use the equation's ratio to get the moles of the other, then divide by its volume in dm³.",
             "stops": [
-              { "emoji": "✅", "label": "Known solution", "word": "Moles = c × V" },
+              { "emoji": "✅", "label": "Known solution", "word": "Concentration × volume" },
               { "emoji": "⚖️", "label": "Ratio", "word": "From the equation" },
-              { "emoji": "❓", "label": "Other solution", "word": "c = moles ÷ V" }
+              { "emoji": "❓", "label": "Other solution", "word": "Moles ÷ volume" }
             ]
           }
         },
@@ -620,7 +648,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-22",
     "spec_point_ids": [
       "2c812b33-2a38-4bcc-97d4-f8a67e46c735",
       "379b87e0-c12d-4ef4-8bfe-c3b1fb417654",

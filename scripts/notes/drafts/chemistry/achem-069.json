@@ -3,7 +3,7 @@
   "concept_id": "achem-069",
   "subject": "chemistry",
   "title": "Alkanes, fuels and pollution",
-  "key_idea": "**Alkanes** are saturated hydrocarbons, CₙH₂ₙ₊₂. Strong, non-polar bonds make them unreactive, but they burn well. Crude oil is split by boiling point and long chains are cracked. Burning them makes pollutants that catalytic converters reduce.",
+  "key_idea": "**Alkanes** are saturated hydrocarbons, CₙH₂ₙ₊₂. Strong, almost non-polar bonds make them unreactive, but they burn well. Crude oil is split by boiling point, and long chains are cracked. Burning alkanes in engines makes pollutants, some of which catalytic converters remove.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alkanes are the simplest family of organic compounds. Petrol, diesel, jet fuel and the gas in a cooker are all mostly alkanes. This note covers where they come from, why they barely react, and the pollution they make when they burn."
+          "text": "Alkanes are the simplest family of organic compounds. Petrol, diesel, jet fuel and the gas in a cooker are all rich in alkanes. This note covers where they come from, why they barely react, and the pollution they make when they burn."
         },
         {
           "type": "analogy",
@@ -50,7 +50,7 @@
             },
             {
               "term": "Saturated",
-              "meaning": "Only single bonds between carbon atoms. Alkanes and cycloalkanes are saturated."
+              "meaning": "Only single bonds between carbon atoms."
             },
             {
               "term": "Alkane",
@@ -78,8 +78,16 @@
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "Nonane has 9 carbons, so n = 9.",
+            "Hydrogens: 2 × 9 + 2 = 20",
+            "Nonane is **C₉H₂₀**."
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "So an alkane with 9 carbons has 2 × 9 + 2 = 20 hydrogens: C₉H₂₀, nonane. A cycloalkane has two fewer hydrogens, CₙH₂ₙ, because closing the ring uses up one bond at each end."
+          "text": "A **cycloalkane** is saturated too, with a ring of carbon atoms. One ring means two fewer hydrogens, CₙH₂ₙ, because closing it uses up one bond at each end of the chain."
         },
         {
           "type": "quick-check",
@@ -128,7 +136,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Alkanes do react in two ways. They burn in oxygen, and they react with halogens in UV light by a radical mechanism, which you'll meet in the next note."
+          "text": "Given enough energy, alkanes do react. They burn, they crack at high temperatures, and they react with chlorine and bromine in UV light (see the note on free-radical substitution)."
         },
         {
           "type": "tip",
@@ -138,8 +146,8 @@
           "type": "quick-check",
           "q": "Why doesn't hydroxide, a nucleophile, attack hexane?",
           "options": [
-            "Hexane is a gas",
-            "Hexane has no δ+ carbon to attack",
+            "Hexane has weak bonds",
+            "Hexane has no δ+ carbon",
             "Hexane has a lone pair"
           ],
           "answer": 1,
@@ -157,18 +165,18 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Crude oil (petroleum) is a mixture, mainly of alkanes with different chain lengths. Fractional distillation separates it into **fractions**: groups of alkanes with similar boiling points."
+          "text": "Crude oil (petroleum) is a mixture, mainly of alkanes with different chain lengths. Fractional distillation separates it into **fractions**: groups of hydrocarbons with similar boiling points."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Fractional distillation: crude oil is heated until it vaporises, the vapour rises up a column that is hot at the bottom and cool at the top, each alkane condenses where the temperature falls below its boiling point, and the fractions are drawn off.",
+            "alt": "Fractional distillation: crude oil is heated until most of it vaporises, the vapour rises up a column that is hot at the bottom and cool at the top, each alkane condenses where the temperature falls below its boiling point, and the fractions are drawn off.",
             "stops": [
               {
                 "emoji": "🔥",
                 "label": "Heat",
-                "word": "Oil vaporises"
+                "word": "Most oil vaporises"
               },
               {
                 "emoji": "⬆️",
@@ -214,7 +222,29 @@
         },
         {
           "type": "paragraph",
-          "text": "So small molecules such as propane boil low and leave the top of the column as gases. Long ones such as those in bitumen stay at the bottom."
+          "text": "So the shortest chains, such as propane, boil low and leave the cool top of the column as refinery gases. Below them come petrol, kerosene (jet fuel), diesel oil and fuel oil. The largest molecules, in bitumen, leave at the hot bottom."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A fractionating column for crude oil",
+            "alt": "A fractionating column. Crude oil goes in near the bottom. The 6 outlets, from the top down: refinery gases, petrol, kerosene, diesel oil, fuel oil, bitumen.",
+            "brief": {
+              "kind": "fractionating-column",
+              "fractions": [
+                "refinery-gases",
+                "petrol",
+                "kerosene",
+                "diesel-oil",
+                "fuel-oil",
+                "bitumen"
+              ],
+              "letters": {},
+              "show": "names",
+              "columnTemps": false
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -231,15 +261,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Where is a fractionating column hottest?",
+          "q": "Why does kerosene leave the column above diesel oil?",
           "options": [
-            "At the bottom",
-            "At the top",
-            "The same all the way up"
+            "Its boiling point is lower",
+            "Its C–C bonds are weaker",
+            "Its molecules are longer"
           ],
           "answer": 0,
-          "right": "Right. The hot vapour enters at the bottom and cools as it rises, so long chains condense low down.",
-          "wrong": "Not quite. Where does the heated crude oil vapour go in?"
+          "right": "Right. Its chains are shorter, so its London forces are weaker. It stays a vapour until it reaches a cooler part of the column.",
+          "wrong": "Not quite. Is the column hotter or cooler higher up, and what condenses there?"
         }
       ]
     },
@@ -259,9 +289,13 @@
           "items": [
             {
               "term": "Cracking",
-              "meaning": "Breaking **C–C bonds** in long alkanes to make shorter alkanes and alkenes."
+              "meaning": "Breaking **C–C bonds** in long alkanes to make smaller molecules, such as shorter alkanes and alkenes."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cracking needs a **high temperature**, and often a **catalyst** such as a zeolite or aluminium oxide."
         },
         {
           "type": "subheading",
@@ -272,7 +306,7 @@
           "items": [
             "**Demand** for short-chain fractions such as petrol is higher than supply.",
             "**Supply** of heavy, long-chain fractions is higher than demand, so they sell for less.",
-            "Cracking also makes **alkenes**, which are valuable feedstock for polymers and other chemicals."
+            "Cracking also makes **alkenes**, which are valuable for making polymers and other chemicals."
           ]
         },
         {
@@ -281,20 +315,50 @@
         },
         {
           "type": "paragraph",
-          "text": "Cracking needs a high temperature, and usually a catalyst. Each course names its own conditions in its extra stop. The equation must balance carbon and hydrogen."
+          "text": "Every carbon and hydrogen atom must end up in a product. Take away the product you know, and see what is left."
         },
         {
           "type": "worked",
           "items": [
-            "Start: dodecane, C₁₂H₂₆, cracks into nonane and one alkene.",
-            "Carbons left for the alkene: 12 − 9 = 3.",
-            "Hydrogens left: 26 − 20 = 6, so the alkene is **C₃H₆**, propene.",
+            "Dodecane, C₁₂H₂₆, cracks into nonane, C₉H₂₀, and one alkene.",
+            "Carbons left: 12 − 9 = 3",
+            "Hydrogens left: 26 − 20 = 6",
+            "So the alkene is **C₃H₆**, propene.",
             "C₁₂H₂₆ → C₉H₂₀ + C₃H₆"
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A molecule can crack into more than two products, for example an alkane plus two alkenes. There is always at least one alkene, because an alkane on its own doesn't have enough hydrogen to make only alkanes."
+          "type": "subheading",
+          "text": "Which products are possible"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧩",
+              "lead": "More than two molecules:",
+              "text": "share out the atoms that are left. C₆H₁₂ could be one alkene, or two C₃H₆ molecules."
+            },
+            {
+              "emoji": "⭕",
+              "lead": "A cycloalkane:",
+              "text": "it is CₙH₂ₙ, the same as an alkene, so it can form in place of one."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Never only alkanes:",
+              "text": "one alkane doesn't have enough hydrogen to make two."
+            },
+            {
+              "emoji": "📏",
+              "lead": "No alkene smaller than C₂H₄:",
+              "text": "so heptane, C₇H₁₆, can't give hexane, C₆H₁₄. Only CH₂ would be left."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Don't show H₂ as a product of cracking unless the question does. One mark scheme refuses it."
         },
         {
           "type": "quick-check",
@@ -327,12 +391,17 @@
             {
               "emoji": "🟢",
               "lead": "Complete combustion,",
-              "text": "in plenty of oxygen: carbon dioxide and water."
+              "text": "in plenty of oxygen: carbon dioxide and water only."
             },
             {
               "emoji": "🟠",
               "lead": "Incomplete combustion,",
-              "text": "in a limited supply of oxygen: **carbon monoxide** or **carbon** (soot), and water."
+              "text": "in a limited supply of oxygen: water, with **carbon monoxide**, **carbon** (soot) or both. There is less CO₂, or none, and some fuel may not burn at all."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Incomplete combustion also",
+              "text": "releases **less energy**: it is less exothermic."
             }
           ]
         },
@@ -344,15 +413,60 @@
           "type": "worked",
           "items": [
             "Nonane, C₉H₂₀. Complete combustion makes 9CO₂ and 10H₂O.",
-            "Oxygen atoms needed: 9 × 2 + 10 = 28, so 14O₂.",
-            "C₉H₂₀ + 14O₂ → 9CO₂ + 10H₂O",
-            "Making CO instead: 9 + 10 = 19 oxygen atoms. C₉H₂₀ + 9½O₂ → 9CO + 10H₂O",
-            "Making soot: only the 10 water molecules need oxygen. C₉H₂₀ + 5O₂ → 9C + 10H₂O"
+            "O atoms: 9 × 2 + 10 = 28, so 14O₂.",
+            "C₉H₂₀ + 14O₂ → 9CO₂ + 10H₂O"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With too little oxygen, some or all of the carbon ends up as CO or soot."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "To make CO: 9 + 10 = 19 oxygen atoms, so 9½O₂.",
+            "C₉H₂₀ + 9½O₂ → 9CO + 10H₂O",
+            "To make soot: only the 10H₂O needs oxygen, so 5O₂.",
+            "C₉H₂₀ + 5O₂ → 9C + 10H₂O"
           ]
         },
         {
           "type": "paragraph",
           "text": "Half numbers like 9½O₂ are fine in an equation. Double everything if you prefer whole numbers."
+        },
+        {
+          "type": "tip",
+          "text": "In these equations all the hydrogen becomes water. Mark schemes refuse H₂ as a product of burning."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some fuels already contain oxygen."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Ethanol, C₂H₅OH, makes 2CO₂ and 3H₂O.",
+            "O atoms: 2 × 2 + 3 = 7",
+            "Ethanol brings 1, so 6 come from 3O₂.",
+            "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the question limits the O₂, give the hydrogen its share first. The carbon gets the rest."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Propane, C₃H₈, has only 3O₂.",
+            "4H₂O takes 4 of the 6 oxygen atoms.",
+            "The other 2 make 2CO, leaving 1 C as soot.",
+            "C₃H₈ + 3O₂ → 2CO + C + 4H₂O"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Burned completely, 1 mol of CₙH₂ₙ₊₂ makes n mol of CO₂ and n + 1 mol of H₂O. So if 1 mol makes 8 mol of H₂O, the alkane is C₇H₁₆."
         },
         {
           "type": "diagram",
@@ -363,7 +477,7 @@
             "variables": [
               {
                 "id": "n",
-                "min": 1,
+                "min": 2,
                 "max": 12,
                 "step": 1
               }
@@ -374,7 +488,8 @@
             },
             "working": [
               "CₙH₂ₙ₊₂ makes n CO₂ and (n + 1) H₂O.",
-              "Oxygen atoms = 2n + (n + 1) = 3n + 1, so O₂ = (3n + 1) ÷ 2",
+              "O atoms: 2n + (n + 1) = 3n + 1",
+              "O₂ needed: (3n + 1) ÷ 2",
               "O₂ = (3 × {n} + 1) ÷ 2 = {answer}"
             ]
           }
@@ -410,7 +525,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A car engine burns fuel fast and hot. Its exhaust carries several pollutants, each with its own source and its own harm."
+          "text": "A car's internal combustion engine burns fuel fast and hot. Its exhaust carries several pollutants, each with its own source and harm."
         },
         {
           "type": "rows",
@@ -423,29 +538,36 @@
             {
               "emoji": "⚫",
               "lead": "Carbon particulates (soot):",
-              "text": "from incomplete combustion. They harm the lungs."
+              "text": "a **black solid**, also from incomplete combustion. They harm the lungs."
             },
             {
               "emoji": "⛽",
               "lead": "Unburned hydrocarbons:",
-              "text": "fuel that leaves without burning. With NOₓ they form **photochemical smog**."
+              "text": "fuel that leaves without burning. In sunlight they react with oxides of nitrogen to form **photochemical smog**."
             },
             {
               "emoji": "🌡️",
               "lead": "Oxides of nitrogen, NOₓ:",
-              "text": "**nitrogen and oxygen from the air** react at the very high temperature in the engine. NO₂ forms **nitric acid** in rain: acid rain."
+              "text": "**nitrogen and oxygen from the air** react at the very high temperature in the engine. NO₂ forms **nitric acid** in rain: acid rain. NOₓ also irritates the lungs."
             },
             {
               "emoji": "🌋",
               "lead": "Sulfur dioxide, SO₂:",
-              "text": "from **sulfur impurities** in the fuel burning. It dissolves in rain to form acids: acid rain."
+              "text": "made when **sulfur impurities** in the fuel burn. It dissolves in rain to form acids: acid rain. It irritates the lungs too."
             }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Acid rain wears away limestone and marble, and harms life in lakes."
+        },
+        {
           "type": "equation",
-          "label": "Making NO in an engine",
-          "formula": "N₂ + O₂ → 2NO"
+          "label": "How nitrogen monoxide forms",
+          "formula": "N₂ + O₂ → 2NO",
+          "where": [
+            "In air, NO turns into NO₂."
+          ]
         },
         {
           "type": "tip",
@@ -459,7 +581,7 @@
             "prompt": "Sort each pollutant by how it forms.",
             "groups": [
               "Not enough oxygen",
-              "Very high temperature",
+              "N₂ and O₂ from the air",
               "Impurity in the fuel"
             ],
             "items": [
@@ -492,7 +614,20 @@
         },
         {
           "type": "paragraph",
-          "text": "A catalytic converter sits in the exhaust. A ceramic **honeycomb** is coated with a thin layer of platinum, palladium and rhodium. The honeycomb gives a **large surface area** while letting the gases flow through."
+          "text": "A catalytic converter sits in the exhaust. A ceramic **honeycomb** is coated with a thin layer of platinum, palladium and rhodium. The honeycomb is not a filter: it gives a **large surface area** while letting the gases flow through."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Heterogeneous catalyst",
+              "meaning": "A catalyst in a **different state** (phase) from the reactants. It speeds up the reaction without being used up. Here, solid metals act on gases."
+            },
+            {
+              "term": "Adsorb",
+              "meaning": "Stick to the **surface** of a solid, not soak into it. **Desorb** means leave the surface."
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -520,7 +655,7 @@
         },
         {
           "type": "equation",
-          "label": "Removing CO and NO together",
+          "label": "Two pollutants remove each other",
           "formula": "2CO + 2NO → 2CO₂ + N₂",
           "arrows": [
             {
@@ -541,7 +676,7 @@
         },
         {
           "type": "paragraph",
-          "text": "So the toxic CO, the acidic NOₓ and the unburned fuel leave as CO₂, N₂ and H₂O. The converter does not remove sulfur dioxide or CO₂."
+          "text": "So the toxic CO, the acidic NOₓ and the unburned fuel leave as CO₂, N₂ and H₂O. The converter does not remove sulfur dioxide, or CO₂, which is a **greenhouse gas**."
         },
         {
           "type": "quick-check",
@@ -573,7 +708,7 @@
       "a": "C₁₂H₂₆ + 18½O₂ → 12CO₂ + 13H₂O",
       "marks": 1,
       "points": [
-        "C₁₂H₂₆ + **18½O₂** → **12CO₂ + 13H₂O** (or doubled: 2C₁₂H₂₆ + 37O₂ → 24CO₂ + 26H₂O)"
+        "C₁₂H₂₆ + **18½O₂** → **12CO₂ + 13H₂O** (or double every number, with 37O₂)"
       ]
     },
     {
@@ -664,14 +799,27 @@
                 {
                   "emoji": "🔺",
                   "lead": "Tetrahedral shape:",
-                  "text": "each carbon has **four bonding pairs** and no lone pairs. They repel equally and get as far apart as possible: **109.5°**."
+                  "text": "each carbon has **four bonding pairs** and no lone pairs. They repel equally and get as far apart as possible: **109.5°**. So no alkane is flat (planar)."
                 },
                 {
                   "emoji": "✏️",
                   "lead": "Drawing it in 3-D:",
-                  "text": "two bonds as lines in the plane of the paper, one as a **wedge** towards you and one as a **hashed** line away."
+                  "text": "two bonds as lines in the plane of the paper, one as a **wedge** towards you and one as a **hashed wedge** away from you."
                 }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Methane, CH₄, in 3-D",
+                "alt": "CH₄: a C atom with four bonds to H. Two are in the plane of the page, 109.5° apart. One is a solid wedge towards you and one is a hashed wedge away.",
+                "brief": {
+                  "kind": "vsepr",
+                  "species": "CH₄",
+                  "angle": "value"
+                }
+              }
             },
             {
               "type": "subheading",
@@ -993,6 +1141,14 @@
               "text": "Say **points of contact** or **surface contact** between molecules, not just surface area. Explain with **London forces** and **energy to overcome them**. Name London forces rather than 'van der Waals', which some mark schemes ignore."
             },
             {
+              "type": "subheading",
+              "text": "Alkanes and alcohols"
+            },
+            {
+              "type": "paragraph",
+              "text": "Alcohols boil higher than similar-sized alkanes. They also have **hydrogen bonds**, which are stronger than London forces, so more energy is needed to break them."
+            },
+            {
               "type": "quick-check",
               "q": "What is the H–C–H bond angle in an alkane?",
               "options": [
@@ -1056,7 +1212,23 @@
             },
             {
               "type": "paragraph",
-              "text": "Heptane can be reformed into methylcyclohexane and hydrogen over a hot platinum catalyst: C₇H₁₆ → C₇H₁₄ + H₂."
+              "text": "Heptane can be reformed into methylcyclohexane and hydrogen over a hot platinum catalyst."
+            },
+            {
+              "type": "equation",
+              "label": "Reforming heptane",
+              "formula": "C₇H₁₆ → C₇H₁₄ + H₂",
+              "arrows": [
+                {
+                  "point": "C₇H₁₄",
+                  "label": "Methylcyclohexane"
+                },
+                {
+                  "point": "H₂",
+                  "in": "+ H₂",
+                  "label": "The two spare H atoms"
+                }
+              ]
             },
             {
               "type": "diagram",
@@ -1335,13 +1507,13 @@
               "items": [
                 {
                   "emoji": "🌱",
-                  "lead": "Biodiesel and bio-alcohols",
-                  "text": "such as bioethanol are made from plants, so they are **renewable**. Crude oil is **finite**."
+                  "lead": "Biofuels:",
+                  "text": "biodiesel and alcohols such as bioethanol are made from plants, so they are **renewable**. Crude oil is **finite** (non-renewable)."
                 },
                 {
                   "emoji": "🔁",
                   "lead": "Closer to carbon neutral:",
-                  "text": "the crops absorbed CO₂ by photosynthesis as they grew, which balances some of the CO₂ released when the fuel burns."
+                  "text": "the crops took in CO₂ by photosynthesis as they grew, which roughly balances the CO₂ given out when the fuel burns."
                 },
                 {
                   "emoji": "🚜",
@@ -1359,8 +1531,8 @@
               "type": "quick-check",
               "q": "Why is bioethanol not fully carbon neutral?",
               "options": [
-                "Growing, processing and transporting it use energy, often from fossil fuels",
-                "It releases no CO₂ when it burns",
+                "Making and moving it often burns fossil fuels",
+                "The fuel gives out no CO₂ when it burns",
                 "Its crops give out CO₂ by photosynthesis"
               ],
               "answer": 0,
@@ -1404,7 +1576,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course names two kinds of cracking, and how power stations remove sulfur dioxide. No mechanisms are needed."
+              "text": "Your course names two kinds of cracking, and asks about the gases left after burning. No mechanisms are needed."
             },
             {
               "type": "table",
@@ -1427,13 +1599,41 @@
                 [
                   "Catalyst",
                   "None",
-                  "Zeolite"
+                  "Zeolite (an aluminosilicate)"
                 ],
                 [
                   "Main products",
                   "A high percentage of alkenes",
-                  "Motor fuels and aromatic hydrocarbons"
+                  "Motor fuels and aromatic hydrocarbons (with a benzene ring)"
                 ]
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "C₁₄H₃₀ can make benzene, C₆H₆, and one kind of alkane.",
+                "C₈H₂₄ is left: too much H for one molecule.",
+                "It has 3 H for each C, like C₂H₆, so 4C₂H₆.",
+                "C₁₄H₃₀ → C₆H₆ + 4C₂H₆"
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Gas left after burning in air"
+            },
+            {
+              "type": "paragraph",
+              "text": "The nitrogen in the air doesn't burn, so start with the whole volume of air. At the same temperature and pressure, gas volumes are in the mole ratio."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "10 cm³ of C₃H₈ burns completely in 400 cm³ of air.",
+                "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+                "O₂ used: 5 × 10 = 50 cm³",
+                "CO₂ made: 3 × 10 = 30 cm³",
+                "The water cools to a liquid: don't count it.",
+                "400 − 50 + 30 = **380 cm³** left"
               ]
             },
             {
@@ -1442,7 +1642,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Power stations pass their waste gases through calcium oxide or calcium carbonate. SO₂ is an **acidic** oxide, and these calcium compounds are **bases**, so they neutralise it."
+              "text": "Power stations pass their waste gases, called **flue gases**, through calcium oxide or calcium carbonate. SO₂ is an **acidic** oxide, and these calcium compounds are **bases**, so they neutralise it."
             },
             {
               "type": "equation",
@@ -1456,15 +1656,15 @@
             },
             {
               "type": "paragraph",
-              "text": "Calcium sulfite can then be oxidised in air to calcium sulfate, which is sold as gypsum for plasterboard."
+              "text": "Calcium sulfite, CaSO₃, can then be oxidised in air to calcium sulfate, which is sold as gypsum for plasterboard."
             },
             {
               "type": "quick-check",
               "q": "Why does calcium carbonate remove SO₂?",
               "options": [
-                "It is a catalyst",
+                "It is an acid and SO₂ is basic",
                 "It is a base and SO₂ is acidic",
-                "It absorbs heat"
+                "It is neutral and SO₂ is acidic"
               ],
               "answer": 1,
               "right": "Right. An acid–base reaction turns the gas into a solid salt.",
@@ -1525,13 +1725,28 @@
                 {
                   "emoji": "🔨",
                   "lead": "Cracking a longer alkane:",
-                  "text": "**heat with Al₂O₃**. This makes shorter alkanes and alkenes of lower Mᵣ from heavy fractions."
+                  "text": "**heat with Al₂O₃** (aluminium oxide). This makes shorter alkanes and alkenes of lower Mᵣ from heavy fractions."
                 }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Cyclohexene + H₂ → cyclohexane, with a nickel catalyst."
+              "type": "equation",
+              "label": "Hydrogenating cyclohexene",
+              "formula": "C₆H₁₀ + H₂ → C₆H₁₂",
+              "arrows": [
+                {
+                  "point": "C₆H₁₀",
+                  "label": "Cyclohexene"
+                },
+                {
+                  "point": "C₆H₁₂",
+                  "label": "Cyclohexane"
+                },
+                {
+                  "point": "→",
+                  "label": "Nickel catalyst, heat"
+                }
+              ]
             },
             {
               "type": "diagram",
@@ -1772,17 +1987,16 @@
               }
             },
             {
+              "type": "paragraph",
+              "text": "Each C=C takes in one H₂. Every C=C, and every ring, means two fewer H atoms than CₙH₂ₙ₊₂."
+            },
+            {
               "type": "subheading",
               "text": "What exhaust gases do"
             },
             {
               "type": "rows",
               "items": [
-                {
-                  "emoji": "☠️",
-                  "lead": "CO",
-                  "text": "is toxic: it reduces how much oxygen the blood carries."
-                },
                 {
                   "emoji": "🌧️",
                   "lead": "NOₓ",
@@ -1821,7 +2035,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "77bad5d4-cab7-4e53-99af-16f991d450ee",
       "d17cd933-77b2-4217-b523-6d472cf35849",

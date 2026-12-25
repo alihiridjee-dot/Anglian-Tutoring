@@ -25,8 +25,16 @@
             { "term": "Pest", "meaning": "An animal, often an insect, that damages plants." },
             { "term": "Herbivore", "meaning": "An animal that eats plants." },
             { "term": "Physical defence", "meaning": "A barrier that stops pathogens or pests getting in." },
-            { "term": "Chemical defence", "meaning": "A substance the plant makes that harms or puts off an attacker." }
+            { "term": "Chemical defence", "meaning": "A substance the plant makes that harms or puts off an attacker." },
+            {
+              "term": "Antimicrobial",
+              "meaning": "Kills microorganisms, such as bacteria and fungi, or stops them growing."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Two kinds of defence"
         },
         {
           "type": "diagram",
@@ -57,13 +65,23 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the two barriers every leaf has. A pathogen must get past them before it can cause disease."
+          "text": "This stop covers the barriers that protect a leaf. A pathogen must get past them before it can cause disease."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🕯️", "lead": "Waxy cuticle:", "text": "a tough, waxy layer over the leaf surface. Pathogens can't pass through it, so it is **impermeable** to them." },
-            { "emoji": "🧱", "lead": "Cellulose cell wall:", "text": "every plant cell has a wall made of **cellulose**. It is tough, so it is hard for pathogens and pests to break through." }
+            { "emoji": "🕯️", "lead": "Waxy cuticle:", "text": "a tough, waxy layer over the leaf surface. It is **impermeable**, so pathogens can't pass through it unless it is damaged." },
+            { "emoji": "🧱", "lead": "Cellulose cell wall:", "text": "every plant cell has a wall made of **cellulose**. It is tough, so it is hard for pathogens and pests to break through." },
+            {
+              "emoji": "🌵",
+              "lead": "Spines and hairs:",
+              "text": "some plants have these too. They **deter** (put off) insects and other animals that would eat the leaves."
+            },
+            {
+              "emoji": "🐛",
+              "lead": "Getting past them:",
+              "text": "an aphid (a small insect) pierces the cuticle, then cell walls, to feed. If it carries a virus, the virus gets in too."
+            }
           ]
         },
         {
@@ -95,21 +113,57 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plants also make substances that attack pathogens or put animals off. This stop covers the main kinds."
+          "text": "Plants also make substances that kill pathogens or put animals off. This stop covers the main kinds."
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🦠", "lead": "Antimicrobial substances:", "text": "kill microorganisms, or stop them growing. **Antibacterial** ones act on bacteria." },
-            { "emoji": "☠️", "lead": "Poisons:", "text": "make animals ill, so herbivores and pests learn not to eat the plant." },
-            { "emoji": "👃", "lead": "Bad taste or smell:", "text": "puts pests off before they feed." }
+            { "emoji": "🦠", "lead": "Antimicrobial substances:", "text": "kill microorganisms, or stop them growing. **Antibacterial** ones act on bacteria. Mint plants make some." },
+            { "emoji": "☠️", "lead": "Poisons:", "text": "make animals ill, or kill them, so herbivores and pests don't eat the plant. The berries of deadly nightshade are poisonous." },
+            { "emoji": "👃", "lead": "Bad taste or smell:", "text": "puts pests off, so they leave the plant or eat less of it." }
           ]
         },
         {
-          "type": "definitions",
-          "items": [
-            { "term": "Antimicrobial", "meaning": "Kills microorganisms or stops them growing." }
-          ]
+          "type": "subheading",
+          "text": "From the outside in"
+        },
+        {
+          "type": "paragraph",
+          "text": "A pathogen meets one defence after another on its way in. Any of them can stop it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "What a pathogen has to get past, from the outside in. It lands on a leaf. The waxy cuticle keeps most pathogens out. The cell wall is tough cellulose. Antimicrobial substances kill it or stop it growing. So the plant stays healthy.",
+            "stops": [
+              {
+                "emoji": "🦠",
+                "label": "Lands on a leaf",
+                "word": "Pathogen outside"
+              },
+              {
+                "emoji": "🕯️",
+                "label": "Waxy cuticle",
+                "word": "Keeps most out"
+              },
+              {
+                "emoji": "🧱",
+                "label": "Cell wall",
+                "word": "Tough cellulose"
+              },
+              {
+                "emoji": "🧪",
+                "label": "Antimicrobials",
+                "word": "Kill or stop it"
+              },
+              {
+                "emoji": "🌻",
+                "label": "Healthy plant",
+                "word": "No disease"
+              }
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -117,7 +171,7 @@
             "kind": "sort",
             "alt": "Sort each plant defence into a physical barrier or a chemical defence.",
             "prompt": "Is this a physical barrier or a chemical defence?",
-            "groups": ["Physical barrier", "Chemical defence"],
+            "groups": ["Physical", "Chemical"],
             "items": [
               { "text": "A tough layer of wax over the leaf", "group": 0 },
               { "text": "A cellulose wall round every cell", "group": 0 },
@@ -202,10 +256,14 @@
               "type": "rows",
               "items": [
                 { "emoji": "🌳", "lead": "Bark:", "text": "layers of dead cells round the stem. They fall off, taking any pathogens on them too. This counts as a physical defence." },
-                { "emoji": "🌵", "lead": "Thorns and hairs:", "text": "mechanical. They make the plant painful or hard to eat, so they deter animals." },
+                { "emoji": "🌵", "lead": "Thorns and hairs:", "text": "mechanical in your course, not physical. They make the plant painful or hard to eat, so they deter animals." },
                 { "emoji": "🍃", "lead": "Leaves that droop or curl when touched:", "text": "mechanical. They can knock insects off, or make the plant look less worth eating." },
-                { "emoji": "🎭", "lead": "Mimicry:", "text": "mechanical. The plant looks like something else to trick animals, for example marks that look like insect eggs, so insects lay their eggs elsewhere." }
+                { "emoji": "🎭", "lead": "Mimicry:", "text": "mechanical. The plant looks like something else, to trick animals. Some have spots like butterfly eggs, so butterflies lay theirs on another plant, and fewer caterpillars eat this one." }
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Say that thorns and poisons stop **herbivores** eating the plant. One mark scheme refuses \"to deter predators\", and gives nothing for only saying that thorns injure animals."
             },
             {
               "type": "quick-check",
@@ -288,6 +346,6 @@
       "208d7219-257a-4be1-882d-aba5f33fa605"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-24"
   }
 }

@@ -18,8 +18,8 @@
           "type": "definitions",
           "items": [
             { "term": "Acceleration", "meaning": "The **change in velocity per unit time**, in m/s²." },
-            { "term": "Deceleration", "meaning": "Slowing down. It is a **negative acceleration**." },
-            { "term": "Uniform acceleration", "meaning": "An acceleration that stays the **same** the whole time." }
+            { "term": "Deceleration", "meaning": "The **decrease in velocity per unit time** when an object slows down. It is a negative acceleration." },
+            { "term": "Uniform acceleration", "meaning": "An acceleration that stays the **same** the whole time. Also called constant acceleration." }
           ]
         },
         {
@@ -63,7 +63,7 @@
           "type": "worked",
           "items": [
             "A go-kart speeds up from **5 m/s** to **19 m/s** in **5 s**. Calculate its acceleration.",
-            "Change in velocity = 19 − 5 = 14 m/s",
+            "Find the change in velocity first: 19 − 5 = 14 m/s",
             "a = 14 ÷ 5",
             "a = **2.8 m/s²**"
           ]
@@ -71,15 +71,22 @@
         {
           "type": "worked",
           "items": [
-            "A bus slows from **12 m/s** to rest in **5 s**.",
-            "Change in velocity = 0 − 12 = −12 m/s",
+            "A bus slows from **12 m/s** to rest in **5 s**. Calculate its deceleration.",
+            "The change in velocity is negative: 0 − 12 = −12 m/s",
             "a = −12 ÷ 5 = −2.4 m/s²",
             "The deceleration is **2.4 m/s²**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "To find a time, rearrange: t = (v − u) ÷ a. To find a change in velocity, multiply: Δv = a × t."
+          "text": "Rearrange the same equation to find a time or a change in velocity."
+        },
+        { "type": "equation", "label": "Time taken", "formula": "t = (v − u) ÷ a" },
+        {
+          "type": "equation",
+          "label": "Change in velocity",
+          "formula": "Δv = a × t",
+          "where": ["Add Δv to the initial velocity to get the final velocity."]
         },
         {
           "type": "mistakes",
@@ -130,14 +137,22 @@
             { "point": "u", "label": "Initial velocity (m/s)" },
             { "point": "a", "label": "Acceleration (m/s²)" },
             { "point": "s", "label": "Distance (m)" }
-          ]
+          ],
+          "where": ["Some courses write x for the distance, not s."]
         },
         { "type": "equation", "label": "The same equation, rearranged", "formula": "v² = u² + 2 × a × s" },
+        {
+          "type": "equation",
+          "label": "To find the acceleration",
+          "formula": "a = (v² − u²) ÷ (2 × s)",
+          "where": ["To find the distance, swap a and s."]
+        },
         {
           "type": "rows",
           "items": [
             { "emoji": "🛑", "lead": "Starts from rest:", "text": "u = 0." },
-            { "emoji": "🏁", "lead": "Comes to rest:", "text": "v = 0." },
+            { "emoji": "🏁", "lead": "Comes to rest:", "text": "v = 0, as at the top of a throw straight up." },
+            { "emoji": "🪨", "lead": "Falling freely:", "text": "a is about 9.8 m/s² near the Earth. Some courses use 10 m/s²." },
             { "emoji": "🔢", "lead": "Finding a velocity:", "text": "take the **square root** at the end." }
           ]
         },
@@ -146,7 +161,8 @@
           "items": [
             "A cyclist at **3 m/s** accelerates at **0.5 m/s²** over **40 m**. Find the final velocity.",
             "v² = u² + 2 × a × s",
-            "v² = 3² + 2 × 0.5 × 40 = 9 + 40 = 49",
+            "v² = 3² + 2 × 0.5 × 40",
+            "v² = 9 + 40 = 49",
             "v = √49 = **7 m/s**"
           ]
         },
@@ -156,7 +172,7 @@
             "A lorry at **30 m/s** brakes to rest with a deceleration of **7.5 m/s²**. How far does it travel?",
             "0² − 30² = 2 × (−7.5) × s",
             "−900 = −15 × s",
-            "s = 900 ÷ 15 = **60 m**"
+            "s = (−900) ÷ (−15) = **60 m**"
           ]
         },
         {
@@ -201,9 +217,9 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "➖", "lead": "Flat line:", "text": "**constant velocity**. The acceleration is zero." },
-            { "emoji": "↗️", "lead": "Straight line sloping up:", "text": "**uniform acceleration**. Steeper means a bigger acceleration." },
-            { "emoji": "↘️", "lead": "Straight line sloping down:", "text": "**deceleration**." },
+            { "emoji": "➖", "lead": "Flat line:", "text": "the velocity is **constant**, so the acceleration is zero." },
+            { "emoji": "↗️", "lead": "Straight line sloping up:", "text": "the acceleration is **uniform**. Steeper means a bigger acceleration." },
+            { "emoji": "↘️", "lead": "Straight line sloping down:", "text": "the object is **decelerating**." },
             { "emoji": "0️⃣", "lead": "Line along the time axis:", "text": "the object is **at rest**." }
           ]
         },
@@ -214,11 +230,15 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "A tram speeds up from 4 m/s to 16 m/s in 6 s. It stays at 16 m/s until 16 s, then slows to a stop at 20 s."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "A tram between two stops",
-            "alt": "Velocity–time graph. The line rises straight from (0 s, 4 m/s) to (6 s, 16 m/s), stays flat at 16 m/s until 16 s, then falls straight to (20 s, 0 m/s). Dashed lines at 6 s and 16 s split the area underneath into parts.",
+            "alt": "Velocity–time graph. The line rises straight from (0 s, 4 m/s) to (6 s, 16 m/s), stays flat at 16 m/s until 16 s, then falls straight to (20 s, 0 m/s). Upright lines at 6 s and 16 s split the area underneath into parts.",
             "brief": {
               "kind": "line-graph",
               "x": { "title": "time in s", "min": 0, "max": 20, "step": 2 },
@@ -237,30 +257,24 @@
         {
           "type": "worked",
           "items": [
-            "First part: from (0 s, 4 m/s) to (6 s, 16 m/s).",
-            "Change in velocity = 16 − 4 = 12 m/s",
-            "Change in time = 6 − 0 = 6 s",
+            "Find the acceleration in the first part, from (0 s, 4 m/s) to (6 s, 16 m/s).",
+            "Change in velocity, read up the side: 16 − 4 = 12 m/s",
+            "Change in time, read along the bottom: 6 − 0 = 6 s",
             "Acceleration = 12 ÷ 6 = **2 m/s²**"
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The last part falls 16 m/s in 4 s: 16 ÷ 4 = 4, so the deceleration is 4 m/s²."
+          "type": "worked",
+          "items": [
+            "Find the deceleration in the last part, from (16 s, 16 m/s) to (20 s, 0 m/s).",
+            "The velocity falls by 16 m/s in 4 s.",
+            "Deceleration = 16 ÷ 4 = **4 m/s²**"
+          ]
         },
         { "type": "subheading", "text": "Area: the distance" },
         {
           "type": "paragraph",
-          "text": "Some courses ask for this at Higher tier only, and others ask everyone. Split the area into **rectangles and triangles**, find each one, then add."
-        },
-        {
-          "type": "worked",
-          "items": [
-            "0 to 6 s, rectangle under 4 m/s: 6 × 4 = 24 m",
-            "0 to 6 s, triangle on top: ½ × 6 × 12 = 36 m",
-            "6 to 16 s, rectangle: 10 × 16 = 160 m",
-            "16 to 20 s, triangle: ½ × 4 × 16 = 32 m",
-            "Total distance = 24 + 36 + 160 + 32 = **252 m**"
-          ]
+          "text": "Some courses ask for this at Higher tier only, and others ask everyone. Split the area into **rectangles and triangles**, find each one, then add. The upright lines on the graph show where to split it."
         },
         {
           "type": "list",
@@ -268,6 +282,17 @@
             "Rectangle area = width × height.",
             "Triangle area = ½ × width × height.",
             "Width is a time and height is a velocity, so each area is in metres."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "How far does the tram travel in the 20 s?",
+            "0 to 6 s, the rectangle below 4 m/s: 6 × 4 = 24 m",
+            "0 to 6 s, the triangle on top of it: ½ × 6 × 12 = 36 m",
+            "6 to 16 s, the rectangle in the middle: 10 × 16 = 160 m",
+            "16 to 20 s, the triangle at the end: ½ × 4 × 16 = 32 m",
+            "Total: 24 + 36 + 160 + 32 = **252 m**"
           ]
         },
         { "type": "subheading", "text": "Drawing one from results" },
@@ -331,7 +356,7 @@
         "marks": 4,
         "think": [
           "Change the time into seconds first.",
-          "Put the numbers into a = (v − u) ÷ t, with u = 0.",
+          "Put the numbers, with u = 0, into a = (v − u) ÷ t.",
           "Rearrange to find v."
         ],
         "answer_points": [
@@ -349,7 +374,66 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) When the line on a velocity–time graph curves, you can't split the area into neat shapes. Count the squares under the line instead."
+              "text": "(Higher tier) When the line on a velocity–time graph curves, you can't split the area into neat shapes. Count the squares under the line instead. Here, a cyclist speeds up from rest to 8 m/s in 12 s."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "A cyclist speeding up",
+                "alt": "A line graph of velocity in m/s from 0 to 8 against time in s from 0 to 12. Points, joined by a smooth curve: (0, 0), (2, 4), (4, 6.2), (6, 7.1), (8, 7.6), (10, 7.9), (12, 8).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "time in s",
+                    "min": 0,
+                    "max": 12,
+                    "step": 2
+                  },
+                  "y": {
+                    "title": "velocity in m/s",
+                    "min": 0,
+                    "max": 8,
+                    "step": 1
+                  },
+                  "series": [
+                    {
+                      "name": "cyclist",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          4
+                        ],
+                        [
+                          4,
+                          6.2
+                        ],
+                        [
+                          6,
+                          7.1
+                        ],
+                        [
+                          8,
+                          7.6
+                        ],
+                        [
+                          10,
+                          7.9
+                        ],
+                        [
+                          12,
+                          8
+                        ]
+                      ]
+                    }
+                  ],
+                  "curve": true
+                }
+              }
             },
             {
               "type": "steps",
@@ -362,6 +446,7 @@
             {
               "type": "worked",
               "items": [
+                "How far does the cyclist travel in the 12 s?",
                 "Each square is **2 s** wide and **1 m/s** high, so one square is 2 × 1 = 2 m.",
                 "About **37** squares lie under the curve.",
                 "Distance = 37 × 2 = **74 m**"
@@ -444,19 +529,107 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course calls this a **speed–time graph**. Working out acceleration, from the equation or a gradient, is Supplement content for you."
+              "text": "(Supplement) Your course calls this a **speed–time graph**. Working out acceleration, from the equation or a gradient, is Supplement content for you. The equation with v² and u² is not on your course."
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "📐", "lead": "Straight sloping line:", "text": "**constant acceleration**." },
+                { "emoji": "📐", "lead": "Straight sloping line:", "text": "the acceleration is **constant**." },
                 { "emoji": "⤴️", "lead": "Curve getting steeper:", "text": "the acceleration is **increasing**." },
                 { "emoji": "⤵️", "lead": "Curve getting flatter:", "text": "the acceleration is **decreasing**." }
               ]
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) A deceleration is a negative acceleration. Slowing from 9 m/s to 3 m/s in 2 s gives a = (3 − 9) ÷ 2 = −3 m/s²."
+              "text": "(Supplement) Two motorbikes speed up from rest for 8 s. One line gets steeper and reaches 16 m/s. The other gets flatter and reaches 11 m/s."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Two motorbikes speeding up",
+                "alt": "A line graph of speed in m/s from 0 to 16 against time in s from 0 to 8. Points, joined by a smooth curve: getting steeper: (0, 0), (2, 1), (4, 4), (6, 9), (8, 16); getting flatter: (0, 0), (2, 5), (4, 8), (6, 10), (8, 11).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "time in s",
+                    "min": 0,
+                    "max": 8,
+                    "step": 2
+                  },
+                  "y": {
+                    "title": "speed in m/s",
+                    "min": 0,
+                    "max": 16,
+                    "step": 4
+                  },
+                  "series": [
+                    {
+                      "name": "getting steeper",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          1
+                        ],
+                        [
+                          4,
+                          4
+                        ],
+                        [
+                          6,
+                          9
+                        ],
+                        [
+                          8,
+                          16
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "getting flatter",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          5
+                        ],
+                        [
+                          4,
+                          8
+                        ],
+                        [
+                          6,
+                          10
+                        ],
+                        [
+                          8,
+                          11
+                        ]
+                      ]
+                    }
+                  ],
+                  "curve": true
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) A deceleration is a **negative acceleration**, so the answer has a minus sign."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A van slows from **9 m/s** to **3 m/s** in **2 s**. Calculate its acceleration.",
+                "a = (3 − 9) ÷ 2",
+                "a = **−3 m/s²**"
+              ]
             },
             {
               "type": "quick-check",
@@ -497,7 +670,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "1b57deb5-df55-40e9-a040-9c78cd282448",
       "7456b522-8057-4373-a88b-8a2df550f080",

@@ -143,6 +143,10 @@
           "text": "A uniform field"
         },
         {
+          "type": "paragraph",
+          "text": "You get a uniform field in the narrow gap between an N pole and an S pole that face each other. To draw it, rule straight, parallel lines the same distance apart, with an arrow on each one from N to S."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
@@ -197,7 +201,7 @@
             {
               "emoji": "🤝",
               "lead": "N facing S:",
-              "text": "lines run straight across the gap from one magnet to the other. The magnets attract."
+              "text": "lines run straight across the gap, from the N pole to the S pole. The magnets attract."
             },
             {
               "emoji": "↔️",
@@ -264,23 +268,6 @@
           "text": "Say where the compass goes next. Mark schemes give a mark for moving it so one end of the needle sits on the dot you just made."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sort",
-            "alt": "Sort facts about mapping a field into those true of a plotting compass and those true of iron filings.",
-            "prompt": "Compass or iron filings?",
-            "groups": ["Plotting compass", "Iron filings"],
-            "items": [
-              { "text": "Shows which way the field points", "group": 0 },
-              { "text": "Builds up one line, dot by dot", "group": 0 },
-              { "text": "Has a marked north end", "group": 0 },
-              { "text": "Shows the whole pattern at once", "group": 1 },
-              { "text": "Needs the card tapped", "group": 1 },
-              { "text": "Shows the shape but not the direction", "group": 1 }
-            ]
-          }
-        },
-        {
           "type": "subheading",
           "text": "Iron filings"
         },
@@ -309,12 +296,29 @@
           "text": "Filings show the whole shape quickly, but not the direction. Only a compass shows which way the field points."
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort facts about mapping a field into those true of a plotting compass and those true of iron filings.",
+            "prompt": "Compass or iron filings?",
+            "groups": ["Plotting compass", "Iron filings"],
+            "items": [
+              { "text": "Shows which way the field points", "group": 0 },
+              { "text": "Builds up one line, dot by dot", "group": 0 },
+              { "text": "Has a marked north end", "group": 0 },
+              { "text": "Shows the whole pattern at once", "group": 1 },
+              { "text": "Needs the card tapped", "group": 1 },
+              { "text": "Shows the shape but not the direction", "group": 1 }
+            ]
+          }
+        },
+        {
           "type": "subheading",
           "text": "Strength and distance"
         },
         {
           "type": "paragraph",
-          "text": "To find how the field gets weaker further away, measure the field at different distances from a pole with a ruler."
+          "text": "The field gets weaker further from a magnet. To show it, measure different distances from a pole with a ruler, and test the field at each one."
         },
         {
           "type": "rows",
@@ -335,6 +339,43 @@
               "text": "that points north on its own is turned aside less and less as you move it away."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The sketch graph shows what you find. The field is strong near the pole. It falls quickly at first, then more slowly."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Field strength and distance from a pole",
+            "alt": "A sketch graph of the strength of the magnetic field against distance from the pole. The curve starts at its highest point at the pole, falls steeply at first, then levels off close to zero far away.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "distance from the pole",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "strength of the field",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "curves": [
+                {
+                  "model": {
+                    "fn": "exponential",
+                    "a": 9,
+                    "k": -0.5
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -562,7 +603,7 @@
                 {
                   "emoji": "⬇️",
                   "lead": "At the magnetic poles,",
-                  "text": "it points straight down (vertical)."
+                  "text": "it stands straight up and down (vertical)."
                 }
               ]
             },
@@ -619,12 +660,12 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Two ideas in the shared stops are Supplement for your course: line spacing showing strength, and the forces between two magnets explained below."
+              "text": "(Supplement) Two ideas are Supplement for your course: what causes the force between two magnets, and how the spacing of field lines shows strength."
             },
             {
               "type": "list",
               "items": [
-                "(Supplement) A magnetic force comes from **two magnetic fields interacting**.",
+                "A magnetic force comes from **two magnetic fields interacting**.",
                 "Each magnet sits in the other magnet's field, so each feels a force.",
                 "The relative strength of a field is shown by the **spacing of its field lines**: closer means stronger."
               ]
@@ -740,6 +781,6 @@
       "f359e8aa-1c66-4a41-8a83-27457d72b487"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

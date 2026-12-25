@@ -5,6 +5,10 @@ It has been written, audited against its source pack and checked once already.
 This pass is a second, stricter reading. Its job is to find what is still wrong,
 loose, unclear or awkward on the page, and to put exactly that right.
 
+**`REREAD_BRIEF.md` changes two of the rules below** for every note read after the
+first 56: missing pictures are now added, and every note is looked at in the
+browser. Where the two briefs differ, that one wins.
+
 It is not a rewrite. A good note comes out of this pass with a handful of small
 changes, and some notes need none. `gate.ts` refuses a note that lost a picture,
 an interactive, a quick check or a stop, or whose length moved by a fifth.

@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) For some students this whole note is Higher tier. (Supplement) For others it is all Supplement. For everyone else, the first two stops are core and only the sums are Higher tier."
+          "text": "(Higher tier) On courses with tiers, the sums are Higher tier, and on some of those courses the whole note is. (Supplement) On a course with Supplement content, the whole note is Supplement. On any other course, all of it is for everyone."
         },
         {
           "type": "analogy",
@@ -81,6 +81,31 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "On a reaction profile, the curve goes **up** as bonds break and **down** as new bonds form. Here it falls further than it rose, so more energy is given out than taken in. Arrow A is the difference, the overall energy change."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "An exothermic reaction profile",
+            "alt": "The curve rises from the reactants to a peak, then falls to products below the reactants. Arrow A runs between the reactants level and the products level.",
+            "brief": {
+              "kind": "energy-profile",
+              "reaction": "exothermic",
+              "catalyst": false,
+              "reactants": "reactants",
+              "products": "products",
+              "arrows": [
+                {
+                  "shows": "overall energy change",
+                  "letter": "A"
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "tip",
           "text": "Write about **energy**, never about how many bonds there are. Saying more bonds are made gets no mark. Saying that making bonds needs energy, or that breaking bonds gives it out, can lose the whole answer."
         },
@@ -96,14 +121,14 @@
               { "text": "Breaking takes in 1600 kJ, making gives out 1420 kJ", "group": 1 },
               { "text": "More energy given out than taken in", "group": 0 },
               { "text": "Less energy given out than taken in", "group": 1 },
-              { "text": "ΔH = −75 kJ/mol", "group": 0 },
-              { "text": "ΔH = +40 kJ/mol", "group": 1 }
+              { "text": "The products are lower in energy than the reactants", "group": 0 },
+              { "text": "The products are higher in energy than the reactants", "group": 1 }
             ]
           }
         },
         {
           "type": "quick-check",
-          "q": "Breaking the bonds takes in 720 kJ. Making the new bonds gives out 610 kJ. What type of reaction is it?",
+          "q": "Breaking bonds takes in 720 kJ. Making bonds gives out 610 kJ. What type of reaction is it?",
           "options": ["Endothermic", "Exothermic"],
           "answer": 0,
           "right": "Yes. More energy goes in than comes out, so the reaction takes in energy overall.",
@@ -139,7 +164,90 @@
         { "type": "subheading", "text": "Count every bond" },
         {
           "type": "paragraph",
-          "text": "Draw or read the displayed formula of each molecule. Count each kind of bond, then multiply by the big number in front of the formula."
+          "text": "A **displayed formula** shows every bond. Count each kind of bond in each molecule, then multiply by the big number in front of the formula. A double bond such as O=O counts as **one** bond, with its own bond energy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Methane reacts with chlorine to make chloromethane and hydrogen chloride. Methane has four C–H bonds. Chloromethane has three, and one C–Cl bond."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Methane, CH₄",
+            "alt": "The displayed formula of methane: a carbon atom joined by single bonds to four hydrogen atoms.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "cell": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "symbol": "H",
+                  "cell": [
+                    2,
+                    1
+                  ]
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    3
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    4
+                  ],
+                  "order": 1
+                }
+              ],
+              "polymer": null
+            }
+          }
         },
         {
           "type": "diagram",
@@ -167,30 +275,46 @@
           }
         },
         {
-          "type": "paragraph",
-          "text": "Methane reacts with chlorine: CH₄ + Cl₂ → CH₃Cl + HCl. Bond energies in kJ/mol: C–H 414, Cl–Cl 244, C–Cl 330, H–Cl 431."
+          "type": "equation",
+          "label": "Count the bonds",
+          "formula": "CH₄ + Cl₂ → CH₃Cl + HCl",
+          "arrows": [
+            { "point": "CH₄", "label": "4 C–H" },
+            { "point": "Cl₂", "label": "1 Cl–Cl" },
+            { "point": "CH₃Cl", "label": "3 C–H and 1 C–Cl" },
+            { "point": "HCl", "label": "1 H–Cl" }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Bond", "C–H", "Cl–Cl", "C–Cl", "H–Cl"],
+          "rows": [
+            ["Bond energy in kJ/mol", "414", "244", "330", "431"]
+          ]
         },
         {
           "type": "worked",
           "items": [
-            "Bonds broken: methane has **4 C–H**, and chlorine has **1 Cl–Cl**.",
-            "Energy in: (4 × 414) + 244 = 1900 kJ/mol",
-            "Bonds made: chloromethane has **3 C–H** and **1 C–Cl**, and there is **1 H–Cl**.",
-            "Energy out: (3 × 414) + 330 + 431 = 2003 kJ/mol",
+            "What is ΔH for this reaction, in kJ/mol?",
+            "Broken: 4 C–H and 1 Cl–Cl",
+            "(4 × 414) + 244 = 1900",
+            "Made: 3 C–H, 1 C–Cl and 1 H–Cl",
+            "(3 × 414) + 330 + 431 = 2003",
             "ΔH = 1900 − 2003 = **−103 kJ/mol**",
-            "The sign is negative, so the reaction is **exothermic**."
+            "The sign is negative, so the reaction is **exothermic**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Three of the C–H bonds are in both methane and chloromethane, so they cancel. Counting them on both sides gives the same answer as leaving them out."
+          "text": "Three of the C–H bonds are in both methane and chloromethane, so they cancel. Counting them on both sides gives the same answer as leaving them out. If the same bonds break and form, ΔH is about zero."
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "2003 − 1900 = +103 kJ/mol", "right": "Broken minus made, so the sign shows the type" },
-            { "wrong": "Counting one C–H for methane", "right": "Methane has four: count every line in the displayed formula" },
-            { "wrong": "ΔH = 103 kJ/mol", "right": "Always give the sign" }
+            { "wrong": "2003 − 1900 = +103 kJ/mol", "right": "Always **broken minus made**, which gives −103 kJ/mol" },
+            { "wrong": "Counting one C–H for methane", "right": "Methane has **four**: count every bond in the displayed formula" },
+            { "wrong": "Counting 2HCl as one H–Cl bond", "right": "The big 2 means two molecules, so **two** H–Cl bonds" },
+            { "wrong": "ΔH = 103 kJ/mol", "right": "Always give the sign: **−103 kJ/mol**" }
           ]
         },
         {
@@ -198,16 +322,17 @@
           "diagram": {
             "kind": "practice",
             "alt": "Work out ΔH for methane reacting with chlorine from bond energies.",
-            "question": "CH₄ + Cl₂ → CH₃Cl + HCl. Bond energies in kJ/mol: C–H = 414, Cl–Cl = 244, C–Cl = {ccl}, H–Cl = {hcl}. Calculate ΔH.",
+            "question": "For CH₄ + Cl₂ → CH₃Cl + HCl, bond energies in kJ/mol are: C–H 414, Cl–Cl 244, C–Cl **{ccl}**, H–Cl **{hcl}**. What is ΔH?",
             "variables": [
               { "id": "ccl", "min": 328, "max": 338, "step": 2 },
               { "id": "hcl", "min": 428, "max": 434, "step": 2 }
             ],
             "answer": { "formula": "1900 - (1242 + ccl + hcl)", "unit": "kJ/mol", "decimals": 0 },
             "working": [
-              "Bonds broken = (4 × 414) + 244 = 1900 kJ/mol",
-              "Bonds made = 1242 + {ccl} + {hcl} kJ/mol",
-              "ΔH = bonds broken − bonds made = {answer} kJ/mol",
+              "Bonds broken = (4 × 414) + 244 = 1900",
+              "3 C–H bonds made = 3 × 414 = 1242",
+              "All bonds made = 1242 + {ccl} + {hcl}",
+              "ΔH = broken − made = **{answer} kJ/mol**",
               "The sign is negative, so it is exothermic."
             ]
           }
@@ -233,38 +358,80 @@
         { "type": "subheading", "text": "A positive ΔH" },
         {
           "type": "paragraph",
-          "text": "Methane reacts with steam: CH₄ + H₂O → CO + 3H₂. Bond energies in kJ/mol: C–H 414, O–H 462, C≡O 1077, H–H 434."
+          "text": "Methane reacts with steam. Each arrow shows the bonds in that part of the equation."
+        },
+        {
+          "type": "equation",
+          "label": "Methane and steam",
+          "formula": "CH₄ + H₂O → CO + 3H₂",
+          "arrows": [
+            { "point": "CH₄", "label": "4 C–H" },
+            { "point": "H₂O", "label": "2 O–H" },
+            { "point": "CO", "label": "1 C≡O" },
+            { "point": "3H₂", "label": "3 H–H" }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Bond", "C–H", "O–H", "C≡O", "H–H"],
+          "rows": [
+            ["Bond energy in kJ/mol", "414", "462", "1077", "434"]
+          ]
         },
         {
           "type": "worked",
           "items": [
-            "Broken: **4 C–H** and **2 O–H**: (4 × 414) + (2 × 462) = 2580 kJ/mol",
-            "Made: **1 C≡O** and **3 H–H**: 1077 + (3 × 434) = 2379 kJ/mol",
+            "What is ΔH for this reaction, in kJ/mol?",
+            "Broken: 4 C–H and 2 O–H",
+            "(4 × 414) + (2 × 462) = 2580",
+            "Made: 1 C≡O and 3 H–H",
+            "1077 + (3 × 434) = 2379",
             "ΔH = 2580 − 2379 = **+201 kJ/mol**",
-            "Positive, so it is **endothermic**: more energy is taken in breaking bonds than is given out making them."
+            "Positive, so it is **endothermic**: more energy is taken in breaking bonds than is given out making them"
           ]
         },
         { "type": "subheading", "text": "Finding a missing bond energy" },
         {
           "type": "paragraph",
-          "text": "Carbon monoxide burns: 2CO + O₂ → 2CO₂. ΔH = −561 kJ/mol, C≡O = 1077 and O=O = 497 kJ/mol. Find the C=O bond energy."
+          "text": "Carbon monoxide burns in oxygen. The reaction **releases** 561 kJ/mol. That means ΔH is −561 kJ/mol, because energy is given out. The C=O bond energy is missing, so call it X."
         },
         {
-          "type": "steps",
+          "type": "equation",
+          "label": "Burning carbon monoxide",
+          "formula": "2CO + O₂ → 2CO₂",
+          "arrows": [
+            { "point": "2CO", "in": "2CO +", "label": "2 C≡O" },
+            { "point": "O₂", "in": "+ O₂", "label": "1 O=O" },
+            { "point": "2CO₂", "label": "Two O=C=O, so 4 C=O" }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Bond", "C≡O", "O=O", "C=O"],
+          "rows": [
+            ["Bond energy in kJ/mol", "1077", "497", "X"]
+          ]
+        },
+        {
+          "type": "worked",
           "items": [
-            { "lead": "Count", "text": "Each CO₂ is O=C=O, with two C=O bonds. Two CO₂ make **4 C=O**. Call each one X." },
-            { "lead": "Broken", "text": "(2 × 1077) + 497 = 2651 kJ/mol" },
-            { "lead": "Set up", "text": "ΔH = broken − made, so −561 = 2651 − 4X." },
-            { "lead": "Solve", "text": "4X = 2651 + 561 = 3212, so X = 3212 ÷ 4 = 803 kJ/mol.", "why": "Divide by the number of those bonds, not by the number of molecules." }
+            "What is X, the C=O bond energy?",
+            "Broken: (2 × 1077) + 497 = 2651",
+            "Made: 4 C=O, so 4X",
+            "ΔH = broken − made",
+            "−561 = 2651 − 4X",
+            "4X = 2651 + 561 = 3212",
+            "X = 3212 ÷ 4 = **803 kJ/mol**",
+            "Divide by 4, the number of C=O bonds, not by 2, the number of molecules"
           ]
         },
         {
           "type": "quick-check",
-          "q": "How many O–H bonds are there in three molecules of water, H–O–H?",
+          "q": "One water molecule is H–O–H. How many O–H bonds are there in three water molecules?",
           "options": ["6", "3", "9"],
           "answer": 0,
           "right": "Yes. Each water has two O–H bonds, and 3 × 2 = 6.",
-          "wrong": "Not quite. Count the lines in one H–O–H, then multiply."
+          "wrong": "Not quite. Count the bonds in one H–O–H, then multiply."
         }
       ]
     }
@@ -277,25 +444,25 @@
       "points": ["Making bonds **gives out** energy: it is **exothermic**."]
     },
     {
-      "q": "(Higher tier) Breaking the bonds in some reactants takes in 2650 kJ/mol. Making the bonds in the products gives out 2410 kJ/mol. Work out the overall energy change and say whether the reaction is exothermic or endothermic.",
+      "q": "(Higher tier) A reaction takes in 2650 kJ/mol breaking bonds and gives out 2410 kJ/mol making bonds. Work out the overall energy change and say whether the reaction is exothermic or endothermic.",
       "a": "2650 − 2410 = +240 kJ/mol. Endothermic.",
       "marks": 2,
       "points": ["2650 − 2410 = **+240 kJ/mol**", "Positive, so **endothermic**"]
     },
     {
-      "q": "(Higher tier) H₂ + Br₂ → 2HBr. Bond energies in kJ/mol: H–H 434, Br–Br 192, H–Br 366. Calculate ΔH. Include a sign.",
+      "q": "(Higher tier) H₂ + Br₂ → 2HBr. Bond energies, all in kJ/mol, are: H–H 434, Br–Br 192, H–Br 366. Calculate ΔH. Include a sign.",
       "a": "Broken: 434 + 192 = 626. Made: 2 × 366 = 732. ΔH = 626 − 732 = −106 kJ/mol.",
       "marks": 3,
       "points": ["Bonds broken: 434 + 192 = **626**", "Bonds made: 2 × 366 = **732**", "ΔH = 626 − 732 = **−106 kJ/mol**"]
     },
     {
-      "q": "(Higher tier) Propane, C₃H₈, is three carbon atoms in a chain with eight hydrogen atoms round them. When one molecule burns completely, how many C–H and how many C–C bonds break?",
+      "q": "(Higher tier) Propane, C₃H₈, is three carbon atoms in a chain with eight hydrogen atoms round them. When one molecule burns completely, how many bonds of each kind break in it?",
       "a": "8 C–H bonds and 2 C–C bonds.",
       "marks": 2,
       "points": ["**8** C–H bonds", "**2** C–C bonds"]
     },
     {
-      "q": "(Higher tier) A reaction has ΔH = −52 kJ/mol. Which is larger: the energy taken in breaking bonds, or the energy given out making bonds? Explain how you know.",
+      "q": "(Higher tier) The ΔH of a reaction is −52 kJ/mol. Which is larger: the energy taken in breaking bonds, or the energy given out making bonds? Explain how you know.",
       "a": "The energy given out making bonds. ΔH is negative, so more energy comes out than goes in.",
       "marks": 2,
       "points": ["The energy **given out making bonds** is larger", "ΔH is **negative** (exothermic), so more energy is given out than taken in"]
@@ -311,12 +478,12 @@
         "marks": 3,
         "think": [
           "Count the bonds broken: each H–O–O–H has 2 O–H and 1 O–O, and there are two molecules.",
-          "Count the bonds made: each H–O–H has 2 O–H, there are two of them, plus one O=O.",
+          "Count the bonds made: 4 O–H in two H–O–H, plus one O=O.",
           "Then work out broken minus made."
         ],
         "answer_points": [
-          "Bonds broken: (4 × 463) + (2 × 138) = **2128 kJ**",
-          "Bonds made: (4 × 463) + 496 = **2348 kJ**",
+          "Broken: (4 × 463) + (2 × 138) = **2128**",
+          "Made: (4 × 463) + 496 = **2348**",
           "Energy change = 2128 − 2348 = **−220 kJ**"
         ],
         "tip": "An answer of 220 scores all three marks, and a slip in one step doesn't stop the later marks. Show every step."
@@ -358,7 +525,7 @@
           "(3 × 413) + 358 + 464 + (2 × 498)",
           "= **3057 kJ/mol**"
         ],
-        "tip": "The right answer on the line scores both marks. The sign is ignored here."
+        "tip": "The right answer on the line scores both marks. The sign is ignored here. The equation doesn't balance: it should have 1½O₂. The slip is the exam paper's, and the marks come from using the 2O₂ it gives."
       }
     },
     "cambridge_igcse": {
@@ -366,7 +533,7 @@
       "worked_example": {
         "exemplar_id": "2215a22b-bd24-4ab5-a70a-ce1692132cf7",
         "source": "CAMBRIDGE jun 2025, Paper 41, Q6(d)(ii)",
-        "question": "Iodine and bromine react at high temperatures to form iodine monobromide, IBr.\n\nI₂(g) + Br₂(g) → 2IBr(g)\n\nThe structures of the molecules are I–I, Br–Br and I–Br.\n\nBond | Bond energy in kJ/mol\nI–I | 150\nBr–Br | 193\nI–Br | 175\n\n**Calculate the enthalpy change, ΔH, for the reaction using the bond energies.**\n\nUse these steps.\n• Calculate the total energy required to break the bonds in 1 mol of I₂(g) and 1 mol of Br₂(g).\n• Calculate the total energy released when the bonds in 2 mol of IBr(g) are formed.\n• Calculate ΔH for the reaction. Your answer should include a sign.",
+        "question": "Iodine and bromine react at high temperatures to form iodine monobromide, IBr.\n\nI₂(g) + Br₂(g) → 2IBr(g)\n\nThe structures of the molecules are I–I, Br–Br and I–Br.\n\nBond | Bond energy in kJ/mol\nI–I | 150\nBr–Br | 193\nI–Br | 175\n\n**Calculate the enthalpy change, ΔH, for the reaction using the bond energies.**\n\nUse these steps.\n• Calculate the total amount of energy required to break the bonds in 1 mol of I₂(g) and 1 mol of Br₂(g).\n• Calculate the total amount of energy released when the bonds in 2 mol of IBr(g) are formed.\n• Calculate ΔH for the reaction. Your answer should include a sign.",
         "marks": 3,
         "think": [
           "Broken: one I–I and one Br–Br.",
@@ -374,8 +541,8 @@
           "ΔH = broken − made, with its sign."
         ],
         "answer_points": [
-          "Energy to break bonds: 150 + 193 = **343 kJ**",
-          "Energy released making bonds: 2 × 175 = **350 kJ**",
+          "Bonds broken: 150 + 193 = **343 kJ**",
+          "Bonds made: 2 × 175 = **350 kJ**",
           "ΔH = 343 − 350 = **−7 kJ/mol**"
         ],
         "tip": "One mark for each step. The last mark needs the minus sign."
@@ -407,7 +574,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "998be0f0-ddc4-4c85-9fb5-43ef1f9584f6",
       "cc47393d-c40c-4675-b92d-1bd787146d1a",

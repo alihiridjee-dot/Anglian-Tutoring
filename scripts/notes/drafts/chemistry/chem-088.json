@@ -30,7 +30,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Lighted splint", "meaning": "A thin wooden stick with a flame on its end." },
+            { "term": "Lighted splint", "meaning": "A thin wooden stick with a flame on its end. A lit splint and a burning splint are the same thing." },
             { "term": "Glowing splint", "meaning": "A splint that was lit and then blown out, so its tip glows red with no flame." },
             { "term": "Limewater", "meaning": "A solution of calcium hydroxide in water. It is clear and colourless." },
             { "term": "Litmus paper", "meaning": "Indicator paper. Red litmus turns blue in alkalis; blue litmus turns red in acids." },
@@ -40,9 +40,9 @@
         {
           "type": "quick-check",
           "q": "Why can't you identify these gases just by looking at them?",
-          "options": ["They are all colourless", "They are all heavier than air", "They all smell the same"],
+          "options": ["Most of them are colourless", "They are all heavier than air", "They all smell the same"],
           "answer": 0,
-          "right": "Right. They look the same, so you need a test that gives a result you can see or hear.",
+          "right": "Right. Most of them look the same, so you need a test that gives a result you can see or hear.",
           "wrong": "Not quite. What do you see when you look into a tube of most of these gases?"
         }
       ]
@@ -71,8 +71,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "💥", "lead": "Hydrogen", "text": "burns rapidly with a **squeaky pop** when a **lighted** splint meets it." },
-            { "emoji": "🪵", "lead": "Oxygen", "text": "makes a **glowing** splint burst back into flame: it **relights**." }
+            { "emoji": "💥", "lead": "Hydrogen", "text": "burns rapidly with the oxygen in the air, forming water. That small explosion is the **squeaky pop**." },
+            { "emoji": "🪵", "lead": "Oxygen", "text": "doesn't burn. It makes the glowing wood burn much faster, so the splint bursts back into flame: it **relights**." }
           ]
         },
         {
@@ -138,6 +138,10 @@
           }
         },
         {
+          "type": "tip",
+          "text": "A lighted splint goes out in carbon dioxide, but it goes out in nitrogen too, so that result earns no mark. Write **limewater**, then **milky** or **cloudy**."
+        },
+        {
           "type": "quick-check",
           "q": "You breathe out gently through a straw into limewater for a minute. What do you see?",
           "options": ["It stays clear, because breath is mostly nitrogen", "It turns milky, because breath contains carbon dioxide", "It turns blue, because breath is alkaline"],
@@ -153,7 +157,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Chlorine and ammonia are both tested with **damp** litmus paper. The paper must be wet, because the gas acts on it once it dissolves in the water."
+          "text": "Chlorine and ammonia are both tested with **damp** litmus paper. The paper must be wet, because the gas has to dissolve in the water before it can act on the paper."
         },
         { "type": "subheading", "text": "Chlorine" },
         {
@@ -161,12 +165,28 @@
           "items": [
             { "emoji": "🧻", "lead": "Test:", "text": "put damp litmus paper into the gas." },
             { "emoji": "⚪", "lead": "Result:", "text": "the litmus paper is **bleached** and turns white." },
-            { "emoji": "🔵", "lead": "With blue litmus,", "text": "you may see it turn red first, then go white." }
+            { "emoji": "🔵", "lead": "With blue litmus,", "text": "you may see it turn red first, then go white. Give both, in that order." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Chlorine is toxic, so test it in a fume cupboard."
+          "text": "Chlorine is pale green. It is toxic, so test it in a fume cupboard. A **delivery tube** carries it to the bottom of a gas jar, because it is denser than air. Damp litmus at the top goes white when the jar is full."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Filling a gas jar with chlorine",
+            "alt": "Apparatus for collecting a gas: an upright gas jar, the delivery tube reaching down to near its bottom. The gas going in is labelled Cl₂.",
+            "brief": {
+              "kind": "apparatus-step",
+              "mode": "gas-collection",
+              "gas": "Cl₂",
+              "method": "downward-delivery",
+              "flawed": false,
+              "letter": null
+            }
+          }
         },
         { "type": "subheading", "text": "Ammonia" },
         {
@@ -178,12 +198,12 @@
           "items": [
             { "emoji": "🧻", "lead": "Test:", "text": "hold damp **red** litmus paper in the gas." },
             { "emoji": "🔵", "lead": "Result:", "text": "the litmus paper turns **blue**, because ammonia is an alkaline gas." },
-            { "emoji": "👃", "lead": "Also:", "text": "ammonia has a sharp, choking smell." }
+            { "emoji": "👃", "lead": "Also:", "text": "ammonia has a sharp, choking (**pungent**) smell." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "You get ammonia when you warm a compound of ammonium ions with sodium hydroxide solution. The tests for ions have a note of their own."
+          "text": "You get ammonia when you warm a compound of ammonium ions with sodium hydroxide solution."
         },
         {
           "type": "mistakes",
@@ -347,7 +367,7 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🧪", "lead": "Test:", "text": "bubble the gas through **acidified aqueous potassium manganate(VII)**." },
+                { "emoji": "🧪", "lead": "Test:", "text": "bubble the gas through **acidified aqueous potassium manganate(VII)**, KMnO₄." },
                 { "emoji": "💜", "lead": "Result:", "text": "the solution changes from **purple to colourless**." }
               ]
             },
@@ -401,7 +421,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "e4a8f26d-16d3-40b2-920f-10b385e5fbe2",
       "b505b333-c057-4724-b302-b4c1168aa1fa",

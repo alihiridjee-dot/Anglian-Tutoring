@@ -26,9 +26,66 @@
           "type": "definitions",
           "items": [
             { "term": "Efficiency", "meaning": "The fraction of the total input energy that is transferred usefully." },
-            { "term": "Useful output", "meaning": "The energy transferred to the store you want." },
+            { "term": "Useful output", "meaning": "The energy transferred in the way you want, such as light from a lamp." },
             { "term": "Wasted energy", "meaning": "Total input minus useful output. It is dissipated, usually heating the surroundings." }
           ]
+        },
+        { "type": "subheading", "text": "Why it matters" },
+        {
+          "type": "paragraph",
+          "text": "Say two lamps give out the same light: 5 J each second. Each second, the filament lamp needs **50 J** to do it. The LED lamp needs only **10 J**, because it wastes far less."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two lamps giving the same light",
+            "alt": "A bar chart of the energy each second, in J, for two lamps that give the same light. Filament lamp: 5 J is useful and 45 J is wasted. LED lamp: 5 J is useful and 5 J is wasted.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "type of lamp",
+                "categories": [
+                  "filament",
+                  "LED"
+                ]
+              },
+              "y": {
+                "title": "energy each second in J",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "useful",
+                  "values": [
+                    5,
+                    5
+                  ]
+                },
+                {
+                  "name": "wasted",
+                  "values": [
+                    45,
+                    5
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "A more efficient device needs **less input energy** for the same useful output. So it costs less to run.",
+            "Less electricity has to be generated, so power stations burn less fuel.",
+            "No real device reaches 1 (100%): some energy is always dissipated."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked what **more efficient** means? Say a **bigger share** of the input energy is transferred usefully. \"It wastes less energy\" may not be enough."
         },
         {
           "type": "quick-check",
@@ -56,7 +113,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Higher tier) You can use power in place of energy. If your course has tiers, this power form is Higher tier. If it splits into core and Supplement, both forms are Supplement."
+          "text": "You can use power in place of energy, because power is the energy transferred each second. If your course splits into core and Supplement, both forms are Supplement."
         },
         {
           "type": "fraction",
@@ -68,24 +125,31 @@
           "type": "list",
           "items": [
             "Both energies must be in the **same unit**, and both powers too. Efficiency itself has no unit.",
-            "The answer is a decimal less than 1. Multiply by 100 for a **percentage**."
+            "The answer is a decimal less than 1. Multiply by 100 for a **percentage**.",
+            "Useful and wasted shares add up to 100%. If 40% is wasted, the efficiency is 60%."
           ]
         },
+        { "type": "subheading", "text": "With energy" },
         {
           "type": "worked",
           "items": [
-            "A blender is supplied with **1800 J**. **1170 J** goes to the kinetic store of its blades.",
+            "A blender is supplied with **1800 J**. **1170 J** goes to the kinetic store of its blades. What is its efficiency?",
             "efficiency = 1170 ÷ 1800 = **0.65**",
-            "As a percentage: 0.65 × 100 = **65%**"
+            "0.65 × 100 = **65%**"
           ]
         },
+        { "type": "subheading", "text": "With power" },
         {
           "type": "worked",
           "items": [
-            "(Higher tier) A TV takes in **120 W**. It gives out **30 W** of useful light and sound.",
-            "efficiency = 30 ÷ 120 = **0.25**, or **25%**",
-            "So 25% of the input is transferred usefully, and the other 75% is wasted."
+            "A TV takes in **120 W**. It gives out **30 W** as useful light and sound. What is its efficiency?",
+            "efficiency = 30 ÷ 120 = **0.25**",
+            "0.25 × 100 = **25%**, so the other 75% is wasted."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now try your own numbers. Raise the useful output, and watch the wasted energy fall."
         },
         {
           "type": "diagram",
@@ -107,7 +171,7 @@
           "type": "mistakes",
           "items": [
             { "wrong": "Dividing input by output", "right": "Useful output goes on top, so the answer is less than 1" },
-            { "wrong": "Writing 25 for 25%", "right": "Write 0.25 or 25%, never 25 on its own" },
+            { "wrong": "Dividing by the wasted energy", "right": "Divide by the total input: useful plus wasted" },
             { "wrong": "An efficiency of 1.2", "right": "Impossible: check you have not swapped top and bottom" }
           ]
         },
@@ -131,23 +195,29 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers questions that give you the efficiency and ask for an energy."
+          "text": "This stop covers questions that give you the efficiency and ask for an energy. Change a percentage to a decimal first: 35% is 0.35."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "✖️", "lead": "Useful output", "text": "= efficiency × total input" },
             { "emoji": "➗", "lead": "Total input", "text": "= useful output ÷ efficiency" },
-            { "emoji": "➖", "lead": "Wasted energy", "text": "= total input − useful output" }
+            { "emoji": "➖", "lead": "Wasted energy", "text": "= total input − useful output" },
+            { "emoji": "⛓️", "lead": "Overall efficiency", "text": "= first efficiency × second, for two stages in a row" }
           ]
         },
+        { "type": "subheading", "text": "Useful and wasted" },
         {
           "type": "worked",
           "items": [
-            "A petrol lawnmower engine is **35%** efficient. Its fuel supplies **9000 J**.",
-            "Useful output = 0.35 × 9000 = **3150 J**",
-            "Wasted = 9000 − 3150 = **5850 J**"
+            "A petrol lawnmower engine is **35%** efficient. Its fuel supplies **9000 J**. How much is useful, and how much is wasted?",
+            "Useful: 0.35 × 9000 = **3150 J**",
+            "Wasted: 9000 − 3150 = **5850 J**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This Sankey diagram shows the same numbers. The wider the arrow, the more energy it carries."
         },
         {
           "type": "diagram",
@@ -176,11 +246,13 @@
             }
           }
         },
+        { "type": "subheading", "text": "Total input" },
         {
           "type": "worked",
           "items": [
-            "A water heater is **0.80** efficient. It gives the water **34 000 J**. Find the total input.",
-            "Total input = 34 000 ÷ 0.80 = **42 500 J**"
+            "A water heater has an efficiency of **0.80**. It gives the water **34 000 J**. What is its total input?",
+            "Input: 34 000 ÷ 0.80 = **42 500 J**",
+            "The input is bigger than the useful output, as it must be."
           ]
         },
         {
@@ -213,7 +285,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This stop covers how to make an energy transfer more efficient. On some courses every student needs it, not only Higher tier. The idea is always the same: cut the wasted energy."
+          "text": "This stop covers how to make an energy transfer more efficient. On a course without tiers, it is for everyone. The idea is always the same: cut the wasted energy."
         },
         {
           "type": "rows",
@@ -225,16 +297,12 @@
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A more efficient device needs **less input energy** for the same useful output.",
-            "So it costs less to run, and less fuel is burned in power stations.",
-            "No real device reaches 1 (100%): some energy is always dissipated."
-          ]
+          "type": "tip",
+          "text": "To explain why a change helps, say what it cuts, such as **friction**. Then say less energy is wasted, so a bigger share of the input is useful."
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) Which change makes an electric kettle more efficient?",
+          "q": "Which change makes an electric kettle more efficient?",
           "options": ["Wrapping it in a layer of insulation", "Fitting a more powerful heating element", "Leaving it switched on for longer"],
           "answer": 0,
           "right": "Right. Insulation cuts the energy wasted heating the surroundings, so more of the input heats the water.",
@@ -267,6 +335,18 @@
       "a": "Some of the input energy is always dissipated, usually by heating the surroundings. So the useful output is always less than the total input.",
       "marks": 2,
       "points": ["Some energy is always **wasted** (dissipated).", "So the **useful output** is less than the total input."]
+    },
+    {
+      "q": "An electric drill has an efficiency of 60%. Explain what this means.",
+      "a": "Of all the energy supplied to the drill, 60% is transferred usefully. The other 40% is wasted.",
+      "marks": 2,
+      "points": ["60% of the **total input** energy", "is transferred **usefully** (40% is wasted)."]
+    },
+    {
+      "q": "Two fridges keep food at the same temperature. One is more efficient. Explain why it costs less to run.",
+      "a": "It wastes a smaller share of its input. So it needs less energy from the mains to do the same job.",
+      "marks": 2,
+      "points": ["A **smaller share** of its input is wasted.", "So it needs **less input energy** for the same job."]
     }
   ],
   "boards": {
@@ -351,7 +431,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course asks you to define efficiency both ways and use it as a percentage. Without the Supplement, you only need the idea in words."
+              "text": "Your course asks you to define efficiency with energy and with power, and to use it as a percentage. This is the power form. Without the Supplement, you only need the idea in words."
             },
             {
               "type": "fraction",
@@ -362,7 +442,7 @@
             },
             {
               "type": "quick-check",
-              "q": "(Supplement) A heater's useful power output is 1.8 kW and its total power input is 2.0 kW. What is its efficiency?",
+              "q": "A heater's useful power output is 1.8 kW and its total power input is 2.0 kW. What is its efficiency?",
               "options": ["90%", "111%", "0.2%"],
               "answer": 0,
               "right": "Yes. 1.8 ÷ 2.0 × 100% = 90%. Both powers are in kW, so no conversion is needed.",
@@ -424,7 +504,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "9f864548-6e12-42e3-a09b-126d9842d5f1",
       "5fd5ff94-db8c-4a64-a910-b5497e09dfaa",

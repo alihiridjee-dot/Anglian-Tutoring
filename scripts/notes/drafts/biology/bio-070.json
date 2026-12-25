@@ -141,20 +141,79 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "☀️", "lead": "Bright light:", "text": "the pupil gets **smaller**. Less light enters, which stops the retina being damaged." },
-            { "emoji": "🌑", "lead": "Dim light:", "text": "the pupil gets **bigger**. More light reaches the retina, so you can still see." }
+            { "emoji": "☀️", "lead": "Bright light:", "text": "the iris gets bigger, so the pupil gets **smaller**. Less light enters, which stops the retina being damaged." },
+            { "emoji": "🌑", "lead": "Dim light:", "text": "the iris gets smaller, so the pupil gets **bigger**. More light reaches the retina, so you can still see." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The brighter the light, the smaller the pupil. Its **diameter** can be about 8 mm in the dark and 2 mm in very bright light. This graph shows the change. The points in between are made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Pupil diameter as light gets brighter",
+            "alt": "A line graph of pupil diameter in mm from 0 to 8 against light intensity (arb. units) from 0 to 10. Points, joined by a smooth curve: (0, 8), (2, 5), (4, 3.6), (6, 2.8), (8, 2.3), (10, 2).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "light intensity (arb. units)",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "pupil diameter in mm",
+                "min": 0,
+                "max": 8,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "pupil diameter",
+                  "points": [
+                    [
+                      0,
+                      8
+                    ],
+                    [
+                      2,
+                      5
+                    ],
+                    [
+                      4,
+                      3.6
+                    ],
+                    [
+                      6,
+                      2.8
+                    ],
+                    [
+                      8,
+                      2.3
+                    ],
+                    [
+                      10,
+                      2
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         { "type": "subheading", "text": "The two muscles in the iris" },
         {
           "type": "paragraph",
-          "text": "(Supplement) For one course, this muscle detail is Supplement. It is core for the other courses."
+          "text": "(Supplement) For one course, this muscle detail is Supplement only."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "⭕", "lead": "Circular muscles", "text": "run round the pupil like a ring. When they contract, the pupil gets smaller." },
-            { "emoji": "☀️", "lead": "Radial muscles", "text": "run outwards like the spokes of a wheel. When they contract, the pupil gets bigger." }
+            { "emoji": "🎡", "lead": "Radial muscles", "text": "run outwards like the spokes of a wheel. When they contract, the pupil gets bigger." }
           ]
         },
         {
@@ -203,6 +262,24 @@
         {
           "type": "paragraph",
           "text": "Either way, the light is focused on the **retina**, and the image is sharp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is an eye looking at a distant object. The rays arrive almost parallel and **converge** (meet) on the retina. The drawing shows all the bending at the lens to keep it simple, but the cornea does most of it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "An eye focused on a distant object",
+            "alt": "A side view of an eye, the retina labelled. Two parallel rays of light come from the left and are refracted by the eye's lens.",
+            "brief": {
+              "kind": "eye-optics",
+              "condition": "normal",
+              "corrected": false,
+              "letters": {}
+            }
+          }
         },
         {
           "type": "diagram",
@@ -388,7 +465,7 @@
               "type": "rows",
               "items": [
                 { "emoji": "💪", "lead": "The ciliary body", "text": "is the ring of tissue around the lens that holds the ciliary muscles. It changes the shape of the lens to focus light on the retina: **accommodation**." },
-                { "emoji": "💧", "lead": "It also makes fluid", "text": "the clear fluid that fills the space between the cornea and the iris." }
+                { "emoji": "💧", "lead": "It also makes", "text": "the clear fluid that fills the space between the cornea and the iris." }
               ]
             },
             {
@@ -485,7 +562,7 @@
   "meta": {
     "status": "draft",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "spec_point_ids": [

@@ -79,7 +79,7 @@
           "type": "quick-check",
           "q": "A virus sits on a lab bench, outside any cell. What can it do there?",
           "options": [
-            "Nothing: it cannot reproduce without a host cell",
+            "Nothing, without a host cell",
             "Divide in two, like a bacterium",
             "Make its own proteins"
           ],
@@ -140,7 +140,7 @@
             {
               "emoji": "🏭",
               "lead": "Using the cell's machinery:",
-              "text": "the viral genes tell the cell to make **viral proteins** and more viral genetic material."
+              "text": "the viral genes take over. The cell's ribosomes make **viral proteins**, and the cell also makes more viral genetic material."
             },
             {
               "emoji": "🧩",
@@ -158,16 +158,16 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "The virus divides inside the cell",
-              "right": "Viruses never divide or grow. The cell's machinery makes the parts, which are then assembled"
+              "wrong": "The virus divides inside the cell.",
+              "right": "Viruses never divide or grow. The cell's machinery makes the parts, which are then assembled."
             },
             {
-              "wrong": "The virus uses its own machinery",
-              "right": "A virus has none. It uses the host cell's machinery"
+              "wrong": "The virus uses its own machinery.",
+              "right": "A virus has none. It uses the host cell's machinery."
             },
             {
-              "wrong": "The host lyses",
-              "right": "The host cell lyses. The host is the whole person or organism"
+              "wrong": "The host lyses.",
+              "right": "The host cell lyses. The host is the whole person or organism."
             }
           ]
         },
@@ -300,7 +300,7 @@
           "type": "quick-check",
           "q": "A cell carrying hidden viral genetic material divides. What happens to the viral genetic material?",
           "options": [
-            "It is copied, so both new cells carry it",
+            "It is copied into both new cells",
             "It is lost from both new cells",
             "It bursts out of the cell"
           ],
@@ -325,8 +325,8 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "The lytic and lysogenic pathways",
-            "alt": "A flow diagram. A virus attaches to a host cell and injects its genetic material. In the lytic pathway, on the left, new virus parts are made, new viruses are assembled and the cell lyses to release them. In the lysogenic pathway, on the right, the genetic material is inserted into the host genome and copied each time the cell divides, until a trigger sends it into the lytic pathway.",
+            "title": "Lytic pathway on the left, lysogenic on the right",
+            "alt": "A flow diagram. A virus attaches to a host cell and injects its genetic material. In the lytic pathway, on the left, new virus parts are made, new viruses are assembled and the cell lyses to release them. In the lysogenic pathway, on the right, the genetic material is inserted into the host genome and copied as the cell divides. Then a trigger, such as UV light, sends it into the lytic pathway, where new virus parts are made.",
             "brief": {
               "kind": "flow-diagram",
               "rows": [
@@ -345,7 +345,8 @@
                   "copied as the cell divides"
                 ],
                 [
-                  "cell lyses, viruses released"
+                  "cell lyses, viruses released",
+                  "trigger, such as UV light"
                 ]
               ],
               "arrows": [
@@ -381,6 +382,11 @@
                 },
                 {
                   "from": "copied as the cell divides",
+                  "to": "trigger, such as UV light",
+                  "letter": ""
+                },
+                {
+                  "from": "trigger, such as UV light",
                   "to": "new virus parts made",
                   "letter": ""
                 }
@@ -428,6 +434,10 @@
               }
             ]
           }
+        },
+        {
+          "type": "tip",
+          "text": "If a question names the lytic pathway, leave the lysogenic steps out. In one mark scheme the higher levels are for answers that don't mention them."
         },
         {
           "type": "diagram",
@@ -531,12 +541,22 @@
             {
               "emoji": "🦠",
               "lead": "Bacteriophages:",
-              "text": "viruses that infect bacteria. They follow the same two pathways."
+              "text": "viruses that infect bacteria, called phages for short. They follow the same two pathways."
             },
             {
               "emoji": "💥",
               "lead": "Lytic phages:",
               "text": "burst the bacterial cell they infect, releasing new phages."
+            },
+            {
+              "emoji": "💊",
+              "lead": "Instead of antibiotics:",
+              "text": "scientists are testing lytic phages as a treatment. They kill bacteria, even ones that are **resistant** to antibiotics."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Why they could work well:",
+              "text": "phages don't affect animal cells, and they make more of themselves, so they keep on working."
             }
           ]
         },
@@ -544,7 +564,7 @@
           "type": "quick-check",
           "q": "Hundreds of viruses burst out of one cell in your throat. What happens next inside your body?",
           "options": [
-            "Each can infect a new cell and repeat the cycle",
+            "Each can infect a new cell",
             "They all stay in the dead cell",
             "They turn into bacteria"
           ],
@@ -624,7 +644,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "383f28b5-cbc1-472e-a45e-ba627aa98548"
     ],

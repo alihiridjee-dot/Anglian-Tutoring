@@ -21,6 +21,15 @@ const SOLUTION = {
   green: "oklch(0.8 0.14 125)",
 };
 
+/** A metal made from a molten salt is a liquid: drops down both sides of the electrode. */
+const DROPS = [
+  [138, 156, 6],
+  [162, 172, 8],
+  [137, 192, 8],
+  [163, 212, 9],
+  [138, 234, 10],
+];
+
 function Bubbles({ x, dir, still }: { x: number; dir: 1 | -1; still: boolean }) {
   return (
     <>
@@ -68,14 +77,14 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
     >
       <svg
         viewBox="0 0 520 300"
-        className="w-full"
+        className="nr-cell w-full"
         role="img"
         aria-label={`Electrolysis: ${s.negative.product} at the negative electrode, ${s.positive.product} at the positive electrode`}
       >
         <rect
-          x="215"
+          x="204"
           y="8"
-          width="90"
+          width="112"
           height="34"
           rx="10"
           fill="var(--card)"
@@ -93,7 +102,7 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
           d.c. supply
         </text>
         <path
-          d="M215 25 H150 V90 M305 25 H370 V90"
+          d="M204 25 H150 V90 M316 25 H370 V90"
           fill="none"
           stroke="var(--foreground)"
           strokeOpacity=".5"
@@ -137,6 +146,17 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
           </text>
           {s.negative.form === "gas" ? (
             <Bubbles x={168} dir={1} still={still} />
+          ) : s.molten ? (
+            DROPS.map(([cx, cy, r]) => (
+              <circle
+                key={cy}
+                cx={cx}
+                cy={cy}
+                r={r}
+                fill={METAL[s.negative.metal ?? "grey"]}
+                opacity=".9"
+              />
+            ))
           ) : (
             <rect
               x="136"
@@ -220,8 +240,17 @@ export function ElectrolysisCell({ s }: { s: ElectrolysisScene }) {
 
 // ── Road ────────────────────────────────────────────────────────────────────
 
-export function RoadScene({ thinking, braking }: { thinking: number; braking: number }) {
-  const W = 600;
+export function RoadScene({
+  thinking,
+  braking,
+  phone,
+}: {
+  thinking: number;
+  braking: number;
+  phone: boolean;
+}) {
+  // A shorter road on a phone, so its words keep their size.
+  const W = phone ? 280 : 600;
   const t = Math.max(0, thinking),
     b = Math.max(0, braking);
   const scale = Math.max(120, (t + b) * 1.08);
@@ -304,10 +333,10 @@ export function RoadScene({ thinking, braking }: { thinking: number; braking: nu
           strokeWidth="3"
           style={{ transition: "all .35s" }}
         />
+        {/* On the empty road past its line, clear of "Sees hazard" at low speed. */}
         <text
-          x={bx}
-          y="140"
-          textAnchor="middle"
+          x={bx + 8}
+          y="81"
           fontSize="12"
           fontWeight="800"
           fill="var(--foreground)"
@@ -377,8 +406,9 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
         naturalWidth={W}
       >
         <svg
-          viewBox={`0 0 ${W} 200`}
-          className="w-full"
+          // Room above the tallest wave for the word "wavelength".
+          viewBox={`0 -24 ${W} 214`}
+          className="nr-wave w-full"
           role="img"
           aria-label={`A transverse wave with ${cycles.toFixed(1)} wavelengths across the screen, its wavelength and amplitude marked`}
         >
@@ -426,7 +456,7 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
             />
             <text
               x={x0 + lambda / 2}
-              y={mid - A - 20}
+              y={mid - A - 25}
               textAnchor="middle"
               fontSize="13"
               fontWeight="800"
@@ -440,7 +470,7 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
             <line x1={xt} y1={mid} x2={xt} y2={mid + A} stroke="var(--tint)" strokeWidth="2.5" />
             <text
               x={xt}
-              y={mid + A + 18}
+              y={mid + A + 22}
               textAnchor="middle"
               fontSize="13"
               fontWeight="800"
@@ -486,30 +516,37 @@ export function WaveScene({ amplitude, frequency }: { amplitude: number; frequen
 // ── Particles ───────────────────────────────────────────────────────────────
 
 const GRID = Array.from({ length: 16 }, (_, i) => ({ c: i % 4, r: Math.floor(i / 4) }));
-// Fixed scatter positions, so server and browser draw the same picture.
+// Fixed positions, so server and browser draw the same picture. A particle is 24
+// across, so a solid's and a liquid's touch: rows on the floor of the box, or an
+// uneven layer from wall to wall with the rest lying in its hollows.
+const SOLID = GRID.map(({ c, r }) => [99 + c * 24, 93 + r * 24]);
 const LIQUID = [
-  [70, 150],
-  [100, 160],
-  [132, 152],
-  [162, 158],
-  [86, 128],
-  [118, 132],
-  [150, 126],
-  [178, 136],
-  [66, 110],
-  [98, 104],
-  [130, 108],
-  [160, 102],
-  [190, 112],
-  [76, 84],
-  [140, 82],
-  [184, 88],
+  [25, 165],
+  [51, 165],
+  [86, 165],
+  [115, 165],
+  [152, 165],
+  [179, 165],
+  [213, 165],
+  [245, 165],
+  [38, 145],
+  [68, 149],
+  [100, 146],
+  [134, 150],
+  [166, 145],
+  [196, 148],
+  [229, 147],
+  [147, 130],
 ];
-// Gas: spread over the whole box on a jittered 4 × 4 grid, so no two overlap.
+// Gas: spread over the whole box on a jittered 4 × 4 grid, so no two overlap,
+// and far enough from its walls that none leaves it on its way round.
 const GAS = GRID.map(({ c, r }, i) => [
-  42 + c * 60 + ((i * 13) % 17) - 8,
-  34 + r * 40 + ((i * 7) % 13) - 6,
+  43 + c * 60 + ((i * 13) % 17) - 8,
+  41 + r * 36 + ((i * 7) % 13) - 6,
 ]);
+
+/** A number with a minus sign, not a hyphen: mercury melts at −39 °C. */
+const signed = (n: number) => String(n).replace("-", "−");
 
 export function ParticlesScene({
   temperature,
@@ -524,17 +561,12 @@ export function ParticlesScene({
 }) {
   const still = !!useReducedMotion();
   const state = temperature < melting ? "Solid" : temperature < boiling ? "Liquid" : "Gas";
-  const jiggle = state === "Solid" ? 2 : state === "Liquid" ? 7 : 16;
+  const jiggle = state === "Solid" ? 1.5 : state === "Liquid" ? 3 : 12;
   const speed = Math.max(
     0.25,
     1.6 - Math.min(1.3, Math.abs(temperature - melting) / Math.max(1, boiling - melting)),
   );
-  const pos = (i: number) =>
-    state === "Solid"
-      ? [80 + GRID[i].c * 34, 70 + GRID[i].r * 30]
-      : state === "Liquid"
-        ? LIQUID[i]
-        : GAS[i];
+  const pos = (i: number) => (state === "Solid" ? SOLID : state === "Liquid" ? LIQUID : GAS)[i];
   const words = {
     Solid: "Particles are in fixed positions in a regular pattern. They vibrate.",
     Liquid: "Particles touch but move around each other, randomly.",
@@ -569,6 +601,7 @@ export function ParticlesScene({
               cy={y}
               r="12"
               fill="var(--tint)"
+              stroke="var(--card)"
               opacity=".85"
               style={{ transition: "cx .6s, cy .6s" }}
             >
@@ -589,7 +622,7 @@ export function ParticlesScene({
         <p className="font-display text-2xl font-extrabold">{state}</p>
         <p className="mt-1">{words}</p>
         <p className="mt-2 font-bold">
-          Melts at {melting} {unit} · boils at {boiling} {unit}
+          Melts at {signed(melting)} {unit} · boils at {signed(boiling)} {unit}
         </p>
       </div>
     </div>

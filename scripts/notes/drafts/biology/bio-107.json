@@ -61,7 +61,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌳", "lead": "Ardi, 4.4 million years ago:", "text": "a big toe that could **grasp** like a thumb and long arms, for climbing trees. But her hips and legs show she could also **walk upright**. Her brain was small, about the size of a chimpanzee's." },
+            { "emoji": "🌳", "lead": "Ardi, 4.4 million years ago:", "text": "she had long arms and a big toe that could **grasp** like a thumb, for climbing trees. But her hips and legs show she could also **walk upright**. Her brain was small, about the size of a chimpanzee's." },
             { "emoji": "🚶‍♀️", "lead": "Lucy, 3.2 million years ago:", "text": "her hip and leg bones show she was **bipedal**, walking upright more like us. She was short, with long arms and a small brain." },
             { "emoji": "🧒", "lead": "Leakey's find, 1.6 million years ago:", "text": "Richard Leakey's team found an almost complete skeleton of a boy, called **Turkana Boy**. He was tall, with long legs, short arms and a **bigger brain** than Lucy's." }
           ]
@@ -82,28 +82,64 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the trends you see as the fossils get younger."
+          "text": "This stop covers how the body changed, from the oldest fossil to the youngest. In the picture, each bar starts at the first of the three fossils that shows the change."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "trail",
-            "alt": "Four stops from oldest to youngest: Ardi with a small brain, Lucy with a small brain, Turkana Boy with a bigger brain, and modern humans with the biggest brain.",
-            "stops": [
-              { "emoji": "🌳", "label": "Ardi", "word": "Small brain" },
-              { "emoji": "🚶‍♀️", "label": "Lucy", "word": "Small brain" },
-              { "emoji": "🧒", "label": "Turkana Boy", "word": "Bigger brain" },
-              { "emoji": "🧑", "label": "Modern humans", "word": "Biggest brain" }
-            ]
+            "kind": "figure",
+            "title": "When the body changed",
+            "alt": "A timeline in millions of years ago, from 5 to 0, with Ardi at 4.4, Lucy at 3.2 and Turkana Boy at 1.6. The bar for walking upright starts at Ardi. The bars for tall with long legs, and for a bigger brain, both start at Turkana Boy.",
+            "brief": {
+              "kind": "timeline",
+              "scale": {
+                "title": "millions of years ago",
+                "min": 0,
+                "max": 5,
+                "step": 0.5,
+                "ago": true
+              },
+              "events": [
+                {
+                  "at": 4.4,
+                  "name": "Ardi"
+                },
+                {
+                  "at": 3.2,
+                  "name": "Lucy"
+                },
+                {
+                  "at": 1.6,
+                  "name": "Turkana Boy"
+                }
+              ],
+              "periods": [
+                {
+                  "from": 4.4,
+                  "to": 0,
+                  "name": "walking upright"
+                },
+                {
+                  "from": 1.6,
+                  "to": 0,
+                  "name": "tall, with long legs"
+                },
+                {
+                  "from": 1.6,
+                  "to": 0,
+                  "name": "bigger brain"
+                }
+              ]
+            }
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🧠", "lead": "Bigger skull:", "text": "a larger skull holds a **larger brain**." },
+            { "emoji": "🧠", "lead": "Bigger skull:", "text": "a larger skull holds a **larger brain**. A modern human's is larger than Turkana Boy's." },
             { "emoji": "🚶", "lead": "Walking upright:", "text": "the hips (pelvis) changed and the spine became straighter, for **bipedalism**." },
             { "emoji": "📏", "lead": "Taller:", "text": "bodies became taller, with **shorter arms** and **longer legs**." },
-            { "emoji": "🦶", "lead": "Hands and feet:", "text": "an **opposable thumb** for gripping, shorter fingers and toes, an arched foot, and a big toe in line with the others." }
+            { "emoji": "🦶", "lead": "Hands and feet:", "text": "an **opposable thumb** for gripping (it can touch the fingers), shorter fingers and toes, an arched foot, and a big toe in line with the others." }
           ]
         },
         {
@@ -146,8 +182,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🪨", "lead": "Earliest:", "text": "a pebble with a few flakes knocked off one end to give a cutting edge. Linked to **Homo habilis**." },
-            { "emoji": "🪓", "lead": "Later:", "text": "**hand axes**, carefully shaped on both sides to a point. Linked to **Homo erectus**." },
+            { "emoji": "🪨", "lead": "Earliest:", "text": "a pebble with a few flakes knocked off one end to give a cutting edge. Linked to **Homo habilis**, an early human species that lived about 2 million years ago." },
+            { "emoji": "🪓", "lead": "Later:", "text": "**hand axes**, carefully shaped on both sides to a point. Linked to **Homo erectus**, a later species that lived about 1.6 million years ago." },
             { "emoji": "🔪", "lead": "Latest:", "text": "small, fine blades and points for many jobs, made by later humans, including us." },
             { "emoji": "📈", "lead": "The trend:", "text": "tools became sharper, more **skilfully made** and more varied. That suggests the makers' brains were developing." }
           ]
@@ -270,6 +306,6 @@
     ],
     "exemplar_ids": ["b1d2fdcf-fefb-4d66-8477-ad68a2298f34"],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

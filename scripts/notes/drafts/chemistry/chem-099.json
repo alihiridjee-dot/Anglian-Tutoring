@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Burning fuels makes more than carbon dioxide. Two other gases, **sulfur dioxide** and **oxides of nitrogen**, are acidic. They turn rain into acid, which damages buildings, forests and lakes."
+          "text": "Burning fuels makes more than carbon dioxide. Two other gases, **sulfur dioxide** and **oxides of nitrogen**, are acidic. They make rain more acidic, which damages buildings, forests and lakes."
         },
         {
           "type": "paragraph",
@@ -23,7 +23,7 @@
           "items": [
             { "term": "Impurity", "meaning": "A small amount of an unwanted substance mixed into something, such as sulfur in a fuel." },
             { "term": "Oxides of nitrogen, NOₓ", "meaning": "Nitrogen monoxide, NO, and nitrogen dioxide, NO₂." },
-            { "term": "Acid rain", "meaning": "Rain made more acidic than normal by gases that dissolve in it." },
+            { "term": "Acid rain", "meaning": "Rain made more acidic than normal by gases that dissolve in it. Its pH is about 4, while normal rain is about 5.6." },
             { "term": "Respiratory problems", "meaning": "Illnesses of the lungs and airways, such as asthma and bronchitis." }
           ]
         },
@@ -113,7 +113,11 @@
         {
           "type": "equation",
           "label": "In the engine",
-          "formula": "nitrogen + oxygen → nitrogen monoxide"
+          "formula": "N₂ + O₂ → 2NO",
+          "arrows": [
+            { "point": "N₂ + O₂", "label": "Nitrogen and oxygen, from the air" },
+            { "point": "2NO", "label": "Nitrogen monoxide" }
+          ]
         },
         {
           "type": "equation",
@@ -152,6 +156,66 @@
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "Two routes to acid rain",
+            "alt": "A flow diagram of 7 boxes in 4 rows joined by arrows. Top row: Sulfur in the fuel and Nitrogen in the air. Next row: Sulfur dioxide and Oxides of nitrogen. Next row: Sulfuric acid and Nitric acid. Bottom row: Acid rain. Arrows: from Sulfur in the fuel to Sulfur dioxide; from Nitrogen in the air to Oxides of nitrogen; from Sulfur dioxide to Sulfuric acid; from Oxides of nitrogen to Nitric acid; from Sulfuric acid to Acid rain; from Nitric acid to Acid rain.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Sulfur in the fuel",
+                  "Nitrogen in the air"
+                ],
+                [
+                  "Sulfur dioxide",
+                  "Oxides of nitrogen"
+                ],
+                [
+                  "Sulfuric acid",
+                  "Nitric acid"
+                ],
+                [
+                  "Acid rain"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Sulfur in the fuel",
+                  "to": "Sulfur dioxide",
+                  "letter": ""
+                },
+                {
+                  "from": "Nitrogen in the air",
+                  "to": "Oxides of nitrogen",
+                  "letter": ""
+                },
+                {
+                  "from": "Sulfur dioxide",
+                  "to": "Sulfuric acid",
+                  "letter": ""
+                },
+                {
+                  "from": "Oxides of nitrogen",
+                  "to": "Nitric acid",
+                  "letter": ""
+                },
+                {
+                  "from": "Sulfuric acid",
+                  "to": "Acid rain",
+                  "letter": ""
+                },
+                {
+                  "from": "Nitric acid",
+                  "to": "Acid rain",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "sequence",
             "alt": "Put the steps from sulfur in a fuel to damage done by acid rain in order.",
             "prompt": "Put these in order, from fuel to damage.",
@@ -167,7 +231,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🏛️", "lead": "Buildings and statues.", "text": "The acid reacts with **limestone** and marble and wears them away." },
+            { "emoji": "🏛️", "lead": "Buildings and statues.", "text": "The acid reacts with **limestone** and marble and wears them away. This is erosion." },
             { "emoji": "🌉", "lead": "Metals.", "text": "It **corrodes** iron and steel in bridges, railings and cars." },
             { "emoji": "🌲", "lead": "Trees and plants.", "text": "It damages leaves and makes the soil acidic, so trees and crops die." },
             { "emoji": "🐟", "lead": "Lakes and rivers.", "text": "They become acidic, which **kills fish** and other water life." }
@@ -205,8 +269,8 @@
           "items": [
             { "emoji": "🧹", "lead": "Remove sulfur from fuels", "text": "before they are burned. Low-sulfur petrol and diesel give off far less sulfur dioxide." },
             { "emoji": "🏭", "lead": "Clean the waste gases", "text": "at power stations. The sulfur dioxide is absorbed before the gases leave the chimney." },
-            { "emoji": "🚗", "lead": "Catalytic converters", "text": "in car exhausts turn oxides of nitrogen back into nitrogen, and carbon monoxide into carbon dioxide." },
-            { "emoji": "☀️", "lead": "Burn less fossil fuel.", "text": "Use renewable energy such as wind and solar, use public transport, and save energy at home." }
+            { "emoji": "🚗", "lead": "Catalytic converters", "text": "in car exhausts make oxides of nitrogen react with carbon monoxide. Nitrogen and carbon dioxide come out instead." },
+            { "emoji": "☀️", "lead": "Burning less fossil fuel", "text": "cuts both gases. Use renewable energy such as wind and solar, use public transport, and save energy at home." }
           ]
         },
         {
@@ -229,7 +293,7 @@
           "type": "quick-check",
           "q": "Why doesn't removing sulfur from petrol cut the oxides of nitrogen from a car?",
           "options": [
-            "The nitrogen comes from the air, not the fuel",
+            "The nitrogen comes from the air",
             "Oxides of nitrogen contain sulfur",
             "Removing sulfur makes the engine hotter"
           ],
@@ -325,7 +389,7 @@
         "question": "Nitrogen dioxide, NO₂, and carbon monoxide are removed from a car exhaust by a catalytic converter.\n\n**Write the symbol equation for this reaction.**",
         "marks": 2,
         "think": [
-          "A catalytic converter turns these gases into harmless ones: **nitrogen** and **carbon dioxide**.",
+          "In a catalytic converter the two gases react together to make **nitrogen** and **carbon dioxide**.",
           "Write the formulae: NO₂ + CO → N₂ + CO₂.",
           "Balance nitrogen first (2NO₂ for one N₂), then count oxygen: 4 O in 2NO₂ need 4CO to take them."
         ],
@@ -355,14 +419,70 @@
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) The catalyst, a metal such as platinum, speeds up the reaction. Carbon monoxide takes the oxygen from the nitrogen oxide, so both pollutants are removed at once."
+              "text": "(Supplement) The catalyst, a metal such as platinum, speeds up the reaction. Carbon monoxide takes the oxygen from nitrogen monoxide. So the nitrogen monoxide is **reduced** to nitrogen, and the carbon monoxide is **oxidised**."
             },
-            { "type": "subheading", "text": "Two more facts you need" },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) The picture shows the gases going in (A) and coming out (B). Carbon atoms are black, oxygen atoms are white and nitrogen atoms are coloured. The oxygen atoms that were on nitrogen are now on carbon."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Gases going in (A) and coming out (B)",
+                "alt": "2 boxes of particles, lettered A and B, their atoms drawn as black, shaded and white circles. Box A holds 2 particles of a black and a white atom joined in a row and 2 particles of a shaded and a white atom joined in a row, spread far apart. Box B holds 2 particles of a black atom between two white atoms and 1 particle of two shaded atoms joined, spread far apart.",
+                "brief": {
+                  "kind": "particle-diagram",
+                  "boxes": [
+                    {
+                      "arrangement": "gas",
+                      "particles": [
+                        {
+                          "atoms": [
+                            "black",
+                            "white"
+                          ],
+                          "count": 2
+                        },
+                        {
+                          "atoms": [
+                            "shaded",
+                            "white"
+                          ],
+                          "count": 2
+                        }
+                      ]
+                    },
+                    {
+                      "arrangement": "gas",
+                      "particles": [
+                        {
+                          "atoms": [
+                            "white",
+                            "black",
+                            "white"
+                          ],
+                          "count": 2
+                        },
+                        {
+                          "atoms": [
+                            "shaded",
+                            "shaded"
+                          ],
+                          "count": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            { "type": "subheading", "text": "Two more facts everyone needs" },
             {
               "type": "rows",
               "items": [
                 { "emoji": "🌫️", "lead": "Photochemical smog.", "text": "Oxides of nitrogen also cause this brown haze over cities in sunlight, as well as acid rain and respiratory problems." },
-                { "emoji": "🧱", "lead": "Flue gas desulfurisation.", "text": "Power stations pass waste gases over **calcium oxide**, which reacts with the acidic sulfur dioxide and removes it." }
+                { "emoji": "🧱", "lead": "Flue gas desulfurisation.", "text": "Power stations pass waste gases over **calcium oxide**, a basic oxide. It **neutralises** the acidic sulfur dioxide." }
               ]
             },
             {
@@ -370,7 +490,7 @@
               "q": "Which two gases does the catalytic converter reaction above make?",
               "options": ["Carbon dioxide and nitrogen", "Carbon monoxide and oxygen", "Sulfur dioxide and water"],
               "answer": 0,
-              "right": "Right. Both are already in clean air, so they don't add pollution.",
+              "right": "Right. Neither is toxic, though carbon dioxide is still a greenhouse gas.",
               "wrong": "Not quite. Look at the right-hand side of the equation."
             }
           ]
@@ -403,7 +523,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "dd7c8580-8508-4afa-b080-0ccd4c9ac1e0",
       "8af93210-6751-4688-a658-121ae0c36d4f",

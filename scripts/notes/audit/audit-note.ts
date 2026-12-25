@@ -6,6 +6,7 @@
  *   bun scripts/notes/audit/audit-note.ts sign <id>       the checker's sign-off: meta.checked_at becomes today
  *   bun scripts/notes/audit/audit-note.ts restore <id>    put the note back as it was when the pass began
  *   bun scripts/notes/audit/audit-note.ts progress        how far the pass has got (--write also saves PROGRESS.md)
+ *   bun scripts/notes/audit/audit-note.ts next [n]        the next batch: up to n (8) notes of one course family
  *
  * BASE names the commit the pass began from. HOLD lists the notes the pass
  * leaves alone: their files are not what students see (a rebuild is half done).
@@ -154,6 +155,23 @@ export function stateOf(id: string): "todo" | "audited" | "checked" {
   return /^## Check/m.test(text) ? "checked" : "audited";
 }
 
+/** Most students first (GCSE and IGCSE, then A-level), so what is read soonest is put right soonest. */
+const ORDER = ["chem", "bio", "phys", "iphys", "achem", "abio", "aphys"];
+
+/** The next batch: notes awaiting their check, then those with no exam-style figure, then the rest. */
+export function nextBatch(size: number): { family: string; ids: string[]; left: number } {
+  const all = eligible();
+  const left = [...all.values()].flat().filter((x) => stateOf(x) !== "checked").length;
+  const rank = (x: string) =>
+    stateOf(x) === "audited" ? 0 : key(noteNow(x)).includes('"kind":"figure"') ? 2 : 1;
+  for (const family of ORDER) {
+    const todo = (all.get(family) ?? []).filter((x) => stateOf(x) !== "checked");
+    if (todo.length)
+      return { family, ids: todo.sort((a, b) => rank(a) - rank(b)).slice(0, size), left };
+  }
+  return { family: "", ids: [], left };
+}
+
 if (import.meta.main) {
   const [command, id] = process.argv.slice(2);
   const today = new Date().toISOString().slice(0, 10);
@@ -182,6 +200,17 @@ if (import.meta.main) {
       writeFileSync(file, dated);
       writeFileSync(path, `${unsigned}\n\nSigned ${today} (${fingerprint(noteNow(id))}).\n`);
       console.log(`${id}: signed ${today}`);
+    }
+  } else if (command === "next") {
+    const { ids, left } = nextBatch(Number(id) || 8);
+    if (!ids.length) console.log("Nothing left: every note is checked.");
+    else {
+      const subject = fileOf(ids[0]).split("/").at(-2);
+      console.log(`${subject} ${ids.join(",")}\n${left} notes left, these included.`);
+      for (const x of ids)
+        console.log(
+          `  ${x}  ${noteNow(x).title}${stateOf(x) === "audited" ? "  (audited, awaiting its check)" : ""}${key(noteNow(x)).includes('"kind":"figure"') ? "" : "  (no exam-style figure yet)"}`,
+        );
     }
   } else if (command === "progress") {
     const rows: string[] = [];
@@ -222,6 +251,6 @@ if (import.meta.main) {
     }
   } else
     throw new Error(
-      "Usage: audit-note.ts changes|sign|restore <id>, or progress [--write] [--left]",
+      "Usage: audit-note.ts changes|sign|restore <id>, next [n], or progress [--write] [--left]",
     );
 }

@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every molecule in your body that does a job, from proteins to fats, is built around carbon. The Earth never gets new carbon. The same atoms are passed round and round between the air and living things."
+          "text": "The proteins, fats and carbohydrates in your body are all built around carbon. The Earth gets almost no new carbon, so the same atoms are passed round and round between the air and living things."
         },
         {
           "type": "analogy",
@@ -51,7 +51,7 @@
           "items": [
             {
               "term": "Photosynthesis",
-              "meaning": "Plants and algae use light to turn carbon dioxide and water into **glucose**."
+              "meaning": "Plants and algae use light to turn carbon dioxide and water into **glucose** and oxygen."
             },
             {
               "term": "Respiration",
@@ -59,11 +59,11 @@
             },
             {
               "term": "Decomposer",
-              "meaning": "A microorganism, such as a bacterium or fungus, that gets its energy from dead or waste material."
+              "meaning": "An organism, such as a bacterium or fungus, that gets its energy from dead or waste **organic material** (material from living things)."
             },
             {
               "term": "Combustion",
-              "meaning": "Burning. Burning wood or a fossil fuel releases carbon dioxide."
+              "meaning": "Burning. When wood or a fossil fuel, such as coal, burns, it releases carbon dioxide."
             }
           ]
         },
@@ -98,17 +98,17 @@
             {
               "emoji": "☀️",
               "lead": "Photosynthesis:",
-              "text": "carbon dioxide goes into leaves through the stomata. Plants and algae use it to make **glucose**."
+              "text": "carbon dioxide goes into leaves through tiny holes called stomata. Plants and algae use it to make **glucose**."
             },
             {
               "emoji": "🧩",
               "lead": "Building:",
-              "text": "the plant turns glucose into other carbon compounds: **starch** to store, cellulose for cell walls, proteins and fats."
+              "text": "the plant turns glucose into other carbon compounds, such as **starch** to store, cellulose for cell walls, proteins and fats."
             },
             {
               "emoji": "🐑",
               "lead": "Feeding:",
-              "text": "when an animal eats a plant, the carbon compounds pass into the animal. They pass on again when that animal is eaten."
+              "text": "when an animal eats a plant, the carbon compounds pass into the animal. It digests them and builds its own. They pass on again when that animal is eaten."
             },
             {
               "emoji": "💩",
@@ -122,7 +122,7 @@
           "q": "A sheep eats grass. In what form does the carbon pass from the grass to the sheep?",
           "options": [
             "As carbon dioxide",
-            "As carbon compounds such as starch and proteins",
+            "As starch and proteins",
             "As pure carbon"
           ],
           "answer": 1,
@@ -179,7 +179,7 @@
             },
             {
               "lead": "Respire.",
-              "text": "They use the glucose in **respiration**, which releases carbon dioxide into the air.",
+              "text": "The decomposers use the glucose in **respiration**, which releases carbon dioxide into the air.",
               "why": "This is how the carbon gets back to the air: by the decomposers' respiration."
             },
             {
@@ -188,9 +188,66 @@
             },
             {
               "lead": "Reuse.",
-              "text": "Plants take in the carbon dioxide through their leaves, and the mineral ions through their roots."
+              "text": "Plants take in the carbon dioxide through their leaves by **diffusion**, for photosynthesis. Their roots take in the mineral ions by **active transport**. Nitrates are used to make proteins."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So a dead leaf gives new plants two things they need:"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "From dead leaves to new plants",
+            "alt": "Decomposers break down dead leaves. They release carbon dioxide into the air and mineral ions into the soil. New plants take in both.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Dead leaves"
+                ],
+                [
+                  "Decomposers"
+                ],
+                [
+                  "Carbon dioxide in the air",
+                  "Mineral ions in the soil"
+                ],
+                [
+                  "New plants"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Dead leaves",
+                  "to": "Decomposers",
+                  "letter": ""
+                },
+                {
+                  "from": "Decomposers",
+                  "to": "Carbon dioxide in the air",
+                  "letter": ""
+                },
+                {
+                  "from": "Decomposers",
+                  "to": "Mineral ions in the soil",
+                  "letter": ""
+                },
+                {
+                  "from": "Carbon dioxide in the air",
+                  "to": "New plants",
+                  "letter": ""
+                },
+                {
+                  "from": "Mineral ions in the soil",
+                  "to": "New plants",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -271,9 +328,60 @@
         {
           "type": "list",
           "items": [
-            "Remains are buried where decomposers can't work well, so they don't decay fully.",
+            "Remains are buried in mud, where there is little oxygen. Decomposers can't work well there, so the remains don't decay fully.",
             "Over millions of years, heat and pressure turn them into **coal**, **oil** or **natural gas**.",
             "The carbon stays locked in the fuel until it is burnt. **Combustion** puts it back in the air as carbon dioxide in a very short time."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Tipping the balance"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most of the carbon that plants take out of the air goes back when living things respire. Burning fossil fuels adds more on top. The chart shows made-up figures for one country in one year."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Carbon out of the air and back again",
+            "alt": "A bar chart. 50 million tonnes of carbon were taken out of the air, 45 were put back by respiration and 10 by burning.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "how the carbon moved",
+                "categories": [
+                  "taken out",
+                  "respired",
+                  "burnt"
+                ]
+              },
+              "y": {
+                "title": "carbon in million tonnes",
+                "min": 0,
+                "max": 60,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "one country",
+                  "values": [
+                    50,
+                    45,
+                    10
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Taken out by photosynthesis: 50",
+            "Put back by respiration and burning: 45 + 10 = 55",
+            "Overall: 55 − 50 = 5, so the air gains **5 million tonnes** of carbon"
           ]
         },
         {
@@ -282,7 +390,7 @@
           "options": [
             "Fossil fuels are made of carbon dioxide",
             "Burning stops plants photosynthesising",
-            "It releases carbon that was locked away for millions of years"
+            "It puts back carbon locked away long ago"
           ],
           "answer": 2,
           "right": "Right. That carbon had been out of the cycle, and burning returns it all at once.",
@@ -299,7 +407,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop puts every process together and says why the cycle matters."
+          "text": "This stop puts every process together and says why the cycle matters. Try to name the process at each letter before you read the list."
         },
         {
           "type": "diagram",
@@ -409,7 +517,7 @@
             {
               "emoji": "🍄",
               "lead": "G and H:",
-              "text": "decay: decomposers digest the remains and respire."
+              "text": "decay. Decomposers digest the remains and respire."
             },
             {
               "emoji": "⏳",
@@ -433,18 +541,18 @@
             {
               "emoji": "🌳",
               "lead": "Biotic parts:",
-              "text": "the living things: plants, animals and decomposers."
+              "text": "the living things. These are plants, animals and decomposers."
             },
             {
               "emoji": "🌍",
               "lead": "Abiotic parts:",
-              "text": "the non-living stores: the air, the oceans, the soil and fossil fuels."
+              "text": "the non-living stores. These are the air, the soil, fossil fuels, rocks such as limestone, and the oceans, where carbon dioxide dissolves."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Carbon, water and mineral ions all cycle between the biotic and abiotic parts of an ecosystem."
+          "text": "Carbon, water and mineral ions all cycle between the biotic and abiotic parts of an ecosystem (the living things in a place and their surroundings)."
         },
         {
           "type": "subheading",
@@ -455,8 +563,13 @@
           "items": [
             "All materials in the living world are recycled to provide the **building blocks** for future organisms.",
             "Without decay, carbon would stay locked in dead bodies. The carbon dioxide plants need for photosynthesis would run low.",
-            "Mineral ions would stay locked up too, and plants couldn't grow."
+            "Mineral ions would stay locked up too, and plants couldn't grow.",
+            "Dead leaves would pile up and block the light from small plants."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Name what is recycled, such as carbon dioxide or nitrates. \"Nutrients\" on its own may not score."
         },
         {
           "type": "diagram",
@@ -496,8 +609,7 @@
       "a": "Any two from starch, cellulose, proteins and fats (lipids).",
       "marks": 2,
       "points": [
-        "Any two: **starch**, **cellulose**,",
-        "**proteins**, **fats** (lipids)."
+        "Any two: **starch**, **cellulose**, **proteins**, **fats** (lipids)."
       ]
     },
     {
@@ -530,9 +642,10 @@
     {
       "q": "A log is burnt on a campfire. Name the process and the carbon compound it adds to the air.",
       "a": "Combustion. Carbon dioxide.",
-      "marks": 1,
+      "marks": 2,
       "points": [
-        "**Combustion**, adding **carbon dioxide**."
+        "The process is **combustion**.",
+        "It adds **carbon dioxide**."
       ]
     }
   ],
@@ -579,12 +692,13 @@
         "answer_points": [
           "Squirrels, earthworms and cabbages all release **carbon dioxide**,",
           "from **respiration**.",
-          "Cabbages take in carbon dioxide for **photosynthesis**.",
+          "Cabbages take in carbon dioxide,",
+          "for **photosynthesis**.",
           "Squirrels and earthworms **eat** plants, which contain carbon.",
           "When organisms die, **decomposers** release carbon dioxide.",
           "**Egestion** releases carbon into the soil."
         ],
-        "tip": "Any three linked points score, one mark each."
+        "tip": "Any three linked points score, one mark each. If you write the formula, put the 2 low down: CO₂, not CO²."
       }
     },
     "ocr": {
@@ -663,7 +777,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "42fa6cb6-43c4-429e-8c20-13f176496e10",
       "e20f41ea-7788-440a-84ad-f0d1bc8682be",

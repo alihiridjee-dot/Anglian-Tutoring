@@ -14,11 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "White light is a mixture of colours. When it hits an object, each colour is either bounced back, soaked up or let through. Which colours you see decides the object's colour."
+          "text": "White light is a mixture of colours. When it hits an object, each colour is either bounced back, soaked up or let through. The colours that reach your eye decide what colour the object looks."
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only."
+          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only. On an IGCSE course, the stops on surfaces, objects and filters are extra: your papers ask about the colours of light."
         },
         {
           "type": "subheading",
@@ -103,7 +103,7 @@
           "items": [
             "Visible light is the only part of the electromagnetic spectrum our eyes can detect.",
             "Each colour has its own **narrow band** of wavelength and frequency.",
-            "The seven colours, in order: red, orange, yellow, green, blue, indigo, violet.",
+            "The seven colours, from longest wavelength to shortest: red, orange, yellow, green, blue, indigo, violet.",
             "A way to remember them: Richard Of York Gave Battle In Vain."
           ]
         },
@@ -123,9 +123,57 @@
             {
               "emoji": "🔁",
               "lead": "Two orders, one list:",
-              "text": "as wavelength goes down, frequency goes up. So the order by frequency is the same list, read the other way."
+              "text": "from red to violet, wavelength goes down as frequency goes up. So **red** comes first in order of increasing frequency, and **violet** comes first in order of increasing wavelength."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The picture compares violet light (A) with red light (B), drawn to scale. Violet light has a wavelength of about 400 nm and red light about 700 nm. 1 nm (nanometre) is 10⁻⁹ m."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Violet light (A) and red light (B)",
+            "alt": "A sketch graph of vibration against distance along the wave, with two waves of the same height starting together. Wave A, violet light, fits three and a half waves into the distance. Wave B, red light, fits only two, so its wavelength is longer.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "distance along the wave",
+                "min": 0,
+                "max": 14,
+                "step": 2
+              },
+              "y": {
+                "title": "vibration",
+                "min": -1.5,
+                "max": 1.5,
+                "step": 0.5
+              },
+              "curves": [
+                {
+                  "name": "A",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 4,
+                    "start": "centre-up"
+                  }
+                },
+                {
+                  "name": "B",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 7,
+                    "start": "centre-up"
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "type": "paragraph",
@@ -147,6 +195,10 @@
               "Violet"
             ]
           }
+        },
+        {
+          "type": "tip",
+          "text": "Write **violet**, not purple or ultraviolet. A mark scheme can refuse both: purple is not one of the seven, and your eyes can't see ultraviolet."
         },
         {
           "type": "quick-check",
@@ -205,7 +257,7 @@
         },
         {
           "type": "paragraph",
-          "text": "On a rough surface, each tiny part faces a different way. Each ray still bounces off at its own angle, but the rays leave in all directions."
+          "text": "On a rough surface, each tiny part faces a different way. Each ray still bounces off at the same angle it came in at, but the rays leave in many directions."
         },
         {
           "type": "quick-check",
@@ -247,7 +299,7 @@
             {
               "emoji": "⚫",
               "lead": "Black:",
-              "text": "**absorbs** all wavelengths, so none are reflected."
+              "text": "all wavelengths are **absorbed**, so none are reflected."
             },
             {
               "emoji": "🫙",
@@ -318,6 +370,10 @@
               }
             ]
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "In green light, white and green objects both look green, so you can't tell them apart."
         },
         {
           "type": "mistakes",
@@ -407,7 +463,8 @@
             "A white cup is seen through a red filter, in white light.",
             "The cup reflects all colours equally.",
             "The filter transmits only the red and absorbs the rest.",
-            "The cup looks **red**."
+            "The cup looks **red**.",
+            "Now try a green cup. It reflects only green, and the red filter absorbs green, so the cup looks **black**."
           ]
         },
         {
@@ -572,7 +629,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Visible light of a **single frequency** is called **monochromatic**. It is one pure colour."
+              "text": "Visible light of a **single frequency** is called **monochromatic**. It is one pure colour."
             },
             {
               "type": "rows",
@@ -585,7 +642,7 @@
                 {
                   "emoji": "🎯",
                   "lead": "Monochromatic light:",
-                  "text": "one frequency only, such as the light from many lasers."
+                  "text": "one frequency only, such as the light from many lasers. A prism bends it, but can't split it into colours."
                 }
               ]
             },
@@ -615,7 +672,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "3d99cf74-6dce-4d77-af98-fa2374064793",
       "4f752dc0-31e3-474f-962d-697804704adf",

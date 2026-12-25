@@ -11,7 +11,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most cars burn petrol, which makes carbon dioxide. Hydrogen could replace it. Exam questions ask you to **evaluate** this: give the good points, the bad points, and a judgement."
+          "text": "Most cars burn petrol (gasoline), which makes carbon dioxide. Hydrogen could replace it. An exam question may ask for advantages or disadvantages, or ask you to **evaluate**: give both sides and a judgement."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) On a course with Supplement content, this whole note is Supplement."
         },
         {
           "type": "equation",
@@ -21,6 +25,55 @@
             { "point": "2H₂O", "label": "Water: the only product" },
             { "point": "O₂", "label": "Oxygen from the air" }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the picture, hydrogen atoms are white and oxygen atoms are black. The molecules that react (A) hold no carbon, so they can make water (B) but no carbon dioxide."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Hydrogen and oxygen (A) make only water (B)",
+            "alt": "2 boxes of particles, lettered A and B, their atoms drawn as black and white circles. Box A holds 2 particles of two white atoms joined and 1 particle of two black atoms joined, spread far apart. Box B holds 2 particles of a black atom between two white atoms, spread far apart.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 2
+                    },
+                    {
+                      "atoms": [
+                        "black",
+                        "black"
+                      ],
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black",
+                        "white"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "definitions",
@@ -33,7 +86,7 @@
         {
           "type": "quick-check",
           "q": "What is the only product when hydrogen reacts with oxygen?",
-          "options": ["Water", "Carbon dioxide and water", "Hydrogen oxide gas and carbon"],
+          "options": ["Water", "Carbon dioxide", "Carbon monoxide"],
           "answer": 0,
           "right": "Right. Hydrogen has no carbon in it, so no carbon dioxide can form.",
           "wrong": "Not quite. Hydrogen contains no carbon. What can H and O make?"
@@ -51,7 +104,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔥", "lead": "Burn it in an engine,", "text": "like petrol. The engine is so hot that nitrogen and oxygen from the air react, so it also makes some **nitrogen oxides**." },
+            { "emoji": "🔥", "lead": "Burn it in an engine.", "text": "This is how petrol is used. The engine is so hot that nitrogen and oxygen from the air react, so it also makes some **nitrogen oxides**." },
             { "emoji": "🔋", "lead": "React it in a fuel cell.", "text": "The cell turns the reaction's energy into **electricity**, which drives an electric motor. Water is the only product." }
           ]
         },
@@ -70,12 +123,12 @@
         },
         {
           "type": "paragraph",
-          "text": "A fuel cell turns more of the fuel's energy into useful energy than a petrol engine does. How a fuel cell works is in the fuel cells note."
+          "text": "A fuel cell is more **efficient** than a petrol engine: it turns more of the fuel's energy into useful energy. How a fuel cell works is in the fuel cells note."
         },
         {
           "type": "quick-check",
           "q": "Why can a car that burns hydrogen in an engine still pollute the air?",
-          "options": ["The hot engine makes nitrogen oxides from air", "Hydrogen makes carbon monoxide", "Water vapour is toxic"],
+          "options": ["It makes nitrogen oxides", "It makes carbon monoxide", "It makes toxic water vapour"],
           "answer": 0,
           "right": "Yes. Nitrogen and oxygen in the air react at the engine's high temperature.",
           "wrong": "Not quite. Air is mostly nitrogen. What happens to it in a very hot engine?"
@@ -98,11 +151,13 @@
             "items": ["Petrol", "Hydrogen"],
             "rows": [
               { "feature": "Products", "values": ["Carbon dioxide and water, and some carbon monoxide", "Water only"] },
+              { "feature": "Efficiency", "values": ["Lower", "Higher, in a fuel cell"] },
               { "feature": "State", "values": ["Liquid", "Gas"] },
               { "feature": "Storage", "values": ["Easy, in a light tank", "Large volume, so kept at high pressure in heavy tanks"] },
               { "feature": "Source", "values": ["Crude oil, which will run out", "Often from methane; renewable if made by electrolysis using renewable electricity"] },
               { "feature": "Filling stations", "values": ["Everywhere", "Very few"] },
-              { "feature": "Hazard", "values": ["Flammable", "Flammable, and explosive mixed with air"] }
+              { "feature": "Hazard", "values": ["Flammable", "Flammable, and explosive mixed with air"] },
+              { "feature": "Cost of the car", "values": ["Lower", "Higher, as fuel cells cost a lot to make"] }
             ]
           }
         },
@@ -131,7 +186,7 @@
         {
           "type": "quick-check",
           "q": "Why does a hydrogen car need a heavy tank?",
-          "options": ["Hydrogen is a gas, so it is squeezed in at high pressure", "Hydrogen is a very dense liquid", "The tank must hold water too"],
+          "options": ["Hydrogen is stored at high pressure", "Hydrogen is a very dense liquid", "The tank must hold water too"],
           "answer": 0,
           "right": "Right. A gas takes up a lot of room, so it is packed in at high pressure, and the tank must be strong.",
           "wrong": "Not quite. Think about the state of hydrogen at room temperature."
@@ -165,7 +220,7 @@
         {
           "type": "quick-check",
           "q": "Which sentence is a conclusion?",
-          "options": ["Petrol is the better choice today, because hydrogen filling stations are so rare", "Hydrogen makes only water", "Petrol comes from crude oil"],
+          "options": ["Petrol is better today, because hydrogen stations are rare", "Hydrogen makes only water, because it contains no carbon", "Petrol comes from crude oil, which is going to run out"],
           "answer": 0,
           "right": "Yes. It makes a judgement and backs it with a reason.",
           "wrong": "Not quite. A conclusion says which is better, and why."
@@ -212,7 +267,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-23",
     "spec_point_ids": ["30313bfc-b728-438f-97f4-80e6ba0644af"],
     "exemplar_ids": []
   }

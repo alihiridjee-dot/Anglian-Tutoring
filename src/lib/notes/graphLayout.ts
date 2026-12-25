@@ -154,6 +154,18 @@ export function placeLabels(
 }
 
 /**
+ * The narrowest canvas on which each row of labels stays inside the drawing
+ * and clear of its neighbours, or `full` if none is. A picture shrinks to a
+ * phone's card, so the narrower its canvas, the larger its words.
+ */
+export const narrowestClear = (rows: (width: number) => Box[][], full: number): number =>
+  [360, 400, 440, 480, 520, 560, 600].find((w) =>
+    rows(w).every((row) =>
+      row.every((b, i) => b.x0 >= 0 && b.x1 <= w && !row.slice(i + 1).some((c) => overlaps(b, c))),
+    ),
+  ) ?? full;
+
+/**
  * Splits an axis label into lines that each fit `max` px, breaking at spaces.
  * Never more than two lines: a longer label is shrunk instead (see `fitSize`).
  */

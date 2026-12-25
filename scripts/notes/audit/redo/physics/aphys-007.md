@@ -14,3 +14,4 @@
 - [left] s3.b5 and s5.b2 give components to 3 s.f. from data to 2 s.f. so that the check sums close (17.3² + 10.0² gives 20; √300 gives 17.3). The figure and the slider show the same values, so they stay.
 - [left] s3.b12, last line, writes R = √(Fx² + Fy²) and tan θ = Fy ÷ Fx in a sentence. Both are boxed in s2 with A and B, so no second box.
 - [left] s3.b6 and s4.b4 figures: both draw what the worked lines above them say (20 N at 30°; 60 N on a 20° slope). The slope figure's alt says "normal reaction" where the note says "normal contact force"; the alt is the figure tool's own wording.
+- [lead, 25 Dec 2026] s3: "Fx" and "Fy" (two formulas, their arrows, the worked lines and s3.b12) print the x and y at full size. Textbooks set them low. Typed as F_x and F_y, the page draws them small and low.

@@ -67,8 +67,8 @@
         {
           "type": "worked",
           "items": [
-            "The voltmeter reads **1.4 V**. The ammeter reads **280 mA**.",
-            "Convert the current: 280 ÷ 1000 = **0.28 A**",
+            "The voltmeter reads **1.4 V** and the ammeter reads **280 mA**. Find the resistance.",
+            "Convert: 280 ÷ 1000 = **0.28 A**",
             "R = V ÷ I = 1.4 ÷ 0.28 = **5.0 Ω**"
           ]
         },
@@ -77,7 +77,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate a resistance from a voltmeter reading and an ammeter reading.",
-            "question": "The voltmeter reads {V} V and the ammeter reads {I} A. Calculate the resistance of the component.",
+            "question": "The voltmeter reads {V} V and the ammeter reads {I} A. Calculate the resistance of the component, to 1 decimal place.",
             "variables": [
               {
                 "id": "V",
@@ -173,6 +173,10 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "Here is one set of results, with its line of best fit."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
@@ -244,8 +248,9 @@
         {
           "type": "worked",
           "items": [
-            "Read the line at **70 cm**.",
-            "R = 70 × 0.05 = **3.5 Ω**"
+            "What is the resistance of **70 cm** of this wire?",
+            "R = 70 × 0.05 = **3.5 Ω**",
+            "Check it on the graph: the line reads 3.5 Ω at 70 cm."
           ]
         },
         {
@@ -257,7 +262,7 @@
           "items": [
             "A current heats the wire, and a hotter wire has more resistance. So use a **small current** and switch off between readings.",
             "Adjust the variable resistor so the current is the same at each length. Then any heating is the same each time.",
-            "A large current can make the wire very hot and burn your skin. Keep the current low."
+            "For a risk assessment, the hazard is a large current, which can make the wire very hot. The risk is burnt skin. The precaution is to keep the current low."
           ]
         },
         {
@@ -283,7 +288,7 @@
           ],
           "answer": 0,
           "right": "Right. Change only the length, so any change in resistance is caused by length.",
-          "wrong": "Not quite. One of these you change, one you work out. Which one is left?"
+          "wrong": "Not quite. You change one thing on purpose. What else could affect the resistance?"
         }
       ]
     },
@@ -297,40 +302,6 @@
         {
           "type": "paragraph",
           "text": "This test gives the I–V graph of a fixed resistor, a filament lamp or a diode. You change the p.d. and record the current each time."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "The I–V method: build the loop, add the voltmeter across the component, step the p.d. up, reverse the supply, then plot.",
-            "stops": [
-              {
-                "emoji": "🔋",
-                "label": "Loop",
-                "word": "Supply, resistor, ammeter"
-              },
-              {
-                "emoji": "📐",
-                "label": "Voltmeter",
-                "word": "Across the component"
-              },
-              {
-                "emoji": "🪜",
-                "label": "Step up",
-                "word": "Many p.d. values"
-              },
-              {
-                "emoji": "🔄",
-                "label": "Reverse",
-                "word": "Negative values"
-              },
-              {
-                "emoji": "📈",
-                "label": "Plot",
-                "word": "I against V"
-              }
-            ]
-          }
         },
         {
           "type": "steps",
@@ -360,25 +331,112 @@
             },
             {
               "lead": "Plot.",
-              "text": "Plot current up the side against p.d. along the bottom. Work out R = V ÷ I at any point."
+              "text": "Plot current up the side against p.d. along the bottom. To see how the resistance changes, work out R = V ÷ I for each pair of readings."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are the results for a filament lamp. At 1 V the current is 100 mA, but at 6 V it is only 200 mA. The points to the left of 0 V came from reversing the supply."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Results for a filament lamp",
+            "alt": "Current in mA against p.d. in V for a filament lamp, with a reading every 1 V from −6 V to 6 V. The curve passes through the origin and gets less steep as the p.d. grows: 100 mA at 1 V and 200 mA at 6 V, with the same shape for negative p.d.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "potential difference in V",
+                "min": -6,
+                "max": 6,
+                "step": 2
+              },
+              "y": {
+                "title": "current in mA",
+                "min": -300,
+                "max": 300,
+                "step": 100
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "lamp",
+                  "points": [
+                    [
+                      -6,
+                      -200
+                    ],
+                    [
+                      -5,
+                      -196
+                    ],
+                    [
+                      -4,
+                      -190
+                    ],
+                    [
+                      -3,
+                      -175
+                    ],
+                    [
+                      -2,
+                      -150
+                    ],
+                    [
+                      -1,
+                      -100
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      100
+                    ],
+                    [
+                      2,
+                      150
+                    ],
+                    [
+                      3,
+                      175
+                    ],
+                    [
+                      4,
+                      190
+                    ],
+                    [
+                      5,
+                      196
+                    ],
+                    [
+                      6,
+                      200
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "list",
           "items": [
             "For a diode, take extra readings close together where the current starts to rise. That is where the graph bends sharply.",
-            "Switch off between readings, so the component does not warm up and change its resistance.",
+            "Switch off between readings, with any component. A fixed resistor then stays at the same temperature. A lamp's filament still heats up each time it is lit, and that is why its graph curves.",
             "To test a different component, swap it in and repeat the same readings."
           ]
         },
         {
           "type": "tip",
-          "text": "Mark schemes for an I–V method list reversing the connections to the supply to get negative values. So say how you reverse it."
+          "text": "For full marks on this method, say how you get the negative values: swap the connections to the supply."
         },
         {
           "type": "quick-check",
-          "q": "Which graph do you plot for an I–V characteristic?",
+          "q": "What do you plot for an I–V graph?",
           "options": [
             "Current against p.d.",
             "Resistance against length",
@@ -406,18 +464,18 @@
           "items": [
             {
               "emoji": "🌡️",
-              "lead": "Thermistor",
+              "lead": "Thermistor.",
               "text": "Put it in a beaker of water with a thermometer. Heat the water and take readings every 10 °C."
             },
             {
               "emoji": "🔦",
-              "lead": "LDR",
-              "text": "Shine a lamp on it from different distances, or measure the light with a light meter."
+              "lead": "LDR.",
+              "text": "Shine a lamp on it in a dark room. Move the lamp to change the light, and measure the light intensity with a light meter."
             },
             {
               "emoji": "📊",
-              "lead": "Plot",
-              "text": "Resistance against temperature, or resistance against light intensity."
+              "lead": "Plot.",
+              "text": "Draw a graph of resistance against temperature for the thermistor, or against light intensity for the LDR."
             }
           ]
         },
@@ -425,8 +483,67 @@
           "type": "list",
           "items": [
             "Keep the current small, so the current itself does not warm the thermistor.",
-            "Expect the resistance of each to **fall**: the thermistor as it warms, the LDR as the light gets brighter."
+            "Expect the resistance of each to **fall**: the thermistor as it warms, the LDR as the light gets brighter. In the graph below, the thermistor's resistance falls from 12.5 kΩ at 20 °C to 1.3 kΩ at 80 °C."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Results for a thermistor",
+            "alt": "Resistance in kΩ against temperature in °C for a thermistor, with a reading every 10 °C. The curve falls from 12.5 kΩ at 20 °C to 1.3 kΩ at 80 °C, steeply at first and then more gently.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "temperature in °C",
+                "min": 20,
+                "max": 80,
+                "step": 10
+              },
+              "y": {
+                "title": "resistance in kΩ",
+                "min": 0,
+                "max": 14,
+                "step": 2
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "thermistor",
+                  "points": [
+                    [
+                      20,
+                      12.5
+                    ],
+                    [
+                      30,
+                      8
+                    ],
+                    [
+                      40,
+                      5.3
+                    ],
+                    [
+                      50,
+                      3.6
+                    ],
+                    [
+                      60,
+                      2.5
+                    ],
+                    [
+                      70,
+                      1.8
+                    ],
+                    [
+                      80,
+                      1.3
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -451,7 +568,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This test finds the total resistance of identical resistors joined in series, then in parallel. Measure the supply current and the p.d. across the group, then use R = V ÷ I."
+          "text": "This test finds the total resistance of identical resistors joined in series, then in parallel. Measure the supply current and the p.d. across the group, then use R = V ÷ I. The graph shows the results for 12 Ω resistors."
         },
         {
           "type": "diagram",
@@ -525,13 +642,18 @@
           "items": [
             {
               "emoji": "🔗",
-              "lead": "Series",
-              "text": "Each resistor added makes the total **bigger**. The current has to pass through every one."
+              "lead": "Series.",
+              "text": "Each resistor added makes the total **bigger**. The current has to pass through every one. Two make 24 Ω."
             },
             {
               "emoji": "🔀",
-              "lead": "Parallel",
-              "text": "Each resistor added makes the total **smaller**. It gives the current another path."
+              "lead": "Parallel.",
+              "text": "Each resistor added makes the total **smaller**. It gives the current another path. Two make 6 Ω."
+            },
+            {
+              "emoji": "💡",
+              "lead": "Lamps.",
+              "text": "You can test filament lamps the same way. In series they share the supply p.d., so each is dimmer. In parallel each one gets the full p.d."
             }
           ]
         },
@@ -572,10 +694,10 @@
     },
     {
       "q": "A student finds how an LDR's resistance depends on light intensity. State what she must measure at each light setting, and how she uses the readings.",
-      "a": "She measures the current with an ammeter and the p.d. with a voltmeter. She works out R = V ÷ I, then plots resistance against light intensity.",
+      "a": "She measures the light intensity with a light meter, the current with an ammeter and the p.d. with a voltmeter. She works out R = V ÷ I, then plots resistance against light intensity.",
       "marks": 3,
       "points": [
-        "Current (ammeter) and p.d. (voltmeter)",
+        "Light intensity (light meter), current (ammeter) and p.d. (voltmeter)",
         "R = V ÷ I at each setting",
         "Plot **resistance against light intensity**"
       ]
@@ -645,7 +767,7 @@
           "Finish with how you get R and what you compare."
         ],
         "answer_points": [
-          "Circuit: power supply, filament lamp and ammeter in series, with a voltmeter in parallel across the lamp.",
+          "Circuit diagram: power supply, filament lamp and ammeter in series, with a voltmeter in parallel across the lamp.",
           "A variable resistor (or variable supply) to change the p.d.",
           "Measure the current with the ammeter and the p.d. with the voltmeter.",
           "Change the p.d. and take readings over a range of values.",
@@ -697,7 +819,7 @@
       "worked_example": {
         "exemplar_id": "02d778ff-a56f-4799-8ed5-69069b84ae04",
         "source": "OCR jun 2024, Paper 3, Q18(c)",
-        "question": "A student has written two sentences about the resistance of different electrical components.\n\n*The resistance of a filament lamp is so high in one direction, that no current can pass through.*\n\n*The resistance of a thermistor changes as the light intensity changes.*\n\nThe student has made two mistakes about the components.\n\n**Identify the mistakes and write the correct word or words to replace each of them.**",
+        "question": "A student has written two sentences about the resistance of different electrical components.\n\n“The resistance of a filament lamp is so high in one direction, that no current can pass through.”\n\n“The resistance of a thermistor changes as the light intensity changes.”\n\nThe student has made two mistakes about the components.\n\n**Identify the mistakes and write the correct word or words to replace each of them.**",
         "marks": 4,
         "think": [
           "Which component blocks current in one direction? Not a lamp.",
@@ -707,10 +829,10 @@
         "answer_points": [
           "Mistake 1: filament lamp.",
           "Correct word: diode (or LED).",
-          "Mistake 2: light intensity, corrected to temperature.",
-          "Or: thermistor, corrected to light-dependent resistor (LDR)."
+          "Mistake 2: light intensity.",
+          "Correct word: temperature."
         ],
-        "tip": "For the second mistake either fix scores: change the component to an LDR, or change light intensity to temperature."
+        "tip": "The second mistake can be fixed another way: change the thermistor to a light-dependent resistor (LDR)."
       }
     },
     "cambridge_igcse": {
@@ -725,9 +847,9 @@
         "question": "An electric heater uses a resistance wire of resistance 26 Ω. The power dissipated in the resistance wire is 2500 W.\n\nThe resistance wire of the heater has a length of 1.2 m and a cross-sectional area of 7.9 × 10⁻⁷ m².\n\nA new heater is designed using wire of the same material with length 1.8 m and cross-sectional area 5.8 × 10⁻⁷ m².\n\n**Calculate the resistance of this wire.**",
         "marks": 3,
         "think": [
-          "(Supplement) Longer wire: resistance goes up by 1.8 ÷ 1.2.",
-          "Thinner wire: resistance goes up by 7.9 ÷ 5.8.",
-          "Multiply both factors onto 26 Ω, and round only at the end. The power is not needed."
+          "(Supplement) Longer wire, more resistance: multiply by 1.8 ÷ 1.2.",
+          "Thinner wire, more resistance: multiply by 7.9 ÷ 5.8.",
+          "Start from 26 Ω, use both factors, and round only at the end. The power is not needed."
         ],
         "answer_points": [
           "R ∝ length, so the length factor is 1.8 ÷ 1.2 = 1.5",
@@ -753,27 +875,30 @@
               "items": [
                 {
                   "emoji": "📏",
-                  "lead": "Longer wire",
-                  "text": "more resistance."
+                  "lead": "Longer wire.",
+                  "text": "It has more resistance."
                 },
                 {
                   "emoji": "🪢",
-                  "lead": "Thicker wire",
-                  "text": "(a larger cross-sectional area) less resistance."
+                  "lead": "Thicker wire.",
+                  "text": "It has a larger cross-sectional area, so it has less resistance."
                 }
               ]
             },
             {
               "type": "list",
               "items": [
+                "To test thickness, use wires of the same metal and length but different diameters. Find R = V ÷ I for each one, then plot R against diameter.",
+                "Plan a results table too. Head each column with the quantity and its unit: diameter in mm, p.d. in V, current in A, resistance in Ω.",
                 "(Supplement) Resistance is **directly proportional** to length: three times the length gives three times the resistance.",
-                "(Supplement) Resistance is **inversely proportional** to cross-sectional area: three times the area gives a third of the resistance."
+                "(Supplement) Resistance is **inversely proportional** to cross-sectional area: three times the area gives a third of the resistance.",
+                "(Supplement) Twice the diameter gives four times the area, so a quarter of the resistance."
               ]
             },
             {
               "type": "worked",
               "items": [
-                "(Supplement) A 15 Ω wire is replaced by one of the same metal, 4 times as long and with 2 times the cross-sectional area.",
+                "(Supplement) A 15 Ω wire is replaced by one of the same metal, 4 times as long and with twice the cross-sectional area. Find the new resistance.",
                 "Length: 15 × 4 = 60 Ω",
                 "Area: 60 ÷ 2 = **30 Ω**"
               ]
@@ -823,7 +948,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "19c14528-29bf-4fe9-bd88-7699d2e6bd92",
       "29879cad-ff9a-4e20-a0a9-b5d6e91f033c",

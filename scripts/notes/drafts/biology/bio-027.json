@@ -3,7 +3,7 @@
   "concept_id": "bio-027",
   "subject": "biology",
   "title": "The heart and double circulation",
-  "key_idea": "The heart pumps blood round two loops. The right side sends blood to the lungs, and the left side sends it to the rest of the body. Valves keep blood flowing one way, and the **septum** keeps the two sides apart.",
+  "key_idea": "The heart pumps blood round two loops. The right side sends blood to the lungs, and the left side sends it to the rest of the body. Valves keep blood flowing one way, and a wall called the **septum** keeps the two sides apart.",
   "sections": [
     {
       "heading": "Start here",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The heart is an organ made of muscle. It pumps blood through vessels to every part of your body."
+          "text": "The heart is an organ made of muscle. It pumps blood through vessels to every part of your body. The heart, the vessels and the blood make up the **circulatory system**."
         },
         {
           "type": "paragraph",
@@ -34,11 +34,13 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Atrium", "meaning": "An upper chamber of the heart that receives blood (two are atria)." },
+            { "term": "Atrium", "meaning": "An upper chamber of the heart that receives blood. The plural is atria." },
             { "term": "Ventricle", "meaning": "A lower chamber that pumps blood out of the heart." },
             { "term": "Artery", "meaning": "A vessel that carries blood away from the heart." },
             { "term": "Vein", "meaning": "A vessel that carries blood back to the heart." },
-            { "term": "Valve", "meaning": "A flap that lets blood flow one way only." }
+            { "term": "Valve", "meaning": "A flap that lets blood flow one way only." },
+            { "term": "Oxygenated blood", "meaning": "Blood rich in oxygen, which it picked up in the lungs." },
+            { "term": "Deoxygenated blood", "meaning": "Blood low in oxygen, because the body's cells have taken it." }
           ]
         },
         {
@@ -57,22 +59,26 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the two loops and why having two is better than one."
+          "text": "This stop covers the two loops and why having two is better than one. A heart is drawn as if the person faces you, so its right side is on the left of the page."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "The double circulation",
-            "alt": "A loop diagram: the right side of the heart pumps blood to the lungs, the blood returns to the left side of the heart, the left side pumps it to the rest of the body, and it returns to the right side of the heart.",
+            "alt": "A loop diagram: the right side of the heart pumps blood through the pulmonary artery to the lungs, it returns through the pulmonary vein to the left side of the heart, the left side pumps it through the aorta to the rest of the body, and it returns through the vena cava to the right side of the heart.",
             "brief": {
               "kind": "flow-diagram",
-              "rows": [["lungs"], ["right side of the heart", "left side of the heart"], ["rest of the body"]],
+              "rows": [["lungs"], ["pulmonary artery", "pulmonary vein"], ["right side of the heart", "left side of the heart"], ["vena cava", "aorta"], ["rest of the body"]],
               "arrows": [
-                { "from": "right side of the heart", "to": "lungs", "letter": "" },
-                { "from": "lungs", "to": "left side of the heart", "letter": "" },
-                { "from": "left side of the heart", "to": "rest of the body", "letter": "" },
-                { "from": "rest of the body", "to": "right side of the heart", "letter": "" }
+                { "from": "right side of the heart", "to": "pulmonary artery", "letter": "" },
+                { "from": "pulmonary artery", "to": "lungs", "letter": "" },
+                { "from": "lungs", "to": "pulmonary vein", "letter": "" },
+                { "from": "pulmonary vein", "to": "left side of the heart", "letter": "" },
+                { "from": "left side of the heart", "to": "aorta", "letter": "" },
+                { "from": "aorta", "to": "rest of the body", "letter": "" },
+                { "from": "rest of the body", "to": "vena cava", "letter": "" },
+                { "from": "vena cava", "to": "right side of the heart", "letter": "" }
               ]
             }
           }
@@ -80,10 +86,11 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🫁", "lead": "Lung loop:", "text": "the **right ventricle** pumps blood low in oxygen to the lungs. It comes back rich in oxygen." },
-            { "emoji": "🧍", "lead": "Body loop:", "text": "the **left ventricle** pumps blood rich in oxygen to the body. It comes back low in oxygen." },
+            { "emoji": "🫁", "lead": "Lung loop:", "text": "the right ventricle pumps deoxygenated blood through the **pulmonary artery** to the lungs. There it picks up oxygen and loses carbon dioxide. It returns in the **pulmonary vein**." },
+            { "emoji": "🧍", "lead": "Body loop:", "text": "the left ventricle pumps oxygenated blood through the **aorta** to the body. Cells take oxygen from it and give it carbon dioxide. It returns in the **vena cava**." },
             { "emoji": "2️⃣", "lead": "Twice through:", "text": "on one full trip round the body, blood passes through the heart twice." },
-            { "emoji": "🫘", "lead": "To and from a kidney:", "text": "the **renal artery** brings blood in, and the **renal vein** takes it away." }
+            { "emoji": "🫘", "lead": "To and from a kidney:", "text": "the **renal artery** brings blood in, and the **renal vein** takes it away." },
+            { "emoji": "🔤", "lead": "What the names mean:", "text": "pulmonary means to do with the lungs, and renal means to do with the kidneys." }
           ]
         },
         {
@@ -98,7 +105,7 @@
           "type": "rows",
           "items": [
             { "emoji": "💪", "lead": "High pressure to the body:", "text": "blood is pumped again after the lungs, so it flows fast to the body." },
-            { "emoji": "🚚", "lead": "Fast delivery:", "text": "oxygen and glucose reach cells quickly, and carbon dioxide and other wastes are removed quickly." },
+            { "emoji": "🚚", "lead": "Fast delivery:", "text": "oxygen and glucose reach cells quickly, and carbon dioxide and other wastes are removed quickly. So cells can keep up a high rate of respiration." },
             { "emoji": "🪶", "lead": "Gentle on the lungs:", "text": "lower pressure in the lung loop protects the delicate capillaries and gives more time for gas exchange." },
             { "emoji": "🚧", "lead": "No mixing:", "text": "blood rich in oxygen is kept apart from blood low in oxygen." }
           ]
@@ -162,7 +169,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Why the septum matters is Supplement if your course splits into Core and Supplement. If your course has no Supplement, it is core for you. Without it, blood low in oxygen would mix into the left side, so the body would get less oxygen."
+          "text": "(Supplement) The **septum** keeps oxygenated and deoxygenated blood apart. If the two mixed, less oxygen would reach the body's cells. This is Supplement if your course splits into Core and Supplement. If your course has no Supplement, it is core for you."
         },
         {
           "type": "quick-check",
@@ -180,18 +187,19 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers what happens in one beat, and how valves keep blood moving one way. The walls are made of **cardiac muscle**, which contracts to squeeze the blood."
+          "text": "This stop covers what happens in one beat, and how valves keep blood moving one way. The walls are made of **cardiac muscle**, which contracts to squeeze the blood. Both sides of the heart beat together."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "One heartbeat: blood fills the atria, the atria contract and push blood into the ventricles, the valves between them shut, the ventricles contract and push blood into the arteries, then the valves at the arteries shut.",
+            "alt": "One heartbeat: blood fills the atria, the atria contract and push blood into the ventricles, the ventricles contract, the valves between the atria and ventricles shut, blood is pushed out into the arteries, then the valves at the exits shut.",
             "stops": [
               { "emoji": "📥", "label": "Atria fill", "word": "From the veins" },
               { "emoji": "⬇️", "label": "Atria contract", "word": "Into ventricles" },
+              { "emoji": "💥", "label": "Ventricles contract", "word": "Pressure rises" },
               { "emoji": "🚪", "label": "Valves shut", "word": "No flow back up" },
-              { "emoji": "💥", "label": "Ventricles contract", "word": "Into arteries" },
+              { "emoji": "⤴️", "label": "Blood leaves", "word": "Into arteries" },
               { "emoji": "🔒", "label": "Exit valves shut", "word": "No flow back in" }
             ]
           }
@@ -201,12 +209,12 @@
           "items": [
             { "emoji": "🚪", "lead": "Between atria and ventricles:", "text": "the **atrioventricular valves**. On the right this is the tricuspid valve; on the left, the bicuspid valve." },
             { "emoji": "🔒", "lead": "At the exits:", "text": "the **semilunar valves**, at the start of the pulmonary artery and the aorta." },
-            { "emoji": "↩️", "lead": "What they do:", "text": "each valve shuts when blood tries to flow backwards, so blood only goes one way." }
+            { "emoji": "↩️", "lead": "What they do:", "text": "each valve shuts when blood tries to flow backwards. This prevents **backflow**, so blood only goes one way." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) The valve names and the beat in this stop are Supplement if your course splits into Core and Supplement. If your course has no Supplement, they are core for you."
+          "text": "(Supplement) The valve names and the beat in this stop are Supplement if your course splits into Core and Supplement. If your course has no Supplement, the beat is core for you, but only some courses ask for the valve names."
         },
         {
           "type": "diagram",
@@ -242,7 +250,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers why some chamber walls are thicker than others. A thicker wall has more muscle, so it can make more pressure."
+          "text": "This stop covers why some chamber walls are thicker than others. A thicker wall has more muscle, so it can pump blood at a higher pressure."
         },
         {
           "type": "rows",
@@ -255,7 +263,7 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "The left ventricle is thicker because it holds more blood", "right": "Both ventricles hold the same volume. The left pumps further, so it needs more muscle" },
+            { "wrong": "The left ventricle is thicker because it holds more blood", "right": "Both ventricles pump the same volume each beat. The left pumps it further, so it needs more muscle" },
             { "wrong": "Blood in the pulmonary artery is rich in oxygen because it is an artery", "right": "It is low in oxygen: it is on its way to the lungs" }
           ]
         },
@@ -289,9 +297,9 @@
     },
     {
       "q": "Explain why the septum is important.",
-      "a": "It separates the left and right sides of the heart. This stops blood low in oxygen mixing with blood rich in oxygen, so the body receives blood with as much oxygen as possible.",
+      "a": "It separates the left and right sides of the heart. This stops deoxygenated blood mixing with oxygenated blood, so the body receives blood with as much oxygen as possible.",
       "marks": 2,
-      "points": ["It keeps blood rich in oxygen and blood low in oxygen **apart**.", "So the body gets blood with the most **oxygen** for respiration."]
+      "points": ["It keeps **oxygenated** and **deoxygenated** blood apart.", "So the body gets blood with the most **oxygen** for respiration."]
     },
     {
       "q": "Describe what happens to the valves between the atria and ventricles when the ventricles contract, and why.",
@@ -334,13 +342,14 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks how the heart's rhythm is kept."
+              "text": "Your course asks how the heart's rhythm is kept. It doesn't ask for the names of the heart valves, only what they do."
             },
             {
               "type": "rows",
               "items": [
                 { "emoji": "🫀", "lead": "Natural pacemaker:", "text": "a group of cells in the **right atrium** sets the resting heart rate." },
-                { "emoji": "🔋", "lead": "Artificial pacemaker:", "text": "an electrical device fitted to correct an **irregular** heartbeat." }
+                { "emoji": "🔋", "lead": "Artificial pacemaker:", "text": "an electrical device fitted to correct an **irregular** heartbeat." },
+                { "emoji": "⚡", "lead": "Heart muscle cells:", "text": "have many **mitochondria** for respiration. This releases the energy the muscle needs to keep contracting." }
               ]
             },
             {
@@ -444,7 +453,8 @@
               "type": "rows",
               "items": [
                 { "emoji": "1️⃣", "lead": "Single circulation:", "text": "blood passes through the heart **once** on each full circuit." },
-                { "emoji": "📉", "lead": "Low pressure:", "text": "blood loses pressure in the gills, so it reaches the body slowly." }
+                { "emoji": "📉", "lead": "Low pressure:", "text": "blood loses pressure in the gills, so it reaches the body slowly." },
+                { "emoji": "2️⃣", "lead": "Two chambers:", "text": "a fish's heart has one atrium, one ventricle and no septum. Only deoxygenated blood passes through it." }
               ]
             },
             {
@@ -484,7 +494,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks for the vessels to and from the liver and kidneys too."
+              "text": "Your course asks for the vessels to and from the liver and kidneys too. Hepatic means to do with the liver."
             },
             {
               "type": "table",
@@ -511,7 +521,7 @@
   "meta": {
     "status": "draft",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-24",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "spec_point_ids": [

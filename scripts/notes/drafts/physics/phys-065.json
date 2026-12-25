@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sound, light, ripples and earthquakes are all waves. A wave moves energy from one place to another, but the stuff it passes through stays where it is. This note shows the two ways a wave can vibrate."
+          "text": "Sound, light, ripples and the shaking of an earthquake are all waves. A wave moves energy from one place to another, but the stuff it passes through stays where it is. This note shows the two ways a wave can vibrate."
         },
         {
           "type": "analogy",
@@ -36,7 +36,7 @@
         {
           "type": "quick-check",
           "q": "A Mexican wave goes all the way round a stadium. What does each fan do?",
-          "options": ["Moves round with the wave", "Goes up and down and stays in their seat", "Moves one seat along"],
+          "options": ["Moves round with the wave", "Stands up, then sits down", "Moves one seat along"],
           "answer": 1,
           "right": "Right. The fans only vibrate. The wave, and its energy, is what travels.",
           "wrong": "Not quite. Does anyone actually leave their seat?"
@@ -55,12 +55,68 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🦆", "lead": "A floating object", "text": "bobs **up and down** as ripples pass under it." },
+            { "emoji": "🦆", "lead": "A floating object", "text": "bobs **up and down** as ripples pass under it. That is at right angles to the way they travel." },
             { "emoji": "📍", "lead": "It isn't carried along.", "text": "Once the ripples have gone, it is back where it started." },
             { "emoji": "🌊", "lead": "So the water", "text": "only moves up and down too. The **energy** moves across the surface with the wave." }
           ]
         },
+        {
+          "type": "paragraph",
+          "text": "Curve A shows the ripples at one moment, and curve B a moment later. The peaks have moved to the right. A duck on line D has only moved down."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ripples at two moments, A and then B",
+            "alt": "A graph of the height of the water against distance across the pond. The axes carry no numbers. Curve B is the same wave as curve A, a moment later. Its peaks are further to the right, a quarter of the way to curve A's next peak. A vertical line marked D goes through curve A's second peak. Curve B is lower there, at the middle level.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "distance across the pond",
+                "min": 0,
+                "max": 8,
+                "step": 1
+              },
+              "y": {
+                "title": "height of the water",
+                "min": -2,
+                "max": 2,
+                "step": 1
+              },
+              "curves": [
+                {
+                  "name": "A",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 4,
+                    "start": "centre-up"
+                  }
+                },
+                {
+                  "name": "B",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1,
+                    "period": 4,
+                    "start": "trough"
+                  }
+                }
+              ],
+              "marker": {
+                "at": 5,
+                "label": "D"
+              }
+            }
+          }
+        },
         { "type": "subheading", "text": "Sound in air" },
+        {
+          "type": "paragraph",
+          "text": "A loudspeaker makes sound by moving its cone in and out. This is how that sound reaches your ear."
+        },
         {
           "type": "diagram",
           "diagram": {
@@ -92,7 +148,7 @@
         {
           "type": "quick-check",
           "q": "A radio plays on the far side of a room. What travels from the radio to your ear?",
-          "options": ["Air particles from the radio", "Energy, passed on by vibrating air particles", "Nothing travels"],
+          "options": ["Air particles from the radio", "Energy, passed on by the air", "Nothing at all"],
           "answer": 1,
           "right": "Yes. Each particle stays near its own place. The vibration, and the energy, is handed along.",
           "wrong": "Not quite. Think of the stadium fans. What actually goes round?"
@@ -113,9 +169,38 @@
           "items": [
             { "emoji": "↕️", "lead": "The vibrations", "text": "are **perpendicular** (at right angles) to the direction of energy transfer." },
             { "emoji": "〰️", "lead": "The shape", "text": "has high points called **peaks** (crests) and low points called **troughs**." },
-            { "emoji": "🪢", "lead": "Model it:", "text": "shake one end of a slinky or a rope from side to side." },
-            { "emoji": "🌊", "lead": "Examples:", "text": "**ripples** on water, **light** and all electromagnetic waves, and seismic **S-waves**." }
+            { "emoji": "🪢", "lead": "Model it:", "text": "shake one end of a rope or a slinky up and down, or from side to side." },
+            { "emoji": "🌊", "lead": "Examples:", "text": "water **ripples**, **light** and all other electromagnetic waves (such as radio waves and microwaves), and the seismic **S-waves** from an earthquake." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is a transverse wave on a rope. The peaks are at 10 cm and 50 cm, and the troughs at 30 cm and 70 cm. The energy goes along the rope, while each part of the rope moves up and down."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A transverse wave on a rope",
+            "alt": "A graph of height in cm from −6 to 6 against distance along rope in cm from 0 to 80: a wave that starts at 0 and rises first.",
+            "brief": {
+              "kind": "wave",
+              "x": {
+                "title": "distance along rope in cm",
+                "min": 0,
+                "max": 80,
+                "step": 10
+              },
+              "y": {
+                "title": "height in cm",
+                "min": -6,
+                "max": 6,
+                "step": 2
+              },
+              "amplitude": 4,
+              "wavelength": 40
+            }
+          }
         },
         { "type": "subheading", "text": "Longitudinal waves" },
         {
@@ -124,14 +209,14 @@
             { "emoji": "↔️", "lead": "The vibrations", "text": "are **parallel** to the direction of energy transfer." },
             { "emoji": "🪗", "lead": "The pattern", "text": "has **compressions**, where the particles are squashed close together, and **rarefactions**, where they are spread apart." },
             { "emoji": "🌀", "lead": "Model it:", "text": "push and pull one end of a slinky along its length." },
-            { "emoji": "🔊", "lead": "Examples:", "text": "**sound** (including ultrasound) and seismic **P-waves**." }
+            { "emoji": "🔊", "lead": "Examples:", "text": "**sound** (including ultrasound), and the seismic **P-waves** from an earthquake." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "A longitudinal wave",
+            "title": "Compression (C) and rarefaction (R)",
             "alt": "A longitudinal wave drawn as a row of vertical lines, like the coils of a slinky. Arrow C points to a compression, where the lines are bunched together. Arrow R points to a rarefaction, where they are spread out.",
             "brief": {
               "kind": "longitudinal-wave",
@@ -179,17 +264,17 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes reward the vibrations compared with the direction of energy transfer or of wave travel. Saying only \"parallel\" or \"perpendicular\", without what to, can cost you a mark."
+          "text": "Mark schemes reward the vibrations compared with the direction of energy transfer or of wave travel. \"Parallel\", \"perpendicular\" or \"up and down\" on its own can cost you a mark."
         },
         { "type": "subheading", "text": "Sound and light compared" },
         {
           "type": "rows",
           "items": [
             { "emoji": "🔊", "lead": "Sound is longitudinal;", "text": "light is transverse." },
-            { "emoji": "🧱", "lead": "Sound needs a medium.", "text": "It is a **mechanical** wave, passed on by particles. Light is **electromagnetic** and can travel through a **vacuum**, such as space." },
+            { "emoji": "🧱", "lead": "Sound needs a medium.", "text": "It is a **mechanical** wave, passed on by particles. Light is **electromagnetic** and can travel through a **vacuum**, a place with no particles, such as space." },
             { "emoji": "⚡", "lead": "Light is far faster.", "text": "In air, light travels at about 300 000 000 m/s and sound at about 340 m/s." },
             { "emoji": "🪨", "lead": "Solids:", "text": "sound travels faster in a solid than in air, but light travels slower." },
-            { "emoji": "🤝", "lead": "Both", "text": "transfer energy, and both can be **reflected** and **refracted**." }
+            { "emoji": "🤝", "lead": "Both", "text": "transfer energy. Both can be **reflected** (bounce back) and **refracted** (change direction as they go into a new material)." }
           ]
         },
         {
@@ -214,7 +299,7 @@
         {
           "type": "quick-check",
           "q": "Astronauts on the Moon can see a rock fall, but can't hear it land. Why?",
-          "options": ["Light is faster than sound", "Sound needs particles to pass it on, and there is no air", "The Moon's rocks are too soft"],
+          "options": ["Light is faster than sound", "There is no air to carry sound", "The Moon's rocks are too soft"],
           "answer": 1,
           "right": "Yes. With no air there is no medium, so no sound reaches them. Light needs no medium.",
           "wrong": "Not quite. Speed would only delay the sound. What does sound need that light doesn't?"
@@ -320,24 +405,34 @@
       },
       "extra": [
         {
-          "heading": "Measuring how fast they go",
+          "heading": "Measuring wave speed",
           "stop": { "emoji": "⏱️", "word": "Time the wave" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also asks how the speed of ripples and of sound is measured. Every method finds a distance and a time, or a wavelength and a frequency."
+              "text": "Your course also asks how the speed of ripples and of sound is measured. For each one you can find a distance and a time."
+            },
+            {
+              "type": "equation",
+              "label": "Wave speed",
+              "formula": "speed = distance ÷ time",
+              "arrows": [
+                { "point": "distance", "label": "How far the wave travels (m)" },
+                { "point": "time", "label": "How long that takes (s)" }
+              ]
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "🌊", "lead": "Ripples:", "text": "measure a distance one ripple travels with a **metre rule**, and time it with a **stopwatch**. Speed = distance ÷ time." },
-                { "emoji": "🎙️", "lead": "Sound:", "text": "two **microphones** a measured distance apart start and stop an electronic timer." },
+                { "emoji": "🌊", "lead": "Ripples:", "text": "measure how far one ripple travels with a **metre rule**, and time it with a **stopwatch**." },
+                { "emoji": "🔢", "lead": "Ripples, another way:", "text": "count how many pass in 20 s and divide by 20 for the **frequency**. Measure across 5 whole ripples and divide by 5 for the **wavelength**. Multiply the two to get the speed." },
+                { "emoji": "🎙️", "lead": "Sound:", "text": "make a sharp sound in line with two **microphones**. The first starts an electronic timer and the second stops it. Find the distance between them with a tape measure." },
                 { "emoji": "👏", "lead": "Sound outdoors:", "text": "time a clap and its echo from a far wall. The sound goes there and back, so use twice the distance." }
               ]
             },
             {
               "type": "paragraph",
-              "text": "The wave speed practical note goes through each method step by step, with how to make the results more accurate."
+              "text": "To improve the result, use a longer distance, so that reaction time matters less. Repeat the timing, do any odd result again, and take a mean."
             }
           ]
         }
@@ -376,15 +471,15 @@
               "items": [
                 { "emoji": "🪢", "lead": "A rope", "text": "flicked up and down sends a transverse pulse along it. Each part of the rope goes up and down and comes back." },
                 { "emoji": "🌀", "lead": "A spring", "text": "pushed and pulled along its length sends a longitudinal pulse of compressions and rarefactions." },
-                { "emoji": "💧", "lead": "Water waves", "text": "in a ripple tank spread out as **wavefronts**, while the water itself only moves up and down." }
+                { "emoji": "💧", "lead": "Water waves", "text": "in a shallow tray (a ripple tank) spread out as **wavefronts**, which are lines along the peaks. The water itself only moves up and down." }
               ]
             },
             { "type": "subheading", "text": "Compression and rarefaction (Supplement)" },
             {
               "type": "rows",
               "items": [
-                { "emoji": "⬆️", "lead": "(Supplement) A compression", "text": "is a region where the particles are closer together than normal, so the **pressure is higher**." },
-                { "emoji": "⬇️", "lead": "(Supplement) A rarefaction", "text": "is a region where the particles are further apart than normal, so the **pressure is lower**." }
+                { "emoji": "⬆️", "lead": "A compression", "text": "is a region where the particles are closer together than normal, so the **pressure is higher**." },
+                { "emoji": "⬇️", "lead": "A rarefaction", "text": "is a region where the particles are further apart than normal, so the **pressure is lower**." }
               ]
             },
             {
@@ -425,7 +520,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "5a1b7204-b971-4d77-bf78-98a1e525643b",
       "e3bf5392-2334-49bf-867a-a2cd888a14ed",

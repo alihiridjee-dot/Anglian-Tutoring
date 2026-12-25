@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atoms join together using their outer electrons. There are three kinds of strong bond: **ionic**, **covalent** and **metallic**."
+          "text": "Atoms join together using their outer electrons, and most end up with a full outer shell. There are three kinds of strong bond: **ionic**, **covalent** and **metallic**."
         },
         {
           "type": "paragraph",
@@ -25,10 +25,10 @@
           "items": [
             {
               "term": "Ion",
-              "meaning": "An atom that has lost or gained electrons, so it has a charge."
+              "meaning": "An atom or group of atoms that has lost or gained electrons, so it has a charge."
             },
             {
-              "term": "Electrostatic force",
+              "term": "Electrostatic force of attraction",
               "meaning": "The pull between opposite charges, such as + and −."
             },
             {
@@ -93,16 +93,6 @@
               "emoji": "🔄",
               "lead": "Ionic: metal + non-metal.",
               "text": "The metal atom **transfers** electrons to the non-metal atom. This makes a positive ion and a negative ion, and the opposite charges attract strongly."
-            },
-            {
-              "emoji": "🤝",
-              "lead": "Covalent: non-metals.",
-              "text": "Two atoms **share** a pair of electrons. Both nuclei attract the shared pair, and that holds the atoms together."
-            },
-            {
-              "emoji": "🌊",
-              "lead": "Metallic: metals and alloys.",
-              "text": "Metal atoms lose their outer electrons into a sea of **delocalised** electrons. The positive metal ions attract the sea around them."
             }
           ]
         },
@@ -126,6 +116,34 @@
                 }
               ],
               "shells": "outer"
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🤝",
+              "lead": "Covalent: non-metals.",
+              "text": "Two atoms **share** a pair of electrons. Both nuclei attract the shared pair, and that holds the atoms together."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Metallic: metals and alloys.",
+              "text": "Metal atoms lose their outer electrons into a sea of **delocalised** electrons. The positive metal ions attract the sea around them."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Magnesium: positive ions in a sea of electrons",
+            "alt": "A metal lattice: nine positive ions in a regular square grid, each marked 2+, with 18 delocalised electrons drawn as dots between them.",
+            "brief": {
+              "kind": "metal-lattice",
+              "mode": "pure",
+              "metal": "Mg"
             }
           }
         },
@@ -277,7 +295,7 @@
             {
               "emoji": "🫧",
               "lead": "Simple molecules:",
-              "text": "small groups of atoms joined by covalent bonds. The molecules are held to each other only by weak **intermolecular forces**. Example: water."
+              "text": "small groups of atoms joined by covalent bonds. The molecules are held to each other only by weak **intermolecular forces**. Examples: water and chlorine."
             },
             {
               "emoji": "💎",
@@ -290,6 +308,52 @@
               "text": "layers of positive metal ions in a sea of delocalised electrons. Example: copper."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In A, black sodium ions and white chloride ions attract each other right through the crystal. B is liquid chlorine: each molecule is a pair of white atoms, and only weak forces hold one molecule to the next."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Giant ionic lattice (A) and simple molecules (B)",
+            "alt": "Two boxes of particles. A: black and white ions touching in regular rows, each one next to ions of the other colour. B: nine separate molecules, each a pair of white atoms, lying at random at the bottom of the box.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "solid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 10
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 10
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "liquid",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "white"
+                      ],
+                      "count": 9
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -334,9 +398,9 @@
           "columns": [
             "Structure",
             "Melting and boiling points",
-            "Conducts as a solid?",
-            "Conducts melted or dissolved?",
-            "Soluble in water?"
+            "Conducts as a solid",
+            "Conducts melted or dissolved",
+            "Soluble in water"
           ],
           "rows": [
             [
@@ -395,6 +459,40 @@
               "emoji": "🚫",
               "lead": "Simple molecules do not conduct:",
               "text": "the molecules have no overall charge, so there is nothing charged to carry the current. A few, such as hydrogen chloride, react with water to make ions, so their solutions do conduct."
+            },
+            {
+              "emoji": "🔨",
+              "lead": "Bending:",
+              "text": "layers of metal ions can slide over each other, so a metal bends instead of breaking. An ionic crystal is brittle: it cracks."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Naming a structure from its data"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔩",
+              "lead": "Conducts as a solid:",
+              "text": "it is metallic, or it is graphite."
+            },
+            {
+              "emoji": "🧂",
+              "lead": "Conducts only when melted or dissolved:",
+              "text": "it is giant ionic."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "Never conducts and melts low:",
+              "text": "it is simple molecular."
+            },
+            {
+              "emoji": "💎",
+              "lead": "Never conducts and melts very high:",
+              "text": "it is giant covalent."
             }
           ]
         },
@@ -411,7 +509,7 @@
             ],
             "items": [
               {
-                "text": "Conducts only when dissolved",
+                "text": "Conducts only when melted or dissolved",
                 "group": 0
               },
               {
@@ -530,7 +628,7 @@
             [
               "2D drawing",
               "Which atoms are joined, on a flat page",
-              "The real 3D shape"
+              "The real 3D shape, or the true angles between the bonds"
             ]
           ]
         },
@@ -655,7 +753,7 @@
       "worked_example": {
         "exemplar_id": "768f4a0a-eaa4-416f-9e79-763cd759dc15",
         "source": "OCR jun 2025, Paper 3, Q20",
-        "question": "This question is about structure and bonding.\n\nThe table shows some information about three different substances.\n\nJ: melting point 734 °C, boiling point 1435 °C, conducts electricity when molten or in solution\nK: melting point −182 °C, boiling point −162 °C, does not conduct electricity\nL: melting point 3422 °C, boiling point 5930 °C, conducts electricity\n\nIt is also known that substance L is malleable.\n\n**Identify the type of structure and bonding in each substance.**\n\n**Explain the properties shown in the table for each substance in terms of the type of structure and bonding.**",
+        "question": "This question is about structure and bonding.\n\nThe table shows some information about three different substances.\n\nSubstance | Melting point in °C | Boiling point in °C | Conducts electricity\nJ | 734 | 1435 | Yes, when molten or in solution\nK | −182 | −162 | No\nL | 3422 | 5930 | Yes\n\nIt is also known that substance L is malleable.\n\n**Identify the type of structure and bonding in each substance.**\n\n**Explain the properties shown in the table for each substance in terms of the type of structure and bonding.**",
         "marks": 6,
         "think": [
           "Conducts only when molten or dissolved: ionic. Very low points: simple molecular. Conducts as a solid and malleable: metallic.",
@@ -700,7 +798,12 @@
                 {
                   "emoji": "🧱",
                   "lead": "So polymers",
-                  "text": "are solids at room temperature, but melt or soften at fairly low temperatures, and do not conduct."
+                  "text": "are solids at room temperature, and many are flexible. They melt or soften at fairly low temperatures and do not conduct."
+                },
+                {
+                  "emoji": "🪢",
+                  "lead": "Cross-links",
+                  "text": "are strong covalent bonds that join the chains of some polymers together. The chains cannot slide past each other, so the polymer is stiffer, stretches less and melts at a higher temperature."
                 }
               ]
             },
@@ -751,6 +854,6 @@
       "768f4a0a-eaa4-416f-9e79-763cd759dc15"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-23"
   }
 }

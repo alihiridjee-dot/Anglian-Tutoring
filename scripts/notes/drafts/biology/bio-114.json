@@ -32,7 +32,8 @@
             { "term": "Habitat", "meaning": "The place where an organism lives." },
             { "term": "Population", "meaning": "All the organisms of **one species** living in the same area at the same time." },
             { "term": "Community", "meaning": "All the populations of **different species** in an ecosystem." },
-            { "term": "Ecosystem", "meaning": "A community of organisms and their **non-living environment**, interacting together." }
+            { "term": "Ecosystem", "meaning": "A community of organisms and their **non-living environment**, interacting together." },
+            { "term": "Biodiversity", "meaning": "The variety of different species in an area. A wild meadow has far more than a mown lawn." }
           ]
         },
         {
@@ -108,6 +109,64 @@
         },
         {
           "type": "paragraph",
+          "text": "Plants of one species compete too. For this graph, radishes were grown in pots of the same size. With more plants in a pot, each one got less light, water and mineral ions, so it grew less. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Mass of a radish in a crowded pot",
+            "alt": "A line graph of Mean mass of one plant in g from 0 to 30 against Radish plants in the pot from 0 to 20. Points: (1, 28), (4, 22), (8, 14), (12, 9), (16, 6), (20, 5).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "Radish plants in the pot",
+                "min": 0,
+                "max": 20,
+                "step": 4
+              },
+              "y": {
+                "title": "Mean mass of one plant in g",
+                "min": 0,
+                "max": 30,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "Radishes",
+                  "points": [
+                    [
+                      1,
+                      28
+                    ],
+                    [
+                      4,
+                      22
+                    ],
+                    [
+                      8,
+                      14
+                    ],
+                    [
+                      12,
+                      9
+                    ],
+                    [
+                      16,
+                      6
+                    ],
+                    [
+                      20,
+                      5
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
           "text": "To suggest what organisms compete for in a habitat, ask what they both need that is in short supply. Seedlings under a tall tree, for example, get little light."
         },
         {
@@ -156,25 +215,25 @@
             { "emoji": "🏠", "lead": "Shelter:", "text": "birds nest in trees; insects hide under bark." },
             { "emoji": "🌸", "lead": "Pollination:", "text": "insects carry pollen between flowers." },
             { "emoji": "🌰", "lead": "Seed dispersal:", "text": "animals carry seeds to new places." },
-            { "emoji": "🦉", "lead": "Predation:", "text": "**predators** eat prey and keep prey numbers in check." }
+            { "emoji": "🦉", "lead": "Predation:", "text": "**predators** hunt other animals, their **prey**, and keep prey numbers in check." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Food chains, and the rise and fall of predators and prey, have their own note. Here, take the toads out of a vegetable plot and see how the change spreads."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Four stops: toads disappear from a vegetable plot, beetles are no longer eaten, the beetle population grows, and the lettuces are eaten.",
+            "alt": "Four stops: toads disappear from a vegetable plot, fewer snails are eaten, the snail population grows, and more of the lettuces are eaten.",
             "stops": [
               { "emoji": "🐸", "label": "Toads gone", "word": "Predator removed" },
-              { "emoji": "🪲", "label": "Beetles", "word": "Not eaten" },
-              { "emoji": "⬆️", "label": "More beetles", "word": "Population grows" },
-              { "emoji": "🥬", "label": "Lettuces", "word": "Eaten" }
+              { "emoji": "🐌", "label": "Snails", "word": "Fewer eaten" },
+              { "emoji": "⬆️", "label": "More snails", "word": "Population grows" },
+              { "emoji": "🥬", "label": "Lettuces", "word": "More eaten" }
             ]
           }
-        },
-        {
-          "type": "paragraph",
-          "text": "Food chains and the rise and fall of predators and prey have their own note. Here, just see that one change spreads through the community."
         },
         { "type": "subheading", "text": "Stable communities" },
         {
@@ -182,9 +241,140 @@
           "text": "In a **stable community**, all the species and environmental factors are in balance, so population sizes stay **fairly constant**. An old woodland is a good example."
         },
         {
+          "type": "paragraph",
+          "text": "The graph shows beetles counted in an old wood and in a garden. In the wood the number stays close to 60. In the garden, plants are always being added and removed, so the number swings up and down. The data is made up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Beetles in an old wood and in a garden",
+            "alt": "A line graph of Beetles counted from 0 to 100 against Year from 0 to 10. Points: Wood: (0, 60), (1, 64), (2, 59), (3, 56), (4, 62), (5, 65), (6, 60), (7, 57), (8, 61), (9, 63), (10, 59); Garden: (0, 40), (1, 80), (2, 30), (3, 15), (4, 75), (5, 35), (6, 90), (7, 45), (8, 10), (9, 70), (10, 25).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "Year",
+                "min": 0,
+                "max": 10,
+                "step": 1
+              },
+              "y": {
+                "title": "Beetles counted",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "Wood",
+                  "points": [
+                    [
+                      0,
+                      60
+                    ],
+                    [
+                      1,
+                      64
+                    ],
+                    [
+                      2,
+                      59
+                    ],
+                    [
+                      3,
+                      56
+                    ],
+                    [
+                      4,
+                      62
+                    ],
+                    [
+                      5,
+                      65
+                    ],
+                    [
+                      6,
+                      60
+                    ],
+                    [
+                      7,
+                      57
+                    ],
+                    [
+                      8,
+                      61
+                    ],
+                    [
+                      9,
+                      63
+                    ],
+                    [
+                      10,
+                      59
+                    ]
+                  ]
+                },
+                {
+                  "name": "Garden",
+                  "points": [
+                    [
+                      0,
+                      40
+                    ],
+                    [
+                      1,
+                      80
+                    ],
+                    [
+                      2,
+                      30
+                    ],
+                    [
+                      3,
+                      15
+                    ],
+                    [
+                      4,
+                      75
+                    ],
+                    [
+                      5,
+                      35
+                    ],
+                    [
+                      6,
+                      90
+                    ],
+                    [
+                      7,
+                      45
+                    ],
+                    [
+                      8,
+                      10
+                    ],
+                    [
+                      9,
+                      70
+                    ],
+                    [
+                      10,
+                      25
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "**Food supply**, **competition**, **predators** and **disease** can all change the size of a population."
+        },
+        {
           "type": "quick-check",
           "q": "Why does an old woodland count as a stable community?",
-          "options": ["Its species and conditions are in balance, so populations stay fairly constant", "Nothing in it ever dies", "It has only one species"],
+          "options": ["Its populations stay fairly constant", "Nothing that lives in it ever dies", "It holds only one species of tree"],
           "answer": 0,
           "right": "Right. Births and deaths roughly balance.",
           "wrong": "Not quite. Think about population sizes over time."
@@ -223,8 +413,10 @@
           "type": "rows",
           "items": [
             { "emoji": "🪱", "lead": "Tapeworm:", "text": "gets food and a home; the host loses food and is weakened." },
+            { "emoji": "🌳", "lead": "Mistletoe:", "text": "is a parasite too. It grows on a tree and takes water and sugars from it, which harms the tree." },
             { "emoji": "🐠", "lead": "Clownfish:", "text": "is protected by the anemone's stinging tentacles." },
-            { "emoji": "🪸", "lead": "Sea anemone:", "text": "is cleaned and gets scraps of food from the clownfish." }
+            { "emoji": "🪸", "lead": "Sea anemone:", "text": "is cleaned and gets scraps of food from the clownfish." },
+            { "emoji": "🌱", "lead": "Bacteria in the roots of peas and beans:", "text": "give the plant **nitrogen compounds** and get **sugars** back, so this is mutualism." }
           ]
         },
         {
@@ -391,6 +583,6 @@
       "3d6c1e84-2ae5-4a1a-b258-caf8b2519e5e"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-24"
   }
 }

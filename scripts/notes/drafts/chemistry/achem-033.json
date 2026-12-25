@@ -50,7 +50,7 @@
             },
             {
               "term": "Closed system",
-              "meaning": "Nothing can get in or out: no reactant added, no product escaping."
+              "meaning": "No substance can get in or out: no reactant added, no product escaping. Heat still can."
             },
             {
               "term": "Dynamic equilibrium",
@@ -96,20 +96,14 @@
               "label": "Time",
               "min": 0,
               "max": 8,
-              "ticks": [
-                0,
-                2,
-                4,
-                6,
-                8
-              ]
+              "ticks": []
             },
             "y": {
               "label": "Rate"
             },
             "series": [
               {
-                "name": "Forward rate",
+                "name": "Forward",
                 "points": [
                   [
                     0,
@@ -146,7 +140,7 @@
                 ]
               },
               {
-                "name": "Reverse rate",
+                "name": "Reverse",
                 "points": [
                   [
                     0,
@@ -217,6 +211,112 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The concentrations level off at that same moment. Look for where both curves go **flat**, not for where they cross. At the crossing they are still changing."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Concentration against time for the same reaction. The reactant starts high and falls; the product starts at zero and rises. The two curves cross, then each levels off at its own value. Both are flat from the moment marked equilibrium, with more product than reactant.",
+            "x": {
+              "label": "Time",
+              "min": 0,
+              "max": 7.5,
+              "ticks": []
+            },
+            "y": {
+              "label": "Concentration"
+            },
+            "series": [
+              {
+                "name": "Reactant",
+                "points": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0.7
+                  ],
+                  [
+                    2,
+                    0.53
+                  ],
+                  [
+                    3,
+                    0.45
+                  ],
+                  [
+                    4,
+                    0.41
+                  ],
+                  [
+                    5,
+                    0.4
+                  ],
+                  [
+                    6,
+                    0.4
+                  ],
+                  [
+                    7.5,
+                    0.4
+                  ]
+                ]
+              },
+              {
+                "name": "Product",
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0.3
+                  ],
+                  [
+                    2,
+                    0.47
+                  ],
+                  [
+                    3,
+                    0.55
+                  ],
+                  [
+                    4,
+                    0.59
+                  ],
+                  [
+                    5,
+                    0.6
+                  ],
+                  [
+                    6,
+                    0.6
+                  ],
+                  [
+                    7.5,
+                    0.6
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 5,
+                "label": "Equilibrium"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "To check that a mixture has reached equilibrium, leave it for longer and measure again. The concentrations should be **unchanged**."
+        },
+        {
           "type": "mistakes",
           "items": [
             {
@@ -235,7 +335,7 @@
         },
         {
           "type": "tip",
-          "text": "Say the concentrations **stay constant**. \"The concentrations are equal\" earns nothing."
+          "text": "Say the concentrations **stay constant**. \"Are equal\" and \"are the same\" earn nothing."
         },
         {
           "type": "quick-check",
@@ -311,7 +411,7 @@
         {
           "type": "equation",
           "label": "Copper(II) ions and chloride ions",
-          "formula": "[Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O",
+          "formula": "[Cu(H₂O)₆]²⁺(aq) + 4Cl⁻(aq) ⇌ [CuCl₄]²⁻(aq) + 6H₂O(l)",
           "arrows": [
             {
               "point": "[Cu(H₂O)₆]²⁺",
@@ -329,7 +429,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Adding water lowers the concentration of every dissolved species. The position moves to the side with **more dissolved particles**, to raise the total again. Here that is the left: 5 particles against 1, so the solution turns bluer."
+          "text": "Adding water lowers the concentration of every dissolved species. The position moves to the side with **more moles in solution**, to **oppose the decrease**. Here that is the left, with 5 mol against 1, so the solution turns bluer."
         },
         {
           "type": "quick-check",
@@ -354,7 +454,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the other three things you can change, and the one that changes nothing."
+          "text": "You can also change the pressure or the temperature, or add a catalyst. One of these never moves the position."
         },
         {
           "type": "rows",
@@ -362,7 +462,12 @@
             {
               "emoji": "🎈",
               "lead": "Raise the pressure:",
-              "text": "the position moves to the side with **fewer moles of gas**, which lowers the pressure. Equal moles of gas on each side: no change."
+              "text": "the position moves to the side with **fewer moles of gas**, which lowers the pressure."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Lower the pressure:",
+              "text": "the position moves to the side with **more moles of gas**, which raises the pressure. Equal moles of gas on each side: no change either way."
             },
             {
               "emoji": "🔥",
@@ -380,9 +485,14 @@
               "text": "forward and reverse rates rise **by the same amount**. The position stays put; equilibrium is just reached sooner."
             },
             {
+              "emoji": "🔢",
+              "lead": "The equilibrium constant:",
+              "text": "Kc or Kp, a number worked out from the mixture at equilibrium. Concentration, pressure and catalysts leave it the same, even if the position moves."
+            },
+            {
               "emoji": "🔑",
-              "lead": "The equilibrium constant",
-              "text": "changes **only with temperature**. Concentration, pressure and catalysts leave it the same."
+              "lead": "Only temperature changes it:",
+              "text": "heating makes it bigger if the forward reaction is **endothermic**, and smaller if it is **exothermic**."
             }
           ]
         },
@@ -395,7 +505,7 @@
             },
             {
               "lead": "Read the sign of ΔH",
-              "text": "ΔH is for the forward reaction. Negative: forward is exothermic, so reverse is endothermic."
+              "text": "ΔH is for the forward reaction. Negative: forward is exothermic, so reverse is endothermic. Positive is the other way round."
             },
             {
               "lead": "Say which way and why",
@@ -408,7 +518,7 @@
           "diagram": {
             "kind": "predictor",
             "alt": "Pick a change to the equilibrium SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g), ΔH = +67 kJ mol⁻¹, and see which way the position moves, what happens to the amount of SO₂Cl₂, and why.",
-            "prompt": "SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g), ΔH = +67 kJ mol⁻¹. Pick a change.",
+            "prompt": "For SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g), the ΔH is +67 kJ mol⁻¹. Pick a change.",
             "result_labels": [
               "Position moves",
               "Amount of SO₂Cl₂",
@@ -460,7 +570,7 @@
                 "results": [
                   "No change",
                   "No change",
-                  "Both rates rise equally, so equilibrium is simply reached sooner."
+                  "Both rates rise by the same amount, so the position stays put."
                 ]
               }
             ]
@@ -515,6 +625,108 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The graph shows the yield of ammonia at equilibrium for two temperatures. Raising the pressure raises the yield, but by less and less."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Yield of ammonia at equilibrium against pressure, at two temperatures. Both curves start at zero and rise steeply, then bend over and rise more slowly. The cooler curve is above the hotter one at every pressure. A line marks about 200 atm, where both curves are already bending over.",
+            "x": {
+              "label": "Pressure",
+              "min": 0,
+              "max": 400,
+              "ticks": []
+            },
+            "y": {
+              "label": "Yield of ammonia"
+            },
+            "series": [
+              {
+                "name": "Cooler",
+                "points": [
+                  [
+                    0,
+                    0.0
+                  ],
+                  [
+                    25,
+                    0.156
+                  ],
+                  [
+                    50,
+                    0.27
+                  ],
+                  [
+                    100,
+                    0.432
+                  ],
+                  [
+                    150,
+                    0.545
+                  ],
+                  [
+                    200,
+                    0.631
+                  ],
+                  [
+                    300,
+                    0.756
+                  ],
+                  [
+                    400,
+                    0.844
+                  ]
+                ]
+              },
+              {
+                "name": "Hotter",
+                "points": [
+                  [
+                    0,
+                    0.0
+                  ],
+                  [
+                    25,
+                    0.052
+                  ],
+                  [
+                    50,
+                    0.099
+                  ],
+                  [
+                    100,
+                    0.18
+                  ],
+                  [
+                    150,
+                    0.248
+                  ],
+                  [
+                    200,
+                    0.306
+                  ],
+                  [
+                    300,
+                    0.403
+                  ],
+                  [
+                    400,
+                    0.479
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 200,
+                "label": "About 200 atm"
+              }
+            ]
+          }
+        },
+        {
           "type": "rows",
           "items": [
             {
@@ -525,7 +737,7 @@
             {
               "emoji": "🎈",
               "lead": "About 200 atm:",
-              "text": "high pressure raises both yield and rate. Higher still would need thicker pipes, more energy for pumping, and bring greater safety risks."
+              "text": "there are fewer moles of gas on the right, so high pressure raises the yield. It raises the rate too. Higher still adds less and less yield, but needs thicker pipes and more energy for pumping, and brings greater safety risks."
             },
             {
               "emoji": "⚙️",
@@ -535,7 +747,7 @@
             {
               "emoji": "♻️",
               "lead": "Recycling:",
-              "text": "ammonia is cooled and liquefied out of the mixture, and unreacted N₂ and H₂ are sent round again."
+              "text": "the mixture is cooled, so the ammonia liquefies and is removed. Unreacted N₂ and H₂ are sent round again."
             }
           ]
         },
@@ -609,7 +821,7 @@
       ]
     },
     {
-      "q": "N₂(g) + O₂(g) ⇌ 2NO(g), ΔH = +181 kJ mol⁻¹. State and explain the effect on the equilibrium yield of NO of raising the temperature, and of raising the pressure.",
+      "q": "Nitrogen and oxygen react reversibly:\n\nN₂(g) + O₂(g) ⇌ 2NO(g)   ΔH = +181 kJ mol⁻¹\n\nState and explain the effect on the equilibrium yield of NO of raising the temperature, and of raising the pressure.",
       "a": "Raising the temperature increases the yield: the forward reaction is endothermic, so the position moves right to take in heat. Raising the pressure has no effect: there are 2 mol of gas on each side.",
       "marks": 4,
       "points": [
@@ -629,13 +841,13 @@
       ]
     },
     {
-      "q": "Hydrogen is made by CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g), ΔH = −41 kJ mol⁻¹. Explain why a moderate temperature of about 400 °C is used, rather than a low one.",
+      "q": "Chlorine can be made from hydrogen chloride:\n\n4HCl(g) + O₂(g) ⇌ 2Cl₂(g) + 2H₂O(g)   ΔH = −114 kJ mol⁻¹\n\nExplain why a moderate temperature is used, rather than a low one.",
       "a": "The forward reaction is exothermic, so a low temperature would give a higher equilibrium yield. But at a low temperature the rate is too slow, so a moderate temperature is a compromise between yield and rate.",
       "marks": 3,
       "points": [
         "Forward reaction is **exothermic**, so low temperature gives a **higher yield**.",
         "But low temperature gives a **slow rate**.",
-        "About 400 °C is a **compromise** between yield and rate."
+        "A moderate temperature is a **compromise** between yield and rate."
       ]
     }
   ],
@@ -810,17 +1022,17 @@
               "type": "worked",
               "items": [
                 "Per 100 mol of X fed in, one batch at 200 °C makes 72 mol of Z in 40 hours.",
-                "In the same 40 hours at 400 °C you run 40 batches at 30% each, and recycle unreacted X and Y.",
-                "40 × 30 = 1200 mol of Z, against 72 mol: far more Z is made at 400 °C",
-                "500 °C would be faster still, but the yield of 14% is low and the energy cost high"
+                "In the same 40 hours at 400 °C you run 40 batches, each making 30 mol, and recycle unreacted X and Y.",
+                "40 × 30 = 1200 mol of Z, against 72 mol: far more Z is made at 400 °C.",
+                "500 °C would be faster still, but the yield of 14% is low and it uses more energy."
               ]
             },
             {
               "type": "quick-check",
               "q": "Why does a factory accept the 30% yield at 400 °C?",
               "options": [
-                "Each batch is made so much faster that more Z is made overall",
-                "A lower yield is safer",
+                "More Z is made in the same time",
+                "A lower yield is safer to handle",
                 "The equilibrium constant is bigger at 400 °C"
               ],
               "answer": 0,
@@ -881,7 +1093,7 @@
         {
           "heading": "The Contact process",
           "stop": {
-            "emoji": "🧯",
+            "emoji": "⚗️",
             "word": "Making SO₃"
           },
           "blocks": [
@@ -910,7 +1122,7 @@
                 {
                   "emoji": "🌡️",
                   "lead": "About 450 °C:",
-                  "text": "exothermic, so cooler gives more SO₃, but too slowly. 450 °C is a compromise."
+                  "text": "the forward reaction is exothermic, so a lower temperature gives more SO₃, but too slowly. 450 °C is a compromise."
                 },
                 {
                   "emoji": "🎈",
@@ -935,6 +1147,14 @@
               "answer": 0,
               "right": "Right. High pressure would help a little, but at a large cost.",
               "wrong": "Not quite. Count the moles of gas, then think about what is gained."
+            },
+            {
+              "type": "subheading",
+              "text": "Adding a gas that doesn't react"
+            },
+            {
+              "type": "paragraph",
+              "text": "Pump argon into a sealed vessel of fixed volume, and the total pressure rises. But each reacting gas keeps the same concentration, and so the same partial pressure. Neither rate changes, and the position doesn't move."
             }
           ]
         }
@@ -967,6 +1187,6 @@
       "3370534e-17bf-4dda-ab48-eec4652f8c8f"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

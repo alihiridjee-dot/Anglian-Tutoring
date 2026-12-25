@@ -60,14 +60,14 @@
         { "type": "subheading", "text": "Where weight acts" },
         {
           "type": "paragraph",
-          "text": "Gravity pulls on every bit of an object. You can treat all that pull as one force acting at a single point, the **centre of mass**. Some courses call it the **centre of gravity**: it is the same point."
+          "text": "Gravity pulls on every bit of an object. You can treat all that pull as one force acting at a single point, the **centre of mass**. Some courses call it the **centre of gravity**. The picture shows a 1.0 kg bag hanging still."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "A bag hanging from a newtonmeter",
-            "alt": "Force diagram of a 1.0 kg bag hanging still. Its weight of 9.8 N acts downwards from its centre. The newtonmeter pulls up on it with 9.8 N.",
+            "alt": "Force diagram of a 1.0 kg bag hanging still. Its weight of 9.8 N acts straight down, in line with its centre. The newtonmeter pulls up on it with 9.8 N.",
             "brief": {
               "kind": "forces",
               "object": "bag",
@@ -81,16 +81,20 @@
         },
         {
           "type": "paragraph",
-          "text": "Draw the weight arrow from the centre of mass, pointing straight down. For a regular shape, like a ball or a brick, the centre of mass is at its middle."
+          "text": "The weight arrow points straight down, in line with the centre of mass. If a question marks that point, start your arrow there. For a regular shape, like a ball or a brick, the centre of mass is at its middle."
         },
         { "type": "subheading", "text": "Measuring weight" },
         {
           "type": "steps",
           "items": [
-            { "lead": "Hang it.", "text": "Hang the object from a **newtonmeter**, a calibrated spring balance." },
+            { "lead": "Hang it.", "text": "Hang the object from a **newtonmeter**, a spring balance calibrated (marked) in newtons." },
             { "lead": "Let it settle.", "text": "The spring stretches until its pull balances the weight." },
             { "lead": "Read it.", "text": "Read the scale at eye level. The reading is the weight in **newtons**.", "why": "Looking from above or below makes the pointer seem to sit at the wrong mark." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The scale below has ten small gaps in each newton, so each gap is 0.1 N. The pointer is four gaps past 3, so the weight is **3.4 N**."
         },
         {
           "type": "diagram",
@@ -141,7 +145,7 @@
             { "point": "m", "label": "Mass (kg)" },
             { "point": "g", "label": "Gravitational field strength (N/kg)" }
           ],
-          "where": ["On Earth, g is about 9.8 N/kg. Some courses round it to 10 N/kg."]
+          "where": ["On Earth, g is about 9.8 N/kg. Some courses round it to 10 N/kg. Learn yours: a question may not give it."]
         },
         {
           "type": "worked",
@@ -172,7 +176,7 @@
         { "type": "subheading", "text": "Grams first" },
         {
           "type": "paragraph",
-          "text": "The equation needs mass in kilograms. Divide grams by 1000 first: 350 g is 0.35 kg, so its weight is 0.35 × 9.8 = 3.43 N."
+          "text": "The equation needs mass in kilograms, so divide grams by 1000 first. A mass of 350 g is 0.35 kg, and its weight is 0.35 × 9.8 = 3.43 N."
         },
         {
           "type": "mistakes",
@@ -219,9 +223,9 @@
           "type": "rows",
           "items": [
             { "emoji": "🧲", "lead": "All matter has a gravitational field.", "text": "Every mass **attracts** every other mass. The pull between everyday objects is far too small to notice." },
-            { "emoji": "🌕", "lead": "Massive bodies have strong fields.", "text": "A planet has so much mass that its field strength is large. A body with **more mass** has a **bigger g** at its surface." },
-            { "emoji": "📏", "lead": "Size matters too.", "text": "Bodies differ in **radius** and **density**, so the surface g is different on each one." },
-            { "emoji": "🚀", "lead": "Further away, weaker.", "text": "Round a planet, g **gets smaller** as you move further away from it." }
+            { "emoji": "🌕", "lead": "Massive bodies have strong fields.", "text": "A planet has so much mass that its field strength is large. A body with **more mass** has a **bigger g** at its surface. The Moon has far less mass than the Earth, so its g is smaller." },
+            { "emoji": "📏", "lead": "Size matters too.", "text": "Bodies also differ in **radius** and **density**. With the same mass, a smaller, denser body has a bigger g at its surface." },
+            { "emoji": "🚀", "lead": "Further away, weaker.", "text": "Round a planet, g **gets smaller** as you move further away from it, so your weight does too." }
           ]
         },
         {
@@ -240,6 +244,73 @@
         {
           "type": "paragraph",
           "text": "The person's mass is 50 kg in all three places. On the Moon, 50 × 1.6 = 80 N. On Earth, 50 × 9.8 = 490 N."
+        },
+        {
+          "type": "paragraph",
+          "text": "Plot weight against mass, and each place gives a **straight line through the origin**, because the two are directly proportional. Where g is bigger, the line is steeper."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Weight against mass, Earth and Moon",
+            "alt": "A line graph of weight in N against mass in kg, from 0 to 100 kg. The line for the Earth is straight, from the origin through 50 kg, 490 N to 100 kg, 980 N. The line for the Moon is straight too but much less steep, from the origin through 50 kg, 80 N to 100 kg, 160 N.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "mass in kg",
+                "min": 0,
+                "max": 100,
+                "step": 10
+              },
+              "y": {
+                "title": "weight in N",
+                "min": 0,
+                "max": 1000,
+                "step": 100
+              },
+              "series": [
+                {
+                  "name": "Earth",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      50,
+                      490
+                    ],
+                    [
+                      100,
+                      980
+                    ]
+                  ]
+                },
+                {
+                  "name": "Moon",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      50,
+                      80
+                    ],
+                    [
+                      100,
+                      160
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Now try the same mass in each place below. The mass never changes, only the weight."
         },
         {
           "type": "diagram",
@@ -339,7 +410,7 @@
         "question": "The engineer has a weight of 710 N.\n\ngravitational field strength = 9.8 N/kg\n\n**Calculate the mass of the engineer. Give your answer to 2 significant figures.**",
         "marks": 4,
         "think": [
-          "Weight, mass and g: that's W = m × g.",
+          "You know W and g, and you want m: use W = m × g.",
           "Put in the numbers, then rearrange for m.",
           "Work it out, then round to 2 significant figures at the end."
         ],
@@ -428,18 +499,18 @@
             },
             {
               "type": "paragraph",
-              "text": "Strictly, mass is the quantity of matter in an object **at rest** relative to whoever is measuring it."
+              "text": "Strictly, mass is the quantity of matter in an object **at rest** relative to the **observer**, the person measuring it."
             },
             {
               "type": "quick-check",
               "q": "A balance would still balance on the Moon. Why?",
               "options": [
-                "g is the same on both sides, so both weights fall by the same factor",
-                "The Moon has no gravity",
+                "Both sides feel the same weaker g",
+                "There is no gravity on the Moon",
                 "Masses get bigger on the Moon"
               ],
               "answer": 0,
-              "right": "Right. Both sides are pulled by the same weaker g, so they still match.",
+              "right": "Right. Both weights fall by the same factor, so they still match.",
               "wrong": "Not quite. Is the field the same on both sides of the balance?"
             }
           ]
@@ -461,7 +532,7 @@
         "answer_points": [
           "W = m × g",
           "Mass = 59 ÷ 1.6 = 36.875 kg (about 37 kg)",
-          "Weight on Callisto = 36.875 × 1.2 = 44.25, so about 44 N"
+          "Weight = 36.875 × 1.2 = 44.25 N, so about 44 N on Callisto"
         ],
         "tip": "Setting W ÷ g equal on the two moons earns the same marks as finding the mass first."
       }
@@ -497,6 +568,6 @@
       "d1e12dcb-a8bb-4f34-892d-8da8f10a1d4e"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-24"
   }
 }

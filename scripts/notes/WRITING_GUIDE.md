@@ -20,6 +20,11 @@ missed the lesson could learn the topic from this note alone.
   go in a `list`. Prose is only for the "because" that joins facts together.
 - **Signpost.** Open each section with one sentence saying what it covers. Use a
   `subheading` when a section has two distinct parts.
+- **Name another note by its topic**, never by its place: "the note on
+  vaccination", not "the next note". A student opens a note from a spec point,
+  and every course has its points in its own order.
+  Do it only if every course that reads the sentence has that note. The same
+  goes for "it has its own note": `concepts/` says which courses have what.
 - **Key words go in a `definitions` panel** where they are first needed, not in
   the middle of a paragraph. Meanings are one line each.
 - **Every equation or formula goes in its own `equation` box**, never inside a
@@ -35,6 +40,9 @@ missed the lesson could learn the topic from this note alone.
     `in`, a stretch of the formula round them that appears once: the small 2 in
     water is `{ "point": "₂", "in": "2H₂O" }`. The validator says when a point
     is missing or ambiguous.
+  - Don't point at the `/` or `÷` in a fraction of concentrations, such as
+    `[C]² / ([A][B])`, or at the brackets round its bottom. The page stacks that
+    fraction, so they are not drawn.
   - Physics and maths equations: one arrow per symbol, its quantity and unit
     ("Speed (m/s)"). That replaces the `where` list.
   - Chemistry: arrows on the parts students mix up: balancing number vs the
@@ -52,6 +60,10 @@ missed the lesson could learn the topic from this note alone.
   H₂O, CO₂, Al₂(SO₄)₃, Mg²⁺, SO₄²⁻, e⁻, cm³, mol/dm³, m/s², 3.0 × 10⁸, v².
   Never H2O, Mg2+, cm3 or 10^8. Source packs are copied from PDFs, which lose
   the small figures, so a quoted question may read "H2O": write it as H₂O.
+  A small letter with no character of its own is typed with `_` (R_f, T_H,
+  c_rms), and a power longer than a number goes in brackets after `^`
+  (e^(−λt)). ΔfH⦵, Kc, pKa, Rf and t½ are typed just like that. The page draws
+  them all small.
 - **End each main section with `key-points`**: two to four lines a student should
   take away.
 - Short sentences. One idea per sentence. Plain words.
@@ -101,6 +113,7 @@ missed the lesson could learn the topic from this note alone.
      for every equation students must apply (magnification, SA:V, moles, V = IR,
      density, speed…). `question` and `working` use {id} and {answer}; ranges
      must give sensible GCSE numbers; set `decimals` to what a mark scheme expects.
+     A value that can be 1 can't stand before a plural ("in 1 hours"): start it at 2.
    - `explorer` (self-test): "tap a part to learn its job, then test yourself".
      For named parts with functions: cell structures, the heart, the eye, the
      kidney. 3 to 12 parts, each detail one or two sentences.
@@ -141,6 +154,9 @@ missed the lesson could learn the topic from this note alone.
    note is a `trophic-web`). Use a figure wherever an exam
    paper or textbook would show that picture, with the note's own numbers and
    labels. Figures don't count toward the limit below; give a note at most two.
+   The figure tool writes `alt` for you, but for a `math-curve` it only names the
+   axes. Rewrite it so a student who can't see the picture learns what each curve
+   does and where any marked point is.
 
    Choosing: give each note **one interactive** wherever one genuinely fits,
    picking the template that matches what students are examined on (recall a

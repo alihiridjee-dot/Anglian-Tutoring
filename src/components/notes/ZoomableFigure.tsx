@@ -20,12 +20,15 @@ import { AbovePage } from "@/components/Shared";
 export function ZoomableFigure({
   label,
   naturalWidth,
+  below,
   children,
 }: {
   /** What the picture shows, for the full-size dialog's name. */
   label: string;
   /** The picture's viewBox width: drawn at this width, its labels read at full size. */
   naturalWidth: number;
+  /** Drawn under the picture at full size only, such as a graph's key. */
+  below?: ReactNode;
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
@@ -49,6 +52,7 @@ export function ZoomableFigure({
       {open && (
         <FullSize label={label} naturalWidth={naturalWidth} onClose={() => setOpen(false)}>
           {children}
+          {below}
         </FullSize>
       )}
     </>

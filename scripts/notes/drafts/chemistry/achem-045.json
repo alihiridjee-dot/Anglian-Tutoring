@@ -109,7 +109,7 @@
             },
             {
               "lead": "Fill the burette.",
-              "text": "Use the standard solution and note the reading."
+              "text": "Rinse it with the standard solution, then fill it and note the reading."
             },
             {
               "lead": "Do a rough titration.",
@@ -120,6 +120,34 @@
               "text": "Add drop by drop near the end, swirling, until you have **concordant** titres."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a colourless solution, read the bottom of the meniscus (the curved surface) at eye level, to the nearest 0.05 cm³. This burette reads **24.15 cm³**. Its scale runs downwards."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Part of a burette, reading 24.15 cm³",
+            "alt": "Part of a burette, its scale running down from 23 cm³ to 25 cm³, numbered every 1 cm³, with 10 small divisions from one numbered mark to the next, holding a liquid whose curved surface (meniscus) is shown.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "burette",
+              "unit": "cm³",
+              "min": 23,
+              "max": 25,
+              "step": 1,
+              "minor": 10,
+              "readings": [
+                24.15
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The titre is the **final reading − the initial reading**. Each reading can be out by 0.05 cm³. A more dilute standard solution gives a larger titre, so the percentage error is smaller."
         },
         {
           "type": "subheading",
@@ -209,7 +237,12 @@
             {
               "emoji": "🔝",
               "lead": "Read the top of the meniscus:",
-              "text": "the purple is too dark to see the bottom."
+              "text": "the purple is too dark to see the bottom. Take both readings this way: the titre is a difference, so it comes out the same."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "MnO₄⁻ in the flask instead:",
+              "text": "the change is the other way round, from pale pink to colourless."
             }
           ]
         },
@@ -220,7 +253,7 @@
         {
           "type": "worked",
           "items": [
-            "25.0 cm³ of Fe²⁺(aq) needs 21.40 cm³ of 0.0150 mol dm⁻³ KMnO₄",
+            "Find [Fe²⁺]: 25.0 cm³ needs 21.40 cm³ of 0.0150 mol dm⁻³ KMnO₄",
             "n(MnO₄⁻) = 0.0150 × 21.40 ÷ 1000 = 3.21 × 10⁻⁴ mol",
             "n(Fe²⁺) = 5 × 3.21 × 10⁻⁴ = 1.605 × 10⁻³ mol",
             "[Fe²⁺] = 1.605 × 10⁻³ ÷ 0.0250 = **0.0642 mol dm⁻³**"
@@ -235,8 +268,8 @@
             "variables": [
               {
                 "id": "v",
-                "min": 15,
-                "max": 28,
+                "min": 15.05,
+                "max": 27.95,
                 "step": 0.1
               }
             ],
@@ -257,12 +290,12 @@
           "type": "quick-check",
           "q": "Why is no indicator added in a manganate(VII) titration?",
           "options": [
-            "The reaction gives off a gas at the end",
-            "Purple MnO₄⁻ turns colourless until it is in excess",
-            "Fe³⁺ is bright red"
-          ],
+              "Bubbles of gas stop at the end point",
+              "The first drop in excess stays pale pink",
+              "The Fe³⁺ made turns the flask bright red"
+            ],
           "answer": 1,
-          "right": "Right. The first drop not used up leaves the flask pale pink.",
+          "right": "Right. MnO₄⁻ turns colourless until the Fe²⁺ has gone. The next drop shows.",
           "wrong": "Not quite. What colour is MnO₄⁻, and what does it become?"
         }
       ]
@@ -298,7 +331,8 @@
           "items": [
             {
               "lead": "Add excess KI.",
-              "text": "The oxidising agent turns I⁻ into I₂, giving a brown solution."
+              "text": "The oxidising agent turns I⁻ into I₂, giving a brown solution.",
+              "why": "Too little KI makes too little I₂, so the titre and your answer are too small."
             },
             {
               "lead": "Titrate with thiosulfate.",
@@ -410,15 +444,73 @@
           }
         },
         {
+          "type": "subheading",
+          "text": "Joining the two ratios"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two S₂O₃²⁻ always react with one I₂. How much I₂ forms depends on the oxidising agent, so join the two ratios."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Oxidising agent",
+            "I₂ it makes",
+            "S₂O₃²⁻ this needs"
+          ],
+          "rows": [
+            [
+              "ClO⁻",
+              "1",
+              "2"
+            ],
+            [
+              "IO₃⁻",
+              "3",
+              "6"
+            ],
+            [
+              "Cr₂O₇²⁻",
+              "3",
+              "6"
+            ],
+            [
+              "2Cu²⁺",
+              "1",
+              "2"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fe³⁺ oxidises I⁻ too. If some is in the flask, extra I₂ forms and the titre is too big."
+        },
+        {
+          "type": "equation",
+          "label": "Bleach with iodide",
+          "formula": "ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O",
+          "arrows": [
+            {
+              "point": "ClO⁻",
+              "label": "Each chlorate(I) ion…"
+            },
+            {
+              "point": "I₂",
+              "label": "…makes one I₂"
+            }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "10.0 cm³ of bleach, which contains ClO⁻, is made up to 250.0 cm³",
-            "25.0 cm³ of this, with excess KI and acid: ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O",
-            "Titre: 19.40 cm³ of 0.100 mol dm⁻³ S₂O₃²⁻, so n(S₂O₃²⁻) = 0.100 × 19.40 ÷ 1000 = 1.94 × 10⁻³ mol",
-            "n(I₂) = 1.94 × 10⁻³ ÷ 2 = 9.70 × 10⁻⁴ mol, and each I₂ came from one ClO⁻",
-            "n(ClO⁻) in 250.0 cm³ = 10 × 9.70 × 10⁻⁴ = 9.70 × 10⁻³ mol, all from the 10.0 cm³ of bleach",
-            "[ClO⁻] in the bleach = 9.70 × 10⁻³ ÷ 0.0100 = **0.970 mol dm⁻³**"
-          ]
+              "Find [ClO⁻] in bleach. 10.0 cm³ of it is made up to 250.0 cm³",
+              "25.0 cm³ of this, with excess KI and acid, needs 19.40 cm³ of 0.100 mol dm⁻³ S₂O₃²⁻",
+              "n(S₂O₃²⁻) = 0.100 × 19.40 ÷ 1000 = 1.94 × 10⁻³ mol",
+              "n(ClO⁻) = n(I₂) = 1.94 × 10⁻³ ÷ 2 = 9.70 × 10⁻⁴ mol",
+              "n(ClO⁻) in 250.0 cm³ = 10 × 9.70 × 10⁻⁴ = 9.70 × 10⁻³ mol",
+              "All of this came from 10.0 cm³ of bleach",
+              "[ClO⁻] = 9.70 × 10⁻³ ÷ 0.0100 = **0.970 mol dm⁻³**"
+            ]
         },
         {
           "type": "quick-check",
@@ -448,7 +540,7 @@
         {
           "type": "worked",
           "items": [
-            "5.80 g of impure ammonium iron(II) sulfate, (NH₄)₂Fe(SO₄)₂·6H₂O (Mᵣ 392.0), is made up to 250.0 cm³",
+            "Find the purity of 5.80 g of ammonium iron(II) sulfate, (NH₄)₂Fe(SO₄)₂·6H₂O (Mᵣ 392.0), made up to 250.0 cm³",
             "25.0 cm³ portions need a mean titre of 23.60 cm³ of 0.0120 mol dm⁻³ KMnO₄",
             "n(MnO₄⁻) = 0.0120 × 23.60 ÷ 1000 = 2.832 × 10⁻⁴ mol",
             "n(Fe²⁺) in 25.0 cm³ = 5 × 2.832 × 10⁻⁴ = 1.416 × 10⁻³ mol",
@@ -485,6 +577,38 @@
           "answer": 0,
           "right": "Right. 200.0 ÷ 25.0 = 8.",
           "wrong": "Not quite. Divide the flask volume by the portion volume."
+        },
+        {
+          "type": "subheading",
+          "text": "With a reagent in excess"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sometimes a sample is given more reagent than it needs. You titrate what is left over, then subtract to find what reacted. This is a **back titration**."
+        },
+        {
+          "type": "worked",
+          "items": [
+              "Find n(MnO₂) in an ore. It is given 1.00 × 10⁻² mol of Fe²⁺, an excess, in acid",
+              "The Fe²⁺ left over needs 22.00 cm³ of 0.0200 mol dm⁻³ MnO₄⁻",
+              "n(MnO₄⁻) = 0.0200 × 22.00 ÷ 1000 = 4.40 × 10⁻⁴ mol",
+              "n(Fe²⁺) left over = 5 × 4.40 × 10⁻⁴ = 2.20 × 10⁻³ mol",
+              "n(Fe²⁺) that reacted = 1.00 × 10⁻² − 2.20 × 10⁻³ = 7.80 × 10⁻³ mol",
+              "Mn falls from +4 to +2, so each MnO₂ reacts with 2Fe²⁺",
+              "n(MnO₂) = 7.80 × 10⁻³ ÷ 2 = **3.90 × 10⁻³ mol**"
+            ]
+        },
+        {
+          "type": "quick-check",
+          "q": "5.0 × 10⁻³ mol of Fe²⁺ is added to a sample, and 2.0 × 10⁻³ mol is left over. How much reacted?",
+          "options": [
+            "2.0 × 10⁻³ mol",
+            "3.0 × 10⁻³ mol",
+            "7.0 × 10⁻³ mol"
+          ],
+          "answer": 1,
+          "right": "Right. What reacted is what you added minus what was left.",
+          "wrong": "Not quite. Some of what you added was not used. Take that away."
         }
       ]
     },
@@ -500,14 +624,36 @@
           "text": "You may meet a reaction you haven't learned. The ratio still comes from the electrons: each oxidising agent takes as many as the reducing agent gives."
         },
         {
+          "type": "equation",
+          "label": "Bromate(V) is reduced",
+          "formula": "BrO₃⁻ + 6H⁺ + 6e⁻ → Br⁻ + 3H₂O",
+          "arrows": [
+            {
+              "point": "6e⁻",
+              "label": "Takes six electrons"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Iron(II) is oxidised",
+          "formula": "Fe²⁺ → Fe³⁺ + e⁻",
+          "arrows": [
+            {
+              "point": "e⁻",
+              "label": "Gives one electron"
+            }
+          ]
+        },
+        {
           "type": "worked",
           "items": [
-            "Bromate(V) oxidises Fe²⁺: BrO₃⁻ + 6H⁺ + 6e⁻ → Br⁻ + 3H₂O, and Fe²⁺ → Fe³⁺ + e⁻",
-            "One BrO₃⁻ takes 6e⁻ and each Fe²⁺ gives 1e⁻, so the ratio is **1 : 6**",
-            "25.0 cm³ of Fe²⁺(aq) needs 20.80 cm³ of 0.0175 mol dm⁻³ KBrO₃: n(BrO₃⁻) = 0.0175 × 20.80 ÷ 1000 = 3.64 × 10⁻⁴ mol",
-            "n(Fe²⁺) = 6 × 3.64 × 10⁻⁴ = 2.184 × 10⁻³ mol",
-            "[Fe²⁺] = 2.184 × 10⁻³ ÷ 0.0250 = **0.0874 mol dm⁻³**"
-          ]
+              "Find [Fe²⁺]: 25.0 cm³ needs 20.80 cm³ of 0.0175 mol dm⁻³ KBrO₃",
+              "One BrO₃⁻ takes 6e⁻ and each Fe²⁺ gives 1e⁻, so the ratio is **1 : 6**",
+              "n(BrO₃⁻) = 0.0175 × 20.80 ÷ 1000 = 3.64 × 10⁻⁴ mol",
+              "n(Fe²⁺) = 6 × 3.64 × 10⁻⁴ = 2.184 × 10⁻³ mol",
+              "[Fe²⁺] = 2.184 × 10⁻³ ÷ 0.0250 = **0.0874 mol dm⁻³**"
+            ]
         },
         {
           "type": "subheading",
@@ -518,19 +664,19 @@
           "items": [
             {
               "lead": "Find the moles of each reactant.",
-              "text": "From the volumes and concentrations."
+              "text": "Use the volumes and concentrations."
             },
             {
               "lead": "Find the electrons the known one takes.",
-              "text": "Moles × electrons in its half-equation."
+              "text": "Multiply its moles by the electrons in its half-equation."
             },
             {
               "lead": "Share them out.",
-              "text": "Divide by the moles of the other reactant to get the change per ion."
+              "text": "Divide by the moles of the other reactant. This is the change for one ion."
             },
             {
               "lead": "Add the change.",
-              "text": "Start oxidation number + electrons lost per ion (or − electrons gained) = the new one."
+              "text": "Electrons lost raise the oxidation number. Electrons gained lower it."
             }
           ]
         },
@@ -690,61 +836,71 @@
               "text": "Manganate(VII) and ethanedioate"
             },
             {
-              "type": "rows",
-              "items": [
+              "type": "equation",
+              "label": "Manganate(VII) with ethanedioate",
+              "formula": "2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O",
+              "arrows": [
                 {
-                  "emoji": "⚖️",
-                  "lead": "Equation:",
-                  "text": "2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O, a ratio of **2 : 5**."
+                  "point": "2MnO₄⁻",
+                  "label": "Two manganate(VII)"
                 },
                 {
-                  "emoji": "🔥",
-                  "lead": "Warm to about 60 °C:",
-                  "text": "the reaction is slow at first. The Mn²⁺ it makes then catalyses it."
+                  "point": "5C₂O₄²⁻",
+                  "label": "Five ethanedioate"
                 }
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Warm the flask to about **60 °C**, because the reaction is slow at first. The Mn²⁺ it makes then catalyses it."
+            },
+            {
               "type": "worked",
               "items": [
-                "0.335 g of sodium ethanedioate, Na₂C₂O₄ (Mᵣ 134.0), is used to standardise a KMnO₄ solution",
-                "n(C₂O₄²⁻) = 0.335 ÷ 134.0 = 0.00250 mol",
-                "n(MnO₄⁻) = 2.50 × 10⁻³ × 2 ÷ 5 = 1.00 × 10⁻³ mol",
-                "The titre is 24.10 cm³, so [MnO₄⁻] = 1.00 × 10⁻³ ÷ 0.02410 = **0.0415 mol dm⁻³**"
-              ]
+                  "Find [MnO₄⁻]: 0.335 g of sodium ethanedioate, Na₂C₂O₄ (Mᵣ 134.0), needs a titre of 24.10 cm³",
+                  "n(C₂O₄²⁻) = 0.335 ÷ 134.0 = 0.00250 mol",
+                  "The ratio is **2 : 5**, so n(MnO₄⁻) = 0.00250 × 2 ÷ 5 = 0.00100 mol",
+                  "[MnO₄⁻] = 0.00100 ÷ 0.02410 = **0.0415 mol dm⁻³**"
+                ]
             },
             {
               "type": "subheading",
               "text": "Copper(II) and iodide"
             },
             {
-              "type": "rows",
-              "items": [
+              "type": "equation",
+              "label": "Copper(II) with iodide",
+              "formula": "2Cu²⁺ + 4I⁻ → 2CuI + I₂",
+              "arrows": [
                 {
-                  "emoji": "🟫",
-                  "lead": "Equation:",
-                  "text": "2Cu²⁺ + 4I⁻ → 2CuI + I₂. Cu²⁺ is reduced to copper(I)."
+                  "point": "2Cu²⁺",
+                  "label": "Blue solution"
                 },
                 {
-                  "emoji": "👀",
-                  "lead": "What you see:",
-                  "text": "a **white precipitate** of CuI in a brown iodine solution."
+                  "point": "2CuI",
+                  "label": "White precipitate"
                 },
                 {
-                  "emoji": "🔗",
-                  "lead": "The ratio:",
-                  "text": "2Cu²⁺ give 1 I₂, which takes 2S₂O₃²⁻. So **moles of Cu²⁺ = moles of S₂O₃²⁻**."
+                  "point": "I₂",
+                  "label": "Brown in solution"
                 }
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Cu²⁺ is reduced to copper(I). Two Cu²⁺ make one I₂, and one I₂ takes two S₂O₃²⁻. So **moles of Cu²⁺ = moles of S₂O₃²⁻**."
+            },
+            {
               "type": "worked",
               "items": [
-                "0.680 g of brass is dissolved and made up to 250.0 cm³. 25.0 cm³ with excess KI needs 17.30 cm³ of 0.0400 mol dm⁻³ S₂O₃²⁻",
-                "n(S₂O₃²⁻) = 0.0400 × 17.30 ÷ 1000 = 6.92 × 10⁻⁴ mol = n(Cu²⁺) in 25.0 cm³",
-                "n(Cu²⁺) in 250.0 cm³ = 6.92 × 10⁻³ mol, so mass of Cu = 6.92 × 10⁻³ × 63.5 = 0.4394 g",
-                "Copper in the brass = 0.4394 ÷ 0.680 × 100 = **64.6%**"
-              ]
+                  "Find the % of copper in 0.680 g of brass, dissolved and made up to 250.0 cm³",
+                  "25.0 cm³ of this, with excess KI, needs 17.30 cm³ of 0.0400 mol dm⁻³ S₂O₃²⁻",
+                  "n(S₂O₃²⁻) = 0.0400 × 17.30 ÷ 1000 = 6.92 × 10⁻⁴ mol",
+                  "n(Cu²⁺) in 25.0 cm³ is the same, 6.92 × 10⁻⁴ mol",
+                  "n(Cu²⁺) in 250.0 cm³ = 10 × 6.92 × 10⁻⁴ = 6.92 × 10⁻³ mol",
+                  "Mass of Cu = 6.92 × 10⁻³ × 63.5 = 0.4394 g",
+                  "Copper in the brass = 0.4394 ÷ 0.680 × 100 = **64.6%**"
+                ]
             },
             {
               "type": "quick-check",
@@ -781,6 +937,6 @@
       "6ee1d055-f0e7-47de-beaf-de46875a78e4"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

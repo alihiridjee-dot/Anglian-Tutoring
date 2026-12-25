@@ -17,7 +17,7 @@
           "type": "analogy",
           "text": "Think of a postal address. A country holds many towns, a town holds many streets, and a street holds many houses. Each step down is a smaller group, until you reach one house.",
           "map": [
-            { "emoji": "🌍", "lead": "The country:", "text": "the biggest group, with huge numbers of very different organisms." },
+            { "emoji": "🌍", "lead": "The country:", "text": "a huge group of very different organisms, such as a **kingdom**." },
             { "emoji": "🏘️", "lead": "The street:", "text": "a small group of close relatives, called a **genus**." },
             { "emoji": "🏠", "lead": "One house:", "text": "one kind of organism, a **species**." }
           ]
@@ -27,9 +27,9 @@
           "type": "definitions",
           "items": [
             { "term": "Classification", "meaning": "Sorting living things into groups by the features they share." },
-            { "term": "Species", "meaning": "A group of organisms that can reproduce to produce **fertile offspring**." },
+            { "term": "Species", "meaning": "A group of organisms that can reproduce to produce **fertile offspring**: young that can have young of their own." },
             { "term": "Genus", "meaning": "A group of closely related species." },
-            { "term": "Common ancestor", "meaning": "An organism that two or more later species both evolved from." }
+            { "term": "Common ancestor", "meaning": "An older species that two or more later species evolved from." }
           ]
         },
         {
@@ -68,8 +68,8 @@
           "columns": ["Common name", "Scientific name", "Genus"],
           "rows": [
             ["Grey wolf", "Canis lupus", "Canis"],
-            ["Coyote", "Canis latrans", "Canis"],
-            ["Red squirrel", "Sciurus vulgaris", "Sciurus"]
+            ["Lion", "Panthera leo", "Panthera"],
+            ["Tiger", "Panthera tigris", "Panthera"]
           ]
         },
         {
@@ -81,7 +81,7 @@
         },
         {
           "type": "quick-check",
-          "q": "The grey wolf is Canis lupus and the coyote is Canis latrans. What does the shared first word tell you?",
+          "q": "The lion is Panthera leo and the tiger is Panthera tigris. What does the shared first word tell you?",
           "options": ["They are in the same genus, so they are closely related", "They are the same species", "They can always breed to give fertile young"],
           "answer": 0,
           "right": "Right. Same genus, different species: close relatives, but two kinds of animal.",
@@ -98,30 +98,17 @@
           "text": "This stop covers why classification changed. Linnaeus could only sort organisms by what they looked like. Better tools showed scientists much more."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "Four stops: sorting by appearance, then better microscopes, then chemical and biochemical analysis, then DNA analysis leading to three domains.",
-            "stops": [
-              { "emoji": "👀", "label": "Appearance", "word": "Linnaeus" },
-              { "emoji": "🔬", "label": "Microscopes", "word": "Inside cells" },
-              { "emoji": "🧪", "label": "Chemistry", "word": "Biochemistry" },
-              { "emoji": "🧬", "label": "DNA", "word": "Three domains" }
-            ]
-          }
-        },
-        {
           "type": "rows",
           "items": [
-            { "emoji": "🔬", "lead": "Microscopes:", "text": "light and **electron microscopes** show internal and cell structures, such as organelles." },
-            { "emoji": "🧪", "lead": "Chemical analysis:", "text": "scientists compare the chemicals in cells and the **biochemical processes** they carry out." },
+            { "emoji": "🔬", "lead": "Microscopes:", "text": "light and **electron microscopes** show internal structures, down to the organelles inside a cell." },
+            { "emoji": "🧪", "lead": "Chemical analysis:", "text": "scientists compare the chemicals in cells, and the **biochemical processes** (reactions) that happen there." },
             { "emoji": "🧬", "lead": "Genetic analysis:", "text": "scientists compare **DNA** and genes from different organisms." }
           ]
         },
         { "type": "subheading", "text": "The five kingdoms" },
         {
           "type": "paragraph",
-          "text": "For a long time all living things were sorted into five **kingdoms**: animals, plants, fungi, protists (single-celled organisms with a nucleus) and prokaryotes (bacteria)."
+          "text": "For a long time all living things were sorted into five kingdoms: animals, plants, fungi, protists and prokaryotes. **Protists** are mostly single cells with a nucleus. **Prokaryotes** are bacteria: single cells with no nucleus, so their DNA is in the cytoplasm."
         },
         { "type": "subheading", "text": "The three domains" },
         {
@@ -133,8 +120,39 @@
           "items": [
             { "emoji": "🌋", "lead": "Archaea:", "text": "primitive bacteria, usually living in **extreme environments** such as hot springs or very salty water." },
             { "emoji": "🦠", "lead": "Bacteria:", "text": "the **true bacteria**." },
-            { "emoji": "🌳", "lead": "Eukaryota:", "text": "organisms whose cells have a **nucleus**: protists, fungi, plants and animals." }
+            { "emoji": "🌳", "lead": "Eukaryota:", "text": "organisms whose cells have a **nucleus**: protists, fungi, plants and animals. Also called Eukarya." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The picture works like a family tree. Follow two lines back from their names: the sooner they meet, the closer the relatives. Archaea and Eukaryota meet first, so they are closer to each other than to Bacteria."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How the three domains are related",
+            "alt": "A tree of the three domains, starting from one common ancestor. Bacteria branch off first. Archaea and Eukaryota branch from a later point.",
+            "brief": {
+              "kind": "evolutionary-tree",
+              "tree": {
+                "branches": [
+                  "Bacteria",
+                  {
+                    "branches": [
+                      "Archaea",
+                      "Eukaryota"
+                    ],
+                    "mya": null,
+                    "letter": ""
+                  }
+                ],
+                "mya": null,
+                "letter": ""
+              },
+              "axis": null
+            }
+          }
         },
         {
           "type": "diagram",
@@ -172,7 +190,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers how scientists show and measure how closely organisms are related. Classification today aims to group organisms by their **evolutionary relationships**: by who shares a common ancestor with whom."
+          "text": "This stop covers how scientists show and measure how closely organisms are related. Classification today aims to group organisms by their **evolutionary relationships**: by how recently they shared a common ancestor."
         },
         {
           "type": "paragraph",
@@ -245,9 +263,10 @@
             { "emoji": "↔️", "lead": "More differences:", "text": "only a **distant** common ancestor, so less closely related." }
           ]
         },
+        { "type": "paragraph", "text": "Here is the same part of one gene in four made-up species." },
         {
           "type": "table",
-          "columns": ["Species", "Part of the same gene"],
+          "columns": ["Species", "Bases"],
           "rows": [
             ["W", "A T G C C T A G G A"],
             ["X", "A T G C A T A G G A"],
@@ -261,7 +280,7 @@
           "options": ["Z", "X", "Y"],
           "answer": 1,
           "right": "Right. X differs from W at just one base, the fifth. Y differs at three and Z at six.",
-          "wrong": "Not quite. Count the places where each sequence differs from P. Fewest differences means closest."
+          "wrong": "Not quite. Count the places where each sequence differs from W. Fewest differences means closest."
         },
         {
           "type": "tip",
@@ -272,7 +291,7 @@
   ],
   "checks": [
     {
-      "q": "Give two reasons scientists use a scientific name such as Sciurus vulgaris rather than a common name.",
+      "q": "Give two reasons scientists use a scientific name such as Canis lupus rather than a common name.",
       "a": "The binomial system is internationally agreed, so the name is the same in every language. Common names vary from place to place, and one common name can be used for more than one species.",
       "marks": 2,
       "points": [
@@ -355,6 +374,7 @@
               "type": "table",
               "columns": ["Group", "Grey wolf"],
               "rows": [
+                ["Domain", "Eukaryota"],
                 ["Kingdom", "Animalia"],
                 ["Phylum", "Chordata"],
                 ["Class", "Mammalia"],
@@ -422,6 +442,56 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Take a bat. Sort by wings, and it goes with pigeons. Sort by ancestors, and it goes with mice, because bats and mice are both mammals."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Two ways to sort a bat",
+                "alt": "A flow diagram with two paths from a bat. An artificial system sorts it by its wings, so it goes with pigeons. A natural system sorts it by its ancestors, so it goes with mice.",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "a bat"
+                    ],
+                    [
+                      "artificial: by wings",
+                      "natural: by ancestors"
+                    ],
+                    [
+                      "goes with pigeons",
+                      "goes with mice"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "a bat",
+                      "to": "artificial: by wings",
+                      "letter": ""
+                    },
+                    {
+                      "from": "a bat",
+                      "to": "natural: by ancestors",
+                      "letter": ""
+                    },
+                    {
+                      "from": "artificial: by wings",
+                      "to": "goes with pigeons",
+                      "letter": ""
+                    },
+                    {
+                      "from": "natural: by ancestors",
+                      "to": "goes with mice",
+                      "letter": ""
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "definitions",
               "items": [
                 { "term": "Phylogenetics", "meaning": "Working out the evolutionary relationships between organisms." },
@@ -464,7 +534,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "42d420e3-b9e1-4307-88d1-1e65d257e6f1",
       "ce82ece4-5f33-42d5-9cde-1c02f52088e2",

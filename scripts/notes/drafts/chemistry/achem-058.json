@@ -146,22 +146,34 @@
             {
               "emoji": "🥛",
               "lead": "Confirm it:",
-              "text": "bubble the gas through limewater, which turns milky: Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)."
+              "text": "bubble the gas through limewater, which turns milky."
             },
             {
               "emoji": "➗",
               "lead": "Hydrogencarbonate:",
-              "text": "fizzes too, needing one H⁺ per ion: HCO₃⁻(aq) + H⁺(aq) → H₂O(l) + CO₂(g)."
+              "text": "fizzes too, needing one H⁺ per ion, not two."
             }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Limewater turning milky",
+          "formula": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+          "arrows": [{ "point": "CaCO₃(s)", "label": "The milky solid" }]
+        },
+        {
+          "type": "equation",
+          "label": "Hydrogencarbonate with acid",
+          "formula": "HCO₃⁻(aq) + H⁺(aq) → H₂O(l) + CO₂(g)",
+          "arrows": [{ "point": "H⁺(aq)", "label": "One per ion" }]
         },
         {
           "type": "quick-check",
           "q": "What makes limewater turn milky in this test?",
           "options": [
-            "Solid calcium carbonate forming",
-            "Calcium hydroxide dissolving",
-            "Hydrogen gas"
+            "Calcium carbonate forming",
+            "Calcium hydroxide forming",
+            "Hydrogen gas forming"
           ],
           "answer": 0,
           "right": "Right. CO₂ reacts with Ca(OH)₂ to give insoluble CaCO₃.",
@@ -220,7 +232,7 @@
           "q": "Why must you never acidify the sulfate test with sulfuric acid?",
           "options": [
             "It adds sulfate ions itself",
-            "It reacts with barium ions to give a gas",
+            "It gives a gas with barium",
             "It is too weak an acid"
           ],
           "answer": 0,
@@ -386,7 +398,7 @@
           "options": [
             "That a halide is present",
             "That carbonate is present",
-            "Nothing: no precipitate forms"
+            "That no halide is present"
           ],
           "answer": 0,
           "right": "Right. Silver sulfate can precipitate and look like a silver halide.",
@@ -403,24 +415,21 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The ammonium ion is the cation every course tests. Hydroxide ions take a proton from it and release ammonia gas."
+          "text": "This is the test for a cation, the ammonium ion. Hydroxide ions take a proton from it and release ammonia gas."
         },
         {
           "type": "steps",
           "items": [
+            { "lead": "Add alkali", "text": "Add sodium hydroxide solution to the sample." },
             {
-              "lead": "Add",
-              "text": "sodium hydroxide solution to the sample."
-            },
-            {
-              "lead": "Warm",
-              "text": "the mixture gently.",
+              "lead": "Warm it gently",
+              "text": "Stand the tube in a water bath.",
               "why": "Ammonia is very soluble; warming drives the gas out."
             },
             {
-              "lead": "Test",
-              "text": "hold damp red litmus paper at the mouth of the tube. It turns **blue**.",
-              "why": "The gas must dissolve in the water on the paper to make OH⁻ ions."
+              "lead": "Test the gas",
+              "text": "Hold damp red litmus paper at the mouth of the tube, without touching it. It turns **blue**.",
+              "why": "The gas must dissolve in the water on the paper to make OH⁻ ions. The alkali in the tube would turn it blue too."
             }
           ]
         },
@@ -438,6 +447,28 @@
         {
           "type": "tip",
           "text": "Call the gas **ammonia**, NH₃. One mark scheme gives no mark for calling the gas \"ammonium\"."
+        },
+        { "type": "subheading", "text": "Planning a full analysis" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Split the sample",
+              "text": "Put some of the solution into two tubes, one for the cation tests and one for the anion tests."
+            },
+            {
+              "lead": "Test for cations",
+              "text": "Add sodium hydroxide solution to one tube. Note any precipitate, then warm it and test for ammonia."
+            },
+            {
+              "lead": "Test for anions",
+              "text": "In the other tube, test for carbonate, then sulfate, then halide."
+            },
+            {
+              "lead": "Say what each result proves",
+              "text": "Link every observation to one ion, and give its ionic equation."
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -662,12 +693,7 @@
             },
             {
               "type": "table",
-              "columns": [
-                "Ion",
-                "A little NaOH(aq) or NH₃(aq)",
-                "Excess NaOH(aq)",
-                "Excess NH₃(aq)"
-              ],
+              "columns": ["Ion", "A few drops", "Excess NaOH", "Excess NH₃"],
               "rows": [
                 [
                   "Cu²⁺",
@@ -702,39 +728,41 @@
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "A few drops of NH₃(aq) give the same precipitates as NaOH(aq), because ammonia solution contains OH⁻ ions.",
-                "Each precipitate is a hydroxide: Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s), Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s), Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s), Cr³⁺(aq) + 3OH⁻(aq) → Cr(OH)₃(s). Mn²⁺ is like Fe²⁺.",
-                "Cr(OH)₃ dissolves in excess hydroxide: Cr(OH)₃(s) + 3OH⁻(aq) → [Cr(OH)₆]³⁻(aq).",
-                "Excess ammonia forms ammine complexes: Cu(OH)₂(s) + 4NH₃(aq) + 2H₂O(l) → [Cu(NH₃)₄(H₂O)₂]²⁺(aq) + 2OH⁻(aq), deep blue, and Cr(OH)₃(s) + 6NH₃(aq) → [Cr(NH₃)₆]³⁺(aq) + 3OH⁻(aq), purple.",
-                "Fe²⁺ and Mn²⁺ hydroxides are oxidised by air, so they darken on standing."
+              "type": "paragraph",
+              "text": "Ammonia solution contains OH⁻ ions, so a few drops give the same precipitates as sodium hydroxide. Each one is a hydroxide."
+            },
+            {
+              "type": "table",
+              "columns": ["Equation", "Precipitate"],
+              "rows": [
+                ["Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s)", "Pale blue"],
+                ["Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s)", "Green"],
+                ["Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s)", "Orange-brown"],
+                ["Mn²⁺(aq) + 2OH⁻(aq) → Mn(OH)₂(s)", "Light brown"],
+                ["Cr³⁺(aq) + 3OH⁻(aq) → Cr(OH)₃(s)", "Grey-green"]
               ]
             },
             {
-              "type": "subheading",
-              "text": "Planning an analysis"
+              "type": "paragraph",
+              "text": "Chromium(III) hydroxide dissolves in an excess of either, and copper(II) hydroxide only in excess ammonia. Each time, a soluble complex ion forms. The other three don't dissolve. But air oxidises Fe(OH)₂ and Mn(OH)₂, so they change colour on standing."
             },
             {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Split",
-                  "text": "the solution into portions, so each test starts fresh."
-                },
-                {
-                  "lead": "Cations",
-                  "text": "add NaOH(aq) to one portion: note any precipitate, then warm and test for ammonia."
-                },
-                {
-                  "lead": "Anions",
-                  "text": "on another portion, run carbonate, sulfate, halide in order."
-                },
-                {
-                  "lead": "Explain",
-                  "text": "each observation, with its ionic equation, and say which ion it proves."
-                }
-              ]
+              "type": "equation",
+              "label": "Chromium(III) in excess NaOH",
+              "formula": "Cr(OH)₃(s) + 3OH⁻(aq) → [Cr(OH)₆]³⁻(aq)",
+              "arrows": [{ "point": "[Cr(OH)₆]³⁻(aq)", "label": "Dark green solution" }]
+            },
+            {
+              "type": "equation",
+              "label": "Copper(II) in excess ammonia",
+              "formula": "Cu(OH)₂(s) + 4NH₃(aq) + 2H₂O(l) → [Cu(NH₃)₄(H₂O)₂]²⁺(aq) + 2OH⁻(aq)",
+              "arrows": [{ "point": "[Cu(NH₃)₄(H₂O)₂]²⁺(aq)", "label": "Deep blue solution" }]
+            },
+            {
+              "type": "equation",
+              "label": "Chromium(III) in excess ammonia",
+              "formula": "Cr(OH)₃(s) + 6NH₃(aq) → [Cr(NH₃)₆]³⁺(aq) + 3OH⁻(aq)",
+              "arrows": [{ "point": "[Cr(NH₃)₆]³⁺(aq)", "label": "Purple solution" }]
             },
             {
               "type": "quick-check",
@@ -901,6 +929,6 @@
       "5290ef93-bb8b-411c-a9a3-725a8c50b9ec"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-25"
   }
 }

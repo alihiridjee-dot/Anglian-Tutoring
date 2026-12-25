@@ -17,7 +17,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Amplitude and wavelength",
+            "title": "Amplitude (A) and wavelength (W)",
             "alt": "A transverse wave drawn across its rest position. Arrow A, the amplitude, runs from the rest position up to a crest. Arrow W, the wavelength, runs from one crest to the next crest.",
             "brief": {
               "kind": "wave",
@@ -36,8 +36,8 @@
             { "term": "Wavelength (λ)", "meaning": "The distance from a point on one wave to the **same point on the next wave**, such as crest to crest." },
             { "term": "Frequency (f)", "meaning": "The number of waves passing a point **each second**. Measured in hertz (Hz)." },
             { "term": "Period (T)", "meaning": "The time for **one whole wave** to pass a point. Measured in seconds (s)." },
-            { "term": "Wave speed (v)", "meaning": "How fast the energy is transferred, or the wave moves, through the medium." },
-            { "term": "Crest and trough", "meaning": "The highest and lowest points of a transverse wave." },
+            { "term": "Wave speed (v)", "meaning": "How fast the energy is transferred, or the wave moves, through the medium. Also called wave velocity." },
+            { "term": "Crest (peak) and trough", "meaning": "The highest and lowest points of a transverse wave." },
             { "term": "Wavefront", "meaning": "A line joining points on a wave that are at the same stage, such as along one crest." }
           ]
         },
@@ -46,10 +46,36 @@
           "text": "Look down on ripples from above and each crest is a line: a **wavefront**. The gap between two neighbouring wavefronts is one wavelength."
         },
         {
+          "type": "paragraph",
+          "text": "A longitudinal wave, such as sound, has no crests. Its wavelength runs from the centre of one **compression** (C), where the particles are squashed together, to the centre of the next. The spread-out parts in between are **rarefactions**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Wavelength (W) of a longitudinal wave",
+            "alt": "A row of 31 vertical lines, like the coils of a stretched spring, bunched close together in some places and spread apart in others. An arrow above the lines points down at them, labelled C. A double-headed arrow under the lines, labelled W, spans part of the row.",
+            "brief": {
+              "kind": "longitudinal-wave",
+              "arrows": [
+                {
+                  "shows": "compression",
+                  "letter": "C"
+                },
+                {
+                  "shows": "wavelength",
+                  "letter": "W"
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "mistakes",
           "items": [
             { "wrong": "Amplitude measured from trough to crest", "right": "Measure from the rest position to a crest: half of that" },
-            { "wrong": "Wavelength measured crest to trough", "right": "Crest to trough is half a wavelength; go crest to crest" }
+            { "wrong": "Wavelength measured crest to trough", "right": "Crest to trough is half a wavelength; go crest to crest" },
+            { "wrong": "Wavelength measured compression to rarefaction", "right": "That is half a wavelength too; go compression to compression" }
           ]
         },
         {
@@ -84,8 +110,20 @@
           "type": "rows",
           "items": [
             { "emoji": "1️⃣", "lead": "1 Hz", "text": "means one wave every second." },
-            { "emoji": "🔄", "lead": "High frequency,", "text": "short period: the waves come close together in time." },
-            { "emoji": "📏", "lead": "Units first:", "text": "1 kHz = 1000 Hz, 1 MHz = 1 000 000 Hz, 1 GHz = 1 000 000 000 Hz. 1 ms = 0.001 s." }
+            { "emoji": "🔄", "lead": "High frequency,", "text": "short period: the waves come close together in time." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Frequencies often come in kilohertz (kHz), megahertz (MHz) or gigahertz (GHz), and times in milliseconds (ms). Change them to Hz and seconds before you use either equation."
+        },
+        {
+          "type": "list",
+          "items": [
+            "1 kHz = 1000 Hz",
+            "1 MHz = 1 000 000 Hz",
+            "1 GHz = 1 000 000 000 Hz",
+            "1 ms = 0.001 s"
           ]
         },
         {
@@ -101,7 +139,7 @@
         { "type": "subheading", "text": "Reading a period from a trace" },
         {
           "type": "paragraph",
-          "text": "A microphone and an oscilloscope can show how one point on a sound wave moves over time. On this kind of graph, one whole wave along the time axis is the period."
+          "text": "A microphone and an oscilloscope can show how one point on a sound wave moves over time. On this kind of graph, one whole wave along the time axis is the period, not the wavelength."
         },
         {
           "type": "diagram",
@@ -170,9 +208,38 @@
         { "type": "equation", "label": "Wavelength", "formula": "λ = v ÷ f" },
         { "type": "equation", "label": "Frequency", "formula": "f = v ÷ λ" },
         {
+          "type": "paragraph",
+          "text": "The graph shows waves on the sea at one moment. Distance is along the bottom, so one whole wave is the **wavelength**: 16 m. The amplitude is 0.5 m."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Waves on the sea at one moment",
+            "alt": "A graph of displacement in m from −1 to 1 against distance in m from 0 to 32: a wave that starts at 0 and rises first.",
+            "brief": {
+              "kind": "wave",
+              "x": {
+                "title": "distance in m",
+                "min": 0,
+                "max": 32,
+                "step": 4
+              },
+              "y": {
+                "title": "displacement in m",
+                "min": -1,
+                "max": 1,
+                "step": 0.5
+              },
+              "amplitude": 0.5,
+              "wavelength": 16
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
-            "Sea waves reach a harbour wall with a frequency of **0.4 Hz** and a wavelength of **16 m**. Calculate their speed.",
+            "These sea waves have a frequency of **0.4 Hz** and a wavelength of **16 m**. Calculate their speed.",
             "v = f × λ",
             "v = 0.4 × 16",
             "v = **6.4 m/s**"
@@ -190,21 +257,30 @@
         { "type": "subheading", "text": "Big and small numbers" },
         {
           "type": "paragraph",
-          "text": "All electromagnetic waves travel at 3.0 × 10⁸ m/s in a vacuum. Their frequencies are often in kHz, MHz or GHz, so change them to Hz first."
+          "text": "All electromagnetic waves, such as light and radio waves, travel at 3.0 × 10⁸ m/s in a vacuum and at almost the same speed in air. Their frequencies are often in kHz, MHz or GHz, so change them to Hz first."
         },
         {
           "type": "worked",
           "items": [
             "A radio station broadcasts at **375 kHz**. Calculate the wavelength.",
-            "f = 375 kHz = 375 000 Hz = 3.75 × 10⁵ Hz",
+            "f = 375 kHz = 375 000 Hz",
+            "f = 3.75 × 10⁵ Hz",
             "λ = v ÷ f",
-            "λ = 3.0 × 10⁸ ÷ 3.75 × 10⁵",
+            "λ = 3.0 × 10⁸ ÷ (3.75 × 10⁵)",
             "λ = **800 m**"
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Light has a tiny wavelength, often given in smaller units. Change it to metres first."
+        },
+        {
+          "type": "list",
+          "items": ["1 μm (micrometre) = 1 × 10⁻⁶ m", "1 nm (nanometre) = 1 × 10⁻⁹ m"]
+        },
+        {
           "type": "tip",
-          "text": "Write any unit change on its own line, such as 4.0 cm = 0.040 m. Mark schemes often give it a mark of its own, and the later marks can still be earned if it goes wrong."
+          "text": "Give any unit change a line of its own, for example 4.0 cm = 0.040 m. Mark schemes often give it a mark of its own, and the later marks can still be earned if it goes wrong."
         },
         {
           "type": "diagram",
@@ -222,7 +298,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Try the slider. These ripples always travel at 0.18 m/s. Watch what happens to the wavelength as you change the frequency."
+          "text": "Try the slider. These ripples always travel at 0.18 m/s, which is 18 cm each second. Watch what happens to the wavelength as you change the frequency."
         },
         {
           "type": "diagram",
@@ -231,7 +307,7 @@
             "alt": "Change the frequency and amplitude of ripples travelling at 0.18 m/s and see the wavelength and period change.",
             "inputs": [
               { "id": "f", "label": "Frequency", "unit": "Hz", "min": 3, "max": 10, "step": 1, "value": 6 },
-              { "id": "A", "label": "Amplitude", "unit": "cm", "min": 1, "max": 4, "step": 0.5, "value": 2 }
+              { "id": "A", "label": "Amplitude", "unit": "mm", "min": 1, "max": 4, "step": 0.5, "value": 2 }
             ],
             "outputs": [
               { "label": "Wavelength", "unit": "cm", "formula": "18 / f", "decimals": 1 },
@@ -276,7 +352,7 @@
         },
         {
           "type": "paragraph",
-          "text": "An echo goes to the object and back. So the distance the sound travels is twice the distance to the object."
+          "text": "An echo is sound that has bounced back off an object. It goes there and back, so the distance it travels is twice the distance to the object."
         },
         {
           "type": "worked",
@@ -284,12 +360,12 @@
             "A walker shouts towards a cliff and hears the echo **1.5 s** later. Sound travels at **340 m/s**. How far away is the cliff?",
             "x = v × t",
             "x = 340 × 1.5 = 510 m (there and back)",
-            "Distance to the cliff = 510 ÷ 2 = **255 m**"
+            "To the cliff: 510 ÷ 2 = **255 m**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "The wave speed practical note shows how to measure the speed of ripples and of sound in the lab."
+          "text": "This is also how a wave's speed is measured. Time it over a long distance, repeat the timing, and take a mean."
         },
         {
           "type": "quick-check",
@@ -316,7 +392,7 @@
       "points": ["T = 1 ÷ 200", "**0.005 s**"]
     },
     {
-      "q": "Swell waves cross the open sea at 12 m/s. A new crest passes a buoy every 8.0 s. Calculate the wavelength of the swell.",
+      "q": "Waves cross the open sea at 12 m/s. A new crest passes a buoy every 8.0 s. Calculate the wavelength of the waves.",
       "a": "f = 1 ÷ 8.0 = 0.125 Hz. λ = v ÷ f = 12 ÷ 0.125 = 96 m.",
       "marks": 3,
       "points": ["f = 1 ÷ T = 0.125 Hz, or λ = v × T", "λ = 12 ÷ 0.125, or 12 × 8.0", "**96 m**"]
@@ -331,7 +407,7 @@
       "q": "A student makes a wave on a slinky, then shakes it with a bigger amplitude at the same frequency. State what happens to the wavelength, and explain why.",
       "a": "The wavelength stays the same. The speed and frequency are unchanged, and λ = v ÷ f, so amplitude has no effect on it.",
       "marks": 2,
-      "points": ["Wavelength **stays the same**", "v and f are unchanged, so λ = v ÷ f is unchanged"]
+      "points": ["Wavelength **stays the same**", "The speed and the frequency are unchanged, so the wavelength is too"]
     }
   ],
   "boards": {
@@ -350,7 +426,7 @@
         "answer_points": [
           "320 MHz = 3.2 × 10⁸ Hz",
           "3.0 × 10⁸ = 3.2 × 10⁸ × λ",
-          "λ = 3.0 × 10⁸ ÷ 3.2 × 10⁸",
+          "λ = 3.0 × 10⁸ ÷ (3.2 × 10⁸)",
           "λ = 0.9375",
           "Unit: metres (m)"
         ],
@@ -368,8 +444,8 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🌊", "lead": "Ripples:", "text": "measure across several waves on the shadow below a ripple tank and divide to get λ. Count the waves passing a point in 10 s to get f. Then v = f × λ." },
-                { "emoji": "🔊", "lead": "Sound:", "text": "stand at least 50 m from a large wall and time a clap to its echo. The sound goes there and back, so v = 2 × distance to the wall ÷ time." },
+                { "emoji": "🌊", "lead": "Ripples:", "text": "measure across several waves on the shadow below a ripple tank, and divide by the number of waves to get λ. Count the waves that pass a point in 10 s, and divide by 10 to get f. Then v = f × λ." },
+                { "emoji": "🔊", "lead": "Sound:", "text": "stand at least 50 m from a large wall and time a clap to its echo. The sound goes there and back, so divide **twice** the distance to the wall by the time." },
                 { "emoji": "🎸", "lead": "Waves in a solid:", "text": "on a stretched string driven by a vibration generator, read f from the signal generator and measure λ with a metre rule. Then v = f × λ." }
               ]
             },
@@ -381,7 +457,7 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🎵", "lead": "(Physics only) The frequency stays the same.", "text": "It is set by the source, so it doesn't change when the sound crosses into a new material." },
+                { "emoji": "🎵", "lead": "The frequency stays the same.", "text": "It is set by the source, so it doesn't change when the sound crosses into a new material." },
                 { "emoji": "🚀", "lead": "The speed changes.", "text": "Sound is faster in a liquid than in air, and faster still in a solid." },
                 { "emoji": "📏", "lead": "So the wavelength changes too.", "text": "λ = v ÷ f, so a faster speed at the same frequency gives a longer wavelength." }
               ]
@@ -389,7 +465,7 @@
             {
               "type": "worked",
               "items": [
-                "(Physics only) An 850 Hz sound passes from air (340 m/s) into steel (5100 m/s).",
+                "An 850 Hz sound passes from air (340 m/s) into steel (5100 m/s).",
                 "In air: λ = 340 ÷ 850 = 0.4 m",
                 "In steel: λ = 5100 ÷ 850 = **6 m**"
               ]
@@ -414,14 +490,14 @@
         "question": "A radio station transmits on 97.4 MHz.\n\nTo receive the waves an aerial needs a length equal to half the wavelength of the radio waves being transmitted.\n\n**Calculate the length of the aerial needed.**\n\nThe speed of the radio waves is 3.00 × 10⁸ m/s.",
         "marks": 3,
         "think": [
-          "Find the wavelength first: λ = v ÷ f, with f in Hz.",
+          "Find the wavelength first: divide the speed by the frequency.",
           "97.4 MHz = 97.4 × 10⁶ Hz.",
           "The aerial is half of that wavelength."
         ],
         "answer_points": [
-          "λ = v ÷ f = 3.00 × 10⁸ ÷ 97.4 × 10⁶",
+          "λ = v ÷ f = 3.00 × 10⁸ ÷ (97.4 × 10⁶)",
           "λ = 3.08 m",
-          "Length of aerial = 3.08 ÷ 2 = 1.54 m"
+          "Length = 3.08 ÷ 2 = 1.54 m"
         ],
         "tip": "The halving mark is separate, so it is still earned when halving a wrong wavelength. Halving the speed instead of the wavelength scores only that one mark."
       }
@@ -440,7 +516,7 @@
         ],
         "answer_points": [
           "f = v ÷ λ",
-          "f = 3.0 × 10⁸ ÷ 5.32 × 10⁻⁷",
+          "f = 3.0 × 10⁸ ÷ (5.32 × 10⁻⁷)",
           "f = 5.639… × 10¹⁴",
           "f = 5.6 × 10¹⁴ Hz (2 significant figures)"
         ],
@@ -481,7 +557,7 @@
         ],
         "answer_points": [
           "3.0 × 10⁸ = 93 × 10⁶ × λ",
-          "λ = 3.0 × 10⁸ ÷ 93 × 10⁶",
+          "λ = 3.0 × 10⁸ ÷ (93 × 10⁶)",
           "λ = 3.2 m"
         ],
         "tip": "A power-of-ten slip from not converting MHz still scores 2 of the 3 marks."
@@ -493,7 +569,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "4d1bfc69-2378-4fc1-9976-243664fd704d",
       "bed3b232-a39e-4fd1-baa1-9ce4b6a4caf9",

@@ -3,7 +3,7 @@
   "concept_id": "iphys-012",
   "subject": "physics",
   "title": "E.m.f. and potential dividers",
-  "key_idea": "The e.m.f. of a source is the work it does moving one coulomb of charge round a complete circuit, measured in volts. Cells in series add their e.m.f.s. (Supplement) A potential divider shares the e.m.f. between components in proportion to their resistances.",
+  "key_idea": "The electromotive force (e.m.f.) of a source is the work it does moving one coulomb of charge round a complete circuit, measured in volts. Cells in series add their e.m.f.s. (Supplement) A potential divider shares the e.m.f. between components in proportion to their resistances.",
   "sections": [
     {
       "heading": "Start here",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A cell pushes charge round a circuit and gives it energy. The **e.m.f.** says how much energy each coulomb gets. A potential divider shares that energy between parts of the circuit."
+          "text": "A cell pushes charge round a circuit and gives it energy. The **e.m.f.** says how much energy each coulomb of charge gets. (Supplement) A potential divider shares that energy between parts of the circuit."
         },
         {
           "type": "analogy",
@@ -19,7 +19,7 @@
           "map": [
             { "emoji": "🚡", "lead": "The ski lift", "text": "is the cell. It gives energy to each coulomb of charge: its **e.m.f.**" },
             { "emoji": "⛷️", "lead": "The skiers", "text": "are the charges flowing round the circuit." },
-            { "emoji": "🏔️", "lead": "The slopes", "text": "are the components. The energy each takes is the **p.d.** across it." }
+            { "emoji": "🏔️", "lead": "The slopes", "text": "are the components. The energy each coulomb transfers in one is the **potential difference (p.d.)** across it." }
           ]
         },
         {
@@ -27,13 +27,13 @@
           "items": [
             { "term": "Charge (Q)", "meaning": "Measured in coulombs (C). A unit charge is one coulomb." },
             { "term": "Work done (W)", "meaning": "The energy transferred, in joules (J)." },
-            { "term": "Potential difference (p.d.)", "meaning": "The energy transferred per coulomb by a component, in volts." }
+            { "term": "Potential difference (p.d.)", "meaning": "The energy each coulomb transfers as it passes through a component, in volts." }
           ]
         },
         {
           "type": "quick-check",
           "q": "In the ski-lift picture, what stands for the e.m.f.?",
-          "options": ["The energy the lift gives each skier", "The number of skiers", "The length of the slopes"],
+          "options": ["The energy each skier gets", "The number of skiers", "The length of the slopes"],
           "answer": 0,
           "right": "Right. E.m.f. is the energy the source gives each coulomb of charge.",
           "wrong": "Not quite. The e.m.f. belongs to the cell. Which part of the picture is the cell?"
@@ -52,7 +52,7 @@
           "type": "definitions",
           "items": [
             { "term": "Electromotive force (e.m.f.)", "meaning": "The electrical work done by a source in moving a unit charge around a complete circuit." },
-            { "term": "Volt (V)", "meaning": "The unit of e.m.f. One volt is one joule per coulomb." }
+            { "term": "Volt (V)", "meaning": "The unit of e.m.f. and of p.d. One volt is one joule per coulomb (1 J/C)." }
           ]
         },
         {
@@ -72,18 +72,22 @@
         {
           "type": "worked",
           "items": [
-            "(Supplement) A 12 V battery moves **25 C** round a circuit. Find the work it does.",
-            "W = E × Q",
-            "W = 12 × 25 = **300 J**"
+            "(Supplement) A cell does **54 J** of work moving **36 C**. Find its e.m.f.",
+            "E = W ÷ Q",
+            "E = 54 ÷ 36 = **1.5 V**"
           ]
         },
         {
           "type": "worked",
           "items": [
-            "(Supplement) A cell does **54 J** of work moving **36 C**. Find its e.m.f.",
-            "E = W ÷ Q",
-            "E = 54 ÷ 36 = **1.5 V**"
+            "(Supplement) A 12 V battery moves **25 C** round a circuit. Find the work it does.",
+            "Rearrange: W = E × Q",
+            "W = 12 × 25 = **300 J**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) Given a current and a time instead of a charge? Find the charge first: multiply the current in amps by the time in **seconds**."
         },
         {
           "type": "diagram",
@@ -127,8 +131,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "➕", "lead": "All facing the same way:", "text": "**add** the e.m.f.s." },
-            { "emoji": "↩️", "lead": "One turned round:", "text": "its e.m.f. **subtracts** from the total." }
+            { "emoji": "➕", "lead": "All the same way round:", "text": "each positive end is joined to the next negative end. **Add** the e.m.f.s." },
+            { "emoji": "↩️", "lead": "One turned round:", "text": "it pushes the other way. Add up the others, then **subtract** its e.m.f." }
           ]
         },
         {
@@ -169,7 +173,7 @@
           "items": [
             { "emoji": "🔁", "lead": "Same current:", "text": "it flows through both resistors." },
             { "emoji": "🏋️", "lead": "Bigger resistor, bigger share:", "text": "the e.m.f. is split **in proportion to the resistances**." },
-            { "emoji": "🟰", "lead": "They add up:", "text": "the two p.d.s add up to the e.m.f." }
+            { "emoji": "🟰", "lead": "They add up:", "text": "the two p.d.s add up to the e.m.f. Know one? Subtract it from the e.m.f. to find the other." }
           ]
         },
         {
@@ -189,7 +193,15 @@
             "R₁ = 20 Ω and R₂ = 60 Ω are in series with a **12 V** supply. Find each p.d.",
             "R₁ / R₂ = 20 / 60, so V₁ : V₂ = 1 : 3",
             "The 12 V splits into 4 equal parts: 12 ÷ 4 = 3.0 V each",
-            "V₁ = **3.0 V** and V₂ = 3 × 3.0 = **9.0 V**. Check: 3.0 + 9.0 = 12"
+            "V₁ = **3.0 V** and V₂ = 3 × 3.0 = **9.0 V**. Check: 3.0 + 9.0 = 12 V"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Now R₁ = 30 Ω and R₂ = 50 Ω, and a voltmeter across R₂ reads **4.0 V**. Find V₁.",
+            "V₁ / V₂ = R₁ / R₂ = 30 / 50 = 0.60",
+            "V₁ = 0.60 × V₂ = 0.60 × 4.0 = **2.4 V**"
           ]
         },
         {
@@ -228,13 +240,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Supplement) This stop covers dividers whose output changes, by hand or with light or temperature."
+          "text": "(Supplement) This stop covers dividers whose shares change: by hand, with light or with temperature."
         },
         {
           "type": "rows",
           "items": [
+            { "emoji": "↔️", "lead": "Sliding contact:", "text": "it splits one long resistor into two parts, R₁ and R₂. Slide it, and one part gets longer and takes a bigger share. The p.d. across a part can be anything from 0 V to the full e.m.f." },
             { "emoji": "🎛️", "lead": "Variable resistor:", "text": "turn the knob to change its resistance, and so the p.d. across it." },
-            { "emoji": "☀️", "lead": "LDR:", "text": "its resistance **falls** as the light gets **brighter**." },
+            { "emoji": "☀️", "lead": "Light-dependent resistor (LDR):", "text": "its resistance **falls** as the light gets **brighter**." },
             { "emoji": "🌡️", "lead": "Thermistor:", "text": "its resistance **falls** as it gets **hotter**." },
             { "emoji": "📈", "lead": "The rule:", "text": "when one component's resistance rises, it takes a **bigger share** of the e.m.f. The other's p.d. falls." }
           ]
@@ -256,6 +269,138 @@
         {
           "type": "paragraph",
           "text": "A divider like this can switch on a street lamp when it gets dark. With a thermistor in place of the LDR, it can sense heat for a fire alarm."
+        },
+        {
+          "type": "list",
+          "items": [
+            "The graph shows a thermistor and an 8000 Ω resistor sharing a **6.0 V** supply.",
+            "As it gets hotter, the thermistor's resistance falls, so its p.d. **falls**. The resistor gets the rest, so its p.d. **rises**.",
+            "The two always add up to 6.0 V. Where the lines cross, the resistances are equal and each p.d. is 3.0 V."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How each p.d. changes with temperature",
+            "alt": "A line graph of p.d. in V from 0 to 6 against temperature in °C from 0 to 100. Points, joined by a smooth curve: resistor: (0, 1.15), (10, 1.7), (20, 2.34), (30, 3), (40, 3.61), (50, 4.14), (60, 4.57), (70, 4.9), (80, 5.16), (90, 5.39), (100, 5.52); thermistor: (0, 4.85), (10, 4.3), (20, 3.66), (30, 3), (40, 2.39), (50, 1.86), (60, 1.43), (70, 1.1), (80, 0.84), (90, 0.61), (100, 0.48).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "y": {
+                "title": "p.d. in V",
+                "min": 0,
+                "max": 6,
+                "step": 1
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "resistor",
+                  "points": [
+                    [
+                      0,
+                      1.15
+                    ],
+                    [
+                      10,
+                      1.7
+                    ],
+                    [
+                      20,
+                      2.34
+                    ],
+                    [
+                      30,
+                      3
+                    ],
+                    [
+                      40,
+                      3.61
+                    ],
+                    [
+                      50,
+                      4.14
+                    ],
+                    [
+                      60,
+                      4.57
+                    ],
+                    [
+                      70,
+                      4.9
+                    ],
+                    [
+                      80,
+                      5.16
+                    ],
+                    [
+                      90,
+                      5.39
+                    ],
+                    [
+                      100,
+                      5.52
+                    ]
+                  ]
+                },
+                {
+                  "name": "thermistor",
+                  "points": [
+                    [
+                      0,
+                      4.85
+                    ],
+                    [
+                      10,
+                      4.3
+                    ],
+                    [
+                      20,
+                      3.66
+                    ],
+                    [
+                      30,
+                      3
+                    ],
+                    [
+                      40,
+                      2.39
+                    ],
+                    [
+                      50,
+                      1.86
+                    ],
+                    [
+                      60,
+                      1.43
+                    ],
+                    [
+                      70,
+                      1.1
+                    ],
+                    [
+                      80,
+                      0.84
+                    ],
+                    [
+                      90,
+                      0.61
+                    ],
+                    [
+                      100,
+                      0.48
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -325,9 +470,9 @@
           "The **e.m.f. is constant**.",
           "R(LDR) ÷ R(thermistor) decreases: the LDR is a **smaller proportion** of the total resistance.",
           "V(LDR) ÷ V(thermistor) decreases: the LDR takes a smaller proportion of the e.m.f.",
-          "Using R₁ / R₂ = V₁ / V₂. Any two of these last four."
+          "The rule: R₁ / R₂ = V₁ / V₂."
         ],
-        "tip": "State the change first: \"decreases\" is a mark of its own. Then explain it with the share of resistance and the share of the e.m.f."
+        "tip": "State the change first: \"decreases\" is a mark of its own. Any two of the other four points earn the other two marks."
       }
     }
   },
@@ -336,7 +481,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "4a6d2b2f-751b-49a1-93a7-99292e0ff97a",
       "4d3816d3-24e9-4342-af6e-ecb8e965428b",

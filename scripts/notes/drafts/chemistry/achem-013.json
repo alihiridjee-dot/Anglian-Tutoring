@@ -11,11 +11,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Molecules have real 3-D shapes. Methane is a tetrahedron and water is bent. The shape decides how molecules pack, how polar they are and how they react, so you need to predict it."
+          "text": "Molecules have real 3-D shapes. Methane is a tetrahedron and water is bent. The shape affects how molecules pack, how polar they are and how they react, so you need to predict it."
         },
         {
           "type": "analogy",
-          "text": "Tie four balloons together at their necks. They push each other away and settle pointing to the corners of a tetrahedron. Tie on six and they point up, down and four ways round.",
+          "text": "Tie four balloons together at their necks. They push each other away and settle pointing to the corners of a tetrahedron. Tie six together and they point up, down and four ways round the middle.",
           "map": [
             { "emoji": "🪢", "lead": "The knot", "text": "is the **central atom**." },
             { "emoji": "🎈", "lead": "Each balloon", "text": "is a **pair of electrons**, bonding or lone." },
@@ -28,9 +28,9 @@
           "items": [
             { "term": "Central atom", "meaning": "The atom in the middle that the others are bonded to: C in CH₄, N in NH₃." },
             { "term": "Bonding pair", "meaning": "A pair of electrons shared in a bond to another atom." },
-            { "term": "Lone pair", "meaning": "A pair of outer electrons on the central atom that is not in a bond." },
+            { "term": "Lone pair", "meaning": "A pair of outer electrons that is not in a bond. For the shape, count only the ones on the central atom." },
             { "term": "Bond angle", "meaning": "The angle between two bonds that meet at the central atom." },
-            { "term": "Electron pair repulsion", "meaning": "The theory that pairs round a central atom repel and spread out. Also called **VSEPR**." }
+            { "term": "Electron pair repulsion", "meaning": "The theory that pairs round a central atom repel and spread out. Also called **VSEPR**: valence shell (outer shell) electron pair repulsion." }
           ]
         },
         {
@@ -38,7 +38,7 @@
           "q": "Why do electron pairs round a central atom spread out?",
           "options": [
             "They are attracted to the other atoms",
-            "They repel each other, so they move as far apart as possible",
+            "They repel each other",
             "The nucleus pushes them away"
           ],
           "answer": 1,
@@ -58,16 +58,46 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "➖", "lead": "2 pairs: linear, 180°.", "text": "BeCl₂, CO₂." },
+            { "emoji": "➖", "lead": "2 pairs: linear, 180°.", "text": "BeCl₂." },
             { "emoji": "🔺", "lead": "3 pairs: trigonal planar, 120°.", "text": "BF₃, BCl₃. Flat." },
             { "emoji": "🔻", "lead": "4 pairs: tetrahedral, 109.5°.", "text": "CH₄, NH₄⁺." },
-            { "emoji": "💎", "lead": "5 pairs: trigonal bipyramidal, 120° and 90°.", "text": "PCl₅, PF₅. Three round the middle, one above, one below." },
+            { "emoji": "💎", "lead": "5 pairs: trigonal bipyramidal, 120° and 90°.", "text": "PCl₅, PF₅. Three round the middle, 120° apart, with one above and one below." },
             { "emoji": "🎲", "lead": "6 pairs: octahedral, 90°.", "text": "SF₆. Up, down and four round the middle." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "A double or triple bond points one way, so it counts as **one region**, or **charge cloud**, just like a single bond. CO₂ has two double bonds and no lone pairs on C, so it is linear."
+          "text": "The last two are hard to see from words. In a 3-D drawing, a plain line is a bond in the plane of the page. A **solid wedge** comes towards you and a **dashed wedge** goes away."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The shape of PCl₅: trigonal bipyramidal",
+            "alt": "A diagram of PCl₅: the central P atom with five bonds to Cl atoms (three in the plane of the page, one a solid wedge coming towards you, one a hashed wedge going away from you). The angle between two bonds in the plane of the page is marked 90°.",
+            "brief": {
+              "kind": "vsepr",
+              "species": "PCl₅",
+              "angle": "value"
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The shape of SF₆: octahedral",
+            "alt": "A diagram of SF₆: the central S atom with six bonds to F atoms (four in the plane of the page, one a solid wedge coming towards you, one a hashed wedge going away from you). The angle between two bonds in the plane of the page is marked 90°.",
+            "brief": {
+              "kind": "vsepr",
+              "species": "SF₆",
+              "angle": "value"
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A double or triple bond points one way, so it counts as **one region**, or **charge cloud**, just like a single bond. CO₂ has two double bonds and no lone pairs on C: two regions, so it is linear too, 180°."
         },
         {
           "type": "quick-check",
@@ -100,26 +130,25 @@
           "text": "CH₄, NH₃ and H₂O each have four pairs round the central atom. Swap bonding pairs for lone pairs and the bonds are pushed closer together."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Four pairs, more of them lone",
-            "alt": "A bar chart of bond angle in degrees: CH₄ 109.5 with no lone pairs, NH₃ 107 with one, and H₂O 104.5 with two.",
-            "brief": {
-              "kind": "bar-chart",
-              "x": { "title": "molecule", "categories": ["CH₄", "NH₃", "H₂O"] },
-              "y": { "title": "bond angle in °", "min": 0, "max": 120, "step": 20 },
-              "series": [{ "name": "bond angle", "values": [109.5, 107, 104.5] }]
-            }
-          }
-        },
-        {
           "type": "rows",
           "items": [
             { "emoji": "🔻", "lead": "CH₄: 4 bonding, 0 lone.", "text": "Tetrahedral, **109.5°**." },
             { "emoji": "⛰️", "lead": "NH₃: 3 bonding, 1 lone.", "text": "Pyramidal, **107°**." },
             { "emoji": "🪃", "lead": "H₂O: 2 bonding, 2 lone.", "text": "Non-linear (bent), **104.5°**." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The shape of CH₄, with no lone pairs",
+            "alt": "A diagram of CH₄: the central C atom with four bonds to H atoms (two in the plane of the page, one a solid wedge coming towards you, one a hashed wedge going away from you). The angle between two bonds in the plane of the page is marked 109.5°.",
+            "brief": {
+              "kind": "vsepr",
+              "species": "CH₄",
+              "angle": "value"
+            }
+          }
         },
         {
           "type": "diagram",
@@ -136,7 +165,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Each lone pair takes roughly 2.5° off the angle: 109.5 − 2.5 = 107, and 107 − 2.5 = 104.5. The shape is named from the **atoms only**, so the lone pairs are invisible in the name."
+          "text": "With four pairs, each lone pair takes about 2.5° off the angle, so 109.5° falls to 107° and then to 104.5°. The shape is named from the **atoms only**, so the lone pairs are invisible in the name."
         },
         {
           "type": "tip",
@@ -146,7 +175,7 @@
           "type": "quick-check",
           "q": "Why is the bond angle in H₂O smaller than in NH₃?",
           "options": [
-            "H₂O has two lone pairs, which repel more than NH₃'s one",
+            "H₂O has more lone pairs",
             "Oxygen is smaller than nitrogen",
             "H₂O has more bonding pairs"
           ],
@@ -162,7 +191,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You can predict the shape of a molecule or ion you have never seen. This method works for any central atom joined by single bonds."
+          "text": "You can predict the shape of a molecule or ion you have never seen. This method is for a central atom joined by single bonds. Other cases come after it."
         },
         {
           "type": "diagram",
@@ -180,25 +209,34 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Central atom's electrons", "text": "Start with its outer electrons: its group number, such as N 5 or S 6." },
+            { "lead": "Central atom's electrons", "text": "Start with how many outer electrons it has, such as 5 for N, 6 for S or 8 for Xe." },
             { "lead": "Add the bonds", "text": "Add one electron for each atom bonded to it by a single bond." },
             { "lead": "Adjust for charge", "text": "Add one for each negative charge. Take one away for each positive charge." },
-            { "lead": "Halve it", "text": "Divide by two to get the number of pairs. The bonded atoms give the bonding pairs; the rest are lone pairs." }
+            { "lead": "Halve it", "text": "Divide by two to get the number of pairs. There is one bonding pair for each bonded atom; the rest are lone pairs." }
           ]
         },
-        { "type": "subheading", "text": "Two ions of nitrogen" },
+        { "type": "subheading", "text": "Two ions, worked out" },
         {
           "type": "worked",
           "items": [
-            "NH₄⁺: 5 + 4 − 1 = 8 electrons, so 8 ÷ 2 = 4 pairs",
-            "4 bonded H, so 4 bonding pairs and 0 lone: **tetrahedral, 109.5°**",
-            "NH₂⁻: 5 + 2 + 1 = 8 electrons, so 8 ÷ 2 = 4 pairs",
-            "2 bonded H, so 2 bonding pairs and 2 lone: **non-linear, 104.5°**"
+            "BF₄⁻: 3 + 4 + 1 = 8 electrons",
+            "8 ÷ 2 = 4 pairs. 4 bonded F, so 4 bonding pairs and 0 lone: **tetrahedral, 109.5°**",
+            "ClF₂⁺: 7 + 2 − 1 = 8 electrons",
+            "8 ÷ 2 = 4 pairs. 2 bonded F, so 2 bonding pairs and 2 lone: **non-linear, about 104.5°**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Species with the same pairs have the same shape. PH₃ is like NH₃: pyramidal. H₃O⁺ is like NH₃ too. H₂S and SCl₂ are like H₂O: non-linear."
+          "text": "Species with the same numbers of bonding and lone pairs have the same shape. PH₃ is like NH₃: pyramidal. H₃O⁺ is like NH₃ too. H₂S and SCl₂ are like H₂O: non-linear."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✌️", "lead": "With a double bond, count regions.", "text": "S in SO₂ has 6 outer electrons. Its two double bonds use 4, so one lone pair is left. That is three regions, so SO₂ is bent, just under 120°." },
+            { "emoji": "🎁", "lead": "In a dative bond, a lone pair becomes a bonding pair.", "text": "NH₃ bonds to H⁺ this way. NH₄⁺ has four bonding pairs and no lone pair, so the angle goes up from 107° to 109.5°." },
+            { "emoji": "🔗", "lead": "In a bigger molecule, count round one atom at a time.", "text": "N in an amine, such as CH₃NH₂, is like NH₃: pyramidal, 107°. O in an alcohol, such as CH₃OH, is like H₂O: non-linear, 104.5°." },
+            { "emoji": "🚫", "lead": "For a transition metal ion, this count doesn't work.", "text": "There are too many electrons in the metal's d orbitals." }
+          ]
         },
         {
           "type": "diagram",
@@ -221,18 +259,18 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Forgetting the charge on an ion", "right": "Add one electron per − charge, take one per + charge" },
+            { "wrong": "Forgetting the charge on an ion", "right": "Add one electron per − charge, take one away per + charge" },
             { "wrong": "Naming NH₃ tetrahedral", "right": "Name the shape from the atoms: pyramidal" },
             { "wrong": "Calling a bent molecule linear", "right": "Two lone pairs make H₂O non-linear" }
           ]
         },
         {
           "type": "quick-check",
-          "q": "Predict the shape of PH₃.",
+          "q": "Predict the shape of NF₃.",
           "options": ["Trigonal planar", "Pyramidal", "Tetrahedral"],
           "answer": 1,
           "right": "Yes. 5 + 3 = 8 electrons, so 4 pairs: 3 bonding and 1 lone.",
-          "wrong": "Not quite. Count P's electrons plus one per H, then halve."
+          "wrong": "Not quite. Count N's electrons plus one per F, then halve."
         }
       ]
     },
@@ -257,22 +295,27 @@
           "type": "paragraph",
           "text": "In XeF₄ the two lone pairs sit **opposite** each other, 180° apart. That keeps the strongest repulsion, lone pair–lone pair, as small as possible."
         },
-        { "type": "subheading", "text": "Five pairs" },
-        {
-          "type": "rows",
-          "items": [
-            { "emoji": "💎", "lead": "5 bonding, 0 lone:", "text": "trigonal bipyramidal. PCl₅." },
-            { "emoji": "🎠", "lead": "4 bonding, 1 lone:", "text": "see-saw. SF₄." },
-            { "emoji": "🔨", "lead": "3 bonding, 2 lone:", "text": "T-shaped. ClF₃." },
-            { "emoji": "➖", "lead": "2 bonding, 3 lone:", "text": "linear, 180°. XeF₂." }
-          ]
-        },
         {
           "type": "worked",
           "items": [
-            "ICl₄⁻: I has 7, plus 4 from the Cl atoms, plus 1 for the charge: 7 + 4 + 1 = 12",
-            "12 ÷ 2 = 6 pairs: 4 bonding and 2 lone",
+            "ICl₄⁻: 7 from I, 4 from the Cl atoms and 1 for the charge",
+            "7 + 4 + 1 = 12 electrons",
+            "12 ÷ 2 = 6 pairs: 4 bonding, 2 lone",
             "The lone pairs sit opposite, so the shape is **square planar**, 90°"
+          ]
+        },
+        { "type": "subheading", "text": "Five pairs" },
+        {
+          "type": "paragraph",
+          "text": "Here the lone pairs go in the ring of three round the middle. The gaps there are 120°, so that is where they have the most room."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💎", "lead": "5 bonding, 0 lone:", "text": "trigonal bipyramidal, 120° and 90°. PCl₅." },
+            { "emoji": "🎠", "lead": "4 bonding, 1 lone:", "text": "see-saw, under 120° and under 90°. SF₄." },
+            { "emoji": "🔨", "lead": "3 bonding, 2 lone:", "text": "T-shaped, just under 90°. ClF₃." },
+            { "emoji": "➖", "lead": "2 bonding, 3 lone:", "text": "linear, 180°. XeF₂." }
           ]
         },
         {
@@ -298,7 +341,7 @@
         {
           "type": "quick-check",
           "q": "XeF₄ has six pairs round xenon. Where do its two lone pairs go?",
-          "options": ["Next to each other, 90° apart", "Opposite each other, 180° apart"],
+          "options": ["Side by side, 90° apart", "Opposite, 180° apart"],
           "answer": 1,
           "right": "Right. Lone pair–lone pair repulsion is strongest, so they get as far apart as they can.",
           "wrong": "Not quite. Which repulsion is the strongest, and how can it be kept small?"
@@ -364,7 +407,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You need to draw shapes so they look three-dimensional. Three kinds of line do it."
+              "text": "You need to draw shapes so they look three-dimensional. Three kinds of line do it, as in the drawings earlier in this note."
             },
             {
               "type": "rows",
@@ -449,8 +492,8 @@
         "question": "This question is about chlorine.\n\nChlorine forms an ion with the Group 3 element thallium (Tl).\n\n**State and explain the bond angle in TlCl₂⁺.**",
         "marks": 2,
         "think": [
-          "Tl is in Group 3, so it has 3 outer electrons. Add 2 for the Cl atoms and take 1 for the charge: 3 + 2 − 1 = 4.",
-          "4 ÷ 2 = 2 pairs, both bonding, with no lone pairs.",
+          "Tl is in Group 3, so it has 3 outer electrons. Add 2 for the Cl atoms and take away 1 for the charge.",
+          "3 + 2 − 1 = 4 electrons. 4 ÷ 2 = 2 pairs, both bonding, with no lone pairs.",
           "Two pairs get furthest apart on opposite sides: 180°."
         ],
         "answer_points": [
@@ -485,7 +528,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "1f4859a1-3815-424b-a6c7-809584ca29bf",
       "bdcc50e4-c637-44f0-9bfa-0cc7f6e640d8",

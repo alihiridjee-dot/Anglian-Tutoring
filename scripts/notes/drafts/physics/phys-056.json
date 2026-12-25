@@ -18,7 +18,7 @@
           "text": "A space probe drifts through deep space with its engines off. There is no air and almost no gravity out there. It keeps going in a straight line at the same speed for years.",
           "map": [
             { "emoji": "🛰️", "lead": "The probe", "text": "is any object." },
-            { "emoji": "🚫", "lead": "No forces to slow it", "text": "means a **resultant force of zero**." },
+            { "emoji": "🚫", "lead": "No forces on it", "text": "means a **resultant force of zero**." },
             { "emoji": "➡️", "lead": "Same speed, same direction", "text": "means a **constant velocity**." }
           ]
         },
@@ -57,18 +57,22 @@
           "type": "rows",
           "items": [
             { "emoji": "🪑", "lead": "At rest:", "text": "it **stays at rest**." },
-            { "emoji": "➡️", "lead": "Moving:", "text": "it keeps moving at the **same speed** in the **same direction**, in a straight line. Its velocity is constant." }
+            { "emoji": "➡️", "lead": "Moving:", "text": "it keeps moving at the **same speed** in the **same direction**, in a straight line. Its velocity is constant, so its acceleration is zero." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "So a vehicle at a steady speed on a straight road has balanced forces. Its **driving force** equals the **resistive forces**: friction and air resistance."
+          "text": "So a vehicle at a steady speed on a straight, flat road has balanced forces. Its **driving force** equals the **resistive forces**: friction and air resistance."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the car below, both are 1900 N. Its 12 000 N weight is balanced too, by the upward **normal contact force** from the road."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "A car at a steady speed",
+            "title": "A car at a steady speed, not to scale",
             "alt": "Free body diagram of a car at a steady speed on a straight, flat road: driving force 1900 N forwards, resistive forces 1900 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant force is zero.",
             "brief": {
               "kind": "forces",
@@ -117,27 +121,42 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Take the same car. The driver eases off the accelerator, so the driving force drops to 700 N. The resistive forces are still 1900 N. The forces up and down still balance, so they are left out."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "The same car slowing down",
-            "alt": "Free body diagram of the car slowing down: driving force 700 N forwards, resistive forces 1900 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant is 1200 N backwards.",
+            "title": "The same car slowing down, to scale",
+            "alt": "A box labelled car with 2 force arrows, drawn to scale: right, driving force 700 N; left, resistive forces 1900 N.",
             "brief": {
               "kind": "forces",
               "object": "car",
               "forces": [
-                { "direction": "up", "name": "normal contact force", "size": 12000 },
-                { "direction": "down", "name": "weight", "size": 12000 },
-                { "direction": "right", "name": "driving force", "size": 700 },
-                { "direction": "left", "name": "resistive forces", "size": 1900 }
+                {
+                  "direction": "right",
+                  "name": "driving force",
+                  "size": 700
+                },
+                {
+                  "direction": "left",
+                  "name": "resistive forces",
+                  "size": 1900
+                }
               ],
-              "toScale": false
+              "toScale": true
             }
           }
         },
         {
-          "type": "paragraph",
-          "text": "Here 1900 − 700 = 1200, so the resultant is 1200 N backwards, against the motion. The car slows down."
+          "type": "worked",
+          "items": [
+            "Find the resultant force on the car, and what it does.",
+            "Take the smaller force from the bigger one: 1900 − 700 = 1200 N",
+            "The bigger force is backwards, so the resultant is **1200 N backwards**.",
+            "It acts against the motion, so the car **slows down**."
+          ]
         },
         {
           "type": "paragraph",
@@ -180,9 +199,9 @@
           "type": "steps",
           "items": [
             { "lead": "Name the forces.", "text": "Say which forces act and which way each one points." },
-            { "lead": "Compare them.", "text": "Are they equal, or is one bigger?" },
-            { "lead": "Give the resultant.", "text": "Zero, or a resultant force in a stated direction." },
-            { "lead": "Link to the motion.", "text": "Zero: constant velocity or at rest. Not zero: the speed or direction changes.", "why": "The link between the forces and the motion is where most of the marks are." }
+            { "lead": "Compare them.", "text": "Say that they are equal, or say which is bigger." },
+            { "lead": "Give the resultant.", "text": "Say that it is zero, or say which way it acts." },
+            { "lead": "Link to the motion.", "text": "If it is zero, the object stays at rest or keeps a constant velocity. If not, its speed or direction changes.", "why": "An \"explain\" question usually wants both halves: the forces and the motion." }
           ]
         },
         {
@@ -343,7 +362,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "1a367b8a-416e-42e9-8999-193a27293341",
       "ba92461c-c575-4b46-870c-fadcbbf15366",

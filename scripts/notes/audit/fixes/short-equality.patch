@@ -1,0 +1,29 @@
+--- a/src/lib/notes/noteFormat.ts
++++ b/src/lib/notes/noteFormat.ts
+@@ -1443,6 +1443,11 @@
+     /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?\**) = (?=\**[−+]?\**\d[\d.,]*(?![\d.,]|\**[ \u00a0][×:]))/gu,
+     "\u00a0=\u00a0",
+   ],
++  // Two short sides of symbols: F = ma, Kw = [H⁺][OH⁻]. A longer one can part, and so can words.
++  [
++    /(?<=(?<![^\s(])\**(?!\p{L}*\p{Ll}{4})[\p{L}[][^\s=*]{0,6}\**) = (?=\**(?!\p{L}*\p{Ll}{4})[\p{L}[(√][^\s=*]{0,11}\**[.,;:)?]*(?!\S|[ \u00a0][×÷+−/·]))/gu,
++    "\u00a0=\u00a0",
++  ],
+   // A function and what it acts on: sin θ, cos 30°, ln k₂. In "log phase" it is a word.
+   [
+     /(?<=(?<!\p{L})(?:sin|cos|tan|ln|log)(?:₁₀|⁻¹|²)?) (?=\**(?:[(\dα-ω]|[A-Za-z](?![A-Za-zα-ω])))/gu,
+--- a/src/lib/notes/noteFormat.test.ts
++++ b/src/lib/notes/noteFormat.test.ts
+@@ -375,7 +375,11 @@
+     expect(parts("ΔH = +**178** kJ")[0]).toBe("ΔH\u00a0=\u00a0+**178**\u00a0kJ");
+     expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
+     expect(parts("C–H 413, O=O 498")).toEqual(["C–H\u00a0413,", "O=O\u00a0498"]);
+-    expect(parts("n = sin i ÷ sin r")).toEqual(["n", "=", "sin\u00a0i", "÷", "sin\u00a0r"]);
++    expect(parts("n = sin i ÷ sin r")).toEqual(["n\u00a0=\u00a0sin\u00a0i", "÷", "sin\u00a0r"]);
++    expect(parts("Use F = ma, then")).toEqual(["Use", "F\u00a0=\u00a0ma,", "then"]);
++    expect(parts("**Kw** = [H⁺][OH⁻]")).toEqual(["**Kw**\u00a0=\u00a0[H⁺][OH⁻]"]);
++    expect(parts("p = F ÷ A, or Q = heat")[0]).toBe("p");
++    expect(parts("E = (3.0 × 10⁸)²")[0]).toBe("E");
+     expect(parts("F cos 30° or ln **k₂**")).toEqual(["F", "cos\u00a030°", "or", "ln\u00a0**k₂**"]);
+   });
+ 

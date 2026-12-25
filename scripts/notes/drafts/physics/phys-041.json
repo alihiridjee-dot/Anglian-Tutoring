@@ -55,7 +55,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop follows one fission from start to finish. The fuel is a large nucleus such as **uranium-235** or **plutonium-239**."
+          "text": "This stop follows one fission from start to finish. The fuel has large nuclei, such as **uranium-235** or **plutonium-239**."
         },
         {
           "type": "diagram",
@@ -117,21 +117,83 @@
           "text": "Each fission gives out more than one neutron. Those neutrons can be absorbed by other U-235 nuclei, which split and give out more neutrons. This is a **chain reaction**."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "A chain reaction in steps: one neutron splits one nucleus, its neutrons split two more nuclei, theirs split four more, and the number keeps growing.",
-            "stops": [
-              { "emoji": "1️⃣", "label": "Step 1", "word": "One neutron splits one nucleus" },
-              { "emoji": "2️⃣", "label": "Step 2", "word": "Its neutrons split two more" },
-              { "emoji": "3️⃣", "label": "Step 3", "word": "Their neutrons split four more" },
-              { "emoji": "📈", "label": "And on", "word": "The number keeps growing" }
-            ]
-          }
+          "type": "paragraph",
+          "text": "In this diagram, each arrow is a neutron and each split is one nucleus splitting. The daughter nuclei are left out."
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How a chain reaction grows",
+            "alt": "A flow diagram of 8 boxes in 4 rows joined by arrows. Top row: neutron. Next row: 1st split. Next row: 2nd split and 3rd split. Bottom row: 4th split, 5th split, 6th split and 7th split. Arrows: from neutron to 1st split; from 1st split to 2nd split; from 1st split to 3rd split; from 2nd split to 4th split; from 2nd split to 5th split; from 3rd split to 6th split; from 3rd split to 7th split.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "neutron"
+                ],
+                [
+                  "1st split"
+                ],
+                [
+                  "2nd split",
+                  "3rd split"
+                ],
+                [
+                  "4th split",
+                  "5th split",
+                  "6th split",
+                  "7th split"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "neutron",
+                  "to": "1st split",
+                  "letter": ""
+                },
+                {
+                  "from": "1st split",
+                  "to": "2nd split",
+                  "letter": ""
+                },
+                {
+                  "from": "1st split",
+                  "to": "3rd split",
+                  "letter": ""
+                },
+                {
+                  "from": "2nd split",
+                  "to": "4th split",
+                  "letter": ""
+                },
+                {
+                  "from": "2nd split",
+                  "to": "5th split",
+                  "letter": ""
+                },
+                {
+                  "from": "3rd split",
+                  "to": "6th split",
+                  "letter": ""
+                },
+                {
+                  "from": "3rd split",
+                  "to": "7th split",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+
+        {
           "type": "paragraph",
-          "text": "In this picture every split leads to two more. To draw a chain reaction, show each new neutron going into another large nucleus, which then splits too."
+          "text": "Every split here leads to two more. The number at each step goes 1, 2, 4, 8 and keeps growing. If each led to three more, it would go 1, 3, 9, 27."
+        },
+        {
+          "type": "tip",
+          "text": "To draw a chain reaction, show each new neutron going into another large nucleus, which then splits too."
         },
         {
           "type": "rows",
@@ -167,10 +229,14 @@
           ]
         },
         {
-          "type": "steps",
+          "type": "subheading",
+          "text": "Moving the control rods"
+        },
+        {
+          "type": "rows",
           "items": [
-            { "lead": "Rods lowered in", "text": "They absorb more neutrons.", "why": "Fewer neutrons cause fission, so fewer fissions each second and less energy." },
-            { "lead": "Rods raised out", "text": "They absorb fewer neutrons.", "why": "More neutrons cause fission, so more fissions each second and more energy." }
+            { "emoji": "⬇️", "lead": "Rods lowered in:", "text": "they absorb more neutrons. Fewer are left to cause fission, so there are fewer fissions each second and less energy." },
+            { "emoji": "⬆️", "lead": "Rods raised out:", "text": "they absorb fewer neutrons. More are left to cause fission, so there are more fissions each second and more energy." }
           ]
         },
         {
@@ -312,7 +378,7 @@
       "q": "A student writes: \"In fission, a uranium atom splits into many small pieces and gives out electrons.\" Correct two mistakes.",
       "a": "It is the nucleus, not the atom, that splits. It splits into two daughter nuclei and gives out neutrons, not electrons. (Any two.)",
       "marks": 2,
-      "points": ["A **nucleus** splits, not an atom", "Into **two** daughter nuclei, not many pieces", "It gives out **neutrons**, not electrons"]
+      "points": ["Any two of these: a **nucleus** splits, not an atom", "Into **two** daughter nuclei, not many pieces", "It gives out **neutrons**, not electrons"]
     }
   ],
   "boards": {
@@ -376,7 +442,7 @@
                   { "emoji": "🔥", "label": "Coolant", "word": "Carries thermal energy away" },
                   { "emoji": "💨", "label": "Steam", "word": "Water boils into steam" },
                   { "emoji": "🌀", "label": "Turbine", "word": "Steam spins the turbine" },
-                  { "emoji": "⚡", "label": "Generator", "word": "Turns it into electricity" }
+                  { "emoji": "⚡", "label": "Generator", "word": "The turbine turns it to make electricity" }
                 ]
               }
             },
@@ -512,10 +578,14 @@
               ]
             },
             {
+              "type": "subheading",
+              "text": "What happens to the waste"
+            },
+            {
               "type": "list",
               "items": [
                 "Long-lived radioactive waste is sealed in strong containers that won't rust or leak.",
-                "It is stored somewhere secure and stable, often deep underground, away from water supplies."
+                "It is stored somewhere secure and stable, such as deep underground, away from water supplies."
               ]
             },
             {
@@ -536,7 +606,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "8cc19cba-eb9d-494c-bd7a-9387697005f3",
       "b141d0d7-b797-4e71-8ed3-1024de55ad10",

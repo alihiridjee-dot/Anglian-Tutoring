@@ -3,7 +3,7 @@
   "concept_id": "phys-039",
   "subject": "physics",
   "title": "Contamination, irradiation and radiation hazards",
-  "key_idea": "**Irradiation** is radiation reaching you from a source outside you; **contamination** is radioactive material on or in you. Ionising radiation damages cells, so precautions cut your **time**, raise your **distance** and add **shielding**.",
+  "key_idea": "**Irradiation** is radiation reaching you from a source outside you; **contamination** is radioactive material on or in you. Ionising radiation damages cells, so precautions cut your **time** near a source, raise your **distance** and add **shielding**.",
   "sections": [
     {
       "heading": "Start here",
@@ -80,7 +80,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop compares the two, and which is more hazardous."
+          "text": "This stop compares the two, and shows which is more hazardous."
         },
         {
           "type": "rows",
@@ -195,7 +195,7 @@
                 "word": "A mutation"
               },
               {
-                "emoji": "🦠",
+                "emoji": "🔁",
                 "label": "Cancer",
                 "word": "Cells divide out of control"
               }
@@ -279,7 +279,7 @@
             },
             {
               "wrong": "Alpha is always safe",
-              "right": "Alpha is safe outside the body but very dangerous inside it"
+              "right": "Alpha is low risk outside the body but very dangerous inside it"
             }
           ]
         },
@@ -329,7 +329,95 @@
         },
         {
           "type": "paragraph",
-          "text": "Precautions follow the half-life. A short half-life source needs time, distance and shielding while it is active. A long half-life material, like most nuclear waste, needs sealed storage that lasts."
+          "text": "Here are two example sources that start with the same number of nuclei. The one with the short half-life starts ten times as active. By 8 hours it is the less active of the two."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A short half-life and a long one",
+            "alt": "A line graph of activity in Bq from 0 to 1000 against time in hours from 0 to 10. Points, joined by a smooth curve: half-life 2 hours: (0, 1000), (2, 500), (4, 250), (6, 125), (8, 63), (10, 31); half-life 20 hours: (0, 100), (2, 93), (4, 87), (6, 81), (8, 76), (10, 71).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in hours",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "y": {
+                "title": "activity in Bq",
+                "min": 0,
+                "max": 1000,
+                "step": 200
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "half-life 2 hours",
+                  "points": [
+                    [
+                      0,
+                      1000
+                    ],
+                    [
+                      2,
+                      500
+                    ],
+                    [
+                      4,
+                      250
+                    ],
+                    [
+                      6,
+                      125
+                    ],
+                    [
+                      8,
+                      63
+                    ],
+                    [
+                      10,
+                      31
+                    ]
+                  ]
+                },
+                {
+                  "name": "half-life 20 hours",
+                  "points": [
+                    [
+                      0,
+                      100
+                    ],
+                    [
+                      2,
+                      93
+                    ],
+                    [
+                      4,
+                      87
+                    ],
+                    [
+                      6,
+                      81
+                    ],
+                    [
+                      8,
+                      76
+                    ],
+                    [
+                      10,
+                      71
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Precautions follow the half-life. A short half-life source needs time, distance and shielding while it is active. A long half-life material, like some nuclear waste, needs sealed storage that lasts. It may be buried deep underground."
         },
         {
           "type": "quick-check",
@@ -358,7 +446,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) If your course splits topics into Core and Supplement, explaining each precaution like this is Supplement."
+          "text": "(Supplement) If your course splits into Core and Supplement, explaining each precaution is Supplement. If your course has no Supplement, it is core for you."
         },
         {
           "type": "rows",
@@ -655,14 +743,13 @@
         "answer_points": [
           "Reduce the exposure time, so less radiation is absorbed",
           "Increase the distance between the source and the staff, so less radiation reaches them",
-          "Use shielding, such as walls or lead, so the radiation is absorbed",
-          "Any two, each with its explanation"
+          "Use shielding, such as walls or lead, so the radiation is absorbed"
         ],
         "think": [
           "Pick two of time, distance and shielding.",
           "For each, say how it cuts the radiation that reaches staff."
         ],
-        "tip": "Each mark needs the precaution and its reason together."
+        "tip": "Any two of these score. Each mark needs the precaution and its reason together."
       }
     },
     "edexcel_igcse": {
@@ -709,7 +796,7 @@
                   "text": "if it gets into water underground, it could contaminate drinking water and food."
                 },
                 {
-                  "emoji": "🦀",
+                  "emoji": "🔩",
                   "lead": "Rust:",
                   "text": "containers must not corrode for thousands of years, which is hard and costly."
                 },
@@ -719,6 +806,10 @@
                   "text": "the waste must be kept away from people who might misuse it."
                 }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "How the risks are cut"
             },
             {
               "type": "list",
@@ -773,6 +864,6 @@
       "97943716-c9d3-464f-ba5f-315381cf8abb"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-24"
   }
 }

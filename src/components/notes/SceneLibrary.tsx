@@ -1,7 +1,7 @@
 import { useId } from "react";
 import { useReducedMotion } from "motion/react";
 import { ElectrolysisCell } from "@/components/notes/NoteScenes";
-import { wrapLabel } from "@/lib/notes/graphLayout";
+import { textWidth, wrapLabel } from "@/lib/notes/graphLayout";
 import type {
   EnergyProfileScene,
   PredictorScene,
@@ -51,17 +51,26 @@ const CLOUDY: readonly SceneColour[] = ["white", "cream"];
 export function TubesView({ s }: { s: TubesScene }) {
   const still = !!useReducedMotion();
   const cloud = `cloud-${useId().replace(/:/g, "")}`;
-  const w = 70,
-    gap = 26;
+  // Four or more stand closer, so a phone doesn't shrink their names until they can't be read.
+  const close = s.tubes.length > 3;
+  const w = close ? 50 : 70,
+    gap = close ? 10 : 26;
   const W = Math.max(260, s.tubes.length * (w + gap) + gap);
   const x0 = (W - (s.tubes.length * (w + gap) - gap)) / 2;
   // A long name takes two lines under its tube, so it never runs into the next one.
-  const names = s.tubes.map((t) => wrapLabel(t.label, 12, w + gap - 8));
-  const H = names.some((n) => n.length > 1) ? 240 : 225;
+  const fit = (max: number) => s.tubes.map((t) => wrapLabel(t.label, 12, max));
+  const half = (n: string[]) => Math.max(...n.map((l) => textWidth(l, 12))) / 2;
+  let names = fit(w + gap - 8);
+  // Names that would still meet go in two rows, as under a crowded chromatography plate.
+  const crowded = names.some((n, i) => i > 0 && half(n) + half(names[i - 1]) > w + gap);
+  if (crowded) names = fit(2 * (w + gap) - 8);
+  const nameY = close ? 193 : 205;
+  const H = nameY + 20 + (names.some((n) => n.length > 1) ? 15 : 0) + (crowded ? 17 : 0);
   return (
     <svg
       viewBox={`0 0 ${W} ${H}`}
-      className="mx-auto w-full max-w-[560px]"
+      className="mx-auto w-full"
+      style={{ maxWidth: W * 1.2 }}
       role="img"
       aria-label={s.tubes
         .map(
@@ -137,7 +146,7 @@ export function TubesView({ s }: { s: TubesScene }) {
               : null}
             <text
               x={x + w / 2}
-              y={205}
+              y={crowded && i % 2 ? nameY + 17 : nameY}
               textAnchor="middle"
               fontSize="12"
               fontWeight="800"
@@ -165,7 +174,7 @@ export function FlameView({ colour }: { colour: SceneColour }) {
       viewBox="0 0 200 215"
       className="mx-auto w-full max-w-[200px]"
       role="img"
-      aria-label={`A ${colour} flame`}
+      aria-label={`${/^[aeiou]/.test(colour) ? "An" : "A"} ${colour} flame`}
     >
       <g style={{ transformOrigin: "100px 150px" }}>
         <path
@@ -191,17 +200,16 @@ export function FlameView({ colour }: { colour: SceneColour }) {
       />
       <rect x="86" y="150" width="28" height="42" rx="4" fill="var(--foreground)" opacity=".7" />
       <rect x="66" y="192" width="68" height="12" rx="4" fill="var(--foreground)" opacity=".7" />
-      <line
-        x1="34"
-        y1="118"
-        x2="92"
-        y2="128"
+      {/* The loop is held at the tip of the blue cone, where the flame is hottest. */}
+      <path
+        d="M8 74 L93 84 A6 6 0 1 1 93 86"
+        fill="none"
         stroke="var(--foreground)"
         strokeOpacity=".6"
         strokeWidth="3"
         strokeLinecap="round"
       />
-      <text x="34" y="110" fontSize="10" fontWeight="800" fill="var(--foreground)">
+      <text x="6" y="64" fontSize="12" fontWeight="800" fill="var(--foreground)">
         wire loop
       </text>
     </svg>
@@ -249,7 +257,7 @@ export function EnergyProfileView({ s }: { s: EnergyProfileScene }) {
   return (
     <svg
       viewBox={`0 0 460 ${H}`}
-      className="mx-auto w-full max-w-[540px]"
+      className="nr-profile mx-auto w-full max-w-[540px]"
       role="img"
       aria-label={`${exo ? "Exothermic" : "Endothermic"} reaction profile. The products have ${exo ? "less" : "more"} energy than the reactants. Activation energy is the arrow from the reactants up to the peak${s.catalyst ? "; a catalyst gives a lower peak, so a smaller activation energy" : ""}.`}
     >
@@ -343,8 +351,8 @@ export function EnergyProfileView({ s }: { s: EnergyProfileScene }) {
 
       {s.catalyst ? (
         <g fontSize="12" fontWeight="700" fill="var(--foreground)">
-          <line x1="96" y1={H - 12} x2="124" y2={H - 12} stroke="var(--tint)" strokeWidth="3.5" />
-          <text x="130" y={H - 8}>
+          <line x1="56" y1={H - 12} x2="84" y2={H - 12} stroke="var(--tint)" strokeWidth="3.5" />
+          <text x="90" y={H - 8}>
             Without a catalyst
           </text>
           <line
@@ -408,7 +416,8 @@ export function HalfLifeView({ time, halfLife }: { time: number; halfLife: numbe
           <span className="numeral">{remaining}</span> of 100 left
         </p>
         <p className="mt-1">
-          After {fmtNum(time / halfLife)} half-lives. Coloured nuclei have not decayed yet.
+          After {time === halfLife ? "1 half-life" : `${fmtNum(time / halfLife)} half-lives`}.
+          Coloured nuclei have not decayed yet.
         </p>
       </div>
     </div>
@@ -433,7 +442,7 @@ export function GasSyringeView({
   return (
     <svg
       viewBox="0 0 500 170"
-      className="mx-auto w-full max-w-[560px]"
+      className="nr-syringe mx-auto w-full max-w-[560px]"
       role="img"
       aria-label={`${fmtNum(volume)} cm³ of gas collected, out of ${max} cm³`}
     >
@@ -745,7 +754,7 @@ export function EnzymeView({
         </text>
         <text
           x="130"
-          y="22"
+          y="18"
           textAnchor="middle"
           fontSize="11"
           fontWeight="800"
@@ -887,7 +896,7 @@ export function PhScaleView({ ph }: { ph: number }) {
   return (
     <svg
       viewBox="0 0 460 120"
-      className="mx-auto w-full max-w-[560px]"
+      className="nr-ph mx-auto w-full max-w-[560px]"
       role="img"
       aria-label={`pH ${fmtNum(p)}, ${word}`}
     >
@@ -912,7 +921,7 @@ export function PhScaleView({ ph }: { ph: number }) {
         <rect x="18.5" y="38" width="3" height="34" fill="var(--foreground)" />
       </g>
       <text
-        x={Math.min(Math.max(x, 80), 380)}
+        x={Math.min(Math.max(x, 104), 356)}
         y="15"
         textAnchor="middle"
         fontSize="13"

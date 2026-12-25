@@ -612,6 +612,31 @@ export function fillWorking(
   return fillTemplate(filled, values);
 }
 
+/**
+ * An explorer part's clue for its self-test, with the part's own name left
+ * blank: "Spare glucose is converted into insoluble ______ and stored". A name
+ * in two halves, "Rectum and anus", is looked for as two.
+ */
+export const partClue = ({ name, detail }: ExplorerDiagram["parts"][number]): string =>
+  name
+    .replace(/\s*\([^)]*\)/g, "")
+    .split(/\s+(?:and|or)\s+|[,:/]\s*/)
+    .map((n) =>
+      n
+        .trim()
+        .replace(/s$/, "")
+        .replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+    )
+    .filter(Boolean)
+    .reduce(
+      (clue, n) =>
+        clue.replace(
+          new RegExp(`(?<![\\p{L}\\d])${n}s?(?![\\p{L}\\d⁰¹²³⁴-⁹⁺⁻₀-₉])`, "giu"),
+          "______",
+        ),
+      detail,
+    );
+
 /** The values a practice variable can take: min, min+step, … ≤ max. */
 export function stepsOf(v: { min: number; max: number; step: number }): number[] {
   const out: number[] = [];
@@ -651,6 +676,10 @@ export function resultDecimals(n: number, decimals: number): number {
   if (!Number.isFinite(n) || a < 1e-6 || a >= 0.5 * 10 ** -decimals) return decimals;
   return Math.min(6, 1 - Math.floor(Math.log10(a)));
 }
+
+/** The unit after a printed number: "4 minutes", but "1 minute". "1 times" stays. */
+export const unitAfter = (printed: string, unit: string) =>
+  printed === "1" ? unit.replace(/(?<=[a-z]{3})(?<!\btime)s$/, "") : unit;
 
 /**
  * The page anchor for each section heading, in order. A heading that comes
@@ -1380,9 +1409,150 @@ export function validateNote(n: unknown): string[] {
   return errs;
 }
 
-/** Splits text on **bold** markers into plain and bold runs. */
+/**
+ * One unit, as a note writes it: cm³, kJ, m/s, °C. The rest of a longer one
+ * follows with no space. \u00b5 is the keyboard's own micro sign.
+ */
+const UNIT =
+  "(?:[GMTkcdmnpfμ\u00b5]?(?:mol|eV|Pa|Hz|Sv|Bq|Wb|pc|[gmsJWVANCFTΩ])|min|h|yr|°C|K|%|u|atm|rad|dB|ppm|AU|ly|counts)";
+
+/** The gaps inside one value, each with what holds it together. */
+const HELD: [RegExp, string][] = [
+  // A number and its unit: 720 cm³, 3.0 × 10⁸ m/s, **12** g.
+  [new RegExp(`(?<=[\\d⁰¹²³⁴-⁹]\\**) (?=\\**${UNIT}(?![A-Za-z₀-₉]))`, "g"), "\u00a0"],
+  // The rest of a unit written with powers: J mol⁻¹ K⁻¹.
+  [/(?<=[A-Za-zΩ¹²³⁴-⁹]) (?=(?:[A-Za-zμΩ]{1,4}|°C)⁻[¹²³⁴-⁹])/g, "\u00a0"],
+  // The two parts of a unit: kg m/s, N m, J s, kg m² s⁻².
+  [
+    /(?<=(?<!\p{L})(?:kg|[km]?[NWAV]|J|Ω|Pa|T)) (?=(?:m|s|h)(?:\/s)?[²³]?(?![\p{L}⁻⁰¹]))/gu,
+    "\u00a0",
+  ],
+  // The °C at the end of a unit: J/kg °C, J/(kg °C).
+  [/(?<=\/\(?kg) (?=°C)/g, "\u00a0"],
+  // Standard form, a ratio and a long number: 6.02 × 10²³, 1 : 1.5, 24 000.
+  [/(?<=\d\**) × (?=\**10[⁰¹²³⁴-⁹⁻])/g, "\u00a0×\u00a0"],
+  [/(?<=\d\**) : (?=\**\d)/g, "\u00a0:\u00a0"],
+  [/(?<=\d) (?=\d{3}(?!\d))/g, "\u00a0"],
+  // A number of five figures or more is spaced in threes, as exam papers print it: 45000, but not 7500.
+  [
+    /(?<=(?<![\p{L}\d.])\d{2,})(?=(?:\d{3})+(?!\d))|(?<=(?<![\p{L}\d.])\d)(?=(?:\d{3}){2,}(?!\d))/gu,
+    "\u00a0",
+  ],
+  // A symbol and its plain value: S = 32, Mᵣ = 44, θ = **30°**.
+  [
+    /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?\**) = (?=\**[−+]?\**\d[\d.,]*(?![\d.,]|\**[ \u00a0][×:]))/gu,
+    "\u00a0=\u00a0",
+  ],
+  // A function and what it acts on: sin θ, cos 30°, ln k₂. In "log phase" it is a word.
+  [
+    /(?<=(?<!\p{L})(?:sin|cos|tan|ln|log)(?:₁₀|⁻¹|²)?) (?=\**(?:[(\dα-ω]|[A-Za-z](?![A-Za-zα-ω])))/gu,
+    "\u00a0",
+  ],
+  // An ion and its state symbol: a browser may end a line after a raised + or −.
+  [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
+  // A bond and its value: C–H 413.
+  [/(?<=(?<![\p{L}₀-₉])\p{Lu}\p{Ll}?[–=≡]\p{Lu}\p{Ll}?) (?=\**[+−]?\d{3,4}(?![\d⁻]))/gu, "\u00a0"],
+];
+
+/**
+ * A value is read as one thing, so a line never ends inside it: "720" is not
+ * left at the end of a line with "cm³" on the next, as it was on a phone.
+ */
+export const holdTogether = (text: string) =>
+  HELD.reduce((t, [gap, held]) => t.replace(gap, held), text);
+
+/**
+ * The small letters SciText leaves to whatever font the phone has, each with its
+ * ordinary one. There is no low y, so notes use the low gamma for it: vᵧ. The
+ * standard sign is an o with a bar through it.
+ */
+const LETTERS = "ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪᵝᵞᵟᶿ⦵";
+const ORDINARY = "aehijklmnoprstuvxβyρφχβγδoo";
+export const plainLetters = (text: string) =>
+  text.replace(new RegExp(`[${LETTERS}]`, "g"), (c) => ORDINARY[LETTERS.indexOf(c)]);
+
+/** A small letter as a note types it. */
+const SMALL = new RegExp(
+  [
+    // A label: R_f, c_rms, A_OL, ν_μ. SciText has its own for one after a raised letter, ᴬ_ZY.
+    /(?<=[\p{Lu}\p{Ll}\p{Mn}\d)])_([A-Z][A-Za-z]*|[a-z]+|\d+|[α-ω])/u,
+    // A power in brackets, a decimal or a fraction: e^(−Eₐ/RT), 2^1.4, A^⅓.
+    /\^(?:\(((?:[^()]|\([^()]*\))+)\)|(\d+\.\d+|[¼-¾⅐-⅞]))/u,
+    // Low letters, and high Greek ones: Eₖ, vₘₐₓ, Rᵢₙ, pVᵞ. A formula's ₙ, ₓ and ᵣ are SciText's.
+    /([ₙₓᵣ]*[ₐₑₕᵢⱼₖₗₘₒₚₛₜᵤᵥᵦᵧᵨᵩᵪ][ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪ]*)|([ᵝᵞᵟ])/u,
+    // Which energy change it is: ΔfH, ΔLEH, ΔSsystem, Eᶿcell. Then the standard sign itself.
+    /((?<=Δ)(?!pH)(?:[a-z]{1,4}|LE|Ldiss)(?=[GHS](?![a-z]))|(?<=Δ[GHS][ᶿ⦵]?)[a-z]+(?!\p{L})|(?<=E[ᶿ⦵]?)cell)|([ᶿ⦵])/u,
+    // Letters typed at full size: Ka, pKw, Kc, Ksp, Rf, Ea, Vmax, Vout, t½, and the phosphate Pi.
+    /((?<=(?<![A-Za-z])(?:p?K))(?:[abcmpw]|sp|pc|stab)(?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])P)i(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
+    // A particle's two numbers: ¹₀n, ⁰₋₁e, ⁴₂α. SciText stacks them only before a capital, ²³⁸₉₂U.
+    /([⁰¹²³⁴-⁹]+(?:[₊₋][₀-₉]+|[₀-₉]+(?=[α-ω]|[enp](?!\p{L}))))/u,
+    // What a line may not end inside: a bond, C–H; a group alone, –OH; an isotope, carbon-14, but
+    // not propan-1-ol; a letter and its short word, S-waves and β-glucose. A joiner typed after
+    // the dash won't do: SciText would read the dash as a charge.
+    /((?<![\p{L}₀-₉])\p{Lu}\p{Ll}?(?:–\p{Lu}\p{Ll}?(?!\p{L}))+|(?<![^\s(])–\p{Lu}[\p{L}₀-₉]*(?![\p{L}₀-₉⁺⁻–([])|(?<![\p{L}\d-])(?:\p{L}+-\d{1,3}(?![\d-]|,\d)|\p{L}-\p{L}{1,9}(?!\p{L})))/u,
+  ]
+    .map((r) => r.source)
+    .join("|"),
+  "gu",
+);
+
+type SmallRun = {
+  text: string;
+  kind: "text" | "sub" | "sup" | "typed" | "standard" | "particle" | "held";
+};
+
+/**
+ * Text split at its small letters. "typed" is what typed one: the _, or the ^
+ * and its brackets. "standard" is the standard sign of ΔH⦵ and Eᶿ;
+ * "particle" is the two numbers before a particle's symbol; "held" stays on one line.
+ */
+export function smallRuns(text: string): SmallRun[] {
+  const runs: SmallRun[] = [];
+  const push = (kind: SmallRun["kind"], t: string) => t && runs.push({ text: t, kind });
+  let at = 0;
+  for (const m of text.matchAll(SMALL)) {
+    const [whole, label, power, plain, low, high, energy, standard, full, particle, held] = m;
+    push("text", text.slice(at, m.index));
+    if (particle) push("particle", whole);
+    else if (held) push("held", whole);
+    else if (low || high || energy || standard || full)
+      push(standard ? "standard" : high ? "sup" : "sub", plainLetters(whole));
+    else {
+      push("typed", power ? "^(" : whole[0]);
+      push(label ? "sub" : "sup", label ?? power ?? plain);
+      if (power) push("typed", ")");
+    }
+    at = m.index + whole.length;
+  }
+  push("text", text.slice(at));
+  return runs;
+}
+
+/** What capitals would spoil: a formula (NaCl, PCl₅), a symbol (pH, Kc, v, β⁻), a unit (mol/dm³). */
+const OWN_CASE = new RegExp(
+  `(${[
+    // NaOH, pH, aA(g), HCl, C–Br, Co²⁺ and Cl₂, up to the next space or comma.
+    /[^\s,]*(?:[a-z][A-Z]|[A-Z]{2}[a-z]|\b[A-Z][a-z]?–[A-Z][a-z]\b|[A-Z][a-z][₀-₉⁰¹²³⁴-⁹⁺⁻]|\((?:s|l|g|aq)\))[^\s,]*/,
+    /[α-ω][⁺⁻]?/,
+    /\b(?:K(?:[acpw]|sp|pc|stab)|Rf|[AM]r)\b/,
+    /\b[a-z]{1,3}\/[a-z]{1,2}[²³]?/,
+    // A letter on its own is a symbol (v, a t-test), except the word "a".
+    /(?<![\w.'’-])(?:[b-z](?![\w.'’])|a$)/,
+  ]
+    .map((r) => r.source)
+    .join("|")})`,
+);
+
+/** Splits a heading set in capitals into runs, marking those that keep their own case. */
+export const caseRuns = (label: string): { text: string; own: boolean }[] =>
+  label
+    .split(OWN_CASE)
+    .map((text, i) => ({ text, own: i % 2 === 1 }))
+    .filter((r) => r.text);
+
+/** Splits text on **bold** markers into plain and bold runs, each value held on one line. */
 export function inlineRuns(text: string): { text: string; bold: boolean }[] {
-  return text
+  return holdTogether(text)
     .split(/(\*\*[^*]+\*\*)/g)
     .filter(Boolean)
     .map((t) =>

@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Touch something hot and your hand jumps away before you even feel the pain. That is a **reflex action**: a rapid, automatic response that doesn't involve the conscious part of your brain."
+          "text": "Touch something hot and your hand jumps away before you even feel the pain. You didn't decide to move it. That is a **reflex action**."
         },
         {
           "type": "analogy",
@@ -62,7 +62,7 @@
           "type": "quick-check",
           "q": "Which of these is a reflex action?",
           "options": [
-            "Blinking when something flies towards your eye",
+            "Sneezing when dust gets up your nose",
             "Choosing what to eat for lunch",
             "Writing your name"
           ],
@@ -81,7 +81,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every reflex follows the same short route. Here it is for a finger touching a hot object, with what each part does."
+          "text": "A reflex follows a short route called the **reflex arc**. Here it is for pulling a finger away from a hot object, which is a **withdrawal reflex**."
         },
         {
           "type": "rows",
@@ -142,13 +142,13 @@
             },
             {
               "wrong": "The impulse turns into a chemical at the synapse.",
-              "right": "The impulse makes a chemical be released, and the chemical crosses the gap."
+              "right": "The impulse triggers the release of a chemical, and the chemical crosses the gap."
             }
           ]
         },
         {
           "type": "tip",
-          "text": "In a withdrawal reflex, name the **spinal cord** as where the relay neurone is. Some mark schemes give no mark for the brain."
+          "text": "In a withdrawal reflex, say that the relay neurone is in the **spinal cord**. Some mark schemes give no mark for the brain."
         },
         {
           "type": "quick-check",
@@ -181,7 +181,7 @@
             {
               "emoji": "🛣️",
               "lead": "A short route:",
-              "text": "only a few neurones and synapses, so the impulse arrives quickly."
+              "text": "only a few neurones and synapses, so the impulse arrives quickly. A withdrawal reflex has no trip to the brain and back."
             },
             {
               "emoji": "🚫",
@@ -230,7 +230,7 @@
                 "feature": "Purpose",
                 "values": [
                   "Protects the body from harm",
-                  "Any deliberate action"
+                  "Carries out what you decide"
                 ]
               }
             ]
@@ -256,7 +256,7 @@
             {
               "emoji": "🌞",
               "lead": "Bright light:",
-              "text": "your pupils get smaller without you deciding. The eye note explains how."
+              "text": "your pupils get smaller without you deciding. This is the pupil reflex."
             },
             {
               "emoji": "🤤",
@@ -392,7 +392,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks you to plan and carry out an investigation into how a factor affects human reaction time. The usual test is the ruler drop. Catching the ruler is not a reflex: you see it fall and decide to catch it."
+              "text": "Your course asks you to plan and carry out an investigation into how a factor affects human reaction time. The usual test is the ruler drop. Catching the ruler is not a reflex: it isn't automatic, and you use the conscious part of your brain."
             },
             {
               "type": "steps",
@@ -404,12 +404,12 @@
                 },
                 {
                   "lead": "Line up",
-                  "text": "A partner holds a ruler vertically, with the zero mark level with the top of the catcher's thumb.",
+                  "text": "A partner holds a ruler vertically just above the open hand, with the zero mark level with the top of the catcher's thumb.",
                   "why": "Every drop starts from the same point, so the readings are comparable."
                 },
                 {
                   "lead": "Drop",
-                  "text": "The partner lets go without warning.",
+                  "text": "The partner lets go without warning, and the catcher grips the ruler as fast as they can.",
                   "why": "The catcher can't predict the drop, so you measure reacting, not guessing."
                 },
                 {
@@ -424,7 +424,7 @@
                 },
                 {
                   "lead": "Repeat",
-                  "text": "Repeat several times and calculate a mean. Then change only your factor and test again.",
+                  "text": "Repeat several times and calculate a mean. Then change only your factor and test again. Do the same with more people.",
                   "why": "A mean reduces the effect of odd results. Changing one thing makes it a fair test."
                 }
               ]
@@ -436,17 +436,98 @@
             {
               "type": "table",
               "columns": [
-                "Drop distance (cm)",
+                "Drop distance",
                 "Reaction time (s)"
               ],
               "rows": [
-                ["5", "0.10"],
-                ["10", "0.14"],
-                ["15", "0.17"],
-                ["20", "0.20"],
-                ["25", "0.23"],
-                ["30", "0.25"]
+                ["5 cm", "0.10"],
+                ["10 cm", "0.14"],
+                ["15 cm", "0.17"],
+                ["20 cm", "0.20"],
+                ["25 cm", "0.23"],
+                ["30 cm", "0.25"]
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The same numbers make this graph. To read a time from it, go up from the distance to the curve, then across: 20 cm gives 0.20 s."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "From drop distance to reaction time",
+                "alt": "A line graph of reaction time in s from 0 to 0.3 against drop distance in cm from 0 to 30. Points, joined by a smooth curve: (5, 0.1), (10, 0.14), (15, 0.17), (20, 0.2), (25, 0.23), (30, 0.25). A straight line is drawn from (20, 0) to (20, 0.2). A straight line is drawn from (0, 0.2) to (20, 0.2).",
+                "brief": {
+                  "kind": "line-graph",
+                  "curve": true,
+                  "x": {
+                    "title": "drop distance in cm",
+                    "min": 0,
+                    "max": 30,
+                    "step": 5
+                  },
+                  "y": {
+                    "title": "reaction time in s",
+                    "min": 0,
+                    "max": 0.3,
+                    "step": 0.05
+                  },
+                  "series": [
+                    {
+                      "name": "reaction time",
+                      "points": [
+                        [
+                          5,
+                          0.1
+                        ],
+                        [
+                          10,
+                          0.14
+                        ],
+                        [
+                          15,
+                          0.17
+                        ],
+                        [
+                          20,
+                          0.2
+                        ],
+                        [
+                          25,
+                          0.23
+                        ],
+                        [
+                          30,
+                          0.25
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        20,
+                        0
+                      ],
+                      "to": [
+                        20,
+                        0.2
+                      ]
+                    },
+                    {
+                      "from": [
+                        0,
+                        0.2
+                      ],
+                      "to": [
+                        20,
+                        0.2
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "rows",
@@ -464,7 +545,7 @@
                 {
                   "emoji": "🔒",
                   "lead": "Control variables:",
-                  "text": "the same person, the same hand, the same ruler and starting position, and the same time of day."
+                  "text": "the same person and hand, the same ruler and gap between finger and thumb, the same time of day, the same hours of sleep and the same mass of caffeine."
                 }
               ]
             },
@@ -605,6 +686,6 @@
       "ce4bedbe-8abd-4cbb-a2db-4a9216db16ca"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-25"
   }
 }

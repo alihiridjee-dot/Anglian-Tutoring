@@ -76,16 +76,12 @@
           "formula": "Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)",
           "arrows": [
             {
-              "point": "[C]",
+              "point": "[A]",
               "label": "Concentration at equilibrium (mol dm⁻³)"
             },
             {
               "point": "ᶜ",
               "label": "Power = its number in the equation"
-            },
-            {
-              "point": "/",
-              "label": "Products on top, reactants below"
             }
           ]
         },
@@ -119,8 +115,8 @@
             },
             {
               "emoji": "💧",
-              "lead": "A pure liquid beside gases or solutions is left out,",
-              "text": "for the same reason."
+              "lead": "A pure liquid beside gases or solutions is left out.",
+              "text": "Its concentration can't change either. Water as the solvent is left out too: there is so much of it that [H₂O] hardly changes."
             },
             {
               "emoji": "💨",
@@ -130,8 +126,27 @@
           ]
         },
         {
+          "type": "equation",
+          "label": "Calcium carbonate breaking down",
+          "formula": "CaCO₃(s) ⇌ CaO(s) + CO₂(g)",
+          "arrows": [
+            {
+              "point": "CaCO₃(s)",
+              "label": "Solid: left out"
+            },
+            {
+              "point": "CaO(s)",
+              "label": "Solid: left out"
+            },
+            {
+              "point": "CO₂(g)",
+              "label": "Gas: stays in"
+            }
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "For CaCO₃(s) ⇌ CaO(s) + CO₂(g), both solids drop out, so **Kc = [CO₂]**."
+          "text": "Both solids drop out, so **Kc = [CO₂]**."
         },
         {
           "type": "paragraph",
@@ -222,6 +237,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Here are those steps on the NOCl expression."
+        },
+        {
           "type": "worked",
           "items": [
             "Kc = [NOCl]² ÷ ([NO]²[Cl₂])",
@@ -236,12 +255,12 @@
             {
               "emoji": "⬆️",
               "lead": "More powers on top:",
-              "text": "units like mol dm⁻³."
+              "text": "units like mol dm⁻³, or mol² dm⁻⁶ if there are two more."
             },
             {
               "emoji": "⬇️",
               "lead": "More powers below:",
-              "text": "units like dm³ mol⁻¹."
+              "text": "units like dm³ mol⁻¹, or dm⁶ mol⁻² if there are two more."
             },
             {
               "emoji": "⚖️",
@@ -274,6 +293,10 @@
         {
           "type": "paragraph",
           "text": "Questions rarely give you the equilibrium concentrations. You are given starting amounts and one equilibrium amount, and you work out the rest."
+        },
+        {
+          "type": "paragraph",
+          "text": "The equilibrium amount often comes from titrating a sample. The sample is **quenched** first, with ice-cold water. That slows the reaction almost to a stop, so the equilibrium can't shift during the titration."
         },
         {
           "type": "diagram",
@@ -314,7 +337,7 @@
           "items": [
             {
               "lead": "Start.",
-              "text": "Write the moles of each species at the start. If you are given masses, divide by Mᵣ first."
+              "text": "Write the moles of each species at the start. From a mass, divide by Mᵣ. From a solution, multiply its concentration by its volume in dm³."
             },
             {
               "lead": "Change.",
@@ -326,12 +349,12 @@
               "text": "Reactants: start minus what reacted. Products: start plus what formed."
             },
             {
-              "lead": "Divide by the volume",
-              "text": "in dm³ to get each concentration."
+              "lead": "Divide.",
+              "text": "Divide each amount by the volume in dm³ to get its concentration. If solutions were mixed, use their total volume."
             },
             {
-              "lead": "Put them into Kc",
-              "text": "and work out the units."
+              "lead": "Kc.",
+              "text": "Put the concentrations into Kc, then work out the units."
             }
           ]
         },
@@ -341,7 +364,18 @@
         },
         {
           "type": "paragraph",
-          "text": "0.80 mol of N₂O₄ is sealed in a 4.0 dm³ flask and heated. At equilibrium there is 0.40 mol of NO₂. N₂O₄(g) ⇌ 2NO₂(g)."
+          "text": "0.80 mol of N₂O₄ is sealed in a 4.0 dm³ flask and heated. At equilibrium there is 0.40 mol of NO₂. Calculate Kc."
+        },
+        {
+          "type": "equation",
+          "formula": "N₂O₄(g) ⇌ 2NO₂(g)",
+          "arrows": [
+            {
+              "point": "2",
+              "in": "2NO₂",
+              "label": "2 form for each N₂O₄ used"
+            }
+          ]
         },
         {
           "type": "table",
@@ -378,9 +412,98 @@
           "items": [
             "2 NO₂ form from 1 N₂O₄, so N₂O₄ used = 0.40 ÷ 2 = 0.20 mol",
             "N₂O₄ left = 0.80 − 0.20 = 0.60 mol",
-            "[N₂O₄] = 0.60 ÷ 4.0 = 0.15 mol dm⁻³ and [NO₂] = 0.40 ÷ 4.0 = 0.10 mol dm⁻³",
-            "Kc = [NO₂]² ÷ [N₂O₄] = 0.010 ÷ 0.15 = **0.0667 mol dm⁻³**"
+            "[N₂O₄] = 0.60 ÷ 4.0 = 0.15 mol dm⁻³",
+            "[NO₂] = 0.40 ÷ 4.0 = 0.10 mol dm⁻³",
+            "Kc = [NO₂]² ÷ [N₂O₄] = 0.10² ÷ 0.15 = **0.067 mol dm⁻³**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the same flask as a graph, with made-up times. N₂O₄ starts at 0.80 ÷ 4.0 = 0.20 mol dm⁻³ and falls. NO₂ starts at zero and rises. Only the **flat** part of each line gives the values for Kc."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "N₂O₄ and NO₂ settling at equilibrium",
+            "alt": "A line graph of concentration in mol dm⁻³ from 0 to 0.25 against time in s from 0 to 60. Points, joined by a smooth curve: N₂O₄: (0, 0.2), (5, 0.18), (10, 0.17), (18, 0.16), (40, 0.15), (60, 0.15); NO₂: (0, 0), (5, 0.04), (10, 0.06), (18, 0.08), (40, 0.1), (60, 0.1).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 60,
+                "step": 10
+              },
+              "y": {
+                "title": "concentration in mol dm⁻³",
+                "min": 0,
+                "max": 0.25,
+                "step": 0.05
+              },
+              "series": [
+                {
+                  "name": "N₂O₄",
+                  "points": [
+                    [
+                      0,
+                      0.2
+                    ],
+                    [
+                      5,
+                      0.18
+                    ],
+                    [
+                      10,
+                      0.17
+                    ],
+                    [
+                      18,
+                      0.16
+                    ],
+                    [
+                      40,
+                      0.15
+                    ],
+                    [
+                      60,
+                      0.15
+                    ]
+                  ]
+                },
+                {
+                  "name": "NO₂",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      5,
+                      0.04
+                    ],
+                    [
+                      10,
+                      0.06
+                    ],
+                    [
+                      18,
+                      0.08
+                    ],
+                    [
+                      40,
+                      0.1
+                    ],
+                    [
+                      60,
+                      0.1
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "subheading",
@@ -396,15 +519,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Some questions give no equilibrium amount. Call the amount that reacts x, and write every species in terms of x."
+          "text": "Some questions use letters in place of numbers. Call the amount that reacts y, and write every species in terms of y."
         },
         {
           "type": "worked",
           "items": [
-            "Start with 1.00 mol of N₂O₄ in V dm³, and let x mol react: N₂O₄(g) ⇌ 2NO₂(g).",
-            "At equilibrium: N₂O₄ = (1.00 − x) mol and NO₂ = 2x mol",
-            "Concentrations: [N₂O₄] = (1.00 − x) ÷ V and [NO₂] = 2x ÷ V",
-            "Kc = (2x ÷ V)² ÷ ((1.00 − x) ÷ V) = **4x² ÷ (V(1.00 − x))**"
+            "Start with 1.00 mol of N₂O₄ in V dm³, and let y mol react: N₂O₄(g) ⇌ 2NO₂(g).",
+            "N₂O₄ left = (1.00 − y) mol, and NO₂ formed = 2y mol",
+            "[N₂O₄] = (1.00 − y) ÷ V, and [NO₂] = 2y ÷ V",
+            "Kc = (2y ÷ V)² ÷ ((1.00 − y) ÷ V) = **4y² ÷ (V(1.00 − y))**"
           ]
         },
         {
@@ -606,21 +729,21 @@
     },
     {
       "q": "0.60 mol of CO and 0.50 mol of Cl₂ are sealed in a 5.0 dm³ vessel. At equilibrium there is 0.20 mol of COCl₂. CO(g) + Cl₂(g) ⇌ COCl₂(g). Calculate Kc and give its units.",
-      "a": "At equilibrium: CO 0.40 mol, Cl₂ 0.30 mol, COCl₂ 0.20 mol. Concentrations 0.080, 0.060 and 0.040 mol dm⁻³. Kc = 0.040 ÷ (0.080 × 0.060) = 8.33 dm³ mol⁻¹.",
+      "a": "At equilibrium: CO 0.40 mol, Cl₂ 0.30 mol, COCl₂ 0.20 mol. Concentrations 0.080, 0.060 and 0.040 mol dm⁻³. Kc = 0.040 ÷ (0.080 × 0.060) = 8.3 dm³ mol⁻¹.",
       "marks": 3,
       "points": [
         "Equilibrium moles: CO **0.40**, Cl₂ **0.30**, COCl₂ **0.20**.",
-        "Kc = 0.040 ÷ (0.080 × 0.060) = **8.33**",
+        "Kc = 0.040 ÷ (0.080 × 0.060) = **8.3**",
         "Units: **dm³ mol⁻¹**"
       ]
     },
     {
       "q": "At 600 K, N₂(g) + O₂(g) ⇌ 2NO(g) has Kc = 4.0 × 10⁻⁴. An equilibrium mixture has [N₂] = 0.50 and [O₂] = 0.20 mol dm⁻³. Calculate [NO].",
-      "a": "[NO]² = Kc × [N₂][O₂] = 4.0 × 10⁻⁴ × 0.10 = 4.0 × 10⁻⁵, so [NO] = 6.32 × 10⁻³ mol dm⁻³.",
+      "a": "[NO]² = Kc × [N₂][O₂] = 4.0 × 10⁻⁴ × 0.10 = 4.0 × 10⁻⁵, so [NO] = 6.3 × 10⁻³ mol dm⁻³.",
       "marks": 2,
       "points": [
         "[NO]² = 4.0 × 10⁻⁴ × 0.50 × 0.20 = **4.0 × 10⁻⁵**",
-        "[NO] = **6.32 × 10⁻³ mol dm⁻³**"
+        "[NO] = **6.3 × 10⁻³ mol dm⁻³**"
       ]
     },
     {
@@ -668,7 +791,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "To find Kc in the lab, you measure how much of one species is in the equilibrium mixture. Then you work out the rest from the equation."
+              "text": "To find Kc in the lab, you measure how much of one species is in the equilibrium mixture. Then you work out the rest from the starting amounts and the equation."
             },
             {
               "type": "steps",
@@ -729,10 +852,66 @@
         ],
         "answer_points": [
           "Top: **(2y)²**, which is 4y².",
-          "Bottom: **(a − y)²**, from (a − y)(a − y)."
+          "Bottom: **(a − y)²**, from (a − y)(a − y). So Kc = 4y² ÷ (a − y)²."
         ],
         "tip": "4y², (2y)², (a − y)(a − y) and a² − 2ay + y² all get the marks, and square brackets are allowed."
-      }
+      },
+      "extra": [
+        {
+          "heading": "Is it at equilibrium yet?",
+          "stop": {
+            "emoji": "🚦",
+            "word": "Left, right or settled"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Kc can tell you which way a mixture still has to go. Put the concentrations it has **now** into the Kc expression, then compare the answer with Kc."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⬅️",
+                  "lead": "Bigger than Kc:",
+                  "text": "there is too much product. Products must fall and reactants must rise, so the reaction shifts **left**."
+                },
+                {
+                  "emoji": "➡️",
+                  "lead": "Smaller than Kc:",
+                  "text": "there is too little product, so the reaction shifts **right**."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "Equal to Kc:",
+                  "text": "the mixture is already at equilibrium."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "N₂O₄(g) ⇌ 2NO₂(g) has Kc = 0.067 mol dm⁻³. A flask holds [N₂O₄] = 0.10 and [NO₂] = 0.20 mol dm⁻³.",
+                "[NO₂]² ÷ [N₂O₄] = 0.20² ÷ 0.10 = 0.40 mol dm⁻³",
+                "0.40 is bigger than 0.067, so [NO₂] must fall and [N₂O₄] must rise",
+                "The reaction shifts to the **left**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A reaction has Kc = 50. The mixture in the flask gives 10 in the same expression. What happens next?",
+              "options": [
+                "It shifts right",
+                "It shifts left",
+                "Nothing changes"
+              ],
+              "answer": 0,
+              "right": "Right. 10 is below 50, so more product must form.",
+              "wrong": "Not quite. Is there too much product for this Kc, or too little?"
+            }
+          ]
+        }
+      ]
     },
     "aqa_alevel": {
       "spec_codes": [
@@ -775,6 +954,11 @@
                   "emoji": "🧪",
                   "lead": "Changing a concentration:",
                   "text": "the position moves until the expression equals the **same Kc** again."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Adding water to a solution:",
+                  "text": "every concentration falls, so the position moves to the side with **more moles**, until the expression equals the same Kc again."
                 },
                 {
                   "emoji": "⚡",
@@ -850,6 +1034,6 @@
       "c4a83a3f-01dc-460a-a75f-0a44c0176db5"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

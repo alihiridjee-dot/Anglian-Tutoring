@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A force is always one object acting on another. Newton's third law says the second object acts back on the first, at the same moment."
+          "text": "A force is always one object acting on another. Newton's third law says the second object acts back on the first with an **equal and opposite** force, at the same moment."
         },
         {
           "type": "paragraph",
@@ -22,7 +22,7 @@
           "type": "definitions",
           "items": [
             { "term": "Interaction", "meaning": "Two objects acting on each other, by touching or at a distance (gravity, magnetism)." },
-            { "term": "Interaction pair", "meaning": "The two forces two objects exert **on each other**. Also called a third-law pair." },
+            { "term": "Interaction pair", "meaning": "The two forces that two objects exert **on each other**. Also called a third-law pair." },
             { "term": "Equilibrium", "meaning": "The forces on **one** object are balanced, so its motion doesn't change." }
           ]
         },
@@ -56,6 +56,10 @@
         {
           "type": "paragraph",
           "text": "To name a pair, say who pushes whom: \"the force of the hand **on** the wall\" and \"the force of the wall **on** the hand\". Swap the two objects and you have the partner."
+        },
+        {
+          "type": "paragraph",
+          "text": "Say your hand pushes the wall to the right with **40 N**. Then the wall pushes your hand to the left with 40 N."
         },
         {
           "type": "diagram",
@@ -106,6 +110,10 @@
         {
           "type": "paragraph",
           "text": "This stop shows the mistake students make most: calling two balanced forces on one object a third-law pair."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take a book at rest on a table. Its weight is **6 N** downwards. The table pushes it up with a **normal contact force** of 6 N."
         },
         {
           "type": "diagram",
@@ -180,20 +188,30 @@
         { "type": "subheading", "text": "Equal forces, different accelerations" },
         {
           "type": "paragraph",
-          "text": "In a collision, both objects feel the same size of force. Their accelerations are only equal if their masses are equal. Use F = m × a on **each object separately**."
+          "text": "(Higher tier) On one course, using the third law in collisions is Higher tier content. On the others, everyone needs it."
+        },
+        {
+          "type": "paragraph",
+          "text": "In a collision, both objects feel the same size of force. Their accelerations are only the same size if their masses are equal. Use this equation on **each object separately**."
+        },
+        {
+          "type": "equation",
+          "label": "Acceleration of each object",
+          "formula": "a = F ÷ m",
+          "arrows": [
+            { "point": "a", "label": "Acceleration (m/s²)" },
+            { "point": "F", "label": "Force on that object (N)" },
+            { "point": "m", "label": "Its mass (kg)" }
+          ]
         },
         {
           "type": "worked",
           "items": [
-            "Two bumper cars collide. Each pushes the other with **720 N**. Car P with its driver has a mass of **180 kg**; car Q has **240 kg**.",
-            "Car P: a = F ÷ m = 720 ÷ 180 = 4.0 m/s²",
-            "Car Q: a = F ÷ m = 720 ÷ 240 = 3.0 m/s²",
-            "Same force, but the lighter car has the **bigger acceleration**, in the opposite direction."
+            "Two bumper cars collide. Each pushes the other with **720 N**. Car P and its driver have a mass of **180 kg**. Car Q and its driver have **240 kg**. Find each acceleration.",
+            "Car P: a = 720 ÷ 180 = **4.0 m/s²**",
+            "Car Q: a = 720 ÷ 240 = **3.0 m/s²**",
+            "The forces are equal, but the lighter car has the **bigger acceleration**, in the opposite direction."
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "(Higher tier) On one course, using the third law in collisions is Higher tier content. It is core on the other courses."
         },
         {
           "type": "diagram",
@@ -217,7 +235,7 @@
         {
           "type": "quick-check",
           "q": "A heavy lorry and a small car collide head-on. Which feels the bigger force?",
-          "options": ["The lorry", "The car", "They feel the same size of force"],
+          "options": ["The lorry", "The car", "Both the same"],
           "answer": 2,
           "right": "Right. The forces are a third-law pair, so they are equal. The car just accelerates more, because its mass is smaller.",
           "wrong": "Not quite. The forces are a third-law pair. What do you know about their sizes?"
@@ -233,7 +251,7 @@
       "points": ["The forces act on **different objects**", "Forces only cancel when they act on the **same object**"]
     },
     {
-      "q": "A falling stone and the Earth pull on each other with equal forces. Explain why the stone speeds up towards the Earth, but the Earth's movement towards the stone is too small to notice.",
+      "q": "A falling stone and the Earth pull on each other. Explain why the stone speeds up towards the Earth, but the Earth's movement towards the stone is too small to notice.",
       "a": "The forces are a third-law pair, so they are the same size. The Earth's mass is enormous, so by a = F ÷ m its acceleration is tiny. The stone's mass is small, so its acceleration is large.",
       "marks": 2,
       "points": ["The forces are **equal** (a third-law pair)", "The Earth's **huge mass** gives a tiny acceleration (a = F ÷ m)"]
@@ -245,7 +263,7 @@
       "points": ["**240 N**, forwards", "a = 240 ÷ 120", "a = **2.0 m/s²**"]
     },
     {
-      "q": "Explain, using Newton's third law, how your foot pushes you forwards when you walk.",
+      "q": "Explain, using Newton's third law, what pushes you forwards when you walk.",
       "a": "Your foot pushes the ground backwards. The ground pushes your foot forwards with an equal and opposite force.",
       "marks": 2,
       "points": ["Foot pushes the ground **backwards**", "Ground pushes the foot **forwards** with an equal force"]
@@ -289,15 +307,21 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) You need to link the third law to the conservation of momentum in a collision."
+              "text": "(Higher tier) You need to link the third law to the conservation of momentum in a collision. **Momentum** is an object's mass multiplied by its velocity."
+            },
+            {
+              "type": "equation",
+              "label": "Newton's second law",
+              "formula": "change in momentum = force × time",
+              "where": ["Rearranged from force = change in momentum ÷ time."]
             },
             {
               "type": "steps",
               "items": [
                 { "lead": "Equal and opposite forces.", "text": "In a collision, A pushes B and B pushes A with forces of the same size, in opposite directions." },
                 { "lead": "Same time.", "text": "The two objects are in contact for the same time." },
-                { "lead": "Equal and opposite momentum changes.", "text": "Force = change in momentum ÷ time, so A's change in momentum equals B's, but in the opposite direction.", "why": "One gains exactly the momentum the other loses." },
-                { "lead": "Momentum is conserved.", "text": "The total momentum after the collision equals the total momentum before." }
+                { "lead": "Equal and opposite momentum changes.", "text": "By the second law, equal forces for the same time give equal changes in momentum, in opposite directions.", "why": "One gains exactly the momentum the other loses." },
+                { "lead": "Momentum is conserved.", "text": "The total momentum after the collision equals the total momentum before, as long as no outside force acts." }
               ]
             },
             {
@@ -325,7 +349,7 @@
           "Swap the objects to get the partner."
         ],
         "answer_points": ["The force of the mug on the table", "The force of the table on the mug"],
-        "tip": "Calling the first force gravity, and the second the normal contact force, is also accepted."
+        "tip": "Say what pushes and what it pushes on, both times. The mug's weight isn't in this pair, because its partner acts on the Earth."
       }
     },
     "edexcel_igcse": {
@@ -348,7 +372,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-24",
     "spec_point_ids": [
       "d5f3bbf8-196e-448b-9ebe-05c2f22328cf",
       "3458b682-a2da-48a3-a3fb-886681ab4ca8",

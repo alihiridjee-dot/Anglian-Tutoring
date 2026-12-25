@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most food is made of big molecules: starch, proteins and fats. They are too big and insoluble to pass through the gut wall into the blood."
+          "text": "Most food is made of big molecules: starch, proteins and fats. They are too big to pass through the gut wall into the blood, and they are **insoluble**: they don't dissolve."
         },
         {
           "type": "paragraph",
@@ -71,13 +71,108 @@
           ]
         },
         {
+          "type": "rows",
+          "items": [
+            { "emoji": "🍞", "lead": "Carbohydrases:", "text": "break carbohydrates into simple sugars. Amylase is the carbohydrase for starch." },
+            { "emoji": "📉", "lead": "Fat digestion:", "text": "makes fatty acids. They are acidic, so the pH falls." }
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "Carbohydrases break carbohydrates into simple sugars. Amylase is the carbohydrase for starch. Fatty acids are acids, so fat digestion lowers the pH."
+          "text": "Protein is digested in two places, by different proteases. The stomach makes hydrochloric acid. This gives its protease the pH it works best at, its **optimum pH**, near 2. The small intestine's proteases work best near 8."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Rate of two proteases at each pH, as a % of their best",
+            "alt": "A line graph of rate in % from 0 to 100 against pH from 0 to 14. Points, joined by a smooth curve: stomach: (1, 70), (2, 100), (3, 70), (4, 30), (5, 5), (6, 0); small intestine: (5, 0), (6, 30), (7, 80), (8, 100), (9, 80), (10, 30), (11, 0).",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "pH",
+                "min": 0,
+                "max": 14,
+                "step": 2
+              },
+              "y": {
+                "title": "rate in %",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "stomach",
+                  "points": [
+                    [
+                      1,
+                      70
+                    ],
+                    [
+                      2,
+                      100
+                    ],
+                    [
+                      3,
+                      70
+                    ],
+                    [
+                      4,
+                      30
+                    ],
+                    [
+                      5,
+                      5
+                    ],
+                    [
+                      6,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "small intestine",
+                  "points": [
+                    [
+                      5,
+                      0
+                    ],
+                    [
+                      6,
+                      30
+                    ],
+                    [
+                      7,
+                      80
+                    ],
+                    [
+                      8,
+                      100
+                    ],
+                    [
+                      9,
+                      80
+                    ],
+                    [
+                      10,
+                      30
+                    ],
+                    [
+                      11,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         { "type": "subheading", "text": "Starch to glucose, in two steps" },
         {
           "type": "paragraph",
-          "text": "(Supplement) Amylase makes the sugar maltose. Then **maltase** breaks maltose into glucose, on the membranes of the cells lining the small intestine. Some courses with no Supplement teach it as core too."
+          "text": "(Supplement) Amylase makes the sugar maltose. Then **maltase** breaks maltose into glucose, on the membranes of the **epithelium** (the cells lining the small intestine). Some courses with no Supplement teach it as core too."
         },
         {
           "type": "diagram",
@@ -119,7 +214,7 @@
           "options": ["Small intestine", "Stomach", "Mouth"],
           "answer": 0,
           "right": "Right. The pancreas releases lipase into the small intestine, where it breaks down fat.",
-          "wrong": "Not quite. Check the 'Works in' column of the table."
+          "wrong": "Not quite. Look in the table for where lipase works, not where it is made."
         }
       ]
     },
@@ -169,7 +264,7 @@
         {
           "type": "quick-check",
           "q": "Which of these does bile NOT do?",
-          "options": ["Break fat into fatty acids and glycerol", "Neutralise stomach acid", "Split fat into small droplets"],
+          "options": ["Break fat into fatty acids", "Neutralise stomach acid", "Split fat into small droplets"],
           "answer": 0,
           "right": "Right. That is lipase's job. Bile only gets the fat ready for it.",
           "wrong": "Not quite. Two of these are bile's jobs. Which one needs an enzyme?"
@@ -203,7 +298,7 @@
         {
           "type": "quick-check",
           "q": "Which of these is synthesis?",
-          "options": ["Glucose molecules joined into glycogen", "Starch broken into maltose", "Fat broken into fatty acids"],
+          "options": ["Glucose joined into glycogen", "Starch broken into maltose", "Fat broken into fatty acids"],
           "answer": 0,
           "right": "Yes. Small molecules are joined into a big one.",
           "wrong": "Not quite. Two of these are digestion, breaking down. Which one builds up?"
@@ -342,7 +437,7 @@
             {
               "type": "quick-check",
               "q": "(Supplement) Why does pepsin stop working once food reaches the small intestine?",
-              "options": ["The pH there is alkaline, not acidic", "There is no protein left", "Bile digests the pepsin"],
+              "options": ["The pH there is too high", "There is no protein left", "Bile digests the pepsin"],
               "answer": 0,
               "right": "Yes. Pepsin's optimum is acidic, so the alkaline small intestine is the wrong pH for it.",
               "wrong": "Not quite. Think about how the pH changes from stomach to small intestine."
@@ -375,7 +470,7 @@
   "meta": {
     "status": "draft",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "spec_point_ids": [

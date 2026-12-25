@@ -1,21 +1,42 @@
 import { describe, expect, test } from "bun:test";
 import {
   arrowSpan,
+  caseRuns,
   enzymeFactor,
   fillTemplate,
   fillWorking,
   headingIds,
+  holdTogether,
+  inlineRuns,
   noteLayerFor,
+  partClue,
+  plainLetters,
+  smallRuns,
   pickNoteLayer,
   resultDecimals,
   sequencePlaces,
   sliderDecimals,
+  unitAfter,
   stepsOf,
   subjectOfNoteId,
   validateNote,
   type NoteDiagram,
   type SliderDiagram,
 } from "./noteFormat";
+
+describe("unitAfter", () => {
+  test("a unit that is a word is singular after 1, and only then", () => {
+    expect(unitAfter("1", "minutes")).toBe("minute");
+    expect(unitAfter("1", "arbitrary units")).toBe("arbitrary unit");
+    expect(unitAfter("4", "minutes")).toBe("minutes");
+    expect(unitAfter("1.0", "hours")).toBe("hours");
+  });
+
+  test("a symbol, and a number of times, are as the note wrote them", () => {
+    for (const u of ["s", "ms", "m/s", "cm³/s", "m s⁻¹", "kg", "times", "beats per minute"])
+      expect(unitAfter("1", u)).toBe(u);
+  });
+});
 
 describe("sliderDecimals", () => {
   test("shows every value a slider can reach", () => {
@@ -190,6 +211,231 @@ describe("helpers", () => {
   });
   test("stepsOf avoids float drift", () => {
     expect(stepsOf({ min: 0.1, max: 0.5, step: 0.1 })).toEqual([0.1, 0.2, 0.3, 0.4, 0.5]);
+  });
+});
+
+describe("a heading set in capitals", () => {
+  const drawn = (label: string) =>
+    caseRuns(label)
+      .map((r) => (r.own ? r.text : r.text.toUpperCase()))
+      .join("");
+
+  test("a formula, a symbol and a unit keep their own case", () => {
+    expect(drawn("Chlorine with hot NaOH")).toBe("CHLORINE WITH HOT NaOH");
+    expect(drawn("With SOCl₂, then HCl")).toBe("WITH SOCl₂, THEN HCl");
+    expect(drawn("Fission of a C–Br bond")).toBe("FISSION OF A C–Br BOND");
+    expect(drawn("Kp for aA(g) + bB(g)")).toBe("Kp FOR aA(g) + bB(g)");
+    expect(drawn("pKa")).toBe("pKa");
+    expect(drawn("β⁻ decay")).toBe("β⁻ DECAY");
+    expect(drawn("mol/dm³ to g/dm³")).toBe("mol/dm³ TO g/dm³");
+    expect(drawn("Displacement without v")).toBe("DISPLACEMENT WITHOUT v");
+    expect(drawn("t-test")).toBe("t-TEST");
+    expect(drawn("No a")).toBe("NO a");
+  });
+
+  test("words are still in capitals", () => {
+    for (const s of ["Born–Haber cycle", "Copper(II) and a base", "E.m.f. of a coil", "Fick's law"])
+      expect(drawn(s)).toBe(s.toUpperCase());
+  });
+});
+
+describe("partClue", () => {
+  test("a clue never prints its own answer", () => {
+    const clue = (name: string, detail: string) => partClue({ name, detail });
+    expect(clue("Starch", "Glucose is stored as insoluble starch.")).toBe(
+      "Glucose is stored as insoluble ______.",
+    );
+    expect(clue("Base", "A, T, C or G. Pairs of bases hold the strands.")).toBe(
+      "A, T, C or G. Pairs of ______ hold the strands.",
+    );
+    expect(clue("Rectum and anus", "The rectum stores faeces, which leave by the anus.")).toBe(
+      "The ______ stores faeces, which leave by the ______.",
+    );
+  });
+
+  test("any other clue is as the note wrote it", () => {
+    for (const [name, detail] of [
+      ["Central carbon", "The carbon atom the four other groups are bonded to."],
+      ["Amine group (–NH₂)", "Loses H when a peptide bond forms."],
+      ["Cell", "It stores the cellulose."],
+      ["Ca²⁺ calcium", "Two Ca²⁺ ions bind to troponin."],
+    ])
+      expect(partClue({ name, detail })).toBe(detail);
+  });
+});
+
+describe("small letters typed with _ or ^", () => {
+  // What a student sees: ⌄ before a low run and ⌃ before a high one.
+  const seen = (text: string) =>
+    smallRuns(text)
+      .map(
+        (r) =>
+          ({
+            text: r.text,
+            sub: `⌄${r.text}|`,
+            sup: `⌃${r.text}|`,
+            typed: "",
+            standard: "⦵",
+            particle: `[${r.text}]`,
+            held: r.text,
+          })[r.kind],
+      )
+      .join("");
+
+  test("a label is drawn low, and stops at its own end", () => {
+    expect(seen("N = nN_A")).toBe("N = nN⌄A|");
+    expect(seen("c_rms = 500 m/s")).toBe("c⌄rms| = 500 m/s");
+    expect(seen("A_OL(V₊ − V₋)")).toBe("A⌄OL|(V₊ − V₋)");
+    expect(seen("I_Aω_A")).toBe("I⌄A|ω⌄A|");
+    expect(seen("ν̄_μ and v_B²")).toBe("ν̄⌄μ| and v⌄B|²");
+  });
+
+  test("a power is drawn high, without its brackets", () => {
+    expect(seen("k = Ae^(−Eₐ/RT)")).toBe("k = Ae⌃−Eₐ/RT|");
+    expect(seen("10^((8 − 3 + 5) ÷ 5) pc")).toBe("10⌃(8 − 3 + 5) ÷ 5| pc");
+    expect(seen("R = r₀A^⅓, and 5^1.4 = 9.5")).toBe("R = r₀A⌃⅓|, and 5⌃1.4| = 9.5");
+  });
+
+  test("a small letter with a character is drawn small as well, not left to another font", () => {
+    expect(seen("Eₖ = ½mv²")).toBe("E⌄k| = ½mv²");
+    expect(seen("vₘₐₓ and Rᵢₙ")).toBe("v⌄max| and R⌄in|");
+    expect(seen("pVᵞ and vᵧ")).toBe("pV⌃γ| and v⌄y|");
+    expect(seen("CₙH₂ₙ₊₂ and Mᵣ")).toBe("CₙH₂ₙ₊₂ and Mᵣ");
+    expect(plainLetters("−Eₐ/RT")).toBe("−Ea/RT");
+  });
+
+  test("an energy change's letters are drawn low, and its standard sign as one", () => {
+    expect(seen("ΔfH⦵(CO₂) and ΔLEH")).toBe("Δ⌄f|H⦵(CO₂) and Δ⌄LE|H");
+    expect(seen("ΔSsystem + ΔSsurroundings")).toBe("ΔS⌄system| + ΔS⌄surroundings|");
+    expect(seen("ΔG = −nEᶿcellF")).toBe("ΔG = −nE⦵⌄cell|F");
+    for (const text of ["ΔH is negative", "TΔS", "ΔE = hf", "ΔpH = 0.5"])
+      expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
+  });
+
+  test("a label's letters typed at full size are drawn low", () => {
+    expect(seen("Kc, Kp and pKa")).toBe("K⌄c|, K⌄p| and pK⌄a|");
+    expect(seen("Ksp, Kpc and Kstab")).toBe("K⌄sp|, K⌄pc| and K⌄stab|");
+    expect(seen("Rf = 0.6, λt½ = ln 2")).toBe("R⌄f| = 0.6, λt⌄½| = ln 2");
+    expect(seen("Vout ÷ Vin, then Vmax")).toBe("V⌄out| ÷ V⌄in|, then V⌄max|");
+    expect(seen("ADP + Pi, not Pipette")).toBe("ADP + P⌄i|, not Pipette");
+    for (const text of ["3 K", "½mv²", "Kr, Mr and Ar", "KCl", "Each Vein"])
+      expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
+  });
+
+  test("a particle's two numbers are stacked", () => {
+    expect(seen("¹₁p → ¹₀n + ⁰₊₁e + ⁰₀νₑ")).toBe("[¹₁]p → [¹₀]n + [⁰₊₁]e + [⁰₀]ν⌄e|");
+    expect(seen("²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂α")).toBe("²³⁸₉₂U → ²³⁴₉₀Th + [⁴₂]α");
+    expect(seen("⁰₋₁X, x²₁")).toBe("[⁰₋₁]X, x²₁");
+  });
+
+  test("a gap to fill in, and what SciText draws, are left alone", () => {
+    for (const text of [
+      "called ______.",
+      "a ____m wire",
+      "ᴬ_ZY",
+      "v²_max",
+      "SO4^2-",
+      "10^-3",
+      "f(x)",
+    ])
+      expect(smallRuns(text)).toEqual([{ text, kind: "text" }]);
+    expect(
+      smallRuns("I₀e^(−μx)")
+        .map((r) => r.text)
+        .join(""),
+    ).toBe("I₀e^(−μx)");
+  });
+});
+
+describe("a value stays on one line", () => {
+  /** Where a line can end, once the value is held. */
+  const parts = (text: string) => holdTogether(text).split(" ");
+
+  test("a number keeps its unit, however the unit is written", () => {
+    expect(parts("Use 720 cm³ of gas")).toEqual(["Use", "720\u00a0cm³", "of", "gas"]);
+    expect(parts("at 0.150 mol/dm³ now")[1]).toBe("0.150\u00a0mol/dm³");
+    expect(parts("is 8.31 J mol⁻¹ K⁻¹ here")[1]).toBe("8.31\u00a0J\u00a0mol⁻¹\u00a0K⁻¹");
+    expect(parts("a mass of **12** g")[3]).toBe("**12**\u00a0g");
+    expect(parts("a 30 \u00b5m cell")[1]).toBe("30\u00a0\u00b5m");
+    expect(parts("4200 J/kg °C")).toEqual(["4200\u00a0J/kg\u00a0°C"]);
+    expect(parts("in J/(kg °C)")[1]).toBe("J/(kg\u00a0°C)");
+    expect(parts("18.0 counts/s")).toEqual(["18.0\u00a0counts/s"]);
+    expect(parts("12 kg m/s east")).toEqual(["12\u00a0kg\u00a0m/s", "east"]);
+    expect(parts("in kg m² s⁻²")[1]).toBe("kg\u00a0m²\u00a0s⁻²");
+    expect(parts("6.63 × 10⁻³⁴ J s")).toEqual(["6.63\u00a0×\u00a010⁻³⁴\u00a0J\u00a0s"]);
+  });
+
+  test("so do standard form, a ratio, a long number and a symbol with its value", () => {
+    expect(parts("6.02 × 10²³ atoms")[0]).toBe("6.02\u00a0×\u00a010²³");
+    expect(parts("a 1 : 1.5 ratio")[1]).toBe("1\u00a0:\u00a01.5");
+    expect(parts("24 000 cm³")).toEqual(["24\u00a0000\u00a0cm³"]);
+    expect(parts("(Aᵣ = 32)")).toEqual(["(Aᵣ\u00a0=\u00a032)"]);
+    expect(parts("C=C **612**")).toEqual(["C=C\u00a0**612**"]);
+    expect(parts("so θ = **30°** to")).toEqual(["so", "θ\u00a0=\u00a0**30°**", "to"]);
+    expect(parts("λ = **6.3** × 10⁻⁷ m")).toEqual(["λ", "=", "**6.3**\u00a0×\u00a010⁻⁷\u00a0m"]);
+    expect(parts("ΔH = +**178** kJ")[0]).toBe("ΔH\u00a0=\u00a0+**178**\u00a0kJ");
+    expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
+    expect(parts("C–H 413, O=O 498")).toEqual(["C–H\u00a0413,", "O=O\u00a0498"]);
+    expect(parts("n = sin i ÷ sin r")).toEqual(["n", "=", "sin\u00a0i", "÷", "sin\u00a0r"]);
+    expect(parts("F cos 30° or ln **k₂**")).toEqual(["F", "cos\u00a030°", "or", "ln\u00a0**k₂**"]);
+  });
+
+  test("a bond, a group, an isotope and a letter with its word are held, with nothing typed in", () => {
+    const held = (text: string) =>
+      smallRuns(holdTogether(text))
+        .filter((r) => r.kind === "held")
+        .map((r) => r.text);
+    expect(held("the C–H bond, R–O–H and C–Br 290")).toEqual(["C–H", "R–O–H", "C–Br"]);
+    expect(held("the –OH group (–COOH), –NH₂")).toEqual(["–OH", "–COOH", "–NH₂"]);
+    expect(held("carbon-14, Cl-37 and U-235")).toEqual(["carbon-14", "Cl-37", "U-235"]);
+    expect(held("S-waves, β-glucose, an I-V graph")).toEqual(["S-waves", "β-glucose", "I-V"]);
+    for (const s of [
+      "CH₃–CH₂–CH₃",
+      "the Born–Haber cycle",
+      "Biuret – heat it",
+      "days 2–3",
+      "propan-1-ol",
+      "ethane-1,2-diol",
+      "–NH–(CH₂)₃CO–",
+      "–COO⁻",
+      "5-ray",
+      "x – y",
+    ])
+      expect(held(s)).toEqual([]);
+    expect(holdTogether("an H-bond and Cl-37")).toBe("an H-bond and Cl-37");
+  });
+
+  test("a number of five figures or more is spaced in threes", () => {
+    expect(holdTogether("21000 ÷ 35")).toBe("21\u00a0000 ÷ 35");
+    expect(holdTogether("= **1234567** cells")).toBe("= **1\u00a0234\u00a0567** cells");
+    expect(holdTogether("−212300.5 J")).toBe("−212\u00a0300.5\u00a0J");
+    for (const s of ["7500", "1859", "0.00012345", "3.14159", "9999.123456"])
+      expect(holdTogether(s)).toBe(s);
+  });
+
+  test("a line can still end between words, and in a sum", () => {
+    for (const s of [
+      "8 atoms of 3 kinds",
+      "2 metals",
+      "moles = 4 ÷ 2",
+      "3 × 24 = 72",
+      "2 C₆H₆",
+      "propan-1-ol",
+      "N-ethylbutanamide",
+      "the mass in kg must be known",
+      "a C–C bond",
+      "heat in °C",
+      "the log phase",
+    ])
+      expect(holdTogether(s)).toBe(s);
+  });
+
+  test("bold runs are still found", () => {
+    expect(inlineRuns("Add **25 cm³** of acid")).toEqual([
+      { text: "Add ", bold: false },
+      { text: "25\u00a0cm³", bold: true },
+      { text: " of acid", bold: false },
+    ]);
   });
 });
 

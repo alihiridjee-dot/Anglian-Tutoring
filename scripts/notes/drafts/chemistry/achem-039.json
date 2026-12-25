@@ -3,7 +3,7 @@
   "concept_id": "achem-039",
   "subject": "chemistry",
   "title": "Weak acids and Ka",
-  "key_idea": "A weak acid is only partly dissociated, and **Ka** measures how far. With two approximations, Ka = [H⁺]² ÷ [HA], so [H⁺] = √(Ka × [HA]). pKa = −log₁₀Ka: a smaller pKa means a stronger acid.",
+  "key_idea": "A weak acid is only partially dissociated, and **Ka** measures how far. With two approximations, Ka = [H⁺]² ÷ [HA], so [H⁺] = √(Ka × [HA]). pKa = −log₁₀Ka: a smaller pKa means a stronger acid.",
   "sections": [
     {
       "heading": "Start here",
@@ -25,7 +25,7 @@
           "items": [
             {
               "term": "Weak acid",
-              "meaning": "An acid that dissociates only **slightly** in water, setting up an equilibrium."
+              "meaning": "An acid that **partially dissociates** in water: only a few of its molecules split into ions, and an equilibrium is set up."
             },
             {
               "term": "Strong acid",
@@ -46,40 +46,127 @@
           ]
         },
         {
-          "type": "rows",
-          "items": [
+          "type": "subheading",
+          "text": "Strong and weak side by side"
+        },
+        {
+          "type": "equation",
+          "label": "A strong acid",
+          "formula": "HCl(aq) → H⁺(aq) + Cl⁻(aq)",
+          "arrows": [
             {
-              "emoji": "💪",
-              "lead": "Strong:",
-              "text": "HCl(aq) → H⁺(aq) + Cl⁻(aq). One-way arrow: every molecule splits."
-            },
-            {
-              "emoji": "🐢",
-              "lead": "Weak:",
-              "text": "CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq). Equilibrium arrow: most molecules stay whole."
-            },
-            {
-              "emoji": "🥛",
-              "lead": "Weak is not dilute:",
-              "text": "**dilute** means little acid dissolved. **Weak** means little of it dissociates."
+              "point": "→",
+              "label": "One way: every molecule splits"
             }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "A weak acid",
+          "formula": "CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)",
+          "arrows": [
+            {
+              "point": "⇌",
+              "label": "Both ways: most molecules stay whole"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each box had five acid molecules added to the same volume of water (not drawn). A joined pair is a whole molecule. Alone, white is H⁺ and black is the ion left behind."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A strong acid (A) and a weak acid (B)",
+            "alt": "Box A: five white H⁺ ions and five black negative ions, all apart. Box B: four whole molecules, one H⁺ ion and one negative ion.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 5
+                    },
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 5
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white",
+                        "black"
+                      ],
+                      "count": 4
+                    },
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 1
+                    },
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "In **A**, a strong acid, all five have split. In **B**, a weak acid, only one has. Real weak acids usually split far less."
         },
         {
           "type": "paragraph",
           "text": "So at the same concentration, a weak acid has less H⁺ and a **higher pH** than a strong acid. Weak bases, such as ammonia, also dissociate only slightly."
         },
         {
+          "type": "subheading",
+          "text": "Weak is not the same as dilute"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "Dilute:",
+              "text": "little acid is dissolved, so its concentration is low."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Weak:",
+              "text": "little of the acid dissociates."
+            }
+          ]
+        },
+        {
           "type": "quick-check",
-          "q": "Which describes a weak acid?",
+          "q": "What makes an acid weak?",
           "options": [
-            "It has a low concentration",
-            "Only a small fraction of its molecules dissociate",
-            "It has a pH close to 7"
+            "Little of it is dissolved",
+            "Few of its molecules dissociate",
+            "Its pH is close to 7"
           ],
           "answer": 1,
           "right": "Right. Weak is about how far it dissociates, not how much is dissolved.",
-          "wrong": "Not quite. That describes a dilute solution. What does weak say about dissociation?"
+          "wrong": "Not quite. A strong acid can be very dilute too, with a pH near 7. What does weak say about dissociation?"
         }
       ]
     },
@@ -125,7 +212,17 @@
         },
         {
           "type": "paragraph",
-          "text": "For a real acid, put its own formulae in. For nitrous acid, HNO₂ ⇌ H⁺ + NO₂⁻, so Ka = [H⁺][NO₂⁻] ÷ [HNO₂]."
+          "text": "For a real acid, put its own formulae in. Nitrous acid, HNO₂, splits into H⁺ and NO₂⁻, so on paper you write:"
+        },
+        {
+          "type": "fraction",
+          "lhs": "Ka",
+          "top": "[H⁺][NO₂⁻]",
+          "bottom": "[HNO₂]"
+        },
+        {
+          "type": "tip",
+          "text": "For a Ka expression, use square brackets and the acid's own formulae, with both ions on top. The short form for calculations, [H⁺]² ÷ [HA], can lose the mark here."
         },
         {
           "type": "equation",
@@ -138,7 +235,7 @@
             }
           ],
           "where": [
-            "Going back: Ka = 10⁻ᵖᴷᵃ."
+            "Going back: Ka = 10^(−pKa)."
           ]
         },
         {
@@ -162,15 +259,15 @@
           ]
         },
         {
+          "type": "subheading",
+          "text": "Changing between Ka and pKa"
+        },
+        {
           "type": "worked",
           "items": [
             "Ka = 1.0 × 10⁻⁴ mol dm⁻³ gives pKa = −log₁₀(1.0 × 10⁻⁴) = **4.00**",
-            "pKa = 5.30 gives Ka = 10⁻⁵·³⁰ = **5.01 × 10⁻⁶ mol dm⁻³**"
+            "pKa = 5.30 gives Ka = 10^(−5.30) = **5.01 × 10⁻⁶ mol dm⁻³**"
           ]
-        },
-        {
-          "type": "tip",
-          "text": "When a question asks for the Ka expression, write [H⁺][A⁻] ÷ [HA] with square brackets. One mark scheme refuses [H⁺]² ÷ [HA] as the expression, though it is fine inside a calculation."
         },
         {
           "type": "quick-check",
@@ -252,9 +349,12 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "For example, what is the pH of 0.0600 mol dm⁻³ lactic acid? Its Ka is 1.38 × 10⁻⁴ mol dm⁻³."
+        },
+        {
           "type": "worked",
           "items": [
-            "Find the pH of 0.0600 mol dm⁻³ lactic acid. Ka = 1.38 × 10⁻⁴ mol dm⁻³.",
             "[H⁺]² = 1.38 × 10⁻⁴ × 0.0600 = 8.28 × 10⁻⁶",
             "[H⁺] = √(8.28 × 10⁻⁶) = 2.8775 × 10⁻³ mol dm⁻³",
             "pH = −log₁₀(2.8775 × 10⁻³) = **2.54**"
@@ -306,7 +406,7 @@
             },
             {
               "wrong": "Using the concentration before dilution",
-              "right": "Work out the new concentration first"
+              "right": "Work out the new one first: old concentration × old volume ÷ new volume"
             }
           ]
         },
@@ -340,24 +440,31 @@
           "items": [
             {
               "lead": "Find [H⁺]",
-              "text": "[H⁺] = 10⁻ᵖᴴ."
+              "text": "Use [H⁺] = 10⁻ᵖᴴ."
             },
             {
-              "lead": "Find [HA] if needed",
-              "text": "From a mass: moles = mass ÷ Mᵣ, then concentration = moles ÷ volume in dm³."
+              "lead": "Find [HA] if you are given a mass",
+              "text": "Work out moles = mass ÷ Mᵣ, then concentration = moles ÷ volume in dm³."
             },
             {
               "lead": "Rearrange Ka = [H⁺]² ÷ [HA]",
               "text": "For Ka, divide [H⁺]² by [HA]. For [HA], divide [H⁺]² by Ka."
+            },
+            {
+              "lead": "Turn [HA] into a mass if asked",
+              "text": "Work out moles = concentration × volume in dm³, then mass = moles × Mᵣ."
             }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "For example, a 0.0450 mol dm⁻³ solution of a weak acid has pH 3.02. What are its Ka and pKa?"
+        },
+        {
           "type": "worked",
           "items": [
-            "A 0.0450 mol dm⁻³ weak acid has pH 3.02. Find Ka and pKa.",
-            "[H⁺] = 10⁻³·⁰² = 9.5499 × 10⁻⁴ mol dm⁻³",
-            "Ka = (9.5499 × 10⁻⁴)² ÷ 0.0450 = 2.0267 × 10⁻⁵ mol dm⁻³",
+            "[H⁺] = 10^(−3.02) = 9.5499 × 10⁻⁴ mol dm⁻³",
+            "Ka = (9.5499 × 10⁻⁴)² ÷ 0.0450 = 2.0267 × 10⁻⁵, so **2.03 × 10⁻⁵ mol dm⁻³**",
             "pKa = −log₁₀(2.0267 × 10⁻⁵) = **4.69**"
           ]
         },
@@ -366,12 +473,15 @@
           "text": "Starting from a mass"
         },
         {
+          "type": "paragraph",
+          "text": "0.555 g of a weak acid HX (Mᵣ = 74.0) is dissolved to make 250 cm³ of solution. Its pH is 3.12. What is Ka?"
+        },
+        {
           "type": "worked",
           "items": [
-            "0.555 g of a weak acid HX (Mᵣ = 74.0) is dissolved to make 250 cm³. The pH is 3.12.",
             "Moles of HX = 0.555 ÷ 74.0 = 0.00750 mol",
             "[HX] = 0.00750 ÷ 0.250 = 0.0300 mol dm⁻³",
-            "[H⁺] = 10⁻³·¹² = 7.5858 × 10⁻⁴ mol dm⁻³",
+            "[H⁺] = 10^(−3.12) = 7.5858 × 10⁻⁴ mol dm⁻³",
             "Ka = (7.5858 × 10⁻⁴)² ÷ 0.0300 = **1.92 × 10⁻⁵ mol dm⁻³**"
           ]
         },
@@ -384,7 +494,7 @@
             "100 mol dm⁻³"
           ],
           "answer": 0,
-          "right": "Right. [HA] = [H⁺]² ÷ Ka = (1.0 × 10⁻³)² ÷ 1.0 × 10⁻⁵ = 0.10 mol dm⁻³.",
+          "right": "Right. [HA] = [H⁺]² ÷ Ka = (1.0 × 10⁻³)² ÷ (1.0 × 10⁻⁵) = 0.10 mol dm⁻³.",
           "wrong": "Not quite. Square [H⁺] first, then divide by Ka."
         }
       ]
@@ -411,7 +521,7 @@
     },
     {
       "q": "A weak acid has pKa 4.40. A solution of it has pH 2.80. Calculate the concentration of the acid.",
-      "a": "Ka = 10⁻⁴·⁴⁰ = 3.98 × 10⁻⁵ mol dm⁻³. [H⁺] = 10⁻²·⁸⁰ = 1.585 × 10⁻³ mol dm⁻³. [HA] = [H⁺]² ÷ Ka = 0.0631 mol dm⁻³.",
+      "a": "Ka = 10^(−4.40) = 3.98 × 10⁻⁵ mol dm⁻³. [H⁺] = 10^(−2.80) = 1.585 × 10⁻³ mol dm⁻³. [HA] = [H⁺]² ÷ Ka = 0.0631 mol dm⁻³.",
       "marks": 3,
       "points": [
         "Ka = **3.98 × 10⁻⁵** mol dm⁻³ and [H⁺] = **1.58 × 10⁻³** mol dm⁻³.",
@@ -425,15 +535,15 @@
       "marks": 2,
       "points": [
         "**[H⁺] = [A⁻]**: H⁺ from water is negligible.",
-        "**[HA]eqm = [HA]start**: very little HA dissociates."
+        "**[HA] at equilibrium = [HA] at the start**: very little HA dissociates."
       ]
     },
     {
       "q": "Explain the difference between a weak acid and a dilute acid.",
-      "a": "A weak acid dissociates only partly in water. A dilute acid has a low concentration of acid dissolved. A weak acid can be concentrated.",
+      "a": "A weak acid only partially dissociates in water. A dilute acid has a low concentration of acid dissolved. A weak acid can be concentrated.",
       "marks": 2,
       "points": [
-        "Weak: **partly dissociated**.",
+        "Weak: only **partially dissociated** in water.",
         "Dilute: **low concentration**."
       ]
     }
@@ -472,7 +582,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This stop shows when the shortcut [HA]eqm = [HA]start stops working. You never need to solve the quadratic, but you do need to explain why."
+              "text": "This stop shows when the second approximation, for [HA], stops working. You never need to solve the quadratic, but you do need to explain why. The stop ends with percentage dissociation."
             },
             {
               "type": "rows",
@@ -484,8 +594,8 @@
                 },
                 {
                   "emoji": "📉",
-                  "lead": "So [HA]eqm is smaller",
-                  "text": "than the starting concentration. It is no longer true that [HA] ≫ [H⁺]."
+                  "lead": "So [HA] at equilibrium",
+                  "text": "is **significantly lower** than [HA] at the start. It is no longer true that [HA] ≫ [H⁺]."
                 },
                 {
                   "emoji": "🎯",
@@ -495,21 +605,97 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Both acids here start at 0.0200 mol dm⁻³. With the small Ka, almost all the HA is left, so the shortcut works. With the large Ka, only half is left, so it fails."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "[HA] at the start and at equilibrium",
+                "alt": "Bar chart of [HA] in 10⁻³ mol dm⁻³. Ka 1.0 × 10⁻⁵: 20 at the start, 19.6 at equilibrium. Ka 1.0 × 10⁻²: 20 at the start, 10 at equilibrium.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": {
+                    "title": "Kₐ in mol dm⁻³",
+                    "categories": [
+                      "1.0 × 10⁻⁵",
+                      "1.0 × 10⁻²"
+                    ]
+                  },
+                  "y": {
+                    "title": "[HA] in 10⁻³ mol dm⁻³",
+                    "min": 0,
+                    "max": 30,
+                    "step": 5
+                  },
+                  "series": [
+                    {
+                      "name": "at the start",
+                      "values": [
+                        20,
+                        20
+                      ]
+                    },
+                    {
+                      "name": "at equilibrium",
+                      "values": [
+                        19.6,
+                        10
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "Here are the numbers for the large Ka:"
+            },
+            {
               "type": "worked",
               "items": [
-                "A 0.0200 mol dm⁻³ acid has Ka = 1.0 × 10⁻² mol dm⁻³.",
-                "Shortcut: [H⁺] = √(1.0 × 10⁻² × 0.0200) = 0.0141 mol dm⁻³, pH 1.85",
-                "The true [H⁺] is 0.0100 mol dm⁻³. Check: 0.0100² ÷ (0.0200 − 0.0100) = 0.0100, which is Ka",
-                "So half the acid has dissociated, and the true pH is **2.00**"
+                "Shortcut: [H⁺] = √(1.0 × 10⁻² × 0.0200) = 0.0141 mol dm⁻³",
+                "Shortcut pH = −log₁₀(0.0141) = 1.85",
+                "True [H⁺] = 0.0100 mol dm⁻³, so [HA] = 0.0200 − 0.0100 = 0.0100 mol dm⁻³",
+                "Check: 0.0100² ÷ 0.0100 = 0.0100, which is Ka",
+                "True pH = −log₁₀(0.0100) = **2.00**"
               ]
             },
             {
               "type": "paragraph",
-              "text": "The other shortcut, [H⁺] = [A⁻], fails for a very dilute acid. Then the H⁺ from water is no longer negligible."
+              "text": "The other shortcut, [H⁺] = [A⁻], fails for a very weak or very dilute acid. Then the H⁺ from water is no longer negligible."
+            },
+            {
+              "type": "subheading",
+              "text": "Percentage dissociation"
+            },
+            {
+              "type": "equation",
+              "label": "Share of the acid that has split",
+              "formula": "% dissociation = [H⁺] ÷ [HA] × 100",
+              "arrows": [
+                {
+                  "point": "[HA]",
+                  "label": "Concentration at the start"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For the two acids in the chart:"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Small Ka: [H⁺] = √(1.0 × 10⁻⁵ × 0.0200) = 4.47 × 10⁻⁴ mol dm⁻³",
+                "% dissociation = 4.47 × 10⁻⁴ ÷ 0.0200 × 100 = **2.2%**",
+                "Large Ka: 0.0100 ÷ 0.0200 × 100 = **50%**"
+              ]
             },
             {
               "type": "quick-check",
-              "q": "For which acid is [HA]eqm = [HA]start the worst approximation, at the same concentration?",
+              "q": "Three acids have the same concentration. For which one is [HA] at the start the worst estimate of [HA] at equilibrium?",
               "options": [
                 "Ka = 1.8 × 10⁻⁵",
                 "Ka = 6.2 × 10⁻¹⁰",
@@ -538,13 +724,13 @@
         "question": "Benzoic acid, C₆H₅COOH, is a weak acid found in cranberries.\n\nThe value of Ka for benzoic acid = 6.28 × 10⁻⁵ mol dm⁻³.\n\n**Calculate the mass of benzoic acid needed to prepare 250 cm³ of a solution with a pH = 3.51**",
         "marks": 4,
         "think": [
-          "[H⁺] = 10⁻³·⁵¹.",
+          "[H⁺] = 10^(−3.51).",
           "Rearrange Ka = [H⁺]² ÷ [HA] to find [HA].",
           "Moles in 250 cm³, then mass with Mᵣ = 122."
         ],
         "answer_points": [
-          "[H⁺] = 10⁻³·⁵¹ = **3.0903 × 10⁻⁴ mol dm⁻³**.",
-          "[C₆H₅COOH] = (3.0903 × 10⁻⁴)² ÷ 6.28 × 10⁻⁵ = **1.5207 × 10⁻³ mol dm⁻³**.",
+          "[H⁺] = 10^(−3.51) = **3.0903 × 10⁻⁴ mol dm⁻³**.",
+          "[C₆H₅COOH] = (3.0903 × 10⁻⁴)² ÷ (6.28 × 10⁻⁵) = **1.5207 × 10⁻³ mol dm⁻³**.",
           "Moles = 1.5207 × 10⁻³ × 0.250 = **3.8017 × 10⁻⁴ mol**.",
           "Mass = 3.8017 × 10⁻⁴ × 122 = **0.0464 g**."
         ],
@@ -570,6 +756,11 @@
                 {
                   "point": "pKw",
                   "label": "14.00 at 298 K"
+                },
+                {
+                  "point": "Kw",
+                  "in": "log₁₀Kw",
+                  "label": "Ionic product of water"
                 }
               ]
             },
@@ -578,12 +769,26 @@
               "text": "Equimolar solutions"
             },
             {
+              "type": "paragraph",
+              "text": "**Equimolar** means the same concentration in mol dm⁻³."
+            },
+            {
               "type": "rows",
               "items": [
                 {
                   "emoji": "🍋",
                   "lead": "Acids:",
                   "text": "a strong acid has a **lower** pH than a weak acid of the same concentration."
+                },
+                {
+                  "emoji": "✌️",
+                  "lead": "Sulfuric acid:",
+                  "text": "each H₂SO₄ can give two H⁺, but the second dissociation is not complete. So its pH is only a little below that of equimolar HCl."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "Two weak acids:",
+                  "text": "a group that attracts electrons, such as Cl near the COOH, weakens the O–H bond and stabilises the ion left behind. So H⁺ is lost more easily, Ka is larger and the pH is lower."
                 },
                 {
                   "emoji": "🧼",
@@ -603,7 +808,7 @@
             },
             {
               "type": "paragraph",
-              "text": "A strong acid's pH rises by 1 for every tenfold dilution. For a weak acid [H⁺] = √(Ka × [HA]), so tenfold dilution cuts [H⁺] by only √10. Its pH rises by about **0.5**."
+              "text": "A strong acid's pH rises by 1 for every tenfold dilution, until it is very dilute. For a weak acid [H⁺] = √(Ka × [HA]), so a tenfold dilution divides [H⁺] by only √10. Its pH rises by about **0.5**."
             },
             {
               "type": "diagram",
@@ -650,7 +855,7 @@
             },
             {
               "type": "paragraph",
-              "text": "The weak acid here has Ka = 2.0 × 10⁻⁵ mol dm⁻³, and its pH values use the √(Ka × [HA]) shortcut. A weak acid also dissociates a little **more** as it is diluted, which is why its pH changes less."
+              "text": "The weak acid here has Ka = 2.0 × 10⁻⁵ mol dm⁻³, and its pH values use the √(Ka × [HA]) shortcut. As a weak acid is diluted, a larger **fraction** of its molecules dissociates. That is why its pH changes less."
             },
             {
               "type": "quick-check",
@@ -678,14 +883,14 @@
         "question": "This question is about acids and bases.\n\nPropanoic acid is a weak acid. The acid dissociation constant (Ka) for propanoic acid at 25 °C is 1.35 × 10⁻⁵ mol dm⁻³.\n\n**Calculate the concentration of a solution of propanoic acid with pH = 2.89 at 25 °C**",
         "marks": 4,
         "think": [
-          "[H⁺] = 10⁻²·⁸⁹.",
+          "[H⁺] = 10^(−2.89).",
           "Write Ka = [H⁺]² ÷ [HA].",
           "Rearrange: [HA] = [H⁺]² ÷ Ka."
         ],
         "answer_points": [
-          "[H⁺] = 10⁻²·⁸⁹ = **1.29 × 10⁻³** mol dm⁻³.",
+          "[H⁺] = 10^(−2.89) = **1.29 × 10⁻³** mol dm⁻³.",
           "Ka = **[H⁺]² ÷ [CH₃CH₂COOH]**.",
-          "[CH₃CH₂COOH] = (1.29 × 10⁻³)² ÷ 1.35 × 10⁻⁵.",
+          "[CH₃CH₂COOH] = (1.29 × 10⁻³)² ÷ (1.35 × 10⁻⁵).",
           "[CH₃CH₂COOH] = **0.123 mol dm⁻³**."
         ],
         "tip": "Any answer from 0.12 to 0.13, to 2 significant figures or more, scores all 4 marks."
@@ -714,6 +919,6 @@
       "3b01ff83-ef5e-42d8-864b-8689d5bc32eb"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

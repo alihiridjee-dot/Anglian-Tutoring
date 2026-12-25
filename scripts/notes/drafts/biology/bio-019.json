@@ -3,7 +3,7 @@
   "concept_id": "bio-019",
   "subject": "biology",
   "title": "The human digestive system",
-  "key_idea": "The digestive system is an organ system. Its organs work together to break food into **small soluble molecules** and absorb them into the blood, mostly in the small intestine. Stomach acid and **bile** give each enzyme the right pH.",
+  "key_idea": "The digestive system is an organ system. Its organs work together to break food into **small soluble molecules** and absorb them into the blood, mostly in the small intestine. Stomach acid and **bile** set the pH that the enzymes need.",
   "sections": [
     {
       "heading": "Start here",
@@ -34,7 +34,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Digestion", "meaning": "Breaking large food molecules into small soluble molecules." },
+            { "term": "Digestion", "meaning": "Breaking large, insoluble food molecules into small, soluble ones." },
             { "term": "Absorption", "meaning": "Small food molecules moving from the intestines into the blood." },
             { "term": "Alimentary canal", "meaning": "The tube food passes along, from the mouth to the anus." },
             { "term": "Digestive enzyme", "meaning": "A protein that speeds up the breakdown of one kind of food molecule." }
@@ -66,11 +66,89 @@
             "stops": [
               { "emoji": "👄", "label": "Mouth", "word": "Chew, add saliva" },
               { "emoji": "⬇️", "label": "Oesophagus", "word": "Down to stomach" },
-              { "emoji": "🫃", "label": "Stomach", "word": "Churn, acid" },
+              { "emoji": "🍲", "label": "Stomach", "word": "Churn, acid" },
               { "emoji": "🌀", "label": "Small intestine", "word": "Digest, absorb" },
               { "emoji": "💧", "label": "Large intestine", "word": "Absorb water" },
               { "emoji": "🚽", "label": "Anus", "word": "Faeces out" }
             ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The salivary glands, liver, gall bladder and pancreas are not part of the tube. Food never enters them. They make or store juices that are added to the food."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the juices join the food",
+            "alt": "A flow diagram of 9 boxes in 5 rows joined by arrows. Top row: mouth and salivary glands. Next row: oesophagus and liver. Next row: stomach and gall bladder. Next row: small intestine and pancreas. Bottom row: large intestine and anus. Arrows: from salivary glands to mouth; from mouth to oesophagus; from oesophagus to stomach; from stomach to small intestine; from liver to gall bladder; from gall bladder to small intestine; from pancreas to small intestine; from small intestine to large intestine and anus.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "mouth",
+                  "salivary glands"
+                ],
+                [
+                  "oesophagus",
+                  "liver"
+                ],
+                [
+                  "stomach",
+                  "gall bladder"
+                ],
+                [
+                  "small intestine",
+                  "pancreas"
+                ],
+                [
+                  "large intestine and anus"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "salivary glands",
+                  "to": "mouth",
+                  "letter": ""
+                },
+                {
+                  "from": "mouth",
+                  "to": "oesophagus",
+                  "letter": ""
+                },
+                {
+                  "from": "oesophagus",
+                  "to": "stomach",
+                  "letter": ""
+                },
+                {
+                  "from": "stomach",
+                  "to": "small intestine",
+                  "letter": ""
+                },
+                {
+                  "from": "liver",
+                  "to": "gall bladder",
+                  "letter": ""
+                },
+                {
+                  "from": "gall bladder",
+                  "to": "small intestine",
+                  "letter": ""
+                },
+                {
+                  "from": "pancreas",
+                  "to": "small intestine",
+                  "letter": ""
+                },
+                {
+                  "from": "small intestine",
+                  "to": "large intestine and anus",
+                  "letter": ""
+                }
+              ]
+            }
           }
         },
         {
@@ -123,26 +201,9 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌀", "lead": "Absorbed:", "text": "most small molecules pass into the blood in the **small intestine**. Its villi give it a huge surface area." },
+            { "emoji": "🌀", "lead": "Absorbed:", "text": "most small molecules pass into the blood in the **small intestine**. Its villi, tiny finger-like folds, give it a huge surface area." },
             { "emoji": "🏗️", "lead": "Used:", "text": "cells build new carbohydrates, lipids and proteins from them. Some glucose is used in **respiration**." }
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sort",
-            "alt": "A sorting activity: sort each event into the stomach or the small intestine.",
-            "prompt": "Where does it happen: stomach or small intestine?",
-            "groups": ["Stomach", "Small intestine"],
-            "items": [
-              { "text": "Hydrochloric acid is added", "group": 0 },
-              { "text": "The wall churns the food", "group": 0 },
-              { "text": "Harmful microbes in food are killed", "group": 0 },
-              { "text": "Bile is added", "group": 1 },
-              { "text": "Lipase breaks down fats", "group": 1 },
-              { "text": "Most food molecules are absorbed", "group": 1 }
-            ]
-          }
         },
         {
           "type": "quick-check",
@@ -160,7 +221,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each enzyme works best at its own pH. This stop covers how the gut sets the pH, first acid, then alkaline."
+          "text": "Each enzyme works best at one pH, its **optimum pH**. This stop covers how the gut sets the pH, first acid, then alkaline."
         },
         {
           "type": "subheading",
@@ -194,7 +255,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) Bile neutralising the acid is Supplement if your course splits into Core and Supplement. If your course has no Supplement, it is **core** for you: learn it."
+          "text": "(Supplement) If your course has a Supplement, both of bile's jobs are in it. If your course has no Supplement, they are **core** for you: learn them."
         },
         {
           "type": "rows",
@@ -216,9 +277,26 @@
           "text": "Emulsifying is not chemical digestion: no bonds are broken. One mark scheme refuses answers that call it that."
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: sort each event into the stomach or the small intestine.",
+            "prompt": "Where does it happen: stomach or small intestine?",
+            "groups": ["Stomach", "Small intestine"],
+            "items": [
+              { "text": "Hydrochloric acid is added", "group": 0 },
+              { "text": "The wall churns the food", "group": 0 },
+              { "text": "Harmful microbes in food are killed", "group": 0 },
+              { "text": "Bile is added", "group": 1 },
+              { "text": "Lipase breaks down fats", "group": 1 },
+              { "text": "Most food molecules are absorbed", "group": 1 }
+            ]
+          }
+        },
+        {
           "type": "quick-check",
           "q": "Which of these is a job of the hydrochloric acid in the stomach?",
-          "options": ["Killing harmful microorganisms in food", "Emulsifying fat", "Absorbing sugars"],
+          "options": ["Killing microorganisms", "Emulsifying fat", "Absorbing sugars"],
           "answer": 0,
           "right": "Right. It also gives the stomach protease the acidic pH it works best at.",
           "wrong": "Not quite. Emulsifying is bile's job, and absorption happens later. What does acid do to microbes?"
@@ -388,7 +466,7 @@
             {
               "type": "quick-check",
               "q": "Where in the gut does peristalsis happen?",
-              "options": ["Along the whole alimentary canal", "Only in the oesophagus", "Only in the stomach"],
+              "options": ["Along the whole gut", "In the oesophagus only", "In the stomach only"],
               "answer": 0,
               "right": "Right. Waves of contraction move food all the way from the oesophagus to the rectum.",
               "wrong": "Not quite. Food has to be pushed through the intestines too."
@@ -403,7 +481,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "82cd7442-3455-4be9-87fc-894abcf02e5d",
       "c874b05f-5fb0-4430-b94e-f1edc32f9be2",

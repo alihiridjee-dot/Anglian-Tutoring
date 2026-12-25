@@ -22,7 +22,7 @@
           "type": "definitions",
           "items": [
             { "term": "Instrumental method", "meaning": "Analysis done by a machine, not by a test in a test tube." },
-            { "term": "Spectroscope", "meaning": "A device that splits light into its separate wavelengths." },
+            { "term": "Spectroscope", "meaning": "A device that splits light into its separate wavelengths, or colours." },
             { "term": "Line spectrum", "meaning": "A set of bright lines, each at one wavelength, given out by an ion." },
             { "term": "Flame photometer", "meaning": "The instrument that does flame emission spectroscopy." },
             { "term": "Reference data", "meaning": "Results for known substances, in the same form as yours, to compare against." }
@@ -63,7 +63,7 @@
         },
         {
           "type": "paragraph",
-          "text": "They can also measure **how much** of a substance there is, which a colour change can't."
+          "text": "They can also measure **how much** of a substance there is, which a flame test can't."
         },
         {
           "type": "tip",
@@ -94,7 +94,7 @@
             "alt": "Flame emission spectroscopy in three steps: the sample solution goes into a flame, the light given out passes through a spectroscope, and a line spectrum is recorded.",
             "stops": [
               { "emoji": "🔥", "label": "Flame", "word": "Sample gives out light" },
-              { "emoji": "🔬", "label": "Spectroscope", "word": "Splits the light" },
+              { "emoji": "🌈", "label": "Spectroscope", "word": "Splits the light" },
               { "emoji": "📈", "label": "Line spectrum", "word": "Lines to read" }
             ]
           }
@@ -103,17 +103,21 @@
           "type": "rows",
           "items": [
             { "emoji": "📍", "lead": "Where the lines are", "text": "tells you **which** metal ions are there. Each ion has its own set of lines." },
-            { "emoji": "💡", "lead": "How bright the lines are", "text": "tells you **how much**: a more intense line means a higher concentration." }
+            { "emoji": "🔆", "lead": "How bright the lines are", "text": "tells you **how much**: brighter, more **intense** lines mean a higher concentration of that ion." }
           ]
         },
-        { "type": "subheading", "text": "Reading a spectrum against references" },
+        {
+          "type": "tip",
+          "text": "If a question asks for an instrumental method to identify a metal ion, write **flame emission spectroscopy**. If it asks for the instrument, write **flame photometer**. A flame test is neither."
+        },
+        { "type": "subheading", "text": "Using reference data" },
         {
           "type": "paragraph",
-          "text": "Compare the sample's lines with reference data in the same form. An ion is present only if **all** of its lines appear in the sample."
+          "text": "Compare the sample's lines with reference data in the same form. An ion is present only if **all** of its lines appear in the sample. Each line is given by its wavelength, in nanometres (nm)."
         },
         {
           "type": "table",
-          "columns": ["Ion", "Lines at (nm)"],
+          "columns": ["Ion", "Wavelengths in nm"],
           "rows": [
             ["Lithium, Li⁺", "610, 671"],
             ["Sodium, Na⁺", "589"],
@@ -123,9 +127,12 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Sample X has lines at 423, 445 and 589 nm. Which ions are in it?"
+        },
+        {
           "type": "worked",
           "items": [
-            "Sample X has lines at 423, 445 and 589 nm.",
             "423 and 445 nm are both calcium's lines: **Ca²⁺** is present.",
             "589 nm is sodium's line: **Na⁺** is present.",
             "No line at 610, 671, 404, 766, 510 or 522 nm, so no Li⁺, K⁺ or Cu²⁺."
@@ -137,7 +144,7 @@
           "options": ["Lithium", "Sodium", "Copper(II)"],
           "answer": 0,
           "right": "Right. Lithium's lines are at 610 and 671 nm.",
-          "wrong": "Not quite. Find 671 in the right-hand column."
+          "wrong": "Not quite. Look for 671 in the reference table."
         }
       ]
     },
@@ -152,7 +159,7 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Standards", "text": "Measure solutions of the same ion at several known concentrations." },
+            { "lead": "Standards", "text": "Make several solutions of the same ion at known concentrations. These are the **standards**. Measure each one." },
             { "lead": "Plot", "text": "Plot reading against concentration and draw the line." },
             { "lead": "Sample", "text": "Measure the sample. Find its reading on the y-axis." },
             { "lead": "Read off", "text": "Go across to the line, then down to the concentration." }
@@ -175,7 +182,14 @@
         },
         {
           "type": "paragraph",
-          "text": "Here the line is straight through zero, and each 1 mg/dm³ adds 10 to the reading. So a reading of 50 gives 50 ÷ 10 = 5 mg/dm³."
+          "text": "Here a sample reads 50, so its concentration is 5 mg/dm³. This line is straight and starts at zero, so you can also work the answer out."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "10 mg/dm³ reads 100, so each 1 mg/dm³ reads 100 ÷ 10 = 10.",
+            "The sample reads 50, so its concentration is 50 ÷ 10 = **5 mg/dm³**."
+          ]
         },
         {
           "type": "diagram",
@@ -203,6 +217,12 @@
     }
   ],
   "checks": [
+    {
+      "q": "A lab tests 300 water samples a day for tiny amounts of lithium ions. Explain why a flame photometer suits this job better than flame tests.",
+      "a": "It is more sensitive, so it detects very small amounts of lithium ions. It is faster, so it can get through many samples in a day.",
+      "marks": 2,
+      "points": ["More **sensitive**: it detects very small amounts", "**Faster**: it can test many samples in a day"]
+    },
     {
       "q": "A 0 mg/dm³ standard reads 0 and an 8 mg/dm³ standard reads 64. The line is straight. A sample reads 36. Calculate its concentration.",
       "a": "64 ÷ 8 = 8 units per mg/dm³; 36 ÷ 8 = 4.5 mg/dm³",
@@ -282,28 +302,71 @@
       },
       "extra": [
         {
-          "heading": "Reading a mass spectrum",
+          "heading": "Reading mass spectra",
           "stop": { "emoji": "⚖️", "word": "Mass to charge" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A mass spectrometer is another instrument. Its chart, a **mass spectrum**, helps identify a compound by comparing it with reference spectra."
+              "text": "Your course asks you to read the chart from a **mass spectrometer**. This instrument turns a compound into ions and sorts them by mass. Its chart is called a **mass spectrum**. Here is the one for methane, CH₄."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "The mass spectrum of methane",
+                "alt": "A bar chart of relative abundance in percent against m/z for methane: 4 at 12, 11 at 13, 20 at 14, 89 at 15 and 100 at 16. The peak at 16, furthest to the right, is the molecular ion peak.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": {
+                    "title": "m/z",
+                    "categories": [
+                      "12",
+                      "13",
+                      "14",
+                      "15",
+                      "16"
+                    ]
+                  },
+                  "y": {
+                    "title": "relative abundance in %",
+                    "min": 0,
+                    "max": 100,
+                    "step": 20
+                  },
+                  "series": [
+                    {
+                      "name": "methane",
+                      "values": [
+                        4,
+                        11,
+                        20,
+                        89,
+                        100
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "➡️", "lead": "Along the bottom:", "text": "**m/z**, the mass of each particle divided by its charge. For GCSE, read it as the mass." },
-                { "emoji": "⬆️", "lead": "Up the side:", "text": "**relative abundance**: how many particles of that mass were detected." },
-                { "emoji": "🏁", "lead": "The molecular ion peak:", "text": "the peak furthest to the right. Its m/z is the compound's **relative formula mass**, Mr." },
-                { "emoji": "🧩", "lead": "The smaller peaks:", "text": "pieces of the molecule. Their pattern is matched against a reference spectrum." }
+                { "emoji": "➡️", "lead": "Along the bottom:", "text": "each ion's **m/z**, its mass divided by its charge. Most ions have a 1+ charge, so read m/z as the mass." },
+                { "emoji": "⬆️", "lead": "Up the side:", "text": "the **relative abundance**, which shows how many ions of that mass were detected. The tallest peak is set at 100%." },
+                { "emoji": "🏁", "lead": "The molecular ion peak:", "text": "the one furthest to the right, from the whole molecule. Its m/z is the compound's **relative formula mass**, Mᵣ. For methane this is 16." },
+                { "emoji": "🧩", "lead": "The peaks to its left:", "text": "pieces of the molecule. To identify a compound, match its pattern of peaks against a reference spectrum." }
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Look for the peak furthest to the right, not the tallest. In methane they happen to be the same one."
+            },
+            {
               "type": "quick-check",
-              "q": "The peak furthest right on a mass spectrum is at m/z 58. What is the compound's Mr?",
+              "q": "The peak furthest right on a mass spectrum is at m/z 58. What is the compound's Mᵣ?",
               "options": ["58", "29", "It can't be told"],
               "answer": 0,
-              "right": "Right. The molecular ion peak gives Mr directly.",
+              "right": "Right. The molecular ion peak gives Mᵣ directly.",
               "wrong": "Not quite. What does the peak furthest to the right show?"
             }
           ]
@@ -316,7 +379,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-23",
     "spec_point_ids": [
       "86e3702d-e0ac-4608-b225-83935cf721cb",
       "652c832d-d2fb-4333-bff6-06966ec0848c",
