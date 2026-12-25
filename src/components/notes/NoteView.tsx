@@ -677,7 +677,8 @@ function Slider({ d }: { d: SliderDiagram }) {
                 const n = Number(e.target.value);
                 setVals((v) => ({ ...v, [inp.id]: n }));
               }}
-              className="h-11 w-full accent-[var(--tint)] sm:pointer-fine:mt-2 sm:pointer-fine:h-auto"
+              // A shade under the tint: Chrome draws a near-black track under biology's own green.
+              className="h-11 w-full accent-[color-mix(in_oklab,var(--tint)_95%,black)] sm:pointer-fine:mt-2 sm:pointer-fine:h-auto"
             />
           </div>
         ),
