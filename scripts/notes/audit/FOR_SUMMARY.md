@@ -82,7 +82,8 @@ made. Each is tested, alone and with the others, and the full test run passes.
   Taller chips in the activities would be one line of style, if Ali wants it.
 - Every sentence that names another note or another stop: each one exists. 27
   signed notes said "the next note", which was wrong on about 40% of the courses
-  reading it, and now name it.
+  reading it, and now name it. Another 15 pointed to a note that at least one of
+  their courses doesn't have; those pointers are out.
 - The terms that more than one note defines (about 640), and common values such
   as the speed of sound: no two notes contradict each other.
 - Every new or redrawn picture up to phys-087 and iphys-008, 376 of them, looked
