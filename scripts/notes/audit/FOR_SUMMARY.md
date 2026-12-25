@@ -51,7 +51,7 @@ made. Each is tested, alone and with the others, and the full test run passes.
   name to its own body with a line. It is used in phys-060 and phys-088
   (`src/lib/figures/kinds/orbitDiagram.ts`).
 
-## Checked by a script (24 Dec), over every note unless it says otherwise
+## Checked by a script (24 and 25 Dec), over every note unless it says otherwise
 
 - About 6,000 sums, 1,657 chemical equations, 44 nuclear equations, the working
   of 454 practice questions, the relative formula masses, the electrons in every
@@ -94,6 +94,14 @@ made. Each is tested, alone and with the others, and the full test run passes.
   at together at a phone's width: nothing wrong or unreadable beyond what is
   listed here (the lopsided electrons, the orbit labels, small graph labels).
 - A tablet's width (768 px), in 164 notes: nothing sticks out or is cut off.
+- The molecules: all 227 skeletal and 49 displayed formulas, read back from their
+  drawings, are the molecules their names say, with E and Z and the optical
+  isomers the right way round. So are 432 names printed with a formula.
+- Chemistry and biology facts: 82 electron configurations, the charge on 234
+  complex ions, the oxidation states, the numbers of isomers and of NMR
+  environments, the fragment masses, and every DNA and mRNA sequence. All right.
+- 144 sums with an angle, a log, a root or a power of e. One slip, in aphys-050,
+  which its writer gets: ln 2 ÷ 5730 is 1.210 × 10⁻⁴, not 1.209 × 10⁻⁴.
 - The very smallest phones (320 px), all 655: four A-level chemistry notes lost
   the end of a long formula, and that is fixed on the page.
 - Words printed over other words, in the 994 pictures that have any: none, now
