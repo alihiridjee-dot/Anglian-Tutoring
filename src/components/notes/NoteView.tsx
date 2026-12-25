@@ -718,10 +718,10 @@ function Slider({ d }: { d: SliderDiagram }) {
             <dd className="font-display text-2xl font-extrabold">
               <span className="numeral">{shown[n]}</span>
               {o.unit ? (
-                <span className="text-base">
+                <>
                   {" "}
                   <SciText text={unitAfter(shown[n], o.unit)} />
-                </span>
+                </>
               ) : null}
             </dd>
             {/* A bar on its own belongs to one result, so it stands with that result. */}
