@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { SciBlock } from "@/components/Shared";
 import { SciText } from "@/components/notes/NoteText";
 import { SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
+import { labelBox } from "@/lib/notes/graphLayout";
 import {
   inlineRuns,
   type AnimationDiagram,
@@ -258,8 +259,17 @@ function Plate({
   const fy = start + t * (g.frontY - start);
   const climbed = Math.max(0, g.BASE - fy) / g.S;
   const mix = d.lanes[0];
+  // Long names on neighbouring lanes would print over each other, so every
+  // other one drops a line. 18 is the size a phone draws them at.
+  const names = d.lanes.map((l, i) => labelBox(laneX(i, d.lanes.length), 300, l.name, 18));
+  const crowded = names.some((n, i) => i > 0 && n.x0 < names[i - 1].x1);
   return (
-    <svg className="nr-fig-svg nr-plate" viewBox="0 0 406 314" role="img" aria-label={d.alt}>
+    <svg
+      className="nr-fig-svg nr-plate"
+      viewBox={`0 0 406 ${crowded ? 338 : 314}`}
+      role="img"
+      aria-label={d.alt}
+    >
       <rect
         className="nr-s-plate"
         x={PLATE.X0}
@@ -340,7 +350,12 @@ function Plate({
               </g>
             );
           })}
-          <text className="nr-s-text" x={laneX(i, d.lanes.length)} y="300" textAnchor="middle">
+          <text
+            className="nr-s-text"
+            x={laneX(i, d.lanes.length)}
+            y={crowded && i % 2 ? 324 : 300}
+            textAnchor="middle"
+          >
             {l.name}
           </text>
         </g>
