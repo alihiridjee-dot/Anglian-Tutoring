@@ -24,6 +24,16 @@ describe("science text keeps the layout it was written with", () => {
     );
   });
 
+  test("a concentration fraction is stacked, its / and brackets kept for a screen reader", () => {
+    expect(html(<SciText text={"K_c = [B] / ([A][C])."} />)).toBe(
+      'K<sub class="sci-sub">c</sub> = <span class="sci-frac"><span>[B]</span>' +
+        '<span class="sr-only"> / (</span><span>[A][C]</span>' +
+        '<span class="sr-only">)</span></span>.',
+    );
+    // A one-line preview keeps it flat.
+    expect(html(<SciText text={"[B] / [A]"} oneLine />)).toBe("[B] / [A]");
+  });
+
   test("a one-line preview joins its lines with spaces", () => {
     expect(html(<SciText text={"See you\n  tomorrow"} oneLine />)).toBe("See you tomorrow");
     expect(html(<SciText text={"one \r\n\n two\nthree"} oneLine />)).toBe("one two three");

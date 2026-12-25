@@ -1079,6 +1079,29 @@ button.trail-step:active .trail-dot {
   content: "−";
   visibility: hidden;
 }
+/* A concentration fraction (K꜀ = [C]² over [A][B]), stacked by <SciText> as
+   exam papers print it, with the rule in the text's own colour like the
+   notes' and equation sheet's fractions. One piece, so it never breaks
+   across lines, and centred on the line so the rule sits level with "=". */
+.sci-frac {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0.15em 0.2em;
+  line-height: 1.35;
+  text-align: center;
+  white-space: nowrap;
+}
+.sci-frac > :first-child {
+  align-self: stretch;
+  border-bottom: 1.5px solid currentColor;
+  padding: 0 0.25em 0.1em;
+}
+.sci-frac > :nth-child(3) {
+  padding: 0.15em 0.25em 0;
+}
 
 /* An equation lifted out of its question, drawn by <SciBlock>: one step is a
    strip in display type, several are a route of boxed compounds. The arrows

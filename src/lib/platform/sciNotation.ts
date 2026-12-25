@@ -468,6 +468,18 @@ const UNDER_LABEL = /_(?:\{([^{}\s]{1,4})\}|([A-Z]|\d+|[a-z]+))/y;
 const OVER_LABEL = /\^(?:\{([^{}\s]{1,4})\}|([A-Za-z]|\d+))(?=_)/y;
 
 /**
+ * A label set low after an ordinary symbol: K_c, M_r, pK_a, ΔH_latt, ∆_rH,
+ * E_cell, I_DSS, S_N1, t_½. Papers print it small and low, and there is no
+ * small c, r or a to store, so the ingest and the question writer keep the
+ * underscore. The symbol is a capital (or Δ) at the end of at most three
+ * letters (pK, ΔH, TeF), or one small letter on its own (r_s, c_rms). So a
+ * word (file_name, my_file), a blank to fill in (______, H2O(___)) and an
+ * address (j_smith@, a_b.txt) are left as typed.
+ */
+const LOW_LABEL =
+  /(?<=(?<![\p{L}∆_])(?:[\p{L}∆]{0,2}[\p{Lu}∆]|\p{Ll}))_(?:\{([^{}\s]{1,6})\}|([A-Z][a-z]+(?![a-z])|[A-Z]+(?![A-Za-z])|[a-z]+(?![a-z])|\d+(?!\d)|[½∞]))(?![@_]|\.[A-Za-z0-9])/uy;
+
+/**
  * Text split into ordinary, subscript and superscript runs, each with
  * ordinary characters, so the page can draw the small ones in the site's own
  * font (the web fonts carry no subscript figures).
@@ -499,12 +511,63 @@ export function sciRuns(text: string, context = ""): SciRun[] {
       if (/^([A-Z]|\d+)$/.test(label) && s[i] === " " && /[A-Z]/.test(s[i + 1] ?? "")) i++;
       continue;
     }
+    LOW_LABEL.lastIndex = i;
+    const low = runs[runs.length - 1]?.kind === "text" ? LOW_LABEL.exec(s) : null;
+    if (low) {
+      push(low[1] ?? low[2], "sub");
+      i = LOW_LABEL.lastIndex;
+      continue;
+    }
     const ch = String.fromCodePoint(s.codePointAt(i)!);
     const kind = SUB_CHARS.has(ch) ? "sub" : SUP_CHARS.has(ch) ? "sup" : "text";
     push(kind === "text" ? ch : PLAIN[ch], kind);
     i += ch.length;
   }
   return runs;
+}
+
+/** A power on a concentration: [NH₃]², [C]ᶜ. */
+const POWER = "[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵃᵇᶜᵈᵉᶠᵍʰʲᵏˡᵐᵒᵖʳˢᵗᵘᵛʷˣʸᶻ]*";
+/**
+ * One concentration: a species in square brackets, with one bracket inside
+ * it at most ([[Fe(SCN)]²⁺]). It starts with a letter, so a mark, [1], is not one.
+ */
+const TERM = `\\[(?= *[A-Za-z[])(?:[^[\\]\\n]|\\[[^[\\]\\n]*\\]){1,40}\\]${POWER}`;
+/** Concentrations multiplied: [Fe³⁺][SCN⁻], [Fe³⁺(aq)] × [SCN⁻(aq)]. */
+const PRODUCT = `${TERM}(?: ?(?:[×·] ?)?${TERM})*`;
+const FRACTION = new RegExp(
+  `(?<![A-Za-z0-9\\])])(${PRODUCT})( *[/÷] *)(?:(\\( *)(${PRODUCT})( *\\))(?![⁰¹²³⁴-⁹])|(${PRODUCT}))`,
+  "g",
+);
+
+export type SciPiece =
+  | { kind: "text"; text: string }
+  /** `over` and `close` are what was written between and after (" / (", ")"). */
+  | { kind: "fraction"; top: string; bottom: string; over: string; close: string };
+
+/**
+ * Text with each concentration fraction taken out, so the page can stack it
+ * as exam papers print it: K_c = [C]² / ([A][B]) is [C]² over [A][B]. Both
+ * halves must be concentrations in square brackets and nothing else, so a
+ * sum (0.64 / 0.010) or a rate (mol / dm³) is left as written. Brackets
+ * round the bottom are dropped, since the bar does their work.
+ */
+export function concentrationFractions(text: string): SciPiece[] {
+  const pieces: SciPiece[] = [];
+  let from = 0;
+  for (const m of text.matchAll(FRACTION)) {
+    if (m.index > from) pieces.push({ kind: "text", text: text.slice(from, m.index) });
+    pieces.push({
+      kind: "fraction",
+      top: m[1],
+      bottom: m[4] ?? m[6],
+      over: m[2] + (m[3] ?? ""),
+      close: m[5] ?? "",
+    });
+    from = m.index + m[0].length;
+  }
+  if (from < text.length) pieces.push({ kind: "text", text: text.slice(from) });
+  return pieces;
 }
 
 /**
