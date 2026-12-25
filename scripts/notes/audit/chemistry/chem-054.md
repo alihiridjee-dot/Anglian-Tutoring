@@ -35,4 +35,17 @@ All 13 changes confirmed, two of them reworded, and one more made. Looked at on 
 - The [wanted] line is right: no kind draws a crucible, a flame or a cell. Leaving s1 without a second picture is right too.
 - s2.b1 item 3 (2026-12-24, after signing): confirmed. "That" is what happens in solution, which the row is about, and a search for "solution" puts chem-055 first. All six courses have that note, and it teaches when hydrogen or oxygen forms. Nothing else in the note moved.
 
-Signed 2026-12-24 (237c202df5).
+Second check, 2026-12-25, on its own:
+
+- Altered, s0.b0: wrong as it stood. It said that electrolysis splits an ionic compound into its elements, and that is not so in solution, where hydrogen or oxygen can form instead, as the third stop says. It now says that electrolysis breaks the compound down, and that this one splits into its elements because it is molten.
+- Altered, s0.b1: the note uses "electrode" all the way through and never said what one is. The recap now does: two charged rods that dip into the molten compound.
+- Altered, s0.b2, the words read aloud for the picture: ions that "move to the opposite electrode" could be going to either one. Now each ion moves to the electrode with the opposite charge.
+- Altered, s0.b4 "Discharged": it said that an ion gains or loses electrons, but not which ion does which. `ocr` wants the reactions at the electrodes from every student, and only one quick check's answer said it. Now cations gain electrons and anions lose them.
+- Altered, s1.b5, a new short paragraph: `aqa` gives a mark for naming the compound when only its two products are given, and check 3 asks for the same. No stop taught it. This one now does.
+- Altered, s3.b1 step 3: the "why" said when the ions can move, but not what stops them in the solid. That they are in fixed positions earns a mark in the `edexcel_igcse` worked example, and `aqa` takes it too. It now says so.
+- Altered, s3.b3: the tip warned only against orange on its own, which made orange-brown sound safe. It isn't, and nor is plain red, while red-brown is. The tip now says all of that, and says vapour.
+- Altered, the `ocr` worked example's tip: it warned about the ions but not about Cl, which gets no mark there either.
+
+That is 8 altered: 1 wrong science, 5 missing mark-scheme points, 2 wording. The rest was read again against the packs of all five courses and looked at on a phone in each, with every activity, quick check and card tried, and it stands.
+
+Signed 2026-12-25 (875dc00a4b).
