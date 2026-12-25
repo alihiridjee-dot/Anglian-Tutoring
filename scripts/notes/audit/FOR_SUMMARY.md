@@ -101,6 +101,12 @@ made. Each is tested, alone and with the others, and the full test run passes.
   nothing looks different.
 - Six whole notes read from top to bottom as a phone shows them, two of them on a
   computer too: they read well.
+- Small figures and bold words, about 260,000 on 2,471 pages (every note, for every
+  course): in none has a gap opened inside a formula or a sentence.
+- The words in 1,167 drawings on a computer. Test tubes and the electrolysis cell
+  were drawn so large that their words were 26 px and their answers were off the
+  screen. Now all are between 11 and 20 px, but for the walkway's little people and
+  the chromatogram, which look right.
 - Words touching the outline of a shape, measured from the ink of the letters:
   1,061 still pictures, and 256 states of the drawn activities. One was found,
   the substrate's name in the enzyme activity, and it is fixed. A graph's pale
