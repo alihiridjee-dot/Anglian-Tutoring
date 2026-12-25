@@ -17,7 +17,7 @@ Things the runner saw that no note's audit file says. Fold them into
   All are corrected. The other 350 notes done in batches may well have as many each.
   Ali has been asked whether to check them again one by one. `SECOND_CHECK.md` holds the
   instructions, and it takes about 18 minutes a note.
-- **bio-090** needs one line put right whatever the answer: `redo/biology/bio-090.md`.
+- **bio-090**: the one line in `redo/biology/bio-090.md` was put right on 25 December.
 - **Length.** The 18 notes from achem-050 to achem-074 each grew by about a fifth, which
   is all `gate.ts` allows and about 400 more words for a student to read. The helpers had
   been told to add every missing marking point and not to keep the note short. `WRITER.md`
