@@ -6,7 +6,7 @@ Addresses are the note's as it now stands. A paragraph and a picture went into s
 
 - [added] s2.b6 energy-profile: four steps told a student how to draw a profile and nothing showed the result. The picker above has no formulae and no Eₐ. Now heating calcium carbonate, with formulae on both levels and Eₐ marked. The line before it (s2.b5) asks the student to add ΔH as one arrow.
 - [wanted] edexcel_alevel.e0.b1: an enthalpy level diagram, two flat lines at different heights with a one-headed ΔH arrow between them and no curve. The energy-profile kind always draws the curve, and energy-levels is for the levels in an atom.
-- [site] s2.b6: the energy-profile kind puts a head on both ends of every arrow. That is fine for Eₐ, but ΔH needs one head, pointing at the products, as the picker in s2.b1 draws it. With that, ΔH could go into the picture.
+- [site] s2.b6: the energy-profile kind puts a head on both ends of every arrow. That is fine for Eₐ, but ΔH needs one head, pointing at the products, as the picker in s2.b1 draws it. With that, ΔH could go into the picture. (Left 25 December: the quizzes share this drawing, and their arrows have two heads and a letter, as papers print them. It is on Ali's list as a small option.)
 - [accuracy] s0.b0: "Every reaction" moves heat is not so, as ΔH can be about zero. Now "Reactions".
 - [readability] s2.b4: the steps were notes ("Enthalpy up the side."), not sentences. The first now allows "energy" too, which is what both pictures print on that axis.
 - [page] s2.b8: the hint spoke of "the last option", but the page shuffles the options. It names the option instead.
