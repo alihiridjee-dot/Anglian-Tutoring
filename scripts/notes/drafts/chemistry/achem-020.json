@@ -11,7 +11,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Many enthalpy changes can't be measured. Graphite doesn't turn into methane on demand, and heated limestone can't be kept at a steady temperature. Hess's law lets you work them out from changes that can be measured."
+          "text": "Many enthalpy changes can't be measured directly. Carbon and hydrogen won't turn into just methane, and limestone has to be heated all the time it breaks down. Hess's law lets you work them out from changes that can be measured."
         },
         {
           "type": "analogy",
@@ -61,6 +61,7 @@
             { "emoji": "➡️", "lead": "With an arrow:", "text": "**add** its ΔH." },
             { "emoji": "⬅️", "lead": "Against an arrow:", "text": "**change its sign**, then add." },
             { "emoji": "✖️", "lead": "More than one mole:", "text": "multiply the ΔH by the number in the balanced equation." },
+            { "emoji": "💧", "lead": "Different states:", "text": "treat H₂O(l) and H₂O(g) as two substances. Going between them is an extra arrow with its own ΔH." },
             { "emoji": "🟰", "lead": "Two routes, one answer:", "text": "set the direct route equal to the indirect route and solve." }
           ]
         },
@@ -71,7 +72,7 @@
             "alt": "Using a cycle: write the equation along the top, add the third corner, label every arrow with its multiple, then go round the long way.",
             "stops": [
               { "emoji": "✍️", "label": "Equation", "word": "Along the top" },
-              { "emoji": "🔻", "label": "Corner", "word": "Elements or oxides" },
+              { "emoji": "🔻", "label": "Corner", "word": "What both sides share" },
               { "emoji": "🏷️", "label": "Label", "word": "ΔH × moles" },
               { "emoji": "🔁", "label": "Go round", "word": "Long way" }
             ]
@@ -88,7 +89,8 @@
             "Want: C(s) + ½O₂(g) → CO(g)",
             "Given: C(s) + O₂(g) → CO₂(g), ΔH = −394 kJ mol⁻¹",
             "Given: CO(g) + ½O₂(g) → CO₂(g), ΔH = −283 kJ mol⁻¹",
-            "Keep the first. Reverse the second: CO₂(g) → CO(g) + ½O₂(g), ΔH = +283",
+            "Keep the first. Reverse the second:",
+            "CO₂(g) → CO(g) + ½O₂(g), ΔH = +283 kJ mol⁻¹",
             "Add them: ΔH = −394 + 283 = **−111 kJ mol⁻¹**"
           ]
         },
@@ -116,36 +118,37 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Here the third corner is the **elements**. Every compound can be made from its elements, so formation data fit any reaction."
+          "text": "Here the third corner is the **elements**, with the same number of each atom as the top. On paper every compound can be made from its elements, so formation data fit any reaction."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "A formation cycle",
-            "alt": "An enthalpy cycle. Arrow A goes from CaCO₃(s) to CaO(s) + CO₂(g). Arrow B goes up from the elements Ca(s) + C(s) + 1½O₂(g) to CaCO₃(s). Arrow C goes up from the elements to CaO(s) + CO₂(g).",
+            "alt": "An enthalpy cycle: CaCO₃(s) to CaO(s) + CO₂(g) across the top, marked +178 kJ mol⁻¹; arrows point up from Ca(s) + C(s) + 1.5O₂(g) at the bottom, marked −1207 kJ mol⁻¹ on the left and −1029 kJ mol⁻¹ on the right.",
             "brief": {
-              "kind": "flow-diagram",
-              "rows": [["CaCO₃(s)", "CaO(s) + CO₂(g)"], ["Ca(s) + C(s) + 1½O₂(g)"]],
-              "arrows": [
-                { "from": "CaCO₃(s)", "to": "CaO(s) + CO₂(g)", "letter": "A" },
-                { "from": "Ca(s) + C(s) + 1½O₂(g)", "to": "CaCO₃(s)", "letter": "B" },
-                { "from": "Ca(s) + C(s) + 1½O₂(g)", "to": "CaO(s) + CO₂(g)", "letter": "C" }
-              ]
+              "kind": "enthalpy-cycle",
+              "cycle": "formation",
+              "reactants": "CaCO₃(s)",
+              "products": "CaO(s) + CO₂(g)",
+              "bottom": "Ca(s) + C(s) + 1.5O₂(g)",
+              "main": 178,
+              "left": -1207,
+              "right": -1029
             }
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🅰️", "lead": "A", "text": "is the ΔrH you want." },
-            { "emoji": "🅱️", "lead": "B", "text": "is ΔfH(CaCO₃). Going from CaCO₃ to the elements is **against** B, so it counts as −B." },
-            { "emoji": "©️", "lead": "C", "text": "is ΔfH(CaO) + ΔfH(CO₂), followed **with** the arrow." }
+            { "emoji": "➡️", "lead": "Across the top", "text": "is ΔrH, the change you want." },
+            { "emoji": "↖️", "lead": "The left arrow", "text": "is ΔfH(CaCO₃). Going from CaCO₃ to the elements is **against** it, so −1207 counts as +1207." },
+            { "emoji": "↗️", "lead": "The right arrow", "text": "is ΔfH(CaO) + ΔfH(CO₂). You go **with** it, so it stays −1029." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Round the long way, A = −B + C. That always gives the same pattern, so you can use it as a formula."
+          "text": "Round the long way: +1207 − 1029 = +178. It is always the right arrow minus the left arrow, so you can use it as a formula."
         },
         {
           "type": "equation",
@@ -185,6 +188,16 @@
             ]
           }
         },
+        { "type": "subheading", "text": "When ΔfH is the missing value" },
+        {
+          "type": "worked",
+          "items": [
+            "2SO₂(g) + O₂(g) → 2SO₃(g), ΔrH = −198 kJ mol⁻¹. ΔfH of SO₂ is −297 kJ mol⁻¹. Find ΔfH of SO₃.",
+            "Put every value in the formula: −198 = 2 × ΔfH(SO₃) − 2 × (−297)",
+            "2 × ΔfH(SO₃) = −198 − 594 = −792",
+            "ΔfH(SO₃) = −792 ÷ 2 = **−396 kJ mol⁻¹**"
+          ]
+        },
         {
           "type": "tip",
           "text": "Check the sign of your final answer. Across the schemes, the right number with the wrong sign loses a mark."
@@ -192,13 +205,9 @@
         {
           "type": "quick-check",
           "q": "Why does O₂(g) add nothing to a sum of enthalpies of formation?",
-          "options": [
-            "It is a gas",
-            "It is an element in its standard state, so its ΔfH is 0",
-            "It is in excess"
-          ],
+          "options": ["It is a gas", "It is an element", "It is in excess"],
           "answer": 1,
-          "right": "Right. Making O₂ from O₂ is no change at all.",
+          "right": "Right. Making O₂ from O₂ is no change at all, so an element in its standard state has ΔfH = 0.",
           "wrong": "Not quite. What does it take to form oxygen from its elements?"
         }
       ]
@@ -216,21 +225,22 @@
           "diagram": {
             "kind": "figure",
             "title": "A combustion cycle",
-            "alt": "An enthalpy cycle. Arrow A goes from C(s) + 2H₂(g) + 2O₂(g) to CH₄(g) + 2O₂(g). Arrow B goes down from the elements to CO₂(g) + 2H₂O(l). Arrow C goes down from CH₄(g) + 2O₂(g) to CO₂(g) + 2H₂O(l).",
+            "alt": "An enthalpy cycle: C(s) + 2H₂(g) to CH₄(g) across the top, marked −76 kJ mol⁻¹; arrows point down to CO₂(g) + 2H₂O(l) at the bottom, marked −966 kJ mol⁻¹ on the left and −890 kJ mol⁻¹ on the right.",
             "brief": {
-              "kind": "flow-diagram",
-              "rows": [["C(s) + 2H₂(g) + 2O₂(g)", "CH₄(g) + 2O₂(g)"], ["CO₂(g) + 2H₂O(l)"]],
-              "arrows": [
-                { "from": "C(s) + 2H₂(g) + 2O₂(g)", "to": "CH₄(g) + 2O₂(g)", "letter": "A" },
-                { "from": "C(s) + 2H₂(g) + 2O₂(g)", "to": "CO₂(g) + 2H₂O(l)", "letter": "B" },
-                { "from": "CH₄(g) + 2O₂(g)", "to": "CO₂(g) + 2H₂O(l)", "letter": "C" }
-              ]
+              "kind": "enthalpy-cycle",
+              "cycle": "combustion",
+              "reactants": "C(s) + 2H₂(g)",
+              "products": "CH₄(g)",
+              "bottom": "CO₂(g) + 2H₂O(l)",
+              "main": -76,
+              "left": -966,
+              "right": -890
             }
           }
         },
         {
           "type": "paragraph",
-          "text": "Now both burning arrows point **down**. Going from the elements to methane the long way, you follow B, then go against C. So A = B − C."
+          "text": "Both side arrows are burning in 2O₂(g), so now they point **down**. From the elements to methane the long way, go with the left arrow, then against the right one: −966 + 890 = −76."
         },
         {
           "type": "equation",
@@ -244,7 +254,7 @@
         {
           "type": "worked",
           "items": [
-            "Find ΔfH of CH₄. ΔcH: C −394, H₂ −286, CH₄ −890 kJ mol⁻¹.",
+            "Find ΔfH of CH₄. ΔcH in kJ mol⁻¹: C −394, H₂ −286, CH₄ −890.",
             "Reactants: 2 × (−286) = −572, so −394 + (−572) = −966",
             "Products: −890",
             "ΔfH = −966 − (−890) = **−76 kJ mol⁻¹**"
@@ -283,22 +293,63 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some changes can't be measured in a cup. You measure two that can, and link them in a cycle. Both measured reactions must lead to the **same products**."
+          "text": "Some changes can't be measured in a cup. You measure two that can, and link them in a cycle. Usually both end at the **same products**. If one leads into the other instead, follow both arrows and add."
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "🌡️", "lead": "Heating a solid.", "text": "Decomposing CaCO₃ needs heat put in, so you can't tell the reaction's own temperature change. Both CaCO₃ and CaO react with acid instead." },
-            { "emoji": "💧", "lead": "Hydrating a salt.", "text": "Anhydrous salt plus water to the hydrated salt is too slow to follow. Both salts dissolve to the same solution instead." }
+            { "emoji": "💧", "lead": "Hydrating a salt.", "text": "You can't add exactly the right water to the anhydrous salt: some of it dissolves or stays dry. Both salts dissolve to the same solution instead." }
           ]
         },
         { "type": "subheading", "text": "Through a common solution" },
         {
+          "type": "paragraph",
+          "text": "CaCO₃ and CaO both react with 2HCl(aq), so both arrows go **down** to the same corner. The CO₂ on the right is already made, so it just goes along."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Both arrows down: react with 2HCl(aq)",
+            "alt": "An enthalpy cycle. An arrow goes across the top from CaCO₃(s) to CaO(s) + CO₂(g). An arrow goes down from each of them to CaCl₂(aq) + H₂O(l) + CO₂(g).",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "CaCO₃(s)",
+                  "CaO(s) + CO₂(g)"
+                ],
+                [
+                  "CaCl₂(aq) + H₂O(l) + CO₂(g)"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "CaCO₃(s)",
+                  "to": "CaO(s) + CO₂(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "CaCO₃(s)",
+                  "to": "CaCl₂(aq) + H₂O(l) + CO₂(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "CaO(s) + CO₂(g)",
+                  "to": "CaCl₂(aq) + H₂O(l) + CO₂(g)",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
             "Want: CaCO₃(s) → CaO(s) + CO₂(g)",
-            "ΔH₁: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g) = −15.0 kJ mol⁻¹",
-            "ΔH₂: CaO(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) = −193.0 kJ mol⁻¹",
+            "Left arrow, ΔH₁ = −15.0 kJ mol⁻¹: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)",
+            "Right arrow, ΔH₂ = −193.0 kJ mol⁻¹: CaO(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l)",
             "Go with ΔH₁ to the solution, then against ΔH₂ back to CaO",
             "ΔrH = −15.0 − (−193.0) = **+178.0 kJ mol⁻¹**"
           ]
@@ -306,6 +357,17 @@
         {
           "type": "paragraph",
           "text": "This is the same +178 kJ mol⁻¹ that formation data gave. Two routes, one answer: Hess's law at work."
+        },
+        { "type": "subheading", "text": "When an arrow is doubled" },
+        {
+          "type": "worked",
+          "items": [
+            "Want: 2KHCO₃(s) → K₂CO₃(s) + H₂O(l) + CO₂(g)",
+            "In one experiment with HCl(aq), KHCO₃ gave ΔH = +31.0 kJ mol⁻¹ and K₂CO₃ gave −34.0 kJ mol⁻¹",
+            "Left arrow, 2 mol: 2 × 31.0 = +62.0",
+            "Right arrow, 1 mol: −34.0",
+            "ΔrH = 62.0 − (−34.0) = **+96.0 kJ mol⁻¹**"
+          ]
         },
         {
           "type": "quick-check",
@@ -332,7 +394,7 @@
       "points": ["Elements have **ΔfH = 0**; ΔrH = −1676 − (−824).", "**−852 kJ mol⁻¹**."]
     },
     {
-      "q": "Calculate ΔrH for C₂H₄(g) + H₂(g) → C₂H₆(g). ΔcH: C₂H₄ −1411, H₂ −286, C₂H₆ −1560 kJ mol⁻¹.",
+      "q": "Calculate ΔrH for C₂H₄(g) + H₂(g) → C₂H₆(g). Use ΔcH: C₂H₄ −1411, H₂ −286, C₂H₆ −1560 kJ mol⁻¹.",
       "a": "ΔrH = ΣΔcH(reactants) − ΣΔcH(products) = (−1411 + −286) − (−1560) = −137 kJ mol⁻¹.",
       "marks": 2,
       "points": ["ΔrH = (−1411 + −286) − (−1560): **reactants minus products**.", "**−137 kJ mol⁻¹**."]
@@ -344,7 +406,7 @@
       "points": ["ΔH = ΔsolH(anhydrous) − ΔsolH(hydrate) = −2.4 − (+78.5).", "**−80.9 kJ mol⁻¹**."]
     },
     {
-      "q": "Explain why ΔH for the thermal decomposition of CaCO₃ can't be measured directly.",
+      "q": "ZnCO₃ breaks down to ZnO and CO₂ when it is heated strongly. Why can't you measure ΔH for this directly?",
       "a": "The solid must be heated, so the temperature change isn't due to the reaction alone; it is also hard to tell when the reaction is complete.",
       "marks": 1,
       "points": ["Heat must be **supplied**, so the temperature change isn't just from the reaction (or hard to tell when it is complete)."]
@@ -361,14 +423,14 @@
         "think": [
           "Formation: 2S + 2H₂ → 2H₂S. Burn both sides to the same 2SO₂ + 2H₂O.",
           "The elements burn: 2 × (−296.8) + 2 × (−285.8) = −1165.2.",
-          "Go up from the elements to 2H₂S, then burn it: 2ΔfH + (−1125) = −1165.2. Halve for 1 mol."
+          "Go across from the elements to 2H₂S, then burn it: 2ΔfH + (−1125) = −1165.2. Halve for 1 mol."
         ],
         "answer_points": [
           "Both values doubled: 2 × (−296.8) + 2 × (−285.8) = **−1165.2**.",
           "2ΔfH = −1165.2 − (−1125) = **−40.2**.",
           "ΔfH(H₂S) = **−20.1 kJ mol⁻¹** (−20 accepted)."
         ],
-        "tip": "The third mark is for halving. The equation makes 2 mol of H₂S, and ΔfH is for 1 mol."
+        "tip": "The third mark is for halving. Your sum is for 2 mol of H₂S, and ΔfH is for 1 mol."
       }
     },
     "edexcel_alevel": {
@@ -399,11 +461,11 @@
         "marks": 2,
         "think": [
           "Formation data, so products minus reactants.",
-          "Products: −235 (O₂ is 0). Reactants: 2 × (−394) + 3 × (−242).",
+          "Products: −235 (O₂ is 0). Reactants: −788 for 2CO₂ and −726 for 3H₂O.",
           "Subtract with care: taking away a negative adds."
         ],
         "answer_points": [
-          "ΔH = −235 − (2 × −394) − (3 × −242).",
+          "ΔH = −235 − 2(−394) − 3(−242).",
           "= **+1279 kJ mol⁻¹**."
         ],
         "tip": "Show the expression with every multiple. That alone earns the first mark."
@@ -440,13 +502,51 @@
               "type": "rows",
               "items": [
                 { "emoji": "🔨", "lead": "Up to atoms:", "text": "add the bond energies of the bonds broken (positive)." },
-                { "emoji": "🧲", "lead": "Down from atoms:", "text": "subtract the bond energies of the bonds made." }
+                { "emoji": "🧲", "lead": "Down from atoms:", "text": "you go against the arrow, so subtract the bond energies of the bonds made." }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Both arrows up: break every bond",
+                "alt": "An enthalpy cycle. An arrow goes across the bottom from N₂(g) + 3H₂(g) to 2NH₃(g). An arrow goes up from each of them to the gaseous atoms, 2N(g) + 6H(g).",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "2N(g) + 6H(g)"
+                    ],
+                    [
+                      "N₂(g) + 3H₂(g)",
+                      "2NH₃(g)"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "N₂(g) + 3H₂(g)",
+                      "to": "2NH₃(g)",
+                      "letter": ""
+                    },
+                    {
+                      "from": "N₂(g) + 3H₂(g)",
+                      "to": "2N(g) + 6H(g)",
+                      "letter": ""
+                    },
+                    {
+                      "from": "2NH₃(g)",
+                      "to": "2N(g) + 6H(g)",
+                      "letter": ""
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "worked",
               "items": [
-                "N₂(g) + 3H₂(g) → 2NH₃(g). Bond energies: N≡N 945, H–H 436, N–H 391 kJ mol⁻¹.",
+                "N₂(g) + 3H₂(g) → 2NH₃(g)",
+                "The bond energies in kJ mol⁻¹ are: N≡N 945, H–H 436, N–H 391",
                 "Broken: 945 + 3 × 436 = 2253",
                 "Made: 6 × 391 = 2346",
                 "ΔH = 2253 − 2346 = −93 for 2 mol NH₃",
@@ -455,7 +555,17 @@
             },
             {
               "type": "paragraph",
-              "text": "Run it the other way to find a bond energy you don't know: put the known ΔH in the cycle and solve for the missing bond."
+              "text": "Run it the other way to find a bond energy you don't know: put the known ΔH in the cycle and solve for the missing bond. A solid or a liquid needs its own arrow up to gaseous atoms."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "H₂(g) + Cl₂(g) → 2HCl(g), ΔrH = −184 kJ mol⁻¹",
+                "Broken: H–H 436 and Cl–Cl 242, so 436 + 242 = 678",
+                "Made: 2 × E, where E is the H–Cl bond energy",
+                "−184 = 678 − 2E, so 2E = 862",
+                "E = 862 ÷ 2 = **431 kJ mol⁻¹**"
+              ]
             },
             {
               "type": "quick-check",
@@ -475,7 +585,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "d98d69c8-2aa9-4ced-a75a-413c1ba19262",
       "826ae47e-0d22-4f9c-a9b1-4a292046af3d",

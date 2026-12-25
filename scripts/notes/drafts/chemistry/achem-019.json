@@ -3,7 +3,7 @@
   "concept_id": "achem-019",
   "subject": "chemistry",
   "title": "Calorimetry",
-  "key_idea": "A reaction heats or cools a known mass of water. Measure the temperature change and use **q = mcΔT** for the energy. Divide by the moles that reacted and add a sign to get **ΔH in kJ mol⁻¹**. Heat loss makes the measured value too small.",
+  "key_idea": "A reaction heats or cools a known mass of water. Measure the temperature change and use **q = mcΔT** for the energy. Divide by the moles that reacted and add a sign to get **ΔH in kJ mol⁻¹**. Heat loss makes the measured value **less exothermic**.",
   "sections": [
     {
       "heading": "Start here",
@@ -46,11 +46,11 @@
           "items": [
             {
               "term": "Calorimeter",
-              "meaning": "The container the reaction heats or cools: a polystyrene cup, or a copper can over a flame."
+              "meaning": "The container for the water that is heated or cooled: a polystyrene cup, or a copper can over a flame."
             },
             {
               "term": "Specific heat capacity, c",
-              "meaning": "The energy to raise 1 g of a substance by 1 K. For water it is 4.18 J g⁻¹ K⁻¹."
+              "meaning": "The energy needed to raise the temperature of 1 g of a substance by 1 K. For water it is 4.18 J g⁻¹ K⁻¹."
             },
             {
               "term": "Enthalpy change, ΔH",
@@ -147,6 +147,11 @@
               "emoji": "🔀",
               "lead": "J to kJ:",
               "text": "q comes out in J. Divide by 1000 for kJ."
+            },
+            {
+              "emoji": "🥘",
+              "lead": "Given a heat capacity in kJ K⁻¹?",
+              "text": "That is for the whole calorimeter, so q = C × ΔT, already in kJ. You don't need the mass."
             }
           ]
         },
@@ -275,7 +280,7 @@
             },
             {
               "lead": "Add the sign",
-              "text": "Temperature rose: write −. Temperature fell: write +.",
+              "text": "Temperature rose: write −. Temperature fell: write +. Round only now, to 3 significant figures unless you are told otherwise.",
               "why": "A missing or wrong sign loses a mark in most schemes."
             }
           ]
@@ -321,7 +326,8 @@
           "items": [
             "20.0 cm³ of 1.00 mol dm⁻³ H₂SO₄ with 60.0 cm³ of 1.00 mol dm⁻³ NaOH (an excess) warms by 6.8 °C.",
             "q = 80.0 × 4.18 × 6.8 = 2273.92 J = 2.27392 kJ",
-            "n(H₂SO₄) = 20.0 × 1.00 ÷ 1000 = 0.0200 mol, so n(H₂O) = 2 × 0.0200 = 0.0400 mol",
+            "n(H₂SO₄) = 20.0 × 1.00 ÷ 1000 = 0.0200 mol",
+            "n(H₂O) = 2 × 0.0200 = 0.0400 mol",
             "2.27392 ÷ 0.0400 = 56.848",
             "ΔneutH = **−56.8 kJ mol⁻¹**"
           ]
@@ -412,7 +418,8 @@
           "items": [
             {
               "lead": "Find n",
-              "text": "Moles of the limiting reactant."
+              "text": "Moles of the limiting reactant. If ΔH is for an equation that shows 2 of it, halve them.",
+              "why": "ΔH is for the amounts in the equation. ΔneutH is different: it is always per mole of water."
             },
             {
               "lead": "Find q",
@@ -435,8 +442,12 @@
             "n(CuSO₄) = 50.0 × 0.500 ÷ 1000 = 0.0250 mol",
             "q = 0.0250 × 217 = 5.425 kJ = 5425 J",
             "ΔT = 5425 ÷ (50.0 × 4.18) = 25.957 K",
-            "Final temperature = 20.0 + 25.957 = **46.0 °C**"
+            "Final: 20.0 + 25.957 = **46.0 °C**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Doubling every amount doesn't change ΔT. Twice the volume of both solutions gives twice the energy, but it has twice the mass to heat."
         },
         {
           "type": "quick-check",
@@ -474,14 +485,51 @@
             {
               "emoji": "🕯️",
               "lead": "Burning a fuel.",
-              "text": "A spirit burner heats water in a **copper can**. Weigh the burner before and after to get the mass of fuel burned."
+              "text": "A spirit burner heats water in a **copper can**, as copper conducts heat well. Weigh the burner before and after to get the mass of fuel burned."
             },
             {
               "emoji": "🔄",
               "lead": "Indirect.",
-              "text": "Some changes, such as heating CaCO₃ to CaO, can't be measured. Measure two reactions with acid instead, then combine them with **Hess's law**."
+              "text": "You can't measure the heat CaCO₃ takes in while you are heating it to make CaO. Measure two reactions with acid instead, then combine them with **Hess's law**."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Both arrows down: add 2HCl(aq) and measure ΔT",
+            "alt": "An enthalpy cycle. An arrow goes across the top from CaCO₃(s) to CaO(s) + CO₂(g). An arrow goes down from each of them to CaCl₂(aq) + H₂O(l) + CO₂(g).",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "CaCO₃(s)",
+                  "CaO(s) + CO₂(g)"
+                ],
+                [
+                  "CaCl₂(aq) + H₂O(l) + CO₂(g)"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "CaCO₃(s)",
+                  "to": "CaO(s) + CO₂(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "CaCO₃(s)",
+                  "to": "CaCl₂(aq) + H₂O(l) + CO₂(g)",
+                  "letter": ""
+                },
+                {
+                  "from": "CaO(s) + CO₂(g)",
+                  "to": "CaCl₂(aq) + H₂O(l) + CO₂(g)",
+                  "letter": ""
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -517,12 +565,16 @@
           "type": "steps",
           "items": [
             {
+              "lead": "Set up",
+              "text": "Measure the water or first solution into a polystyrene cup. Weigh any solid by difference."
+            },
+            {
               "lead": "Before",
               "text": "Record the temperature every 30 s for a few minutes."
             },
             {
               "lead": "Mix",
-              "text": "Add the second reactant at a set time, such as 3 minutes, and stir."
+              "text": "Add the second reactant at a set time, such as 3 minutes, and stir. Take no reading at that moment."
             },
             {
               "lead": "After",
@@ -530,7 +582,7 @@
             },
             {
               "lead": "Plot and extrapolate",
-              "text": "Draw a best-fit line through each set of points. Extend the cooling line back to the time of mixing.",
+              "text": "Draw a best-fit line through each set of points, leaving out any taken while it was still warming up. Extend both lines to the time of mixing.",
               "why": "This gives the temperature the mixture would have reached with no heat loss."
             },
             {
@@ -543,10 +595,10 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Extrapolating back to the time of mixing",
-            "alt": "A graph of temperature against time. Before mixing the readings stay at 20.0 °C. Mixing is at 3 minutes. Afterwards the readings rise to 27.2 °C at 4 minutes, then fall slowly. The cooling line, extended back to 3 minutes, reaches 27.6 °C, so ΔT is 7.6 K.",
+            "title": "ΔT is the gap between the lines at 3 min",
+            "alt": "A graph of temperature against time with a best-fit line through each set of points. Before mixing the readings stay at 20.0 °C, and that line runs on to 3 minutes, the time of mixing. Afterwards the readings are 26.2 °C at 3.5 minutes, a peak of 27.2 °C at 4 minutes, then a slow fall to 25.6 °C at 8 minutes. The cooling line misses the 3.5 minute point and runs back to 27.6 °C at 3 minutes, so the gap there is 7.6 K.",
             "brief": {
-              "kind": "line-graph",
+              "kind": "scatter",
               "x": {
                 "title": "time in min",
                 "min": 0,
@@ -561,37 +613,32 @@
               },
               "series": [
                 {
-                  "name": "before mixing",
+                  "name": "readings",
                   "points": [
                     [
                       0,
-                      20.0
+                      20
                     ],
                     [
                       0.5,
-                      20.0
+                      20
                     ],
                     [
                       1,
-                      20.0
+                      20
                     ],
                     [
                       1.5,
-                      20.0
+                      20
                     ],
                     [
                       2,
-                      20.0
+                      20
                     ],
                     [
                       2.5,
-                      20.0
-                    ]
-                  ]
-                },
-                {
-                  "name": "after mixing",
-                  "points": [
+                      20
+                    ],
                     [
                       3.5,
                       26.2
@@ -602,7 +649,7 @@
                     ],
                     [
                       4.5,
-                      27.0
+                      27
                     ],
                     [
                       5,
@@ -622,7 +669,7 @@
                     ],
                     [
                       7,
-                      26.0
+                      26
                     ],
                     [
                       7.5,
@@ -636,6 +683,16 @@
                 }
               ],
               "lines": [
+                {
+                  "from": [
+                    0,
+                    20
+                  ],
+                  "to": [
+                    3,
+                    20
+                  ]
+                },
                 {
                   "from": [
                     3,
@@ -652,15 +709,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Here the cooling line meets the time of mixing at 27.6 °C. So ΔT = 27.6 − 20.0 = 7.6 K, more than the highest reading suggests."
+          "text": "At 3 minutes the cooling line reaches 27.6 °C, so ΔT = 27.6 − 20.0 = 7.6 K. The highest reading gives only 7.2 K. The point at 3.5 minutes is left out, because the reaction was still going."
         },
         {
           "type": "quick-check",
           "q": "Why extend the cooling line back to the time of mixing?",
           "options": [
-            "To find the temperature with no heat loss",
-            "To find when the reaction stopped",
-            "To make the graph look neater"
+            "To allow for heat loss",
+            "To time the reaction",
+            "To make it look neater"
           ],
           "answer": 0,
           "right": "Yes. Heat leaks out while the reaction runs, so the highest reading is too low.",
@@ -677,7 +734,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A calorimetry value is nearly always smaller than the data book value. Know why, what you assumed, and how to do better."
+          "text": "A measured ΔH is nearly always less exothermic than the data book value. Know why, what you assumed, and how to do better."
         },
         {
           "type": "rows",
@@ -685,17 +742,17 @@
             {
               "emoji": "💨",
               "lead": "Heat lost to the surroundings.",
-              "text": "The water warms less, so ΔH comes out **less exothermic**. The biggest error, worst in combustion."
+              "text": "The water warms less, so ΔH comes out **less exothermic**. This is the biggest error, and worst in combustion. A cold solution gains heat instead, so ΔH comes out less endothermic."
             },
             {
               "emoji": "🕳️",
               "lead": "Incomplete combustion.",
-              "text": "Some fuel burns to CO or soot, releasing less energy."
+              "text": "Some fuel burns to CO or soot, releasing less energy. In a cup, some solid may not dissolve."
             },
             {
               "emoji": "♨️",
               "lead": "Evaporation.",
-              "text": "Fuel lost from the wick counts as burned, so n is too big."
+              "text": "Fuel lost from the wick counts as burned, so n is too big. Water lost from the can takes heat with it."
             },
             {
               "emoji": "🥫",
@@ -709,7 +766,8 @@
           "items": [
             "**Assumptions**: all the heat goes into the liquid; the solution has the same c and density as water; the reaction is complete.",
             "**Improvements**: a lid and insulation, a draught shield, the flame close to the can, stirring, and the graph method for ΔT.",
-            "A bigger ΔT gives a smaller **percentage uncertainty** in the temperature reading."
+            "**Percentage uncertainty**: ΔT takes two readings. At ±0.1 °C each, that is 0.2 °C in all, and 0.2 ÷ 5.0 × 100 = 4.0% of a 5.0 °C change.",
+            "**A bigger ΔT** makes that smaller. Use more solid, more concentrated solutions or less water."
           ]
         },
         {
@@ -722,7 +780,7 @@
           "options": [
             "Heat was lost to the air",
             "Too much ethanol burned",
-            "The thermometer read too high"
+            "The thermometer read high"
           ],
           "answer": 0,
           "right": "Right. Lost heat means a smaller temperature rise, so a less exothermic ΔH.",
@@ -766,7 +824,7 @@
       "marks": 2,
       "points": [
         "**Heat lost** to the surroundings.",
-        "**Incomplete combustion**, or heat taken in by the can, or evaporation of the fuel."
+        "**Incomplete combustion**, or heat taken in by the can, or evaporation of the fuel or water."
       ]
     },
     {
@@ -799,7 +857,7 @@
           "n(succinic acid) = 50.0 × 0.400 ÷ 1000 = **0.0200 mol**.",
           "Energy = 100.0 × 4.18 × 5.0 = **2090 J** (2.090 kJ).",
           "Per mole of acid: 2.090 ÷ 0.0200 = **104.5 kJ**.",
-          "ΔneutH = 104.5 ÷ 2 = **−52.3 kJ mol⁻¹** (3 significant figures and a minus sign)."
+          "Per mole of water: 104.5 ÷ 2 = 52.25. It warmed up, so ΔneutH = **−52.3 kJ mol⁻¹** (3 significant figures and a minus sign)."
         ],
         "tip": "Using 50 g and forgetting to halve gives the right number by luck, but only half the marks. Fewer than 3 significant figures loses the last mark."
       },
@@ -818,8 +876,9 @@
             {
               "type": "worked",
               "items": [
-                "Bottle + MgSO₄ 14.62 g, empty bottle 11.62 g: 14.62 − 11.62 = 3.00 g of MgSO₄",
-                "Cup + final solution 74.15 g, empty cup 22.40 g: 74.15 − 22.40 = 51.75 g of solution",
+                "Bottle + MgSO₄ 14.62 g, empty bottle 11.62 g. Cup + final solution 74.15 g, empty cup 22.40 g. The temperature rises by 10.5 °C.",
+                "MgSO₄: 14.62 − 11.62 = 3.00 g",
+                "Solution: 74.15 − 22.40 = 51.75 g",
                 "q = 51.75 × 4.18 × 10.5 = 2271.3 J = 2.2713 kJ",
                 "n(MgSO₄) = 3.00 ÷ 120.4 = 0.024917 mol",
                 "2.2713 ÷ 0.024917 = 91.15, so ΔsolH = **−91.2 kJ mol⁻¹** (the temperature rose)"
@@ -862,8 +921,8 @@
         ],
         "answer_points": [
           "Q = 100 × 4.18 × 6.5 = **2717 J** (2.717 kJ).",
-          "ΔH = 2.717 ÷ 0.0500 = **54.34 kJ mol⁻¹**.",
-          "**−54 kJ mol⁻¹**: a whole number with a minus sign."
+          "Per mole of water: 2.717 ÷ 0.0500 = **54.34 kJ**.",
+          "ΔH = **−54 kJ mol⁻¹**: a whole number with a minus sign."
         ],
         "tip": "The last mark needs both the minus sign and the whole number the question asks for."
       }
@@ -885,7 +944,7 @@
         "answer_points": [
           "q = 150 × 4.18 × 15.1 = **9467.7 J** (9.4677 kJ).",
           "n = 0.457 ÷ 46.0 = **0.00993 mol** (9.93 × 10⁻³).",
-          "ΔH = 9.4677 ÷ 0.0099348 = 953.0, so **−953 kJ mol⁻¹**."
+          "9.4677 ÷ 0.0099348 = 953.0, so ΔH = **−953 kJ mol⁻¹**."
         ],
         "tip": "The last mark needs the minus sign. Using 457 instead of 0.457 g, or leaving q in J, gives an answer 1000 times out."
       }
@@ -906,8 +965,8 @@
         ],
         "answer_points": [
           "m = **175 g** and ΔT = **7.8 K**.",
-          "q = 175 × 4.18 × 7.8 = **5705.7 J**.",
-          "ΔHneut = −5705.7 ÷ 0.100 = **−57.1 kJ mol⁻¹** (or −57 100 J mol⁻¹)."
+          "q = 175 × 4.18 × 7.8 = **5705.7 J** (5.7057 kJ).",
+          "5.7057 ÷ 0.100 = 57.057, so ΔHneut = **−57.1 kJ mol⁻¹** (or −57 100 J mol⁻¹)."
         ],
         "tip": "The last mark needs a unit and a minus sign with the value."
       }
@@ -918,7 +977,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "92f5b7c4-e5a0-4433-b583-bd6e83deaba9",
       "893f1ce9-910c-47c3-88e1-8f2b4c7a4444",
