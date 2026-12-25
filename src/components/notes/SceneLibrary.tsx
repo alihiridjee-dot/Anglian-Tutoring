@@ -744,7 +744,7 @@ export function EnzymeView({
         </text>
         <text
           x="130"
-          y="22"
+          y="18"
           textAnchor="middle"
           fontSize="11"
           fontWeight="800"
