@@ -822,7 +822,7 @@ function Block({ b }: { b: NoteBlock }) {
       return (
         <div className="rounded-2xl bg-[color-mix(in_oklab,var(--tint)_11%,var(--card))] px-4 py-4 text-center sm:px-6">
           {b.label ? (
-            <p className="font-display text-sm font-extrabold uppercase tracking-widest text-[color-mix(in_oklab,var(--tint)_75%,var(--foreground))]">
+            <p className="font-display text-sm font-extrabold uppercase tracking-widest text-balance text-[color-mix(in_oklab,var(--tint)_75%,var(--foreground))]">
               {caseRuns(b.label).map((r, i) => (
                 <span key={i} className={r.own ? "normal-case" : undefined}>
                   <SciText text={r.text} context={b.label} />
