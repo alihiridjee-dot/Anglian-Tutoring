@@ -52,7 +52,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "R is in J K⁻¹ mol⁻¹, which is built from SI units. So p, V and T must be in SI units too, or the answer is out by a power of ten."
+          "text": "R is in J K⁻¹ mol⁻¹, which is built from SI units. So p, V and T must be in SI units too, or the answer is wrong."
         },
         {
           "type": "rows",
@@ -62,6 +62,26 @@
             { "emoji": "🧊", "lead": "Volume from dm³:", "text": "÷ 1000 gives m³. 2.00 dm³ is 2.00 × 10⁻³ m³." },
             { "emoji": "🧪", "lead": "Volume from cm³:", "text": "÷ 10⁶ gives m³. 250 cm³ is 2.50 × 10⁻⁴ m³." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why 10⁶? A cubic metre is a box 100 cm long, 100 cm wide and 100 cm high. Multiply the three together and you get 10⁶ cm³."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "One cubic metre, measured in cm",
+            "alt": "A cube drawn in 3D. Its width, height and depth are each marked 100 cm.",
+            "brief": {
+              "kind": "shape-sizes",
+              "shape": "cuboid",
+              "unit": "cm",
+              "decimals": 0,
+              "sizes": { "width": 100, "height": 100, "depth": 100 },
+              "letters": {  }
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -115,13 +135,23 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "What volume does **0.0500 mol** of gas take up at **27 °C** and **101 kPa**?"
+        },
+        {
           "type": "worked",
           "items": [
-            "What volume does **0.0500 mol** of gas take up at **27 °C** and **101 kPa**?",
-            "T = 300 K and p = 101000 Pa",
-            "V = nRT ÷ p = 0.0500 × 8.31 × 300 ÷ 101000 = 0.00123 m³",
-            "Multiply by 1000 for dm³: **1.23 dm³**"
+            "T = 27 + 273 = 300 K",
+            "p = 101 × 1000 = 101 000 Pa",
+            "nRT = 0.05 × 8.31 × 300 = 124.7",
+            "V = nRT ÷ p",
+            "V = 124.7 ÷ 101 000 = 0.00123 m³",
+            "0.00123 × 1000 = **1.23 dm³**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now change the values and watch V. Here p is in kPa and V in dm³. That works too, because the two 1000s cancel."
         },
         {
           "type": "diagram",
@@ -155,6 +185,49 @@
             ]
           }
         },
+        { "type": "subheading", "text": "Same gas, new conditions" },
+        {
+          "type": "paragraph",
+          "text": "Keep the same gas and change its conditions. n and R stay the same, so pV ÷ T keeps its value."
+        },
+        {
+          "type": "equation",
+          "label": "Before (1) and after (2)",
+          "formula": "p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂",
+          "where": ["T must be in kelvin. p and V need only match on both sides."]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the pressure stays the same too, V goes up in step with T. Double the kelvin temperature, from 200 K to 400 K, and the volume doubles."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Volume of a fixed amount of gas against temperature in kelvin, at constant pressure. The line is straight and starts at zero. The volume is 2.0 dm³ at 200 K and 4.0 dm³ at 400 K.",
+            "x": {
+              "label": "Temperature (K)",
+              "min": 0,
+              "max": 450,
+              "ticks": [0, 100, 200, 300, 400]
+            },
+            "y": { "label": "Volume of gas" },
+            "series": [{ "name": "Volume", "points": [[0, 0], [225, 0.45], [450, 0.9]] }],
+            "markers": [{ "x": 200, "label": "2.0 dm³" }, { "x": 400, "label": "4.0 dm³" }]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A balloon holds 6.0 dm³ of helium at 27 °C. It cools to −23 °C at the same pressure. What is its volume now?"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "T₁ = 300 K and T₂ = 250 K",
+            "p cancels, so V₂ = V₁ × T₂ ÷ T₁",
+            "V₂ = 6.0 × 250 ÷ 300 = **5.0 dm³**"
+          ]
+        },
         {
           "type": "quick-check",
           "q": "You know p, V and n. Which rearrangement gives T?",
@@ -171,7 +244,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most questions join pV = nRT to a balanced equation. pV = nRT turns a gas into moles, or moles into a gas. The equation's ratio does the rest."
+          "text": "Most questions join pV = nRT to a balanced equation. Use pV = nRT to go between a gas's volume and its moles. Use the ratio in the balanced equation to go between the gas and the reactant."
         },
         {
           "type": "diagram",
@@ -187,13 +260,24 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "**0.486 g** of magnesium reacts with excess acid at **20 °C** and **100 kPa**. What volume of hydrogen forms, in cm³?"
+        },
+        {
+          "type": "equation",
+          "label": "Magnesium and hydrochloric acid",
+          "formula": "Mg + 2HCl → MgCl₂ + H₂"
+        },
+        {
           "type": "worked",
           "items": [
-            "**0.486 g** of Mg reacts with excess acid at **20 °C** and **100 kPa**. Mg + 2HCl → MgCl₂ + H₂",
-            "n(Mg) = 0.486 ÷ 24.3 = 0.0200 mol, so n(H₂) = 0.0200 mol",
-            "T = 293 K and p = 100000 Pa",
-            "V = 0.0200 × 8.31 × 293 ÷ 100000 = 0.000487 m³",
-            "Multiply by 10⁶ for cm³: **487 cm³**"
+            "Mg: 0.486 ÷ 24.3 = 0.0200 mol",
+            "Ratio 1 : 1, so 0.0200 mol of H₂",
+            "T = 293 K and p = 100 000 Pa",
+            "V = nRT ÷ p",
+            "nRT = 0.02 × 8.31 × 293 = 48.7",
+            "48.7 ÷ 100 000 = 0.000487 m³",
+            "0.000487 × 10⁶ = **487 cm³**"
           ]
         },
         {
@@ -204,16 +288,24 @@
           "type": "mistakes",
           "items": [
             { "wrong": "Putting the reactant's moles straight into pV = nRT", "right": "Use the ratio first to get the moles of gas" },
+            {
+              "wrong": "Using the reactant in excess",
+              "right": "Use the moles of the reactant that runs out"
+            },
+            {
+              "wrong": "Counting one gas when two form",
+              "right": "n is the total moles of gas. Count water only when it is steam"
+            },
             { "wrong": "Giving the answer in m³ when cm³ is asked for", "right": "Multiply m³ by 10⁶ for cm³" }
           ]
         },
         {
           "type": "quick-check",
-          "q": "2H₂O₂ → 2H₂O + O₂. You collect 0.0050 mol of O₂. How many moles of H₂O₂ decomposed?",
+          "q": "2KNO₃ → 2KNO₂ + O₂. You collect 0.0050 mol of O₂. How many moles of KNO₃ decomposed?",
           "options": ["0.0025 mol", "0.0050 mol", "0.010 mol"],
           "answer": 2,
-          "right": "Right. 2 H₂O₂ give 1 O₂, so you need twice as much H₂O₂.",
-          "wrong": "Not quite. Look at the ratio of H₂O₂ to O₂ in the equation."
+          "right": "Right. 2 KNO₃ give 1 O₂, so you need twice as much KNO₃.",
+          "wrong": "Not quite. Look at the ratio of KNO₃ to O₂ in the equation."
         }
       ]
     },
@@ -223,7 +315,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Weigh a gas, find its moles with pV = nRT, and you have its molar mass. That can tell you what the gas is."
+          "text": "Weigh a gas, use pV = nRT to find its moles, and you have its molar mass. That can tell you what the gas is."
         },
         {
           "type": "equation",
@@ -237,14 +329,21 @@
           "where": ["M in g mol⁻¹ has the same value as Mᵣ."]
         },
         {
+          "type": "paragraph",
+          "text": "**0.441 g** of a gas fills **250 cm³** at **300 K** and **100 kPa**. What is its Mᵣ?"
+        },
+        {
           "type": "worked",
           "items": [
-            "**0.441 g** of a gas fills **250 cm³** at **300 K** and **100 kPa**.",
-            "p = 100000 Pa and V = 0.000250 m³",
-            "n = 100000 × 0.000250 ÷ (8.31 × 300) = 0.01003 mol",
-            "Mᵣ = 0.441 ÷ 0.01003 = **44.0**, so the gas could be CO₂."
+            "p = 100 000 Pa",
+            "V = 250 ÷ 10⁶ = 0.000250 m³",
+            "pV = 100 000 × 0.00025 = 25.0",
+            "RT = 8.31 × 300 = 2493",
+            "n = 25.0 ÷ 2493 = 0.01003 mol",
+            "Mᵣ = 0.441 ÷ 0.01003 = **44.0**"
           ]
         },
+        { "type": "paragraph", "text": "So the gas could be CO₂, which has an Mᵣ of 44.0." },
         {
           "type": "diagram",
           "diagram": {
@@ -263,27 +362,49 @@
             ]
           }
         },
+        {
+          "type": "paragraph",
+          "text": "You can find a gas's density too. Work out the volume of 1 mol, then divide the molar mass by it."
+        },
         { "type": "subheading", "text": "Doing it in the lab" },
         {
           "type": "steps",
           "items": [
-            { "lead": "Weigh", "text": "Weigh a syringe of a volatile liquid. Inject a little into a gas syringe held in a hot oven or water bath. Reweigh the first syringe." },
+            {
+              "lead": "Weigh",
+              "text": "Weigh a small syringe of a volatile liquid, one that evaporates easily."
+            },
+            {
+              "lead": "Inject",
+              "text": "Read the volume in a gas syringe kept in a hot oven or water bath. Inject a little of the liquid into it."
+            },
+            {
+              "lead": "Reweigh",
+              "text": "Weigh the small syringe again. The mass it has lost is m, the mass of vapour."
+            },
             {
               "lead": "Vaporise",
-              "text": "The bath must be hotter than the liquid's **boiling point**.",
-              "why": "Otherwise some stays liquid, and the gas volume is too small."
+              "text": "Wait until the gas syringe stops moving. The bath must be hotter than the liquid's **boiling point**.",
+              "why": "Otherwise some stays liquid, V is too small and Mᵣ comes out too big."
             },
-            { "lead": "Read", "text": "Read the vapour's volume, the bath's temperature and the room's pressure." },
+            {
+              "lead": "Read",
+              "text": "Read the gas syringe again. The rise is the vapour's volume. Note the bath's temperature and the room's pressure."
+            },
             { "lead": "Calculate", "text": "Find n from pV = nRT, then Mᵣ = m ÷ n." }
           ]
         },
         {
           "type": "quick-check",
-          "q": "A liquid boils at 111 °C. Why can't you find its Mᵣ using a water bath at 100 °C?",
-          "options": ["Water boils first and gets in", "The liquid won't all turn to vapour", "The pressure is too high"],
+          "q": "The bath is at 90 °C. Which liquid's Mᵣ can you find this way?",
+          "options": [
+            "One that boils at 118 °C",
+            "One that boils at 78 °C",
+            "One that boils at 98 °C"
+          ],
           "answer": 1,
-          "right": "Right. The bath is below its boiling point, so it doesn't fully vaporise.",
-          "wrong": "Not quite. Compare the bath's temperature with the liquid's boiling point."
+          "right": "Right. The bath is hotter than its boiling point, so all of it turns to vapour.",
+          "wrong": "Not quite. Compare the bath's temperature with each boiling point."
         }
       ]
     }
@@ -308,7 +429,7 @@
       "points": ["Converts to p = 101 000 Pa and V = 3.00 × 10⁻⁴ m³", "n = pV ÷ RT = **0.009775 mol**", "Mᵣ = m ÷ n = **61.4**"]
     },
     {
-      "q": "0.0100 mol of CaCO₃ decomposes: CaCO₃ → CaO + CO₂. What volume of CO₂, in cm³, forms at 298 K and 100 kPa?",
+      "q": "CaCO₃ → CaO + CO₂. What volume of CO₂, in cm³, forms when 0.0100 mol of CaCO₃ decomposes at 298 K and 100 kPa?",
       "a": "n(CO₂) = 0.0100 mol. V = 0.0100 × 8.31 × 298 ÷ 100000 = 0.000248 m³, which is 248 cm³.",
       "marks": 2,
       "points": ["Ratio 1 : 1, so n(CO₂) = 0.0100 mol", "V = nRT ÷ p = **248 cm³**"]
@@ -330,7 +451,7 @@
         "marks": 4,
         "think": [
           "Put everything in SI units: T in K and V in m³.",
-          "Find n with n = pV ÷ RT, then M = m ÷ n.",
+          "Use n = pV ÷ RT, then M = m ÷ n.",
           "Find a formula ClₓOᵧ whose molar mass matches."
         ],
         "answer_points": [
@@ -351,7 +472,7 @@
         "marks": 5,
         "think": [
           "Write and balance the equation first: it gives the ratio.",
-          "Convert to SI units, then n(O₂) = pV ÷ RT.",
+          "Convert to SI units, then find n(O₂) with n = pV ÷ RT.",
           "Use the ratio to go from O₂ to H₂O₂."
         ],
         "answer_points": [
@@ -361,7 +482,7 @@
           "n(O₂) = **7.47 × 10⁻³ mol**",
           "n(H₂O₂) is twice that: **0.0149 mol**"
         ],
-        "tip": "With the equation wrongly rearranged, you can still earn the equation, unit and ratio marks. Show each one."
+        "tip": "Even with pV = nRT wrongly rearranged, you can still earn marks for the balanced equation, the units and the ratio. Show each one."
       }
     },
     "cambridge_alevel": {
@@ -373,7 +494,7 @@
         "marks": 3,
         "think": [
           "Convert: p in Pa, V in m³, T in K.",
-          "Combine n = m ÷ Mᵣ with pV = nRT: Mᵣ = mRT ÷ pV.",
+          "In pV = nRT, swap n for m ÷ Mᵣ. That gives Mᵣ = mRT ÷ pV.",
           "Work out each compound's Mᵣ and pick the closest."
         ],
         "answer_points": [
@@ -397,7 +518,7 @@
               "items": [
                 { "emoji": "🏃", "lead": "Moving:", "text": "gas particles move fast and randomly." },
                 { "emoji": "💥", "lead": "Colliding:", "text": "they hit the walls of the container, and each hit pushes on the wall." },
-                { "emoji": "📏", "lead": "Pressure:", "text": "is the total force of these collisions per unit area of wall." }
+                { "emoji": "📏", "lead": "Pressure:", "text": "the total force of these collisions per unit area of wall." }
               ]
             },
             {
@@ -417,9 +538,13 @@
             },
             {
               "type": "paragraph",
-              "text": "Box B has twice as many particles in the same space. Its walls are hit twice as often, so its pressure is twice as big."
+              "text": "Box B has twice as many particles in the same space, at the same temperature. Its walls are hit twice as often, so its pressure is twice as big."
             },
             { "type": "subheading", "text": "What makes a gas ideal" },
+            {
+              "type": "paragraph",
+              "text": "An ideal gas is a model. It makes two assumptions about the particles."
+            },
             {
               "type": "definitions",
               "items": [
@@ -427,6 +552,7 @@
                 { "term": "No intermolecular forces", "meaning": "The particles don't attract each other at all." }
               ]
             },
+            { "type": "paragraph", "text": "Real gases stray from this model in two conditions." },
             {
               "type": "rows",
               "items": [
@@ -438,7 +564,11 @@
             {
               "type": "quick-check",
               "q": "Under which conditions does a real gas behave most like an ideal gas?",
-              "options": ["High temperature, low pressure", "Low temperature, high pressure", "Low temperature, low pressure"],
+              "options": [
+                "Hot and at low pressure",
+                "Cold and at high pressure",
+                "Cold and at low pressure"
+              ],
               "answer": 0,
               "right": "Right. The particles are far apart and fast, so their size and attractions hardly matter.",
               "wrong": "Not quite. When do the particles' own volume and attractions matter least?"
@@ -453,7 +583,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "898b84bc-15ff-41f7-a664-e87ecb8b6ebc",
       "2c696a14-f1e9-4b18-bdaf-f645ef706942",

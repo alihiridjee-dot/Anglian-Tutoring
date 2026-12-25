@@ -14,16 +14,21 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Much of the chemical industry runs on transition metal catalysts: iron makes ammonia, vanadium(V) oxide makes sulfuric acid, platinum cleans car exhausts. This note shows the two ways they work, and why transition metals are so good at it."
+          "text": "Much of the chemical industry runs on transition metal catalysts. Iron is used to make ammonia, vanadium(V) oxide to make sulfuric acid, and platinum to clean car exhausts. This note shows the two ways they work, and why transition metals are so good at it."
         },
         {
           "type": "analogy",
-          "text": "Two people who won't speak to each other need to settle a deal. A friend takes the offer from one, carries the reply to the other, and ends up exactly where she started.",
+          "text": "Two people who won't meet have a parcel to pass on. A friend takes it from one, hands it to the other, and ends up exactly as before.",
           "map": [
             {
               "emoji": "🙅",
               "lead": "The two people",
               "text": "are reactant ions that **repel**, so they rarely react directly."
+            },
+            {
+              "emoji": "📦",
+              "lead": "The parcel",
+              "text": "is the **electrons** that pass from one to the other."
             },
             {
               "emoji": "🧑‍💼",
@@ -32,7 +37,7 @@
             },
             {
               "emoji": "🔁",
-              "lead": "Ending where she started",
+              "lead": "Ending up as before",
               "text": "is the catalyst being **regenerated**, unchanged overall."
             }
           ]
@@ -46,19 +51,24 @@
           "items": [
             {
               "term": "Catalyst",
-              "meaning": "Speeds up a reaction by giving a route with a lower activation energy, and is unchanged at the end."
+              "meaning": "A substance that speeds up a reaction by giving a route with a lower activation energy. It is not used up overall."
             },
-            {
-              "term": "Phase",
-              "meaning": "A physical state: solid, liquid, gas or solution."
-            },
+            { "term": "Phase", "meaning": "A physical state: solid, liquid, gas or solution." },
             {
               "term": "Heterogeneous catalyst",
-              "meaning": "In a different phase from the reactants. The reaction happens at active sites on its surface."
+              "meaning": "A catalyst in a different phase from the reactants. The reaction happens at active sites on its surface."
+            },
+            {
+              "term": "Active site",
+              "meaning": "A place on a catalyst's surface where a reactant is held and reacts."
             },
             {
               "term": "Homogeneous catalyst",
-              "meaning": "In the same phase as the reactants. The reaction goes through an intermediate species."
+              "meaning": "A catalyst in the same phase as the reactants. The reaction goes through an intermediate."
+            },
+            {
+              "term": "Intermediate",
+              "meaning": "A species that forms in one step and is used up in a later one."
             }
           ]
         },
@@ -84,16 +94,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop gives the one feature that makes a transition metal a good catalyst."
+          "text": "This stop gives the main reason why transition metals make good catalysts: **variable oxidation states**. They have more than one stable oxidation state, so they can easily gain or lose electrons."
         },
         {
           "type": "rows",
           "items": [
-            {
-              "emoji": "🔢",
-              "lead": "Variable oxidation states.",
-              "text": "A transition metal has **more than one stable oxidation state**, so it can easily gain or lose electrons."
-            },
             {
               "emoji": "➡️",
               "lead": "Step one:",
@@ -108,17 +113,68 @@
               "emoji": "📉",
               "lead": "The result:",
               "text": "a new route with a **lower activation energy**, and the catalyst is unchanged overall."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Not zinc:",
+              "text": "Zn²⁺ is zinc's only stable ion, so it has no other oxidation state to change to."
             }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "On an energy profile, the new route has two low humps, one for each step. The dip between them is the **intermediate**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Energy against progress of reaction. Without a catalyst the curve rises over one high hump. With a catalyst it rises over two much lower humps, with a dip between them for the intermediate. Both curves start at the energy of the reactants and end at the energy of the products.",
+            "x": { "label": "Progress of reaction", "min": 0, "max": 1, "ticks": [] },
+            "y": { "label": "Energy" },
+            "series": [
+              {
+                "name": "Without a catalyst",
+                "points": [
+                  [0, 0.48],
+                  [0.07, 0.48],
+                  [0.16, 0.57],
+                  [0.25, 0.73],
+                  [0.35, 0.89],
+                  [0.45, 0.96],
+                  [0.56, 0.9],
+                  [0.67, 0.69],
+                  [0.77, 0.44],
+                  [0.86, 0.23],
+                  [0.93, 0.15],
+                  [1, 0.15]
+                ]
+              },
+              {
+                "name": "With a catalyst",
+                "points": [
+                  [0, 0.48],
+                  [0.12, 0.48],
+                  [0.22, 0.54],
+                  [0.31, 0.62],
+                  [0.4, 0.53],
+                  [0.48, 0.38],
+                  [0.54, 0.34],
+                  [0.6, 0.39],
+                  [0.67, 0.46],
+                  [0.75, 0.35],
+                  [0.84, 0.2],
+                  [0.92, 0.15],
+                  [1, 0.15]
+                ]
+              }
+            ]
+          }
+        },
+        {
           "type": "quick-check",
           "q": "Why must a catalyst return to its starting oxidation state?",
-          "options": [
-            "So it can be used again and is unchanged overall",
-            "So the reaction becomes exothermic",
-            "So the products are coloured"
-          ],
+          "options": ["So it can react again", "So it gives out heat", "So it loses its colour"],
           "answer": 0,
           "right": "Right. A catalyst is regenerated, so the cycle can run again and again.",
           "wrong": "Not quite. What does it mean that a catalyst is not used up?"
@@ -134,7 +190,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A solid catalyst works on gases or liquids at **active sites** on its surface. This stop gives the three stages, then three industrial examples."
+          "text": "A solid catalyst works on gases or liquids at **active sites** on its surface. This stop gives the stages in order, then three industrial examples."
         },
         {
           "type": "diagram",
@@ -178,28 +234,63 @@
           "items": [
             {
               "emoji": "🌾",
-              "lead": "Iron, Haber process:",
-              "text": "N₂ + 3H₂ ⇌ 2NH₃. Nitrogen and hydrogen adsorb onto the iron, react, and ammonia desorbs."
+              "lead": "Iron",
+              "text": "is used in the **Haber process**, which makes ammonia."
             },
             {
               "emoji": "🏭",
-              "lead": "V₂O₅, Contact process:",
-              "text": "2SO₂ + O₂ ⇌ 2SO₃. Vanadium changes oxidation state, as below."
+              "lead": "Vanadium(V) oxide, V₂O₅,",
+              "text": "is used in the **Contact process**, which makes sulfuric acid."
             },
             {
               "emoji": "🚗",
-              "lead": "Pt, Pd and Rh, catalytic converter:",
-              "text": "2CO + 2NO → 2CO₂ + N₂. CO and NO adsorb, react, and CO₂ and N₂ desorb."
+              "lead": "Platinum, palladium and rhodium",
+              "text": "are used in **catalytic converters**, which remove CO and NO from car exhausts."
             }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The metal is spread thinly over a **support medium**, such as a ceramic honeycomb. This gives a huge surface area while using very little of the costly metal."
+          "type": "equation",
+          "label": "Haber process, over iron",
+          "formula": "N₂ + 3H₂ ⇌ 2NH₃",
+          "arrows": [
+            { "point": "N₂ + 3H₂", "label": "Adsorb onto the iron" },
+            { "point": "2NH₃", "label": "Desorbs" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "In a catalytic converter",
+          "formula": "2CO + 2NO → 2CO₂ + N₂",
+          "arrows": [
+            { "point": "2CO + 2NO", "label": "Adsorb onto the metal" },
+            { "point": "2CO₂ + N₂", "label": "Desorb" }
+          ]
+        },
+        { "type": "subheading", "text": "What makes a good surface" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🐝",
+              "lead": "Large surface area.",
+              "text": "Iron is used as small pellets. Platinum is costly, so a thin layer is spread over a **support medium**, such as a ceramic honeycomb that gases can flow through."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "The right hold.",
+              "text": "If adsorption is too weak, few molecules react. If it is too strong, the products are slow to desorb."
+            }
+          ]
         },
         {
           "type": "subheading",
           "text": "How V₂O₅ works"
+        },
+        {
+          "type": "equation",
+          "label": "The Contact process overall",
+          "formula": "2SO₂ + O₂ ⇌ 2SO₃"
         },
         {
           "type": "equation",
@@ -320,18 +411,23 @@
           }
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Fe²⁺ is oxidised",
-              "text": "2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻"
-            },
-            {
-              "lead": "Fe³⁺ is reduced back",
-              "text": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
-              "why": "Each step is between a positive and a negative ion, which attract, so each has a lower activation energy."
-            }
+          "type": "equation",
+          "label": "Step 1: Fe²⁺ is oxidised",
+          "formula": "2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻",
+          "arrows": [
+            { "point": "2Fe²⁺", "label": "Positive" },
+            { "point": "S₂O₈²⁻", "label": "Negative: they attract" }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Step 2: Fe³⁺ is reduced back",
+          "formula": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+          "arrows": [{ "point": "2Fe²⁺", "label": "Catalyst regenerated" }]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each step is between a positive and a negative ion. They attract, so each step has a **lower activation energy** than the uncatalysed reaction."
         },
         {
           "type": "paragraph",
@@ -343,7 +439,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Each step must be feasible. The catalyst's Eᶿ must lie between the Eᶿ values of the two reactant couples."
+          "text": "Each step must be feasible, so its Eᶿcell must be positive. For that, the catalyst's Eᶿ must lie **between** the Eᶿ values of the two reactant couples."
         },
         {
           "type": "table",
@@ -369,10 +465,28 @@
         {
           "type": "worked",
           "items": [
-            "Step 1, S₂O₈²⁻ oxidises Fe²⁺: Eᶿcell = 2.01 − 0.77 = +1.24 V",
-            "Step 2, Fe³⁺ oxidises I⁻: Eᶿcell = 0.77 − 0.54 = +0.23 V",
-            "Both are positive, so both steps are feasible and iron is regenerated"
+            "Step 1: 2.01 − 0.77 = +1.24 V",
+            "Step 2: 0.77 − 0.54 = +0.23 V",
+            "Both are positive, so both steps are feasible"
           ]
+        },
+        { "type": "subheading", "text": "The two types compared" },
+        {
+          "type": "table",
+          "columns": ["Feature", "Heterogeneous", "Homogeneous"],
+          "rows": [
+            ["Phase", "Different from the reactants", "Same as the reactants"],
+            [
+              "How it works",
+              "Reactants adsorb and react, then products desorb",
+              "It forms an intermediate, then is reformed"
+            ],
+            ["Example", "V₂O₅ with SO₂ and O₂", "Fe²⁺ with S₂O₈²⁻ and I⁻"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both types give a route with a lower activation energy, and both are unchanged at the end. V₂O₅ and Fe²⁺ also both change oxidation state and change back."
         },
         {
           "type": "diagram",
@@ -449,75 +563,51 @@
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Mn²⁺ is oxidised",
-              "text": "4Mn²⁺ + MnO₄⁻ + 8H⁺ → 5Mn³⁺ + 4H₂O"
-            },
-            {
-              "lead": "Mn³⁺ is reduced back",
-              "text": "2Mn³⁺ + C₂O₄²⁻ → 2Mn²⁺ + 2CO₂",
-              "why": "Each step pairs a positive manganese ion with a negative ion, so they attract."
-            }
+          "type": "equation",
+          "label": "Step 1: Mn²⁺ is oxidised",
+          "formula": "4Mn²⁺ + MnO₄⁻ + 8H⁺ → 5Mn³⁺ + 4H₂O",
+          "arrows": [
+            { "point": "4Mn²⁺", "label": "Positive" },
+            { "point": "MnO₄⁻", "label": "Negative: they attract" }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Step 2: Mn³⁺ is reduced back",
+          "formula": "2Mn³⁺ + C₂O₄²⁻ → 2Mn²⁺ + 2CO₂",
+          "arrows": [{ "point": "2Mn²⁺", "label": "Catalyst regenerated" }]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each step pairs a positive manganese ion with a negative ion. They attract, so both steps are quick. **Mn³⁺** is the intermediate. But Mn²⁺ has to form first, which gives the graph its S-shape."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "The concentration of MnO₄⁻ falls slowly at first, then quickly as Mn²⁺ builds up, then levels off near zero as the reactants run out.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 1,
-              "ticks": []
-            },
-            "y": {
-              "label": "Concentration of MnO₄⁻"
-            },
+            "alt": "The concentration of MnO₄⁻ falls slowly at first (slow start), then quickly as Mn²⁺ builds up (speeds up), then levels off near zero as the reactants run out (slows down).",
+            "x": { "label": "Time", "min": 0, "max": 1, "ticks": [] },
+            "y": { "label": "Concentration of MnO₄⁻" },
             "series": [
               {
                 "name": "MnO₄⁻",
                 "points": [
-                  [
-                    0,
-                    1
-                  ],
-                  [
-                    0.15,
-                    0.97
-                  ],
-                  [
-                    0.3,
-                    0.9
-                  ],
-                  [
-                    0.4,
-                    0.75
-                  ],
-                  [
-                    0.5,
-                    0.5
-                  ],
-                  [
-                    0.6,
-                    0.27
-                  ],
-                  [
-                    0.7,
-                    0.12
-                  ],
-                  [
-                    0.85,
-                    0.04
-                  ],
-                  [
-                    1,
-                    0.01
-                  ]
+                  [0, 1],
+                  [0.15, 0.97],
+                  [0.3, 0.9],
+                  [0.4, 0.75],
+                  [0.5, 0.5],
+                  [0.6, 0.27],
+                  [0.7, 0.12],
+                  [0.85, 0.04],
+                  [1, 0.01]
                 ]
               }
+            ],
+            "bands": [
+              { "from": 0, "to": 0.33, "label": "Slow start" },
+              { "from": 0.33, "to": 0.67, "label": "Speeds up" },
+              { "from": 0.67, "to": 1, "label": "Slows down" }
             ]
           }
         },
@@ -527,12 +617,12 @@
             {
               "emoji": "🐢",
               "lead": "Slow start:",
-              "text": "no Mn²⁺ yet, and the two reactants are both **negative ions**, which repel."
+              "text": "there is no Mn²⁺ yet. The reactants are both **negative ions**, which repel, so the activation energy is high."
             },
             {
               "emoji": "🚀",
               "lead": "Speeds up:",
-              "text": "Mn²⁺ forms and catalyses the reaction, so the rate rises as more forms."
+              "text": "Mn²⁺ forms and catalyses the reaction. It is **positive**, so it attracts the negative reactant ions."
             },
             {
               "emoji": "🛑",
@@ -550,7 +640,7 @@
             },
             {
               "wrong": "The curve starts steep, like an ordinary reaction",
-              "right": "It starts shallow and gets steeper first"
+              "right": "It starts shallow, gets steeper, then levels off"
             }
           ]
         },
@@ -641,14 +731,20 @@
                 {
                   "emoji": "💨",
                   "lead": "MnO₂ with hydrogen peroxide:",
-                  "text": "2H₂O₂ → 2H₂O + O₂. A pinch of the black solid gives a rush of **oxygen**."
+                  "text": "a pinch of the black solid gives a rush of **oxygen**."
                 },
                 {
                   "emoji": "🏭",
                   "lead": "Industry:",
-                  "text": "catalysts let factories run at lower temperatures, which saves energy and money."
+                  "text": "catalysts let factories run at lower temperatures. This saves energy and money, and burning less fuel gives off less **CO₂**."
                 }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Hydrogen peroxide with MnO₂",
+              "formula": "2H₂O₂ → 2H₂O + O₂",
+              "arrows": [{ "point": "O₂", "in": "+ O₂", "label": "The gas you see" }]
             },
             {
               "type": "quick-check",
@@ -760,9 +856,9 @@
               "type": "quick-check",
               "q": "Why does a poison lower a heterogeneous catalyst's efficiency?",
               "options": [
-                "It blocks active sites on the surface",
-                "It changes the catalyst's phase",
-                "It raises the activation energy of the uncatalysed route"
+                "It blocks active sites",
+                "It changes the phase",
+                "It cools the catalyst"
               ],
               "answer": 0,
               "right": "Right. Blocked sites can no longer adsorb reactant molecules.",
@@ -813,7 +909,7 @@
                 {
                   "emoji": "🕳️",
                   "lead": "Vacant d orbitals:",
-                  "text": "transition elements have empty d orbitals close in energy to the filled ones. Reactants can donate lone pairs into them, forming **dative bonds** that hold them on the catalyst."
+                  "text": "transition elements have empty d orbitals that are **energetically accessible**: close in energy to the filled ones. Reactants can donate lone pairs into them, forming **dative bonds** that hold them on the catalyst."
                 },
                 {
                   "emoji": "🔢",
@@ -835,10 +931,13 @@
                 },
                 {
                   "lead": "NO₂ oxidises SO₂",
-                  "text": "SO₂ becomes SO₃ and NO₂ goes back to NO. Nitrogen returns from +4 to +2.",
-                  "why": "NO is regenerated, so it is a catalyst, and all species are gases, so it is homogeneous."
+                  "text": "SO₂ becomes SO₃ and NO₂ goes back to NO. Nitrogen returns from +4 to +2."
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "NO is reformed, so it is a **catalyst**. It is a gas and so are the reactants, so it is **homogeneous**. NO₂ is a catalyst here too: the cycle then starts at step 2."
             },
             {
               "type": "paragraph",
@@ -884,6 +983,6 @@
       "29d4ffff-4d49-40f3-a662-3c0685bf97b3"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-25"
   }
 }

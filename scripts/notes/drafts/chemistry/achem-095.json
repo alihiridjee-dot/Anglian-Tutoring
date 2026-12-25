@@ -69,11 +69,7 @@
         {
           "type": "quick-check",
           "q": "You add a reagent and nothing changes. What does that tell you?",
-          "options": [
-            "Nothing: the test failed",
-            "The group it tests for is not there",
-            "You need more reagent"
-          ],
+          "options": ["The test has failed", "That group isn't there", "You need more reagent"],
           "answer": 1,
           "right": "Right. A negative result rules that group out.",
           "wrong": "Not quite. Think of a no in twenty questions."
@@ -137,7 +133,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Three reagents are oxidising agents. They react only with compounds that can be oxidised, so they split alcohols and carbonyls into groups."
+          "text": "Three reagents are oxidising agents. They react only with compounds that can be oxidised, so they split alcohols, aldehydes and ketones into groups."
         },
         {
           "type": "subheading",
@@ -148,7 +144,7 @@
           "items": [
             "Add a few drops of dilute **sulfuric acid** to potassium dichromate(VI) solution, then the unknown. Warm it in a water bath.",
             "**Primary** and **secondary alcohols** and **aldehydes** are oxidised. The dichromate turns from **orange to green** as Cr₂O₇²⁻ is reduced to Cr³⁺.",
-            "**Tertiary alcohols** and **ketones** can't be oxidised this way. It stays orange."
+            "**Tertiary alcohols** and **ketones** can't be oxidised this way: the carbon that holds the O has no H to lose. The dichromate stays orange."
           ]
         },
         {
@@ -207,11 +203,7 @@
         {
           "type": "quick-check",
           "q": "Fehling's solution is warmed with butanal. What do you see?",
-          "options": [
-            "Blue to a brick-red precipitate",
-            "Orange to green",
-            "A silver mirror"
-          ],
+          "options": ["Blue to brick red", "Orange to green", "A silver mirror"],
           "answer": 0,
           "right": "Right. Butanal is an aldehyde, so it reduces the blue Cu²⁺ to red Cu₂O.",
           "wrong": "Not quite. Fehling's solution starts blue. What does it give with an aldehyde?"
@@ -227,7 +219,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Aldehydes and ketones both hold a C=O, the **carbonyl** group. One reagent picks out both."
+          "text": "Aldehydes and ketones both hold a C=O, the **carbonyl** group. In an aldehyde it is at the end of the chain, with an H on it. In a ketone it is between two carbons. One reagent picks out both."
         },
         {
           "type": "rows",
@@ -235,7 +227,7 @@
             {
               "emoji": "🧪",
               "lead": "Add 2,4-DNPH:",
-              "text": "2,4-dinitrophenylhydrazine, also called Brady's reagent. A carbonyl gives a **yellow or orange precipitate**."
+              "text": "2,4-dinitrophenylhydrazine, also called 2,4-DNP or Brady's reagent. A carbonyl gives a **yellow or orange precipitate**."
             },
             {
               "emoji": "🚫",
@@ -250,32 +242,16 @@
             "kind": "trail",
             "alt": "Telling carbonyls apart: 2,4-DNPH shows there is a C=O, then Tollens' or Fehling's shows whether it is an aldehyde or a ketone.",
             "stops": [
-              {
-                "emoji": "🟠",
-                "label": "2,4-DNPH",
-                "word": "C=O present"
-              },
-              {
-                "emoji": "🪞",
-                "label": "Tollens' or Fehling's",
-                "word": "Positive or not"
-              },
-              {
-                "emoji": "✅",
-                "label": "Answer",
-                "word": "Aldehyde or ketone"
-              }
+              { "emoji": "🟠", "label": "2,4-DNPH", "word": "Precipitate: a C=O" },
+              { "emoji": "🪞", "label": "Tollens' or Fehling's", "word": "Positive: an aldehyde" },
+              { "emoji": "🚫", "label": "No change", "word": "It's a ketone" }
             ]
           }
         },
         {
           "type": "quick-check",
           "q": "Warm Fehling's solution gives a brick-red precipitate with an unknown. What will 2,4-DNPH show with it?",
-          "options": [
-            "A yellow or orange precipitate",
-            "No visible change",
-            "Effervescence"
-          ],
+          "options": ["An orange precipitate", "No visible change", "Effervescence"],
           "answer": 0,
           "right": "Right. The unknown is an aldehyde, so it has a C=O, and every C=O in an aldehyde or ketone gives the precipitate.",
           "wrong": "Not quite. Fehling's has told you it is an aldehyde. Does an aldehyde have a C=O?"
@@ -314,6 +290,50 @@
               "text": "Rule out each group that gave a negative result. Then choose the test that splits what is left."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Say the unknown is an alkene, an alcohol, a carbonyl compound or a carboxylic acid. These four tests, in this order, find its group. Go **right for a yes** and **down for a no**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Finding one functional group",
+            "alt": "Four yes or no tests in order. Does it fizz with NaHCO₃? If yes, it is a carboxylic acid. If no, does it decolourise bromine water? If yes, an alkene. If no, does it give a precipitate with 2,4-DNPH? If yes, an aldehyde or a ketone. If no, does acidified dichromate go green? If yes, an alcohol that is not tertiary. If no, a tertiary alcohol.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                ["Fizzes with NaHCO₃?", "carboxylic acid"],
+                ["Decolourises bromine water?", "alkene"],
+                ["Precipitate with 2,4-DNPH?", "aldehyde or ketone"],
+                ["Dichromate goes green?", "alcohol, not tertiary"],
+                ["tertiary alcohol"]
+              ],
+              "arrows": [
+                { "from": "Fizzes with NaHCO₃?", "to": "carboxylic acid", "letter": "" },
+                { "from": "Fizzes with NaHCO₃?", "to": "Decolourises bromine water?", "letter": "" },
+                { "from": "Decolourises bromine water?", "to": "alkene", "letter": "" },
+                {
+                  "from": "Decolourises bromine water?",
+                  "to": "Precipitate with 2,4-DNPH?",
+                  "letter": ""
+                },
+                { "from": "Precipitate with 2,4-DNPH?", "to": "aldehyde or ketone", "letter": "" },
+                {
+                  "from": "Precipitate with 2,4-DNPH?",
+                  "to": "Dichromate goes green?",
+                  "letter": ""
+                },
+                { "from": "Dichromate goes green?", "to": "alcohol, not tertiary", "letter": "" },
+                { "from": "Dichromate goes green?", "to": "tertiary alcohol", "letter": "" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The order matters. An aldehyde turns dichromate green too, so 2,4-DNPH comes before dichromate. Tollens' or Fehling's then tells an aldehyde from a ketone."
         },
         {
           "type": "diagram",
@@ -698,6 +718,11 @@
                   "emoji": "🚫",
                   "lead": "No reaction with carbonate:",
                   "text": "it is too weak an acid to give CO₂. A carboxylic acid does fizz, so this tells them apart."
+                },
+                {
+                  "emoji": "⚪",
+                  "lead": "Bromine water:",
+                  "text": "a phenol decolourises it, as an alkene does, but also gives a **white precipitate**."
                 }
               ]
             },
@@ -752,19 +777,27 @@
             {
               "type": "list",
               "items": [
-                "**Dichromate** needs acid: add dilute sulfuric acid to the potassium dichromate(VI), then warm in a water bath.",
-                "**Fehling's** and **Tollens'** both need warming in a water bath. Cold, they react too slowly to see.",
+                "**Dichromate** works only in acid. Leave out the dilute sulfuric acid and it stays orange, whatever the unknown is.",
+                "**Tollens' reagent** is made fresh: add one drop of NaOH(aq) to silver nitrate solution, then just enough ammonia solution to dissolve the brown precipitate.",
+                "**Fehling's** and **Tollens'** both need warming in a water bath. Cold, they react too slowly to see."
+              ]
+            },
+            { "type": "subheading", "text": "More on carboxylic acids" },
+            {
+              "type": "list",
+              "items": [
                 "A carboxylic acid also fizzes with **magnesium**. That gas is hydrogen: it burns with a squeaky pop.",
-                "Warming an alcohol and a carboxylic acid with a little concentrated sulfuric acid makes an **ester**, with a sweet smell."
+                "Warming a carboxylic acid with an alcohol and a little concentrated sulfuric acid makes an **ester**, with a sweet smell.",
+                "To show that a product has **no acid** left in it, add NaHCO₃(aq). No effervescence means no acid."
               ]
             },
             {
               "type": "quick-check",
-              "q": "A carboxylic acid fizzes with a strip of magnesium. How do you show which gas it is?",
+              "q": "A carboxylic acid fizzes with a strip of magnesium. Which test on the gas is positive?",
               "options": [
-                "Hold a lighted splint at the mouth: a squeaky pop",
-                "Bubble it through limewater: it turns cloudy",
-                "Hold a glowing splint in it: it relights"
+                "A lighted splint pops",
+                "Limewater turns cloudy",
+                "A glowing splint relights"
               ],
               "answer": 0,
               "right": "Right. A metal and an acid give hydrogen, which burns with a squeaky pop.",
@@ -797,7 +830,7 @@
       },
       "extra": [
         {
-          "heading": "Inorganic unknowns",
+          "heading": "The other tests you need",
           "stop": {
             "emoji": "🔥",
             "word": "Ions and flames"
@@ -805,7 +838,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also asks you to identify ions. Test the metal ion and the negative ion separately."
+              "text": "Your course also asks you to identify ions. Test for the positive ion and the negative ion separately, with a fresh sample each time."
             },
             {
               "type": "subheading",
@@ -900,7 +933,7 @@
             },
             {
               "type": "subheading",
-              "text": "Metal ions with NaOH and NH₃"
+              "text": "Positive ions with an alkali"
             },
             {
               "type": "paragraph",
@@ -1032,6 +1065,23 @@
                     }
                   },
                   {
+                    "label": "Co²⁺",
+                    "results": [
+                      "Blue precipitate",
+                      "Blue precipitate stays",
+                      "Yellow-brown solution"
+                    ],
+                    "explanation": "Co(OH)₂ forms. Excess ammonia dissolves it as a complex, which darkens in air.",
+                    "scene": {
+                      "kind": "tubes",
+                      "tubes": [
+                        { "label": "NaOH", "colour": "pink", "precipitate": "blue" },
+                        { "label": "Excess NaOH", "colour": "colourless", "precipitate": "blue" },
+                        { "label": "Excess NH₃", "colour": "yellow" }
+                      ]
+                    }
+                  },
+                  {
                     "label": "Al³⁺",
                     "results": [
                       "White precipitate",
@@ -1097,9 +1147,13 @@
                 {
                   "emoji": "🧻",
                   "lead": "Ammonium, NH₄⁺:",
-                  "text": "warm with NaOH(aq). The gas turns **damp red litmus blue**: it is NH₃."
+                  "text": "warm with NaOH(aq) in a water bath. The gas turns **damp red litmus blue**: it is NH₃."
                 }
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Hold the damp litmus paper at the **mouth of the tube**, in the gas. Dipping it into the solution gets no mark."
             },
             {
               "type": "subheading",
@@ -1111,7 +1165,7 @@
                 {
                   "emoji": "🫧",
                   "lead": "Carbonate, CO₃²⁻:",
-                  "text": "add a dilute acid. **Effervescence**, and the gas turns limewater cloudy."
+                  "text": "add dilute HCl or HNO₃. **Effervescence**, and the gas turns limewater cloudy."
                 },
                 {
                   "emoji": "⚪",
@@ -1121,7 +1175,7 @@
                 {
                   "emoji": "🥛",
                   "lead": "Halides, Cl⁻, Br⁻, I⁻:",
-                  "text": "add dilute HNO₃, then AgNO₃(aq). **White** AgCl, **cream** AgBr or **yellow** AgI."
+                  "text": "add dilute HNO₃ first, for the same reason, then AgNO₃(aq). **White** AgCl, **cream** AgBr or **yellow** AgI."
                 }
               ]
             },
@@ -1150,6 +1204,22 @@
                 ]
               ]
             },
+            { "type": "subheading", "text": "Two more organic tests" },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💨",
+                  "lead": "–OH group:",
+                  "text": "add **PCl₅** at room temperature. **Steamy fumes** of HCl form. An alcohol and a carboxylic acid both do this."
+                },
+                {
+                  "emoji": "🟡",
+                  "lead": "CH₃CO group:",
+                  "text": "warm with **iodine and NaOH(aq)**. A **pale yellow precipitate** of tri-iodomethane, CHI₃, forms. Alcohols with a CH₃CH(OH) group give it too."
+                }
+              ]
+            },
             {
               "type": "subheading",
               "text": "Naming a carbonyl"
@@ -1159,7 +1229,7 @@
               "items": [
                 "Filter off the 2,4-DNPH precipitate and **recrystallise** it to make it pure.",
                 "Measure its **melting temperature**.",
-                "Compare it with a database of known values. Each carbonyl gives a derivative with its own melting temperature."
+                "Compare it with a database of known values. The precipitate from each carbonyl has its own melting temperature."
               ]
             },
             {
@@ -1184,7 +1254,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "f6aa1acf-15c8-4c3a-8b42-fa53dfa06b75",
       "04219c74-025e-476d-93fc-8f97964c44d2",
