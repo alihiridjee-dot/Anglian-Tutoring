@@ -54,7 +54,7 @@
       },
       {
        "term": "Successful collision",
-       "meaning": "A collision with energy at least equal to Eₐ, so the particles react. Also called an effective collision."
+       "meaning": "A collision with energy at least equal to Eₐ, and the particles the right way round, so they react. Also called an effective collision."
       }
      ]
     },
@@ -87,19 +87,12 @@
      "type": "diagram",
      "diagram": {
       "kind": "line-graph",
-      "alt": "A Maxwell–Boltzmann curve. It starts at the origin, rises to a peak at low energy, then falls in a long tail that gets close to the energy axis but never meets it. A line marks the activation energy far out in the tail, and the small region beyond it is the molecules with enough energy to react.",
+      "alt": "A Maxwell–Boltzmann curve. It starts at the origin, rises to a peak at low energy, marked as the most probable energy, then falls in a long tail that gets close to the energy axis but never meets it. A line marks the activation energy far out in the tail, and the small region beyond it is the molecules with enough energy to react.",
       "x": {
        "label": "Energy",
        "min": 0,
        "max": 10,
-       "ticks": [
-        0,
-        2,
-        4,
-        6,
-        8,
-        10
-       ]
+       "ticks": []
       },
       "y": {
        "label": "Number of molecules"
@@ -189,6 +182,10 @@
       ],
       "markers": [
        {
+        "x": 0.75,
+        "label": "Most probable energy"
+       },
+       {
         "x": 7,
         "label": "Eₐ"
        }
@@ -197,7 +194,7 @@
        {
         "from": 7,
         "to": 10,
-        "label": "Enough energy to react"
+        "label": "Enough to react"
        }
       ]
      }
@@ -213,7 +210,7 @@
       {
        "emoji": "⛰️",
        "lead": "The peak:",
-       "text": "the **most probable energy**, the energy more molecules have than any other. The mean energy is a little to its right."
+       "text": "the **most probable energy**, the energy more molecules have than any other. The mean energy is to its right, because of the long tail."
       },
       {
        "emoji": "〰️",
@@ -278,26 +275,19 @@
      "type": "diagram",
      "diagram": {
       "kind": "line-graph",
-      "alt": "Two Maxwell–Boltzmann curves for the same gas, both starting at the origin. The lower temperature curve has a taller peak at lower energy. The higher temperature curve has a lower peak further right and a higher tail. Beyond the activation energy the higher temperature curve is well above the lower one.",
+      "alt": "Two Maxwell–Boltzmann curves for the same gas, both starting at the origin. The cooler gas has a taller peak at lower energy. The hotter gas has a lower peak further right and a higher tail. Beyond the activation energy the hotter curve is well above the cooler one.",
       "x": {
        "label": "Energy",
        "min": 0,
        "max": 10,
-       "ticks": [
-        0,
-        2,
-        4,
-        6,
-        8,
-        10
-       ]
+       "ticks": []
       },
       "y": {
        "label": "Number of molecules"
       },
       "series": [
        {
-        "name": "Lower temperature",
+        "name": "Cooler gas",
         "points": [
          [
           0,
@@ -378,7 +368,7 @@
         ]
        },
        {
-        "name": "Higher temperature",
+        "name": "Hotter gas",
         "points": [
          [
           0,
@@ -489,6 +479,11 @@
        "emoji": "📌",
        "lead": "Eₐ stays put:",
        "text": "heating does not change the activation energy."
+      },
+      {
+       "emoji": "❄️",
+       "lead": "Cooling does the opposite:",
+       "text": "the peak moves left and gets higher, and the tail gets lower."
       }
      ]
     },
@@ -648,18 +643,18 @@
     },
     {
      "type": "tip",
-     "text": "The marks are for more molecules with energy at least Eₐ, and for **more frequent successful collisions**. \"More collisions\" alone misses the point."
+     "text": "Say that a **greater proportion** of molecules have energy of at least Eₐ, so **successful collisions are more frequent**. \"More collisions\" alone misses the point."
     },
     {
      "type": "quick-check",
      "q": "Why does a 10 K rise often roughly double a rate, when the molecules barely speed up?",
      "options": [
       "The activation energy halves",
-      "The area beyond Eₐ grows a lot, because Eₐ is in the thin tail",
+      "The area beyond Eₐ grows a lot",
       "The total number of molecules doubles"
      ],
      "answer": 1,
-     "right": "Right. A small shift of the curve adds a lot of area where it was thin.",
+     "right": "Right. Eₐ is out in the thin tail, where a small shift of the curve adds a lot of area.",
      "wrong": "Not quite. Eₐ and the number of molecules stay the same. Look at the tail."
     }
    ]
@@ -753,14 +748,7 @@
          "label": "Energy",
          "min": 0,
          "max": 10,
-         "ticks": [
-          0,
-          2,
-          4,
-          6,
-          8,
-          10
-         ]
+         "ticks": []
         },
         "y": {
          "label": "Number of molecules"
@@ -850,12 +838,12 @@
         ],
         "markers": [
          {
-          "x": 5,
+          "x": 4.5,
           "label": "Eₐ with catalyst"
          },
          {
           "x": 7,
-          "label": "Eₐ without"
+          "label": "Eₐ"
          }
         ]
        }
@@ -1031,6 +1019,65 @@
        }
       },
       {
+       "type": "paragraph",
+       "text": "Last, plot 1 ÷ time against temperature. These made-up results give a curve that gets steeper: each 10 °C adds more to the rate than the one before. On the axis, 8 means 0.008 s⁻¹."
+      },
+      {
+        "type": "diagram",
+        "diagram": {
+          "kind": "figure",
+          "title": "1 ÷ time against temperature",
+          "alt": "1 ÷ time, as a measure of rate, against temperature. The points make a curve that gets steeper, from 8 at 20 °C to 46 at 60 °C, in units of 10⁻³ s⁻¹.",
+          "brief": {
+            "kind": "line-graph",
+            "curve": true,
+            "x": {
+              "title": "temperature in °C",
+              "min": 0,
+              "max": 60,
+              "step": 10
+            },
+            "y": {
+              "title": "1 ÷ time in 10⁻³ s⁻¹",
+              "min": 0,
+              "max": 50,
+              "step": 10
+            },
+            "series": [
+              {
+                "name": "rate",
+                "points": [
+                  [
+                    20,
+                    8
+                  ],
+                  [
+                    30,
+                    13
+                  ],
+                  [
+                    40,
+                    20
+                  ],
+                  [
+                    45,
+                    25
+                  ],
+                  [
+                    50,
+                    31
+                  ],
+                  [
+                    60,
+                    46
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
        "type": "quick-check",
        "q": "Why can you use 1 ÷ time as the rate in this practical?",
        "options": [
@@ -1089,6 +1136,6 @@
    "5c0b87d5-debe-42a8-85eb-80bccf231b8d"
   ],
   "checked_by": "opus-5-5-road-check",
-  "checked_at": "2026-11-28"
+  "checked_at": "2026-12-25"
  }
 }

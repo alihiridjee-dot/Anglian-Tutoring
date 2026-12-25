@@ -175,7 +175,54 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop shows how crowding the particles changes the rate."
+          "text": "This stop shows how crowding the particles changes the rate. Both boxes below are the same size, and white reacts with black. B holds twice as many of each."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Low (A) and high (B) concentration",
+            "alt": "Two boxes of the same size. A holds 2 white and 2 black particles, B holds 4 of each, so collisions are more frequent in B.",
+            "brief": {
+              "kind": "particle-diagram",
+              "boxes": [
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 2
+                    },
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "arrangement": "gas",
+                  "particles": [
+                    {
+                      "atoms": [
+                        "white"
+                      ],
+                      "count": 4
+                    },
+                    {
+                      "atoms": [
+                        "black"
+                      ],
+                      "count": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "rows",
@@ -313,7 +360,7 @@
             {
               "emoji": "💨",
               "lead": "Gas volume:",
-              "text": "collect the gas in a **gas syringe** and read the volume at set times."
+              "text": "collect the gas in a **gas syringe** and read the volume at set times. This doesn't suit SO₂, which reacts with the water in the mixture."
             },
             {
               "emoji": "⚖️",
@@ -388,7 +435,7 @@
         {
           "type": "worked",
           "items": [
-            "[HCl] falls from 1.00 to 0.64 mol dm⁻³ in 120 s.",
+            "The concentration of HCl falls from 1.00 to 0.64 mol dm⁻³ in 120 s.",
             "Change in concentration = 1.00 − 0.64 = 0.36 mol dm⁻³",
             "Mean rate = 0.36 ÷ 120 = **3.0 × 10⁻³ mol dm⁻³ s⁻¹**"
           ]
@@ -429,84 +476,86 @@
           "text": "The rate at one moment"
         },
         {
+          "type": "paragraph",
+          "text": "The curve gets less steep as the reaction slows, so its gradient changes all the time. To find the rate at one moment, draw a **tangent** there and take its gradient."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Concentration of a reactant against time. The curve starts at 1.00 mol dm⁻³ and falls steeply at first, then levels off. A straight tangent touches the curve at 20 s, starts at about 0.85 mol dm⁻³ and meets the time axis at about 49 s.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 80,
-              "ticks": [
-                0,
-                20,
-                40,
-                60,
-                80
-              ],
-              "unit": "s"
-            },
-            "y": {
-              "label": "Concentration / mol dm⁻³"
-            },
-            "series": [
-              {
-                "name": "Reactant",
-                "points": [
-                  [
-                    0,
-                    1
-                  ],
-                  [
-                    10,
-                    0.707
-                  ],
-                  [
-                    20,
-                    0.5
-                  ],
-                  [
-                    30,
-                    0.354
-                  ],
-                  [
-                    40,
-                    0.25
-                  ],
-                  [
-                    60,
-                    0.125
-                  ],
-                  [
-                    80,
-                    0.062
-                  ]
-                ]
+            "kind": "figure",
+            "title": "A tangent drawn at 20 s",
+            "alt": "Concentration of a reactant against time. The curve falls from 1.00 mol dm⁻³, steeply at first. A straight tangent touches it at 20 s and meets the axes at 0.85 mol dm⁻³ and 49 s.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in s",
+                "min": 0,
+                "max": 80,
+                "step": 10
               },
-              {
-                "name": "Tangent at 20 s",
-                "points": [
-                  [
+              "y": {
+                "title": "concentration in mol dm⁻³",
+                "min": 0,
+                "max": 1,
+                "step": 0.1
+              },
+              "series": [
+                {
+                  "name": "reactant",
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      10,
+                      0.71
+                    ],
+                    [
+                      20,
+                      0.5
+                    ],
+                    [
+                      30,
+                      0.35
+                    ],
+                    [
+                      40,
+                      0.25
+                    ],
+                    [
+                      50,
+                      0.18
+                    ],
+                    [
+                      60,
+                      0.13
+                    ],
+                    [
+                      70,
+                      0.09
+                    ],
+                    [
+                      80,
+                      0.06
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
                     0,
-                    0.847
+                    0.85
                   ],
-                  [
-                    20,
-                    0.5
-                  ],
-                  [
-                    48.9,
+                  "to": [
+                    49,
                     0
                   ]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 20,
-                "label": "20 s"
-              }
-            ]
+                }
+              ]
+            }
           }
         },
         {
@@ -523,7 +572,7 @@
             },
             {
               "lead": "Gradient",
-              "text": "Gradient = change in y ÷ change in x. The rate is its size."
+              "text": "Divide the change in y by the change in x. The rate is the size of the answer, without the minus sign."
             },
             {
               "lead": "Initial rate",
@@ -534,9 +583,9 @@
         {
           "type": "worked",
           "items": [
-            "The curve starts at 1.00 mol dm⁻³. The tangent at 20 s passes through (0 s, 0.85 mol dm⁻³) and (49 s, 0 mol dm⁻³).",
-            "Gradient = (0 − 0.85) ÷ (49 − 0) = −0.017347",
-            "Rate at 20 s = **0.0173 mol dm⁻³ s⁻¹**"
+            "The tangent at 20 s meets the axes at 0.85 mol dm⁻³ and 49 s.",
+            "Gradient = (0 − 0.85) ÷ (49 − 0) = −0.0173",
+            "Rate at 20 s = **0.017 mol dm⁻³ s⁻¹**, to 2 significant figures"
           ]
         },
         {
@@ -549,7 +598,30 @@
         },
         {
           "type": "paragraph",
-          "text": "If you time how long a fixed change takes, the rate is proportional to **1 ÷ time**. A cross that vanishes in 50 s gives 1 ÷ 50 = 0.020 s⁻¹. Half the time means double the rate."
+          "text": "Sometimes you time how long a fixed change takes, such as a cross disappearing. The shorter the time, the faster the rate."
+        },
+        {
+          "type": "equation",
+          "label": "Rate from the time taken",
+          "formula": "rate ∝ 1 ÷ time",
+          "arrows": [
+            {
+              "point": "∝",
+              "label": "Is proportional to"
+            },
+            {
+              "point": "1 ÷ time",
+              "label": "In s⁻¹"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Run 1: the cross disappears in 50 s, so 1 ÷ 50 = 0.020 s⁻¹",
+            "Run 2: it disappears in 25 s, so 1 ÷ 25 = 0.040 s⁻¹",
+            "Half the time means **double the rate**."
+          ]
         },
         {
           "type": "quick-check",
@@ -581,7 +653,7 @@
       "marks": 2,
       "points": [
         "Most collisions have **energy less than Eₐ**.",
-        "Or the particles collide with the **wrong orientation**."
+        "Some collide with the **wrong orientation**."
       ]
     },
     {
@@ -675,8 +747,117 @@
                 {
                   "emoji": "🧮",
                   "lead": "Same amount of solid:",
-                  "text": "a powder reacts faster but makes the **same final amount** of product, because the moles of solid are the same."
-                },
+                  "text": "a powder reacts faster but makes the **same final amount** of product, because the moles of solid are the same. The graph below shows made-up results for both."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "The same mass as powder and lumps",
+                "alt": "Volume of carbon dioxide against time for the same mass of a carbonate as powder and as lumps. The powder curve starts steeper, and both level off at 60 cm³.",
+                "brief": {
+                  "kind": "line-graph",
+                  "curve": true,
+                  "x": {
+                    "title": "time in s",
+                    "min": 0,
+                    "max": 120,
+                    "step": 20
+                  },
+                  "y": {
+                    "title": "volume of CO₂ in cm³",
+                    "min": 0,
+                    "max": 70,
+                    "step": 10
+                  },
+                  "series": [
+                    {
+                      "name": "powder",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          10,
+                          33
+                        ],
+                        [
+                          20,
+                          48
+                        ],
+                        [
+                          30,
+                          55
+                        ],
+                        [
+                          40,
+                          58
+                        ],
+                        [
+                          60,
+                          60
+                        ],
+                        [
+                          80,
+                          60
+                        ],
+                        [
+                          100,
+                          60
+                        ],
+                        [
+                          120,
+                          60
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "lumps",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          10,
+                          20
+                        ],
+                        [
+                          20,
+                          33
+                        ],
+                        [
+                          40,
+                          48
+                        ],
+                        [
+                          60,
+                          55
+                        ],
+                        [
+                          80,
+                          58
+                        ],
+                        [
+                          100,
+                          60
+                        ],
+                        [
+                          120,
+                          60
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
                 {
                   "emoji": "🌡️",
                   "lead": "Higher temperature:",
@@ -711,7 +892,7 @@
       "worked_example": {
         "exemplar_id": "fc2c72cb-9edd-49dd-bbfc-68372227339e",
         "source": "EDEXCEL jun 2018, Paper 3, Q3(d)(iii)",
-        "question": "Students tried to identify a Group 2 carbonate by reacting a weighed sample of it with hydrochloric acid and measuring the volume of carbon dioxide produced.\n\nThe teacher noticed that Student 2 had used the Group 2 carbonate in powdered form rather than in lumps.\n\n**Explain how, if at all, this would affect the rate of reaction and the final volume of gas produced in the reaction.**",
+        "question": "Students tried to identify a Group 2 carbonate by reacting a weighed sample of it with nitric acid and measuring the volume of carbon dioxide produced. Student 2 used the same mass of the carbonate as Student 1.\n\nThe teacher noticed that Student 2 had used the Group 2 carbonate in powdered form rather than in lumps.\n\n**Explain how, if at all, this would affect the rate of reaction and the final volume of gas produced in the reaction.**",
         "marks": 2,
         "think": [
           "A powder has a larger surface area than lumps, so collisions are more frequent: faster.",
@@ -795,6 +976,6 @@
       "84d2d3fd-308c-4472-bd5b-a557e33692bf"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

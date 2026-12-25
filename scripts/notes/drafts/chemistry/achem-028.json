@@ -81,7 +81,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A catalyst does not just push the old reaction harder. It takes part, giving a **different mechanism** with a lower activation energy, and is made again at the end."
+          "text": "A catalyst does not just push the old reaction harder. It takes part, giving an **alternative route**: a different mechanism with a lower activation energy. The catalyst is made again at the end."
         },
         {
           "type": "subheading",
@@ -121,13 +121,35 @@
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Step 1: S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺",
-            "Step 2: 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
-            "Add them and Fe²⁺ cancels: S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂",
-            "Each step is between oppositely charged ions, so each has a lower Eₐ."
+          "type": "equation",
+          "label": "Step 1: Fe²⁺ is oxidised",
+          "formula": "S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺",
+          "arrows": [
+            {
+              "point": "2Fe²⁺",
+              "label": "Used here"
+            }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Step 2: Fe³⁺ is reduced back",
+          "formula": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+          "arrows": [
+            {
+              "point": "2Fe²⁺",
+              "label": "Made again here"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Overall: the iron ions cancel",
+          "formula": "S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each step is between oppositely charged ions, which attract, so each has a lower Eₐ."
         },
         {
           "type": "mistakes",
@@ -169,7 +191,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A reaction profile shows energy along the route from reactants to products. With a catalyst, the start and finish stay the same; only the hump is lower."
+          "text": "A reaction profile shows energy along the route from reactants to products. With a catalyst, the start and finish stay the same; only the hump is lower. Pick **Catalysed** to see both humps on one diagram."
         },
         {
           "type": "diagram",
@@ -219,7 +241,7 @@
           "items": [
             {
               "lead": "Axes.",
-              "text": "Energy (or enthalpy) up the side, progress of reaction along the bottom."
+              "text": "Put energy (or enthalpy) up the side and progress of reaction along the bottom."
             },
             {
               "lead": "Levels.",
@@ -231,10 +253,14 @@
             },
             {
               "lead": "Label.",
-              "text": "Arrow Eₐ from the reactants to the top of each hump, and ΔH from reactants to products.",
+              "text": "Draw an Eₐ arrow from the reactants up to the top of each hump. Draw one ΔH arrow from the reactants to the products.",
               "why": "Eₐ is measured from the reactants, not from zero."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now with numbers. The **reverse Eₐ** is the climb from the products back up to the same peak, so here it is the forward Eₐ plus the drop to the products."
         },
         {
           "type": "worked",
@@ -268,7 +294,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "At a fixed temperature, the molecules' energies don't change, so the Boltzmann curve stays the same. The catalyst moves the Eₐ line to the left."
+          "text": "The **Boltzmann curve** shows how many molecules of a gas have each energy. At a fixed temperature that spread doesn't change, so the curve stays the same. The catalyst moves the Eₐ line to the left."
         },
         {
           "type": "diagram",
@@ -279,14 +305,7 @@
               "label": "Energy",
               "min": 0,
               "max": 10,
-              "ticks": [
-                0,
-                2,
-                4,
-                6,
-                8,
-                10
-              ]
+              "ticks": []
             },
             "y": {
               "label": "Number of molecules"
@@ -381,7 +400,7 @@
               },
               {
                 "x": 7,
-                "label": "Eₐ without"
+                "label": "Eₐ"
               }
             ]
           }
@@ -432,7 +451,7 @@
           "type": "quick-check",
           "q": "Why does a catalyst not make molecules collide more often?",
           "options": [
-            "The temperature, and so the molecules' speeds, are unchanged",
+            "The molecules move at the same speeds",
             "The catalyst slows the molecules down",
             "Collisions only happen on the catalyst"
           ],
@@ -714,12 +733,12 @@
               "type": "quick-check",
               "q": "Which is a drawback that must be weighed against a catalyst's benefits?",
               "options": [
-                "Some catalysts are toxic, so they must be handled and disposed of safely",
+                "Some catalysts are toxic",
                 "Catalysts are used up quickly",
                 "Catalysts raise the temperature a process needs"
               ],
               "answer": 0,
-              "right": "Yes. That toxicity is weighed against the energy and CO₂ saved.",
+              "right": "Yes. They must be handled and disposed of safely, and that is weighed against the energy and CO₂ saved.",
               "wrong": "Not quite. A catalyst isn't used up and lowers the temperature needed. What else could count against it?"
             }
           ]
@@ -896,6 +915,6 @@
       "29d4ffff-4d49-40f3-a662-3c0685bf97b3"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-25"
   }
 }

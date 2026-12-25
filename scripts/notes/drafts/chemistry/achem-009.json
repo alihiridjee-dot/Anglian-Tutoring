@@ -11,11 +11,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Chemists judge a reaction in two ways. **Percentage yield** asks how well you did the experiment. **Atom economy** asks how wasteful the reaction is, however well you do it."
+          "text": "Chemists judge a reaction in two ways. **Percentage yield** asks how much of the possible product you really got. **Atom economy** asks how wasteful the reaction is, however well you do it."
         },
         {
           "type": "analogy",
-          "text": "You squeeze oranges for juice. Spill some and you get less juice than you could: that is a low yield. But even a perfect squeeze leaves the peel and pips. That waste is built into oranges: it is the atom economy.",
+          "text": "You squeeze oranges for juice. Spill some and you get less juice than you could: that is a low yield. But even a perfect squeeze leaves the peel and pips. That waste is built into oranges: it is like a low atom economy.",
           "map": [
             { "emoji": "🥤", "lead": "Juice you collect", "text": "is the **actual yield**." },
             { "emoji": "💦", "lead": "Juice you spill", "text": "lowers the **percentage yield**. Better technique fixes it." },
@@ -26,9 +26,10 @@
         {
           "type": "definitions",
           "items": [
+            { "term": "Limiting reagent", "meaning": "The reactant that runs out first, so it sets how much product can form." },
             { "term": "Theoretical yield", "meaning": "The most product you could get, worked out from the limiting reagent." },
             { "term": "Actual yield", "meaning": "The product you really collect, as a mass or in moles." },
-            { "term": "Desired product", "meaning": "The product you are making the reaction for." },
+            { "term": "Desired product", "meaning": "The product you want from the reaction." },
             { "term": "By-product", "meaning": "Any other product the reaction makes." }
           ]
         },
@@ -65,11 +66,11 @@
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "Finding a percentage yield: moles of the limiting reagent, the ratio gives theoretical moles of product, then compare with the actual amount and multiply by 100.",
+            "alt": "Finding a percentage yield: moles of the limiting reagent, the ratio gives theoretical moles of product, then divide the moles collected by them and multiply by 100.",
             "stops": [
               { "emoji": "🏁", "label": "Limiting reagent", "word": "Find its moles" },
               { "emoji": "📜", "label": "Ratio", "word": "Theoretical moles" },
-              { "emoji": "⚖️", "label": "Actual", "word": "Mass or moles collected" },
+              { "emoji": "⚖️", "label": "Actual", "word": "Moles you collected" },
               { "emoji": "🎯", "label": "Yield", "word": "Actual ÷ theoretical × 100" }
             ]
           }
@@ -77,7 +78,7 @@
         {
           "type": "worked",
           "items": [
-            "**5.00 g** of ethanol (M = 46.0) is oxidised to ethanoic acid (M = 60.0), 1 : 1. You collect **4.20 g**.",
+            "**5.00 g** of ethanol (molar mass M = 46.0 g mol⁻¹) is oxidised to ethanoic acid (M = 60.0) in a 1 : 1 ratio. You collect **4.20 g** of the acid.",
             "n(ethanol) = 5.00 ÷ 46.0 = 0.1087 mol, so theoretical n(acid) = 0.1087 mol",
             "Theoretical mass = 0.1087 × 60.0 = 6.52 g",
             "Yield = 4.20 ÷ 6.52 × 100 = **64.4%**",
@@ -124,19 +125,42 @@
           "text": "Often you know the mass of product you need and the yield to expect. Then you work backwards to the mass of reactant to start with."
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Working back from a yield: turn the mass of product needed into moles, divide by the yield to get the theoretical moles, use the ratio to get moles of reactant, then multiply by its molar mass to get the mass to start with.",
+            "stops": [
+              { "emoji": "🎯", "label": "Moles of product", "word": "Mass needed ÷ M" },
+              { "emoji": "📈", "label": "Theoretical moles", "word": "Divide by the yield" },
+              { "emoji": "📜", "label": "Moles of reactant", "word": "Use the ratio" },
+              { "emoji": "⚖️", "label": "Mass of reactant", "word": "Moles × M" }
+            ]
+          }
+        },
+        {
           "type": "worked",
           "items": [
             "You need **6.00 g** of ethanoic acid (M = 60.0). The yield is **75.0%**. Ethanol (M = 46.0) reacts 1 : 1.",
             "n(acid) needed = 6.00 ÷ 60.0 = 0.100 mol",
-            "At 75.0%, you need more ethanol: 0.100 ÷ 0.750 = 0.1333 mol",
+            "Only 75.0% (0.750) of the ethanol ends up as acid, so you need more: 0.100 ÷ 0.750 = 0.1333 mol",
             "Mass of ethanol = 0.100 ÷ 0.750 × 46.0 = **6.13 g**"
           ]
         },
         { "type": "subheading", "text": "Liquids and two-stage routes" },
         {
+          "type": "equation",
+          "label": "Mass of a liquid",
+          "formula": "mass = volume × density",
+          "arrows": [
+            { "point": "mass", "label": "g" },
+            { "point": "volume", "label": "cm³" },
+            { "point": "density", "label": "g cm⁻³" }
+          ]
+        },
+        {
           "type": "rows",
           "items": [
-            { "emoji": "💧", "lead": "A liquid reactant:", "text": "mass = volume × density. Ethanol's density is 0.789 g cm⁻³, so 6.13 g is 6.13 ÷ 0.789 = **7.77 cm³**." },
+            { "emoji": "💧", "lead": "A liquid reactant:", "text": "given its volume, **multiply** by the density to find the mass, then the moles. To measure one out, divide instead: 6.13 g of ethanol (density 0.789 g cm⁻³) is 6.13 ÷ 0.789 = **7.77 cm³**." },
             { "emoji": "🔗", "lead": "Two stages:", "text": "multiply the yields. A stage at 80% then one at 60% gives 0.80 × 0.60 = 0.48, so **48% overall**." }
           ]
         },
@@ -161,7 +185,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⏳", "lead": "Incomplete reaction:", "text": "some reactant never reacts, or it reaches equilibrium." },
+            { "emoji": "⏳", "lead": "Incomplete reaction:", "text": "some reactant never reacts, or the reaction is reversible and reaches equilibrium." },
             { "emoji": "↪️", "lead": "Side reactions:", "text": "some reactant makes a different product." },
             { "emoji": "🫗", "lead": "Losses:", "text": "product left on the filter paper, stuck to the flask, or still dissolved in the solution." },
             { "emoji": "💦", "lead": "Over 100%:", "text": "the product is still **damp**, or contains **impurities** such as unreacted reactant." }
@@ -186,7 +210,7 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes give no mark for just a transfer or weighing error. Name the loss: crystals left on the filter paper, or product left in solution."
+          "text": "Some mark schemes give no mark for just a transfer or weighing error. Name the loss: crystals left on the filter paper, or product left in solution."
         },
         {
           "type": "quick-check",
@@ -204,7 +228,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atom economy says what share of the reacting mass ends up in the product you want. You need only the balanced equation."
+          "text": "Atom economy says what share of the reacting mass ends up in the product you want. You need only the balanced equation and the molar masses."
         },
         {
           "type": "fraction",
@@ -230,12 +254,39 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The other 82.4% of the mass leaves as carbon monoxide, CO. If hydrogen is all you want, that is waste."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the reactant mass goes",
+            "alt": "A pie chart for CH₄ + H₂O → CO + 3H₂: of a total reactant mass of 34.0, the hydrogen is 6.0 (17.6%) and the carbon monoxide, which is waste here, is 28.0 (82.4%), so the atom economy is 17.6%.",
+            "brief": {
+              "kind": "pie-chart",
+              "slices": [
+                {
+                  "name": "H₂",
+                  "percent": 17.6
+                },
+                {
+                  "name": "CO",
+                  "percent": 82.4
+                }
+              ],
+              "showValues": true
+            }
+          }
+        },
+        {
           "type": "worked",
           "items": [
             "Decomposing limestone: CaCO₃ → CaO + CO₂. You want the CaO.",
             "Atom economy = 56.1 ÷ 100.1 × 100 = **56.0%**"
           ]
         },
+        { "type": "subheading", "text": "Yield and atom economy side by side" },
         {
           "type": "diagram",
           "diagram": {
@@ -317,7 +368,7 @@
       "points": ["n(product) = 9.00 ÷ 90.0 = 0.100 mol", "Divide by the yield: 0.100 ÷ 0.600 = **0.167 mol** of reactant", "Mass = 0.100 ÷ 0.600 × 50.0 = **8.33 g**"]
     },
     {
-      "q": "A student's yield of crystals is 105%. Suggest two reasons.",
+      "q": "A student's yield of crystals is 108%. Suggest two reasons.",
       "a": "The crystals were still damp when weighed. The crystals contained impurities, such as unreacted reactant.",
       "marks": 2,
       "points": ["Crystals still **damp** or wet", "Crystals **impure**, for example containing a reactant"]
@@ -359,10 +410,11 @@
         "answer_points": [
           "Student 1: the crystals were **still damp** when weighed.",
           "Student 1: the crystals contain **impurities**, such as unreacted glycine.",
-          "Student 2: the reaction was **incomplete**, or not all the product crystallised and some stayed in solution.",
+          "Student 2: the reaction was **incomplete**.",
+          "Student 2: not all of the product **crystallised**, so some stayed in solution.",
           "Student 2: a specific loss, such as crystals left on the filter paper or the walls of the beaker."
         ],
-        "tip": "Water of crystallisation gets no mark: it is part of the product. Vague weighing or transfer errors are ignored."
+        "tip": "Any four of these five score. Water of crystallisation gets no mark: it is part of the product. Vague weighing or transfer errors are ignored."
       }
     },
     "aqa_alevel": {
@@ -391,7 +443,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "c9a90e89-d7a1-4e32-932b-7b80cd9c5161",
       "39b27719-b54c-47d9-b6a0-4be0eb2a40f8",

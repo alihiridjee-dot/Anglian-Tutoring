@@ -32,12 +32,21 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🧪", "lead": "Hydrochloric acid, HCl:", "text": "HCl → H⁺ + Cl⁻" },
+            { "emoji": "🧪", "lead": "Hydrochloric acid, HCl:", "text": "splits into H⁺ and chloride ions, Cl⁻." },
             { "emoji": "🧪", "lead": "Sulfuric acid, H₂SO₄:", "text": "can release **two** H⁺ per molecule." },
-            { "emoji": "🧪", "lead": "Nitric acid, HNO₃:", "text": "HNO₃ → H⁺ + NO₃⁻" },
+            { "emoji": "🧪", "lead": "Nitric acid, HNO₃:", "text": "splits into H⁺ and nitrate ions, NO₃⁻." },
             { "emoji": "🍶", "lead": "Ethanoic acid, CH₃COOH:", "text": "only the H on the COOH group is released." },
             { "emoji": "🧼", "lead": "Sodium and potassium hydroxide, NaOH and KOH:", "text": "release OH⁻ directly." },
-            { "emoji": "💨", "lead": "Ammonia, NH₃:", "text": "makes OH⁻ by reacting with water: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻" }
+            { "emoji": "💨", "lead": "Ammonia, NH₃:", "text": "has no OH⁻ of its own, but makes some by reacting with water." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Ammonia in water",
+          "formula": "NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)",
+          "arrows": [
+            { "point": "NH₄⁺", "label": "Ammonium ion" },
+            { "point": "OH⁻", "label": "Makes it an alkali" }
           ]
         },
         {
@@ -88,7 +97,111 @@
         { "type": "subheading", "text": "With magnesium" },
         {
           "type": "paragraph",
-          "text": "Take the same volume and concentration of HCl and CH₃COOH, each with excess magnesium. Both give the same volume of hydrogen, but HCl gives it faster."
+          "text": "Take the same volume and concentration of HCl and CH₃COOH, each with excess magnesium. Both give the same volume of hydrogen, but HCl gives it faster. In this example, HCl starts steeper, but both lines level off at 30 cm³."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Hydrogen made by the two acids",
+            "alt": "A graph of hydrogen volume against time. The HCl line is steeper at first. Both lines level off at 30 cm³, HCl after 6 minutes and CH₃COOH after 17.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": {
+                "title": "time in minutes",
+                "min": 0,
+                "max": 20,
+                "step": 4
+              },
+              "y": {
+                "title": "volume of hydrogen in cm³",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "HCl",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      16
+                    ],
+                    [
+                      2,
+                      24
+                    ],
+                    [
+                      3,
+                      27.5
+                    ],
+                    [
+                      4,
+                      29
+                    ],
+                    [
+                      6,
+                      30
+                    ],
+                    [
+                      20,
+                      30
+                    ]
+                  ]
+                },
+                {
+                  "name": "CH₃COOH",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      8
+                    ],
+                    [
+                      4,
+                      14
+                    ],
+                    [
+                      6,
+                      19
+                    ],
+                    [
+                      8,
+                      22.5
+                    ],
+                    [
+                      10,
+                      25.5
+                    ],
+                    [
+                      12,
+                      27.7
+                    ],
+                    [
+                      14,
+                      29
+                    ],
+                    [
+                      17,
+                      30
+                    ],
+                    [
+                      20,
+                      30
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "rows",
@@ -101,7 +214,7 @@
           "type": "mistakes",
           "items": [
             { "wrong": "Saying a weak acid is a dilute acid", "right": "Weak means partly dissociated, whatever the concentration" },
-            { "wrong": "Saying a weak acid makes less gas", "right": "Same moles of acid give the same gas, only more slowly" }
+            { "wrong": "Saying a weak acid makes less gas", "right": "Same moles of acid give the same volume of gas, only more slowly" }
           ]
         },
         {
@@ -145,7 +258,16 @@
           "type": "list",
           "items": [
             "Hydrochloric acid makes **chlorides**, sulfuric acid makes **sulfates**, and nitric acid makes **nitrates**.",
-            "Write full equations with state symbols: 2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + H₂O(l) + CO₂(g)."
+            "Ethanoic acid makes **ethanoates**. With NaOH it gives sodium ethanoate, CH₃COONa."
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "A full equation, with state symbols",
+          "formula": "2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + H₂O(l) + CO₂(g)",
+          "arrows": [
+            { "point": "(s)", "label": "The carbonate is a solid" },
+            { "point": "(g)", "label": "The gas that fizzes" }
           ]
         },
         {
@@ -173,7 +295,7 @@
           "q": "Which salt forms when sulfuric acid neutralises magnesium oxide?",
           "options": ["Magnesium sulfide", "Magnesium sulfate", "Magnesium sulfite"],
           "answer": 1,
-          "right": "Right. Sulfuric acid always gives a sulfate: MgSO₄.",
+          "right": "Right. Sulfuric acid gives sulfates. This one is MgSO₄.",
           "wrong": "Not quite. Which salt name goes with sulfuric acid?"
         }
       ]
@@ -186,14 +308,41 @@
           "type": "paragraph",
           "text": "A titration finds the exact volume of one solution that reacts with a fixed volume of another. One of them is a **standard solution**: one whose concentration you know exactly."
         },
+        { "type": "subheading", "text": "Making the standard solution" },
         {
-          "type": "paragraph",
-          "text": "To make one, dissolve a weighed solid in less water than you need, transfer it to a volumetric flask with the rinsings, make up to the mark and invert."
+          "type": "worked",
+          "items": [
+            "**250.0 cm³** of 0.0500 mol dm⁻³ Na₂CO₃ needs 0.0500 × 0.2500 = 0.0125 mol.",
+            "Mass = 0.0125 mol × 106.0 g mol⁻¹ = **1.325 g**"
+          ]
         },
+        { "type": "paragraph", "text": "Weigh out that mass, then make the solution." },
         {
           "type": "steps",
           "items": [
-            { "lead": "Rinse", "text": "Rinse the burette with the solution that goes in it, then fill it.", "why": "Left-over water would dilute it." },
+            {
+              "lead": "Dissolve",
+              "text": "Dissolve the solid in a beaker, in **less** distilled water than the final volume.",
+              "why": "You need room for the rinsings."
+            },
+            {
+              "lead": "Transfer",
+              "text": "Pour it into a **volumetric flask**. Rinse the beaker and add the rinsings too.",
+              "why": "All of the solid has to reach the flask."
+            },
+            { "lead": "Make up", "text": "Add distilled water until the bottom of the meniscus, the curved surface, sits on the mark." },
+            { "lead": "Mix", "text": "Put in the stopper and invert the flask several times.", "why": "The solution must be the same all through." }
+          ]
+        },
+        { "type": "subheading", "text": "Running the titration" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Rinse",
+              "text": "Rinse the burette with the solution that goes in it. Fill it and take the first reading.",
+              "why": "Left-over water would dilute it."
+            },
             { "lead": "Pipette", "text": "Pipette 25.0 cm³ of the other solution into a conical flask. Add a few drops of indicator." },
             { "lead": "Run in", "text": "Stand the flask on a **white tile**. Add from the burette, swirling all the time.", "why": "The tile makes the colour change easy to see." },
             {
@@ -201,7 +350,7 @@
               "text": "Near the end, add **dropwise** until the indicator just changes colour.",
               "why": "One extra drop is enough to overshoot."
             },
-            { "lead": "Read", "text": "Read the bottom of the meniscus at eye level, to the nearest **0.05 cm³**. Record to 2 decimal places." },
+            { "lead": "Read", "text": "Read the bottom of the meniscus at eye level. Take away the first reading to get the **titre**." },
             {
               "lead": "Repeat",
               "text": "Do a rough run, then accurate ones until you have **concordant** titres: within 0.10 cm³ of each other. Take their mean."
@@ -209,11 +358,35 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Read a burette to the nearest **0.05 cm³**. Its numbers run downwards. Here the meniscus is halfway between 24.6 and 24.7, so record 24.65 cm³. Always write 2 decimal places, even for 24.00."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A burette reading 24.65 cm³",
+            "alt": "Part of a burette, numbered downwards from 24 to 26 cm³. The bottom of the meniscus is halfway between 24.6 and 24.7.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "burette",
+              "min": 24,
+              "max": 26,
+              "step": 1,
+              "minor": 10,
+              "readings": [
+                24.65
+              ],
+              "unit": "cm³"
+            }
+          }
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the steps of a titration in order.",
-            "prompt": "Put these titration steps in order.",
+            "alt": "Put the steps of a titration in order, starting with the burette.",
+            "prompt": "Put these titration steps in order, starting with the burette.",
             "steps": [
               "Rinse and fill the burette",
               "Pipette 25.0 cm³ into a conical flask",
@@ -223,6 +396,16 @@
               "Repeat until titres are concordant"
             ]
           }
+        },
+        { "type": "subheading", "text": "What a slip does to the titre" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💧", "lead": "Water left in the burette:", "text": "its solution is diluted, so the titre is **too big**." },
+            { "emoji": "🧪", "lead": "Water left in the pipette:", "text": "fewer moles go into the flask, so the titre is **too small**." },
+            { "emoji": "⚗️", "lead": "Water in the conical flask:", "text": "**no change**. The moles you pipetted in are the same." },
+            { "emoji": "🔻", "lead": "Funnel left in the burette:", "text": "drops fall in and raise the level, so the titre is **too small**." }
+          ]
         },
         { "type": "subheading", "text": "Indicators" },
         {
@@ -239,10 +422,10 @@
         },
         {
           "type": "quick-check",
-          "q": "Your titres are 24.30 (rough), 23.85, 23.40 and 23.45 cm³. Which do you average?",
-          "options": ["All four", "23.85, 23.40 and 23.45", "23.40 and 23.45"],
+          "q": "Your titres are 22.10 (rough), 21.85, 21.40 and 21.50 cm³. Which do you average?",
+          "options": ["All four", "21.85, 21.40 and 21.50", "21.40 and 21.50"],
           "answer": 2,
-          "right": "Right. Only those two agree within 0.10 cm³. Their mean is 23.43 cm³.",
+          "right": "Right. Only those two agree within 0.10 cm³. Their mean is 21.45 cm³.",
           "wrong": "Not quite. Which titres are within 0.10 cm³ of each other?"
         }
       ]
@@ -253,7 +436,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every titration sum follows the same four steps. Only the ratio and the volumes change."
+          "text": "Most titration sums follow the same four steps. Only the ratio and the volumes change."
         },
         {
           "type": "diagram",
@@ -282,8 +465,8 @@
         {
           "type": "worked",
           "items": [
-            "25.0 cm³ of H₂SO₄ needs **20.0 cm³** of 0.150 mol dm⁻³ NaOH. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O",
-            "n(NaOH) = 0.150 × 0.0200 = 0.00300 mol",
+            "25.0 cm³ of H₂SO₄ needs **20.00 cm³** of 0.150 mol dm⁻³ NaOH. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O",
+            "n(NaOH) = 0.150 × 0.02000 = 0.00300 mol",
             "Ratio 1 : 2, so n(H₂SO₄) = 0.00300 ÷ 2 = 0.00150 mol",
             "c(H₂SO₄) = 0.00150 ÷ 0.0250 = **0.0600 mol dm⁻³**"
           ]
@@ -296,12 +479,28 @@
         {
           "type": "worked",
           "items": [
-            "**1.325 g** of Na₂CO₃ (M = 106.0) is made up to 250.0 cm³. 25.0 cm³ portions need a mean of **23.50 cm³** of HCl.",
+            "**1.325 g** of Na₂CO₃ (M = 106.0 g mol⁻¹) is made up to 250.0 cm³. 25.0 cm³ portions need a mean of **23.50 cm³** of HCl.",
             "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂",
             "n(Na₂CO₃) in the flask = 1.325 ÷ 106.0 = 0.01250 mol",
             "In 25.0 cm³: 0.01250 ÷ 10 = 0.001250 mol",
             "n(HCl) = 2 × 0.001250 = 0.002500 mol",
             "c(HCl) = 0.002500 ÷ 0.02350 = **0.106 mol dm⁻³**"
+          ]
+        },
+        { "type": "subheading", "text": "When you titrate what's left over" },
+        {
+          "type": "paragraph",
+          "text": "Chalk doesn't dissolve in water, so you can't titrate it directly. React it with a measured **excess** of acid, titrate the acid left over, then subtract. This is a **back titration**. If you titrated only a portion, scale up before you subtract."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A sample of chalk, CaCO₃, reacts with **50.0 cm³** of 1.00 mol dm⁻³ HCl. The acid left over needs **24.00 cm³** of 1.00 mol dm⁻³ NaOH.",
+            "HCl at the start = 1.00 × 0.0500 = 0.0500 mol",
+            "HCl left over = n(NaOH) = 1.00 × 0.02400 = 0.0240 mol",
+            "HCl that reacted = 0.0500 − 0.0240 = 0.0260 mol",
+            "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂, so n(CaCO₃) = 0.0260 ÷ 2 = 0.0130 mol",
+            "Mass of CaCO₃ = 0.0130 × 100.1 = **1.30 g**"
           ]
         },
         {
@@ -310,7 +509,7 @@
             "kind": "practice",
             "alt": "Calculate the concentration of sodium hydroxide from a titration.",
             "question": "25.0 cm³ of sodium hydroxide is neutralised by {v} cm³ of 0.100 mol dm⁻³ hydrochloric acid. HCl + NaOH → NaCl + H₂O. Calculate the concentration of the sodium hydroxide.",
-            "variables": [{ "id": "v", "min": 18, "max": 30, "step": 0.5 }],
+            "variables": [{ "id": "v", "min": 18.05, "max": 29.95, "step": 0.1 }],
             "answer": { "formula": "0.1 * v / 25", "unit": "mol dm⁻³", "decimals": 4, "tolerance_percent": 1 },
             "working": ["n(HCl) = 0.100 × {v} ÷ 1000 mol", "Ratio 1 : 1, so n(NaOH) is the same", "c = n ÷ 0.0250 = {answer} mol dm⁻³"]
           }
@@ -423,7 +622,7 @@
           "Ethanoic acid is a **weak acid**: it is only partially dissociated.",
           "**Energy is needed to dissociate** it, so less heat is given out overall."
         ],
-        "tip": "Both marks need the reason: naming it weak is one mark, and the energy taken in to dissociate is the other."
+        "tip": "Naming ethanoic acid as weak earns one mark. The other is for the energy needed to dissociate it."
       },
       "extra": [
         {
@@ -437,7 +636,7 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "📟", "lead": "pH meter or universal indicator:", "text": "0.1 mol dm⁻³ HCl is about pH 1. The same ethanoic acid is about pH 3." },
+                { "emoji": "📟", "lead": "pH meter or universal indicator:", "text": "0.1 mol dm⁻³ HCl is about pH 1. Ethanoic acid at the same concentration is about pH 3." },
                 { "emoji": "💡", "lead": "Conductivity:", "text": "higher for the strong acid, because it has more ions to carry the charge." },
                 { "emoji": "🫧", "lead": "Reactive metal:", "text": "faster bubbling with the strong acid, but the same volume of gas in the end." },
                 { "emoji": "🌡️", "lead": "Neutralisation:", "text": "slightly less exothermic for a weak acid, because dissociating it takes in energy." }
@@ -448,7 +647,7 @@
               "type": "definitions",
               "items": [
                 { "term": "Strong base", "meaning": "Fully dissociated in water, such as NaOH and KOH." },
-                { "term": "Weak base", "meaning": "Only partially reacts to give OH⁻, such as NH₃." }
+                { "term": "Weak base", "meaning": "Only partially dissociated in water, such as NH₃: few of its molecules give OH⁻." }
               ]
             },
             {
@@ -469,7 +668,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "82df3f38-d4a8-4c40-ac8f-85a151bf57f4",
       "7bcf5fb4-cc5c-4844-ac34-b9369cf696fe",
