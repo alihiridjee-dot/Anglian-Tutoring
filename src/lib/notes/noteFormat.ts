@@ -1439,6 +1439,11 @@ const HELD: [RegExp, string][] = [
     /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?) = (?=[−+]?\d[\d.,]*(?![\d.,]|[ \u00a0][×:]))/gu,
     "\u00a0=\u00a0",
   ],
+  // A function and what it acts on: sin θ, cos 30°, ln k₂. In "log phase" it is a word.
+  [
+    /(?<=(?<!\p{L})(?:sin|cos|tan|ln|log)(?:₁₀|⁻¹|²)?) (?=\**(?:[(\dα-ω]|[A-Za-z](?![A-Za-zα-ω])))/gu,
+    "\u00a0",
+  ],
   // An ion and its state symbol: a browser may end a line after a raised + or −.
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
   // An isotope and its number: carbon-14. A longer name, propan-1-ol, can still part.

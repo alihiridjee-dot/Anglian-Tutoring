@@ -356,6 +356,8 @@ describe("a value stays on one line", () => {
     expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
     expect(holdTogether("carbon-14")).toBe("carbon-\u206014");
     expect(holdTogether("S-waves and β-glucose")).toBe("S-\u2060waves and β-\u2060glucose");
+    expect(parts("n = sin i ÷ sin r")).toEqual(["n", "=", "sin\u00a0i", "÷", "sin\u00a0r"]);
+    expect(parts("F cos 30° or ln **k₂**")).toEqual(["F", "cos\u00a030°", "or", "ln\u00a0**k₂**"]);
   });
 
   test("a number of five figures or more is spaced in threes", () => {
@@ -378,6 +380,7 @@ describe("a value stays on one line", () => {
       "the mass in kg must be known",
       "a C–C bond",
       "heat in °C",
+      "the log phase",
     ])
       expect(holdTogether(s)).toBe(s);
   });
