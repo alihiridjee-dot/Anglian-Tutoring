@@ -3,7 +3,7 @@
   "concept_id": "achem-051",
   "subject": "chemistry",
   "title": "Period 3 oxides and chlorides",
-  "key_idea": "Across Period 3 the oxides change from basic, through amphoteric, to acidic. The bonding explains it: ionic oxides hold O²⁻ ions that make OH⁻ in water, while covalent non-metal oxides make acids. Giant oxides melt high and molecular ones melt low.",
+  "key_idea": "Across Period 3 the oxides change from basic, through amphoteric, to acidic. The bonding explains it: Na₂O and MgO hold O²⁻ ions that make OH⁻ in water, while the molecular oxides of phosphorus and sulfur make acids. Giant oxides melt high and molecular ones melt low.",
   "sections": [
     {
       "heading": "Start here",
@@ -118,14 +118,30 @@
               "text": "it floats, melts into a ball, fizzes and darts about until it has gone. A colourless solution is left."
             },
             {
+              "emoji": "⚠️",
+              "lead": "Sodium needs plenty of water:",
+              "text": "a little water gets far hotter, so the mixture can shoot out and the hydrogen can catch fire."
+            },
+            {
               "emoji": "🐌",
               "lead": "Magnesium in cold water is very slow:",
-              "text": "a few bubbles over days. Mg + 2H₂O → Mg(OH)₂ + H₂. The solution is only weakly alkaline, about pH 10."
+              "text": "a few bubbles over days, leaving a weakly alkaline solution."
             },
             {
               "emoji": "♨️",
               "lead": "Magnesium in steam burns",
               "text": "with a bright white light, leaving a white solid."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Magnesium with cold water",
+          "formula": "Mg(s) + 2H₂O(l) → Mg(OH)₂(aq) + H₂(g)",
+          "arrows": [
+            {
+              "point": "Mg(OH)₂(aq)",
+              "label": "Slightly soluble: about pH 10"
             }
           ]
         },
@@ -211,7 +227,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Burning sulfur gives SO₂, not SO₃. To make SO₃, sulfur dioxide reacts with more oxygen over a hot **vanadium(V) oxide catalyst**. The reaction is reversible."
+          "text": "Burning sulfur gives SO₂, not SO₃. To make SO₃, sulfur dioxide reacts with more oxygen over a hot **vanadium(V) oxide catalyst**."
         },
         {
           "type": "equation",
@@ -220,7 +236,7 @@
           "arrows": [
             {
               "point": "⇌",
-              "label": "Reversible: it needs a catalyst"
+              "label": "Reversible"
             }
           ]
         },
@@ -238,6 +254,10 @@
             {
               "wrong": "Aluminium makes AlO",
               "right": "Al³⁺ and O²⁻ give Al₂O₃"
+            },
+            {
+              "wrong": "Phosphorus burns to P₂O₅",
+              "right": "Write the molecule's real formula: P₄O₁₀"
             }
           ]
         },
@@ -264,7 +284,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Add each oxide to water and test the pH. The pH falls from left to right, and the bonding explains why."
+          "text": "Add each oxide to water and test the pH. Overall the pH falls from left to right, and the bonding explains why."
         },
         {
           "type": "table",
@@ -276,7 +296,7 @@
           "rows": [
             [
               "Na₂O",
-              "Na₂O + H₂O → 2NaOH",
+              "Na₂O + H₂O → 2NaOH, colourless solution, no fizzing",
               "13 to 14"
             ],
             [
@@ -297,7 +317,7 @@
             [
               "P₄O₁₀",
               "P₄O₁₀ + 6H₂O → 4H₃PO₄",
-              "0 to 2"
+              "about 1"
             ],
             [
               "SO₂",
@@ -325,18 +345,29 @@
             },
             {
               "emoji": "🧼",
-              "lead": "Ionic oxides are basic:",
-              "text": "their **O²⁻ ions** take H⁺ from water, making OH⁻. O²⁻ + H₂O → 2OH⁻."
+              "lead": "Na₂O and MgO are basic:",
+              "text": "they are ionic, and their **O²⁻ ions** take H⁺ from water to make OH⁻."
             },
             {
               "emoji": "🍋",
-              "lead": "Covalent non-metal oxides are acidic:",
-              "text": "they react with water to make **acids** that release H⁺ ions."
+              "lead": "P₄O₁₀, SO₂ and SO₃ are acidic:",
+              "text": "these covalent molecules react with water to make phosphoric(V), sulfurous and sulfuric **acids**, which release H⁺ ions."
             },
             {
               "emoji": "🧱",
               "lead": "Al₂O₃ and SiO₂ don't dissolve:",
               "text": "their giant lattices are too strong, so the water stays at pH 7. You find their character by testing them with acids and bases."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "How the alkali forms",
+          "formula": "O²⁻ + H₂O → 2OH⁻",
+          "arrows": [
+            {
+              "point": "O²⁻",
+              "label": "From the ionic oxide"
             }
           ]
         },
@@ -348,12 +379,13 @@
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor. Pick a Period 3 oxide to see its bonding, what happens with water, the pH and its acid–base character.",
-            "prompt": "Pick an oxide.",
+            "alt": "Pick a Period 3 oxide to see its bonding, what happens with water, the pH, the indicator colour and its acid–base character.",
+            "prompt": "Pick an oxide to put in water with universal indicator.",
             "result_labels": [
               "Bonding and structure",
               "With water",
               "pH",
+              "Universal indicator",
               "Character"
             ],
             "options": [
@@ -363,8 +395,18 @@
                   "Giant ionic",
                   "Reacts to give NaOH",
                   "13 to 14",
+                  "Purple",
                   "Basic"
-                ]
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Na₂O",
+                      "colour": "purple"
+                    }
+                  ]
+                }
               },
               {
                 "label": "MgO",
@@ -372,8 +414,19 @@
                   "Giant ionic",
                   "Reacts slightly to give Mg(OH)₂",
                   "9 to 10",
+                  "Blue",
                   "Basic"
-                ]
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "MgO",
+                      "colour": "blue",
+                      "precipitate": "white"
+                    }
+                  ]
+                }
               },
               {
                 "label": "Al₂O₃",
@@ -381,8 +434,19 @@
                   "Giant ionic with some covalent character",
                   "Insoluble",
                   "7",
+                  "Green",
                   "Amphoteric"
-                ]
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Al₂O₃",
+                      "colour": "green",
+                      "precipitate": "white"
+                    }
+                  ]
+                }
               },
               {
                 "label": "SiO₂",
@@ -390,17 +454,38 @@
                   "Giant covalent",
                   "Insoluble",
                   "7",
+                  "Green",
                   "Acidic"
-                ]
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "SiO₂",
+                      "colour": "green",
+                      "precipitate": "white"
+                    }
+                  ]
+                }
               },
               {
                 "label": "P₄O₁₀",
                 "results": [
                   "Simple molecular, covalent",
                   "Reacts to give H₃PO₄",
-                  "0 to 2",
+                  "about 1",
+                  "Red",
                   "Acidic"
-                ]
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "P₄O₁₀",
+                      "colour": "red"
+                    }
+                  ]
+                }
               },
               {
                 "label": "SO₂",
@@ -408,8 +493,18 @@
                   "Simple molecular, covalent",
                   "Reacts to give H₂SO₃",
                   "2 to 3",
+                  "Orange-red",
                   "Acidic"
-                ]
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "SO₂",
+                      "colour": "orange-red"
+                    }
+                  ]
+                }
               },
               {
                 "label": "SO₃",
@@ -417,11 +512,25 @@
                   "Simple molecular, covalent",
                   "Reacts to give H₂SO₄",
                   "0 to 1",
+                  "Red",
                   "Acidic"
-                ]
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "SO₃",
+                      "colour": "red"
+                    }
+                  ]
+                }
               }
             ]
           }
+        },
+        {
+          "type": "tip",
+          "text": "To tell a basic oxide from an acidic one, **add water first**, then universal indicator. Give the colour for both oxides."
         },
         {
           "type": "quick-check",
@@ -446,56 +555,46 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every reaction here makes a salt and water. Basic oxides need an acid, acidic oxides need a base, and Al₂O₃ reacts with both."
+          "text": "These are **acid–base** reactions, and nearly all make a salt and water (**neutralisation**). Basic oxides need an acid, acidic oxides need a base, and Al₂O₃ reacts with both."
         },
         {
-          "type": "table",
-          "columns": [
-            "Oxide",
-            "Reacts with",
-            "Equation"
-          ],
-          "rows": [
-            [
-              "Na₂O",
-              "Acid",
-              "Na₂O + 2HCl → 2NaCl + H₂O"
-            ],
-            [
-              "MgO",
-              "Acid",
-              "MgO + 2HCl → MgCl₂ + H₂O"
-            ],
-            [
-              "Al₂O₃",
-              "Acid",
-              "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O"
-            ],
-            [
-              "Al₂O₃",
-              "Base",
-              "Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄"
-            ],
-            [
-              "SiO₂",
-              "Hot, concentrated base",
-              "SiO₂ + 2NaOH → Na₂SiO₃ + H₂O"
-            ],
-            [
-              "P₄O₁₀",
-              "Base",
-              "P₄O₁₀ + 12NaOH → 4Na₃PO₄ + 6H₂O"
-            ],
-            [
-              "SO₂",
-              "Base",
-              "SO₂ + 2NaOH → Na₂SO₃ + H₂O"
-            ],
-            [
-              "SO₃",
-              "Base",
-              "SO₃ + 2NaOH → Na₂SO₄ + H₂O"
-            ]
+          "type": "subheading",
+          "text": "With an acid"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Na₂O + 2HCl → 2NaCl + H₂O",
+            "MgO + 2HCl → MgCl₂ + H₂O",
+            "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "With a base"
+        },
+        {
+          "type": "list",
+          "items": [
+            "SiO₂ + 2NaOH → Na₂SiO₃ + H₂O",
+            "P₄O₁₀ + 12NaOH → 4Na₃PO₄ + 6H₂O",
+            "SO₂ + 2NaOH → Na₂SO₃ + H₂O",
+            "SO₃ + 2NaOH → Na₂SO₄ + H₂O"
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Aluminium oxide with a base",
+          "formula": "Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄",
+          "arrows": [
+            {
+              "point": "3H₂O",
+              "label": "Water is used up here"
+            },
+            {
+              "point": "NaAl(OH)₄",
+              "label": "In solution, so (aq)"
+            }
           ]
         },
         {
@@ -504,23 +603,57 @@
             {
               "emoji": "🔀",
               "lead": "Al₂O₃ is amphoteric:",
-              "text": "with an acid it gives Al³⁺ salts. With sodium hydroxide it gives the aluminate ion, **Al(OH)₄⁻**."
+              "text": "it is ionic with some covalent character. With an acid it gives Al³⁺ salts. With sodium hydroxide it gives the aluminate ion, **Al(OH)₄⁻**."
             },
             {
               "emoji": "🏜️",
               "lead": "SiO₂ is acidic,",
-              "text": "though it won't dissolve in water. It only reacts with **hot, concentrated** sodium hydroxide, giving sodium silicate."
+              "text": "though it won't dissolve in water. It needs **hot, concentrated** sodium hydroxide, which gives sodium silicate. Hot sulfuric acid does nothing to it."
             },
             {
               "emoji": "🧮",
               "lead": "Ionic equations work too:",
-              "text": "for any basic oxide, O²⁻ + 2H⁺ → H₂O."
+              "text": "write H⁺ for the acid or OH⁻ for the base, but keep the oxide's formula whole, as it has no free ions."
             }
           ]
         },
         {
+          "type": "list",
+          "items": [
+            "MgO + 2H⁺ → Mg²⁺ + H₂O",
+            "SO₃ + 2OH⁻ → SO₄²⁻ + H₂O",
+            "P₄O₁₀ + 12OH⁻ → 4PO₄³⁻ + 6H₂O"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "With any other acid or base"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Write the ions of the salt",
+              "text": "The base gives the metal ion and the acid gives the negative ion. MgO and H₃PO₄ give Mg²⁺ and PO₄³⁻."
+            },
+            {
+              "lead": "Make the charges cancel",
+              "text": "Three Mg²⁺ (6+) cancel two PO₄³⁻ (6−), so the salt is Mg₃(PO₄)₂."
+            },
+            {
+              "lead": "Balance the equation",
+              "text": "Do the metal and the negative ion first, and the water last."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Magnesium oxide with phosphoric(V) acid",
+          "formula": "3MgO + 2H₃PO₄ → Mg₃(PO₄)₂ + 3H₂O"
+        },
+        {
           "type": "tip",
-          "text": "For an oxide with an acid, a full equation or an **ionic equation** with H⁺ both score. Balance the charges as well as the atoms."
+          "text": "A full equation or an **ionic equation** can score, unless the question asks for one kind. Balance the charges as well as the atoms."
         },
         {
           "type": "quick-check",
@@ -545,21 +678,26 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The highest oxides melt high on the left and low on the right. As always, it depends on what has to be overcome."
+          "text": "The highest oxides melt high on the left and low on the right. It depends on what has to be overcome."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "Melting points of the highest oxides",
-            "alt": "A line graph of approximate melting point in kelvin of each element's highest oxide against the element's atomic number: Na₂O (11) 1400, MgO (12) 3100, Al₂O₃ (13) 2300, SiO₂ (14) 1900, P₄O₁₀ (15) 600 and SO₃ (16) 300. MgO is highest, and there is a sharp fall after SiO₂.",
+            "alt": "A bar chart of approximate melting point in kelvin of each element's highest oxide: Na₂O 1400, MgO 3100, Al₂O₃ 2300, SiO₂ 1900, P₄O₁₀ 600 and SO₃ 300. There is a sharp fall after SiO₂.",
             "brief": {
-              "kind": "line-graph",
+              "kind": "bar-chart",
               "x": {
-                "title": "atomic number of the element",
-                "min": 11,
-                "max": 16,
-                "step": 1
+                "title": "element (highest oxide)",
+                "categories": [
+                  "Na",
+                  "Mg",
+                  "Al",
+                  "Si",
+                  "P",
+                  "S"
+                ]
               },
               "y": {
                 "title": "melting point in K (approx.)",
@@ -570,31 +708,13 @@
               "series": [
                 {
                   "name": "Highest oxide",
-                  "points": [
-                    [
-                      11,
-                      1400
-                    ],
-                    [
-                      12,
-                      3100
-                    ],
-                    [
-                      13,
-                      2300
-                    ],
-                    [
-                      14,
-                      1900
-                    ],
-                    [
-                      15,
-                      600
-                    ],
-                    [
-                      16,
-                      300
-                    ]
+                  "values": [
+                    1400,
+                    3100,
+                    2300,
+                    1900,
+                    600,
+                    300
                   ]
                 }
               ]
@@ -622,18 +742,18 @@
             {
               "emoji": "💎",
               "lead": "SiO₂: giant covalent.",
-              "text": "Melting breaks many strong **covalent bonds** between atoms."
+              "text": "Melting breaks many strong **covalent bonds** between atoms, which takes a lot of energy."
             },
             {
-              "emoji": "🫧",
+              "emoji": "☁️",
               "lead": "P₄O₁₀ and SO₃: simple molecular.",
-              "text": "Only weak **intermolecular forces** (London forces) between molecules are overcome. P₄O₁₀ is the bigger molecule, so it melts higher."
+              "text": "Only weak **intermolecular forces** (London forces) between molecules are overcome, which takes little energy. P₄O₁₀ has more electrons, so its London forces are stronger and it melts higher."
             }
           ]
         },
         {
           "type": "tip",
-          "text": "Say **giant covalent** (or macromolecular) for SiO₂, never just \"giant\". Covalent bonds between SiO₂ molecules, or intermolecular forces in SiO₂, lose marks: it has no molecules."
+          "text": "Say **giant covalent** (or macromolecular) for SiO₂, never just \"giant\". Covalent bonds between SiO₂ molecules, or intermolecular forces in SiO₂, lose marks: it has no molecules. For P₄O₁₀ and SO₃ say **simple molecular**: \"simple covalent\" doesn't always score."
         },
         {
           "type": "quick-check",
@@ -661,7 +781,7 @@
       ]
     },
     {
-      "q": "Explain why sodium oxide forms an alkaline solution in water.",
+      "q": "Sodium oxide is added to water. Why is the solution alkaline?",
       "a": "Sodium oxide is ionic. Its oxide ions take H⁺ from water to form hydroxide ions: O²⁻ + H₂O → 2OH⁻.",
       "marks": 2,
       "points": [
@@ -1019,7 +1139,101 @@
             },
             {
               "type": "paragraph",
-              "text": "Each O–H loses its H⁺ and becomes O⁻. Take every H off and you have the anion: H₂SO₄ becomes SO₄²⁻, with two S=O and two S–O⁻."
+              "text": "Each O–H loses its H⁺ and becomes O⁻. Take every H off and you have the anion: H₂SO₄ becomes SO₄²⁻, with two S=O and two S–O⁻. The shape round P or S stays the same."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "The sulfate(VI) ion, SO₄²⁻",
+                "alt": "The sulfate(VI) ion, SO₄²⁻: a sulfur atom double bonded to two oxygens and single bonded to two O⁻.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "[O-]S(=O)(=O)[O-]",
+                  "atoms": [
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": -1
+                    },
+                    {
+                      "symbol": "S",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.444863728670917,
+                        34
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": -1
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
             },
             {
               "type": "table",
@@ -1027,7 +1241,7 @@
                 "Oxide",
                 "Acid",
                 "Anion",
-                "Shape of anion"
+                "Shape round P or S"
               ],
               "rows": [
                 [
@@ -1047,6 +1261,45 @@
                   "H₂SO₄",
                   "SO₄²⁻, sulfate(VI)",
                   "Tetrahedral"
+                ]
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "With excess sodium hydroxide",
+              "formula": "H₃PO₄ + 3NaOH → Na₃PO₄ + 3H₂O",
+              "arrows": [
+                {
+                  "point": "3NaOH",
+                  "label": "One for each O–H group"
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Telling SO₂ and SO₃ solutions apart"
+            },
+            {
+              "type": "paragraph",
+              "text": "At the same concentration, either test works."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Test",
+                "SO₂ in water",
+                "SO₃ in water"
+              ],
+              "rows": [
+                [
+                  "Universal indicator or pH meter",
+                  "Orange-red, pH 2 to 3",
+                  "Red, pH 0 to 1"
+                ],
+                [
+                  "Acidified barium chloride solution",
+                  "No change",
+                  "White precipitate"
                 ]
               ]
             },
@@ -1105,7 +1358,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course adds the chlorides, the oxidation numbers, and the hydroxides as acids and bases. The same ionic-to-covalent change explains them all."
+              "text": "Your course adds the chlorides, the oxidation numbers, and the hydroxides as acids and bases. The same ionic-to-covalent change explains the chlorides and hydroxides."
             },
             {
               "type": "subheading",
@@ -1132,7 +1385,7 @@
                 [
                   "Al",
                   "2Al + 3Cl₂ → 2AlCl₃",
-                  "Pale yellow-white solid, covalent"
+                  "White or pale yellow solid, covalent"
                 ],
                 [
                   "Si",
@@ -1142,8 +1395,23 @@
                 [
                   "P",
                   "P₄ + 10Cl₂ → 4PCl₅",
-                  "Pale yellow solid, covalent (in excess chlorine)"
+                  "White or pale yellow solid, covalent (in excess chlorine)"
                 ]
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🟢",
+                  "lead": "What you see:",
+                  "text": "the green colour of the chlorine disappears."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "Ionic or covalent:",
+                  "text": "chlorine is far more electronegative than Na and Mg, so their chlorides are **ionic**. From Al on the difference is smaller, so the chlorides are **covalent** and simple molecular."
+                }
               ]
             },
             {
@@ -1157,7 +1425,7 @@
                 "Na₂O, NaCl",
                 "MgO, MgCl₂",
                 "Al₂O₃, AlCl₃",
-                "SiCl₄",
+                "SiO₂, SiCl₄",
                 "P₄O₁₀, PCl₅",
                 "SO₂",
                 "SO₃"
@@ -1187,6 +1455,11 @@
                   "emoji": "🟡",
                   "lead": "Sulfur has six:",
                   "text": "it uses four of them in SO₂ and all six in SO₃."
+                },
+                {
+                  "emoji": "🧮",
+                  "lead": "O is −2 and Cl is −1:",
+                  "text": "they are the more electronegative atoms. A compound adds up to 0, so P is +3 in PCl₃."
                 }
               ]
             },
@@ -1198,33 +1471,33 @@
               "type": "table",
               "columns": [
                 "Chloride",
-                "With water",
+                "What you see",
                 "pH"
               ],
               "rows": [
                 [
                   "NaCl",
-                  "Dissolves. Ions are hydrated, no reaction",
+                  "Dissolves to a colourless solution",
                   "7"
                 ],
                 [
                   "MgCl₂",
-                  "Dissolves, very slight hydrolysis",
+                  "Dissolves to a colourless solution",
                   "6.5 to 7"
                 ],
                 [
                   "AlCl₃",
-                  "AlCl₃ + 6H₂O → [Al(H₂O)₆]³⁺ + 3Cl⁻, then the ion releases H⁺",
-                  "about 3"
+                  "Misty fumes, then a colourless solution",
+                  "2 to 3"
                 ],
                 [
                   "SiCl₄",
-                  "SiCl₄ + 2H₂O → SiO₂ + 4HCl: misty fumes, white solid",
+                  "Misty fumes and a white precipitate, SiO₂",
                   "1 to 2"
                 ],
                 [
                   "PCl₅",
-                  "PCl₅ + 4H₂O → H₃PO₄ + 5HCl: misty fumes",
+                  "Misty fumes, then a colourless solution",
                   "about 1"
                 ]
               ]
@@ -1235,59 +1508,101 @@
                 {
                   "emoji": "🧂",
                   "lead": "Ionic chlorides just dissolve:",
-                  "text": "NaCl and MgCl₂ give near-neutral solutions."
+                  "text": "water hydrates their ions. MgCl₂ also reacts with water (hydrolysis), but only very slightly."
                 },
                 {
                   "emoji": "💨",
                   "lead": "Covalent chlorides are hydrolysed:",
-                  "text": "water breaks their bonds, giving **HCl** as misty fumes and a strongly acidic solution."
-                },
-                {
-                  "emoji": "⚡",
-                  "lead": "Al³⁺ is small and highly charged:",
-                  "text": "in [Al(H₂O)₆]³⁺ it pulls electrons from the water molecules so strongly that one loses H⁺: [Al(H₂O)₆]³⁺ ⇌ [Al(H₂O)₅(OH)]²⁺ + H⁺."
+                  "text": "water breaks their bonds (**hydrolysis**), and the Cl leaves as **HCl**. Some escapes as misty (steamy) fumes. The rest dissolves as hydrochloric acid, so the pH is low."
                 }
               ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "SiCl₄ + 2H₂O → SiO₂ + 4HCl",
+                "PCl₅ + 4H₂O → H₃PO₄ + 5HCl"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "AlCl₃ is hydrolysed too, so it fumes. In plenty of water it gives ions. Small, highly charged Al³⁺ pulls electrons from the water molecules round it so strongly that one loses H⁺."
+            },
+            {
+              "type": "equation",
+              "label": "AlCl₃ in plenty of water",
+              "formula": "AlCl₃ + 6H₂O → [Al(H₂O)₆]³⁺ + 3Cl⁻"
+            },
+            {
+              "type": "equation",
+              "label": "Then the ion releases H⁺",
+              "formula": "[Al(H₂O)₆]³⁺ ⇌ [Al(H₂O)₅(OH)]²⁺ + H⁺"
             },
             {
               "type": "subheading",
               "text": "The hydroxides"
             },
             {
-              "type": "table",
-              "columns": [
-                "Hydroxide",
-                "Behaviour",
-                "Equation"
-              ],
-              "rows": [
-                [
-                  "NaOH",
-                  "Strong base",
-                  "NaOH + HCl → NaCl + H₂O"
-                ],
-                [
-                  "Mg(OH)₂",
-                  "Weak base",
-                  "Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O"
-                ],
-                [
-                  "Al(OH)₃",
-                  "Amphoteric: with acid",
-                  "Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O"
-                ],
-                [
-                  "Al(OH)₃",
-                  "Amphoteric: with base",
-                  "Al(OH)₃ + NaOH → NaAl(OH)₄"
-                ]
-              ]
+              "type": "paragraph",
+              "text": "NaOH and Mg(OH)₂ are ionic **bases**: their OH⁻ ions react with acids. NaOH is a strong base, while Mg(OH)₂ is only slightly soluble."
             },
             {
               "type": "list",
               "items": [
-                "NaOH and Mg(OH)₂ react only with acids: they are **bases**.",
-                "Al(OH)₃ reacts with acids and with sodium hydroxide, so it is **amphoteric**, like Al₂O₃."
+                "NaOH + HCl → NaCl + H₂O",
+                "Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Like Al₂O₃, Al(OH)₃ has some covalent character, so it is **amphoteric**. A few drops of sodium hydroxide make it from Al³⁺ (A). Acid (B) or excess sodium hydroxide (C) dissolves it."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Al(OH)₃ with NaOH (A, C) and acid (B)",
+                "alt": "A flow diagram. A: Al³⁺ in solution becomes Al(OH)₃, a white solid. B: the solid goes back to Al³⁺ in solution. C: the solid becomes Al(OH)₄⁻ in solution.",
+                "brief": {
+                  "kind": "flow-diagram",
+                  "rows": [
+                    [
+                      "Al³⁺ in solution"
+                    ],
+                    [
+                      "Al(OH)₃ white solid"
+                    ],
+                    [
+                      "Al(OH)₄⁻ in solution"
+                    ]
+                  ],
+                  "arrows": [
+                    {
+                      "from": "Al³⁺ in solution",
+                      "to": "Al(OH)₃ white solid",
+                      "letter": "A"
+                    },
+                    {
+                      "from": "Al(OH)₃ white solid",
+                      "to": "Al³⁺ in solution",
+                      "letter": "B"
+                    },
+                    {
+                      "from": "Al(OH)₃ white solid",
+                      "to": "Al(OH)₄⁻ in solution",
+                      "letter": "C"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "**A:** Al³⁺ + 3OH⁻ → Al(OH)₃",
+                "**B:** Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O",
+                "**C:** Al(OH)₃ + NaOH → NaAl(OH)₄",
+                "Mg(OH)₂ is white too, but excess sodium hydroxide doesn't dissolve it."
               ]
             },
             {
@@ -1300,22 +1615,22 @@
                 {
                   "emoji": "🧱",
                   "lead": "High melting point, conducts when molten:",
-                  "text": "**ionic**."
+                  "text": "giant ionic."
                 },
                 {
                   "emoji": "💎",
-                  "lead": "Very high melting point, never conducts:",
-                  "text": "**giant covalent**."
+                  "lead": "High melting point, never conducts:",
+                  "text": "giant covalent."
                 },
                 {
-                  "emoji": "🫧",
-                  "lead": "Low melting point, a liquid or gas:",
-                  "text": "**simple molecular**, with weak intermolecular forces."
+                  "emoji": "💧",
+                  "lead": "Low melting point, often a liquid or gas:",
+                  "text": "simple molecular, with weak intermolecular forces. Some dissolve in non-polar solvents."
                 },
                 {
                   "emoji": "💨",
                   "lead": "Fumes in water and gives a low pH:",
-                  "text": "**covalent**, because it is hydrolysed."
+                  "text": "covalent, because it is hydrolysed."
                 }
               ]
             },
@@ -1324,7 +1639,7 @@
               "q": "Silicon tetrachloride is added to water. What do you see?",
               "options": [
                 "It dissolves to a neutral solution",
-                "Misty fumes and a white solid",
+                "Misty fumes and a white precipitate",
                 "No change at all"
               ],
               "answer": 1,
@@ -1355,6 +1670,6 @@
       "d373bea0-4a30-4dde-bf30-282f9304b29a"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-25"
   }
 }
