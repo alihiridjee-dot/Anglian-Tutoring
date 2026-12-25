@@ -456,7 +456,7 @@ export function TlcFigure({ d }: { d: TlcDiagram }) {
               The {mix.name.toLowerCase()} made {COUNT[mix.spots.length] ?? mix.spots.length}{" "}
               {mix.spots.length === 1 ? "spot" : "spots"}.{" "}
               {reading.found.length
-                ? `${mix.spots.length === 1 ? "It sits" : "They sit"} level with ${and(reading.found)}, so the ${mix.name.toLowerCase()} ${reading.found.length > 1 ? `is a mixture of ${and(reading.found)}` : `is ${reading.found[0]}`}.`
+                ? `${mix.spots.length === 1 ? "It sits" : "They sit"} level with ${and(reading.found)}, so it ${reading.found.length > 1 ? `is a mixture of ${and(reading.found)}` : `is ${reading.found[0]}`}.`
                 : ""}
               {reading.absent.length ? ` It has no ${reading.absent.join(" or ")} in it.` : ""}
             </p>

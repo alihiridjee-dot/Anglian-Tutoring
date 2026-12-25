@@ -174,7 +174,7 @@ export function FlameView({ colour }: { colour: SceneColour }) {
       viewBox="0 0 200 215"
       className="mx-auto w-full max-w-[200px]"
       role="img"
-      aria-label={`A ${colour} flame`}
+      aria-label={`${/^[aeiou]/.test(colour) ? "An" : "A"} ${colour} flame`}
     >
       <g style={{ transformOrigin: "100px 150px" }}>
         <path
