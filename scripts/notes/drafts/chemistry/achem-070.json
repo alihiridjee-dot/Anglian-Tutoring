@@ -3,7 +3,7 @@
   "concept_id": "achem-070",
   "subject": "chemistry",
   "title": "Free-radical substitution",
-  "key_idea": "In UV light, chlorine or bromine swaps a halogen atom for a hydrogen in an alkane. Radicals carry the reaction as a chain: **initiation**, **propagation**, **termination**. It gives a mixture of products, so it is a poor way to make one compound.",
+  "key_idea": "In UV light, chlorine or bromine reacts with an alkane: a halogen atom replaces a hydrogen atom. Radicals carry the reaction as a chain: **initiation**, **propagation**, **termination**. It gives a mixture of products, so it is a poor way to make one compound.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alkanes ignore most reagents, but chlorine and bromine will react with them in ultraviolet light. A halogen atom takes the place of a hydrogen atom. The reaction runs as a chain, carried by **radicals**."
+          "text": "Alkanes ignore most reagents, but chlorine and bromine will react with them in ultraviolet light. A halogen atom takes the place of a hydrogen atom. The reaction runs as a chain, carried by **radicals**. This mechanism is called **free-radical substitution** (or radical substitution)."
         },
         {
           "type": "equation",
@@ -39,12 +39,12 @@
           "type": "definitions",
           "items": [
             {
-              "term": "Radical",
-              "meaning": "A species with an **unpaired electron**, shown by a dot: Cl•, •CH₃."
+              "term": "Radical (or free radical)",
+              "meaning": "A species with **one or more unpaired electrons**, shown by a dot: Cl•, •CH₃."
             },
             {
               "term": "Homolytic fission",
-              "meaning": "A covalent bond breaks and **each atom takes one electron**, making two radicals."
+              "meaning": "A covalent bond breaks and **each atom takes one electron** of the shared pair, making two radicals."
             },
             {
               "term": "Substitution",
@@ -62,7 +62,7 @@
             {
               "emoji": "☀️",
               "lead": "Condition:",
-              "text": "**ultraviolet (UV) light**, at room temperature. In the dark at room temperature, nothing happens."
+              "text": "**ultraviolet (UV) light**, at room temperature. Sunlight contains UV, so it works too. In the dark at room temperature, nothing happens."
             },
             {
               "emoji": "🟠",
@@ -73,13 +73,13 @@
         },
         {
           "type": "paragraph",
-          "text": "The mechanism has three stages: **initiation** makes radicals, **propagation** passes them on, and **termination** removes them."
+          "text": "The mechanism has three stages:"
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
-            "alt": "The three stages of free-radical substitution: initiation makes radicals in UV light, propagation passes the radical on in a chain, termination joins two radicals.",
+            "alt": "Initiation makes radicals in UV light, propagation passes the radical on in a chain, termination joins two radicals.",
             "stops": [
               {
                 "emoji": "💡",
@@ -94,7 +94,7 @@
               {
                 "emoji": "🛑",
                 "label": "Termination",
-                "word": "Two meet"
+                "word": "Remove them"
               }
             ]
           }
@@ -144,32 +144,59 @@
               "text": "to break the Cl–Cl bond."
             },
             {
-              "emoji": "✂️",
-              "lead": "The bond breaks homolytically:",
-              "text": "the two atoms are identical, so each takes one electron of the pair."
+              "emoji": "🔗",
+              "lead": "UV breaks only the Cl–Cl bond,",
+              "text": "because it is **much weaker** than a C–H or C–C bond."
             },
             {
-              "emoji": "🔗",
-              "lead": "Why Cl–Cl and not C–H?",
-              "text": "The Cl–Cl bond is **much weaker** than a C–H bond, so UV breaks it first."
+              "emoji": "✂️",
+              "lead": "It breaks homolytically:",
+              "text": "each Cl atom takes one electron of the shared pair, drawn below as a dot and a cross."
             }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Bromine works the same way: Br₂ → 2Br•."
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The shared pair in Cl₂",
+            "alt": "Dot-and-cross diagram of Cl₂: one dot and one cross are shared, and each atom has six more outer electrons.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "ClCl",
+              "atoms": [
+                "Cl",
+                "Cl"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            }
+          }
+        },
+        {
+          "type": "equation",
+          "label": "Bromine works the same way",
+          "formula": "Br₂ → 2Br•"
         },
         {
           "type": "tip",
-          "text": "Put a dot on every radical, in every step. Half curly arrows are not needed in this mechanism: write the steps as equations."
+          "text": "Put a dot on every radical, in every step. Half curly arrows are not needed: write the steps as equations."
         },
         {
           "type": "quick-check",
-          "q": "What breaks in the initiation step?",
+          "q": "Propane reacts with chlorine. Which bond breaks in initiation?",
           "options": [
-            "A C–H bond",
-            "The halogen–halogen bond",
-            "A C–C bond"
+            "C–H",
+            "Cl–Cl",
+            "C–C"
           ],
           "answer": 1,
           "right": "Right. It is the weakest bond present, and UV splits it into two radicals.",
@@ -205,7 +232,59 @@
         },
         {
           "type": "paragraph",
-          "text": "Add the two steps and cancel what appears on both sides. You get the overall equation, CH₄ + Cl₂ → CH₃Cl + HCl. The Cl• is used and remade, so one radical can drive thousands of cycles."
+          "text": "So one radical can drive thousands of these cycles:"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The propagation cycle",
+            "alt": "A loop: Cl• takes an H from CH₄, forming HCl and •CH₃; •CH₃ takes a Cl from Cl₂, forming CH₃Cl and Cl•, which starts again.",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [
+                [
+                  "Cl• takes an H from CH₄",
+                  "HCl forms, leaving •CH₃"
+                ],
+                [
+                  "CH₃Cl forms, leaving Cl•",
+                  "•CH₃ takes a Cl from Cl₂"
+                ]
+              ],
+              "arrows": [
+                {
+                  "from": "Cl• takes an H from CH₄",
+                  "to": "HCl forms, leaving •CH₃",
+                  "letter": ""
+                },
+                {
+                  "from": "HCl forms, leaving •CH₃",
+                  "to": "•CH₃ takes a Cl from Cl₂",
+                  "letter": ""
+                },
+                {
+                  "from": "•CH₃ takes a Cl from Cl₂",
+                  "to": "CH₃Cl forms, leaving Cl•",
+                  "letter": ""
+                },
+                {
+                  "from": "CH₃Cl forms, leaving Cl•",
+                  "to": "Cl• takes an H from CH₄",
+                  "letter": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Add the two steps and cancel what appears on both sides:"
+        },
+        {
+          "type": "equation",
+          "label": "Overall equation",
+          "formula": "CH₄ + Cl₂ → CH₃Cl + HCl"
         },
         {
           "type": "subheading",
@@ -216,7 +295,7 @@
           "items": [
             "**One radical in, one radical out.**",
             "Atoms balance on both sides.",
-            "The H always leaves as **HCl** (or HBr). It never leaves as a lone H•."
+            "The H always leaves as **HCl** (or HBr). It never leaves as a lone H•, so **H₂** is never made."
           ]
         },
         {
@@ -224,15 +303,15 @@
           "items": [
             {
               "wrong": "Cl• + CH₄ → CH₃Cl + H•",
-              "right": "The H leaves with the Cl: Cl• + CH₄ → HCl + •CH₃"
+              "right": "Cl• + CH₄ → HCl + •CH₃"
             },
             {
               "wrong": "•CH₃ + Cl₂ → CH₃Cl₂",
               "right": "Only one Cl joins; the other leaves as Cl•"
             },
             {
-              "wrong": "Missing dots",
-              "right": "Dot every radical: Cl•, •CH₃"
+              "wrong": "Calling •CH₃ + Cl• → CH₃Cl propagation",
+              "right": "No radical comes out, so it is termination"
             }
           ]
         },
@@ -284,7 +363,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The ethane step shows a product with more carbons than the alkane you started with. That is a clue to a termination step."
+          "text": "Ethane has more carbons than the alkane you started with. That is a clue to a termination step."
         },
         {
           "type": "diagram",
@@ -323,7 +402,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Radical substitution is a poor way to make one pure compound. It gives a mixture, for three reasons."
+          "text": "Radical substitution is a poor way to make one pure compound. It gives a mixture, for three reasons, and you must separate the product you want."
         },
         {
           "type": "subheading",
@@ -331,7 +410,18 @@
         },
         {
           "type": "paragraph",
-          "text": "The product still has C–H bonds, so Cl• can attack it too. More and more H atoms are replaced."
+          "text": "The product still has C–H bonds, so Cl• can attack it too. The propagation steps run again, replacing more and more H atoms."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Cl• + CH₃Cl → HCl + •CH₂Cl",
+            "•CH₂Cl + Cl₂ → CH₂Cl₂ + Cl•"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Overall, one H at a time:"
         },
         {
           "type": "worked",
@@ -347,7 +437,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Cl• can take any H. In propane, taking an H from an end carbon gives the radical CH₃CH₂CH₂•, and so 1-chloropropane. Taking one from the middle carbon gives CH₃C•HCH₃, and so 2-chloropropane."
+          "text": "Cl• can take any H, and the dot goes on the carbon that lost it. Propane can form two different radicals, so it has two products with one Cl."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "H atom taken",
+            "Radical",
+            "Product"
+          ],
+          "rows": [
+            [
+              "From an end carbon",
+              "CH₃CH₂CH₂•",
+              "1-chloropropane"
+            ],
+            [
+              "From the middle carbon",
+              "CH₃C•HCH₃",
+              "2-chloropropane"
+            ]
+          ]
         },
         {
           "type": "diagram",
@@ -564,12 +674,27 @@
           }
         },
         {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔢",
+              "lead": "Count the kinds of H",
+              "text": "to count the products with one Cl (monochlorinated). H atoms in matching places, such as CH₃ groups on the same carbon, are **equivalent**: they give the same product."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Pentane has three kinds",
+              "text": "(on the end carbons, the next two and the middle one), so it gives three products with one Cl."
+            }
+          ]
+        },
+        {
           "type": "subheading",
           "text": "3. Different termination products"
         },
         {
           "type": "paragraph",
-          "text": "Any two radicals can join. Two propyl radicals give C₆H₁₄, an alkane nobody wanted."
+          "text": "Any two radicals can join. Two propyl radicals give C₆H₁₄, an alkane nobody wanted. With methane, two •CH₂Cl can give CH₂ClCH₂Cl."
         },
         {
           "type": "subheading",
@@ -586,7 +711,7 @@
             {
               "emoji": "🌊",
               "lead": "Excess halogen:",
-              "text": "substitution keeps going until **every H** is replaced."
+              "text": "substitution keeps going until **every H** is replaced. Each H uses one Cl₂ and makes one HCl."
             }
           ]
         },
@@ -617,7 +742,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The other reaction alkanes have is combustion. The products depend on the oxygen supply."
+          "text": "Alkanes burn too: this is **combustion**. The products depend on the oxygen supply."
         },
         {
           "type": "rows",
@@ -630,22 +755,20 @@
             {
               "emoji": "🟠",
               "lead": "Incomplete combustion,",
-              "text": "in limited oxygen: **CO** and **carbon** (soot) as well as H₂O, less CO₂, and some unburned fuel."
+              "text": "in limited oxygen: H₂O with **CO** (toxic), **carbon** (soot) or both. There is less CO₂, or none, and some hydrocarbon may stay unburned."
             }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "Butane, C₄H₁₀, makes 4CO₂ and 5H₂O.",
-            "Oxygen atoms: 4 × 2 + 5 = 13, so 6½O₂.",
-            "Complete: C₄H₁₀ + 6½O₂ → 4CO₂ + 5H₂O",
-            "Making CO: 4 + 5 = 9 oxygen atoms. C₄H₁₀ + 4½O₂ → 4CO + 5H₂O"
+            "Alkanes without rings are CₙH₂ₙ₊₂, so butane (n = 4) is C₄H₁₀.",
+            "4 C atoms make 4CO₂, and 10 H atoms make 5H₂O.",
+            "Complete: 4 × 2 + 5 = 13 oxygen atoms, so 6½O₂.",
+            "C₄H₁₀ + 6½O₂ → 4CO₂ + 5H₂O",
+            "Making CO: 4 + 5 = 9 oxygen atoms, so 4½O₂.",
+            "C₄H₁₀ + 4½O₂ → 4CO + 5H₂O"
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Carbon monoxide is toxic: it binds to haemoglobin, so the blood carries less oxygen. Soot causes breathing problems."
         },
         {
           "type": "quick-check",
@@ -727,7 +850,7 @@
           "Compound A is **C₆Br₁₄**.",
           "C₆H₁₄ + **14Br₂** → C₆Br₁₄ + **14HBr**"
         ],
-        "tip": "Each substitution swaps one H for one Br and releases one HBr. Count that way and the equation balances itself."
+        "tip": "Write molecular formulae, as asked. A balanced equation that uses structures scores only one mark."
       }
     },
     "edexcel_alevel": {
@@ -745,11 +868,73 @@
           "So you get a mixture, and the product you want must be separated from it."
         ],
         "answer_points": [
-          "You **can't control** how many Cl atoms substitute, or which carbon they go on, so a **mixture** of products forms (such as chloroethane or 1,1-dichloroethane).",
+          "You **can't control** how many Cl atoms substitute, or which carbon they go on, so a **mixture** of products forms (such as CH₃CH₂Cl or CH₃CHCl₂).",
           "The 1,2-dichloroethane would have to be **separated** from the other products."
         ],
-        "tip": "Low yield, waste, the chain reaction and the danger of UV all earn nothing here."
-      }
+        "tip": "Further substitution and different positions share one mark here. Low yield, waste, the chain reaction and the danger of UV earn nothing."
+      },
+      "extra": [
+        {
+          "heading": "Which product forms most",
+          "stop": {
+            "emoji": "🏆",
+            "word": "The more stable radical"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Propane has two products with one Cl. More 2-chloropropane forms, because its radical is more stable."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Radical",
+                "Kind",
+                "Alkyl groups on C•",
+                "Product"
+              ],
+              "rows": [
+                [
+                  "CH₃CH₂CH₂•",
+                  "Primary",
+                  "One",
+                  "1-chloropropane"
+                ],
+                [
+                  "CH₃C•HCH₃",
+                  "Secondary",
+                  "Two",
+                  "2-chloropropane"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "Alkyl groups, such as CH₃, release electrons towards the C•, making the radical more stable.",
+                "The **secondary** radical has two of them, so it is **more stable** than the primary one.",
+                "The more stable radical forms more easily, so more of its product is made."
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "The order of stability is the same as for carbocations, but write about **radicals**. The products' stability earns nothing."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which of these radicals is the most stable?",
+              "options": [
+                "CH₃CH₂CH₂CH₂•",
+                "CH₃CH₂C•HCH₃",
+                "(CH₃)₃C•"
+              ],
+              "answer": 2,
+              "right": "Right. It is tertiary: three alkyl groups release electrons towards its C•.",
+              "wrong": "Not quite. Count the alkyl groups on the carbon with the dot."
+            }
+          ]
+        }
+      ]
     },
     "aqa_alevel": {
       "spec_codes": [
@@ -769,7 +954,7 @@
           "Cl• + CH₃CH₂CH₂CH₃ → **CH₃CH₂C•HCH₃ + HCl**",
           "CH₃CH₂C•HCH₃ + Cl₂ → **CH₃CH₂CHClCH₃ + Cl•**"
         ],
-        "tip": "The radical must be on carbon 2. A wrong radical loses the first mark, though the second step can still score."
+        "tip": "The radical must be on carbon 2. A wrong or unclear radical (C₄H₉•) loses the first mark, though the second step can still score."
       }
     },
     "cambridge_alevel": {
@@ -828,13 +1013,62 @@
                 },
                 {
                   "lead": "Termination",
-                  "text": "C₂H₅• + Cl• → C₂H₅Cl, or 2Cl• → Cl₂, or 2C₂H₅• → C₄H₁₀"
+                  "text": "C₂H₅• + Cl• → C₂H₅Cl, or 2Cl• → Cl₂, or 2C₂H₅• → C₄H₁₀ (butane)"
                 }
               ]
             },
             {
+              "type": "subheading",
+              "text": "Counting the products"
+            },
+            {
               "type": "paragraph",
-              "text": "With bromine, swap every Cl for Br: the product is bromoethane, C₂H₅Br."
+              "text": "With excess chlorine, a product can hold one to six Cl atoms. Two, three or four can be shared between the carbons in two ways, so there are **nine** products with two carbon atoms."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Cl atoms",
+                "Products"
+              ],
+              "rows": [
+                [
+                  "1 Cl",
+                  "CH₃CH₂Cl"
+                ],
+                [
+                  "2 Cl",
+                  "CH₃CHCl₂, CH₂ClCH₂Cl"
+                ],
+                [
+                  "3 Cl",
+                  "CH₃CCl₃, CH₂ClCHCl₂"
+                ],
+                [
+                  "4 Cl",
+                  "CH₂ClCCl₃, CHCl₂CHCl₂"
+                ],
+                [
+                  "5 Cl",
+                  "CHCl₂CCl₃"
+                ],
+                [
+                  "6 Cl",
+                  "CCl₃CCl₃"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "If optical isomers count too, a product with one chiral centre, such as CH₃CHClCH₂CH₃ from butane, counts as two."
+            },
+            {
+              "type": "subheading",
+              "text": "With bromine"
+            },
+            {
+              "type": "paragraph",
+              "text": "Swap Cl for Br in each step to make bromoethane, C₂H₅Br."
             },
             {
               "type": "quick-check",
@@ -858,7 +1092,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "b2b67c28-44bb-48f5-982b-2cdb36edefd8",
       "af401b07-3040-4ae5-a488-697a0373bdc2",
