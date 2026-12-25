@@ -6,9 +6,9 @@ Things the runner saw that no note's audit file says. Fold them into
 ## Where the first run stopped (25 December 2026)
 
 - It stopped when the session that set it up passed on that Ali wants the branch
-  merged and the A-level notes left done in a new session. 432 of the 626 notes are signed.
-  No note was put back, and none is half done. `next` gives the 194 left: chemistry from
-  achem-076, then biology, then physics. 46 more are on hold (`HOLD`).
+  merged and the A-level notes left done in a new session. 433 of the 626 notes are signed.
+  No note was put back, and none is half done. `next` gives the 193 left: chemistry from
+  achem-077, then biology, then physics. 46 more are on hold (`HOLD`).
 - **A question Ali has not answered.** Up to batch 45, one helper wrote eight notes and
   another checked them. On 25 December Ali asked for a new helper for every note. Four
   notes done in batches were then picked at random and checked again singly: chem-054,
@@ -17,7 +17,17 @@ Things the runner saw that no note's audit file says. Fold them into
   All are corrected. The other 350 notes done in batches may well have as many each.
   Ali has been asked whether to check them again one by one. `SECOND_CHECK.md` holds the
   instructions, and it takes about 18 minutes a note.
-- **bio-090**: the one line in `redo/biology/bio-090.md` was put right on 25 December.
+- **The merge with main was tried** in a scratch copy on 25 December. There was no
+  conflict, and every test, the type check and the linter pass. Main stacks a fraction
+  made only of concentrations, top over bottom, as exam papers print it. That changes
+  ten chemistry notes, and their formula boxes were looked at on a phone and a computer.
+  They read better. In achem-034 an arrow pointed at the "/", which is then not drawn, so
+  that box was put right. The live site has this fault now, in the old text of achem-034
+  and achem-043. Loading the new notes puts it right.
+  Until the new notes are loaded, the site draws the old text with the new page code. That
+  was tried too: all 672 notes with their old text pass the validator, but for ibio-002,
+  which fails on main as well. 60 of them, picked at random, were opened at 390 px, and
+  nothing ran off the page or was cut.
 - **Length.** The 18 notes from achem-050 to achem-074 each grew by about a fifth, which
   is all `gate.ts` allows and about 400 more words for a student to read. The helpers had
   been told to add every missing marking point and not to keep the note short. `WRITER.md`
@@ -258,9 +268,9 @@ have the same pass, with a writer and a checker each. Signed notes don't come up
 so it needs a list of its own: the 56 are the notes whose audit file was added
 before 22 December.
 
-## Missing pictures by group, after 432 notes
+## Missing pictures by group, after 433 notes
 
-652 pictures in 334 notes. A note can ask for several.
+653 pictures in 334 notes. A note can ask for several.
 
 - Lab set-ups: 141 in 109 notes
 - Leaves, stems, roots and whole plants: 53 in 29 notes
@@ -283,8 +293,8 @@ before 22 December.
 - Bonds breaking, radicals and ions as dot-and-cross diagrams: 10 in 7 notes
 - Reaction mechanisms with curly arrows: 9 in 6 notes
 - The Periodic Table, the pH scale and other plain diagrams: 9 in 8 notes
+- Not grouped yet: 9 in 8 notes
 - Animals, people and other drawings: 8 in 8 notes
-- Not grouped yet: 8 in 7 notes
 - Electron clouds and catalyst surfaces: 7 in 7 notes
 - A molecule with a part numbered, ringed or marked: 6 in 5 notes
 - Energy ladders and cycles with values: 6 in 6 notes

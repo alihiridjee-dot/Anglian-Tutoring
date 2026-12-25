@@ -40,6 +40,9 @@ missed the lesson could learn the topic from this note alone.
     `in`, a stretch of the formula round them that appears once: the small 2 in
     water is `{ "point": "₂", "in": "2H₂O" }`. The validator says when a point
     is missing or ambiguous.
+  - Don't point at the `/` or `÷` in a fraction of concentrations, such as
+    `[C]² / ([A][B])`, or at the brackets round its bottom. The page stacks that
+    fraction, so they are not drawn.
   - Physics and maths equations: one arrow per symbol, its quantity and unit
     ("Speed (m/s)"). That replaces the `where` list.
   - Chemistry: arrows on the parts students mix up: balancing number vs the
