@@ -122,7 +122,11 @@ ones to ask for first. (Add to this list from the A-level notes.)
 - Particles with a + or a − in them, or with arrows for how fast they move, or in
   a smaller box: chem-014, chem-019, chem-070, phys-031.
 - An energy profile with numbers up the side, or with two flat lines and no
-  curve: chem-061 (twice).
+  curve: chem-061 (twice), achem-018. With one head on its ΔH arrow, pointing at
+  the products, as A-level papers mark it: achem-018. (The quizzes' arrows have
+  two heads and a letter, as papers print them, so that stays for them.)
+- A curve with the area beyond a line shaded, for the molecules with more than
+  the activation energy: achem-027 (three times), achem-028.
 - A Sankey diagram with two stages: phys-006.
 - Forces drawn into a box, not only out of it, or two in one direction: phys-047,
   phys-051, phys-056.
