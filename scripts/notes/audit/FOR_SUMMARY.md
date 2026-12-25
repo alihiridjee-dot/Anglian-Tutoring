@@ -3,6 +3,50 @@
 Things the runner saw that no note's audit file says. Fold them into
 `SUMMARY.md` at the end.
 
+## Where the first run stopped (25 December 2026)
+
+- It stopped when the session that set it up passed on that Ali wants the branch
+  merged and the A-level notes left done in a new session. 432 of the 626 notes are signed.
+  No note was put back, and none is half done. `next` gives the 194 left: chemistry from
+  achem-076, then biology, then physics. 46 more are on hold (`HOLD`).
+- **A question Ali has not answered.** Up to batch 45, one helper wrote eight notes and
+  another checked them. On 25 December Ali asked for a new helper for every note. Four
+  notes done in batches were then picked at random and checked again singly: chem-054,
+  phys-088, achem-013 and bio-091. They had 30 faults between them: 3 were wrong
+  science, 13 were a marking point that no stop taught, and 14 were wording or layout.
+  All are corrected. The other 350 notes done in batches may well have as many each.
+  Ali has been asked whether to check them again one by one. `SECOND_CHECK.md` holds the
+  instructions, and it takes about 18 minutes a note.
+- **bio-090** needs one line put right whatever the answer: `redo/biology/bio-090.md`.
+- **Length.** The 18 notes from achem-050 to achem-074 each grew by about a fifth, which
+  is all `gate.ts` allows and about 400 more words for a student to read. The helpers had
+  been told to add every missing marking point and not to keep the note short. `WRITER.md`
+  and `CHECKER.md` now ask for a tenth, as the notes done in batches had.
+
+## Waiting for the next page pass (due at 450 notes)
+
+- `fixes/short-equality.patch`: a short equality such as F = ma stays on one line. Its
+  tests pass. At 390 px, 124 lines on 78 pages ended at the equals sign before and none
+  after. Nothing ran out of the page at 320 px. The same look at 390 px was cut short,
+  so do that before it goes in. It is the notes' own code, so it needs no yes.
+- Icons that older phones draw as an empty box: 750 of them, in 379 notes. They came
+  with Emoji 13, 14 and 15, so a phone last updated before late 2020 has none of them.
+  The commonest are 🫧 138, 🪨 82, 🫁 62, 🟰 62, 🪞 36, 🪢 33, 🪜 29, 🫀 27, 🫙 26 and 🫗 26.
+  One fix on the page would do: where a note's icon is drawn, a phone that can't draw it
+  gets an older icon from a short list. The helpers have been told to leave them alone.
+- Lines that still end in a bad place on a phone: after the number in a name ("2,3-" then
+  "dibromobutane"), between "pH" or "Group" and its number, after the dash in C–OH, and
+  inside a range such as 60–70. An ending standing alone can lose its hyphen
+  (achem-040, 050, 066, 071, 073, 074 and 076).
+- The box round an equation in a question or on a card breaks wherever its line is full,
+  so an equation can end a line at a plus sign (achem-056, achem-075).
+- The label over an equation prints in capitals. Cl• comes out as CL•, and NO reads as
+  the word "no". In the same typeface a lone O looks like a zero. The notes that had
+  these are reworded, so this is only to stop new ones (achem-056, 057, 059, 075).
+- Every other `[site]` line that has no "(Fixed", "(Left" or "(Not fixed" after it.
+
+## Other things
+
 - **ibio-002** (on hold, so not touched): its bar chart "Daily energy needs" is
   never shown. A bar chart's labels can be at most 14 characters, and three of
   its five are longer ("woman, desk job", "woman, pregnant", "woman, very
@@ -31,7 +75,8 @@ Things the runner saw that no note's audit file says. Fold them into
 
 Each is a small change to code that quizzes and marking use too, so it is not
 made. Each is tested, alone and with the others, and the full test run passes.
-`git apply scripts/notes/audit/fixes/<name>.patch` puts one in.
+`git apply scripts/notes/audit/fixes/<name>.patch` puts one in. All five still applied
+on 25 December. (`short-equality.patch` is not one of these: see the page pass above.)
 
 - **`table-first-column.patch`**: on a phone, a table whose first column holds
   numbers shows each row's first number with no name: a bare "5", now "pH: 5".
@@ -208,7 +253,113 @@ They were read under the older brief, which didn't add pictures or list the ones
 missing. The figures pass of 8 December had given eight of them a picture
 (achem-003, achem-007, aphys-004, aphys-041, chem-002, chem-076, phys-002,
 phys-076). 133 of their 381 stops have a picture (35%), about where the GCSE
-notes stood before the re-read (33%). They are live. About seven batches would
-give them the same pass, if Ali wants it. Signed notes don't come up in `next`,
+notes stood before the re-read (33%). They are live. Ali may want them to
+have the same pass, with a writer and a checker each. Signed notes don't come up in `next`,
 so it needs a list of its own: the 56 are the notes whose audit file was added
 before 22 December.
+
+## Missing pictures by group, after 432 notes
+
+652 pictures in 334 notes. A note can ask for several.
+
+- Lab set-ups: 141 in 109 notes
+- Leaves, stems, roots and whole plants: 53 in 29 notes
+- Organs and tissues, cut open or in the body: 45 in 29 notes
+- Viruses, bacteria, blood cells and other cells: 40 in 34 notes
+- Molecules, lattices and polymer chains: 39 in 29 notes
+- Circuit diagrams: 34 in 19 notes
+- Waves, light and sound: 33 in 20 notes
+- Magnets, motors and static electricity: 31 in 16 notes
+- Forces and motion: 31 in 22 notes
+- Space: 19 in 10 notes
+- Atoms, nuclei and radiation: 18 in 10 notes
+- Electrolysis and electric cells: 16 in 13 notes
+- Molecules in 3-D or side by side: 15 in 12 notes
+- Maps, landscapes and rocks: 15 in 14 notes
+- DNA, chromosomes and how a protein is made: 14 in 11 notes
+- A graph or chart that needs real figures looked up: 13 in 11 notes
+- Enzymes, antibodies and food molecules: 11 in 8 notes
+- A graph or energy diagram with one thing added: 11 in 10 notes
+- Bonds breaking, radicals and ions as dot-and-cross diagrams: 10 in 7 notes
+- Reaction mechanisms with curly arrows: 9 in 6 notes
+- The Periodic Table, the pH scale and other plain diagrams: 9 in 8 notes
+- Animals, people and other drawings: 8 in 8 notes
+- Not grouped yet: 8 in 7 notes
+- Electron clouds and catalyst surfaces: 7 in 7 notes
+- A molecule with a part numbered, ringed or marked: 6 in 5 notes
+- Energy ladders and cycles with values: 6 in 6 notes
+- Moving particles: 6 in 5 notes
+- Cubes and wires cut up: 4 in 4 notes
+
+## What changed on the notes' page
+
+Each was a commit of its own, tested, and looked at before and after.
+
+- An arrow's highlight covers all of what it points at
+- A value and its unit stay on one line
+- A formula box always has its equals sign
+- The chromatogram's button suits paper as well as a plate
+- The gas syringe reads as the box under it does
+- A long key word is never cut in two
+- No line's name sits across a graph's axis
+- A graph's words can be read on a phone
+- An arrow never runs over another label's words
+- The flame test's wire has its loop, at the hottest part
+- The wave's words are never cut off
+- The drawn scenes' words are larger on a phone
+- A long formula breaks at its equals sign or its arrow
+- A cell diagram breaks at its salt bridge
+- A metal from a molten salt is drawn as drops
+- The ring round a stop keeps off its heading on a phone
+- A line graph's bottom axis is named in the picture
+- A line graph opened full size keeps its key
+- Ordering cards leave room for long words on a phone
+- The sex inheritance square writes XY, not YX
+- A fraction and its "× 100" stay together on a phone
+- The stopping distance road can be read on a phone
+- A small drawing no longer sits in a mostly empty box
+- The points on a graph's second line take that line's colour
+- A nuclear symbol never splits across two lines
+- A formula, a symbol or a unit in a heading keeps its own case
+- J/kg °C and carbon-14 stay on one line
+- Kg m/s, S-waves and β-glucose stay on one line
+- An icon the colour of its badge has a light edge
+- Particles touch in the slider's solid and liquid
+- A negative number has a minus sign, not a hyphen
+- A practice that asks for decimal places shows all of them
+- A slider's bar sits with the result it measures
+- Big numbers are written as exam papers write them
+- A right answer typed with its unit is right
+- The line under a wrong answer says it properly
+- A checked row says right or wrong without its colour
+- A self-test clue doesn't print its own answer
+- A small letter typed with _ or ^ is drawn small
+- Every small letter is in the page's own typeface
+- An energy change's letters are low, and the standard sign is one sign
+- A label typed at full size is drawn low: Ka, pKw, Kc, Rf, Vmax, t½
+- A particle's two numbers are stacked, as a nuclide's are
+- The chromatogram's own sum prints Rf with its small f
+- A sub-heading that wraps keeps its two lines together
+- Pi, inorganic phosphate, is drawn with a low i
+- A long formula stays on a very narrow screen
+- The names under a crowded chromatography plate can be read
+- A line no longer ends between "sin" and its angle
+- The key under a catalyst's energy profile no longer runs together
+- An x after a digit is no longer drawn as a multiply sign
+- Ksp, Kpc and Kstab are set with small letters, as Kc is
+- An equation's title no longer leaves one word on its second line
+- The activity buttons have round corners like the rest
+- Small controls are easy to tap on a phone
+- The substrate's name stands clear of its shape
+- An ion's name in the tap-a-part activity is set like the rest
+- A step's name is a heading at the right level
+- A peak's name stands clear of its area
+- The names under a row of test tubes can be read on a phone
+- The electrolysis cell is as wide as the other drawings on a computer
+- Biology's sliders have a light bar, like the other subjects'
+- "1 half-life" and "1 minute", not "1 half-lives" and "1 minutes"
+- A line never ends inside a bond, C–H, or a group, –OH
+- "an orange-red flame", and a plate's result says its name once
+- The lines under an equation stand under it
+- A value stays on one line in titles, and after an = when it is bold
+- A slider's result has its unit at the size of its number

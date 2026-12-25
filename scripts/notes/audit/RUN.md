@@ -1,7 +1,6 @@
 # Running the re-read
 
-How one session works through every note left, eight at a time, with nobody
-watching. Read this file again whenever you are unsure what to do next, and
+How one session works through every note left, with nobody watching. Read this file again whenever you are unsure what to do next, and
 after your context has been summarised.
 
 **You are the runner.** You never read a note or a pack yourself: helpers do, and
@@ -34,30 +33,34 @@ work.
    unchanged, with the Supabase connector (`execute_sql`, project
    `peohauhwquuvghrpmotf`). The answer is large and is saved to a file. Don't
    read it: `bun scripts/notes/audit/pack.ts save <that file> <ids>`.
-   Skip this for ids whose `<id>.road.json` is already in `scripts/notes/.sources/`:
-   all 562 left were fetched on 23 Dec 2026. If a new machine has lost them, ask
-   for many batches in one query (134 ids work), as each may wait for approval.
-   Then take the eight ids one at a time, steps 3 to 6 for each.
-3. **The writer.** One new general-purpose helper for this one note, in the
-   foreground, at max effort: "Read scripts/notes/audit/REREAD_BRIEF.md and
-   AUDIT_BRIEF.md, and what they tell you to read. You are the writer for
-   <subject> note <id>. Finish it. Do not ask anything." Skip an id `next` marks
-   as awaiting its check.
-4. **The checker.** Another new helper for the same note: "… You are the checker
-   for <subject> note <id>. You did not write it. Finish and sign it." Never give
-   it the writer's report.
+   Skip this for ids whose `<id>.road.json` is already in `scripts/notes/.sources/`.
+   The packs stay out of the repository, so a new machine starts with none: ask for
+   all the ids left in one or two queries (134 at once work), as each query may wait
+   for an approval. Then steps 3 to 6 for each id. Two notes can go side by side,
+   and four have worked.
+3. **The writer.** One new general-purpose helper for this one note, at max
+   effort: "Read scripts/notes/audit/WRITER.md and do what it says, with the briefs
+   it names. You are the writer for <subject> note <id>. Finish it. Do not ask
+   anything. Other helpers are at work on other notes: leave their files alone."
+   Skip an id `next` marks as awaiting its check. A helper can't start helpers, so
+   the runner starts every one. A writer takes about 28 minutes.
+4. **The checker.** Another new helper for the same note: the same words with
+   CHECKER.md, and "You are the checker for <subject> note <id>. You did not write
+   it. Finish and sign it." Never give it the writer's report. About 17 minutes.
 5. `bun run scripts/notes/validate.ts <subject> --ids <id>`,
    `bun scripts/notes/audit/gate.ts --signed --ids <id>` and
    `bun test src/lib/notes src/lib/figures`. If one fails, a new helper gets the
    message and that id, once. If it still fails, restore the note and write why
    under `## Check` in its audit file.
-6. `bun scripts/notes/audit/audit-note.ts progress --write`,
-   `bun scripts/notes/audit/look.ts --clear`, then commit `scripts/notes` as
-   "Re-read: <id>, signed, <m> pictures added" and push.
-7. When the eight are done, go straight back to 1, in the same turn.
+6. `bun scripts/notes/audit/audit-note.ts progress --write`, then commit only this
+   note's draft, its audit file and `PROGRESS.md`, since another note may be half
+   done, as "Re-read: <id>, signed, <m> pictures added", and push. Run
+   `bun scripts/notes/audit/look.ts --clear` only when no helper is at work.
+7. When they are done, go straight back to 1.
 
-Every tenth batch, and not in between, a new helper gathers the `[site]` lines
-written since the last time. It fixes the small, certain ones in the notes' own
+Every 80 notes, and not in between, a new helper gathers the `[site]` lines written
+since the last time (the next pass is due at 450 notes, and `FOR_SUMMARY.md` lists
+what is waiting for it). It fixes the small, certain ones in the notes' own
 code (`src/components/notes`, `src/styles.css`), keeping to `AGENTS.md`: the
 smallest edit, from the kit. It looks at the note before and after, and runs
 `bunx tsc -p tsconfig.json --noEmit`, `bunx eslint src/components/notes` and
