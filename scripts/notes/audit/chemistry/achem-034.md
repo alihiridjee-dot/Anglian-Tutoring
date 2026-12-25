@@ -29,5 +29,6 @@ Addresses are the note's as it now stands. Every sum, every set of units and bot
 - s3.b10 passes the five questions, seen on a phone and a desktop. At every time N₂O₄ has fallen by half of what NO₂ has risen, and both lines go flat at the table's values.
 - The [site] line is right: tried in the browser, 2x is drawn as 2×, and the setting it names puts that right. With y the sums read properly.
 - The other changes confirmed. Every sum and set of units was worked again, and the new `edexcel_alevel` stop reasons the way its scheme does: the expression against Kc, what must fall and rise, then the direction.
+- s1.b1 (2026-12-25, after signing): altered. The arrow at the "/" is out. The site is about to stack this fraction, which leaves no "/" to point at, and all three labels then sat above the formula, where on a phone their arrows ran through each other's words. What it said, products on top and reactants below, is in the line just above the box, so nothing goes in its place. The concentration arrow now points at [A] and not [C], so one label sits above the formula and one below, and both are still true. Seen on a phone and a desktop, as the page draws it now and stacked: no arrow crosses a word and nothing runs off the box. Nothing else in the note moved.
 
-Signed 2026-12-25 (2159def890).
+Signed 2026-12-25 (e55bbf31de).
