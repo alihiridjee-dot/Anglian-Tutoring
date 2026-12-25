@@ -17,10 +17,11 @@ work.
 
 ## Start, and after every wake-up
 
-0. Be on the run's own branch, `claude/notes-reread`. A new machine may start on
-   another one: `git fetch origin claude/notes-reread`, and if it exists, check it
-   out, so finished batches are not done twice. If the commit in `BASE` is
-   missing, `git fetch --deepen=300 origin claude/notes-reread`.
+0. Be on the run's own branch, `claude/notes-alevel` (GCSE and IGCSE were done on
+   `claude/notes-reread` and are in `main`). `git fetch origin claude/notes-alevel`:
+   if it exists, check it out, so finished notes are not done twice. If not, make it
+   from `origin/main` and push it. If the commit in `BASE` is missing,
+   `git fetch --deepen=500 origin main`.
 1. `git status`. If a batch was cut off, leave its files as they are: `next` puts
    notes that are written and not yet checked first. If a draft changed and has
    no audit file, put it back with `audit-note.ts restore <id>`.
@@ -34,9 +35,10 @@ work.
    unchanged, with the Supabase connector (`execute_sql`, project
    `peohauhwquuvghrpmotf`). The answer is large and is saved to a file. Don't
    read it: `bun scripts/notes/audit/pack.ts save <that file> <ids>`.
-   Skip this for ids whose `<id>.road.json` is already in `scripts/notes/.sources/`:
-   all 562 left were fetched on 23 Dec 2026. If a new machine has lost them, ask
-   for many batches in one query (134 ids work), as each may wait for approval.
+   Skip this for ids whose `<id>.road.json` is already in `scripts/notes/.sources/`.
+   A new machine has none, and each query may wait for Ali's approval: so before
+   anything else, fetch every note left in two queries (`audit-note.ts progress --left`
+   ends with the ids left in each family, and 134 ids in one query work).
    Then take the eight ids one at a time, steps 3 to 6 for each.
 3. **The writer.** One new general-purpose helper for this one note, in the
    foreground, at max effort: "Read scripts/notes/audit/REREAD_BRIEF.md and
@@ -63,6 +65,10 @@ smallest edit, from the kit. It looks at the note before and after, and runs
 `bunx tsc -p tsconfig.json --noEmit`, `bunx eslint src/components/notes` and
 `bun test src/lib/notes`. Each is committed on its own. Anything bigger is left
 for Ali.
+
+You do nothing else. Don't start checks, scripts or fixes of your own over the
+finished notes: the first run did, and it filled its context and changed the page's
+code 68 times. If you notice something, it is one line in `FOR_SUMMARY.md`.
 
 ## Never stop to ask
 
