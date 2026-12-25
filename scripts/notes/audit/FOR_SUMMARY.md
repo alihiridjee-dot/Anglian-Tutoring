@@ -107,6 +107,16 @@ made. Each is tested, alone and with the others, and the full test run passes.
   were drawn so large that their words were 26 px and their answers were off the
   screen. Now all are between 11 and 20 px, but for the walkway's little people and
   the chromatogram, which look right.
+- Every line the page writes for itself, found by pressing each control in the
+  activities of 650 notes: the science is right. Two slips of English were in the
+  page's code ("After 1 half-lives", "1 minutes") and are fixed. Three signed notes
+  had the same slip in a practice question ("after 1 days"): bio-008, achem-001 and
+  phys-019, corrected and checked again on 25 December.
+- Moving pictures with a phone's "reduce motion" setting on: all 17 kinds still show
+  their point standing still.
+- Biology's sliders had a near-black bar in Chrome and on Android phones, because the
+  subject's green is a shade too light for the browser. The bar is now light grey, as
+  in the other two subjects.
 - Words touching the outline of a shape, measured from the ink of the letters:
   1,061 still pictures, and 256 states of the drawn activities. One was found,
   the substrate's name in the enzyme activity, and it is fixed. A graph's pale
