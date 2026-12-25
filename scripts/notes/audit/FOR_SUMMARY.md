@@ -24,6 +24,10 @@ Things the runner saw that no note's audit file says. Fold them into
   They read better. In achem-034 an arrow pointed at the "/", which is then not drawn, so
   that box was put right. The live site has this fault now, in the old text of achem-034
   and achem-043. Loading the new notes puts it right.
+  Until the new notes are loaded, the site draws the old text with the new page code. That
+  was tried too: all 672 notes with their old text pass the validator, but for ibio-002,
+  which fails on main as well. 60 of them, picked at random, were opened at 390 px, and
+  nothing ran off the page or was cut.
 - **Length.** The 18 notes from achem-050 to achem-074 each grew by about a fifth, which
   is all `gate.ts` allows and about 400 more words for a student to read. The helpers had
   been told to add every missing marking point and not to keep the note short. `WRITER.md`
