@@ -42,4 +42,14 @@ Worked through and found right: all eight diameters against the Earth's, the ord
 - s1.b9: one right answer, and the three options are places in the same sense.
 - The `[left]` lines are right: the two points are taught in the notes on the life cycle of stars and on light-years, and this pass can't add a worked example. The `[wanted]` and `[site]` lines stand. I saw the names beside the outer circle, and the words above say which circle is whose.
 
-Signed 2026-12-24 (a688e4d60f).
+Second check, 2026-12-25, on its own:
+
+- Altered, ocr.e0.b6: wrong as it stood. It asked for a satellite that is always above "the same town", and that is only possible for a town on the equator. The question now says so, as the key word above it does.
+- Altered, s1.b1 "Eight planets": `edexcel_igcse` pays for a clear comparison of a comet's orbit with a planet's, and the stop gave only the comet's half. It now says the planets' orbits are nearly circular, which also explains the circles in the picture below.
+- Altered, the `ocr` worked example, fourth answer point: the hot, dense core and the protostar each earn a mark, and they shared one line. Now they have a line each.
+- Altered, checks, question 1: it asked for one way for two marks, and its two points mixed shape with size, so a full answer about shape seemed to miss a mark. It now asks for two ways, one to a point.
+- Altered, the big idea: it used "nebula" in bold with no word on what one is until the fourth stop. It now says a cloud of dust and gas.
+- Altered, edexcel.e0.b2: neither model was given its usual name, and this course's scheme uses the name of the Sun-centred one. The first two rows now give both: Earth-centred (geocentric) and Sun-centred (heliocentric).
+- Altered, cambridge_igcse.e0.b1 step 1: "interstellar" was not explained, and nothing said that this is the cloud the Sun formed from. It now says a nebula, in the space between stars.
+
+Signed 2026-12-25 (1c45cf2d6d).
