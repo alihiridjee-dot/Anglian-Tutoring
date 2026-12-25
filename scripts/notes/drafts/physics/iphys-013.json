@@ -14,12 +14,16 @@
           "text": "Three motions explain most of what you see in the sky. The Earth **spins**, the Earth **orbits the Sun**, and the Moon **orbits the Earth**. Each one repeats, so each gives a pattern that repeats."
         },
         {
+          "type": "paragraph",
+          "text": "If your course splits into Core and Supplement, the stop on orbital speed is Supplement. If your course has no Supplement, that is the one stop you need."
+        },
+        {
           "type": "analogy",
           "text": "A clock has hands that each go round at their own steady rate. When a hand gets back to the top, its pattern starts again. The sky works the same way, with three hands of different speeds.",
           "map": [
-            { "emoji": "🌍", "lead": "The fast hand", "text": "is the Earth's spin: once a **day**." },
-            { "emoji": "🌙", "lead": "The middle hand", "text": "is the Moon's orbit: once a **month**." },
-            { "emoji": "☀️", "lead": "The slow hand", "text": "is the Earth's orbit of the Sun: once a **year**." }
+            { "emoji": "🌍", "lead": "The fast hand", "text": "is the Earth's spin: once a **day**. It gives day and night." },
+            { "emoji": "🌙", "lead": "The middle hand", "text": "is the Moon's orbit: once a **month**. It gives the Moon's phases." },
+            { "emoji": "☀️", "lead": "The slow hand", "text": "is the Earth's orbit of the Sun: once a **year**. It gives the seasons." }
           ]
         },
         {
@@ -30,24 +34,6 @@
             { "term": "Orbit", "meaning": "The path one object takes round another, such as the Earth round the Sun." },
             { "term": "Period", "meaning": "The time for one complete spin or one complete orbit." }
           ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sort",
-            "alt": "A sorting activity. Statements are sorted into those caused by the Earth spinning, the Earth orbiting the Sun and the Moon orbiting the Earth.",
-            "prompt": "Sort each statement into the motion it belongs to.",
-            "groups": ["Earth spins on its axis", "Earth orbits the Sun", "Moon orbits the Earth"],
-            "items": [
-              { "text": "Day and night", "group": 0 },
-              { "text": "The Sun seems to cross the sky", "group": 0 },
-              { "text": "Takes about 24 hours", "group": 0 },
-              { "text": "The seasons", "group": 1 },
-              { "text": "Takes about 365 days", "group": 1 },
-              { "text": "The phases of the Moon", "group": 2 },
-              { "text": "Takes about a month", "group": 2 }
-            ]
-          }
         },
         {
           "type": "quick-check",
@@ -107,7 +93,7 @@
         {
           "type": "quick-check",
           "q": "It is midday in your town. Where will your town be about 12 hours later?",
-          "options": ["On the side of the Earth facing away from the Sun", "Still on the side facing the Sun", "Halfway round the Sun"],
+          "options": ["On the side facing away from the Sun", "Still on the side facing the Sun", "Halfway along its path round the Sun"],
           "answer": 0,
           "right": "Yes. Half a turn takes about 12 hours, so your town has moved into the dark half. It is night.",
           "wrong": "Not quite. One full turn takes 24 hours. How far round has the Earth turned in 12 hours?"
@@ -127,7 +113,7 @@
           "items": [
             { "emoji": "☀️", "lead": "Orbit:", "text": "the Earth orbits the Sun once in about **365 days**, one year." },
             { "emoji": "📐", "lead": "Tilt:", "text": "the axis stays tilted the **same way** in space all the way round." },
-            { "emoji": "↔️", "lead": "So:", "text": "for part of the year a hemisphere leans **towards** the Sun. Half a year later it leans **away**." }
+            { "emoji": "↔️", "lead": "So:", "text": "for part of the year one hemisphere (the half of the Earth north or south of the Equator) leans **towards** the Sun. Half a year later it leans **away**." }
           ]
         },
         {
@@ -145,8 +131,188 @@
           }
         },
         {
+          "type": "list",
+          "items": [
+            "The two hemispheres have **opposite** seasons at the same time. When the north leans towards the Sun, the south leans away.",
+            "After one orbit the pattern starts again, so the seasons repeat every year.",
+            "Far from the Equator, the angle of the rays and the hours of daylight change a lot through the year. That is why the temperature does too."
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "The two hemispheres have **opposite** seasons at the same time. When the north leans towards the Sun, the south leans away. After one orbit the pattern starts again, so the seasons repeat every year."
+          "text": "The graph shows daylight over two years at two places: halfway from the Equator to the North Pole, and just as far south. Each year it goes from about 9 to 15 hours and back. When one place's days are longest, the other's are shortest."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Hours of daylight over two years",
+            "alt": "A line graph of daylight in hours from 0 to 20 against months from 1 January from 0 to 24. Points, joined by a smooth curve: north: (0, 8.7), (1.5, 10.3), (3, 12.6), (4.5, 14.8), (6, 15.3), (7.5, 13.7), (9, 11.4), (10.5, 9.2), (12, 8.7), (13.5, 10.3), (15, 12.6), (16.5, 14.8), (18, 15.3), (19.5, 13.7), (21, 11.4), (22.5, 9.2), (24, 8.7); south: (0, 15.3), (1.5, 13.7), (3, 11.4), (4.5, 9.2), (6, 8.7), (7.5, 10.3), (9, 12.6), (10.5, 14.8), (12, 15.3), (13.5, 13.7), (15, 11.4), (16.5, 9.2), (18, 8.7), (19.5, 10.3), (21, 12.6), (22.5, 14.8), (24, 15.3).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "months from 1 January",
+                "min": 0,
+                "max": 24,
+                "step": 2
+              },
+              "y": {
+                "title": "daylight in hours",
+                "min": 0,
+                "max": 20,
+                "step": 4
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "north",
+                  "points": [
+                    [
+                      0,
+                      8.7
+                    ],
+                    [
+                      1.5,
+                      10.3
+                    ],
+                    [
+                      3,
+                      12.6
+                    ],
+                    [
+                      4.5,
+                      14.8
+                    ],
+                    [
+                      6,
+                      15.3
+                    ],
+                    [
+                      7.5,
+                      13.7
+                    ],
+                    [
+                      9,
+                      11.4
+                    ],
+                    [
+                      10.5,
+                      9.2
+                    ],
+                    [
+                      12,
+                      8.7
+                    ],
+                    [
+                      13.5,
+                      10.3
+                    ],
+                    [
+                      15,
+                      12.6
+                    ],
+                    [
+                      16.5,
+                      14.8
+                    ],
+                    [
+                      18,
+                      15.3
+                    ],
+                    [
+                      19.5,
+                      13.7
+                    ],
+                    [
+                      21,
+                      11.4
+                    ],
+                    [
+                      22.5,
+                      9.2
+                    ],
+                    [
+                      24,
+                      8.7
+                    ]
+                  ]
+                },
+                {
+                  "name": "south",
+                  "points": [
+                    [
+                      0,
+                      15.3
+                    ],
+                    [
+                      1.5,
+                      13.7
+                    ],
+                    [
+                      3,
+                      11.4
+                    ],
+                    [
+                      4.5,
+                      9.2
+                    ],
+                    [
+                      6,
+                      8.7
+                    ],
+                    [
+                      7.5,
+                      10.3
+                    ],
+                    [
+                      9,
+                      12.6
+                    ],
+                    [
+                      10.5,
+                      14.8
+                    ],
+                    [
+                      12,
+                      15.3
+                    ],
+                    [
+                      13.5,
+                      13.7
+                    ],
+                    [
+                      15,
+                      11.4
+                    ],
+                    [
+                      16.5,
+                      9.2
+                    ],
+                    [
+                      18,
+                      8.7
+                    ],
+                    [
+                      19.5,
+                      10.3
+                    ],
+                    [
+                      21,
+                      12.6
+                    ],
+                    [
+                      22.5,
+                      14.8
+                    ],
+                    [
+                      24,
+                      15.3
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "mistakes",
@@ -177,7 +343,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🪞", "lead": "Reflected light:", "text": "the Moon gives out no light of its own. We see sunlight **reflected** off it." },
-            { "emoji": "🌗", "lead": "Half lit:", "text": "the Sun always lights the half of the Moon that faces it." },
+            { "emoji": "🌗", "lead": "Half lit:", "text": "the Sun lights the half of the Moon that faces it." },
             { "emoji": "🔄", "lead": "Orbit:", "text": "the Moon orbits the Earth in about **one month**." },
             { "emoji": "👀", "lead": "Phases:", "text": "as it moves round, we see **different amounts** of the lit half." }
           ]
@@ -199,7 +365,7 @@
         },
         {
           "type": "paragraph",
-          "text": "One orbit takes about a month. After one orbit the Moon is back where it started, so the cycle of phases repeats about **every month**."
+          "text": "After one orbit the Moon is back where it started, so the cycle of phases repeats about **every month**."
         },
         {
           "type": "mistakes",
@@ -207,6 +373,24 @@
             { "wrong": "The phases are the Earth's shadow falling on the Moon", "right": "They come from how much of the **sunlit half** we can see" },
             { "wrong": "The Moon makes its own light", "right": "It **reflects** light from the Sun" }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Statements are sorted into those caused by the Earth spinning, the Earth orbiting the Sun and the Moon orbiting the Earth.",
+            "prompt": "Sort each statement into the motion it belongs to.",
+            "groups": ["Earth spins on its axis", "Earth orbits the Sun", "Moon orbits the Earth"],
+            "items": [
+              { "text": "Day and night", "group": 0 },
+              { "text": "The Sun seems to cross the sky", "group": 0 },
+              { "text": "Takes about 24 hours", "group": 0 },
+              { "text": "The seasons", "group": 1 },
+              { "text": "Takes about 365 days", "group": 1 },
+              { "text": "The phases of the Moon", "group": 2 },
+              { "text": "Takes about a month", "group": 2 }
+            ]
+          }
         },
         {
           "type": "quick-check",
@@ -230,7 +414,7 @@
           "type": "definitions",
           "items": [
             { "term": "Average orbital radius (r)", "meaning": "The average distance from the centre of the orbit to the orbiting object." },
-            { "term": "Orbital period (T)", "meaning": "The time for one complete orbit." }
+            { "term": "Orbital period (T)", "meaning": "The time for one complete orbit. Also called the time period." }
           ]
         },
         {
@@ -251,17 +435,52 @@
           "type": "rows",
           "items": [
             { "emoji": "⏱️", "lead": "Time in seconds:", "text": "1 hour = 60 × 60 = 3600 s. 1 day = 24 × 60 × 60 = 86400 s." },
-            { "emoji": "📏", "lead": "Match the units:", "text": "r in km gives v in km/s. r in m gives v in m/s." },
-            { "emoji": "🎯", "lead": "From the centre:", "text": "r is measured from the **centre** of the planet. For a satellite, r = planet's radius + height above the surface." }
+            { "emoji": "🔁", "lead": "Many orbits a day:", "text": "10 orbits in a day means one takes T = 86400 ÷ 10 = 8640 s. To count the orbits instead, divide the whole time by T." },
+            { "emoji": "📏", "lead": "Match the units:", "text": "r in km gives v in km/s. r in m gives v in m/s. For a speed in km/h, use km and hours." },
+            { "emoji": "🎯", "lead": "From the centre:", "text": "r is measured from the **centre** of the star or planet being orbited. For a satellite, r = planet's radius + height above the surface, so height = r − planet's radius." }
           ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "The picture shows two orbits round the Earth, not to scale. Each distance is an average orbital radius, from the **centre** of the Earth.",
+            "The inner orbit is a GPS satellite's: 26600 km, once every 12 hours. The outer one is the Moon's: 384000 km, once every 27.3 days.",
+            "The arrow along each orbit shows the direction of travel. The arrow pointing in is the pull of the Earth's gravity."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two orbits round the Earth",
+            "alt": "Two circular orbits round the Earth, not to scale: GPS satellite (orbit radius 26 600 km, period 12 h) on the inner orbit and Moon (orbit radius 384 000 km, period 27.3 days) on the outer. Each body has a velocity arrow along its orbit and a force arrow pointing to the Earth.",
+            "brief": {
+              "kind": "orbit-diagram",
+              "centre": "earth",
+              "bodies": [
+                {
+                  "name": "GPS satellite",
+                  "radius": "value",
+                  "period": "value",
+                  "speed": null
+                },
+                {
+                  "name": "Moon",
+                  "radius": "value",
+                  "period": "value",
+                  "speed": null
+                }
+              ]
+            }
+          }
         },
         {
           "type": "worked",
           "items": [
-            "The Moon's orbit has r = 3.84 × 10⁸ m and T = 27.3 days. Find its average orbital speed.",
+            "Use the Moon's values: r = 384000 km = 3.84 × 10⁸ m and T = 27.3 days. Find its average orbital speed in m/s.",
             "T = 27.3 × 24 × 60 × 60 = 2358720 s",
             "v = 2πr / T = 2π × 3.84 × 10⁸ ÷ 2358720",
-            "v = 1022.9 m/s, about **1.0 × 10³ m/s**"
+            "v = 1022.9 m/s, which is **1.02 × 10³ m/s** to 3 significant figures"
           ]
         },
         {
@@ -278,7 +497,7 @@
           "items": [
             "A satellite orbits at r = 8000 km with a speed of 7.0 km/s. Find its period in minutes.",
             "T = 2πr / v = 2π × 8000 ÷ 7.0 = 7180.8 s",
-            "In minutes: 7180.8 ÷ 60 = **119.7 min**, about 2 hours"
+            "In minutes: 7180.8 ÷ 60 = 119.7, so about **120 min**, or 2 hours"
           ]
         },
         {
@@ -296,13 +515,17 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": "The slider starts at the Earth's orbit. Now try Mars: 230 million km and 685 days. A planet **further from the Sun moves more slowly**. Its orbit is longer, but its period goes up by even more."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider that finds the average orbital speed in km/s from the orbital radius in millions of kilometres and the orbital period in days. A bigger orbit or a shorter period gives a higher speed.",
+            "alt": "A slider that finds the average orbital speed in km/s from the orbital radius in millions of kilometres and the orbital period in days. It starts at the values for the Earth's orbit round the Sun.",
             "inputs": [
-              { "id": "r", "label": "Average orbital radius", "unit": "million km", "min": 50, "max": 800, "step": 10, "value": 60 },
-              { "id": "T", "label": "Orbital period", "unit": "days", "min": 100, "max": 5000, "step": 50, "value": 100 }
+              { "id": "r", "label": "Average orbital radius", "unit": "million km", "min": 50, "max": 250, "step": 10, "value": 150 },
+              { "id": "T", "label": "Orbital period", "unit": "days", "min": 80, "max": 700, "step": 5, "value": 365 }
             ],
             "outputs": [
               { "label": "Average orbital speed", "unit": "km/s", "formula": "2 * 3.14159265 * r * 1000000 / (T * 86400)", "decimals": 1 }
@@ -411,7 +634,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "0a5aa129-6db9-45af-86c0-fd3eacf9bc40",
       "f9773d92-45d1-4b7b-bb30-ccf72fb93b4f",

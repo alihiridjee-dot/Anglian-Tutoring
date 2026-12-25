@@ -14,7 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Space is arranged in layers, each far bigger than the last. This note covers those layers, how far light travels across them, and how we know the Universe is expanding."
+          "text": "Space is arranged in layers, each far bigger than the last. This note covers those layers, and what the light from other galaxies tells us about the Universe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some lines are marked (Supplement). If your course has no Supplement, skip them unless the line says it is core for you."
         },
         {
           "type": "analogy",
@@ -122,17 +126,17 @@
           "items": [
             {
               "emoji": "⭐",
-              "lead": "A galaxy:",
+              "lead": "A galaxy",
               "text": "is made of **many billions of stars**."
             },
             {
               "emoji": "☀️",
-              "lead": "The Sun:",
+              "lead": "The Sun",
               "text": "is one star in the galaxy called the **Milky Way**."
             },
             {
               "emoji": "🌌",
-              "lead": "The Universe:",
+              "lead": "The Universe",
               "text": "holds **billions of galaxies**. The Milky Way is just one."
             }
           ]
@@ -160,7 +164,7 @@
           ],
           "answer": 0,
           "right": "Yes. The Sun, and so the whole Solar System, is in the Milky Way.",
-          "wrong": "Not quite. Our galaxy has a name you can see on a clear dark night."
+          "wrong": "Not quite. The Sun is one of billions of stars in our galaxy. What is that galaxy called?"
         }
       ]
     },
@@ -181,7 +185,7 @@
             {
               "emoji": "🧪",
               "lead": "Reference:",
-              "text": "an element such as hydrogen gives out light of fixed wavelengths, which we can measure in a lab."
+              "text": "an element such as hydrogen gives out light of fixed wavelengths. The value measured in a lab is the **reference wavelength**."
             },
             {
               "emoji": "🚀",
@@ -205,13 +209,63 @@
           "items": [
             {
               "term": "Redshift",
-              "meaning": "An increase in the wavelength of light from a galaxy because it is moving away from us."
+              "meaning": "An increase in the observed wavelength of light from a star or galaxy that is moving away from us."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Almost every distant galaxy is redshifted, and the furthest show the most. So galaxies are moving apart, and the **Universe is expanding**."
+          "text": "In the picture, A is light from hydrogen in a lab. B is the same light from a galaxy moving away: its waves are stretched, so its wavelength is longer. The real stretch is usually much smaller than this."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Light from a lab (A) and a galaxy (B)",
+            "alt": "A graph of light waves against distance along the wave with two curves, A and B. The axes carry no numbers.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "distance along the wave",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "light waves",
+                "min": -4,
+                "max": 4,
+                "step": 2
+              },
+              "curves": [
+                {
+                  "name": "A",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1.4,
+                    "period": 1,
+                    "c": 2,
+                    "start": "centre-up"
+                  }
+                },
+                {
+                  "name": "B",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1.4,
+                    "period": 1.33,
+                    "c": -2,
+                    "start": "centre-up"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Light from almost every distant galaxy is redshifted, and the furthest galaxies show the biggest shift. So galaxies are moving apart, and the **Universe is expanding**."
         },
         {
           "type": "mistakes",
@@ -253,15 +307,15 @@
     },
     {
       "q": "Explain how the light from a distant galaxy shows that the galaxy is moving away from the Earth.",
-      "a": "Its light arrives with a longer wavelength than the same light measured in a lab. This redshift shows it is moving away, and a bigger shift means a faster speed.",
+      "a": "Its light arrives with a longer wavelength than the same light measured in a lab. This is redshift. The waves are stretched because the galaxy is moving away from us.",
       "marks": 2,
       "points": [
         "The wavelength is **longer** than the reference wavelength (**redshift**)",
-        "A bigger change means it is moving away **faster**"
+        "The waves are **stretched** because the galaxy is moving **away**"
       ]
     },
     {
-      "q": "Light from a galaxy arrives with its wavelength 1.5% longer than the reference wavelength. Calculate the galaxy's speed. The speed of light is 3.0 × 10⁸ m/s.",
+      "q": "(Only if your course uses Δλ / λ₀ = v / c) Light from a galaxy arrives with its wavelength 1.5% longer than the reference wavelength. Calculate the galaxy's speed. The speed of light is 3.0 × 10⁸ m/s.",
       "a": "Δλ / λ₀ = 0.015 = v / c, so v = 0.015 × 3.0 × 10⁸ = 4.5 × 10⁶ m/s.",
       "marks": 2,
       "points": [
@@ -357,6 +411,10 @@
                   "point": "c",
                   "label": "Speed of light, 3.0 × 10⁸ m/s"
                 }
+              ],
+              "where": [
+                "Distance in km? Change it to m first: × 1000.",
+                "To find a distance instead: d = c × t."
               ]
             },
             {
@@ -438,17 +496,17 @@
                 {
                   "emoji": "🔢",
                   "lead": "Its size:",
-                  "text": "(Supplement) 1 light-year = **9.5 × 10¹⁵ m**."
+                  "text": "(Supplement) 1 light-year = **9.5 × 10¹⁵ m**. That is 9.5 × 10¹² km."
                 },
                 {
                   "emoji": "⭐",
                   "lead": "Other stars:",
-                  "text": "the other stars in the Milky Way are **much further** from us than the Sun is. Sunlight takes minutes to arrive; starlight takes years."
+                  "text": "the other stars in the Milky Way are **much further** from us than the Sun is. Sunlight takes about 8 minutes to reach us. Light from a star 10 light-years away takes 10 years."
                 },
                 {
                   "emoji": "🌌",
                   "lead": "The Milky Way:",
-                  "text": "is about **100 000 light-years** across."
+                  "text": "its diameter is about **100 000 light-years**."
                 }
               ]
             },
@@ -483,7 +541,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course also asks how we measure galaxies and what that says about the age of the Universe."
+              "text": "(Supplement) Your course also asks how we find a galaxy's speed and distance, and what they tell us about the age of the Universe."
             },
             {
               "type": "rows",
@@ -496,7 +554,7 @@
                 {
                   "emoji": "💥",
                   "lead": "Distance:",
-                  "text": "found from the **brightness of a supernova** in that galaxy. The dimmer it looks, the further away it is."
+                  "text": "found from the **brightness of a supernova** (an exploding star) in that galaxy. The dimmer it looks, the further away it is."
                 }
               ]
             },
@@ -532,11 +590,82 @@
               ]
             },
             {
+              "type": "paragraph",
+              "text": "Each dot on the graph is a galaxy (example data). The dots lie close to a straight line through the origin, so speed is **proportional** to distance. The gradient of the line is **H₀**."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Galaxy speed against distance",
+                "alt": "A scatter graph of speed in 10⁶ m/s from 0 to 24 against distance in 10²⁴ m from 0 to 10. Points: (1.5, 3.9), (3, 6), (4.5, 10.7), (6, 12.5), (7.5, 17.1), (9, 19.2). A straight line is drawn from (0, 0) to (10, 22).",
+                "brief": {
+                  "kind": "scatter",
+                  "x": {
+                    "title": "distance in 10²⁴ m",
+                    "min": 0,
+                    "max": 10,
+                    "step": 1
+                  },
+                  "y": {
+                    "title": "speed in 10⁶ m/s",
+                    "min": 0,
+                    "max": 24,
+                    "step": 4
+                  },
+                  "series": [
+                    {
+                      "name": "galaxies",
+                      "points": [
+                        [
+                          1.5,
+                          3.9
+                        ],
+                        [
+                          3,
+                          6
+                        ],
+                        [
+                          4.5,
+                          10.7
+                        ],
+                        [
+                          6,
+                          12.5
+                        ],
+                        [
+                          7.5,
+                          17.1
+                        ],
+                        [
+                          9,
+                          19.2
+                        ]
+                      ]
+                    }
+                  ],
+                  "lines": [
+                    {
+                      "from": [
+                        0,
+                        0
+                      ],
+                      "to": [
+                        10,
+                        22
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "worked",
               "items": [
-                "A galaxy moves away at 4.4 × 10⁶ m/s. How far away is it?",
-                "d = v ÷ H₀ = 4.4 × 10⁶ ÷ 2.2 × 10⁻¹⁸",
-                "d = **2.0 × 10²⁴ m**"
+                "A galaxy moves away at 11000 km/s. How far away is it, in light-years?",
+                "v = 11000 × 1000 = 1.1 × 10⁷ m/s",
+                "d = v ÷ H₀ = 1.1 × 10⁷ ÷ (2.2 × 10⁻¹⁸) = 5.0 × 10²⁴ m",
+                "5.0 × 10²⁴ ÷ (9.5 × 10¹⁵) = **5.3 × 10⁸ light-years**"
               ]
             },
             {
@@ -681,7 +810,7 @@
             {
               "type": "worked",
               "items": [
-                "Hydrogen gives a line at 486 nm in the lab. From a galaxy it arrives at 502 nm. Find the galaxy's speed.",
+                "Hydrogen gives out light of 486 nm in the lab. From a galaxy, the same light arrives at 502 nm. Find the galaxy's speed.",
                 "Δλ = 502 − 486 = 16 nm",
                 "v = c × Δλ ÷ λ₀ = 3.0 × 10⁸ × 16 ÷ 486",
                 "v = **9.9 × 10⁶ m/s**"
@@ -694,6 +823,10 @@
                 "Δλ = λ₀ × v ÷ c = 400 × 6.0 × 10⁶ ÷ 3.0 × 10⁸ = 8 nm",
                 "λ = 400 + 8 = **408 nm**"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Use the slider to stretch the 486 nm light further. Double the change in wavelength and the speed **doubles**. A galaxy twice as far away moves away about twice as fast, so its change is about twice as big."
             },
             {
               "type": "diagram",
@@ -720,9 +853,9 @@
                   },
                   {
                     "label": "Speed of the galaxy away from us",
-                    "unit": "km/s",
-                    "formula": "300000 * (obs - 486) / 486",
-                    "decimals": 0
+                    "unit": "× 10⁶ m/s",
+                    "formula": "300 * (obs - 486) / 486",
+                    "decimals": 1
                   }
                 ]
               }
@@ -805,6 +938,6 @@
       "8620463d-b08a-4bc8-8f9f-9aec94d25a7c"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-25"
   }
 }

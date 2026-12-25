@@ -3,7 +3,7 @@
   "concept_id": "iphys-014",
   "subject": "physics",
   "title": "Elliptical orbits and planetary data",
-  "key_idea": "Planets, minor planets and comets orbit the Sun in ellipses, with the Sun off-centre. A comet's orbit is far more stretched than a planet's. Gravitational field strength depends on a world's mass and gets weaker with distance, so outer planets orbit more slowly.",
+  "key_idea": "Gravitational field strength at a planet's surface depends on its mass, and it gets weaker with distance. (Supplement) Planets, minor planets and comets orbit the Sun in ellipses, most stretched for comets. The Sun's field gets weaker with distance too, so outer planets orbit more slowly.",
   "sections": [
     {
       "heading": "Start here",
@@ -17,6 +17,10 @@
           "text": "Everything in the Solar System is held in orbit by gravity. Planets go round the Sun, and moons go round planets. This note covers the shapes of those orbits and how gravity changes from place to place."
         },
         {
+          "type": "paragraph",
+          "text": "Some lines are marked (Supplement). If your course has no Supplement, learn those lines too."
+        },
+        {
           "type": "definitions",
           "items": [
             {
@@ -25,7 +29,7 @@
             },
             {
               "term": "Planet",
-              "meaning": "A large body that orbits the Sun."
+              "meaning": "A large body that orbits a star, such as the Sun."
             },
             {
               "term": "Minor planet",
@@ -68,7 +72,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop covers the shapes of orbits and how different orbits compare. If your course has no Supplement, the lines marked (Supplement) are **core** for you."
+          "text": "This stop covers the shapes of orbits and how different orbits compare."
         },
         {
           "type": "rows",
@@ -91,7 +95,7 @@
             {
               "emoji": "🪐",
               "lead": "Planets:",
-              "text": "their ellipses are only slightly stretched, so they are **nearly circular**."
+              "text": "(Supplement) their ellipses are only slightly stretched, so they are **nearly circular**. Their distance from the Sun still changes a little, so tables give an **average**."
             }
           ]
         },
@@ -163,7 +167,7 @@
             },
             {
               "wrong": "The Sun is at the centre of every orbit",
-              "right": "Only of an orbit that is almost a **circle**"
+              "right": "Only when the orbit is almost a **circle**"
             }
           ]
         },
@@ -216,7 +220,7 @@
             {
               "emoji": "📏",
               "lead": "Size:",
-              "text": "for the same mass, a smaller planet has a stronger field at its surface, because you are nearer its centre."
+              "text": "for the same mass, a smaller, denser planet has a stronger field at its surface, because you are nearer its centre. So a world can have more mass but a weaker field, if it is much bigger."
             },
             {
               "emoji": "🚀",
@@ -226,18 +230,102 @@
             {
               "emoji": "🌕",
               "lead": "Different worlds:",
-              "text": "the Moon and each planet have their own value of g. On Earth it is about 9.8 N/kg."
+              "text": "the Moon and each planet have their own value of g. On Earth it is about 9.8 N/kg. Some courses round this to 10."
             }
           ]
         },
         {
           "type": "worked",
           "items": [
-            "A 50 kg rover is on Earth (g = 9.8 N/kg), then on a world where g = 3.0 N/kg.",
-            "On Earth: weight = 50 × 9.8 = **490 N**",
-            "On the other world: weight = 50 × 3.0 = **150 N**",
+            "A 50 kg rover is on Earth (g = 9.8 N/kg), then on a world where g = 3.0 N/kg. Find its weight on each.",
+            "Earth: 50 × 9.8 = **490 N**",
+            "Other world: 50 × 3.0 = **150 N**",
             "Its **mass** is 50 kg in both places. Only its weight changes."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sometimes you are given a weight, not a mass. Find the mass first, because it is the same everywhere."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A drill weighs **60 N** on a world where g = 1.5 N/kg. Find its weight on one where g = 4.0 N/kg.",
+            "mass = weight ÷ g",
+            "mass = 60 ÷ 1.5 = 40 kg",
+            "new weight = 40 × 4.0 = **160 N**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph shows g at different distances from the Earth's centre, starting at its surface. It falls quickly at first, then more and more slowly."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "g against distance from the Earth's centre",
+            "alt": "A line graph of g in N/kg from 0 to 10 against distance in thousand km from 0 to 35. Points, joined by a smooth curve: (6.4, 9.8), (8, 6.27), (9.6, 4.36), (11.2, 3.2), (12.8, 2.45), (16, 1.57), (19.2, 1.09), (24, 0.7), (32, 0.39).",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance in thousand km",
+                "min": 0,
+                "max": 35,
+                "step": 5
+              },
+              "y": {
+                "title": "g in N/kg",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "g",
+                  "points": [
+                    [
+                      6.4,
+                      9.8
+                    ],
+                    [
+                      8,
+                      6.27
+                    ],
+                    [
+                      9.6,
+                      4.36
+                    ],
+                    [
+                      11.2,
+                      3.2
+                    ],
+                    [
+                      12.8,
+                      2.45
+                    ],
+                    [
+                      16,
+                      1.57
+                    ],
+                    [
+                      19.2,
+                      1.09
+                    ],
+                    [
+                      24,
+                      0.7
+                    ],
+                    [
+                      32,
+                      0.39
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
@@ -599,7 +687,7 @@
                 {
                   "emoji": "⏳",
                   "lead": "Distance and orbit time:",
-                  "text": "the further out a planet is, the **longer** it takes to orbit."
+                  "text": "the further out a planet is, the **longer** it takes to orbit. So a planet between two others has an orbit time between theirs."
                 },
                 {
                   "emoji": "🌡️",
@@ -614,7 +702,7 @@
                 {
                   "emoji": "⚖️",
                   "lead": "Surface g:",
-                  "text": "a large g usually means a large **mass**. A gas planet can have a low density but a huge mass, because its volume is so big."
+                  "text": "a large g usually means a large **mass**. Things dropped there speed up more quickly. A gas planet can have a low density but a huge mass, because its volume is so big."
                 }
               ]
             },
@@ -719,7 +807,7 @@
               "diagram": {
                 "kind": "practice",
                 "alt": "A practice calculation with new numbers each time: use g × d² = constant to find the field strength several times further from a planet's centre.",
-                "question": "The gravitational field strength at the surface of a planet is {g} N/kg. Calculate the field strength at {k} times the planet's radius from its centre.",
+                "question": "The gravitational field strength at the surface of a planet is {g} N/kg. Calculate the field strength {k} times as far from its centre.",
                 "variables": [
                   {
                     "id": "g",
@@ -740,7 +828,7 @@
                   "decimals": 2
                 },
                 "working": [
-                  "g × d² = constant, so g falls by {k} × {k}",
+                  "g × d² = constant, so divide g by {k} × {k}",
                   "new g = {g} ÷ ({k} × {k})",
                   "new g = {answer}"
                 ]
@@ -782,6 +870,6 @@
       "5da8e429-c2af-481b-8ed2-3dfba683be4c"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-25"
   }
 }

@@ -14,6 +14,10 @@
           "text": "Every sound you hear started with something shaking back and forth. The shaking is passed on through the air to your ear. This note covers how that happens, and what makes a sound high or low, loud or quiet."
         },
         {
+          "type": "paragraph",
+          "text": "The speed of sound in solids, liquids and gases is marked (Supplement). If your course has no Supplement, you don't need it."
+        },
+        {
           "type": "analogy",
           "text": "People stand in a tight queue. Someone shoves the person at the back, who bumps the next, and the push runs to the front. Each person only rocks forward and back, but the push travels the whole line.",
           "map": [
@@ -53,9 +57,13 @@
           "items": [
             { "emoji": "🎸", "lead": "A guitar string", "text": "vibrates when you pluck it." },
             { "emoji": "🥁", "lead": "A drum skin", "text": "vibrates when you hit it." },
-            { "emoji": "🔊", "lead": "A loudspeaker cone", "text": "vibrates when a changing current flows through it." },
+            { "emoji": "🔊", "lead": "A loudspeaker cone", "text": "vibrates when a changing current flows through its coil." },
             { "emoji": "🗣️", "lead": "Your vocal cords", "text": "vibrate as air from your lungs passes them." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Take the loudspeaker. Each time its cone moves out and back, it sends out one whole wave."
         },
         {
           "type": "diagram",
@@ -76,8 +84,33 @@
           "items": [
             { "term": "Compression", "meaning": "A region where the particles are squashed close together." },
             { "term": "Rarefaction", "meaning": "A region where the particles are spread further apart." },
-            { "term": "Longitudinal wave", "meaning": "A wave whose particles vibrate in the same direction as the wave travels. Sound is one." }
+            { "term": "Longitudinal wave", "meaning": "A wave whose particles vibrate back and forth, parallel to the direction the wave travels. Sound is one." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the air in front of the cone. Each line is a thin layer of air. The layers bunch up at a compression (C) and spread out at a rarefaction (R)."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Compression (C) and rarefaction (R)",
+            "alt": "A row of 31 vertical lines, like the coils of a stretched spring, bunched close together in some places and spread apart in others. Two arrows above the lines point down at them, labelled C and R.",
+            "brief": {
+              "kind": "longitudinal-wave",
+              "arrows": [
+                {
+                  "shows": "compression",
+                  "letter": "C"
+                },
+                {
+                  "shows": "rarefaction",
+                  "letter": "R"
+                }
+              ]
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -146,11 +179,65 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🐦", "lead": "Higher frequency:", "text": "the source vibrates faster, so the pitch is **higher**." },
-            { "emoji": "🐘", "lead": "Lower frequency:", "text": "the source vibrates more slowly, so the pitch is **lower**." },
+            { "emoji": "🐦", "lead": "Higher frequency:", "text": "the source vibrates more times each second, so the pitch is **higher**." },
+            { "emoji": "🐘", "lead": "Lower frequency:", "text": "the source vibrates fewer times each second, so the pitch is **lower**." },
             { "emoji": "📢", "lead": "Bigger amplitude:", "text": "the source vibrates further each way, so the sound is **louder**." },
             { "emoji": "🤫", "lead": "Smaller amplitude:", "text": "the sound is **quieter**." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A sound can be drawn as a graph. A **taller** wave is a louder sound. **More waves in the same time** is a higher pitch. So sound B is louder and higher than sound A."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Quiet and low (A), loud and high (B)",
+            "alt": "A graph of displacement against time with two curves, A and B. The axes carry no numbers.",
+            "brief": {
+              "kind": "math-curve",
+              "sketch": true,
+              "x": {
+                "title": "time",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "displacement",
+                "min": -3,
+                "max": 3,
+                "step": 1
+              },
+              "curves": [
+                {
+                  "name": "A",
+                  "model": {
+                    "fn": "shm",
+                    "a": 0.6,
+                    "period": 2,
+                    "start": "centre-up",
+                    "c": 1.8
+                  }
+                },
+                {
+                  "name": "B",
+                  "model": {
+                    "fn": "shm",
+                    "a": 1.2,
+                    "period": 1,
+                    "start": "centre-up",
+                    "c": -1.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "It is only a graph. The air particles move back and forth along the wave, not up and down."
         },
         {
           "type": "diagram",
@@ -296,7 +383,7 @@
             {
               "type": "quick-check",
               "q": "(Supplement) You put your ear to a long metal fence while a friend taps the far end. Which sound reaches you first?",
-              "options": ["The sound through the metal", "The sound through the air", "Both arrive together"],
+              "options": ["Sound through the metal", "Sound through the air", "Both arrive together"],
               "answer": 0,
               "right": "Right. Sound is much faster in a solid than in a gas.",
               "wrong": "Not quite. In which state of matter is sound fastest?"
@@ -334,23 +421,71 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "✂️", "lead": "Shorter string:", "text": "vibrates faster, so a **higher frequency** and a higher pitch." },
-                { "emoji": "🪢", "lead": "Tighter string:", "text": "also vibrates faster, so a higher pitch." },
-                { "emoji": "🧵", "lead": "Thicker string:", "text": "vibrates more slowly, so a lower pitch." }
+                { "emoji": "✂️", "lead": "Shorter string:", "text": "vibrates more times each second, so a **higher frequency** and a higher pitch." },
+                { "emoji": "🪢", "lead": "Tighter string:", "text": "also a higher frequency, so a higher pitch." },
+                { "emoji": "🧵", "lead": "Thicker string:", "text": "a lower frequency, so a lower pitch." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The graph shows one string, always at the same tension. Halve its length and the frequency **doubles**: 80 Hz at 100 cm, but 160 Hz at 50 cm."
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "figure",
                 "title": "Frequency against string length",
-                "alt": "A curved graph of frequency in hertz against string length in centimetres. The frequency is 320 Hz at 25 cm, 160 Hz at 50 cm, about 107 Hz at 75 cm and 80 Hz at 100 cm. Halving the length doubles the frequency.",
+                "alt": "A line graph of frequency in Hz from 0 to 350 against string length in cm from 0 to 100. Points, joined by a smooth curve: (25, 320), (30, 267), (40, 200), (50, 160), (60, 133), (80, 100), (100, 80).",
                 "brief": {
                   "kind": "line-graph",
-                  "x": { "title": "string length in cm", "min": 0, "max": 100, "step": 25 },
-                  "y": { "title": "frequency in Hz", "min": 0, "max": 350, "step": 50 },
+                  "x": {
+                    "title": "string length in cm",
+                    "min": 0,
+                    "max": 100,
+                    "step": 20
+                  },
+                  "y": {
+                    "title": "frequency in Hz",
+                    "min": 0,
+                    "max": 350,
+                    "step": 50
+                  },
                   "curve": true,
-                  "series": [{ "name": "frequency", "points": [[25, 320], [50, 160], [75, 107], [100, 80]] }]
+                  "series": [
+                    {
+                      "name": "frequency",
+                      "points": [
+                        [
+                          25,
+                          320
+                        ],
+                        [
+                          30,
+                          267
+                        ],
+                        [
+                          40,
+                          200
+                        ],
+                        [
+                          50,
+                          160
+                        ],
+                        [
+                          60,
+                          133
+                        ],
+                        [
+                          80,
+                          100
+                        ],
+                        [
+                          100,
+                          80
+                        ]
+                      ]
+                    }
+                  ]
                 }
               }
             },
@@ -379,7 +514,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-25",
     "spec_point_ids": [
       "43843bfe-07d7-4747-a7d9-dcfdb442905b",
       "7a1dc6d7-b242-4ed5-876d-86b281343146",
