@@ -80,7 +80,7 @@ function FormulaText({ text }: { text: string }) {
       piece
     ) : (
       <span key={i} className={apart ? "mx-3 inline-block" : "inline-block"}>
-        <SciText text={piece} context={text} />
+        <SciText text={piece} context={text} formula />
       </span>
     ),
   );
@@ -295,7 +295,7 @@ export function LabelledFormula({
 
   const formulaText = (
     <p ref={text} className={className} style={fontPx ? { fontSize: fontPx } : undefined}>
-      {inBlocks ? <FormulaText text={drawnText} /> : <SciText text={drawnText} />}
+      {inBlocks ? <FormulaText text={drawnText} /> : <SciText text={drawnText} formula />}
     </p>
   );
 

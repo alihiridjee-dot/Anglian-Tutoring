@@ -1,13 +1,23 @@
 import { SciText as Notation } from "@/components/Shared";
-import { smallRuns } from "@/lib/notes/noteFormat";
+import { holdTogether, smallRuns } from "@/lib/notes/noteFormat";
 import { sciRuns } from "@/lib/platform/sciNotation";
 
 /**
  * A note's text in proper notation, as the shared SciText draws it, with the
  * small letters typed as R_f or e^(−μx) drawn small as well. What typed them
  * stays in the text, unseen, so an arrow still counts its formula's characters.
+ * A value stays on one line, but not in a formula, where that would add to them.
  */
-export function SciText({ text, context }: { text: string; context?: string }) {
+export function SciText({
+  text: typed,
+  context,
+  formula,
+}: {
+  text: string;
+  context?: string;
+  formula?: boolean;
+}) {
+  const text = formula ? typed : holdTogether(typed);
   const runs = smallRuns(text);
   if (runs.every((r) => r.kind === "text")) return <Notation text={text} context={context} />;
   return (
@@ -33,7 +43,7 @@ export function SciText({ text, context }: { text: string; context?: string }) {
           </sub>
         ) : r.kind === "sup" ? (
           <sup key={i} className="sci-sup whitespace-nowrap">
-            <SciText text={r.text} context={context ?? text} />
+            <SciText text={r.text} context={context ?? text} formula={formula} />
           </sup>
         ) : (
           <Notation key={i} text={r.text} context={context ?? text} />

@@ -369,6 +369,10 @@ describe("a value stays on one line", () => {
     expect(parts("a 1 : 1.5 ratio")[1]).toBe("1\u00a0:\u00a01.5");
     expect(parts("24 000 cm³")).toEqual(["24\u00a0000\u00a0cm³"]);
     expect(parts("(Aᵣ = 32)")).toEqual(["(Aᵣ\u00a0=\u00a032)"]);
+    expect(parts("C=C **612**")).toEqual(["C=C\u00a0**612**"]);
+    expect(parts("so θ = **30°** to")).toEqual(["so", "θ\u00a0=\u00a0**30°**", "to"]);
+    expect(parts("λ = **6.3** × 10⁻⁷ m")).toEqual(["λ", "=", "**6.3**\u00a0×\u00a010⁻⁷\u00a0m"]);
+    expect(parts("ΔH = +**178** kJ")[0]).toBe("ΔH\u00a0=\u00a0+**178**\u00a0kJ");
     expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
     expect(parts("C–H 413, O=O 498")).toEqual(["C–H\u00a0413,", "O=O\u00a0498"]);
     expect(parts("n = sin i ÷ sin r")).toEqual(["n", "=", "sin\u00a0i", "÷", "sin\u00a0r"]);

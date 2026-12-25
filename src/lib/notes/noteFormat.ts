@@ -1430,17 +1430,17 @@ const HELD: [RegExp, string][] = [
   // The °C at the end of a unit: J/kg °C, J/(kg °C).
   [/(?<=\/\(?kg) (?=°C)/g, "\u00a0"],
   // Standard form, a ratio and a long number: 6.02 × 10²³, 1 : 1.5, 24 000.
-  [/(?<=\d) × (?=10[⁰¹²³⁴-⁹⁻])/g, "\u00a0×\u00a0"],
-  [/(?<=\d) : (?=\d)/g, "\u00a0:\u00a0"],
+  [/(?<=\d\**) × (?=\**10[⁰¹²³⁴-⁹⁻])/g, "\u00a0×\u00a0"],
+  [/(?<=\d\**) : (?=\**\d)/g, "\u00a0:\u00a0"],
   [/(?<=\d) (?=\d{3}(?!\d))/g, "\u00a0"],
   // A number of five figures or more is spaced in threes, as exam papers print it: 45000, but not 7500.
   [
     /(?<=(?<![\p{L}\d.])\d{2,})(?=(?:\d{3})+(?!\d))|(?<=(?<![\p{L}\d.])\d)(?=(?:\d{3}){2,}(?!\d))/gu,
     "\u00a0",
   ],
-  // A symbol and its plain value: S = 32, Mᵣ = 44.
+  // A symbol and its plain value: S = 32, Mᵣ = 44, θ = **30°**.
   [
-    /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?) = (?=[−+]?\d[\d.,]*(?![\d.,]|[ \u00a0][×:]))/gu,
+    /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?\**) = (?=\**[−+]?\**\d[\d.,]*(?![\d.,]|\**[ \u00a0][×:]))/gu,
     "\u00a0=\u00a0",
   ],
   // A function and what it acts on: sin θ, cos 30°, ln k₂. In "log phase" it is a word.
@@ -1451,7 +1451,7 @@ const HELD: [RegExp, string][] = [
   // An ion and its state symbol: a browser may end a line after a raised + or −.
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
   // A bond and its value: C–H 413.
-  [/(?<=(?<![\p{L}₀-₉])\p{Lu}\p{Ll}?[–=≡]\p{Lu}\p{Ll}?) (?=[+−]?\d{3,4}(?![\d⁻]))/gu, "\u00a0"],
+  [/(?<=(?<![\p{L}₀-₉])\p{Lu}\p{Ll}?[–=≡]\p{Lu}\p{Ll}?) (?=\**[+−]?\d{3,4}(?![\d⁻]))/gu, "\u00a0"],
 ];
 
 /**
