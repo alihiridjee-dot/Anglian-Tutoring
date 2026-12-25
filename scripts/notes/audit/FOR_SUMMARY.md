@@ -112,6 +112,13 @@ made. Each is tested, alone and with the others, and the full test run passes.
   page's code ("After 1 half-lives", "1 minutes") and are fixed. Three signed notes
   had the same slip in a practice question ("after 1 days"): bio-008, achem-001 and
   phys-019, corrected and checked again on 25 December.
+- The description of every picture, which a screen reader speaks to a student who
+  can't see it (3,301 of them). Each number, direction, marked letter and kind of
+  picture was set against the picture itself, and none is wrong. Six said too little
+  and are rewritten: phys-022, phys-065, phys-067, iphys-010, iphys-011, iphys-015.
+- Every phrase that points at a picture or a table ("the graph below"): 906. In the
+  finished notes each one points at something on the page.
+- The "Check yourself" cards on a phone's screen: 198 cards in 40 notes, none blank.
 - Moving pictures with a phone's "reduce motion" setting on: all 17 kinds still show
   their point standing still.
 - Biology's sliders had a near-black bar in Chrome and on Android phones, because the

@@ -26,6 +26,7 @@
 - [left] s1.b4: "Every galaxy" is a weak wrong option, but it is wrong, so it stays.
 
 Worked through and found right: every sum (4667 s, 3.9 × 10⁸ m, 3.99 × 10¹⁶ m, 5.0 × 10²⁴ m, 5.26 × 10⁸ light-years, 4.545 × 10¹⁷ s, 1.44 × 10¹⁰ years, 9.88 × 10⁶ m/s, 408 nm); the three practices at both ends of their ranges (333 to 5000 s, 5.5 to 18.7 and 2.5 to 37.0 × 10⁶ m/s); the slider at both ends; every quick check; the six cards and their marks; the definitions of a light-year, a galaxy and the Hubble constant against their schemes; both worked examples against their questions, schemes and tips.
+- [figure] s2.b4, the picture's description (2026-12-25, after signing): the description a screen reader gives named the axes and nothing else. It now says what the curves do.
 
 ## Check
 
@@ -40,5 +41,6 @@ Worked through and found right: every sum (4667 s, 3.9 × 10⁸ m, 3.99 × 10¹�
 - s2.b1, s2.b2, s2.b5 and card 2: "observed", "reference wavelength" and "stretched because it is moving away" are true and agree with each other through the note.
 - s0.b1 and card 3: right for both courses. The course with no Supplement is never taught the Hubble constant, and the other is never taught Δλ / λ₀ = v / c.
 - The [wanted] line stands: no kind a note can use draws a line spectrum. The [left] line is right.
+- s2.b4, description (2026-12-25, after signing): reworded. The facts were right: two waves of one height, with four of A to three of B in the same distance. But "A, from a lab, fits in four whole waves" can be heard the wrong way round, and a lone "A" can be read out as the word "a". It now says "curve A", which curve is on top, and how many waves each one has. Seen on a phone. Nothing else in the note moved.
 
-Signed 2026-12-25 (ce4b5b5df1).
+Signed 2026-12-25 (4a6913319d).

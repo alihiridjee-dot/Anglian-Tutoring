@@ -16,6 +16,7 @@
 - [readability] `ocr` worked example: the answer was one bullet of nine lines on a phone, for one mark. It is now the easiest similarity by itself, with the others in the tip.
 
 Read through and found right: the three field patterns and the direction of every arrow; P stronger than Q; the electron pushed up towards the positive plate; induction; ionised air; every quick check; the checks and their marks; and the four worked examples against their questions and schemes. `edexcel_igcse` has no worked example: its spec point is taught in full in the note on static electricity.
+- [figure] s1.b5, the picture's description (2026-12-25, after signing): s1.b4 asks the student to compare P with Q, and the description a screen reader gives never said where they are. One sentence for each added.
 
 ## Check
 
@@ -29,5 +30,6 @@ Read through and found right: the three field patterns and the direction of ever
 - s2.b3, last item: an `ocr` question sets electric fields beside gravitational ones, and this is the difference at this level.
 - `ocr` worked example: the answer and the ways to score in the tip are all on that scheme's list.
 - s1.b10: the mistake about crossing lines has gone, and s1.b1 still says that they never cross or touch.
+- s1.b5, description (2026-12-25, after signing): reworded. Both new sentences are true: P is drawn close to the charge on its right, and Q at the far left, where the lines end. But "far from it" came straight after a sentence about P and could be heard as far from P, and the quick check rests on how far Q is from the charge. It now says "far from the charge". It leaves P and Q for the student to compare, as s1.b4 and the quick check ask. Seen on a phone. Nothing else in the note moved.
 
-Signed 2026-12-24 (c717b716e4).
+Signed 2026-12-25 (5bbe23b3a6).

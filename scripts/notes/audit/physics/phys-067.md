@@ -18,6 +18,7 @@
 - [left] The `aqa` layer has no worked example, though its pack holds questions that would serve. Adding one changes the note's meta, which this pass may not.
 
 Worked through and found right: every line of the new s1.b3 (6.0 cm, 3.5 Hz, 0.21 m/s); 0.48 s, 160 m and 333 m/s for the echoes; the practice at both ends (0.38 and 0.85 s); 17% and 4.4%; 1.0 ms and 1000 Hz; the string in the picture (three loops of 0.5 m, wavelength 1.0 m) and in the third check (0.60 m, 30 m/s); the rod's wavelength as twice its length; every group in the sort; every quick check; the tips against the schemes; the three worked examples against their questions and schemes.
+- [figure] s3.b6, the picture's description (2026-12-25, after signing): the description a screen reader gives named the axes and nothing else. It now says what the curves do.
 
 ## Check
 
@@ -30,5 +31,6 @@ Worked through and found right: every line of the new s1.b3 (6.0 cm, 3.5 Hz, 0.2
 - s3.b1, first pair: at 100 m a 0.2 s reaction time is about two thirds of the 0.29 s, so the old line was wrong and the new one is true.
 - Sums done again: every worked line, the practice at each distance (0.38 to 0.85 s), 17%, 4.4%, the cards. All right.
 - The two `[wanted]` lines stand: no kind draws a ripple tank or people timing a sound. The `[left]` line stands: a layer's worked example is not this pass's to add.
+- s3.b6, description (2026-12-25, after signing): reworded. The 1.5 cm, the four meeting points and the three loops were right. But "one swings up while the other swings down" never said that the two change places from loop to loop. With A on top all the way along, a loop would look like a whole wave, not half of one, and the half is what the line above is about. It now says that A goes up, then down, then up, with B its mirror image. Seen on a phone. Nothing else in the note moved.
 
-Signed 2026-12-24 (2ef671c7e3).
+Signed 2026-12-25 (df50985f88).

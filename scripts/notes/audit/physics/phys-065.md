@@ -22,6 +22,7 @@
 - [page] the `ocr` stop's heading said "how fast they go", and "they" had nothing to point at. Now "Measuring wave speed", which also fits on one line.
 
 Worked through and found right: the meanings of wave, vibration, medium, perpendicular and parallel; perpendicular for transverse and parallel for longitudinal in every place they appear; which waves are of each kind, in the rows, the table and all eight cards of the sort; the speeds of light and sound in air; sound faster and light slower in a solid; higher pressure in a compression and lower in a rarefaction; every quick check; the five questions at the end and their marks; each of the five worked examples against its question and scheme.
+- [figure] s1.b4, the picture's description (2026-12-25, after signing): the description a screen reader gives named the axes and nothing else. It now says what the curves do.
 
 ## Check
 
@@ -36,5 +37,6 @@ Worked through and found right: the meanings of wave, vibration, medium, perpend
 - s3.b4: "bounce back" and "change direction as they go into a new material" are true of both waves and are enough here.
 - s0.b4, s1.b10 and s3.b6: one option is right in each, and no other is right in a way.
 - The two `[wanted]` lines stand.
+- s1.b4, description (2026-12-25, after signing): reworded. The shift and line D were right: B is A moved a quarter of a wave to the right, and at D curve A is at its second peak and B at the middle level. But the note never says what a wavelength is, and curve B is rising where it meets D, so it had not "dropped": the water had. It now measures the shift by the way to the next peak, says which curve comes first, and says that B is lower at D. Seen on a phone. Nothing else in the note moved.
 
-Signed 2026-12-24 (3b20f45556).
+Signed 2026-12-25 (a0cbbb4fbc).

@@ -17,6 +17,7 @@
 - [page] cambridge_igcse.e0.b6: the right option was the only one that ran over two lines on a phone. All three now fit on one.
 
 Worked through and found right: 512 Hz and 330 Hz; 0.85 m and 10 m; the slider at both ends (100 Hz gives 10.0 ms, 1000 Hz gives 1.0 ms); the mean of 34.3, which rounds to 34 Hz; the order of the speeds in solids, liquids and gases, and the typical values against the questions that ask for them; that frequency stays the same and wavelength grows when sound passes into a solid; the bell jar steps; the quick checks; the cards and their marks; both worked examples against their questions and schemes; the tip on naming one property against its scheme; the control variables against theirs.
+- [figure] s3.b4, the picture's description (2026-12-25, after signing): the description a screen reader gives named the axes and nothing else. It now says what the curves do.
 
 ## Check
 
@@ -31,5 +32,6 @@ Worked through and found right: 512 Hz and 330 Hz; 0.85 m and 10 m; the slider a
 - cambridge_igcse.e0.b6: the three options now take one line each.
 - 512 Hz, 330 Hz, 0.85 m, 10 m, 34.3 and the slider's times worked again.
 - Both [wanted] lines stand: nothing in the list draws a bell jar or a sonometer.
+- s3.b4, description (2026-12-25, after signing): reworded. The numbers were right: two whole waves of A to four of B, and B twice as tall. But "a low wave" was not: A is drawn above B, and in this stop "low" is a word for pitch. It now says where each curve is, then how tall it is and how many waves it has, the two things the line above looks for. Seen on a phone. Nothing else in the note moved.
 
-Signed 2026-12-25 (5d269febc3).
+Signed 2026-12-25 (e77b5ac6d1).

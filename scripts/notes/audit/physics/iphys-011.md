@@ -16,6 +16,7 @@
 - [page] s1.b2: each line started with "Low-orbit satellite" or "Geostationary satellite", so most ran over on a phone. The names are now shorter.
 
 Worked through and found right: the two orbits and which satellites use each; 36 000 km and 24 hours; the wave each system uses and the reasons, against the spec and the questions; the two definitions; the digital graph (0 V and 3 V only) and the new pair of lines, which agree with it at every change; how a sound is sent in each form; the benefits of digital signals and the tip on naming two different ones against the scheme; the quick checks; the cards and their marks; the worked example against its question and scheme.
+- [figure] s3.b4, the picture's description (2026-12-25, after signing): the description a screen reader gives named the axes and nothing else. It now says what the curves do.
 
 ## Check
 
@@ -29,5 +30,6 @@ Worked through and found right: the two orbits and which satellites use each; 36
 - Card 6: the wave and both reasons are the ones a scheme gives, three points for three marks. It names a laptop and a router, which no question in the pack does.
 - s1.b2, s3.b3 and the worked example's tip: right, and the tip agrees with the scheme's three lines.
 - The [wanted] line stands. The kind that draws two orbits would name the space station, which carries no phone or TV signals, and it always adds an arrow for the force.
+- s3.b4, description (2026-12-25, after signing): reworded. Its values were right, but it made the note 20.7% longer than when the pass began, over the gate's 20%, and it went from 0.5 V straight to "repeats", which sounds like a jump. It is 27 words now, not 39, which brings the note back to 19.9%: a smooth wave, up to 3.5 V and down to 0.5 V, taking every value in between. That is what the line above asks for, and the opposite of what the digital signal's description says. The 2 V start and the 4 ms are out, as no line uses them. Seen on a phone. Nothing else in the note moved.
 
-Signed 2026-12-25 (a5ab0b8861).
+Signed 2026-12-25 (dc26fbe54c).
