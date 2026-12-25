@@ -5,9 +5,15 @@ watching. Read this file again whenever you are unsure what to do next, and
 after your context has been summarised.
 
 **You are the runner.** You never read a note or a pack yourself: helpers do, and
-each one starts with an empty context and is gone when its batch is done. That is
-what keeps the run going for hundreds of notes. Your own memory is the
-repository: `next` always knows what is left.
+each one starts with an empty context, does one note, and is gone. That is what
+keeps the run going for hundreds of notes. Your own memory is the repository:
+`next` always knows what is left.
+
+**One note, one helper.** Ali asked for this on 25 Dec 2026: the context is cleared
+after every note, not after every batch. Until batch 45 one writer did eight notes,
+and the last of the eight needed the most correcting (2.4 lines against 1.9). So
+never give a helper a second note, and never send one that has finished back to
+work.
 
 ## Start, and after every wake-up
 
@@ -31,30 +37,32 @@ repository: `next` always knows what is left.
    Skip this for ids whose `<id>.road.json` is already in `scripts/notes/.sources/`:
    all 562 left were fetched on 23 Dec 2026. If a new machine has lost them, ask
    for many batches in one query (134 ids work), as each may wait for approval.
-3. **The writer.** One new general-purpose helper, in the foreground, at max
-   effort: "Read scripts/notes/audit/REREAD_BRIEF.md and AUDIT_BRIEF.md, and what
-   they tell you to read. You are the writer for <subject> notes <ids>. Finish
-   every one. Do not ask anything." Skip the ids `next` marks as awaiting their
-   check.
-4. **The checker.** A second new helper, the same way: "… You are the checker for
-   …. You did not write these. Finish and sign every one." Never give it the
-   writer's report.
-5. `bun run scripts/notes/validate.ts <subject> --ids <ids>`,
-   `bun scripts/notes/audit/gate.ts --signed --ids <ids>` and
+   Then take the eight ids one at a time, steps 3 to 6 for each.
+3. **The writer.** One new general-purpose helper for this one note, in the
+   foreground, at max effort: "Read scripts/notes/audit/REREAD_BRIEF.md and
+   AUDIT_BRIEF.md, and what they tell you to read. You are the writer for
+   <subject> note <id>. Finish it. Do not ask anything." Skip an id `next` marks
+   as awaiting its check.
+4. **The checker.** Another new helper for the same note: "… You are the checker
+   for <subject> note <id>. You did not write it. Finish and sign it." Never give
+   it the writer's report.
+5. `bun run scripts/notes/validate.ts <subject> --ids <id>`,
+   `bun scripts/notes/audit/gate.ts --signed --ids <id>` and
    `bun test src/lib/notes src/lib/figures`. If one fails, a new helper gets the
-   message and those ids, once. If it still fails, restore the notes that fail
-   and write why under `## Check` in their audit files.
+   message and that id, once. If it still fails, restore the note and write why
+   under `## Check` in its audit file.
 6. `bun scripts/notes/audit/audit-note.ts progress --write`,
    `bun scripts/notes/audit/look.ts --clear`, then commit `scripts/notes` as
-   "Re-read: <first id> to <last id>, <n> signed, <m> pictures added" and push.
-7. Go straight back to 1, in the same turn.
+   "Re-read: <id>, signed, <m> pictures added" and push.
+7. When the eight are done, go straight back to 1, in the same turn.
 
-Every tenth batch, gather the `[site]` lines written since the last time. Fix the
-small, certain ones in the notes' own code (`src/components/notes`,
-`src/styles.css`), keeping to `AGENTS.md`: the smallest edit, from the kit. Look at
-the note before and after, and run `bunx tsc -p tsconfig.json --noEmit`,
-`bunx eslint src/components/notes` and `bun test src/lib/notes`. Commit each on
-its own. Leave anything bigger for Ali.
+Every tenth batch, and not in between, a new helper gathers the `[site]` lines
+written since the last time. It fixes the small, certain ones in the notes' own
+code (`src/components/notes`, `src/styles.css`), keeping to `AGENTS.md`: the
+smallest edit, from the kit. It looks at the note before and after, and runs
+`bunx tsc -p tsconfig.json --noEmit`, `bunx eslint src/components/notes` and
+`bun test src/lib/notes`. Each is committed on its own. Anything bigger is left
+for Ali.
 
 ## Never stop to ask
 
