@@ -574,7 +574,9 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
                 onClick={() => setSel(i)}
                 className={`chip tap-target ${i === sel ? "chip-solid" : ""}`}
               >
-                {p.name}
+                <span>
+                  <SciText text={p.name} />
+                </span>
               </button>
             ))}
           </div>
@@ -582,7 +584,9 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
             className="rounded-xl bg-[color-mix(in_oklab,var(--tint)_7%,var(--card))] p-4"
             aria-live="polite"
           >
-            <p className="font-display text-lg font-extrabold">{d.parts[sel].name}</p>
+            <p className="font-display text-lg font-extrabold">
+              <SciText text={d.parts[sel].name} />
+            </p>
             <p className="mt-1">
               <Inline text={d.parts[sel].detail} />
             </p>
@@ -607,14 +611,22 @@ export function Explorer({ d }: { d: ExplorerDiagram }) {
                 }}
                 className={`chip tap-target ${picked != null && c === target ? "tint-emerald chip-solid" : picked === c ? "tint-rose chip-solid" : ""}`}
               >
-                {d.parts[c].name}
+                <span>
+                  <SciText text={d.parts[c].name} />
+                </span>
               </button>
             ))}
           </div>
           {picked != null ? (
             <div className="flex flex-wrap items-center gap-3">
               <Verdict ok={picked === target}>
-                {picked === target ? "Correct." : `Answer: ${d.parts[target].name}.`}
+                {picked === target ? (
+                  "Correct."
+                ) : (
+                  <span>
+                    <SciText text={`Answer: ${d.parts[target].name}.`} />
+                  </span>
+                )}
               </Verdict>
               <button
                 className={btn}
