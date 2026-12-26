@@ -3,7 +3,7 @@
   "concept_id": "achem-097",
   "subject": "chemistry",
   "title": "Recording and processing data",
-  "key_idea": "Record readings straight into a table, to the resolution of the apparatus, with units in the headings. Process them carefully: concordant titres, rounding only at the end, and percentage uncertainties added together. A graph shows the pattern and its gradient.",
+  "key_idea": "Record readings straight into a table, to the resolution of the apparatus, with units in the headings. Process them carefully: concordant titres, rounding only at the end, and percentage uncertainties added together. A graph shows the pattern, its gradient and its intercept.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A practical is only as good as its records. You write down what you see and what you measure, as it happens. Then you process the numbers to an answer, and show the pattern in a graph."
+          "text": "A practical is only as good as its records. Write down what you see and measure as it happens. Then process the numbers, often with a graph, and reach a conclusion."
         },
         {
           "type": "rows",
@@ -27,9 +27,13 @@
             {
               "emoji": "📏",
               "lead": "Measurements",
-              "text": "are numbers read from apparatus: a mass, a volume, a temperature."
+              "text": "are numbers read from apparatus: mass in g, volume in cm³, temperature in °C."
             }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "To show that a metal has all reacted with an acid, write that **all** the fizzing stops and **all** the metal dissolves. \"The metal disappears\" isn't enough."
         },
         {
           "type": "rows",
@@ -47,7 +51,7 @@
             {
               "emoji": "💻",
               "lead": "Use software",
-              "text": "such as a spreadsheet to process data and draw graphs, or a data logger to take readings."
+              "text": "to take readings (a data logger), process data and draw graphs (a spreadsheet), do research and report your findings."
             }
           ]
         },
@@ -64,7 +68,7 @@
             },
             {
               "term": "Quantitative",
-              "meaning": "Data as numbers with units, such as \"titre 18.40 cm³\"."
+              "meaning": "Data as numbers, usually with units, such as \"titre 18.40 cm³\"."
             },
             {
               "term": "Resolution",
@@ -72,7 +76,7 @@
             },
             {
               "term": "Concordant",
-              "meaning": "Titres that agree within 0.10 cm³ of each other."
+              "meaning": "Titres (volumes added from a burette) within 0.10 cm³ of each other."
             }
           ]
         },
@@ -80,9 +84,9 @@
           "type": "quick-check",
           "q": "Which of these is a qualitative observation?",
           "options": [
-            "The solution turned from blue to colourless",
+            "A white precipitate formed",
             "The mass was 2.36 g",
-            "The temperature rose by 6.5 °C"
+            "It warmed by 6.5 °C"
           ],
           "answer": 0,
           "right": "Right. It is described in words, with no number.",
@@ -112,12 +116,12 @@
             {
               "emoji": "🔢",
               "lead": "Entries:",
-              "text": "numbers only, with no unit after them."
+              "text": "numbers with no unit after them, or observations in words."
             },
             {
               "emoji": "🎯",
               "lead": "Precision:",
-              "text": "every entry to the resolution of the apparatus, and the same number of decimal places down a column."
+              "text": "every reading to the resolution of the apparatus, and the same number of decimal places down a column."
             }
           ]
         },
@@ -127,44 +131,71 @@
         },
         {
           "type": "paragraph",
-          "text": "A burette is read to the nearest 0.05 cm³, so every reading has 2 decimal places and ends in 0 or 5."
+          "text": "A burette is read to the nearest 0.05 cm³, so every reading has 2 decimal places and ends in 0 or 5. Read the bottom of the meniscus (the curved surface). The numbers run downwards, so this reading is 19.85 cm³, not 20.15."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A burette reading of 19.85 cm³",
+            "alt": "Part of a burette, numbered downwards from 19 to 21 cm³. The bottom of the meniscus is halfway between 19.8 and 19.9.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "burette",
+              "min": 19,
+              "max": 21,
+              "step": 1,
+              "minor": 10,
+              "readings": [
+                19.85
+              ],
+              "unit": "cm³"
+            }
+          }
+        },
+        {
+          "type": "equation",
+          "label": "For each run",
+          "formula": "titre = final − initial"
         },
         {
           "type": "table",
           "columns": [
-            "Titration",
-            "Trial",
-            "1",
-            "2",
-            "3"
+            "Run",
+            "Final reading / cm³",
+            "Initial reading / cm³",
+            "Titre / cm³"
           ],
           "rows": [
             [
-              "Final reading / cm³",
+              "Trial",
               "19.85",
-              "18.40",
-              "37.10",
-              "18.90"
-            ],
-            [
-              "Initial reading / cm³",
               "0.90",
-              "0.00",
-              "18.40",
-              "0.60"
+              "18.95"
             ],
             [
-              "Titre / cm³",
-              "18.95",
+              "Titration 1",
               "18.40",
-              "18.70",
+              "0.00",
+              "18.40"
+            ],
+            [
+              "Titration 2",
+              "37.10",
+              "18.40",
+              "18.70"
+            ],
+            [
+              "Titration 3",
+              "18.90",
+              "0.60",
               "18.30"
             ]
           ]
         },
         {
           "type": "tip",
-          "text": "Write every reading and titre to **2 decimal places**: 18.40, not 18.4. Mark schemes want every titre to 2 decimal places, so one written to 1 loses the mark."
+          "text": "Write every reading and titre to **2 decimal places**: 18.40, not 18.4. One slip can lose the mark for the whole set."
         },
         {
           "type": "quick-check",
@@ -196,8 +227,7 @@
           "items": [
             {
               "lead": "Leave out the trial",
-              "text": "It is a rough run to find the end point, so it overshoots.",
-              "why": "It was done fast, so it isn't as precise as the rest."
+              "text": "It is a quick, rough run to find the end point, so it often overshoots."
             },
             {
               "lead": "Find the concordant titres",
@@ -248,12 +278,12 @@
             {
               "emoji": "📍",
               "lead": "Decimal places:",
-              "text": "digits after the point. Use them for **readings**, set by the apparatus: 18.35 cm³ has 2 decimal places."
+              "text": "digits after the point. Use them for **readings and titres**, to match the apparatus: 18.35 cm³ has 2 decimal places."
             },
             {
               "emoji": "🔢",
-              "lead": "Significant figures:",
-              "text": "digits from the first non-zero one. Use them for **calculated answers**: 0.0482 has 3 significant figures."
+              "lead": "Significant figures (sf):",
+              "text": "digits from the first non-zero one. Use them for most other **calculated answers**: 0.0482 has 3 significant figures."
             }
           ]
         },
@@ -262,8 +292,8 @@
           "items": [
             "Zeros at the start never count: 0.0050 has 2 significant figures.",
             "Zeros at the end after a point do count: 2.50 has 3 significant figures.",
-            "Give an answer to the same number of significant figures as the **least precise** data you used, often 3.",
-            "Keep every figure on your calculator until the end. Round once, at the last step."
+            "Give an answer to the same number of sf as the value with the **fewest** in your data, often 3.",
+            "Write at least 3 sf at each step, but keep every figure on your calculator. Round once, at the end."
           ]
         },
         {
@@ -271,7 +301,8 @@
           "items": [
             "The data are 18.35 cm³ (4 sf) and 0.100 mol dm⁻³ (3 sf)",
             "So give the answer to 3 significant figures",
-            "Moles = 18.35 × 0.100 ÷ 1000, and the calculator shows 0.001835",
+            "In dm³: 18.35 ÷ 1000 = 0.01835",
+            "Moles = 0.01835 × 0.100, and the calculator shows 0.001835",
             "To 3 sf: **1.84 × 10⁻³ mol**"
           ]
         },
@@ -279,16 +310,12 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "Rounding each step to 2 sf",
-              "right": "Keep all figures; round only at the end"
+              "wrong": "Answering 1.8 × 10⁻³ mol",
+              "right": "Give 3 sf: 1.84 × 10⁻³ mol"
             },
             {
-              "wrong": "0.0050 has 4 significant figures",
-              "right": "Leading zeros don't count: it has 2"
-            },
-            {
-              "wrong": "A burette reading of 21.3 cm³",
-              "right": "21.30 cm³: 2 decimal places"
+              "wrong": "Cutting 2.7777 down to 2.77",
+              "right": "Round it: 2.78"
             }
           ]
         },
@@ -320,8 +347,8 @@
         {
           "type": "fraction",
           "lhs": "% uncertainty =",
-          "top": "uncertainty of the apparatus",
-          "bottom": "the reading",
+          "top": "uncertainty",
+          "bottom": "measured value",
           "rhs": "× 100"
         },
         {
@@ -344,12 +371,12 @@
           "diagram": {
             "kind": "practice",
             "alt": "Work out the percentage uncertainty in a mass found by weighing twice on a 2 decimal place balance.",
-            "question": "A balance reads to ±0.005 g. A mass found by weighing before and after is {m} g. Calculate the percentage uncertainty in the mass.",
+            "question": "A balance reads to ±0.005 g. A mass found by weighing before and after is {m} g. Calculate the percentage uncertainty in the mass, to 2 decimal places.",
             "variables": [
               {
                 "id": "m",
-                "min": 1.6,
-                "max": 2.4,
+                "min": 1.62,
+                "max": 2.42,
                 "step": 0.1
               }
             ],
@@ -411,11 +438,11 @@
           "items": [
             {
               "lead": "Axes",
-              "text": "Independent variable on the x-axis, dependent variable on the y-axis. Label each with quantity and unit."
+              "text": "Put the independent variable on the x-axis and the dependent variable on the y-axis. Label each with quantity and unit."
             },
             {
               "lead": "Scale",
-              "text": "Use simple steps (1, 2 or 5 per square) and let the points fill more than half the grid each way."
+              "text": "Use simple steps (such as 1, 2 or 5 per square) and let the points fill more than half the grid each way."
             },
             {
               "lead": "Plot",
@@ -432,17 +459,17 @@
           "diagram": {
             "kind": "figure",
             "title": "Gas from magnesium",
-            "alt": "Volume of hydrogen against mass of magnesium. Points: 10 mg gives 10.0 cm³, 20 mg gives 20.0 cm³, 30 mg gives 29.5 cm³, 40 mg gives 33.0 cm³, 50 mg gives 49.5 cm³ and 60 mg gives 59.5 cm³. The line of best fit runs from (0, 0) to (60, 59.5). The point at 40 mg sits well below the line: it is the anomaly.",
+            "alt": "Volume of hydrogen in cm³ against mass of magnesium in mg. Points: (10, 10.0), (20, 20.0), (30, 29.5), (40, 33.0), (50, 49.5) and (60, 59.5). The line of best fit runs from (0, 0) to (60, 59.5). The point at 40 mg sits well below it.",
             "brief": {
               "kind": "scatter",
               "x": {
-                "title": "mass of magnesium in mg",
+                "title": "mass of magnesium / mg",
                 "min": 0,
                 "max": 60,
                 "step": 10
               },
               "y": {
-                "title": "volume of hydrogen in cm³",
+                "title": "volume of hydrogen / cm³",
                 "min": 0,
                 "max": 60,
                 "step": 10
@@ -495,11 +522,15 @@
         },
         {
           "type": "subheading",
-          "text": "Spotting an anomaly"
+          "text": "What the graph shows"
         },
         {
           "type": "paragraph",
           "text": "The point at 40 mg sits far below the line. It is an **anomaly**: perhaps some gas escaped before the bung went in. Circle it, leave it out when you draw the line, and say why."
+        },
+        {
+          "type": "paragraph",
+          "text": "A **valid conclusion** claims only what the results show. Here a straight line through the origin shows that, up to 60 mg, the volume is **directly proportional** to the mass."
         },
         {
           "type": "subheading",
@@ -514,10 +545,10 @@
         {
           "type": "list",
           "items": [
-            "Draw a **large triangle** on the line, covering at least half of it. Read both points **from the line**, not from your data.",
-            "Here the line runs from (0, 0) to (60, 59.5): 59.5 ÷ 60 = 0.99, so the gradient is **0.99 cm³ mg⁻¹**.",
+            "Draw a **large triangle** on the line, covering at least half of it, so a slip in reading matters less. Read both points **from the line**, not from your data.",
+            "The magnesium line runs from (0, 0) to (60, 59.5): 59.5 ÷ 60 = 0.99, so its gradient is **0.99 cm³ mg⁻¹**.",
             "The gradient's unit is the y unit divided by the x unit.",
-            "The **intercept** is where the line crosses the y-axis. You may need to extend the line to reach it."
+            "The **intercept** is where the line crosses the y-axis, at x = 0. If your line stops short, **extrapolate** (extend) it."
           ]
         },
         {
@@ -525,7 +556,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Work out the gradient of a straight line from two points read off it.",
-            "question": "Two points read off a straight line are ({x1}, {y1}) and ({x2}, {y2}). Calculate the gradient.",
+            "question": "Two points read off a straight line are ({x1}, {y1}) and ({x2}, {y2}). Calculate the gradient, to 2 decimal places.",
             "variables": [
               {
                 "id": "x1",
@@ -567,7 +598,7 @@
           "q": "One point lies well off the line of best fit. What should you do?",
           "options": [
             "Draw the line through it",
-            "Circle it and leave it out of the line",
+            "Circle it and leave it out",
             "Delete it from the table"
           ],
           "answer": 1,
@@ -596,7 +627,7 @@
       ]
     },
     {
-      "q": "A pipette delivers 25.0 cm³ ± 0.06 cm³. The titre is 20.00 cm³ and each burette reading is ±0.05 cm³. Find the total percentage uncertainty in the two volumes.",
+      "q": "A 25.0 cm³ pipette has an uncertainty of ±0.06 cm³. The titre is 20.00 cm³, and each burette reading is ±0.05 cm³. Find the total percentage uncertainty in the two volumes.",
       "a": "Pipette 0.06 ÷ 25.0 × 100 = 0.24%. Burette 0.10 ÷ 20.00 × 100 = 0.50%. Total 0.74%.",
       "marks": 3,
       "points": [
@@ -640,7 +671,7 @@
       "worked_example": {
         "exemplar_id": "5e85c2be-858a-4a64-910c-15a87a869aee",
         "source": "OCR jun 2022, Paper 1, Q19(a)(i)",
-        "question": "A student finds the mass of succinic acid in a health supplement tablet. Four tablets are dissolved and made up to 250.0 cm³. 10.0 cm³ portions are titrated with 0.0600 mol dm⁻³ potassium hydroxide. The student carries out a trial titration, followed by three further titrations.\n\nTrial: final 25.25, initial 2.50 cm³\nTitration 1: final 23.75, initial 1.30 cm³\nTitration 2: final 25.35, initial 2.65 cm³\nTitration 3: final 25.75, initial 3.20 cm³\n\n**Work out each titre and calculate the mean titre that the student should use for analysing the results.**",
+        "question": "A student finds the mass of succinic acid in a health supplement tablet. Four tablets are dissolved and made up to 250.0 cm³. 10.0 cm³ portions are titrated with 0.0600 mol dm⁻³ potassium hydroxide. The student carries out a trial titration, followed by three further titrations.\n\nTitration | Final reading / cm³ | Initial reading / cm³ | Titre / cm³\nTrial | 25.25 | 2.50 |\nTitration 1 | 23.75 | 1.30 |\nTitration 2 | 25.35 | 2.65 |\nTitration 3 | 25.75 | 3.20 |\n\n**Complete the table and calculate the mean titre that the student should use for analysing the results.**",
         "marks": 2,
         "think": [
           "Each titre is final reading minus initial reading, written to 2 decimal places.",
@@ -652,7 +683,131 @@
           "22.45 and 22.55 are concordant: mean = (22.45 + 22.55) ÷ 2 = **22.50 cm³**"
         ],
         "tip": "Write 22.70, not 22.7: every titre needs 2 decimal places. Including the trial in the mean loses the mark."
-      }
+      },
+      "extra": [
+        {
+          "heading": "Straight lines from an equation",
+          "stop": {
+            "emoji": "📐",
+            "word": "Match the equation"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "An equation like **y = mx + c** plots as a straight line. A question will give you the one below. Match its parts."
+            },
+            {
+              "type": "equation",
+              "label": "Kp and temperature",
+              "formula": "ln Kp = −ΔH/R × 1/T + ΔS/R",
+              "arrows": [
+                {
+                  "point": "ln Kp",
+                  "label": "y"
+                },
+                {
+                  "point": "−ΔH/R",
+                  "label": "gradient, m"
+                },
+                {
+                  "point": "1/T",
+                  "label": "x"
+                },
+                {
+                  "point": "ΔS/R",
+                  "label": "intercept, c"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "One of five made-up results: Kp = 451 at 360 K",
+                "x = 1/T = 1/360 = 2.78 × 10⁻³ K⁻¹, plotted as 2.78",
+                "y = ln Kp = ln 451 = 6.11",
+                "Plot all five with the x-axis starting at 0, and draw the line",
+                "**Extrapolate** it to x = 0. It meets the y-axis at 20.0, so ΔS/R = 20.0",
+                "Multiply by the gas constant, R: ΔS = 20.0 × 8.314 = **166 J K⁻¹ mol⁻¹**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Extrapolating a line to the y-axis",
+                "alt": "ln Kp against 1/T in 10⁻³ K⁻¹. Five points lie on a straight line from (2.63, 6.84) to (3.33, 3.33). A dashed line carries it on to (0, 20).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "1/T / 10⁻³ K⁻¹",
+                    "min": 0,
+                    "max": 3.5,
+                    "step": 0.5
+                  },
+                  "y": {
+                    "title": "ln Kₚ",
+                    "min": 0,
+                    "max": 25,
+                    "step": 5
+                  },
+                  "series": [
+                    {
+                      "name": "measured",
+                      "points": [
+                        [
+                          2.63,
+                          6.84
+                        ],
+                        [
+                          2.78,
+                          6.11
+                        ],
+                        [
+                          2.94,
+                          5.29
+                        ],
+                        [
+                          3.13,
+                          4.38
+                        ],
+                        [
+                          3.33,
+                          3.33
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "extrapolated",
+                      "points": [
+                        [
+                          0,
+                          20
+                        ],
+                        [
+                          2.63,
+                          6.84
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Another line meets the y-axis at 12. What is ΔS?",
+              "options": [
+                "12",
+                "12 × R",
+                "12 ÷ R"
+              ],
+              "answer": 1,
+              "right": "Right. The intercept is ΔS/R, so multiply by R.",
+              "wrong": "Not quite. Which part of the equation is the intercept?"
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
@@ -660,7 +815,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-26",
     "spec_point_ids": [
       "b092aba8-c1e5-45d2-ac6c-3f774b5245b1",
       "a82611e1-f727-4858-936b-e1b4c92158fe",
