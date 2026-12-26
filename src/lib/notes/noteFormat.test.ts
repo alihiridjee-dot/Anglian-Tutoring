@@ -380,6 +380,7 @@ describe("a value stays on one line", () => {
     expect(parts("F cos 30° or ln **k₂**")).toEqual(["F", "cos\u00a030°", "or", "ln\u00a0**k₂**"]);
     expect(parts("pH **13** or pH 7")).toEqual(["pH\u00a0**13**", "or", "pH\u00a07"]);
     expect(parts("Group 2 at m/z 43")).toEqual(["Group\u00a02", "at", "m/z\u00a043"]);
+    expect(parts("60–70 atm")).toEqual(["60–\u206070\u00a0atm"]);
     expect(parts("one group 3 cm wide")).toEqual(["one", "group", "3\u00a0cm", "wide"]);
   });
 
@@ -390,6 +391,7 @@ describe("a value stays on one line", () => {
         .map((r) => r.text);
     expect(held("the C–H bond, R–O–H and C–Br 290")).toEqual(["C–H", "R–O–H", "C–Br"]);
     expect(held("the –OH group (–COOH), –NH₂")).toEqual(["–OH", "–COOH", "–NH₂"]);
+    expect(held("the C–OH carbon, R–NH₂ or GC–MS")).toEqual(["C–OH", "R–NH₂", "GC–MS"]);
     expect(held("carbon-14, Cl-37 and U-235")).toEqual(["carbon-14", "Cl-37", "U-235"]);
     expect(held("S-waves, β-glucose, an I-V graph")).toEqual(["S-waves", "β-glucose", "I-V"]);
     // A name parts only before a number, and an ending keeps its hyphen.
@@ -403,6 +405,7 @@ describe("a value stays on one line", () => {
       "days 2–3",
       "–NH–(CH₂)₃CO–",
       "–COO⁻",
+      "NaOOC–R–COONa",
       "x – y",
     ])
       expect(held(s)).toEqual([]);
