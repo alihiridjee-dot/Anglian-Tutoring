@@ -387,6 +387,7 @@ describe("a value stays on one line", () => {
     expect(parts("Group 2 at m/z 43")).toEqual(["Group\u00a02", "at", "m/z\u00a043"]);
     expect(parts("60–70 atm")).toEqual(["60–\u206070\u00a0atm"]);
     expect(parts("(0, 0) to (0.70, −1.2)")).toEqual(["(0,\u00a00)", "to", "(0.70,\u00a0−1.2)"]);
+    expect(parts("(8 − 2) ÷ (3² + 4²)")).toEqual(["(8\u00a0−\u00a02)", "÷", "(3²\u00a0+\u00a04²)"]);
     expect(parts("one group 3 cm wide")).toEqual(["one", "group", "3\u00a0cm", "wide"]);
   });
 

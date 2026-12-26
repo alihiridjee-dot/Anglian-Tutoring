@@ -1460,6 +1460,8 @@ const HELD: [RegExp, string][] = [
   [/(?<=\d–)(?=\d)/g, "\u2060"],
   // The two numbers of a point on a graph: (0, 0).
   [/(?<=\([−+]?\d[\d.]*,) (?=[−+]?\d[\d.]*\))/g, "\u00a0"],
+  // A sum of two numbers in brackets: (13.6 − 19.6), (30² + 40²).
+  [/(?<=\([−+]?\d[\d.²³\u00a0]*) ([−+×÷]) (?=[−+]?\d[\d.²³\u00a0]*\))/g, "\u00a0$1\u00a0"],
   // An ion and its state symbol: a browser may end a line after a raised + or −.
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
   // A bond and its value: C–H 413.
