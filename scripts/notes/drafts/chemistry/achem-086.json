@@ -14,11 +14,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some molecules come in two versions that are mirror images of each other. They have the same atoms, joined in the same order, but you can't lay one exactly on top of the other. This matters most in medicines and in your body."
+          "text": "Some molecules come in two versions that are mirror images of each other. They have the same atoms, joined in the same order, but you can't lay one exactly on top of the other. Molecules like this are **chiral**. Many medicines are."
         },
         {
           "type": "analogy",
-          "text": "Your left and right hands have the same parts in the same order. Hold one up to a mirror and you see the other. But a left glove never fits a right hand, however you turn it.",
+          "text": "Your left and right hands have the same parts in the same order. Hold one up to a mirror and you see the other. But lay one on top of the other, both palms down, and the thumbs point opposite ways.",
           "map": [
             {
               "emoji": "✋",
@@ -31,9 +31,9 @@
               "text": "shows they are **mirror images**."
             },
             {
-              "emoji": "🧤",
-              "lead": "The glove that won't fit",
-              "text": "shows they are **non-superimposable**."
+              "emoji": "👍",
+              "lead": "The thumbs that don't line up",
+              "text": "show they are **non-superimposable**."
             }
           ]
         },
@@ -50,15 +50,15 @@
             },
             {
               "term": "Chiral centre",
-              "meaning": "A carbon atom bonded to four different atoms or groups. Also called an asymmetric carbon."
+              "meaning": "A carbon atom bonded to four different atoms or groups. Also called a chiral carbon or an asymmetric carbon."
             },
             {
               "term": "Enantiomers",
-              "meaning": "The two optical isomers: non-superimposable mirror images."
+              "meaning": "A pair of optical isomers: non-superimposable mirror images."
             },
             {
               "term": "Optical isomerism",
-              "meaning": "The kind of stereoisomerism caused by a chiral centre."
+              "meaning": "The kind of stereoisomerism where a chiral centre gives **non-superimposable mirror images**."
             }
           ]
         },
@@ -85,14 +85,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Go through the molecule one carbon at a time. A carbon is a chiral centre only if all four things bonded to it are different."
+          "text": "Go through the molecule one carbon at a time. A chiral centre holds four different groups."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Skip",
-              "text": "Skip any carbon in a C=C or C=O, and any carbon with two of the same group, such as CH₃, CH₂ or C(CH₃)₂."
+              "text": "Leave out every CH₃ and CH₂, and any carbon in a double bond, a triple bond or a benzene ring. Leave out any with two groups the same, such as C(CH₃)₂."
             },
             {
               "lead": "List",
@@ -100,18 +100,23 @@
             },
             {
               "lead": "Compare",
-              "text": "Compare **whole groups**, not just the first atom. CH₃ and CH₂CH₃ both start with C, but they are different groups."
+              "text": "Look at **whole groups**, not just the first atom. CH₃ and CH₂CH₃ both start with C, but they are different groups."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In butan-2-ol, carbon 2 carries H, OH, CH₃ and CH₂CH₃. All four differ, so it is a chiral centre. The other carbons are all CH₃ or CH₂."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "Butan-2-ol",
             "alt": "Skeletal formula of butan-2-ol: a four-carbon chain with OH on carbon 2.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "CCC(C)O",
+              "smiles": "CCC(O)C",
               "atoms": [
                 {
                   "symbol": "C",
@@ -141,21 +146,21 @@
                   "charge": 0
                 },
                 {
-                  "symbol": "C",
+                  "symbol": "O",
                   "at": [
                     29.444863728670903,
                     -34
                   ],
-                  "h": 3,
+                  "h": 1,
                   "charge": 0
                 },
                 {
-                  "symbol": "O",
+                  "symbol": "C",
                   "at": [
                     0,
                     17
                   ],
-                  "h": 1,
+                  "h": 3,
                   "charge": 0
                 }
               ],
@@ -194,26 +199,26 @@
                 }
               ],
               "rings": []
-            },
-            "title": "Butan-2-ol"
+            }
           }
-        },
-        {
-          "type": "paragraph",
-          "text": "In butan-2-ol, carbon 2 carries H, OH, CH₃ and CH₂CH₃. All four differ, so it is a chiral centre. Every other carbon has at least two H atoms."
         },
         {
           "type": "subheading",
           "text": "More than one chiral centre"
         },
         {
+          "type": "paragraph",
+          "text": "3-Methylpentan-2-ol has two chiral centres, so check every carbon."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "3-Methylpentan-2-ol",
             "alt": "Skeletal formula of 3-methylpentan-2-ol: carbons 2 and 3 are both chiral centres.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "CC(O)C(C)CC",
+              "smiles": "CCC(C)C(O)C",
               "atoms": [
                 {
                   "symbol": "C",
@@ -230,16 +235,7 @@
                     88.33459118601274,
                     0
                   ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "O",
-                  "at": [
-                    88.33459118601273,
-                    -34.00000000000001
-                  ],
-                  "h": 1,
+                  "h": 2,
                   "charge": 0
                 },
                 {
@@ -254,7 +250,7 @@
                 {
                   "symbol": "C",
                   "at": [
-                    58.889727457341834,
+                    58.88972745734185,
                     51
                   ],
                   "h": 3,
@@ -266,7 +262,16 @@
                     29.444863728670917,
                     0
                   ],
-                  "h": 2,
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 1,
                   "charge": 0
                 },
                 {
@@ -276,6 +281,197 @@
                     17
                   ],
                   "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "2️⃣",
+              "lead": "Carbon 2:",
+              "text": "H, OH, CH₃ and CH(CH₃)CH₂CH₃. Chiral."
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "Carbon 3:",
+              "text": "H, CH₃, CH₂CH₃ and CH(OH)CH₃. Chiral too."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each chiral centre can double the number of **optical isomers**: one gives 2, two give up to 4, three up to 8. A C=C with E/Z (cis/trans) forms can double the number of stereoisomers again."
+        },
+        {
+          "type": "subheading",
+          "text": "Rings and skeletal formulae"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a skeletal formula, check only the carbons where three or four single bonds meet. With three, the fourth group is a hidden H. In a ring, go round both ways: two ways that differ count as two different groups."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Menthol: three chiral centres in its ring",
+            "alt": "Skeletal formula of menthol: a six-carbon ring carrying OH, CH₃ and CH(CH₃)₂.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(C)C1CCC(C)CC1O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734184,
+                    17.000000000000004
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867091,
+                    -34.00000000000001
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -4.152234112098086e-14
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734185,
+                    50.999999999999964
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -88.33459118601279,
+                    67.99999999999996
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.774758283725533e-14,
+                    50.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670853,
+                    68.00000000000004
+                  ],
+                  "h": 1,
                   "charge": 0
                 }
               ],
@@ -314,7 +510,7 @@
                 },
                 {
                   "atoms": [
-                    3,
+                    4,
                     5
                   ],
                   "order": 1,
@@ -327,31 +523,55 @@
                   ],
                   "order": 1,
                   "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    6,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    8,
+                    9
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    9
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    9,
+                    10
+                  ],
+                  "order": 1,
+                  "wedge": null
                 }
               ],
               "rings": []
-            },
-            "title": "3-Methylpentan-2-ol"
+            }
           }
         },
         {
-          "type": "rows",
-          "items": [
-            {
-              "emoji": "1️⃣",
-              "lead": "Carbon 2:",
-              "text": "H, OH, CH₃ and CH(CH₃)CH₂CH₃. Chiral."
-            },
-            {
-              "emoji": "2️⃣",
-              "lead": "Carbon 3:",
-              "text": "H, CH₃, CH₂CH₃ and CH(OH)CH₃. Chiral too."
-            }
-          ]
-        },
-        {
           "type": "paragraph",
-          "text": "A molecule can have several chiral centres. Check every carbon and count them all."
+          "text": "Three lines also meet outside the ring, but that carbon holds two CH₃ groups."
         },
         {
           "type": "diagram",
@@ -407,7 +627,7 @@
             "No"
           ],
           "answer": 1,
-          "right": "Right. It carries two CH₃ groups, so only three of its groups differ.",
+          "right": "Right. It carries two CH₃ groups, so it has only three different groups.",
           "wrong": "Not quite. List its four groups. Are any two the same?"
         }
       ]
@@ -421,219 +641,229 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A chiral centre is tetrahedral, so you show it in 3D. A **wedge** is a bond coming towards you. A **hashed bond** goes away from you. Plain lines lie flat on the page."
+          "text": "A chiral centre is tetrahedral, so you show it in 3D. A **wedge** is a bond coming towards you. A **hashed bond** goes away from you. Plain lines lie flat on the page. Methane shows the shape to copy."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "alt": "One enantiomer of butan-2-ol. A hashed bond at carbon 2 shows a group pointing away from you.",
+            "title": "Methane in 3D",
+            "alt": "A carbon with four bonds to H: two flat, one a wedge towards you, one a hashed bond away from you.",
             "brief": {
-              "kind": "skeletal-formula",
-              "smiles": "C[C@H](O)CC",
-              "atoms": [
-                {
-                  "symbol": "C",
-                  "at": [
-                    88.33459118601274,
-                    0
-                  ],
-                  "h": 3,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    58.889727457341834,
-                    17
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "O",
-                  "at": [
-                    58.889727457341834,
-                    51
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    29.444863728670917,
-                    0
-                  ],
-                  "h": 2,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    0,
-                    17
-                  ],
-                  "h": 3,
-                  "charge": 0
-                }
-              ],
-              "bonds": [
-                {
-                  "atoms": [
-                    0,
-                    1
-                  ],
-                  "order": 1,
-                  "wedge": null
-                },
-                {
-                  "atoms": [
-                    1,
-                    2
-                  ],
-                  "order": 1,
-                  "wedge": "down"
-                },
-                {
-                  "atoms": [
-                    1,
-                    3
-                  ],
-                  "order": 1,
-                  "wedge": null
-                },
-                {
-                  "atoms": [
-                    3,
-                    4
-                  ],
-                  "order": 1,
-                  "wedge": null
-                }
-              ],
-              "rings": []
-            },
-            "title": "One enantiomer of butan-2-ol"
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "alt": "The other enantiomer of butan-2-ol. The same bond is now a wedge, pointing towards you: the mirror image.",
-            "brief": {
-              "kind": "skeletal-formula",
-              "smiles": "C[C@@H](O)CC",
-              "atoms": [
-                {
-                  "symbol": "C",
-                  "at": [
-                    88.33459118601274,
-                    0
-                  ],
-                  "h": 3,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    58.889727457341834,
-                    17
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "O",
-                  "at": [
-                    58.889727457341834,
-                    51
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    29.444863728670917,
-                    0
-                  ],
-                  "h": 2,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    0,
-                    17
-                  ],
-                  "h": 3,
-                  "charge": 0
-                }
-              ],
-              "bonds": [
-                {
-                  "atoms": [
-                    0,
-                    1
-                  ],
-                  "order": 1,
-                  "wedge": null
-                },
-                {
-                  "atoms": [
-                    1,
-                    2
-                  ],
-                  "order": 1,
-                  "wedge": "up"
-                },
-                {
-                  "atoms": [
-                    1,
-                    3
-                  ],
-                  "order": 1,
-                  "wedge": null
-                },
-                {
-                  "atoms": [
-                    3,
-                    4
-                  ],
-                  "order": 1,
-                  "wedge": null
-                }
-              ],
-              "rings": []
-            },
-            "title": "Its mirror image"
+              "kind": "vsepr",
+              "species": "CH₄",
+              "angle": null
+            }
           }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "1. Draw one",
+              "lead": "Draw one",
               "text": "Put the chiral C in the middle. Draw two bonds flat, one wedge and one hashed bond. Put one of the four groups on each."
             },
             {
-              "lead": "2. Mirror it",
-              "text": "Imagine a mirror beside it. Redraw the molecule as its reflection, with every group on the same kind of bond."
+              "lead": "Mirror it",
+              "text": "Imagine a mirror beside it. Draw the reflection, with every group on the same kind of bond. Or copy the first drawing and swap any two groups."
             },
             {
-              "lead": "3. Check",
-              "text": "Swapping any two groups on the chiral C also gives the other enantiomer."
+              "lead": "Check",
+              "text": "Each bond must meet the atom it joins. On the left of the C, write HO, not OH."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "One chiral centre gives exactly **two** enantiomers.",
-            "However you turn one of them, it never lines up with the other."
-          ]
+          "type": "paragraph",
+          "text": "A skeletal formula hides the H. Keep its layout but turn the wedge into a hashed bond, and you have the other enantiomer."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "One enantiomer of butan-2-ol",
+            "alt": "One enantiomer of butan-2-ol: the OH on carbon 2 is on a wedge, towards you.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC[C@H](O)C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": "up"
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The other enantiomer",
+            "alt": "The other enantiomer of butan-2-ol: the same drawing, but the OH is on a hashed bond, away from you.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC[C@@H](O)C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": "down"
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
         },
         {
           "type": "quick-check",
@@ -674,7 +904,7 @@
               {
                 "emoji": "🎚️",
                 "label": "Polariser",
-                "word": "Vibrates in one plane"
+                "word": "Lets one plane through"
               },
               {
                 "emoji": "🧪",
@@ -714,19 +944,24 @@
           "type": "rows",
           "items": [
             {
-              "emoji": "↩️",
+              "emoji": "🔃",
               "lead": "One enantiomer",
-              "text": "turns the plane one way."
+              "text": "turns the plane clockwise (+)."
             },
             {
-              "emoji": "↪️",
+              "emoji": "🔄",
               "lead": "The other",
-              "text": "turns it by the **same angle** the **opposite way**."
+              "text": "turns it anticlockwise (−): the **opposite way**, by the **same angle** at the same concentration."
             },
             {
               "emoji": "⚖️",
               "lead": "A racemic mixture",
               "text": "has equal and opposite rotations that **cancel**. It is optically inactive."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "An organic compound with no chiral centre",
+              "text": "has no effect either, but it isn't a racemic mixture."
             }
           ]
         },
@@ -740,11 +975,11 @@
           "options": [
             "A single enantiomer",
             "A racemic mixture",
-            "Only the + enantiomer"
+            "An unequal mixture"
           ],
           "answer": 1,
           "right": "Right. Equal amounts of each enantiomer cancel out.",
-          "wrong": "Not quite. A single enantiomer always turns the plane. What cancels that?"
+          "wrong": "Not quite. An excess of one enantiomer turns the plane. What cancels that?"
         }
       ]
     },
@@ -757,7 +992,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Many reactions make a new chiral centre from a flat group. If nothing chiral is present, they give a racemic mixture."
+          "text": "Many reactions make a new chiral centre from a **planar** (flat) group, as HCN does with butanal. If nothing chiral is present, they give a racemic mixture."
         },
         {
           "type": "diagram",
@@ -978,7 +1213,7 @@
               ],
               "rings": []
             },
-            "title": "2-Hydroxypentanenitrile, the product with HCN"
+            "title": "The product, 2-hydroxypentanenitrile: carbon 2 is chiral"
           }
         },
         {
@@ -990,12 +1225,12 @@
             },
             {
               "lead": "Attack",
-              "text": "The lone pair on the C of CN⁻ attacks the δ+ carbon. It can come from **above or below** the plane.",
-              "why": "The two faces of a planar group look exactly alike, so neither side is favoured."
+              "text": "The **nucleophile** CN⁻ uses the lone pair on its C to attack the δ+ carbon. It can come from **either side**, above or below the plane.",
+              "why": "With nothing chiral present, neither side is favoured."
             },
             {
               "lead": "Equal amounts",
-              "text": "Each side gives one enantiomer, with **equal probability**. So a 50:50 racemic mixture forms."
+              "text": "Each side gives a different enantiomer, with **equal probability**. So a 50:50 racemic mixture forms."
             },
             {
               "lead": "No rotation",
@@ -1005,18 +1240,42 @@
         },
         {
           "type": "tip",
-          "text": "Name the planar part: \"the carbonyl group is planar\" or \"the bonds round the carbonyl carbon are trigonal planar\". Mark schemes give no mark for \"the molecule is planar\", and one refuses a bare \"planar C=O\"."
+          "text": "Name the planar part, as step 1 does. Mark schemes give no mark for \"the molecule is planar\", and one refuses a bare \"planar C=O\"."
+        },
+        {
+          "type": "subheading",
+          "text": "Other reactions"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧪",
+              "lead": "Reducing hexan-2-one:",
+              "text": "the nucleophile H⁻, from NaBH₄, attacks the planar carbonyl group from either side, so hexan-2-ol forms as a racemic mixture."
+            },
+            {
+              "emoji": "⚗️",
+              "lead": "Adding HBr to hex-1-ene:",
+              "text": "Br⁻ attacks a **planar carbocation** from either side, so the major product, 2-bromohexane, is a racemic pair of enantiomers."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Adding HCN to propanone:",
+              "text": "no enantiomers form, because the carbon with the OH holds two CH₃ groups. Reducing butanal gives none either: that carbon then holds two H atoms."
+            }
+          ]
         },
         {
           "type": "quick-check",
-          "q": "Why does CN⁻ attack the two faces of the C=O equally often?",
+          "q": "Why can CN⁻ attack the carbonyl carbon equally from either side?",
           "options": [
-            "The C=O group is planar, so both faces are the same",
+            "The carbonyl group is planar",
             "CN⁻ is a strong nucleophile",
-            "The reaction is fast"
+            "The C=O bond is polar"
           ],
           "answer": 0,
-          "right": "Right. A flat group looks the same from above and below.",
+          "right": "Right. A planar group is open on both sides, and neither is favoured.",
           "wrong": "Not quite. Think about the shape around the carbonyl carbon."
         }
       ]
@@ -1098,26 +1357,26 @@
         "think": [
           "Decide first: is anything chiral present? No, so expect a racemic mixture.",
           "Find the flat part: the C=O group of propanal.",
-          "CN⁻ can attack either face, so both enantiomers form equally."
+          "CN⁻ can attack from either side, so both enantiomers form equally."
         ],
         "answer_points": [
-          "A racemic mixture forms, because the arrangement around the **C=O group is planar**.",
+          "A racemic mixture forms, because the arrangement around the **carbonyl group is planar**.",
           "The **CN⁻ ion can attack from either side** of the plane.",
           "So **equal amounts** of the two enantiomers form."
         ],
-        "tip": "Say the carbonyl group is planar. Just \"the molecule is planar\" or \"the intermediate is planar\" doesn't get the first mark."
+        "tip": "Say the carbonyl group is planar. Just \"the molecule is planar\" or \"the intermediate is planar\" doesn't get the first mark. For the second, say \"either side\", not \"many directions\"."
       },
       "extra": [
         {
           "heading": "Optical activity as evidence for a mechanism",
           "stop": {
             "emoji": "🕵️",
-            "word": "SN₁ or SN₂"
+            "word": "S_N1 or S_N2"
           },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Start with one pure enantiomer of a chiral haloalkane and substitute the halogen. Whether the product is still optically active tells you the mechanism."
+              "text": "Start with one pure enantiomer of a chiral halogenoalkane, such as the one below, and substitute the halogen. Whether the product is still optically active is evidence for the mechanism."
             },
             {
               "type": "diagram",
@@ -1261,7 +1520,7 @@
                   ],
                   "rings": []
                 },
-                "title": "3-Bromo-3-methylhexane, a chiral tertiary haloalkane"
+                "title": "3-Bromo-3-methylhexane, a chiral tertiary halogenoalkane"
               }
             },
             {
@@ -1269,29 +1528,29 @@
               "items": [
                 {
                   "emoji": "1️⃣",
-                  "lead": "SN₁:",
-                  "text": "the C–Br bond breaks first, giving a **planar carbocation**. The nucleophile attacks either face equally, so a **racemic mixture** forms. Product: optically inactive."
+                  "lead": "S_N1:",
+                  "text": "the C–Br bond breaks first, giving a **planar carbocation**. The nucleophile attacks equally from either side, so a **racemic mixture** forms. Product: optically inactive."
                 },
                 {
                   "emoji": "2️⃣",
-                  "lead": "SN₂:",
+                  "lead": "S_N2:",
                   "text": "the nucleophile attacks from the side **opposite** the leaving group, in one step. The groups flip like an umbrella in the wind, giving **one enantiomer**. Product: optically active."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "Tertiary haloalkanes such as 3-bromo-3-methylhexane react mainly by SN₁. Primary ones react by SN₂."
+              "text": "Tertiary halogenoalkanes react mainly by S_N1, secondary ones by either, and primary ones by S_N2."
             },
             {
               "type": "quick-check",
-              "q": "One enantiomer of a haloalkane gives a product that still rotates polarised light. Which mechanism fits?",
+              "q": "One enantiomer of a halogenoalkane gives a product that still rotates polarised light. Which mechanism fits?",
               "options": [
-                "SN₁",
-                "SN₂"
+                "S_N1",
+                "S_N2"
               ],
               "answer": 1,
-              "right": "Right. SN₂ inverts the centre in one step, so only one enantiomer forms.",
+              "right": "Right. S_N2 inverts the centre in one step, so only one enantiomer forms.",
               "wrong": "Not quite. Which mechanism goes through a flat carbocation?"
             }
           ]
@@ -1338,7 +1597,7 @@
           "Disadvantage: getting one isomer alone costs effort, by separating or by special catalysts."
         ],
         "answer_points": [
-          "Benefit: **higher activity** or **fewer side effects**, so a smaller dose is needed.",
+          "Benefit: **higher biological activity**, **fewer side effects** or a **smaller dose**.",
           "Disadvantage: the racemic mixture must be **separated**, giving a lower yield, or an expensive **chiral catalyst** is needed."
         ],
         "tip": "One mark for a benefit and one for a disadvantage. Give one clear point for each."
@@ -1353,7 +1612,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Receptors and enzymes in your body are chiral. So the two enantiomers of a drug can fit them differently, like a hand in a glove."
+              "text": "Receptors and enzymes in your body are chiral. So the two enantiomers of a drug can fit them differently, like your left and right hands in the same glove."
             },
             {
               "type": "rows",
@@ -1365,15 +1624,19 @@
                 },
                 {
                   "emoji": "🧪",
-                  "lead": "Synthesis often gives a racemic mixture,",
-                  "text": "so the two enantiomers must be **separated**. That is hard and costly, because their physical properties are the same."
+                  "lead": "A racemic mixture:",
+                  "text": "many syntheses give one, so the two enantiomers must be **separated**. That is hard and costly, because almost all their physical properties are the same."
                 },
                 {
                   "emoji": "🔑",
-                  "lead": "A chiral catalyst",
-                  "text": "makes just **one** pure enantiomer. No separation step, less waste, and a smaller dose."
+                  "lead": "A chiral catalyst or an enzyme:",
+                  "text": "only **one** pure enantiomer forms. That means no separation step, a higher yield of the active drug, a smaller dose and fewer side effects."
                 }
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Define enantiomers as **non-superimposable mirror images** that rotate plane-polarised light **equally in opposite directions**. One mark scheme credits only the rotation."
             },
             {
               "type": "quick-check",
@@ -1384,7 +1647,7 @@
                 "They are both solids"
               ],
               "answer": 0,
-              "right": "Right. Enantiomers share all their physical properties.",
+              "right": "Right. They boil at the same temperature, so they distil over together.",
               "wrong": "Not quite. What does distillation rely on?"
             }
           ]
@@ -1418,6 +1681,6 @@
       "57fd1ce2-a6e2-4959-a699-811f71593119"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-26"
   }
 }
