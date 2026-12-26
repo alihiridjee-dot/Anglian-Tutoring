@@ -1458,6 +1458,8 @@ const HELD: [RegExp, string][] = [
   [/(?<=(?<!\p{L})(?:pH|pK[aₐ]|Groups?|Period|Step|Stage|m\/z|δ)\**) (?=\**[−+]?\d)/gu, "\u00a0"],
   // The two ends of a range: 60–70 °C.
   [/(?<=\d–)(?=\d)/g, "\u2060"],
+  // The two numbers of a point on a graph: (0, 0).
+  [/(?<=\([−+]?\d[\d.]*,) (?=[−+]?\d[\d.]*\))/g, "\u00a0"],
   // An ion and its state symbol: a browser may end a line after a raised + or −.
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
   // A bond and its value: C–H 413.
