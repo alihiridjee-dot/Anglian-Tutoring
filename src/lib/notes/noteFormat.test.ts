@@ -389,16 +389,17 @@ describe("a value stays on one line", () => {
     expect(held("the –OH group (–COOH), –NH₂")).toEqual(["–OH", "–COOH", "–NH₂"]);
     expect(held("carbon-14, Cl-37 and U-235")).toEqual(["carbon-14", "Cl-37", "U-235"]);
     expect(held("S-waves, β-glucose, an I-V graph")).toEqual(["S-waves", "β-glucose", "I-V"]);
+    // A name parts only before a number, and an ending keeps its hyphen.
+    expect(held("2,3-dibromobutane, propan-1-ol")).toEqual(["3-d", "1-o"]);
+    expect(held("ethane-1,2-diol and an N-methyl amide")).toEqual(["2-d", "N-methyl"]);
+    expect(held("the ending is -one (not -al)")).toEqual(["-o", "-a"]);
     for (const s of [
       "CH₃–CH₂–CH₃",
       "the Born–Haber cycle",
       "Biuret – heat it",
       "days 2–3",
-      "propan-1-ol",
-      "ethane-1,2-diol",
       "–NH–(CH₂)₃CO–",
       "–COO⁻",
-      "5-ray",
       "x – y",
     ])
       expect(held(s)).toEqual([]);

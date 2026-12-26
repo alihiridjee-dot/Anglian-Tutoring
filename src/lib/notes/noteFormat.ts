@@ -1486,10 +1486,11 @@ const SMALL = new RegExp(
     /((?<=(?<![A-Za-z])(?:p?K))(?:[abcmpw]|sp|pc|stab)(?![A-Za-z])|(?<=(?<![A-Za-z])R)f(?![A-Za-z])|(?<=(?<![A-Za-z])E)a(?![A-Za-z])|(?<=(?<![A-Za-z])P)i(?![A-Za-z])|(?<=(?<![A-Za-z])V)(?:max|in|out)(?![A-Za-z])|(?<=(?<![A-Za-z])[tT])½)/u,
     // A particle's two numbers: ¹₀n, ⁰₋₁e, ⁴₂α. SciText stacks them only before a capital, ²³⁸₉₂U.
     /([⁰¹²³⁴-⁹]+(?:[₊₋][₀-₉]+|[₀-₉]+(?=[α-ω]|[enp](?!\p{L}))))/u,
-    // What a line may not end inside: a bond, C–H; a group alone, –OH; an isotope, carbon-14, but
-    // not propan-1-ol; a letter and its short word, S-waves and β-glucose. A joiner typed after
-    // the dash won't do: SciText would read the dash as a charge.
-    /((?<![\p{L}₀-₉])\p{Lu}\p{Ll}?(?:–\p{Lu}\p{Ll}?(?!\p{L}))+|(?<![^\s(])–\p{Lu}[\p{L}₀-₉]*(?![\p{L}₀-₉⁺⁻–([])|(?<![\p{L}\d-])(?:\p{L}+-\d{1,3}(?![\d-]|,\d)|\p{L}-\p{L}{1,9}(?!\p{L})))/u,
+    // What a line may not end inside: a bond, C–H; a group alone, –OH; an isotope, carbon-14; a
+    // letter and its word, S-waves and N-methyl; a number and the name after it, 2,3-dibromo and
+    // propan-1-ol, which can part before a number only; an ending alone, -one. A joiner typed
+    // after the dash won't do: SciText would read the dash as a charge.
+    /((?<![\p{L}₀-₉])\p{Lu}\p{Ll}?(?:–\p{Lu}\p{Ll}?(?!\p{L}))+|(?<![^\s(])–\p{Lu}[\p{L}₀-₉]*(?![\p{L}₀-₉⁺⁻–([])|(?<![\p{L}\d-])(?:\p{L}+-\d{1,3}(?![\d-]|,\d)|\p{L}-\p{L}{1,9})|(?:\d[′']?|(?<![^\s(“"]))-\p{L})/u,
   ]
     .map((r) => r.source)
     .join("|"),
