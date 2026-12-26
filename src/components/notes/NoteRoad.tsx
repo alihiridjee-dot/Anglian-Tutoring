@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { SciBlock } from "@/components/Shared";
+import { NoteIcon } from "@/components/notes/NoteIcon";
 import { SciText } from "@/components/notes/NoteText";
 import { SUBJECT_TINT } from "@/lib/curriculum/subjectTheme";
 import { labelBox } from "@/lib/notes/graphLayout";
@@ -72,7 +73,7 @@ function Rows({ items }: { items: EmojiRow[] }) {
       {items.map((r, i) => (
         <div key={i} className="nr-row">
           <span className="nr-ico" aria-hidden>
-            {r.emoji}
+            <NoteIcon icon={r.emoji} />
           </span>
           <div>
             <b>
@@ -927,7 +928,7 @@ export function TrailFigure({ d }: { d: TrailDiagram }) {
       {d.stops.map((s, i) => (
         <div key={i} className="point-stop">
           <span className="point-stop-dot" aria-hidden>
-            {s.emoji}
+            <NoteIcon icon={s.emoji} />
           </span>
           <span className="point-stop-label">
             <SciText text={s.label} />
@@ -1275,7 +1276,7 @@ export function RoadNote({
             aria-label={s.heading}
           >
             <span className="nr-dot" aria-hidden>
-              {s.stop?.emoji}
+              {s.stop ? <NoteIcon icon={s.stop.emoji} /> : null}
             </span>
             <div className="nr-body">
               <h2 className="nr-title">
