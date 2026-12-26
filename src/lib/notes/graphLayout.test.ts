@@ -90,6 +90,19 @@ describe("line labels", () => {
     expect(placed.filter(Boolean).length).toBeGreaterThanOrEqual(2);
   });
 
+  test("stay off a thin, tall peak, whose sides have few points along them", () => {
+    const p = toPx([
+      [0, 0],
+      [4.8, 0],
+      [5, 1],
+      [5.2, 0],
+      [10, 0],
+    ]);
+    const [at] = placeLabels([sampleCurve(p)], ["Peak"], { bounds, avoid: [], size: 13 });
+    const box = labelBox(at!.x, at!.y, "Peak", 13);
+    for (const q of sampleCurve(p, 0.05)) expect(near(box, q)).toBeGreaterThan(0);
+  });
+
   test("leave a line to the key when it has no clear spot, rather than overlap", () => {
     // Two lines drawn on top of each other: neither can be named without touching the other.
     const a = sampleCurve(

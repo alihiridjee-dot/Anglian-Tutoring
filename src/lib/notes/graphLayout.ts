@@ -91,6 +91,14 @@ const overlaps = (a: Box, b: Box, pad = 0) =>
 const distance = (b: Box, [x, y]: Pt) =>
   Math.hypot(Math.max(b.x0 - x, 0, x - b.x1), Math.max(b.y0 - y, 0, y - b.y1));
 
+/** The box round the line from one point to the next. */
+const between = ([ax, ay]: Pt, [bx, by]: Pt): Box => ({
+  x0: Math.min(ax, bx),
+  y0: Math.min(ay, by),
+  x1: Math.max(ax, bx),
+  y1: Math.max(ay, by),
+});
+
 /** The box a centred label covers, given its baseline. */
 export function labelBox(x: number, baseline: number, text: string, size: number): Box {
   const w = textWidth(text, size) / 2;
@@ -133,9 +141,10 @@ export function placeLabels(
         let clear = Infinity;
         let hit = false;
         for (let j = 0; j < curves.length && !hit; j++)
-          for (const q of curves[j]) {
+          for (const [n, q] of curves[j].entries()) {
             const dist = distance(box, q);
-            if (dist < (j === i ? 3 : 5)) {
+            // Down a steep side two points can be farther apart than a name is tall.
+            if (dist < (j === i ? 3 : 5) || overlaps(box, between(curves[j][n - 1] ?? q, q))) {
               hit = true;
               break;
             }
