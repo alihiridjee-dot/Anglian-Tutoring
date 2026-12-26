@@ -1448,6 +1448,8 @@ const HELD: [RegExp, string][] = [
     /(?<=(?<!\p{L})(?:sin|cos|tan|ln|log)(?:₁₀|⁻¹|²)?) (?=\**(?:[(\dα-ω]|[A-Za-z](?![A-Za-zα-ω])))/gu,
     "\u00a0",
   ],
+  // A label and its number: pH 7, Group 2, m/z 43, δ 2.1.
+  [/(?<=(?<!\p{L})(?:pH|pK[aₐ]|Groups?|Period|Step|Stage|m\/z|δ)\**) (?=\**[−+]?\d)/gu, "\u00a0"],
   // An ion and its state symbol: a browser may end a line after a raised + or −.
   [/(?<=[⁺⁻])(?=\()/g, "\u2060"],
   // A bond and its value: C–H 413.

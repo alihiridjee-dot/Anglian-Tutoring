@@ -378,6 +378,9 @@ describe("a value stays on one line", () => {
     expect(parts("C–H 413, O=O 498")).toEqual(["C–H\u00a0413,", "O=O\u00a0498"]);
     expect(parts("n = sin i ÷ sin r")).toEqual(["n", "=", "sin\u00a0i", "÷", "sin\u00a0r"]);
     expect(parts("F cos 30° or ln **k₂**")).toEqual(["F", "cos\u00a030°", "or", "ln\u00a0**k₂**"]);
+    expect(parts("pH **13** or pH 7")).toEqual(["pH\u00a0**13**", "or", "pH\u00a07"]);
+    expect(parts("Group 2 at m/z 43")).toEqual(["Group\u00a02", "at", "m/z\u00a043"]);
+    expect(parts("one group 3 cm wide")).toEqual(["one", "group", "3\u00a0cm", "wide"]);
   });
 
   test("a bond, a group, an isotope and a letter with its word are held, with nothing typed in", () => {
