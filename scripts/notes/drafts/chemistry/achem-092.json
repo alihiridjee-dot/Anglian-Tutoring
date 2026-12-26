@@ -3,7 +3,7 @@
   "concept_id": "achem-092",
   "subject": "chemistry",
   "title": "NMR spectroscopy",
-  "key_idea": "NMR shows where the carbon and hydrogen atoms sit in a molecule. Each environment gives one peak. Its shift says what the atom is near, and in a ¹H spectrum its area counts the protons and its splitting counts the protons next door.",
+  "key_idea": "NMR shows where the carbon and hydrogen atoms sit in a molecule. Each environment gives one peak. Its shift says what the atom is near. In a ¹H spectrum its area gives the relative number of protons, and its splitting counts the protons next door.",
   "sections": [
     {
       "heading": "Start here",
@@ -61,7 +61,7 @@
           "options": ["¹²C and ¹H", "¹³C and ¹H", "¹⁶O and ¹H"],
           "answer": 1,
           "right": "Right. ¹³C and ¹H nuclei act like tiny magnets. ¹²C and ¹⁶O don't, so they give no signal.",
-          "wrong": "Not quite. Ordinary carbon, ¹²C, gives no signal at all."
+          "wrong": "Not quite. Which carbon nucleus acts like a tiny magnet?"
         }
       ]
     },
@@ -71,7 +71,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every NMR question starts here: how many environments are there? Atoms are in the same environment when they have exactly the same surroundings. Symmetry is the giveaway."
+          "text": "Most NMR questions start here: how many environments are there? Atoms are in the same environment, or **equivalent**, when they have exactly the same surroundings. Symmetry is the giveaway."
         },
         {
           "type": "steps",
@@ -82,16 +82,16 @@
             },
             {
               "lead": "Find the symmetry",
-              "text": "Look for a mirror line through the molecule. Atoms that swap places across it are in the **same environment**.",
+              "text": "Look for a mirror line through the molecule. It can pass through an atom or the middle of a bond. Atoms that swap places across it are in the **same environment**.",
               "why": "Matching atoms have exactly the same surroundings, so they absorb at exactly the same shift and share one peak."
             },
             {
-              "lead": "Group the H atoms",
-              "text": "The H atoms on one carbon are usually one environment. So are matching CH₃ groups on the same carbon."
+              "lead": "Group what matches",
+              "text": "The H atoms on one carbon, or in an NH₂, usually match. So do CH₃ groups on the same carbon: their C atoms match, and so do their H atoms."
             },
             {
               "lead": "Count",
-              "text": "Count carbon environments for ¹³C and proton environments for ¹H. An O–H or N–H proton is an environment of its own."
+              "text": "Count carbon environments for ¹³C and proton environments for ¹H. Include O–H and N–H protons: they never match a C–H proton."
             }
           ]
         },
@@ -111,11 +111,15 @@
             {
               "emoji": "🎯",
               "lead": "Butanone, CH₃COCH₂CH₃:",
-              "text": "it looks symmetrical, but one CH₃ is joined to the C=O and the other isn't. **4** carbon environments."
+              "text": "it looks symmetrical, but one CH₃ is joined to the C=O and the other isn't. **4** carbon and **3** proton environments."
             }
           ]
         },
         { "type": "subheading", "text": "Benzene rings" },
+        {
+          "type": "paragraph",
+          "text": "In chlorobenzene a mirror line runs through the Cl and the carbon opposite it. Two ring carbons sit on the line, and the other four match in pairs across it. So the six ring carbons make **4** environments."
+        },
         {
           "type": "diagram",
           "diagram": {
@@ -173,12 +177,24 @@
           }
         },
         {
-          "type": "paragraph",
-          "text": "In chlorobenzene a mirror line runs through the Cl and the carbon opposite it. The two carbons next to the Cl match, and so do the next two. So the six ring carbons make **4** environments."
-        },
-        {
-          "type": "paragraph",
-          "text": "Put a second Cl opposite the first, in 1,4-dichlorobenzene, and there is more symmetry still. Now the ring has just **2** carbon environments."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "↔️",
+              "lead": "Two of the same group:",
+              "text": "opposite each other, as in 1,4-dichlorobenzene, they add a second mirror line. The ring then has just **2** carbon environments."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Two different groups:",
+              "text": "opposite each other, they leave one mirror line, so the ring still has **4**. Anywhere else there is no mirror line, and all **6** ring carbons differ."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Groups with carbon:",
+              "text": "count their carbons too. Methylbenzene has 4 in its ring and 1 in its CH₃, so **5**."
+            }
+          ]
         },
         {
           "type": "mistakes",
@@ -190,10 +206,6 @@
             {
               "wrong": "Skipping the C=O carbon because it has no H",
               "right": "Every carbon environment gives a ¹³C peak"
-            },
-            {
-              "wrong": "Pairing up the two ends of butanone",
-              "right": "Check what each end is joined to first"
             }
           ]
         },
@@ -221,7 +233,7 @@
             {
               "emoji": "0️⃣",
               "lead": "TMS sets zero.",
-              "text": "A little **tetramethylsilane**, Si(CH₃)₄, is added to the sample as the **standard**. Its peak is δ = 0, and every other shift is measured from it."
+              "text": "A little **tetramethylsilane**, Si(CH₃)₄, is added to the sample as the **standard**, or reference. Its peak is set at δ = 0, and every other shift is measured from it."
             },
             {
               "emoji": "⬅️",
@@ -230,8 +242,8 @@
             },
             {
               "emoji": "📒",
-              "lead": "The data sheet gives you the ranges.",
-              "text": "You don't learn exact numbers. You learn to match a shift to the kind of atom that gives it."
+              "lead": "The exam gives you the ranges.",
+              "text": "They're on a data sheet or in the question, so don't learn exact numbers. Learn to match a shift to the kind of atom that gives it."
             }
           ]
         },
@@ -279,6 +291,11 @@
           "items": [
             { "emoji": "⛓️", "lead": "About δ 0–50:", "text": "an alkyl carbon, **C–C**." },
             {
+              "emoji": "🧂",
+              "lead": "About δ 20–70:",
+              "text": "a carbon bonded to **Cl**, **Br** or **N**."
+            },
+            {
               "emoji": "🫧",
               "lead": "About δ 50–90:",
               "text": "a carbon bonded to an O, **C–O**, as in alcohols, ethers and esters."
@@ -286,7 +303,7 @@
             {
               "emoji": "✌️",
               "lead": "About δ 100–160:",
-              "text": "a **C=C** carbon, in an alkene or a benzene ring."
+              "text": "a carbon in a **C=C** or a **benzene ring**."
             },
             {
               "emoji": "🎯",
@@ -296,23 +313,19 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Carbons bonded to Cl, Br or N land between about 20 and 70. Your data sheet has the exact ranges, and the exam gives it to you."
-        },
-        {
           "type": "list",
           "items": [
-            "Each carbon environment gives **one single line**. The spectra are run so that H atoms don't split the carbon peaks: they are **proton decoupled**.",
-            "No splitting, and a wide scale, about 0 to 220, so peaks rarely overlap. That's why ¹³C spectra are **simpler** than ¹H spectra.",
+            "Each peak is **one single line**. The spectra are run so that H atoms don't split the carbon peaks: they are **proton decoupled**.",
+            "With no splitting and a wide scale, about 0 to 220, peaks rarely overlap. That's why ¹³C spectra are **simpler** than ¹H spectra.",
             "Peak heights don't tell you how many carbons there are. Only the **number** of peaks and **where** they are matter."
           ]
         },
         {
           "type": "quick-check",
           "q": "A compound C₃H₆O has two peaks in its ¹³C spectrum, one at δ 206. Which compound is it?",
-          "options": ["Propanal, CH₃CH₂CHO", "Propanone, CH₃COCH₃", "Prop-2-en-1-ol, CH₂=CHCH₂OH"],
+          "options": ["CH₃CH₂CHO", "CH₃COCH₃", "CH₂=CHCH₂OH"],
           "answer": 1,
-          "right": "Right. Its two CH₃ carbons match, so it has two environments, and δ 206 is the C=O of a ketone.",
+          "right": "Right. This is propanone. Its two CH₃ carbons match, so it has two environments, and δ 206 is the C=O of a ketone.",
           "wrong": "Not quite. Count the carbon environments in each one first."
         }
       ]
@@ -378,7 +391,11 @@
               "text": "H on a carbon **bonded to an O**, Cl or Br."
             },
             { "emoji": "✌️", "lead": "About δ 4.5–6:", "text": "H on a **C=C** carbon." },
-            { "emoji": "⭕", "lead": "About δ 6–9:", "text": "H on a **benzene ring**." },
+            {
+              "emoji": "⭕",
+              "lead": "About δ 6–9:",
+              "text": "H on a **benzene ring**. Its splitting is complicated, so use its shift and area."
+            },
             { "emoji": "🎯", "lead": "About δ 9–10:", "text": "the H of an **aldehyde**, CHO." },
             {
               "emoji": "🍋",
@@ -387,7 +404,7 @@
             },
             {
               "emoji": "🎲",
-              "lead": "Anywhere from about δ 0.5 to 5:",
+              "lead": "About δ 0.5–5:",
               "text": "an alcohol **O–H** or amine **N–H** proton. Its shift moves about, so don't name it from the shift alone."
             }
           ]
@@ -395,13 +412,86 @@
         { "type": "subheading", "text": "Clue 2: the area" },
         {
           "type": "paragraph",
-          "text": "The area under a peak is proportional to the number of protons in that environment. You're given it as ratio numbers, or as an **integration trace**: a stepped line over the spectrum whose step heights compare the areas."
+          "text": "The area under a peak is proportional to the number of protons in that environment. You're given it as ratio numbers, or as an **integration trace**: a line that steps up over each peak, by a height proportional to its area. Here is one:"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "A ¹H spectrum with three peaks. The integration trace above it steps up over each peak, by 2.4 cm, 1.6 cm and 2.4 cm.",
+            "x": {
+              "label": "Chemical shift, δ (bigger to the left)",
+              "min": 0,
+              "max": 10,
+              "ticks": []
+            },
+            "y": { "label": "Signal" },
+            "series": [
+              {
+                "name": "Spectrum",
+                "points": [
+                  [0, 0],
+                  [1.847, 0],
+                  [1.875, 0.049],
+                  [1.902, 0.158],
+                  [1.929, 0.266],
+                  [1.957, 0.315],
+                  [1.985, 0.266],
+                  [2.012, 0.158],
+                  [2.039, 0.049],
+                  [2.067, 0],
+                  [4.53, 0],
+                  [4.64, 0.026],
+                  [4.75, 0],
+                  [4.77, 0],
+                  [4.88, 0.079],
+                  [4.99, 0],
+                  [5.01, 0],
+                  [5.12, 0.079],
+                  [5.23, 0],
+                  [5.25, 0],
+                  [5.36, 0.026],
+                  [5.47, 0],
+                  [7.259, 0],
+                  [7.369, 0.079],
+                  [7.479, 0],
+                  [7.499, 0],
+                  [7.554, 0.079],
+                  [7.609, 0.158],
+                  [7.664, 0.079],
+                  [7.719, 0],
+                  [7.739, 0],
+                  [7.849, 0.079],
+                  [7.959, 0],
+                  [10, 0]
+                ]
+              },
+              {
+                "name": "Trace",
+                "points": [
+                  [0, 0.43],
+                  [1.537, 0.43],
+                  [2.377, 0.629],
+                  [4.58, 0.629],
+                  [5.42, 0.762],
+                  [7.189, 0.762],
+                  [8.029, 0.961],
+                  [10, 0.961]
+                ]
+              }
+            ],
+            "markers": [
+              { "x": 1.957, "label": "up 2.4 cm" },
+              { "x": 5, "label": "up 1.6 cm" },
+              { "x": 7.609, "label": "up 2.4 cm" }
+            ]
+          }
         },
         {
           "type": "worked",
           "items": [
-            "A compound C₄H₈O₂ has three peaks. Its integration trace steps up by **2.4 cm**, **1.6 cm** and **2.4 cm**.",
-            "Divide each by the smallest step: 2.4 ÷ 1.6 = 1.5 and 1.6 ÷ 1.6 = 1. The ratio is 1.5 : 1 : 1.5.",
+            "The compound is C₄H₈O₂. It has three peaks, and the trace steps up by **2.4 cm**, **1.6 cm** and **2.4 cm**.",
+            "Divide all three by the smallest: 2.4 ÷ 1.6 = 1.5 and 1.6 ÷ 1.6 = 1, so the ratio is 1.5 : 1 : 1.5.",
             "Double it to get whole numbers: **3 : 2 : 3**.",
             "3 + 2 + 3 = 8, the number of H atoms in C₄H₈O₂. So the environments hold **3, 2 and 3** protons."
           ]
@@ -426,7 +516,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a high-resolution ¹H spectrum, most peaks split into a cluster of lines. The cluster tells you how many protons sit on the **neighbouring carbon atoms**."
+          "text": "In a high-resolution ¹H spectrum, most peaks split into a cluster of lines. This is **spin–spin splitting**. It tells you how many protons sit on the **neighbouring carbon atoms**."
         },
         {
           "type": "rows",
@@ -455,15 +545,74 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Four splitting patterns side by side. A singlet is one line. A doublet is two equal lines. A triplet is three lines, the middle one twice as tall as the outer two. A quartet is four lines, the middle two three times as tall as the outer two.",
+            "x": {
+              "label": "Number of lines (H next door + 1)",
+              "min": 0.5,
+              "max": 4.5,
+              "ticks": [1, 2, 3, 4]
+            },
+            "y": { "label": "Relative height" },
+            "series": [
+              {
+                "name": "Splitting patterns",
+                "points": [
+                  [0.5, 0],
+                  [0.93, 0],
+                  [1, 0.9],
+                  [1.07, 0],
+                  [1.83, 0],
+                  [1.9, 0.9],
+                  [1.97, 0],
+                  [2.03, 0],
+                  [2.1, 0.9],
+                  [2.17, 0],
+                  [2.73, 0],
+                  [2.8, 0.45],
+                  [2.87, 0],
+                  [2.93, 0],
+                  [3, 0.9],
+                  [3.07, 0],
+                  [3.13, 0],
+                  [3.2, 0.45],
+                  [3.27, 0],
+                  [3.63, 0],
+                  [3.7, 0.3],
+                  [3.77, 0],
+                  [3.83, 0],
+                  [3.9, 0.9],
+                  [3.97, 0],
+                  [4.03, 0],
+                  [4.1, 0.9],
+                  [4.17, 0],
+                  [4.23, 0],
+                  [4.3, 0.3],
+                  [4.37, 0],
+                  [4.5, 0]
+                ]
+              }
+            ],
+            "bands": [
+              { "from": 0.5, "to": 1.5, "label": "Singlet" },
+              { "from": 1.5, "to": 2.5, "label": "Doublet" },
+              { "from": 2.5, "to": 3.5, "label": "Triplet" },
+              { "from": 3.5, "to": 4.5, "label": "Quartet" }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
-          "text": "That's the **n + 1 rule**: n protons on the adjacent carbons split a peak into n + 1 lines."
+          "text": "That's the **n + 1 rule**: n protons on the adjacent carbons give n + 1 lines."
         },
         {
           "type": "list",
           "items": [
-            "Count the H atoms on the carbons **directly next to** the one you're looking at. H atoms on the same carbon don't split each other.",
-            "**Equivalent protons don't split each other.** In ClCH₂CH₂Cl all four H atoms match, so the spectrum is a single singlet.",
-            "An **O–H** proton usually gives a singlet. Its peak isn't split, and it doesn't split its neighbours.",
+            "Count the H atoms on the carbons **directly next to** the one you're looking at, and add both sides together. The middle CH₂ of CH₃CH₂CH₂OH has 3 + 2 = 5 H next door, so 6 lines.",
+            "**Equivalent protons don't split each other**, on the same carbon or on different ones. In ClCH₂CH₂Cl all four H atoms match, so the spectrum is one singlet.",
+            "An **O–H** or **N–H** proton usually gives a singlet. Its peak isn't split, and it doesn't split its neighbours.",
             "Splitting tells you about the **neighbours**. The area tells you about the **group itself**."
           ]
         },
@@ -480,11 +629,7 @@
             },
             {
               "wrong": "A quartet means a CH₃ group",
-              "right": "A quartet means a CH₃ next door. The group itself is often a CH₂"
-            },
-            {
-              "wrong": "Counting H atoms two carbons away",
-              "right": "Only H atoms on the adjacent carbons split a peak"
+              "right": "A quartet means 3 H next door, usually a CH₃. The group itself is often a CH₂"
             }
           ]
         },
@@ -533,7 +678,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions give you a spectrum and a molecular formula, and ask for the structure. Use one clue at a time, then join the pieces."
+          "text": "Exam questions often give you a spectrum and a molecular formula, and ask for the structure. Use one clue at a time, then join the pieces."
         },
         {
           "type": "paragraph",
@@ -592,7 +737,7 @@
               "lead": "Environments",
               "text": "Find each carbon or proton environment, using symmetry. That's the number of peaks."
             },
-            { "lead": "Shift", "text": "Give each one a shift from the ranges on the data sheet." },
+            { "lead": "Shift", "text": "Give each one a shift from the ranges you're given." },
             { "lead": "Area", "text": "For ¹H, count the protons in each environment." },
             {
               "lead": "Splitting",
@@ -630,7 +775,7 @@
             {
               "emoji": "➡️",
               "lead": "Out of the way:",
-              "text": "its peak is at δ 0, to the **right of almost every other peak**, so it doesn't overlap them."
+              "text": "its peak, at δ = 0, is to the **right of almost every other peak**, so it doesn't overlap them."
             },
             {
               "emoji": "💤",
@@ -638,6 +783,10 @@
               "text": "it doesn't react with the sample, and its low boiling point makes it easy to remove afterwards."
             }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Explaining why TMS is used? Say it is the **standard** that δ is measured from. Then say why it suits: its 12 equivalent H give **one strong peak**, so only a little is needed, and that peak is **away from the others**."
         },
         { "type": "subheading", "text": "Deuterated solvents" },
         {
@@ -656,11 +805,11 @@
             {
               "lead": "Shake",
               "text": "Add a few drops of **D₂O** and shake.",
-              "why": "O–H and N–H protons swap with D from the D₂O, so –OH becomes –OD. C–H protons don't swap."
+              "why": "O–H and N–H protons swap with D from the D₂O, so –OH becomes –OD. This is **proton exchange**. C–H protons don't swap."
             },
             {
               "lead": "Run again",
-              "text": "Record the spectrum again. The peak that has **disappeared** was the O–H or N–H.",
+              "text": "Record the spectrum again. A peak that has **disappeared** was an O–H or N–H. If nothing has changed, the compound has neither.",
               "why": "D gives no peak in a ¹H spectrum."
             }
           ]
@@ -707,11 +856,7 @@
         },
         {
           "type": "paragraph",
-          "text": "In D₂O as the solvent, the swap has already happened: O–H, N–H and COOH protons give no peaks at all."
-        },
-        {
-          "type": "tip",
-          "text": "Explaining why TMS is used? Say it is the **standard** that δ is measured from. Then say why it suits: its 12 equivalent H give **one strong peak**, so only a little is needed, and that peak is **away from the others**."
+          "text": "With D₂O as the solvent, the swap has already happened: O–H, N–H and COOH protons give no peaks at all. In CDCl₃ they do give peaks."
         },
         {
           "type": "mistakes",
@@ -719,10 +864,6 @@
             {
               "wrong": "D₂O removes every H atom",
               "right": "Only O–H and N–H protons swap. C–H protons stay"
-            },
-            {
-              "wrong": "Running a ¹H spectrum in CHCl₃",
-              "right": "Use CDCl₃: its D gives no peak"
             },
             {
               "wrong": "TMS is used because it has no H",
@@ -763,11 +904,11 @@
     },
     {
       "q": "Predict the ¹H NMR spectrum of chloroethane, CH₃CH₂Cl: the number of peaks, their relative areas and their splitting.",
-      "a": "Two peaks in the ratio 2 : 3. The CH₂, next to the Cl at about δ 3.5, is a quartet. The CH₃ is a triplet.",
+      "a": "Two peaks in the ratio 2 : 3. The CH₂ is a quartet and the CH₃ is a triplet.",
       "marks": 3,
       "points": [
         "**2** peaks, with relative areas **2 : 3**.",
-        "The CH₂, on the carbon bonded to the Cl at about δ 3.5, is a **quartet**: 3 H next door.",
+        "The CH₂ is a **quartet**: 3 H next door.",
         "The CH₃ is a **triplet**: 2 H next door."
       ]
     },
@@ -814,9 +955,9 @@
         ],
         "answer_points": [
           "The four alcohols: CH₃CH₂CH₂CH₂OH, CH₃CH₂CH(OH)CH₃, (CH₃)₂CHCH₂OH and (CH₃)₃COH.",
-          "Butan-1-ol, CH₃CH₂CH₂CH₂OH, has **4** carbon environments, so 4 peaks.",
-          "Butan-2-ol, CH₃CH₂CH(OH)CH₃, also has **4** peaks.",
-          "2-Methylpropan-1-ol, (CH₃)₂CHCH₂OH, has **3** peaks and 2-methylpropan-2-ol, (CH₃)₃COH, has **2**, because their CH₃ groups match.",
+          "Butan-1-ol, CH₃CH₂CH₂CH₂OH, and butan-2-ol, CH₃CH₂CH(OH)CH₃, each have **4** carbon environments, so 4 peaks.",
+          "2-Methylpropan-1-ol, (CH₃)₂CHCH₂OH, has **3** peaks, because its two CH₃ groups match.",
+          "2-Methylpropan-2-ol, (CH₃)₃COH, has **2** peaks, because its three CH₃ groups match.",
           "So the student is only partly right. The two branched alcohols can be told apart, but butan-1-ol and butan-2-ol **can't**: both give 4 peaks."
         ],
         "tip": "The structure mark needs all four alcohols and nothing extra. Shifts aren't needed, and a wrong peak count gets no follow-through marks, so count carefully before you compare."
@@ -946,7 +1087,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-26",
     "spec_point_ids": [
       "c989bc5f-cf24-45d2-b582-a30dc0b90ee9",
       "86394459-c156-4341-b393-41aa83fbf28d",
