@@ -6967,6 +6967,26 @@ html[data-tour="dock"] [data-guide="page-content"] {
 .nr-exam-q > * {
   max-width: 100%;
 }
+/* An equation too wide for its row starts the next one with the plus sign,
+   as a book prints it, and never ends in one. Before a blank box the sign
+   stands outside the box. */
+.nr-page .reaction > span[aria-hidden] {
+  display: none;
+}
+.nr-page .reaction > .sr-only + span::before {
+  content: "+";
+  content: "+" / "";
+  margin-right: 0.65rem;
+}
+.nr-page .reaction > .sr-only + .reaction-gap {
+  position: relative;
+  margin-left: calc(0.52em + 0.65rem);
+}
+.nr-page .reaction > .sr-only + .reaction-gap::before {
+  position: absolute;
+  right: 100%;
+  color: var(--foreground);
+}
 /* A card is as wide as its column at most, so a long formula in it wraps. */
 .nr-cards {
   display: grid;
