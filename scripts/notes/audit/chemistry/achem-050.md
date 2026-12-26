@@ -43,7 +43,7 @@ Addresses are the note's as it now stands. Every configuration, electron count a
 - [page] s0.b6, s2.b7, s3.b7, s4.b12 and `ocr_alevel.e0.b3`: the right option was the longest, over two or three lines. Each option now takes one line, and the feedback keeps what was cut.
 - [left] s2.b4 stops at chlorine and doesn't say why argon is missing. No scheme asks.
 - [left] s4.b11: the three choices take two lines for each element on a phone. Shorter names would lose "giant".
-- [site] s3.b5: on a phone a line can end between "Group" and its number. `holdTogether` in `noteFormat.ts` could hold the two together, as it does a number and its unit.
+- [site] s3.b5: on a phone a line can end between "Group" and its number. `holdTogether` in `noteFormat.ts` could hold the two together, as it does a number and its unit. (Fixed 2026-12-26: pH, Group, m/z and the like stay with their number.)
 
 ## Check
 

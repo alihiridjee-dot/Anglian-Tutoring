@@ -35,6 +35,6 @@ All 14 changes confirmed, three of them reworded, and one more made. Looked at o
 - s2.b2: a wider flask makes the liquid shallower and a narrower one makes it deeper, so the time changes either way. The line is true for both.
 - `ocr` worked example: the three complete rows give 0.2 g each (one gives 0.19992), so "use any one" is right, and 0.2 ÷ 120 = 1.67 × 10⁻³. The table reads well stacked on a phone.
 - checks 4: both ways in the answer are in the stop before it.
-- Both [wanted] lines are right: no kind a note can use draws a flask on a balance or on a cross. The [site] line is right too.
+- Both [wanted] lines are right: no kind a note can use draws a flask on a balance or on a cross. The [site] line is right too. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (e6bb7a0c57).

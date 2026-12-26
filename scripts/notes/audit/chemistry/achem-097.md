@@ -42,8 +42,8 @@ Addresses are the note's as it now stands. The six mark schemes held, all for `o
 - [page] check 3: a line ended in "±" on most phones, with its number on the next.
 - [page] the `ocr_alevel` worked example: the readings ran on as four lines of text. They are now a table with an empty column for the titres, as the question has it, and the instruction is the question's own.
 
-- [site] s5.b2: a graph draws its line of best fit over its points, which are small dots. On a phone the ones on the line hardly show, and the stop asks a student for crosses.
-- [site] s5.b8: the coordinates of a point can break over two lines, as (0, 0) does at 375 and 384 pixels. `holdTogether` in noteFormat.ts doesn't keep them together.
+- [site] s5.b2: a graph draws its line of best fit over its points, which are small dots. On a phone the ones on the line hardly show, and the stop asks a student for crosses. (Left: quizzes use the same drawing, so it is for Ali.)
+- [site] s5.b8: the coordinates of a point can break over two lines, as (0, 0) does at 375 and 384 pixels. `holdTogether` in noteFormat.ts doesn't keep them together. (Fixed 2026-12-26: a point's two numbers stay on one line.)
 
 - [left] One scheme also marks the moles, the ratio, the scaling up, the mass and the percentage. They belong to the notes on titrations, which this course has.
 - [left] The gradient of a curve is taught in the notes on rates. ΔH from the gradient isn't worked here: the note on the Arrhenius equation works the same step.
@@ -67,7 +67,7 @@ The whole note was read twice, not only the changes, and looked at on a phone an
 - Altered `ocr_alevel.e0.b0`: "this one" read as y = mx + c, which isn't the equation a question gives.
 - Altered `ocr_alevel.e0.b2`: an intercept of 20 gave an answer to 3 significant figures, against s3.b2. It is now 20.0. The working also said to plot every point after finding one, and now says that there are five.
 - Altered `ocr_alevel.e0.b4`: it asked for the line just above it, and two of its three options began with the right word. It now asks for ΔS from another intercept, which is the step the marks rest on.
-- The [site] lines are right: (0, 0) still breaks at 375 and 384 pixels. The [left] lines hold, except that the length is now the one given below.
+- The [site] lines are right: (0, 0) still breaks at 375 and 384 pixels. The [left] lines hold, except that the length is now the one given below. (Fixed 2026-12-26: the coordinates. The graph's points are left, as quizzes use the same drawing.)
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, every option of every quick check was tapped, fourteen questions of each practice were answered, the five cards were turned over and the three pictures were opened full size. Nothing runs off the screen at seventeen widths from 320 to 1440 pixels.
 - The note is 16.7% longer than it was, by 322 words, past the tenth to aim for. The changes above took out as many words as they put in. What needs the room: 1/T, ln Kp, the intercept and ΔS (the new stop, 204 words, which two schemes pay for), reading a burette and getting a titre (57 with the picture), a valid conclusion, which a spec point names (30), and the two observations (27). The two new pictures' descriptions, which only a screen reader speaks, are 51 of these words.
 

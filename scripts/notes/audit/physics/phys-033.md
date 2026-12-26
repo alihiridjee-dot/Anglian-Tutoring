@@ -34,7 +34,7 @@ All 13 changes confirmed. Seen on the phone from top to bottom in `aqa`, again i
 - s4.b0: "ionised" is `aqa`'s own word for an atom that has lost an electron, and the sentence is true for gaining one too.
 - s3.b1: the charge and the mass of a nucleus are both Supplement points on `cambridge_igcse`, and nobody else's course has a Supplement.
 - s4.b4: 19 − 1 = 18 and 19 − 18 = +1.
-- The `[site]` lines are right. On the phone both symbols in the `cambridge_igcse` question split before their letter. It is a past question, so its words stay.
+- The `[site]` lines are right. On the phone both symbols in the `cambridge_igcse` question split before their letter. It is a past question, so its words stay. (Fixed 2026-12-24.)
 - The `[wanted]` line is right: no kind draws the protons and neutrons in a nucleus.
 
 Signed 2026-12-24 (6403662c13).

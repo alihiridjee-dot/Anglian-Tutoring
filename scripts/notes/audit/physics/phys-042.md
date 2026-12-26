@@ -13,7 +13,7 @@
 - [page] s4.b1: gravity squeezing a star had a picture of a magnet, which is a different force. Now a clamp.
 - [page] `ocr` worked example: the question says to use the table, and the table had been written out as sentences. It is a table again.
 - [page] check 4 on a phone: the equation was a few dots too wide, so X sat alone on a second row under a plus sign. A fusion of two hydrogen-2 nuclei asks the same thing, has the same answer, and fits on one row.
-- [site] check cards on a phone: when an equation is too wide it breaks after the plus sign, so the row ends in a sign. Breaking before the sign would read better.
+- [site] check cards on a phone: when an equation is too wide it breaks after the plus sign, so the row ends in a sign. Breaking before the sign would read better. (Fixed 2026-12-26: in a question or on a card, the next line now starts with the plus sign.)
 
 Worked through and found right: the ball and hump picture; mass going down and what it becomes, against the `aqa`, `edexcel` and `ocr` schemes; why it must be hot and dense; why a neutron isn't repelled; what is and isn't true of a star's core; the sort on fusion power; 2.7 × 10⁻¹² ÷ (9.0 × 10¹⁶) = 3.0 × 10⁻²⁹ kg and the practice sums; every nuclide equation, top and bottom; every quick check; the five checks; the five worked examples against their questions and schemes.
 
@@ -28,6 +28,6 @@ Worked through and found right: the ball and hump picture; mass going down and w
 - `ocr` question: the table has the same words and numbers as the real one. On a phone it becomes a short list for each type of station, which reads well.
 - `edexcel_igcse` question: four points, any three score, as in the scheme. Its equation comes from an earlier part of the same question.
 - Sums done again: 2.7 × 10⁻¹² ÷ (9.0 × 10¹⁶) = 3.0 × 10⁻²⁹ kg, the practice sum at both ends of its range, and every nuclide equation top and bottom.
-- No new picture is right: no kind draws nuclei as balls. The two `[wanted]` lines stand. The `[site]` line is still so.
+- No new picture is right: no kind draws nuclei as balls. The two `[wanted]` lines stand. The `[site]` line is still so. (Fixed 2026-12-26: in a question or on a card, the next line now starts with the plus sign.)
 
 Signed 2026-12-24 (3636356588).

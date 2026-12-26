@@ -40,7 +40,7 @@ Worked through and found right: all eight diameters against the Earth's, the ord
 - s3.b2 step 3: temperature, pressure and gravity are the three reasons the `ocr` scheme gives for fusion in the Sun.
 - `aqa` question: three answer points for three marks, and the tip still names the other two accepted types.
 - s1.b9: one right answer, and the three options are places in the same sense.
-- The `[left]` lines are right: the two points are taught in the notes on the life cycle of stars and on light-years, and this pass can't add a worked example. The `[wanted]` and `[site]` lines stand. I saw the names beside the outer circle, and the words above say which circle is whose.
+- The `[left]` lines are right: the two points are taught in the notes on the life cycle of stars and on light-years, and this pass can't add a worked example. The `[wanted]` and `[site]` lines stand. I saw the names beside the outer circle, and the words above say which circle is whose. (Left: questions use the same drawing. `fixes/orbit-label.patch` waits for a yes.)
 
 Second check, 2026-12-25, on its own:
 

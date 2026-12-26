@@ -24,7 +24,7 @@ All 6 changes confirmed, one of them altered. Looked at on the phone, the whole 
 - s1.b4 and the s2.b2 tip: held against every scheme in the full pack. Three on `ocr` score zero for ionic, covalent or intermolecular, one on `edexcel_igcse` refuses both marks, and one on `edexcel` stops at one mark.
 - cambridge_igcse.e0.b1: the four uses and their properties are the spec's own, and all four rows read on from their headings.
 - No picture added: right. No kind can show a row of ions moved along by one place.
-- The [site] line is right: 5 of the 18 electrons are in the gaps between the ions and 13 are outside. Sodium, which leaves one in the gaps, and aluminium are no better, and sodium would give away s1.b5.
+- The [site] line is right: 5 of the 18 electrons are in the gaps between the ions and 13 are outside. Sodium, which leaves one in the gaps, and aluminium are no better, and sodium would give away s1.b5. (Left: quizzes use the same drawing. `fixes/metal-electrons.patch` waits for a yes.)
 - Both [left] lines are right. Oxides are taught in chem-010, and a line like s0.b1 opens other notes that are nearly all Supplement.
 
 Signed 2026-12-23 (3217f9a044).

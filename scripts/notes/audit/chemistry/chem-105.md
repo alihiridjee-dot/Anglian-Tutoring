@@ -4,7 +4,7 @@
 
 - [added] s1.b5 particle-diagram: the stop compares a pure metal with an alloy and drew only the alloy. Papers print the two together, and `cambridge_igcse` asks students to tell them apart from a drawing. The pure metal now comes first: atoms of one size, touching, in straight rows.
 - [pictures] The rest need none: steels are a table, the named alloys an explorer, and the other stops are sums and lists of uses.
-- [site] s1.b5: metal-lattice draws a pure metal only as charged ions with electrons, which this note doesn't teach. So the pure metal is a box of small plain circles, in another style from the large alloy below it. A plain drawing of a pure metal in that kind would match the two.
+- [site] s1.b5: metal-lattice draws a pure metal only as charged ions with electrons, which this note doesn't teach. So the pure metal is a box of small plain circles, in another style from the large alloy below it. A plain drawing of a pure metal in that kind would match the two. (Left: quizzes use the same drawing, so it is for Ali.)
 - [accuracy] s0.b1: said everyone on the international courses learns the whole note. On `edexcel_igcse` all of it is for separate chemistry, and on `cambridge_igcse` the explanation is Supplement. Put right.
 - [accuracy] s1.b1: said the explanation is core on every other course, though on two it is for separate chemistry only. Sentence cut.
 - [accuracy] s2.b0: "carbon and other metals" made carbon sound like a metal. Reworded.
@@ -38,7 +38,7 @@ All 24 changes confirmed, four of them reworded. Looked at on the phone in all f
 - Altered, the `edexcel` worked example, tip: the ticks now speak of gold alloys, and the tip still said "it". Now "they".
 - Altered, ocr.e0.b2: two of the new options ran over two lines on the phone, and "a good conductor" is true of solder, only not the reason. The two signed wrong options are back, and the right one is shortened to match them.
 - s1.b5 passes the five questions. Thirty equal circles, counted on the page: five straight rows of six, touching, as s1.b2 and the line above it say. It is the largest number the kind draws, so the box is as full as it can be. The alloy below shows the other half of the comparison: two dark atoms, bigger than the rest, with the rows bent round them, as s1.b6 says.
-- No other picture is missing. The [site] line is right: the only other drawing of a pure metal puts charges and electrons on it.
+- No other picture is missing. The [site] line is right: the only other drawing of a pure metal puts charges and electrons on it. (Left: quizzes use the same drawing, so it is for Ali.)
 - s0.b1 and s1.b1: right, against every spec point in the pack.
 - s0.b5: two `edexcel_igcse` schemes refuse a compound, one of them with bonding and the other with combining. Right.
 - s5.b4: `ocr` refuses "light" for a low density and `edexcel` ignores it. Another `ocr` scheme takes "lighter than" in a comparison, so "some schemes" is right.

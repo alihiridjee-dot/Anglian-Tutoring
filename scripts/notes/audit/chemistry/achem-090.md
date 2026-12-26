@@ -38,7 +38,7 @@ Addresses are the note's as it now stands. All 22 mark schemes held were taken p
 - [page] s2.b8: moved ahead of the drawing of the second isomer, which it introduces.
 - [page] s2.b2, second row, and `cambridge_alevel.e0.b7`, third row: a sum and a ratio broke over two lines on a phone. Reworded, and both stay whole from 360 pixels up.
 
-- [site] s3.b4: on a phone a product can split after its × sign, and in s1.b8 and check 2 "m/z" can end one line with its number on the next. The page already keeps a number with its unit; it could keep these together too (`holdTogether` in `noteFormat.ts`).
+- [site] s3.b4: on a phone a product can split after its × sign, and in s1.b8 and check 2 "m/z" can end one line with its number on the next. The page already keeps a number with its unit; it could keep these together too (`holdTogether` in `noteFormat.ts`). (Fixed 2026-12-26: m/z stays with its number. A product can still part, as it does in print.)
 - [left] The note is 15% longer, over the tenth to aim for: 285 words. The two spectra and the words that lead into them took about 100, the halogen rows 57, the fragment rows 28, the steps from six carbons to the formula 25 and the `aqa_alevel` tip 25. The page one student reads is 8% longer for `ocr_alevel` and `edexcel_alevel`, 9% for `aqa_alevel` and 15% for `cambridge_alevel`.
 - [left] s2.b0 says that every break makes an ion and a radical. Some ions lose a whole molecule instead, but no course here teaches that, and checks 2 and 5 rest on the simpler rule.
 - [left] `ocr_alevel` has no worked example, because its three questions are held without their options.
@@ -58,7 +58,7 @@ The whole note was read, not only the changes, and all four courses were looked 
 - Altered `cambridge_alevel.e0.b7`, the last two rows that this pass added: they are now one. It writes out the ions at M⁺ and at M+2 for one compound, with their isotopes and the +, so a row on how to write an ion isn't needed.
 - Altered the `cambridge_alevel` worked example, thinking lines: on some phones the sum for PO₄ broke over two lines. It now starts the fourth line, and stays whole from 320 pixels up.
 - Altered `cambridge_alevel.e0.b9`: "on the left" went, as the graph's own labels say which two peaks are which.
-- The [site] line is right, and the [left] lines hold, except that the length is now the one given below.
+- The [site] line is right, and the [left] lines hold, except that the length is now the one given below. (Fixed 2026-12-26: m/z stays with its number. A product can still part, as it does in print.)
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, every option of every quick check in the four courses was tapped, both isomers were picked, the practice working was opened, the five cards were turned over and every picture was opened full size. Nothing runs off the screen from 320 to 1280 pixels wide.
 - The note is 14.6% longer than it was, by 275 words, past the tenth to aim for. The page one student reads is 8% longer for `ocr_alevel` and `edexcel_alevel`, 9% for `aqa_alevel` and 14% for `cambridge_alevel`. The marking points that need the room are the halogen patterns and their ions (45 words), CH₃O⁺, OH⁺ and C₆H₄⁺ (28), the steps from six carbons to the formula (26), and electrospray with what loses the mark (25). The two spectra took 78, of which 43 are only spoken by a screen reader.
 

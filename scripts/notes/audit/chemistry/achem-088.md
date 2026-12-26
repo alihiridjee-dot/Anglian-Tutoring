@@ -60,7 +60,7 @@ Addresses are the note's as it now stands. All 53 mark schemes held were taken p
 - [left] Some questions need another topic as well: HBr with an alkene (achem-071), oxidising an alcohol (achem-077), or LiAlH₄ with a carboxylic acid (achem-079). All three courses have those notes. One for `ocr_alevel` works back from a percentage yield, which that course has in achem-009.
 - [left] s4.b4 says that reducing a nitrile gives only the primary amine. That is how it is taught at this level, and check 5 rests on it. In a laboratory some secondary amine can form too.
 - [left] Of the 53 questions, 17 are multiple choice and held without their options (15 for `cambridge_alevel`, 2 for `ocr_alevel`). Only the science behind them could be checked.
-- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels it does in s4.b5, in check 4 and twice in the `edexcel_alevel` worked example.
+- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels it does in s4.b5, in check 4 and twice in the `edexcel_alevel` worked example. (Fixed 2026-12-26: a name parts only before a number.)
 
 ## Check
 
@@ -75,7 +75,7 @@ The whole note was read, not only the changes, and all three courses were looked
 - Altered s4.b5: its description said that the carbon count changes. With these four reagents it never does.
 - Altered `edexcel_alevel.e0.b2`, second row: the spec point has the reactions with CO₂ and C=O in dry ether too, and the note said so only for making the reagent. The row now names the solvent, and its lead reads on into its text like the other two.
 - Altered s0.b3 "Hydroxynitrile", s2.b5, s4.b4, `edexcel_alevel.e0.b0` and `edexcel_alevel.e0.b9`: the same in fewer words. s2.b5 also gives the word the name uses, 2-hydroxy.
-- The [site] line is right, and the [left] lines hold, except that the length is now the one given below.
+- The [site] line is right, and the [left] lines hold, except that the length is now the one given below. (Fixed 2026-12-26: a name parts only before a number.)
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, every option of every quick check in the three courses was tapped, each reagent in the picker was tried, the five cards were turned over and every picture was opened full size. Nothing runs off the screen from 320 to 430 pixels wide.
 - The note is 9.9% longer than it was, by 241 words. The page one student reads is 8% longer for `cambridge_alevel`, 9% for `edexcel_alevel` and 10% for `ocr_alevel`. Most of it is marking points: hydroxynitriles (72 words with the picture), Friedel–Crafts (57), Grignard reagents (40) and hydrolysis (21).
 

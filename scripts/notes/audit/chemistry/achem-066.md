@@ -40,7 +40,7 @@ Addresses are the note's as it now stands. Each marking point in the four packs 
 - [page] s2.b5: the drawing stood above the heading it belongs to. Now it is under it.
 - [page] s4.b3: the drawing of the answer came before its working. Now it follows it. Its title says carbon 1 is on the right, because the structural formula above it runs the other way.
 - [page] s1.b2: a shorter column name, which used to wrap in every block on a phone.
-- [site] s3.b3: the name fits one line on phones 360 pixels wide and up. On narrower ones it breaks at a hyphen, and the last arrow then covers only part of the ending. The page could shrink a one-word formula to fit.
+- [site] s3.b3: the name fits one line on phones 360 pixels wide and up. On narrower ones it breaks at a hyphen, and the last arrow then covers only part of the ending. The page could shrink a one-word formula to fit. (Left: only on a screen narrower than 360 pixels.)
 - [left] s1.b2: thirteen blocks on a phone, but every row is clear and none can go.
 - [left] No self-check asks for a name with a C=C or a ring, for want of room. s3.b3 and s3.b10 teach them.
 
@@ -63,7 +63,7 @@ Read twice, because over a quarter of its lines changed, and all four courses lo
 - Altered s3.b12: only one course's schemes pass over a missing comma, so now only the hyphen is named.
 - Altered s4.b1, step 3: nothing said where to draw a C=C, which `aqa_alevel` asks for.
 - Altered s4.b2: the numbered chain broke over two lines on a phone. On a line of its own it holds from 360 pixels up.
-- [site] s0.b1 and s0.b3, on a phone: an ending can lose its hyphen to the line above ("-" then "one" at 375 pixels), and R–OH can break at its dash (at 360). The list in `noteFormat.ts` of what a line may not end inside holds –OH, but neither of these.
+- [site] s0.b1 and s0.b3, on a phone: an ending can lose its hyphen to the line above ("-" then "one" at 375 pixels), and R–OH can break at its dash (at 360). The list in `noteFormat.ts` of what a line may not end inside holds –OH, but neither of these. (Fixed 2026-12-26: an ending keeps its hyphen, and R–OH its dash.)
 - The [left] lines hold.
 - The other changes confirmed. A script compared every name that stands beside a formula with that formula, and tried each general formula, and the counting rule in s1.b13, on real molecules. Every sum, the five self-checks and the three worked examples were worked again. On a phone, every option of every quick check in the four courses, the six sorting cards, the calculation practice and the five answer cards were tapped and read. Nothing runs off the screen from 320 to 430 pixels wide. The note is now just under 20% longer than it was, and the gate stops at 20%, so there is no room for another word.
 

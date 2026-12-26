@@ -26,6 +26,6 @@ All 9 changes confirmed, two of them reworded. Looked at on the phone in all thr
 - s0.b3 and s1.b0: both now say what the big idea says, that a cell holds the chemicals and needs two different metals.
 - aqa.e0.b5: magnesium and copper are 2.24 + 0.47 = 2.71 V apart, the most in the table, and zinc is 1.10 V from copper but 0.32 V from iron, so the quick check after it still has one right answer.
 - No picture added, and that is right. What is missing is the cell itself, and no kind a note can use draws one or cells joined in series. A bar chart starts at 0, so it can't show copper, and the whole point of that table is the metal that reads below 0.
-- s2.b1 stays, as the figure brief says of a graph that shows only a shape. On the desktop it reads well. On a phone its words are too small, as the [site] line says, and the first line under the graph gives the same three stages in words.
+- s2.b1 stays, as the figure brief says of a graph that shows only a shape. On the desktop it reads well. On a phone its words are too small, as the [site] line says, and the first line under the graph gives the same three stages in words. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (1ccedc7bec).

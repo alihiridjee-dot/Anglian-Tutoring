@@ -37,6 +37,6 @@ All 17 changes confirmed, two of them reworded. Looked at on the phone in the `a
 - s0.b0: `cambridge_igcse` asks about tennessine by name.
 - edexcel.e0.b5: that course's scheme does refuse the element for what is oxidised.
 - The [wanted] line is right: no kind draws a tube on its side being heated.
-- The [site] line is right: with the old order, at 390 wide, the line broke between the bromide ion and its (aq).
+- The [site] line is right: with the old order, at 390 wide, the line broke between the bromide ion and its (aq). (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (ca9e88fad4).

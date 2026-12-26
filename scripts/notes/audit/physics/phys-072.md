@@ -31,6 +31,6 @@ Worked through and found right: 540 and 270 m; the slider at both ends (75 and 1
 - s3.b7, last line: the waves do speed up with depth inside a layer, and the reason fits the `ocr` scheme. s3.b6 names the layers in the right order.
 - s0.b1: every point this note covers is Higher tier on the three GCSE layers. `cambridge_igcse` keeps its own "(Supplement)" marks.
 - Sums done again: 540 and 270 m, the slider at both ends, the practice at both ends, 0.1001 m, 5.0 cm, the cards (30 kHz, 0.118 and 0.059 m), 36 m, 44 m and 0.029 s. All right.
-- The two `[wanted]` lines and the `[site]` line stand.
+- The two `[wanted]` lines and the `[site]` line stand. (Fixed 2026-12-24.)
 
 Signed 2026-12-24 (6149826762).

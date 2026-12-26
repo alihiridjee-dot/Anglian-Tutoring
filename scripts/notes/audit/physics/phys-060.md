@@ -26,7 +26,7 @@ Worked through and found right: the key words; the trail's four directions; the 
 - s1.b3 "A skater": the ice does push sideways on the blades, towards the centre. True either way, and no longer odd.
 - The `ocr` answer points: five lines for the scheme's five marking points, any three of which score.
 - The `cambridge_igcse` tip: the scheme does take a change of momentum.
-- The two `[wanted]` lines and the `[site]` line stand.
+- The two `[wanted]` lines and the `[site]` line stand. (Left: questions use the same drawing. `fixes/orbit-label.patch` waits for a yes.)
 - [left] The `aqa` layer has no worked example, though its pack holds good three-mark questions on this. The pass can't add one.
 
 Signed 2026-12-24 (d5568eb2b7).

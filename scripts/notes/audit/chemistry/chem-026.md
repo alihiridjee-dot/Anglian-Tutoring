@@ -3,7 +3,7 @@
 ## Audit
 
 - [added] s2.b3 shape-sizes: every course's papers print a cube with its side marked beside this calculation, and the stop had none. Drawn after the worked example, as a cube with all three edges marked. The kind writes only mm, cm or m, so each edge carries the letter s and the title says that s is 12 nm. No unit but nm is shown to the student.
-- [site] s2.b3: the shape-sizes kind has no nm. Once it has, the three letters can become "12 nm".
+- [site] s2.b3: the shape-sizes kind has no nm. Once it has, the three letters can become "12 nm". (Left: quizzes use the same drawing, so it is for Ali.)
 - [wanted] s2.b5: one big cube cut into eight and then sixty-four small ones, to show new surface appearing while the volume stays the same. Textbooks print it here. No kind draws it.
 - [pictures] None added for the ratio falling as the side grows: the slider in the same stop already shows it.
 - [readability] s0.b3 "Nanoparticle": "of the order of" is the specification's phrase and means nothing to a beginner. Now "made of roughly a few hundred atoms".

@@ -33,23 +33,17 @@ Things the runner saw that no note's audit file says. Fold them into
   been told to add every missing marking point and not to keep the note short. `WRITER.md`
   and `CHECKER.md` now ask for a tenth, as the notes done in batches had.
 
-## Waiting for the next page pass (due at 450 notes)
+## Waiting for the next page pass (due at 530 notes)
 
-- `fixes/short-equality.patch`: a short equality such as F = ma stays on one line. Its
-  tests pass. At 390 px, 124 lines on 78 pages ended at the equals sign before and none
-  after. Nothing ran out of the page at 320 px. The same look at 390 px was cut short,
-  so do that before it goes in. It is the notes' own code, so it needs no yes.
-- Icons that older phones draw as an empty box: 750 of them, in 379 notes. They came
-  with Emoji 13, 14 and 15, so a phone last updated before late 2020 has none of them.
-  The commonest are 🫧 138, 🪨 82, 🫁 62, 🟰 62, 🪞 36, 🪢 33, 🪜 29, 🫀 27, 🫙 26 and 🫗 26.
-  One fix on the page would do: where a note's icon is drawn, a phone that can't draw it
-  gets an older icon from a short list. The helpers have been told to leave them alone.
-- Lines that still end in a bad place on a phone: after the number in a name ("2,3-" then
-  "dibromobutane"), between "pH" or "Group" and its number, after the dash in C–OH, and
-  inside a range such as 60–70. An ending standing alone can lose its hyphen
-  (achem-040, 050, 066, 071, 073, 074 and 076).
-- The box round an equation in a question or on a card breaks wherever its line is full,
-  so an equation can end a line at a plus sign (achem-056, achem-075).
+- The notes' own equation boxes can still end a line at a plus sign: 26 boxes in 21 notes
+  at 390 px, such as chem-040 and phys-061. No equation strip in a question or on a card
+  does now. Keeping each plus with what follows it is one line in `LabelledFormula.tsx`,
+  but at each width it makes one to three equations of two lines take three.
+- A formula too long for its line drops its last H₃, 3, H or OH on a phone 360 px wide
+  (achem-066, 080, 084, 085, 086 and 089). At 375 px only the last two do, and at 390 px
+  none does. The page could shrink a formula of one word to fit.
+- Two need a new setting in the notes' format: a graph whose axis falls, for a spectrum
+  (achem-091), and a key the note can set for the two-pulls animation (chem-087).
 - The label over an equation prints in capitals. Cl• comes out as CL•, and NO reads as
   the word "no". In the same typeface a lone O looks like a zero. The notes that had
   these are reworded, so this is only to stop new ones (achem-056, 057, 059, 075).
@@ -86,7 +80,8 @@ Things the runner saw that no note's audit file says. Fold them into
 Each is a small change to code that quizzes and marking use too, so it is not
 made. Each is tested, alone and with the others, and the full test run passes.
 `git apply scripts/notes/audit/fixes/<name>.patch` puts one in. All five still applied
-on 25 December. (`short-equality.patch` is not one of these: see the page pass above.)
+on 25 December. (`short-equality.patch` is not one of these: it went in with
+the page pass at 450 notes.)
 
 - **`table-first-column.patch`**: on a phone, a table whose first column holds
   numbers shows each row's first number with no name: a bare "5", now "pH: 5".
@@ -373,3 +368,12 @@ Each was a commit of its own, tested, and looked at before and after.
 - The lines under an equation stand under it
 - A value stays on one line in titles, and after an = when it is bold
 - A slider's result has its unit at the size of its number
+- An equation in a question or on a card starts its next line with the plus sign
+- A line never ends inside a name such as 2,3-dibromobutane
+- "pH 7", "Group 2" and "m/z 43" stay on one line
+- A line never ends after the dash in 60–70 or in C–OH
+- A short equation such as F = ma or V = IR stays on one line
+- The coordinates of a point, such as (0, 0), stay on one line
+- An older phone, or Windows 10, shows an older icon, not an empty box
+- A line's name on a graph never lands on a thin, tall peak
+- A sum in brackets, such as (13.6 − 19.6), stays on one line

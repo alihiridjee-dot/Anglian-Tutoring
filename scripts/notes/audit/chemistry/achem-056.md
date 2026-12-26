@@ -51,7 +51,7 @@ Read twice, because so much of it changed, and all four courses looked at on a p
 - Altered the `ocr_alevel` worked example, tip: "earns nothing, but +5 or 5+ does" read the wrong way round. Now what earns the mark comes first.
 - Altered aqa_alevel.e0.b5: "It is why" had come to follow a line about the acid. Now "This reaction". "Slowly" is out, because in bright sun the loss is quick.
 - Altered aqa_alevel.e0.b6: the right answer was the only one in two parts, so it could be picked by its shape. The options are now alike. Moved, whole, to follow the list it tests, because it stood after the tests for ions.
-- [site] the `ocr_alevel` question on a phone, and question 1 of the checks on a desktop: the equation ends a line at a plus sign, because the box around a question's equation breaks wherever its line is full. A break at the arrow would read better.
+- [site] the `ocr_alevel` question on a phone, and question 1 of the checks on a desktop: the equation ends a line at a plus sign, because the box around a question's equation breaks wherever its line is full. A break at the arrow would read better. (Fixed 2026-12-26: in a question or on a card, the next line now starts with the plus sign.)
 - The [wanted] line and the [left] lines hold. No other picture is missing that a kind can draw.
 - The other changes confirmed. A script balanced all 32 equations: only the one shown as a mistake fails. Every sum and oxidation number was worked again. On a phone, every option of every quick check in the four courses, the picker's five results, the six sorting cards and the five answer cards were tapped and read. The note is 19.8% longer now, and the gate stops at 20%.
 

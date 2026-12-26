@@ -48,7 +48,7 @@ Addresses are the note's as it now stands. Each marking point on this topic in t
 - [readability] `cambridge_alevel.e0.b2`: spoke of "the wedge" before any was on the page.
 - [precision] `cambridge_alevel.e0.b6`: a ring can turn. It is the bonds in it that can't rotate freely.
 - [coverage] `cambridge_alevel.e0.b9`: how to spot a chiral centre in a ring, which the spec point names. The subheading at b5 now covers it.
-- [site] s3.b11, s5.b8, s5.b9 and `cambridge_alevel.e0.b11`: on a screen narrower than 360 pixels, the longest formulae drop their last H₃ or 3 to the next line. The page could shrink a formula of one word to fit.
+- [site] s3.b11, s5.b8, s5.b9 and `cambridge_alevel.e0.b11`: on a screen narrower than 360 pixels, the longest formulae drop their last H₃ or 3 to the next line. The page could shrink a formula of one word to fit. (Left: only on a screen narrower than 360 pixels.)
 - [left] No quick check asks for a number of stereoisomers, for want of room. s5.b8 works two examples.
 - [left] A drawing of 2-methylcyclohexanone would help at `cambridge_alevel.e0.b9`, but two new pictures are the most this pass adds.
 - [left] Some questions also need other topics: peaks in a spectrum, tests for a functional group, and making alkenes from alcohols or halogenoalkanes.
@@ -67,7 +67,7 @@ Read twice, because over a fifth of its lines changed, and all four courses look
 - Altered `cambridge_alevel.e0.b9`, now a list with three more points. A C=C in a small ring meets both conditions of s3.b4 and still has only one form. A ring carbon whose two ways round match is not a chiral centre. A ring with two chiral centres is not doubled again for cis/trans, which e0.b10 led a student to do. Without these, two questions on rings came out wrong.
 - Altered `cambridge_alevel.e0.b10`: the same advice in fewer words.
 - Taken out to make room, each because the same stop says it elsewhere: the slip on cis and Z in s4.b10 (the example above it and s4.b6 teach it, and the slips the audit calls third and fourth are now second and third), the last sentence of s3.b0 (s3.b1 has it), and the atom count in s1.b2 (the row above gives the formula). s2.b10 lost one repeated word.
-- The [site] line is right: no formula breaks from 360 pixels up. The [left] lines hold.
+- The [site] line is right: no formula breaks from 360 pixels up. The [left] lines hold. (Left: only on a screen narrower than 360 pixels.)
 - The other changes confirmed. A chemistry library rebuilt every drawn molecule from its lines and wedges, and counted again every number of isomers the note gives. The note's own counting method was then tried on each question that asks for a number. On a phone, every option of every quick check in the four courses was tapped, both sorts were solved wrong and then right, and all five cards were turned over. Nothing runs off the screen from 320 to 1280 pixels wide. The note is now 20.0% longer, the most the gate allows.
 
 Signed 2026-12-25 (6b6bd9cc4c).

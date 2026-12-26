@@ -47,8 +47,8 @@ Addresses are the note's as it now stands. All 11 mark schemes held for the two 
 - [page] `aqa_alevel.e0.b2`: the quick check on the evidence came after the alternatives. Moved to under the rows it tests.
 - [page] `aqa_alevel.e0.b3`: the words about the HFC came after its picture. Now before it.
 - [page] checks, question 4: two equations ran along inside a sentence and broke over lines. Each has its own line.
-- [site] The label over an equation prints in capitals but keeps a formula as it is (NaOH, Fe²⁺). It misses an atom with a dot: Cl• comes out as CL•, and Br• as BR•. No label has one today. s2.b1 and s2.b2 are called "Step 1" and "Step 2" to stay clear of it.
-- [site] On a card in "Check yourself", an equation on a line of its own is drawn as a wide strip, and at 390 pixels it broke after its last plus sign. Question 4 stays clear of it by ending each line with a word or a full stop.
+- [site] The label over an equation prints in capitals but keeps a formula as it is (NaOH, Fe²⁺). It misses an atom with a dot: Cl• comes out as CL•, and Br• as BR•. No label has one today. s2.b1 and s2.b2 are called "Step 1" and "Step 2" to stay clear of it. (Left: no label has one today, so there is nothing to look at.)
+- [site] On a card in "Check yourself", an equation on a line of its own is drawn as a wide strip, and at 390 pixels it broke after its last plus sign. Question 4 stays clear of it by ending each line with a word or a full stop. (Fixed 2026-12-26: in a question or on a card, the next line now starts with the plus sign.)
 - [left] The figure brief says never to swap a trail or a drawn molecule, and the re-read brief says a stand-in gives way to the real picture. The second was followed, as it wins where the two differ. Nothing the old pictures said is lost.
 - [left] s0.b4 to s0.b6, how ozone forms: neither course asks for the equations. They are short, and they are where the O atoms of the other step 2 come from.
 - [left] s2.b10, the overall equation for the O atom version: no scheme pays for it. It is true, and shows the radical cancelling.
@@ -71,7 +71,7 @@ Read twice, because 31% of its lines changed, and both courses looked at on a ph
 - Altered s2.b8, s2.b9: s0.b3 shows a radical by a dot and s2.b11 says to dot every one, but an O atom has two unpaired electrons and is written without. A dot put there can cost a mark in `ocr_alevel`. An arrow in s2.b9 now says it needs none, and the pointer to the exam question is shorter.
 - Altered `aqa_alevel.e0.b5`: "still" and "too" said the same thing, so "too" went.
 - Moved the HFC and its picture, `aqa_alevel.e0.b3` and `aqa_alevel.e0.b4`, above the HCFC and its picture. They stood between the HCFC and the steps that make it. The addresses in the list above are the new ones.
-- Both [site] lines were tried and are right. The [left] lines hold.
+- Both [site] lines were tried and are right. The [left] lines hold. (Fixed 2026-12-26: the plus sign. The capitals are left, as no label has a dot today.)
 - The other changes confirmed. After the changes above, a script balanced every equation again, dots and all. On a phone, every option of every quick check in both courses was tapped, the ordering task was done, the five cards were turned over and each picture was opened full size. Nothing runs off the screen from 320 to 430 pixels wide.
 - The note is now 10% longer than it was, as far as the brief wants it to go.
 

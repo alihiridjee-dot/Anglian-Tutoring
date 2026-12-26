@@ -50,7 +50,7 @@ Addresses are the note's as it now stands. All 80 mark schemes held for the four
 - [page] s4.b7: the minor product's name broke after its "1-" at four phone widths. The picture under it carries the name.
 - [page] `edexcel_alevel.e0.b7`, `cambridge_alevel.e0.b12`: a product's name and a repeat unit broke inside their sentences. One is now a label on its equation, the other is in a table.
 - [page] s1.b3, first row: the icon was too new for older phones, which show an empty box.
-- [site] s2.b2, on phones under 390 pixels wide: a name can break straight after its number ("2,3-", then "dibromobutane"). The list in `noteFormat.ts` of what a line may not end inside holds carbon-14, but not the number in front of a name. It would help every organic note.
+- [site] s2.b2, on phones under 390 pixels wide: a name can break straight after its number ("2,3-", then "dibromobutane"). The list in `noteFormat.ts` of what a line may not end inside holds carbon-14, but not the number in front of a name. It would help every organic note. (Fixed 2026-12-26: a name parts only before a number.)
 - [left] A few names in running text still break at a hyphen at some widths, such as but-2-ene in s2.b0 and 2-bromoethanol in `edexcel_alevel.e0.b8`. They read well enough.
 - [left] The parts of some questions on benzene, carbonyl compounds, nitriles and E/Z isomers belong to the notes on those.
 - [left] One `cambridge_alevel` question adds HBr twice to a triple bond. It gives the rule itself, and triple bonds are in no spec point here.
@@ -69,7 +69,7 @@ Read twice, because over a quarter of its lines changed, and all four courses lo
 - Altered s4.b15, last row: reacting at both C=C bonds does not by itself make more than two products. The reason is that each can add either way round, and the row now says it.
 - Altered s4.b15, first row: adding steam is now named as hydration, as s2.b12 names hydrogenation. One question asks what type of reaction it is, and its options are not held.
 - Altered s2.b13, first line: the example gave its data and never said what to find.
-- The [site] line is right, and the [left] lines hold.
+- The [site] line is right, and the [left] lines hold. (Fixed 2026-12-26: a name parts only before a number.)
 - The other changes confirmed. After the changes above, a script balanced all seven equations and worked every sum again. On a phone, every option of every quick check in the four courses was tapped, every alkene in the picker was picked, the practice was answered wrong and then right for all six masses, and the six cards were turned over. Nothing runs off the screen from 320 to 430 pixels wide.
 - The note is now 19.9% longer than it was, and the gate stops at 20%, so there is room for three more words.
 

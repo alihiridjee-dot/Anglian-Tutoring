@@ -8,7 +8,7 @@ Addresses are the note's as it now stands. Every oxidation number was worked out
 - [page] s3.b3, s3.b10, s3.b11, s4.b3, s4.b5, s5.b3, `ocr_alevel` b4 and `edexcel_alevel` b1 and b2: equations sat inside a row or a line of working and broke in the middle on a phone. Each has its own box now, and its arrows give the oxidation numbers or say what each part balances.
 - [page] s4.b2 to b5: one worked example held six long lines, and one of them did three jobs. Now the reduction half is built one step at a time, then the two halves are added.
 - [page] `ocr_alevel` b1: four metals with acids in three rows, two of them in one. Now a table: the metal, its equation, its change.
-- [page] s1.b3, s1.b7 and checks[0]: the letter was x, and an x straight after a digit is drawn as a multiply sign, so 2x read "2×". The letter is y now. The cause and a cure are in the `[site]` line of achem-034.
+- [page] s1.b3, s1.b7 and checks[0]: the letter was x, and an x straight after a digit is drawn as a multiply sign, so 2x read "2×". The letter is y now. The cause and a cure are in the `[site]` line of achem-034. (Fixed on the notes' page 25 December.)
 - [coverage] s1.b1, third row: a known group counts as one unit, and H₂O and NH₃ in a complex ion count as 0. Questions in all four courses lean on this.
 - [coverage] s1.b5: two atoms of one element can have different numbers, as in NH₄NO₃, and an answer that isn't whole is an average.
 - [coverage] s2.b1: chlorate(VII) was missing from its own series, and nothing said that acids are named the same way.

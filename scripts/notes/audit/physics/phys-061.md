@@ -38,7 +38,7 @@ Worked through and found right: 51 m and 18 m; 10.8 m; the practice at both ends
 - s2.b1 "Going downhill": going uphill, part of the weight acts with the brakes, so the short line on uphill is right.
 - s3.b2: the mark fits `aqa` and `edexcel`, whose spec points carry it. `ocr` has the same point with no mark.
 - Sums done again: 13 + 38 = 51 m; 70 − 52 = 18 m; 27 × 0.4 = 10.8 m; 6.5 m, 9.5 m and 3 m; 15 m and 105 m; 60 − 50 = 10 m; 5000 N; 9.9 m and 50.9 m; 42 ÷ 3 = 14 cm; 18 + 68 = 86 m; every point of the two distance graphs.
-- [site] `ocr` worked example, on a phone: the table in the question loses the name of its first column, so 8, 16 and 32 have no word for speed, as in bio-020.
+- [site] `ocr` worked example, on a phone: the table in the question loses the name of its first column, so 8, 16 and 32 have no word for speed, as in bio-020. (Left: quizzes use the same table. `fixes/table-first-column.patch` waits for a yes.)
 - The `[wanted]` line stands: no kind draws a hand.
 
 Signed 2026-12-24 (01ef767328).

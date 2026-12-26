@@ -22,6 +22,6 @@ All 7 changes confirmed, one of them reworded. The picture was looked at on the 
 - Altered, s2.b3 "Dissolved:": "(coloured in C)" could be read as the water being coloured. Now "(the coloured circles in C)".
 - A lattice in s1 was tried and left out. The one kind that can draw it gives a small block of unsigned circles in an empty box, which is box A over again, so the [wanted] line is the right answer.
 - The new tip is right: two schemes in the pack ignore "strong ionic bonds", others allow it, and all of them credit the wording the note gives.
-- [site] s2.b2: a shaded circle has a light edge that cuts a little out of the outline of a white one it touches (box C). It can still be read.
+- [site] s2.b2: a shaded circle has a light edge that cuts a little out of the outline of a white one it touches (box C). It can still be read. (Left: quizzes use the same drawing, so it is for Ali.)
 
 Signed 2026-12-22 (774fe5c3eb).

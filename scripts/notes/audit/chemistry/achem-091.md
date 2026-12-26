@@ -47,7 +47,7 @@ Addresses are the note's as it now stands. All 17 mark schemes held were taken p
 - [removed] s2.b5, last step: its "why" repeated its text.
 - [removed] s3.b0: listed the steps that come straight after it.
 
-- [site] The line graph can number its axis from low to high only, and a spectrum runs from high to low. Both pictures therefore set their axis numbers as band labels, which sit lower than plain numbers do and leave a gap under the second graph. If the kind could take a falling axis, both could use its own numbers.
+- [site] The line graph can number its axis from low to high only, and a spectrum runs from high to low. Both pictures therefore set their axis numbers as band labels, which sit lower than plain numbers do and leave a gap under the second graph. If the kind could take a falling axis, both could use its own numbers. (Left: a falling axis would be a new setting in the notes' format.)
 - [left] Both spectra are drawn by hand from the known positions of each compound's main troughs, with the small ones left out. No measured spectrum was to hand to lay them against, so the depths are only roughly right, and the note calls them simplified.
 - [left] s4.b4 goes by which bonds N₂ lacks. The full reason is that its vibration doesn't change a dipole, but no course here asks for that.
 - [left] The shared table gives one set of ranges and s2.b2 says that sheets differ. The worked examples and the `edexcel_alevel` stop use each course's own.
@@ -71,7 +71,7 @@ The whole note was read twice, as 27% of its lines have changed, and all four co
 - Altered `aqa_alevel.e0.b1`: the first row described the fingerprint region again and never named it. The second said that a pure sample has no extra troughs, but not compared with what.
 - Altered `aqa_alevel.e0.b2`: its range had no unit.
 - Altered the descriptions of both spectra, which only a screen reader speaks: fewer words, and the values now have their unit.
-- The [site] line is right. Two faults already on record show here too. A range can end a line after its dash (achem-076), in two worked examples and on two cards. On a phone, the second equation in the `cambridge_alevel` worked example ends a line at a plus sign (achem-056).
+- The [site] line is right. Two faults already on record show here too. A range can end a line after its dash (achem-076), in two worked examples and on two cards. On a phone, the second equation in the `cambridge_alevel` worked example ends a line at a plus sign (achem-056). (Fixed 2026-12-26: both.)
 - The [left] lines hold, except that the length is now the one given below.
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, every option of every quick check in the four courses was tapped, the sort was done wrong and then right, each compound was picked, the five cards were turned over and the three pictures were opened full size. Nothing runs off the screen from 320 to 1280 pixels wide.
 - The note is 11.2% longer than it was, by 244 words, just past the tenth to aim for. The page one student reads is 14% longer for `ocr_alevel`, `edexcel_alevel` and `aqa_alevel`, and 15% for `cambridge_alevel`. The two spectra took 129 of the words, of which 46 are only spoken by a screen reader. The marking points that need the room are three rows of the table (20 words), impurities (14), peak for trough and what a higher wavenumber means (14), N–H and alcohols in the route (11), too little energy to break a bond (7) and the C–H bend (5).

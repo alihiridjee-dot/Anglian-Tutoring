@@ -27,6 +27,6 @@ All 10 changes confirmed, two of them reworded. Looked at on the phone in all fi
 - s1.b2, the yellow flame: one course gives its mark for either reason, so the first self-test is right to offer both.
 - s3.b1: right. The pack uses "no flame colour" to point to aluminium.
 - No picture added: right. The predictor shows the flame of each ion, the ordering task covers the method, and nothing else here has a shape to draw. The burner is rightly [wanted].
-- The [site] line was read against the code and the page. The words "wire loop" do run over the edge of the flame, and the wire has no loop.
+- The [site] line was read against the code and the page. The words "wire loop" do run over the edge of the flame, and the wire has no loop. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (9b4d133a45).

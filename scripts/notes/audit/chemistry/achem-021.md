@@ -30,7 +30,7 @@ Addresses are the note's as it now stands. Every sum was done again: the four wo
 - Altered s4.b3: the three exact bonds had "in H₂", "in Cl₂" and "in HCl" after them and the mean ones had nothing, so the wording gave the answers away. All seven are now a bond alone.
 - Altered s4.b5: "take it away" came straight after "takes in" and "gives it back". It now says to subtract it from ΔH, which is the step s4.b6 takes.
 - H–Cl as an exact value is right: a scheme here says that of every diatomic molecule. A mean bond enthalpy as an enthalpy change is right too.
-- The two [wanted] lines hold: the profile kind always draws a hump, and the displayed-formula kind takes one molecule. The [site] line was seen on a phone in both layers it names.
+- The two [wanted] lines hold: the profile kind always draws a hump, and the displayed-formula kind takes one molecule. The [site] line was seen on a phone in both layers it names. (Fixed 2026-12-25.)
 - The other changes confirmed: every sum done again, both changed quick checks, the sort and check questions 1, 2 and 4 read against the schemes.
 
 Signed 2026-12-25 (873ae0c765).

@@ -35,6 +35,6 @@ Worked through and found right: 252 000 J, 10 °C (the example now goes on to 30
 - s2.b1: mass, both temperatures, the energy by either way, stirring, the highest temperature after switching off, and the equation. That covers what the schemes of all five courses credit.
 - s2.b3 and s2.b4: 18 000 J, and 18 000 ÷ 40 = 450 J/kg °C. Energy lost makes the value too high, as the schemes say, and the fixes are theirs.
 - The reworded lines in the four exam questions: each sum worked again, and each line still earns what its scheme gives.
-- The `[wanted]` line is right: no kind draws a block with a heater and a thermometer in it. The `[site]` line too: I saw the unit break in the practice question on a wide screen.
+- The `[wanted]` line is right: no kind draws a block with a heater and a thermometer in it. The `[site]` line too: I saw the unit break in the practice question on a wide screen. (Fixed 2026-12-24.)
 
 Signed 2026-12-24 (cbadd8f583).

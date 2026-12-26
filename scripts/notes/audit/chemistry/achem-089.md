@@ -56,7 +56,7 @@ Addresses are the note's as it now stands. All 28 mark schemes held were taken p
 - [left] The note is 19% longer, well over the tenth to aim for: 547 words. Marking points took most of it: the `edexcel_alevel` stop 127, balanced equations 106, the six reactions 77, types of reaction and exact conditions 65, the order of the steps 44, and naming and testing groups 40. The two pictures took 63 with their titles and alt text. The page one student reads is 17% longer for `aqa_alevel`, 18% for `ocr_alevel` and `cambridge_alevel`, and 25% for `edexcel_alevel`.
 - [left] Ten of the 28 questions are multiple choice held without their options, so they could only be checked by their science. One, for `cambridge_alevel`, also needs a chiral carbon, which is in the optical isomerism note (achem-086).
 - [left] The lists hold reactions that one course or another leaves out, such as nitrile hydrolysis for `aqa_alevel` and elimination from a halogenoalkane for `ocr_alevel`. They did before, and s2.b14 says so.
-- [site] s4.b9 on a phone 320 wide: the acid's long name is cut in the middle of the word, with no hyphen. It fits from 360 up.
+- [site] s4.b9 on a phone 320 wide: the acid's long name is cut in the middle of the word, with no hyphen. It fits from 360 up. (Left: only on a screen narrower than 360 pixels.)
 
 ## Check
 
@@ -77,7 +77,7 @@ The whole note was read twice, as 30% of its lines have changed, and all four co
 - Altered `aqa_alevel.e0.b5`: the answer used "product" for numbers multiplied together, in a question about the product of a reaction.
 - Altered `cambridge_alevel.e0.b1`, last row: "splits a bond with water" could be read as a bond that has water in it. It now says what the water does.
 - `edexcel_alevel.e0` stays, though the note on making C–C bonds (achem-088) teaches Grignard reagents in full. One scheme's first answer goes through one, and to plan such a route a student must know what each C=O compound gives.
-- The [site] line is right, but only at 320: the name fits from 340 up. At 320 the `edexcel_alevel` worked example also leaves the full stop after the ester's formula on a line of its own.
+- The [site] line is right, but only at 320: the name fits from 340 up. At 320 the `edexcel_alevel` worked example also leaves the full stop after the ester's formula on a line of its own. (Left: only on a screen narrower than 360 pixels.)
 - The [left] lines hold, except that the length is now the one given below.
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, every option of every quick check in the four courses was tapped, each target in the predictor was tried, the practice was answered wrong and then right and its working opened, the five cards were turned over, and every picture was opened full size. Nothing runs off the screen from 320 to 1280 pixels wide.
 - The note is 19.6% longer than it was, by 550 words, well past the tenth to aim for. The page one student reads is 17% longer for `aqa_alevel`, 18% for `ocr_alevel` and `cambridge_alevel`, and 25% for `edexcel_alevel`. Each addition was gone through again, and only a few words could go. Marking points need the room: the `edexcel_alevel` stop (132 words), balanced equations (111), the six reactions (83), types of reaction and exact conditions (64), the order of the steps (44), naming and testing groups (34), the lines for `cambridge_alevel` alone (28), and which way round HBr and steam add (14). The two pictures took 63, of which 49 are descriptions that only a screen reader speaks.

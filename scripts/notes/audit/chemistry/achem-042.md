@@ -28,7 +28,7 @@ Addresses are the note's as it now stands. Every sum, every set of units, both p
 - Altered checks[2]: with its answer now 2.4 × 10⁻³, the step above still said 1.05 × 10⁻⁵, which gives 2.45 and rounds to 2.5. The step now says 1.049 × 10⁻⁵, as the answer text does.
 - Altered s1.b3: took out the new line "The solid is left out". The two boxes above it and the row below it all say so.
 - Altered s5.b1: "So more solid forms" stands above "NaCl adds more of this" on the page, so the effect was read before its cause. Without "So" each label works alone.
-- The [wanted] line is right: the particle kind draws a solid or a liquid in a box, never one lying in the other. The [site] line is right too: "sp" is missing from that list, and this is the only note that writes Ksp.
+- The [wanted] line is right: the particle kind draws a solid or a liquid in a box, never one lying in the other. The [site] line is right too: "sp" is missing from that list, and this is the only note that writes Ksp. (Fixed 25 December.)
 - The other changes confirmed. Every sum and unit in the note was worked again, with both practices at the ends of their ranges and the slider at its start, and no answer is wrong.
 
 Signed 2026-12-25 (c9e67cb381).

@@ -54,7 +54,7 @@ Addresses are the note's as it now stands. All 33 mark schemes held were taken p
 - [page] s4.b1 and checks, question 4: the last Na⁺ fell on a line of its own. The table now has the salt as one formula, and the card has the ion with the salt's name after it.
 - [page] checks, question 1: the repeat unit broke in three on the back of the card. It now breaks only at the link.
 
-- [site] On a phone a name can break after the hyphen of its number, as in s3.b8 and s4.b2. The file for achem-071 says the same.
+- [site] On a phone a name can break after the hyphen of its number, as in s3.b8 and s4.b2. The file for achem-071 says the same. (Fixed 2026-12-26: a name parts only before a number.)
 - [left] The note is 13% longer, more than the tenth to aim for: 258 words, about 50 of them in picture descriptions. The page one student reads is 14 to 16% longer. What took the room: the repeat unit from a chain (27 words), the forms that acid and alkali leave (16), an amide in a ring (21), the polar bonds (10), the links, the strong bonds and why biodegrading helps (21), the π bond for `cambridge_alevel` (28), and the two pictures with the lines that lead into them (38).
 - [left] The Mᵣ of a chain is taught only in the `ocr_alevel` worked example. No question held for the other courses asks for it.
 - [left] Only `aqa_alevel` needs to know the structures of Terylene, nylon-6,6 and Kevlar. They were in the shared stops before, and they serve as the examples.
@@ -76,7 +76,7 @@ The whole note was read twice, as a third of its lines have changed. The 33 mark
 - Altered s3.b8, the right answer: "join them" could mean the OH and the H just taken off. It now says the monomers.
 - Altered check 2: it asks for the type of polymer, and a scheme for `ocr_alevel` takes condensation as well as polyamide. The card took only polyamide.
 - Altered `cambridge_alevel.e0.b0`: it gave poly(ethene)'s lack of a π bond as the reason for making photodegradable polymers, which doesn't follow. The reason is now that such inert waste lasts for years.
-- The [site] and [left] lines hold, except that the length is now the one given below.
+- The [site] and [left] lines hold, except that the length is now the one given below. (Fixed 2026-12-26: a name parts only before a number.)
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, every option of every quick check in the four courses was tapped, the sort was done all wrong and then all right, and the five cards were turned over. Nothing runs off the screen from 320 to 1280 pixels wide.
 - The note is 14.4% longer than it was, by 282 words, past the tenth to aim for. The page one student reads is 17% to 20% longer, or 15% to 18% without the descriptions that only a screen reader speaks. Each addition was gone through again, and only the four words cut from s1.b8 could go. The marking points that take the room are the ones the [left] line on length lists. This check added 28 words to them: where addition polymers are taught (11), which atoms an amide link loses (7), the reason in `cambridge_alevel.e0.b0` (6), and four more in check 2 and s3.b8.
 

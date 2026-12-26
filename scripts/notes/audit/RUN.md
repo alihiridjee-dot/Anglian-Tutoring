@@ -62,7 +62,7 @@ work.
 7. When they are done, go straight back to 1.
 
 Every 80 notes, and not in between, a new helper gathers the `[site]` lines written
-since the last time (the next pass is due at 450 notes, and `FOR_SUMMARY.md` lists
+since the last time (the next pass is due at 530 notes, and `FOR_SUMMARY.md` lists
 what is waiting for it). It fixes the small, certain ones in the notes' own
 code (`src/components/notes`, `src/styles.css`), keeping to `AGENTS.md`: the
 smallest edit, from the kit. It looks at the note before and after, and runs

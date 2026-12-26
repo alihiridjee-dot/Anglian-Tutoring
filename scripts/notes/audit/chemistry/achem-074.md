@@ -41,7 +41,7 @@ Addresses are the note's as it now stands. All 16 mark schemes held for the thre
 - [readability] s3.b2: the trail had no words to say what it is for.
 - [page] s2.b1, `aqa_alevel.e0.b4`, `aqa_alevel.e0.b6`: numbers were typed into the step headings and the page prints its own, so each step had two.
 - [page] s1.b10: the elimination equation came before the picture of the substitution product. Each equation now stands over its own product.
-- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels the one in s2.b12 does.
+- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels the one in s2.b12 does. (Fixed 2026-12-26: a name parts only before a number.)
 - [left] "Dehydrohalogenation" is another name for this reaction that one course accepts. "Elimination" scores for all three, so the note keeps to one name.
 - [left] The parts of some questions on oxidation, Grignard reagents, esters, and adding bromine to an alkene belong to the notes on those.
 - [left] Most of the `cambridge_alevel` questions are multiple choice and held without their options, so only the science behind them could be checked.
@@ -64,7 +64,7 @@ Read twice, because over a third of its lines changed, and all three courses loo
 - Altered `cambridge_alevel.e0.b7`, first row: "diene" was never explained, so it now says "two C=C bonds". It also says to count repeats once, because a symmetrical molecule with two halogens gives some of its alkenes twice.
 - Altered the `edexcel_alevel` worked example, tip: that scheme also refuses "dehydrate", and nothing warned of it.
 - One change is not in the list above. In s3.b1, "so mostly alcohol" became "giving mostly alcohol", and the row for alkene went the same way. The old words had no verb, so it stays.
-- The [site] line is right, and the [left] lines hold, apart from the room left, which is in the last line here.
+- The [site] line is right, and the [left] lines hold, apart from the room left, which is in the last line here. (Fixed 2026-12-26: a name parts only before a number.)
 - The other changes confirmed. After the changes above, a script balanced the equations, worked every sum again and counted the bonds on each atom of the four displayed formulae. The two equations it couldn't read were balanced by hand. On a phone, every option of every quick check and of the predictor was tapped in the three courses, and the four cards were turned over. Nothing runs off the screen from 320 to 430 pixels wide.
 - The note is now 19.9% longer than it was, and the gate stops at 20%, so there is room for one more word.
 

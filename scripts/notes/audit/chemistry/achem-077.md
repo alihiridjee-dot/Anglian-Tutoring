@@ -9,7 +9,7 @@ Addresses are the note's as it now stands. All 99 mark schemes held for the four
 - [wanted] `aqa_alevel.e0.b6`: the mechanism itself, with its three curly arrows, the lone pair on O and the charges. That course has it in its spec point. No kind draws curly arrows.
 - [wanted] `aqa_alevel.e0.b16`: a separating funnel holding two layers, the alkene on top, with its stopper and tap. No kind draws one.
 - [wanted] s0.b1: a map with the alcohol in the middle, a product at the end of each arrow and the reagent along it. The flow-diagram kind puts only one letter on an arrow.
-- [site] s2.b2: the flask's neck is drawn open at the top, round the thermometer. A real still head is closed there, or the vapour would escape. `condenserLayout` in `apparatusStep.ts` needs one line across the neck. The same drawing is in achem-089, achem-098, bio-120, chem-002, chem-087 and chem-101.
+- [site] s2.b2: the flask's neck is drawn open at the top, round the thermometer. A real still head is closed there, or the vapour would escape. `condenserLayout` in `apparatusStep.ts` needs one line across the neck. The same drawing is in achem-089, achem-098, bio-120, chem-002, chem-087 and chem-101. (Left: quizzes use the same drawing, so it is for Ali.)
 - [accuracy] s0.b0: said the same alcohol becomes any of five products when the reagent changes. No alcohol with one –OH gives both an aldehyde and a ketone, and for a primary one the conditions decide too.
 - [accuracy] s1.b20, first line: said each [O] takes two H atoms from the alcohol. The second [O] takes none, as it joins the aldehyde.
 - [accuracy] s4.b6, "right": said HBr swaps with the –OH. It is the Br that takes its place.
@@ -68,7 +68,7 @@ Read twice, because 26% of its lines changed, and all four courses looked at on 
 - Moved the row on esters to the end of `cambridge_alevel.e0.b7`. Its equation and picture come straight after, and they stood under the row on KMnO₄.
 - Altered s4.b6, "right", and `aqa_alevel.e0.b16`, step 4: the same in fewer words.
 - `aqa_alevel.e0.b2`, second row: a colon had become a full stop, with no line above to say so. Confirmed, as the row already has a colon after "Ketone".
-- The [site] line is right, and the [left] lines hold, except that the length is now the one given below.
+- The [site] line is right, and the [left] lines hold, except that the length is now the one given below. (Left: quizzes use the same drawing, so it is for Ali.)
 - The other changes confirmed. After the changes above, every equation was balanced again and every sum worked. On a phone, every option of every quick check in the four courses was tapped, the picker was run through and the five cards were turned over. Nothing runs off the screen from 320 to 430 pixels wide.
 - The note is 16.8% longer than it was, past the tenth to aim for. The page one student reads, without the descriptions behind the pictures, is 15% longer for `edexcel_alevel`, 16% for `ocr_alevel` and `cambridge_alevel`, and 21% for `aqa_alevel`. The marking points need the room, so it stays. Of the 466 new words, 120 are on washing, separating and drying the alkene and on the ketone made beside it, all in `aqa_alevel`. More than one –OH takes 48, sodium, R and the molar volume in `cambridge_alevel` 43, the different alkenes from one alcohol 39, the other halide ions 29, the half-equation 26, the three classes 24, and the forces and the heating in s2 20. The titles and descriptions of the two new pictures take 71.
 

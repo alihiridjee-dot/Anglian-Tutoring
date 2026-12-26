@@ -79,7 +79,7 @@ The whole note was read twice, not only the changes, and both courses were looke
 - Altered check 5: it asks for any two things and its answer gives three, but two of the three shared one point. A student who gave those two would have lost a mark.
 - Altered `edexcel_alevel.e0.b1`, a new fifth row: an acid with an alkali. The spec point asks for the reactions of acids, and this was the one main kind that the table left out.
 - s5.b14 confirmed. It no longer says that one drop then changes the indicator's colour, but the sentence before says what that drop does to the pH, and check 4 says what a wrong indicator does instead.
-- [site] s2.b6: the still head is drawn open at the top, as achem-077 records. The steps above it are right.
+- [site] s2.b6: the still head is drawn open at the top, as achem-077 records. The steps above it are right. (Left: quizzes use the same drawing, so it is for Ali.)
 - The [left] lines hold, except that the length is now the one given below.
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, in both courses, every option of every quick check was tapped, sixty practice questions were answered right and then wrong, the order was put right by hand, the nine parts and their self-test were gone through, the six cards were turned over and the four pictures were opened full size. Nothing runs off the screen at sixteen widths from 320 to 1440 pixels.
 - The note is 8.4% longer than it was, by 361 words, 69 of them in descriptions that only a screen reader speaks. The page one student reads is 8% longer for `ocr_alevel` and 9% for `edexcel_alevel`.

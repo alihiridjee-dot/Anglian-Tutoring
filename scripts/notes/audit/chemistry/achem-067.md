@@ -34,7 +34,7 @@ Addresses are the note's as it now stands. All 25 mark schemes held for the four
 - [page] `edexcel_alevel` worked example: the photon formula broke in the middle, so it now has its own line.
 - [page] s2.b2, `ocr_alevel.e0.b1`: one row in each list was written in a different style from the others.
 - [page] `cambridge_alevel.e0`: the stop now covers four things, so each has a heading and the stop's own heading fits them all. The rows on saturated and unsaturated moved up, which puts the quick check right after the equations it is about.
-- [site] `cambridge_alevel.e0.b5`: the raised 4 in the configuration under the boxes sits a little higher than the raised 2s. It is the drawing's own text, so it will be the same in every note with that kind.
+- [site] `cambridge_alevel.e0.b5`: the raised 4 in the configuration under the boxes sits a little higher than the raised 2s. It is the drawing's own text, so it will be the same in every note with that kind. (Left: quizzes use the same drawing, so it is for Ali.)
 - [left] s1.b17: "1,2-dibromocyclohexane" still breaks at its hyphen on a phone. It reads well enough, and every shorter name for the product is less exact.
 - [left] s4.b9 says "halogenoalkane" and the `ocr_alevel` worked example says "haloalkane", which is that course's word. Both are right, and the choice is for all the notes together.
 - [left] The arrows of electrophilic addition, elimination and nucleophilic addition are for the notes on those reactions. This one teaches the rules and one example.
@@ -58,7 +58,7 @@ Read twice, because over a fifth of its lines changed, and all four courses look
 - Altered the `edexcel_alevel` worked example, tip: dividing by L only works once the bond energies are in J mol⁻¹, and they are given in kJ mol⁻¹. It also says "both", since comparing one does not score.
 - Altered `cambridge_alevel.e0.b2`: the icon for "Unsaturated" is too new for an older phone, which draws an empty box in its place.
 - Altered `cambridge_alevel.e0.b6`: the only ion shown was one that is not a free radical, which reads as if no ion can be. This course asks about ions that are, so Cl⁺ now stands beside it.
-- The [site] line is right, seen on a sharp picture. The other [left] lines hold.
+- The [site] line is right, seen on a sharp picture. The other [left] lines hold. (Left: quizzes use the same drawing, so it is for Ali.)
 - The other changes confirmed. After the changes above, a script balanced every equation written in formulae again, and the ones in names were done by hand. The photon sum was worked both ways, per mole and per bond. On a phone, every quick check in the four courses was answered right and wrong, both sorts were solved and all six cards were turned over. Nothing runs off the screen from 320 to 430 pixels wide. The note is now just under 20% longer than it was, and the gate stops at 20%, so there is room for one more word.
 
 Signed 2026-12-25 (96a3e6beb9).

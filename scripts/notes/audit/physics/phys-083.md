@@ -23,7 +23,7 @@
 - [page] s3.b1: in the page's font a capital I and a small l look the same, so the rearranged equations are hard to read. The equation box now says which is which.
 - [page] s3: three worked examples ran on with nothing between them, so on a phone it was hard to see where one ended. Each has a small heading. Two sums that broke over a line now have a line for each step.
 - [page] edexcel.e0.b1: an equation inside a sentence split after "B" on a phone. It is now said in words.
-- [site] s3.b1 to s3.b4: capital I and small l have the same shape in the equation boxes and in the body font. An l with a tail there would settle it for every note with both.
+- [site] s3.b1 to s3.b4: capital I and small l have the same shape in the equation boxes and in the body font. An l with a tail there would settle it for every note with both. (Left: neither of the site's typefaces has an l with a tail.)
 
 Worked through and found right: the four directions given by the left-hand rule (down, left and into the page for a wire, down for the electrons); 0.21 N; 0.12 and 0.55 T; 0.028 and 3.0 A; 0.021 and 2.4 A; the graph's five points; the practice at both ends (0.056 and 3.168 N); all six choices in the predictor; the quick checks; the right-hand rule in the `cambridge_igcse` stop; N/A m in the `edexcel` stop; the five worked examples against their questions and schemes (4.0 A, 2.1 A, 0.12 T).
 
@@ -42,6 +42,6 @@ Worked through and found right: the four directions given by the left-hand rule 
 - s4.b1: alpha is positive, beta is negative and gamma has no charge, so the three lines are right.
 - s0.b1 and cambridge_igcse.e0.b0: only the hanging rod is core for that layer, and the two lines now agree.
 - Directions done again: down, left, down and into the page. Sums done again: 0.21 N, 0.55 T, 3.0 A, 0.26 N, 2.4 A, 4.0 A, 2.1 A, 0.12 T, and the practice at both ends. All right.
-- The three `[wanted]` lines stand: no kind draws a hanging rod, a hand or a bending beam. The `[site]` line stands.
+- The three `[wanted]` lines stand: no kind draws a hanging rod, a hand or a bending beam. The `[site]` line stands. (Left: neither of the site's typefaces has an l with a tail.)
 
 Signed 2026-12-24 (1cbcf09e9d).

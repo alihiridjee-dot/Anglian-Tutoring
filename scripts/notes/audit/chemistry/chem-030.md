@@ -36,6 +36,6 @@ All 14 changes confirmed, one of them altered, and one more made. Looked at on t
 - edexcel_igcse.e0.b2 and e0.b3: the empty tube, the water left behind and the ice all agree with that course's schemes.
 - The raised dot is right, and the other notes with a hydrated salt use one too.
 - Both [wanted] lines are right: no kind draws a crucible, or a tube being heated.
-- Both [left] lines are right, and so is the [site] line. A value in one answer point of the `cambridge_igcse` worked example breaks after its equals sign too.
+- Both [left] lines are right, and so is the [site] line. A value in one answer point of the `cambridge_igcse` worked example breaks after its equals sign too. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (19d6fa7fff).

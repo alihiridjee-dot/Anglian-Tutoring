@@ -24,7 +24,7 @@ Addresses are the note's as it now stands. Each structure and property was held 
 - [readability] s3.b6: the quick check and check 3 were the same question. The quick check now asks what the fourth electron does.
 - [page] s3.b1: the bond angles were at the end of the "Shape" line and fell onto a line of their own on a phone. They now have a row.
 - [page] s0.b4, s1.b8, s2.b4, s4.b4, ocr_alevel.e0.b2, cambridge_alevel.e0.b2: options ran to two or three lines and the right one was the longest. All now fit one line.
-- [site] s1.b5: the metal kind puts most of the 18 electrons outside the block of nine ions, so the sea looks like a border. The picture is right in every number.
+- [site] s1.b5: the metal kind puts most of the 18 electrons outside the block of nine ions, so the sea looks like a border. The picture is right in every number. (Left: quizzes use the same drawing. `fixes/metal-electrons.patch` waits for a yes.)
 
 ## Check
 

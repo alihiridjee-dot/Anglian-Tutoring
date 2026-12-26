@@ -39,8 +39,8 @@ Addresses are the note's as it now stands. All 43 mark schemes held were taken p
 - [page] s6.b2, second row: "δ 0" broke over two lines on a phone. Written as δ = 0, it holds together.
 - [page] s6.b3: the tip on TMS came at the end of the stop, after the part on D₂O. Moved, unchanged, to follow TMS.
 
-- [site] the `edexcel_alevel` worked example, first and last points: at 390 pixels wide "δ" ends one line and its numbers start the next, and a range breaks after its dash. `holdTogether` in noteFormat.ts keeps a symbol with "= value", but not δ with a bare number.
-- [site] s3.b6: on a wide screen the name of a line could land on top of a thin, tall peak, because `placeLabels` in graphLayout.ts tests points along the line and a steep side falls between two of them. Extra points on the two tallest peaks avoid it here.
+- [site] the `edexcel_alevel` worked example, first and last points: at 390 pixels wide "δ" ends one line and its numbers start the next, and a range breaks after its dash. `holdTogether` in noteFormat.ts keeps a symbol with "= value", but not δ with a bare number. (Fixed 2026-12-26: δ stays with its number, and a range on one line.)
+- [site] s3.b6: on a wide screen the name of a line could land on top of a thin, tall peak, because `placeLabels` in graphLayout.ts tests points along the line and a steep side falls between two of them. Extra points on the two tallest peaks avoid it here. (Fixed 2026-12-26: a name keeps off a steep line too.)
 
 - [left] The note is 4.5% longer. Most of that is s1.b6, s4.b4 and the words on the two new graphs.
 
@@ -58,7 +58,7 @@ The whole note was read, not only the changes, and all four courses were looked 
 - Altered s4.b4, third item: an N–H peak isn't split either, which a student needs in order to predict an amine's spectrum.
 - Altered check 3: its answer gave a shift that the question doesn't ask for, in words that could put the Cl at δ 3.5. The shift has gone, and s3.b3 has the range.
 - Altered the `ocr_alevel` worked example, points 2 to 4: each tick is now one mark, as in its scheme. "Their CH₃ groups match" could also mean that the groups of two different isomers do.
-- The two [site] lines are right. The first is wider than the `edexcel_alevel` worked example: at some widths, though not at 390, a line breaks after δ in s2.b7, s5.b1, s5.b2 and check 2, and inside a range in s2.b5. Sums aren't held together either: one breaks in s3.b7 from 412 to 430 pixels, and one in s4.b4 at 320, 360 and from 412 to 430.
+- The two [site] lines are right. The first is wider than the `edexcel_alevel` worked example: at some widths, though not at 390, a line breaks after δ in s2.b7, s5.b1, s5.b2 and check 2, and inside a range in s2.b5. Sums aren't held together either: one breaks in s3.b7 from 412 to 430 pixels, and one in s4.b4 at 320, 360 and from 412 to 430. (Fixed 2026-12-26: δ and ranges. A sum with no brackets can still part at its sign, as it does in print.)
 - The [left] line holds, except that the length is now the one given below.
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, every option of every quick check in the four courses was tapped, and every peak of the four spectra, before and after D₂O. Each molecule in the picker was tried, the six cards were turned over and the three pictures were opened full size. Nothing runs off the screen from 320 to 1280 pixels wide.
 - The note is 4.4% longer than it was, by 187 words, 72 of them in descriptions that only a screen reader speaks. The page one student reads is 5% longer in each course, or 3% without those.

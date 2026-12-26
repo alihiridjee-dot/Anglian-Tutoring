@@ -4,7 +4,7 @@
 
 - [added] edexcel_igcse.e0.b3 math-curve: a straight line from zero, pressure against temperature in kelvin. The stop said "directly proportional" and showed nothing, and this is the graph textbooks print for it.
 - [wanted] s2.b1: a box of gas particles, each with an arrow in its own direction, some of them striking the walls. Papers print it for "how does a gas exert a pressure". The particle picture has no arrows, and without them it says nothing about motion.
-- [site] s4.b3: the graph kit can't print a number as long as −300 along the bottom, so this graph has temperature up the side, where a textbook has it along the bottom. The new words before it say so.
+- [site] s4.b3: the graph kit can't print a number as long as −300 along the bottom, so this graph has temperature up the side, where a textbook has it along the bottom. The new words before it say so. (Left: quizzes use the same drawing, so it is for Ali.)
 - [site] s4.b8: the practice prints a negative temperature with a hyphen (-90 °C), where the rest of the page has a minus sign. Any practice that draws a negative number does the same. (Fixed 2026-12-24.)
 - [precision] key idea: said each hit's push "is pressure". Pressure is the force on each square metre, which several schemes ask for. Said so. The analogy's last line has the same fix.
 - [accuracy] s3.b4, "There are more particles": said a sealed container always keeps the same number. Not when a liquid boils inside it, which `aqa` and `cambridge_igcse` both ask about. Now says so.
@@ -30,7 +30,7 @@ Worked through and found right: 423 K, −23 °C, 280 K, 320 K and 160 kPa; both
 - s3.b3 and s3.b4: friction with the road is in an `ocr` and a `cambridge_igcse` scheme. The pressure cooker questions of `aqa` and `cambridge_igcse` both want more particles as well as faster ones. `edexcel` asks what stays the same when a sealed can warms, and it is the distance between the particles.
 - s3.b2: an `edexcel_igcse` scheme ignores particles that collide with each other, so "with the walls" matters.
 - The `[wanted]` line is right: the particle picture draws where the particles are and has no arrows.
-- The two `[site]` lines are as described: temperature is up the side, and the practice prints -90 °C with a hyphen.
+- The two `[site]` lines are as described: temperature is up the side, and the practice prints -90 °C with a hyphen. (Left: the hyphen is fixed, 2026-12-24. The graph is a drawing quizzes use too.)
 - Worked again: 423 K and −23 °C; 280 K, 320 K and 160 kPa; 215 K and 37 °C; 289 K, 305 K and 1.05 × 10⁵ Pa; a practice on the page (130 × 398 ÷ 278 = 186 kPa); the graph's points, each 100 × kelvin temperature ÷ 273; and every quick check.
 
 Signed 2026-12-24 (f5a6676008).

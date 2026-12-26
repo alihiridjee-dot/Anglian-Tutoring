@@ -54,7 +54,7 @@ Addresses are the note's as it now stands. All 79 mark schemes held for the four
 - [page] s4.b12, last row; `cambridge_alevel.e0.b3`: a chain of < signs and an equation each broke over lines inside a row. The first is now words, since the table above it has the order. The second has a box of its own.
 - [page] `cambridge_alevel.e0.b13`, `cambridge_alevel.e0.b14`: the titles did not say what the ion comes from or what the alcohol has to do with it.
 - [page] `cambridge_alevel.e0.b17`, first row: the icon was too new for older phones, which show an empty box.
-- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels a line of the `cambridge_alevel` practice question ends in "2-".
+- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels a line of the `cambridge_alevel` practice question ends in "2-". (Fixed 2026-12-26: a name parts only before a number.)
 - [left] s2.b8 breaks after its arrow on phones under about 410 pixels wide, not before it. It keeps to two lines from 375 pixels up and reads well.
 - [left] The row about ethanol as a solvent is shown to `ocr_alevel`, which does not ask for it. It is true and short.
 - [left] Bond enthalpies differ a little from one data book to another. The four in the table are as they were.
@@ -75,7 +75,7 @@ Read twice, because 30% of its lines changed, and all four courses looked at on 
 - Altered s3.b5: its first sentence was not a full one.
 - Altered s4.b8: the result was headed "Speed". The table below it says rate, which is the word for a reaction.
 - Altered s2.b10 and s4.b14: each tip began by repeating what its stop had already said. The first now says to give all three parts of the answer, which three schemes want for one mark. The second goes straight to what the schemes refuse. The words saved paid for the lines above.
-- The [site] line is right, and the [left] lines hold, except that the length is now the one given below.
+- The [site] line is right, and the [left] lines hold, except that the length is now the one given below. (Fixed 2026-12-26: a name parts only before a number.)
 - The other changes confirmed. After the changes above, scripts balanced every equation again, worked every sum and checked the atoms and bonds of every skeletal formula, and each formula was read against its name. On a phone, every option of every quick check in the four courses was tapped, the sort was done right and wrong, each of the three tubes was picked, and the five cards were turned over. Nothing runs off the screen from 320 to 430 pixels wide.
 - The note is now 19.9% longer than it was, and the gate stops at 20%, so there is room for one more word.
 

@@ -58,7 +58,7 @@ Addresses are the note's as it now stands. Each marking point in the four packs 
 - [page] checks, question 2: the doubled equation was written out in full and ran over three lines. It now says to double every number.
 - [page] `edexcel_alevel.e0.b3`, `cambridge_alevel.e0.b3`: one equation stood inside a sentence and one was in words. Both are now equation boxes with their labels.
 - [page] `cambridge_alevel.e0.b8`: the row on CO is out. The shared stops say it twice.
-- [site] s2.b5: the drawing puts the outlet for bitumen a little above the pipe that brings the crude oil in. In a real column what stays liquid leaves at the very bottom. The code sets both heights (`fractionatingColumn.ts`), and `chem-076` uses the same drawing.
+- [site] s2.b5: the drawing puts the outlet for bitumen a little above the pipe that brings the crude oil in. In a real column what stays liquid leaves at the very bottom. The code sets both heights (`fractionatingColumn.ts`), and `chem-076` uses the same drawing. (Left: quizzes use the same drawing, so it is for Ali.)
 - [left] The longest equations still run on to a second line on narrower phones: nonane's at 360 pixels, the options in s4.b16 at 375, and the answer to check 2 up to 412. None is cut off.
 - [left] Hydrogen bonding in amines, the mass of soot from moles, and a formula from combustion data belong to the notes on intermolecular forces, reacting masses, and empirical and molecular formulae. All four courses have those.
 - [left] s5.b13: its answer is in the line above it, as it was when the note was signed.
@@ -75,7 +75,7 @@ Read twice, because over a quarter of its lines changed, and all four courses lo
 - Altered s4.b10 and s4.b12: the same facts in fewer words, to make room.
 - Altered s5.b0: two courses name the internal combustion engine, and so does the question in the `cambridge_alevel` worked example. The note only said "car engine". Now it uses the full name, with no word added.
 - Altered `aqa_alevel.e0.b2`: it gave 4C₂H₆ with no way to find it, and the number of molecules is what earns the mark. Now it compares the H for each C with C₂H₆.
-- The [site] line is right: the outlet for bitumen is drawn above the inlet. The order, which is what the stop teaches, is not affected. The [left] lines hold.
+- The [site] line is right: the outlet for bitumen is drawn above the inlet. The order, which is what the stop teaches, is not affected. The [left] lines hold. (Left: quizzes use the same drawing, so it is for Ali.)
 - The other changes confirmed. After the changes above, a script balanced every equation again, worked every sum but one line of algebra, which was done by hand, and tried the practice for every chain from 2 to 12 carbons. On a phone, every option of every quick check in the four courses was tapped, the sort and the practice were answered wrong and then right, and all five cards were turned over. Nothing runs off the screen from 320 to 430 pixels wide, and the new equation keeps to one line from 375 up. The note is now just under 20% longer than it was, and the gate stops at 20%, so there is room for one more word.
 
 Signed 2026-12-25 (d975e62165).

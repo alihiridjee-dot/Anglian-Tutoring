@@ -25,7 +25,7 @@ Worked through and found right: the mousetrap picture; what goes in and what com
 - s2.b3: three neutrons from every split, all going on, does give 1, 3, 9, 27. An `ocr` question counts them that way.
 - s3.b3: every word of the two steps is in the two rows, and the order no longer suggests that one follows the other.
 - edexcel.e0.b1: the turbine does turn the generator. True, and the quick check under it says the same.
-- The two `[wanted]` lines stand. The `[site]` line is still so on a phone: the two rows of the equation sit very close.
+- The two `[wanted]` lines stand. The `[site]` line is still so on a phone: the two rows of the equation sit very close. (Fixed 2026-12-24.)
 - checks, question 5 (2026-12-24, after signing): confirmed. The student's sentence has three mistakes, the question asks for two, and each point on the card puts one of them right, as s1.b4 teaches. Nothing else in the note moved. The card was turned over and read on the phone.
 
 Signed 2026-12-24 (43e03f644c).

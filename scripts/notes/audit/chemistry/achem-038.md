@@ -41,7 +41,7 @@ All four courses looked at on a phone and a desktop.
 - cambridge_alevel.e0.b6 step 2: [HA] was always taken as the starting concentration. One question of this course has an acid that splits a lot, and that gives a wrong Ka. One sentence added: then use the starting concentration minus [H⁺].
 - s2.b2 and s3.b10: reworded, with no line above to say why. Drawn both ways: on a phone the signed words broke an equation after its equals sign, and the new ones don't. Kept.
 - s2.b9 and cambridge_alevel.e0.b2 pass the five questions and stay. No other picture is missing.
-- [site] on a phone a short equality in a sentence can end a line at its equals sign: "Kw =" then "[H⁺][OH⁻]" in the `aqa_alevel` question, "[H⁺] =" then "[OH⁻]" in its answer. The question is quoted, so the note can't mend it. `holdTogether` in `noteFormat.ts` already holds a symbol and its number, and could hold two short symbols too.
+- [site] on a phone a short equality in a sentence can end a line at its equals sign: "Kw =" then "[H⁺][OH⁻]" in the `aqa_alevel` question, "[H⁺] =" then "[OH⁻]" in its answer. The question is quoted, so the note can't mend it. `holdTogether` in `noteFormat.ts` already holds a symbol and its number, and could hold two short symbols too. (Fixed 2026-12-26: a short equality stays on one line.)
 
 All the other changes confirmed. Every sum, each point of the graph and the particles in the two boxes were worked out again and agree.
 

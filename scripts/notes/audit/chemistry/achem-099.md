@@ -54,8 +54,8 @@ Addresses are the note's as it now stands. The 30 mark schemes held, all for `ed
 - [page] s6.b10: a phone makes each row a block, and each block was headed by a volume. The first column now names the run.
 - [page] s6.b9 to s6.b15 and check 4: "1 ÷ t" could end a line after the 1, and stood beside "1/T". It is now a slash throughout, as on the graph.
 - [page] check 1 and the worked example: each equation has its own line, and the worked example's H⁺ is over the arrow.
-- [site] s3.b3, s6.b5 and s6.b16: the dots on a line of best fit hardly show on a phone, as achem-097 records.
-- [site] s6.b6, second row: a line can end inside the brackets of a sum, as (13.6 − 19.6) does from 412 to 440 pixels. `holdTogether` in noteFormat.ts doesn't keep them together.
+- [site] s3.b3, s6.b5 and s6.b16: the dots on a line of best fit hardly show on a phone, as achem-097 records. (Left: quizzes use the same drawing, so it is for Ali.)
+- [site] s6.b6, second row: a line can end inside the brackets of a sum, as (13.6 − 19.6) does from 412 to 440 pixels. `holdTogether` in noteFormat.ts doesn't keep them together. (Fixed 2026-12-26: a sum of two numbers in brackets stays on one line.)
 
 - [left] Some schemes also mark reading a gas volume at regular times, and two errors with a burning fuel, evaporation and incomplete combustion. The notes on measuring rates and on calorimetry teach them, and this course has both.
 - [left] Pictures weighed and not added: a graph of 1/t against volume for s6.b11, as two new ones are the limit and the table shows the pattern, and a titration set-up for s2, which achem-098 already asks for.
@@ -82,7 +82,7 @@ The whole note was read twice, not only the changes, and looked at on a phone an
 - Altered s6.b11: "against volume" didn't say which volume.
 - Altered s6.b13: it now says why 1/t can stand for k, which is that the concentrations are kept the same.
 - Altered s6.b15: one word, so that −Eₐ ÷ R stays on one line at 402 pixels.
-- [site] s1.b3 and s5.b2: at 440 pixels a line ends inside a sum, after 0.0729 in 0.0729 ÷ 24.3 and after +0.80 in +0.80 − (−0.76). The rule missing from `holdTogether` is the one the second [site] line above asks for. The first [site] line is right.
+- [site] s1.b3 and s5.b2: at 440 pixels a line ends inside a sum, after 0.0729 in 0.0729 ÷ 24.3 and after +0.80 in +0.80 − (−0.76). The rule missing from `holdTogether` is the one the second [site] line above asks for. The first [site] line is right. (Left: these two have no brackets, and a sum can part at its sign, as it does in print. The one in brackets is fixed, 2026-12-26.)
 - The [left] lines hold, except that the length is now the one given below.
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, at two widths, every option of every quick check was tapped. Twelve questions of each practice were answered, wrong and then right, the five cards were turned over and the six pictures were opened full size. Nothing runs off the screen at seventeen widths from 320 to 1440 pixels.
 - The note is 17.8% longer than it was, by 594 words, past the tenth to aim for. Of these, 86 are in descriptions that only a screen reader speaks. What this pass added was gone through line by line, and what needs the room is what the last [left] line names: the standard solution and the mass to weigh now take 131 words, and the pH curve and the reading from it 99.

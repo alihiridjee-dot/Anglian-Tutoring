@@ -50,7 +50,7 @@ Addresses are the note's as it now stands. All 58 mark schemes held for the four
 - [page] s5.b3, s5.b4: two equations stood in a sentence. Each has a box.
 - [page] `cambridge_alevel.e0.b10`: the row on oxidising the side chain is now the last, next to the picture of benzoic acid. How σ bonds form has moved from `cambridge_alevel.e0.b2` to s1.b5.
 
-- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels it does in s3.b1, step 4, and in s3.b4.
+- [site] A name can still break after its number on a phone, as the file for achem-071 says. At 390 pixels it does in s3.b1, step 4, and in s3.b4. (Fixed 2026-12-26: a name parts only before a number.)
 - [left] The note is 12.8% longer, and the page for one course 12% to 15%. Of the 433 words, 75 are the titles, labels and descriptions of the two new pictures. The rest is a little over a tenth, for marking points that no line taught: silver nitrate and its equations 38, the table with bromine 40, the mixed halogen 20, the ring with N 24, σ bonds and the plane about 20, the matching halogen and Cl⁺ about 25, and activation energy and electrophilic attack about 20.
 - [left] `cambridge_alevel.e0.b7` draws the same molecule as s3.b3. The two are three stops apart, and here it stands beside its isomer.
 - [left] How phenol compares with benzene, and what a base does to phenol, are asked of two courses, and both have the note on phenols (achem-082). Percentage yield, asked of `aqa_alevel`, is in the worked example there and in the note on yield (achem-009).
@@ -70,7 +70,7 @@ The whole note was read, not only the changes. The 58 mark schemes were taken on
 - Altered `ocr_alevel.e0.b3`: the rule about two new groups came straight after an example with one, and read as if it were about benzenesulfonic acid. It now says that it is for any question.
 - Altered `cambridge_alevel.e0.b13`, first row: three of that course's spec points say halogenoarene, and no note had the word. It is there now with its meaning, and the row says what chlorobenzene is less reactive than.
 - Both [wanted] lines are right: no kind draws orbitals, curly arrows or a part ring. No other stop plainly lacks a picture that a kind can draw.
-- The [site] line is right, and the [left] lines hold, except that the length is now the one given below. The other changes confirmed.
+- The [site] line is right, and the [left] lines hold, except that the length is now the one given below. The other changes confirmed. (Fixed 2026-12-26: a name parts only before a number.)
 - The note is now 13.7% longer than it was, past the tenth to aim for. The page one student reads is about 13% longer for three courses and 16% for `cambridge_alevel`, or 11% to 12% and 15% without the descriptions that only a screen reader speaks. Each addition was gone through again, and only the clause in s5.b2 could go. About 80 of the new words are on and behind the two pictures. The marking points and terms that need most of the rest: the table with bromine 43, silver nitrate and its equations 37, a ring with N 23, the mixed halogen 19, halogenoarene 14, and about 20 each for the σ bonds and the plane, the matching halogen and Cl⁺, the sulfuric acid as catalyst, benzaldehyde by acylation, and the activation energy with electrophilic attack.
 
 Signed 2026-12-26 (4042d9e4b3).

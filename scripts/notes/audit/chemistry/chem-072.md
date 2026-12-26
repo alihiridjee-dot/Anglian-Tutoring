@@ -37,6 +37,6 @@ All 18 changes confirmed, nothing put back. Looked at on the phone, the whole pa
 - s3.b6: moved whole. Its six steps are in the order the rows above it teach.
 - edexcel_igcse.e0: worked again. 0.900 g of water, 0.0100 and 0.0500 mol, x = 5. Water left behind makes x too low, as the new quick check says.
 - aqa.e0.b2 and b3: worked again. 0.250 kJ for 1 g, 1.50 kJ for 6.00 g, and all ten practice masses come out right.
-- Both [wanted] lines are right: no kind draws a tube being heated. The [site] line is right too.
+- Both [wanted] lines are right: no kind draws a tube being heated. The [site] line is right too. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (d6ba84b520).

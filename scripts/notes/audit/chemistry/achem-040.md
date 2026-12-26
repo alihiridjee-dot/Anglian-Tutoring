@@ -45,7 +45,7 @@ All four courses looked at on a phone, and on a desktop where something changed.
 - s2.b6, not changed before: its description for a screen reader said four titrations. There are six.
 - s0.b2, not changed before: two courses' own words are "monobasic", so it now stands beside "monoprotic".
 - No other picture is missing. s4 reads off what the two graphs above it already show, equivalence in the middle of the steep part. The [wanted] line is right: the lab set-up kind draws only gas collection and a condenser.
-- [site] on a phone a line can end between "pH" and its number: "near pH" then "13" in s2.b2, "at pH" then "4.80" in edexcel_alevel.e0.b6, and five more. `holdTogether` in `noteFormat.ts` could hold the two together, as it does a number and its unit.
+- [site] on a phone a line can end between "pH" and its number: "near pH" then "13" in s2.b2, "at pH" then "4.80" in edexcel_alevel.e0.b6, and five more. `holdTogether` in `noteFormat.ts` could hold the two together, as it does a number and its unit. (Fixed 2026-12-26: pH, Group, m/z and the like stay with their number.)
 
 All the other changes confirmed. Every sum, titre, quick check and exam answer they touch was worked through again and agrees.
 

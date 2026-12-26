@@ -27,7 +27,7 @@ Addresses are the note's as it now stands. Every mechanism was added up again an
 - [page] edexcel_alevel worked example: both rate equations have their own lines, as in the question.
 - [page] edexcel_alevel.e0.b2: the molecule had no name above it.
 - [left] s4.b5: the sort uses the same mechanism as the lines above it, which have just named the catalyst and the intermediate. A different mechanism would test more; that is a new interactive, so it stays.
-- [site] achem-073 and achem-086 also type SN₁ for S_N1.
+- [site] achem-073 and achem-086 also type SN₁ for S_N1. (Fixed in the notes: both now type S_N1.)
 
 ## Check
 
@@ -35,7 +35,7 @@ Addresses are the note's as it now stands. Every mechanism was added up again an
 - s0.b5 passes the five questions, seen on a phone and a desktop. The first climb is over three times the second and the first hump is the highest point, so step 1 is the slow one, and the dashed line runs from the word to the dip. The kind for energy profiles draws a single hump, so a drawn curve is right here.
 - edexcel_alevel.e0.b5 passes them too: three carbons with the chlorine on the end one, beside the branched molecule it is set against.
 - The [wanted] line is right: no kind draws curly arrows or a transition state.
-- The [site] line still holds: both of those notes lower the wrong character.
+- The [site] line still holds: both of those notes lower the wrong character. (Fixed in the notes: both now type S_N1.)
 - All the other changes confirmed, on two readings of the whole note. Every mechanism was added up again for atoms and charge, every rate equation was taken again from its slow step, and the mechanism table was held against the pack.
 
 Signed 2026-12-25 (9376dfaadc).

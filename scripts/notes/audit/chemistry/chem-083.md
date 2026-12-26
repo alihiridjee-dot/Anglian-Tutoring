@@ -17,7 +17,7 @@
 - [page] s3.b4 to b6: in the table the two repeat units broke across lines on a phone. Each now has a line of its own, with its link marked.
 - [page] s1 heading: it left "each" on a second line. Shortened.
 - [page] s3.b1: the red A beside "A diamine" is the sign for a blood group. Now the tube used for the diol.
-- [site] s1.b6: the page writes the dash in HO–□–OH as a charge (HO with a raised minus) when a box, not a letter, comes after it. The monomers are written H–O–■–O–H and HO–CO–□–CO–OH to get round it.
+- [site] s1.b6: the page writes the dash in HO–□–OH as a charge (HO with a raised minus) when a box, not a letter, comes after it. The monomers are written H–O–■–O–H and HO–CO–□–CO–OH to get round it. (Left: quizzes read formulas with the same code, so it is for Ali.)
 - [left] `aqa` also sets a question on choosing between two fibres from a table of data. The data is given, so there is nothing to teach here.
 
 ## Check
@@ -32,6 +32,6 @@ All 13 changes confirmed, two of them altered, and one line changed that was not
 - □ and ■: checked in every stop and in checks 1 and 2, and no ○ is left. All the block formulas fit on one line on a phone, and no dash turns into a charge.
 - s2.b9: right. One scheme wants the formula and refuses the word.
 - s0.b1: right against the spec points of all five courses.
-- Both [wanted] lines are right. The [site] line is for the page, not the note.
+- Both [wanted] lines are right. The [site] line is for the page, not the note. (Left: quizzes read formulas with the same code, so it is for Ali.)
 
 Signed 2026-12-23 (61089da9cf).

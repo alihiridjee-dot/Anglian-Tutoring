@@ -36,6 +36,6 @@ All 18 changes confirmed, nothing put back. Looked at on the phone, the whole pa
 - s2.b4: right. On `cambridge_igcse` the Core part stops at a higher rate and an unchanged catalyst.
 - cambridge_igcse.e0.b3: the new quick check is true and has one right answer. The list above it gives the reason.
 - Checks 2 and 3 and the `edexcel_igcse` quick check were worked again: 60 cm³, 0.55 g and solid X.
-- The [site] line is right: the words on the predictor's profile are hard to read on a phone.
+- The [site] line is right: the words on the predictor's profile are hard to read on a phone. (Fixed 2026-12-23.)
 
 Signed 2026-12-23 (cb0a3fe227).

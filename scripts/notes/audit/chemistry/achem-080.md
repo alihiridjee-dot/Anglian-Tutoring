@@ -50,7 +50,7 @@ Addresses are the note's as it now stands. All 47 mark schemes held were taken p
 - [page] `aqa_alevel.e0.b11`: the quick check on anhydrides came after two methods of purifying. Moved whole to follow aspirin.
 - [page] `cambridge_alevel.e0.b7`: the reaction that makes phenyl benzoate stood in a sentence. It now has a box.
 
-- [site] A name can still break after its number or letters on a phone, as the file for achem-071 says. At 390 pixels it does in the `ocr_alevel` worked example and in the label in `cambridge_alevel.e0.b11`.
+- [site] A name can still break after its number or letters on a phone, as the file for achem-071 says. At 390 pixels it does in the `ocr_alevel` worked example and in the label in `cambridge_alevel.e0.b11`. (Fixed 2026-12-26: a name parts only before a number.)
 - [left] The note is 14% longer, more than the tenth to aim for: 440 words, 274 of them in the `aqa_alevel` stop. There, marking points that no line taught took the room: purifying and testing a solid 112, aspirin 86 (the new picture, its equation, the catalyst and reflux, and which reasons score), a liquid 39, and silver nitrate 32. The page one student reads is 15% longer for `aqa_alevel`, 7% for `cambridge_alevel` and 4% for the other two.
 - [left] s3 is in the shared stops, though only two courses have the mechanism in their spec points. It says why the reactions happen, and it was there before.
 - [left] s3.b6 draws the same ester as s2.b6. A mechanism should end with its product.
@@ -75,7 +75,7 @@ The whole note was read, not only the changes, and all four courses were looked 
 - Altered s1.b4, first row: its lead ran on into the text, and the leads of the other two rows are sentences. A block shouldn't mix the two.
 - Altered s2.b1, last two rows, and `aqa_alevel.e0.b10`: the same in fewer words.
 - Put back the title of s3.b6. The old one was clear, and the picture comes straight after step 4.
-- The [site] line is right, and the [left] lines hold, except that the length is now the one given below.
+- The [site] line is right, and the [left] lines hold, except that the length is now the one given below. (Fixed 2026-12-26: a name parts only before a number.)
 - The other changes confirmed. After the changes above, every equation was balanced again, every sum worked, and the bonds counted on every atom drawn. On a phone, every option of every quick check in the four courses was tapped, the sort was done wrong and right, each nucleophile in the picker was tried, the six cards were turned over, and both new pictures were opened full size. Nothing runs off the screen from 320 to 430 pixels wide.
 - The note is 14.5% longer than it was, by 443 words, past the tenth to aim for. The page one student reads is 14% longer for `aqa_alevel`, 8% for `cambridge_alevel` and 4% for the other two, so only one course is over. There the marking points need the room, and each added line was matched to the scheme behind it. Purifying and testing a solid takes 113 words, making aspirin 81, a liquid 39, silver nitrate 32, and an anhydride with alkali 5. In the shared stops it is mainly working back from an ester or amide (47) and the new picture with its description (29).
 

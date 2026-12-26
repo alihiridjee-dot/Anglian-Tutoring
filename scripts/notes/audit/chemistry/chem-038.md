@@ -27,6 +27,6 @@ Looked at on the phone and the desktop in the default, `cambridge_igcse` and `ed
 - [coverage] s1.b1 "Incomplete reaction": said a reaction may be reversible but not why that means less product. An `aqa` scheme pays for exactly that. A few words added.
 - "Product lost" confirmed as the name of the second reason: it is short, and the row beside it says where the product went.
 - No picture was right. The kinds here draw reactants, amounts and shapes, and none of them shows a yield the way a book or a paper would. The [wanted] funnel is right.
-- The [site] count was run again: 27 other notes, 31 formula boxes.
+- The [site] count was run again: 27 other notes, 31 formula boxes. (Fixed 2026-12-23.)
 
 Signed 2026-12-22 (d01a0c6568).

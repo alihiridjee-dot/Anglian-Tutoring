@@ -53,7 +53,7 @@ Addresses are the note's as it now stands. All 6 mark schemes held were taken po
 - [page] s3.b5 and s4.b7: on a phone the heading of each row was a bare number. Now it is the pattern's name, or the shift with its δ and unit.
 - [page] `edexcel_alevel.e0.b2`: the quick check on the tests came after the lab work. Moved to follow the tests.
 
-- [site] s3.b2 at 360 to 384 pixels, s4.b9 line 3, check 3 and the `edexcel_alevel` worked example, point 2: a range can break after its dash, and a sum can break anywhere. `holdTogether` in noteFormat.ts keeps ratios and units whole, but not these.
+- [site] s3.b2 at 360 to 384 pixels, s4.b9 line 3, check 3 and the `edexcel_alevel` worked example, point 2: a range can break after its dash, and a sum can break anywhere. `holdTogether` in noteFormat.ts keeps ratios and units whole, but not these. (Fixed 2026-12-26: ranges. A sum with no brackets can still part at its sign, as it does in print.)
 
 - [left] A mass spectrum of X would be a third new picture, so its peaks stay in words.
 - [left] s3.b4 first row: the note on NMR spectroscopy gives the same two shifts as about 2 to 3 and 3 to 4.5. Both say "about", and every shift in this note fits both.
@@ -77,7 +77,7 @@ The whole note was read twice, as 28% of its lines have changed, and both course
 - Altered check 2, first point: it gave the moles of oxygen without the sum, though the tip in s4.b12 says to show the moles of every element.
 - Altered check 4, first point: on some phones M⁺ and its 58 fell on two lines.
 - Altered `edexcel_alevel.e0.b4`, second item: "the oxygen's water" was hard to follow. It is now "the water in the oxygen".
-- The [site] line is right, and two more places show it. The `ocr_alevel` worked example, point 4, breaks inside 76 − 44 from 360 to 384 pixels, and s4.b9 line 4 breaks inside 0.0100 at 320, as it did before.
+- The [site] line is right, and two more places show it. The `ocr_alevel` worked example, point 4, breaks inside 76 − 44 from 360 to 384 pixels, and s4.b9 line 4 breaks inside 0.0100 at 320, as it did before. (Fixed 2026-12-26: ranges. A sum with no brackets can still part at its sign, as it does in print, and the long ratio still breaks at 320 pixels.)
 - The [left] lines hold, except that the length is now the one given below.
 - The other changes confirmed: each is true, was needed and lost nothing that the old note taught. On a phone, in both courses, every option of every quick check and every peak was tapped, the order and the practice were done wrong and then right, the five cards were turned over and the two pictures that open were opened full size. Nothing runs off the screen from 320 to 1280 pixels wide.
 - The note is 14.7% longer than it was, by 408 words, past the tenth to aim for. The page one student reads is 12% longer for `ocr_alevel` and 16% for `edexcel_alevel`. The two spectra and the lines that lead into them took about 140 words, of which 55 are only spoken by a screen reader. The marking points that need the room are how nitrogen is found (71 words), the steps from burning to a ratio (43), equivalent atoms (17) and why the oxygen must be dry (16). The tests with PCl₅ and with iodine (19) are there because the spec point for `edexcel_alevel` asks for the reactions of functional groups.
