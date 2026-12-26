@@ -376,7 +376,12 @@ describe("a value stays on one line", () => {
     expect(parts("ΔH = +**178** kJ")[0]).toBe("ΔH\u00a0=\u00a0+**178**\u00a0kJ");
     expect(holdTogether("Br⁻(aq)")).toBe("Br⁻\u2060(aq)");
     expect(parts("C–H 413, O=O 498")).toEqual(["C–H\u00a0413,", "O=O\u00a0498"]);
-    expect(parts("n = sin i ÷ sin r")).toEqual(["n", "=", "sin\u00a0i", "÷", "sin\u00a0r"]);
+    expect(parts("n = sin i ÷ sin r")).toEqual(["n\u00a0=\u00a0sin\u00a0i", "÷", "sin\u00a0r"]);
+    expect(parts("Use F = ma, then")).toEqual(["Use", "F\u00a0=\u00a0ma,", "then"]);
+    expect(parts("**Kw** = [H⁺][OH⁻]")).toEqual(["**Kw**\u00a0=\u00a0[H⁺][OH⁻]"]);
+    expect(parts("p = F ÷ A, or Q = heat")[0]).toBe("p");
+    expect(parts("E = (3.0 × 10⁸)²")[0]).toBe("E");
+    expect(parts("d sin θ = nλ")).toEqual(["d", "sin\u00a0θ", "=", "nλ"]);
     expect(parts("F cos 30° or ln **k₂**")).toEqual(["F", "cos\u00a030°", "or", "ln\u00a0**k₂**"]);
     expect(parts("pH **13** or pH 7")).toEqual(["pH\u00a0**13**", "or", "pH\u00a07"]);
     expect(parts("Group 2 at m/z 43")).toEqual(["Group\u00a02", "at", "m/z\u00a043"]);

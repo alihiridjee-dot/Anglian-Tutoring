@@ -1443,6 +1443,12 @@ const HELD: [RegExp, string][] = [
     /(?<=(?<![\p{L}\d\u00a0])\p{L}[\p{L}₀-₉]?\**) = (?=\**[−+]?\**\d[\d.,]*(?![\d.,]|\**[ \u00a0][×:]))/gu,
     "\u00a0=\u00a0",
   ],
+  // Two short sides of symbols: F = ma, Kw = [H⁺][OH⁻]. A longer one can part, as d sin θ = nλ does,
+  // and so can words.
+  [
+    /(?<=(?<![^\s(]|(?:sin|cos|tan|ln|log)[ \u00a0])\**(?!\p{L}*\p{Ll}{4})[\p{L}[][^\s=*]{0,6}\**) = (?=\**(?!\p{L}*\p{Ll}{4})[\p{L}[(√][^\s=*]{0,11}\**[.,;:)?]*(?!\S|[ \u00a0][×÷+−/·]))/gu,
+    "\u00a0=\u00a0",
+  ],
   // A function and what it acts on: sin θ, cos 30°, ln k₂. In "log phase" it is a word.
   [
     /(?<=(?<!\p{L})(?:sin|cos|tan|ln|log)(?:₁₀|⁻¹|²)?) (?=\**(?:[(\dα-ω]|[A-Za-z](?![A-Za-zα-ω])))/gu,
