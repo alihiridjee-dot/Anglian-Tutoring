@@ -3,7 +3,7 @@
   "concept_id": "achem-085",
   "subject": "chemistry",
   "title": "Amino acids, proteins and DNA",
-  "key_idea": "An amino acid has an acidic COOH and a basic NH₂ on the same carbon, so it exists as a zwitterion. Its form changes with pH. Amino acids join by peptide bonds, losing water, to make peptides and proteins; hydrolysis splits them back.",
+  "key_idea": "An α-amino acid has an acidic COOH and a basic NH₂ on the same carbon. COOH gives H⁺ to NH₂, making a zwitterion. The form changes with pH. Amino acids join by peptide bonds, losing water, to make peptides and proteins; hydrolysis splits them back into amino acids.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,12 +14,12 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every protein in your body is a long chain of amino acids. There are about twenty kinds, and the order they join in decides what the protein does. This note shows how amino acids behave as acids and bases, and how they link up."
+          "text": "The proteins in your body are long chains of amino acids. About twenty kinds of amino acid are used, and their order decides what each protein does. This note shows how amino acids behave as acids and bases, and how they link up."
         },
         {
           "type": "equation",
           "label": "An α-amino acid",
-          "formula": "RCH(NH₂)COOH",
+          "formula": "R–CH(NH₂)–COOH",
           "arrows": [
             {
               "point": "R",
@@ -37,7 +37,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Both groups sit on the same carbon, the one next to COOH. That is the α carbon, which is why these are called **α-amino acids** (or 2-amino acids)."
+          "text": "The carbon next to COOH is the **α carbon**. It holds the NH₂, so these are **α-amino acids**. In a name the COOH carbon is number 1, so they are 2-amino acids too. Valine, below, is 2-amino-3-methylbutanoic acid."
         },
         {
           "type": "diagram",
@@ -197,7 +197,7 @@
             },
             {
               "term": "Peptide bond",
-              "meaning": "The –CONH– link between two amino acids. It is an amide link."
+              "meaning": "The –CONH– link between two amino acids, also called a peptide link. It is an amide link."
             },
             {
               "term": "Hydrolysis",
@@ -207,15 +207,15 @@
         },
         {
           "type": "quick-check",
-          "q": "In an α-amino acid, where is the NH₂ group?",
+          "q": "Which of these is not an α-amino acid?",
           "options": [
-            "On the carbon next to COOH",
-            "On the end of the R group",
-            "On the C=O carbon"
+            "H₂NCH₂COOH",
+            "H₂NCH₂CH₂COOH",
+            "CH₃CH(NH₂)COOH"
           ],
-          "answer": 0,
-          "right": "Right. NH₂, COOH, H and R all hang off that one carbon.",
-          "wrong": "Not quite. What does the α in α-amino acid tell you?"
+          "answer": 1,
+          "right": "Right. Its NH₂ is on carbon 3, the β carbon, so it is a 3-amino acid.",
+          "wrong": "Not quite. Call the COOH carbon number 1. Which carbon holds the NH₂?"
         }
       ]
     },
@@ -380,17 +380,17 @@
           "items": [
             {
               "emoji": "🔀",
-              "lead": "COOH becomes COO⁻ and NH₂ becomes NH₃⁺.",
-              "text": "The molecule carries both charges, so overall it is neutral."
+              "lead": "No overall charge:",
+              "text": "COOH has become COO⁻ and NH₂ has become NH₃⁺, so the two charges cancel."
             },
             {
               "emoji": "🧱",
-              "lead": "High melting points:",
-              "text": "the COO⁻ of one zwitterion attracts the NH₃⁺ of the next. These are **ionic attractions**, much stronger than the forces between ordinary molecules."
+              "lead": "Crystalline solids:",
+              "text": "the COO⁻ of one zwitterion attracts the NH₃⁺ of the next. These **ionic bonds** are much stronger than the forces between ordinary molecules, so melting points are high."
             },
             {
               "emoji": "💧",
-              "lead": "Soluble in water:",
+              "lead": "Usually soluble in water:",
               "text": "the charged ends are strongly attracted to polar water molecules."
             },
             {
@@ -406,7 +406,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Add acid and the COO⁻ end picks up H⁺. Add alkali and the NH₃⁺ end loses H⁺. Only the group that can react changes."
+          "text": "Add acid and the COO⁻ end picks up H⁺. Add alkali and the NH₃⁺ end loses H⁺. The other end stays as it was."
         },
         {
           "type": "diagram",
@@ -746,6 +746,10 @@
             {
               "wrong": "In alkali, writing NH₃⁻",
               "right": "The N loses H⁺ and goes back to neutral NH₂"
+            },
+            {
+              "wrong": "Leaving a COOH or NH₂ in R unchanged",
+              "right": "It reacts too. With R = CH₂COOH, the charge in strong alkali is −2"
             }
           ]
         },
@@ -790,25 +794,26 @@
             }
           ],
           "where": [
-            "Alanine (R = CH₃) on the left, valine (R = (CH₃)₂CH) on the right"
+            "Alanine (Ala) first, then valine (Val), where R = (CH₃)₂CH"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "The dipeptide Ala–Val",
             "alt": "Skeletal formula of the dipeptide Ala–Val: alanine's C=O joined to valine's NH by a peptide bond, with a free NH₂ at one end and a free COOH at the other.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "CC(N)C(=O)NC(C(C)C)C(=O)O",
+              "smiles": "OC(=O)C(C(C)C)NC(=O)C(C)N",
               "atoms": [
                 {
-                  "symbol": "C",
+                  "symbol": "O",
                   "at": [
                     176.6691823720255,
                     17
                   ],
-                  "h": 3,
+                  "h": 1,
                   "charge": 0
                 },
                 {
@@ -817,16 +822,16 @@
                     147.2243186433546,
                     0
                   ],
-                  "h": 1,
+                  "h": 0,
                   "charge": 0
                 },
                 {
-                  "symbol": "N",
+                  "symbol": "O",
                   "at": [
                     147.22431864335462,
                     -34.00000000000001
                   ],
-                  "h": 2,
+                  "h": 0,
                   "charge": 0
                 },
                 {
@@ -835,16 +840,34 @@
                     117.77945491468367,
                     17
                   ],
-                  "h": 0,
+                  "h": 1,
                   "charge": 0
                 },
                 {
-                  "symbol": "O",
+                  "symbol": "C",
                   "at": [
                     117.77945491468367,
                     51.00000000000001
                   ],
-                  "h": 0,
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    67.99999999999999
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.22431864335456,
+                    68
+                  ],
+                  "h": 3,
                   "charge": 0
                 },
                 {
@@ -862,34 +885,16 @@
                     58.889727457341834,
                     17
                   ],
-                  "h": 1,
+                  "h": 0,
                   "charge": 0
                 },
                 {
-                  "symbol": "C",
+                  "symbol": "O",
                   "at": [
-                    58.889727457341834,
+                    58.88972745734185,
                     51
                   ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    29.444863728670903,
-                    67.99999999999997
-                  ],
-                  "h": 3,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    88.33459118601274,
-                    68
-                  ],
-                  "h": 3,
+                  "h": 0,
                   "charge": 0
                 },
                 {
@@ -898,25 +903,25 @@
                     29.444863728670917,
                     0
                   ],
-                  "h": 0,
+                  "h": 1,
                   "charge": 0
                 },
                 {
-                  "symbol": "O",
+                  "symbol": "C",
                   "at": [
                     29.444863728670903,
                     -34
                   ],
-                  "h": 0,
+                  "h": 3,
                   "charge": 0
                 },
                 {
-                  "symbol": "O",
+                  "symbol": "N",
                   "at": [
                     0,
                     17
                   ],
-                  "h": 1,
+                  "h": 2,
                   "charge": 0
                 }
               ],
@@ -934,7 +939,7 @@
                     1,
                     2
                   ],
-                  "order": 1,
+                  "order": 2,
                   "wedge": null
                 },
                 {
@@ -950,12 +955,12 @@
                     3,
                     4
                   ],
-                  "order": 2,
+                  "order": 1,
                   "wedge": null
                 },
                 {
                   "atoms": [
-                    3,
+                    4,
                     5
                   ],
                   "order": 1,
@@ -963,7 +968,7 @@
                 },
                 {
                   "atoms": [
-                    5,
+                    4,
                     6
                   ],
                   "order": 1,
@@ -971,7 +976,7 @@
                 },
                 {
                   "atoms": [
-                    6,
+                    3,
                     7
                   ],
                   "order": 1,
@@ -987,15 +992,15 @@
                 },
                 {
                   "atoms": [
-                    7,
+                    8,
                     9
                   ],
-                  "order": 1,
+                  "order": 2,
                   "wedge": null
                 },
                 {
                   "atoms": [
-                    6,
+                    8,
                     10
                   ],
                   "order": 1,
@@ -1006,7 +1011,7 @@
                     10,
                     11
                   ],
-                  "order": 2,
+                  "order": 1,
                   "wedge": null
                 },
                 {
@@ -1019,8 +1024,7 @@
                 }
               ],
               "rings": []
-            },
-            "title": "The dipeptide Ala–Val"
+            }
           }
         },
         {
@@ -1039,12 +1043,12 @@
             {
               "emoji": "3️⃣",
               "lead": "Tripeptide:",
-              "text": "three amino acids, two peptide bonds, two waters lost."
+              "text": "three amino acids joined by two peptide bonds, H₂NCHR–CONH–CHR–CONH–CHR–COOH. Two waters are lost."
             },
             {
               "emoji": "⛓️",
               "lead": "Protein:",
-              "text": "a long chain of amino acids joined by peptide bonds. Its **sequence** of amino acids is its primary structure."
+              "text": "a long chain of amino acids joined by peptide bonds."
             }
           ]
         },
@@ -1054,7 +1058,7 @@
         },
         {
           "type": "quick-check",
-          "q": "Valine and alanine join. How many different dipeptides can form?",
+          "q": "One valine joins to one alanine. How many different dipeptides could form?",
           "options": [
             "One",
             "Two",
@@ -1075,7 +1079,26 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Heating a peptide **under reflux** with fairly concentrated aqueous acid or alkali breaks every peptide bond. Water adds across each C–N bond, and you get back the amino acids. Which form they come out in depends on the conditions."
+          "text": "Heating a peptide **under reflux** with fairly concentrated aqueous acid or alkali breaks every peptide bond. Water adds across the C–N bond in each, and you get back the amino acids."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🍋",
+              "lead": "In hot aqueous acid",
+              "text": "(such as 6 mol dm⁻³ HCl(aq)): each amino acid's NH₂ picks up H⁺. They come out as **NH₃⁺** with COOH."
+            },
+            {
+              "emoji": "🧼",
+              "lead": "In hot aqueous alkali",
+              "text": "(such as NaOH(aq)): each COOH loses H⁺. They come out as **COO⁻** salts with NH₂."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Identifying the amino acids"
         },
         {
           "type": "diagram",
@@ -1105,33 +1128,70 @@
           "type": "rows",
           "items": [
             {
-              "emoji": "🍋",
-              "lead": "In hot aqueous acid",
-              "text": "(such as 6 mol dm⁻³ HCl(aq)): each amino acid's NH₂ picks up H⁺. They come out as **NH₃⁺** with COOH."
-            },
-            {
-              "emoji": "🧼",
-              "lead": "In hot aqueous alkali",
-              "text": "(such as NaOH(aq)): each COOH loses H⁺. They come out as **COO⁻** salts with NH₂."
-            },
-            {
               "emoji": "🧫",
-              "lead": "Then separate them",
-              "text": "by chromatography. Amino acids are colourless, so spray the plate with **ninhydrin** or use UV light, then compare Rf values. The chromatography note teaches this."
+              "lead": "Separate them",
+              "text": "by thin-layer chromatography (TLC). Amino acids differ in polarity, so the stationary phase holds some back more than others. They travel different distances, so their Rf values differ."
+            },
+            {
+              "emoji": "🎨",
+              "lead": "Show the spots",
+              "text": "by spraying with **ninhydrin** (a developing agent) or using UV light, because amino acids are colourless."
+            },
+            {
+              "emoji": "🔎",
+              "lead": "Identify each one",
+              "text": "by comparing its Rf value with those of known amino acids. The note on chromatography shows how."
             }
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "tlc",
+            "mode": "measure",
+            "title": "Example: a tripeptide after hydrolysis",
+            "alt": "A TLC plate. The hydrolysed peptide has spots at 4.8 cm and 2.0 cm, level with valine and glycine. Alanine is at 3.2 cm. The solvent front is at 8.0 cm.",
+            "front": 8,
+            "lanes": [
+              {
+                "name": "Peptide",
+                "spots": [
+                  4.8,
+                  2
+                ]
+              },
+              {
+                "name": "Glycine",
+                "spots": [
+                  2
+                ]
+              },
+              {
+                "name": "Alanine",
+                "spots": [
+                  3.2
+                ]
+              },
+              {
+                "name": "Valine",
+                "spots": [
+                  4.8
+                ]
+              }
+            ]
+          }
+        },
+        {
           "type": "paragraph",
-          "text": "A peptide with two of the same amino acid gives fewer different products than it has amino acids."
+          "text": "This tripeptide gives only two spots, level with valine and glycine. Either two of its amino acids are the same, or two different ones have the same Rf value in this solvent. A second solvent may separate those."
         },
         {
           "type": "quick-check",
-          "q": "Which bond breaks when a peptide is hydrolysed?",
+          "q": "Which bond in a peptide link breaks when it is hydrolysed?",
           "options": [
-            "The C=O bond",
-            "The C–N bond of the peptide link",
-            "The N–H bond"
+            "C=O",
+            "C–N",
+            "N–H"
           ],
           "answer": 1,
           "right": "Right. Water adds across the C–N bond: OH goes to the C, H to the N.",
@@ -1159,12 +1219,12 @@
       ]
     },
     {
-      "q": "Give the structures of the two dipeptides that can form from the amino acids with R = CH₃ and R = CH₂SH.",
-      "a": "H₂NCH(CH₃)CONHCH(CH₂SH)COOH and H₂NCH(CH₂SH)CONHCH(CH₃)COOH",
+      "q": "Give the structures of the two dipeptides that contain one amino acid with R = CH₃ and one with R = CH₂SH.",
+      "a": "H₂NCH(CH₃)–CONH–CH(CH₂SH)–COOH and H₂NCH(CH₂SH)–CONH–CH(CH₃)–COOH",
       "marks": 2,
       "points": [
-        "**H₂NCH(CH₃)CONHCH(CH₂SH)COOH**",
-        "**H₂NCH(CH₂SH)CONHCH(CH₃)COOH**"
+        "**H₂NCH(CH₃)–CONH–CH(CH₂SH)–COOH**",
+        "**H₂NCH(CH₂SH)–CONH–CH(CH₃)–COOH**"
       ]
     },
     {
@@ -1194,7 +1254,7 @@
       "worked_example": {
         "exemplar_id": "8c36f17c-cc7a-4a36-ac36-a141e8de6a5d",
         "source": "OCR jun 2023, Paper 2, Q21(c)(ii)",
-        "question": "This question is about α-amino acids.\n\nThree α-amino acids can react together to form compound E:\n\nCH₃CH(OH)CH(NH₂)CONHCH(CH₂COOH)CONHCH(CH₂C₆H₄OH)COOH\n\nA student hydrolyses compound E with dilute hydrochloric acid, HCl(aq).\n\n**Draw the structures of the organic products formed by this hydrolysis.**",
+        "question": "This question is about α-amino acids.\n\nThree α-amino acids can react together to form compound E:\n\nCH₃CH(OH)CH(NH₂)–CONH–CH(CH₂COOH)–CONH–CH(CH₂C₆H₄OH)–COOH\n\nA student hydrolyses compound E with dilute hydrochloric acid, HCl(aq).\n\n**Draw the structures of the organic products formed by this hydrolysis.**",
         "marks": 4,
         "think": [
           "Find the two –CONH– links. Break each C–N bond and add water: OH to the C, H to the N.",
@@ -1219,35 +1279,77 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks for three reactions. Each group reacts as it would on its own."
+              "text": "Each group reacts as it would on its own."
+            },
+            {
+              "type": "equation",
+              "label": "COOH with an alkali",
+              "formula": "RCH(NH₂)COOH + NaOH → RCH(NH₂)COO⁻Na⁺ + H₂O",
+              "arrows": [
+                {
+                  "point": "COO⁻Na⁺",
+                  "label": "A carboxylate salt"
+                }
+              ],
+              "where": [
+                "Na₂CO₃ gives the same salt, with CO₂ and H₂O"
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "COOH with an alcohol",
+              "formula": "RCH(NH₂)COOH + CH₃OH ⇌ RCH(NH₂)COOCH₃ + H₂O",
+              "arrows": [
+                {
+                  "point": "COOCH₃",
+                  "label": "An ester"
+                }
+              ],
+              "where": [
+                "Heat with concentrated H₂SO₄"
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "NH₂ with an acid",
+              "formula": "RCH(NH₂)COOH + HCl → RCH(NH₃⁺Cl⁻)COOH",
+              "arrows": [
+                {
+                  "point": "NH₃⁺Cl⁻",
+                  "label": "An ammonium salt"
+                }
+              ],
+              "where": [
+                "One NH₂ takes one HCl, so a titration finds Mᵣ: 74 for CH(NH₂)COOH plus the mass of R"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Write a salt as COONa or COO⁻Na⁺. Don't give only one of the charges, or draw a bond from O to Na."
             },
             {
               "type": "rows",
               "items": [
                 {
-                  "emoji": "🧼",
-                  "lead": "COOH with an alkali:",
-                  "text": "a carboxylate salt and water. (CH₃)₂CHCH(NH₂)COOH + NaOH → (CH₃)₂CHCH(NH₂)COO⁻Na⁺ + H₂O"
+                  "emoji": "🚫",
+                  "lead": "An alcohol OH in R",
+                  "text": "doesn't react with alkalis or carbonates."
                 },
                 {
                   "emoji": "🍐",
-                  "lead": "COOH with an alcohol:",
-                  "text": "heat with concentrated H₂SO₄ to make an ester. With methanol, valine gives (CH₃)₂CHCH(NH₂)COOCH₃ + H₂O."
+                  "lead": "An ester group in a peptide",
+                  "text": "is hydrolysed by hot acid too, so an alcohol forms as well."
                 },
                 {
-                  "emoji": "🍋",
-                  "lead": "NH₂ with an acid:",
-                  "text": "an ammonium salt. (CH₃)₂CHCH(NH₂)COOH + HCl → (CH₃)₂CHCH(NH₃⁺Cl⁻)COOH"
+                  "emoji": "⚖️",
+                  "lead": "A chain of 100 amino acids",
+                  "text": "has lost 99 waters. Add up the amino acids' Mᵣ, then take off 99 × 18."
                 }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Write a salt with its charges: COO⁻Na⁺, not a covalent O–Na bond."
-            },
-            {
               "type": "quick-check",
-              "q": "Valine is heated with ethanol and concentrated H₂SO₄. Which group reacts?",
+              "q": "Valine is heated with ethanol and concentrated H₂SO₄. Which group reacts with the ethanol?",
               "options": [
                 "NH₂",
                 "COOH",
@@ -1272,7 +1374,7 @@
         "question": "**Explain why amino acids such as glycine are crystalline solids at room temperature.**",
         "marks": 2,
         "think": [
-          "A molecule with only small forces between molecules would be a liquid or gas. So look for something stronger.",
+          "With weak forces between them, molecules this small would be a liquid or a gas. So look for something stronger.",
           "An amino acid exists as a zwitterion, with NH₃⁺ and COO⁻.",
           "Opposite charges on neighbouring zwitterions attract strongly, like the ions in a salt."
         ],
@@ -1280,7 +1382,7 @@
           "Amino acids exist as **zwitterions**.",
           "So there are **ionic bonds** (strong electrostatic attractions) between the zwitterions."
         ],
-        "tip": "Hydrogen bonds get no credit here. The marks are for zwitterions and the ionic attraction between them."
+        "tip": "Hydrogen bonds get no credit here. The marks are for zwitterions and the ionic bonds between them."
       },
       "extra": [
         {
@@ -1292,7 +1394,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "In most 2-amino acids the α carbon has four different groups: H, NH₂, COOH and R. It is a **chiral centre**, so the amino acid has two optical isomers."
+              "text": "In most 2-amino acids the α carbon has four different groups: H, NH₂, COOH and R. It is a **chiral centre**, so the amino acid has two optical isomers (**enantiomers**)."
             },
             {
               "type": "diagram",
@@ -1594,14 +1696,14 @@
                 },
                 {
                   "emoji": "🚫",
-                  "lead": "When R is H,",
-                  "text": "the α carbon carries two H atoms. It has no chiral centre, so its solution has **no effect** on the light."
+                  "lead": "In glycine, R is H,",
+                  "text": "so its α carbon carries two H atoms and is not a chiral centre. A solution of glycine, or of its ions, has **no effect** on the light."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "The optical isomers note explains chiral centres and enantiomers in full."
+              "text": "The note on optical isomerism explains chiral centres and enantiomers in full."
             },
             {
               "type": "quick-check",
@@ -1677,17 +1779,264 @@
                 {
                   "emoji": "3️⃣",
                   "lead": "Tertiary:",
-                  "text": "the whole chain folds into a 3D shape. Held by bonds between R groups: hydrogen bonds, **ionic bonds** (COO⁻ to NH₃⁺) and **disulfide bridges** (S–S)."
+                  "text": "the whole chain folds into a 3D shape. Held by bonds between R groups: hydrogen bonds, **ionic bonds** (aspartic acid's COO⁻ to lysine's NH₃⁺) and **disulfide bridges** (S–S)."
                 }
               ]
             },
             {
               "type": "list",
               "items": [
-                "A hydrogen bond needs a δ+ H on N or O and a lone pair on a nearby N or O.",
-                "A disulfide bridge forms between the S atoms of two cysteine R groups. It is a **covalent bond**.",
-                "Heat or a big change in pH breaks the weaker bonds, and the protein loses its shape."
+                "Here a hydrogen bond needs a δ+ H on N or O and a lone pair on a nearby N or O.",
+                "Heat or a big change in pH breaks the hydrogen bonds and ionic bonds, and the protein loses its shape.",
+                "A disulfide bridge forms between the S atoms of two cysteine R groups. It is a **covalent bond**, so it is stronger than a hydrogen bond."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Two cysteines with an S–S bridge",
+                "alt": "Skeletal formula of two cysteine molecules joined by a single bond between their sulfur atoms, S–S.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "OC(=O)C(N)CSSCC(N)C(=O)O",
+                  "atoms": [
+                    {
+                      "symbol": "O",
+                      "at": [
+                        265.00377355803823,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        235.55890982936734,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        235.55890982936734,
+                        50.99999999999999
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        206.1140461006964,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "N",
+                      "at": [
+                        206.11404610069644,
+                        -33.99999999999999
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        176.6691823720255,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "S",
+                      "at": [
+                        147.2243186433546,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "S",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "N",
+                      "at": [
+                        58.88972745734185,
+                        51
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        7,
+                        8
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        8,
+                        9
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        9,
+                        10
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        9,
+                        11
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        11,
+                        12
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        11,
+                        13
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
             },
             {
               "type": "diagram",
@@ -1735,9 +2084,9 @@
             {
               "type": "list",
               "items": [
-                "Enzymes are **proteins** that act as catalysts.",
+                "Enzymes are **proteins**, so they are polymers of amino acids. They act as catalysts.",
                 "The substrate binds to the **active site**, a pocket with a precise 3D shape.",
-                "The active site is **stereospecific**. Only one enantiomer of a chiral substrate has its groups in the right places to bind; its mirror image doesn't fit.",
+                "The active site is **stereospecific**. Only one enantiomer of a chiral substrate or drug has its groups in the right places to bind; its mirror image doesn't fit.",
                 "A drug can be an **enzyme inhibitor**: it binds in the active site and blocks the substrate. Computers model active sites to help design such drugs."
               ]
             },
@@ -1749,8 +2098,8 @@
               "type": "list",
               "items": [
                 "A **nucleotide** is a phosphate bonded to **2-deoxyribose**, a pentose sugar, which is bonded to a base: adenine, cytosine, guanine or thymine.",
-                "In one strand, the phosphate of each nucleotide bonds covalently to the sugar of the next. This gives a **sugar–phosphate backbone** with the bases sticking out.",
-                "Two **complementary** strands wind into a **double helix**. Hydrogen bonds join the bases in pairs: **A with T**, and **C with G**.",
+                "A strand is a **polymer** of nucleotides: the phosphate of each one bonds covalently to the sugar of the next. This gives a **sugar–phosphate backbone** with the bases sticking out.",
+                "Two strands wind into a **double helix**, held by hydrogen bonds between pairs of bases. They are **complementary**: their base sequences match all along, **A to T** and **C to G**.",
                 "The pairs fit because their N–H groups, C=O groups and N lone pairs line up exactly. A–T forms two hydrogen bonds; C–G forms three."
               ]
             },
@@ -1759,10 +2108,14 @@
               "text": "Cisplatin"
             },
             {
+              "type": "paragraph",
+              "text": "Cisplatin is an **anticancer drug**. It is a square planar Pt(II) complex with the two NH₃ ligands **cis** (side by side)."
+            },
+            {
               "type": "diagram",
               "diagram": {
                 "kind": "trail",
-                "alt": "How cisplatin works: it enters a cell, loses a chloride ligand, binds platinum to a nitrogen on guanine, and stops the DNA being copied.",
+                "alt": "How cisplatin works: it enters a cell, water replaces a chloride ligand, platinum bonds to a nitrogen on guanine, and the DNA can't be copied.",
                 "stops": [
                   {
                     "emoji": "💊",
@@ -1772,7 +2125,7 @@
                   {
                     "emoji": "🔄",
                     "label": "Swap",
-                    "word": "Cl⁻ ligand replaced"
+                    "word": "Water replaces one Cl⁻"
                   },
                   {
                     "emoji": "🧲",
@@ -1788,11 +2141,21 @@
               }
             },
             {
+              "type": "equation",
+              "label": "Ligand replacement in the cell",
+              "formula": "[Pt(NH₃)₂Cl₂] + H₂O → [Pt(NH₃)₂Cl(H₂O)]⁺ + Cl⁻",
+              "arrows": [
+                {
+                  "point": "[Pt(NH₃)₂Cl(H₂O)]⁺",
+                  "label": "1+, because one Cl⁻ has left"
+                }
+              ]
+            },
+            {
               "type": "list",
               "items": [
-                "Cisplatin is a square planar Pt(II) complex with the two NH₃ ligands **cis** to each other.",
-                "In a **ligand replacement** reaction, a bond forms between Pt and a **nitrogen atom on guanine**. This distorts the DNA, so it can't be copied: **DNA replication** stops and the cancer cell can't divide.",
-                "It also attacks healthy cells that divide fast, causing hair loss and other **adverse effects**. Society weighs the benefits against these."
+                "Bonding to DNA is **ligand replacement** too: Pt loses both Cl⁻ ligands and bonds to **nitrogen atoms on guanine**. This distorts the DNA, so it can't be copied: **DNA replication** stops and the cancer cell can't divide.",
+                "Cisplatin also blocks DNA replication in healthy cells that divide fast, causing hair loss and other **adverse effects**. Small doses, or targeting the tumour, reduce these. Society weighs the benefits against them."
               ]
             },
             {
@@ -1881,13 +2244,13 @@
             },
             {
               "type": "paragraph",
-              "text": "Put a mixture on a gel soaked in a buffer of known pH, and apply a voltage. Positive species move to the **negative** electrode, negative ones to the **positive** electrode. Neutral ones stay put."
+              "text": "Put a mixture in the middle of a gel soaked in a buffer of known pH, and apply a voltage. Positive species move to the **negative** electrode, negative ones to the **positive** electrode. Neutral ones stay put."
             },
             {
               "type": "list",
               "items": [
-                "A bigger charge moves faster. A bigger, heavier species moves more slowly.",
-                "A dipeptide has one free NH₂ and one free COOH, so it behaves like an amino acid with its own isoelectric point. Being bigger, it moves more slowly than an amino acid with the same charge."
+                "A more highly charged species moves faster. A bigger, heavier one moves more slowly.",
+                "A dipeptide has a free NH₂ and a free COOH, so it behaves like an amino acid with its own isoelectric point. Being bigger, it moves more slowly than an amino acid with the same charge."
               ]
             },
             {
@@ -1895,7 +2258,7 @@
               "diagram": {
                 "kind": "predictor",
                 "alt": "Pick the buffer pH for electrophoresis of valine, aspartic acid and arginine, and see which way each moves.",
-                "prompt": "Pick the buffer pH. Valine 6.0, aspartic acid 2.8, arginine 10.8",
+                "prompt": "Pick the buffer pH. Isoelectric points: valine 6.0, aspartic acid 2.8, arginine 10.8",
                 "result_labels": [
                   "Valine",
                   "Aspartic acid",
@@ -1907,9 +2270,9 @@
                     "results": [
                       "Positive: to the negative electrode",
                       "Slightly positive: slowly to the negative electrode",
-                      "Positive: to the negative electrode"
+                      "More positive: fastest to the negative electrode"
                     ],
-                    "explanation": "pH 2 is below all three isoelectric points, so all three are positive."
+                    "explanation": "pH 2 is below all three isoelectric points, but not far below aspartic acid's. Arginine has two positive groups."
                   },
                   {
                     "label": "pH 6",
@@ -1918,16 +2281,16 @@
                       "Negative: to the positive electrode",
                       "Positive: to the negative electrode"
                     ],
-                    "explanation": "The three separate in three directions."
+                    "explanation": "pH 6 is valine's isoelectric point, above aspartic acid's and below arginine's."
                   },
                   {
                     "label": "pH 12",
                     "results": [
                       "Negative: to the positive electrode",
                       "More negative: fastest to the positive electrode",
-                      "Negative: to the positive electrode"
+                      "Slightly negative: slowly to the positive electrode"
                     ],
-                    "explanation": "pH 12 is above all three isoelectric points. Aspartic acid has two COO⁻ groups."
+                    "explanation": "pH 12 is above all three isoelectric points, but not far above arginine's. Aspartic acid has two COO⁻ groups."
                   }
                 ]
               }
@@ -1973,6 +2336,6 @@
       "9a15b7ef-28f6-4e42-9017-c6e0b2188885"
     ],
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-26"
   }
 }
