@@ -3,7 +3,7 @@
   "concept_id": "achem-094",
   "subject": "chemistry",
   "title": "Combined structure determination",
-  "key_idea": "No single technique gives a whole structure. Elemental analysis gives the empirical formula, M⁺ the molecular formula, IR the functional groups and NMR how the atoms join. The right structure fits every clue.",
+  "key_idea": "One technique alone rarely gives a whole structure. Elemental analysis gives the empirical formula, the mass spectrum turns it into the molecular formula, IR shows the functional groups and NMR shows how the atoms join. The right structure fits every clue.",
   "sections": [
     {
       "heading": "Start here",
@@ -14,7 +14,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You have made or found an organic compound and you need its structure. No single technique can tell you everything. Each one gives a clue, and you put the clues together."
+          "text": "You have made or found an organic compound and you need its structure. One technique alone rarely tells you everything. Each one gives a clue, and you put the clues together."
         },
         {
           "type": "analogy",
@@ -28,7 +28,7 @@
             {
               "emoji": "🗣️",
               "lead": "Each witness",
-              "text": "is one technique: **elemental analysis**, **mass spectrometry**, **IR** or **NMR**."
+              "text": "is one technique: elemental analysis, mass spectrometry, infrared (**IR**) spectroscopy or nuclear magnetic resonance (**NMR**)."
             },
             {
               "emoji": "✅",
@@ -36,6 +36,10 @@
               "text": "is the **structure**. If it clashes with one clue, it is wrong."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Take the clues in this order."
         },
         {
           "type": "diagram",
@@ -88,15 +92,15 @@
             },
             {
               "term": "Molecular ion, M⁺",
-              "meaning": "The whole molecule with one electron lost. Its peak in a mass spectrum gives the Mᵣ."
+              "meaning": "The whole molecule with one electron lost. The m/z (mass-to-charge ratio) of its peak in a mass spectrum is the Mᵣ."
             },
             {
               "term": "Functional group",
-              "meaning": "The group of atoms that gives a compound its reactions, such as C=O or O–H."
+              "meaning": "The group of atoms that gives a compound its characteristic reactions, such as C=O or O–H."
             },
             {
               "term": "Chemical environment",
-              "meaning": "Atoms in the same environment are joined to the same things, so NMR sees them as one peak."
+              "meaning": "What surrounds an atom in the molecule. Atoms with exactly the same surroundings are **equivalent** and share one NMR peak."
             }
           ]
         },
@@ -123,7 +127,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop turns masses and percentages into a formula. There are two ways the data can come: as percentages by mass, or as the products of burning."
+          "text": "This stop turns **elemental analysis** data into a formula. The data come in one of two ways: as percentages by mass, or as the masses of CO₂ and H₂O made by burning."
         },
         {
           "type": "subheading",
@@ -137,9 +141,12 @@
           "type": "worked",
           "items": [
             "A compound is 54.5% C, 9.1% H and 36.4% O by mass.",
-            "C: 54.5 ÷ 12.0 = 4.54   H: 9.1 ÷ 1.0 = 9.1   O: 36.4 ÷ 16.0 = 2.275",
-            "Divide each by the smallest, 2.275: C 4.54 ÷ 2.275 = 2.00, H 9.1 ÷ 2.275 = 4.00, O 1",
-            "Empirical formula: **C₂H₄O**"
+            "C: 54.5 ÷ 12.0 = 4.54",
+            "H: 9.1 ÷ 1.0 = 9.1",
+            "O: 36.4 ÷ 16.0 = 2.275, the smallest, so divide by it",
+            "C: 4.54 ÷ 2.275 = 2.00",
+            "H: 9.1 ÷ 2.275 = 4.00",
+            "O is 1, so the empirical formula is **C₂H₄O**"
           ]
         },
         {
@@ -148,27 +155,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Burn a known mass of the compound in excess oxygen. All its carbon ends up in CO₂ and all its hydrogen in H₂O."
+          "text": "Burn a known mass of a compound of C, H and O in excess oxygen. All its carbon ends up in CO₂ and all its hydrogen in H₂O."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Carbon",
-              "text": "Moles of C = moles of CO₂ = mass of CO₂ ÷ 44.0."
+              "text": "Moles of C = moles of CO₂ = mass of CO₂ ÷ 44.0. Multiply by 12.0 for the mass of C."
             },
             {
               "lead": "Hydrogen",
-              "text": "Moles of H = **2 ×** moles of H₂O, because each H₂O holds two H atoms."
+              "text": "Moles of H₂O = mass of H₂O ÷ 18.0. Moles of H = **2 ×** this, because each H₂O holds two H atoms. Multiply by 1.0 for the mass of H."
             },
             {
               "lead": "Oxygen",
               "text": "Mass of O = mass of sample − mass of C − mass of H. Divide by 16.0 for moles.",
-              "why": "The compound's oxygen can't be measured directly, because the products also hold oxygen from the air."
+              "why": "The compound's oxygen can't be measured directly, because the products also hold oxygen from the O₂ it burned in."
             },
             {
               "lead": "Ratio",
-              "text": "Divide every number of moles by the smallest. If you get a half, such as 2.5, double them all."
+              "text": "Divide every number of moles by the smallest. If you get a half, such as 2.5, double them all. For thirds, such as 1.33 or 2.67, multiply them all by 3."
             }
           ]
         },
@@ -248,7 +255,7 @@
         },
         {
           "type": "paragraph",
-          "text": "A molecule with n carbons and no double bond or ring has 2n + 2 hydrogens. Oxygen doesn't change this. Each pair of hydrogens missing means one C=C, one C=O or one ring."
+          "text": "A molecule with n carbons, only single bonds and no ring has 2n + 2 hydrogens. Oxygen doesn't change this, but nitrogen and halogens do. Each pair of hydrogens missing usually means one C=C, one C=O or, if the IR shows neither, one ring."
         },
         {
           "type": "subheading",
@@ -256,7 +263,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Each bond absorbs infrared at its own wavenumber. You are given a data sheet in the exam; these are the ranges you use most."
+          "text": "Each bond absorbs infrared in its own range of wavenumbers. An absorption shows as a **trough**, though questions may call it a peak. These are the main ranges. In the exam, quote the ones on your data sheet."
         },
         {
           "type": "table",
@@ -280,6 +287,11 @@
               "N–H in an amine",
               "3300–3500",
               "Medium"
+            ],
+            [
+              "C–H in almost all organic compounds",
+              "2850–3100",
+              "Medium to strong"
             ],
             [
               "C=O",
@@ -319,7 +331,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The molecular ion breaks up, and each charged piece gives a peak. The pieces show parts of the structure."
+          "text": "Some molecular ions break up, and each charged piece gives a peak. The pieces show parts of the structure."
         },
         {
           "type": "rows",
@@ -341,6 +353,11 @@
             },
             {
               "emoji": "4️⃣",
+              "lead": "m/z 57:",
+              "text": "CH₃CH₂CO⁺, or C₄H₉⁺"
+            },
+            {
+              "emoji": "➖",
               "lead": "A loss of 15 from M⁺:",
               "text": "the molecule lost a CH₃."
             }
@@ -369,7 +386,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "NMR shows how the carbon skeleton is put together. Every peak is one chemical environment."
+          "text": "NMR shows how the carbon skeleton is put together. Every peak is one chemical environment. Only one peak means all the C (¹³C NMR) or all the H (¹H NMR) are **equivalent**."
         },
         {
           "type": "subheading",
@@ -386,7 +403,7 @@
             {
               "emoji": "📍",
               "lead": "Chemical shift, δ,",
-              "text": "shows what each carbon is joined to: C=O comes far downfield, 160–220 ppm."
+              "text": "shows what each carbon is joined to. C=O is far left: 160–185 ppm in acids and esters, 190–220 ppm in aldehydes and ketones."
             }
           ]
         },
@@ -400,57 +417,105 @@
             {
               "emoji": "📍",
               "lead": "Chemical shift, δ:",
-              "text": "what the protons are near. Next to C=O is about 2.0–2.9 ppm; on a carbon joined to O is about 3.3–4.3 ppm."
+              "text": "what the H atoms are near. Next to C=O is about 2.0–2.9 ppm; on a carbon joined to O is about 3.3–4.3 ppm."
             },
             {
               "emoji": "📐",
               "lead": "Integration:",
-              "text": "the area under each peak is in the ratio of the numbers of protons."
+              "text": "the area under each peak is proportional to its number of protons (H atoms)."
             },
             {
               "emoji": "🎵",
               "lead": "Splitting:",
-              "text": "a peak splits into n + 1 lines, where n is the number of H on the **neighbouring carbons**."
+              "text": "with n H on the **neighbouring carbons**, a peak splits into n + 1 lines."
             }
           ]
         },
         {
           "type": "table",
           "columns": [
-            "H on neighbouring carbons",
-            "Peak is a",
-            "Lines"
+            "Pattern",
+            "Lines",
+            "H on neighbouring carbons"
           ],
           "rows": [
             [
-              "0",
               "Singlet",
+              "1",
+              "0"
+            ],
+            [
+              "Doublet",
+              "2",
               "1"
             ],
             [
-              "1",
-              "Doublet",
+              "Triplet",
+              "3",
               "2"
             ],
             [
-              "2",
-              "Triplet",
-              "3"
-            ],
-            [
-              "3",
               "Quartet",
-              "4"
+              "4",
+              "3"
             ]
           ]
         },
         {
           "type": "paragraph",
-          "text": "A triplet and a quartet with integration 3 : 2 is the sign of an **ethyl group**, CH₃CH₂–. The CH₃ is split by the two H next door, and the CH₂ by the three."
+          "text": "A triplet and a quartet with integration 3 : 2 is the sign of an **ethyl group**, CH₃CH₂–. The CH₃ is split by the two H next door, and the CH₂ by the three. Methyl propanoate has an ethyl group."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "nmr",
+            "title": "Tap a peak: methyl propanoate",
+            "alt": "The ¹H NMR spectrum of methyl propanoate, CH₃CH₂COOCH₃: a triplet at δ 1.1 with area 3, a quartet at δ 2.3 with area 2 and a singlet at δ 3.7 with area 3.",
+            "nucleus": "1H",
+            "max": 5,
+            "formula": [
+              {
+                "text": "CH₃",
+                "peak": 0
+              },
+              {
+                "text": "CH₂",
+                "peak": 1
+              },
+              {
+                "text": "COO"
+              },
+              {
+                "text": "CH₃",
+                "peak": 2
+              }
+            ],
+            "peaks": [
+              {
+                "shift": 1.1,
+                "why": "At the end of the chain, far from any O.",
+                "next": [
+                  1
+                ]
+              },
+              {
+                "shift": 2.3,
+                "why": "Next to the C=O, so further left.",
+                "next": [
+                  0
+                ]
+              },
+              {
+                "shift": 3.7,
+                "why": "On a carbon joined to O, so furthest left.",
+                "alone": "The O next door has no H, so it stays one line."
+              }
+            ]
+          }
         },
         {
           "type": "paragraph",
-          "text": "An O–H proton usually gives a **singlet** and doesn't split its neighbours. Don't count it when you use the n + 1 rule."
+          "text": "An O–H proton usually gives a **singlet** and doesn't split its neighbours, so leave it out when you count n."
         },
         {
           "type": "quick-check",
@@ -475,7 +540,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Here is a full deduction, one clue at a time. Unknown X contains only C, H and O."
+          "text": "First, check you know the order. Then follow a full deduction, one clue at a time."
         },
         {
           "type": "diagram",
@@ -494,42 +559,292 @@
         },
         {
           "type": "subheading",
-          "text": "The data"
+          "text": "The data on unknown X"
         },
         {
           "type": "list",
           "items": [
-            "Burning 0.510 g of X gives 1.10 g of CO₂ and 0.450 g of H₂O.",
+            "X contains only C, H and O. Burning 0.510 g of it gives 1.10 g of CO₂ and 0.450 g of H₂O.",
             "Mass spectrum: M⁺ at m/z 102, with peaks at m/z 57 and 29.",
-            "IR: a strong peak at 1740 cm⁻¹, one at about 1200 cm⁻¹, and no broad O–H.",
             "¹³C NMR: five peaks, one of them at 174 ppm."
           ]
         },
         {
+          "type": "paragraph",
+          "text": "This is X's IR spectrum, simplified. Which bonds does it show?"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Simplified IR spectrum of X: deep troughs at 1740 and 1200 cm⁻¹, a smaller one at 2980, and none above 3100 cm⁻¹.",
+            "x": {
+              "label": "Wavenumber / cm⁻¹",
+              "min": -4000,
+              "max": -500,
+              "ticks": []
+            },
+            "y": {
+              "label": "Transmittance"
+            },
+            "series": [
+              {
+                "name": "X",
+                "points": [
+                  [
+                    -4000,
+                    0.95
+                  ],
+                  [
+                    -3700,
+                    0.95
+                  ],
+                  [
+                    -3400,
+                    0.94
+                  ],
+                  [
+                    -3200,
+                    0.94
+                  ],
+                  [
+                    -3090,
+                    0.92
+                  ],
+                  [
+                    -3030,
+                    0.78
+                  ],
+                  [
+                    -2980,
+                    0.36
+                  ],
+                  [
+                    -2945,
+                    0.52
+                  ],
+                  [
+                    -2915,
+                    0.62
+                  ],
+                  [
+                    -2885,
+                    0.58
+                  ],
+                  [
+                    -2840,
+                    0.84
+                  ],
+                  [
+                    -2750,
+                    0.93
+                  ],
+                  [
+                    -2500,
+                    0.95
+                  ],
+                  [
+                    -2200,
+                    0.95
+                  ],
+                  [
+                    -1900,
+                    0.94
+                  ],
+                  [
+                    -1815,
+                    0.88
+                  ],
+                  [
+                    -1775,
+                    0.5
+                  ],
+                  [
+                    -1740,
+                    0.05
+                  ],
+                  [
+                    -1705,
+                    0.5
+                  ],
+                  [
+                    -1665,
+                    0.88
+                  ],
+                  [
+                    -1580,
+                    0.93
+                  ],
+                  [
+                    -1510,
+                    0.86
+                  ],
+                  [
+                    -1465,
+                    0.5
+                  ],
+                  [
+                    -1420,
+                    0.66
+                  ],
+                  [
+                    -1375,
+                    0.42
+                  ],
+                  [
+                    -1320,
+                    0.7
+                  ],
+                  [
+                    -1275,
+                    0.5
+                  ],
+                  [
+                    -1240,
+                    0.42
+                  ],
+                  [
+                    -1200,
+                    0.07
+                  ],
+                  [
+                    -1150,
+                    0.52
+                  ],
+                  [
+                    -1115,
+                    0.6
+                  ],
+                  [
+                    -1085,
+                    0.32
+                  ],
+                  [
+                    -1055,
+                    0.54
+                  ],
+                  [
+                    -1025,
+                    0.42
+                  ],
+                  [
+                    -980,
+                    0.76
+                  ],
+                  [
+                    -920,
+                    0.86
+                  ],
+                  [
+                    -860,
+                    0.62
+                  ],
+                  [
+                    -810,
+                    0.78
+                  ],
+                  [
+                    -720,
+                    0.86
+                  ],
+                  [
+                    -600,
+                    0.88
+                  ],
+                  [
+                    -500,
+                    0.9
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": -2980,
+                "label": "2980"
+              },
+              {
+                "x": -1740,
+                "label": "1740"
+              },
+              {
+                "x": -1200,
+                "label": "1200"
+              }
+            ],
+            "bands": [
+              {
+                "from": -4000,
+                "to": -4000,
+                "label": "4000"
+              },
+              {
+                "from": -3500,
+                "to": -3500,
+                "label": "3500"
+              },
+              {
+                "from": -3000,
+                "to": -3000,
+                "label": "3000"
+              },
+              {
+                "from": -2500,
+                "to": -2500,
+                "label": "2500"
+              },
+              {
+                "from": -2000,
+                "to": -2000,
+                "label": "2000"
+              },
+              {
+                "from": -1500,
+                "to": -1500,
+                "label": "1500"
+              },
+              {
+                "from": -1000,
+                "to": -1000,
+                "label": "1000"
+              },
+              {
+                "from": -500,
+                "to": -500,
+                "label": "500"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Its ¹H NMR spectrum has four peaks:"
+        },
+        {
           "type": "table",
           "columns": [
-            "¹H δ / ppm",
+            "¹H peak",
             "Integration",
             "Splitting"
           ],
           "rows": [
             [
-              "4.1",
+              "δ 4.1 ppm",
               "2",
               "Quartet"
             ],
             [
-              "2.3",
+              "δ 2.3 ppm",
               "2",
               "Quartet"
             ],
             [
-              "1.3",
+              "δ 1.3 ppm",
               "3",
               "Triplet"
             ],
             [
-              "1.1",
+              "δ 1.1 ppm",
               "3",
               "Triplet"
             ]
@@ -542,14 +857,14 @@
         {
           "type": "worked",
           "items": [
-            "Moles of C = 1.10 ÷ 44.0 = 0.0250, so mass of C = 0.0250 × 12.0 = 0.300 g",
-            "Moles of H₂O = 0.450 ÷ 18.0 = 0.0250, so moles of H = 0.0500 and mass of H = 0.0500 g",
-            "Mass of O = 0.510 − 0.300 − 0.0500 = 0.160 g, and moles of O = 0.160 ÷ 16.0 = 0.0100",
+            "C: 1.10 ÷ 44.0 = 0.0250 mol, so 0.0250 × 12.0 = 0.300 g",
+            "H: 0.450 ÷ 18.0 = 0.0250 mol of H₂O, so 0.0500 mol of H, which is 0.0500 g",
+            "O: 0.510 − 0.300 − 0.0500 = 0.160 g, so 0.160 ÷ 16.0 = 0.0100 mol",
             "Ratio C : H : O = 0.0250 : 0.0500 : 0.0100 = 2.5 : 5 : 1. Double it: **C₅H₁₀O₂**, mass 102",
             "M⁺ is 102, so the molecular formula is C₅H₁₀O₂",
-            "Saturated would be C₅H₁₂O₂. Two H are missing, so there is one double bond",
-            "IR: C=O at 1740 and C–O at 1200, with no O–H. Two O, one C=O, no acid: an **ester**",
-            "¹³C: five peaks for five carbons, so every carbon is in a different environment. 174 ppm is the ester C=O",
+            "With five C, 2n + 2 is 12. Two H are missing, so there is one double bond or ring",
+            "IR: C–H at 2980, C=O at 1740 and C–O at 1200, with no O–H. Two O, one C=O, no acid: probably an **ester**",
+            "¹³C: five peaks for five carbons, so every carbon is in a different environment. 174 ppm is an ester's C=O, not an aldehyde's or a ketone's",
             "¹H: two triplet and quartet pairs mean **two ethyl groups**. The CH₂ at 4.1 is joined to O; the CH₂ at 2.3 is next to C=O",
             "MS: 57 is CH₃CH₂CO⁺ and 29 is C₂H₅⁺",
             "X is **ethyl propanoate**, CH₃CH₂COOCH₂CH₃"
@@ -562,12 +877,12 @@
             "alt": "Skeletal formula of ethyl propanoate, an ester with an ethyl group on each side of the COO link.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "CCC(=O)OCC",
+              "smiles": "CCOC(=O)CC",
               "atoms": [
                 {
                   "symbol": "C",
                   "at": [
-                    147.22431864335456,
+                    147.2243186433546,
                     0
                   ],
                   "h": 3,
@@ -576,26 +891,26 @@
                 {
                   "symbol": "C",
                   "at": [
-                    117.77945491468364,
-                    16.999999999999996
+                    117.77945491468367,
+                    17
                   ],
                   "h": 2,
                   "charge": 0
                 },
                 {
-                  "symbol": "C",
+                  "symbol": "O",
                   "at": [
-                    88.33459118601273,
+                    88.33459118601274,
                     0
                   ],
                   "h": 0,
                   "charge": 0
                 },
                 {
-                  "symbol": "O",
+                  "symbol": "C",
                   "at": [
-                    88.33459118601272,
-                    -34
+                    58.889727457341834,
+                    17
                   ],
                   "h": 0,
                   "charge": 0
@@ -603,8 +918,8 @@
                 {
                   "symbol": "O",
                   "at": [
-                    58.88972745734182,
-                    16.999999999999996
+                    58.88972745734185,
+                    51
                   ],
                   "h": 0,
                   "charge": 0
@@ -612,7 +927,7 @@
                 {
                   "symbol": "C",
                   "at": [
-                    29.44486372867091,
+                    29.444863728670917,
                     0
                   ],
                   "h": 2,
@@ -622,7 +937,7 @@
                   "symbol": "C",
                   "at": [
                     0,
-                    16.999999999999996
+                    17
                   ],
                   "h": 3,
                   "charge": 0
@@ -650,20 +965,20 @@
                     2,
                     3
                   ],
-                  "order": 2,
-                  "wedge": null
-                },
-                {
-                  "atoms": [
-                    2,
-                    4
-                  ],
                   "order": 1,
                   "wedge": null
                 },
                 {
                   "atoms": [
-                    4,
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
                     5
                   ],
                   "order": 1,
@@ -688,7 +1003,7 @@
           "items": [
             {
               "wrong": "Mass of O = mass of CO₂ + H₂O − mass of sample",
-              "right": "Mass of O = sample − C − H. The products also hold oxygen from the air"
+              "right": "Mass of O = sample − C − H. The products also hold oxygen from the O₂ it burned in"
             },
             {
               "wrong": "Moles of H = moles of H₂O",
@@ -738,7 +1053,7 @@
       "a": "C 3.33, H 6.7, O 3.33, so CH₂O (mass 30). 90 ÷ 30 = 3, so C₃H₆O₃.",
       "marks": 3,
       "points": [
-        "40.0 ÷ 12.0 = 3.33; 6.7 ÷ 1.0 = 6.7; 53.3 ÷ 16.0 = 3.33",
+        "C: 40.0 ÷ 12.0 = 3.33; H: 6.7; O: 53.3 ÷ 16.0 = 3.33",
         "Ratio 1 : 2 : 1, so the empirical formula is **CH₂O**",
         "90 ÷ 30 = 3, so the molecular formula is **C₃H₆O₃**"
       ]
@@ -748,17 +1063,17 @@
       "a": "C 0.0150 mol (0.180 g), H 0.0300 mol (0.0300 g), O 0.080 g = 0.0050 mol. Ratio 3 : 6 : 1, so C₃H₆O.",
       "marks": 3,
       "points": [
-        "Moles of C = 0.660 ÷ 44.0 = 0.0150; moles of H = 2 × 0.270 ÷ 18.0 = 0.0300",
-        "Mass of O = 0.290 − 0.180 − 0.0300 = 0.080 g, so 0.0050 mol",
+        "C: 0.660 ÷ 44.0 = 0.0150 mol (0.180 g). H: 0.270 ÷ 18.0 × 2 = 0.0300 mol (0.0300 g)",
+        "O: 0.290 − 0.180 − 0.0300 = 0.080 g, so 0.0050 mol",
         "Ratio 3 : 6 : 1, so **C₃H₆O**"
       ]
     },
     {
-      "q": "That compound has its M⁺ peak at m/z 58, a strong IR peak at 1715 cm⁻¹ and only one peak in its ¹H NMR spectrum. Identify it and explain.",
+      "q": "The compound in question 3 has its M⁺ peak at m/z 58, a strong IR peak at 1715 cm⁻¹ and only one peak in its ¹H NMR spectrum. Identify it and explain.",
       "a": "Propanone. M⁺ 58 matches C₃H₆O, and the IR peak is C=O. One ¹H peak means all six H are in one environment: two identical CH₃ groups either side of the C=O.",
       "marks": 2,
       "points": [
-        "**Propanone**, CH₃COCH₃: the 1715 cm⁻¹ peak is **C=O**.",
+        "**Propanone**, CH₃COCH₃: M⁺ fits C₃H₆O (mass 58), and the 1715 cm⁻¹ peak is **C=O**.",
         "One ¹H peak: all H are in the **same environment**, so two identical CH₃ groups (not propanal, which would show three peaks)."
       ]
     },
@@ -785,14 +1100,14 @@
         "marks": 5,
         "think": [
           "All the carbon went into CO₂ and all the hydrogen into H₂O, so start with the moles of each.",
-          "Remember each H₂O has two H. Turn the moles into a C : H ratio.",
+          "Each H₂O has two H. Turn the moles into a C : H ratio.",
           "Use the Mᵣ of 76.0 to find how much mass is left for oxygen.",
           "Draw any structure with exactly that many C, H and O atoms."
         ],
         "answer_points": [
           "n(CO₂) = 2.97 ÷ 44 = 0.0675 mol, so 0.0675 mol of C",
           "n(H₂O) = 1.62 ÷ 18 = 0.0900 mol, so 0.180 mol of H",
-          "C : H = 0.0675 : 0.180 = **3 : 8**",
+          "C : H = 0.0675 : 0.180 = 1 : 2.67 = **3 : 8**",
           "C₃H₈ has mass 44, leaving 76 − 44 = 32, which is two O: **C₃H₈O₂**",
           "A correct structure, such as propane-1,2-diol, HOCH₂CH(OH)CH₃"
         ],
@@ -814,12 +1129,12 @@
           "Turn each mass into moles, then divide by the smallest and scale to whole numbers."
         ],
         "answer_points": [
-          "Mass of C = 2.51 × 12 ÷ 44 = 0.6845 g; mass of H = 0.69 × 2 ÷ 18 = 0.0767 g",
+          "Mass of C = 2.51 × 12 ÷ 44 = 0.6845 g; H = 0.69 × 2 ÷ 18 = 0.0767 g",
           "Mass of O = 1.98 − 0.6845 − 0.0767 = 1.219 g",
-          "Moles: C 0.6845 ÷ 12 = 0.0570; H 0.0767; O 1.219 ÷ 16 = 0.0762",
+          "Moles: C 0.6845 ÷ 12 = 0.0570; H = 0.0767; O 1.219 ÷ 16 = 0.0762",
           "Ratio 1 : 1.34 : 1.34, and × 3 gives **C₃H₄O₄**"
         ],
-        "tip": "Finding oxygen as (2.51 + 0.69) − 1.98 gets no mark: that is oxygen taken from the air when Y burned, not oxygen in Y."
+        "tip": "Finding oxygen as (2.51 + 0.69) − 1.98 gets no mark: that is the O₂ that Y burned in, not the oxygen in Y."
       },
       "extra": [
         {
@@ -839,7 +1154,7 @@
                 {
                   "emoji": "🟠",
                   "lead": "Bromine water decolourises:",
-                  "text": "a **C=C** is present."
+                  "text": "a **C=C**, or a **phenol** if a white precipitate forms too."
                 },
                 {
                   "emoji": "🫧",
@@ -848,7 +1163,7 @@
                 },
                 {
                   "emoji": "🟡",
-                  "lead": "Orange precipitate with 2,4-DNPH:",
+                  "lead": "Yellow or orange precipitate with 2,4-DNPH:",
                   "text": "a **C=O** in an aldehyde or a ketone."
                 },
                 {
@@ -860,24 +1175,22 @@
                   "emoji": "🟢",
                   "lead": "Acidified dichromate turns from orange to green on warming:",
                   "text": "a primary or secondary **alcohol**, or an aldehyde."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "Steamy fumes with PCl₅:",
+                  "text": "an **–OH** group."
+                },
+                {
+                  "emoji": "⚗️",
+                  "lead": "Pale yellow precipitate with iodine and NaOH:",
+                  "text": "a **CH₃CO** or **CH₃CH(OH)** group."
                 }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Combustion in the lab"
-            },
-            {
-              "type": "list",
-              "items": [
-                "The gases pass a water absorber first, then a CO₂ absorber. Each gains the mass of what it soaks up.",
-                "The oxygen must be dry, or the water absorber also picks up water from the oxygen.",
-                "If the compound contains nitrogen, its mass is found separately. Subtract it along with C and H before you find O."
-              ]
-            },
-            {
               "type": "quick-check",
-              "q": "A compound decolourises bromine water but doesn't fizz with NaHCO₃. What do you know?",
+              "q": "A compound decolourises bromine water, with no precipitate, and doesn't fizz with NaHCO₃. What do you know?",
               "options": [
                 "It has a C=C and no COOH",
                 "It has a COOH and no C=C",
@@ -886,6 +1199,30 @@
               "answer": 0,
               "right": "Right. Bromine water shows the C=C, and no fizz rules out an acid.",
               "wrong": "Not quite. Take each test on its own."
+            },
+            {
+              "type": "subheading",
+              "text": "Combustion in the lab"
+            },
+            {
+              "type": "list",
+              "items": [
+                "The gases pass a water absorber first, then a CO₂ absorber. Each gains the mass of what it absorbs.",
+                "The oxygen must be dry, or the water absorber gains too much: it absorbs the water in the oxygen too. The CO₂ absorber isn't affected, because that water has already been absorbed."
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "If the compound contains nitrogen"
+            },
+            {
+              "type": "list",
+              "items": [
+                "The mass of N is found separately. Subtract it along with C and H to find O.",
+                "One way is to turn the N into NH₃, which reacts with a known excess of HCl. A **back titration** with NaOH finds the HCl left.",
+                "Moles of N = moles of NH₃ = moles of HCl at the start − moles left. Scale up first if you titrated only a portion.",
+                "Mass of N = moles × 14.0. Percentage = mass of N ÷ mass of sample × 100."
+              ]
             }
           ]
         }
@@ -897,7 +1234,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-26",
     "spec_point_ids": [
       "fece1487-e52c-492a-a421-976fdb9417b0",
       "090b77dc-e70f-486a-bbc4-bbeed5b0a996",
