@@ -3,7 +3,7 @@
   "concept_id": "achem-082",
   "subject": "chemistry",
   "title": "Phenols and directing effects",
-  "key_idea": "In phenol an OH group sits right on a benzene ring. One lone pair on the O joins the ring's π system, so the ring is richer in electrons and reacts far more easily than benzene. Groups already on a ring decide where the next one goes.",
+  "key_idea": "In phenol an OH group sits right on a benzene ring. One lone pair on the O joins the ring's π system, so the ring is richer in electrons and reacts with electrophiles far more easily than benzene. Groups already on a ring decide where the next one goes.",
   "sections": [
     {
       "heading": "Start here",
@@ -170,11 +170,15 @@
           "items": [
             {
               "term": "Phenol",
-              "meaning": "A compound with an OH group bonded **directly** to a benzene ring."
+              "meaning": "A compound with an OH group bonded **directly** to a benzene ring, not on a side chain."
             },
             {
               "term": "Phenoxide ion",
               "meaning": "C₆H₅O⁻, what is left when phenol loses H⁺."
+            },
+            {
+              "term": "Electrophile",
+              "meaning": "An **electron pair acceptor**, such as NO₂⁺ or Br₂."
             },
             {
               "term": "Electron-donating group",
@@ -194,13 +198,13 @@
           "type": "quick-check",
           "q": "Which of these is a phenol?",
           "options": [
-            "Cyclohexanol",
-            "3-methylphenol",
-            "Methoxybenzene"
+            "C₆H₁₁OH",
+            "CH₃C₆H₄OH",
+            "C₆H₅CH₂OH"
           ],
           "answer": 1,
-          "right": "Right. Its OH is bonded straight to the benzene ring.",
-          "wrong": "Not quite. A phenol needs an OH bonded directly to a benzene ring."
+          "right": "Right. Its OH is bonded straight to the benzene ring, C₆H₄.",
+          "wrong": "Not quite. Look for a benzene ring, C₆H₅ or C₆H₄. Is the OH bonded straight to it?"
         }
       ]
     },
@@ -213,11 +217,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Phenol can lose H⁺ from its OH group, so it is a **weak acid**. It is far weaker than a carboxylic acid."
+          "text": "Phenol is a **weak acid**: its OH group can lose H⁺, but phenol only **partially dissociates** in water. It is far weaker than a carboxylic acid."
         },
         {
           "type": "equation",
-          "label": "Partly ionised in water",
+          "label": "Partial dissociation in water",
           "formula": "C₆H₅OH ⇌ C₆H₅O⁻ + H⁺",
           "arrows": [
             {
@@ -232,18 +236,167 @@
           "formula": "C₆H₅OH + NaOH → C₆H₅ONa + H₂O",
           "arrows": [
             {
+              "point": "NaOH",
+              "label": "Base: its OH⁻ takes the H⁺"
+            },
+            {
               "point": "C₆H₅ONa",
               "label": "Sodium phenoxide"
             }
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The phenoxide ion, C₆H₅O⁻",
+            "alt": "Skeletal formula of the phenoxide ion: a benzene ring carrying an O with a negative charge.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "[O-]c1ccccc1",
+              "atoms": [
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": -1
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -4.152234112098086e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              ]
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
             {
-              "emoji": "✅",
-              "lead": "With NaOH:",
-              "text": "phenol is **neutralised**, giving sodium phenoxide and water."
+              "emoji": "🧪",
+              "lead": "With universal indicator:",
+              "text": "phenol shows an **acidic** colour."
             },
             {
               "emoji": "🚫",
@@ -253,7 +406,7 @@
             {
               "emoji": "🫧",
               "lead": "A carboxylic acid",
-              "text": "does fizz with a carbonate. That tells the two apart."
+              "text": "does fizz with a carbonate. So **acidic but no fizz** is a test for a phenol. If a molecule has both groups, only its COOH reacts with the carbonate."
             }
           ]
         },
@@ -286,16 +439,16 @@
           "type": "steps",
           "items": [
             {
-              "lead": "1. A lone pair joins the ring",
+              "lead": "A lone pair joins the ring",
               "text": "One lone pair, in a **p orbital on the O**, overlaps with the ring's delocalised π system."
             },
             {
-              "lead": "2. More electron density",
-              "text": "Electron density is fed into the ring, so it is **higher** than in benzene."
+              "lead": "More electron density",
+              "text": "The pair is partly **donated into the ring**, so the ring's electron density is **higher** than in benzene."
             },
             {
-              "lead": "3. Easier to attack",
-              "text": "The ring is more **susceptible to electrophilic attack**. It can polarise Br₂ by itself, with no halogen carrier."
+              "lead": "Easier to attack",
+              "text": "The ring is more **susceptible to electrophilic attack** than benzene. It **polarises electrophiles** more, so Br₂ needs no halogen carrier (catalyst)."
             }
           ]
         },
@@ -309,17 +462,17 @@
           "rows": [
             [
               "Bromination",
-              "Liquid Br₂ with a halogen carrier such as FeBr₃",
-              "Bromine water at room temperature, no catalyst"
+              "Liquid Br₂ with a halogen carrier such as FeBr₃ or AlBr₃",
+              "Bromine water at room temperature, no halogen carrier"
             ],
             [
-              "Bromine product",
-              "Bromobenzene: one Br",
-              "2,4,6-tribromophenol: three Br"
+              "Bromination product",
+              "Bromobenzene, with one Br",
+              "2,4,6-tribromophenol, with three Br"
             ],
             [
               "Nitration",
-              "Concentrated HNO₃ with concentrated H₂SO₄",
+              "Concentrated HNO₃ and concentrated H₂SO₄ at about 50 °C",
               "Dilute HNO₃ at room temperature"
             ],
             [
@@ -331,7 +484,7 @@
         },
         {
           "type": "tip",
-          "text": "Say **a lone pair** on O is donated into the π system: mark schemes refuse \"two lone pairs\". \"Activates the ring\" on its own earns nothing."
+          "text": "Say **a lone pair** on O is donated into the π system: mark schemes refuse \"two lone pairs\". Then compare with benzene: **higher electron density**, not \"charge density\". \"Activates the ring\" on its own earns nothing."
         },
         {
           "type": "quick-check",
@@ -356,7 +509,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both reactions are electrophilic substitutions, like benzene's. The difference is how easily they go, and how many groups go on."
+          "text": "Both reactions are electrophilic substitutions, like benzene's: each Br or NO₂ that goes on replaces an H on the ring."
         },
         {
           "type": "subheading",
@@ -374,6 +527,10 @@
             {
               "point": "C₆H₂Br₃OH",
               "label": "2,4,6-tribromophenol"
+            },
+            {
+              "point": "3HBr",
+              "label": "Hydrogen bromide"
             }
           ]
         },
@@ -587,9 +744,9 @@
               "text": "of 2,4,6-tribromophenol forms."
             },
             {
-              "emoji": "🌡️",
-              "lead": "Room temperature,",
-              "text": "and no halogen carrier."
+              "emoji": "🔁",
+              "lead": "With Cl₂,",
+              "text": "three Cl go on instead. Phenylamine, C₆H₅NH₂, reacts like phenol with both halogens."
             }
           ]
         },
@@ -612,70 +769,17 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
+            "title": "2-nitrophenol",
             "alt": "Skeletal formula of 2-nitrophenol: a benzene ring with OH and NO₂ on neighbouring carbons.",
             "brief": {
               "kind": "skeletal-formula",
-              "smiles": "Oc1ccccc1[N+](=O)[O-]",
+              "smiles": "O=[N+]([O-])c1ccccc1O",
               "atoms": [
                 {
                   "symbol": "O",
                   "at": [
-                    29.44486372867089,
-                    67.99999999999996
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    58.88972745734183,
-                    50.99999999999998
-                  ],
-                  "h": 0,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    88.33459118601273,
-                    67.99999999999999
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    117.77945491468367,
-                    50.99999999999999
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    117.77945491468365,
-                    17
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    88.33459118601274,
-                    -5.662137425588298e-15
-                  ],
-                  "h": 1,
-                  "charge": 0
-                },
-                {
-                  "symbol": "C",
-                  "at": [
-                    58.889727457341834,
-                    17
+                    58.88972745734184,
+                    17.000000000000004
                   ],
                   "h": 0,
                   "charge": 0
@@ -683,7 +787,7 @@
                 {
                   "symbol": "N",
                   "at": [
-                    29.444863728670917,
+                    29.44486372867092,
                     0
                   ],
                   "h": 0,
@@ -692,8 +796,62 @@
                 {
                   "symbol": "O",
                   "at": [
-                    29.444863728670903,
-                    -34
+                    29.44486372867091,
+                    -34.00000000000001
+                  ],
+                  "h": 0,
+                  "charge": -1
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -4.152234112098086e-14
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.774758283725533e-14,
+                    50.99999999999999
                   ],
                   "h": 0,
                   "charge": 0
@@ -701,11 +859,11 @@
                 {
                   "symbol": "O",
                   "at": [
-                    0,
-                    17
+                    29.444863728670853,
+                    68.00000000000004
                   ],
-                  "h": 0,
-                  "charge": -1
+                  "h": 1,
+                  "charge": 0
                 }
               ],
               "bonds": [
@@ -714,7 +872,7 @@
                     0,
                     1
                   ],
-                  "order": 1,
+                  "order": 2,
                   "wedge": null
                 },
                 {
@@ -722,12 +880,12 @@
                     1,
                     2
                   ],
-                  "order": 2,
+                  "order": 1,
                   "wedge": null
                 },
                 {
                   "atoms": [
-                    2,
+                    1,
                     3
                   ],
                   "order": 1,
@@ -759,14 +917,6 @@
                 },
                 {
                   "atoms": [
-                    1,
-                    6
-                  ],
-                  "order": 1,
-                  "wedge": null
-                },
-                {
-                  "atoms": [
                     6,
                     7
                   ],
@@ -783,7 +933,15 @@
                 },
                 {
                   "atoms": [
-                    7,
+                    3,
+                    8
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    8,
                     9
                   ],
                   "order": 1,
@@ -792,16 +950,15 @@
               ],
               "rings": [
                 [
-                  1,
-                  2,
                   3,
                   4,
                   5,
-                  6
+                  6,
+                  7,
+                  8
                 ]
               ]
-            },
-            "title": "2-nitrophenol"
+            }
           }
         },
         {
@@ -1027,7 +1184,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A group already on the ring decides where an electrophile attacks next. Number from the carbon that holds the first group."
+          "text": "A group already on the ring decides where an electrophile attacks next. That group is on carbon 1. Carbon 2 is next to it, 3 is one further round and 4 is opposite."
         },
         {
           "type": "rows",
@@ -1035,18 +1192,14 @@
             {
               "emoji": "⬆️",
               "lead": "OH and NH₂ donate electrons.",
-              "text": "They send new groups to the **2- and 4-positions** (6 is the same as 2), and make the ring more reactive."
+              "text": "A lone pair on the O or N joins the ring and makes it more reactive. Both groups are **2,4-directing**: new groups go to the 2-, 4- and 6-positions (6 is the same as 2)."
             },
             {
               "emoji": "⬇️",
               "lead": "NO₂ withdraws electrons.",
-              "text": "It sends new groups to the **3-position**, and makes the ring less reactive."
+              "text": "This lowers the ring's electron density, so the ring is less susceptible to attack than benzene. NO₂ is **3-directing**: new groups go to the 3-position."
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "For other groups, an exam gives you the data you need."
         },
         {
           "type": "subheading",
@@ -1256,16 +1409,12 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "Counting from any carbon",
-              "right": "Carbon 1 is the one holding the group already there"
+              "wrong": "Stopping at \"NH₂ donates electrons\"",
+              "right": "Say where from: a lone pair on N"
             },
             {
-              "wrong": "NO₂ sends groups to 2 and 4",
-              "right": "NO₂ withdraws electrons: it sends them to 3"
-            },
-            {
-              "wrong": "OH gives mainly 3-nitrophenol",
-              "right": "OH donates: 2- and 4-nitrophenol"
+              "wrong": "Writing only \"the two groups direct differently\"",
+              "right": "Say where each directs: OH to 2 and 4, NO₂ to 3"
             }
           ]
         },
@@ -1369,7 +1518,7 @@
                 },
                 {
                   "lead": "Pick the director",
-                  "text": "Put on first the group whose direction gives that pattern."
+                  "text": "Put on first the group whose direction gives that pattern. For 1-chloro-3-nitrobenzene that is NO₂, so nitrate first."
                 },
                 {
                   "lead": "Check each step",
@@ -1379,17 +1528,32 @@
             },
             {
               "type": "paragraph",
-              "text": "To make 1-chloro-3-nitrobenzene from benzene, nitrate first. The NO₂ then sends the Cl to the 3-position."
+              "text": "For any group but OH, NH₂ or NO₂, an exam gives you data to read."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔍",
+                  "lead": "The product",
+                  "text": "shows where the group directs. If nitrating ethylbenzene gives 1-ethyl-4-nitrobenzene, the ethyl group is **2,4-directing**."
+                },
+                {
+                  "emoji": "🌡️",
+                  "lead": "The conditions",
+                  "text": "show what the group does. Harsher than for benzene, and it **withdraws** electrons. Milder, and it **donates** them."
+                }
+              ]
             },
             {
               "type": "quick-check",
               "q": "A target has two groups at 1 and 4. The first group you add is NO₂. Will the second group land at 4?",
               "options": [
-                "Yes",
-                "No, NO₂ sends it to 3"
+                "Yes, NO₂ is 2,4-directing",
+                "No, NO₂ is 3-directing"
               ],
               "answer": 1,
-              "right": "Right. NO₂ is 3-directing, so the order needs changing.",
+              "right": "Right. It lands at 3 instead, so the order needs changing.",
               "wrong": "Not quite. Where does an NO₂ group send the next group?"
             }
           ]
@@ -1412,8 +1576,12 @@
           "If you can, add the reason: the O lone pair feeds the ring."
         ],
         "answer_points": [
-          "Similarity: both are **electrophilic substitution**.",
-          "Any two contrasts: phenol needs **no halogen carrier**; phenol gives **tri-substitution**, benzene mono; phenol uses **bromine water** at room temperature, benzene liquid bromine, heated; the **O lone pair** interacts with the delocalised ring, so electrophilic attack on phenol is more likely."
+          "Similarity: both are **electrophilic substitution**. Then any two of these:",
+          "Phenol needs **no halogen carrier**; benzene needs one.",
+          "Phenol gives **tri-substitution**; benzene gives mono-substitution.",
+          "Phenol uses **bromine water**; benzene uses liquid bromine.",
+          "Phenol reacts at **room temperature**; benzene is heated under reflux.",
+          "In phenol the **O lone pair** interacts with the delocalised ring, so electrophilic attack is more likely."
         ],
         "tip": "Say clearly which point is the similarity. Writing just \"catalyst\" gets no mark: name the halogen carrier, such as FeBr₃."
       }
@@ -1443,8 +1611,8 @@
         "answer_points": [
           "Conditions: **aqueous bromine** (bromine water), with **no AlBr₃** needed.",
           "A **lone pair (p orbital) on O** overlaps with the delocalised ring.",
-          "The **electron density** of the ring increases.",
-          "So phenol **polarises Br₂** (attracts electrophiles) more."
+          "The **electron density** of the ring increases, so it attracts electrophiles.",
+          "So phenol **polarises Br₂** more."
         ],
         "tip": "The lone pair mark needs both parts: the O lone pair (or p orbital) and its overlap with the ring."
       },
@@ -1468,15 +1636,177 @@
               "type": "steps",
               "items": [
                 {
-                  "lead": "1. Diazotise",
+                  "lead": "Make the diazonium salt",
                   "text": "Phenylamine with HNO₂ (NaNO₂ and dilute HCl), **below 10 °C**, gives a diazonium salt.",
                   "why": "Warmer, and the diazonium salt breaks down too soon."
                 },
                 {
-                  "lead": "2. Warm with water",
+                  "lead": "Warm it with water",
                   "text": "Warm the diazonium salt with water. N₂ is given off and phenol forms."
                 }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "The diazonium ion from step 1, C₆H₅N₂⁺",
+                "alt": "Skeletal formula of the benzenediazonium ion: a benzene ring joined to N⁺, which is joined to a second N by a triple bond.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "c1cccc([N+]#N)c1",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        34.00000000000001
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867092,
+                        51.000000000000014
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        34
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.88972745734183,
+                        -7.549516567451066e-15
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "N",
+                      "at": [
+                        88.33459118601273,
+                        -17.000000000000014
+                      ],
+                      "h": 0,
+                      "charge": 1
+                    },
+                    {
+                      "symbol": "N",
+                      "at": [
+                        117.77945491468364,
+                        -34.00000000000002
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -16.999999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 3,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        7
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        0,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      0,
+                      1,
+                      2,
+                      3,
+                      4,
+                      7
+                    ]
+                  ]
+                }
+              }
             },
             {
               "type": "subheading",
@@ -1495,7 +1825,7 @@
             },
             {
               "type": "paragraph",
-              "text": "In NaOH(aq), phenol couples with a diazonium salt at its 4-position. The product is an **azo compound**, with an N=N link: a coloured dye."
+              "text": "In NaOH(aq), a cold diazonium salt couples with phenol at phenol's 4-position. The product is an **azo compound**, with an N=N link: a coloured dye."
             },
             {
               "type": "diagram",
@@ -1796,7 +2126,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Other phenols, such as **naphthol**, give all the same reactions, because they also have an OH on an aromatic ring."
+              "text": "Other phenols, such as **naphthol**, react in the same ways, because they also have an OH on an aromatic ring."
             },
             {
               "type": "diagram",
@@ -2036,37 +2366,52 @@
               "items": [
                 {
                   "emoji": "🔗",
-                  "lead": "A lone pair on O",
-                  "text": "overlaps with the ring, so the negative charge of the phenoxide ion **spreads into the ring**."
+                  "lead": "In phenol,",
+                  "text": "a lone pair on O is **delocalised into the ring**. This weakens the O–H bond, so H⁺ is lost more easily than from water."
                 },
                 {
                   "emoji": "🛡️",
-                  "lead": "So phenoxide is stabilised,",
-                  "text": "and the O–H bond is weakened. H⁺ is lost more easily than from water."
+                  "lead": "In the phenoxide ion,",
+                  "text": "the negative charge **spreads into the ring**, so the ion is **stabilised**: more stable than OH⁻."
                 },
                 {
                   "emoji": "🐌",
-                  "lead": "Ethanol is weakest.",
-                  "text": "The ethyl group's **positive inductive effect** pushes electrons onto the O⁻ of ethoxide, destabilising it."
+                  "lead": "In ethanol,",
+                  "text": "the ethyl group's **positive inductive effect** pushes electrons onto the O, so ethoxide, C₂H₅O⁻, is less stable than OH⁻."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "Order of acidity: phenol > water > ethanol."
+              "text": "Order of acidity: phenol > water > ethanol. An electron-withdrawing NO₂ on the ring weakens the O–H bond further, so a nitrophenol is more acidic than phenol."
             },
             {
               "type": "subheading",
               "text": "More directing groups"
             },
             {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⬆️",
+                  "lead": "Alkyl groups, –R,",
+                  "text": "donate electrons by a positive inductive effect. They are **2,4-directing**."
+                },
+                {
+                  "emoji": "⬇️",
+                  "lead": "–COOH and –COR",
+                  "text": "withdraw electrons. They are **3-directing**."
+                }
+              ]
+            },
+            {
               "type": "diagram",
               "diagram": {
                 "kind": "sort",
                 "alt": "Sort seven groups by where they send a new group on a benzene ring.",
-                "prompt": "2- and 4-directing, or 3-directing?",
+                "prompt": "2,4-directing or 3-directing?",
                 "groups": [
-                  "2- and 4-directing",
+                  "2,4-directing",
                   "3-directing"
                 ],
                 "items": [
@@ -2123,7 +2468,7 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "checked_by": "opus-5-5-road-check",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-26",
     "spec_point_ids": [
       "b737216c-6bf1-4010-804c-e24b441a7fdc",
       "ea770f38-b855-42b9-a701-9271e269f5f6",
